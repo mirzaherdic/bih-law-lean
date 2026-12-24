@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1564 · Norms of the FBiH law on federal institutions of social protection (64/22): 507, every paragraph and item linked; conventions for a law on one legal order's own institutions; three more references wrong as printed noted; no follow-up filed (MH-1566 searches the act)
 - 2026-12-24 · MH-1283 · Cantonal adult education laws (BPK, KS, USK, ŽZH, ZDK) against čl. 32 st. 4 of the FBiH misdemeanour law: BIH-1765, 1766, 1771, 1772, 1773 proved; the ban on programmes is no additional kind of measure (čl. 28 st. 3); cross-check filed
 - 2026-12-24 · MH-1282 · Cross-check: BIH-1283 certified (Kanton Sarajevo police severance at exactly 15 years), title limited to dismissals to which no collective agreement applies the most favourable right
 - 2026-12-24 · MH-1549 · Ingested the FBiH law on federal institutions of social protection (64/22, 94 articles, no amendment found), compared with 36/99 čl. 41–50 and the decree on institutions (leads); 1 lint error (LINT-00202); extraction, bylaws and candidate search filed (MH-1564 to 1566)

@@ -32,4 +32,8 @@ Acts: `fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine`
 - **Citing.** Paragraphs are numbered. Čl. 15 prints '(3)' twice and čl. 62 '(2)' twice, then '(3)' and '(4)': say which one is meant. Čl. 23, 48, 56, 63 and 83 have one unnumbered paragraph.
 - **Wrong references as printed** are listed in `meta.json` (čl. 38, 66, 69, 79, 86, 89): check there before a finding rests on one.
 - **Bylaws** (records, minimum standards, supervision, appointments, boards' pay) are not in the corpus: do not report as missing what they may hold (`corpus/sources/fbih--social-protection.md`).
+- **Norms** (MH-1564): 507, conventions in `corpus/conventions/social-protection.md`. The seat of Ljubuški (second '(3)' of čl. 15) is cited `čl. 15` and the development plan of the director
+  (second '(2)' of čl. 62) `čl. 62`, because `st. 3` and `st. 2` reach only the first. More references wrong as printed, seen in the extraction: čl. 12 st. 1 cites čl. 3 'tačka g)' for the elements
+  of the individual plan (it is in h)); čl. 8 st. 3 cites the health care 'iz stava (2)' (defined in st. 1); čl. 86 st. 14 cites the Public Procurement Law as 38/14 (it is 39/14). Čl. 9 st. 5
+  has the institutions carry out the contracts of st. 3, which are made between the health centre and the insurance institutes.
 - **Leads, not findings**: `documentation/leads/mh-1549-fbih-social-institutions.md`, with the comparison with 36/99 čl. 41–50 and the decree.

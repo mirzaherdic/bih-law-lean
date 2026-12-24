@@ -31,3 +31,14 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
 - Disability support laws (MH-1558, FBiH 13/25) add the addressees `person with disability (lice sa invaliditetom)`, `Institute for medical assessment of health (Institut za medicinsko vještačenje zdravstvenog stanja)` and `Federal Ministry of Labour and Social
   Policy (Federalno ministarstvo rada i socijalne politike)`. Value keys: `organism_damage_percent` (a group), `organism_damage_percent_min` / `_max`, `benefit_percent_of_base` (the amount of a benefit as a share of the law's base), `base_percent_of_veterans_base`,
   `placement_cost_share_percent_min`, `share_of_benefit_percent`, `residence_months_min`, `absence_months_over`, `prison_sentence_months_min`. A person excluded from a benefit has a `prohibition`; each act a misdemeanour provision fines is one with the fine in `values`.
+- Law on one legal order's own institutions (MH-1564, the FBiH law on federal institutions of social protection 64/22): the institution is `federal social protection institution (federalna
+  ustanova socijalne zaštite)`, with its employees (`… and its employees`) where the duty binds both; its organs take the decree's names (`corpus/notes/fbih.md`, MH-1185: `institution (governing
+  board; upravni odbor)`, `(supervisory board; nadzorni odbor)`, `(director)`), and further `(responsible person; odgovorno lice)`, `(employees; zaposlenici)`, `(professional employees; stručni
+  radnici)`. One institution by name: `federal institution Pazarić`. Also `guardianship authority (organ starateljstva)`, `professional supervision commission (komisija za stručni nadzor)`,
+  `inspector (competent federal and cantonal inspectors)`; the founder is `founder`.
+- 'Će propisati' is a `competence` of the minister; the final provision that sets the time for the same regulation is an `obligation` with `deadline_months` or `deadline_years`, `refs` naming the
+  article that gives the power. A list of bars to an appointment is one `prohibition` per item, on the body that appoints; the grounds of a mandatory dismissal one `obligation` per item, with the
+  ground as condition; an optional dismissal a `permission`.
+- A reference wrong as printed stays in `refs` as printed, with the article meant beside it, and a condition says so ("the text cites čl. 26 …; … are in čl. 27").
+- Value keys: `consecutive_terms_max`, `period_years_max`, `arrears_months_over`, `absence_months_over`, `experience_years_min`, `experience_managing_years_min`, `ects_points`,
+  `average_net_salaries_max`, `excess_percent_max`, `count_per_year`.
