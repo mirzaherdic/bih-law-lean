@@ -789,7 +789,7 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
 
 - **Text.** 35/03 with ten amending laws and two corrections applied here, to 74/20; the amendments' literal results that read badly are listed in
   `meta.json` notes. čl. 144a–144e (house arrest) apply six months after 74/20 entered into force. Norms: čl. 1–64 and 162–227 (MH-1293),
-  čl. 65–161 (MH-1294), čl. 228–349 (MH-1295), the rest by MH-1296; words for the persons in `corpus/conventions/criminal-procedure.md`.
+  čl. 65–161 (MH-1294), čl. 228–349 (MH-1295), čl. 350–459 (MH-1296); words for the persons in `corpus/conventions/criminal-procedure.md`.
 - **Terms.** The amending laws change the words, not the persons: 'tužilac' = 'tužitelj', 'branilac' = 'branitelj', 'glavna rasprava' = 'glavni pretres',
   'pravosnažan' = 'pravomoćan'. 'Vijeće apelacionog odjeljenja', 'vijeće žalbenog odjeljenja' and 'drugostepeni sud' are the same court.
 - **Use in misdemeanour cases.** Zakon o prekršajima čl. 18 st. 2 applies the chapters it lists, mutatis mutandis and unless it says otherwise itself; st. 3 gives it
@@ -853,6 +853,22 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
 - **Misdemeanour cases, čl. 228–349.** Zakon o prekršajima čl. 18 st. 2 lists Glava XXI, XXIII Odjeljak 1 and XXIV, not Glava XIX, XX, XXII and XXIII Odjeljak 2 and 3 (investigation, indictment, judgment,
   appeals against second-instance judgments and against procedural decisions). So the fines of up to 5,000, 10,000 and 30,000 KM (čl. 257, 260, 263, 264, 283), the 30 days' imprisonment of a witness (čl. 283) and
   the ban on trial in absentia (čl. 262) come within the reference unless that law says otherwise: for MH-1298.
+- **Leads of čl. 350–459 (MH-1296), not findings.** For Glava XXVII see the table of the next section; its norms are extracted although 7/14 regulates the same matter.
+  - čl. 366 st. 3 lists čl. 386 twice: once among the articles that apply 'when questions concerning the juvenile are clarified', once with čl. 392 as always applied. The parallel list in čl. 361 st. 2 ends
+    with čl. 387, so the first is likely a slip for 387.
+  - čl. 389 st. 1 lets the juvenile judge impose an educational measure though the prosecutor withdrew the proposal; st. 2 has the proceedings discontinued on the grounds of čl. 298 'd) do f)'. Read by
+    today's letters withdrawal is b), outside that list, so the two agree. čl. 381 st. 2 treats two months of silence as withdrawal from prosecution, without saying what the judge then does.
+  - čl. 395 st. 1 and 4 both give the change of an educational measure to the juvenile judge; st. 1 to the judge who gave the decision.
+  - čl. 410 st. 6 has the charge rejected where the accused was not insane and the prosecutor does not withdraw the proposal; čl. 298, the list of grounds for that judgment, has no such ground.
+  - čl. 422 st. 1 has the body that keeps the criminal records decide ex officio on a deletion that follows by law, the court only if that body does not act (čl. 423 st. 2); čl. 424 gives the deletion of a conditional
+    sentence to the court. The Krivični zakon čl. 125 st. 1 b) lists it among the deletions by law. čl. 424 may be the special rule.
+  - čl. 433 st. 3 names who decides on ceding the prosecution to a foreign state only until the case is passed to the trial judge or panel; after that nobody is named.
+  - čl. 436 st. 3 sends to 'the case of čl. 437 st. 1' (action where the ministry does not decide) a rule on prosecution before the competent court; the matching case is čl. 435 st. 1 b). Its norm keeps the printed
+    number. čl. 436 st. 1 counts from a 'rješenje' of the prosecutor discontinuing the proceedings; čl. 239 st. 1 has the prosecutor discontinue by 'naredba'.
+  - čl. 441 st. 4 sets six months for the request to publish a statement and does not say from when.
+  - čl. 450 st. 3 has a single judge decide on reopening in a court with too few judges; čl. 25 st. 4 and 346 st. 1 a panel of three. čl. 450 is the special rule for such courts.
+- **Misdemeanour cases, čl. 350–459.** Zakon o prekršajima čl. 18 st. 2 lists Glava XXVII, XXVIII and XXIX (juveniles, legal persons, security measures and material gain), not XXV, XXVI and XXX to XXXV. So the
+  detention of juveniles of čl. 379 comes within the reference though detention itself (Glava X) is not listed: for MH-1298. The reference is to Glava XXVII of this law, not to 7/14.
 - **Misdemeanour cases, chapters left out.** Of čl. 1–64 and 162–227, Zakon o prekršajima čl. 18 st. 2 does not list Glava II (čl. 21), IV Odjeljak 1, 4 and 5
   (čl. 24–25, 34–38), VI (čl. 45–52), XIII (čl. 177–181), XV (čl. 192–198) and XVIII (čl. 219–227): a norm of theirs is not a norm of misdemeanour
   proceedings by that reference. Restoration to the previous state (čl. 174–176) is in Glava XII, which it lists, beside its own čl. 93–95 (three months, no eight days).

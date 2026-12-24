@@ -49,3 +49,12 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
   objections (čl. 248 st. 1) and the order of evidence (čl. 276 st. 2, with `order`) are `definition`s; each ground of reopening (čl. 343) is a `permission` of the court.
 - Value keys: a time limit another person sets within a bound is `deadline_months_max`, `deadline_days_max` or `deadline_days_min` (čl. 240, 241, 263 st. 3); `adjournment_days_max` and
   `interruption_days_max` are the pauses after which a trial starts anew (čl. 266, 267); `duration_hours_max` is keeping persons at the scene.
+- **Special proceedings and final provisions (MH-1296, čl. 350–459).** Further persons: `panel of Article 25 paragraph 6 (vijeće iz člana 25. stav 6.)`, the panel outside the main trial, where the article names it;
+  `juvenile judge (sudija za maloljetnike)`, `panel for juveniles (vijeće za maloljetnike)`, `juvenile (maloljetnik)`, `guardianship authority (organ starateljstva)`, as for 7/14 (compare both laws' norms);
+  `legal person (pravna osoba)`, `representative of the legal person (zastupnik pravne osobe)`; `person to whom the material gain was transferred and representative of the legal person` (čl. 414, 418);
+  `convicted person (osuđeni)`, `judge designated for the matter (sudija koji za to bude određen)`, `person entitled to compensation (oštećeni)` (čl. 435–444: the person wrongly convicted or detained, not the injured party of
+  the offence), `Federal Ministry of Justice`, `head of the institution (upravnik ustanove)`.
+- `kazneni nalog` penal order, `sudska opomena` judicial admonition, `odgojna mjera` educational measure, `odgojna preporuka` educational recommendation, `brisanje osude` deletion of a conviction, `potjernica` wanted notice,
+  `objava` announcement, `ustupanje gonjenja` ceding the prosecution. 'Ročište' in juvenile cases is a hearing, not the main trial.
+- Transitional provisions (čl. 451–456) saying which law governs are `definition`s; only what a court or prosecutor must do is an `obligation`. Value keys: `limitation_years` with `period_from`, `period_years` with `period_from`
+  (time after which a conviction is deleted or a petition may be repeated), `interval_days` / `interval_months` (periodic review or report), `age_years_below`, `amount_max_km` (a fine the prosecutor may request), `in_force_date`.
