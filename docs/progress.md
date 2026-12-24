@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1201 · Cross-check: BIH-1005 certified (councils of the University of Zenica to adopt their rules of procedure within 30 days that ended in 2005, before 6/09 wrote the duty in 2009)
 - 2026-12-24 · MH-1196 · Cross-check: BIH-0928 (appeal period from posting), BIH-0929 (professional exam exemption), BIH-0930 (building-land fees as public revenue) and BIH-0932 (copy of the cadastral plan), Hercegovačko-neretvanski kanton, all certified
 - 2026-12-24 · MH-1188 · Cross-check: BIH-0970 (cover of the TK health insurance institute's losses from the cantonal budget), BIH-0972 (its takeover of obligations from 1994 on) and BIH-0977 (instruction on the UKC founder law due before the duty existed) certified; the blind modules were built before, but committed just after, the first ones were opened
 - 2026-12-24 · MH-1192 · Decided the gap leads that waited for the laws on institutions (acting directors, a school's statute, terms of office, bodies of health and insurance institutes, 19 searches): no candidate, each has an outcome in the sector law or the law on institutions; the unsearched rest of the RBiH decree filed as MH-1489
