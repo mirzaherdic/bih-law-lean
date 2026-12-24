@@ -411,7 +411,7 @@ def migrate(root: Path) -> int:
 
 # ---------------------------------------------------------------------------------------- branches from before MH-958
 
-def merge_texts(ours: str, base: str, theirs: str) -> tuple[str, bool]:
+def merge_texts(ours: str, base: str, theirs: str, dump=dump) -> tuple[str, bool]:
     """(the three-way merge as git makes it, whether it is clean)."""
     with tempfile.TemporaryDirectory() as tmp:
         files = []
@@ -513,17 +513,28 @@ def state_dir() -> Path:
 
 
 @contextlib.contextmanager
-def ledger():
+def ledger(name: str = "taken.jsonl"):
     """The ids taken on this host (id -> issue), under a lock. What the block adds is kept."""
     folder = state_dir()
     folder.mkdir(parents=True, exist_ok=True, mode=0o700)
-    with open(folder / "taken.jsonl", "a+", encoding="utf8") as f:
+    with open(folder / name, "a+", encoding="utf8") as f:
         fcntl.flock(f, fcntl.LOCK_EX)
         f.seek(0)
         taken = {e["id"]: e["issue"] for e in map(json.loads, filter(str.strip, f))}
         before = set(taken)
         yield taken
         f.write("".join(json.dumps({"id": i, "issue": taken[i]}) + "\n" for i in taken if i not in before))
+
+
+def trees_and_refs(root: Path) -> tuple[list[Path], list[str]]:
+    """Every worktree of this repository; origin/main and every branch not merged into it, local or fetched."""
+    if not rev(root, "HEAD"):
+        return [root], []
+    lines = git(root, "worktree", "list", "--porcelain").decode().splitlines()
+    trees = list({root, *(Path(x[9:]) for x in lines if x.startswith("worktree "))})
+    merged = ["--no-merged", MAIN] if rev(root, MAIN) else []
+    refs = git(root, "for-each-ref", "--format=%(refname)", *merged, "refs/heads", "refs/remotes").decode().split()
+    return trees, refs + ([MAIN] if merged else [])
 
 
 def used_ids(root: Path) -> set[str]:
@@ -534,14 +545,7 @@ def used_ids(root: Path) -> set[str]:
     def of(names: list[str], text) -> None:
         records = {Path(n).stem for n in names if ID.fullmatch(Path(n).stem)}
         found.update(records or re.findall(in_list, text()))
-    if not rev(root, "HEAD"):
-        trees, refs = [root], []
-    else:
-        lines = git(root, "worktree", "list", "--porcelain").decode().splitlines()
-        trees = {root, *(Path(x[9:]) for x in lines if x.startswith("worktree "))}
-        merged = ["--no-merged", MAIN] if rev(root, MAIN) else []
-        refs = git(root, "for-each-ref", "--format=%(refname)", *merged, "refs/heads", "refs/remotes").decode().split()
-        refs += [MAIN] if merged else []
+    trees, refs = trees_and_refs(root)
     for t in trees:
         of([p.name for p in (t / RECORDS).glob("*.json")],
            lambda: (t / AGGREGATE).read_text(encoding="utf8", errors="replace") if (t / AGGREGATE).exists() else "")

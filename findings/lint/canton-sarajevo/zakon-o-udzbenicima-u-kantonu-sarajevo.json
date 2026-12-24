@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00162",
+  "category": "repeated_word",
+  "act": "canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo",
+  "article": "čl. 12",
+  "quote": "od od",
+  "target": "'od' twice",
+  "word": "od",
+  "paragraph": 6,
+  "offset": 106,
+  "evidence": "'od od' in čl. 12 st. 6, the same word twice in a row. Checked: the gazette page of Službene novine Kantona Sarajevo 31/19 prints 'ne može biti kraće od od šest mjeseci' (the pages posted by the Ministry for Upbringing and Education, mo.ks.gov.ba, whose glyphs type3_text.py reads one by one; MH-874).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOUdzbenicimaUKantonuSarajevo.lint_00162",
+  "found_in": "MH-874"
+ }
+]

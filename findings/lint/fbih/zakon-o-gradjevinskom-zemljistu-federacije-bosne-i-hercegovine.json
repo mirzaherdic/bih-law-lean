@@ -1,0 +1,36 @@
+[
+ {
+  "id": "LINT-00184",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine",
+  "article": "čl. 76",
+  "quote": "član 3. tačka 2. ovog zakona",
+  "target": "čl. 3 st. 1 tač. 2",
+  "target_act": "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine",
+  "target_article": "čl. 3",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "2"
+  },
+  "evidence": "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine čl. 3 st. 1 (čl. 3 has a single paragraph) prints no numbered points at any level, as lines or in its text, so it has no point 2. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOGradjevinskomZemljistuFederacijeBosneIHercegovine.lint_00184",
+  "found_in": "MH-1195"
+ },
+ {
+  "id": "LINT-00185",
+  "category": "ref_to_deleted",
+  "act": "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine",
+  "article": "čl. 83",
+  "quote": "člana 73. stav 4. ovog zakona",
+  "target": "čl. 73",
+  "target_act": "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine",
+  "target_article": "čl. 73",
+  "target_paragraph": null,
+  "evidence": "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine čl. 73 is printed with its heading and no text; the source's footnote on it reads 'Utvrđuje se da odredbe člana 63. stav 1. u dijelu koji glasi: \"i naknada za korištenje gradskog građevinskog zemljišta\", člana 63. stav 2. u dijelu koji glasi: \"i naknade za korištenje gradskog građevinskog zemljišta\", člana 63. stav 3. u dijelu koji glasi: \"i naknade za korištenje gradskog građevinskog zemljišta (rente)\", čl. 73., 74. i 75. Zakona o građevinskom zemljištu Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", broj 67/05) nisu u skladu sa Ustavom Federacije Bosne i Hercegovine.' (repealed by 94/18 (Ustavni sud FBiH U-64/17); meta.json 'repealed', read in https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOGradjevinskomZemljistuFederacijeBosneIHercegovine.lint_00185",
+  "found_in": "MH-1195"
+ }
+]

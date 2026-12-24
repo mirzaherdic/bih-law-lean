@@ -10,7 +10,7 @@
 one whose output it reads has ended; the rest run two at a time. Nothing is searched and no proof is checked: a new
 discovery schedule needs `scripts/discovery/run.py --search` first, and `check_all.py` verifies the result.
 
-**Canonical files are never edited.** Findings (findings/records/), corpus texts, norms, screening records, schedules,
+**Canonical files are never edited.** Findings (findings/records/), lint entries (findings/lint/), corpus texts, norms, screening records, schedules,
 stored answers and hand-written Lean are inputs. A run fails when a file outside the declared outputs changed during it, and before writing anything
 when an input is not valid JSON, repeats a finding id, holds a conflict marker or is unmerged in git.
 
@@ -18,7 +18,8 @@ when an input is not valid JSON, repeats a finding id, holds a conflict marker o
 file is left for the session, listed, and the merge stays open (only docs/progress.md, when both sides did nothing but add
 session lines to it, keeps the lines of both): settle each by reading both sides, `git add` them, run
 `integrate.py` again, `git add` its output and commit (or `git merge --abort`). A side from before MH-958, which changed
-findings/findings.json itself, has those changes merged into the records first (scripts/findings_store.py adopt).
+findings/findings.json itself, has those changes merged into the records first (scripts/findings_store.py adopt); the same
+for lint entries and a side from before MH-1035 (scripts/lint_store.py adopt).
 
 Each rewritten file is reported with the inputs changed since the merge base with origin/main (for a merge: since the
 common ancestor of both sides). "No input changed" means the committed file was already stale or was edited by hand.
@@ -39,6 +40,7 @@ from typing import NamedTuple
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.append(str(ROOT / "scripts"))
 import findings_store  # noqa: E402
+import lint_store  # noqa: E402
 
 AT_ONCE = 2     # generators run together: sessions share their host
 PROGRESS = "docs/progress.md"
@@ -62,6 +64,8 @@ FINDINGS = "findings/records/*.json"
 GENERATORS = [
     Generator("findings", "python3 scripts/findings_store.py build", "python3 scripts/findings_store.py build --check",
               (FINDINGS, "scripts/findings_store.py"), (findings_store.AGGREGATE,)),
+    Generator("lint entries", "python3 scripts/lint_store.py build", "python3 scripts/lint_store.py build --check",
+              (lint_store.FILES + "/*.json", "scripts/lint_store.py", "scripts/findings_store.py"), (lint_store.AGGREGATE,)),
     Generator("indexes", "python3 scripts/indexes.py", "python3 scripts/indexes.py --check",
               ("BihLaw/Findings/*.lean", "BihLaw/Maintenance/*.lean", "corpus/sources/*.md", "scripts/indexes.py"),
               ("BihLaw/Findings.lean", "BihLaw/Maintenance.lean", "corpus/sources/README.md")),
@@ -167,7 +171,7 @@ def input_problems(repo: Repo, writing: bool) -> list[str]:
         if r.returncode:
             return (r.stdout + r.stderr).strip().splitlines()
     try:
-        return findings_store.input_problems(repo.root, writing)
+        return findings_store.input_problems(repo.root, writing) + lint_store.input_problems(repo.root, writing)
     except findings_store.StoreError as e:
         return str(e).splitlines()
 
@@ -317,7 +321,8 @@ def merge(repo: Repo, ref: str) -> int:
         print(f"{ref} is not a commit here (git fetch first?)")
         return 1
     head, other, base = repo.rev("HEAD"), repo.rev(ref), repo.merge_base(ref)
-    unbuilt = [p for c in (head, other) for p in findings_store.merge_side_problems(repo.root, c)]
+    unbuilt = [p for c in (head, other) for store in (findings_store, lint_store)
+               for p in store.merge_side_problems(repo.root, c)]
     if unbuilt:
         print("not merged:\n" + "\n".join(unbuilt))
         return 1
@@ -340,11 +345,14 @@ def merge(repo: Repo, ref: str) -> int:
     if repo.rev("MERGE_HEAD"):
         try:
             taken, _ = findings_store.settle_merge(repo.root, head, other, base)
+            linted = lint_store.settle_merge(repo.root, head, other, base)
         except findings_store.StoreError as e:
-            print(f"the findings of the two sides cannot be merged (the merge is open; git merge --abort):\n{e}")
+            print(f"the findings or lint entries of the two sides cannot be merged (the merge is open; git merge --abort):\n{e}")
             return 1
         if taken:
             print(f"findings changed before MH-958 taken over: {shorten(taken)}")
+        if linted:
+            print(f"lint entries from before MH-1035 taken over: {shorten(linted)}")
         conflicts = repo.unmerged()
     canonical = [p for p in conflicts if not is_output(p)]
     if canonical:

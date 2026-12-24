@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00078",
+  "category": "broken_internal_ref",
+  "act": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+  "article": "čl. 132",
+  "quote": "(član 69. stav (5), član 129. stav (7))",
+  "target": "čl. 129 st. 7",
+  "target_act": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+  "target_article": "čl. 129",
+  "target_paragraph": 7,
+  "evidence": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona čl. 129 has 6 paragraph(s) (numbered 1 to 6). The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiZakonOPolicijskimSluzbenicimaUnskoSanskogKa.lint_00078",
+  "found_in": "MH-152"
+ },
+ {
+  "id": "LINT-00079",
+  "category": "broken_internal_ref",
+  "act": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+  "article": "čl. 133",
+  "quote": "(član 64. stav (7))",
+  "target": "čl. 64 st. 7",
+  "target_act": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+  "target_article": "čl. 64",
+  "target_paragraph": 7,
+  "evidence": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona čl. 64 has 6 paragraph(s) (numbered 1 to 6). The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiZakonOPolicijskimSluzbenicimaUnskoSanskogKa.lint_00079",
+  "found_in": "MH-152"
+ }
+]

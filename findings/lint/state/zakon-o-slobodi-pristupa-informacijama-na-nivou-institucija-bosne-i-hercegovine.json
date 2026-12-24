@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00007",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine",
+  "article": "čl. 26",
+  "quote": "članu 2. st. (2) i (3) ovog zakona",
+  "target": "čl. 2 st. 3",
+  "target_act": "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine",
+  "target_article": "čl. 2",
+  "target_paragraph": 3,
+  "evidence": "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine čl. 2 has 2 paragraph(s) (numbered 1 to 2).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOSlobodiPristupaInformacijamaNaNivouInstitucijaBos.lint_00007",
+  "found_in": "MH-258"
+ }
+]

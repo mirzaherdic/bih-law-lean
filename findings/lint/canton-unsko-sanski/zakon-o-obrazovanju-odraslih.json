@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00072",
+  "category": "broken_internal_ref",
+  "act": "canton-unsko-sanski/zakon-o-obrazovanju-odraslih",
+  "article": "čl. 66",
+  "quote": "članu 52. stav (2) ovog zakona",
+  "target": "čl. 52 st. 2",
+  "target_act": "canton-unsko-sanski/zakon-o-obrazovanju-odraslih",
+  "target_article": "čl. 52",
+  "target_paragraph": 2,
+  "evidence": "canton-unsko-sanski/zakon-o-obrazovanju-odraslih čl. 52 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiZakonOObrazovanjuOdraslih.lint_00072",
+  "found_in": "MH-422"
+ }
+]

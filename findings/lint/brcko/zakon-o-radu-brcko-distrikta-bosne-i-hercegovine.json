@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00001",
+  "category": "broken_internal_ref",
+  "act": "brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine",
+  "article": "čl. 85",
+  "quote": "člana 31 stava 3 ovog zakona",
+  "target": "čl. 31 st. 3",
+  "target_act": "brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine",
+  "target_article": "čl. 31",
+  "target_paragraph": 3,
+  "evidence": "brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine čl. 31 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonORaduBrckoDistriktaBosneIHercegovine.lint_00001",
+  "found_in": "MH-258"
+ }
+]

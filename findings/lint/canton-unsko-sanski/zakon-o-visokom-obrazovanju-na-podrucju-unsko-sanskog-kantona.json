@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00067",
+  "category": "repeated_word",
+  "act": "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona",
+  "article": "čl. 96",
+  "quote": "godine godine",
+  "target": "'godine' twice",
+  "word": "godine",
+  "paragraph": 1,
+  "offset": 110,
+  "evidence": "'godine godine' in čl. 96, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiZakonOVisokomObrazovanjuNaPodrucjuUnskoSans.lint_00067",
+  "found_in": "MH-148"
+ },
+ {
+  "id": "LINT-00068",
+  "category": "repeated_word",
+  "act": "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona",
+  "article": "čl. 115",
+  "quote": "i i",
+  "target": "'i' twice",
+  "word": "i",
+  "paragraph": 1,
+  "offset": 561,
+  "evidence": "'i i' in čl. 115, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiZakonOVisokomObrazovanjuNaPodrucjuUnskoSans.lint_00068",
+  "found_in": "MH-148"
+ }
+]

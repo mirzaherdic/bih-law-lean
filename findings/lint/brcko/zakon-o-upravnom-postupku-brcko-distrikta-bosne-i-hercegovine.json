@@ -1,0 +1,62 @@
+[
+ {
+  "id": "LINT-00002",
+  "category": "broken_internal_ref",
+  "act": "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+  "article": "čl. 281",
+  "quote": "(član 280, stav 4)",
+  "target": "čl. 280 st. 4",
+  "target_act": "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+  "target_article": "čl. 280",
+  "target_paragraph": 4,
+  "evidence": "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 280 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00002",
+  "found_in": "MH-258"
+ },
+ {
+  "id": "LINT-00003",
+  "category": "broken_internal_ref",
+  "act": "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+  "article": "čl. 282",
+  "quote": "(član 274 stavovi 3 i 4)",
+  "target": "čl. 274 st. 3",
+  "target_act": "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+  "target_article": "čl. 274",
+  "target_paragraph": 3,
+  "evidence": "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 274 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00003",
+  "found_in": "MH-258"
+ },
+ {
+  "id": "LINT-00004",
+  "category": "broken_internal_ref",
+  "act": "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+  "article": "čl. 282",
+  "quote": "(član 274 stavovi 3 i 4)",
+  "target": "čl. 274 st. 4",
+  "target_act": "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+  "target_article": "čl. 274",
+  "target_paragraph": 4,
+  "evidence": "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 274 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00004",
+  "found_in": "MH-258"
+ },
+ {
+  "id": "LINT-00009",
+  "category": "broken_internal_ref",
+  "act": "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+  "article": "čl. 281",
+  "quote": "člana 58 stava 3",
+  "target": "čl. 58 st. 3",
+  "target_act": "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+  "target_article": "čl. 58",
+  "target_paragraph": 3,
+  "evidence": "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 58 has 2 paragraph(s) (numbered 1 to 2). The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00009",
+  "found_in": "MH-263"
+ }
+]

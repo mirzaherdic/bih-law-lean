@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00040",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj",
+  "article": "čl. 64",
+  "quote": "člana 30. st. 2. i 3. ovog zakona",
+  "target": "čl. 30 st. 2",
+  "target_act": "rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj",
+  "target_article": "čl. 30",
+  "target_paragraph": 2,
+  "evidence": "rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj čl. 30 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonORegistracijiPoslovnihSubjekataURepubliciSrpskoj.lint_00040",
+  "found_in": "MH-302"
+ },
+ {
+  "id": "LINT-00041",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj",
+  "article": "čl. 64",
+  "quote": "člana 30. st. 2. i 3. ovog zakona",
+  "target": "čl. 30 st. 3",
+  "target_act": "rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj",
+  "target_article": "čl. 30",
+  "target_paragraph": 3,
+  "evidence": "rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj čl. 30 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonORegistracijiPoslovnihSubjekataURepubliciSrpskoj.lint_00041",
+  "found_in": "MH-302"
+ }
+]

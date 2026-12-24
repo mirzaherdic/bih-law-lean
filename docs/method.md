@@ -49,7 +49,7 @@ module, a finding, a lint entry) reads its module first, whatever the issue type
 ## Reading the repository economically
 
 Large files are read by query, not whole, unless the work needs all of them (an extraction reads every article of
-its act): `findings/findings.json` (8 MB, generated), `FINDINGS.md`, `findings/lint.json`,
+its act): `findings/findings.json` (8 MB, generated), `FINDINGS.md`, `findings/lint.json` (generated; one act's entries: `findings/lint/<act dir>.json`),
 `documentation/ledger/*.jsonl`, `docs/progress.md`, an act's `articles.jsonl` or `norms.jsonl`, bulk `candidates.json`,
 build logs.
 

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00183",
+  "category": "repeated_word",
+  "act": "fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-radnika-i-zdravstvenih-saradnika",
+  "article": "čl. 3",
+  "quote": "godine godine",
+  "target": "'godine' twice",
+  "word": "godine",
+  "paragraph": 2,
+  "offset": 341,
+  "evidence": "'godine godine' in čl. 3 st. 2, the same word twice in a row. Checked: the gazette pages of Službene novine FBiH 75/20 print 'sa tri godine godine subspecijalističkog staža' in the Bosnian and the Croatian text (text layer of the copy on fmoh.gov.ba, read in MH-1159).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.FbihPravilnikOSpecijalizacijamaISubspecijalizacijamaZdravstv.lint_00183",
+  "found_in": "MH-1159"
+ }
+]

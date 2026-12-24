@@ -1,0 +1,36 @@
+[
+ {
+  "id": "LINT-00008",
+  "category": "repeated_word",
+  "act": "rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju",
+  "article": "čl. 202",
+  "quote": "dana dana",
+  "target": "'dana' twice",
+  "word": "dana",
+  "paragraph": 1,
+  "offset": 29,
+  "evidence": "'dana dana' in čl. 202, the same word twice in a row. Checked: the gazette page of Službeni glasnik Republike Srpske 81/22 prints 'у року од годину дана дана ступања' (Cyrillic edition posted by JU OŠ 'Branko Radičević' Banja Luka, Wayback Machine snapshot of 7 October 2025, read in MH-259).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.RsZakonOOsnovnomVaspitanjuIObrazovanju.lint_00008",
+  "found_in": "MH-259"
+ },
+ {
+  "id": "LINT-00015",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju",
+  "article": "čl. 163",
+  "quote": "člana 126. stav 1. t. 2) i 3) ovog zakona",
+  "target": "čl. 126 st. 1 tač. 3",
+  "target_act": "rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju",
+  "target_article": "čl. 126",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "3"
+  },
+  "evidence": "rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju čl. 126 st. 1 lists 2 numbered points (1, 2) and no point 3.",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.RsZakonOOsnovnomVaspitanjuIObrazovanju.lint_00015",
+  "found_in": "MH-270"
+ }
+]

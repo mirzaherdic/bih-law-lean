@@ -72,7 +72,35 @@ the new `integrate.py`, which adopts them, and lands again.
 
 To split again: `python3 scripts/findings_store.py migrate`, which refuses unless the records give back the same bytes.
 
+## Lint entries (MH-1035)
+
+| File | Is | Changed by |
+|---|---|---|
+| `findings/lint/<jurisdiction>/<act>.json` | the mechanical errors printed in that act, canonical | `scripts/lint/run.py` |
+| `findings/lint.json` | all of them in id order, as before the split, byte for byte | generated: `scripts/lint_store.py build`, run by `scripts/integrate.py` |
+
+`scripts/lint/run.py` writes the files of the acts it lints and `lint.json`; an act without errors has no file. Reports, checks and
+`gen_lean.py` read `lint.json`. `python3 scripts/lint_store.py build --check` (preflight step `lint file`) checks that each file is
+valid, named after its act and in the stored format, that no id is in two files, that an id on `main` still names the same entry
+(`act`, `category`, `found_in`), and that `lint.json` is current. Unlike a finding, an entry may go: when its text is corrected.
+
+- **Ids.** `run.py` takes them as `findings_store.py` does: after the highest in any worktree, on any unmerged branch and in the
+  host's list (`lint-taken.jsonl`, beside `taken.jsonl`), under a lock. `--dry-run` shows the ids it would get and takes none.
+- **An id in two files** (two hosts): the entry that is not on `main` gets a new one. Delete it from its act's file (the file too, when
+  nothing is left) and run `python3 scripts/lint/run.py --issue MH-… <act>`.
+- **Conflict in an act's file** (both sides linted it): settle the act's text first, take `main`'s version of the file, `git add` both,
+  finish the merge with `integrate.py`, then run `run.py` on the act and commit.
+- **Branches from before the split** have entries in `lint.json` and no `findings/lint/`. `integrate.py --merge` takes their changes over
+  act by act, removals too, so the merge queue takes such a PR as it is, unless one of its new ids is taken by another act on `main`:
+  then it stops. In the branch's worktree, merge `main` and, with the merge open, run
+  `python3 scripts/lint_store.py adopt HEAD --renumber` (`HEAD^1` when the merge is committed), which gives those entries free ids and names the files that
+  mention the old ones; then `python3 scripts/integrate.py`, `git add -A`, `git commit`. Do not settle `lint.json` by hand. Without a
+  taken id the same works without `--renumber`.
+- **Rollback**: as for the findings; `lint.json` is always complete. `git rm -r findings/lint`, and keep `lint.json` as on `main`.
+  `lint_store.py migrate` splits it again.
+
 ## Tests
 
 `python3 -m unittest discover -s scripts/findings`: concurrent additions, edits, the same id twice, invalid and misnamed records,
 hand edits, reservations made at once, and branches from before the split merged in each way described here.
+`test_lint_store.py` does the same for the lint entries, with `scripts/lint/run.py` on fictional acts.

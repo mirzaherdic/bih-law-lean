@@ -9,7 +9,8 @@ maintenance rounds, and any change to `scripts/lint/`. The procedure is the last
 Besides conflicts, the project records **mechanical errors**: cross-references whose target does not exist in the
 text (MH-258), dates that do not exist, deadlines already past when the act was published and words repeated by
 typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` reads every
-`corpus/*/*/articles.jsonl` and writes `findings/lint.json`, one entry per error:
+`corpus/*/*/articles.jsonl` and writes one entry per error to `findings/lint/<jurisdiction>/<act>.json`, one file per act that prints
+errors, and all of them to the generated `findings/lint.json` (`documentation/findings-storage.md`, "Lint entries"):
 
 | Category | Example |
 |---|---|
@@ -157,8 +158,9 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
 - A mechanical error is not a conflict and gets no `BIH-` id. If a wrong reference also makes two norms collide,
   record that as a finding as usual.
 - After ingesting or re-consolidating acts, run `python3 scripts/lint/run.py --issue MH-<n> <jurisdiction>/<slug> …`
-  on them, read every new entry against `articles.jsonl`, and commit `findings/lint.json`, the generated Lean files
-  and `FINDINGS.md`. Ids of entries already recorded are kept.
+  on them, read every new entry against `articles.jsonl`, and commit the act's file in `findings/lint/`, `findings/lint.json`, the
+  generated Lean files and `FINDINGS.md`. Ids of entries already recorded are kept; new ones are reserved, so parallel
+  sessions never take the same. Never edit an entry or an id by hand.
 - Amendment regression lint (pilot, MH-353; `docs/amendment-lint.md`): `python3 scripts/lint/amendment.py` lints an
   act before and after an amendment in one run (the text before rebuilt by undoing `amend.py` edits, or a draft's
   edits applied to the act as it stands) and lists defects as new (stale where the citing text was not edited),

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00034",
+  "category": "repeated_word",
+  "act": "state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini",
+  "article": "čl. 3",
+  "quote": "od od",
+  "target": "'od' twice",
+  "word": "od",
+  "paragraph": 2,
+  "offset": 838,
+  "evidence": "'od od' in čl. 3 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StatePravilnikOPrimjeniZakonaOAkcizamaUBosniIHercegovini.lint_00034",
+  "found_in": "MH-296"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00161",
+  "category": "broken_internal_ref",
+  "act": "canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo",
+  "article": "čl. 45",
+  "quote": "člana 43. st. (1) i (4) ovog Zakona",
+  "target": "čl. 43 st. 4",
+  "target_act": "canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo",
+  "target_article": "čl. 43",
+  "target_paragraph": 4,
+  "evidence": "canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo čl. 43 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOStudentskomOrganizovanjuNaPodrucjuKanton.lint_00161",
+  "found_in": "MH-874"
+ }
+]

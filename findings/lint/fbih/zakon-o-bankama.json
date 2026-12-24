@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00058",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-bankama",
+  "article": "čl. 190",
+  "quote": "članom 55. stav (2) tačka bb) i članom 67. stav (1) tačka i) ovog zakona",
+  "target": "čl. 55 st. 2",
+  "target_act": "fbih/zakon-o-bankama",
+  "target_article": "čl. 55",
+  "target_paragraph": 2,
+  "evidence": "fbih/zakon-o-bankama čl. 55 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOBankama.lint_00058",
+  "found_in": "MH-377"
+ }
+]

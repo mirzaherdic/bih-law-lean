@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00116",
+  "category": "broken_internal_ref",
+  "act": "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+  "article": "čl. 133",
+  "quote": "(članak 75. stavak 6.)",
+  "target": "čl. 75 st. 6",
+  "target_act": "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+  "target_article": "čl. 75",
+  "target_paragraph": 6,
+  "evidence": "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke čl. 75 has 4 paragraph(s) (numbered 1 to 4). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPolicijskimSluzbenicimaZupani.lint_00116",
+  "found_in": "MH-215"
+ }
+]

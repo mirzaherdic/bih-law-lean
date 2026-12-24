@@ -1,0 +1,62 @@
+[
+ {
+  "id": "LINT-00049",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+  "article": "čl. 44",
+  "quote": "stava 12. ovog člana",
+  "target": "čl. 44 st. 12",
+  "target_act": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+  "target_article": "čl. 44",
+  "target_paragraph": 12,
+  "evidence": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju čl. 44 has 10 paragraph(s) (numbered 1 to 10). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOObaveznomZdravstvenomOsiguranju.lint_00049",
+  "found_in": "MH-341"
+ },
+ {
+  "id": "LINT-00050",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+  "article": "čl. 71",
+  "quote": "člana 28. stav 6. ovog zakona",
+  "target": "čl. 28 st. 6",
+  "target_act": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+  "target_article": "čl. 28",
+  "target_paragraph": 6,
+  "evidence": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju čl. 28 has 3 paragraph(s) (numbered 1 to 3). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOObaveznomZdravstvenomOsiguranju.lint_00050",
+  "found_in": "MH-341"
+ },
+ {
+  "id": "LINT-00051",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+  "article": "čl. 115",
+  "quote": "(član 28. stav 6)",
+  "target": "čl. 28 st. 6",
+  "target_act": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+  "target_article": "čl. 28",
+  "target_paragraph": 6,
+  "evidence": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju čl. 28 has 3 paragraph(s) (numbered 1 to 3). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOObaveznomZdravstvenomOsiguranju.lint_00051",
+  "found_in": "MH-341"
+ },
+ {
+  "id": "LINT-00052",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+  "article": "čl. 115",
+  "quote": "(član 44. stav 11)",
+  "target": "čl. 44 st. 11",
+  "target_act": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+  "target_article": "čl. 44",
+  "target_paragraph": 11,
+  "evidence": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju čl. 44 has 10 paragraph(s) (numbered 1 to 10). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOObaveznomZdravstvenomOsiguranju.lint_00052",
+  "found_in": "MH-341"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00157",
+  "category": "ref_to_deleted",
+  "act": "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+  "article": "čl. 252",
+  "quote": "(član 202.)",
+  "target": "čl. 202",
+  "target_act": "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+  "target_article": "čl. 202",
+  "target_paragraph": null,
+  "evidence": "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini čl. 202 reads only '(brisano)'. Deleted by shown so in the consolidated text (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26). The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StateZakonOOsnovamaSigurnostiSaobracajaNaPutevimaUBosniIHerc.lint_00157",
+  "found_in": "MH-870"
+ },
+ {
+  "id": "LINT-00158",
+  "category": "repeated_word",
+  "act": "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+  "article": "čl. 9",
+  "quote": "je je",
+  "target": "'je' twice",
+  "word": "je",
+  "paragraph": 1,
+  "offset": 6744,
+  "evidence": "'je je' in čl. 9, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StateZakonOOsnovamaSigurnostiSaobracajaNaPutevimaUBosniIHerc.lint_00158",
+  "found_in": "MH-870"
+ }
+]

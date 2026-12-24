@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00029",
+  "category": "broken_internal_ref",
+  "act": "fbih/pravilnik-o-poreznim-prijavama",
+  "article": "čl. 15",
+  "quote": "člana 16. stav (2) tačka a) ovog pravilnika",
+  "target": "čl. 16 st. 2",
+  "target_act": "fbih/pravilnik-o-poreznim-prijavama",
+  "target_article": "čl. 16",
+  "target_paragraph": 2,
+  "evidence": "fbih/pravilnik-o-poreznim-prijavama čl. 16 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.FbihPravilnikOPoreznimPrijavama.lint_00029",
+  "found_in": "MH-74"
+ }
+]

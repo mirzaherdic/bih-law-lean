@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00033",
+  "category": "repeated_word",
+  "act": "fbih/pravilnik-o-dodjeljivanju-identifikacionih-brojeva-registraciji-i-identifikaciji-i-evidencijama-poreznih-obveznika-na-teritoriji-federacije-bosne-i-hercegovine",
+  "article": "čl. 6",
+  "quote": "i i",
+  "target": "'i' twice",
+  "word": "i",
+  "paragraph": 2,
+  "offset": 9,
+  "evidence": "'i i' in čl. 6 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihPravilnikODodjeljivanjuIdentifikacionihBrojevaRegistraci.lint_00033",
+  "found_in": "MH-296"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00044",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-bankama-republike-srpske",
+  "article": "čl. 92",
+  "quote": "članom 71. stav 8. tačka 2. ovog zakona",
+  "target": "čl. 71 st. 8",
+  "target_act": "rs/zakon-o-bankama-republike-srpske",
+  "target_article": "čl. 71",
+  "target_paragraph": 8,
+  "evidence": "rs/zakon-o-bankama-republike-srpske čl. 71 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOBankamaRepublikeSrpske.lint_00044",
+  "found_in": "MH-318"
+ }
+]

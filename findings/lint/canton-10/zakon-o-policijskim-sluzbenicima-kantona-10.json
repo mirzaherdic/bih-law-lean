@@ -1,0 +1,21 @@
+[
+ {
+  "id": "LINT-00130",
+  "category": "broken_internal_ref",
+  "act": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+  "article": "čl. 58",
+  "quote": "stavka (1) točke 1) ovog članka",
+  "target": "čl. 58 st. 1 tač. 1",
+  "target_act": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+  "target_article": "čl. 58",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "1"
+  },
+  "evidence": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10 čl. 58 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 1; its list has 8 lettered points (a, b, c, d, e, f, g, h). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonOPolicijskimSluzbenicimaKantona10.lint_00130",
+  "found_in": "MH-233"
+ }
+]

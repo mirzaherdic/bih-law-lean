@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00101",
+  "category": "broken_internal_ref",
+  "act": "canton-tuzlanski/zakon-o-visokom-obrazovanju",
+  "article": "čl. 153",
+  "quote": "člana 21. stav (5) ovog zakona",
+  "target": "čl. 21 st. 5",
+  "target_act": "canton-tuzlanski/zakon-o-visokom-obrazovanju",
+  "target_article": "čl. 21",
+  "target_paragraph": 5,
+  "evidence": "canton-tuzlanski/zakon-o-visokom-obrazovanju čl. 21 has 4 paragraph(s) (numbered 1 to 4). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonTuzlanskiZakonOVisokomObrazovanju.lint_00101",
+  "found_in": "MH-166"
+ },
+ {
+  "id": "LINT-00102",
+  "category": "repeated_word",
+  "act": "canton-tuzlanski/zakon-o-visokom-obrazovanju",
+  "article": "čl. 83",
+  "quote": "člana člana",
+  "target": "'člana' twice",
+  "word": "člana",
+  "paragraph": 4,
+  "offset": 12,
+  "evidence": "'člana člana' in čl. 83 st. 4, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonTuzlanskiZakonOVisokomObrazovanju.lint_00102",
+  "found_in": "MH-166"
+ }
+]

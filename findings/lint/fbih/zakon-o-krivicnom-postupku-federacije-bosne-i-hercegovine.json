@@ -1,0 +1,21 @@
+[
+ {
+  "id": "LINT-00187",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine",
+  "article": "čl. 389",
+  "quote": "člana 298. tač. od d) do f) ovog zakona",
+  "target": "čl. 298 st. 1 tač. f",
+  "target_act": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine",
+  "target_article": "čl. 298",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "f"
+  },
+  "evidence": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine čl. 298 st. 1 (čl. 298 has a single paragraph) lists 5 lettered points (a, b, c, d, e) and no point f. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOKrivicnomPostupkuFederacijeBosneIHercegovine.lint_00187",
+  "found_in": "MH-1289"
+ }
+]

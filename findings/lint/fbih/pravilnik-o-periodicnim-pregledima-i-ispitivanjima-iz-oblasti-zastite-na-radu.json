@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00179",
+  "category": "repeated_word",
+  "act": "fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu",
+  "article": "čl. 7",
+  "quote": "od od",
+  "target": "'od' twice",
+  "word": "od",
+  "paragraph": 3,
+  "offset": 13,
+  "evidence": "'od od' in čl. 7 st. 3, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihPravilnikOPeriodicnimPregledimaIIspitivanjimaIzOblastiZa.lint_00179",
+  "found_in": "MH-1087"
+ }
+]

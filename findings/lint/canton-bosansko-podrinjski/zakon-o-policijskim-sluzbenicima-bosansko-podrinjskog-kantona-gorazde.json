@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00111",
+  "category": "repeated_word",
+  "act": "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+  "article": "čl. 127",
+  "quote": "od od",
+  "target": "'od' twice",
+  "word": "od",
+  "paragraph": 3,
+  "offset": 211,
+  "evidence": "'od od' in čl. 127 st. 3, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOPolicijskimSluzbenicimaBosansk.lint_00111",
+  "found_in": "MH-188"
+ }
+]

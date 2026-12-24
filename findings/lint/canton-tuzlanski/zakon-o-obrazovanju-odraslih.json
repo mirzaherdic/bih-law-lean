@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00103",
+  "category": "ref_to_deleted",
+  "act": "canton-tuzlanski/zakon-o-obrazovanju-odraslih",
+  "article": "čl. 59",
+  "quote": "члана 21. став (3), члана 25. став (6), члана 31. став (2), члана 38. став (2), члана 40. став (2), члана 41. став (2), члана 52. и члана 56. став (2) овог закона",
+  "target": "čl. 38",
+  "target_act": "canton-tuzlanski/zakon-o-obrazovanju-odraslih",
+  "target_article": "čl. 38",
+  "target_paragraph": null,
+  "evidence": "canton-tuzlanski/zakon-o-obrazovanju-odraslih čl. 38 is printed with its heading and no text; the source's footnote on it reads 'Članak 38. briše se.' (repealed by 5/22 čl. 17; meta.json 'repealed', read in https://skupstinatk.gov.ba/Dokumenti/sl_novine/2015/SluzbeneNovineTK%20BR%209%202015.pdf). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonTuzlanskiZakonOObrazovanjuOdraslih.lint_00103",
+  "found_in": "MH-697"
+ }
+]

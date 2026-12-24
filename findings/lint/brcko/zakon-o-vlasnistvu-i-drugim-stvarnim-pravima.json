@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00059",
+  "category": "repeated_word",
+  "act": "brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima",
+  "article": "čl. 184",
+  "quote": "nije nije",
+  "target": "'nije' twice",
+  "word": "nije",
+  "paragraph": 2,
+  "offset": 371,
+  "evidence": "'nije nije' in čl. 184 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonOVlasnistvuIDrugimStvarnimPravima.lint_00059",
+  "found_in": "MH-135"
+ }
+]

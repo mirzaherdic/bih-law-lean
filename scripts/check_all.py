@@ -68,6 +68,8 @@ STEPS = [
     Step("report", "fast", "python3 scripts/render_report.py --check", "FINDINGS.md is current"),
     Step("findings file", "fast", "python3 scripts/findings_store.py build --check",
          "finding records are well formed, published ids stay, findings.json is current (MH-958)"),
+    Step("lint file", "fast", "python3 scripts/lint_store.py build --check",
+         "findings/lint/ is valid and findings/lint.json current (MH-1035)"),
     Step("proof shortcuts", "fast", "python3 scripts/audit/run.py --source-only",
          "source scan for proof shortcuts (the built library is audited in the lean stage)"),
     Step("schema tests", "fast", tests("schema"), "finding model (fictional defect kinds), quotes"),

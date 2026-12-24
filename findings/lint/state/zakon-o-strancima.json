@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00159",
+  "category": "repeated_word",
+  "act": "state/zakon-o-strancima",
+  "article": "čl. 119",
+  "quote": "o o",
+  "target": "'o' twice",
+  "word": "o",
+  "paragraph": 8,
+  "offset": 134,
+  "evidence": "'o o' in čl. 119 st. 8, the same word twice in a row. Checked: the act page of Službeni glasnik BiH 88/15 on sluzbenilist.ba prints 'i rješenje o o izuzetnom produženju nadzora' (MH-878).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOStrancima.lint_00159",
+  "found_in": "MH-878"
+ }
+]

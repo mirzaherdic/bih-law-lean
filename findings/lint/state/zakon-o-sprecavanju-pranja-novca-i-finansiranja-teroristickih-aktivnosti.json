@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00042",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
+  "article": "čl. 65",
+  "quote": "članom 65. stav (4) ovog zakona",
+  "target": "čl. 65 st. 4",
+  "target_act": "state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
+  "target_article": "čl. 65",
+  "target_paragraph": 4,
+  "evidence": "state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti čl. 65 has 2 paragraph(s) (numbered 1 to 2).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOSprecavanjuPranjaNovcaIFinansiranjaTeroristickihA.lint_00042",
+  "found_in": "MH-117"
+ },
+ {
+  "id": "LINT-00043",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
+  "article": "čl. 100",
+  "quote": "članom 10. st. (6) i (7) ovog zakona",
+  "target": "čl. 10 st. 7",
+  "target_act": "state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
+  "target_article": "čl. 10",
+  "target_paragraph": 7,
+  "evidence": "state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti čl. 10 has 6 paragraph(s) (numbered 1 to 6).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOSprecavanjuPranjaNovcaIFinansiranjaTeroristickihA.lint_00043",
+  "found_in": "MH-117"
+ }
+]

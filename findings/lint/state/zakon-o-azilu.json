@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00069",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-azilu",
+  "article": "čl. 55",
+  "quote": "člana 41. (1) b), c) i d) i 41. (6) ovog zakona",
+  "target": "čl. 41 st. 6",
+  "target_act": "state/zakon-o-azilu",
+  "target_article": "čl. 41",
+  "target_paragraph": 6,
+  "evidence": "state/zakon-o-azilu čl. 41 has 2 paragraph(s) (numbered 1 to 2).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOAzilu.lint_00069",
+  "found_in": "MH-421"
+ }
+]

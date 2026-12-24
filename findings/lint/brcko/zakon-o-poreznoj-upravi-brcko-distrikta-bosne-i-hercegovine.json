@@ -1,0 +1,21 @@
+[
+ {
+  "id": "LINT-00023",
+  "category": "broken_internal_ref",
+  "act": "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+  "article": "čl. 74",
+  "quote": "član 19 stav 2 tačka f) ovog zakona",
+  "target": "čl. 19 st. 2 tač. f",
+  "target_act": "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+  "target_article": "čl. 19",
+  "target_paragraph": 2,
+  "target_item": {
+   "kind": "letter",
+   "label": "f"
+  },
+  "evidence": "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine čl. 19 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point f. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonOPoreznojUpraviBrckoDistriktaBosneIHercegovine.lint_00023",
+  "found_in": "MH-73"
+ }
+]

@@ -1,0 +1,21 @@
+[
+ {
+  "id": "LINT-00115",
+  "category": "broken_internal_ref",
+  "act": "canton-srednjobosanski/zakon-o-gradjenju",
+  "article": "čl. 76",
+  "quote": "tačka f) stava (6) člana 21.",
+  "target": "čl. 21 st. 6 tač. f",
+  "target_act": "canton-srednjobosanski/zakon-o-gradjenju",
+  "target_article": "čl. 21",
+  "target_paragraph": 6,
+  "target_item": {
+   "kind": "letter",
+   "label": "f"
+  },
+  "evidence": "canton-srednjobosanski/zakon-o-gradjenju čl. 21 st. 6 lists 5 lettered points (a, b, c, d, e) and no point f. The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOGradjenju.lint_00115",
+  "found_in": "MH-199"
+ }
+]

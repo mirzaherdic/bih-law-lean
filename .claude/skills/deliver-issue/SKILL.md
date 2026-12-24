@@ -101,7 +101,7 @@ is how the project keeps running without its owner.
    `python3 scripts/check_all.py --preflight && git push -u origin HEAD`: a failed preflight stops it.
    When the branch is behind or conflicts with `main`, commit your work, then
    `git fetch origin && python3 scripts/integrate.py --merge origin/main`: it merges, rebuilds the generated files instead of
-   merging them, and commits. A conflict in a canonical file (`findings/records/`, corpus, progress) it lists and leaves to you:
+   merging them, and commits. A conflict in a canonical file (`findings/records/`, `findings/lint/`, corpus, progress) it lists and leaves to you:
    read both sides, never drop one. An id both sides took: yours gets a new one (`documentation/findings-storage.md`).
 2. Hand the PR to the merge queue, with the Bash tool's `timeout` at 600000:
 

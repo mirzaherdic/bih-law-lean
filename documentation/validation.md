@@ -40,6 +40,7 @@ reads and writes. `check_all.py --regenerate` runs it.
 | Generator | Writes | From |
 |---|---|---|
 | `scripts/findings_store.py build` | `findings/findings.json` | `findings/records/*.json` (`documentation/findings-storage.md`) |
+| `scripts/lint_store.py build` | `findings/lint.json` | `findings/lint/<jurisdiction>/<act>.json` (`documentation/findings-storage.md`) |
 | `scripts/indexes.py` | `BihLaw/Findings.lean`, `BihLaw/Maintenance.lean`, `corpus/sources/README.md` | the modules in the two folders; the section headings of `corpus/sources/*.md` |
 | `scripts/lint/gen_lean.py` | `BihLaw/Lint/Generated*` | `findings/lint.json`, the acts' texts |
 | `scripts/corpus/validity_lean.py` | `BihLaw/Validity/Generated*` | the acts' `meta.json` and texts |

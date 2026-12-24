@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00028",
+  "category": "broken_external_ref",
+  "act": "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+  "article": "čl. 16",
+  "quote": "članom 66. stav (6) Zakona o postupku indirektnog oporezivanja",
+  "target": "state/zakon-o-postupku-indirektnog-oporezivanja čl. 66 st. 6",
+  "target_act": "state/zakon-o-postupku-indirektnog-oporezivanja",
+  "target_article": "čl. 66",
+  "target_paragraph": 6,
+  "evidence": "state/zakon-o-postupku-indirektnog-oporezivanja čl. 66 has 2 paragraph(s) (numbered 1 to 2).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOPostupkuPrinudneNaplateIndirektnihPoreza.lint_00028",
+  "found_in": "MH-73"
+ }
+]

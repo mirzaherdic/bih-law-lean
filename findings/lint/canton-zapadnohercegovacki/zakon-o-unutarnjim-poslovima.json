@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00117",
+  "category": "repeated_word",
+  "act": "canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima",
+  "article": "čl. 23",
+  "quote": "na na",
+  "target": "'na' twice",
+  "word": "na",
+  "paragraph": 1,
+  "offset": 420,
+  "evidence": "'na na' in čl. 23, the same word twice in a row. Checked: the gazette page of Narodne novine Županije Zapadnohercegovačke 12/03 (page 256, left column, old čl. 26 item 5) prints 'razrješava službenike Uprave policije / na na i sa odgovarajućih radna radnih mjesta' (the Ministry of Internal Affairs' scan, mupzzh.gov.ba, rendered with g4.py --place; read in MH-215).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOUnutarnjimPoslovima.lint_00117",
+  "found_in": "MH-215"
+ }
+]

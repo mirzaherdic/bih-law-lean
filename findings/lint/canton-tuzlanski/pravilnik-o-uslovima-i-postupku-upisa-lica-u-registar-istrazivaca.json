@@ -1,0 +1,21 @@
+[
+ {
+  "id": "LINT-00186",
+  "category": "broken_internal_ref",
+  "act": "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca",
+  "article": "čl. 9",
+  "quote": "članka 3. točke e) i f) ovog pravilnika",
+  "target": "čl. 3 st. 1 tač. f",
+  "target_act": "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca",
+  "target_article": "čl. 3",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "f"
+  },
+  "evidence": "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca čl. 3 st. 1 (čl. 3 has a single paragraph) lists 5 lettered points (a, b, c, d, e) and no point f. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonTuzlanskiPravilnikOUslovimaIPostupkuUpisaLicaURegistar.lint_00186",
+  "found_in": "MH-1265"
+ }
+]

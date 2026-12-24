@@ -40,8 +40,8 @@ An act whose meta.json sets 'paragraphs_by_position' (unnumbered paragraphs cite
 "stavak N" read as its N-th entry and the points of that entry checked (MH-521); otherwise lines printed "1.", "2.", …
 might be paragraphs, so a paragraph is reported only beyond every reading and points of such an article stay unchecked.
 
-Writes findings/lint.json (ids kept for entries already there; new ones numbered after the highest) and then
-regenerates the Lean certificates with gen_lean.py. With ACT_PATH arguments only those acts are re-linted; the
+Writes findings/lint/<act>.json, one file per linted act with an error (ids kept for entries already there; new ones
+reserved, scripts/lint_store.py), and findings/lint.json, which holds all of them, and then regenerates the Lean certificates with gen_lean.py. With ACT_PATH arguments only those acts are re-linted; the
 entries of other acts are kept as they are.
 """
 from __future__ import annotations
@@ -58,6 +58,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from refs import Parser, act_nouns, latin, read  # noqa: E402
 import text as textchecks  # noqa: E402
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+import lint_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 LINT = ROOT / "findings" / "lint.json"
@@ -979,6 +981,14 @@ def main() -> int:
         import legal_domains
         if legal_domains.main(["check", *args.acts]):
             return 1
+    try:
+        old = lint_store.load(ROOT)
+        problems = [] if args.dry_run else lint_store.input_problems(ROOT, writing=True)
+    except lint_store.StoreError as e:
+        problems = str(e).splitlines()
+    if problems:
+        print("\n".join(problems) + "\nnothing was linted")
+        return 1
     acts = load_acts()
     linter = Linter(acts)
     chosen = [a for a in acts if not args.acts or a.rel in [x.strip("/").removeprefix("corpus/") for x in args.acts]]
@@ -991,7 +1001,6 @@ def main() -> int:
         if key(h) not in seen:
             seen.add(key(h))
             uniq.append(h)
-    old = json.loads(LINT.read_text(encoding="utf8")) if LINT.exists() else []
     relinted = {a.rel for a in chosen}
     kept = [e for e in old if e["act"] not in relinted]
     by_key = {key(e): e for e in old}
@@ -1011,15 +1020,15 @@ def main() -> int:
     for k, hs in newcomers.items():
         if len(hs) == 1 and len(orphans.get(k, [])) == 1:
             by_key[key(hs[0])] = orphans[k][0]
-    top = max([int(e["id"].split("-")[1]) for e in old] or [0])
+    ids = iter(lint_store.reserve(ROOT, sum(key(h) not in by_key for h in uniq), args.issue or "unknown",
+                                  keep=not args.dry_run))
     result = list(kept)
     for h in uniq:
         prev = by_key.get(key(h))
         if prev:
             h = {**h, "id": prev["id"], "found_in": prev["found_in"]}
         else:
-            top += 1
-            h = {**h, "id": f"LINT-{top:05d}", "found_in": args.issue or "unknown"}
+            h = {**h, "id": next(ids), "found_in": args.issue or "unknown"}
         result.append(h)
     result.sort(key=lambda e: e["id"])
     for e in result:
@@ -1051,7 +1060,7 @@ def main() -> int:
             print(f"  {k} {v}")
     if args.dry_run:
         return 0
-    LINT.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+    lint_store.save(ROOT, result, relinted)
     import gen_lean
     gen_lean.main([])
     return 0

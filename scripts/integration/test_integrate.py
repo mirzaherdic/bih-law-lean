@@ -216,12 +216,12 @@ class Integration(Repository):
 
     def test_every_stale_output_fails_the_check(self):
         cases = {"BihLaw/Findings.lean": "indexes", "corpus/sources/README.md": "indexes", "FINDINGS.md": "report",
-                 "findings/findings.json": "findings",
+                 "findings/findings.json": "findings", "findings/lint.json": "lint entries",
                  LEDGER: "ledger", "BihLaw/Discovery.lean": "discovery", "BihLaw/Validity/Generated.lean": "validity lean",
                  "BihLaw/Lint/Generated.lean": "lint lean"}
         for p in cases:
             with (self.root / p).open("a") as f:
-                f.write("\n" if p == findings_store.AGGREGATE else "-- edited\n")   # broken, it would not be overwritten
+                f.write("\n" if p.startswith("findings/") else "-- edited\n")   # broken, it would not be overwritten
         orphan = self.root / "BihLaw/Discovery/Gone.lean"
         orphan.write_text("**Generated** by `scripts/discovery/run.py` from `scripts/discovery/schedules/gone.json`")
         before = self.git("status", "--porcelain")
@@ -250,9 +250,9 @@ class Integration(Repository):
     def test_generator_that_writes_elsewhere_fails(self):
         script = self.root / "scripts/render_report.py"
         script.write_text(script.read_text(encoding="utf8").replace(
-            "    target.write_text(text", "    (ROOT / 'findings/lint.json').write_text('[ ]')\n    target.write_text(text"),
+            "    target.write_text(text", "    (ROOT / 'corpus/INDEX.md').write_text('x')\n    target.write_text(text"),
             encoding="utf8")
-        self.assertIn("outside the declared outputs changed during the run: findings/lint.json", self.integrate(code=1))
+        self.assertIn("outside the declared outputs changed during the run: corpus/INDEX.md", self.integrate(code=1))
 
     def test_merge_needs_a_clean_tree(self):
         (self.root / "note.txt").write_text("mine")
@@ -276,7 +276,7 @@ class Manifest(unittest.TestCase):
             self.assertLessEqual(sum(integrate.is_output(p, g) for g in integrate.GENERATORS), 1, p)
 
     def test_canonical_files_are_not_outputs(self):
-        for p in ("findings/records/BIH-0001.json", "findings/lint.json", "corpus/INDEX.md", "corpus/sources/fbih.md",
+        for p in ("findings/records/BIH-0001.json", "findings/lint/rs/zakon-o-radu.json", "corpus/INDEX.md", "corpus/sources/fbih.md",
                   "docs/progress.md", "documentation/ledger/seed.json", "documentation/ledger/README.md",
                   "scripts/discovery/answers.json", "BihLaw/Findings/Bih0001.lean", "BihLaw/Lint/Core.lean",
                   "BihLaw/Maintenance/Fixture.lean", *integrate.HANDWRITTEN_DISCOVERY):

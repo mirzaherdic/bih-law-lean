@@ -1,0 +1,21 @@
+[
+ {
+  "id": "LINT-00180",
+  "category": "broken_internal_ref",
+  "act": "fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu",
+  "article": "čl. 8",
+  "quote": "stava (1) tačka a) ovog člana",
+  "target": "čl. 8 st. 1 tač. a",
+  "target_act": "fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu",
+  "target_article": "čl. 8",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "a"
+  },
+  "evidence": "fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu čl. 8 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point a. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihPravilnikOUpotrebiSredstavaIOpremeLicneZastiteNaRadu.lint_00180",
+  "found_in": "MH-1087"
+ }
+]

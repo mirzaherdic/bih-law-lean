@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00153",
+  "category": "broken_internal_ref",
+  "act": "canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti",
+  "article": "čl. 46",
+  "quote": "članka 13. stavka 3., članka 34. stavka 2. i članka 36. stavka 2. ovog Zakona",
+  "target": "čl. 13 st. 3",
+  "target_act": "canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti",
+  "target_article": "čl. 13",
+  "target_paragraph": 3,
+  "evidence": "canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti čl. 13 has 2 paragraph(s) (not numbered; the act cites its paragraphs by position and they are the entries of articles.jsonl, meta.json 'paragraphs_by_position').",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonOZnanstvenoistrazivackojDjelatnosti.lint_00153",
+  "found_in": "MH-827"
+ },
+ {
+  "id": "LINT-00154",
+  "category": "broken_internal_ref",
+  "act": "canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti",
+  "article": "čl. 46",
+  "quote": "članka 13. stavka 3., članka 34. stavka 2. i članka 36. stavka 2. ovog Zakona",
+  "target": "čl. 36 st. 2",
+  "target_act": "canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti",
+  "target_article": "čl. 36",
+  "target_paragraph": 2,
+  "evidence": "canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti čl. 36 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonOZnanstvenoistrazivackojDjelatnosti.lint_00154",
+  "found_in": "MH-827"
+ }
+]

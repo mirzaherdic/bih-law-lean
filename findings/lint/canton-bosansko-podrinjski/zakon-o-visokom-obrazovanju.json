@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00110",
+  "category": "broken_internal_ref",
+  "act": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju",
+  "article": "čl. 58",
+  "quote": "ставом (5) овог члана",
+  "target": "čl. 58 st. 5",
+  "target_act": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju",
+  "target_article": "čl. 58",
+  "target_paragraph": 5,
+  "evidence": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju čl. 58 has 4 paragraph(s) (numbered 1 to 4).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOVisokomObrazovanju.lint_00110",
+  "found_in": "MH-184"
+ }
+]

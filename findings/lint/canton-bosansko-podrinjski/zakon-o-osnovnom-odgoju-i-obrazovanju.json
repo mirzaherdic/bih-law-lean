@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00108",
+  "category": "broken_internal_ref",
+  "act": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "article": "čl. 105",
+  "quote": "(члан 29. став 4.)",
+  "target": "čl. 29 st. 4",
+  "target_act": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "target_article": "čl. 29",
+  "target_paragraph": 4,
+  "evidence": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju čl. 29 has 3 paragraph(s) (numbered 1 to 3). The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOOsnovnomOdgojuIObrazovanju.lint_00108",
+  "found_in": "MH-184"
+ }
+]

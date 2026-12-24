@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00105",
+  "category": "repeated_word",
+  "act": "canton-zenicko-dobojski/zakon-o-srednjoj-skoli",
+  "article": "čl. 7",
+  "quote": "i i",
+  "target": "'i' twice",
+  "word": "i",
+  "paragraph": 6,
+  "offset": 58,
+  "evidence": "'i i' in čl. 7 st. 6, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonZenickoDobojskiZakonOSrednjojSkoli.lint_00105",
+  "found_in": "MH-175"
+ }
+]

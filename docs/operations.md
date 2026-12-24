@@ -29,6 +29,7 @@ A batch session should never run here; if one does, report `not_deployed` with t
   The domain is the main one of each cited act's `domains.json` (`corpus/README.md`; checked by
   `scripts/corpus/legal_domains.py check`, MH-955).
 - `findings/findings.json`: the machine-readable findings, generated from one file per finding in `findings/records/`
-  (`documentation/findings-storage.md`).
+  (`documentation/findings-storage.md`); `findings/lint.json`: the mechanical errors, generated from one file per act in
+  `findings/lint/`.
 - `corpus/INDEX.md`: which acts are ingested, with versions.
 - `docs/progress.md`: what each issue did.

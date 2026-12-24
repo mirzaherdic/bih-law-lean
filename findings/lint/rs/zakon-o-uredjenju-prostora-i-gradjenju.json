@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00080",
+  "category": "ref_to_deleted",
+  "act": "rs/zakon-o-uredjenju-prostora-i-gradjenju",
+  "article": "čl. 194",
+  "quote": "члана 165. став 2. овог закона",
+  "target": "čl. 165",
+  "target_act": "rs/zakon-o-uredjenju-prostora-i-gradjenju",
+  "target_article": "čl. 165",
+  "target_paragraph": null,
+  "evidence": "rs/zakon-o-uredjenju-prostora-i-gradjenju čl. 165 reads only '(брисано)'. Deleted by 84/19 čl. 21 (Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOUredjenjuProstoraIGradjenju.lint_00080",
+  "found_in": "MH-490"
+ }
+]

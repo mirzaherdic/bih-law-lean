@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00048",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-zdravstvenom-osiguranju",
+  "article": "čl. 87",
+  "quote": "stava 8. ovog člana",
+  "target": "čl. 87 st. 8",
+  "target_act": "fbih/zakon-o-zdravstvenom-osiguranju",
+  "target_article": "čl. 87",
+  "target_paragraph": 8,
+  "evidence": "fbih/zakon-o-zdravstvenom-osiguranju čl. 87 has 7 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOZdravstvenomOsiguranju.lint_00048",
+  "found_in": "MH-340"
+ }
+]

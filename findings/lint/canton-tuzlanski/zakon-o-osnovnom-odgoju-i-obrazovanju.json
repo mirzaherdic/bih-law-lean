@@ -1,0 +1,21 @@
+[
+ {
+  "id": "LINT-00100",
+  "category": "broken_internal_ref",
+  "act": "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "article": "čl. 150",
+  "quote": "члана 14. став (4) тачка б) овог закона",
+  "target": "čl. 14 st. 4 tač. b",
+  "target_act": "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "target_article": "čl. 14",
+  "target_paragraph": 4,
+  "target_item": {
+   "kind": "letter",
+   "label": "b"
+  },
+  "evidence": "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju čl. 14 st. 4 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonTuzlanskiZakonOOsnovnomOdgojuIObrazovanju.lint_00100",
+  "found_in": "MH-166"
+ }
+]
