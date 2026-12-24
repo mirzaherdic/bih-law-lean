@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1171 · BIH-1605, 1606, 1607 and 1608 rejected with Lean proofs: 'vezanim za ukupnu realizaciju planiranih namjena' (FBiH methodology decree čl. 56c) says what a zoning plan's period is set by reference to and does not fix it, so a period within the cap of the FBiH, BPK, TK or USK law honours both
 - 2026-12-24 · MH-1172 · BIH-1609 to 1612 (accepted remarks on the pre-draft of a spatial plan, FBiH methodology decree čl. 10 vs K10, BPK, ZP, SBK) proved once as genuine conflicts; cross-check filed
 - 2026-12-24 · MH-1170 · FBiH planning methodology decree (MH-849 batch 1): BIH-1602 proved (first stage and its programme of measures, four years in čl. 16 st. 8 vs two in čl. 23 st. 4); BIH-1601, 1603, 1604 rejected with theorems (both norms can be honoured, or the duty can be met). Cross-check of BIH-1602 filed.
 - 2026-12-24 · MH-1470 · FBiH Zakon o premjeru i katastru zemljišta ingested (SRBiH 14/78 transcribed from a scan, FBiH 61/22 applied; 99 articles); 12/87, 26/90, RBiH 4/93 and 13/94 not found, recorded; both cadastre laws now read for BIH-0852, status unchanged

@@ -84339,7 +84339,7 @@
     "title": "Period of a zoning plan adopted by the FBiH Parliament: tied to the full realisation of the planned uses, limited only by the period of the wider plan (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 56c st. 1–2) vs at most 10 years (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 22 st. 3)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -84372,14 +84372,19 @@
     ],
     "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a zoning plan is made under a wider plan with a period of twenty years, and the planned uses need fifteen years to be realised. By čl. 56c its period is tied to that realisation, so fifteen years, which st. 2 allows; by čl. 22 st. 3 it may be made for at most ten. Doubts: (1) 'vezan za' may mean only that the period takes account of the realisation, not that it equals it, and then a period of ten honours both; (2) the realisation can be planned in stages. (3) Čl. 22 st. 3 covers only detailed plans the Parliament adopts. Priority: the law is the higher rule and may prevail.",
     "found_in": "MH-849",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-1171): BihLaw.Findings.Bih1605.not_genuine (compatible, no_collision). The question is whether 'vezanim za ukupnu realizaciju planiranih namjena' (čl. 56c st. 1 of the decree) fixes the period or only says what it is set by reference to. It does not fix it: the article gives no length and does not say the period equals, or is no shorter than, the time the uses need, and st. 2 lets it be shorter, since the wider plan's period caps it whatever the uses need. The only number is that ceiling, and it does not clash with a period of at most ten years (FBiH law čl. 22 st. 3). The period is fixed in the decision to start the plan (FBiH law čl. 23 st. 2 tač. 3), before the plan's uses are worked out, so they are planned for the period. The Zeničko-dobojski law repeats the clause word for word (čl. 36 st. 3 and 4) and in the same act has detailed plans, zoning plans named among them, made for up to ten years (čl. 24 st. 1 and 4), so there the two are written to be applied together. The law also lets the plan stay in force after its period, until it is amended or replaced (čl. 22 st. 3), so uses not yet realised do not lose their plan. Only if 'vezanim za' is read as 'equal to' is there a genuine conflict (conflict_if_equal); the article does not say so.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1605",
+      "theorem": "BihLaw.Findings.Bih1605.not_genuine"
+    }
   },
   {
     "id": "BIH-1606",
     "title": "Period of a zoning plan in Bosansko-podrinjski kanton: tied to the full realisation of the planned uses, limited only by the period of the wider plan (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 56c st. 1–2) vs at most 5 years (BPK Zakon o prostornom uređenju i građenju čl. 23 st. 3)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -84412,14 +84417,19 @@
     ],
     "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a zoning plan is made under a wider plan with a period of twenty years, and the planned uses need ten years to be realised. By čl. 56c its period is tied to that realisation, so ten years, which st. 2 allows; by čl. 23 st. 3 it may be made for at most five. Doubts: (1) 'vezan za' may mean only that the period takes account of the realisation, not that it equals it, and then a period of five honours both; (2) the realisation can be planned in stages. (3) The cantonal law ranks above a decree inside the canton's own order, and the federal decree binds plans at all levels by its own words (čl. 1); which of the two prevails is not settled by the texts. The ZDK and KS acts repeat the decree's rule for zoning plans, so there the difference does not arise.",
     "found_in": "MH-849",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-1171): BihLaw.Findings.Bih1606.not_genuine (compatible, no_collision). The question is whether 'vezanim za ukupnu realizaciju planiranih namjena' (čl. 56c st. 1 of the decree) fixes the period or only says what it is set by reference to. It does not fix it: the article gives no length and does not say the period equals, or is no shorter than, the time the uses need, and st. 2 lets it be shorter, since the wider plan's period caps it whatever the uses need. The only number is that ceiling, and it does not clash with a period of at most five years (BPK law čl. 23 st. 3). The period is fixed in the decision to start the plan (BPK law čl. 23 st. 4 and čl. 38 st. 2), before the plan's uses are worked out, so they are planned for the period. The Zeničko-dobojski law repeats the clause word for word (čl. 36 st. 3 and 4) and in the same act has detailed plans, zoning plans named among them, made for up to ten years (čl. 24 st. 1 and 4), so there the two are written to be applied together. The BPK law itself keeps the two apart: the period is up to five years, and the plan as a rule ceases when it has been carried out (čl. 23 st. 3). Only if 'vezanim za' is read as 'equal to' is there a genuine conflict (conflict_if_equal); the article does not say so.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1606",
+      "theorem": "BihLaw.Findings.Bih1606.not_genuine"
+    }
   },
   {
     "id": "BIH-1607",
     "title": "Period of a zoning plan in Tuzlanski kanton: tied to the full realisation of the planned uses, limited only by the period of the wider plan (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 56c st. 1–2) vs five to ten years (TK Zakon o prostornom uređenju i građenju čl. 25 st. 3)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -84452,14 +84462,19 @@
     ],
     "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a zoning plan is made under a wider plan with a period of twenty years, and the planned uses need fifteen years to be realised. By čl. 56c its period is tied to that realisation, so fifteen years, which st. 2 allows; by čl. 25 st. 3 it may be made for at most ten. Doubts: (1) 'vezan za' may mean only that the period takes account of the realisation, not that it equals it, and then a period of ten honours both; (2) the realisation can be planned in stages. (3) The cantonal law ranks above a decree inside the canton's own order, and the federal decree binds plans at all levels by its own words (čl. 1); which of the two prevails is not settled by the texts. The ZDK and KS acts repeat the decree's rule for zoning plans, so there the difference does not arise.",
     "found_in": "MH-849",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-1171): BihLaw.Findings.Bih1607.not_genuine (compatible, no_collision). The question is whether 'vezanim za ukupnu realizaciju planiranih namjena' (čl. 56c st. 1 of the decree) fixes the period or only says what it is set by reference to. It does not fix it: the article gives no length and does not say the period equals, or is no shorter than, the time the uses need, and st. 2 lets it be shorter, since the wider plan's period caps it whatever the uses need. The only number is that ceiling, and it does not clash with a period of five to ten years (TK law čl. 25 st. 3). The period is fixed in the decision to start the plan (TK law čl. 25 st. 4 and čl. 41 st. 2), before the plan's uses are worked out, so they are planned for the period. The Zeničko-dobojski law repeats the clause word for word (čl. 36 st. 3 and 4) and in the same act has detailed plans, zoning plans named among them, made for up to ten years (čl. 24 st. 1 and 4), so there the two are written to be applied together. The TK law also lets a detailed plan be extended until a new one is adopted (čl. 50a st. 3), so uses not yet realised do not lose their plan. Only if 'vezanim za' is read as 'equal to' is there a genuine conflict (conflict_if_equal); the article does not say so.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1607",
+      "theorem": "BihLaw.Findings.Bih1607.not_genuine"
+    }
   },
   {
     "id": "BIH-1608",
     "title": "Period of a zoning plan in Unsko-sanski kanton: tied to the full realisation of the planned uses, limited only by the period of the wider plan (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 56c st. 1–2) vs at most 10 years (USK Zakon o prostornom uređenju i građenju čl. 27 st. 7)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -84492,7 +84507,12 @@
     ],
     "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a zoning plan is made under a wider plan with a period of twenty years, and the planned uses need fifteen years to be realised. By čl. 56c its period is tied to that realisation, so fifteen years, which st. 2 allows; by čl. 27 st. 7 it may be made for at most ten. Doubts: (1) 'vezan za' may mean only that the period takes account of the realisation, not that it equals it, and then a period of ten honours both; (2) the realisation can be planned in stages. (3) The cantonal law ranks above a decree inside the canton's own order, and the federal decree binds plans at all levels by its own words (čl. 1); which of the two prevails is not settled by the texts. The ZDK and KS acts repeat the decree's rule for zoning plans, so there the difference does not arise.",
     "found_in": "MH-849",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-1171): BihLaw.Findings.Bih1608.not_genuine (compatible, no_collision). The question is whether 'vezanim za ukupnu realizaciju planiranih namjena' (čl. 56c st. 1 of the decree) fixes the period or only says what it is set by reference to. It does not fix it: the article gives no length and does not say the period equals, or is no shorter than, the time the uses need, and st. 2 lets it be shorter, since the wider plan's period caps it whatever the uses need. The only number is that ceiling, and it does not clash with a period of at most ten years (USK law čl. 27 st. 7). The period is fixed in the decision to start the plan (USK law čl. 27 st. 10 and čl. 46 st. 2 tač. c), before the plan's uses are worked out, so they are planned for the period. The Zeničko-dobojski law repeats the clause word for word (čl. 36 st. 3 and 4) and in the same act has detailed plans, zoning plans named among them, made for up to ten years (čl. 24 st. 1 and 4), so there the two are written to be applied together. The USK law leaves to the same decree the more detailed rules on the preparation, making and content of a zoning plan (čl. 38 st. 11), and čl. 27 st. 8 lets the plan be extended by at most a year. Only if 'vezanim za' is read as 'equal to' is there a genuine conflict (conflict_if_equal); the article does not say so.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1608",
+      "theorem": "BihLaw.Findings.Bih1608.not_genuine"
+    }
   },
   {
     "id": "BIH-1609",

@@ -36,6 +36,10 @@ repeat the decree.
 Already recorded, not added again: an amendment by the full procedure (decree čl. 9) vs a cantonal shortened procedure
 (BIH-0722, 0768, 0849, 0899, 1589, 1590); a cantonal building ban over two years (BIH-0767, 0813, 0897).
 
+**BIH-1605 to 1608 rejected (MH-1171).** 'Vezanim za ukupnu realizaciju' (čl. 56c st. 1) says what the period is set by
+reference to; it does not fix it. St. 2 caps the period whatever the uses need, and ZDK has the same clause (čl. 36 st. 3) and
+a ten-year cap for zoning plans (čl. 24 st. 1 and 4) in one act.
+
 ## Weighed, not candidates
 
 Within the decree:
