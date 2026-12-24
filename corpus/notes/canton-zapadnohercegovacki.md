@@ -242,6 +242,20 @@ Acts: `canton-zapadnohercegovacki/zakon-o-ustanovama`
 - **Recognised text.** The source has no picture of the page; `meta.json` lists every corrected word. Compare the gazette page before a finding rests on a single word (čl. 38 st. 1 above all).
 - **Paragraphs** count by position; čl. 39 prints its numbers.
 
+## Zakon o lokalnoj samoupravi (MH-1377)
+
+Act: `canton-zapadnohercegovacki/zakon-o-lokalnoj-samoupravi-zupanije-zapadnohercegovacke`
+
+- **Model.** Addressees and value keys of the FBiH law 49/06 (`notes/fbih.md`, MH-1354). Constitution here is the canton's (čl. 3). Čl. 7, 48 st. 4, 49 st. 2, 52, 57
+  st. 2, 61 st. 7 name no legislature: `legislature (not named)`.
+- **Citing.** Items č, ć, dž, đ, lj, nj, š have no `tač.` form: all of čl. 14 st. 1, and lj), nj) of čl. 19 st. 2, sit on the paragraph with `(item x)` in `action`; so do
+  the numbered items of čl. 51 a), b). The first paragraph of čl. 16 has no number: cite `čl. 16`.
+- **Amendments** are in `conditions`. 18/11: čl. 22 h) (council's consent deleted), 26 (old st. (3) deleted), 26a. 11/17: čl. 15 (wording), 16 st. 2, 17a, 19 b) (majority), 27 st. 3
+  and old st. 4 (independent experts deleted).
+- **Leads, not findings** (for MH-1380): čl. 26 st. 3 (90 days, the mayor proclaims) beside 26a st. 1, 7 (three months, 31 March); 90 days end on 31 March, in a leap year on 30 March.
+  26a st. 3 (three-month average) against 49/06 čl. 18 st. 2 (last year's execution less capital investments); čl. 27 st. 2, 3 (cantonal ministry, three members) against
+  49/06 čl. 19 st. 2, 3; čl. 26a st. 2 against čl. 35 st. 2 of the canton's budget law (the Government decides, for the canton's own budget).
+
 ## Pravilnik o uredskom poslovanju (MH-1373)
 
 Acts: `canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-u-zupaniji-zapadnohercegovackoj`

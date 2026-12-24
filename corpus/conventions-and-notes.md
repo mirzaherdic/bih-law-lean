@@ -264,6 +264,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Elected officials' rights law and the 2026 budget execution law (MH-993) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o proračunima (MH-1038) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o ustanovama (MH-1199) | `notes/canton-zapadnohercegovacki.md` |
+| Zakon o lokalnoj samoupravi (MH-1377) | `notes/canton-zapadnohercegovacki.md` |
 | Pravilnik o uredskom poslovanju (MH-1373) | `notes/canton-zapadnohercegovacki.md` |
 | Spatial planning and construction laws (MH-217) | `notes/canton-zapadnohercegovacki--spatial-planning.md` |
 | Health care laws (MH-177) | `notes/canton-zenicko-dobojski.md` |
