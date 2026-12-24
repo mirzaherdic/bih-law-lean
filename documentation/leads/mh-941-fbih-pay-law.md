@@ -24,7 +24,8 @@ not compared.
 | BIH-1669 | čl. 36 st. 1–2 vs 29/25 čl. 3 st. 3 (owner of a dwelling at the place of work) | duty_conflict |
 | BIH-1670 | Kanton 10 pay law čl. 21 st. 1 vs 45/10 čl. 60 st. 3, 20 (assistant head of an independent administration) | duty_conflict |
 
-BIH-1664 and BIH-1670 depend on how čl. 59 and 60 fit U-25/17 (MH-982).
+BIH-1664 and BIH-1670 depend on how čl. 59 and 60 fit U-25/17 (MH-982). **Decided in MH-1239:** BIH-1664 proved (the base is not among
+the matters U-25/17 takes out of the law's reach; same case as BIH-1492); BIH-1670 rejected (coefficients are, as for BIH-1496).
 
 ## Leads of the issue and of MH-864
 
