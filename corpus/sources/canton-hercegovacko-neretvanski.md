@@ -440,3 +440,27 @@ was found, so none is ingested.** This does not prove that there is none.
   rulebooks, no regulation on accessibility; the site's search and media library have nothing for 'barijer'.
 - Web searches for the regulation by subject and by the law's wording: nothing.
 - Not read: the gazette's issues (not free).
+
+## HNK: Constitution and Government law (MH-1326)
+
+For BIH-1392. Recipe: `scripts/corpus/hnk_government_constitution.py` (notes in `hnk_government_constitution_notes.py`); transcriptions
+`scripts/corpus/transcribed/canton-hercegovacko-neretvanski-zakon-o-vladi-3-07.txt` and `…-zakon-o-dopuni-zakona-o-vladi-5-09.txt`; edit
+lists under `scripts/corpus/amendments/`. Searched on 2026-12-24.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o Vladi HNK | Službene novine HNK 3/07 (item 52, pp. 119–121; 7. 5. 2007), Zakon o dopuni 5/09 (item 184, p. 1; 13. 7. 2009) | **Ingested**, 5/09 applied; 22 articles, 62 norms |
+| Ustav HNK | 2/98 (item 15), Amendments I 3/98 (item 42), II 4/00 (item 51), III–XII 7/04 (item 466), XIII–XVIII of 2. 8. 2021 | **Ingested**, amendments applied; 90 articles and čl. V.A, 251 norms |
+| Zakon o Vladi HNK (2/98) with 3/01 | 2/98 (item 16), 3/01 (item 119) | Not found; repealed by 3/07 čl. 21 |
+| Judgment of the Constitutional Court of FBiH on Amendment I | 5/98 (item 88) | Not found |
+
+- **Government law:** scans of the gazette pages (Bosnian edition, CCITT images, no text layer) on the Federal Ministry of Culture and Sport's
+  site, `https://fmks.gov.ba/kultura/legislativa/kantoni/hnk/17.pdf` (3/07) and `18.pdf` (5/09). The site no longer links the folder; files `1` to
+  `21` answer, `22` and later do not. Use the bare domain: `www.` fails certificate verification. The folder also has 7/04 (archives, `2`), 3/05
+  (libraries, `3`), 6/05 (theatres, `9`), 1/02 (ministries, `13`) and 4/07 (taxes, `15`, `16`): not ingested.
+- **Constitution:** the Assembly's site, `https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/` + `ustav-bs.pdf` (Bosnian, used),
+  `Ustav-i-amandmani-na-Ustav-HNZ.pdf` (Croatian, with the dates and numbers of the amendments), `ustav-sr.pdf` (Serbian). Text layers, retyped, not
+  gazette pages. `1.pdf` of the folder above is an older copy to Amendment XII whose wording differs in many places.
+- **The issue of Amendments XIII–XVIII is not confirmed:** in the Assembly's list of 2021 the heading with the number is missing before items 338–342.
+- **Decision 180/04** of the High Representative (1/04, item 333), which first enacted Amendments III–VIII, is on ohr.int; read, not ingested.
+- The Government's pages `vlada.hnzk.ba/hr/ustav` and `/hr/zakoni-i-strategije` show no document.

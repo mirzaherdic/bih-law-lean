@@ -537,3 +537,12 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   questionnaire data give one norm per lettered item; the numbered sub-items are listed in its `action`. Value keys: `deadline_days`,
   `extension_days_max`, `interval_years`, `interval_years_max`, `report_interval_months`, `report_interval_years`, `validity_years`,
   `period_years`, `period_months_max`, `imprisonment_months_min`, `fine_min_km`, `fine_max_km`.
+
+- Hercegovačko-neretvanski kanton Constitution and Zakon o Vladi (MH-1326; Bosnian) follow the ŽZH constitution (MH-1066) with the canton's
+  own terms: `canton (Kanton)`, `Assembly (Skupština Kantona)`, `government (Vlada Kantona)`, `prime minister of the canton (predsjednik
+  Vlade)`, `governor (guverner Kantona)`, `deputy governor (zamjenik guvernera Kantona)`, `deputy in the Assembly (poslanik)`, `municipal
+  mayor (općinski načelnik)`, `secretary of the government (sekretar Vlade)`, `Grad Mostar`, `decree with the force of law` (uredba sa
+  zakonskom snagom) against `decree` (uredba). The amendment is a condition ('as replaced by Amendment II (4/00)'); a lead-in and each lettered
+  item have a norm; dashed items are further norms on the article. The points of Amendment VIII are `čl. V.A tač. 1` to `8`. The paragraph
+  5/09 added to čl. 3 of the law is printed without a number: its norm stands on `čl. 3`. Value keys: `count`, `count_max`, `term_years`,
+  `consecutive_terms_max`, `deadline_days`, `deadline_days_min`, `period_months_min`, `age_years_max`, `percent_max`.

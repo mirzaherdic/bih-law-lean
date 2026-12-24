@@ -352,7 +352,7 @@ file is in exactly one place.
 | Zapadnohercegovački kanton civil service laws and budget users' pay law (MH-869) | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton law on the organisation of administration bodies (MH-948)… | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton laws on the attorney's office and the legal aid institute (MH-994)… | `conventions/internal-affairs.md` |
-| FBiH law on the Federal Attorney's Office; ŽZH constitution, appointments law and two rulebooks (MH-1066)… | `conventions/internal-affairs.md` |
+| FBiH law on the Federal Attorney's Office; ŽZH constitution, appointments law and two rulebooks (MH-1066)…; HNK Constitution, Zakon o Vladi (MH-1326) | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton inspections law (MH-992) | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton elected officials' rights and 2026 budget laws (MH-993)… | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton budget law (MH-1038) | `conventions/internal-affairs.md` |
@@ -489,5 +489,5 @@ file is in exactly one place.
 | The KS decree on architectural barriers (MH-1211) | `notes/canton-sarajevo.md` |
 | The ZDK Zakon o preuzimanju Zakona o državnoj službi u FBiH (MH-935)… | `notes/canton-zenicko-dobojski.md` |
 | The HNK Uredba o primjeni Zakona o državnoj službi u FBiH (MH-935)… | `notes/canton-hercegovacko-neretvanski.md` |
-| The HNK decree on police pay (MH-1179)… | `notes/canton-hercegovacko-neretvanski.md` |
+| The HNK decree on police pay (MH-1179)…; Constitution, Zakon o Vladi (MH-1326) | `notes/canton-hercegovacko-neretvanski.md` |
 | The SBK Zakon o preuzimanju Zakona o državnoj službi u FBiH (MH-935, MH-985)… | `notes/canton-srednjobosanski.md` |

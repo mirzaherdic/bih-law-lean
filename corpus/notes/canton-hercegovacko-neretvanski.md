@@ -247,7 +247,8 @@ Acts: `canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju`, `canton-her
 
 Act: `canton-hercegovacko-neretvanski/uredba-o-primjeni-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine-u-hercegovacko-neretvanskom-kantonu` (1/12, in force 15. 2. 2012, with 1/14, in force 31. 12. 2013).
 
-- A decree of the Government, not a law: čl. 74a of the FBiH Zakon o državnoj službi speaks of 'zakonima kantona' (question left to MH-936).
+- A decree of the Government, not a law: čl. 74a of the FBiH Zakon o državnoj službi speaks of 'zakonima kantona' (BIH-1392, MH-936;
+  the canton's Constitution and Zakon o Vladi do not authorise it: last section, MH-1326).
 - Three things of the federal law do not apply: čl. 37 (trainees), čl. 22c (advisers) and 4/12 čl. 9, which deleted čl. 38–46 (pay). Whether čl. 38–46
   therefore still apply here is a reading; čl. 1 st. 2 keeps the 'postojeći propisi' on pay.
 - 1/14 adds its words with no comma before 'člana 22c.': kept so. Read from scans on a union's site (gazette pages); say so in a finding.
@@ -262,3 +263,21 @@ Act: `canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platn
   table is one norm per row. Further value keys: `base_percent_of_average_net_salary` (the base as a share of the average net salary) and `reference_months` (the months averaged).
 - The Bosnian edition of 13/08 and 1/09 has 'penzijski staž' for 'mirovinski staž' and the same numbers.
 - The canton's collective agreements with the police union (2023, 2025) are not in `corpus/`: MH-1183.
+
+## Constitution and Government law (MH-1326)
+
+Acts: `canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona` (2/98 with Amendments I to XVIII) and
+`canton-hercegovacko-neretvanski/zakon-o-vladi-hercegovacko-neretvanskog-kantona` (3/07 with 5/09).
+
+- **What a decree may regulate** (BIH-1392). The Assembly adopts laws (Constitution čl. 21, 39 f)). The Government may adopt a decree with the
+  force of law only when extraordinary circumstances keep the Assembly from acting, for 30 days at most and by a two-thirds majority (čl. 52); the
+  Zakon o Vladi refers to that (čl. 16 st. 2). A plain decree regulates 'najvažnija pitanja iz nadležnosti Vlade' and the carrying out of laws
+  (čl. 17 st. 1), and every act of the Government must cite the substantive provision it rests on (čl. 18).
+- **Old text in force on paper.** No amendment touched the governor and deputy governor (čl. 36 c), 38, 40 to 47, 49, 50, 53, 62), the two-year term of
+  the Assembly (čl. 24), the deputy ministers (čl. 48 to 50) or the election of judges by the Assembly (čl. 39 d), 62, 82). Do not cite them as the
+  present rule without the FBiH Constitution, chapter V, beside them.
+- **Leads, not searched (MH-1329):** those points against FBiH čl. V.5, V.7, V.8 and V.11 and Zakon o Vladi čl. 7; the mayor of Mostar (HNK čl. V.A
+  tač. 7: only councillors; FBiH čl. VI.C tač. 7: any citizen entitled to vote there); the majority for decrees with the force of law (čl. 52
+  st. 4 vs Zakon o Vladi čl. 12 st. 3); publication of municipal regulations (čl. 73 vs FBiH čl. VI.5 st. 3).
+- In a finding say that the Constitution was read in the Assembly's retyped copy, not in the gazette, and that the issue of Amendments
+  XIII to XVIII (2. 8. 2021) is not confirmed.

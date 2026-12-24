@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1326 · HNK Constitution (2/98 with Amendments I-XVIII, 251 norms) and Government law (3/07, 5/09, 62 norms) ingested; BIH-1392 stays a candidate: neither act authorises the decree; candidate search filed (MH-1329).
 - 2026-12-24 · MH-1021 · Kanton 10 pay laws: BIH-1433 (floor of 70% vs cap of 90%) and BIH-1434 (coefficient of a higher post) proved; BIH-1432 (started vs full years) proved on the open term 'usklađen'; BIH-1435 (equal pay vs seniority) and BIH-1436 (grade 'naročito uspješan', which the FBiH law on employees has) rejected with theorems
 - 2026-12-24 · MH-1300 · FBiH law on children and juveniles in criminal proceedings (7/14 with 74/20): 279 norms of čl. 124–202, the act now complete (863 norms); ten leads in the notes; ingest of the law on the enforcement of criminal sanctions filed
 - 2026-12-24 · MH-1016 · Zapadnohercegovački kanton employees rules vs the FBiH employees law: proved BIH-1341, 1345, 1347, 1351, 1357, 1364 (U-27/09 read again; the federal law binds the canton until the Court decides on it)
