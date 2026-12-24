@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1376 · Županija Posavska Zakon o lokalnoj samoupravi (15/19): 223 norms, all 65 articles covered; differences from the FBiH law 49/06 and the ŽZH law noted for MH-1380
 - 2026-12-24 · MH-1377 · Extracted the norms of the Županija Zapadnohercegovačka law on local self-government (3/09, 18/11, 11/17): 263 norms on all 76 articles, what the two amending laws wrote marked in the conditions; leads for MH-1380 in the act's notes
 - 2026-12-24 · MH-1054 · State bylaws on the personal number, subsequent entry and special travel documents searched; 20 candidates (BIH-1890 to 1909)
 - 2026-12-24 · MH-1378 · Kanton Sarajevo Zakon o lokalnoj samoupravi (22/00): 177 norms, all 57 articles covered; provisions ended by the FBiH law 49/06 marked; leads for MH-1380 in the act's notes

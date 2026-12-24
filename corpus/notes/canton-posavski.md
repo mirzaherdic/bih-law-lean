@@ -115,3 +115,25 @@ Acts: `canton-posavski/zakon-o-ustanovama`
   `(professional council; stručno vijeće)`, `(head of branch; predstojnik podružnice)`; `public institution` where the text says 'javna ustanova'; `branch of the
   institution (podružnica)`; `founder`; `competent ministry (nadležno ministarstvo)`; `legislator (law)` for 'zakonom se može'. Items '1.' are further norms on
   the paragraph, '(item N)' first in `action`; the eight offences of čl. 68 carry the institution's fine. Value keys: `term_years`, `duration_years_max`.
+
+## Zakon o lokalnoj samoupravi (MH-1376)
+
+Acts: `canton-posavski/zakon-o-lokalnoj-samoupravi-zupanije-posavske`
+
+- **Conventions** as for the FBiH framework law 49/06 (`notes/fbih.md`, MH-1354): same addressees, wording and value keys, so the two compare norm by norm.
+  `cantonal authorities` stands for 'županijska tijela'. Items č), ć), dž), đ), lj), nj), š) have no `tač.` form: all items of čl. 13 st. (1), and lj) and nj) of
+  čl. 18 st. (2), sit on the paragraph with `(item …)` in `action`; so do the numbered items of čl. 44 a) and b), on `tač. a` and `tač. b`.
+- **'Ustav'** is the Constitution of Županija Posavska (čl. 3), also in čl. 7 st. (2), 8, 12 and 27, where 49/06 means the constitution generally.
+- **'Načelnik'** is by čl. 20 only the municipal mayor (the city mayor has a short form of its own), while 49/06 čl. 14 uses 'načelnik/ca' for both. Čl. 21 to 30, 33 and 49
+  name only 'načelnik'; the norms give both mayors, as čl. 17 and 18 do for the organs. A finding that turns on a city must say so. Čl. 22 names only the
+  municipal mayor and the norm keeps that.
+- **Gaps in the text**: no start of the period in čl. 26 st. (1) and (2), 27 st. (2) and (3); no addressee in čl. 16, 38 st. (1) b), 41 st. (3); čl. 32 st. (3) refers to a
+  procedure 'by this Law' that the Law does not set.
+- **Differences from 49/06, leads for MH-1380, not findings** (cantonal article first): 13 i) the unit manages and finances only the preschool institutions it founds
+  (čl. 8 st. 3 alineja 13: public ones); 18 st. (2) g) the council's policy on natural resources (not in čl. 13); 25 st. (2) the council may amend or return the budget (not in
+  čl. 18); 31 st. (1) no city quarters (čl. 24 st. 1); 32 st. (2) citizens in the voters' list (čl. 26 st. 2: citizens); 33 st. (2), (3) register (none); 36 st. (2) annual
+  information (none); 54 st. (5) 'efikasnost' (čl. 47 st. 5: 'ekspeditivnost'); 57 st. (2) d) organisations 'u zemlji' only (čl. 51 st. 2 tač. 4: and abroad). Not repeated: the duty to obtain
+  the opinion of the association of municipalities and cities (čl. 34 st. 4) and the agreement on cooperation (čl. 50).
+- **Differences from the ŽZH law** (3/09, 18/11, 11/17; its articles in brackets): arbitration body with federal members, an expert and the association (čl. 27 st. 3: three members); the 90-day
+  limit of 49/06 čl. 18 (čl. 26a: temporary financing by the council's decision); no majority named in čl. 18 st. (2) b) for the budget and the report (čl. 19: majority of all councillors), but
+  čl. 25 st. (1) names it for the budget; no prior consent of the unit to delegated tasks (čl. 16 st. 2); the organs of the local community and their election left to statutes (čl. 35, 38 to 43).
