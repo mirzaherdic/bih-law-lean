@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1108 · Cross-check: BIH-0675, 0676, 0677 (dead rules), 0678 and 0679 (conflicts) of the Tuzlanski kanton health care law certified by independent formalizations; the issue body was a copy of MH-1107's, the title's findings were taken
 - 2026-12-24 · MH-1107 · Cross-check: BIH-0680, 0681, 0683 (Tuzlanski kanton health law against the FBiH health law: board members, consent to the director, dismissal of the director) certified; 0683 stays conditional on the open term 'nadležni ministar zdravstva'
 - 2026-12-24 · MH-1106 · Cross-check: BIH-0685 (TK police leave at exactly five years, 24 vs 26 days) and BIH-0687 (firearm against a fleeing vessel vs the ban on firearms only to prevent escape) certified; both blind formalizations agree on the conditions.
 - 2026-12-24 · MH-1105 · Cross-check: BIH-0697, BIH-0698, BIH-0699, BIH-0700 certified (second formalizations prove all four; differences recorded in the explanations).

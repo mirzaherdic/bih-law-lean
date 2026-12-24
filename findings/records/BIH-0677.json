@@ -3,7 +3,7 @@
   "title": "Approval of specialisation 'из става (3) овог члана' issued by a rješenje with no appeal, only an administrative dispute (TK Zakon o zdravstvenoj zaštiti čl. 140 st. 3): st. 3 is that very paragraph and grants no approval; the approval is given under st. 2",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -30,11 +30,16 @@
     "condition": "Одобрење из става (3) овог члана",
     "why_unsatisfiable": "the rule governs only approvals 'from paragraph (3)'; st. 3 grants, gives or issues no approval itself (it only fixes the form of and remedy against the approval it names), so no approval is one under st. 3 and the rule (rješenje, no appeal, administrative dispute) applies to nothing; the approvals of specialisation and subspecialisation are given under st. 2 by the competent body"
   },
-  "explanation": "Found in MH-169 (documentation/leads/mh-169-tk-health.md). Čl. 140 copies the FBiH Zakon o zdravstvenoj zaštiti čl. 154 but leaves out its st. 2 and st. 4 (approval by the federal minister for workers outside institutions; no annual plan needed for them): TK st. 2 is federal st. 3, and TK st. 3 is federal st. 6 ('Odobrenje iz st. 3. i 4. ovog člana izdaje se rješenjem protiv kojeg nije dopuštena žalba'), whose numbers were kept as '(3)' though the approval is now in st. 2. Read literally, st. 3 refers to itself and has no case, as BIH-0145 ('rješenje … iz stava (3)' where st. 3 issues no rješenje). Effect: the TK act says nothing of the remedy against a čl. 140 st. 2 approval. Doubts: the intended paragraph (st. 2) is plain; since 2/26, čl. 220 names 'članak 140. stavak (2)' among the provisions whose 'надлежни орган' is the body competent under the regulations in force on 21. 8. 2025 (the federal minister, FBiH čl. 154 st. 3), so the federal čl. 154 st. 6 may govern the remedy anyway and the practical effect is small. The self-reference is read as written: 'any approval issued as st. 3 says' would be circular, the rule's application deciding whether it applies. Text: corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona (12/25, Serbian edition in Cyrillic, with 2/26 applied by scripts/corpus/amend.py; no official consolidated text, meta.json). Formalized in MH-738 (Bih0677.defect): st. 3 provides for no approval, so none is 'из става (3)', even if st. 1 ('може одобрити') is counted beside st. 2 as a paragraph that provides for one; read with st. 2 the rule has cases (repaired_live).",
+  "explanation": "Found in MH-169 (documentation/leads/mh-169-tk-health.md). Čl. 140 copies the FBiH Zakon o zdravstvenoj zaštiti čl. 154 but leaves out its st. 2 and st. 4 (approval by the federal minister for workers outside institutions; no annual plan needed for them): TK st. 2 is federal st. 3, and TK st. 3 is federal st. 6 ('Odobrenje iz st. 3. i 4. ovog člana izdaje se rješenjem protiv kojeg nije dopuštena žalba'), whose numbers were kept as '(3)' though the approval is now in st. 2. Read literally, st. 3 refers to itself and has no case, as BIH-0145 ('rješenje … iz stava (3)' where st. 3 issues no rješenje). Effect: the TK act says nothing of the remedy against a čl. 140 st. 2 approval. Doubts: the intended paragraph (st. 2) is plain; since 2/26, čl. 220 names 'članak 140. stavak (2)' among the provisions whose 'надлежни орган' is the body competent under the regulations in force on 21. 8. 2025 (the federal minister, FBiH čl. 154 st. 3), so the federal čl. 154 st. 6 may govern the remedy anyway and the practical effect is small. The self-reference is read as written: 'any approval issued as st. 3 says' would be circular, the rule's application deciding whether it applies. Text: corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona (12/25, Serbian edition in Cyrillic, with 2/26 applied by scripts/corpus/amend.py; no official consolidated text, meta.json). Formalized in MH-738 (Bih0677.defect): st. 3 provides for no approval, so none is 'из става (3)', even if st. 1 ('може одобрити') is counted beside st. 2 as a paragraph that provides for one; read with st. 2 the rule has cases (repaired_live). Cross-checked in MH-1108 (Bih0677CrossCheck.defect), written blind: both modules prove the dead rule on the same condition and reading (an approval is 'из става (3)' only if st. 3 provides for one; st. 1 is counted generously beside st. 2). Differences, none changing the result: the second admits approvals given outside čl. 140 (čl. 146) as situations, the first only those of čl. 140; the second encodes the administrative dispute in the consequence, the first only the rješenje and the exclusion of appeal. The second also shows that 'из става (3)' read as 'mentioned in st. 3' would leave the rule live (mention_reading_live); like the first it does not take that reading, because the reference would then select nothing. Both prove the rule live when read with st. 2.",
   "found_in": "MH-169",
   "found_at": "2026-12-20",
   "lean": {
     "module": "BihLaw.Findings.Bih0677",
-    "theorem": "BihLaw.Findings.Bih0677.defect"
+    "theorem": "BihLaw.Findings.Bih0677.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0677CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0677CrossCheck.defect",
+      "issue": "MH-1108"
+    }
   }
 }
