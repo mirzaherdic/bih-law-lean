@@ -267,3 +267,28 @@ Acts: `fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovi
 - **Leads, not findings**: čl. 7 st. 6 ('vode se i u elektronskom obliku', 91/23) against čl. 39 st. 1 ('mogu se voditi elektronski'); čl. 54 st. 2 (the head who uses
   the facsimile records it at once) against čl. 56 st. 7 (that use is not separately recorded); čl. 9 st. 7 gives '03-1 Državljanstvo' as an example, while
   čl. 9 st. 3 lists citizenship under 10. The pairs with the ŽZH rulebook are in that canton's notes.
+
+## Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina (MH-1386)
+
+Acts: `fbih/zakon-o-izboru-prestanku-mandata-opozivu-i-zamjeni-nacelnika-opcina-u-federaciji-bosne-i-hercegovine`
+
+- **Citing.** 19/08 numbers no paragraph: `st. P` is the P-th. The lists of čl. 3 st. 2 and čl. 12 are printed without labels: one norm per line, `(item N)`
+  in `action`; for a finding, quote the line.
+- **Addressees**: as in MH-1354; `voter (birač)`, `citizen (građanin)` in the recall vote. Where the act names no one who must act (čl. 2 st. 2 and 3, 3 st. 2, 8) the norm
+  says `body conducting the elections (not named)`.
+- **Value keys**: `councillors_share_min`, `signatures_min_percent`, `majority_over`, `term_years`, `votes_max`, `bar_days` (čl. 11: no recall in this time, not a deadline),
+  `pay_after_office_months_full` and `pay_after_office_months_half` (čl. 12: months at full pay, then at 50%).
+- **Scope.** The act speaks of municipal mayors only, never of a city mayor (gradonačelnik).
+- **Gaps in the text.** čl. 6 st. 3 does not say from when the 30 days run, nor how the decision accepting the initiative differs from the one starting the recall; čl. 6 st. 4 states no
+  minimum turnout; čl. 10 st. 1 refers to a day of application the act does not set.
+- **Leads, not findings** (not searched here; follow-up issue filed by MH-1386):
+  - čl. 8 (early elections within 60 days of the end of the term or the recall) against the state Izborni zakon čl. 14.3 st. 2 (within 90 days) and st. 3 (30 to 90 days from the call);
+    čl. 9 and Izborni zakon čl. 13.7 st. 3 send early elections to both laws.
+  - Kanton Sarajevo 22/00 čl. 28 st. 1 and 29 item 5 (the council elects the mayor) against čl. 4 st. 1 and the FBiH Constitution čl. VI.3 st. 3; čl. 28 st. 2 (dismissal by two thirds
+    of the council) against čl. 6 st. 4 (the citizens decide); čl. 33 st. 1 (the council elects a new mayor within 30 days) against čl. 7 st. 2 and 8; čl. 33 st. 2 (the statute names the
+    replacement) against čl. 7 st. 1 (whom the mayor authorises).
+  - čl. 12 (pay after office by length of service, partly at 50%) against the Zakon o plaćama i naknadama u organima vlasti FBiH čl. 11 (12 months at full pay); weak as far as read: its
+    čl. 2 defines both offices as federal ones, but čl. 1 also speaks of its application in municipalities; read that part first.
+  - Unsko-sanski 8/11 čl. 24 and 26 use 'načelnik' for the city mayor too and so apply 19/08 to them; Posavina 15/19 čl. 22 and Zapadnohercegovački čl. 23 refer to 19/08 only for the
+    municipal mayor and name no rule for a city mayor.
+  - Against 49/06: its čl. 12 to 15 name the mayor as executive organ and say nothing on election or recall; no lead.

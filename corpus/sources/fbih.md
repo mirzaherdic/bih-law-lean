@@ -211,3 +211,17 @@ Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine (Federal 
   (4. 10. 2019), 96/19 and 91/23 only. Issues 2019/059, 061, 2022/004, 005 not conclusive.
 - `several.md`, "Administrative procedure bylaws (MH-58)", left the legal basis open: it is 35/05 čl. 153 st. 1 (preamble of 96/19).
 - **Norms**: 499 (MH-1373; `corpus/notes/fbih.md`).
+
+## Law on the election and recall of municipal mayors (MH-1386)
+
+`corpus/fbih/zakon-o-izboru-prestanku-mandata-opozivu-i-zamjeni-nacelnika-opcina-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/fbih_mayors.py`. Read on 2026-12-24.
+
+| Gazette | Source | Read |
+|---|---|---|
+| 19/08 (16. 4. 2008) | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/6bos.htm` | The text (Bosnian). The Croatian page `6hrv.htm` was read beside it: the same content |
+
+- **Amendment check**: act lists of Službene novine FBiH 2008–2026 (`gazette_toc.py --match NACELNIK`, `"PRESTANKU MANDATA"`, `OPOZIV`): only 19/08; the other hits are decisions of the
+  Central Election Commission and appointments. The Government's registers of 2009–2018 list none. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Amendment asked for, not found**: with the law the House of Peoples obliged the Government to propose amendments within 60 days (minutes of its 12th session, 23. 4. 2008,
+  `https://parlamentfbih.gov.ba/v2/userfiles/Zapisnik_12_sjednice_bos.pdf`).
+- **Not read**: the gazette page; the repealed Zakon o direktnom izboru općinskog načelnika 20/04 (15. 4. 2004); the Constitutional Court of FBiH's judgments, for which only a web search was made.
