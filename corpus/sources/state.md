@@ -250,3 +250,21 @@ every thin horizontal rectangle, line and strike-out annotation gave no stroke t
 - **Not read**: the earlier laws 15/02 (state) and 22/02 (Federation) on the councils, both ended by čl. 92; decisions of the Constitutional Court on
   this law; the Council's bylaws.
 - **FBiH law on courts**, the other act of this issue, was already in the corpus (MH-1368); nothing was changed in it.
+
+## Misdemeanour law (MH-1466)
+
+`corpus/state/zakon-o-prekrsajima`, built by `scripts/corpus/state_misdemeanours.py`. Read on 2026-12-24.
+
+| Text | Where | Use |
+|---|---|---|
+| Consolidated text of March 2021 (41/07, 18/12, 36/14, 81/15, 65/20) | parlament.ba, `lawId=1178` (`DownloadDocument` URL in `meta.json`), unofficial | The text |
+| 41/07 (4. 6. 2007) | Ministry of the Interior of Kanton Sarajevo, `https://mup.ks.gov.ba/propisi_svi` → `/sites/default/files/2023-05/Zakon%2520o%2520prekrsajima.pdf` (`%2520` is part of the name), text layer, not a gazette page | Compared word by word |
+| 18/12, 36/14 | parlament.ba, `lawId=726` and `lawId=621` | Compared |
+| 81/15, 65/20 | act pages of sluzbenilist.ba (URLs in `meta.json`) | Compared |
+
+- **Result**: the consolidation differs from 41/07 only by the four amending laws, save for two word forms and a lost bracket (`meta.json` notes).
+- **The Ministry's list** also links copies of the four amending laws (not used).
+- **Amendment check**: act lists 2004–2026 (`gazette_toc.py --gazette bih --match PREKRŠAJ`); issues not conclusive are in `meta.json`.
+- **Seen, not ingested**: the earlier law 20/04 (ended by čl. 48); the customs misdemeanours laws 88/05 and 28/22; the rulebook on the misdemeanour
+  records 43/18 (before it 25/09) and on the form of the request to open proceedings 5/10.
+- **Not searched**: decisions of the Constitutional Court on this law. No misdemeanour law of RS or of Brčko is in `corpus/`.

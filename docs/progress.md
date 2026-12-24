@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1466 · State Zakon o prekršajima (41/07 to 65/20, 53 articles) ingested from the Assembly's consolidation, compared with the five acts; docs/method/conflicts.md, 'Two fine ranges for one act', now covers fines of state acts (čl. 21 = FBiH čl. 24); norm extraction filed as MH-1475
 - 2026-12-24 · MH-1166 · FBiH Zakon o obrtu i srodnim djelatnostima: BIH-1597, 1599, 1600 proved; BIH-1598 rejected with a theorem (not_genuine)
 - 2026-12-24 · MH-1469 · FBiH law on the survey and cadastre of real property: 455 norms from all 215 articles (provisions displaced by the land registers law čl. 93 marked, fines without amounts); 4 candidates (BIH-2042 to 2045)
 - 2026-12-24 · MH-1165 · Cross-check: BIH-0901 certified (K10 location permit, cadastral extract vs ZUP čl. 158 st. 4); BIH-0902 stays a candidate (whether K10 Zakon o građenju čl. 20 st. 4 binds every investor is open; on that reading st. 9 settles it by lex specialis)

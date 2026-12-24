@@ -248,3 +248,14 @@ Acts: `state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavl
     (`state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine`) čl. 20 st. 3 gives a minister one deputy;
   - access: čl. 5 (only on the authorisation of the minister and two deputies) with čl. 7 st. 1 of the Uputstvo itself (the citizen's right to the data) and the law's čl. 39
     st. 3 (the Ministry issues a certificate on data it holds).
+
+## Zakon o prekršajima BiH (MH-1466)
+
+Acts: `state/zakon-o-prekrsajima`
+
+- **Scope.** Misdemeanours set by laws of BiH and decisions of the Council of Ministers (čl. 1, 4), tried by the courts of the entities and Brčko (čl. 9).
+- **Which law the court applies.** Čl. 8 st. 2: the state rules of chapter II (čl. 17–25: sanctions, limits of fines, protective measures, concurrence,
+  limitation) come first; general questions they leave open, for example mitigation, follow the entity or Brčko misdemeanour law of the court. Name
+  that law in a finding that rests on such a question; only the Federation's is in `corpus/`.
+- **Concurrence** (čl. 21) and two fine ranges: `docs/method/conflicts.md`, "Two fine ranges for one act".
+- **Misdemeanour order** (čl. 27 st. 2): only for a fixed fine, one a formula gives, or the least fine of a range.

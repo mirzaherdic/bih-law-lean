@@ -59,7 +59,10 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
 - **Two points that punish breaches of different rules**, though by one act: two misdemeanours, no collision.
 - **Two laws of one body**: čl. 12 st. 3 does not separate them. Apply the same-rule test; if they are one, specialis and posterior come next.
 - Čl. 19 lets a fine go below the minimum in mitigating circumstances: use a witness without them, or one above a ceiling.
-- This law covers misdemeanours of federal, cantonal and municipal regulations tried in the Federation. For fines of a state, RS or Brčko act
+- **Fines of state acts** (state Zakon o prekršajima, 41/07 to 65/20; MH-1466): the same tests. Čl. 21 has the rule of čl. 24 and binds the courts of both
+  entities and Brčko (čl. 8 st. 2). All state fines come from laws of BiH or decisions of the Council of Ministers (čl. 4), so two state laws are 'two laws of
+  one body'. The law has no rule on mitigation: čl. 8 st. 2 leaves that to the entity or Brčko law of the court, so choose the witness as under čl. 19 above.
+- The FBiH law covers misdemeanours of federal, cantonal and municipal regulations tried in the Federation. For fines of an RS or Brčko act
   read that order's own misdemeanour law; until it is in `corpus/`, the doubt stays in `explanation`.
 
 ## A collective agreement against a law
