@@ -1386,11 +1386,15 @@ import BihLaw.Findings.Bih1131CrossCheck
 import BihLaw.Findings.Bih1132
 import BihLaw.Findings.Bih1132CrossCheck
 import BihLaw.Findings.Bih1140
+import BihLaw.Findings.Bih1140CrossCheck
 import BihLaw.Findings.Bih1141
+import BihLaw.Findings.Bih1141CrossCheck
 import BihLaw.Findings.Bih1142
 import BihLaw.Findings.Bih1143
 import BihLaw.Findings.Bih1144
+import BihLaw.Findings.Bih1144CrossCheck
 import BihLaw.Findings.Bih1145
+import BihLaw.Findings.Bih1145CrossCheck
 import BihLaw.Findings.Bih1146
 import BihLaw.Findings.Bih1147
 import BihLaw.Findings.Bih1148
