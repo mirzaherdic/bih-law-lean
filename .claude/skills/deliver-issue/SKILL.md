@@ -116,7 +116,11 @@ is how the project keeps running without its owner.
    - **0**: merged. `git worktree remove .worktrees/<issue-id-lower>`.
    - **75**: still in the queue. Run the same command again, nothing else in between; it keeps its place.
    - **1**: not merged; it prints why and what to do. Settle a conflict or fix the failure as printed, run the checks of
-     step 3, push (the same push command) and land again. It refuses a PR after five unsuccessful attempts: then hand back.
+     step 3, push (the same push command) and land again.
+     After five unsuccessful attempts it refuses the PR. That is yours to solve, not a reason to hand back: read why each
+     attempt ended (`worker.log`, `documentation/merge-queue.md`), fix the cause, push, and start a new round with
+     `land <n> --retry "<cause; what you changed>"`. Hand back only when it says the last round is used up, or
+     when the cause is one only the owner can fix (step 6). Never use `--reset`: it is the owner's.
 
    On a machine that is not the runner host it refuses: leave the PR open and say that it is to be landed there.
 
@@ -129,7 +133,8 @@ An issue is `implemented` only when its PR is merged to `main`.
 - **Close** (`outcome: closed`, `close_state: Canceled` or `Duplicate`) when the work is
   already done or no longer makes sense. Still do step 4.
 - **Hand back** (`outcome: handed_back`) only for what the owner alone can fix: a missing
-  credential, a broken runner host, a decision the roadmap does not settle. Prefer skipping a
+  credential, a broken runner host, a repository setting that refuses the merge, a decision the roadmap does not settle.
+  The merge queue's attempt limit alone is not one (step 5.2). Prefer skipping a
   blocked part, filing it as its own issue, and finishing the rest.
 
 ## 7. Report

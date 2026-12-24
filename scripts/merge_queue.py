@@ -43,7 +43,8 @@ REQUIRED = ("check",)        # the job of .github/workflows/ci.yml; a repository
 PARALLEL = 4                 # candidates CI runs on at once; GitHub runs 20 jobs at a time for a free account
 QUEUE_BRANCH = "merge-queue/"   # .github/workflows/ci.yml runs on these branches
 MAX_REBUILDS = 5             # candidates built for one attempt because main moved
-MAX_ATTEMPTS = 5             # unsuccessful attempts of one PR before `land` refuses it
+MAX_ATTEMPTS = 5             # unsuccessful attempts of one PR in one round before `land` refuses it
+MAX_ROUNDS = 3               # rounds of attempts a session may use (`land --retry`); after them only the owner's --reset
 MAX_ERRORS = 5               # tool or network errors in one attempt
 CI_TIMEOUT = 45 * 60
 MERGED_TIMEOUT = 120         # for GitHub to show a push on the PR: its new head, then that it is merged
@@ -55,11 +56,11 @@ RULES = ("required_status_checks", "deletion", "non_fast_forward", "required_lin
 
 class Rejected(Exception):
     """The attempt ends: `state` is failed, conflict or cancelled. Not `final`: it depends on what the PR was built on, so
-    behind other PRs it counts only once those are merged."""
+    behind other PRs it counts only once those are merged. `outside`: the PR did not cause it, so the same commit may pass."""
 
-    def __init__(self, state: str, message: str, final: bool = False):
+    def __init__(self, state: str, message: str, final: bool = False, outside: bool = False):
         super().__init__(message)
-        self.state, self.final = state, final
+        self.state, self.final, self.outside = state, final, outside
 
 
 class Moved(Exception):
@@ -151,6 +152,7 @@ class Store:
     COLUMNS = {"pr": "INTEGER PRIMARY KEY", "seq": "INTEGER", "state": "TEXT", "head": "TEXT", "branch": "TEXT",
                "deps": "TEXT", "base": "TEXT", "candidate": "TEXT", "attempts": "INTEGER DEFAULT 0",
                "rebuilds": "INTEGER DEFAULT 0", "errors": "INTEGER DEFAULT 0", "reran": "INTEGER DEFAULT 0",
+               "rounds": "INTEGER DEFAULT 1", "outside": "INTEGER DEFAULT 0",
                "cancel": "INTEGER DEFAULT 0", "seen": "INTEGER DEFAULT 0", "message": "TEXT DEFAULT ''", "updated": "REAL"}
 
     def __init__(self, folder: Path):
@@ -158,6 +160,12 @@ class Store:
         self.db = sqlite3.connect(folder / "queue.sqlite", timeout=30, isolation_level=None)
         self.db.row_factory = sqlite3.Row
         self.db.execute("CREATE TABLE IF NOT EXISTS entries (" + ", ".join(f"{k} {v}" for k, v in self.COLUMNS.items()) + ")")
+        for name in ("rounds", "outside"):     # a queue.sqlite from before these columns
+            try:
+                self.db.execute(f"ALTER TABLE entries ADD COLUMN {name} {self.COLUMNS[name]}")
+            except sqlite3.OperationalError as e:
+                if "duplicate column" not in str(e):
+                    raise
 
     def get(self, pr: int) -> dict | None:
         row = self.db.execute("SELECT * FROM entries WHERE pr = ?", (pr,)).fetchone()
@@ -174,16 +182,17 @@ class Store:
         values["updated"] = time.time()
         self.db.execute(f"UPDATE entries SET {', '.join(k + ' = ?' for k in values)} WHERE pr = ?", (*values.values(), pr))
 
-    def add(self, pr: int, head: str, branch: str, deps: list[int], reset: bool = False) -> dict:
-        """Queues the PR at the end. One already queued keeps its place."""
+    def add(self, pr: int, head: str, branch: str, deps: list[int], reset: bool = False,
+            retry: str | None = None) -> dict:
+        """Queues the PR at the end. One already queued keeps its place. `retry`, the cause and what was done about it,
+        starts a new round of attempts when the last one is used up."""
         self.db.execute("BEGIN IMMEDIATE")
         try:
             old = self.get(pr)
             if not (old and old["state"] in ACTIVE):
-                attempts = 0 if reset or not old else old["attempts"]
+                attempts, rounds = (0, 1) if reset or not old else (old["attempts"], old["rounds"])
                 if attempts >= MAX_ATTEMPTS:
-                    raise Rejected("failed", f"PR #{pr} was not merged in {attempts} attempts (last: {old['message']}). Do not try "
-                                             "again: file what is left as an issue or hand back. The owner can use --reset.")
+                    attempts, rounds = 0, self.next_round(old, head, retry)
                 graph = {e["pr"]: json.loads(e["deps"]) for e in self.all() if e["state"] in ACTIVE} | {pr: deps}
                 seen, todo = set(), list(deps)
                 while todo:
@@ -194,14 +203,27 @@ class Store:
                         seen.add(d)
                         todo += graph.get(d, [])
                 seq = self.db.execute("SELECT COALESCE(MAX(seq), 0) + 1 FROM entries").fetchone()[0]
-                self.db.execute("INSERT OR REPLACE INTO entries (pr, seq, state, head, branch, deps, attempts, updated) "
-                                "VALUES (?, ?, 'queued', ?, ?, ?, ?, ?)",
-                                (pr, seq, head, branch, json.dumps(deps), attempts, time.time()))
+                self.db.execute("INSERT OR REPLACE INTO entries (pr, seq, state, head, branch, deps, attempts, rounds, updated) "
+                                "VALUES (?, ?, 'queued', ?, ?, ?, ?, ?, ?)",
+                                (pr, seq, head, branch, json.dumps(deps), attempts, rounds, time.time()))
             self.db.execute("COMMIT")
         except BaseException:
             self.db.execute("ROLLBACK")
             raise
         return self.get(pr)
+
+    @staticmethod
+    def next_round(old: dict, head: str, retry: str | None) -> int:
+        """The number of the round `retry` starts; refuses one that would only repeat what failed."""
+        why = f"PR #{old['pr']} was not merged in {old['attempts']} attempts (round {old['rounds']} of {MAX_ROUNDS}; last: {old['message']}). "
+        if old["rounds"] >= MAX_ROUNDS:
+            raise Rejected("failed", why + "Hand back with the cause of each round and what you tried. The owner can use --reset.")
+        if not (retry or "").strip():
+            raise Rejected("failed", why + "Do not hand back yet: find the cause, fix it in the worktree (merge origin/main, run the "
+                                           f"checks), push, then: land {old['pr']} --retry \"<cause; what you changed>\"")
+        if head == old["head"] and not old["outside"]:
+            raise Rejected("failed", why + "The branch is still the commit that failed, so --retry would fail again: push a fix first.")
+        return old["rounds"] + 1
 
 
 @contextlib.contextmanager
@@ -349,7 +371,8 @@ class Worker:
             if self.hub.required() <= good:    # read just before the merge: the owner may have added a rule
                 return True
         if time.monotonic() - started > CI_TIMEOUT:
-            raise Rejected("failed", f"the required checks did not finish in {CI_TIMEOUT // 60} minutes on {candidate[:10]}")
+            raise Rejected("failed", f"the required checks did not finish in {CI_TIMEOUT // 60} minutes on {candidate[:10]}",
+                           outside=True)
         return False
 
     def publish(self, candidate: str, base: str) -> None:
@@ -383,7 +406,7 @@ class Worker:
             return self.merged(e, "merged")
         if not ahead and e["rebuilds"] >= MAX_REBUILDS:
             raise Rejected("failed", f"main moved {MAX_REBUILDS} times while this was checked: somebody merges outside the "
-                                     "queue; land it again", final=True)
+                                     "queue; land it again", final=True, outside=True)
         candidate = self.build(e, pr, base)
         after = f"CI runs on it together with {', '.join(f'#{a}' for a in ahead)}, ahead of it" if ahead else ""
         self.store.set(n, state="working", base=base, head=pr["head"], candidate=candidate, reran=0, message=after,
@@ -419,9 +442,9 @@ class Worker:
         ours = run(["git", "show", f"origin/{MAIN}:scripts/merge_queue.py"], self.repo)
         self.outdated = not ours.returncode and ours.stdout != HERE.read_text(encoding="utf8")
 
-    def leave(self, e: dict, state: str, message: str, attempts: int) -> None:
+    def leave(self, e: dict, state: str, message: str, attempts: int, outside: bool = False) -> None:
         n = e["pr"]
-        self.store.set(n, state=state, message=message, attempts=attempts)
+        self.store.set(n, state=state, message=message, attempts=attempts, outside=int(outside))
         log(f"#{n}: {state}: {message}")
         self.drop(n)
         run(["git", "push", "-q", "origin", f":refs/heads/{QUEUE_BRANCH}{n}"], self.repo)      # there may be none
@@ -517,7 +540,7 @@ class Worker:
                 return True
             except Rejected as r:
                 if r.final or base == tip:
-                    self.leave(e, r.state, str(r), e["attempts"] + (r.state != "cancelled"))
+                    self.leave(e, r.state, str(r), e["attempts"] + (r.state != "cancelled"), r.outside)
                 else:
                     log(f"#{n}: out of the train until #{ahead[-1]} is merged: {r.state}: {r}")
                     self.drop(n)
@@ -529,7 +552,7 @@ class Worker:
                 errors = self.store.get(n)["errors"] + 1
                 log(f"#{n}: error {errors} of {MAX_ERRORS}: {type(err).__name__}: {err}")
                 if errors >= MAX_ERRORS:
-                    self.leave(e, "failed", f"{errors} tool errors, last: {err}", e["attempts"] + 1)
+                    self.leave(e, "failed", f"{errors} tool errors, last: {err}", e["attempts"] + 1, outside=True)
                 else:
                     self.store.set(n, errors=errors)
                     time.sleep(self.poll * errors)
@@ -622,7 +645,10 @@ def land(folder: Path, args) -> int:
         if branch == pr["branch"] and run(["git", "rev-parse", "HEAD"]).stdout.strip() != head:
             print(f"your commit is not what is on GitHub ({head[:10]}): push it first")
             return 1
-        store.add(number, head, pr["branch"], args.after, args.reset)
+        rounds = store.add(number, head, pr["branch"], args.after, args.reset, args.retry)["rounds"]
+        if args.retry and rounds > (entry["rounds"] if entry else 1):
+            with open(folder / "worker.log", "a", encoding="utf8") as out:
+                print(time.strftime("%Y-%m-%d %H:%M:%S"), f"#{number}: round {rounds} of {MAX_ROUNDS}: {args.retry}", file=out)
     deadline, started = time.monotonic() + args.wait, float("-inf")
     while True:
         entry = store.get(number)
@@ -647,6 +673,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("pr", type=int, nargs="?")
     p.add_argument("--after", type=int, action="append", default=[], metavar="PR", help="merge only after this PR")
     p.add_argument("--wait", type=float, default=540, help="seconds before exit 75 (default 540)")
+    p.add_argument("--retry", metavar="WHY", help=f"after {MAX_ATTEMPTS} unsuccessful attempts: start a new round, at most "
+                                                  f"{MAX_ROUNDS} in all; WHY names the cause and what you changed")
     p.add_argument("--reset", action="store_true", help="owner: forget the earlier unsuccessful attempts")
     sub.add_parser("status")
     sub.add_parser("cancel").add_argument("pr", type=int)

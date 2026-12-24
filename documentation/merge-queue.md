@@ -70,7 +70,10 @@ script. When the runner moves to a new machine, its state folder for this projec
 | `failed` | preflight or CI failed; the branch changed after queueing; `main` moved 5 times; CI not done in 45 minutes; 5 tool errors; a PR it waits for was closed; a rule on `main` it would bypass | as printed |
 | `cancelled` | `cancel`, or the PR was closed | |
 
-Bounds: a PR is refused after 5 unsuccessful attempts, so no session loops on it (`--reset` is the owner's). A CI run that
+Bounds: a PR is refused after 5 unsuccessful attempts, so no session loops on it. The session then finds the cause, fixes it
+and starts a new round with `land <PR> --retry "<cause; what changed>"`, written to `worker.log`. It is refused while the branch
+is still the commit that failed, unless the PR did not cause the failure (`main` kept moving, tool errors, CI not done in time).
+After 3 rounds (15 attempts) the session hands back; only the owner's `--reset` goes on from there. A CI run that
 GitHub cancelled or lost is rerun once. The next PR goes on after every result.
 
 `land --after <PR>` waits for another PR, also one not queued yet; PRs behind it pass in the meantime. A circle is refused.

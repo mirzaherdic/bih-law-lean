@@ -6,6 +6,7 @@ main ever had, and each test ends by checking that CI had passed on every one th
 import json
 import os
 import re
+import sqlite3
 import subprocess
 import sys
 import tempfile
@@ -377,11 +378,67 @@ class Queue(Simulated):
                 self.enqueue(1)
                 self.worker.drain()
                 self.assertEqual(self.state(1), "failed")
-        with self.assertRaisesRegex(mq.Rejected, "Do not try again"):
+        with self.assertRaisesRegex(mq.Rejected, "Do not hand back yet"):
             self.enqueue(1)
         self.store.add(1, self.origin_git("rev-parse", "pr-1").strip(), "pr-1", [], reset=True)
         self.worker.drain()
         self.assertEqual(self.state(1), "merged")
+
+    def use_up(self, **values):
+        self.store.set(1, state="failed", attempts=mq.MAX_ATTEMPTS, seen=1, **values)
+
+    def again(self, **kw):
+        return self.store.add(1, self.origin_git("rev-parse", "pr-1").strip(), "pr-1", [], **kw)
+
+    def test_a_session_starts_a_new_round_only_with_a_cause_and_a_fix(self):
+        self.push(1, self.note(9201))
+        self.enqueue(1)
+        self.use_up()
+        for why in (None, "  "):
+            with self.assertRaisesRegex(mq.Rejected, "--retry"):
+                self.again(retry=why)
+        with self.assertRaisesRegex(mq.Rejected, "push a fix first"):
+            self.again(retry="the index was stale; rebuilt")
+        self.push(1, self.note(9202))
+        e = self.again(retry="the index was stale; rebuilt")
+        self.assertEqual((e["state"], e["attempts"], e["rounds"]), ("queued", 0, 2))
+        self.worker.drain()
+        self.assertEqual(self.state(1), "merged")
+
+    def test_the_same_commit_may_go_again_when_the_pr_was_not_the_cause(self):
+        self.push(1, self.note(9201))
+        self.enqueue(1)
+        self.store.set(1, attempts=mq.MAX_ATTEMPTS - 1)
+        with mock.patch.object(self.hub, "pull", side_effect=mq.ToolError("no network")):
+            self.worker.drain()
+        self.assertEqual(self.store.get(1)["outside"], 1)
+        self.assertEqual(self.again(retry="GitHub was down; it answers again")["rounds"], 2)
+
+    def test_rounds_are_bounded_and_an_ordinary_attempt_keeps_the_round(self):
+        self.push(1, self.note(9201))
+        self.enqueue(1)
+        for n in range(2, mq.MAX_ROUNDS + 1):
+            self.use_up(outside=1)
+            self.assertEqual(self.again(retry="x")["rounds"], n)
+            self.store.set(1, state="failed", attempts=1)
+            self.assertEqual(self.again()["rounds"], n)
+        self.use_up(outside=1)
+        with self.assertRaisesRegex(mq.Rejected, "Hand back"):
+            self.again(retry="x")
+        self.assertEqual(self.again(reset=True)["rounds"], 1)
+
+    def test_a_queue_from_before_rounds_is_taken_over(self):
+        folder = self.tmp / "old"
+        folder.mkdir()
+        old = {k: v for k, v in mq.Store.COLUMNS.items() if k not in ("rounds", "outside")}
+        db = sqlite3.connect(folder / "queue.sqlite")
+        db.execute("CREATE TABLE entries (" + ", ".join(f"{k} {v}" for k, v in old.items()) + ")")
+        db.execute("INSERT INTO entries (pr, seq, state, attempts) VALUES (7, 1, 'failed', 5)")
+        db.commit()
+        db.close()
+        mq.Store(folder)
+        e = mq.Store(folder).get(7)
+        self.assertEqual((e["attempts"], e["rounds"], e["outside"]), (5, 1, 0))
 
     def test_result_that_came_between_two_calls_is_reported_once(self):
         self.push(1, self.title("Mine"))
@@ -389,7 +446,7 @@ class Queue(Simulated):
         self.git("push", "-q", "origin", "HEAD:refs/heads/main")
         self.outside.add(self.git("rev-parse", "HEAD").strip())
         self.enqueue(1)
-        args = mock.Mock(pr=1, after=[], wait=0, reset=False)
+        args = mock.Mock(pr=1, after=[], wait=0, reset=False, retry=None)
         with mock.patch.object(mq, "GitHub", lambda repo: self.hub), mock.patch.object(mq, "slug", str), \
                 mock.patch.object(mq, "ensure_worker"), mock.patch("builtins.print") as said, \
                 mock.patch.object(Path, "cwd", lambda: self.dev), mock.patch.object(mq, "run", self.in_dev(mq.run)):
