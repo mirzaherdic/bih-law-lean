@@ -3,7 +3,7 @@
   "title": "Decision on the amount of the canton's internal borrowing: the Assembly decides on the Government's proposal (ŽZH 2026 budget execution law čl. 51 st. 2) vs the cantonal government adopts the special decision that sets the amount and purpose (FBiH debt law čl. 19 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1069. The canton takes a domestic loan in 2026 within the 2.000.000 KM of ZIP čl. 50. Under the FBiH debt law the yearly limit in the budget and the execution law is a general authorisation (čl. 19 st. 1) and the cantonal government then adopts the decision that sets the amount of the loan. Under ZIP čl. 51 st. 2 the Assembly decides on the amount, in line with the amounts already set by the budget and the execution law, so by an act apart from them. Borrowing not made in the way the debt law prescribes is not a valid obligation (its čl. 7 st. 1), and the canton's own budget law sends the way of borrowing to the debt law (ZP čl. 65 st. 1, as replaced by 8/26). Not covered: guarantees, which the debt law leaves to the legislature (čl. 45 st. 11 with čl. 49), and external borrowing, which the Assembly decides (čl. 26 st. 3). Doubts: (1) the Assembly's decision can be read as the approval of the yearly amount only, with the Government's decision on each loan after it; (2) ZIP čl. 51 st. 1 itself refers to the conditions of 45/25; (3) ZIP čl. 63 st. 1 claims priority, but a cantonal law cannot displace the federal one it refers to.",
   "found_in": "MH-1069",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1585",
+    "theorem": "BihLaw.Findings.Bih1585.not_genuine"
+  },
+  "rejected_reason": "Both provisions can be honoured, proved in Lean (MH-1109): BihLaw.Findings.Bih1585.not_genuine (and compatible). Each asks for an act of one body: ZIP čl. 51 st. 2 has the Assembly decide on the amount on the Government's proposal, the FBiH debt law čl. 19 st. 2 has the Government adopt a special decision that contains the amount. Neither says that only that body may act, and neither forbids the act of the other. The Government proposes an amount, the Assembly decides on it, and the Government adopts its special decision with the same amount. The borrowing then has the decision the debt law asks for, so its čl. 7 st. 1 is not touched, and that law already binds the Government's decision to an amount set by the Assembly in the budget and the execution law (čl. 12 st. 1, čl. 19 st. 1). Only if čl. 19 st. 2 gave the amount to the Government alone would the provisions collide (clash_if_exclusive); its words say what the decision contains, not that nobody may decide before it."
 }

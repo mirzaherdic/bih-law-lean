@@ -1,6 +1,6 @@
 {
   "id": "BIH-1581",
-  "title": "Budget revision in Zapadnohercegovački kanton: the Government must propose it at least 15 days before the temporary suspension of expenditure ends (ŽZH budget law čl. 37 st. 1), but a suspension may last any time up to 45 days, so also 15 days or less (čl. 36 st. 1)",
+  "title": "Budget revision in Zapadnohercegovački kanton: the Government must propose it at least 15 days before the temporary suspension of expenditure ends (ŽZH budget law čl. 37 st. 1), also where the imbalance shows only in the last 15 days of a suspension, which may last any time up to 45 days (čl. 36 st. 1)",
   "kind": "impossible_duty",
   "scope": "intra_act",
   "status": "candidate",
@@ -27,10 +27,14 @@
   ],
   "defect": {
     "duty_norm": 1,
-    "situation": "the Government suspends expenditure for ten days and during those days it turns out that the budget cannot be balanced",
-    "why_impossible": "the proposal is due no later than 15 days before the suspension ends, which is five days before a suspension of ten days began; no proposal made after the duty arose can meet it"
+    "situation": "while a suspension of expenditure runs, it shows less than 15 days before its end that the budget cannot be balanced (on day 40 of 45; in a suspension of 15 days or less, on any day)",
+    "why_impossible": "the proposal answers an imbalance that shows during the suspension, so it cannot come before it; the last day for it, 15 days before the suspension ends, has then passed"
   },
-  "explanation": "Found in MH-1069. The duty arises when, while the suspension runs, the budget cannot be balanced. Its time limit is counted back from the end of the suspension. Čl. 36 st. 1 sets only a maximum ('do 45 dana'). Where the Government suspends expenditure for ten days, the limit is five days before the suspension began, so it had passed before the duty could arise. The same happens in a suspension of 45 days when the imbalance shows only in its last 15 days. Doubts: (1) the Government chooses the length and can avoid the situation; (2) 'najkasnije u roku od 15 dana prije isteka' can be read as 'within the last 15 days before the end', as the FBiH budget law čl. 37 st. 2 words it ('u roku 15 dana prije isteka roka'), and then the duty can be met; (3) čl. 37 st. 3 lets the Government extend the suspension, but only once the revision procedure is under way.",
+  "explanation": "Formalized and proved in MH-1109 (BihLaw.Findings.Bih1581.defect : ImpossibleDuty); awaits the cross-check. Found in MH-1069. Addressee: the Government of the canton. The duty arises when, while the suspension runs, the budget cannot be balanced; its time limit is counted back from the end of the suspension. Witness (changed in MH-1109): a suspension of the full 45 days in which a fall in revenue shows on day 40 that the budget cannot be balanced; the last day was day 30. The candidate's case, a suspension of ten days, is proved too: in a suspension of 15 days or less the duty can never be met (impossible_if_short), but there the Government itself chose the length. In general the duty cannot be met exactly when the imbalance shows less than 15 days before the end (impossible_iff). Reading the result rests on: 'najkasnije u roku od 15 dana prije isteka' sets the last day, 15 days before the end. Doubts: (1) it can be read as a window, 'within the last 15 days before the end', as the FBiH budget law čl. 37 st. 2 words it ('u roku 15 dana prije isteka roka', without 'najkasnije'); then the duty can always be met (met_as_window). That reading was not taken because it leaves 'najkasnije' without a function. (2) Čl. 37 st. 3 lets the Government extend the suspension of some outlays on the minister's proposal, but only once the revision procedure is under way, so after the proposal; the limit is measured from the end that runs when the proposal is made. If a later extension moved the limit back, the duty could be met (met_if_later_extension_counts). (3) If the imbalance is taken to exist from the day it could have been foreseen, the Government could have proposed in time. Text: 30/20 with 41/23, 12/25 and 8/26 applied in the corpus (no official consolidated text).",
   "found_in": "MH-1069",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1581",
+    "theorem": "BihLaw.Findings.Bih1581.defect"
+  }
 }

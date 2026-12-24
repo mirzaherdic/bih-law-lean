@@ -52,7 +52,19 @@
       "quote": "Odredbe st. (1), (2) i (3) ovog člana na odgovarajući način primjenjuju kantoni, gradovi i općine."
     }
   ],
-  "explanation": "Found in MH-1069. The list the Government may change begins with payments on loans (ZIP čl. 14 st. 2 a). St. 3 excepts no item, so in exceptional circumstances the Government may put salaries or social payments before debt that has fallen due. ZP čl. 50 st. 2 and čl. 65 st. 4 make debt a priority obligation without exception, and ZP čl. 50 st. 3 leaves only the 'other' priorities to the execution law. The FBiH debt law gives due debt service precedence over all other expenditure in the execution of the budget and applies this to the cantons (čl. 30 st. 3, 4; also čl. 5 st. 2, 3), with a fine for the cantonal minister who does not repay in line with čl. 5 (čl. 89 st. 15). Priority is not clear: the budget law gives itself priority over any other law that differs (ZP čl. 102), the budget execution law gives itself priority over any other law on the execution of the budget (ZIP čl. 63 st. 1). Each clause names the other law's rule as the one that yields. The execution law is the more special (one fiscal year, 2026), but ZP čl. 50 st. 2 was last amended later (8/26, in force 17. 4. 2026), and a clause of a cantonal law cannot set aside the federal debt law. Doubts: st. 3 can be read together with ZP čl. 50 st. 3 as reaching only the priorities after debt; the text does not say so.",
+  "explanation": "Formalized and proved in MH-1109; awaits the cross-check. Two theorems: conflict (GenuineConflict with the FBiH debt law čl. 30 st. 3, 4) and conflict_cantonal (GenuineConflict with the canton's budget law, ZP, čl. 50 st. 2). Found in MH-1069. A conflict only if the Government finds the circumstances exceptional (open term). Addressee: the Government of the canton. The list it may change begins with payments on loans (budget execution law, ZIP, čl. 14 st. 2 a). St. 3 excepts no item, so in exceptional circumstances it may put salaries and social payments before debt that has fallen due. The FBiH debt law gives due debt service precedence over all other expenditure in the execution of the budget and applies this to the cantons (čl. 30 st. 3, 4; also čl. 5 st. 2, 3), with a fine for the cantonal minister who does not repay in line with čl. 5 (čl. 89 st. 15). ZP čl. 50 st. 2 and čl. 65 st. 4 make debt a priority obligation without exception, and čl. 50 st. 3 leaves only the 'other' priorities to the execution law. Priority: against the federal law, two legal orders, and neither provision yields. Inside the canton, ZP čl. 102 and ZIP čl. 63 st. 1 each give their own law priority over the other; both are written as overriding clauses, the express rule points both ways (circle), so neither norm is settled over the other, whatever their dates and scopes. Doubt: st. 3 can be read together with ZP čl. 50 st. 3 as reaching only the priorities after debt; then nothing collides (apart_if_debt_kept). That reading was not taken because 'drugačiju listu prioriteta' replaces the list of st. 2, whose first item is debt, and excepts nothing. A list that keeps debt first honours all the provisions; the conflict is between what ZIP allows and what the other two forbid. Text: the cantonal laws with their amendments applied in the corpus (no official consolidated texts).",
   "found_in": "MH-1069",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1583",
+    "theorem": "BihLaw.Findings.Bih1583.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "U izuzetnim okolnostima",
+      "article": "čl. 14 st. 3",
+      "decided_by": "the Government of the canton, when it adopts the operational plans and payment decisions",
+      "why": "the law gives no criteria for the circumstances"
+    }
+  ]
 }
