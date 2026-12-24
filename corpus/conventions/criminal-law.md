@@ -41,3 +41,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
     a grave disciplinary breach a `prohibition` for the convicted person, one per item.
   - Value keys: `share_min`, `share_max`, `share_served` (part of the sentence or wage, "1/3"), `period_days_max`, `period_months_max`, `duration_hours_max`, `duration_hours_over`, `leave_days_max`, `count_per_month_max`,
     `prison_over_months`, `energy_dzula_per_day_min`. `prison_…` here is the sentence being served or the penalty of another offence, always a condition.
+  - Part 2 (MH-1316, čl. 119–239) adds the addressees `prison guard (stražar)`, `trainee guard (pripravnik stražar)`, `commander of the guard (rukovodilac straže)`, `prison inspector (inspektor)`, `economic unit of the prison (privredna jedinica)`,
+    `health institution (zdravstvena ustanova)`, `Federal Ministry of Health (Federalno ministarstvo zdravstva)`, `court police (sudska policija)`, `alien sentenced to expulsion (osuđeni stranac)`, `minor (maloljetnik)`, `correctional institution for
+    minors (odgojno-popravni zavod)`, `educational institution (odgojna ustanova)`, `institution carrying out the educational measure (ustanova koja izvršava odgojnu mjeru)` where the provision covers every such institution or names none, `guardianship body
+    (tijelo starateljstva)`, `Federation (Federacija BiH)` for costs borne by its budget, `federal legislator (federalni zakon)` for what only a federal law may do.
+  - A right of staff or minors ('pripada', 'ima pravo') is a `permission` for them; a grave breach of official duty (čl. 132 st. 3) a `prohibition` for the prison official, one per item. A misdemeanour is a `prohibition` with `fine_min_km` and `fine_max_km`. A ground
+    for using a firearm (čl. 145 st. 1) is a `permission`, one per item, with the restrictions of the article in its conditions.
+  - Value keys: `term_years`, `salary_months`, `salaries_min`, `reference_months` (the months an average salary is taken from), `experience_years_min`, `duration_days_max`, `duration_days_over`, `absence_days_over`, `persons_per_educator_max`,
+    `minors_per_educator`, `interval_months`, `leave_working_days_min`, `leave_working_days_max`, `rest_hours_per_day_min`, `share_percent`.

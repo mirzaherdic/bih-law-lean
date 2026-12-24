@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1316 · Norms of the FBiH Zakon o izvršenju krivičnih sankcija, part 2 (čl. 119–239): 332 norms, the act is extracted whole (739 norms, no unread paragraph); leads in the notes for the search MH-1317
 - 2026-12-24 · MH-1012 · Certify Županija Posavska employees rules against the FBiH Zakon o namještenicima: BIH-1344 (public competition without an internal advertisement, now a permission conflict), 1349 (fixed term without a public advertisement), 1362 (who decides the appeal; the canton's Appeals Commission is appointed), 1367 (two days' absence, severe or light) and 1372 (fine for leaving work) proved once; cross-check filed
 - 2026-12-24 · MH-1014 · Certify Kanton 10 employees rules against the FBiH Zakon o namještenicima: BIH-1346 (who may apply to the internal advertisement), 1350 (fixed term without a public advertisement, open term), 1353 (time to apply), 1355 (appeal period) and 1363 (appellate body) proved once; U-27/09 read: it struck only the Zakon o državnoj službi, so the employees law binds the canton; cross-check filed
 - 2026-12-24 · MH-1315 · Norms of the FBiH Zakon o izvršenju krivičnih sankcija, part 1 (čl. 1–118): 407 norms, every paragraph and item linked; čl. 119–239 left to MH-1316

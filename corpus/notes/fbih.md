@@ -1170,7 +1170,7 @@ Act: `fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-rad
 
 Acts: `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine` (ZIKS below), `fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku` (7/14 below, MH-1297), `fbih/krivicni-zakon-federacije-bosne-i-hercegovine` (KZ)
 
-- **Text.** 44/98 with 42/99, 12/09, 42/11, 39/24. Norms: čl. 1–118 (MH-1315); čl. 119–239 are left (MH-1316). Conventions: `conventions/criminal-law.md`. Paragraphs are cited by position; the few printed numbers come from 12/09 and 39/24. Read
+- **Text.** 44/98 with 42/99, 12/09, 42/11, 39/24. Norms: the whole act (čl. 1–118 MH-1315, čl. 119–239 MH-1316). Conventions: `conventions/criminal-law.md`. Paragraphs are cited by position; the few printed numbers come from 12/09 and 39/24. Read
   `meta.json` notes first: 42/99 is known only in translation. 'Sud' is the court named by cantonal law (čl. 4 st. 1), 'kazna zatvora' includes long-term and juvenile imprisonment
   (čl. 10), 'ustanova' is the prison, 'federalni ministar' the minister of justice (čl. 8), 'Komisija' the conditional release commission since 42/11 (čl. 109 st. 3). 42/11 writes
   'direktor', 'zatvorenik' and 'osuđenik' where 44/98 has 'rukovodilac ustanove' and 'osuđena osoba'.
@@ -1224,6 +1224,19 @@ Acts: `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovin
   - čl. 77 st. 3 allows an administrative dispute against 'rješenje iz stava 2', yet st. 2 names the director's decision and the appeal to the Federal Ministry (MH-1315).
   - čl. 44 st. 2 gives food in 'džula' (12.500 and 14.500 a day): joules as printed, kilojoules seem meant. Value keys `energy_dzula_per_day…` (MH-1315).
   - čl. 79 st. 1 fixes the annual rest (18 to 30 working days) and st. 3 leaves its 'visina' to the house rules (MH-1315).
+  - Security measures (MH-1316): chapter X executes measures the KZ in force does not have. KZ čl. 71 lists neither treatment **with custody** in a health institution (čl. 167–178), nor treatment 'na slobodi' by that name
+    (čl. 179–182; KZ čl. 74 has 'obavezno psihijatrijsko liječenje' beside prison, community work or a suspended sentence), nor expulsion of an alien (čl. 188–190, fines in 227 and 228). čl. 172 st. 3 cites 'član 64. Krivičnog zakona', which
+    in the KZ in force is the revocation of a suspended sentence. Stale references to the Criminal Law of 1998, not read here.
+  - Search of a dwelling (MH-1316): čl. 146 st. 1 and 4 let a guard search without a warrant, and without witnesses only if they cannot be secured; ZKP čl. 78 st. 1 allows entry without warrant and witnesses in its own cases, and st. 3 asks for a written report
+    to the prosecutor at once, where čl. 146 st. 2 and 3 know only a certificate and a record. To compare: whether a guard is an 'ovlaštena službena osoba' there.
+  - Staff (MH-1316): čl. 133 applies the law 13/98 'shodno'; the Zakon o državnoj službi čl. 76 (with čl. 75 st. 5) and the Zakon o namještenicima čl. 80 ended it. čl. 123 st. 3 and 124 st. 3 appoint the director, deputy, assistants and advisers without a competition, while
+    the Zakon o državnoj službi čl. 3 st. 2 fills posts only by public competition and čl. 6 counts heads of independent institutions and assistants as civil servants. Whether the special rule of 1998 survives is a question for the search.
+  - Profit tax (MH-1316): čl. 162 st. 1 exempts economic units from it and čl. 163 st. 1 has them pay it into the Fund of the Ministry; the Zakon o porezu na dobit (15/16) čl. 3 makes legal persons trading on the market taxpayers. Not searched: whether a unit is a legal person.
+  - Penalties without a matching duty (MH-1316): čl. 226 st. 1 fines a health institution for acting against čl. 183 st. 3, which only says where the measure is carried out; čl. 228 st. 1 fines a released person for not continuing the treatment and cites čl. 183 st. 2,
+    which binds only the prison (to inform).
+  - čl. 232 st. 2 keeps the measure of custody in the prison in Zenica until the ministries name an institution, st. 3 for three years at most from the entry into force; čl. 169 allows such a department without a limit (MH-1316).
+  - čl. 225 st. 1 extends čl. 130–150 to cantonal institutions but not čl. 129, 151 and 156; the rights of helpers (čl. 150 st. 5) are paid from the funds of čl. 156, the Budget of the Federation (MH-1316).
+  - Names: the correctional institution for minors is 'odgojno-popravni zavod' in čl. 201–216 and 'odgojno-popravni dom' in čl. 201 st. 2, 216, 234 and 234a; one institution. čl. 203 st. 1 founds it by federal law, and čl. 234a does (MH-1316).
   - Stale: čl. 30 (military service); čl. 231–238 (deadlines of 1998). čl. 91b sets the minister 30 days from 42/11 for the bylaw on electronic monitoring; not looked for.
 
 ## Zakon o građevinskom zemljištu FBiH (MH-1195)
