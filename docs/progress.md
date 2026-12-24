@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1118 · Cross-check: BIH-0710 (ZDK police leave bands), BIH-0712 (firearm against a fleeing vessel), BIH-0717 (commissioner's sanctions) certified
 - 2026-12-24 · MH-1120 · BIH-1589 (Tuzlanski kanton) and BIH-1590 (Unsko-sanski kanton), shortened amendment of planning documents against FBiH čl. 23 st. 5, proved once; cross-check filed
 - 2026-12-24 · MH-1111 · Cross-check: BIH-0660 (TK secondary schools, difference exams by a 15 April already past) and BIH-0672 (TK preschool board of three to five vs parity of three groups) proved a second time and certified, on the readings stated in their explanations
 - 2026-12-24 · MH-1115 · Cross-check of BIH-0702, 0706, 0707, 0708 (Zeničko-dobojski kanton higher education): all four certified, 0706 and 0707 on the readings both modules state

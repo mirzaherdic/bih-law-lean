@@ -51,7 +51,7 @@ namespace BihLaw.Findings.Bih0717
 
 open BihLaw
 
-/-- The breaches of čl. 55 st. 1, by point. Only point e matters to st. 4; the others are grouped. -/
+/-- The breaches of čl. 46, by point. Only point e matters to st. 4; the others are grouped. -/
 inductive Breach where
   /-- čl. 46 tač. e: preventing, hindering or delaying an internal or disciplinary procedure. -/
   | obstructsDiscipline
