@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Merges pull requests into main one at a time, each as the exact commit CI passed (MH-957).
+"""Merges pull requests into main in order, each as the exact commit CI passed (MH-957); CI runs on several at once.
 
   python3 scripts/merge_queue.py land [PR] [--after PR …]   queue a PR (default: this branch's) and wait for the result
   python3 scripts/merge_queue.py status                     the queue and the last results
@@ -8,14 +8,16 @@
 `land` exits 0 when the PR is merged, 1 when it was not (the reason and what to do are printed), and 75 when it is still
 in the queue after --wait seconds: run the same command again; it keeps its place. Waiting needs no other polling.
 
-A detached worker, the only one on the host (a file lock), takes the PRs in order. For each it
-  1. merges the PR into the current tip of main with scripts/integrate.py: derived files are rebuilt, a conflict in a
-     canonical file ends the attempt and is reported, nothing pushed;
-  2. makes one commit of the result whose only parent is that tip (the candidate) and runs the preflight on it;
-  3. pushes the candidate to the PR's branch, where CI runs on it;
-  4. when the required checks passed on that commit, pushes the same commit to main without force.
-Git accepts step 4 only while main is still the candidate's parent, so nothing CI has not seen can get in: when main has
-moved, the worker starts again at 1 (at most MAX_REBUILDS times). GitHub then shows the PR as merged.
+A detached worker, the only one on the host (a file lock), keeps a train of up to PARALLEL PRs. For each it
+  1. merges the PR into the commit before it (main's tip for the first, else the candidate of the PR ahead) with
+     scripts/integrate.py: derived files are rebuilt, a conflict in a canonical file is reported, nothing pushed;
+  2. makes one commit of the result whose only parent is that commit (the candidate) and runs the preflight on it;
+  3. pushes the candidate to the branch merge-queue/<PR>, where CI runs on it, at the same time as on the others;
+  4. when it is first and the required checks passed on that commit, pushes the same commit to the PR's branch and then,
+     without force, to main.
+Git accepts step 4 only while main is still the candidate's parent, so nothing CI has not seen can get in. A PR that fails
+behind others is taken out of the train, and is judged only when what it was tested on is main. Those behind it, and all
+of them when main moved from outside, are built again. The PR's own branch never holds another PR's unmerged work.
 
 The state is $BIH_MERGE_QUEUE_DIR (default ~/.local/state/bih-law-merge-queue): queue.sqlite, worker.log and a clone of its
 own. It survives a killed worker or session: the next `land` starts a worker, which continues. How it fits the runner,
@@ -37,11 +39,13 @@ from pathlib import Path
 HERE = Path(__file__).resolve()
 MAIN = "main"
 REQUIRED = ("check",)        # the job of .github/workflows/ci.yml; a repository rule can add names, never remove one
+PARALLEL = 4                 # candidates CI runs on at once; GitHub runs 20 jobs at a time for a free account
+QUEUE_BRANCH = "merge-queue/"   # .github/workflows/ci.yml runs on these branches
 MAX_REBUILDS = 5             # candidates built for one attempt because main moved
 MAX_ATTEMPTS = 5             # unsuccessful attempts of one PR before `land` refuses it
 MAX_ERRORS = 5               # tool or network errors in one attempt
 CI_TIMEOUT = 45 * 60
-MERGED_TIMEOUT = 120         # for GitHub to mark the PR merged after the push
+MERGED_TIMEOUT = 120         # for GitHub to show a push on the PR: its new head, then that it is merged
 PENDING = 75                 # exit status: still queued
 ACTIVE = ("queued", "working")
 INTERRUPTED = ("cancelled", "timed_out", "startup_failure", "stale")   # the run did not finish: rerun once
@@ -49,11 +53,12 @@ RULES = ("required_status_checks", "deletion", "non_fast_forward", "required_lin
 
 
 class Rejected(Exception):
-    """The attempt ends: `state` is failed, conflict or cancelled."""
+    """The attempt ends: `state` is failed, conflict or cancelled. Not `final`: it depends on what the PR was built on, so
+    behind other PRs it counts only once those are merged."""
 
-    def __init__(self, state: str, message: str):
+    def __init__(self, state: str, message: str, final: bool = False):
         super().__init__(message)
-        self.state = state
+        self.state, self.final = state, final
 
 
 class Moved(Exception):
@@ -94,7 +99,7 @@ class GitHub:
     def pull(self, number: int) -> dict:
         p = self.api(f"/pulls/{number}")
         return {"state": "MERGED" if p["merged"] else p["state"].upper(), "draft": p["draft"], "base": p["base"]["ref"],
-                "branch": p["head"]["ref"], "title": p["title"],
+                "branch": p["head"]["ref"], "sha": p["head"]["sha"], "title": p["title"],
                 "fork": (p["head"]["repo"] or {}).get("full_name") != p["base"]["repo"]["full_name"]}
 
     def checks(self, sha: str) -> list[dict]:
@@ -209,6 +214,16 @@ class Worker:
     def __init__(self, folder: Path, store: Store, hub, url: str, poll: float = 15):
         self.folder, self.store, self.hub, self.url, self.poll = folder, store, hub, url, poll
         self.repo = folder / "repo"
+        # What a new worker finds out again from the store and GitHub:
+        self.train: list[int] = []            # the PRs with a candidate, in merge order
+        self.doubts: dict[int, tuple[int, str, Rejected]] = {}   # out of the train: seq, the commit it was built on, why
+        self.placed: set[str] = set()         # candidates known to be on GitHub
+        self.green: set[str] = set()          # candidates behind the first whose checks all passed
+        self.ignored: set[int] = set()        # check runs replaced by a rerun
+        self.since: dict[str, float] = {}     # when the wait for a candidate's CI began
+        self.asked: dict[int, float] = {}     # when GitHub was last asked about a PR others wait for
+        self.outages = 0
+        self.outdated = False                 # main has another version of this script
 
     # --- git, in the queue's own clone
     def git(self, *args: str, ok: tuple[int, ...] = (0,)) -> str:
@@ -250,19 +265,20 @@ class Worker:
     def inspect(self, e: dict) -> dict:
         """The PR as it is now; ends the attempt when it can no longer be merged as it was queued."""
         if self.store.get(e["pr"])["cancel"]:
-            raise Rejected("cancelled", "cancelled with merge_queue.py cancel")
+            raise Rejected("cancelled", "cancelled with merge_queue.py cancel", final=True)
         pr = self.hub.pull(e["pr"])
         if pr["state"] == "CLOSED":
-            raise Rejected("cancelled", "the PR was closed")
+            raise Rejected("cancelled", "the PR was closed", final=True)
         if pr["state"] == "MERGED":
             return pr
         for bad, why in ((pr["draft"], "is a draft"), (pr["base"] != MAIN, f"targets {pr['base']}, not {MAIN}"),
                          (pr["fork"], "comes from a fork"), (pr["branch"] == MAIN, "has main as its branch")):
             if bad:
-                raise Rejected("failed", f"the PR {why}")
+                raise Rejected("failed", f"the PR {why}", final=True)
         pr["head"] = self.head(pr["branch"])
         if pr["head"] not in (e["head"], e["candidate"]):
-            raise Rejected("failed", f"the branch changed after the PR was queued (now {str(pr['head'])[:10]}); land it again")
+            raise Rejected("failed", f"the branch changed after the PR was queued (now {str(pr['head'])[:10]}); land it again",
+                           final=True)
         return pr
 
     def build(self, e: dict, pr: dict, base: str) -> str:
@@ -270,8 +286,8 @@ class Worker:
         head = pr["head"]
         self.git("fetch", "-q", "--no-tags", "origin", head)
         if self.git("rev-list", "--parents", "-n", "1", head) == f"{head} {base}":
-            return head            # already one commit on main's tip: CI's result on it counts
-        self.clean(base)           # so the scripts that merge are main's, not the PR's
+            return head            # already one commit on `base`: CI's result on it counts
+        self.clean(base)           # so the scripts that merge are those before the PR, not its own
         r = run([sys.executable, "scripts/integrate.py", "--merge", head], self.repo, timeout=1800)
         if r.returncode:
             raise Rejected("conflict", "it does not merge into main by itself; nothing was pushed. In your worktree: git fetch origin && "
@@ -297,36 +313,38 @@ class Worker:
                                      "origin && python3 scripts/integrate.py --merge origin/main, fix it, push, land again.\n"
                                      + (r.stdout + r.stderr).strip()[-3000:])
 
-    def wait_for_ci(self, e: dict, candidate: str, base: str) -> None:
-        """Returns only when every required check, and every other check run, passed on exactly `candidate`."""
-        required, deadline, ignored = self.hub.required(), time.monotonic() + CI_TIMEOUT, set()
-        while True:
-            if self.inspect(e)["state"] == "MERGED":
-                return
-            if self.tip() != base:
-                raise Moved
-            runs = [c for c in self.hub.checks(candidate) if c["id"] not in ignored]
-            done = [c for c in runs if c["status"] == "completed"]
-            bad = [c for c in done if c["conclusion"] not in ("success", "neutral", "skipped")]
-            cut = [c for c in bad if c["conclusion"] in INTERRUPTED]
-            if bad and len(cut) == len(bad) and len(done) == len(runs) and not self.store.get(e["pr"])["reran"]:
-                log(f"#{e['pr']}: CI was interrupted; one rerun")
-                self.store.set(e["pr"], reran=1)
-                self.hub.rerun(candidate)
-                ignored |= {c["id"] for c in bad}
-            elif bad:
-                raise Rejected("failed", "CI failed on the PR merged into main: " + ", ".join(
-                    f"{c['name']} {c['conclusion']} {c['url']}" for c in bad)
-                    + f". In your worktree: git fetch origin && git reset --hard origin/{e['branch']} (your work on main's tip), fix it, "
-                      "run the checks, commit, push, land again")
-            elif len(done) == len(runs) and required <= {
-                    c["name"] for c in done if c["conclusion"] == "success"
-                    and (c["name"] not in REQUIRED or c["app"] == "github-actions")}:
-                return
-            if time.monotonic() > deadline:
-                raise Rejected("failed", f"the required checks ({', '.join(sorted(required))}) did not finish in {CI_TIMEOUT // 60} "
-                                         f"minutes on {candidate[:10]}")
-            time.sleep(self.poll)
+    def ci_passed(self, e: dict, first: bool) -> bool:
+        """Whether every required check, and every other check run, passed on exactly the candidate; False while they run."""
+        candidate = e["candidate"]
+        if not first and candidate in self.green:
+            return True                        # asked again when it is first
+        started = self.since.setdefault(candidate, time.monotonic())
+        runs = [c for c in self.hub.checks(candidate) if c["id"] not in self.ignored]
+        done = [c for c in runs if c["status"] == "completed"]
+        bad = [c for c in done if c["conclusion"] not in ("success", "neutral", "skipped")]
+        cut = [c for c in bad if c["conclusion"] in INTERRUPTED]
+        good = {c["name"] for c in done if c["conclusion"] == "success"
+                and (c["name"] not in REQUIRED or c["app"] == "github-actions")}
+        if bad and len(cut) == len(bad) and len(done) == len(runs) and not e["reran"]:
+            log(f"#{e['pr']}: CI was interrupted; one rerun")
+            self.store.set(e["pr"], reran=1)
+            self.hub.rerun(candidate)
+            self.ignored |= {c["id"] for c in bad}
+            return False
+        if bad:
+            raise Rejected("failed", "CI failed on the PR merged into main: " + ", ".join(
+                f"{c['name']} {c['conclusion']} {c['url']}" for c in bad)
+                + ". In your worktree: git fetch origin && python3 scripts/integrate.py --merge origin/main, fix it, run the "
+                  "checks, commit, push, land again")
+        if len(done) == len(runs) and set(REQUIRED) <= good:
+            if not first:
+                self.green.add(candidate)
+                return True
+            if self.hub.required() <= good:    # read just before the merge: the owner may have added a rule
+                return True
+        if time.monotonic() - started > CI_TIMEOUT:
+            raise Rejected("failed", f"the required checks did not finish in {CI_TIMEOUT // 60} minutes on {candidate[:10]}")
+        return False
 
     def publish(self, candidate: str, base: str) -> None:
         """The one place that writes main. Without force, so git refuses it unless main is still an ancestor."""
@@ -341,41 +359,70 @@ class Worker:
                 raise Rejected("failed", f"GitHub refused the push to main: {text}\nHand back if a repository setting causes it")
             raise ToolError(f"push to main: {text}")
 
-    def land(self, e: dict) -> str:
-        """Merges the PR; returns the message."""
+    def on_github(self, e: dict) -> bool:
+        """Whether the stored candidate is in the clone and was pushed, so a new worker need not build it again."""
+        candidate = e["candidate"]
+        if candidate not in self.placed:
+            if run(["git", "cat-file", "-e", f"{candidate}^{{commit}}"], self.repo).returncode or candidate not in (
+                    self.head(f"{QUEUE_BRANCH}{e['pr']}"), self.head(e["branch"])):
+                return False
+            self.placed.add(candidate)
+        return True
+
+    def place(self, e: dict, base: str, ahead: list[int]) -> None:
+        """Builds the candidate on `base` and pushes it to the queue's branch for this PR, where CI starts."""
         n = e["pr"]
-        while True:
-            e, base = self.store.get(n), self.tip()
-            if e["candidate"] and self.is_ancestor(e["candidate"], base):
-                return self.finish(e, e["candidate"])     # the last worker died after the push to main
-            pr = self.inspect(e)
-            if pr["state"] == "MERGED":
-                return "merged"
-            try:
-                if e["candidate"] and pr["head"] == e["candidate"] and e["base"] == base:
-                    candidate = e["candidate"]            # the last worker died while CI ran
-                else:
-                    if e["rebuilds"] >= MAX_REBUILDS:
-                        raise Rejected("failed", f"main moved {MAX_REBUILDS} times while this was checked: somebody merges outside "
-                                                 "the queue; land it again")
-                    candidate = self.build(e, pr, base)
-                    self.store.set(n, base=base, head=pr["head"], candidate=candidate, rebuilds=e["rebuilds"] + 1, reran=0)
-                    log(f"#{n}: candidate {candidate[:10]} on main {base[:10]}")
-                    if candidate != pr["head"]:
-                        self.preflight(candidate)
-                        if self.tip() != base:
-                            raise Moved
-                        self.inspect(self.store.get(n))
-                        self.git("push", "-q", f"--force-with-lease=refs/heads/{pr['branch']}:{pr['head']}", "origin",
-                                 f"{candidate}:refs/heads/{pr['branch']}")
-                e = self.store.get(n)
-                self.wait_for_ci(e, candidate, base)
-                if self.inspect(e)["state"] == "MERGED":
-                    return "merged"
-                self.publish(candidate, base)
-                return self.finish(e, candidate)
-            except Moved:
-                log(f"#{n}: main moved; building again")
+        pr = self.inspect(e)
+        if pr["state"] == "MERGED":
+            return self.merged(e, "merged")
+        if not ahead and e["rebuilds"] >= MAX_REBUILDS:
+            raise Rejected("failed", f"main moved {MAX_REBUILDS} times while this was checked: somebody merges outside the "
+                                     "queue; land it again", final=True)
+        candidate = self.build(e, pr, base)
+        after = f"CI runs on it together with {', '.join(f'#{a}' for a in ahead)}, ahead of it" if ahead else ""
+        self.store.set(n, state="working", base=base, head=pr["head"], candidate=candidate, reran=0, message=after,
+                       rebuilds=e["rebuilds"] + (not ahead))
+        log(f"#{n}: candidate {candidate[:10]} on {f'#{ahead[-1]}' if ahead else 'main'} {base[:10]}")
+        if candidate != pr["head"]:
+            self.preflight(candidate)
+            self.git("push", "-q", "origin", f"+{candidate}:refs/heads/{QUEUE_BRANCH}{n}")
+        self.placed.add(candidate)
+
+    def land(self, e: dict) -> None:
+        """Merges the first PR, whose candidate CI passed."""
+        n, candidate, base = e["pr"], e["candidate"], e["base"]
+        pr = self.inspect(e)
+        if pr["state"] == "MERGED":
+            return self.merged(e, "merged")
+        if self.tip() != base:
+            raise Moved
+        if pr["head"] != candidate:            # GitHub shows a PR as merged when its head gets on main
+            self.git("push", "-q", f"--force-with-lease=refs/heads/{pr['branch']}:{pr['head']}", "origin",
+                     f"{candidate}:refs/heads/{pr['branch']}")
+        deadline = time.monotonic() + MERGED_TIMEOUT
+        while self.hub.pull(n)["sha"] != candidate:     # on main before the PR has it, the PR would not count as merged
+            if time.monotonic() > deadline:
+                raise ToolError(f"GitHub does not show {candidate[:10]} as the head of #{n}")
+            time.sleep(min(self.poll, 3))
+        if self.inspect(e)["state"] != "MERGED":
+            self.publish(candidate, base)
+        self.merged(e, self.finish(e, candidate))
+
+    def merged(self, e: dict, message: str) -> None:
+        self.leave(e, "merged", message, 0)
+        ours = run(["git", "show", f"origin/{MAIN}:scripts/merge_queue.py"], self.repo)
+        self.outdated = not ours.returncode and ours.stdout != HERE.read_text(encoding="utf8")
+
+    def leave(self, e: dict, state: str, message: str, attempts: int) -> None:
+        n = e["pr"]
+        self.store.set(n, state=state, message=message, attempts=attempts)
+        log(f"#{n}: {state}: {message}")
+        self.drop(n)
+        run(["git", "push", "-q", "origin", f":refs/heads/{QUEUE_BRANCH}{n}"], self.repo)      # there may be none
+
+    def drop(self, n: int) -> None:
+        self.train = [t for t in self.train if t != n]
+        self.doubts.pop(n, None)
 
     def finish(self, e: dict, candidate: str) -> str:
         deadline = time.monotonic() + MERGED_TIMEOUT
@@ -387,48 +434,107 @@ class Worker:
              f":refs/heads/{e['branch']}"], self.repo)       # a branch already gone is fine
         return f"merged as {candidate}"
 
-    def ready(self, e: dict) -> bool:
-        """Whether every PR it waits for is merged. A closed one ends the attempt."""
+    def ready(self, e: dict, ahead: list[int]) -> bool:
+        """Whether every PR it waits for is merged or ahead of it in the train. A closed one ends the attempt."""
         for d in json.loads(e["deps"]):
-            state = self.hub.pull(d)["state"]
+            known = (self.store.get(d) or {}).get("state")
+            if d in ahead or known == "merged":
+                continue
+            state = "OPEN"
+            if known not in ACTIVE and time.monotonic() - self.asked.get(d, float("-inf")) >= 4 * self.poll:
+                state = self.hub.pull(d)["state"]
+                self.asked[d] = time.monotonic()
             if state == "CLOSED":
-                raise Rejected("failed", f"PR #{d}, which it waits for (--after), was closed without merging")
+                raise Rejected("failed", f"PR #{d}, which it waits for (--after), was closed without merging", final=True)
             if state != "MERGED":
-                self.store.set(e["pr"], message=f"waits for #{d}")
+                if e["message"] != f"waits for #{d}":
+                    self.store.set(e["pr"], state="queued", message=f"waits for #{d}")
                 return False
         return True
 
     def step(self) -> bool:
-        """Handles the first PR that can go; False when none can."""
-        for e in self.store.active():
-            n = e["pr"]
+        """One look at the queue, which ends with the first change it makes; False when nothing can go on."""
+        entries = {e["pr"]: e for e in self.store.active()}
+        self.train = [n for n in self.train if n in entries]
+        self.doubts = {n: d for n, d in self.doubts.items() if n in entries and entries[n]["seq"] == d[0]}
+        if not entries:
+            return False
+        try:
+            tip = self.tip()
+            self.outages = 0
+        except ToolError as err:               # no PR's fault
+            self.outages += 1
+            log(f"error {self.outages} of {MAX_ERRORS}: {err}")
+            time.sleep(self.poll * self.outages)
+            return self.outages < MAX_ERRORS   # the next `land` starts a worker again
+        base, ahead, live = tip, [], {tip}
+        # First the PRs to be judged now; then the train, so that one which can go only now costs the others no CI run.
+        due = [n for n, d in self.doubts.items() if d[1] == tip]
+        for n in due + self.train + [n for n in entries if n not in self.train and n not in due]:
+            e = entries[n]
             try:
                 if e["cancel"]:
-                    raise Rejected("cancelled", "cancelled with merge_queue.py cancel")
-                if not self.ready(e):
+                    raise Rejected("cancelled", "cancelled with merge_queue.py cancel", final=True)
+                if e["candidate"] and self.is_ancestor(e["candidate"], tip):
+                    self.merged(e, self.finish(e, e["candidate"]))     # the last worker died after the push to main
+                    return True
+                if n in self.doubts:
+                    _, on, reason = self.doubts[n]
+                    if on == tip:              # all it was tested with is on main now
+                        reason.final = True
+                        raise reason
+                    if on in live:
+                        continue
+                    del self.doubts[n]         # what it was built on will not be merged like that
+                if len(ahead) >= PARALLEL:
                     continue
-                self.store.set(n, state="working", message="")
-                message = self.land(e)
-                self.store.set(n, state="merged", message=message, attempts=0)
-                log(f"#{n}: {message}")
+                if not self.ready(e, ahead):
+                    if n in self.train:
+                        self.drop(n)
+                    continue
+                if n not in self.train:
+                    self.train.append(n)
+                    self.store.set(n, state="working", message="")
+                if not (e["candidate"] and e["base"] == base and self.on_github(e)):
+                    self.place(e, base, ahead)
+                    return True
+                if self.ci_passed(e, not ahead) and not ahead:
+                    self.land(e)
+                    return True
+                if e["errors"]:
+                    self.store.set(n, errors=0)
+                ahead.append(n)
+                base = e["candidate"]
+                live.add(base)
+            except Moved:
+                log(f"#{n}: main moved; building again")
+                return True
             except Rejected as r:
-                self.store.set(n, state=r.state, message=str(r), attempts=e["attempts"] + (r.state != "cancelled"))
-                log(f"#{n}: {r.state}: {r}")
+                if r.final or base == tip:
+                    self.leave(e, r.state, str(r), e["attempts"] + (r.state != "cancelled"))
+                else:
+                    log(f"#{n}: out of the train until #{ahead[-1]} is merged: {r.state}: {r}")
+                    self.drop(n)
+                    self.doubts[n] = (e["seq"], base, r)
+                    self.store.set(n, state="queued", message=f"{r.state} together with {', '.join(f'#{a}' for a in ahead)}, "
+                                                              "ahead of it; decided when they are merged or out")
+                return True
             except Exception as err:      # one PR never stops the queue, and never retries without end
                 errors = self.store.get(n)["errors"] + 1
                 log(f"#{n}: error {errors} of {MAX_ERRORS}: {type(err).__name__}: {err}")
                 if errors >= MAX_ERRORS:
-                    self.store.set(n, state="failed", attempts=e["attempts"] + 1,
-                                   message=f"{errors} tool errors, last: {err}")
+                    self.leave(e, "failed", f"{errors} tool errors, last: {err}", e["attempts"] + 1)
                 else:
                     self.store.set(n, errors=errors)
                     time.sleep(self.poll * errors)
-            return True
-        return False
+                return True
+        if ahead:
+            time.sleep(self.poll)
+        return bool(ahead)
 
     def drain(self) -> None:
         self.prepare()
-        while self.step():
+        while not self.outdated and self.step():
             pass
 
 
@@ -460,7 +566,10 @@ def work(folder: Path, url: str) -> int:
             return 1
         if ours.returncode or ours.stdout == HERE.read_text(encoding="utf8") or os.environ.get("MERGE_QUEUE_FROM_MAIN"):
             w.drain()
-            return 0
+            if not w.outdated:
+                return 0
+            log("main has a new version of the queue; going on with it")
+            ours = run(["git", "show", f"origin/{MAIN}:scripts/merge_queue.py"], w.repo)
         (folder / "merge_queue.py").write_text(ours.stdout, encoding="utf8")
     # The code that decides is main's, whatever branch the caller has checked out.
     os.execve(sys.executable, [sys.executable, str(folder / "merge_queue.py"), "work", url],

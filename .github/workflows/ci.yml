@@ -4,11 +4,11 @@ name: CI
 on:
   pull_request:
   push:
-    branches: [main]
-# A newer push to a PR cancels that PR's older run. Runs on main have a group each: never cancelled (MH-957).
+    branches: [main, "merge-queue/*"]     # the second: candidates of the merge queue, several at once
+# A newer push to a PR, or a newer candidate of it, cancels the older run. Runs on main have a group each: never cancelled (MH-957).
 concurrency:
-  group: ci-${{ github.event.pull_request.number && format('pr-{0}', github.event.pull_request.number) || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  group: ci-${{ github.event.pull_request.number && format('pr-{0}', github.event.pull_request.number) || startsWith(github.ref_name, 'merge-queue/') && github.ref_name || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || startsWith(github.ref_name, 'merge-queue/') }}
 jobs:
   check:
     runs-on: ubuntu-latest

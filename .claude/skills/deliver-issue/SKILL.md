@@ -109,8 +109,8 @@ is how the project keeps running without its owner.
    python3 scripts/merge_queue.py land <n>
    ```
 
-   It takes the PRs one at a time, brings yours onto the latest `main`, waits for CI on that exact commit and merges it. Do
-   not watch CI, update the branch or run `gh pr merge` yourself: a merge outside the queue makes the PR in it start again.
+   It takes the PRs in order, puts yours on the latest `main` and the PRs ahead of it, waits for CI on that exact commit and merges it. Do
+   not watch CI, update the branch or run `gh pr merge` yourself: a merge outside the queue makes the PRs in it start again.
    Add `--after <m>` when PR `<m>` must be merged first. By exit status:
    - **0**: merged. `git worktree remove .worktrees/<issue-id-lower>`.
    - **75**: still in the queue. Run the same command again, nothing else in between; it keeps its place.

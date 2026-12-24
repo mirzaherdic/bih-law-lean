@@ -102,6 +102,8 @@ STEPS = [
          "one file per finding: concurrent changes, ids, invalid files, branches from before the split (MH-958)"),
     Step("merge queue tests", "tests", tests("merging"),
          "simulated PRs: stale, conflicting, main moving, killed worker; only commits CI passed reach main (MH-957)"),
+    Step("merge train tests", "tests", tests("merge_train"),
+         "CI on several candidates at once: a failure, conflict or cancellation among them; no PR's change in another"),
     Step("screening tests", "tests", tests("screening"), "applicable-analysis records, with negative controls"),
     Step("corpus tests", "tests", tests("corpus"), "corpus tooling"),
 
