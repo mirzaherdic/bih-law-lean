@@ -65,6 +65,8 @@ structure Person where
   /-- The education ZDK asks for the post: at least secondary, of an educational or medical orientation for an associate
   (čl. 43 st. 1), of a medical or paediatric orientation for a carer (čl. 42 st. 4). -/
   qualifiedForPost : Bool
+  /-- Established fitness for work (ZDK čl. 42 st. 1; condition added in the cross-check, MH-1204). -/
+  healthFitness : Bool
   /-- Works under an educator's professional supervision (ZDK čl. 3 tač. o). -/
   supervisedByEducator : Bool
   /-- An educator, or a pedagogue, special pedagogue, speech therapist, psychologist, doctor or social worker. -/
@@ -130,12 +132,13 @@ def frameworkWho : Norm Person Bool :=
 /-- ZDK čl. 31 st. 4 with st. 3, čl. 3 tač. l and o, čl. 42 st. 4 and čl. 43 st. 1 (quoted above).
 
 Conditions encoded: a preschool institution; a specialised programme with the Ministry's consent; the worker has the
-education of the post; an associate works under an educator's supervision; additional training (open term). Allowed: the
+education of the post and is fit for work; an associate works under an educator's supervision; additional training (open term). Allowed: the
 worker carries out the programme (an associate only on the reading `carriesOut`). -/
 def cantonWorker (r : Role) : Norm Person Bool :=
   ({ source := cantonSource "čl. 31 st. 4"
      applies := fun p => p.inPreschoolInstitution = true ∧ p.specialisedProgramme = true ∧ p.ministryConsent = true ∧
-       p.qualifiedForPost = true ∧ (p.post = .associate → p.supervisedByEducator = true) ∧ additionalTraining.Holds p
+       p.qualifiedForPost = true ∧ p.healthFitness = true ∧
+       (p.post = .associate → p.supervisedByEducator = true) ∧ additionalTraining.Holds p
      allows := fun p carries => carries = true → p.post = .associate → r = .carriesOut } :
     Permission Person Bool).toNorm
 
@@ -144,8 +147,8 @@ secondary school of an educational orientation and a dance course, never employe
 carries it out under an educator's professional supervision. -/
 def witness : Person :=
   { inPreschoolInstitution := true, specialisedProgramme := true, ministryConsent := true, post := .associate,
-    qualifiedForPost := true, supervisedByEducator := true, educatorOrListedSpecialist := false,
-    higherEducation := false, over20YearsEducator := false, inPostAtEntry := false }
+    qualifiedForPost := true, healthFitness := true, supervisedByEducator := true,
+    educatorOrListedSpecialist := false, higherEducation := false, over20YearsEducator := false, inPostAtEntry := false }
 
 /-- Second witness: the same programme carried out by a carer with a secondary medical school and a dance course, whom
 no educator supervises. -/
@@ -168,7 +171,7 @@ out the programme, the framework law lets a person with secondary education at m
 no deferring clause: genuine. -/
 theorem conflict (h : additionalTraining.Holds witness) :
     GenuineConflict frameworkWho (cantonWorker .carriesOut) :=
-  ⟨witness, ⟨framework_applies, Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl, fun _ => rfl, h⟩,
+  ⟨witness, ⟨framework_applies, Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl, rfl, fun _ => rfl, h⟩,
     ⟨true, fun _ _ => rfl, fun hc => Bool.noConfusion (hc rfl).1⟩⟩,
     unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
 
@@ -176,7 +179,7 @@ theorem conflict (h : additionalTraining.Holds witness) :
 theorem conflict_carer (r : Role) (h : additionalTraining.Holds carerWitness) :
     GenuineConflict frameworkWho (cantonWorker r) :=
   ⟨carerWitness, ⟨framework_applies_carer,
-    Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl, fun hp => Post.noConfusion hp, h⟩,
+    Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl, rfl, fun hp => Post.noConfusion hp, h⟩,
     ⟨true, fun _ hp => Post.noConfusion hp, fun hc => Bool.noConfusion (hc rfl).1⟩⟩,
     unsettled_of_order_ne (by cases r <;> decide) (fun h => h) (fun h => h)⟩
 

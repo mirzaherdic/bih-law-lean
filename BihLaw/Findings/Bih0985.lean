@@ -45,6 +45,9 @@ structure Institution where
   preschoolInstitution : Bool
   /-- Number of groups ('odgojne grupe'). -/
   groups : Nat
+  /-- Founded after the law of 12/26 entered into force, or the six months ZDK čl. 83 st. 1 gives existing institutions
+  to align their organisation and acts (to 6. 12. 2026) are over (condition added in the cross-check, MH-1204). -/
+  alignmentOver : Bool
   deriving Repr
 
 /-- How the parents are represented in it. -/
@@ -97,29 +100,31 @@ def frameworkRight : Norm Institution Representation :=
 
 /-- ZDK čl. 66 st. 6 with st. 5 (quoted above).
 
-Conditions encoded: a preschool institution with at least one and fewer than three groups. Compliant: as the reading
+Conditions encoded: a preschool institution with at least one and fewer than three groups, its time to align (čl. 83 st. 1)
+over. Compliant: as the reading
 `r` requires. -/
 def cantonMeeting (r : Reading) : Norm Institution Representation :=
   ({ source := cantonSource "čl. 66 st. 6"
-     applies := fun i => i.preschoolInstitution = true ∧ 1 ≤ i.groups ∧ i.groups < 3
+     applies := fun i => i.preschoolInstitution = true ∧ 1 ≤ i.groups ∧ i.groups < 3 ∧
+       i.alignmentOver = true
      compliant := fun _ c => r.requires c } : Duty Institution Representation).toNorm
 
 /-- Witness: a private kindergarten in the canton with two groups, whose parents ask it to help them found a
 council. -/
-def witness : Institution := { preschoolInstitution := true, groups := 2 }
+def witness : Institution := { preschoolInstitution := true, groups := 2, alignmentOver := true }
 
 /-- Both norms govern the kindergarten with two groups: the framework law lets the parents found a council, the cantonal
 law has none formed there and puts the general meeting in its place. Different legal orders and no deferring clause:
 genuine. -/
 theorem conflict : GenuineConflict frameworkRight (cantonMeeting .onlyFromThree) :=
-  ⟨witness, ⟨Norm.applies_of_no_exceptions rfl rfl, Norm.applies_of_no_exceptions rfl ⟨rfl, by decide, by decide⟩,
+  ⟨witness, ⟨Norm.applies_of_no_exceptions rfl rfl, Norm.applies_of_no_exceptions rfl ⟨rfl, by decide, by decide, rfl⟩,
     ⟨⟨true, true, false⟩, ⟨rfl, rfl⟩, fun hc => Bool.noConfusion hc.1⟩⟩,
     unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- The collision remains if st. 5 only says where a council is compulsory: st. 6 takes its role away in the smaller
 institutions. -/
 theorem conflict_compulsoryFromThree : GenuineConflict frameworkRight (cantonMeeting .compulsoryFromThree) :=
-  ⟨witness, ⟨Norm.applies_of_no_exceptions rfl rfl, Norm.applies_of_no_exceptions rfl ⟨rfl, by decide, by decide⟩,
+  ⟨witness, ⟨Norm.applies_of_no_exceptions rfl rfl, Norm.applies_of_no_exceptions rfl ⟨rfl, by decide, by decide, rfl⟩,
     ⟨⟨true, true, false⟩, ⟨rfl, rfl⟩, fun hc => Bool.noConfusion hc.1⟩⟩,
     unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
 
@@ -132,6 +137,6 @@ theorem no_collision_fallback (i : Institution) : ¬ Collide frameworkRight (can
 theorem no_collision_three_groups (r : Reading) (i : Institution) (h : 3 ≤ i.groups) :
     ¬ Collide frameworkRight (cantonMeeting r) i := by
   intro ⟨_, hb, _⟩
-  exact absurd hb.1.2.2 (Nat.not_lt.mpr h)
+  exact absurd hb.1.2.2.1 (Nat.not_lt.mpr h)
 
 end BihLaw.Findings.Bih0985
