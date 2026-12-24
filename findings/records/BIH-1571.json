@@ -3,7 +3,7 @@
   "title": "Appointment to a regulated body in Zapadnohercegovački kanton for between three and six months, or repeatedly for a short time: outside the open procedure (ŽZH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 4) vs only appointments of at most three months, not renewable, are short ones (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 4, 3 st. 1, 6 st. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -52,7 +52,12 @@
       "quote": "Ovaj zakon primjenjuje se na svim nivoima vlasti u Federaciji Bosne i Hercegovine (u daljem tekstu: Federacija), uključujući kantone, općine i gradove."
     }
   ],
-  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). The shape of BIH-1400 (TK). Addressee: the Government, the Assembly, mayors and councils of the canton as responsible public officials. The cantonal law takes appointments shorter than six months out of its open procedure, without a limit on repeating them; the federal law excepts only those of at most three months that cannot be repeated. Witness: the Government appoints a member of a board for five months without an advertisement. Priority: different legal orders. Doubts: (1) čl. 18 of the cantonal law ends the application of the federal law in the canton; that is BIH-1570, the root of this pair, to be settled first; (2) a short appointment may be held to be no 'konačno imenovanje' at all; (3) the cantonal exception releases from the cantonal law and does not itself permit the appointment.",
+  "explanation": "Rejected in MH-1085 (see rejected_reason); the candidate as recorded: Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). The shape of BIH-1400 (TK). Addressee: the Government, the Assembly, mayors and councils of the canton as responsible public officials. The cantonal law takes appointments shorter than six months out of its open procedure, without a limit on repeating them; the federal law excepts only those of at most three months that cannot be repeated. Witness: the Government appoints a member of a board for five months without an advertisement. Priority: different legal orders. Doubts: (1) čl. 18 of the cantonal law ends the application of the federal law in the canton; that is BIH-1570, the root of this pair, to be settled first; (2) a short appointment may be held to be no 'konačno imenovanje' at all; (3) the cantonal exception releases from the cantonal law and does not itself permit the appointment.",
   "found_in": "MH-1075",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1571",
+    "theorem": "BihLaw.Findings.Bih1571.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1085): BihLaw.Findings.Bih1571.not_genuine (no_collision). ŽZH čl. 4 says only that 'ovaj zakon' does not apply to appointments shorter than six months: it removes the canton's own duty to use the open procedure (cantonal_silent) and gives no permission against another law, as an exemption from one law's own duties was read in BIH-0123. An official who fills a five-month post by the open procedure honours both laws. What tells the official to leave the federal procedure aside is čl. 18 of the cantonal law, and that conflict is BIH-1570, proved separately. It differs from BIH-1400, where the law said 'može bez konkursa'. If čl. 4 were read as a permission to appoint without the procedure, the pair would be a genuine conflict (conflict_if_permission) and the finding should be reopened."
 }

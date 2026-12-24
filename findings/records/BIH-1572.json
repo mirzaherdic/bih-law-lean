@@ -3,7 +3,7 @@
   "title": "Acting director of the Zapadnohercegovački kanton legal aid institute: appointed by the Government until a director is appointed, with no time limit (Zakon o Županijskom zavodu za pravnu pomoć čl. 10 st. 4) vs appointments outside the open procedure last at most three months and cannot be repeated (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 4, 3 st. 1, 6 st. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -52,7 +52,12 @@
       "quote": "Ovaj zakon se ne primjenjuje na imenovanja kraća od šest mjeseci"
     }
   ],
-  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the Government of the canton. The legal aid law lets it appoint an acting director until the post is filled, for however long, and says nothing of a competition; the director proper is appointed after a competition under the canton's appointments law (čl. 10 st. 2). Witness: the acting director is appointed without a competition and serves for eight months. That is beyond the three months of the federal law and also beyond the six months the canton's own appointments law exempts. Priority: against the cantonal appointments law čl. 10 st. 4 is special and probably prevails, so the pair rests on the federal law (different legal orders). Doubts: (1) čl. 18 of the cantonal appointments law (BIH-1570, the root of this pair); (2) whether an acting appointment is a 'konačno imenovanje'; (3) whether the institute is a 'regulirani organ', which čl. 10 st. 2 supports by applying the appointments law to its director.",
+  "explanation": "Rejected in MH-1085 (see rejected_reason); the candidate as recorded: Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the Government of the canton. The legal aid law lets it appoint an acting director until the post is filled, for however long, and says nothing of a competition; the director proper is appointed after a competition under the canton's appointments law (čl. 10 st. 2). Witness: the acting director is appointed without a competition and serves for eight months. That is beyond the three months of the federal law and also beyond the six months the canton's own appointments law exempts. Priority: against the cantonal appointments law čl. 10 st. 4 is special and probably prevails, so the pair rests on the federal law (different legal orders). Doubts: (1) čl. 18 of the cantonal appointments law (BIH-1570, the root of this pair); (2) whether an acting appointment is a 'konačno imenovanje'; (3) whether the institute is a 'regulirani organ', which čl. 10 st. 2 supports by applying the appointments law to its director.",
   "found_in": "MH-1075",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1572",
+    "theorem": "BihLaw.Findings.Bih1572.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1085): BihLaw.Findings.Bih1572.not_genuine, by the reading of BIH-1400. The federal law binds appointments to a 'regulirani organ', and point (ii) of its definition (čl. 2 st. 1 tač. 1.5) leaves out what the civil service law covers and what it expressly exempts. Read of the body, the institute is a 'samostalna županijska upravna organizacija' (its law, čl. 2) whose staff the canton's civil service law covers (its čl. 1, 6; the institute's law čl. 15). Read of the post, that law exempts the director of this institute by name (čl. 5 st. 1, 16a st. 2). On either reading the federal law does not reach the appointment, whether or not it applies in the canton (BIH-1570) and whether or not an acting appointment is a 'konačno imenovanje'. Since 20/13 čl. 10 st. 2 of the institute's law refers to the canton's own appointments law, not to the federal one. If point (ii) meant only the FBiH Zakon o državnoj službi and that law were held not to reach cantonal bodies, the pair would be a genuine conflict (conflict_if_regulated) and the finding should be reopened. The canton's own appointments law does reach the director; that pair is BIH-1991."
 }

@@ -81129,9 +81129,27 @@
         "quote": "Objavljeni rezultati popisa pučanstva iz 1991. godine koristit će se u proračunima koji zahtijevaju podatke o pučanstvu."
       }
     ],
-    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Counterpart of BIH-1421 (USK) and BIH-1449: read BIH-1421's explanation, and BIH-0390's (certified) for the formal shape and the open term. BIH-1391 compares the canton's employees law with the FBiH one, and BIH-1263 the interior law with these laws; neither compares the civil service law with a constitution. Here the canton's own Constitution also names the 1991 census for the municipal bodies (čl. 85b) and for calculations on the population (čl. 85). Addressee: the heads of the bodies, who employ, and the Government, which supervises the composition (čl. 2 st. 2). Witness: a municipal body in a year in which Annex 7 is not fully implemented, where one people's share in 1991 and in the last census differs by more than 'okvirno' tolerates. Priority: both constitutions are higher than the law; lex superior names the norm to apply. Open term: 'do potpune provedbe Aneksa 7.' (no body named). Doubts: (1) 'okvirno' leaves room; (2) the census figures are not in the corpus; (3) the composition may be measured over all the bodies together. The canton's employees law (čl. 4 st. 1) says the same as čl. 2 st. 1. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+    "explanation": "Proved in MH-1085 (BihLaw.Findings.Bih1569.conflict, GenuineConflict, for a municipal body against čl. 85b of the canton's Constitution; conflict_municipal_fbih against čl. VI.1 tač. c and conflict_ministry against čl. V.1 tač. c of the Constitution of the Federation). The theorems take two things as given (open terms): Annex 7 is not fully implemented, and the 1991 share does not 'okvirno' reflect the last census. Where it does, one composition meets both (no_collision_if_broadly). 'Okvirno' is read as a margin around the last census, not as leave to use another census (as in BIH-1421). The shares in the witnesses are illustrative, not census figures, and rounding to whole persons is not modelled. Čl. 85 of the cantonal Constitution is not used in the proof: 'proračunima' can mean calculations or budgets. City bodies and cantonal bodies other than ministries are left out of the constitutional norms. The higher rank of both constitutions names the norm to apply (prevails) and does not settle the collision. Reading taken: čl. 2 st. 1 is measured body by body; measured over all bodies together, others could make up for one. Earlier note: Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Counterpart of BIH-1421 (USK) and BIH-1449: read BIH-1421's explanation, and BIH-0390's (certified) for the formal shape and the open term. BIH-1391 compares the canton's employees law with the FBiH one, and BIH-1263 the interior law with these laws; neither compares the civil service law with a constitution. Here the canton's own Constitution also names the 1991 census for the municipal bodies (čl. 85b) and for calculations on the population (čl. 85). Addressee: the heads of the bodies, who employ, and the Government, which supervises the composition (čl. 2 st. 2). Witness: a municipal body in a year in which Annex 7 is not fully implemented, where one people's share in 1991 and in the last census differs by more than 'okvirno' tolerates. Priority: both constitutions are higher than the law; lex superior names the norm to apply. Open term: 'do potpune provedbe Aneksa 7.' (no body named). Doubts: (1) 'okvirno' leaves room; (2) the census figures are not in the corpus; (3) the composition may be measured over all the bodies together. The canton's employees law (čl. 4 st. 1) says the same as čl. 2 st. 1. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1569",
+      "theorem": "BihLaw.Findings.Bih1569.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "do potpune provedbe Aneksa 7.",
+        "article": "Ustav Županije Zapadnohercegovačke čl. 85b; Ustav Federacije Bosne i Hercegovine čl. V.1 tač. c, VI.1 tač. c",
+        "decided_by": "not named by either Constitution; in a dispute, the Constitutional Court of the Federation",
+        "why": "neither Constitution gives a criterion or a body for when Annex 7 is fully implemented"
+      },
+      {
+        "term": "okvirno odražava",
+        "article": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj čl. 2 st. 1",
+        "decided_by": "the Government of the canton, which supervises the representation (čl. 2 st. 2)",
+        "why": "the law does not say how far the composition may depart from the census; the theorem takes as given that the 1991 share does not broadly reflect the last census"
+      }
+    ]
   },
   {
     "id": "BIH-1570",
@@ -81160,16 +81178,20 @@
         "quote": "Ovaj zakon primjenjuje se na svim nivoima vlasti u Federaciji Bosne i Hercegovine (u daljem tekstu: Federacija), uključujući kantone, općine i gradove."
       }
     ],
-    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). The shape of BIH-1341 (employees law). Addressee: every body of the canton, its cities and municipalities that appoints to a regulated body. The cantonal law orders that the federal law no longer be applied there; that law names those bodies as its field and has no exit for a canton. Witness: the Government of the canton appoints the board of a public institution: one rule tells it to leave the federal law aside, the other to apply it. The choice matters where the two laws differ: the federal one asks for an advertisement in Službene novine FBiH (čl. 8 st. 1) and limits short appointments to three months (čl. 4). It is also the root question for every finding that measures this canton's appointments by the federal law (BIH-0810, BIH-1571, BIH-1572). Priority: different legal orders, so specialis and posterior do not order the norms. Doubts: (1) whether the Federation could bind the cantons in this matter; nothing read here decides it; (2) following the cantonal law may satisfy the federal one in most cases, as it is an adaptation of it; the pair concerns the order not to apply it. Čl. 18 cites 12/03 and 34/03; 65/13 is an amendment of the same law.",
+    "explanation": "Proved in MH-1085 (BihLaw.Findings.Bih1570.conflict, GenuineConflict). Every appointment in the canton to a 'regulirani organ' of the federal law since 8. 1. 2013, short ones (federal čl. 4) aside, is a collision (collide). The federal norm is čl. 1 st. 2 read with čl. 6 st. 1, which binds the responsible official to apply that law. Bodies the civil service law covers or exempts are outside (no_collision_civil_service: federal čl. 2 st. 1 tač. 1.5 (ii)), and before 8. 1. 2013 only the federal law spoke (no_collision_before). Neither text yields: čl. 17 st. 1 of the cantonal law reads it together with federal laws not contrary to it, but čl. 18 shuts out this one by name; čl. 18 st. 1 of the federal law keeps other laws only where they are not contrary to it. Main doubt, as in BIH-1341: whether the Parliament of the Federation could bind the cantons in this matter; the federal law is taken as applicable as long as the Constitutional Court of the Federation has not found otherwise, and no such decision on it was found in the corpus. The pair could also be recorded as a clash of competence, but what it asks of the official is two incompatible things. Of the pairs that rest on it, BIH-1571 and BIH-1572 were rejected in MH-1085 for other reasons. Earlier note: Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). The shape of BIH-1341 (employees law). Addressee: every body of the canton, its cities and municipalities that appoints to a regulated body. The cantonal law orders that the federal law no longer be applied there; that law names those bodies as its field and has no exit for a canton. Witness: the Government of the canton appoints the board of a public institution: one rule tells it to leave the federal law aside, the other to apply it. The choice matters where the two laws differ: the federal one asks for an advertisement in Službene novine FBiH (čl. 8 st. 1) and limits short appointments to three months (čl. 4). It is also the root question for every finding that measures this canton's appointments by the federal law (BIH-0810, BIH-1571, BIH-1572). Priority: different legal orders, so specialis and posterior do not order the norms. Doubts: (1) whether the Federation could bind the cantons in this matter; nothing read here decides it; (2) following the cantonal law may satisfy the federal one in most cases, as it is an adaptation of it; the pair concerns the order not to apply it. Čl. 18 cites 12/03 and 34/03; 65/13 is an amendment of the same law.",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1570",
+      "theorem": "BihLaw.Findings.Bih1570.conflict"
+    }
   },
   {
     "id": "BIH-1571",
     "title": "Appointment to a regulated body in Zapadnohercegovački kanton for between three and six months, or repeatedly for a short time: outside the open procedure (ŽZH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 4) vs only appointments of at most three months, not renewable, are short ones (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 4, 3 st. 1, 6 st. 1)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -81218,16 +81240,21 @@
         "quote": "Ovaj zakon primjenjuje se na svim nivoima vlasti u Federaciji Bosne i Hercegovine (u daljem tekstu: Federacija), uključujući kantone, općine i gradove."
       }
     ],
-    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). The shape of BIH-1400 (TK). Addressee: the Government, the Assembly, mayors and councils of the canton as responsible public officials. The cantonal law takes appointments shorter than six months out of its open procedure, without a limit on repeating them; the federal law excepts only those of at most three months that cannot be repeated. Witness: the Government appoints a member of a board for five months without an advertisement. Priority: different legal orders. Doubts: (1) čl. 18 of the cantonal law ends the application of the federal law in the canton; that is BIH-1570, the root of this pair, to be settled first; (2) a short appointment may be held to be no 'konačno imenovanje' at all; (3) the cantonal exception releases from the cantonal law and does not itself permit the appointment.",
+    "explanation": "Rejected in MH-1085 (see rejected_reason); the candidate as recorded: Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). The shape of BIH-1400 (TK). Addressee: the Government, the Assembly, mayors and councils of the canton as responsible public officials. The cantonal law takes appointments shorter than six months out of its open procedure, without a limit on repeating them; the federal law excepts only those of at most three months that cannot be repeated. Witness: the Government appoints a member of a board for five months without an advertisement. Priority: different legal orders. Doubts: (1) čl. 18 of the cantonal law ends the application of the federal law in the canton; that is BIH-1570, the root of this pair, to be settled first; (2) a short appointment may be held to be no 'konačno imenovanje' at all; (3) the cantonal exception releases from the cantonal law and does not itself permit the appointment.",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1571",
+      "theorem": "BihLaw.Findings.Bih1571.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-1085): BihLaw.Findings.Bih1571.not_genuine (no_collision). ŽZH čl. 4 says only that 'ovaj zakon' does not apply to appointments shorter than six months: it removes the canton's own duty to use the open procedure (cantonal_silent) and gives no permission against another law, as an exemption from one law's own duties was read in BIH-0123. An official who fills a five-month post by the open procedure honours both laws. What tells the official to leave the federal procedure aside is čl. 18 of the cantonal law, and that conflict is BIH-1570, proved separately. It differs from BIH-1400, where the law said 'može bez konkursa'. If čl. 4 were read as a permission to appoint without the procedure, the pair would be a genuine conflict (conflict_if_permission) and the finding should be reopened."
   },
   {
     "id": "BIH-1572",
     "title": "Acting director of the Zapadnohercegovački kanton legal aid institute: appointed by the Government until a director is appointed, with no time limit (Zakon o Županijskom zavodu za pravnu pomoć čl. 10 st. 4) vs appointments outside the open procedure last at most three months and cannot be repeated (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 4, 3 st. 1, 6 st. 1)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -81276,16 +81303,21 @@
         "quote": "Ovaj zakon se ne primjenjuje na imenovanja kraća od šest mjeseci"
       }
     ],
-    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the Government of the canton. The legal aid law lets it appoint an acting director until the post is filled, for however long, and says nothing of a competition; the director proper is appointed after a competition under the canton's appointments law (čl. 10 st. 2). Witness: the acting director is appointed without a competition and serves for eight months. That is beyond the three months of the federal law and also beyond the six months the canton's own appointments law exempts. Priority: against the cantonal appointments law čl. 10 st. 4 is special and probably prevails, so the pair rests on the federal law (different legal orders). Doubts: (1) čl. 18 of the cantonal appointments law (BIH-1570, the root of this pair); (2) whether an acting appointment is a 'konačno imenovanje'; (3) whether the institute is a 'regulirani organ', which čl. 10 st. 2 supports by applying the appointments law to its director.",
+    "explanation": "Rejected in MH-1085 (see rejected_reason); the candidate as recorded: Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the Government of the canton. The legal aid law lets it appoint an acting director until the post is filled, for however long, and says nothing of a competition; the director proper is appointed after a competition under the canton's appointments law (čl. 10 st. 2). Witness: the acting director is appointed without a competition and serves for eight months. That is beyond the three months of the federal law and also beyond the six months the canton's own appointments law exempts. Priority: against the cantonal appointments law čl. 10 st. 4 is special and probably prevails, so the pair rests on the federal law (different legal orders). Doubts: (1) čl. 18 of the cantonal appointments law (BIH-1570, the root of this pair); (2) whether an acting appointment is a 'konačno imenovanje'; (3) whether the institute is a 'regulirani organ', which čl. 10 st. 2 supports by applying the appointments law to its director.",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1572",
+      "theorem": "BihLaw.Findings.Bih1572.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-1085): BihLaw.Findings.Bih1572.not_genuine, by the reading of BIH-1400. The federal law binds appointments to a 'regulirani organ', and point (ii) of its definition (čl. 2 st. 1 tač. 1.5) leaves out what the civil service law covers and what it expressly exempts. Read of the body, the institute is a 'samostalna županijska upravna organizacija' (its law, čl. 2) whose staff the canton's civil service law covers (its čl. 1, 6; the institute's law čl. 15). Read of the post, that law exempts the director of this institute by name (čl. 5 st. 1, 16a st. 2). On either reading the federal law does not reach the appointment, whether or not it applies in the canton (BIH-1570) and whether or not an acting appointment is a 'konačno imenovanje'. Since 20/13 čl. 10 st. 2 of the institute's law refers to the canton's own appointments law, not to the federal one. If point (ii) meant only the FBiH Zakon o državnoj službi and that law were held not to reach cantonal bodies, the pair would be a genuine conflict (conflict_if_regulated) and the finding should be reopened. The canton's own appointments law does reach the director; that pair is BIH-1991."
   },
   {
     "id": "BIH-1573",
     "title": "Who is put forward as attorney or deputy in Zapadnohercegovački kanton: the Government or the mayor chooses from an alphabetical list of the candidates (Zakon o pravobraniteljstvu čl. 25 st. 4, 23) vs the first candidate of the commission's ranked list is appointed (ŽZH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 12 st. 1, 3)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -81325,9 +81357,14 @@
         "quote": "Županijskog pravobranitelja i njegovog zamjenika imenuje većinom glasova Skupština Županije na prijedlog Vlade Županije Zapadnohercegovačke"
       }
     ],
-    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the body that processes the applications and the proposer. The attorney law has the applications listed alphabetically with an opinion and leaves the choice to the proposer; the appointments law has a commission rank the candidates and the first one appointed. Witness: three candidates apply for deputy cantonal attorney; the opinion rates the second best and the Government proposes the third. Priority: within one legal order the attorney law is special for this office, and čl. 9 st. 3 of the appointments law gives way to a special selection procedure in the founding law: this is the main doubt and may settle the pair. Against it: čl. 9 st. 3 speaks of the selection commission, and čl. 17 st. 1 keeps other laws only where they are not contrary to this one. Further doubts: whether an attorney's office is a 'regulirano tijelo' (čl. 2). The federal appointments law says the same (čl. 12 st. 3).",
+    "explanation": "Rejected in MH-1085 (see rejected_reason); the candidate as recorded: Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the body that processes the applications and the proposer. The attorney law has the applications listed alphabetically with an opinion and leaves the choice to the proposer; the appointments law has a commission rank the candidates and the first one appointed. Witness: three candidates apply for deputy cantonal attorney; the opinion rates the second best and the Government proposes the third. Priority: within one legal order the attorney law is special for this office, and čl. 9 st. 3 of the appointments law gives way to a special selection procedure in the founding law: this is the main doubt and may settle the pair. Against it: čl. 9 st. 3 speaks of the selection commission, and čl. 17 st. 1 keeps other laws only where they are not contrary to this one. Further doubts: whether an attorney's office is a 'regulirano tijelo' (čl. 2). The federal appointments law says the same (čl. 12 st. 3).",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1573",
+      "theorem": "BihLaw.Findings.Bih1573.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-1085): BihLaw.Findings.Bih1573.not_genuine (no_collision), by the reading of BIH-0810. The two laws ask for different papers by different bodies and both can be made. The attorney law has the Ministry or the mayor list the applicants alphabetically and give an opinion (čl. 25 st. 4); it forbids no ranking, does not say whom the proposer must propose and grants no freedom to pass over the best. The appointments law has a commission rank the applicants and the first-ranked appointed (čl. 12 st. 1, 3), forbids no alphabetical list and leaves the appointing body as it is (čl. 17 st. 1). Both are honoured when the proposer of čl. 23 proposes the first-ranked and the Assembly or council appoints them. The candidate's witness, a Government that proposes the third-best, is not something the attorney law requires. If čl. 23 with 25 st. 4 were read as a permission to choose anyone on the list, the norms would collide (collide_if_free_choice), subject to čl. 9 st. 3 of the appointments law ('poseban postupak izbora'), whose reach stays open as in BIH-0399 and is not used here; nor is it decided whether an attorney's office is a 'regulirano tijelo'."
   },
   {
     "id": "BIH-1574",
@@ -81383,9 +81420,21 @@
         "quote": "Posebnim pravilnikom utvrdit će se koja služba odnosno posao nije spojiv sa službom pravobranitelja, odnosno njegovog zamjenika, sukladno odredbi stavka 5. ovog članka"
       }
     ],
-    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the cantonal and municipal attorneys and their deputies. The law forbids any other service or job; the rulebook allows teaching and examining in higher education, and calls the activities of its čl. 5 and 6 'posao' itself (čl. 7 st. 1). Witness: a deputy cantonal attorney takes a paid lecturing post at a faculty, after notifying the minister. Priority: the law is higher than the rulebook; lex superior names the norm to apply, but certification must weigh st. 6. Main doubt: st. 6 has the rulebook determine which service or job is not compatible, 'sukladno odredbi stavka 5.'; read together the two may mean that only the listed jobs are forbidden. Against it: the sixth paragraph orders a list of what is incompatible and gives no power to allow. The rulebook's čl. 4 forbids other jobs only if they could affect independence or reputation, which narrows the law in the same way.",
+    "explanation": "Proved in MH-1085 (BihLaw.Findings.Bih1574.conflict, GenuineConflict), for a deputy cantonal attorney who takes a lecturer's post after informing the minister, and for the case that the post is 'druga služba ili posao' in the sense of čl. 36, fifth paragraph: an open term and a hypothesis of the theorem, as in BIH-1539 (no_collision_if_not_job otherwise). The rulebook itself calls the activities of its čl. 5 and 6 'posao' (čl. 7). conflict_of_job holds for any activity of čl. 5 or 6 that is such a job; a single paper or meeting (čl. 5) is more doubtful than a lecturer's post. The rulebook's own limits are encoded: the minister must be informed first (čl. 7 st. 1) and may ban the work because of a larger backlog (st. 2). City attorneys are not named in the rulebook, so its permission does not reach them. Main doubt: the sixth paragraph of čl. 36 has the minister determine by rulebook which service or job is incompatible, 'sukladno odredbi stavka 5.'. Read here as a power to list in line with the ban, not to allow; read so that only what the rulebook lists is banned, nothing collides (no_collision_if_list_decides). The law ranks above the rulebook and is the norm to apply (prevails), which does not settle the collision. Earlier note: Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the cantonal and municipal attorneys and their deputies. The law forbids any other service or job; the rulebook allows teaching and examining in higher education, and calls the activities of its čl. 5 and 6 'posao' itself (čl. 7 st. 1). Witness: a deputy cantonal attorney takes a paid lecturing post at a faculty, after notifying the minister. Priority: the law is higher than the rulebook; lex superior names the norm to apply, but certification must weigh st. 6. Main doubt: st. 6 has the rulebook determine which service or job is not compatible, 'sukladno odredbi stavka 5.'; read together the two may mean that only the listed jobs are forbidden. Against it: the sixth paragraph orders a list of what is incompatible and gives no power to allow. The rulebook's čl. 4 forbids other jobs only if they could affect independence or reputation, which narrows the law in the same way.",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1574",
+      "theorem": "BihLaw.Findings.Bih1574.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "drugu službu ili posao",
+        "article": "Zakon o pravobraniteljstvu u Županiji Zapadnohercegovačkoj čl. 36",
+        "decided_by": "the body that decides on the attorney's removal, under court review; the minister of justice and administration determines by rulebook what is incompatible",
+        "why": "the law does not define it"
+      }
+    ]
   },
   {
     "id": "BIH-1575",
@@ -101342,6 +101391,46 @@
     },
     "explanation": "Found in MH-1082. The first half of the sentence names its subject: proposals of laws, decrees, regulations and other acts 'koje Vlada donosi ili predlaže na donošenje Parlamentu'. A law is never passed by the Government, so a proposal of a law is within the rule only when the Government proposes it. The second half asks for the Government's opinion when it is not the proposer of the law. No proposal meets both, and draft laws of members of Parliament, for which the words were plainly meant, are left without the duty. Doubts: (1) the clause 'koje Vlada donosi ili predlaže' may belong only to 'drugih akata', and then every draft law is within the rule and the condition is live; (2) the text may be applied by its evident purpose.",
     "found_in": "MH-1082",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1991",
+    "title": "Acting director of the Zapadnohercegovački kanton legal aid institute: appointed by the Government until a director is appointed, with no time limit (Zakon o Županijskom zavodu za pravnu pomoć čl. 10 st. 4) vs only appointments shorter than six months are outside the open procedure (ŽZH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 4, 6 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 21/12, 17/20",
+        "article": "čl. 6 st. 1",
+        "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-006.pdf",
+        "quote": "osiguranja da se nijedno konačno imenovanje u regulirano tijelo ne izvrši ukoliko nisu primijenjene odredbe ovog Zakona"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o Županijskom zavodu za pravnu pomoć",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 5/08, 4/09, 20/13, 10/17, 26/24",
+        "article": "čl. 10 st. 4",
+        "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-009-1.pdf",
+        "quote": "Do postavljenja ravnatelja, Vlada može imenovati vršitelja dužnosti ravnatelja, koji će obavljati funkciju ravnatelja."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 21/12, 17/20",
+        "article": "čl. 4",
+        "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-006.pdf",
+        "quote": "Ovaj zakon se ne primjenjuje na imenovanja kraća od šest mjeseci"
+      }
+    ],
+    "explanation": "Found in MH-1085 while rejecting BIH-1572 (the same acting director against the federal appointments law). Addressee: the Government of the canton. The canton's own appointments law does reach the director of the institute: since 17/20 its definition of a 'regulirano tijelo' no longer leaves out bodies under the civil service law, and its čl. 4 leaves out appointments covered by that law except those it expressly exempts, and the civil service law exempts this director by name (čl. 5 st. 1). Its čl. 4 takes only appointments shorter than six months out of the open procedure. The institute's law lets the Government appoint an acting director until the director is appointed and names no length and no procedure. Witness: the competition drags on and an acting director appointed without one serves for eight months. Priority: čl. 10 st. 4 is special (one office) and dates from 5/08; the appointments law is general and later (21/12, čl. 4 from 17/20), so specialis and posterior point opposite ways. Doubts: (1) the acting appointment may be no 'konačno imenovanje' (čl. 2 st. 1 tač. 1.3); then only the first half of čl. 6 st. 1 ('sva imenovanja') speaks; (2) čl. 10 st. 2 of the institute's law, which since 20/13 sends the director's competition to the appointments law, stands beside st. 4, which may be read as its exception; (3) čl. 9 st. 3 of the appointments law follows the founding law's 'poseban postupak izbora' (reach open, BIH-0399), while its čl. 17 st. 1 keeps other laws only where they are not contrary to it; (4) st. 4 does not say that no competition is needed.",
+    "found_in": "MH-1085",
     "found_at": "2026-12-24"
   }
 ]

@@ -1,0 +1,156 @@
+{
+ "issue": "MH-1085",
+ "kind": "sweep",
+ "title": "Certify batch of MH-1075 on Zapadnohercegovački kanton: only the acting director of the legal aid institute (ZPP čl. 10) against the canton's appointments law (ZIM), reread while deciding BIH-1572; both laws were searched in MH-1040 and MH-1075",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc",
+   "fingerprint": "8d94e94469e1275a999ed3e382c95d1e1ec81384310d07cd934e7b475fbaef0d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "8b328a92ac3a2861cc3a073cb15d95bf0309a037b3c7c54c8fdc82bc371eded6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZPP čl. 10",
+     "ZIM čl. 2–4, 6, 9, 17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "ZPP čl. 10 st. 4 lets the Government appoint an acting director with no length named; ZIM čl. 4 takes only appointments shorter than six months out of its procedure and, since 17/20, reaches this director. The rest of the two laws: the records of MH-1040 and MH-1075.",
+    "findings": [
+     "BIH-1991"
+    ],
+    "related": [
+     "BIH-1572"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZPP čl. 10",
+     "ZIM čl. 2–4, 6, 9, 17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "One office and one appointing body; no features that sort cases. The rest of the two laws: the records of MH-1040 and MH-1075."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZPP čl. 10",
+     "ZIM čl. 2–4, 6, 9, 17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "One threshold (six months, ZIM čl. 4) against a provision with none; nothing to put on a grid. The rest of the two laws: the records of MH-1040 and MH-1075."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPP čl. 10",
+     "ZIM čl. 2–4, 6, 9, 17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "Read: the conditions of each provision can hold together (a vacant post of director; an appointment under six months). The rest of the two laws: the records of MH-1040 and MH-1075."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPP čl. 10",
+     "ZIM čl. 2–4, 6, 9, 17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "Read: the open procedure can be followed for the director, and ZPP čl. 10 st. 4 states no duty. The rest of the two laws: the records of MH-1040 and MH-1075."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPP čl. 10",
+     "ZIM čl. 2–4, 6, 9, 17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "Run on both laws and read for the terms used here ('konačno imenovanje', 'regulirano tijelo'): each is defined once, in ZIM čl. 2. The rest of the two laws: the records of MH-1040 and MH-1075.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc corpus/canton-zapadnohercegovacki/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-u-zupaniji-zapadnohercegovackoj"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPP čl. 10",
+     "ZIM čl. 2–4, 6, 9, 17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "Read for a case without an outcome: the length of an acting appointment is not stated in ZPP čl. 10 st. 4, but ZIM čl. 4 and 6 speak to it, so nothing is claimed as a gap. The rest of the two laws: the records of MH-1040 and MH-1075."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPP čl. 10",
+     "ZIM čl. 2–4, 6, 9, 17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "ZPP čl. 10 st. 4 is of 5/08 and not amended; ZIM čl. 4 is of 17/20 (8. 7. 2020). Both are in force. The rest of the two laws: the records of MH-1040 and MH-1075."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZPP čl. 10",
+     "ZIM čl. 2–4, 6, 9, 17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "No duties on parts of one whole. The rest of the two laws: the records of MH-1040 and MH-1075."
+   }
+  ]
+ }
+}

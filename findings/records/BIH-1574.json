@@ -52,7 +52,19 @@
       "quote": "Posebnim pravilnikom utvrdit će se koja služba odnosno posao nije spojiv sa službom pravobranitelja, odnosno njegovog zamjenika, sukladno odredbi stavka 5. ovog članka"
     }
   ],
-  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the cantonal and municipal attorneys and their deputies. The law forbids any other service or job; the rulebook allows teaching and examining in higher education, and calls the activities of its čl. 5 and 6 'posao' itself (čl. 7 st. 1). Witness: a deputy cantonal attorney takes a paid lecturing post at a faculty, after notifying the minister. Priority: the law is higher than the rulebook; lex superior names the norm to apply, but certification must weigh st. 6. Main doubt: st. 6 has the rulebook determine which service or job is not compatible, 'sukladno odredbi stavka 5.'; read together the two may mean that only the listed jobs are forbidden. Against it: the sixth paragraph orders a list of what is incompatible and gives no power to allow. The rulebook's čl. 4 forbids other jobs only if they could affect independence or reputation, which narrows the law in the same way.",
+  "explanation": "Proved in MH-1085 (BihLaw.Findings.Bih1574.conflict, GenuineConflict), for a deputy cantonal attorney who takes a lecturer's post after informing the minister, and for the case that the post is 'druga služba ili posao' in the sense of čl. 36, fifth paragraph: an open term and a hypothesis of the theorem, as in BIH-1539 (no_collision_if_not_job otherwise). The rulebook itself calls the activities of its čl. 5 and 6 'posao' (čl. 7). conflict_of_job holds for any activity of čl. 5 or 6 that is such a job; a single paper or meeting (čl. 5) is more doubtful than a lecturer's post. The rulebook's own limits are encoded: the minister must be informed first (čl. 7 st. 1) and may ban the work because of a larger backlog (st. 2). City attorneys are not named in the rulebook, so its permission does not reach them. Main doubt: the sixth paragraph of čl. 36 has the minister determine by rulebook which service or job is incompatible, 'sukladno odredbi stavka 5.'. Read here as a power to list in line with the ban, not to allow; read so that only what the rulebook lists is banned, nothing collides (no_collision_if_list_decides). The law ranks above the rulebook and is the norm to apply (prevails), which does not settle the collision. Earlier note: Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the cantonal and municipal attorneys and their deputies. The law forbids any other service or job; the rulebook allows teaching and examining in higher education, and calls the activities of its čl. 5 and 6 'posao' itself (čl. 7 st. 1). Witness: a deputy cantonal attorney takes a paid lecturing post at a faculty, after notifying the minister. Priority: the law is higher than the rulebook; lex superior names the norm to apply, but certification must weigh st. 6. Main doubt: st. 6 has the rulebook determine which service or job is not compatible, 'sukladno odredbi stavka 5.'; read together the two may mean that only the listed jobs are forbidden. Against it: the sixth paragraph orders a list of what is incompatible and gives no power to allow. The rulebook's čl. 4 forbids other jobs only if they could affect independence or reputation, which narrows the law in the same way.",
   "found_in": "MH-1075",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1574",
+    "theorem": "BihLaw.Findings.Bih1574.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "drugu službu ili posao",
+      "article": "Zakon o pravobraniteljstvu u Županiji Zapadnohercegovačkoj čl. 36",
+      "decided_by": "the body that decides on the attorney's removal, under court review; the minister of justice and administration determines by rulebook what is incompatible",
+      "why": "the law does not define it"
+    }
+  ]
 }

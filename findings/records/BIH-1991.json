@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1991",
+  "title": "Acting director of the Zapadnohercegovački kanton legal aid institute: appointed by the Government until a director is appointed, with no time limit (Zakon o Županijskom zavodu za pravnu pomoć čl. 10 st. 4) vs only appointments shorter than six months are outside the open procedure (ŽZH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 4, 6 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 21/12, 17/20",
+      "article": "čl. 6 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-006.pdf",
+      "quote": "osiguranja da se nijedno konačno imenovanje u regulirano tijelo ne izvrši ukoliko nisu primijenjene odredbe ovog Zakona"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o Županijskom zavodu za pravnu pomoć",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/08, 4/09, 20/13, 10/17, 26/24",
+      "article": "čl. 10 st. 4",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-009-1.pdf",
+      "quote": "Do postavljenja ravnatelja, Vlada može imenovati vršitelja dužnosti ravnatelja, koji će obavljati funkciju ravnatelja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 21/12, 17/20",
+      "article": "čl. 4",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-006.pdf",
+      "quote": "Ovaj zakon se ne primjenjuje na imenovanja kraća od šest mjeseci"
+    }
+  ],
+  "explanation": "Found in MH-1085 while rejecting BIH-1572 (the same acting director against the federal appointments law). Addressee: the Government of the canton. The canton's own appointments law does reach the director of the institute: since 17/20 its definition of a 'regulirano tijelo' no longer leaves out bodies under the civil service law, and its čl. 4 leaves out appointments covered by that law except those it expressly exempts, and the civil service law exempts this director by name (čl. 5 st. 1). Its čl. 4 takes only appointments shorter than six months out of the open procedure. The institute's law lets the Government appoint an acting director until the director is appointed and names no length and no procedure. Witness: the competition drags on and an acting director appointed without one serves for eight months. Priority: čl. 10 st. 4 is special (one office) and dates from 5/08; the appointments law is general and later (21/12, čl. 4 from 17/20), so specialis and posterior point opposite ways. Doubts: (1) the acting appointment may be no 'konačno imenovanje' (čl. 2 st. 1 tač. 1.3); then only the first half of čl. 6 st. 1 ('sva imenovanja') speaks; (2) čl. 10 st. 2 of the institute's law, which since 20/13 sends the director's competition to the appointments law, stands beside st. 4, which may be read as its exception; (3) čl. 9 st. 3 of the appointments law follows the founding law's 'poseban postupak izbora' (reach open, BIH-0399), while its čl. 17 st. 1 keeps other laws only where they are not contrary to it; (4) st. 4 does not say that no competition is needed.",
+  "found_in": "MH-1085",
+  "found_at": "2026-12-24"
+}

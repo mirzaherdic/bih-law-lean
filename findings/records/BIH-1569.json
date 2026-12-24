@@ -79,7 +79,25 @@
       "quote": "Objavljeni rezultati popisa pučanstva iz 1991. godine koristit će se u proračunima koji zahtijevaju podatke o pučanstvu."
     }
   ],
-  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Counterpart of BIH-1421 (USK) and BIH-1449: read BIH-1421's explanation, and BIH-0390's (certified) for the formal shape and the open term. BIH-1391 compares the canton's employees law with the FBiH one, and BIH-1263 the interior law with these laws; neither compares the civil service law with a constitution. Here the canton's own Constitution also names the 1991 census for the municipal bodies (čl. 85b) and for calculations on the population (čl. 85). Addressee: the heads of the bodies, who employ, and the Government, which supervises the composition (čl. 2 st. 2). Witness: a municipal body in a year in which Annex 7 is not fully implemented, where one people's share in 1991 and in the last census differs by more than 'okvirno' tolerates. Priority: both constitutions are higher than the law; lex superior names the norm to apply. Open term: 'do potpune provedbe Aneksa 7.' (no body named). Doubts: (1) 'okvirno' leaves room; (2) the census figures are not in the corpus; (3) the composition may be measured over all the bodies together. The canton's employees law (čl. 4 st. 1) says the same as čl. 2 st. 1. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+  "explanation": "Proved in MH-1085 (BihLaw.Findings.Bih1569.conflict, GenuineConflict, for a municipal body against čl. 85b of the canton's Constitution; conflict_municipal_fbih against čl. VI.1 tač. c and conflict_ministry against čl. V.1 tač. c of the Constitution of the Federation). The theorems take two things as given (open terms): Annex 7 is not fully implemented, and the 1991 share does not 'okvirno' reflect the last census. Where it does, one composition meets both (no_collision_if_broadly). 'Okvirno' is read as a margin around the last census, not as leave to use another census (as in BIH-1421). The shares in the witnesses are illustrative, not census figures, and rounding to whole persons is not modelled. Čl. 85 of the cantonal Constitution is not used in the proof: 'proračunima' can mean calculations or budgets. City bodies and cantonal bodies other than ministries are left out of the constitutional norms. The higher rank of both constitutions names the norm to apply (prevails) and does not settle the collision. Reading taken: čl. 2 st. 1 is measured body by body; measured over all bodies together, others could make up for one. Earlier note: Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Counterpart of BIH-1421 (USK) and BIH-1449: read BIH-1421's explanation, and BIH-0390's (certified) for the formal shape and the open term. BIH-1391 compares the canton's employees law with the FBiH one, and BIH-1263 the interior law with these laws; neither compares the civil service law with a constitution. Here the canton's own Constitution also names the 1991 census for the municipal bodies (čl. 85b) and for calculations on the population (čl. 85). Addressee: the heads of the bodies, who employ, and the Government, which supervises the composition (čl. 2 st. 2). Witness: a municipal body in a year in which Annex 7 is not fully implemented, where one people's share in 1991 and in the last census differs by more than 'okvirno' tolerates. Priority: both constitutions are higher than the law; lex superior names the norm to apply. Open term: 'do potpune provedbe Aneksa 7.' (no body named). Doubts: (1) 'okvirno' leaves room; (2) the census figures are not in the corpus; (3) the composition may be measured over all the bodies together. The canton's employees law (čl. 4 st. 1) says the same as čl. 2 st. 1. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
   "found_in": "MH-1075",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1569",
+    "theorem": "BihLaw.Findings.Bih1569.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "do potpune provedbe Aneksa 7.",
+      "article": "Ustav Županije Zapadnohercegovačke čl. 85b; Ustav Federacije Bosne i Hercegovine čl. V.1 tač. c, VI.1 tač. c",
+      "decided_by": "not named by either Constitution; in a dispute, the Constitutional Court of the Federation",
+      "why": "neither Constitution gives a criterion or a body for when Annex 7 is fully implemented"
+    },
+    {
+      "term": "okvirno odražava",
+      "article": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj čl. 2 st. 1",
+      "decided_by": "the Government of the canton, which supervises the representation (čl. 2 st. 2)",
+      "why": "the law does not say how far the composition may depart from the census; the theorem takes as given that the 1991 share does not broadly reflect the last census"
+    }
+  ]
 }
