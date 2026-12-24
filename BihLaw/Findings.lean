@@ -1325,10 +1325,15 @@ import BihLaw.Findings.Bih1052
 import BihLaw.Findings.Bih1053
 import BihLaw.Findings.Bih1053CrossCheck
 import BihLaw.Findings.Bih1060
+import BihLaw.Findings.Bih1060CrossCheck
 import BihLaw.Findings.Bih1061
+import BihLaw.Findings.Bih1061CrossCheck
 import BihLaw.Findings.Bih1062
+import BihLaw.Findings.Bih1062CrossCheck
 import BihLaw.Findings.Bih1063
+import BihLaw.Findings.Bih1063CrossCheck
 import BihLaw.Findings.Bih1064
+import BihLaw.Findings.Bih1064CrossCheck
 import BihLaw.Findings.Bih1065
 import BihLaw.Findings.Bih1065CrossCheck
 import BihLaw.Findings.Bih1066
