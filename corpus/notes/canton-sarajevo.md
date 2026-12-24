@@ -86,6 +86,7 @@ Acts: `canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-us
 - **Bar of čl. 8.** Every norm of čl. 5 to 7 carries it as a condition, as the text excepts no group.
 - **Not read**: the Instruction on enrolment 2026/2027. The social protection law, which defines the average pay of čl. 6 st. (2), was ingested in MH-1529 (section below).
 - **Leads**: `documentation/leads/mh-1520-ks-kindergarten-places.md`.
+- **Candidate search** done in MH-1528 (the social protection law left to MH-1531): `documentation/leads/mh-1528-ks-kindergarten-places.md` says what became of each lead.
 
 ## Social protection law (MH-1529)
 

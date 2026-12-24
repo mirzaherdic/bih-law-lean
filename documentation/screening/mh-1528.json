@@ -1,0 +1,233 @@
+{
+ "issue": "MH-1528",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton Sarajevo decree on subsidising kindergarten places (9/20) and co-financing programme (16/26)",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo",
+   "fingerprint": "95d2f397411d048f7e83c2a9561f4644ad4cb80dee4de8815fd5fe5af5db8ea8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/program-sufinansiranja-boravka-djece-predskolske-dobi-u-privatnim-predskolskim-ustanovama-na-podrucju-kantona-sarajevo-u-skolskoj-2026-27-godini",
+   "fingerprint": "226baa7b505fe46b5b116c6d2e693ad929e12c14e4c494b1ad14065a3eadaa31",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Decree čl. 1–17",
+     "Programme (entry Program, all paragraphs)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1528-ks-kindergarten-places.md"
+    ],
+    "note": "Both acts read whole, each within itself, against each other, against the canton's preschool law, the state framework law on preschool education and the FBiH ZUP (articles listed in the leads file). The pairs dropped are there with their reasons.",
+    "findings": [
+     "BIH-2103",
+     "BIH-2104",
+     "BIH-2106"
+    ],
+    "related": [
+     "BIH-1206"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Decree čl. 2 st. 5, 5–9 against the social protection law"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1528-ks-kindergarten-places.md"
+    ],
+    "note": "The comparison needs the canton's social protection law (Decree čl. 2 st. 5, 6 st. 2; its basis čl. 164), which came into the corpus (MH-1529) only while this search was being merged; read here only for BIH-2106 (čl. 1–5, 22, 162–164).",
+    "issue": "MH-1531",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Programme, 'Iznos i uvjeti sufinansiranja'"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1528-ks-kindergarten-places.md"
+    ],
+    "note": "The amounts sort children by day, order in the family and siblings attending, a finite case; run.py cites only provisions numbered 'čl.', and the Programme is one entry without articles. Not searched by the tool; read by hand: BIH-2103.",
+    "acts": [
+     "canton-sarajevo/program-sufinansiranja-boravka-djece-predskolske-dobi-u-privatnim-predskolskim-ustanovama-na-podrucju-kantona-sarajevo-u-skolskoj-2026-27-godini"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Decree čl. 4–8"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1528-ks-kindergarten-places.md"
+    ],
+    "note": "The categories of čl. 5 to 7 are grounds of rights, and rights never clash with each other in the search; čl. 8 is an exception to all of them.",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Programme, 'Način i uslovi sufinansiranja' (price bands KM 400, 401, 600)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1528-ks-kindergarten-places.md"
+    ],
+    "note": "run.py cites only provisions numbered 'čl.', and the outcome is a share of another year's price. Not searched by the tool; read by hand: the bands do not overlap, and the hole between KM 400 and 401 is in the leads file.",
+    "acts": [
+     "canton-sarajevo/program-sufinansiranja-boravka-djece-predskolske-dobi-u-privatnim-predskolskim-ustanovama-na-podrucju-kantona-sarajevo-u-skolskoj-2026-27-godini"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Decree čl. 6 st. 2 (35 % of the average pay)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1528-ks-kindergarten-places.md"
+    ],
+    "note": "A measure against a computed value defined in another act; one threshold only, no second rule sorts cases by it.",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "Decree čl. 1–17",
+     "Programme (entry Program, all paragraphs)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1528-ks-kindergarten-places.md"
+    ],
+    "note": "Every condition and in-text reference read. Programme: the month of the halved payment lies before the period.",
+    "findings": [
+     "BIH-2105"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Decree čl. 1–17",
+     "Programme (entry Program, all paragraphs)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1528-ks-kindergarten-places.md"
+    ],
+    "note": "Every duty read with its time and what it needs. The Programme's duties 'odmah' and the withdrawal after 30 days can be met; the Decree's reports and payments follow each other (čl. 14).",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Decree čl. 1–17",
+     "Programme (entry Program, all paragraphs)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1528-ks-kindergarten-places.md"
+    ],
+    "note": "definitions.py: 4 definitions in the Decree, none in the Programme, no pair of one term. The one circle is in the preschool law (čl. 27, 'cjeloviti razvojni program'): st. 2 refers back to the programme st. 1 describes, harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo corpus/canton-sarajevo/program-sufinansiranja-boravka-djece-predskolske-dobi-u-privatnim-predskolskim-ustanovama-na-podrucju-kantona-sarajevo-u-skolskoj-2026-27-godini corpus/canton-sarajevo/zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Decree čl. 1 (its express domain) with čl. 2–15",
+     "Programme (entry Program, all paragraphs)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1528-ks-kindergarten-places.md"
+    ],
+    "note": "Each matter named in Decree čl. 1 has its provisions; the time limit of the appeal is given by ZUP čl. 227. The Programme's open points (price between KM 400 and 401, time limit for the parents, reduction for absence, new institutions) are in the leads file with the reasons they are no gap."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Decree čl. 16, 17 (12 to 31 March 2020)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1528-ks-kindergarten-places.md"
+    ],
+    "note": "The old decree ended before the new one applied; whether anything governs those days needs the canton's social protection law (Decree čl. 2 st. 5, 6 st. 2; its basis čl. 164), which came into the corpus (MH-1529) only while this search was being merged; read here only for BIH-2106 (čl. 1–5, 22, 162–164).",
+    "issue": "MH-1531",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Programme: period 1. 9. 2026 to 30. 8. 2027",
+     "Decree čl. 15, 17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1528-ks-kindergarten-places.md"
+    ],
+    "note": "One version of the Programme and one set of dates; its period read against each dated rule (BIH-2105 is recorded as a dead rule). The Decree's groups added later (16/21, 46/23) replace no other rule. The pairs recorded govern at the same time: the Decree and both laws are in force."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Decree čl. 16, 17 against the decree of 23/02"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1528-ks-kindergarten-places.md"
+    ],
+    "note": "The handover of 2020 needs the canton's social protection law (Decree čl. 2 st. 5, 6 st. 2; its basis čl. 164), which came into the corpus (MH-1529) only while this search was being merged; read here only for BIH-2106 (čl. 1–5, 22, 162–164).",
+    "issue": "MH-1531",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-1528-ks-kindergarten-places.md"
+    ],
+    "note": "No quotas, shares or composition rules that several duties set for parts of one whole; Decree čl. 10 divides one price in proportion to hours under one ceiling."
+   }
+  ]
+ }
+}

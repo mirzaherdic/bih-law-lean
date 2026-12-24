@@ -1,0 +1,36 @@
+{
+  "id": "BIH-2105",
+  "title": "Kanton Sarajevo co-financing of private kindergartens halved 'u mjesecu augustu 2026. godine', while the Programme pays only from 1 September 2026 to 30 August 2027",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Program sufinansiranja boravka djece predškolske dobi u privatnim predškolskim ustanovama na području Kantona Sarajevo u školskoj 2026/27. godini",
+      "gazette": "Službene novine Kantona Sarajevo 16/26",
+      "article": "Program",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2026-04/PROGRAM%20SUFINANSIRANJA%20BORAVKA%20DJECE%20PRED%C5%A0KOLSKE%20DOBI%20U%20PRIVATNIM%20PRED%C5%A0KOLSKIM%20USTANOVAMA%20NA%20PODRU%C4%8CJU%20KANTONA%20SARAJEVO%20U%20%C5%A0KOLSKOJ%202026_27.%20GODINI.pdf",
+      "quote": "U mjesecu augustu 2026. godine sufinansiranje po djetetu umanjuje se za 50% u odnosu na ostale mjesece u godini."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Program sufinansiranja boravka djece predškolske dobi u privatnim predškolskim ustanovama na području Kantona Sarajevo u školskoj 2026/27. godini",
+      "gazette": "Službene novine Kantona Sarajevo 16/26",
+      "article": "Program",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2026-04/PROGRAM%20SUFINANSIRANJA%20BORAVKA%20DJECE%20PRED%C5%A0KOLSKE%20DOBI%20U%20PRIVATNIM%20PRED%C5%A0KOLSKIM%20USTANOVAMA%20NA%20PODRU%C4%8CJU%20KANTONA%20SARAJEVO%20U%20%C5%A0KOLSKOJ%202026_27.%20GODINI.pdf",
+      "quote": "vrši se za period od 01. septembra 2026. godine, do 30. augusta 2027. godine"
+    }
+  ],
+  "explanation": "The Programme co-finances places from 1 September 2026 to 30 August 2027, and halves the co-financing in August 2026. That month is over before the first payment under the Programme, so the halving never applies. As printed, a kindergarten and the parents are owed the full amount for August 2027, the only August of the period. August 2027 was probably meant. Doubts: (1) a reader may correct the year as an evident slip; (2) the rule might be meant for the preceding programme (2025/2026), under which August 2026 may fall; that programme is not in the corpus, and the paragraph speaks of 'sufinansiranje' without naming another programme; (3) the rule is dead only when read with the paragraph on the period, which limits all co-financing under the Programme. Text: 16/26, no correction found in the act lists up to 50/26. Found in MH-1528 (documentation/leads/mh-1528-ks-kindergarten-places.md).",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "U mjesecu augustu 2026. godine",
+    "why_unsatisfiable": "co-financing under the Programme is given only for the period from 1 September 2026 to 30 August 2027; no day of August 2026 lies in it, so no co-financing under the Programme exists in that month that could be halved"
+  },
+  "status": "candidate",
+  "found_in": "MH-1528",
+  "found_at": "2026-12-24"
+}

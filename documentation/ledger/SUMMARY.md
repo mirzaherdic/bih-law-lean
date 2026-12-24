@@ -12,15 +12,15 @@ Acts: 588 (560 with extracted norms). Techniques: 10. Pairs: 5880.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 12 | 28 | 103 | 198 | 0 | 0 | 0 | 247 | 341 |
-| finite_case | 9 | 28 | 151 | 122 | 3 | 19 | 232 | 24 | 310 |
-| threshold_grid | 10 | 28 | 157 | 110 | 38 | 75 | 162 | 8 | 305 |
-| dead_rule | 14 | 28 | 28 | 254 | 0 | 0 | 13 | 251 | 324 |
-| impossible_duty | 14 | 28 | 28 | 257 | 0 | 0 | 13 | 248 | 327 |
-| definition_defect | 12 | 0 | 51 | 46 | 0 | 0 | 64 | 415 | 109 |
-| gap | 14 | 28 | 27 | 322 | 0 | 0 | 13 | 184 | 391 |
-| temporal_scope | 13 | 28 | 28 | 316 | 0 | 0 | 38 | 165 | 385 |
-| joint_compliance | 9 | 28 | 170 | 135 | 0 | 35 | 210 | 1 | 342 |
+| semantic | 12 | 28 | 101 | 200 | 0 | 0 | 0 | 247 | 341 |
+| finite_case | 9 | 28 | 149 | 123 | 3 | 19 | 233 | 24 | 309 |
+| threshold_grid | 10 | 28 | 155 | 112 | 38 | 75 | 162 | 8 | 305 |
+| dead_rule | 14 | 28 | 26 | 254 | 0 | 0 | 13 | 253 | 322 |
+| impossible_duty | 14 | 28 | 26 | 257 | 0 | 0 | 13 | 250 | 325 |
+| definition_defect | 12 | 0 | 49 | 46 | 0 | 0 | 64 | 417 | 107 |
+| gap | 14 | 28 | 25 | 324 | 0 | 0 | 13 | 184 | 391 |
+| temporal_scope | 13 | 28 | 26 | 318 | 0 | 0 | 38 | 165 | 385 |
+| joint_compliance | 9 | 28 | 168 | 135 | 0 | 35 | 212 | 1 | 340 |
 | amendment_regression | 3 | 0 | 195 | 2 | 0 | 109 | 249 | 30 | 200 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,7 +31,7 @@ Acts: 588 (560 with extracted norms). Techniques: 10. Pairs: 5880.
 | banking | 0 | 0 | 32 | 130 | 0 | 5 | 18 | 25 | 162 |
 | company | 0 | 40 | 9 | 0 | 1 | 1 | 2 | 7 | 49 |
 | constitutions | 1 | 24 | 21 | 34 | 0 | 6 | 10 | 24 | 80 |
-| education | 10 | 0 | 146 | 271 | 12 | 53 | 140 | 388 | 427 |
+| education | 10 | 0 | 128 | 280 | 12 | 53 | 143 | 394 | 418 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 66 | 161 | 4 | 22 | 75 | 157 | 252 |
 | internal-affairs | 12 | 0 | 20 | 129 | 15 | 9 | 75 | 40 | 161 |
@@ -52,7 +52,7 @@ Acts: 588 (560 with extracted norms). Techniques: 10. Pairs: 5880.
 | canton-bosansko-podrinjski | 0 | 0 | 9 | 32 | 5 | 5 | 28 | 41 | 41 |
 | canton-hercegovacko-neretvanski | 0 | 0 | 9 | 33 | 0 | 13 | 49 | 46 | 42 |
 | canton-posavski | 0 | 0 | 12 | 22 | 2 | 5 | 49 | 110 | 34 |
-| canton-sarajevo | 0 | 8 | 30 | 50 | 5 | 11 | 36 | 60 | 88 |
+| canton-sarajevo | 0 | 8 | 12 | 59 | 5 | 11 | 39 | 66 | 79 |
 | canton-srednjobosanski | 0 | 0 | 20 | 32 | 3 | 6 | 35 | 54 | 52 |
 | canton-tuzlanski | 0 | 0 | 17 | 30 | 7 | 10 | 44 | 112 | 47 |
 | canton-unsko-sanski | 0 | 0 | 9 | 108 | 1 | 10 | 24 | 28 | 117 |
@@ -153,6 +153,8 @@ Acts: 588 (560 with extracted norms). Techniques: 10. Pairs: 5880.
 | `canton-posavski/zakon-o-zdravstvenoj-zastiti` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | unsupported |
 | `canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata` | searched | not_applicable | not_applicable | searched | searched | searched | searched | not_applicable | not_applicable | not_applicable |
+| `canton-sarajevo/program-sufinansiranja-boravka-djece-predskolske-dobi-u-privatnim-predskolskim-ustanovama-na-podrucju-kantona-sarajevo-u-skolskoj-2026-27-godini` | partial | partial | partial | searched | searched | searched | partial | partial | not_applicable | not_applicable |
+| `canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo` | partial | not_applicable | partial | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
 | `canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo` | partial | not_applicable | limited | searched | searched | searched | partial | partial | partial | pending |
 | `canton-sarajevo/zakon-o-lokalnoj-samoupravi` | searched | searched | unsupported | searched | searched | searched | partial | partial | not_applicable | unsupported |
@@ -676,6 +678,7 @@ Acts: 588 (560 with extracted norms). Techniques: 10. Pairs: 5880.
 - `documentation/screening/mh-1469.json (MH-1469)`
 - `documentation/screening/mh-1473.json (MH-1473)`
 - `documentation/screening/mh-1508.json (MH-1508)`
+- `documentation/screening/mh-1528.json (MH-1528)`
 - `documentation/screening/mh-155.json (MH-155)`
 - `documentation/screening/mh-158.json (MH-158)`
 - `documentation/screening/mh-160.json (MH-160)`
@@ -816,4 +819,4 @@ Acts: 588 (560 with extracted norms). Techniques: 10. Pairs: 5880.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1459.
+Findings named by `searched` entries (new or related): 1463.
