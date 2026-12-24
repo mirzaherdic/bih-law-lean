@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-991 · Zeničko-dobojski kanton police pay law against the FBiH police pay law: BIH-1311 proved as its twin BIH-1270 (floor of 70% of the average net salary vs cap of 90% of the federal salary); BIH-1310 (0,6% vs 0,5% a year) proved on the open term 'usklađen' (FBiH čl. 31 st. 1), with controls for the readings on which nothing collides; cross-check filed
 - 2026-12-24 · MH-989 · Zapadnohercegovački kanton civil service laws, batch 1: proved BIH-1301 (appeal body for decisions of the disciplinary council, once the Odbor za prizive works; on a stated reading) and BIH-1302 (70% or full pay in a double suspension); rejected BIH-1300 (čl. 57 e read with its bracket), BIH-1303 (8/13 čl. 17 gives three months for the bylaw) and BIH-1307 (day of the end and execution of the decision are two things)
 - 2026-12-24 · MH-971 · State travel documents and unique number laws and the FBiH registers law searched: 17 candidates (BIH-1725 to 1741), two schedules, certify batches MH-1269 to MH-1271.
 - 2026-12-24 · MH-1265 · Ingested four Tuzlanski kanton research bylaws (register of research organisations 15/18, 18/22; verification 16/18; register of researchers 17/18, 20/22, 4/26; technology register 18/18, 3/26): 70 articles, 276 norms; compared with the research law and the state instruction 17/15; candidates BIH-1722 to 1724; BIH-1265 cites the rulebook
