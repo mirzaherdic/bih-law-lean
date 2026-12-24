@@ -29,7 +29,7 @@ stage does (`docs/method.md`).
 - Čl. 19 st. (1) i) is a duty of the Ministry inside the list of what the founder encloses.
 - Age: čl. 32 st. (8)–(10) (65 and 70 years), with the FBiH labour law and the higher education law 36/22.
 - Čl. 32 st. (1) a) and (3): fixed-term contracts of four to six years, renewed; compare with the FBiH labour law.
-- Rulebook deadlines of 60 and 30 days (čl. 37 st. (9), (10)); the rulebook in the act lists is 22/22.
+- Rulebook deadlines of 60 and 30 days (čl. 37 st. (9), (10)); the rulebook in the act lists is 22/22 (the one of čl. 19 st. 8, on the Register; MH-998).
 - Compare with the state framework law on research 43/09, the higher education law 36/22, and the research laws of USK, TK, ZDK.
 
 ## Student organisation law

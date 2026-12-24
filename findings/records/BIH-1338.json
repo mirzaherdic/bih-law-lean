@@ -3,7 +3,7 @@
   "title": "Members of the Science Council of Kanton Sarajevo: appointed by the minister (Zakon o naučnoistraživačkoj djelatnosti čl. 12 st. 1, 6) vs no final appointment to a regulated body without the advertised open competition, and the first-ranked candidate appointed (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 3 st. 1, 6 st. 1, 8 st. 1, 12 st. 3)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -81,5 +81,10 @@
   ],
   "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). The twin of BIH-0992 (Zeničko-dobojski kanton). Addressee: the minister. Čl. 12 lets the minister appoint the nine members and the president, says who they are to be (eight scientists, one businessperson) and that they are paid monthly (st. 9), and names no competition, commission or ranking list; the FBiH law, which applies to the cantons (čl. 1), forbids a final appointment without an advertised competition. Witness: the minister appoints nine persons by a decision without a public call. Doubts: (1) čl. 9 st. 3 of the FBiH law lets a special procedure in the law that founds the body prevail; čl. 12 names no procedure at all, only the appointing authority and the composition, so the exception is weaker here than in BIH-0992, where another body proposes; (2) whether an advisory body of the Ministry (čl. 11 st. 1) is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5); (3) both can be followed if the minister holds a competition of their own accord, which čl. 12 neither requires nor forbids. Text: corpus/canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti (26/16); corpus/fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine.",
   "found_in": "MH-949",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1338",
+    "theorem": "BihLaw.Findings.Bih1338.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-998): BihLaw.Findings.Bih1338.not_genuine (no_collision), decided as its twin BIH-0992 and the police boards (BIH-0716 and its siblings). Čl. 12 of the cantonal law says who appoints the Council (the minister), whom (st. 2, 5, 8) and by when (st. 1); it does not say how the minister finds the members and does not exclude a competition. The appointments law requires the advertisement, the ranking and the appointment of the first-ranked (čl. 8 st. 1, 12 st. 3), leaves the appointing body as it is (čl. 18 st. 1) and names a minister among those who make a final appointment (čl. 2 st. 1 tač. 1.3). Both are honoured by advertising the nine seats, one of them as the president's, with the conditions of čl. 12 as criteria (appointments law čl. 7 st. 2), having the applicants ranked, and the minister appointing the first-ranked; the three months of čl. 12 st. 1 leave room for the 14 days of the advertisement (čl. 8 st. 2). The norms collide only if čl. 12 is read as an appointment without a competition (collide_if_competition_excluded), and no provision says so. The rejection does not decide whether an advisory body of the Ministry is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5) or whether čl. 9 st. 3 ('posebni postupak izbora') covers čl. 12: if the federal law does not reach the Council or gives way, nothing collides either."
 }

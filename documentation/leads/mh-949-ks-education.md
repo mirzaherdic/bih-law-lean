@@ -11,7 +11,7 @@
   higher education ("FHE": čl. 5, 6, 15, 16, 18, 22, 27, 28, 36, 40); FBiH Zakon o upravnom postupku ("ZUP": čl. 1, 2, 221–227), Zakon o
   ministarskim, vladinim i drugim imenovanjima (čl. 1–4, 6, 8, 9, 12), Zakon o radu and Zakon o inspekcijama (by search).
 - **Not in the corpus, so not compared:** the FBiH Zakon o udruženjima i fondacijama (45/02; MH-996, then MH-999), Zakon o upravnim sporovima (MH-996) and Krivični zakon, the
-  canton's inspection law, the rulebook on scientific titles (22/22) and the rulebook of RES čl. 19 st. 8.
+  canton's inspection law, a rulebook on scientific titles (RES čl. 29, 30; none found) and the rulebook of RES čl. 19 st. 8 (22/22; section 5).
 - **Deferred to MH-988:** the fines (TXT čl. 33–35, RES čl. 36, STU čl. 47) against the FBiH Zakon o prekršajima (63/14, 19/25).
 
 ## 2. Candidates
@@ -103,3 +103,11 @@ The comparison of RES with the four state instructions, which MH-970 leaves to t
   two (none eligible). The eligible ones compare different things (kinds of staff; suitable and unsuitable; staff and council), so no
   schedule was written. Finite leads (RES čl. 12 st. 9; TXT čl. 15 st. 1, 4, 16 st. 3, 17 st. 3, 23 st. 7, 29 st. 2, 37 st. 3) and composition leads
   (RES čl. 8, 17, 19, 24; TXT čl. 23 st. 4, 27 st. 3; STU čl. 19 st. 3, 29 st. 1, 40 st. 5) read by hand. No dead-rule lead.
+
+## 5. Certification of the research law candidates (MH-998)
+
+- BIH-1336 rejected (`BihLaw/Findings/Bih1336.lean`): RES čl. 29 st. 1 and 30 st. 1 add the statute's and the rulebook's criteria to čl. 31.
+- BIH-1338 rejected (`BihLaw/Findings/Bih1338.lean`): the minister can advertise the seats and appoint the first-ranked.
+- BIH-1337 and BIH-1339 stay candidates with BIH-1265 and with the group of BIH-0381; the open question is in each `explanation`.
+- The rulebook of 22/22 is not about titles: it is the one of RES čl. 19 st. 8, on entry in and deletion from the Register, listed on https://mon.ks.gov.ba/propisi.
+  No rulebook on election to scientific titles under RES čl. 29 and 30 was found in the gazette's act lists 2016–2026.
