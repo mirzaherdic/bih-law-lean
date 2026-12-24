@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1105 · Cross-check: BIH-0697, BIH-0698, BIH-0699, BIH-0700 certified (second formalizations prove all four; differences recorded in the explanations).
 - 2026-12-24 · MH-1100 · 46 threshold groups of 18 Republika Srpska acts printed in Cyrillic: 12 schedules searched, the other groups recorded with their reason; no new candidate (BIH-0302 and BIH-0535 found again); the rest filed as MH-1446
 - 2026-12-24 · MH-1103 · Cross-check: BIH-0658, 0659, 0661, 0671, 0673 (Tuzlanski kanton school laws against the framework laws) certified; five blind second formalizations, differences in the explanations
 - 2026-12-24 · MH-1104 · Cross-check: BIH-0662, 0663, 0664, 0665 certified; BIH-0667 stays candidate (TK čl. 121 st. 3 'najmanje 300 ECTS' may be a floor, not a permission)
