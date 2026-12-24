@@ -99,7 +99,9 @@ def hnkInterim : Norm Dispute Ministry :=
 /-- FBiH čl. 6 st. 1, with the end st. 2 sets to the interim decision ('do odluke Ustavnog suda').
 
 Conditions encoded: the conflict concerns a task of čl. 3 st. 2 or 3; the Court has decided. Compliant: the Court's
-assignment is applied. -/
+assignment is applied. Not encoded here: in an administrative procedure the Zakon o upravnom postupku čl. 28 tač. 4 gives such
+conflicts to the Vrhovni sud Federacije; the cross-check (MH-1134) takes them out as an exception, and the witness is to be
+read as a task outside such a procedure. -/
 def fbihCourt : Norm Dispute Ministry :=
   { source := fbihSource
     scope := fun s => s.sharedTask = true ∧ s.courtDecision ≠ none

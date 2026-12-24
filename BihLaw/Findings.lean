@@ -1017,6 +1017,7 @@ import BihLaw.Findings.Bih0776
 import BihLaw.Findings.Bih0778
 import BihLaw.Findings.Bih0779
 import BihLaw.Findings.Bih0780
+import BihLaw.Findings.Bih0780CrossCheck
 import BihLaw.Findings.Bih0781
 import BihLaw.Findings.Bih0782
 import BihLaw.Findings.Bih0783
