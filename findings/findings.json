@@ -93797,11 +93797,33 @@
         "article": "čl. 87 st. 2",
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
         "quote": "Do usaglašavanja zakona iz stava (1) ovog člana trenutno važeći propisi primjenjivat će se uporedo sa Zakonom, a u slučaju različitih rješenja, primjenjivat će se odredbe ovoga zakona."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti tajnih podataka",
+        "gazette": "Službeni glasnik BiH 54/05, 12/09",
+        "article": "čl. 33 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+        "quote": "Izuzetno od odredbi čl. 30. i 31. ovog zakona, osnovnu sigurnosnu provjeru obavljat će Državna agencija za istrage i zaštitu (SIPA) za sljedeća lica"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti tajnih podataka",
+        "gazette": "Službeni glasnik BiH 54/05, 12/09",
+        "article": "čl. 35 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+        "quote": "Listu radnih mjesta, odnosno dužnosti za lica koja su predmet sigurnosne provjere, odlukom će utvrditi rukovodilac organa"
       }
     ],
-    "explanation": "Found in MH-981. The police counterpart of BIH-1425 (civil servants of the same canton). Addressee: the police body and its director. Situation: the check of an officer ends with a final decision that there is a security obstacle; a similar vacant post without access to classified data exists. The state law takes the officer off the post (čl. 32 st. 2), orders that the officer be declared surplus and placed on a vacant post in the same or another institution, and lets the employment end only where no similar post exists, with severance (čl. 32 st. 4; čl. 61 st. 1 for a withdrawn clearance). The cantonal law lists the same finding as a ground on which the employment 'prestaje', apart from redundancy (tač. f); its čl. 68 st. 1 lets a surplus arise 'isključivo' from reorganisation or less work, and čl. 92 gives severance only for a surplus. So with a vacant post the officer must be dismissed under the one and moved under the other. Kanton Sarajevo (čl. 118 tač. m) and Srednjobosanski kanton (čl. 122 tač. m) add that the redundancy decision must first be final, which fits the state law. Priority: different legal orders. Čl. 32 st. 3 of the state law sets aside the special laws on when a surplus arises, but not in terms a separate ground of dismissal; čl. 87 st. 2 speaks of the regulations in force in 2005, and the police law was passed in 2006. If the certify session reads either clause as reaching this ground, the pair is settled and must be rejected. Doubts: (1) 'prestaje' may be read together with the state law it refers to, so that tač. i is applied only when placement has failed; the reference is worded for the finding, not for the consequence; (2) čl. 61 speaks of a clearance withdrawn, čl. 32 of an obstacle found, so which one applies depends on the case; (3) a police post without access to classified data may be rare in practice. Severity high: loss of the job against a transfer.",
+    "explanation": "Found in MH-981, formalized in MH-1276 (BihLaw.Findings.Bih1759.conflict against čl. 32 st. 4 of the state law, conflict_withdrawn against its čl. 61 st. 1). The police counterpart of BIH-1425 (civil servants of the same canton). Addressee: the police body and its director. Situation: the check of an officer for a post with access to classified data ends with a final decision that there is a security obstacle; a similar vacant post that the obstacle does not bar exists in the same police body and none in another institution. The state law takes the officer off the post (čl. 32 st. 2), orders that the officer be declared surplus and placed on a vacant post, and lets the employment end only where no similar post exists, with severance (čl. 32 st. 4; čl. 61 st. 1 for a withdrawn clearance). The cantonal law lists the same final decision as a ground on which the employment 'prestaje' (čl. 122 st. 1 tač. i). So the officer must be dismissed under the one and moved under the other. Decided in MH-1276, as for BIH-1425 (MH-1030): (1) neither clause of the state law settles the pair. Čl. 32 st. 3 sets aside the special laws' provisions on when a surplus arises, not a separate ground on which the employment ends; čl. 87 st. 2 speaks of 'trenutno važeći propisi', those in force in 2005, and the cantonal rule is later. If either reached the ground, it would name the norm to apply but not settle a pair of two legal orders (conflict_if_state_clause_reaches). (2) The ground is not the last step of the state procedure: tač. f already covers dismissal for a surplus, čl. 68 st. 1 keeps a surplus 'isključivo' for other causes, and the laws of Kanton Sarajevo (čl. 118 st. 1 m) and Srednjobosanski kanton (čl. 122 st. 1 m) add 'a nakon što rješenje o prekobrojnosti postane konačno', which this law does not. (3) 'U skladu sa Zakonom o zaštiti tajnih podataka' in tač. i qualifies the finding, not the end of the employment; were it read as giving way to that law, the pair would be settled (not_genuine_if_reference_yields). Limits: with a suitable vacant post only in another institution, a move there honours both laws on the mildest reading (no_collision_if_post_elsewhere); with none anywhere, both end the employment, and since the cantonal law does not forbid severance for this ground nothing collides (no_collision_if_no_post; unlike BIH-1425). Priority: different legal orders and neither norm yields. Doubts that remain: (1) the finding needs a vacant post in the police body that the obstacle does not bar. Čl. 32 st. 2 bars only the work the check was made for, st. 4 names the same institution, and the head lists the posts subject to a check (čl. 35 st. 2); but čl. 33 st. 2 and 4 make every police officer subject to the basic check, and if that is read as barring every post in the body, only posts elsewhere remain; such posts may also be rare in practice; (2) where the state gets the competence to regulate employment in cantonal bodies is not examined. Severity high: loss of the job against a transfer.",
     "found_in": "MH-981",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1759",
+      "theorem": "BihLaw.Findings.Bih1759.conflict"
+    }
   },
   {
     "id": "BIH-1760",
@@ -93900,18 +93922,49 @@
         "article": "čl. 87 st. 2",
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
         "quote": "Do usaglašavanja zakona iz stava (1) ovog člana trenutno važeći propisi primjenjivat će se uporedo sa Zakonom, a u slučaju različitih rješenja, primjenjivat će se odredbe ovoga zakona."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+        "article": "čl. 53a",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_28-asset-639113308870528646.pdf",
+        "quote": "Kandidati iz članka 53. stavak (4) upućuju se na liječnički pregled i sigurnosnu provjeru sukladno Zakonu o zaštiti tajnih podataka."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti tajnih podataka",
+        "gazette": "Službeni glasnik BiH 54/05, 12/09",
+        "article": "čl. 33 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+        "quote": "Izuzetno od odredbi čl. 30. i 31. ovog zakona, osnovnu sigurnosnu provjeru obavljat će Državna agencija za istrage i zaštitu (SIPA) za sljedeća lica"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti tajnih podataka",
+        "gazette": "Službeni glasnik BiH 54/05, 12/09",
+        "article": "čl. 35 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+        "quote": "Listu radnih mjesta, odnosno dužnosti za lica koja su predmet sigurnosne provjere, odlukom će utvrditi rukovodilac organa"
       }
     ],
-    "explanation": "Found in MH-981. The Hercegovačko-neretvanski counterpart of BIH-1425 (Unsko-sanski kanton, civil servants). Addressee: the police commissioner, who issues the decision on the end of the employment (čl. 122 st. 4). Situation: a serving officer's check under the state law ends with a final decision that there is a security obstacle; a similar vacant post without access to classified data exists. The state law orders that the officer be declared surplus and placed on a vacant post, and lets the employment end only where no similar post exists, with severance (čl. 32 st. 4). The cantonal law ends the employment because the officer 'nije prošao sigurnosnu provjeru', apart from redundancy (tač. f); its čl. 68 st. 1 lets a surplus arise 'isključivo' from reorganisation or less work, and čl. 92 gives severance only for a surplus. Priority: different legal orders. Čl. 32 st. 3 of the state law sets aside the special laws on when a surplus arises, but not in terms a separate ground of dismissal; čl. 87 st. 2 speaks of the regulations in force in 2005, and the police law is of 2007. If the certify session reads either clause as reaching this ground, the pair is settled and must be rejected. Doubts: (1) the text does not say which check it means nor that the result must be final; it may mean the check on admission to the police, for which the state law's rule on a serving person's post would hardly matter; (2) 'prestaje' may be read as applying only when placement has failed; (3) a police post without access to classified data may be rare in practice. Severity high: loss of the job against a transfer.",
+    "explanation": "Found in MH-981, formalized in MH-1276 (BihLaw.Findings.Bih1760.conflict against čl. 32 st. 4 of the state law, conflict_withdrawn against its čl. 61 st. 1). The Hercegovačko-neretvanski counterpart of BIH-1425 and BIH-1759. Addressee: the police commissioner, who issues the decision on the end of the employment (čl. 122 st. 4). Situation: a serving officer's check for a post with access to classified data ends with a final decision that there is a security obstacle; a similar vacant post that the obstacle does not bar exists in the same police body and none in another institution. The state law orders that the officer be declared surplus and placed on a vacant post, and lets the employment end only where no similar post exists, with severance (čl. 32 st. 4). The cantonal law ends the employment because the officer 'nije prošao sigurnosnu provjeru' (čl. 122 st. 1 tač. l, added by 12/25). Decided in MH-1276, as for BIH-1425 (MH-1030): (1) neither clause of the state law settles the pair. Čl. 32 st. 3 sets aside the special laws' provisions on when a surplus arises, not a separate ground on which the employment ends; čl. 87 st. 2 speaks of 'trenutno važeći propisi', those in force in 2005, and the cantonal rule is later. If either reached the ground, it would name the norm to apply but not settle a pair of two legal orders (conflict_if_state_clause_reaches). (2) The ground is not the last step of the state procedure: tač. f already covers dismissal for a surplus, čl. 68 st. 1 keeps a surplus 'isključivo' for other causes, and the laws of Kanton Sarajevo (čl. 118 st. 1 m) and Srednjobosanski kanton (čl. 122 st. 1 m) add 'a nakon što rješenje o prekobrojnosti postane konačno', which this law does not. (3) Tač. l means the check under the state law, the only 'sigurnosna provjera' the law names (čl. 53a). It speaks of a police officer whose employment ends and does not confine itself to the check on admission; if it did, it would still collide for an officer already at work when that check fails (conflict_if_admission_only). (4) It does not ask that the result be final, but the case here has a final decision, and then the check is not passed on any reading. Limits: with a suitable vacant post only in another institution, a move there honours both laws on the mildest reading (no_collision_if_post_elsewhere); with none anywhere, both end the employment, and since the cantonal law does not forbid severance for this ground nothing collides (no_collision_if_no_post; unlike BIH-1425). Priority: different legal orders and neither norm yields. Doubts that remain: (1) the finding needs a vacant post in the police body that the obstacle does not bar. Čl. 32 st. 2 bars only the work the check was made for, st. 4 names the same institution, and the head lists the posts subject to a check (čl. 35 st. 2); but čl. 33 st. 2 and 4 make every police officer subject to the basic check, and if that is read as barring every post in the body, only posts elsewhere remain; such posts may also be rare in practice; (2) where the state gets the competence to regulate employment in cantonal bodies is not examined. Severity high: loss of the job against a transfer.",
     "found_in": "MH-981",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1760",
+      "theorem": "BihLaw.Findings.Bih1760.conflict"
+    }
   },
   {
     "id": "BIH-1761",
     "title": "Police officer of Tuzlanski kanton finally found to have a security obstacle: the employment ends on that ground alone (TK Zakon o policijskim službenicima čl. 130 st. 1 tač. n) vs the officer is surplus, to be moved or offered early retirement, and is dismissed only when neither is possible (čl. 74 st. 1 tač. c, st. 4, 5)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "high",
     "norms": [
       {
@@ -93998,7 +94051,12 @@
     ],
     "explanation": "Found in MH-981. Addressee: the director of the Police Administration. One finding, in the same words, starts two procedures. Under čl. 130 st. 1 tač. n the employment ends and the director issues the decision (st. 3). Under čl. 74 st. 1 tač. c the same finding makes the officer surplus: a transfer to another post or police body comes first (st. 2, 3), then an offer of early retirement (st. 4), and only when that is impossible either is the officer dismissed (st. 5), with severance (čl. 98). Dismissal for redundancy already has its own ground in čl. 130 st. 1 tač. h, so tač. n adds a way that leaves out the steps of čl. 74. Situation: no post for a transfer, but the officer meets the conditions for early retirement: the director must issue the decision ending the employment and must offer early retirement. The state law's čl. 32 st. 4 follows the order of čl. 74. Kanton Sarajevo (čl. 118 tač. m) and Srednjobosanski kanton (čl. 122 tač. m) add 'a nakon što rješenje o prekobrojnosti postane konačno'; the Tuzla text does not. Priority: one act, neither rule yields expressly to the other and both name the same case. Doubts: (1) read together, tač. n may name only the last step of čl. 74 st. 5, but then tač. h already covers it; (2) a surplus 'se može pojaviti' and the director 'može proglasiti' (st. 1, 2), so the redundancy way may be a choice, and then the duty of st. 4 starts only after a declaration; the state law's 'proglašavaju se' speaks against a choice. Severity high: loss of the job without severance.",
     "found_in": "MH-981",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1761",
+      "theorem": "BihLaw.Findings.Bih1761.not_genuine"
+    },
+    "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1276): BihLaw.Findings.Bih1761.not_genuine (offer_settled). Čl. 130 st. 1 tač. n asks only that a final decision found a security obstacle. In the case of st. 1 tač. c, each step of čl. 74 asks for the same decision and for more (no internal post, a declaration of surplus, no transfer possible, early retirement possible), so each is strictly narrower and prevails: the internal move, the declaration, the transfer and the offer of early retirement (not_genuine_other_steps). The causes of čl. 74 st. 1 are different facts joined as alternatives and are compared one by one (MH-1247, as in BIH-1679). The result fits the act: with tač. n first in every case, čl. 74 st. 1 tač. c would never have an effect; with čl. 74 first, tač. n keeps the cases where no surplus was declared (st. 2 says 'može') or the officer refused early retirement, for which st. 5 has no rule. It is also the order of the state law, čl. 32 st. 4. If čl. 74 were compared as one whole list of causes, neither rule would be narrower and the pair would be genuine (conflict_if_whole_list); the finding should then be reopened."
   },
   {
     "id": "BIH-1762",

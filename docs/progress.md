@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1276 · Police officers with a security obstacle: BIH-1759 (Unsko-sanski) and BIH-1760 (Hercegovačko-neretvanski) proved once against the state classified information law; BIH-1761 (Tuzlanski) rejected, settled by čl. 74 as the special rule
 - 2026-12-24 · MH-1275 · Release of police officers from secrecy against the state law on classified information: BIH-1753 to BIH-1758 proved once (six cantonal laws, one reading); two cross-check issues filed
 - 2026-12-24 · MH-1277 · State laws on classified information and freedom of information: BIH-1752 (two meanings of 'tajni podatak'), BIH-1763 (notice or refusal for a classified document) and BIH-1764 (publication in the public interest) rejected with theorems; nothing to cross-check
 - 2026-12-24 · MH-1536 · Ingested the FBiH law on the basics of social protection (36/99 with 54/04 to 16/23), with the chapters that 19/17, 52/22, 60/23 and 13/25 ended emptied and quoted; 4 lint errors (LINT-00194 to 00197); extraction, the KS comparison and four related laws filed (MH-1545 to 1549, 1551)
