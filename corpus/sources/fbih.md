@@ -169,6 +169,6 @@ Attorney's Office (`https://pravobranilastvofbih.gov.ba/zakoni/`), folder `/wp-c
 - **Amendment check**: act lists of Službene novine FBiH 2006–2026 (`gazette_toc.py --match "PRINCIPIMA LOKALNE"`): only 49/06; the list of 51/09 prints two decisions of the
   High Representative without their subject. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
 - **Bill, not adopted as far as found**: a draft amending law of 2020 (čl. 20a–20c, local communities), parlamentfbih.gov.ba.
-- **Not read**: the gazette pages; the judgments of the Constitutional Court of FBiH on the law. **Norms**: not extracted yet.
+- **Not read**: the gazette pages; the judgments of the Constitutional Court of FBiH on the law. **Norms**: extracted in MH-1354 (`corpus/notes/fbih.md`).
 - **Office work rulebooks, not found on an official site** (for BIH-1455): the Federal Minister of Justice's Pravilnik o kancelarijskom poslovanju u FBiH (73/19, listed again in 96/19, amended
   91/23), and the ŽZH rulebook under ZOTU čl. 131 st. 4, which was to replace the Uredba o uredskom poslovanju (Narodne novine ŽZH 11/09, 1/20).

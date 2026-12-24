@@ -144,6 +144,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o ustanovama: which canton has a law of its own (MH-1190) | `notes/fbih.md` |
 | Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih.md` |
 | Rulebook on specialisations of health workers and health associates (MH-1159) | `notes/fbih.md` |
+| Zakon o principima lokalne samouprave (MH-1354) | `notes/fbih.md` |
 | Zakon o prekršajima (MH-939) | `notes/fbih--criminal-law.md` |
 | Zakon o izvršenju krivičnih sankcija FBiH (MH-1310) | `notes/fbih--criminal-law.md` |
 | Krivični zakon FBiH (MH-1292) | `notes/fbih--criminal-law.md` |

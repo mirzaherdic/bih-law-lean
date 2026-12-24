@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1354 · FBiH Zakon o principima lokalne samouprave (49/06, 51/09): 210 norms, all 62 articles covered; candidate search and ingest of the cantonal laws on local self-government filed
 - 2026-12-24 · MH-1331 · Hercegovačko-neretvanski kanton: laws and decrees searched against the canton's Constitution, and its čl. 34, 51 e), 53 against the FBiH criminal procedure law; 4 candidates (BIH-1861 to 1864)
 - 2026-12-24 · MH-1047 · SBK interior law vs its civil service law, dismissal and suspension: BIH-1482, 1483, 1485, 1487 proved; BIH-1484 rejected ('prigovor' is not the appeal); priority settled for all the MH-1007 candidates (crossing clauses čl. 55 / ZDS čl. 47)
 - 2026-12-24 · MH-1050 · Tuzlanski kanton pay law of the authorities: proved BIH-1491 (sick pay of a person suspended during the leave, half vs at least 80 %) and BIH-1492 (salary base without an agreement, floor above ceiling once the federal base falls); rejected BIH-1501 (special powers and special conditions of work are two grounds)

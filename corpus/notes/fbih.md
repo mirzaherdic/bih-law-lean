@@ -345,3 +345,21 @@ Act: `fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-rad
 - **Leads, not findings.** Čl. 25 st. 2 lets the minister approve a part of the training abroad, while st. 1 and 3 a) and čl. 32 st. 2 d) speak of the whole.
   Čl. 35 st. 4 and 39 st. 2 cite the applicant 'iz člana 12.' (the application is in čl. 14). Who sets the plan and who approves in the cantonal laws:
   Posavina čl. 84, Zapadnohercegovački čl. 131 st. 2, Kanton 10 čl. 88 (BIH-0883).
+
+## Zakon o principima lokalne samouprave (MH-1354)
+
+Acts: `fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine`
+
+- **Citing.** 49/06 with 51/09 numbers no paragraph: `st. P` is the P-th. Lists with dashes (čl. 8 st. 3, 13 st. 2, 15 st. 1, 25, 37) and the list '1.' of
+  čl. 51 st. 2 have one norm per item, `(indent N)` or `(item N)` in `action`; for a finding, name the indent as 'alineja N'.
+- **Addressees.** `unit of local self-government (jedinica lokalne samouprave)`, `organs of the unit of local self-government (council; mayor)`, `local community
+  (mjesna zajednica)`; the council and the mayor are written as in MH-513, `municipal council (općinsko vijeće); city council (gradsko vijeće)` and
+  `municipal mayor (općinski načelnik); city mayor (gradonačelnik)`, as čl. 13 and 14 define them. In čl. 20 and 21 the organ that asks for the review and the
+  organ that reviews are the two different organs. Where the act names no addressee (čl. 31 st. 1 tač. 2, 34 st. 3) or legislature (čl. 5 st. 4, 38) the norm says so.
+- **Value keys**: `inhabitants_min`, `centre_inhabitants_min`, `majority_min`, `councillors_share_min`, `members_share_over`, `signatures_max_percent`,
+  `review_after_days` (čl. 21 st. 2: review after 15 days, not within them), `reports_per_year_min`.
+- **Gaps in the text.** čl. 19 st. 1 (seven days) and 20 st. 3 (15 days) do not say when the period starts, and čl. 18 st. 3 does not say what happens to a budget the mayor
+  proclaims when the council later adopts one.
+- **Spent**: čl. 60a (1. 4. to 30. 9. 2009) and the periods of čl. 58 and 60 st. 2.
+- **Leads, not findings**: čl. 15 st. 1 alineje 7 and 8 against 35/05 čl. 49 st. 4, 50 and 52 st. 1 tač. 3 and 4 (the council founds the services and consents to the
+  rulebook); čl. 18 against the Zakon o budžetima čl. 35 (whether and how that article reaches municipalities was not read here).
