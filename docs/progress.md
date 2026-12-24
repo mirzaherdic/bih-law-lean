@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1187 · Cross-check of BIH-0924 (consent of the research organisation to its employee's scientific work for third parties, Tuzlanski kanton): both modules prove the conflict, but it stays a candidate, because the text leaves open whether framework čl. 4 binds an employer
 - 2026-12-24 · MH-1180 · Cantonal police laws against the FBiH police pay law, seniority by insurance service and the minister setting night and weekend compensation: 4 candidates (BIH-2047 to 2050); Kanton 10 and ŽZH already covered (BIH-1432, 1744); certify MH-1484, rest of three pay chapters MH-1485
 - 2026-12-24 · MH-1475 · Norms of the state Zakon o prekršajima (41/07 to 65/20): 245 norms on all 53 articles, every paragraph and list item linked; candidate search filed as MH-1478
 - 2026-12-24 · MH-1174 · Cross-check of the HNK police officials law: BIH-0912 (annual leave at exactly five years) and BIH-0913 (severance at exactly 15 years) certified; BIH-0914 (firearm against a fleeing vessel) stays a candidate, since it turns on an open reading of čl. 28 st. 2
