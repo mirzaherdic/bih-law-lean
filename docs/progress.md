@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1230 · Cross-check: BIH-1110 (HNK, excellent pupils of vocational schools exempt from the final exam against the state framework law) certified; BIH-1112 (HNK professional exam, 'akt iz člana 97. stava 4.') stays a candidate: both modules prove it dead on the present numbering, but a regulation of 2002 (3/02) shows the reference may point to an act that exists
 - 2026-12-24 · MH-1227 · BIH-1658 to BIH-1662 (Srednjobosanski kanton, rulebook on assessing teachers against the school laws) proved once, each on a named reading; no newer act on assessing preschool staff in the canton's gazette to 14/26
 - 2026-12-24 · MH-1226 · Cross-check of BIH-1083, BIH-1084 (who adopts the preschool standards and the financing criteria) and BIH-1090 (no enrolment of a child from abroad before recognition), Srednjobosanski kanton: all three certified.
 - 2026-12-24 · MH-1219 · Cross-check: BIH-1060 to BIH-1064 certified (Srednjobosanski kanton primary schools vs the state framework law: starting age, change of school on request, disciplinary transfer, loss of status at 15, director in war)
