@@ -19,6 +19,8 @@ appeal and supervision, found by search and read. Conflicts inside those laws be
 Certify batch: MH-982. BIH-1280 to 1282 stand or fall with one question: whether 45/10 čl. 60 and 61 bind a canton to these numbers after U-25/17,
 which this session knows only from `corpus/notes/fbih.md`.
 
+MH-982 settled it: the judgments leave coefficients and the percentage to the canton; BIH-1280, 1281 and 1282 are rejected, BIH-1283 is proved for the law alone.
+
 ## Does ZN čl. 43 still apply in the cantons?
 
 No, on the text of 45/10. Čl. 69 ended the application of the provisions of ZN 'koje se odnose na plaće i naknade namještenika' without limiting that

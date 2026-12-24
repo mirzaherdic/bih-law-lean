@@ -564,11 +564,18 @@ Acts: `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-her
   'policijski službenik'.
 - **U-31/18 (22/19).** 'sekretari Ustavnog suda' (čl. 20, grade II) and 'savjetnik u Ustavnom sudu Federacije' (grade IV) are not in conformity
   with the Constitution but stand in the text; each has a norm of its own with that condition.
-- **What binds local units.** The Constitutional Court of FBiH read čl. 23 st. 1 as not binding municipalities and cities (U-34/19 for the
-  first indent, U-25/17 for the others): they set coefficients, pay grades, allowances and supplements themselves (čl. 60 st. 1, 62 st. 2),
-  and U-25/17 says the law reaches that matter in cantonal, city and municipal bodies only through the principles of čl. 3. Do not report
-  a cantonal, city or municipal supplement outside the ranges of čl. 23 as a conflict; the ceilings of čl. 59 st. 2 and 60 st. 2 stand in
-  the text, and how they fit U-25/17 has to be settled first.
+- **What binds cantons and local units** (MH-982; the judgments read in full). U-25/17 (24. 1. 2023, on the law with 111/12 and 20/17): the
+  whole matter of setting 'koeficijenata, platnih razreda, pa i naknada i dodataka na plaće' in cantonal, city and municipal bodies is
+  'izvan … domašaja tog zakona', except for the principles of čl. 3. U-30/11 (28. 2. 2012): chapter V is 'isključivo principijelni okvir'
+  that fixes 'samo osnovica … te maksimalni procenat'. U-34/19 (26. 2. 2020) still lists čl. 59 st. 2, 60 st. 2 and 60 st. 3 as obligations,
+  without deciding on them. All this is reasoning, not operative part. So:
+  - Do not report a cantonal or local coefficient that differs from čl. 20 and 21 (čl. 60 st. 3; BIH-1281, 1282 rejected), nor a supplement
+    outside čl. 23 (U-34/19, U-25/17: čl. 23 st. 1 does not bind them).
+  - Čl. 61 carries over the elements of čl. 6, not its percentage of increase for years of service (BIH-1280 rejected). This is an inference:
+    neither judgment names čl. 61.
+  - The base (čl. 59 st. 2) is not in the list of U-25/17, and U-30/11 names it as fixed: that ceiling is not removed by these judgments.
+  - The ceiling of čl. 60 st. 2 concerns coefficients, so U-25/17 reaches it by its words; the floor of 70 % (čl. 6 st. 2, 3 through čl. 61) is
+    named by neither. Candidates on them are decided one by one.
 - **Versions.** Norms of čl. 3 tač. 3, 5, 6 and 8 st. 5 carry 'as replaced by 20/17', of čl. 59 and 60 'as replaced by 111/12'. The ceilings of 90%
   and the floor of 80% in čl. 60 as first enacted are gone since 111/12: do not cite them.
 - Citation: paragraphs by position; a pay table is st. 1 of its article (one norm per row, `pay_grade` and `coefficient`); dash items are
