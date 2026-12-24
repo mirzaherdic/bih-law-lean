@@ -842,7 +842,7 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
 Acts: `fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku`,
 `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine` (ZKP below)
 
-- **Text.** 7/14 with 74/20 (čl. 130 st. 1). In force February 2014, applied a year later (čl. 202). Norms are not extracted yet. 'Sudija' and 'tužitelj' are
+- **Text.** 7/14 with 74/20 (čl. 130 st. 1). In force February 2014, applied a year later (čl. 202). Norms: čl. 1–123 (MH-1299), čl. 124–202 by MH-1300. 'Sudija' and 'tužitelj' are
   the judge and the prosecutor for juveniles (čl. 8); 'vijeće iz člana 17. stav (3)' is the panel of three outside the trial; 'organ socijalnog staranja' is used
   beside 'organ starateljstva' (čl. 12 i), j)). The act covers substantive law (čl. 23–71), procedure (72–123), enforcement (124–184) and adults tried for
   offences against children (185–191).
@@ -890,6 +890,24 @@ Acts: `fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-
 - **Krivični zakon** (MH-1292). Its chapter on juveniles (čl. 79–109) stood beside 7/14 until 58/25 čl. 19 deleted it. čl. 113 on the enforcement of juvenile prison remains, reworded by 58/25 čl. 22: conditional
   release after a third of the sentence but not before **one year** (st. 5), where 7/14 čl. 53 st. 1 says not before **six months**; also places of enforcement by age (čl. 113 st. 1, 2; 7/14 čl. 176, 177). A lead: the code
   is later here, 7/14 is special and applies the code only where it does not provide otherwise (čl. 11).
+- **Norm words of čl. 1–123 (MH-1299)**, with those of `corpus/conventions/criminal-procedure.md`: 'sudija' is `juvenile judge (sudija za maloljetnike)`, 'sud' `court (sud)`: the same
+  person where the juvenile judge sits alone (čl. 17 st. 1), so compare both. `panel for juveniles (vijeće za maloljetnike)` and `panel of Article 17 paragraph 3` are the panel outside the trial;
+  `panel for juveniles of the second-instance court`. 'Organ starateljstva' is `guardianship authority`, 'organ socijalnog staranja' `social care authority`. Values: `age_years_min` (has turned),
+  `age_years_below` (has not turned), `penalty_years_max` / `penalty_years_above` (penalty prescribed for the offence, a condition), `prison_…` (penalty imposed), `period_…_min` / `_max` (length of a measure or detention),
+  `interval_…` (how often). čl. 12 š) and ž) have no `tač.` form and are further norms on `čl. 12`.
+- **Leads of čl. 1–123 (MH-1299), not findings.**
+  - čl. 40 st. 2 has the special obligations of čl. 35 st. 2 c) to j) last as long as the intensified supervision they accompany (six months to two years, čl. 37–39); čl. 35 st. 4 caps
+    them at one year and st. 5 the work of d) at six months. čl. 40 may be the special rule.
+  - čl. 54 st. 2: a new offence in the probation time lets the court ('može') have the penalty carried out; čl. 55 st. 1: the court imposes it ('izriče'), if needed as a deterrent. The two
+    also differ on what is postponed: the carrying out (čl. 54 st. 1 and 2, čl. 122 st. 1) or the imposing (titles of čl. 54 and 55, čl. 54 st. 3, čl. 123).
+  - čl. 115 st. 1 allows costs and the property claim against the juvenile 'samo ako' juvenile imprisonment is imposed; st. 3 also with an educational measure or no sanction, if the juvenile has means. It does not say 'izuzetno'.
+  - čl. 72 st. 2 excludes čl. 82, 94, 111 and 112 for a perpetrator who has turned 21; čl. 79 st. 6 applies them 'uvijek' to the juvenile in joined proceedings.
+  - čl. 14 ends the courts' jurisdiction to try a juvenile at 23; čl. 69 st. 2 has the court sentence for a juvenile's offence a person who has turned 23 at the trial. Perhaps only the juvenile courts' jurisdiction ends.
+  - čl. 93 st. 3 lets the prosecutor allow parents at actions of the preparatory proceedings; čl. 5, 88 st. 3 and 96 st. 4 and 5 give their presence at the juvenile's examination as a right or a duty. čl. 93 st. 4 lets the prosecutor deny it.
+  - čl. 56: a penalty of more than five years is also one 'dužem od tri godine', so items 1) (five years) and 2) (three years) both cover it literally; plainly 2) means three to five.
+  - čl. 106 st. 5 sends the partly fulfilled recommendation to st. (3), the imposing of it; the parallel čl. 90 st. 5 to st. (4), the closing of the case. Likely a slip for (4).
+  - čl. 71 st. 1 allows educational measures for anyone who offended 'kao punoljetna' and is under 23 at the trial; its title and čl. 3 st. 3 speak of young adults (18 to 21).
+  - čl. 77 st. 2 requires counsel for a police warning, čl. 88 st. 3 the presence of counsel and a parent; čl. 23, which lists its conditions, has neither (compatible: the duties add up).
 
 ## Zakon o dugu, zaduživanju i garancijama u Federaciji BiH (MH-1081)
 
