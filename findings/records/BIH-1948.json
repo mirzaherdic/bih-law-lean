@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1948",
+  "title": "Electronic register: the entry copied 'in identical text' (FBiH rulebook on the electronic register base 31/22 čl. 38 st. 1) vs stored in Latin script (čl. 92), for an entry written in Cyrillic",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o organizaciji i funkcionisanju jedinstvene strukture elektronske baze podataka matičnog registra u oblasti matičnih knjiga",
+      "gazette": "Službene novine Federacije BiH 31/22",
+      "article": "čl. 38 st. 1",
+      "url": "https://www.fmup.gov.ba/files/Pravilnik%20o%20organizaciji%20i%20funkcionisanju%20jedinstvene%20strukture%20elektronske%20baze%20podataka%20mati%C4%8Dnog%20registra%20u%20oblasti%20mati%C4%8Dnih%20knjiga.pdf",
+      "quote": "dužan je sve upisane podatke u istovjetnom tekstu odmah, a najkasnije u roku od pet dana od dana upisa, unijeti elektronski u matični registar općine, odnosno grada"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o organizaciji i funkcionisanju jedinstvene strukture elektronske baze podataka matičnog registra u oblasti matičnih knjiga",
+      "gazette": "Službene novine Federacije BiH 31/22",
+      "article": "čl. 92",
+      "url": "https://www.fmup.gov.ba/files/Pravilnik%20o%20organizaciji%20i%20funkcionisanju%20jedinstvene%20strukture%20elektronske%20baze%20podataka%20mati%C4%8Dnog%20registra%20u%20oblasti%20mati%C4%8Dnih%20knjiga.pdf",
+      "quote": "Podaci se snimaju u originalnom latiničnom pismu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 38 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Upis podataka u matične knjige vrši se na jednom od službenih jezika i pisama Federacije."
+    }
+  ],
+  "explanation": "A birth is entered in the paper register in Serbian in Cyrillic, one of the official scripts of the Federation (registers law čl. 38; the forms are printed also in that version). The registrar must copy the entry into the electronic register 'in identical text', but the data are stored in Latin script only. Doubts: (1) 'istovjetan tekst' may mean the same content, and transliteration keeps it; (2) čl. 92 may only secure the letters of European languages, as its bracket, which names Greek, suggests, and not exclude Cyrillic. Text: the rulebook is 31/22 only; the additions of 103/24 are not in the corpus and may change this; the registers law is 37/12 with 80/14. Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "found_in": "MH-1056",
+  "found_at": "2026-12-24"
+}

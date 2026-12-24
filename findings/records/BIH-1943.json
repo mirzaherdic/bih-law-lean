@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1943",
+  "title": "Decision ending Federation citizenship: sent for entry once it is final in law (FBiH citizenship rulebook 85/16 čl. 70 st. 2) vs entered when it is served on the party (FBiH Zakon o državljanstvu čl. 39 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana",
+      "gazette": "Službene novine Federacije BiH 85/16, 38/22, 26/25",
+      "article": "čl. 70 st. 2",
+      "url": "https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf",
+      "quote": "Kada rješenje o prestanku državljanstva Federacije iz člana 69. ovog pravilnika postane pravosnažno, Federalno ministarstvo po službenoj dužnosti primjerak tog rješenja dostavlja matičnoj službi općine i grada radi upisa prestanak državljanstva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 39 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "a za prestanak državljanstva Federacije iz člana 16. stav (1) tačka b) ovog zakona upisuje se kada se rješenje o prestanku državljanstva uruči (dostavi) stranci prema članu 25. ovog zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 25 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "Državljanstvo Federacije prestaje danom uručenja (dostave) rješenja o prestanku državljanstva Federacije licu na koje se rješenje odnosi."
+    }
+  ],
+  "explanation": "The decision releasing a man from citizenship is served on him on 1 March. By the law his citizenship ends that day and the end is entered when the decision is served; for acquisition the same paragraph, by contrast, requires a final ('pravomoćno') decision. The rulebook lets the Ministry send the decision to the registry only when it is final in law, that is when no administrative dispute can be started against it any more (FBiH ZUP čl. 13), so the entry comes weeks later, or after years if he sues; meanwhile the registry issues certificates that he is a citizen. Doubts: (1) čl. 39 st. 4 may fix only the basis of the entry, not that it be made at once; (2) nothing forbids the Ministry to inform the registry earlier, but the rulebook sets the moment for sending the decision. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "found_in": "MH-1056",
+  "found_at": "2026-12-24"
+}

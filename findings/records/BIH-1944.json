@@ -1,0 +1,45 @@
+{
+  "id": "BIH-1944",
+  "title": "Regaining citizenship after release: the decision on its end may not be older than six months (FBiH citizenship rulebook 85/16 čl. 38 st. 2) although the applicant needs a year's temporary residence before applying (FBiH Zakon o državljanstvu čl. 13)",
+  "kind": "impossible_duty",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana",
+      "gazette": "Službene novine Federacije BiH 85/16, 38/22, 26/25",
+      "article": "čl. 38 st. 2",
+      "url": "https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf",
+      "quote": "Dokumentacija iz stava (1) ovog člana ne smije biti starija od šest mjeseci, osim izvoda iz matičnih knjiga koji imaju neograničeni rok važenja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana",
+      "gazette": "Službene novine Federacije BiH 85/16, 38/22, 26/25",
+      "article": "čl. 29 st. 1 tač. c",
+      "url": "https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf",
+      "quote": "akt (rješenje) nadležnog organa o prestanku državljanstva Bosne i Hercegovine po osnovu odricanja ili otpusta"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 13",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "samo ako ima odobren privremeni boravak na teritoriji Bosne i Hercegovine najmanje godinu dana neposredno prije podnošenja zahtjeva ili ima odobren stalni boravak u Bosni i Hercegovini"
+    }
+  ],
+  "explanation": "A woman was released from citizenship in 2015, came back in 2023 and after a year's temporary residence applies to regain it. She must enclose the decision that ended her citizenship. She could get leave to stay as a foreigner only after that decision, so when a year has passed it is always older than six months; no enclosed document except register extracts may be. The same rule also hits the final decision on adoption (čl. 20) when the request is not made within six months. Doubts: (1) čl. 38 st. 1 admits a certified copy, and the age might be counted from the certification; st. 2 speaks of the documentation, and the copy proves only that the text agrees with the old decision; (2) the limit may be meant only for certificates of a changing state of affairs; the only exception named is that of register extracts; (3) an applicant with permanent residence has no waiting year, but the decision will in fact be old there too. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "found_in": "MH-1056",
+  "found_at": "2026-12-24",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a person released from citizenship years ago applies to regain it after a year of temporary residence, as čl. 13 of the law requires",
+    "why_impossible": "the decision that ended the citizenship must be enclosed (čl. 29 st. 1 tač. c) and may not be older than six months, but the year of residence as a foreigner can only begin after that decision, so on the day of the application it is more than a year old; a decision on a past release is made once and cannot be issued anew"
+  }
+}

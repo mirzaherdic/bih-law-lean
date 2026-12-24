@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1949",
+  "title": "Access to the central register: only federal bodies that keep a register or records of their own (FBiH rulebook on the electronic register base 31/22 čl. 46 st. 2) vs any administrative body deciding on citizens' rights (FBiH Zakon o matičnim knjigama čl. 68 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o organizaciji i funkcionisanju jedinstvene strukture elektronske baze podataka matičnog registra u oblasti matičnih knjiga",
+      "gazette": "Službene novine Federacije BiH 31/22",
+      "article": "čl. 46 st. 2",
+      "url": "https://www.fmup.gov.ba/files/Pravilnik%20o%20organizaciji%20i%20funkcionisanju%20jedinstvene%20strukture%20elektronske%20baze%20podataka%20mati%C4%8Dnog%20registra%20u%20oblasti%20mati%C4%8Dnih%20knjiga.pdf",
+      "quote": "Federalni organi uprave pristup podacima iz JCR-a mogu imati ako u okviru svoje nadležnosti vode registre, odnosno evidencije za čije pravilno korištenje su potrebni podaci iz JCR-a."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 68 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Podatke iz Registra mogu koristi organi uprave i drugi organi kada rješavaju o pravima i dužnostima građana, a za čije rješavanje su potrebni podaci o činjenicama iz matičnih knjiga"
+    }
+  ],
+  "explanation": "A federal administrative body decides on a citizen's request that turns on the date of a marriage, but keeps no register or records of its own that need such data. The law lets administrative bodies use register data when they decide on rights and duties. The rulebook gives federal bodies access to the central register (JCR) only if they keep registers or records, and čl. 48 st. 1–3 makes the Ministry check this and obtain the Government's consent. Doubts: (1) čl. 46 may govern only standing electronic access, while the body can still get the data on request from the municipal registry (law čl. 6 st. 3); (2) 'Registar' in the law may mean the municipal register rather than the central one. Text: the rulebook is 31/22 only; the additions of 103/24 are not in the corpus and may change this; the registers law is 37/12 with 80/14. Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "found_in": "MH-1056",
+  "found_at": "2026-12-24"
+}

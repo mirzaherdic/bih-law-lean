@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1946",
+  "title": "Person born and entered in RS who lived in the Federation on 6. 4. 1992: entered on Obrazac 2 (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 96) vs with the data of čl. 22 st. 1 tač. 2, which only Obrazac 2B holds (FBiH Zakon o matičnim knjigama čl. 22)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uputstvo o načinu vođenja matičnih knjiga",
+      "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+      "article": "čl. 96 st. 1",
+      "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+      "quote": "U matičnu knjigu državljana (Obrazac broj 2) upisuju se i lica iz člana 40. stav 1. Zakona o državljanstvu Federacije BiH, a to znači lica rođena i upisana u matičnu knjigu rođenih na teritoriji Republike Srpske"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 22 st. 1 tač. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "za lica iz tačke 3) upisuju se podaci: prezime, ime (djevojačko prezime), prezime i ime oca, prezime i ime (i djevojačko prezime) majke"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 22 st. 2 tač. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "lica koja su rođena i upisana u matične knjige rođenih na teritoriji Republike Srpske a stiču državljanstvo Federacije u skladu sa Zakonom o državljanstvu Federacije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uputstvo o načinu vođenja matičnih knjiga",
+      "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+      "article": "čl. 95 st. 1",
+      "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+      "quote": "Podaci utvrđeni u članu 22. stav 1. tačka 2) Zakona upisuju se u matičnu knjigu državljana na Obrascu broj 2B."
+    }
+  ],
+  "explanation": "A man born and entered in Banja Luka lived in Sarajevo on 6. 4. 1992 and still does; the cantonal ministry recognises his Federation citizenship. By the registers law persons born and entered in Republika Srpska who acquire that citizenship are entered with the data of čl. 22 st. 1 tač. 2 (both parents, marriage); tač. 95 of the instruction puts these data on Obrazac 2B, and tač. 94 keeps the shorter set of tač. 1 on Obrazac 2. Tač. 96 sends him to Obrazac 2. An entry on one form lacks what the other rule asks for. Left open by MH-1026 until the citizenship rulebook was read: its čl. 45 st. 3 leaves the choice of Obrazac 2 or 2B to the cantonal decision and refers back to tač. 93–98, so it does not settle it. Doubts: (1) if he is also a citizen of Republika Srpska, čl. 22 st. 2 tač. 1 of the law covers him too and leads to Obrazac 2; (2) the instruction cites the former citizenship law (43/01), whose čl. 40 st. 1 answers to čl. 47 st. 1 of the law of 2016; (3) that law says such persons 'are considered' citizens, which may not be 'acquiring'. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 (points cited as čl. N); the registers law is 37/12 with 80/14. Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "found_in": "MH-1056",
+  "found_at": "2026-12-24"
+}

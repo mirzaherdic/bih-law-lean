@@ -1,0 +1,358 @@
+{
+ "issue": "MH-1056",
+ "kind": "sweep",
+ "title": "FBiH rulebooks on inspection of registers, the electronic register base and entry of citizenship: within themselves and against the registers law, the instruction on keeping registers and the citizenship law",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga",
+   "fingerprint": "b258d8b43741f691f9f32aee64578ec021133dca82c0bc5d37fad35d89223760",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-elektronskoj-bazi-podataka-maticnog-registra",
+   "fingerprint": "aa6eefa30d1f6e7ac9d13d1ef284c18219f784e5e223d26d97536b41fc314dd2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige",
+   "fingerprint": "c2e2b04d3e74432b91071bcecce3e8f0a4f832925658f425441c7e5ec9318697",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-maticnim-knjigama",
+   "fingerprint": "5e0a9a9323e0a12a0ee062f685f5a8662de6e8744dbcbaa2315f90f4af42b379",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+   "fingerprint": "d776329d178307f9c33a20092ec063a38047de3dee13527fbf1ba534b18e3f1f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Citizenship rulebook čl. 1–86 (all)",
+     "Registers law čl. 6, 13, 20, 22",
+     "Citizenship law 34/16 čl. 1–51 (cited from articles.jsonl)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "The rulebook read whole within itself, against the citizenship law it is issued under and the registers law. The state citizenship law and the guarantee rulebook are not in the corpus.",
+    "findings": [
+     "BIH-1936",
+     "BIH-1937",
+     "BIH-1938",
+     "BIH-1939",
+     "BIH-1941",
+     "BIH-1942",
+     "BIH-1943"
+    ],
+    "related": [
+     "BIH-1740",
+     "BIH-1837"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Electronic base rulebook čl. 1–63, 85–98",
+     "Registers law čl. 33, 34, 38, 57–61, 68"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-elektronskoj-bazi-podataka-maticnog-registra",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "Text of 31/22 without the additions of 103/24.",
+    "findings": [
+     "BIH-1948",
+     "BIH-1949"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Inspection rulebook čl. 1–24 (all)",
+     "Registers law čl. 72"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "Read whole within itself, against the registers law and the general rules on inspection (Zakon o organizaciji organa uprave čl. 117–138).",
+    "findings": [
+     "BIH-1947"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Instruction tač. 44, 44a, 85, 89–103, 125–138a",
+     "Registers law čl. 22",
+     "Citizenship rulebook čl. 42, 45, 50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "fbih/zakon-o-maticnim-knjigama",
+     "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige"
+    ],
+    "note": "The comparison MH-1026 deferred here; tač. 95 st. 2 stays open because the former rulebook 108/12 is not in the corpus.",
+    "findings": [
+     "BIH-1946"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Inspection rulebook čl. 1–24 (all)",
+     "Electronic base rulebook čl. 1–63, 85–98",
+     "Citizenship rulebook čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga",
+     "fbih/pravilnik-o-elektronskoj-bazi-podataka-maticnog-registra",
+     "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige"
+    ],
+    "note": "The lists sort by the article of the law that each request rests on, one outcome each; triage.py's leads read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Electronic base rulebook čl. 17 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-elektronskoj-bazi-podataka-maticnog-registra"
+    ],
+    "note": "Line speeds 'x/2', 'x/3', 'x/4' by number of users: the outcome is an open expression. By hand: the bands meet at two users, and the higher minimum meets both."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Inspection rulebook čl. 1–24 (all)",
+     "Citizenship rulebook čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga",
+     "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige"
+    ],
+    "note": "No two rules with different outcomes on one measure; triage.py names čl. 22, 26 and 36 of the citizenship rulebook, whose ages and dates are conditions within one ground each."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Inspection rulebook čl. 1–24 (all)",
+     "Electronic base rulebook čl. 1–63, 85–98",
+     "Citizenship rulebook čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga",
+     "fbih/pravilnik-o-elektronskoj-bazi-podataka-maticnog-registra",
+     "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige"
+    ],
+    "note": "Every condition read; none is unsatisfiable by the text of its act."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Citizenship rulebook čl. 27, 29, 38, 65",
+     "Citizenship law 34/16 čl. 11, 13, 28, 34"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige"
+    ],
+    "note": "Proofs that the persons addressed cannot have.",
+    "findings": [
+     "BIH-1940",
+     "BIH-1944",
+     "BIH-1945"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Inspection rulebook čl. 1–24 (all)",
+     "Electronic base rulebook čl. 1–63, 85–98"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga",
+     "fbih/pravilnik-o-elektronskoj-bazi-podataka-maticnog-registra"
+    ],
+    "note": "Every duty and period read; each can be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Inspection rulebook čl. 1–24 (all)",
+     "Electronic base rulebook čl. 1–63, 85–98",
+     "Citizenship rulebook čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga",
+     "fbih/pravilnik-o-elektronskoj-bazi-podataka-maticnog-registra",
+     "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige"
+    ],
+    "note": "definitions.py: 37 definitions, two harmless circles, no term defined twice.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga corpus/fbih/pravilnik-o-elektronskoj-bazi-podataka-maticnog-registra corpus/fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Inspection rulebook čl. 1–24 (all)",
+     "Citizenship rulebook čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga",
+     "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige"
+    ],
+    "note": "Express domains read; what the rulebooks leave out is in the laws they refer to."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Electronic base rulebook čl. 1–63, 85–98"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-elektronskoj-bazi-podataka-maticnog-registra"
+    ],
+    "note": "The additions of 103/24 are missing from the text, so nothing can be called missing from the act."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "Citizenship rulebook čl. 21 st. 2, 54 st. 2, 83–86",
+     "Citizenship law 34/16 čl. 47–51"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige"
+    ],
+    "note": "The rulebook ties two rights of the law to 5. 5. 2016.",
+    "related": [
+     "BIH-1937",
+     "BIH-1938"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Inspection rulebook čl. 1–24 (all)",
+     "Electronic base rulebook čl. 1–63, 85–98"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga",
+     "fbih/pravilnik-o-elektronskoj-bazi-podataka-maticnog-registra"
+    ],
+    "note": "In force together with the acts compared; final articles read."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Inspection rulebook čl. 1–24 (all)",
+     "Electronic base rulebook čl. 1–63, 85–98",
+     "Citizenship rulebook čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga",
+     "fbih/pravilnik-o-elektronskoj-bazi-podataka-maticnog-registra",
+     "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

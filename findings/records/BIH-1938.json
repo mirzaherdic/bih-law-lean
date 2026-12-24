@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1938",
+  "title": "Child born abroad of parents with RS citizenship resident in the Federation: only births after 5. 5. 2016 (FBiH citizenship rulebook 85/16 čl. 21 st. 2) vs no limit of date (FBiH Zakon o državljanstvu čl. 26)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana",
+      "gazette": "Službene novine Federacije BiH 85/16, 38/22, 26/25",
+      "article": "čl. 21 st. 2",
+      "url": "https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf",
+      "quote": "primjenjuje se za djecu koja su rođena u inozemstvu nakon stupanja na snagu Zakona (5. 5. 2016. godine)"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 26 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "Dijete rođeno u inozemstvu, čiji roditelji u trenutku rođenja djeteta imaju državljanstvo Republike Srpske i prebivalište na teritoriji Federacije, stiče državljanstvo Federacije ukoliko su roditelji djeteta sa tim saglasni."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 30 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "Matična služba općine i grada rješava zahtjeve za upis državljanstva u matičnu knjigu rođenih za lica iz člana 26. ovog zakona."
+    }
+  ],
+  "explanation": "A child is born in Graz in 2014 to parents with the citizenship of Republika Srpska who live in Tuzla; in 2024 both agree that it should have the citizenship of the Federation. The law gives it on their consent and names no date of birth; the rulebook applies its evidence, and so the procedure, only to children born after 5. 5. 2016. Doubts: (1) a law does not act back, so čl. 26 may itself reach only births after its entry into force, and the rulebook would say no more than that; but the parents' consent, not the birth, is the act that brings the citizenship, and it can be given now; (2) st. 2 limits only the evidence of st. 1, so the service might decide such a request on other evidence. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "found_in": "MH-1056",
+  "found_at": "2026-12-24"
+}

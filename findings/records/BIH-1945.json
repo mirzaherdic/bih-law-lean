@@ -1,0 +1,54 @@
+{
+  "id": "BIH-1945",
+  "title": "Resident of the Federation entered in the registers of Brčko who chooses Federation citizenship must enclose a certificate of residence in Brčko (FBiH Zakon o državljanstvu čl. 34 st. 1 with čl. 28 st. 5)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 34 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "Zahtjev za sticanje i promjenu državljanstva Federacije iz člana 28. st. (1), (2) i (5) ovog zakona podnosi se Federalnom ministarstvu putem nadležnog organa Brčko Distrikta BiH."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 34 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "prilaže se uvjerenje o državljanstvu Bosne i Hercegovine ili ovjerena kopija putne isprave Bosne i Hercegovine, ovjerena kopija lične karte i potvrda o prebivalištu u Brčko Distriktu BiH"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 28 st. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "Lice koje ima prebivalište u Federaciji i kojem je činjenica državljanstva Bosne i Hercegovine upisana u matičnu knjigu rođenih ili matičnu knjigu državljana u Brčko Distriktu BiH, a nema izabrano entitetsko državljanstvo, stiče državljanstvo Federacije ako podnese zahtjev"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana",
+      "gazette": "Službene novine Federacije BiH 85/16, 38/22, 26/25",
+      "article": "čl. 65 st. 2 tač. c",
+      "url": "https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf",
+      "quote": "dokaz o prebivalištu u Federaciji"
+    }
+  ],
+  "explanation": "A woman born and entered in Brčko lives in Tuzla and has never chosen an entity citizenship. čl. 28 st. 5 gives her the citizenship of the Federation on request because she resides there. čl. 34 st. 1 names the requests of st. 5 beside those of st. 1 and 2 and has one list of enclosures for all three, with a certificate of residence in Brčko, which fits only the persons of st. 1 and 2. The rulebook asks her instead for proof of residence in the Federation (čl. 65 st. 2 tač. c) and leaves out the certificate for Brčko. Doubts: (1) the list may be read as applying to each group as far as it fits, as the rulebook does; (2) that a person has one residence at a time rests on the state law on residence, which was not compared here. Text: the citizenship law is 34/16 (no amending act found); the rulebook is 85/16 with 38/22 and 26/25. Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "found_in": "MH-1056",
+  "found_at": "2026-12-24",
+  "defect": {
+    "duty_norm": 2,
+    "situation": "a person with residence in Tuzla, entered as a citizen of Bosnia and Herzegovina in the registers of Brčko and without an entity citizenship, asks for the citizenship of the Federation under čl. 28 st. 5",
+    "why_impossible": "čl. 28 st. 5 applies only to a person whose residence is in the Federation, and a person has one residence, so no certificate of residence in Brčko can be issued to them, yet čl. 34 st. 1 requires it with every request of čl. 28 st. 5"
+  }
+}
