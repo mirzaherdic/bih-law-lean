@@ -32,9 +32,49 @@
       "article": "čl. 49 st. 2",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
       "quote": "Uplaćene i/ili prenesene pomoći, donacije, vlastiti prihodi, namjenski prihodi, transferi za posebne namjene između korisnika javnih sredstava, kao i kreditna sredstva koja su doznačena na Jedinstveni račun trezora mogu se izvršavati do visine uplaćenih, odnosno prenesenih sredstava, po odlukama Vlade, a na prijedlog budžetskog korisnika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 66",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Odredbe čl. od 46. do 65. ovog zakona shodno se primjenjuju kod izvršavanja budžeta kantona, gradova i općina i vanbudžetskih fondova."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+      "article": "čl. 43 st. 1",
+      "quote": "Donacije i grantovi koji nisu planirani u Proračunu, a ostvare se tijekom fiskalne godine, namjenski će se usmjeravati odlukom nadležnog ministarstva"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+      "article": "čl. 63 st. 1",
+      "quote": "U slučaju da drugi zakoni i propisi sadrže odredbe o načinu izvršavanja Proračuna i pravima i obvezama korisnika proračunskih sredstava, koje su u suprotnosti s ovim Zakonom, primjenjivat će se odredbe ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+      "article": "čl. 102",
+      "quote": "U slučaju da su odredbe drugih zakona i propisa u suprotnosti s ovim Zakonom, primjenjivat će se ovaj Zakon."
     }
   ],
-  "explanation": "Found in MH-1069. A donor pays an earmarked donation for a budget user into the Single Treasury Account; the budget did not plan it. Under ZIP čl. 26 st. 1 the Ministry of Finance, once it has the user's request and documents, shall execute it in full. Under ZP čl. 47 st. 2 donations paid in are spent by decisions of the Government. Where the Government has not decided, the Ministry must pay under the first rule and may not under the second. ZIP itself separates the cases: st. 4 keeps the Government's decision for aid and donations that were planned too low, and st. 1 does not mention it for those not planned; čl. 43 st. 1 has the competent ministry direct unplanned donations. The FBiH rule applies to the cantons 'shodno' (čl. 66 of the FBiH budget law), and its čl. 105 gives it priority over other laws. Priority is not clear: the budget law gives itself priority over any other law that differs (ZP čl. 102), the budget execution law gives itself priority over any other law on the execution of the budget (ZIP čl. 63 st. 1). Each clause names the other law's rule as the one that yields. The execution law is the more special (one fiscal year, 2026). Doubt: st. 1 can be read as describing only who carries out the payment, with the Government's decision still needed; then both can be followed.",
+  "explanation": "Found in MH-1069, formalized in MH-1110 (BihLaw.Findings.Bih1584.conflict, conflict_fbih). A donor pays 20.000 KM for a school's equipment into the Single Treasury Account; the 2026 budget did not plan it. The competent ministry has directed it (ZIP čl. 43 st. 1), the school has asked for it with the documents, and the Government has refused to let it be spent. Under ZIP čl. 26 st. 1 the Ministry of Finance shall execute it in full. Under ZP čl. 47 st. 2, and the FBiH budget law čl. 49 st. 2 applied to the cantons by its čl. 66, donations paid in are spent by decisions of the Government, so nothing may be paid. The witness is a refusal: while the Government has not yet decided, the Ministry could wait, since čl. 26 st. 1 sets no time limit; where the Government approves, both rules are met (compatible_if_approved). Priority, decided the same way in BIH-1582, 1584 and 1587 (MH-1110): ZP čl. 102 and ZIP čl. 63 st. 1 each put their own law first where another law is contrary to it. Both reach this pair, since it concerns the execution of the budget, and they point opposite ways, so no rule settles it (unsettled). That holds although ZIP is also the later and the narrower law. If čl. 102 is read as not reaching a later budget execution law, ZIP prevails between the two cantonal laws (settled_if_102_stops); the conflict with the FBiH law, another legal order, remains (conflict_fbih). What the finding rests on: ZIP čl. 26 st. 1 does without the Government's decision. It lists what the payment needs and does not name that decision, while st. 4 of the same article asks for it for donations planned too low, and čl. 43 st. 1 gives the direction of unplanned ones to the competent ministry. Doubt: st. 1 can be read as naming only who carries out the payment, with the Government's decision still needed; then nothing collides (compatible_if_decision_needed).",
   "found_in": "MH-1069",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1584",
+    "theorem": "BihLaw.Findings.Bih1584.conflict"
+  }
 }

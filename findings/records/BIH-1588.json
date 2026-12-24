@@ -41,9 +41,22 @@
       "article": "čl. 66",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
       "quote": "Odredbe čl. od 46. do 65. ovog zakona shodno se primjenjuju kod izvršavanja budžeta kantona, gradova i općina i vanbudžetskih fondova."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 105",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Found in MH-1069. The canton's minister of finance alone approves a payment of 40.000 KM from the reserve. Both cantonal laws allow it. The FBiH list of those who approve such use has the Government, the prime minister and the deputy prime ministers; the minister of finance is not in it, and čl. 105 of the FBiH law gives it priority over laws that differ. The canton has deputy prime ministers (dopredsjednici Vlade, Constitution of the canton čl. 38 st. 2), so the federal list has a counterpart there and the minister does not simply stand in for a missing office. Doubts: (1) čl. 66 applies the rule 'shodno', which may leave the cantons room to choose the office holders; (2) the list does not say 'only'; (3) it leaves the amounts to the execution law, which may be read as leaving more; (4) a minister of finance who is also a deputy prime minister is in the federal list.",
+  "explanation": "Found in MH-1069, formalized in MH-1110 (BihLaw.Findings.Bih1588.conflict; conflict_zp for the canton's budget law). The canton's minister of finance, who is not a deputy prime minister, alone approves a payment of 40.000 KM from the reserve, the first in the quarter. Both cantonal laws allow it. The FBiH list of those who approve such use has the Government, the prime minister and the deputy prime ministers; čl. 66 applies it to the execution of cantonal budgets. The laws belong to two legal orders, so neither the later nor the more special one displaces the other; čl. 105 of the FBiH law names it as the one to apply, which does not settle the pair but makes the cantonal rule unlawful where they collide. ZP čl. 102 and ZIP čl. 63 st. 1, which stand against each other in BIH-1582, 1584 and 1587, play no part here: the two cantonal laws agree. What the finding rests on: (1) the federal list is closed, since it gives a power over public money to named holders and leaves only the amounts to the execution law; it does not say 'only'; (2) 'shodno' does not change the list, since the canton has all the offices it names (two deputy prime ministers from among the ministers, Constitution of the canton čl. 38 st. 2). If 'shodno' lets the canton choose the holders, nothing collides (compatible_if_free_choice). A minister of finance who is also a deputy prime minister is on the list (compatible_if_deputy).",
   "found_in": "MH-1069",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1588",
+    "theorem": "BihLaw.Findings.Bih1588.conflict"
+  }
 }

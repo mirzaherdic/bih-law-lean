@@ -23,9 +23,39 @@
       "article": "čl. 15 st. 2",
       "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
       "quote": "Iz tekuće zalihe podmiruju se hitni i nepredviđeni izdaci koji se pojave u tijeku proračunske godine."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+      "article": "čl. 63 st. 1",
+      "quote": "U slučaju da drugi zakoni i propisi sadrže odredbe o načinu izvršavanja Proračuna i pravima i obvezama korisnika proračunskih sredstava, koje su u suprotnosti s ovim Zakonom, primjenjivat će se odredbe ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+      "article": "čl. 102",
+      "quote": "U slučaju da su odredbe drugih zakona i propisa u suprotnosti s ovim Zakonom, primjenjivat će se ovaj Zakon."
     }
   ],
-  "explanation": "Found in MH-1069. The Government wants to pay from the reserve an expense that was foreseeable or is not urgent. ZP čl. 58 st. 1 allows it ('u drugim slučajevima kada o tome odluči Vlada'); ZIP čl. 15 st. 2 says the reserve covers expenses that are urgent and unforeseen. Priority is not clear: the budget law gives itself priority over any other law that differs (ZP čl. 102), the budget execution law gives itself priority over any other law on the execution of the budget (ZIP čl. 63 st. 1). Each clause names the other law's rule as the one that yields. The execution law is the more special (one fiscal year, 2026); the budget law's rule is the later (8/26, in force 17. 4. 2026, against 28/25, in force 23. 12. 2025), and 14/26 amended ZIP čl. 15 afterwards without touching st. 2. So a later general rule meets an earlier special one. The FBiH budget law čl. 60 st. 1 (6/26) has the wide wording too. Doubts: (1) st. 2 does not say 'only' and may merely name the usual use; (2) čl. 15 st. 1 lets the Government decide on the use of the reserve, which can be read as including other cases.",
+  "explanation": "Found in MH-1069, formalized in MH-1110 (BihLaw.Findings.Bih1587.conflict). The canton knew of an expense in 2025 and left it out of the budget; in October 2026 the Government decides, on the Ministry's proposal, to pay it from the reserve. ZP čl. 58 st. 1 allows it ('u drugim slučajevima kada o tome odluči Vlada'). ZIP čl. 15 st. 2 has the reserve pay urgent and unforeseen expenses that arise during the budget year, and this one did not; nor is it a cost of new competence or a new user, which ZIP čl. 16 st. 1 also lets the reserve pay. Priority, decided the same way in BIH-1582, 1584 and 1587 (MH-1110): ZP čl. 102 and ZIP čl. 63 st. 1 each put their own law first where another law is contrary to it. Both reach this pair, since it concerns the execution of the budget, and they point opposite ways, so no rule settles it (unsettled). Neither rule is the narrower one (not_special). ZP's rule is the later (8/26, in force 17. 4. 2026, against 28/25, in force 23. 12. 2025; 14/26 amended ZIP čl. 15 afterwards without touching st. 2), so without čl. 63 st. 1 it would prevail (settled_without_63). The FBiH budget law čl. 60 st. 1 (6/26) has the wide wording too. What the finding rests on: čl. 15 st. 2 limits the use of the reserve. It has no 'samo', but it states the purpose of a budget item, and its three conditions would say nothing if any other expense could be paid as well. Doubts: (1) if it only names the usual use, nothing collides (compatible_if_usual_use); (2) čl. 15 st. 1 lets the Government decide on the use of the reserve, which can be read as including other cases; here it is read as naming who decides, not on what.",
   "found_in": "MH-1069",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1587",
+    "theorem": "BihLaw.Findings.Bih1587.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "hitni i nepredviđeni izdaci",
+      "article": "čl. 15 st. 2",
+      "decided_by": "the Government, when it decides on the use of the reserve",
+      "why": "the law does not say when an expense is urgent and unforeseen; the theorem does not depend on it, because the witness expense did not arise during the budget year"
+    }
+  ]
 }
