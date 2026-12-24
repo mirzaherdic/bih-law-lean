@@ -107,6 +107,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Rulebooks on safety at work (MH-1087, the FBiH rulebooks 23/21, 34/21, 83/21 and 42/25 under the law 79/20) | `conventions/labour.md` |
 | Rulebooks on jobs with increased risk and on injury reports (MH-1092, the FBiH rulebooks 24/21 and 9/23) | `conventions/labour.md` |
 | Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) | `conventions/misdemeanours.md` |
+| State misdemeanour law (MH-1475, state/zakon-o-prekrsajima) | `conventions/misdemeanours.md` |
 | Pension and disability insurance laws (MH-131) | `conventions/pensions.md` |
 | Pension and disability insurance bylaws (MH-132: the four RS bylaws in corpus/; no FBiH one is ingested) | `conventions/pensions.md` |
 | Property and inheritance laws (MH-137) | `conventions/property.md` |

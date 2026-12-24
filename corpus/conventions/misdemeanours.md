@@ -16,3 +16,8 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   before comparing amounts.
 - Other value keys: `limitation_years`, `ban_min_days`, `ban_min_months`, `ban_max_months`, `ban_max_years`, `detention_days_max`,
   `discount_percent`, `hours_min`, `hours_max`, `hours_per_day_max`, `age_min`, `age_under`, `copies_min`.
+- State misdemeanour law (MH-1475, `state/zakon-o-prekrsajima`): the same addressees and value keys. Here `court (sud)` is a court of the
+  Federation, Republika Srpska or Brčko District (čl. 3 st. 1 tač. e, čl. 9), not a municipal court alone, and `body that lays down
+  misdemeanours` is the BiH legislature or the Council of Ministers (čl. 4). New keys: `limitation_years_max` (the longest limitation period a
+  law may set, čl. 22 st. 2; on the legislature's norm, not on a prosecution) and `deadline_working_days_abroad` (delivery by post outside
+  BiH, čl. 29 st. 3, next to `deadline_working_days` for delivery in BiH).

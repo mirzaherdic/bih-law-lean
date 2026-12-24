@@ -259,3 +259,7 @@ Acts: `state/zakon-o-prekrsajima`
   that law in a finding that rests on such a question; only the Federation's is in `corpus/`.
 - **Concurrence** (čl. 21) and two fine ranges: `docs/method/conflicts.md`, "Two fine ranges for one act".
 - **Misdemeanour order** (čl. 27 st. 2): only for a fixed fine, one a formula gives, or the least fine of a range.
+- **Norms** (MH-1475): all 53 articles. Čl. 37 st. 2 and 4 carry the wrong references as printed (čl. 31, 39), with the articles that fit in `conditions`.
+- **Differs from the FBiH law** (63/14, 19/25), which governs other misdemeanours, so a difference is not a conflict in itself: identity document held
+  72 hours (čl. 6 st. 4; FBiH 24); limitation one and two years, by law up to three in some fields (čl. 22; FBiH two, three and five);
+  order left on a parked vehicle still allowed (čl. 29 st. 2).
