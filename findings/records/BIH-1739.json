@@ -3,7 +3,7 @@
   "title": "Registrar who does not give data for the renewal of the registers: fine of 200–2.500 KM as a responsible person (FBiH Zakon o matičnim knjigama čl. 74 st. 1 tač. 14) vs 50–300 KM as an official (čl. 75 st. 1 tač. 11)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "A registrar has a document needed to renew a destroyed register and does not hand it over. By čl. 74 st. 2 the registrar is a 'responsible person' and is fined 200–2.500 KM; the registrar is also an 'official of an administrative body' and is fined 50–300 KM for the same omission of the same duty (čl. 70 st. 3). 100 KM is allowed by čl. 75 and forbidden by čl. 74, 1.000 KM the reverse. Doubts: (1) a fine of 200–300 KM meets both (as in BIH-1688); (2) the responsible person can be read as the special category, which would leave čl. 75 for other officials; (3) MH-1161 examines whether the misdemeanour law settles such pairs. Text: 37/12 with 80/14 applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
   "found_in": "MH-971",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1739",
+    "theorem": "BihLaw.Findings.Bih1739.not_genuine"
+  },
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1271): BihLaw.Findings.Bih1739.not_genuine (registrar_settled, more_specific). Both points punish one breach of čl. 70 st. 3 by one person, so there is one misdemeanour and the ranges collide for the registrar (collide; test: docs/method/conflicts.md, MH-1161). But čl. 75 reaches any citizen or official of an administrative body, while čl. 74 st. 2 picks out the registrar (and the head of the body) who did not carry out duties of their own competence. Every registrar is such an official (čl. 9 st. 1 'službena lica sa posebnim ovlaštenjem'), and other officials remain for čl. 75. So čl. 74 is strictly narrower and prevails: 200–2.500 KM for the registrar, 50–300 KM for other officials and citizens. The persons of čl. 74 st. 2 are compared one by one (MH-1247); the result is the same for the whole list if a mayor counts as an official of the body (not_genuine_whole_list)."
 }

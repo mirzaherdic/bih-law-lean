@@ -3,7 +3,7 @@
   "title": "Adoption of a child whose birth was entered at the mother's residence: entered in the register of the place of birth, where the earlier entry is annulled at the same time (FBiH Zakon o matičnim knjigama čl. 19 st. 3 and 4), though that register has no such entry (čl. 13 st. 1)",
   "kind": "impossible_duty",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -41,5 +41,10 @@
     "duty_norm": 2,
     "situation": "full adoption of a child born outside the municipality of the mother's registered residence, after 80/14",
     "why_impossible": "the registrar who enters the adoption (register of the place of birth, čl. 19 st. 3) has no earlier birth entry to annul: it stands in the register of the mother's residence (čl. 13 st. 1)"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih1741",
+    "theorem": "BihLaw.Findings.Bih1741.meetable"
+  },
+  "rejected_reason": "The duty can be met in every case, proved in Lean (MH-1271): BihLaw.Findings.Bih1741.meetable : ¬ ImpossibleDuty. čl. 19 st. 4 has the earlier entry annulled when the adoption is entered, by a note of the 'matičar' made on the decision on adoption; it does not say that this is the registrar of st. 3 who makes the new entry. The registrar who keeps the earlier entry can act on the same decision at the same time (čl. 48 has the act sent to the competent registrar; čl. 30 st. 3 and čl. 51 st. 2 know acts of two registers in one matter). Were one registrar to do both, the duty would be impossible whenever the mother's municipality is not the place of birth (impossible_if_one_registrar); before 80/14 the two were the same (possible_when_entered_at_birthplace). What remains is a coordination the amendment left unregulated, not an impossible duty. Encoded for a child born in the Federation."
 }
