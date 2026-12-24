@@ -3,7 +3,7 @@
   "title": "Day the employment of a Zapadnohercegovački kanton employee (namještenik) ends for false documents or for serving a prison sentence, when the employee appeals: the day the falsity is established or the sentence begins (ŽZH Zakon o namještenicima čl. 53 tač. i, l) vs not before the appeal is decided, because it delays execution of the decision (čl. 54 st. 4)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -43,7 +43,12 @@
       "quote": "O prestanku radnog odnosa iz bilo kog razloga navedenog u članku 53. ovog Zakona donosi se rješenje."
     }
   ],
-  "explanation": "Found in MH-947. The counterpart of BIH-0964 (Kanton 10). Addressee: the head of the body, who issues the decision (čl. 54 st. 2) and must keep the employee in employment or not. Čl. 53 fixes the day for each ground. For a bad probation grade, two bad appraisals and a disciplinary penalty it waits for the final decision (tač. g, h, j); for false documents it is the day the falsity is established (tač. l), for a prison sentence the day it begins (tač. i). Čl. 54 st. 1 asks for a decision on every ground and st. 4 lets any appeal delay its execution, with no exception. Witness: on day 0 it is established that a diploma was false; the decision is delivered on day 5 and appealed on day 10. On day 20, with the appeal undecided, the employment has ended under tač. l and still runs under čl. 54 st. 4. Priority: one act and one date; čl. 54 covers every ground and čl. 53 l) one, but they regulate different things (the effect of the appeal and the day), and no clause orders them. Doubts: the decision may be read as only declaring an end that came by law, so that the delay is one of enforcement and the day of čl. 53 applies backwards once the appeal fails; then both hold.",
+  "explanation": "Rejected in MH-989 (see rejected_reason); the candidate as recorded: Found in MH-947. The counterpart of BIH-0964 (Kanton 10). Addressee: the head of the body, who issues the decision (čl. 54 st. 2) and must keep the employee in employment or not. Čl. 53 fixes the day for each ground. For a bad probation grade, two bad appraisals and a disciplinary penalty it waits for the final decision (tač. g, h, j); for false documents it is the day the falsity is established (tač. l), for a prison sentence the day it begins (tač. i). Čl. 54 st. 1 asks for a decision on every ground and st. 4 lets any appeal delay its execution, with no exception. Witness: on day 0 it is established that a diploma was false; the decision is delivered on day 5 and appealed on day 10. On day 20, with the appeal undecided, the employment has ended under tač. l and still runs under čl. 54 st. 4. Priority: one act and one date; čl. 54 covers every ground and čl. 53 l) one, but they regulate different things (the effect of the appeal and the day), and no clause orders them. Doubts: the decision may be read as only declaring an end that came by law, so that the delay is one of enforcement and the day of čl. 53 applies backwards once the appeal fails; then both hold.",
   "found_in": "MH-947",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1307",
+    "theorem": "BihLaw.Findings.Bih1307.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-989): BihLaw.Findings.Bih1307.not_genuine (compatible: in every case one handling keeps both). Čl. 53 tač. i and l say as of which day the employment ends; čl. 54 st. 4 says when the decision establishing it may be carried out. The decision names the day of čl. 53 and is carried out once the appeal is decided; if the appeal fails, the end counts from that day. The act itself needs a decision that reaches back: čl. 54 st. 1 requires one for every ground, and for these two it can only follow the event that fixes the day. If one day had to serve for both, čl. 53 tač. l could not be followed even where nobody appeals (one_day_fails_without_appeal); only on that reading do the provisions collide (one_day_collides). Where the act wants the end to wait for finality it says so (tač. g, h, j). BIH-0964 differs: there the article on the end itself waits for the 'pravomoćno' decision, and the other says that an appeal does not delay execution."
 }

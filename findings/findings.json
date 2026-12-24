@@ -67126,7 +67126,7 @@
     "title": "Taking over an employee (namještenik) from another body in Zapadnohercegovački kanton by agreement, without an internal competition: allowed (ŽZH Zakon o namještenicima čl. 22 st. 1–2) vs a misdemeanour of the head of the body (čl. 57 tač. e)",
     "kind": "permission_conflict",
     "scope": "amendment",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -67166,17 +67166,22 @@
         "quote": "Popuna upražnjenog radnog mjesta u tijelu državne službe obavlja se putem internog natječaja."
       }
     ],
-    "explanation": "Found in MH-947. Addressee: the head of the state service body that takes the employee over. Čl. 22 lets a body take over an employee of another body of the canton by a written agreement of the two bodies, with the employee's consent (st. 1) or, where the service needs it, without it (st. 2); it asks for no competition. Čl. 57 e) fines the head 800 to 3.000 KM who fills a vacant post by taking an employee over from another body without publishing an internal competition. Witness: a vacant post is filled by an agreement under čl. 22 st. 1 and 3 and nothing was published: čl. 22 allows it, čl. 57 e) punishes it. A penal item is read as forbidding what it punishes. Origin: 14/13 gave čl. 22 its present content (the act's meta.json notes), and the penal item was left; the official consolidated text 6/21 prints both. Priority: one act; čl. 57 e) names exactly the taking over of čl. 22, so neither is the more special in plain words. Doubts: čl. 22 is the later text within the act, and a certifying session may hold that it displaces the older item, or that the item, which cites čl. 21, covers only takings-over outside čl. 22; the act says neither, and a penal provision left in force is not repealed by inference without more.",
+    "explanation": "Rejected in MH-989 (see rejected_reason); the candidate as recorded: Found in MH-947. Addressee: the head of the state service body that takes the employee over. Čl. 22 lets a body take over an employee of another body of the canton by a written agreement of the two bodies, with the employee's consent (st. 1) or, where the service needs it, without it (st. 2); it asks for no competition. Čl. 57 e) fines the head 800 to 3.000 KM who fills a vacant post by taking an employee over from another body without publishing an internal competition. Witness: a vacant post is filled by an agreement under čl. 22 st. 1 and 3 and nothing was published: čl. 22 allows it, čl. 57 e) punishes it. A penal item is read as forbidding what it punishes. Origin: 14/13 gave čl. 22 its present content (the act's meta.json notes), and the penal item was left; the official consolidated text 6/21 prints both. Priority: one act; čl. 57 e) names exactly the taking over of čl. 22, so neither is the more special in plain words. Doubts: čl. 22 is the later text within the act, and a certifying session may hold that it displaces the older item, or that the item, which cites čl. 21, covers only takings-over outside čl. 22; the act says neither, and a penal provision left in force is not repealed by inference without more.",
     "found_in": "MH-947",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1300",
+      "theorem": "BihLaw.Findings.Bih1300.not_genuine"
+    },
+    "rejected_reason": "Proved in Lean (MH-989): BihLaw.Findings.Bih1300.not_genuine, on either reading of čl. 57 tač. e. (1) With its bracket '(članak 21.)', which names the provision breached as in the other points of čl. 57, the item fines a taking-over that čl. 21 required to go through an internal competition. Čl. 22 is another way of filling a post, with its own conditions (a body in the canton, a written agreement, a corresponding position, the employee's consent or stated needs of the service) and no competition; a taking-over that meets them breaches nothing in čl. 21, so the two never collide (compatible). The item keeps a use: a taking-over outside čl. 22, for instance to a position that does not correspond (still_fines). This is the reading on which BIH-0166 was rejected. (2) By its words alone the item would punish every use of čl. 22 (literal_punishes_all_of_22), but čl. 22 is then the strictly narrower rule of the same act and prevails as lex specialis (literal_settled). BIH-0627 differs: there the penal item names a consenting body that the cited provision no longer names."
   },
   {
     "id": "BIH-1301",
-    "title": "Which body decides a Zapadnohercegovački kanton civil servant's appeal in disciplinary matters: the Povjerenstvo za prizive državne službe (ŽZH Zakon o državnim službenicima čl. 62 st. 4) vs the Odbor za prizive (čl. 74 st. 1)",
+    "title": "Which body decides a Zapadnohercegovački kanton civil servant's appeal against a decision of the disciplinary council (Stegovno vijeće) for a serious breach, once the Odbor za prizive works: the Povjerenstvo za prizive državne službe (ŽZH Zakon o državnim službenicima čl. 62 st. 4) vs the Odbor za prizive (čl. 74 st. 1)",
     "kind": "duty_conflict",
     "scope": "amendment",
     "status": "candidate",
-    "severity": "medium",
+    "severity": "low",
     "norms": [
       {
         "jurisdiction": "canton:Zapadnohercegovački",
@@ -67185,7 +67190,7 @@
         "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
         "article": "čl. 62 st. 4",
         "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
-        "quote": "državni službenik ima pravo podnijeti priziv Povjerenstvu za prizive državne službe Županije u roku od 15 dana od dana prijema odluke."
+        "quote": "protiv odluke Stegovnog vijeća za tešku povredu službene dužnosti, državni službenik ima pravo podnijeti priziv Povjerenstvu za prizive državne službe Županije u roku od 15 dana od dana prijema odluke."
       },
       {
         "jurisdiction": "canton:Zapadnohercegovački",
@@ -67224,9 +67229,13 @@
         "quote": "Povjerenstvo iz stavka 5. ovog članka je privremeno radno tijelo Vlade Županije"
       }
     ],
-    "explanation": "Found in MH-947. Addressee: the body that receives the appeal and must take it or decline it. Čl. 62 st. 4, as 8/13 rewrote it, sends the appeal against the disciplinary decision of the head of the body (minor breach) or of the Stegovno vijeće (severe breach) to the Povjerenstvo za prizive. Čl. 74 st. 1 gives the Odbor za prizive the decision on all appeals against decisions of the head of the body and on those against decisions of the disciplinary commission. The Povjerenstvo is the temporary body that does the Odbor's work until the Odbor is set up (čl. 84 st. 5–6). Witness: the Odbor has been set up and works; a servant fined for a minor breach by the head of the body appeals: čl. 62 st. 4 names the Povjerenstvo, čl. 74 st. 1 the Odbor, and only one body decides in second instance. While the Odbor is not set up there is no clash. The same reaches employees, because the Zakon o namještenicima čl. 51 st. 1 applies the disciplinary provisions to them while its čl. 16 st. 1 sends their appeals to the Odbor. Priority: one act. Čl. 62 st. 4 is narrower than the first limb of čl. 74 st. 1 (all decisions of the head) and later (8/13), but čl. 74 st. 1 also names disciplinary appeals expressly, under the older name of the first-instance body. Doubts: whether the Odbor was ever set up was not checked; 'Povjerenstvo' may be read as the body then doing the Odbor's work, so that the reference moves to the Odbor with it, which would remove the clash.",
+    "explanation": "Found in MH-947. Addressee: the body that receives the appeal and must take it or decline it. Čl. 62 st. 4, as 8/13 rewrote it, sends the appeal against the disciplinary decision of the head of the body (minor breach) or of the Stegovno vijeće (severe breach) to the Povjerenstvo za prizive. Čl. 74 st. 1 gives the Odbor za prizive the decision on all appeals against decisions of the head of the body and on those against decisions of the disciplinary commission. The Povjerenstvo is the temporary body that does the Odbor's work until the Odbor is set up (čl. 84 st. 5–6). Witness: the Odbor has been set up and works; a servant fined for a minor breach by the head of the body appeals: čl. 62 st. 4 names the Povjerenstvo, čl. 74 st. 1 the Odbor, and only one body decides in second instance. While the Odbor is not set up there is no clash. The same reaches employees, because the Zakon o namještenicima čl. 51 st. 1 applies the disciplinary provisions to them while its čl. 16 st. 1 sends their appeals to the Odbor. Priority: one act. Čl. 62 st. 4 is narrower than the first limb of čl. 74 st. 1 (all decisions of the head) and later (8/13), but čl. 74 st. 1 also names disciplinary appeals expressly, under the older name of the first-instance body. Doubts: whether the Odbor was ever set up was not checked; 'Povjerenstvo' may be read as the body then doing the Odbor's work, so that the reference moves to the Odbor with it, which would remove the clash. Formalized in MH-989 (BihLaw.Findings.Bih1301.conflict, GenuineConflict), limited to decisions of the Stegovno vijeće: čl. 74 st. 1 names appeals against decisions of the disciplinary body as a group of their own ('stegovno povjerenstvo' is its older name; the act has no other), so for them both provisions have the same conditions. For a light breach čl. 74 st. 1 has only its general words on all decisions of the head, and čl. 62 st. 4 prevails as lex specialis (light_settled); the claim of the candidate is narrowed accordingly (title). If čl. 74 st. 1 were compared as a whole, without separating its groups, čl. 62 st. 4 would be the narrower rule for all disciplinary decisions; MH-989 did not take that view, because a provision that names a case expressly is not a general rule for it. Until the Odbor works, čl. 84 st. 5 removes the clash (no_collision_before). The result rests on reading 'Povjerenstvo za prizive državne službe Županije' as the body of čl. 84 st. 5, whose full name it is; for this reading: the same amending law 8/13 wrote 'Odboru za prizive' in čl. 33 st. 5. If the name means whichever body then does the Odbor's work, nothing collides (no_collision_if_standIn). Whether the Odbor was set up is still not checked. Severity lowered from medium to low: the slip concerns the name of the body, and the servant's time limit is the same.",
     "found_in": "MH-947",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1301",
+      "theorem": "BihLaw.Findings.Bih1301.conflict"
+    }
   },
   {
     "id": "BIH-1302",
@@ -67282,16 +67291,20 @@
         "quote": "U slučaju da se protiv državnog službenika pokrene kazneni postupak na temelju istih činjenica koje se razmatraju u stegovnom postupku, svi pokrenuti stegovni postupci protiv tog državnog službenika se suspendiraju."
       }
     ],
-    "explanation": "Found in MH-947. Addressee: the state service body that pays the suspended servant. Witness: disciplinary proceedings for a severe breach are open and the head suspends the servant under čl. 65a. Criminal proceedings for an offence in the performance of official duty then start on the same facts: the head must suspend at once (čl. 65 st. 1 a), and the disciplinary proceedings are stayed, not ended (čl. 64 st. 1, 65 st. 3 b). For the next month čl. 65 st. 3 a) gives 70% of the salary, with the rest only on acquittal; čl. 65a st. 3 says the suspension it regulates lasts until the disciplinary proceedings end and the servant receives the full salary in that time. The overlap is the ordinary case, because čl. 65 speaks of criminal proceedings 'sukladno članku 64', that is on the facts of the disciplinary case. Search: schedule zzh-zds-65 finds this collision, priority verdict genuine. Priority: one act; the conditions cross (each suspension can exist without the other), so neither is more special; čl. 65a was added by 8/13, čl. 65 is of 2008; no clause orders them. Doubts: the suspension of čl. 65 may be read as replacing that of čl. 65a from the day it is ordered; and 'ima pravo na 70% plaće' may be read as a minimum the full salary also meets, though the rule on the difference after acquittal speaks against that.",
+    "explanation": "Found in MH-947. Addressee: the state service body that pays the suspended servant. Witness: disciplinary proceedings for a severe breach are open and the head suspends the servant under čl. 65a. Criminal proceedings for an offence in the performance of official duty then start on the same facts: the head must suspend at once (čl. 65 st. 1 a), and the disciplinary proceedings are stayed, not ended (čl. 64 st. 1, 65 st. 3 b). For the next month čl. 65 st. 3 a) gives 70% of the salary, with the rest only on acquittal; čl. 65a st. 3 says the suspension it regulates lasts until the disciplinary proceedings end and the servant receives the full salary in that time. The overlap is the ordinary case, because čl. 65 speaks of criminal proceedings 'sukladno članku 64', that is on the facts of the disciplinary case. Search: schedule zzh-zds-65 finds this collision, priority verdict genuine. Priority: one act; the conditions cross (each suspension can exist without the other), so neither is more special; čl. 65a was added by 8/13, čl. 65 is of 2008; no clause orders them. Doubts: the suspension of čl. 65 may be read as replacing that of čl. 65a from the day it is ordered; and 'ima pravo na 70% plaće' may be read as a minimum the full salary also meets, though the rule on the difference after acquittal speaks against that. Formalized in MH-989 (BihLaw.Findings.Bih1302.conflict, GenuineConflict by crossing conditions). Readings taken: '70% plaće' is the pay during the suspension, because the same item gives the difference to the full salary only after an acquittal and for the period of the suspension, so it was not paid in it (if 70% were a minimum, the full salary would meet both: no_collision_if_minimum); and the suspension of čl. 65a lasts until the disciplinary proceedings end, as its st. 3 says, a stay under čl. 64 st. 1 and 65 st. 3 b being no end (if the suspension of čl. 65 replaced it, nothing would collide: no_collision_if_replaced; no provision says so). The pay law 14/26 čl. 57 st. 1 tač. f ended from 1. 6. 2026 the provisions of this act on pay in the cantonal bodies without listing them; the corpus reads this as čl. 43 to 53 and 41 st. 3. If čl. 65 and 65a were meant too, the finding stands for municipal and city bodies, where the witness is.",
     "found_in": "MH-947",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1302",
+      "theorem": "BihLaw.Findings.Bih1302.conflict"
+    }
   },
   {
     "id": "BIH-1303",
     "title": "Government of Zapadnohercegovački kanton to adopt the bylaw on the competition for heads of independent administrations 'u roku od 30 dana od dana stupanja na snagu ovog Zakona' (ŽZH Zakon o državnim službenicima čl. 16a st. 3, inserted by 8/13): read in the act, the 30 days ended on 18 December 2008, over four years before the duty existed (7 May 2013)",
     "kind": "impossible_duty",
     "scope": "amendment",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -67318,9 +67331,14 @@
       "situation": "the Government on 7 May 2013, when čl. 16a began to apply, with the bylaw on the competition not yet adopted",
       "why_impossible": "'stupanja na snagu ovog Zakona', read as the act's own words, is 18 November 2008 (16/08 of 10 November 2008, čl. 88), so the 30 days ended on 18 December 2008; the duty exists only since 8/13 entered into force on 7 May 2013, so nothing done after it arose meets the time limit"
     },
-    "explanation": "Found in MH-947. The shape of BIH-0517 and BIH-0430. 8/13 (published 29. 4. 2013, in force 7. 5. 2013) wrote čl. 16a into the law of 2008. Words an amending act writes into an act speak as the act's own text, so 'ovog Zakona' is the Zakon o državnim službenicima, in force on 18. 11. 2008 (published 10. 11. 2008, čl. 88: the eighth day); its 30 days ended on 18. 12. 2008. The dates and the insertion are from the act's meta.json and norms (MH-869). Doubt: the legislature evidently meant 30 days from the entry into force of 8/13, and the norm extraction reads it so; if the certifying session holds that reading the finding falls. St. 4 of the same article has the same words ('Danom stupanja na snagu ovog Zakona') for heads in office, with no time limit to miss; it is not recorded apart. Whether the bylaw was adopted was not checked.",
+    "explanation": "Rejected in MH-989 (see rejected_reason); the candidate as recorded: Found in MH-947. The shape of BIH-0517 and BIH-0430. 8/13 (published 29. 4. 2013, in force 7. 5. 2013) wrote čl. 16a into the law of 2008. Words an amending act writes into an act speak as the act's own text, so 'ovog Zakona' is the Zakon o državnim službenicima, in force on 18. 11. 2008 (published 10. 11. 2008, čl. 88: the eighth day); its 30 days ended on 18. 12. 2008. The dates and the insertion are from the act's meta.json and norms (MH-869). Doubt: the legislature evidently meant 30 days from the entry into force of 8/13, and the norm extraction reads it so; if the certifying session holds that reading the finding falls. St. 4 of the same article has the same words ('Danom stupanja na snagu ovog Zakona') for heads in office, with no time limit to miss; it is not recorded apart. Whether the bylaw was adopted was not checked.",
     "found_in": "MH-947",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1303",
+      "theorem": "BihLaw.Findings.Bih1303.meetable"
+    },
+    "rejected_reason": "The duty can be met, proved in Lean (MH-989): BihLaw.Findings.Bih1303.meetable. The candidate did not weigh a final article of the amending law 8/13 itself, recorded in the act's meta.json notes. 8/13 čl. 17 st. 1: 'Vlada Županije i županijska tijela uprave koji su ovim Zakonom ovlašteni za donošenje podzakonskih propisa, dužni su te propise donijeti odnosno postojeće uskladiti u roku od tri mjeseca od dana stupanja na snagu ovog Zakona.' There 'ovaj Zakon' is 8/13, in force on 7. 5. 2013, and the bylaw of čl. 16a st. 3 is one it empowers the Government to adopt, so the law that wrote the duty gave it until 7. 8. 2013. BIH-0861 was rejected on the same ground. Counted from 8/13's entry into force the 30 days can be met too (amendingLaw_meetable). The rejection rests on čl. 17 st. 1 covering this bylaw although čl. 16a st. 3 has a period of its own; by the 30 days counted from 2008 alone no day complies (own_period_impossible)."
   },
   {
     "id": "BIH-1304",
@@ -67456,7 +67474,7 @@
     "title": "Day the employment of a Zapadnohercegovački kanton employee (namještenik) ends for false documents or for serving a prison sentence, when the employee appeals: the day the falsity is established or the sentence begins (ŽZH Zakon o namještenicima čl. 53 tač. i, l) vs not before the appeal is decided, because it delays execution of the decision (čl. 54 st. 4)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -67496,9 +67514,14 @@
         "quote": "O prestanku radnog odnosa iz bilo kog razloga navedenog u članku 53. ovog Zakona donosi se rješenje."
       }
     ],
-    "explanation": "Found in MH-947. The counterpart of BIH-0964 (Kanton 10). Addressee: the head of the body, who issues the decision (čl. 54 st. 2) and must keep the employee in employment or not. Čl. 53 fixes the day for each ground. For a bad probation grade, two bad appraisals and a disciplinary penalty it waits for the final decision (tač. g, h, j); for false documents it is the day the falsity is established (tač. l), for a prison sentence the day it begins (tač. i). Čl. 54 st. 1 asks for a decision on every ground and st. 4 lets any appeal delay its execution, with no exception. Witness: on day 0 it is established that a diploma was false; the decision is delivered on day 5 and appealed on day 10. On day 20, with the appeal undecided, the employment has ended under tač. l and still runs under čl. 54 st. 4. Priority: one act and one date; čl. 54 covers every ground and čl. 53 l) one, but they regulate different things (the effect of the appeal and the day), and no clause orders them. Doubts: the decision may be read as only declaring an end that came by law, so that the delay is one of enforcement and the day of čl. 53 applies backwards once the appeal fails; then both hold.",
+    "explanation": "Rejected in MH-989 (see rejected_reason); the candidate as recorded: Found in MH-947. The counterpart of BIH-0964 (Kanton 10). Addressee: the head of the body, who issues the decision (čl. 54 st. 2) and must keep the employee in employment or not. Čl. 53 fixes the day for each ground. For a bad probation grade, two bad appraisals and a disciplinary penalty it waits for the final decision (tač. g, h, j); for false documents it is the day the falsity is established (tač. l), for a prison sentence the day it begins (tač. i). Čl. 54 st. 1 asks for a decision on every ground and st. 4 lets any appeal delay its execution, with no exception. Witness: on day 0 it is established that a diploma was false; the decision is delivered on day 5 and appealed on day 10. On day 20, with the appeal undecided, the employment has ended under tač. l and still runs under čl. 54 st. 4. Priority: one act and one date; čl. 54 covers every ground and čl. 53 l) one, but they regulate different things (the effect of the appeal and the day), and no clause orders them. Doubts: the decision may be read as only declaring an end that came by law, so that the delay is one of enforcement and the day of čl. 53 applies backwards once the appeal fails; then both hold.",
     "found_in": "MH-947",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1307",
+      "theorem": "BihLaw.Findings.Bih1307.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-989): BihLaw.Findings.Bih1307.not_genuine (compatible: in every case one handling keeps both). Čl. 53 tač. i and l say as of which day the employment ends; čl. 54 st. 4 says when the decision establishing it may be carried out. The decision names the day of čl. 53 and is carried out once the appeal is decided; if the appeal fails, the end counts from that day. The act itself needs a decision that reaches back: čl. 54 st. 1 requires one for every ground, and for these two it can only follow the event that fixes the day. If one day had to serve for both, čl. 53 tač. l could not be followed even where nobody appeals (one_day_fails_without_appeal); only on that reading do the provisions collide (one_day_collides). Where the act wants the end to wait for finality it says so (tač. g, h, j). BIH-0964 differs: there the article on the end itself waits for the 'pravomoćno' decision, and the other says that an appeal does not delay execution."
   },
   {
     "id": "BIH-1308",

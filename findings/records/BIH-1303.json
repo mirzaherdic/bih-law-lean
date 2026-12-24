@@ -3,7 +3,7 @@
   "title": "Government of Zapadnohercegovački kanton to adopt the bylaw on the competition for heads of independent administrations 'u roku od 30 dana od dana stupanja na snagu ovog Zakona' (ŽZH Zakon o državnim službenicima čl. 16a st. 3, inserted by 8/13): read in the act, the 30 days ended on 18 December 2008, over four years before the duty existed (7 May 2013)",
   "kind": "impossible_duty",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -30,7 +30,12 @@
     "situation": "the Government on 7 May 2013, when čl. 16a began to apply, with the bylaw on the competition not yet adopted",
     "why_impossible": "'stupanja na snagu ovog Zakona', read as the act's own words, is 18 November 2008 (16/08 of 10 November 2008, čl. 88), so the 30 days ended on 18 December 2008; the duty exists only since 8/13 entered into force on 7 May 2013, so nothing done after it arose meets the time limit"
   },
-  "explanation": "Found in MH-947. The shape of BIH-0517 and BIH-0430. 8/13 (published 29. 4. 2013, in force 7. 5. 2013) wrote čl. 16a into the law of 2008. Words an amending act writes into an act speak as the act's own text, so 'ovog Zakona' is the Zakon o državnim službenicima, in force on 18. 11. 2008 (published 10. 11. 2008, čl. 88: the eighth day); its 30 days ended on 18. 12. 2008. The dates and the insertion are from the act's meta.json and norms (MH-869). Doubt: the legislature evidently meant 30 days from the entry into force of 8/13, and the norm extraction reads it so; if the certifying session holds that reading the finding falls. St. 4 of the same article has the same words ('Danom stupanja na snagu ovog Zakona') for heads in office, with no time limit to miss; it is not recorded apart. Whether the bylaw was adopted was not checked.",
+  "explanation": "Rejected in MH-989 (see rejected_reason); the candidate as recorded: Found in MH-947. The shape of BIH-0517 and BIH-0430. 8/13 (published 29. 4. 2013, in force 7. 5. 2013) wrote čl. 16a into the law of 2008. Words an amending act writes into an act speak as the act's own text, so 'ovog Zakona' is the Zakon o državnim službenicima, in force on 18. 11. 2008 (published 10. 11. 2008, čl. 88: the eighth day); its 30 days ended on 18. 12. 2008. The dates and the insertion are from the act's meta.json and norms (MH-869). Doubt: the legislature evidently meant 30 days from the entry into force of 8/13, and the norm extraction reads it so; if the certifying session holds that reading the finding falls. St. 4 of the same article has the same words ('Danom stupanja na snagu ovog Zakona') for heads in office, with no time limit to miss; it is not recorded apart. Whether the bylaw was adopted was not checked.",
   "found_in": "MH-947",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1303",
+    "theorem": "BihLaw.Findings.Bih1303.meetable"
+  },
+  "rejected_reason": "The duty can be met, proved in Lean (MH-989): BihLaw.Findings.Bih1303.meetable. The candidate did not weigh a final article of the amending law 8/13 itself, recorded in the act's meta.json notes. 8/13 čl. 17 st. 1: 'Vlada Županije i županijska tijela uprave koji su ovim Zakonom ovlašteni za donošenje podzakonskih propisa, dužni su te propise donijeti odnosno postojeće uskladiti u roku od tri mjeseca od dana stupanja na snagu ovog Zakona.' There 'ovaj Zakon' is 8/13, in force on 7. 5. 2013, and the bylaw of čl. 16a st. 3 is one it empowers the Government to adopt, so the law that wrote the duty gave it until 7. 8. 2013. BIH-0861 was rejected on the same ground. Counted from 8/13's entry into force the 30 days can be met too (amendingLaw_meetable). The rejection rests on čl. 17 st. 1 covering this bylaw although čl. 16a st. 3 has a period of its own; by the 30 days counted from 2008 alone no day complies (own_period_impossible)."
 }

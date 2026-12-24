@@ -3,7 +3,7 @@
   "title": "Taking over an employee (namještenik) from another body in Zapadnohercegovački kanton by agreement, without an internal competition: allowed (ŽZH Zakon o namještenicima čl. 22 st. 1–2) vs a misdemeanour of the head of the body (čl. 57 tač. e)",
   "kind": "permission_conflict",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,12 @@
       "quote": "Popuna upražnjenog radnog mjesta u tijelu državne službe obavlja se putem internog natječaja."
     }
   ],
-  "explanation": "Found in MH-947. Addressee: the head of the state service body that takes the employee over. Čl. 22 lets a body take over an employee of another body of the canton by a written agreement of the two bodies, with the employee's consent (st. 1) or, where the service needs it, without it (st. 2); it asks for no competition. Čl. 57 e) fines the head 800 to 3.000 KM who fills a vacant post by taking an employee over from another body without publishing an internal competition. Witness: a vacant post is filled by an agreement under čl. 22 st. 1 and 3 and nothing was published: čl. 22 allows it, čl. 57 e) punishes it. A penal item is read as forbidding what it punishes. Origin: 14/13 gave čl. 22 its present content (the act's meta.json notes), and the penal item was left; the official consolidated text 6/21 prints both. Priority: one act; čl. 57 e) names exactly the taking over of čl. 22, so neither is the more special in plain words. Doubts: čl. 22 is the later text within the act, and a certifying session may hold that it displaces the older item, or that the item, which cites čl. 21, covers only takings-over outside čl. 22; the act says neither, and a penal provision left in force is not repealed by inference without more.",
+  "explanation": "Rejected in MH-989 (see rejected_reason); the candidate as recorded: Found in MH-947. Addressee: the head of the state service body that takes the employee over. Čl. 22 lets a body take over an employee of another body of the canton by a written agreement of the two bodies, with the employee's consent (st. 1) or, where the service needs it, without it (st. 2); it asks for no competition. Čl. 57 e) fines the head 800 to 3.000 KM who fills a vacant post by taking an employee over from another body without publishing an internal competition. Witness: a vacant post is filled by an agreement under čl. 22 st. 1 and 3 and nothing was published: čl. 22 allows it, čl. 57 e) punishes it. A penal item is read as forbidding what it punishes. Origin: 14/13 gave čl. 22 its present content (the act's meta.json notes), and the penal item was left; the official consolidated text 6/21 prints both. Priority: one act; čl. 57 e) names exactly the taking over of čl. 22, so neither is the more special in plain words. Doubts: čl. 22 is the later text within the act, and a certifying session may hold that it displaces the older item, or that the item, which cites čl. 21, covers only takings-over outside čl. 22; the act says neither, and a penal provision left in force is not repealed by inference without more.",
   "found_in": "MH-947",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1300",
+    "theorem": "BihLaw.Findings.Bih1300.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-989): BihLaw.Findings.Bih1300.not_genuine, on either reading of čl. 57 tač. e. (1) With its bracket '(članak 21.)', which names the provision breached as in the other points of čl. 57, the item fines a taking-over that čl. 21 required to go through an internal competition. Čl. 22 is another way of filling a post, with its own conditions (a body in the canton, a written agreement, a corresponding position, the employee's consent or stated needs of the service) and no competition; a taking-over that meets them breaches nothing in čl. 21, so the two never collide (compatible). The item keeps a use: a taking-over outside čl. 22, for instance to a position that does not correspond (still_fines). This is the reading on which BIH-0166 was rejected. (2) By its words alone the item would punish every use of čl. 22 (literal_punishes_all_of_22), but čl. 22 is then the strictly narrower rule of the same act and prevails as lex specialis (literal_settled). BIH-0627 differs: there the penal item names a consenting body that the cited provision no longer names."
 }
