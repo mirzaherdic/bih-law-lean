@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1065 · Certify the Zapadnohercegovački kanton attorney's office batch: BIH-1538 (language and script, now a permission conflict), 1539 (election commission; open term), 1540 (sick pay, 90 % against 100 %) and 1541 (who sets the position supplement) each proved once
 - 2026-12-24 · MH-1063 · Proved BIH-1507, 1508, 1509, 1510, 1512 (Zapadnohercegovački kanton inspections law: inspection without an order, the labour inspector's introduction, undercover checks, inspection outside working hours, fining a municipality), to be cross-checked; rejected BIH-1511 (each law's fines bound its own misdemeanour). Part VII of the FBiH Zakon o inspekcijama read as binding cantonal inspectors, as in MH-1062
 - 2026-12-24 · MH-1064 · Zapadnohercegovački kanton 2026 budget execution law and officials' sick pay: proved BIH-1536 (plan for the first quarter of 2026 due before the law was in force) and BIH-1537 (sick pay ended after six months; holds on both readings of 'odnosno do kraja mandata'); rejected BIH-1535 (čl. 63 st. 1 puts the budget execution law first)
 - 2026-12-24 · MH-1395 · Ingested the laws on administrative fees of the FBiH (6/98 to 98/17; 23 articles, 48 norms) and Zapadnohercegovački kanton (8/14 to 23/25; 24 articles, 61 norms), without the tariffs, full coverage. The ŽZH law has unpaid submissions refused at the counter (čl. 15 st. 1); the federal law has no such rule; BIH-1915 and 1916 say so; search MH-1413

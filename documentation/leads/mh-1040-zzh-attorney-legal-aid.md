@@ -18,7 +18,7 @@ attorney's office, the canton's law on ministerial and other appointments, its c
 
 | Id | Provisions | Kind | Note |
 |---|---|---|---|
-| BIH-1538 | ZOP čl. 6 vs FBiH Constitution čl. I.6 | duty_conflict | Croatian and Latin script only |
+| BIH-1538 | ZOP čl. 6 vs FBiH Constitution čl. I.6 | permission_conflict (since MH-1065) | Croatian and Latin script only |
 | BIH-1539 | Izborni zakon čl. 2.12 st. 4 vs ZOP čl. 36 (fifth paragraph) | permission_conflict | attorney in a municipal election commission |
 | BIH-1540 | ZOP čl. 43 st. 2 vs FBiH Zakon o zdravstvenom osiguranju čl. 47 st. 2 | duty_conflict | 90 % against 100 %; municipal attorneys only |
 | BIH-1541 | ZOP čl. 45 st. 4 vs FBiH pay law čl. 62 st. 2 | duty_conflict | mayor against council |

@@ -57,6 +57,9 @@ Acts: `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-her
   - The ceiling of čl. 60 st. 2 concerns coefficients, so U-25/17 reaches it by its words (BIH-1522 rejected, MH-1057). The floor of 70 % (čl. 6
     st. 2, 3 through čl. 61) is named by no judgment, and U-34/19 leaves čl. 61 out of the obligations it lists; a lower cantonal floor applies the
     element, as with the percentage for years of service (BIH-1515, 1516 rejected, MH-1057). Both are inferences.
+  - Who decides is another question than how much: U-25/17 rests its reasoning on čl. 60 st. 1 (coefficients: the cantonal law, the council's
+    decision) and čl. 62 st. 2 (allowances and supplements: the cantonal government, the council), quoting both. A cantonal law that gives such a
+    decision to another body stays a candidate (BIH-1541, proved in MH-1065; the same question in BIH-1549).
 - **Versions.** Norms of čl. 3 tač. 3, 5, 6 and 8 st. 5 carry 'as replaced by 20/17', of čl. 59 and 60 'as replaced by 111/12'. The ceilings of 90%
   and the floor of 80% in čl. 60 as first enacted are gone since 111/12: do not cite them.
 - Citation: paragraphs by position; a pay table is st. 1 of its article (one norm per row, `pay_grade` and `coefficient`); dash items are
