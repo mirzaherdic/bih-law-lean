@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2217",
+  "title": "Convicted person as member of the Concession Commission of FBiH: barred without a limit of time (Zakon o koncesijama čl. 10 st. 4) vs bars from a conviction last at most ten years after the punishment and never follow a fine or suspended sentence (Krivični zakon čl. 119 st. 2, čl. 121 st. 1, čl. 117 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o koncesijama",
+      "gazette": "Službene novine Federacije BiH 40/02, 61/06",
+      "article": "čl. 10 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/37_bos.htm",
+      "quote": "Lice koje je pravosnažno osuđeno zbog krivičnog djela protiv imovine, privrede, ustavnog poretka, zloupotrebe službenog ili druge odgovorne dužnosti ne može biti imenovano za člana Komisije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 121 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih",
+      "quote": "Poslije izdržane, oproštene ili zastarjele kazne zatvora ili kazne dugotrajnog zatvora, osuđene osobe uživaju sva prava utvrđena ustavom, zakonom i drugim propisima i mogu sticati sva prava, osim onih koja su im ograničena sigurnosnom mjerom ili nastupanjem pravne posljedice osude"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 119 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude koje se sastoje u zabrani sticanja određenih prava traju najduže deset godina od dana izdržane, oproštene ili zastarjele kazne, ako za pojedine pravne posljedice nije zakonom propisano kraće trajanje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+    }
+  ],
+  "explanation": "Addressee: the Parliament of the Federation, which appoints the Commission on the Government's proposal; čl. 9 st. 4 applies the same bar to the two members from the municipal council's list. Witness: a person sentenced to six years of prison for an offence against property served it eleven years ago and has no later conviction. The conviction is deleted only after 15 years (KZ čl. 125 st. 1 tač. f), so the person is still a convicted one and the Zakon o koncesijama bars them. Under KZ čl. 119 st. 2 a ban on acquiring a right as a consequence of a conviction ended a year ago, no security measure is left (at most ten years, čl. 76 st. 2), and čl. 121 st. 1 lets the person acquire every right. Second case: a person given a fine or a suspended sentence for such an offence last year; KZ čl. 117 st. 2 says that no legal consequence can follow either, the Zakon o koncesijama bars them all the same. The bar is a ban on a function in a body of authority (čl. 118 st. 2 tač. a). Both are laws of the Federation of the same rank. The Zakon o koncesijama (40/02, August 2002; 61/06 did not touch čl. 10) is the earlier and special law, the Krivični zakon (36/03) the later and general one: lex specialis and lex posterior point opposite ways, and neither law has a clause on the other. That sets this pair apart from the later federal laws with such bars, which are both later and special and so prevail (see the leads file). Doubts: (1) the condition may be read as a requirement of repute, not a legal consequence of the conviction; (2) once the conviction is deleted the person counts as not convicted (KZ čl. 125 st. 7), so the finding needs the time before it; (3) if a later general law is taken to leave an earlier special one untouched, the bar stands and the pair is settled; against that, KZ čl. 119 st. 2 speaks of bars laid down by other laws and allows them only a shorter time. KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
+  "found_in": "MH-1306",
+  "found_at": "2026-12-24"
+}

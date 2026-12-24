@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2218",
+  "title": "Convicted person as founder of a bank in FBiH: a decision of the Banking Agency refuses the licence without a limit of time (Odluka o uslovima i postupku za izdavanje dozvole za rad banke čl. 14 st. 3 tač. c) vs legal consequences of a conviction only by law, for at most ten years (Krivični zakon čl. 117 st. 3, čl. 119 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o uslovima i postupku za izdavanje, odbijanje izdavanja i ukidanje dozvole za rad banke",
+      "gazette": "Službene novine Federacije BiH 90/17",
+      "article": "čl. 14 st. 3 tač. c",
+      "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izdavanje_i_ukidanje_bankarske_dozvole_bos.pdf",
+      "quote": "Smatra se da postoji nedostatak povjerenja u nekog od osnivača ako: … je osuđivan za krivična djela iz oblasti poreza i carina, finansija, tržišta kapitala, pranja novca i finansiranja terorističkih aktivnosti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o uslovima i postupku za izdavanje, odbijanje izdavanja i ukidanje dozvole za rad banke",
+      "gazette": "Službene novine Federacije BiH 90/17",
+      "article": "čl. 14 st. 1 tač. c",
+      "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izdavanje_i_ukidanje_bankarske_dozvole_bos.pdf",
+      "quote": "Agencija će odbiti zahtjev za izdavanje dozvole za rad banke ako: … postoji nedostatak povjerenja u nekog od osnivača"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude mogu se propisati samo zakonom i nastupaju po sili zakona kojim su propisane"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 119 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude koje se sastoje u zabrani sticanja određenih prava traju najduže deset godina od dana izdržane, oproštene ili zastarjele kazne, ako za pojedine pravne posljedice nije zakonom propisano kraće trajanje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+    }
+  ],
+  "explanation": "Addressee: the Agencija za bankarstvo deciding on a licence. Witness: a natural person who founds a bank and was fined last year for a tax offence. The decision deems confidence in the founder lacking and orders the refusal. KZ čl. 118 st. 2 tač. c calls a ban on acquiring an approval of a body of authority a legal consequence of a conviction; such a consequence can be laid down only by a law (čl. 117 st. 3), never follows a fine (čl. 117 st. 2) and lasts at most ten years (čl. 119 st. 2). The decision is a bylaw, and for founders it gives no time, while st. 4 tač. c limits the same ground to five years for members of the supervisory board and the management. The Zakon o bankama does not lay the bar down itself: čl. 13 has no ground 'nedostatak povjerenja', and čl. 10 st. 2 tač. d and e ask only for the 'podobnost' of important shareholders. The higher rank tells which rule to apply; it does not remove the defect. Doubts: (1) the condition may be read as a requirement of repute, not a legal consequence of the conviction; (2) čl. 13 st. 2 of the Zakon o bankama has the Agency lay down the conditions for a refusal in more detail, čl. 13 st. 1 tač. g lets it refuse where it finds the conditions not met, čl. 10 st. 2 tač. d and st. 3 leave the proof of suitability to it, and čl. 34 st. 1 tač. b makes a conviction for economic and financial crime a criterion for a later acquirer of a qualifying holding: if this counts as a basis in law for founders, the bar is one 'propisana zakonom', and the later special law may also justify its length; (3) čl. 14 st. 5 allows exceptions for candidates for the boards, not for founders. The decision's text is the Agency's PDF, not compared with the gazette. KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
+  "found_in": "MH-1306",
+  "found_at": "2026-12-24"
+}

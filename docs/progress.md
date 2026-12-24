@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1306 · Bars on persons convicted of listed offences and bars in federal laws vs the FBiH Krivični zakon čl. 117–121, 125: 45 candidates (BIH-2174 to 2218, 42 cantonal acts, the concessions law, a Banking Agency decision); later special federal laws and bars that except rehabilitated persons dropped; loss of a post or licence left to MH-1594
 - 2026-12-24 · MH-1305 · FBiH Krivični zakon, general part searched within itself and against the criminal procedure and misdemeanour laws: 8 candidates (BIH-2166 to 2173), 4 schedules
 - 2026-12-24 · MH-1307 · BIH-1792 to 1796 proved (cantonal bars on convicted persons with no limit of time vs the FBiH Krivični zakon čl. 117, 119, 121); the group's common questions decided in Bih1792.lean; BIH-1794 narrowed to fines and suspended sentences
 - 2026-12-24 · MH-1568 · FBiH rulebooks on foster care ingested from gazette pages: housing and material conditions 31/18 (11 articles, 40 norms), central register 35/18 (8 articles, 16 norms); no contradiction with the law on income, the three-day deletion or the eight days; leads recorded; the yearly training programme (MH-1573) and a candidate search (MH-1574) filed

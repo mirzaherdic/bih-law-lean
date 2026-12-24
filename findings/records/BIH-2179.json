@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2179",
+  "title": "Person once sentenced to prison as candidate for the police in Bosansko-podrinjski kanton: barred without a limit of time (Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde čl. 54 st. 1 tač. g) vs bars from a conviction last at most ten years after the punishment (FBiH Krivični zakon čl. 119 st. 2, čl. 121 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "article": "čl. 54 st. 1 tač. g",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+      "quote": "da nije izrečena pravomoćna kazna zatvora za krivično djelo, osim za krivična djela protiv sigurnosti saobraćaja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 121 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih",
+      "quote": "Poslije izdržane, oproštene ili zastarjele kazne zatvora ili kazne dugotrajnog zatvora, osuđene osobe uživaju sva prava utvrđena ustavom, zakonom i drugim propisima i mogu sticati sva prava, osim onih koja su im ograničena sigurnosnom mjerom ili nastupanjem pravne posljedice osude"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 119 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude koje se sastoje u zabrani sticanja određenih prava traju najduže deset godina od dana izdržane, oproštene ili zastarjele kazne, ako za pojedine pravne posljedice nije zakonom propisano kraće trajanje"
+    }
+  ],
+  "explanation": "Addressee: the police body hiring candidates. Witness: a person sentenced to six years of prison for any but a traffic offence served it eleven years ago and has no later conviction. The conviction is deleted only after 15 years (KZ čl. 125 st. 1 tač. f), so the person is still a convicted one and the cantonal law bars them. Under KZ čl. 119 st. 2 a ban on acquiring a right as a consequence of a conviction ended a year ago, no security measure is left (at most ten years, čl. 76 st. 2), and čl. 121 st. 1 lets the person acquire every right. The bar asks for a prison sentence, so a fine does not trigger it; whether a suspended sentence does (KZ čl. 62 st. 1: the court fixes the punishment and orders that it is not carried out) is open, and the finding does not rest on it. The age limit of the same article makes the case rare: the ban ends ten years after the punishment is served, remitted or time-barred, so the candidate must have been sentenced young; it can arise for the rank of junior inspector (up to 35), for instance where a person sentenced at 19 was pardoned at 20 and applies at 31. The bar is of the kind KZ calls a legal consequence: access to an occupation (čl. 118 st. 2 tač. b). The Krivični zakon expects such consequences for 'određena krivična djela' (čl. 117 st. 1), so the list of offences is not the defect; the missing limit of time is. KZ does not only stay silent, it sets the longest time ('najduže deset godina') and leaves other laws only a shorter one. Priority: two legal orders, no clause of either orders them; within one order the cantonal rule would be the special one, but čl. 119 st. 2 speaks to exactly such special laws. Doubts: (1) the condition may be read as a requirement of repute, not a legal consequence of the conviction; (2) once the conviction is deleted the person counts as not convicted (KZ čl. 125 st. 7), so the finding needs the time before it, and for offences whose conviction is never deleted (čl. 125 st. 4: sexual abuse of a child, trafficking in children) a bar for life has reasons of its own, which is why the witness is none of them; (3) whether the federal general part binds the cantonal legislator outside criminal law (čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (4) convictions under the codes of BiH, RS or Brčko are not covered. KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Same shape as BIH-1792 to 1805. Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
+  "found_in": "MH-1306",
+  "found_at": "2026-12-24"
+}

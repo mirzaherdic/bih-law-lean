@@ -68,7 +68,7 @@ are named in the explanation only.
   tač. i: six months), so the ten years never matter there; check the canton's own law.
 - BIH-1792 to 1796 are proved; the module's `bar`, `genuine_after_prison` and `genuine_after_fine` serve batches 2 and 3 (MH-1308, MH-1309).
 
-## Left to MH-1306
+## Left to MH-1306 (done: `mh-1306-listed-convictions.md`)
 
 - Bars after **listed offences** or offences that make a person 'unworthy' (teachers, founders, university and police posts) in the laws of nearly
   every canton.

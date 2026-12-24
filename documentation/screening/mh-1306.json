@@ -1,0 +1,205 @@
+{
+ "issue": "MH-1306",
+ "kind": "sweep",
+ "title": "Bars on persons convicted of listed offences in cantonal education, police and internal affairs laws, and bars in federal laws, against the FBiH Krivični zakon čl. 117–125",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+   "fingerprint": "a8e6bbf688d7b8b3fc2c55cd82adb61c2b94e84311e88d0d8d4a8b29a96d507b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-koncesijama",
+   "fingerprint": "f7536ad0a8a385daafdbfd5287a9957ae31dcae71ea8f6d9fcfa163dc1b606ab",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke",
+   "fingerprint": "744232f157a5dcba203a8ee9c1e7e7b95f841b2fdfc060d7f91d7d9d4dc21086",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125",
+     "Zakon o koncesijama čl. 10 st. 4",
+     "Odluka o dozvoli za rad banke čl. 14 st. 1, 3, 4",
+     "the bars in 42 cantonal acts listed in the leads file"
+    ],
+    "note": "Read against every bar on convicted persons that names offences, a sentence or unworthiness, found by a word search in the FBiH and cantonal laws: one candidate per act. Bars that except rehabilitated persons and need a prison sentence, and later special federal laws, were dropped with reasons in the leads file. Of Zakon o koncesijama and the Agency's decision only the named provisions were compared.",
+    "evidence": [
+     "documentation/leads/mh-1306-listed-convictions.md"
+    ],
+    "findings": [
+     "BIH-2174",
+     "BIH-2175",
+     "BIH-2176",
+     "BIH-2177",
+     "BIH-2178",
+     "BIH-2179",
+     "BIH-2180",
+     "BIH-2181",
+     "BIH-2182",
+     "BIH-2183",
+     "BIH-2184",
+     "BIH-2185",
+     "BIH-2186",
+     "BIH-2187",
+     "BIH-2188",
+     "BIH-2189",
+     "BIH-2190",
+     "BIH-2191",
+     "BIH-2192",
+     "BIH-2193",
+     "BIH-2194",
+     "BIH-2195",
+     "BIH-2196",
+     "BIH-2197",
+     "BIH-2198",
+     "BIH-2199",
+     "BIH-2200",
+     "BIH-2201",
+     "BIH-2202",
+     "BIH-2203",
+     "BIH-2204",
+     "BIH-2205",
+     "BIH-2206",
+     "BIH-2207",
+     "BIH-2208",
+     "BIH-2209",
+     "BIH-2210",
+     "BIH-2211",
+     "BIH-2212",
+     "BIH-2213",
+     "BIH-2214",
+     "BIH-2215",
+     "BIH-2216",
+     "BIH-2217",
+     "BIH-2218"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 117 st. 2, čl. 118 st. 1 against the loss of a post, mandate or licence (listed in the leads file under 'Left for later')"
+    ],
+    "note": "Noted while reading, not compared.",
+    "issue": "MH-1594"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125",
+     "Zakon o koncesijama čl. 10 st. 4",
+     "Odluka o dozvoli za rad banke čl. 14 st. 1, 3, 4"
+    ],
+    "note": "Kinds of sanction sort the cases; they were read by hand, no schedule was written.",
+    "issue": "MH-1594"
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125",
+     "Zakon o koncesijama čl. 10 st. 4",
+     "Odluka o dozvoli za rad banke čl. 14 st. 1, 3, 4"
+    ],
+    "note": "Length of the sentence and years since it was served (KZ čl. 119, 125) were read by hand, no schedule was written.",
+    "issue": "MH-1594"
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125",
+     "Zakon o koncesijama čl. 10 st. 4",
+     "Odluka o dozvoli za rad banke čl. 14 st. 1, 3, 4"
+    ],
+    "note": "Read, with the cantonal bars: no bar has conditions that never hold together. The commissioner bars (HNK, SBK, ŽZH) join a conviction and a disciplinary punishment by 'i'; both can hold. Only the provisions named were compared; the rest of the act was not searched here."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125",
+     "Zakon o koncesijama čl. 10 st. 4",
+     "Odluka o dozvoli za rad banke čl. 14 st. 1, 3, 4"
+    ],
+    "note": "Read: the bars depend on events that have happened, and none asks for a step that cannot exist yet. Only the provisions named were compared; the rest of the act was not searched here."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o koncesijama (the three definitions the tool finds)",
+     "Odluka o dozvoli za rad banke (no definition found)",
+     "Krivični zakon (the 13 definitions the tool finds)"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-koncesijama corpus/fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke"
+    ],
+    "note": "No term is defined twice. The four circles are those of the Krivični zakon already answered in MH-1292 (a definition using its own term beside other words); Zakon o koncesijama has none.",
+    "evidence": [
+     "documentation/leads/mh-1306-listed-convictions.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125",
+     "Zakon o koncesijama čl. 10 st. 4",
+     "Odluka o dozvoli za rad banke čl. 14 st. 1, 3, 4"
+    ],
+    "note": "Read: a bar without a limit of time leaves no case without an outcome (it lasts until the conviction is deleted), and KZ gives every sentence a rule. Only the provisions named were compared; the rest of the act was not searched here."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125",
+     "Zakon o koncesijama čl. 10 st. 4",
+     "Odluka o dozvoli za rad banke čl. 14 st. 1, 3, 4"
+    ],
+    "note": "Read which text governs: KZ čl. 117 and 119 stand since 36/03, čl. 125 in the wording of 42/10 and 58/25; the cantonal acts are in force and none is replaced in the corpus. The order in time decided the federal laws (leads file): all but Zakon o koncesijama (40/02) are later than KZ. The transitional rule of the HNK police law čl. 127 was left out for that reason.",
+    "evidence": [
+     "documentation/leads/mh-1306-listed-convictions.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No duties on parts of one whole (quotas, shares, composition)."
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2215",
+  "title": "Entry into the civil service of Kanton 10 after a suspended sentence: barred until rehabilitation (Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji čl. 35 st. 1 tač. h, čl. 89 st. 1 tač. h) vs no legal consequence can follow a suspended sentence (FBiH Krivični zakon čl. 117 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+      "article": "čl. 35 st. 1 tač. h",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+      "quote": "u državnu službu ne mogu biti primljene osobe protiv kojih se vodi kazneni postupak ili koje su osuđene za kaznena djela za koje je propisana kazna od najmanje dvije godine zatvora … osim ako je nastupila rehabilitacija prema posebnom zakonu"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+      "article": "čl. 89 st. 1 tač. h",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+      "quote": "u državnu službu ne mogu biti primljene osobe protiv kojih se vodi kazneni postupak ili koje su osuđene za kaznena djela za koja je propisana kazna od najmanje dvije godine zatvora … osim ako je nastupila rehabilitacija prema posebnom zakonu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+    }
+  ],
+  "explanation": "Addressee: the body of the civil service admitting a civil servant or an employee. Witness: a person given a suspended sentence last year for a grievous bodily injury punishable by one to eight years (KZ čl. 172 st. 2; čl. 62 st. 3 and 4 allow a suspended sentence of up to two years there). The offence is one against life and body and carries at least two years as its possible punishment, so the cantonal law bars the person until rehabilitation. KZ čl. 117 st. 2 says that no legal consequence can arise from a suspended sentence at all, and a ban on entering a service is such a consequence (čl. 118 st. 2 tač. a, b). The time limit of KZ is not in question: after a prison sentence the exception for 'rehabilitacija prema posebnom zakonu' points to KZ čl. 121 (its heading is 'Rehabilitacija') and čl. 119 st. 2, so the bar ends when KZ ends it. For a suspended sentence čl. 121 has no rule (it speaks of prison served, remitted or time-barred), and the conviction is deleted one year after the probation (čl. 125 st. 1 tač. b); until then the exception does not help. Priority: two legal orders, no clause orders them. Doubts: (1) the condition may be read as a requirement of repute, not a legal consequence of the conviction; (2) 'osuđene' could be read as sentenced without suspension, or 'propisana kazna od najmanje dvije godine' as a least punishment of two years, for which a suspended sentence is still possible after mitigation (KZ čl. 62 st. 4 excludes it only where the punishment cannot go below one year); (3) if a person who may already acquire every right counts as rehabilitated from the start, nothing collides; (4) whether the federal general part binds the cantonal legislator outside criminal law (čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here. KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
+  "found_in": "MH-1306",
+  "found_at": "2026-12-24"
+}
