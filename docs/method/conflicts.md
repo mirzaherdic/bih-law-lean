@@ -45,6 +45,8 @@ zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon
 - **A federal decree or rulebook outside the limits**: a candidate (`law_vs_bylaw`); a higher rank never settles.
 - **A federal law earlier than 63/14**: settled. The clause is later, of the same order and rank, and aimed at exactly this case.
 - **A federal law later than 63/14**: a candidate (`law_vs_law`). The later and special law and the clause point opposite ways (BIH-1600).
+- **The limits of čl. 22 st. 4 and 5 are worded for the legislator** ('ne može se propisati') but meet the power to fine (MH-1285): st. 2 here tells whoever
+  applies the laws to apply this one, and čl. 19 keeps even a mitigated fine at the least statutory amount. Prove the other reading as a control (BIH-1776).
 
 ## Two fine ranges for one act
 

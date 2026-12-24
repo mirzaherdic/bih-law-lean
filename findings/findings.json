@@ -94853,9 +94853,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the misdemeanour court and a preschool institution of Kanton 10, a legal person, that works without meeting the conditions. Witness: the institution still lacks the required rooms seven months after the ban. Under the cantonal law the court may impose a ban that lasts until the defects are removed, so it still runs; the federal law limits a ban on a legal person's activity to six months. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubts: (1) the cantonal words may be read within the federal limit, as a ban that ends when the defects are removed and at the latest after six months; the text sets no such end; (2) after the ban ends the institution still may not work without approval, so the practical difference is small. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+    "explanation": "Who: the misdemeanour court and a preschool institution of Kanton 10, a legal person, that works without meeting the conditions. Witness: the institution still lacks the required rooms seven months after the ban. Under the cantonal law the court may impose a ban that lasts until the defects are removed, so it still runs; the federal law limits a ban on a legal person's activity to six months. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Where the defects are removed within six months nothing collides, and čl. 29 st. 1 of the federal law ends the ban then too. Formalized in MH-1285. Readings not taken, on each of which nothing would collide (proved in the module of BIH-1774): the cantonal words read within the federal limit, as a ban that ends when the defects are removed and at the latest after six months (the text names one end only); the ban as an additional kind of measure (čl. 28 st. 3); the six months for the 'druga ograničenja' of čl. 32 st. 4 only. The practical difference is small: after the ban ends the institution still may not work without approval, and the inspector and the Ministry have bans of their own. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
     "found_in": "MH-988",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1774",
+      "theorem": "BihLaw.Findings.Bih1774.conflict"
+    }
   },
   {
     "id": "BIH-1775",
@@ -94902,9 +94906,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the misdemeanour court and a preschool institution of Posavski kanton, a legal person, that works without meeting the conditions. Witness: the institution still lacks the required rooms seven months after the ban. Under the cantonal law the court may impose a ban that lasts until the defects are removed, so it still runs; the federal law limits a ban on a legal person's activity to six months. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubts: (1) the cantonal words may be read within the federal limit, as a ban that ends when the defects are removed and at the latest after six months; the text sets no such end; (2) after the ban ends the institution still may not work without approval, so the practical difference is small. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+    "explanation": "Who: the misdemeanour court and a preschool institution of Posavski kanton, a legal person, that works without meeting the conditions. Witness: the institution still lacks the required rooms seven months after the ban. Under the cantonal law the court may impose a ban that lasts until the defects are removed, so it still runs; the federal law limits a ban on a legal person's activity to six months. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Where the defects are removed within six months nothing collides, and čl. 29 st. 1 of the federal law ends the ban then too. Formalized in MH-1285. Readings not taken, on each of which nothing would collide (proved in the module of BIH-1774): the cantonal words read within the federal limit, as a ban that ends when the defects are removed and at the latest after six months (the text names one end only); the ban as an additional kind of measure (čl. 28 st. 3); the six months for the 'druga ograničenja' of čl. 32 st. 4 only. The practical difference is small: after the ban ends the institution still may not work without approval, and the inspector and the Ministry have bans of their own. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
     "found_in": "MH-988",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1775",
+      "theorem": "BihLaw.Findings.Bih1775.conflict"
+    }
   },
   {
     "id": "BIH-1776",
@@ -94982,6 +94990,15 @@
         "rank": "law",
         "act": "Zakon o prekršajima",
         "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "propisana kazna može se ublažiti tako što će se izreći kazna ispod najmanje mjere kazne propisane za taj prekršaj, ali ne ispod najmanje zakonske mjere te vrste kazne"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
         "article": "čl. 12 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
         "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
@@ -94996,9 +95013,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the authorised body or the court fining a kindergarten ('dječji vrtić'), a legal person. Witness: a kindergarten does not make its Statute public (čl. 76) and is fined 200 KM. The cantonal law allows that fine; under the federal law a fine for a legal person cannot be prescribed below 500 KM. The two laws share the amounts from 500 KM up (in čl. 75–77 only 500 KM itself). Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). The canton was to align its fines within six months of the federal law's entry into force (čl. 113 st. 4); this law of 2000 was not changed. Doubts: (1) čl. 22 st. 4 addresses the legislator, so the clash can be put as the canton keeping a range it may not prescribe; (2) the law is read as in force because no later one was found (documentation/leads/mh-860-hnk-education.md). Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+    "explanation": "Who: the authorised body or the court fining a kindergarten ('dječji vrtić'), a legal person. Witness: a kindergarten does not make its Statute public (čl. 76) and is fined 200 KM. The cantonal law allows that fine; under the federal law a fine for a legal person cannot be prescribed below 500 KM. The two laws share the amounts from 500 KM up (in čl. 75–77 only 500 KM itself). Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). The canton was to align its fines within six months of the federal law's entry into force (čl. 113 st. 4); this law of 2000 was not changed. Decided in MH-1285: čl. 22 st. 4 is worded for the legislator, but it meets the power to fine. Čl. 113 st. 2 tells whoever applies the laws to apply the federal one where another is contrary to it, and čl. 19 forbids the court, even with mitigating circumstances, to go under 'najmanje zakonske mjere te vrste kazne', which for a legal person is the 500 KM of čl. 22 st. 4. If čl. 22 st. 4 bound the legislator only, čl. 19 would still collide with the cantonal range in the mitigated case (conflict_with_mitigation_floor); only if čl. 19 too is read without čl. 22 st. 4 does nothing collide. Doubt: the cantonal law is read as in force because no later one was found (documentation/leads/mh-860-hnk-education.md). Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
     "found_in": "MH-988",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1776",
+      "theorem": "BihLaw.Findings.Bih1776.conflict"
+    }
   },
   {
     "id": "BIH-1777",
@@ -95040,6 +95061,15 @@
         "rank": "law",
         "act": "Zakon o prekršajima",
         "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "propisana kazna može se ublažiti tako što će se izreći kazna ispod najmanje mjere kazne propisane za taj prekršaj, ali ne ispod najmanje zakonske mjere te vrste kazne"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
         "article": "čl. 12 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
         "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
@@ -95054,9 +95084,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the authorised body or the court fining a preschool institution or another legal person. Witness: a company runs short programmes without the Ministry's approval (čl. 74) and is fined 300 KM. The cantonal law allows that fine; under the federal law a fine for a legal person cannot be prescribed below 500 KM. From 500 KM up the two laws agree. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). The canton was to align its fines within six months of the federal law's entry into force (čl. 113 st. 4). Doubt: čl. 22 st. 4 addresses the legislator, so the clash can be put as the canton keeping a range it may not prescribe. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+    "explanation": "Who: the authorised body or the court fining a preschool institution or another legal person. Witness: a company runs short programmes without the Ministry's approval (čl. 74) and is fined 300 KM. The cantonal law allows that fine; under the federal law a fine for a legal person cannot be prescribed below 500 KM. From 500 KM up the two laws agree. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). The canton was to align its fines within six months of the federal law's entry into force (čl. 113 st. 4). Decided in MH-1285: čl. 22 st. 4 is worded for the legislator, but it meets the power to fine. Čl. 113 st. 2 tells whoever applies the laws to apply the federal one where another is contrary to it, and čl. 19 forbids the court, even with mitigating circumstances, to go under 'najmanje zakonske mjere te vrste kazne', which for a legal person is the 500 KM of čl. 22 st. 4. If čl. 22 st. 4 bound the legislator only, čl. 19 would still collide with the cantonal range in the mitigated case (conflict_with_mitigation_floor); only if čl. 19 too is read without čl. 22 st. 4 does nothing collide. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
     "found_in": "MH-988",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1777",
+      "theorem": "BihLaw.Findings.Bih1777.conflict"
+    }
   },
   {
     "id": "BIH-1778",
@@ -95112,9 +95146,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the court fining a natural person who builds a family house and goes on after the inspection closed the site. Witness: a fine of 12.000 KM. The cantonal law allows it for 'svaki od sudionika' and an investor may be a natural person; the federal law allows fines for natural persons up to 10.000 KM. The two ranges meet only in 10.000 KM. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubts: (1) čl. 178 does not say 'fizičko lice', and may be read as covering natural persons only up to 10.000 KM or not at all; (2) a craftsman is outside this finding (čl. 22 st. 6 has its own limit). Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+    "explanation": "Who: the court fining a natural person who builds a family house and goes on after the inspection closed the site. Witness: a fine of 12.000 KM. The cantonal law allows it for 'svaki od sudionika' and an investor may be a natural person; the federal law allows fines for natural persons up to 10.000 KM. The two ranges meet only in 10.000 KM. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Formalized in MH-1285. Čl. 22 st. 5 is worded for the legislator; it meets the court's power to fine through čl. 113 st. 2, which tells whoever applies the laws to apply the federal one. Čl. 178 is read as covering natural persons: it says 'investitor' without more and čl. 94 st. 1 defines the investor as a legal or a natural person; other articles (čl. 169, 176, 177, 181, 182) give natural persons a range of their own, this one does not. Readings not taken, on each of which nothing would collide (proved in the module): čl. 178 for legal persons only; for natural persons only up to 10.000 KM; čl. 22 st. 5 not reaching the court. Doubt: čl. 164 st. 2 of the cantonal law calls going on with the works after the site was closed and marked a punishable act under the Krivični zakon. The FBiH Krivični zakon has no crime of going on with the works as such (čl. 366 punishes breaking an official seal or sign, or entering or opening what it secures), and the canton itself lays the act down as a misdemeanour; if it could only be tried as a crime, čl. 178 would not apply. A craftsman is outside this finding (čl. 22 st. 6 has its own limit). Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
     "found_in": "MH-988",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1778",
+      "theorem": "BihLaw.Findings.Bih1778.conflict"
+    }
   },
   {
     "id": "BIH-1779",

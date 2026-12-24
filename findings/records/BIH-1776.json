@@ -74,6 +74,15 @@
       "rank": "law",
       "act": "Zakon o prekršajima",
       "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "propisana kazna može se ublažiti tako što će se izreći kazna ispod najmanje mjere kazne propisane za taj prekršaj, ali ne ispod najmanje zakonske mjere te vrste kazne"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
       "article": "čl. 12 st. 2",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
       "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
@@ -88,7 +97,11 @@
       "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Who: the authorised body or the court fining a kindergarten ('dječji vrtić'), a legal person. Witness: a kindergarten does not make its Statute public (čl. 76) and is fined 200 KM. The cantonal law allows that fine; under the federal law a fine for a legal person cannot be prescribed below 500 KM. The two laws share the amounts from 500 KM up (in čl. 75–77 only 500 KM itself). Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). The canton was to align its fines within six months of the federal law's entry into force (čl. 113 st. 4); this law of 2000 was not changed. Doubts: (1) čl. 22 st. 4 addresses the legislator, so the clash can be put as the canton keeping a range it may not prescribe; (2) the law is read as in force because no later one was found (documentation/leads/mh-860-hnk-education.md). Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+  "explanation": "Who: the authorised body or the court fining a kindergarten ('dječji vrtić'), a legal person. Witness: a kindergarten does not make its Statute public (čl. 76) and is fined 200 KM. The cantonal law allows that fine; under the federal law a fine for a legal person cannot be prescribed below 500 KM. The two laws share the amounts from 500 KM up (in čl. 75–77 only 500 KM itself). Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). The canton was to align its fines within six months of the federal law's entry into force (čl. 113 st. 4); this law of 2000 was not changed. Decided in MH-1285: čl. 22 st. 4 is worded for the legislator, but it meets the power to fine. Čl. 113 st. 2 tells whoever applies the laws to apply the federal one where another is contrary to it, and čl. 19 forbids the court, even with mitigating circumstances, to go under 'najmanje zakonske mjere te vrste kazne', which for a legal person is the 500 KM of čl. 22 st. 4. If čl. 22 st. 4 bound the legislator only, čl. 19 would still collide with the cantonal range in the mitigated case (conflict_with_mitigation_floor); only if čl. 19 too is read without čl. 22 st. 4 does nothing collide. Doubt: the cantonal law is read as in force because no later one was found (documentation/leads/mh-860-hnk-education.md). Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
   "found_in": "MH-988",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1776",
+    "theorem": "BihLaw.Findings.Bih1776.conflict"
+  }
 }

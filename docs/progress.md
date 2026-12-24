@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1285 · Preschool closures without an end date (Kanton 10, Posavina), legal persons' fines under 500 KM (HNK, BPK) and a natural person's fine over 10.000 KM (BPK building law) against the FBiH misdemeanour law: BIH-1774 to 1778 proved; the limits of čl. 22 st. 4 and 5, worded for the legislator, meet the court's power to fine (čl. 113 st. 2, čl. 19); cross-check filed
 - 2026-12-24 · MH-1569 · Own provisions of the FBiH law 14/09 on social protection (čl. 13, 20–28) ingested as an act of their own: 10 articles, 13 norms; 39/06 čl. 31–34, 36 read and left out. The two leads of MH-1551: repayment BIH-2139 (candidate), KS čl. 179 and the fines of KS čl. 175 dropped (as BIH-0887); also BIH-2140 (reporting a change learned of late)
 - 2026-12-24 · MH-1564 · Norms of the FBiH law on federal institutions of social protection (64/22): 507, every paragraph and item linked; conventions for a law on one legal order's own institutions; three more references wrong as printed noted; no follow-up filed (MH-1566 searches the act)
 - 2026-12-24 · MH-1283 · Cantonal adult education laws (BPK, KS, USK, ŽZH, ZDK) against čl. 32 st. 4 of the FBiH misdemeanour law: BIH-1765, 1766, 1771, 1772, 1773 proved; the ban on programmes is no additional kind of measure (čl. 28 st. 3); cross-check filed

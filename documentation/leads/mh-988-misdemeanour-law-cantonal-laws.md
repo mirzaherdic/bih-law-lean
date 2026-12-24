@@ -6,6 +6,7 @@ limitation period, competent court, on-the-spot fine and municipality as offende
 Each hit was read in its article; the other acts were not read whole. It starts from `mh-939-cantonal-fines.md`.
 
 How čl. 113 st. 2 and 4 bear on a pair is decided in `docs/method/conflicts.md` ("Čl. 113 of the FBiH misdemeanour law").
+Whether the limits of čl. 22 st. 4 and 5 reach the court's power to fine was decided there too, in MH-1285 (yes; BIH-1774 to 1778 proved).
 
 ## Candidates added (20)
 
