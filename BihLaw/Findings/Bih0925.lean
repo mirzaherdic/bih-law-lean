@@ -51,6 +51,9 @@ structure Request where
   detailedPlan : Bool
   /-- a building of ZPU čl. 53 st. 2, for which the request goes to the Ministry (čl. 51 st. 2) -/
   ministryConsent : Bool
+  /-- land acquired by auction or direct agreement, for which a consent in principle is obtained first (ZPU čl. 51 st. 3; added in
+  the cross-check, MH-1193) -/
+  landByAuction : Bool
   /-- 'individualna stambena gradnja do neto 200 m2, koja služi investitoru za vlastite potrebe' (ZG čl. 33 st. 3) -/
   ownHouse : Bool
 
@@ -64,13 +67,15 @@ structure Conduct where
   enclosesConsent : Bool
 
 /-- ZPU čl. 51 st. 5 (quoted above). Conditions encoded: a building in an urban unit where a detailed plan has been adopted; and,
-since the paragraph departs from st. 1 only, not a building whose consent the Ministry issues (st. 2). Allowed: not asking for the
+since the paragraph departs from st. 1 only, not a building whose consent the Ministry issues (st. 2), nor one on land acquired
+by auction or direct agreement (st. 3). Allowed: not asking for the
 consent, the extract and the urban-technical conditions having been obtained. -/
 def noRequestNeeded : Norm Request Conduct :=
   { source := { jurisdiction := .canton "Hercegovačko-neretvanski", rank := .law, act := "Zakon o prostornom uređenju",
                 gazette := "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25", article := "čl. 51 st. 5" }
     enacted := 20040616
-    scope := fun r => r.urbanUnit = true ∧ r.detailedPlan = true ∧ r.ministryConsent = false
+    scope := fun r => r.urbanUnit = true ∧ r.detailedPlan = true ∧ r.ministryConsent = false ∧
+      r.landByAuction = false
     deontic := .permission fun _ c => c.asksForConsent = false ∧ c.hasExtract = true }
 
 def zgSource (article : String) : Source :=
@@ -90,7 +95,8 @@ def encloseConsent : Norm Request Conduct :=
     deontic := .duty fun _ c => Encloses c }
 
 /-- A residential block on a parcel covered by a regulation plan. -/
-def block : Request := { urbanUnit := true, detailedPlan := true, ministryConsent := false, ownHouse := false }
+def block : Request :=
+  { urbanUnit := true, detailedPlan := true, ministryConsent := false, landByAuction := false, ownHouse := false }
 
 /-- The same block where no detailed plan has been adopted. -/
 def blockWithoutPlan : Request := { block with detailedPlan := false }
@@ -114,7 +120,7 @@ regulation plan. ZPU čl. 51 st. 5 frees the investor from asking for an urban p
 urban-technical conditions are obtained and enclosed. ZG čl. 33 st. 2 tač. a requires the consent with the request. The earlier law is
 the special one, the later the general one, so neither rule settles the pair. -/
 theorem conflict : GenuineConflict noRequestNeeded encloseConsent :=
-  ⟨block, collide block ⟨rfl, rfl, rfl⟩, unsettled_specialis_posterior specialis posterior⟩
+  ⟨block, collide block ⟨rfl, rfl, rfl, rfl⟩, unsettled_specialis_posterior specialis posterior⟩
 
 /-- Control: where no detailed plan has been adopted nothing collides. -/
 theorem apart_without_plan (r : Request) (h : r.detailedPlan = false) : ¬ Collide noRequestNeeded encloseConsent r := by
@@ -143,7 +149,7 @@ theorem settled_for_house_item_alone : Settled houseItemAlone noRequestNeeded :=
   refine ⟨⟨.posterior, rfl, rfl, rfl, by decide, by decide, by decide⟩, ?_⟩
   intro β hp
   cases β with
-  | specialis => exact Bool.noConfusion (hp.2.2.1 block ⟨rfl, rfl, rfl⟩ : false = true)
+  | specialis => exact Bool.noConfusion (hp.2.2.1 block ⟨rfl, rfl, rfl, rfl⟩ : false = true)
   | posterior => exact absurd hp.2.2.2.2 (by decide)
   | superior =>
     rcases hp.1 with h | h | h

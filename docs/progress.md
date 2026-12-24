@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1193 · BIH-0925, BIH-0926 and BIH-0927 (Hercegovačko-neretvanski kanton, planning and building laws) cross-checked and certified; the condition of ZPU čl. 51 st. 3 added to the first module of BIH-0925
 - 2026-12-24 · MH-1191 · Cross-check: BIH-0933 (eight days against 15 for a candidate's appeal) and BIH-0934 (period from the making or the delivery of a promotion decision) certified; BIH-0934 now takes 'u upravnim stvarima' as an open term, in both modules.
 - 2026-12-24 · MH-1178 · FBiH rulebook on specialisations of health workers (75/20) searched within itself and against the federal and cantonal health care laws; 11 candidates (BIH-2051 to 2061)
 - 2026-12-24 · MH-1189 · Cross-check: BIH-0975 certified (expert council of the UKC Tuzla: unit directors ex officio vs both sexes represented); the first module's cantonal norm now also ends at an earlier takeover and alignment (TK 12/25 čl. 221 st. 3)
