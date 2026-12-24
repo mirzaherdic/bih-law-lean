@@ -1363,6 +1363,9 @@ import BihLaw.Findings.Bih1531
 import BihLaw.Findings.Bih1532
 import BihLaw.Findings.Bih1533
 import BihLaw.Findings.Bih1534
+import BihLaw.Findings.Bih1535
+import BihLaw.Findings.Bih1536
+import BihLaw.Findings.Bih1537
 import BihLaw.Findings.Bih1632
 
 /-!

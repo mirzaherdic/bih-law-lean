@@ -1,6 +1,6 @@
 {
   "id": "BIH-1537",
-  "title": "Salary compensation of a Zapadnohercegovački kanton minister, professional member of the Assembly or adviser on sick leave longer than six months: due while the incapacity lasts (FBiH Zakon o zdravstvenom osiguranju čl. 43 st. 1, 60 st. 2) vs six months at most (ŽZH pay law čl. 13 st. 2)",
+  "title": "Salary compensation of a Zapadnohercegovački kanton office holder (defence counsel of the legal aid institute, minister, adviser) on sick leave longer than six months: due while the incapacity lasts (FBiH Zakon o zdravstvenom osiguranju čl. 43 st. 1, 60 st. 2) vs six months at most (ŽZH pay law čl. 13 st. 2)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -32,9 +32,22 @@
       "article": "čl. 13 st. 2",
       "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1411_nas-zakon-o-placama-14-26.pdf",
       "quote": "Naknada plaće za bolovanje preko 42 dana iz stavka (1) ovoga članka ostvaruje se po propisu Federacije kojim se uređuje naknada za ovo bolovanje, a najduže šest mjeseci odnosno do kraja mandata."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o Županijskom zavodu za pravnu pomoć",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/08, 4/09, 20/13, 10/17, 26/24",
+      "article": "čl. 13 st. 2",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-009-1.pdf",
+      "quote": "Branitelj se imenuje bez ograničenja mandata."
     }
   ],
-  "explanation": "Found in MH-1037 (left uncompared by MH-947). Addressee: the body that pays the compensation and the cantonal health insurance institute that bears it after 42 days (Zakon o zdravstvenom osiguranju čl. 56 st. 3, 4). Witness: a minister of the canton, still in office, in the ninth month of one uninterrupted sick leave (not a work injury), whose incapacity a doctor confirms. The federal law insures persons elected or appointed to standing duties in cantonal bodies who are paid for them (čl. 19 tač. 3) and persons employed (tač. 1), gives them the compensation (čl. 42 st. 1 names tač. 1 to 7) while the incapacity lasts (čl. 43), and in one uninterrupted case up to 14 months (čl. 60 st. 2). The cantonal law refers to that federal regulation and in the same sentence stops the compensation at six months. The end of the mandate, its other limit, is not in issue here: after the employment ends the federal law itself gives 30 days more at most (čl. 44 st. 1). Dates: the pay law is applied from 1. 6. 2026; the federal law is in force with 61/22. Doubts: (1) whether the six months count from the first day or from the 43rd: the witness lies beyond both; (2) whether the cap is meant for a supplement the canton pays itself, not for the federal compensation: the sentence speaks of the compensation 'po propisu Federacije' and names no supplement, unlike čl. 31 st. 2 for civil servants; (3) the FBiH pay law of the authorities (45/10 …) čl. 10 st. 2 limits the same compensation for federal officials to 12 months or the end of the mandate, and its čl. 62 st. 1 extends staff allowances to the cantons; it shows a shorter special limit exists at the federal level too, but not six months (its relation to the cantonal laws is MH-941). Priority: two legal orders, so specialis and posterior do not order the norms.",
+  "explanation": "Found in MH-1037 (left uncompared by MH-947). Addressee: the body that pays the compensation and the cantonal health insurance institute that bears it after 42 days (Zakon o zdravstvenom osiguranju čl. 56 st. 3, 4). Witness (changed in MH-1064): the defence counsel (branitelj) of the cantonal legal aid institute, one of the persons of pay law čl. 13 st. 1, appointed without a mandate, in the ninth month of one uninterrupted sick leave (not a work injury), whose incapacity a doctor confirms. The federal law insures persons elected or appointed to standing duties in cantonal bodies who are paid for them (čl. 19 tač. 3) and persons employed (tač. 1), gives them the compensation (čl. 42 st. 1 names tač. 1 to 7) while the incapacity lasts (čl. 43), and in one uninterrupted case up to 14 months (čl. 60 st. 2). The cantonal law refers to that federal regulation and in the same sentence stops the compensation at six months. The end of the mandate, its other limit, is not in issue here: after the employment ends the federal law itself gives 30 days more at most (čl. 44 st. 1). Dates: the pay law is applied from 1. 6. 2026; the federal law is in force with 61/22. Doubts: (1) whether the six months count from the first day or from the 43rd: the witness lies beyond both; (2) whether the cap is meant for a supplement the canton pays itself, not for the federal compensation: the sentence speaks of the compensation 'po propisu Federacije' and names no supplement, unlike čl. 31 st. 2 for civil servants; (3) the FBiH pay law of the authorities (45/10 …) čl. 10 st. 2 limits the same compensation for federal officials to 12 months or the end of the mandate, and its čl. 62 st. 1 extends staff allowances to the cantons; it shows a shorter special limit exists at the federal level too, but not six months (its relation to the cantonal laws is MH-941). Priority: two legal orders, so specialis and posterior do not order the norms. Formalized in MH-1064 (BihLaw.Findings.Bih1537.conflict). Two readings of the cantonal text were added. (a) 'Šest mjeseci odnosno do kraja mandata' may mean whichever comes first, or six months for persons without a mandate and the end of the mandate for the others. The theorem holds on both, because the counsel has no mandate (law on the institute čl. 13 st. 2); for a minister or an adviser still in office the conflict exists only on the first (minister_conflict, no_cap_for_minister). (b) The six months may run from the first or the 43rd day; the theorem holds on both. Doubt (4): federal čl. 42 st. 2 gives the compensation 'samo za dane za koje bi mu pripadala plata ili naknada plaće u smislu propisa o radnim odnosima'. It is read as asking whether a fit person would have been paid for the day; if instead the cantonal pay law had to give compensation for that very day, nothing would collide (no_conflict_if_circular). An injury at work (čl. 13 st. 3) is outside the pair.",
   "found_in": "MH-1037",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1537",
+    "theorem": "BihLaw.Findings.Bih1537.conflict"
+  }
 }

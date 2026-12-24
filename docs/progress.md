@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1064 · Zapadnohercegovački kanton 2026 budget execution law and officials' sick pay: proved BIH-1536 (plan for the first quarter of 2026 due before the law was in force) and BIH-1537 (sick pay ended after six months; holds on both readings of 'odnosno do kraja mandata'); rejected BIH-1535 (čl. 63 st. 1 puts the budget execution law first)
 - 2026-12-24 · MH-1395 · Ingested the laws on administrative fees of the FBiH (6/98 to 98/17; 23 articles, 48 norms) and Zapadnohercegovački kanton (8/14 to 23/25; 24 articles, 61 norms), without the tariffs, full coverage. The ŽZH law has unpaid submissions refused at the counter (čl. 15 st. 1); the federal law has no such rule; BIH-1915 and 1916 say so; search MH-1413
 - 2026-12-24 · MH-1062 · Zapadnohercegovački kanton inspections law, batch 1: BIH-1502, 1503, 1504, 1505, 1506 proved (await the cross-check); BIH-1513 rejected (čl. 152 st. 3 yields to its own act). Settled for both batches: part VII of the FBiH Zakon o inspekcijama binds cantonal inspectors where it says 'inspektor' (documentation/leads/mh-1036-zzh-inspections.md)
 - 2026-12-24 · MH-1058 · Bosansko-podrinjski kanton and Županija Posavska sick pay: BIH-1520, 1526, 1527 proved against the FBiH health insurance law; BIH-1524 (same basic salary vs seniority) rejected with a theorem, BIH-1525 rejected because U-25/17 puts allowances of cantonal bodies outside 45/10
