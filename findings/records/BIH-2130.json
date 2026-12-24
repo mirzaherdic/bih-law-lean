@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2130",
+  "title": "Income counted for the permanent allowance and the care allowance in Kanton Sarajevo: all receipts under the rules for war invalids and civilian victims of war (KS Zakon o socijalnoj zaštiti čl. 9 st. 1 tač. 4) vs benefits for care by another person are not counted (FBiH Zakon o osnovama socijalne zaštite čl. 27 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 9 st. 1 tač. 4",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf",
+      "quote": "primanja po propisima iz invalidsko-boračke zaštite i zaštite civilnih žrtava rata"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 27 st. 3",
+      "url": "https://centar.ba/upload/modules/documents/2023/921353dd00a761bbca5aa293e5054ae3.pdf",
+      "quote": "Kod utvrđivanja prihoda domaćinstva, u smislu stava 1. ovog člana, ne uzimaju se u obzir prihodi ostvareni na ime novčane naknade, odnosno invalidnine za oštećenje organizma, novčane naknade za pomoć i njegu od strane drugog lica, dodatka na djecu i stipendije učenika i studenata."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 27 st. 1",
+      "url": "https://centar.ba/upload/modules/documents/2023/921353dd00a761bbca5aa293e5054ae3.pdf",
+      "quote": "Propisom kantona utvrđuju se iznosi stalne novčane pomoći i novčane naknade za pomoć i njegu, kao i prihodi koji se uzimaju u obzir, prilikom utvrđivanja te pomoći i naknade."
+    }
+  ],
+  "explanation": "Who: a household applying for the permanent allowance in which one member receives the supplement for care and help by another person under the rules on war invalids or civilian victims of war. Čl. 9 st. 1 item 4 counts all receipts under those rules. Item 5 leaves out the care benefits, but among receipts 'po osnovu socijalne zaštite' only; item 6 leaves out the personal disability benefit on every ground, so that benefit is no conflict. Federal čl. 27 st. 3 forbids counting money received for care by another person when the income for these two allowances is fixed. Main doubt: the federal words 'novčane naknade za pomoć i njegu od strane drugog lica' are the name of the allowance of čl. 21 item 2 and čl. 26, so they may not cover the 'dodatak za njegu i pomoć' of other laws; then there is no conflict. The war invalids' law is not in the corpus, so the name of its benefit was not checked. Second doubt: items 5 and 6 may be read as exempting care benefits on every ground. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (čl. 8), which names the norm to apply but does not settle a cross-order pair. Texts: 36/99 as amended by the project (the 1999 register page has no diacritics; they were restored), the canton's official consolidated text 38/14 with the later amendments applied by the project.",
+  "found_in": "MH-1551",
+  "found_at": "2026-12-24"
+}

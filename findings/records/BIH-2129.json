@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2129",
+  "title": "Who decides on placing a resident of another canton in a home in Kanton Sarajevo: the Sarajevo centre for social work, by decision, on the request of the home municipality (KS Zakon o socijalnoj zaštiti čl. 58b st. 2) vs the centre for social work where the person has residence (FBiH Zakon o osnovama socijalne zaštite čl. 42 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 58b st. 2",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/sl_novine_kantona_sarajevo_broj_38-16.pdf",
+      "quote": "Nadležni organ za socijalnu zaštitu općine na kojoj osoba iz stava 1. ovog člana ima prebivalište, podnosi zahtjev za smještaj ove osobe Centru, koji u skladu sa odredbama Federalnog zakona i ovog zakona rješenjem odlučuje o ovom zahtjevu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 42 st. 1",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "O smještaju u ustanove odlučuje centar za socijalni rad na čijem području lice ima prebivalište, na osnovu mišljenja stručnog tima centra, izvršne odluke suda, organa staratelja ili na osnovu nalaza i mišljenja stručne komisije o nesposobnosti za rad, odnosno nalaza i mišljenja odgovarajuće zdravstvene ustanove."
+    }
+  ],
+  "explanation": "Who: a person with residence in another canton who needs a place in a home in Kanton Sarajevo. By the federal law the centre of the person's residence decides on the placement; by the cantonal law the body of that municipality only files a request, and the Kantonalni centar za socijalni rad of Sarajevo decides on it. The same decision is given to two bodies. Doubts: (1) the cantonal article says 'u skladu sa odredbama Federalnog zakona', so the Sarajevo decision may be read as consent to the admission next to the placement decision of the home centre; its words ('zahtjev za smještaj', 'rješenjem odlučuje') speak for a decision on the placement itself; (2) under federal čl. 43 st. 2 a referral by the home centre already binds the institution, which leaves no room for a second decision. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (čl. 8), which names the norm to apply but does not settle a cross-order pair. Texts: 36/99 as amended by the project (the 1999 register page has no diacritics; they were restored), the canton's official consolidated text 38/14 with the later amendments applied by the project.",
+  "found_in": "MH-1551",
+  "found_at": "2026-12-24"
+}

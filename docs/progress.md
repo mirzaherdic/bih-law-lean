@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1551 · Kanton Sarajevo social protection law searched against the federal law 36/99: 8 candidates (BIH-2125 to 2132); fines and delegated conditions dropped with reasons; 14/09's own provisions filed as MH-1569, certification as MH-1570
 - 2026-12-24 · MH-1546 · FBiH law on the protection of civilian victims of war ingested (60/23, no amendment; 58 articles, 200 norms, every paragraph and item read, validity dates 17. 8. 2023 / 1. 1. 2024); leads noted, first of them the Kanton Sarajevo rule that the review does not postpone enforcement; candidate search and the bylaws filed
 - 2026-12-24 · MH-1535 · Norms of the Kanton Sarajevo social protection law (38/14 with amendments to 13/25) extracted in full: 376 norms, 337 paragraphs read, conventions for social protection laws, further leads for MH-1551 and MH-1563
 - 2026-12-24 · MH-1542 · FBiH Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa (42/09 with 109/12, 86/15, 30/16, 96/21 applied) ingested: 37 articles, 135 norms, coverage complete; LINT-00198, 00199. BIH-1750 left as it is until its cross-check (MH-1541).

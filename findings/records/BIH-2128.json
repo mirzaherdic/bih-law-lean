@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2128",
+  "title": "Homes in Kanton Sarajevo and residents of the rest of the Federation: at most 3 % of the places (KS Zakon o socijalnoj zaštiti čl. 58b st. 1) vs no limit by territory, and a duty to admit whoever a centre for social work refers while there is room (FBiH Zakon o osnovama socijalne zaštite čl. 50, 43)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 58b st. 1",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/sl_novine_kantona_sarajevo_broj_38-16.pdf",
+      "quote": "Izuzetno od člana 7. ovog zakona, ustanova može na smještaj primiti i osobu koja ima prebivalište na teritoriji Federacije Bosne i Hercegovine, a najviše do 3% smještajnog kapaciteta ustanove."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 50",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "U obavljanju djelatnosti ustanove ne smiju uspostavljati nikakva ograničenja u pogledu teritorijalne, nacionalne, vjerske, političke i bilo koje druge pripadnosti korisnika tih ustanova"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 43 st. 2",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Ustanova je dužna primiti na smještaj lice koje uputi centar za socijalni rad."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 43 st. 3",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Izuzetno od odredbe stava 2. ovog člana, ustanova može uskratiti prijem upućenog lica u slučaju popunjenosti kapaciteta, kao i u slučaju da, s obzirom na svoju djelatnost, nije u mogućnosti pružiti odgovarajuće usluge korisnika."
+    }
+  ],
+  "explanation": "Who: a home in Kanton Sarajevo with 100 places, 20 of them free, where 3 residents of other cantons already live; the centre for social work of another canton refers a fourth, whose needs the home can meet. The federal law obliges the home to admit the person (čl. 43 st. 2; neither exception of st. 3 applies) and forbids it any limit by the territorial belonging of users (čl. 50); refusing is a federal misdemeanour (čl. 98 st. 1). The canton lets it take such persons up to 3 % of its capacity only ('a najviše do 3%'). Doubts: (1) čl. 49 st. 1 leaves the founding and work of institutions to the canton; it does not say that the canton may depart from čl. 43 and 50; (2) 'ustanove ne smiju uspostavljati' is addressed to the institutions, not to the legislator, but an institution that applies the quota does limit admission by territory, and čl. 43 st. 2 needs no such reading; (3) 'popunjenost kapaciteta' could be read as the quota being used up; (4) whether 'centar za socijalni rad' in čl. 43 means any centre in the Federation: the article does not restrict it. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (čl. 8), which names the norm to apply but does not settle a cross-order pair. Texts: 36/99 as amended by the project (the 1999 register page has no diacritics; they were restored), the canton's official consolidated text 38/14 with the later amendments applied by the project.",
+  "found_in": "MH-1551",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2127",
+  "title": "Permanent allowance in Kanton Sarajevo for a household one of whose members owns a company or has a registered craft: refused (KS Zakon o socijalnoj zaštiti čl. 22) vs a right under three conditions, none about a business (FBiH Zakon o osnovama socijalne zaštite čl. 22 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 22",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf",
+      "quote": "Pravo na stalnu novčanu pomoć ne mogu ostvariti osobe i domaćinstva ako je osoba ili jedan ili više članova domaćinstva vlasnik privrednog društva ili ima registrovanu obrtničku ili srodnu djelatnost, osim ako je privredno društvo u postupku stečaja ili likvidacije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 22 st. 1",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Pravo na stalnu novčanu i drugu materijalnu pomoć imaju lica i porodice, pod sljedećim uvjetima: 1) da su nesposobni za rad, odnosno spriječeni u ostvarivanju prava na rad, 2) da nemaju dovoljno prihoda za izdržavanje, 3) da nemaju članova porodice koji su po zakonu obavezni da ih izdržavaju ili ako ih imaju, da ta lica nisu u mogućnosti da izvršavaju obavezu izdržavanja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 19 st. 2",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Propisom kantona utvrđuju se iznosi novčanih i drugih davanja, iz stava 1. ovog člana, uvjeti i postupak za sticanje tih prava i njihovo korištenje, ukoliko to nije uređeno ovim zakonom."
+    }
+  ],
+  "explanation": "Who: a person unfit for work whose household includes a member with a registered craft that brings no income, with income below what is needed and no relative able to maintain them. The bar has no regard to income; only a company in bankruptcy or liquidation is excepted, a craft never. Main doubt: čl. 19 st. 2 of the federal law leaves the 'uvjeti … za sticanje tih prava' to the canton, but only 'ukoliko to nije uređeno ovim zakonom'. Counter-readings: (1) the bar is a presumption that the household has income (item 2), but it cannot be rebutted; (2) a member who runs a craft may be one obliged and able to maintain the person (item 3), so the witness is a member not obliged by law or not able to; (3) čl. 22 as a minimum. The same words bar kindergarten subsidies in the canton's decree 9/20 (another pair). Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (čl. 8), which names the norm to apply but does not settle a cross-order pair. Texts: 36/99 as amended by the project (the 1999 register page has no diacritics; they were restored), the canton's official consolidated text 38/14 with the later amendments applied by the project.",
+  "found_in": "MH-1551",
+  "found_at": "2026-12-24"
+}

@@ -169,7 +169,7 @@ Acts: `fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-za
   change) and 25 (repayment) are in force but not in the text: they are provisions of the amending law; the fine of čl. 98a belongs to čl. 24 of 14/09.
 - **Norms** (MH-1545): 142, conventions in `corpus/conventions/social-protection.md`. Norms on čl. 6 st. 2, 26 st. 2, 97 st. 2–5, 98 st. 1 (third item), 98a, 99, 100 and 106 carry
   a condition naming the ended or misprinted reference.
-- **Leads, not findings**: `documentation/leads/mh-1536-fbih-social-protection.md`.
+- **Leads, not findings**: `documentation/leads/mh-1536-fbih-social-protection.md`; searched against the Kanton Sarajevo law in MH-1551 (`documentation/leads/mh-1551-ks-against-federal-social-protection.md`).
 
 ## Zakon o zaštiti civilnih žrtava rata (MH-1546)
 
