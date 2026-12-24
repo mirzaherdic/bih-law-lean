@@ -940,9 +940,12 @@ import BihLaw.Findings.Bih0727
 import BihLaw.Findings.Bih0728
 import BihLaw.Findings.Bih0729
 import BihLaw.Findings.Bih0730
+import BihLaw.Findings.Bih0730CrossCheck
 import BihLaw.Findings.Bih0731
+import BihLaw.Findings.Bih0731CrossCheck
 import BihLaw.Findings.Bih0732
 import BihLaw.Findings.Bih0733
+import BihLaw.Findings.Bih0733CrossCheck
 import BihLaw.Findings.Bih0734
 import BihLaw.Findings.Bih0734CrossCheck
 import BihLaw.Findings.Bih0735

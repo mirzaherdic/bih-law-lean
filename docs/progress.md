@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1122 · Cross-check: BIH-0730, BIH-0731 (dead rules, BPK secondary education) and BIH-0733 (duty conflict, BPK higher education against the state framework law) certified; second formalizations prove the same
 - 2026-12-24 · MH-1125 · Cross-check BIH-0742 (police leave bands sharing five years, BPK) and BIH-0743 (firearm against a fleeing vessel, BPK): both certified
 - 2026-12-24 · MH-1124 · Cross-check: BIH-0739 (arts university, Bosansko-podrinjski kanton Goražde) certified; BIH-0738 (integrated programmes 'најмање 300' ECTS) and BIH-0740 (full-time status continued on request) stay candidates on open readings, as BIH-0667 and BIH-0669.
 - 2026-12-24 · MH-1123 · Cross-check: BIH-0734, BIH-0735, BIH-0736 and BIH-0737 (Bosansko-podrinjski kanton Goražde higher education against the framework law) certified
