@@ -3,7 +3,7 @@
   "title": "Script of kindergartens in Zapadnohercegovački kanton: educational work is done in the Latin script (Zakon o predškolskom odgoju i naobrazbi čl. 4) vs the language and culture of every constituent people are included in the preschool institution (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 10), Cyrillic being an official script too (Ustav Federacije BiH čl. I.6)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Weaker twin of the Hercegovačko-neretvanski preschool law's rule on language and script (searched in MH-860). Addressee: a kindergarten of the canton. Čl. 4 fixes the Latin script for all educational work. The framework law has the language and culture of all constituent peoples included in the institution, and the Constitution makes Cyrillic an official script. Witness: a kindergarten uses picture books in Cyrillic with a group whose parents ask for work in Serbian: outside čl. 4, within what framework čl. 10 orders. Doubts: (1) čl. 4 does not name the official language, so it can be read to cover all three of today; only the script is fixed; (2) framework čl. 10 names language and culture, not script, and children of this age do not yet read: songs and stories in Serbian would meet it without Cyrillic; (3) 'uključivati' may ask for less than doing the work in that script; (4) between čl. 4 and the Constitution lex superior names the norm to apply. The law of 1998 is older than the constitutional amendments. Binding force: the framework law obliges the cantons' education authorities to apply its norms (čl. 3) and to align their laws within six months (čl. 51); whether the State could bind them in education is the constitutional question left open for the certified BIH-0341 to BIH-0347. Text: corpus/canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi (7/98, transcribed by hand from the gazette scan; its paragraphs carry no numbers and are counted by position; no amending act was found, but the lists of the older gazette years are incomplete, see its meta.json); corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini.",
   "found_in": "MH-866",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1185",
+    "theorem": "BihLaw.Findings.Bih1185.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-943): BihLaw.Findings.Bih1185.not_genuine. Framework čl. 10 has the language and culture of every constituent people and national minority respected and included in the institution; it names no script and does not say that the work is carried out in each language. A kindergarten that works in an official language and in Latin script and gives every people's songs, stories and customs a place in its programme meets both laws; čl. 3 st. 2 and čl. 14 st. 1 of the cantonal law leave room for that. If čl. 10 were read as asking for work in Cyrillic too, the texts would clash (script_reading_collides). The Federation's Constitution čl. I.6 is not the basis of this candidate's conflict: st. 1 makes Cyrillic an official script and puts no duty on a kindergarten, and st. 2, the only paragraph on instruction, speaks of languages, not scripts. Whether st. 1 also allows Cyrillic in the work of a public kindergarten is left open; if it does, čl. 4 collides with that permission (official_script_collides). That question belongs with BIH-1557 (the canton's constitution against čl. I.6) and the twin BIH-1140; a session that settles it for the permission may record the pair čl. 4 against čl. I.6 anew."
 }
