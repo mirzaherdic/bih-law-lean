@@ -31,6 +31,20 @@ NOTES = [
     "MH-890) list the Ukaz proclaiming this law (37/12) and the one proclaiming the amendments (80/14) and no other amending law. "
     "Issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, "
     "005. The bylaws of čl. 79 (from 63/12 on) are not in the corpus.",
+    "Čl. 72a (added by 80/14 čl. 24: pay of registrars raised by 10 % to 20 %) no longer applies (MH-1152). The "
+    "Constitutional Court of FBiH found, unit by unit, that it breached the right to local self-government. "
+    "Judgments read, on the Court's pages in the Internet Archive's copies, 2026-12-24: U-1/17 Jajce, U-3/17 "
+    "Banovići, U-19/17 Bosanska Krupa, U-22/17 Srebrenik, U-24/17 Vogošća, U-13/17 Velika Kladuša (2017); U-1/18 "
+    "Novi Travnik, U-44/17 Doboj Jug (2018); U-5/18 Olovo, U-27/18 Zenica, U-34/18 Sanski Most, U-6/19 Tuzla, "
+    "U-25/19 Kladanj (2019); U-45/19 Ključ (2020). The first, U-8/16 of 25 October 2016 (96/16), is known only as "
+    "they cite it. Each operative part names one unit, but the Court says what follows (U-29/18 of 5 May 2020, "
+    "37/20; U-12/24): 'kada se utvrdi povreda prava na lokalnu samoupravu, bez obzira na to da li u odnosu na "
+    "jednu ili više jedinica lokalne samouprave, pravna posljedica takve odluke je da se isti propis ne može "
+    "primjenjivati na teritoriji svih jedinica lokalne samouprave' (čl. IV.C.3.12 b) of the FBiH Constitution). "
+    "The article is therefore emptied here, by U-27/18 (40/19 of 12 June 2019), the judgment with a known page "
+    "and issue whose operative part is in amending_acts.jsonl; it stopped applying no later than that day, and on "
+    "the Court's reading with 96/16 (7 December 2016). Parliament has not deleted it. Čl. 83b, on when čl. 72a "
+    "starts to apply, stays as published.",
     "The paragraphs are printed without numbers and are cited by position, as the law itself does.",
     "80/14 čl. 14 numbers the old čl. 42 as four paragraphs: 'stav 3.' has the word 'stavu 1.' in its fifth row, and st. 4 is the "
     "exception for changes the registrar learns of. The register's page breaks st. 3 into three lines, joined here. After the "
@@ -89,7 +103,7 @@ ACT = {
     "jurisdiction": "fbih",
     "slug": "zakon-o-maticnim-knjigama",
     "title": "Zakon o matičnim knjigama",
-    "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+    "gazette": "Službene novine Federacije BiH 37/12, 80/14, 40/19 (presuda Ustavnog suda FBiH U-27/18)",
     "url": REGISTER + "2012/zakoni/18.html",
     "published": {"issue": "37/12", "date": "2012-05-03",
                   "source": "act list of Službene novine FBiH 37/12 on sluzbenilist.ba (gazette_toc.py, MH-890)"},
@@ -102,6 +116,9 @@ ACT = {
     "amendments": [
         {"act": "80/14", "file": "80-14.html", "url": REGISTER + "2014/zakoni/41.htm"},
     ],
+    "repealed": {"čl. 72a": {"by": "40/19 (Ustavni sud FBiH U-27/18)", "kind": "act", "footnote": (
+        "Utvrđuje se da je članom 72a. Zakona o matičnim knjigama („Službene novine Federacije BiH“, br.: 37/12 i "
+        "80/14) povrijeđeno pravo na lokalnu samoupravu Grada Zenica.")}},
     "also": [REGISTER + "2012/zakoni/18hrv.html", REGISTER + "2014/zakoni/41h.htm"],
     "notes": NOTES,
 }

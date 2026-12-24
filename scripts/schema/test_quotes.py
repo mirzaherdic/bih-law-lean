@@ -107,6 +107,27 @@ class Quotes(unittest.TestCase):
         self.assertIsNone(failure)
         self.assertTrue(check_findings.check_norms.quote_in("Rok je osam dana.", texts[0]))
 
+    def test_paragraph_emptied_by_a_judgment(self):
+        # MH-1152: only a rejected finding keeps the quote of a paragraph a judgment removed, with an exception
+        rows = [{"article": "čl. 1", "paragraphs": ["(1) (ne primjenjuje se)", "(2) Drugi stav."]}]
+        corpus = check_findings.Corpus(HERE / "fixtures" / "corpus")
+        corpus.articles = lambda act: rows
+        f = copy.deepcopy(FINDING)
+        f["norms"] = f["norms"][:1]
+
+        def out(finding: dict) -> list[str]:
+            found: list[str] = []
+            check_findings.check_quotes("BIH-9999", finding, corpus, found)
+            return found
+        f["status"] = "rejected"
+        self.assertTrue(any("judgment emptied" in p for p in out(f)))
+        f["quote_exceptions"] = [{"norm": 1, "reason": "fictional: removed by a judgment"}]
+        self.assertEqual(out(f), [])
+        for status in ("candidate", "certified"):
+            f["status"] = status
+            with self.subTest(status=status):
+                self.assertTrue(out(f))
+
     def test_every_finding_passes(self):
         findings = findings_store.load(ROOT)
         corpus = check_findings.Corpus(ROOT / "corpus")

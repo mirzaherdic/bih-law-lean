@@ -2,12 +2,12 @@
   "title": "Ustav Hercegovačko-neretvanskog kantona",
   "jurisdiction": "canton-hercegovacko-neretvanski",
   "rank": "constitution",
-  "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+  "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04; Službene novine Federacije BiH 56/18 (presuda Ustavnog suda FBiH U-48/17)",
   "source_urls": [
     "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
     "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/Ustav-i-amandmani-na-Ustav-HNZ.pdf"
   ],
-  "fetched_at": "2026-12-24T06:24:56Z",
+  "fetched_at": "2026-12-24T15:40:23Z",
   "consolidated": false,
   "paragraphs_by_position": true,
   "articles": 90,
@@ -15,7 +15,8 @@
     "Original text: adopted 23. 12. 1996, in force at midnight that day (čl. 90), published only in 2/98 (item 15). Amendment I: 13. 9. 1997, 3/98 (item 42). II: 27. 6. 2000, 4/00 (item 51). III-XII: 7. 10. 2004, 7/04 (item 466). XIII-XVIII: 2. 8. 2021 (Broj: 02-01-170/21); their issue is not confirmed, so it is not among the issues named above: the Assembly's list of 2021 has them as items 338-339, where the heading with the number of the issue is missing.",
     "Source of the words: the text layer of the Assembly's Bosnian file, which prints the text of 1996 and after it the amendments; a retyped copy, not the gazette page. The Assembly's Croatian file was used to compare, and gives the dates and numbers of the amendments. Neither is a consolidated text: the amendments are applied here (scripts/corpus/amend.py; every inserted word is in an amendment). An older Bosnian copy (fmks.gov.ba, to Amendment XII) differs in many words.",
     "Not carried by the edit list because later amendments replaced or deleted them: the words Amendment I added to čl. 20 (IV replaced the article), čl. 42 st. 4 (deleted by V), chapters V.A and V.B with čl. 64a and 64b (VII, VIII).",
-    "The High Representative enacted the content of Amendments III-VIII by Decision 180/04 of 28. 1. 2004 (1/04, item 333), provisionally from 15. 3. 2004 until the Assembly adopted them (read on ohr.int). The Constitutional Court of FBiH ruled on Amendment I (5/98, item 88); that judgment was not found.",
+    "The High Representative enacted the content of Amendments III-VIII by Decision 180/04 of 28. 1. 2004 (1/04, item 333), provisionally from 15. 3. 2004 until the Assembly adopted them (read on ohr.int). The Constitutional Court of FBiH, U-11/98 of 8. 7. 1998 (5/98, item 88), found čl. 64a (3) st. 3, 64b (1) and 64b (3) st. 2 of Amendment I in conformity with the FBiH Constitution; Amendments VII and VIII replaced those articles. U-32/05 of 9. 5. 2006 found čl. 35 (decisions by a majority of those present) not contrary to it.",
+    "Constitutional Court of FBiH, Presuda U-48/17 of 16 May 2018 (Službene novine Federacije BiH 56/18, 18 July 2018; MH-1152): čl. 1, čl. 7 st. 2, čl. 8 st. 1 and 2, čl. 18 st. 2, čl. 37 st. 1-3, čl. 48 st. 3, čl. 52 st. 4 and čl. 85 st. 1 are not in conformity with Amendments XXVII, XXVIII st. 2 and XXIX st. 1 of the FBiH Constitution, which apply directly until the canton amends its text; čl. 8 st. 3, čl. 37 st. 4-6 and čl. 48 st. 1 and 2 are in conformity. Amendments XIII-XVIII (2021) rewrote the others; čl. 37 st. 1-3 and čl. 48 st. 3 were not amended. By čl. IV.C.12 b) of the FBiH Constitution they are not applied, and the Court's ruling of 19 November 2019 on the judgment's execution says so ('ne primjenjuju od 18.07.2018. godine'), so each reads '(ne primjenjuje se)' here (amend.py, not_applied) and the other paragraphs keep their numbers. The words left out: čl. 37 st. 1 'Odluke koje se tiču vitalnih interesa bilo kog od konstitutivnih naroda u Kantonu zahtijevaju saglasnost većine poslanika u Skupštini, uključujući većinu bošnjačkih i većinu hrvatskih poslanika.'; st. 2 'Primjena odredbe iz stava 1. ovog člana može se zahtijevati većinom glasova bošnjačkih ili hrvatskih poslanika prisutnih na sjednici.'; st. 3 'Ukoliko je većina preostalih poslanika protiv primjene odredbe iz stava 1. ovog člana osnovaće se zajednička komisija bošnjačkih i hrvatskih poslanika radi razrješenja tog pitanja.'; čl. 48 st. 3 'Vladu čine jednak broj članova iz reda bošnjačkog i hrvatskog naroda kao i određeni broj članova koje čine ostali.' Operative part and ruling: the Court's page in the Internet Archive's copy, read 2026-12-24 (ustavnisudfbih.ba, pid=545), in amending_acts.jsonl.",
     "Amendment VIII's chapter 'V.A. Organizacija Mostara' has eight numbered points and no article number. It stands here as 'čl. V.A', like čl. VI.C of the FBiH Constitution, whose content it follows; the name is ours.",
     "Readings of the amendments, applied to the letter: Amendment I adds 'gradova' and 'grad' before 'i općina' without a conjunction or comma ('Organi Kantona gradova i općina', čl. 13; 'Organi Kantona grad i općina', čl. 14). For čl. 14 it says '(3x)', but 'i općina' stands there twice; the third place, 'Kantona ili općine', is left as it was. The same amendment gives 'na gradsku općinsku ili federalnu vlast' (čl. 36 b)). Amendment III gives 'u svakoj gradu ili općini' (čl. 9 b)). Amendment XIV deletes the full stop of čl. 7 st. 2 and adds none. Amendment X deletes čl. 71 c) without relettering. Amendment XI replaces the whole of čl. 76, so its second paragraph goes. Amendment XVI prints no full stop at the end of čl. 85 st. 1.",
     "Provisions no amendment touched, though the FBiH Constitution has since changed on their subjects: the governor and deputy governor (čl. 36, 38-47, 49, 50, 53, 62), two-year terms of the Assembly (čl. 24), the appointment of judges by the Assembly (čl. 39, 62, 82), majorities counted by the votes of Bosniaks and Croats only (čl. 36, 37, 41). Whether they still bind is not said here.",
@@ -26,5 +27,53 @@
     "issue": "2/98",
     "date": "1996-12-23",
     "source": "the Constitution's own date (adopted 23. 12. 1996, Broj: III-01-027-01/96, in force at midnight that day, čl. 90); the page of the gazette was not seen"
+  },
+  "validity": {
+    "in_force": {
+      "date": "1996-12-23",
+      "evidence": "text",
+      "article": "čl. 90",
+      "words": "Ovaj Ustav stupa na snagu u ponoć onog dana kada ga usvoji Skupština Kantona"
+    },
+    "applies_from": {
+      "date": "1996-12-23",
+      "evidence": "text",
+      "article": "čl. 90",
+      "words": "Ovaj Ustav stupa na snagu u ponoć onog dana kada ga usvoji Skupština Kantona"
+    },
+    "ends": {
+      "unrepealed": "the Assembly's lists of acts 1998-2024 and its posts of 2020-2026 name no repealing act (2026-12-24, MH-1326)"
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 37 st. 1",
+          "čl. 37 st. 2",
+          "čl. 37 st. 3",
+          "čl. 48 st. 3"
+        ],
+        "by": "56/18",
+        "published": {
+          "issue": "56/18",
+          "date": "2018-07-18",
+          "source": "act list of Službene novine FBiH 56/18 on sluzbenilist.ba (gazette_toc.py)"
+        },
+        "in_force": {
+          "date": "2018-07-18",
+          "evidence": "text",
+          "article": "izreka",
+          "words": "jer se navedene neustavne odredbe pomenutih kantonalnih ustava ne primjenjuju od 18.07.2018. godine"
+        },
+        "applies_from": {
+          "date": "2018-07-18",
+          "evidence": "text",
+          "article": "izreka",
+          "words": "jer se navedene neustavne odredbe pomenutih kantonalnih ustava ne primjenjuju od 18.07.2018. godine"
+        },
+        "note": "The day from which these paragraphs are not applied (U-48/17), not a new wording."
+      }
+    ],
+    "note": "The date is the Constitution's own date of adoption (see `published`). The dates of the paragraphs written by the amendments are not listed.",
+    "issue": "MH-1152"
   }
 }

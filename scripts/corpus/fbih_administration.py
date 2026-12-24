@@ -59,6 +59,9 @@ NOTES = [
     "not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005. The Government's old register (2005–2018, "
     "fbih_register.py list) and its newer yearly registers (2019–2022, 2024; the 2023, 2025 and 2026 pages did not load) "
     "list no amending act.",
+    "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read 2026-12-24): "
+    "U-12/22 of 12. 10. 2022 (pid=768) found that čl. 49 st. 4 and čl. 52 st. 1 tač. 3 do not breach the right of "
+    "nine Sarajevo municipalities to local self-government; no provision changed.",
     "Paragraphs are not numbered; the act cites them by position ('stava 1. ovog člana'), so 'st. P' is the P-th "
     "paragraph.",
     "Kept as published: čl. 34 st. 2 'u općini i gradu - općinama sa najmanje 50.000 stanovnika'; čl. 62 st. 3 ends with "

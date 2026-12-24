@@ -408,16 +408,21 @@ def build(raw: bytes, registers: dict[str, bytes]) -> int:
 
 NOTES = [
     "Not an official consolidated text: none was found on an official site, so the text is the original act "
-    "(Službene novine Federacije BiH 30/97) with its five amending acts applied (MH-340), as recorded edit by edit in "
-    "scripts/corpus/amendments/fbih-zakon-o-zdravstvenom-osiguranju.json and rebuilt by "
-    "scripts/corpus/fbih_health_insurance.py with amend.py. Applied, in this order: the Zakon o izmjenama i dopunama "
-    "7/02 (20 February 2002; 24 articles), the Zakon o izmjenama i dopunama 70/08 (5 November 2008; 5 articles), the "
-    "Zakon o izmjenama i dopunama 48/11 (1 August 2011; 4 articles), the Zakon o izmjeni 36/18 (11 May 2018; 2 "
-    "articles) and the Zakon o izmjeni i dopunama 61/22 (3 August 2022; 4 articles). The act lists of Službene novine "
-    "FBiH 1997-2026 (gazette_toc.py --match 'ZDRAVSTVENOM OSIGURANJU' --match 'ZDRAVSTVENOG OSIGURANJA', read "
-    "2026-12-16, 97 issues of 2026; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004-005 unchecked) show no other act "
-    "amending this law and no correction or Constitutional Court decision naming it; the Ministry's page lists the "
-    "same five amending acts.",
+    "(Službene novine Federacije BiH 30/97) with its five amending acts applied (MH-340), as recorded edit by "
+    "edit in scripts/corpus/amendments/fbih-zakon-o-zdravstvenom-osiguranju.json and rebuilt by "
+    "scripts/corpus/fbih_health_insurance.py with amend.py. Applied, in this order: the Zakon o izmjenama i "
+    "dopunama 7/02 (20 February 2002; 24 articles), the Zakon o izmjenama i dopunama 70/08 (5 November 2008; 5 "
+    "articles), the Zakon o izmjenama i dopunama 48/11 (1 August 2011; 4 articles), the Zakon o izmjeni 36/18 (11 "
+    "May 2018; 2 articles) and the Zakon o izmjeni i dopunama 61/22 (3 August 2022; 4 articles). The act lists of "
+    "Službene novine FBiH 1997-2026 (gazette_toc.py --match 'ZDRAVSTVENOM OSIGURANJU' --match 'ZDRAVSTVENOG "
+    "OSIGURANJA', read 2026-12-16, 97 issues of 2026; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004-005 "
+    "unchecked) show no other act amending this law and no correction naming it (they print the Constitutional "
+    "Court's judgments without the law's name); the Ministry's page lists the same five amending acts.",
+    "Constitutional Court of FBiH (MH-1152, read 2026-12-24): U-13/11 of 14 October 2014 (100/14 of 10 December "
+    "2014; the judgment itself was not found, it is known from the Government's bill for 36/18) found čl. 87 st. "
+    "5 (st. 3 after 48/11) not in conformity with the Constitution; 36/18 čl. 1 deleted it, so nothing is left to "
+    "remove. U-61/17 of 15 October 2019 (the Court's page in the Internet Archive's copy, pid=652) found čl. 19 "
+    "tač. 12 and 13a in conformity. No provision changed.",
     "Sources: the gazette pages of 30/97 (pp. 653-667, Bosnian text; the Croatian text follows from p. 667) posted by "
     "the Federal Ministry of Health (fmoh.gov.ba, /zakoni/4/zakon-o-zdravstvenom-osiguranju); the Bosnian texts of the "
     "amending acts in the Government of FBiH's registers of laws (old register: 7/02, 70/08, 48/11, 36/18; new "

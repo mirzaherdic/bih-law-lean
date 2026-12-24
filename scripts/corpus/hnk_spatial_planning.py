@@ -175,6 +175,8 @@ NOTES = [
     "(Narodne novine HNŽ/K, broj: 4/04, 4/14 i 16/25)'; the Assembly's yearly lists of adopted acts 1998–2024 show no other amending act "
     "(read in MH-208). Not checked: issues of 2025 and 2026 other than 16/25 (no free archive, no list posted); decisions of the "
     "Constitutional Court of the Federation published only in Službene novine FBiH.",
+    "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read 2026-12-24): "
+    "U-21/18 of 24. 9. 2019 (pid=625) refused the request of Jablanica on čl. 51 st. 1; no provision changed.",
 ]
 
 

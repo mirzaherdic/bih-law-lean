@@ -38,7 +38,7 @@ sys.path.insert(0, str(HERE))
 import amend  # noqa: E402
 import usk_education as usk  # noqa: E402
 from fetch_act import ARTICLE, check_sequence, count_articles  # noqa: E402
-from hnk_primary_school_notes import AMENDED, META, NOTES, REPEALED  # noqa: E402
+from hnk_primary_school_notes import AMENDED, COURT, META, NOTES, REPEALED  # noqa: E402
 from pdf_text import pdf_lines  # noqa: E402
 
 JURISDICTION = "canton-hercegovacko-neretvanski"
@@ -192,7 +192,7 @@ def build(offline: bool, show_compare: bool) -> int:
         "articles": count_articles(articles),
         "paragraphs_by_position": True,
         "repealed": REPEALED,
-        "notes": NOTES + [AMENDED, "Edits applied: " + "; ".join(log) + "."],
+        "notes": NOTES + [AMENDED, COURT, "Edits applied: " + "; ".join(log) + "."],
     }
     FOLDER.mkdir(parents=True, exist_ok=True)
     with (FOLDER / "articles.jsonl").open("w", encoding="utf8") as f:

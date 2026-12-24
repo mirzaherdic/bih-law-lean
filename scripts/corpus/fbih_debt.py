@@ -44,6 +44,9 @@ NOTES = [
     "The act lists of Službene novine FBiH 2025 (100 issues) and 2026 (99 issues) on sluzbenilist.ba (gazette_toc.py --gazette fbih, "
     "matches DUGU, ZADUŽIV, GARANCIJ, ISPRAV, read 2026-12-23, MH-1081) list no amending law and no correction. Bylaws under it they "
     "list: 74/25, 92/25, 97/25 (two), 98/25 (two), 3/26 (corpus/sources/fbih.md).",
+    "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read 2026-12-24): "
+    "U-17/25 of 15. 1. 2026 (pid=1000) found that the law was adopted in conformity with the Constitution; no "
+    "provision changed.",
 ]
 
 

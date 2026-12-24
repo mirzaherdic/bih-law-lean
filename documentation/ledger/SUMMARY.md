@@ -21,7 +21,7 @@ Acts: 580 (551 with extracted norms). Techniques: 10. Pairs: 5800.
 | gap | 12 | 29 | 24 | 327 | 1 | 0 | 12 | 175 | 392 |
 | temporal_scope | 11 | 29 | 24 | 322 | 0 | 0 | 37 | 157 | 386 |
 | joint_compliance | 10 | 29 | 166 | 138 | 0 | 42 | 194 | 1 | 343 |
-| amendment_regression | 3 | 0 | 193 | 2 | 0 | 109 | 246 | 27 | 198 |
+| amendment_regression | 3 | 0 | 190 | 2 | 0 | 109 | 246 | 30 | 195 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
@@ -30,13 +30,13 @@ Acts: 580 (551 with extracted norms). Techniques: 10. Pairs: 5800.
 | administrative-procedure | 9 | 8 | 10 | 18 | 0 | 4 | 11 | 10 | 45 |
 | banking | 0 | 0 | 32 | 130 | 0 | 5 | 18 | 25 | 162 |
 | company | 0 | 40 | 9 | 0 | 1 | 1 | 2 | 7 | 49 |
-| constitutions | 1 | 24 | 23 | 34 | 0 | 6 | 10 | 22 | 82 |
+| constitutions | 1 | 24 | 21 | 34 | 0 | 6 | 10 | 24 | 80 |
 | education | 10 | 0 | 127 | 271 | 12 | 53 | 139 | 388 | 408 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 75 | 159 | 3 | 20 | 71 | 147 | 259 |
 | internal-affairs | 12 | 0 | 20 | 130 | 15 | 20 | 62 | 41 | 162 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 30 | 24 | 303 | 447 | 9 | 80 | 454 | 693 | 804 |
+| other | 30 | 24 | 302 | 447 | 9 | 80 | 454 | 694 | 803 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 61 | 138 | 0 | 7 | 25 | 49 | 199 |
 | property | 7 | 8 | 97 | 150 | 0 | 20 | 27 | 51 | 262 |
@@ -50,15 +50,15 @@ Acts: 580 (551 with extracted norms). Techniques: 10. Pairs: 5800.
 | brcko | 13 | 48 | 42 | 93 | 0 | 8 | 9 | 27 | 196 |
 | canton-10 | 5 | 0 | 6 | 46 | 5 | 10 | 49 | 79 | 57 |
 | canton-bosansko-podrinjski | 0 | 0 | 9 | 31 | 5 | 7 | 30 | 38 | 40 |
-| canton-hercegovacko-neretvanski | 0 | 0 | 10 | 32 | 0 | 13 | 49 | 46 | 42 |
+| canton-hercegovacko-neretvanski | 0 | 0 | 9 | 32 | 0 | 13 | 49 | 47 | 41 |
 | canton-posavski | 0 | 0 | 12 | 20 | 2 | 8 | 45 | 113 | 32 |
 | canton-sarajevo | 0 | 0 | 9 | 49 | 5 | 11 | 39 | 57 | 58 |
 | canton-srednjobosanski | 0 | 0 | 20 | 32 | 3 | 8 | 32 | 55 | 52 |
 | canton-tuzlanski | 0 | 0 | 17 | 29 | 7 | 12 | 46 | 109 | 46 |
 | canton-unsko-sanski | 0 | 0 | 9 | 109 | 1 | 10 | 26 | 25 | 118 |
-| canton-zapadnohercegovacki | 21 | 0 | 31 | 56 | 2 | 26 | 73 | 131 | 108 |
+| canton-zapadnohercegovacki | 21 | 0 | 30 | 56 | 2 | 26 | 73 | 132 | 107 |
 | canton-zenicko-dobojski | 0 | 0 | 11 | 36 | 3 | 10 | 32 | 68 | 47 |
-| fbih | 31 | 96 | 217 | 421 | 7 | 55 | 211 | 352 | 765 |
+| fbih | 31 | 96 | 216 | 421 | 7 | 55 | 211 | 353 | 764 |
 | rs | 0 | 32 | 305 | 473 | 0 | 42 | 83 | 125 | 810 |
 | state | 29 | 56 | 203 | 358 | 0 | 32 | 209 | 333 | 646 |
 
@@ -118,7 +118,7 @@ Acts: 580 (551 with extracted norms). Techniques: 10. Pairs: 5800.
 | `canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju` | searched | searched | limited | partial | partial | not_applicable | partial | not_applicable | not_applicable | not_applicable |
 | `canton-hercegovacko-neretvanski/uredba-o-primjeni-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine-u-hercegovacko-neretvanskom-kantonu` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | unsupported | pending |
 | `canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | unsupported | pending |
-| `canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona` | partial | not_applicable | not_applicable | searched | searched | not_applicable | partial | partial | unsupported | pending |
+| `canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona` | partial | not_applicable | not_applicable | searched | searched | not_applicable | partial | partial | unsupported | searched |
 | `canton-hercegovacko-neretvanski/zakon-o-gradnji` | partial | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | unsupported | pending |
 | `canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | unsupported | not_applicable |
 | `canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | unsupported | not_applicable |
@@ -225,7 +225,7 @@ Acts: 580 (551 with extracted norms). Techniques: 10. Pairs: 5800.
 | `canton-zapadnohercegovacki/pravilnik-o-nacinu-i-uvjetima-pruzanja-pravne-pomoci` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-u-zupaniji-zapadnohercegovackoj` | searched | partial | not_applicable | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `canton-zapadnohercegovacki/pravilnik-o-sluzbama-odnosno-poslovima-koji-nisu-spojivi-sa-sluzbom-pravobranitelja-i-zamjenika-pravobranitelja` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
-| `canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
+| `canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | searched |
 | `canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-gradjenju` | searched | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke` | searched | partial | unsupported | searched | searched | searched | partial | partial | not_applicable | pending |
@@ -356,7 +356,7 @@ Acts: 580 (551 with extracted norms). Techniques: 10. Pairs: 5800.
 | `fbih/zakon-o-koncesijama` | searched | pending | pending | partial | partial | searched | partial | partial | partial | searched |
 | `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | partial | pending |
 | `fbih/zakon-o-licnom-imenu` | partial | not_applicable | not_applicable | searched | searched | partial | partial | partial | not_applicable | not_applicable |
-| `fbih/zakon-o-maticnim-knjigama` | partial | searched | not_applicable | searched | searched | partial | partial | partial | not_applicable | pending |
+| `fbih/zakon-o-maticnim-knjigama` | partial | searched | not_applicable | searched | searched | partial | partial | partial | not_applicable | searched |
 | `fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-mirnom-rjesavanju-radnih-sporova` | searched | partial | partial | searched | searched | searched | searched | partial | partial | not_applicable |
 | `fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine` | stale | not_applicable | not_applicable | stale | stale | partial | stale | stale | not_applicable | pending |
@@ -641,6 +641,7 @@ Acts: 580 (551 with extracted norms). Techniques: 10. Pairs: 5800.
 - `documentation/screening/mh-1099.json (MH-1099)`
 - `documentation/screening/mh-1100.json (MH-1100)`
 - `documentation/screening/mh-1112.json (MH-1112)`
+- `documentation/screening/mh-1152.json (MH-1152)`
 - `documentation/screening/mh-1153.json (MH-1153)`
 - `documentation/screening/mh-1168.json (MH-1168)`
 - `documentation/screening/mh-1175.json (MH-1175)`
@@ -803,4 +804,4 @@ Acts: 580 (551 with extracted norms). Techniques: 10. Pairs: 5800.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1412.
+Findings named by `searched` entries (new or related): 1409.

@@ -495,6 +495,9 @@ ACTS: dict[str, dict] = {
             CHECKED.format(found="the inspection administration lists the law with 16/08, 7/09, 8/12 and 8/13, and the Zakon o "
                                  "plaćama i naknadama korisnika Proračuna of 10. 6. 2026 (čl. 57 st. (1) f)) cites the same four "
                                  "issues."),
+            "Constitutional Court of FBiH (MH-1152; the Court's old page in the Internet Archive's copy, read "
+            "2026-12-24): U-30/08 of 9 February 2010 found the law (16/08) not contrary to the FBiH Constitution: "
+            "the canton may regulate the status of its civil servants itself; no provision changed.",
         ],
     },
     EMPLOYEES: {

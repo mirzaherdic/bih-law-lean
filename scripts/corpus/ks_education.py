@@ -241,6 +241,13 @@ AMENDMENT_CHECKS = {
         "amending laws and interpretation, 26/19, 35/20, 40/20, 39/21; and Government decisions naming working "
         "groups for a draft amending law, 6/24, 21/24, 28/24). " + FBIH_CHECK),
 }
+COURT_NOTES = {
+    "36/22": [
+        "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read "
+        "2026-12-24): U-21/23 of 12. 3. 2024 (pid=898) found that the law (36/22) was adopted in conformity with "
+        "the rules of procedure and the Constitution; U-14/23 of 10. 10. 2023 (pid=886) discontinued another "
+        "request, withdrawn; no provision changed."],
+}
 
 
 def build(slug: str, offline: bool) -> int:
@@ -293,7 +300,7 @@ def build(slug: str, offline: bool) -> int:
             "others were decided on the page (lists in the recipe).",
         ] + ([f"Article titles printed on the line of the text, moved to the heading: "
               + ", ".join(report["headings"]) + "."] if report["headings"] else [])
-          + [AMENDMENT_CHECKS[act["issue"]]]
+          + [AMENDMENT_CHECKS[act["issue"]]] + COURT_NOTES.get(act["issue"], [])
           + (["Edits applied: " + "; ".join(log) + "."] if log else []),
     }
     folder.mkdir(parents=True, exist_ok=True)

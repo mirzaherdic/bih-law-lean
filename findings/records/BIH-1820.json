@@ -3,7 +3,7 @@
   "title": "Vital interests of the constituent peoples in the Assembly of Hercegovačko-neretvanski kanton: invoked by a majority of the Bosniak or Croat deputies present and decided with the majorities of those two peoples (Ustav HNK čl. 37 st. 1, 2) vs invoked by two thirds of any people's club and decided by a majority in every club (Ustav Federacije BiH čl. V.7a tač. 4, V.7b st. 1)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -54,5 +54,16 @@
   ],
   "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Assembly deciding whether an act is adopted. Two witnesses. (a) All the Serb deputies invoke their people's vital interest and vote against a law; most Bosniak and most Croat deputies and most of all deputies vote for it: adopted under čl. 35 and 37, which give the Serb deputies no such right, not adopted under čl. V.7b. (b) Six of eleven Croat deputies present ask for the special procedure and no other chair or deputy chair joins them: enough under čl. 37 st. 2, less than the two thirds the federal Constitution asks for. The canton's amendments of 2021 brought the Serb deputies into čl. 7, 18, 52 and 85, but not into čl. 36 and 37. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) čl. 37 can be read as a floor, to be met together with the federal procedure; that saves witness (b) in part, but in (a) the cantonal rule still counts the law as adopted; (2) the rules of procedure of the Assembly, which may apply the federal procedure, are not in the corpus. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
   "found_in": "MH-1329",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "Resolved by the judgment of the Constitutional Court of FBiH U-48/17 of 16 May 2018 (Službene novine Federacije BiH 56/18, 18 July 2018; read 2026-12-24, MH-1152), before the finding was recorded: čl. 37 st. 1, 2 and 3 of the canton's Constitution are not in conformity with the FBiH Constitution, whose amendments apply directly until the canton amends its text. By čl. IV.C.12 b) of the FBiH Constitution a cantonal provision so found is no longer applied, and the Court's ruling of 19 November 2019 on the judgment's execution says the provisions are not applied since 18 July 2018. Only the federal rules on who invokes a vital interest and by what majority it is decided (čl. V.7a, V.7b) are left. The text was not amended; that is a failure to carry out the judgment, not a collision of two norms in force. Čl. 37 st. 4 and 5, which the Court found in conformity, are the subject of BIH-1821.",
+  "quote_exceptions": [
+    {
+      "norm": 1,
+      "reason": "The paragraph is no longer applied (Constitutional Court of FBiH, U-48/17, 56/18) and reads '(ne primjenjuje se)' in corpus/ (MH-1152); the quote is its wording until then."
+    },
+    {
+      "norm": 3,
+      "reason": "The paragraph is no longer applied (Constitutional Court of FBiH, U-48/17, 56/18) and reads '(ne primjenjuje se)' in corpus/ (MH-1152); the quote is its wording until then."
+    }
+  ]
 }

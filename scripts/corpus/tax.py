@@ -452,6 +452,14 @@ FBIH_CHECKED = ("The act lists of Službene novine FBiH 2002–2026 (gazette_toc
                 "NA DOBIT' --match 'POREZNOJ UPRAVI') show the law and the amending acts named here and no other (checked "
                 "2026-12-14; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and stay "
                 "unchecked).")
+FBIH_ADMIN_COURT = (
+    "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read 2026-12-24): "
+    "U-50/17 of 9. 5. 2018 (pid=546) found the words 'uz saglasnost ministra' of čl. 4 st. 5 in conformity with "
+    "the Constitution; no provision changed.")
+FBIH_PROFIT_COURT = (
+    "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read 2026-12-24): "
+    "U-18/17 of 24. 1. 2023 (pid=801) discontinued the review of the words 'zaključno sa obračunskim periodom "
+    "2015. godine' in čl. 61 st. 1; no provision changed.")
 
 FBIH_PARLIAMENT = "https://parlamentfbih.gov.ba/v2/userfiles/file/"   # adopted texts (Usvojeni materijali_YYYY)
 FBIH_REGISTER = "https://fbihvlada.gov.ba/bosanski/zakoni/"   # the Government of FBiH's old register (fbih_register.py)
@@ -505,6 +513,13 @@ FBIH_REVENUES_NOTES = [   # MH-695
     "2009; not read: it may distribute the 3,05% collected in 2008, or show that the Government applied 43/08 after "
     "31. 12. 2008) and two Government decisions appointing a working group for a new law (83/11, 55/12). Issues "
     "2012/072, 2018/090, 2019/059, 061, 2022/004, 005 list no act and were not checked. No repeal was found.",
+    "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read 2026-12-24), "
+    "all without effect on the text: U-13/06 of 13. 9. 2006 found čl. 3, 6, 12, 13, 16, 20, 21 and 22 of 22/06 "
+    "not contrary to the Constitution; U-18/08 of 4. 11. 2008 found čl. 1 st. 1 tač. a) of 43/08 not in "
+    "conformity and let it apply only until 10. 12. 2008 (43/08 is not applied here in any case, see the note on "
+    "it); U-12/21 of 20. 1. 2022 (pid=723) refused the request of Tešanj on čl. 12 st. 2 and 4; U-14/22 of 26. "
+    "10. 2022 (pid=772) found that 17/22 does not breach local self-government, and U-17/22 of 13. 6. 2023 "
+    "(pid=841) that 17/22 was adopted in conformity with the Constitution.",
     "Paragraphs are not numbered; the amending acts cite them by position ('u članu 9. u stavu 3.', 'u članu 12. u "
     "stavu 4.', 'u članu 13. u stavu 2.'), so 'st. P' is the P-th paragraph. Lists 'a)' to 'h)', '1.' to '17.', "
     "'a.' to 'd.' and dashes stay in their paragraph.",
@@ -564,6 +579,10 @@ FBIH_GAMBLING_NOTES = [   # MH-703
     "63/19, 49/22, 23/24), the Government's Uredba on the distribution of the fees (89/15, 11/17, 87/22) and its yearly "
     "decisions on the beneficiaries. Issues 2018/090, 2019/059, 061, 2022/004, 005 list no act and were not checked; a "
     "decision of the Constitutional Court of FBiH on the law would not show in these titles and was not searched.",
+    "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read 2026-12-24): "
+    "U-29/17 of 25 September 2018 (pid=556) found in conformity with the FBiH Constitution čl. 4, 8 st. 2 and 3, "
+    "14, 19 st. 3 and 4, 28, 30, 54 st. 1, 55, 70, 71, 72 st. 1, 73, 74 st. 1, 76, 84, 89-93, 94 st. 1, 95 st. 2, "
+    "97, 102, 104-107, 109 st. 1 and 2, 116, 117 and 118 (the position of Lutrija BiH); no provision changed.",
 ]
 GAMBLING_52_4 = ("uplati mjesečne naknade dužni su dostaviti nadležnom uredu Porezne uprave najkasnije do dvadesetog dana "
                  "u tekućem")   # čl. 52 st. 3, the page's second line
@@ -689,6 +708,11 @@ FBIH_CONTRIBUTIONS_NOTES = [
     "(71/11) and a Government decision appointing a working group on amendments for the textile, footwear and leather "
     "wages (5/14), neither of which amends it. Issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no "
     "act and stay unchecked.",
+    "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read 2026-12-24): "
+    "U-22/21 of 21. 3. 2023 (28/23 of 19. 4. 2023; pid=805) found čl. 7 st. 2 and 3 (the base for part-time work) "
+    "not in conformity with the Constitution and gave the Parliament six months; a later ruling (on the same "
+    "page) says the judgment was not carried out. 33/25 čl. 1 has since replaced st. 2 and deleted st. 3, so "
+    "nothing is left to remove. U-16/25 of 21. 10. 2025 (pid=988) found čl. 6 tač. 11 and čl. 10a in conformity.",
 ]
 
 FBIH_ACTS = {
@@ -852,6 +876,7 @@ FBIH_ACTS = {
             "Kept as published (also in the register's 15/16 page): čl. 19 st. 2 tač. e prints its rate '- 33,3%,' on "
             "the next line, joined.",
             FBIH_CHECKED,
+            FBIH_PROFIT_COURT,
         ],
     },
     "fbih-contributions": {
@@ -933,7 +958,7 @@ FBIH_ACTS = {
         # žalbu …', 'Žalbu u prvom stupnju …') and renumbers st. 4 ('Žalba odlaže …') as st. 5
         "split": [("Na rješenje Porezne uprave kojim se utvrđuje dodatno", "Porezni obveznik ulaže žalbu")],
         "edits": "fbih-zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine.json",
-        "notes": FBIH_ADMIN_NOTES + [FBIH_CHECKED],
+        "notes": FBIH_ADMIN_NOTES + [FBIH_CHECKED, FBIH_ADMIN_COURT],
     },
     "fbih-revenues": {
         "url": FBIH_REGISTER + "2006/zakoni/19bos.htm",

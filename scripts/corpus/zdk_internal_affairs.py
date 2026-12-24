@@ -173,6 +173,12 @@ _CHECK = (
     "together across line breaks), and the text of every issue of 2017–2026 on the site (to 29/26, mid-December 2026) "
     "for the laws' titles and for the gazette numbers that later acts cite them with. {found} Not checked: issues "
     "after 29/26.")
+COURT_NOTES = {
+    "interior": [
+        "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read "
+        "2026-12-24): U-23/23 of 27. 3. 2024 (pid=897) found čl. 3 of 8/23 in conformity with the Constitution; "
+        "no provision changed."],
+}
 CHECKS = {
     "interior": _CHECK.format(found=(
         "The registers list the law (13/18, item 344) and the amending laws 6/19 (dopune), 22/19, 21/20, 10/21 and "
@@ -377,7 +383,7 @@ def build(slug: str, offline: bool) -> int:
             "others were read on the page (lists in the recipe)."
             + (" Word divisions printed inside a line (a hyphen of the source file kept where the gazette set the "
                "line anew), joined: " + ", ".join(fixes) + "." if fixes else ""),
-            CHECKS[act["check"]],
+            CHECKS[act["check"]], *COURT_NOTES.get(act["check"], []),
             "Edits applied: " + "; ".join(log) + ".",
         ],
         "published": {"issue": act["issue"], "date": issue[2], "source": f"the issue's masthead ('{issue[3]}')"},

@@ -24,7 +24,7 @@ def norm(article: str, nid: str, quote: str, **extra) -> dict:
 
 class Repealed(unittest.TestCase):
     def test_deleted_article_forms(self):   # MH-79: Brčko Zakon o preduzećima prints "Član brisan odredbama …"
-        for text in ["(brisano)", "(брисано)", "brisan.", "Briše se.", "Član brisan odredbama člana 23 Zakona o izmjenama Zakona o preduzećima.",
+        for text in ["(brisano)", "(брисано)", "brisan.", "Briše se.", "(ne primjenjuje se)", "Član brisan odredbama člana 23 Zakona o izmjenama Zakona o preduzećima.",
                      "Članak 72 brisan Zakonom o izmjenama i dopunama Zakon o zdravstvenom osiguranju (MH-125)"]:
             self.assertTrue(check_norms.REPEALED.match(text), text)
         self.assertFalse(check_norms.REPEALED.match("Član 5. se briše iz registra."))

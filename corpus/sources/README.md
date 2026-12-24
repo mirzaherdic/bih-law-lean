@@ -132,6 +132,7 @@ Every section of the source records in this directory and the files that hold it
 | FBiH rulebooks on jobs with increased risk and on injury reports (MH-1092) | `fbih--labour-and-civil-service` |
 | FBiH rulebooks on safety at work: annexes and examination programmes (MH-1093) | `fbih--labour-and-civil-service` |
 | FBiH list of occupational diseases (91/26) and the gazette page of 29/25 (MH-1097) | `fbih--labour-and-civil-service` |
+| Judgments of the Constitutional Court of FBiH (MH-1152) | `fbih` |
 | Statute, Amendment I (MH-1153) | `brcko` |
 | FBiH rulebook on specialisations of health workers (MH-1159) | `fbih--health-and-pensions` |
 | HNK: the decree on police pay (MH-1175, MH-1179) | `canton-hercegovacko-neretvanski` |

@@ -55,7 +55,8 @@ Never pick an id by looking for the highest one (other sessions do the same at t
   CXXIII", is cited by its name, optionally with a note in brackets). A norm whose act is not in `corpus/`
   or whose provision the reader cannot resolve (a paragraph number printed twice) is listed in the
   finding's `quote_exceptions` (`norm`: its 1-based number, `reason`); its quote must then still be in the
-  cited article, and an entry the check no longer needs is reported.
+  cited article, and an entry the check no longer needs is reported. A rejected finding on a paragraph a judgment
+  emptied ("(ne primjenjuje se)") keeps its quote with such an entry that names the judgment (MH-1152).
 - `severity`: `high` if people or authorities cannot comply with both in common cases
   (deadlines, sanctions, rights); `medium` for real but narrow cases; `low` for drafting
   slips with little practical effect.

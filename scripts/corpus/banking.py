@@ -96,6 +96,9 @@ FBIH_BANKS_NOTES = [
     "Amendments: the Government's registers (old register 2017–2018, new register 2019–2026, read 2026-12-15) list no "
     "other law amending this act; nor do the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --match "
     "'O BANKAMA', MH-117; issues 2022/004–005 unchecked: no act listed, PDF not conclusive).",
+    "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read 2026-12-24): "
+    "the opinion U-15/25 of 21. 10. 2025 (pid=990) says that the statements of a bank are audited under this law "
+    "(27/17, 22/25) and the Zakon o računovodstvu i reviziji (15/21) as special laws; no provision changed.",
     "Kept as published: 27/17 čl. 2 point z) cited point u) for 'povezana lica' although the persons in a special "
     "relationship are point v); 22/25 čl. 1 corrected that to 'iz tačke v)'.",
 ]

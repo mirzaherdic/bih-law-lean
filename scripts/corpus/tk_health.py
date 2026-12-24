@@ -381,7 +381,13 @@ NEW_CHECKS = {
             "the conditions established on the day of entry into force of this law' until the founder's rights are "
             "taken over; it names no law it repeals (MH-168). The law is therefore ingested as not repealed; whether "
             "and how far it governs the UKC beside 12/25 čl. 221 and the federal law is a question for the candidate "
-            "stage (corpus/notes/canton-tuzlanski.md). Not checked: issues after 14/26."),
+            "stage (corpus/notes/canton-tuzlanski.md). Not checked: issues after 14/26."
+            " Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read "
+            "2026-12-24): U-2/02 found the law (9/97 and 1/98) not contrary to the FBiH Constitution. U-50/23 of "
+            "21 May 2024 (pid=914) found that the canton's Government breached the rights of the Federation's "
+            "Government by appointing a temporary board of the institution (TK 15/23) and ordered both to settle "
+            "its registration under the Zakon o zdravstvenoj zaštiti; it does not review this law. No provision "
+            "changed."),
     "smoluca": ("Amendment check (2026-12-21): " + _REGISTERS + " were searched for 'Smoluć', 'ovisnik', 'CROPS', "
                 "'preuzimanju dijela osnivačkih prava' and their Cyrillic forms. They list the law (2012, entry 19; item "
                 "571 of 9/12, page 1083), the Assembly's earlier Odluka o usvajanju Elaborata o društvenoj opravdanosti "

@@ -71,6 +71,14 @@ class Operations(unittest.TestCase):
         with self.assertRaisesRegex(amend.EditError, "has 3 paragraphs, not 5"):
             run([{"op": "delete_paragraph", "by": "x", "article": "čl. 2", "paragraph": 5}])
 
+    def test_not_applied_keeps_the_positions(self):
+        before = run([])[0][1]["paragraphs"]
+        a, log = run([{"op": "not_applied", "by": "56/18", "article": "čl. 2", "paragraph": 2, "expect": before[1][:5]}])
+        self.assertEqual(a[1]["paragraphs"], [before[0], amend.NOT_APPLIED, *before[2:]])
+        self.assertEqual(log, ["56/18: not_applied čl. 2"])
+        with self.assertRaisesRegex(amend.EditError, "expected 'Nema'"):
+            run([{"op": "not_applied", "by": "56/18", "article": "čl. 2", "paragraph": 2, "expect": "Nema"}])
+
     def test_insert_article_inherits_part_and_section(self):
         a, log = run([{"op": "insert_article", "by": "50/10 čl. 6", "after": "čl. 1",
                        "article": {"article": "čl. 1a", "paragraphs": ["Novi član."]}},

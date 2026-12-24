@@ -62,6 +62,11 @@ NOTES = [
     "'brokersko-dilerska', 'Finansijsko-informatičkoj', 'građansko-pravna') and adds 's. r.' to the signatures.",
     "Amendments: the Tax Administration lists 15/21 with no amending act (pufbih.ba regulations API, read 2026-12-19). "
     "AMENDMENT_CHECK",
+    "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read 2026-12-24): "
+    "U-26/22 of 30. 11. 2023 (pid=861) refused as unfounded the request of the Association of Municipalities and "
+    "Cities that the law breaches local self-government; the opinion U-15/25 of 21. 10. 2025 (pid=990) says that "
+    "the statements of a bank are audited under the Zakon o bankama and this law as special laws. No provision "
+    "changed.",
     "Čl. 127 prints its third paragraph '(2)' again ('(2) Za radnje iz st. (1) i (2) ovog člana …', the fine for the "
     "responsible person), on the page and in the Tax Administration's PDF alike; kept as published.",
     "Bylaws: the law leaves the procedure of the inventory and of reconciling the book and the actual state to each "

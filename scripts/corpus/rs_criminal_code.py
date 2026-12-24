@@ -85,6 +85,9 @@ NOTES = [
     "u saglasnosti sa Ustavom Republike Srpske.' (read in Cyrillic on ustavnisud.org, decision page odluka=1680, "
     "transliterated here). Exactly those words were removed; the 'te' that 15/21 put before them is not in the words "
     "quoted, so the paragraph now ends 'u istom porodičnom domaćinstvu, te.' as the text stands after the decision.",
+    "Constitutional Court of BiH, U-20/26 of 20 November 2026 (ustavnisud.ba; MH-1152, read 2026-12-24): čl. "
+    "359b, added by 78/26, is not in conformity with the Constitution of BiH. The article is outside this "
+    "excerpt, so no provision here changed.",
     "Sources. The text is the National Assembly's adopted Latin text of each law (narodnaskupstinars.net, law pages "
     "'Krivični zakonik Republike Srpske' and 'Zakon o izmjenama i dopunama Krivičnog zakonika Republike Srpske' for 15/21 "
     "and 73/23; the 31/25 file, whose name ends '_la', holds the Cyrillic adopted text, and its one applied edit is written "

@@ -165,6 +165,9 @@ def build(act: dict, offline: bool, dump: bool) -> None:
     with (folder / "articles.jsonl").open("w", encoding="utf8") as f:
         for a in articles:
             f.write(json.dumps({k: a[k] for k in order if k in a}, ensure_ascii=False) + "\n")
+    old = folder / "meta.json"
+    if old.exists() and (kept := json.loads(old.read_text(encoding="utf8")).get("validity")):
+        meta["validity"] = kept     # written by hand (corpus/README.md, "Validity dates")
     (folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     print(f"{act['slug']}: {count_articles(articles)} articles")
 

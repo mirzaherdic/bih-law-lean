@@ -78,6 +78,9 @@ ACTS = [
             "potpredsjednika). This text's čl. 79 already reads 'dva do četiri', so CXXII is in substance applied; "
             "what 27/08 changed was not found (the OHR list names no amendment for it). Not checked against the "
             "gazette (slglasnik.org needs a login).",
+            "Constitutional Court of BiH, U-16/22 of 19 November 2026 (ustavnisud.ba; MH-1152, read 2026-12-24): "
+            "Amendments LXXVII and LXXXII are in conformity with the Constitution of BiH; the part of the request "
+            "on the clause of two thirds of a club was discontinued. No provision changed.",
             "Paragraphs (stavovi) are not numbered in the source: each line that is not a list item ('1)', '1.', "
             "'-') is a paragraph. In čl. 68 the sentence 'Odredbe tačke 3. ovog člana se ne odnose …', inserted "
             "inside the list, starts a paragraph that also holds items 4) to 18).",
@@ -147,6 +150,9 @@ ACTS = [
             "and (2) (appointment of the Government within 30 days of the election of the President and "
             "Vice-Presidents), adds st. (3)–(7) (deadlock procedure, early elections), former st. (3) becomes st. "
             "(8).",
+            "Constitutional Court of BiH, U-16/22 of 19 November 2026 (ustavnisud.ba; MH-1152, read 2026-12-24): "
+            "Amendments XXXVII and XXXVIII st. (1) are in conformity with the Constitution of BiH; the part of "
+            "the request on the clause of two thirds of a club was discontinued. No provision changed.",
             "Articles are numbered anew in each chapter and lettered section and are cited 'član IV.B.7' (chapter, "
             "section letter, article); the ids follow that ('čl. IV.B.7', 'čl. I.1', 'čl. IX.11f'). Numbered "
             "subsections ('3. Podjela izvršnih nadležnosti') are kept in 'section' and are not part of the id, "

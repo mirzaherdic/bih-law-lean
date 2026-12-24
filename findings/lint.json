@@ -3065,5 +3065,20 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.FbihOpstiUsloviZaIsporukuISnabdijevanjeElektricnomEnergijom.lint_00190",
   "found_in": "MH-1456"
+ },
+ {
+  "id": "LINT-00191",
+  "category": "ref_to_deleted",
+  "act": "fbih/zakon-o-maticnim-knjigama",
+  "article": "čl. 83b",
+  "quote": "člana 72.a ovog zakona",
+  "target": "čl. 72a",
+  "target_act": "fbih/zakon-o-maticnim-knjigama",
+  "target_article": "čl. 72a",
+  "target_paragraph": null,
+  "evidence": "fbih/zakon-o-maticnim-knjigama čl. 72a was repealed by 40/19 (Ustavni sud FBiH U-27/18), which reads 'Utvrđuje se da je članom 72a. Zakona o matičnim knjigama („Službene novine Federacije BiH“, br.: 37/12 i 80/14) povrijeđeno pravo na lokalnu samoupravu Grada Zenica.'; it is kept without text (meta.json 'repealed'). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOMaticnimKnjigama.lint_00191",
+  "found_in": "MH-1152"
  }
 ]

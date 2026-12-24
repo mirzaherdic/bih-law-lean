@@ -1,0 +1,1155 @@
+{
+ "issue": "MH-1152",
+ "kind": "sweep",
+ "title": "Maintenance: judgments of the Constitutional Court of FBiH on ingested acts",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-maticnim-knjigama",
+   "fingerprint": "4de470deb9e43111a17c98a7dfd69ddda0858975a740ef84845fb66421b975ac",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke",
+   "fingerprint": "f4dc95c46ed737a92f6228c655372b4a259df6f3de2d310a0c9844c7937529b3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona",
+   "fingerprint": "ff86f4ca6e79f3fd196a9d52a50b2598eaa60d7cb416e793d521a37298faa1e3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "čl. 72a (emptied), čl. 83b, 10, 11, 73, 74 and 79 (registrars)"
+    ],
+    "note": "Read after the judgment: the changed provisions and every one that cites or meets them. What is left: čl. 83b says from when čl. 72a applies and is an empty reference (findings/lint, ref_to_deleted); the registrars' pay follows the general pay laws. The rest of the act was not read again.",
+    "evidence": [
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Registers law čl. 1–92 (all)"
+    ],
+    "note": "Restated from MH-971 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-951",
+     "MH-971"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Registers law čl. 6, 48, 71",
+     "Family law čl. 17, 111, 123, 154, 159, 170"
+    ],
+    "note": "Restated from MH-971 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "replaces": [
+     "MH-971"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Number law čl. 3, 8–12, 29–32",
+     "Registers law čl. 12, 13, 35, 40, 42, 48",
+     "Travel law čl. 19"
+    ],
+    "note": "Restated from MH-971 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-971"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Registers law against the FBiH bylaws under it"
+    ],
+    "note": "Restated from MH-971 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "issue": "MH-1026",
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Instruction tač. 1–199 (all)",
+     "Registers law čl. 1–85 (all)"
+    ],
+    "note": "Restated from MH-1026 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "replaces": [
+     "MH-1026"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Residence law čl. 1–29",
+     "Border control law čl. 5, 9, 21, 26, 30, 33, 34, 38–40, 44, 70, 72, 78–80",
+     "Border Police law čl. 7, 9–12",
+     "Classified information law čl. 1–32",
+     "State ZUP čl. 2, 15, 47–54, 60, 127, 197, 213–217",
+     "Registers law čl. 1, 2, 5, 6, 8–10, 41, 43–47, 57–65, 67–69, 71, 81",
+     "Price rulebook čl. 1–6 (all)",
+     "Urgent issue čl. 1–6 (all)"
+    ],
+    "note": "Restated from MH-1052 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-1052"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1052-travel-document-bylaws.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "The 13 bylaws, all articles",
+     "Travel documents law, all articles",
+     "Personal number law, all articles",
+     "Aliens law čl. 5–7, 13, 39–49, 58, 84, 87, 91–94, 98, 100–102, 104, 144",
+     "Asylum law čl. 2, 5, 12, 38, 43, 51–54, 71–83",
+     "FBiH registers law čl. 1, 13, 18, 20, 41–44, 54, 63, 65",
+     "Price rulebook 86/14, all articles"
+    ],
+    "note": "Restated from MH-1054 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "replaces": [
+     "MH-1054"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Citizenship rulebook čl. 1–86 (all)",
+     "Registers law čl. 6, 13, 20, 22",
+     "Citizenship law 34/16 čl. 1–51 (cited from articles.jsonl)"
+    ],
+    "note": "Restated from MH-1056 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "replaces": [
+     "MH-1056"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Electronic base rulebook čl. 1–63, 85–98",
+     "Registers law čl. 33, 34, 38, 57–61, 68"
+    ],
+    "note": "Restated from MH-1056 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "replaces": [
+     "MH-1056"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Inspection rulebook čl. 1–24 (all)",
+     "Registers law čl. 72"
+    ],
+    "note": "Restated from MH-1056 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "replaces": [
+     "MH-1056"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Instruction tač. 44, 44a, 85, 89–103, 125–138a",
+     "Registers law čl. 22",
+     "Citizenship rulebook čl. 42, 45, 50"
+    ],
+    "note": "Restated from MH-1056 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "replaces": [
+     "MH-1056"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1056-register-rulebooks.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Exam čl. 1–25 and its annexes (all)",
+     "Training čl. 1–11 (all)",
+     "Protection čl. 1–14 (all)",
+     "Forms čl. 1–26 (all)",
+     "Reports čl. 1–14 (all)",
+     "Prices čl. I–VI (all)",
+     "Registers law čl. 1–85 (all)"
+    ],
+    "note": "Restated from MH-1072 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "replaces": [
+     "MH-1072"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1072-registers-bylaws.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Family Law čl. 20, 28, 31, 33, 98–123, 133, 141, 142",
+     "registers law čl. 12, 16, 18, 23, 25"
+    ],
+    "note": "Restated from MH-1251 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-1251"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1251-fbih-family-law-names.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Citizenship law čl. 1–51 (all)",
+     "Registers law čl. 1–85 (all), against the citizenship law"
+    ],
+    "note": "Restated from MH-1404 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "replaces": [
+     "MH-1404"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1404-citizenship-law.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "čl. 10 st. 2 and every provision on languages"
+    ],
+    "note": "Read after the judgment: the changed provisions and every one that cites or meets them. Only st. 2 is left in čl. 10; it speaks of 'ostali jezici' beside a list that no longer stands here but in the FBiH Constitution. BIH-1557 and BIH-1558 are rejected as resolved. The rest of the act was not read again.",
+    "evidence": [
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav ŽZH čl. 1–86 (all)",
+     "ZIM čl. 1–19 (all)",
+     "P18 (all)",
+     "P14 (all)",
+     "ZFP (all)"
+    ],
+    "note": "Restated from MH-1075 for the text after U-48/17 (56/18), which only stops čl. 10 st. 1 from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1075"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav ŽZH čl. 51, 55 st. 2",
+     "ZFP čl. 26 st. 4",
+     "P14 čl. 9"
+    ],
+    "note": "Restated from MH-1075 for the text after U-48/17 (56/18), which only stops čl. 10 st. 1 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "issue": "MH-1067",
+    "evidence": [
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "čl. 37 st. 4–6, 38, 48 st. 1–2, 57 and V.A (the provisions that cite or meet the emptied ones)"
+    ],
+    "note": "Read after the judgment: the changed provisions and every one that cites or meets them. čl. 38 and 57 cite čl. 37 as a whole and still find st. 4–6; st. 4 cites st. 1 and the commission of st. 3, which no longer apply: weighed in BIH-1821. BIH-1813 and BIH-1820 are rejected as resolved. The rest of the act was not read again.",
+    "evidence": [
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "ZV čl. 1–22 (all)"
+    ],
+    "note": "Restated from MH-1329 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1329"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1329-hnk-constitution-government.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 8, 34 st. 2, 51 tač. e, 53"
+    ],
+    "note": "Restated from MH-1329 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "issue": "MH-1331",
+    "evidence": [
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+     "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+     "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+     "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+    ],
+    "note": "Restated from MH-1331 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "replaces": [
+     "MH-1331"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Registers law čl. 27 st. 2–5"
+    ],
+    "note": "Restated from MH-971 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "replaces": [
+     "MH-971"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zmk-27.json",
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Travel law čl. 1–28, 30–48",
+     "Number law čl. 1–59 (all)",
+     "Registers law čl. 1–26, 28–92"
+    ],
+    "note": "Restated from MH-971 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-971"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav ŽZH čl. 1–86 (all)",
+     "ZIM čl. 1–19 (all)",
+     "P18 (all)",
+     "P14 (all)",
+     "ZFP (all)"
+    ],
+    "note": "Restated from MH-1075 for the text after U-48/17 (56/18), which only stops čl. 10 st. 1 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1075"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+     "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+     "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+     "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+    ],
+    "note": "Restated from MH-1331 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1329",
+     "MH-1331"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Travel law čl. 1–28, 30–48",
+     "Number law čl. 1–59 (all)",
+     "Registers law čl. 1–92 (all)"
+    ],
+    "note": "Restated from MH-971 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-971"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav ŽZH čl. 1–86 (all)",
+     "ZIM čl. 1–19 (all)",
+     "P18 (all)",
+     "P14 (all)",
+     "ZFP (all)"
+    ],
+    "note": "Restated from MH-1075 for the text after U-48/17 (56/18), which only stops čl. 10 st. 1 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1075"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+     "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+     "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+     "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+    ],
+    "note": "Restated from MH-1331 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1329",
+     "MH-1331"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Travel law čl. 1–48 (all)",
+     "Number law čl. 1–59 (all)",
+     "Registers law čl. 1–92 (all)"
+    ],
+    "note": "Restated from MH-971 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-971"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav ŽZH čl. 1–86 (all)",
+     "ZIM čl. 1–19 (all)",
+     "P18 (all)",
+     "P14 (all)",
+     "ZFP (all)"
+    ],
+    "note": "Restated from MH-1075 for the text after U-48/17 (56/18), which only stops čl. 10 st. 1 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1075"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "ZV čl. 1–22 (all)"
+    ],
+    "note": "Restated from MH-1329 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1329"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1329-hnk-constitution-government.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+     "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+     "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+     "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+    ],
+    "note": "Restated from MH-1331 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-1331"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Registers law čl. 1–92 (all)"
+    ],
+    "note": "Restated from MH-971 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-971"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav ŽZH čl. 1–86 (all)",
+     "ZIM čl. 1–19 (all)",
+     "P18 (all)",
+     "P14 (all)",
+     "ZFP (all)"
+    ],
+    "note": "Restated from MH-1075 for the text after U-48/17 (56/18), which only stops čl. 10 st. 1 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1075"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "ZV čl. 1–22 (all)"
+    ],
+    "note": "Restated from MH-1329 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1329"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1329-hnk-constitution-government.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+     "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+     "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+     "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+    ],
+    "note": "Restated from MH-1331 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-1331"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Travel law čl. 1–48 (all)",
+     "Number law čl. 1–59 (all)",
+     "Registers law čl. 1–92 (all)"
+    ],
+    "note": "Restated from MH-971 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-971"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md",
+     "documentation/maintenance/mh-1152.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-putnim-ispravama-bosne-i-hercegovine corpus/state/zakon-o-jedinstvenom-maticnom-broju corpus/fbih/zakon-o-maticnim-knjigama"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "the acts' definitions"
+    ],
+    "note": "Restated from MH-1075 for the text after U-48/17 (56/18), which only stops čl. 10 st. 1 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1075"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md",
+     "documentation/maintenance/mh-1152.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke corpus/canton-zapadnohercegovacki/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-u-zupaniji-zapadnohercegovackoj corpus/canton-zapadnohercegovacki/pravilnik-o-sluzbama-odnosno-poslovima-koji-nisu-spojivi-sa-sluzbom-pravobranitelja-i-zamjenika-pravobranitelja corpus/canton-zapadnohercegovacki/pravilnik-o-nacinu-i-uvjetima-pruzanja-pravne-pomoci corpus/fbih/zakon-o-federalnom-pravobranilastvu-federalnom-pravobraniteljstvu"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+     "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+     "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+     "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+    ],
+    "note": "Restated from MH-1331 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1329",
+     "MH-1331"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Travel law čl. 1–48 (all)",
+     "Number law čl. 1–59 (all)",
+     "Registers law čl. 1–92 (all)"
+    ],
+    "note": "Restated from MH-971 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-971"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Reports čl. 1, 4, 6",
+     "Registers law čl. 14, 15, 79",
+     "Instruction tač. 17, 72"
+    ],
+    "note": "Restated from MH-1072 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); its candidates stay recorded there, except those this round rejected; not searched again.",
+    "replaces": [
+     "MH-1072"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1072-registers-bylaws.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav ŽZH čl. 18–29a, 45–55",
+     "ZIM čl. 2, 4, 9, 12",
+     "P18 čl. 1–7",
+     "P14 čl. 1, 2, 6, 7a",
+     "ZFP čl. 8–12, 21–33"
+    ],
+    "note": "Restated from MH-1075 for the text after U-48/17 (56/18), which only stops čl. 10 st. 1 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-1075"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 21–53, 63–84",
+     "ZV čl. 1–18"
+    ],
+    "note": "Restated from MH-1329 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-1329"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1329-hnk-constitution-government.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+     "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+     "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+     "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+    ],
+    "note": "Restated from MH-1331 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-1331"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Travel law čl. 1–48 (all)",
+     "Number law čl. 1–59 (all)",
+     "Registers law čl. 1–92 (all)"
+    ],
+    "note": "Restated from MH-971 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-971"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Citizenship law čl. 1–51 (all)",
+     "Registers law čl. 82–85"
+    ],
+    "note": "Restated from MH-1404 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-1404"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1404-citizenship-law.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav ŽZH čl. 77–86",
+     "ZIM čl. 17–19",
+     "P14, P18 final provisions",
+     "ZFP čl. 42–49"
+    ],
+    "note": "Restated from MH-1075 for the text after U-48/17 (56/18), which only stops čl. 10 st. 1 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-1075"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 85–90",
+     "ZV čl. 21, 22"
+    ],
+    "note": "Restated from MH-1329 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-1329"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1329-hnk-constitution-government.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+     "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+     "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+     "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+    ],
+    "note": "Restated from MH-1331 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-1331"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "provisions": [
+     "Travel law čl. 1–48 (all)",
+     "Number law čl. 1–59 (all)",
+     "Registers law čl. 1–92 (all)"
+    ],
+    "note": "Restated from MH-971 for the text after U-27/18 (40/19) and the other judgments on čl. 72a, which only stops čl. 72a from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-971"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav ŽZH čl. 1–86 (all)",
+     "ZIM čl. 1–19 (all)",
+     "P18 (all)",
+     "P14 (all)",
+     "ZFP (all)"
+    ],
+    "note": "Restated from MH-1075 for the text after U-48/17 (56/18), which only stops čl. 10 st. 1 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1075"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "ZV čl. 1–22 (all)"
+    ],
+    "note": "Restated from MH-1329 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1329"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1329-hnk-constitution-government.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 51 tač. f",
+     "police officials law čl. 4"
+    ],
+    "note": "Restated from MH-1331 for the text after U-48/17 (56/18), which only stops čl. 37 st. 1-3 and čl. 48 st. 3 from applying (documentation/maintenance/mh-1152.md); not searched again.",
+    "replaces": [
+     "MH-1331"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md",
+     "documentation/maintenance/mh-1152.md"
+    ]
+   }
+  ],
+  "amendment_regression": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list",
+     "čl. 72a (U-27/18 (40/19) and the other judgments on čl. 72a)"
+    ],
+    "note": "The delta run rebuilds the text before the judgment and compares; the provisions that cite a changed one were read. The one new defect is čl. 83b, which cites the emptied čl. 72a (findings/lint/fbih/zakon-o-maticnim-knjigama.json): a trace of the judgment, not of the amending law.",
+    "command": [
+     "python3 scripts/maintenance/delta.py --issue MH-1152 --md documentation/maintenance/mh-1152.md --json documentation/maintenance/mh-1152.json --lean BihLaw/Maintenance/Mh1152.lean"
+    ],
+    "evidence": [
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list",
+     "čl. 10 st. 1 (U-48/17 (56/18))"
+    ],
+    "note": "The delta run rebuilds the text before the judgment and compares; the provisions that cite a changed one were read. It introduces no lint defect.",
+    "command": [
+     "python3 scripts/maintenance/delta.py --issue MH-1152 --md documentation/maintenance/mh-1152.md --json documentation/maintenance/mh-1152.json --lean BihLaw/Maintenance/Mh1152.lean"
+    ],
+    "evidence": [
+     "documentation/maintenance/mh-1152.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list",
+     "čl. 37 st. 1-3 and čl. 48 st. 3 (U-48/17 (56/18))"
+    ],
+    "note": "The delta run rebuilds the text before the judgment and compares; the provisions that cite a changed one were read. It introduces no lint defect.",
+    "command": [
+     "python3 scripts/maintenance/delta.py --issue MH-1152 --md documentation/maintenance/mh-1152.md --json documentation/maintenance/mh-1152.json --lean BihLaw/Maintenance/Mh1152.lean"
+    ],
+    "evidence": [
+     "documentation/maintenance/mh-1152.md"
+    ]
+   }
+  ]
+ }
+}

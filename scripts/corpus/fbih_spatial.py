@@ -85,6 +85,10 @@ NOTES = [
     "2019/059, 2019/061, 2022/004 and 2022/005 list no act and their PDFs were not conclusive (not covered). The "
     "Government's old register (2006–2018) lists the same laws to 45/10; the Ministry's page of laws lists the law "
     "with 85/21, 92/21 and 72/24. No search for decisions of the Constitutional Court of FBiH on this law was made.",
+    "Constitutional Court of FBiH (MH-1152; the Court's old page in the Internet Archive's copy, read "
+    "2026-12-24): U-6/06 of 30 June 2006 found the law as a whole (2/06) not in disagreement with the FBiH "
+    "Constitution, and U-2/06 of the same day found that čl. 115 does not breach the right to local self-government; "
+    "no provision changed.",
     "Readings of the amending laws (each edit in the edit list names the provision it carries out): 72/07 čl. 2 adds "
     "'(u daljnjem tekstu: Komisija)' 'iza riječi \"Hercegovina\"' in čl. 9 st. 3 tač. 3, whose only such word is "
     "'Hercegovini': added after it. 72/07 čl. 4 adds 'rehabilitacija' after 'sanacija' in the list of čl. 34 st. 3: "

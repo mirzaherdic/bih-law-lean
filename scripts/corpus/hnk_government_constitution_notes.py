@@ -36,7 +36,8 @@ ACTS = {
     "constitution": {
         "slug": "ustav-hercegovacko-neretvanskog-kantona", "rank": "constitution",
         "title": "Ustav Hercegovačko-neretvanskog kantona",
-        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+        "gazette": ("Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04; "
+                    "Službene novine Federacije BiH 56/18 (presuda Ustavnog suda FBiH U-48/17)"),
         "files": [("ustav-bs.pdf", ASSEMBLY + "ustav-bs.pdf", "6d2f2c3da4ae0162a2dbdcf91f3a67e4fc34f7af403e9da8b4b7a65f2e72b7b2")],
         "more_urls": [ASSEMBLY + "Ustav-i-amandmani-na-Ustav-HNZ.pdf"],
         "first_line": "I. USPOSTAVLJANJE KANTONA", "end": "Broj: III-01-027-01/96 Predsjednik Skupštine",
@@ -55,9 +56,30 @@ ACTS = {
             "every inserted word is in an amendment). An older Bosnian copy (fmks.gov.ba, to Amendment XII) differs in many words.",
             "Not carried by the edit list because later amendments replaced or deleted them: the words Amendment I added to čl. 20 "
             "(IV replaced the article), čl. 42 st. 4 (deleted by V), chapters V.A and V.B with čl. 64a and 64b (VII, VIII).",
-            "The High Representative enacted the content of Amendments III-VIII by Decision 180/04 of 28. 1. 2004 (1/04, item 333), "
-            "provisionally from 15. 3. 2004 until the Assembly adopted them (read on ohr.int). The Constitutional Court of FBiH ruled on "
-            "Amendment I (5/98, item 88); that judgment was not found.",
+            "The High Representative enacted the content of Amendments III-VIII by Decision 180/04 of 28. 1. 2004 "
+            "(1/04, item 333), provisionally from 15. 3. 2004 until the Assembly adopted them (read on ohr.int). "
+            "The Constitutional Court of FBiH, U-11/98 of 8. 7. 1998 (5/98, item 88), found čl. 64a (3) st. 3, "
+            "64b (1) and 64b (3) st. 2 of Amendment I in conformity with the FBiH Constitution; Amendments VII "
+            "and VIII replaced those articles. U-32/05 of 9. 5. 2006 found čl. 35 (decisions by a majority of "
+            "those present) not contrary to it.",
+            "Constitutional Court of FBiH, Presuda U-48/17 of 16 May 2018 (Službene novine Federacije BiH 56/18, "
+            "18 July 2018; MH-1152): čl. 1, čl. 7 st. 2, čl. 8 st. 1 and 2, čl. 18 st. 2, čl. 37 st. 1-3, čl. 48 "
+            "st. 3, čl. 52 st. 4 and čl. 85 st. 1 are not in conformity with Amendments XXVII, XXVIII st. 2 and "
+            "XXIX st. 1 of the FBiH Constitution, which apply directly until the canton amends its text; čl. 8 "
+            "st. 3, čl. 37 st. 4-6 and čl. 48 st. 1 and 2 are in conformity. Amendments XIII-XVIII (2021) rewrote "
+            "the others; čl. 37 st. 1-3 and čl. 48 st. 3 were not amended. By čl. IV.C.12 b) of the FBiH "
+            "Constitution they are not applied, and the Court's ruling of 19 November 2019 on the judgment's "
+            "execution says so ('ne primjenjuju od 18.07.2018. godine'), so each reads '(ne primjenjuje se)' here "
+            "(amend.py, not_applied) and the other paragraphs keep their numbers. The words left out: čl. 37 st. "
+            "1 'Odluke koje se tiču vitalnih interesa bilo kog od konstitutivnih naroda u Kantonu zahtijevaju "
+            "saglasnost većine poslanika u Skupštini, uključujući većinu bošnjačkih i većinu hrvatskih "
+            "poslanika.'; st. 2 'Primjena odredbe iz stava 1. ovog člana može se zahtijevati većinom glasova "
+            "bošnjačkih ili hrvatskih poslanika prisutnih na sjednici.'; st. 3 'Ukoliko je većina preostalih "
+            "poslanika protiv primjene odredbe iz stava 1. ovog člana osnovaće se zajednička komisija bošnjačkih "
+            "i hrvatskih poslanika radi razrješenja tog pitanja.'; čl. 48 st. 3 'Vladu čine jednak broj članova "
+            "iz reda bošnjačkog i hrvatskog naroda kao i određeni broj članova koje čine ostali.' Operative part "
+            "and ruling: the Court's page in the Internet Archive's copy, read 2026-12-24 (ustavnisudfbih.ba, "
+            "pid=545), in amending_acts.jsonl.",
             "Amendment VIII's chapter 'V.A. Organizacija Mostara' has eight numbered points and no article number. It stands here as "
             "'čl. V.A', like čl. VI.C of the FBiH Constitution, whose content it follows; the name is ours.",
             "Readings of the amendments, applied to the letter: Amendment I adds 'gradova' and 'grad' before 'i općina' without a "

@@ -224,6 +224,20 @@ class Stale(Base):
         self.assertEqual([e["issue"] for e in t["entries"]], ["MH-9003"])
         self.assertEqual(t["superseded"], ["MH-9001 (documentation/screening/mh-9001.json)"])
 
+    def test_replaces_on_the_same_day_goes_by_the_text(self):   # MH-1152: a lower issue number, a newer text
+        self.change_text()
+        later = json.loads(json.dumps(self.rec))
+        later["issue"] = "MH-9000"
+        later["acts"][0]["fingerprint"] = ledger.corpus_acts(self.root)[ACT]["fingerprint"]
+        entry = later["techniques"]["impossible_duty"][0]
+        self.write_record(later, "documentation/screening/mh-9000.json")
+        self.assertIn("MH-9001", [e.get("issue") for e in self.tech("impossible_duty")["entries"]])
+        entry["replaces"] = ["MH-9001"]
+        self.write_record(later, "documentation/screening/mh-9000.json")
+        t = self.tech("impossible_duty")
+        self.assertEqual([e["issue"] for e in t["entries"] if not e.get("derived")], ["MH-9000"])
+        self.assertEqual(t["superseded"], ["MH-9001 (documentation/screening/mh-9001.json)"])
+
     def test_replaces_supersedes_provision_entries(self):
         later = json.loads(json.dumps(self.rec))
         later["issue"], later["date"] = "MH-9003", "2026-12-21"

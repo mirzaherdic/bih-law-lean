@@ -145,10 +145,12 @@ ACTS = {
             "from the Government of FBiH's law register, in force the day after publication) and 39/24 (Zakon o "
             "dopunama Zakona o radu, Government register and the Parliament's 'B - Zakon_rad -objava.pdf'; in force "
             "the eighth day after publication).",
-            "89/18 čl. 9 (čl. 114 st. 1 'može' → 'dužan je'; st. 3 exception for 'otkaza ugovora o radu') ceased to "
-            "have effect by decision U-16/18 of the Constitutional Court of FBiH of 26. 2. 2020 (Službene novine "
-            "Federacije BiH 23/20; the decision itself was not read: known from secondary sources and from 44/22, "
-            "which puts back the 26/16 wording). Both 89/18 čl. 9 and 44/22 čl. 1 are applied, so čl. 114 reads as in "
+            "89/18 čl. 9 (čl. 114 st. 1 'može' → 'dužan je'; st. 3 exception for 'otkaza ugovora o radu') ceased "
+            "to have effect by decision U-16/18 of the Constitutional Court of FBiH of 26. 2. 2020 (Službene "
+            "novine Federacije BiH 23/20; read 2026-12-24 on the Court's page in the Internet Archive's copy, "
+            "pid=683, MH-1152; the same judgment found čl. 124 in conformity with the Constitution; U-48/19 of "
+            "21. 4. 2020, pid=686, says that 89/18 čl. 9 is not applied in pending court cases either). 44/22 "
+            "puts back the 26/16 wording. Both 89/18 čl. 9 and 44/22 čl. 1 are applied, so čl. 114 reads as in "
             "26/16; either reading gives the same text.",
             "Provisions that no longer apply but whose text stands (not textual amendments, so the text is kept): "
             "čl. 150-155 (peaceful settlement of collective labour disputes) cease to apply from the entry into force "

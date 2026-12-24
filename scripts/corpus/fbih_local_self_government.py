@@ -46,10 +46,13 @@ NOTES = [
     "not applied, only for the temporary financing of Grad Mostar and only from 1. 4. 2009 to 30. 9. 2009. It is spent; it "
     "changes nothing else. Text from the Bosnian page of ohr.int. The gazette's act list of 51/09 names it only as 'ODLUKA VISOKOG "
     "PREDSTAVNIKA'; the number 51/09 is the one the bill of 2020 on parlamentfbih.gov.ba cites.",
-    "Not an official consolidated text. The act lists of Službene novine FBiH 2006-2026 on sluzbenilist.ba (gazette_toc.py --gazette "
-    "fbih, read 2026-12-24, MH-1043) name no act of the Parliament amending or repealing the law. Issues whose page lists no act and whose PDF was "
-    "not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005. The Federation's Constitutional Court's "
-    "judgments on the law were not searched.",
+    "Not an official consolidated text. The act lists of Službene novine FBiH 2006-2026 on sluzbenilist.ba "
+    "(gazette_toc.py --gazette fbih, read 2026-12-24, MH-1043) name no act of the Parliament amending or "
+    "repealing the law. Issues whose page lists no act and whose PDF was not conclusive are not covered: "
+    "2012/072, 2018/090, 2019/059, 061, 2022/004, 005. The judgments of the Constitutional Court of FBiH were "
+    "searched on the Court's pages in the Internet Archive's copies (MH-1152, 2026-12-24): many measure other "
+    "acts by this law and none found reviews it; the opinion U-36/25 of 9. 6. 2026 (pid=1028) says that the units "
+    "of local self-government must establish mjesne zajednice. No provision changed.",
     "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'). The second level of the list in čl. 8 is "
     "printed with 'o' for a bullet and kept so.",
     "Kept as published: 'samuoprave' (čl. 34 st. 1), 'jednicu' (čl. 21 st. 1), 'pogramskim' (čl. 40 st. 3).",

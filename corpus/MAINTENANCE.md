@@ -39,6 +39,48 @@ Every round runs these steps on the acts it re-ingested; they come with the roun
 
 Bills and drafts are not amendments: they stay in `scripts/lint/drafts/` and out of this procedure.
 
+## Judgments of the Constitutional Court of FBiH (MH-1152, 2026-12-24)
+
+**Read.** ustavnisudfbih.ba does not answer. The Internet Archive has 487 of its pages (`bs|hr/open_page_nw.php?…pid=N` and
+the site before 2010, `odluke/odluke/uN_YY.htm`); all were fetched: 454 cases of 1997 to 16 September 2026, 311 of them
+judgments. The operative part of each was matched against `INDEX.md`, by script and then by reading. Every case, with its
+date, page, operative part and the acts whose notes name it: `documentation/maintenance/mh-1152-judgments.tsv`.
+
+**Applied** (delta of the three acts: `documentation/maintenance/mh-1152.md`; an emptied paragraph reads '(ne primjenjuje se)', `corpus/README.md`):
+
+| Act | No longer applied | Judgment |
+|---|---|---|
+| fbih · Zakon o matičnim knjigama | čl. 72a (registrars' pay supplement) | U-27/18 (40/19) and thirteen more, each for one municipality or city; the Court says the effect is for all (U-29/18, U-12/24) |
+| Ustav Hercegovačko-neretvanskog kantona | čl. 37 st. 1–3, čl. 48 st. 3 | U-48/17 (56/18) |
+| Ustav Županije Zapadnohercegovačke | čl. 10 st. 1 (official languages) | U-48/17 (56/18) |
+
+8 norms went. BIH-1557, 1558, 1813 and 1820 are rejected as resolved by U-48/17; the explanations of BIH-1140, 1538, 1821,
+1863 and 1875 now name the judgment. New lint entry LINT-00191: čl. 83b of the registers law still cites čl. 72a.
+
+**Read, text unchanged, noted in `meta.json`** (26 acts; `delta.py` shows no text change, so their ledger entries stay). Every other hit: the reviewed provision was found in conformity, has been replaced
+or deleted since, is not printed any more, or the request was rejected or withdrawn. The leads of the issue: 93/19 is
+U-36/18 (FBiH pension law čl. 116), 94/20 the ruling that it was not carried out, 42/23 is U-13/22 (čl. 9 of 19/22); 47/24 has
+since deleted čl. 116. Citations '51/24 – O.U.S.' of that law mean the state court's U-5/24, printed there too.
+
+**Constitutional Court of BiH.** Its overviews of rulings on general acts were read again: the files are unchanged since MH-238
+and no decision of a U case after 20 November 2026 is listed. Its ruling of 2 July 2026 on the execution of U-7/24 is a scan without
+a text layer and was not read.
+
+**Could not be read.** No archived copy exists of the following, and the gazette prints them only for subscribers:
+
+- **Most judgments of 2011 to 2016.** The gazette's act lists show 136 'PRESUDU' of the Court in those years; 12 were read. For
+  1997–2010 and 2017–2026 the numbers nearly agree (about 340 listed, 299 read).
+- **122 numbers other pages cite**, with date and gazette number as cited: `documentation/maintenance/mh-1152-not-read.tsv` (a few are
+  another court's). In the citing passages most concern municipal fees, the fire protection law or čl. 72a. First to look for:
+  **U-8/16** (96/16), the first on čl. 72a, which fixes the day it stopped applying (`unknown` in `validity`), and
+  **U-24/98, U-25/98, U-29/98** (3/99, 5/99), **U-12/99** (48/00) and **U-13/99** (15/00), on the names 'županija' and
+  'bošnjački jezik' in cantonal constitutions and laws.
+- pid 669 and 912: the archive kept only the site's bot check.
+
+For the next round (MH-1480): the archive answers one request about every five seconds and refuses faster ones for minutes; ask for the raw copy
+(`https://web.archive.org/web/<time>id_/<address>`), and list the addresses first with its CDX index. The Court's page numbers
+rise with time; the newest read is pid=1041.
+
 ## Brčko Statute, Amendment I (MH-1153, 2026-12-24)
 
 One act. The Assembly's page Važni dokumenti (skupstinabd.ba) now has **Amandman I na Statut Brčko distrikta BiH**, No.
@@ -96,7 +138,7 @@ reading on 16 December 2026: MH-1153 (applied, above).
 
 Not checked, for the next round:
 
-- **Judgments of the Constitutional Court of FBiH** on other ingested acts: MH-1152.
+- **Judgments of the Constitutional Court of FBiH** on other ingested acts: done in MH-1152 (above), except those it could not read: MH-1480.
 - Issues whose page lists no act and whose PDF is not free. BiH: 33, 67, 69, 73, 89/23; 1, 30, 45, 76/24; 19, 27, 55, 61,
   80/25; 1, 5/26, and those of the earlier rounds. RS: 74, 104/24. Treaties: 9/02, 6/03, 1, 3, 4/13, 9/22.
 - Amending acts known and still without a free text: RS 103/25 (two price lists) and the correction 55/09 of the

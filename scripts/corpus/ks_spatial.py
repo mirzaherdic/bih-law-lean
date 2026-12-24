@@ -238,6 +238,10 @@ def build(offline: bool, compare: bool) -> int:
             "Federacije BiH 2017-2026 (1 019 issues) list no act on it, so no Constitutional Court decision on it was "
             "published there. The Government of the Canton adopted a draft amending law in February 2026 (the "
             "Assembly's work programme lists it as a draft); it had not been adopted.",
+            "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read "
+            "2026-12-24): U-43/17 of 26. 6. 2018 (56/18; pid=543) on čl. 20 st. 1 and 2 and čl. 25 st. 3, and "
+            "U-35/21 of 11. 5. 2022 (47/22; pid=744) on čl. 33, 35, 54 and 55, found no breach of the right to "
+            "local self-government; no provision changed.",
         ] + notes + ["Edits applied: " + "; ".join(log) + "."],
     }
     if count_articles(articles) != base_count + 1:

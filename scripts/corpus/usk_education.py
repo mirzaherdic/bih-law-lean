@@ -928,6 +928,10 @@ NOTES: dict[str, list[str]] = {
             "from 1/17 to 28/26 (29. 11. 2026, the last in the archive; 324 issues)").replace(
             "Decisions of the Constitutional", "The Constitutional Court decisions in 11/17 and 14/17 concern a "
             "Decision on a provisional governing board, not the law. Decisions of the Constitutional"),
+        "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read "
+        "2026-12-24): U-26/13 (pid=290) found the provisions of the amending law 6/13 it reviewed (čl. 4 st. 2 "
+        "and 3, 5, 9 st. 1 and 2, 10 st. 1, 11 st. 1 and 12) not contrary to the Constitution; no provision "
+        "changed.",
         "Kept as published in 24/17: čl. 31 st. (1) ends with an unnumbered sentence ('Organizacione jedinice iz stava "
         "(1) ovog člana mogu imati i druge organe …'); čl. 44 numbers its only paragraph (1); čl. 49a has no title; the "
         "seal's inscription in čl. 6 st. (2) is printed on three lines; čl. 50 ('Ovaj Zakon stupa na snagu osmog dana "

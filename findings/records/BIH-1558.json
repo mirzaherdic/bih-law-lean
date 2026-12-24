@@ -3,7 +3,7 @@
   "title": "Language of the attorney's offices in Zapadnohercegovački kanton: Croatian (Zakon o pravobraniteljstvu čl. 6) vs Croatian and Bosnian are the canton's official languages (Ustav Županije Zapadnohercegovačke čl. 10 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -31,5 +31,12 @@
   "lean": {
     "module": "BihLaw.Findings.Bih1558",
     "theorem": "BihLaw.Findings.Bih1558.conflict"
-  }
+  },
+  "rejected_reason": "Resolved by the judgment of the Constitutional Court of FBiH U-48/17 of 16 May 2018 (Službene novine Federacije BiH 56/18, 18 July 2018; read 2026-12-24, MH-1152), before the finding was recorded: čl. 10 st. 1 of the canton's Constitution, one side of the pair, is not in conformity with the FBiH Constitution. By čl. IV.C.12 b) of the FBiH Constitution a cantonal provision so found is no longer applied, and the Court's ruling of 19 November 2019 on the judgment's execution says the provisions are not applied since 18 July 2018. Its place is taken by čl. I.6 of the FBiH Constitution, and čl. 6 of the law on the attorney's offices is compared with that provision in BIH-1538, which stays open. The Lean proof (BihLaw.Findings.Bih1558) stays as a proof about the wording of 1996.",
+  "quote_exceptions": [
+    {
+      "norm": 2,
+      "reason": "The paragraph is no longer applied (Constitutional Court of FBiH, U-48/17, 56/18) and reads '(ne primjenjuje se)' in corpus/ (MH-1152); the quote is its wording until then."
+    }
+  ]
 }

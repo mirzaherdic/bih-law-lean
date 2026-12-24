@@ -221,7 +221,7 @@ def affected_units(edits: list[dict], before: list[dict], after: list[dict]) -> 
                 units.append((art, "changed"))
         elif op == "replace_paragraph":
             units.append((art if single else f"{art} st. {e['paragraph']}", "changed"))
-        elif op == "delete_paragraph":
+        elif op in ("delete_paragraph", "not_applied"):
             units.append((f"{art} st. {e['paragraph']}", "deleted"))
         elif op == "insert_paragraph":
             units.append((f"{art} st. {e['after'] + 1}", "inserted"))

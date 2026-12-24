@@ -70,3 +70,10 @@ AMENDED = (
     "5/04 (item 424), 1/14 (item 1, Zakon o izmjenama i dopunama), 7/16 (item 396, Zakon o izmjenama; adopted 28. 7. 2016) and "
     "item 418 of 2022, nothing later; the Assembly's posts of 2025–2026 report no act on primary schools, and a school's "
     "notice of 24. 1. 2026 cites the law as '5/00, 4/04, 5/04, 1/14, 7/16 i 7/22'. The gazette's issues of 2025–2026 could not be read.")
+
+COURT = (
+    "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read 2026-12-24): "
+    "U-2/12 of 22. 5. 2012 (pid=241) found that čl. 13 in part, čl. 15 and čl. 53 breach local self-government, "
+    "and U-60/14 of 21. 10. 2015 (17/16; cited in U-20/24) the same of čl. 1, 3 and 4 of 1/14, which had "
+    "rewritten them. 7/16 čl. 1-3 replaced those articles again, and U-20/24 of 4. 2. 2025 (pid=948) found that "
+    "7/16 čl. 1-3 do not breach it. The text here is that of 7/16, so nothing is removed.")

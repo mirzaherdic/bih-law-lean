@@ -19,6 +19,10 @@ edits before it), so write them in the order the amending article states its cha
       title replaced by nothing is removed ("Naslovi članova … brišu se", RS Zakon o stvarnim pravima, MH-389).
   {"op": "replace_paragraph", "by": …, "article": …, "paragraph": 1, "expect": "Punomoćnik može", "text": "…"}
   {"op": "delete_paragraph", "by": …, "article": …, "paragraph": 4, "expect": "Ako se pozivu"}
+  {"op": "not_applied", "by": …, "article": …, "paragraph": 1, "expect": "Službeni jezici"}
+      A court found the paragraph unconstitutional, so it is no longer applied, in an act that cites paragraphs by position:
+      the text becomes NOT_APPLIED, and the paragraphs after it keep their numbers (MH-1152). Where paragraphs carry
+      printed numbers use delete_paragraph; for a whole article, repeal.
   {"op": "insert_paragraph", "by": …, "article": …, "after": 2, "text": "…"}        (after 0: first paragraph)
   {"op": "replace_article", "by": …, "article": "čl. 45", "expect": "(1) Izvođenje", "paragraphs": ["(1) …", "(2) …"]}
       Replaces all paragraphs of the article ("Član 45. mijenja se i glasi"); its titles stay.
@@ -66,6 +70,7 @@ import sys
 from pathlib import Path
 
 FIELDS = ("part", "section", "heading")
+NOT_APPLIED = "(ne primjenjuje se)"   # the words of the FBiH Constitution čl. IV.C.12 b), 'neće se primjenjivati'
 
 
 class EditError(Exception):
@@ -244,6 +249,9 @@ def apply(articles: list[dict], edits: list[dict]) -> list[str]:
             elif op == "delete_paragraph":
                 a = articles[find(articles, edit["article"])]
                 del a["paragraphs"][paragraph_index(a, edit)]
+            elif op == "not_applied":
+                a = articles[find(articles, edit["article"])]
+                a["paragraphs"][paragraph_index(a, edit)] = NOT_APPLIED
             elif op == "insert_paragraph":
                 a = articles[find(articles, edit["article"])]
                 after = edit["after"]
@@ -283,7 +291,7 @@ def invert(articles: list[dict], edits: list[dict]) -> list[str]:
     Only edits that record the text they replaced can be undone: "replace" whose new text is not empty (its new text
     must occur exactly `count` times where the edit ran, so it cannot be confused with older text), "insert_paragraph"
     and "insert_article" (the paragraph or article must still read as inserted), and the check "absent". Others
-    ("replace_paragraph", "replace_article", "delete_paragraph", "set_title", "repeal", "delete_title", "delete_article",
+    ("replace_paragraph", "replace_article", "delete_paragraph", "not_applied", "set_title", "repeal", "delete_title", "delete_article",
     a "replace" that deletes) raise
     EditError: the act's earlier text must then come from its gazette. Run apply on the result to check the round trip."""
     log = []

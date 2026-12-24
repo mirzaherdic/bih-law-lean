@@ -1,0 +1,1219 @@
+{
+ "issue": "MH-1152",
+ "base": "aa2a136c45303bde917df13379f89f84f4728302",
+ "acts": [
+  {
+   "act": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona",
+   "title": "Ustav Hercegovačko-neretvanskog kantona",
+   "version_before": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+   "version_now": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04; Službene novine Federacije BiH 56/18 (presuda Ustavnog suda FBiH U-48/17)",
+   "mode": "validated",
+   "amending_acts": [
+    "56/18"
+   ],
+   "gazette_new": [
+    "48/17",
+    "56/18"
+   ],
+   "problem": null,
+   "edits": 4,
+   "affected": [
+    {
+     "provision": "čl. 37 st. 1",
+     "effect": "deleted",
+     "by": "56/18",
+     "edit": "56/18 (Ustavni sud FBiH U-48/17) not_applied"
+    },
+    {
+     "provision": "čl. 37 st. 2",
+     "effect": "deleted",
+     "by": "56/18",
+     "edit": "56/18 (Ustavni sud FBiH U-48/17) not_applied"
+    },
+    {
+     "provision": "čl. 37 st. 3",
+     "effect": "deleted",
+     "by": "56/18",
+     "edit": "56/18 (Ustavni sud FBiH U-48/17) not_applied"
+    },
+    {
+     "provision": "čl. 48 st. 3",
+     "effect": "deleted",
+     "by": "56/18",
+     "edit": "56/18 (Ustavni sud FBiH U-48/17) not_applied"
+    }
+   ],
+   "lint": {
+    "new": [],
+    "persisting": [],
+    "resolved": [],
+    "unresolved": {
+     "before": 5,
+     "after": 5,
+     "new": [],
+     "gone": []
+    },
+    "renumbering": [],
+    "unstated_shifts": [],
+    "followed": {
+     "before": 5,
+     "paragraph_before": 5,
+     "item_before": 0,
+     "after": 3,
+     "paragraph_after": 3,
+     "item_after": 0
+    }
+   },
+   "validity": {
+    "recorded": true,
+    "problems": [],
+    "unknown": [],
+    "groups": {
+     "56/18": {
+      "recorded": true,
+      "provisions": [
+       "čl. 37 st. 1",
+       "čl. 37 st. 2",
+       "čl. 37 st. 3",
+       "čl. 48 st. 3"
+      ],
+      "missing": [],
+      "dates": {
+       "published": "2018-07-18",
+       "in_force": "2018-07-18",
+       "applies_from": "2018-07-18"
+      }
+     }
+    },
+    "lean": "BihLaw/Validity/Generated/CantonHercegovackoNeretvanskiUstavHercegovackoNeretvanskogKa.lean: current"
+   },
+   "findings": [
+    {
+     "id": "BIH-1813",
+     "status": "rejected",
+     "kind": "duty_conflict",
+     "citations": [
+      {
+       "norm": 0,
+       "act": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona",
+       "article": "čl. 48 st. 3",
+       "now": "čl. 48 st. 3",
+       "notes": [
+        "the wording before 56/18 applied until 2018-07-18"
+       ],
+       "affected_by": [
+        "čl. 48 st. 3 deleted by 56/18"
+       ],
+       "gone": {
+        "by": "56/18",
+        "date": "2018-07-18",
+        "why": null
+       }
+      },
+      {
+       "norm": 1,
+       "act": "fbih/ustav-federacije-bosne-i-hercegovine",
+       "article": "čl. V.8 st. 1",
+       "now": "čl. V.8 st. 1",
+       "notes": [],
+       "affected_by": []
+      }
+     ],
+     "pairs": [
+      {
+       "left": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona čl. 48 st. 3",
+       "right": "fbih/ustav-federacije-bosne-i-hercegovine čl. V.8 st. 1",
+       "verdict": "unknown",
+       "unknown": [
+        "fbih/ustav-federacije-bosne-i-hercegovine: no validity recorded in meta.json"
+       ],
+       "known": []
+      }
+     ],
+     "windows": "unknown",
+     "norms_outside_corpus": [],
+     "action": "re-read on the text now; a cited provision is deleted or repealed: if that resolves it, `rejected` (\"resolved by …\"); a date is unknown: no window conclusion"
+    },
+    {
+     "id": "BIH-1820",
+     "status": "rejected",
+     "kind": "duty_conflict",
+     "citations": [
+      {
+       "norm": 0,
+       "act": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona",
+       "article": "čl. 37 st. 1",
+       "now": "čl. 37 st. 1",
+       "notes": [
+        "the wording before 56/18 applied until 2018-07-18"
+       ],
+       "affected_by": [
+        "čl. 37 st. 1 deleted by 56/18"
+       ],
+       "gone": {
+        "by": "56/18",
+        "date": "2018-07-18",
+        "why": null
+       }
+      },
+      {
+       "norm": 1,
+       "act": "fbih/ustav-federacije-bosne-i-hercegovine",
+       "article": "čl. V.7b st. 1",
+       "now": "čl. V.7b st. 1",
+       "notes": [],
+       "affected_by": []
+      },
+      {
+       "norm": 2,
+       "act": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona",
+       "article": "čl. 37 st. 2",
+       "now": "čl. 37 st. 2",
+       "notes": [
+        "the wording before 56/18 applied until 2018-07-18"
+       ],
+       "affected_by": [
+        "čl. 37 st. 2 deleted by 56/18"
+       ],
+       "gone": {
+        "by": "56/18",
+        "date": "2018-07-18",
+        "why": null
+       }
+      },
+      {
+       "norm": 3,
+       "act": "fbih/ustav-federacije-bosne-i-hercegovine",
+       "article": "čl. V.7a tač. 4",
+       "now": "čl. V.7a tač. 4",
+       "notes": [],
+       "affected_by": []
+      },
+      {
+       "norm": 4,
+       "act": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona",
+       "article": "čl. 35 st. 2",
+       "now": "čl. 35 st. 2",
+       "notes": [],
+       "affected_by": []
+      }
+     ],
+     "pairs": [
+      {
+       "left": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona čl. 37 st. 1",
+       "right": "fbih/ustav-federacije-bosne-i-hercegovine čl. V.7b st. 1",
+       "verdict": "unknown",
+       "unknown": [
+        "fbih/ustav-federacije-bosne-i-hercegovine: no validity recorded in meta.json"
+       ],
+       "known": []
+      },
+      {
+       "left": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona čl. 37 st. 1",
+       "right": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona čl. 37 st. 2",
+       "verdict": "no common day",
+       "known": [
+        {
+         "left": {
+          "label": "group1 (56/18: čl. 37 st. 1, čl. 37 st. 2, čl. 37 st. 3, čl. 48 st. 3), until 56/18 applies",
+          "start": "2018-07-18",
+          "stop": "2018-07-18",
+          "unknown": []
+         },
+         "right": {
+          "label": "group1 (56/18: čl. 37 st. 1, čl. 37 st. 2, čl. 37 st. 3, čl. 48 st. 3), until 56/18 applies",
+          "start": "2018-07-18",
+          "stop": "2018-07-18",
+          "unknown": []
+         },
+         "overlaps": false,
+         "from": null
+        }
+       ]
+      },
+      {
+       "left": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona čl. 37 st. 1",
+       "right": "fbih/ustav-federacije-bosne-i-hercegovine čl. V.7a tač. 4",
+       "verdict": "unknown",
+       "unknown": [
+        "fbih/ustav-federacije-bosne-i-hercegovine: no validity recorded in meta.json"
+       ],
+       "known": []
+      },
+      {
+       "left": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona čl. 37 st. 1",
+       "right": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona čl. 35 st. 2",
+       "verdict": "no common day",
+       "known": [
+        {
+         "left": {
+          "label": "group1 (56/18: čl. 37 st. 1, čl. 37 st. 2, čl. 37 st. 3, čl. 48 st. 3), until 56/18 applies",
+          "start": "2018-07-18",
+          "stop": "2018-07-18",
+          "unknown": []
+         },
+         "right": {
+          "label": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona (act)",
+          "start": "1996-12-23",
+          "stop": null,
+          "unknown": []
+         },
+         "overlaps": false,
+         "from": null
+        }
+       ]
+      },
+      {
+       "left": "fbih/ustav-federacije-bosne-i-hercegovine čl. V.7b st. 1",
+       "right": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona čl. 37 st. 2",
+       "verdict": "unknown",
+       "unknown": [
+        "fbih/ustav-federacije-bosne-i-hercegovine: no validity recorded in meta.json"
+       ],
+       "known": []
+      },
+      {
+       "left": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona čl. 37 st. 2",
+       "right": "fbih/ustav-federacije-bosne-i-hercegovine čl. V.7a tač. 4",
+       "verdict": "unknown",
+       "unknown": [
+        "fbih/ustav-federacije-bosne-i-hercegovine: no validity recorded in meta.json"
+       ],
+       "known": []
+      },
+      {
+       "left": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona čl. 37 st. 2",
+       "right": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona čl. 35 st. 2",
+       "verdict": "no common day",
+       "known": [
+        {
+         "left": {
+          "label": "group1 (56/18: čl. 37 st. 1, čl. 37 st. 2, čl. 37 st. 3, čl. 48 st. 3), until 56/18 applies",
+          "start": "2018-07-18",
+          "stop": "2018-07-18",
+          "unknown": []
+         },
+         "right": {
+          "label": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona (act)",
+          "start": "1996-12-23",
+          "stop": null,
+          "unknown": []
+         },
+         "overlaps": false,
+         "from": null
+        }
+       ]
+      }
+     ],
+     "windows": "unknown",
+     "norms_outside_corpus": [],
+     "action": "re-read on the text now; a cited provision is deleted or repealed: if that resolves it, `rejected` (\"resolved by …\"); a date is unknown: no window conclusion"
+    }
+   ],
+   "norms": {
+    "extracted": true,
+    "affected": [],
+    "articles_without_norms": []
+   },
+   "ledger": [
+    {
+     "technique": "dead_rule",
+     "issue": "MH-1329",
+     "state": "searched",
+     "provisions": [
+      "Ustav HNK čl. 1–90, V.A (all)",
+      "ZV čl. 1–22 (all)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "dead_rule",
+     "issue": "MH-1331",
+     "state": "searched",
+     "provisions": [
+      "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+      "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+      "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+      "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "definition_defect",
+     "issue": "MH-1331",
+     "state": "not_applicable",
+     "provisions": [
+      "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+      "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+      "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+      "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "finite_case",
+     "issue": "MH-1331",
+     "state": "not_applicable",
+     "provisions": [
+      "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+      "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+      "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+      "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "gap",
+     "issue": "MH-1329",
+     "state": "searched",
+     "provisions": [
+      "Ustav HNK čl. 21–53, 63–84",
+      "ZV čl. 1–18"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "gap",
+     "issue": "MH-1331",
+     "state": "searched",
+     "provisions": [
+      "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+      "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+      "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+      "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "impossible_duty",
+     "issue": "MH-1329",
+     "state": "searched",
+     "provisions": [
+      "Ustav HNK čl. 1–90, V.A (all)",
+      "ZV čl. 1–22 (all)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "impossible_duty",
+     "issue": "MH-1331",
+     "state": "searched",
+     "provisions": [
+      "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+      "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+      "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+      "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "joint_compliance",
+     "issue": "MH-1329",
+     "state": "not_applicable",
+     "provisions": [
+      "Ustav HNK čl. 1–90, V.A (all)",
+      "ZV čl. 1–22 (all)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "joint_compliance",
+     "issue": "MH-1331",
+     "state": "unsupported",
+     "provisions": [
+      "Ustav HNK čl. 51 tač. f",
+      "police officials law čl. 4"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-1329",
+     "state": "searched",
+     "provisions": [
+      "Ustav HNK čl. 1–90, V.A (all)",
+      "ZV čl. 1–22 (all)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-1331",
+     "state": "searched",
+     "provisions": [
+      "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+      "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+      "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+      "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "temporal_scope",
+     "issue": "MH-1329",
+     "state": "searched",
+     "provisions": [
+      "Ustav HNK čl. 85–90",
+      "ZV čl. 21, 22"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "temporal_scope",
+     "issue": "MH-1331",
+     "state": "searched",
+     "provisions": [
+      "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+      "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+      "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+      "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "threshold_grid",
+     "issue": "MH-1331",
+     "state": "not_applicable",
+     "provisions": [
+      "Ustav HNK čl. 1–90, V.A against ZV čl. 1–22, Zakon o unutrašnjim poslovima čl. 1–80, the civil service decree čl. 1–4, the police pay decree čl. 1–6",
+      "Ustav HNK čl. 4, 8, 14, 15, 27, 34, 39, 51, 52 against the police officials law čl. 1–39, 42, 48, 59–62, 105, 110, 114, 121, 122, 124–127, 129, 131, 132, 134–138",
+      "Ustav HNK čl. 4, 8, 14, 32, 39, 51, 52 against the provisions of the education, building and planning laws that the word searches of the leads file found",
+      "Ustav HNK čl. 14, 34, 51 tač. e, 53 against ZKP čl. 1–21, 45–49, 137–153, 158, 222–225, 231–233, 249–251, 298"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    }
+   ],
+   "actions": [
+    {
+     "kind": "reanalyse",
+     "what": "BIH-1813 (rejected; windows: unknown): re-read on the text now; a cited provision is deleted or repealed: if that resolves it, `rejected` (\"resolved by …\"); a date is unknown: no window conclusion"
+    },
+    {
+     "kind": "reanalyse",
+     "what": "BIH-1820 (rejected; windows: unknown): re-read on the text now; a cited provision is deleted or repealed: if that resolves it, `rejected` (\"resolved by …\"); a date is unknown: no window conclusion"
+    },
+    {
+     "kind": "reanalyse",
+     "what": "recheck in the round's applicable-analysis record: dead_rule (MH-1329), definition_defect (MH-1331), finite_case (MH-1331), impossible_duty (MH-1329), joint_compliance (MH-1329), semantic (MH-1329), threshold_grid (MH-1331)"
+    }
+   ]
+  },
+  {
+   "act": "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke",
+   "title": "Ustav Županije Zapadnohercegovačke",
+   "version_before": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
+   "version_now": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11; Službene novine Federacije BiH 56/18 (presuda Ustavnog suda FBiH U-48/17)",
+   "mode": "validated",
+   "amending_acts": [
+    "56/18"
+   ],
+   "gazette_new": [
+    "48/17",
+    "56/18"
+   ],
+   "problem": null,
+   "edits": 1,
+   "affected": [
+    {
+     "provision": "čl. 10 st. 1",
+     "effect": "deleted",
+     "by": "56/18",
+     "edit": "56/18 (Ustavni sud FBiH U-48/17) not_applied"
+    }
+   ],
+   "lint": {
+    "new": [],
+    "persisting": [],
+    "resolved": [],
+    "unresolved": {
+     "before": 0,
+     "after": 0,
+     "new": [],
+     "gone": []
+    },
+    "renumbering": [],
+    "unstated_shifts": [],
+    "followed": {
+     "before": 0,
+     "paragraph_before": 0,
+     "item_before": 0,
+     "after": 0,
+     "paragraph_after": 0,
+     "item_after": 0
+    }
+   },
+   "validity": {
+    "recorded": true,
+    "problems": [],
+    "unknown": [],
+    "groups": {
+     "56/18": {
+      "recorded": true,
+      "provisions": [
+       "čl. 10 st. 1"
+      ],
+      "missing": [],
+      "dates": {
+       "published": "2018-07-18",
+       "in_force": "2018-07-18",
+       "applies_from": "2018-07-18"
+      }
+     }
+    },
+    "lean": "BihLaw/Validity/Generated/CantonZapadnohercegovackiUstavZupanijeZapadnohercegovacke.lean: current"
+   },
+   "findings": [
+    {
+     "id": "BIH-1557",
+     "status": "rejected",
+     "kind": "duty_conflict",
+     "citations": [
+      {
+       "norm": 0,
+       "act": "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke",
+       "article": "čl. 10 st. 1",
+       "now": "čl. 10 st. 1",
+       "notes": [
+        "the wording before 56/18 applied until 2018-07-18"
+       ],
+       "affected_by": [
+        "čl. 10 st. 1 deleted by 56/18"
+       ],
+       "gone": {
+        "by": "56/18",
+        "date": "2018-07-18",
+        "why": null
+       }
+      },
+      {
+       "norm": 1,
+       "act": "fbih/ustav-federacije-bosne-i-hercegovine",
+       "article": "čl. I.6 st. 1",
+       "now": "čl. I.6 st. 1",
+       "notes": [],
+       "affected_by": []
+      }
+     ],
+     "pairs": [
+      {
+       "left": "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke čl. 10 st. 1",
+       "right": "fbih/ustav-federacije-bosne-i-hercegovine čl. I.6 st. 1",
+       "verdict": "unknown",
+       "unknown": [
+        "fbih/ustav-federacije-bosne-i-hercegovine: no validity recorded in meta.json"
+       ],
+       "known": []
+      }
+     ],
+     "windows": "unknown",
+     "norms_outside_corpus": [],
+     "action": "re-read on the text now; a cited provision is deleted or repealed: if that resolves it, `rejected` (\"resolved by …\"); a date is unknown: no window conclusion"
+    },
+    {
+     "id": "BIH-1558",
+     "status": "rejected",
+     "kind": "permission_conflict",
+     "citations": [
+      {
+       "norm": 0,
+       "act": "canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj",
+       "article": "čl. 6",
+       "now": "čl. 6",
+       "notes": [],
+       "affected_by": []
+      },
+      {
+       "norm": 1,
+       "act": "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke",
+       "article": "čl. 10 st. 1",
+       "now": "čl. 10 st. 1",
+       "notes": [
+        "the wording before 56/18 applied until 2018-07-18"
+       ],
+       "affected_by": [
+        "čl. 10 st. 1 deleted by 56/18"
+       ],
+       "gone": {
+        "by": "56/18",
+        "date": "2018-07-18",
+        "why": null
+       }
+      }
+     ],
+     "pairs": [
+      {
+       "left": "canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj čl. 6",
+       "right": "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke čl. 10 st. 1",
+       "verdict": "unknown",
+       "unknown": [
+        "canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj: no validity recorded in meta.json"
+       ],
+       "known": []
+      }
+     ],
+     "windows": "unknown",
+     "norms_outside_corpus": [],
+     "action": "re-read on the text now; a cited provision is deleted or repealed: if that resolves it, `rejected` (\"resolved by …\"); a date is unknown: no window conclusion"
+    }
+   ],
+   "norms": {
+    "extracted": true,
+    "affected": [],
+    "articles_without_norms": []
+   },
+   "ledger": [
+    {
+     "technique": "dead_rule",
+     "issue": "MH-1075",
+     "state": "searched",
+     "provisions": [
+      "Ustav ŽZH čl. 1–86 (all)",
+      "ZIM čl. 1–19 (all)",
+      "P18 (all)",
+      "P14 (all)",
+      "ZFP (all)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "definition_defect",
+     "issue": "MH-1075",
+     "state": "searched",
+     "provisions": [
+      "the acts' definitions"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "finite_case",
+     "issue": "MH-1075",
+     "state": "not_applicable",
+     "provisions": [
+      "Ustav ŽZH čl. 1–86 (all)",
+      "ZIM čl. 1–19 (all)",
+      "P18 (all)",
+      "P14 (all)",
+      "ZFP (all)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "gap",
+     "issue": "MH-1075",
+     "state": "searched",
+     "provisions": [
+      "Ustav ŽZH čl. 18–29a, 45–55",
+      "ZIM čl. 2, 4, 9, 12",
+      "P18 čl. 1–7",
+      "P14 čl. 1, 2, 6, 7a",
+      "ZFP čl. 8–12, 21–33"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "impossible_duty",
+     "issue": "MH-1075",
+     "state": "searched",
+     "provisions": [
+      "Ustav ŽZH čl. 1–86 (all)",
+      "ZIM čl. 1–19 (all)",
+      "P18 (all)",
+      "P14 (all)",
+      "ZFP (all)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "joint_compliance",
+     "issue": "MH-1075",
+     "state": "not_applicable",
+     "provisions": [
+      "Ustav ŽZH čl. 1–86 (all)",
+      "ZIM čl. 1–19 (all)",
+      "P18 (all)",
+      "P14 (all)",
+      "ZFP (all)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-1075",
+     "state": "searched",
+     "provisions": [
+      "Ustav ŽZH čl. 1–86 (all)",
+      "ZIM čl. 1–19 (all)",
+      "P18 (all)",
+      "P14 (all)",
+      "ZFP (all)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "temporal_scope",
+     "issue": "MH-1075",
+     "state": "searched",
+     "provisions": [
+      "Ustav ŽZH čl. 77–86",
+      "ZIM čl. 17–19",
+      "P14, P18 final provisions",
+      "ZFP čl. 42–49"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "threshold_grid",
+     "issue": "MH-1075",
+     "state": "not_applicable",
+     "provisions": [
+      "Ustav ŽZH čl. 1–86 (all)",
+      "ZIM čl. 1–19 (all)",
+      "P18 (all)",
+      "P14 (all)",
+      "ZFP (all)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    }
+   ],
+   "actions": [
+    {
+     "kind": "reanalyse",
+     "what": "BIH-1557 (rejected; windows: unknown): re-read on the text now; a cited provision is deleted or repealed: if that resolves it, `rejected` (\"resolved by …\"); a date is unknown: no window conclusion"
+    },
+    {
+     "kind": "reanalyse",
+     "what": "BIH-1558 (rejected; windows: unknown): re-read on the text now; a cited provision is deleted or repealed: if that resolves it, `rejected` (\"resolved by …\"); a date is unknown: no window conclusion"
+    },
+    {
+     "kind": "reanalyse",
+     "what": "recheck in the round's applicable-analysis record: dead_rule (MH-1075), definition_defect (MH-1075), finite_case (MH-1075), impossible_duty (MH-1075), joint_compliance (MH-1075), semantic (MH-1075), threshold_grid (MH-1075)"
+    }
+   ]
+  },
+  {
+   "act": "fbih/zakon-o-maticnim-knjigama",
+   "title": "Zakon o matičnim knjigama",
+   "version_before": "Službene novine Federacije BiH 37/12, 80/14",
+   "version_now": "Službene novine Federacije BiH 37/12, 80/14, 40/19 (presuda Ustavnog suda FBiH U-27/18)",
+   "mode": "validated",
+   "amending_acts": [
+    "40/19"
+   ],
+   "gazette_new": [
+    "27/18",
+    "40/19"
+   ],
+   "problem": null,
+   "edits": 1,
+   "affected": [
+    {
+     "provision": "čl. 72a",
+     "effect": "repealed",
+     "by": "40/19",
+     "edit": "40/19 (Ustavni sud FBiH U-27/18) repeal"
+    }
+   ],
+   "lint": {
+    "new": [
+     {
+      "category": "ref_to_deleted",
+      "act": "fbih/zakon-o-maticnim-knjigama",
+      "article": "čl. 83b",
+      "quote": "člana 72.a ovog zakona",
+      "target": "čl. 72a",
+      "target_act": "fbih/zakon-o-maticnim-knjigama",
+      "target_article": "čl. 72a",
+      "target_paragraph": null,
+      "evidence": "fbih/zakon-o-maticnim-knjigama čl. 72a was repealed by 40/19 (Ustavni sud FBiH U-27/18), which reads 'Utvrđuje se da je članom 72a. Zakona o matičnim knjigama („Službene novine Federacije BiH“, br.: 37/12 i 80/14) povrijeđeno pravo na lokalnu samoupravu Grada Zenica.'; it is kept without text (meta.json 'repealed'). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+      "certainty": "probable",
+      "kind": "stale",
+      "caused_by": [
+       "40/19 (Ustavni sud FBiH U-27/18) repeal čl. 72a"
+      ]
+     }
+    ],
+    "persisting": [],
+    "resolved": [],
+    "unresolved": {
+     "before": 13,
+     "after": 13,
+     "new": [],
+     "gone": []
+    },
+    "renumbering": [],
+    "unstated_shifts": [],
+    "followed": {
+     "before": 3,
+     "paragraph_before": 2,
+     "item_before": 0,
+     "after": 0,
+     "paragraph_after": 0,
+     "item_after": 0
+    }
+   },
+   "validity": {
+    "recorded": true,
+    "problems": [],
+    "unknown": [
+     "fbih/zakon-o-maticnim-knjigama: provisions[0] (40/19): applies_from: the article stopped applying no later than 12 June 2019 (40/19); on the Court's reading (U-29/18, U-12/24) already with the first judgment on it, U-8/16 (96/16, 7 December 2016), which was not read"
+    ],
+    "groups": {
+     "40/19": {
+      "recorded": true,
+      "provisions": [
+       "čl. 72a"
+      ],
+      "missing": [],
+      "dates": {
+       "published": "2019-06-12",
+       "in_force": "2019-06-12",
+       "applies_from": "unknown"
+      }
+     }
+    },
+    "lean": "BihLaw/Validity/Generated/FbihZakonOMaticnimKnjigama.lean: current"
+   },
+   "findings": [],
+   "norms": {
+    "extracted": true,
+    "affected": [],
+    "articles_without_norms": []
+   },
+   "ledger": [
+    {
+     "technique": "dead_rule",
+     "issue": "MH-971",
+     "state": "searched",
+     "provisions": [
+      "Travel law čl. 1–48 (all)",
+      "Number law čl. 1–59 (all)",
+      "Registers law čl. 1–92 (all)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "definition_defect",
+     "issue": "MH-971",
+     "state": "searched",
+     "provisions": [
+      "Travel law čl. 1–48 (all)",
+      "Number law čl. 1–59 (all)",
+      "Registers law čl. 1–92 (all)"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "finite_case",
+     "issue": "MH-971",
+     "state": "searched",
+     "provisions": [
+      "Registers law čl. 27 st. 2–5"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "finite_case",
+     "issue": "MH-971",
+     "state": "not_applicable",
+     "provisions": [
+      "Travel law čl. 1–28, 30–48",
+      "Number law čl. 1–59 (all)",
+      "Registers law čl. 1–26, 28–92"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "gap",
+     "issue": "MH-971",
+     "state": "searched",
+     "provisions": [
+      "Travel law čl. 1–48 (all)",
+      "Number law čl. 1–59 (all)",
+      "Registers law čl. 1–92 (all)"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "gap",
+     "issue": "MH-1072",
+     "state": "searched",
+     "provisions": [
+      "Reports čl. 1, 4, 6",
+      "Registers law čl. 14, 15, 79",
+      "Instruction tač. 17, 72"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "impossible_duty",
+     "issue": "MH-971",
+     "state": "searched",
+     "provisions": [
+      "Registers law čl. 1–92 (all)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "joint_compliance",
+     "issue": "MH-971",
+     "state": "not_applicable",
+     "provisions": [
+      "Travel law čl. 1–48 (all)",
+      "Number law čl. 1–59 (all)",
+      "Registers law čl. 1–92 (all)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-971",
+     "state": "searched",
+     "provisions": [
+      "Registers law čl. 1–92 (all)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-971",
+     "state": "searched",
+     "provisions": [
+      "Registers law čl. 6, 48, 71",
+      "Family law čl. 17, 111, 123, 154, 159, 170"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-971",
+     "state": "searched",
+     "provisions": [
+      "Number law čl. 3, 8–12, 29–32",
+      "Registers law čl. 12, 13, 35, 40, 42, 48",
+      "Travel law čl. 19"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-1026",
+     "state": "searched",
+     "provisions": [
+      "Instruction tač. 1–199 (all)",
+      "Registers law čl. 1–85 (all)"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-1052",
+     "state": "searched",
+     "provisions": [
+      "Residence law čl. 1–29",
+      "Border control law čl. 5, 9, 21, 26, 30, 33, 34, 38–40, 44, 70, 72, 78–80",
+      "Border Police law čl. 7, 9–12",
+      "Classified information law čl. 1–32",
+      "State ZUP čl. 2, 15, 47–54, 60, 127, 197, 213–217",
+      "Registers law čl. 1, 2, 5, 6, 8–10, 41, 43–47, 57–65, 67–69, 71, 81",
+      "Price rulebook čl. 1–6 (all)",
+      "Urgent issue čl. 1–6 (all)"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-1054",
+     "state": "searched",
+     "provisions": [
+      "The 13 bylaws, all articles",
+      "Travel documents law, all articles",
+      "Personal number law, all articles",
+      "Aliens law čl. 5–7, 13, 39–49, 58, 84, 87, 91–94, 98, 100–102, 104, 144",
+      "Asylum law čl. 2, 5, 12, 38, 43, 51–54, 71–83",
+      "FBiH registers law čl. 1, 13, 18, 20, 41–44, 54, 63, 65",
+      "Price rulebook 86/14, all articles"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-1056",
+     "state": "searched",
+     "provisions": [
+      "Citizenship rulebook čl. 1–86 (all)",
+      "Registers law čl. 6, 13, 20, 22",
+      "Citizenship law 34/16 čl. 1–51 (cited from articles.jsonl)"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-1056",
+     "state": "searched",
+     "provisions": [
+      "Electronic base rulebook čl. 1–63, 85–98",
+      "Registers law čl. 33, 34, 38, 57–61, 68"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-1056",
+     "state": "searched",
+     "provisions": [
+      "Inspection rulebook čl. 1–24 (all)",
+      "Registers law čl. 72"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-1056",
+     "state": "searched",
+     "provisions": [
+      "Instruction tač. 44, 44a, 85, 89–103, 125–138a",
+      "Registers law čl. 22",
+      "Citizenship rulebook čl. 42, 45, 50"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-1072",
+     "state": "searched",
+     "provisions": [
+      "Exam čl. 1–25 and its annexes (all)",
+      "Training čl. 1–11 (all)",
+      "Protection čl. 1–14 (all)",
+      "Forms čl. 1–26 (all)",
+      "Reports čl. 1–14 (all)",
+      "Prices čl. I–VI (all)",
+      "Registers law čl. 1–85 (all)"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-1251",
+     "state": "searched",
+     "provisions": [
+      "Family Law čl. 20, 28, 31, 33, 98–123, 133, 141, 142",
+      "registers law čl. 12, 16, 18, 23, 25"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "semantic",
+     "issue": "MH-1404",
+     "state": "searched",
+     "provisions": [
+      "Citizenship law čl. 1–51 (all)",
+      "Registers law čl. 1–85 (all), against the citizenship law"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "temporal_scope",
+     "issue": "MH-971",
+     "state": "searched",
+     "provisions": [
+      "Travel law čl. 1–48 (all)",
+      "Number law čl. 1–59 (all)",
+      "Registers law čl. 1–92 (all)"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "temporal_scope",
+     "issue": "MH-1404",
+     "state": "searched",
+     "provisions": [
+      "Citizenship law čl. 1–51 (all)",
+      "Registers law čl. 82–85"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "threshold_grid",
+     "issue": "MH-971",
+     "state": "not_applicable",
+     "provisions": [
+      "Travel law čl. 1–28, 30–48",
+      "Number law čl. 1–59 (all)",
+      "Registers law čl. 1–92 (all)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    }
+   ],
+   "actions": [
+    {
+     "kind": "read",
+     "what": "new stale defect ref_to_deleted fbih/zakon-o-maticnim-knjigama čl. 83b -> čl. 72a: a transcription slip to correct, or an error of the amended text that scripts/lint/run.py --issue records"
+    },
+    {
+     "kind": "reanalyse",
+     "what": "recheck in the round's applicable-analysis record: dead_rule (MH-971), finite_case (MH-971), impossible_duty (MH-971), joint_compliance (MH-971), semantic (MH-971), threshold_grid (MH-971)"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "acts": 3,
+  "amending_acts": 3,
+  "unsupported": 0,
+  "affected_provisions": 6,
+  "defects_new": 1,
+  "defects_resolved": 0,
+  "findings_affected": 4,
+  "ledger_rechecks": 20,
+  "open_records": 0
+ }
+}

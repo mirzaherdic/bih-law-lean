@@ -97,6 +97,9 @@ def build(act: dict, offline: bool, dump: bool) -> None:
     if act.get("by_position"):
         meta["paragraphs_by_position"] = True
     meta |= {"articles": count_articles(articles), "notes": act["notes"], "published": act["published"]}
+    old = folder / "meta.json"
+    if old.exists() and (kept := json.loads(old.read_text(encoding="utf8")).get("validity")):
+        meta["validity"] = kept                         # written by hand (corpus/README.md, "Validity dates")
     order = ("article", "part", "section", "heading", "paragraphs")
     (folder / "articles.jsonl").write_text("".join(
         json.dumps({k: a[k] for k in order if a.get(k)}, ensure_ascii=False) + "\n" for a in articles), encoding="utf8")

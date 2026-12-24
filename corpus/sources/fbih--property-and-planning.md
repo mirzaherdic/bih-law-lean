@@ -249,7 +249,7 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
 | fbih | Government bills to carry out U-22/16 (2019; January 2026) | — | parlamentfbih.gov.ba, `Materijali u proceduri_2019/`; fbihvlada.gov.ba, `uploads/documents/` (addresses in the acts' `meta.json`) | Not a source of text: bills, not adopted; they quote the judgment's provisions |
 
 The older rows of these four laws, above, list the gazette numbers before the judgment. The act lists print a judgment of
-this court as 'PRESUDU' without the law's name; the judgments not matched yet: MH-1152.
+this court as 'PRESUDU' without the law's name; all archived judgments were matched in MH-1152 (`corpus/MAINTENANCE.md`).
 
 ## FBiH building land law (MH-1195)
 
@@ -264,7 +264,7 @@ this court as 'PRESUDU' without the law's name; the judgments not matched yet: M
 | 25/03 (12. 6. 2003), the High Representative's Decision 147/03 | `https://www.ohr.int/decisions/plipdec/doc/fed-construction-land-law-15-may-03-bos.doc` | compared, not ingested: 67/05 replaces it whole and changes words ('regulacioni plan' to 'prostorni plan', čl. 96 st. 1) |
 
 - **Not read**: the judgment on an official page (ustavnisudfbih.ba does not answer; the Internet Archive has many of the Court's pages,
-  `bs/open_page_nw.php?l=bs&pid=N`, U-48/17 is pid 545, but refused further requests, 429; MH-1152 looks for the Court's judgments); the gazette pages of 67/05 and 94/18; the correction 16/04
+  `bs/open_page_nw.php?l=bs&pid=N`, U-48/17 is pid 545, but not U-64/17: MH-1152 read them all); the gazette pages of 67/05 and 94/18; the correction 16/04
   (27. 3. 2004, of the translation of Decision 147/03; its text is not on ohr.int's search, and 67/05 came after it).
 - **Amendment check**: act lists of Službene novine FBiH 2003–2026 (`gazette_toc.py --gazette fbih`, matches GRAĐEVINSK… ZEMLJ, ZEMLJIŠT, PRESUD): 25/03, 16/04 and 67/05
   only, no amending law and no new law. Judgments are listed without the law's name. Issues

@@ -326,6 +326,10 @@ NOTES = [
     "2018/090, 2019/059, 2019/061, 2022/004-005 unchecked) show no other act amending this law; the Government named "
     "working groups for an amending law (21/16) and a new law (59/16), and the Administration posts a draft "
     "(prednacrt) of a Zakon o sistemu zaštite i spašavanja i civilnoj zaštiti, not adopted.",
+    "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read 2026-12-24): "
+    "U-17/17 of 25. 9. 2018 (pid=562) found that čl. 192 does not breach the right of Srebrenik to local "
+    "self-government, and U-9/19 of 24. 9. 2020 (pid=696) discontinued the same question for Tuzla; no provision "
+    "changed.",
     "Source: the gazette pages of 39/03 (pp. 2117-2137), 22/06 (pp. 2164-2170) and 43/10 (pp. 7-11), posted together "
     "as one PDF ('SNFBIH-2003_39-2006_22-2010_43.pdf') by the Federal Civil Protection Administration (Federalna "
     "uprava civilne zaštite, fucz.gov.ba), the body that administers the law. The PDF's text layer uses an old YU font, "

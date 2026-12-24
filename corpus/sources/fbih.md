@@ -266,3 +266,12 @@ Recipe: `scripts/corpus/administrative_fees.py --act fbih`; URLs and text fixes 
 - **Amendment check** (2026-12-24): the act lists of Službene novine FBiH 2024 to 2026 (`gazette_toc.py --match ELEKTRI --match FERK --match REGULATORN`) show only 43/25.
 - FERK's list of the act's versions: `/_ba/index.php/akti-ferk-a/pravilnici/18555-opsti-uslovi-za-isporuku-elektricne-energije` (also the replaced Opšti uslovi 89/14, 7/18, 84/19, 101/22 and the explanatory notes).
 - **Quirks**: the extractor drops the hyphens of 'odgojno-obrazovnih', 'stambeno-poslovne', 'ODS-u' and 'ODS-a' at line ends and joins the items 'aa)', 'bb)' … to one line; the recipe restores both. Everything kept as published is in `meta.json`.
+
+## Judgments of the Constitutional Court of FBiH (MH-1152)
+
+| Text | Where | Use |
+|---|---|---|
+| Judgments, rulings and opinions of the Court, 1997 to September 2026 | `https://www.ustavnisudfbih.ba/bs/open_page_nw.php?l=bs&pid=N` (Croatian `hr/…l=hr`); before 2010 `http://www.ustavnisudfbih.ba/bos/odluke/odluke/uN_YY.htm`. The site does not answer; the Internet Archive's copies, 487 pages, read 2026-12-24 | operative parts matched against the corpus; table `documentation/maintenance/mh-1152-judgments.tsv` |
+| U-27/18 Zenica (40/19), Zakon o matičnim knjigama čl. 72a | the same | **Applied** (`scripts/corpus/fbih_registers.py`) |
+| U-48/17 (56/18), constitutions of the Hercegovačko-neretvanski and Zapadnohercegovački kanton (and of the Posavski, not ingested) | the same, pid=545 | **Applied** (`scripts/corpus/hnk_government_constitution.py`, `attorney_appointments.py`) |
+| Judgments published in Službene novine FBiH, most of 2011–2016 | text for subscribers only (sluzbenilist.ba); act lists print 'PRESUDU' without number or law | **Not read**: `corpus/MAINTENANCE.md`, `documentation/maintenance/mh-1152-not-read.tsv` |

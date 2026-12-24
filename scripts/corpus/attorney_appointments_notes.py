@@ -88,7 +88,8 @@ ACTS = {
         "jurisdiction": ZZH, "rank": "constitution", "web": True,
         "slug": "ustav-zupanije-zapadnohercegovacke",
         "title": "Ustav Županije Zapadnohercegovačke",
-        "gazette": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
+        "gazette": ("Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11; "
+                    "Službene novine Federacije BiH 56/18 (presuda Ustavnog suda FBiH U-48/17)"),
         "sources": [{"url": "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624", "file": "ustav.html", "sha256": "9076d26e76af7303577ea48b089ed0e3464540941914f169336628a25473e202",
                      "from": "1. USPOSTAVA ŽUPANIJE", "to": "Ante Miše"}],
         "more_urls": ["https://www.skupstina-zzh.ba/Default.aspx?id=6"],
@@ -115,7 +116,19 @@ ACTS = {
             "Original text: 1/96 (adopted 26. 3. 1996, Broj:01-I-8/96; in force on adoption, čl. 78 and 86). Amendments I-XIV: 2/99 (15. 3. 1999); XV-XVI: 14/00 (29. 9. 2000); XVII-XXIII: 17/00 (9. 11. 2000); XXIV-XL: 1/03 (14. 1. 2003); XLI-XLVI: 10/04 (23. 7. 2004); XLVII-LII: 17/11 (21. 12. 2011, in force on publication). The issue numbers are those the canton's laws cite ('1/96, 2/99, 14/00, 17/00, 1/03, 10/04 i 17/11'); the dates are those of the signatures.",
             "Source of the words: the page of the canton's Ministry of Justice and Administration, which prints the text of 1996 and after it the 52 amendments. The Assembly's page has the same words under the heading 'Neslužbeni tekst'. Neither is a consolidated text: the amendments are applied here (scripts/corpus/amend.py; every inserted word is in an amendment), and no gazette page was seen. The English text of the Office of the High Representative (to 10/04) was used to compare the result.",
             "Readings of the amendments: Amendment XXXIV ('U članku 61. ... mijenja se i glasi') replaces the whole of čl. 61, so the paragraph on the city council (Amendment XI) goes. Amendment XXXV names 'stavak 3.' of čl. 67 for the words 'dvije godine', which stand in paragraph 4. Amendment XLII cites Amendment XIII for čl. 63, which is Amendment XI's. Amendment XXXVI deletes item g) of čl. 69 and XLV deletes it again and reletters h) and i). Amendment XXVI deletes b) and c) of čl. 26 without relettering; the new m) of XVIII moves the old one to n). Amendment LII leaves the comma before the deleted words of čl. 43 st. 2.",
-            "Official languages (čl. 10): Croatian and Bosniak ('bošnjački'), Latin script. No amendment touched it, though Amendment XLVII made the Serbs a constituent people of the canton (čl. 2).",
+            "Constitutional Court of FBiH, Presuda U-48/17 of 16 May 2018 (Službene novine Federacije BiH 56/18, "
+            "18 July 2018; MH-1152): čl. 10 st. 1 ('Službeni jezici Županije su hrvatski i bošnjački jezik. "
+            "Službeno pismo je latinica.') is not in conformity with the FBiH Constitution; until the canton "
+            "amends it, Amendment XXIX st. 1 of that Constitution (čl. I.6: Bosnian, Croatian and Serbian; Latin "
+            "and Cyrillic) applies directly. The Assembly did not amend it: the Court's ruling of 19 November "
+            "2019 on the judgment's execution says the provisions 'ne primjenjuju od 18.07.2018. godine', and no "
+            "amendment after LII is known. By čl. IV.C.12 b) of the FBiH Constitution the paragraph is not "
+            "applied: it reads '(ne primjenjuje se)' here (amend.py, not_applied) and st. 2 keeps its number. "
+            "Operative part and ruling: the Court's page in the Internet Archive's copy, read 2026-12-24 "
+            "(ustavnisudfbih.ba, pid=545), in amending_acts.jsonl. Before that, U-7/98 of 7 July 1998 (pid=172, "
+            "178) found čl. 8, 9, 10 and 30 of 1/96, and the name 'županija' in most articles, not in conformity, "
+            "and čl. 11 in conformity; čl. 8, 9 and 30 were deleted (2000, 2003), while the name 'županija' "
+            "stands in the text and is kept as published.",
             "Čl. 29a (Amendment XXVIII) stands after čl. 29, so in the chapter on the legislature, though it is about the Government. Articles deleted without renumbering (8, 9, 30-37, 52, 60, 75) are empty entries under 'repealed'. The first chapter is numbered '1.' and not 'I.'.",
             "Kept as printed: 'bili kojoj' in čl. 21 st. 2; 'zamjenik predsjednika' in čl. 63 st. 1 b); 'obavljanje drugi poslova' in čl. 69; 'Županije zapadnohercegovačke' in the amendments; the colon at the end of čl. 58 st. 3 and čl. 58a st. 3; 'žalbe', 'stavka 3. ovog članka' and other references as they stand.",
         ],

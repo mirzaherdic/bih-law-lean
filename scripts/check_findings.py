@@ -61,6 +61,7 @@ REVIEW_FIELDS = ["reviewer", "date", "verdict", "note"]
 REVIEW_VERDICTS = {"agrees", "disagrees", "unsure"}
 SCOPES = {"intra_act", "law_vs_bylaw", "law_vs_law", "entity_vs_state", "amendment", "cross_jurisdiction"}
 STATUSES = {"certified", "candidate", "rejected"}
+NOT_APPLIED = re.compile(r"(?:\(\d+[a-z]*\) )?\(ne primjenjuje se\)")   # what amend.py's not_applied edit leaves of a paragraph
 SEVERITIES = {"high", "medium", "low"}
 JURISDICTIONS = re.compile(r"^(state|fbih|rs|brcko|canton:[0-9A-Za-zČĆŽŠĐčćžšđ -]+)$")
 RANKS = {"constitution", "law", "bylaw"}
@@ -344,7 +345,9 @@ def check_quotes(label: str, f: dict, corpus: Corpus, problems: list[str]) -> No
     text"; whitespace may differ and " … " joins pieces in order, as check_norms reads norms.jsonl). A norm whose act
     is not in corpus/ or whose provision cannot be read is a problem, unless `quote_exceptions` lists it with a
     reason; then its quote must still be in the cited article where that can be read, and an exception the check no
-    longer needs is reported, so the list shrinks as the corpus and the reader improve."""
+    longer needs is reported, so the list shrinks as the corpus and the reader improve. In a rejected finding
+    a paragraph a judgment emptied ("(ne primjenjuje se)") counts as one that cannot be read: the quote stays as the
+    record of what was compared, with the judgment as the reason."""
     norms = f.get("norms") if isinstance(f.get("norms"), list) else []
     exceptions = f.get("quote_exceptions")
     excused: dict[int, str] = {}
@@ -368,6 +371,8 @@ def check_quotes(label: str, f: dict, corpus: Corpus, problems: list[str]) -> No
         texts, around = [], []
         if act:
             texts, around, failure = provision_texts(corpus.articles(act), article)
+        if f.get("status") == "rejected" and texts and all(NOT_APPLIED.fullmatch(t.strip()) for t in texts):
+            around, failure = [], "a constitutional court's judgment emptied the provision"     # MH-1152
         rel = act.relative_to(act.parent.parent.parent).as_posix() if act else ""
         if failure is None:
             if not any(check_norms.quote_in(quote, t) for t in texts):

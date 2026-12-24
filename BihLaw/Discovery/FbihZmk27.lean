@@ -9,7 +9,7 @@ by `decide`, so `lake build` fails if the stored answer is wrong.
 
 FBiH Zakon o matičnim knjigama čl. 27 st. 2–5: the register of deaths in which a death is entered.
 
-* act: Zakon o matičnim knjigama, Službene novine Federacije BiH 37/12, 80/14; jurisdiction `fbih`, rank `law`;
+* act: Zakon o matičnim knjigama, Službene novine Federacije BiH 37/12, 80/14, 40/19 (presuda Ustavnog suda FBiH U-27/18); jurisdiction `fbih`, rank `law`;
   version: 37/12 with 80/14 applied here (no official consolidated text).
 * situation: A death on the territory of the Federation of a person whose last registered residence was in the Federation, by whether the place of death is unknown, whether it happened in a means of transport or because of a traffic accident, and whether the burial is outside the Federation.
 * measures: .
@@ -33,10 +33,10 @@ namespace BihLaw.Discovery.FbihZmk27
 
 open BihLaw.Threshold BihLaw.Discovery
 
-/-- The source of a provision of the Zakon o matičnim knjigama (Službene novine Federacije BiH 37/12, 80/14). -/
+/-- The source of a provision of the Zakon o matičnim knjigama (Službene novine Federacije BiH 37/12, 80/14, 40/19 (presuda Ustavnog suda FBiH U-27/18)). -/
 def src (article : String) : Source :=
   { jurisdiction := .fbih, rank := .law, act := "Zakon o matičnim knjigama",
-    gazette := "Službene novine Federacije BiH 37/12, 80/14", article }
+    gazette := "Službene novine Federacije BiH 37/12, 80/14, 40/19 (presuda Ustavnog suda FBiH U-27/18)", article }
 
 /-- The finite features the rules test (never measures). -/
 structure Features where

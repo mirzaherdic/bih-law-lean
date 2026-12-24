@@ -382,10 +382,14 @@ def supersedes(later: dict, earlier: dict) -> bool:
         # a deferral to an issue whose own entry already did that work, whether that entry came before or after the
         # deferral (MH-598: the techniques MH-155 searched, left to it by its follow-up's record)
         return True
-    if later["state"] == "pending" or stale(later) or _order(later) <= _order(earlier):
+    if later["state"] == "pending" or stale(later):
         return False
-    return (later["whole_act"] or later["provisions"] == earlier["provisions"]
-            or (earlier.get("issue") or "") in later.get("replaces", []))
+    named = bool(earlier.get("issue")) and earlier["issue"] in later.get("replaces", [])
+    if named and (later.get("date") or "") == (earlier.get("date") or "") and later.get("issue") != earlier["issue"]:
+        return stale(earlier) or _order(later) > _order(earlier)   # same day: the text decides, not the number (MH-1152)
+    if _order(later) <= _order(earlier):
+        return False
+    return later["whole_act"] or later["provisions"] == earlier["provisions"] or named
 
 
 def rollup(entries: list[dict]) -> str:

@@ -3,7 +3,7 @@
   "title": "Official languages and script of Zapadnohercegovački kanton: Croatian and Bosnian, Latin script (Ustav Županije Zapadnohercegovačke čl. 10 st. 1) vs Bosnian, Croatian and Serbian, Latin and Cyrillic (Ustav Federacije BiH čl. I.6 st. 1)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -31,5 +31,12 @@
   "lean": {
     "module": "BihLaw.Findings.Bih1557",
     "theorem": "BihLaw.Findings.Bih1557.conflict"
-  }
+  },
+  "rejected_reason": "Resolved by the judgment of the Constitutional Court of FBiH U-48/17 of 16 May 2018 (Službene novine Federacije BiH 56/18, 18 July 2018; read 2026-12-24, MH-1152), before the finding was recorded: the Court found čl. 10 st. 1 of the canton's Constitution not in conformity with čl. I.6 of the FBiH Constitution, which applies directly until the canton amends its text. By čl. IV.C.12 b) of the FBiH Constitution a cantonal provision so found is no longer applied, and the Court's ruling of 19 November 2019 on the judgment's execution says the provisions are not applied since 18 July 2018. One rule is left, that of the FBiH Constitution, so an authority has nothing to choose between. The Court's judgment also answers doubt (1): it measures a canton's official languages by čl. I.6, so that provision binds the cantons. The text was not amended; that is a failure to carry out the judgment, not a collision of two norms in force. The Lean proof (BihLaw.Findings.Bih1557) stays as a proof about the wording of 1996.",
+  "quote_exceptions": [
+    {
+      "norm": 1,
+      "reason": "The paragraph is no longer applied (Constitutional Court of FBiH, U-48/17, 56/18) and reads '(ne primjenjuje se)' in corpus/ (MH-1152); the quote is its wording until then."
+    }
+  ]
 }
