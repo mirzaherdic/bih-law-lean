@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1545 · Extracted the norms of the FBiH law on the basics of social protection (36/99 to 16/23): 142 norms on the 57 articles in force, every paragraph and list item read; conventions for social protection laws
 - 2026-12-24 · MH-1554 · FBiH rulebook on applications for entry in the unified system of contributions (73/09 with fourteen amending rulebooks to 86/26 applied) ingested: 40 articles, 130 norms, coverage complete, no lint entry; the Tax Administration's consolidation misses two amendments and was not used.
 - 2026-12-24 · MH-1280 · Cross-check: BIH-1301 (appeal body for disciplinary decisions, ŽZH civil servants) and BIH-1302 (pay under double suspension) certified; both second formalizations prove the conflict with the same conditions
 - 2026-12-24 · MH-1279 · Cross-check: BIH-1304 (ŽZH school pay, 4,30 vs 4,40) and BIH-1308 (severance at exactly five years) certified; the kind of qualification added to the first module of BIH-1304
