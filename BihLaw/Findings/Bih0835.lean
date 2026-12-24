@@ -39,8 +39,9 @@ Modelling choices.
   and 72 months; two thirds are 40 and 48.
 * Conduct: whether the senate elects the candidate (`Bool`).
 * **'sve uslove za izbor u više akademsko zvanje'** (čl. 128), read word for word, includes the full period of čl. 112
-  st. 2; then the article would allow no election 'prije isteka perioda', the only case it is about
-  (`literal_allows_nothing_early`). Its own words settle it, as for BIH-0279: the other conditions, after two thirds.
+  st. 2; then the article would allow no election in the first period in the title (`literal_allows_nothing_early`), only
+  one of a member already re-elected to it (MH-1148). Its own words settle it, as for BIH-0279: the other conditions, after
+  two thirds.
 * 'izborni period' in framework čl. 28 is the period for which staff are elected (čl. 33 'Period na koji se bira'), not the
   time actually served, which would empty the words 'najmanje jedan'.
 * 'Minimalni uslovi' makes each listed condition necessary (BIH-0327, certified). The witnesses meet all the others.
@@ -155,7 +156,7 @@ def ksEarlyLiteral : Norm Candidate Bool :=
   { ksEarly with
     scope := fun c => 2 * c.target.period ≤ 3 * c.months ∧ c.target.period ≤ c.months ∧ c.ksEarlyConditions }
 
-/-- On the word-for-word reading čl. 128 reaches no candidate 'prije isteka perioda', the only case it speaks of. -/
+/-- On the word-for-word reading čl. 128 reaches no candidate with less than one whole period in the title. -/
 theorem literal_allows_nothing_early (c : Candidate) (h : c.months < c.target.period) : ¬ ksEarlyLiteral.scope c :=
   fun ⟨_, hp, _⟩ => Nat.lt_irrefl _ (Nat.lt_of_lt_of_le h hp)
 
