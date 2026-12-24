@@ -15,12 +15,12 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 | semantic | 10 | 30 | 141 | 150 | 0 | 0 | 0 | 227 | 331 |
 | finite_case | 8 | 30 | 182 | 124 | 1 | 21 | 172 | 20 | 344 |
 | threshold_grid | 11 | 30 | 200 | 93 | 35 | 60 | 122 | 7 | 334 |
-| dead_rule | 12 | 30 | 54 | 256 | 0 | 0 | 13 | 193 | 352 |
-| impossible_duty | 12 | 30 | 55 | 257 | 0 | 0 | 13 | 191 | 354 |
+| dead_rule | 12 | 30 | 54 | 254 | 0 | 0 | 13 | 195 | 350 |
+| impossible_duty | 12 | 30 | 55 | 255 | 0 | 0 | 13 | 193 | 352 |
 | definition_defect | 10 | 0 | 80 | 41 | 0 | 0 | 37 | 390 | 131 |
 | gap | 12 | 30 | 55 | 297 | 1 | 0 | 13 | 150 | 394 |
 | temporal_scope | 11 | 30 | 55 | 311 | 0 | 0 | 20 | 131 | 407 |
-| joint_compliance | 10 | 30 | 198 | 129 | 0 | 39 | 152 | 0 | 367 |
+| joint_compliance | 10 | 30 | 198 | 127 | 0 | 41 | 152 | 0 | 365 |
 | amendment_regression | 2 | 0 | 185 | 2 | 0 | 106 | 236 | 27 | 189 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -30,13 +30,13 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 | administrative-procedure | 9 | 8 | 10 | 18 | 0 | 4 | 11 | 10 | 45 |
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 9 | 0 | 1 | 1 | 2 | 7 | 49 |
-| constitutions | 0 | 24 | 27 | 41 | 0 | 6 | 10 | 12 | 92 |
+| constitutions | 0 | 24 | 27 | 38 | 0 | 7 | 10 | 14 | 89 |
 | education | 10 | 0 | 131 | 269 | 10 | 55 | 137 | 388 | 410 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 85 | 154 | 3 | 20 | 61 | 152 | 264 |
 | internal-affairs | 12 | 0 | 20 | 130 | 15 | 18 | 64 | 41 | 162 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 30 | 40 | 579 | 331 | 8 | 57 | 320 | 475 | 980 |
+| other | 30 | 40 | 579 | 328 | 8 | 58 | 320 | 477 | 977 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 137 | 0 | 7 | 23 | 50 | 200 |
 | property | 7 | 0 | 96 | 147 | 0 | 19 | 20 | 51 | 250 |
@@ -50,7 +50,7 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 | brcko | 12 | 48 | 46 | 97 | 0 | 9 | 9 | 19 | 203 |
 | canton-10 | 5 | 0 | 6 | 46 | 5 | 10 | 49 | 79 | 57 |
 | canton-bosansko-podrinjski | 0 | 0 | 9 | 31 | 5 | 7 | 30 | 38 | 40 |
-| canton-hercegovacko-neretvanski | 0 | 0 | 10 | 38 | 0 | 11 | 49 | 42 | 48 |
+| canton-hercegovacko-neretvanski | 0 | 0 | 10 | 32 | 0 | 13 | 49 | 46 | 42 |
 | canton-posavski | 0 | 0 | 12 | 18 | 2 | 5 | 49 | 104 | 30 |
 | canton-sarajevo | 0 | 0 | 9 | 47 | 5 | 9 | 38 | 52 | 56 |
 | canton-srednjobosanski | 0 | 0 | 20 | 30 | 3 | 8 | 29 | 50 | 50 |
@@ -118,7 +118,7 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 | `canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju` | searched | searched | limited | partial | partial | not_applicable | partial | not_applicable | not_applicable | not_applicable |
 | `canton-hercegovacko-neretvanski/uredba-o-primjeni-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine-u-hercegovacko-neretvanskom-kantonu` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | unsupported | pending |
 | `canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | unsupported | pending |
-| `canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | partial | pending |
+| `canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona` | partial | not_applicable | not_applicable | searched | searched | not_applicable | partial | partial | unsupported | pending |
 | `canton-hercegovacko-neretvanski/zakon-o-gradnji` | partial | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | unsupported | pending |
 | `canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | unsupported | not_applicable |
 | `canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | unsupported | not_applicable |
@@ -130,7 +130,7 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 | `canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | partial | unsupported |
 | `canton-hercegovacko-neretvanski/zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | unsupported | pending |
 | `canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | partial | not_applicable |
-| `canton-hercegovacko-neretvanski/zakon-o-vladi-hercegovacko-neretvanskog-kantona` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | partial | pending |
+| `canton-hercegovacko-neretvanski/zakon-o-vladi-hercegovacko-neretvanskog-kantona` | partial | not_applicable | not_applicable | searched | searched | not_applicable | partial | partial | unsupported | pending |
 | `canton-posavski/naputak-o-radnom-vremenu-u-zdravstvenim-ustanovama-zupanije-posavske` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-posavski/odluka-o-utvrdivanju-visine-naknade-upravnih-vijeca-zdravstvenih-ustanova-u-zupaniji-posavskoj` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-posavski/pravilnik-izgledu-sadrzaju-i-nacinu-vodenja-registra-zdravstvenih-ustanova-i-privatne-prakse-u-zdravstvu-na-podrucju-zupanije-posavske` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -587,6 +587,7 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 - `documentation/screening/mh-1265.json (MH-1265)`
 - `documentation/screening/mh-1288.json (MH-1288)`
 - `documentation/screening/mh-1292.json (MH-1292)`
+- `documentation/screening/mh-1329.json (MH-1329)`
 - `documentation/screening/mh-1331.json (MH-1331)`
 - `documentation/screening/mh-1367.json (MH-1367)`
 - `documentation/screening/mh-155.json (MH-155)`
@@ -729,4 +730,4 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1226.
+Findings named by `searched` entries (new or related): 1246.

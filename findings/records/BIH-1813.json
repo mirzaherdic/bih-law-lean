@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1813",
+  "title": "National composition of the Government of Hercegovačko-neretvanski kanton: an equal number of Bosniak and Croat members (Ustav HNK čl. 48 st. 3) vs proportional representation by the census of 1991 (Ustav Federacije BiH čl. V.8 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "article": "čl. 48 st. 3",
+      "quote": "Vladu čine jednak broj članova iz reda bošnjačkog i hrvatskog naroda kao i određeni broj članova koje čine ostali."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.8 st. 1",
+      "quote": "Konstitutivni narodi i pripadnici ostalih bit će proporcionalno zastupljeni u Vladi. Takva zastupljenost će odražavati popis stanovništva iz 1991. godine do potpune provedbe Aneksa 7."
+    }
+  ],
+  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: whoever forms the Government. One rule fixes parity of two peoples whatever their share and names the Serbs nowhere (they fall under 'ostali', although čl. 1 and 52 st. 4 count them as a constituent people since Amendments XIII and XVIII); the other asks for the shares of the census. Witness: shares in the census that give the two peoples different numbers of the twelve seats. Main doubt, to be checked at certification: the census figures of the canton are not in the corpus; if both peoples had nearly the same share in 1991, the proportional number of seats comes out equal and no case arises until the census to be used changes (after Annex 7 is implemented). Čl. 4 of the cantonal Constitution (composition by the population unless the federal Constitution sets otherwise) does not make čl. 48 yield: it is the special rule. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "found_in": "MH-1329",
+  "found_at": "2026-12-24"
+}

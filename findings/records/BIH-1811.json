@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1811",
+  "title": "Deputy ministers in Hercegovačko-neretvanski kanton: appointed by the governor (Ustav HNK čl. 49 st. 1, 48 st. 2) vs 'Ministri nemaju zamjenike' (Ustav Federacije BiH čl. V.8 st. 2; Zakon o Vladi HNK čl. 7 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "article": "čl. 49 st. 1",
+      "quote": "Vladu Kantona i zamjenike ministara imenuje guverner Kantona, uz saglasnost zamjenika guvernera Kantona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.8 st. 2",
+      "quote": "Ministri nemaju zamjenike."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "article": "čl. 48 st. 2",
+      "quote": "resorni ministri i njihovi zamjenici ne mogu biti iz istog konstitutivnog naroda"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o Vladi Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 3/07, 5/09",
+      "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/hnk/17.pdf",
+      "article": "čl. 7 st. 3",
+      "quote": "Ministri nemaju zamjenike."
+    }
+  ],
+  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: whoever appoints the members of the Government. The cantonal Constitution has deputy ministers appointed together with the Government and has minister and deputy come from different constituent peoples; the federal Constitution and the canton's own law say that ministers have no deputies. Witness: a new Government is formed: one text asks for deputy ministers, the others exclude the office. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Inside the canton the Constitution stands above the Zakon o Vladi. Doubt: čl. 49 may be read as saying only who appoints deputy ministers if there are any; čl. 48 st. 2 and 50 st. 2 take the office for granted. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "found_in": "MH-1329",
+  "found_at": "2026-12-24"
+}

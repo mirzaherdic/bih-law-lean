@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1827",
+  "title": "Largest number of municipal councillors in Hercegovačko-neretvanski kanton: 30 (Ustav HNK čl. 69) vs up to 31 in a municipality with more than 20,000 registered voters (Izborni zakon BiH čl. 13.2 tač. 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "article": "čl. 69",
+      "quote": "Broj vijećnika se utvrđuje statutom općine s tim da ih ne može biti više od 30."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 13.2 tač. 3",
+      "quote": "između dvadeset pet (25) i trideset jednog (31) člana, za općine sa brojem registriranih birača većim od dvadeset hiljada (20.000)"
+    }
+  ],
+  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: a municipal council that fixes the number of councillors in its statute. Witness: a municipality with more than 20,000 registered voters fixes 31 councillors: inside the range of the state law, above the ceiling of the cantonal Constitution. Any number from 25 to 30 honours both, so the pair is one of permission and ban. Priority: different legal orders. Doubts: (1) the state range may be read as an outer frame inside which a cantonal rule may be stricter; then nothing collides; (2) whether a municipality of the canton other than Mostar has more than 20,000 registered voters is not in the corpus; the city of Mostar has its own rule (35 councillors, čl. 19.2 of the election law, and čl. V.A tač. 4 of the cantonal Constitution) and is no witness. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "found_in": "MH-1329",
+  "found_at": "2026-12-24"
+}

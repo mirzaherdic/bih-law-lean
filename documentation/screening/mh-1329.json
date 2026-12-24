@@ -1,0 +1,194 @@
+{
+ "issue": "MH-1329",
+ "kind": "sweep",
+ "title": "Hercegovačko-neretvanski kanton: find candidates in the Constitution and the Government law, within themselves, against each other and against the FBiH Constitution, the state Constitution and the state election law",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona",
+   "fingerprint": "260447654f0515ed4a041b764140052de045930fae0d98272db4def8f37ae10a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-vladi-hercegovacko-neretvanskog-kantona",
+   "fingerprint": "4c943ca40982035ce82d2922ce6c252cfcb4994a2ec82338db548d9b816f72e0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "ZV čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1329-hnk-constitution-government.md"
+    ],
+    "note": "Every article of both acts read and compared within each act, between them and with the provisions listed in the leads file. The nine leads of MH-1326 and the pairs dropped are there; lead 5 (mayor of Mostar) is rejected on Decision 44/07 (32/07).",
+    "findings": [
+     "BIH-1809",
+     "BIH-1810",
+     "BIH-1811",
+     "BIH-1812",
+     "BIH-1813",
+     "BIH-1814",
+     "BIH-1815",
+     "BIH-1816",
+     "BIH-1817",
+     "BIH-1818",
+     "BIH-1819",
+     "BIH-1820",
+     "BIH-1821",
+     "BIH-1822",
+     "BIH-1823",
+     "BIH-1824",
+     "BIH-1825",
+     "BIH-1826",
+     "BIH-1827",
+     "BIH-1828"
+    ],
+    "related": [
+     "BIH-0027",
+     "BIH-0029",
+     "BIH-1140",
+     "BIH-1392",
+     "BIH-1559",
+     "BIH-1560",
+     "BIH-1561",
+     "BIH-1562",
+     "BIH-1565"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Ustav HNK čl. 8, 34 st. 2, 51 tač. e, 53"
+    ],
+    "note": "Against the canton's other laws (languages) and the FBiH criminal procedure law, whose norms are still being extracted.",
+    "issue": "MH-1331"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "ZV čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1329-hnk-constitution-government.md"
+    ],
+    "note": "The categories (office, court, level of government) each name one competent body or outcome; no two provisions of one act sort the same cases by several features."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "ZV čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1329-hnk-constitution-government.md"
+    ],
+    "note": "The numbers (terms, seats, majorities, days) are single conditions or outcomes; inside each act no two provisions sort the same cases by an amount. The pairs across acts (two or four years, 30 or 31 councillors, simple or two-thirds majority) are compared by hand, see semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "ZV čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1329-hnk-constitution-government.md"
+    ],
+    "note": "Every joined condition and in-text reference read. Ustav HNK čl. 87 and 90 are spent, not contradictory; the wrong references of čl. 37 st. 6, 47 tač. a and V.A tač. 6 are mechanical.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "ZV čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1329-hnk-constitution-government.md"
+    ],
+    "note": "Every time limit read with what starts it (Ustav HNK čl. 28, 37 st. 4, 38, 43, 52 st. 2, 57, 85 st. 2; ZV čl. 14): each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the acts' definitions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1329-hnk-constitution-government.md"
+    ],
+    "note": "definitions.py: no definition, 6 aliases, no circle, no pair of one term in one scope.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona corpus/canton-hercegovacko-neretvanski/zakon-o-vladi-hercegovacko-neretvanskog-kantona"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav HNK čl. 21–53, 63–84",
+     "ZV čl. 1–18"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1329-hnk-constitution-government.md"
+    ],
+    "note": "The offices and procedures read against their outcomes: vacant offices, a deadlock over a vital interest, a Government the Assembly does not confirm, an Assembly that cannot act. Each has an outcome."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav HNK čl. 85–90",
+     "ZV čl. 21, 22"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1329-hnk-constitution-government.md"
+    ],
+    "note": "The norms of every candidate are in force together today. Provisions of the FBiH Constitution were read with Decision 44/07 and Amendments CX to CXXXI, which decide lead 5 and change nothing in the paragraphs the candidates cite."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "ZV čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1329-hnk-constitution-government.md"
+    ],
+    "note": "The composition rules (Ustav HNK čl. 4, 30 st. 2, 42 st. 3, 48 st. 2, 3) give no shares on one whole; the clash of parity and proportion is a pair of norms."
+   }
+  ]
+ }
+}

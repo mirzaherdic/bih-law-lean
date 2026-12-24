@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1810",
+  "title": "Who forms the Government of Hercegovačko-neretvanski kanton: appointed by the governor with the deputy governor's consent (Ustav HNK čl. 49 st. 1, 45 a), 46) vs a candidate for prime minister named by the chair of the Assembly, who proposes the ministers (Ustav Federacije BiH čl. V.8 st. 2; Zakon o Vladi HNK čl. 7 st. 1, 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "article": "čl. 49 st. 1",
+      "quote": "Vladu Kantona i zamjenike ministara imenuje guverner Kantona, uz saglasnost zamjenika guvernera Kantona, a potvrđuje Skupština dvotrećinskom većinom glasova."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.8 st. 2",
+      "quote": "Kandidata za mjesto premijera kantona imenuje predsjedavajući kantonalnog zakonodavnog organa u konsultaciji sa zamjenicima predsjedavajućeg. Kandidat za mjesto premijera kantona predlaže ministre."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "article": "čl. 46",
+      "quote": "Guverner u saglasnosti sa zamjenikom guvernerom imenuje i smjenjuje Vladu"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "article": "čl. 45 tač. a",
+      "quote": "imenovanje Vlade Kantona"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o Vladi Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 3/07, 5/09",
+      "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/hnk/17.pdf",
+      "article": "čl. 7 st. 1",
+      "quote": "Kandidata za mjesto predsjednika Vlade imenuje predsjedavajući Skupštine Kantona uz konsultacije sa zamjenicima predsjedavajućeg."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o Vladi Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 3/07, 5/09",
+      "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/hnk/17.pdf",
+      "article": "čl. 7 st. 2",
+      "quote": "Kandidat za mjesto predsjednika Vlade predlaže ministre."
+    }
+  ],
+  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: whoever is to choose the members of a new Government. Witness: after elections a Government is formed: under the cantonal Constitution the governor chooses it, under the federal one the chair of the Assembly names the candidate for prime minister and that candidate proposes the ministers; both then go to the Assembly for confirmation, which the two rules share. The canton's own Zakon o Vladi (2007) follows the federal rule against its own Constitution, so the pair also stands inside the canton. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Inside the canton the Constitution is above the law. Doubts: (1) the governor could in theory appoint the very persons the candidate proposed; this is read as a second choice the federal rule does not know, not as compliance; (2) whether the office of governor is still filled was not read anywhere in the corpus: the articles on it (čl. 38, 40 to 47, 50) still stand, although Amendment V (7/04) deleted čl. 42 st. 4. The governor's power to dismiss the Government (čl. 50 st. 1) has no federal provision so direct against it and is not claimed. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "found_in": "MH-1329",
+  "found_at": "2026-12-24"
+}

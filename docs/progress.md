@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1329 · Hercegovačko-neretvanski kanton: the Constitution and the Zakon o Vladi searched against each other, the FBiH and state Constitutions and the state election law; 20 candidates (BIH-1809–1828: Assembly term and leadership, governor and Government, judges, vital interest, decrees, publication, elections, asylum); the mayor of Mostar is no conflict (Decision 44/07, 32/07); certify MH-1330, 1332 to 1334, canton's laws and criminal procedure MH-1331
 - 2026-12-24 · MH-1367 · ŽZH law on institutions (7/98, 21/12, 2/21) searched: 4 candidates (BIH-1872 to 1875); the leads of MH-1199 and the foreign-founder lead of MH-212 decided
 - 2026-12-24 · MH-1052 · Searched the 21 state bylaws on travel documents (45/09 to 59/14) against the travel document law, each other and the identity card, residence, border, classified information, registers and procedure laws: 10 candidates (BIH-1876 to 1885), schedule bih-pnpi-2.
 - 2026-12-24 · MH-1371 · Norms of the Srednjobosanski kanton law on the organisation of the cantonal administration (15/12, 11/19) extracted: 234 norms, all 72 paragraphs and list items linked; leads for the search in the canton's notes

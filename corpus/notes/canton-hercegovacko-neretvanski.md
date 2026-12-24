@@ -276,9 +276,10 @@ Acts: `canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona` 
 - **Old text in force on paper.** No amendment touched the governor and deputy governor (čl. 36 c), 38, 40 to 47, 49, 50, 53, 62), the two-year term of
   the Assembly (čl. 24), the deputy ministers (čl. 48 to 50) or the election of judges by the Assembly (čl. 39 d), 62, 82). Do not cite them as the
   present rule without the FBiH Constitution, chapter V, beside them.
-- **Leads, not searched (MH-1329):** those points against FBiH čl. V.5, V.7, V.8 and V.11 and Zakon o Vladi čl. 7; the mayor of Mostar (HNK čl. V.A
-  tač. 7: only councillors; FBiH čl. VI.C tač. 7: any citizen entitled to vote there); the majority for decrees with the force of law (čl. 52
-  st. 4 vs Zakon o Vladi čl. 12 st. 3); publication of municipal regulations (čl. 73 vs FBiH čl. VI.5 st. 3).
+- **Searched in MH-1329** (`documentation/leads/mh-1329-hnk-constitution-government.md`): those points against FBiH chapters V and VI, the state election law
+  and the Zakon o Vladi. Decrees with the force of law follow the Constitution inside the canton (Zakon o Vladi čl. 16 st. 2), so čl. 12 st. 3 is no conflict there.
+- **Mayor of Mostar: no conflict.** HNK čl. V.A tač. 7 (only councillors) says the same as FBiH čl. VI.C tač. 7 since Decision 44/07 (32/07); the FBiH consolidated
+  text in the corpus still prints 'Svaki građanin …', see its `meta.json`.
 - **Compared with the canton's laws and with the ZKP in MH-1331** (`documentation/leads/mh-1331-hnk-laws-constitution.md`). The approval of čl. 53 before a prosecution fits the
   federal ZKP čl. 223; the approval of čl. 34 st. 2 before a detention does not (BIH-1861).
 - In a finding say that the Constitution was read in the Assembly's retyped copy, not in the gazette, and that the issue of Amendments

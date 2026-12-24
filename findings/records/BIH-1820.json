@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1820",
+  "title": "Vital interests of the constituent peoples in the Assembly of Hercegovačko-neretvanski kanton: invoked by a majority of the Bosniak or Croat deputies present and decided with the majorities of those two peoples (Ustav HNK čl. 37 st. 1, 2) vs invoked by two thirds of any people's club and decided by a majority in every club (Ustav Federacije BiH čl. V.7a tač. 4, V.7b st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "article": "čl. 37 st. 1",
+      "quote": "Odluke koje se tiču vitalnih interesa bilo kog od konstitutivnih naroda u Kantonu zahtijevaju saglasnost većine poslanika u Skupštini, uključujući većinu bošnjačkih i većinu hrvatskih poslanika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.7b st. 1",
+      "quote": "U slučaju da dvotrećinska većina jednog od klubova konstitutivnih naroda u skupštini kantona odluči da se neki zakon, propis ili akt odnosi na vitalni nacionalni interes, za usvajanje takvog zakona, propisa ili akta, potrebna je većina glasova unutar svakog kluba konstitutivnih naroda zastupljenih u zakonodavnom organu kantona."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "article": "čl. 37 st. 2",
+      "quote": "Primjena odredbe iz stava 1. ovog člana može se zahtijevati većinom glasova bošnjačkih ili hrvatskih poslanika prisutnih na sjednici."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.7a tač. 4",
+      "quote": "dvotrećinska većina odgovarajućeg kluba jednog od konstitutivnih naroda datog zakonodavnog organa može proglasiti da je riječ o pitanju sa liste vitalnih nacionalnih interesa"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "article": "čl. 35 st. 2",
+      "quote": "Odluke u Skupštini donose se natpolovičnom većinom prisustvo na sjednici Skupštine, ukoliko nije drukčije utvrđeno ovim Ustavom ili Poslovnikom Skupštine."
+    }
+  ],
+  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Assembly deciding whether an act is adopted. Two witnesses. (a) All the Serb deputies invoke their people's vital interest and vote against a law; most Bosniak and most Croat deputies and most of all deputies vote for it: adopted under čl. 35 and 37, which give the Serb deputies no such right, not adopted under čl. V.7b. (b) Six of eleven Croat deputies present ask for the special procedure and no other chair or deputy chair joins them: enough under čl. 37 st. 2, less than the two thirds the federal Constitution asks for. The canton's amendments of 2021 brought the Serb deputies into čl. 7, 18, 52 and 85, but not into čl. 36 and 37. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) čl. 37 can be read as a floor, to be met together with the federal procedure; that saves witness (b) in part, but in (a) the cantonal rule still counts the law as adopted; (2) the rules of procedure of the Assembly, which may apply the federal procedure, are not in the corpus. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "found_in": "MH-1329",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1815",
+  "title": "Dismissal of the judges of the cantonal and municipal courts in Hercegovačko-neretvanski kanton: by consensus of the judges of the higher court or by the Bosniak and Croat deputies (Ustav HNK čl. 63 st. 1, 83 st. 1) vs by the High Judicial and Prosecutorial Council (Ustav Federacije BiH čl. V.11 tač. 2, 3, VI.7 tač. 3, 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "article": "čl. 63 st. 1",
+      "quote": "ne budu smijenjeni, iz razloga propisanih zakonom, konsenzusom sudija Vrhovnog suda Federacije, odnosno većinom glasova bošnjačkih i hrvatskih poslanika u Skupštini Kantona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.11 tač. 3",
+      "quote": "imenuju se doživotno, osim ako ne podnesu ostavku, ako se ne penzionišu ili ne budu s razlogom smijenjeni od strane Visokog sudskog i tužilačkog vijeća u skladu sa zakonom Federacije"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "article": "čl. 83 st. 1",
+      "quote": "ne budu u skladu sa zakonom smijenjeni konsenzusom sudija suda Kantona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. VI.7 tač. 4",
+      "quote": "imenuju se doživotno, osim ako ne podnesu ostavku, ako se ne penzionišu ili ne budu smijenjeni od strane Visokog sudskog i tužilačkog vijeća u skladu sa zakonom"
+    }
+  ],
+  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: whoever is to remove a judge of a court in the canton. Witness: grounds for dismissing a municipal judge are established: one Constitution asks for the consensus of the cantonal court's judges, the other for the Council's decision. As BIH-1559 for Zapadnohercegovački kanton, but here no provision of the cantonal Constitution itself names the Council, so no later rule of the same act can settle the pair. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubt: the cantonal words could be read as a condition beside the Council's decision; they name who dismisses, not who is heard. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "found_in": "MH-1329",
+  "found_at": "2026-12-24"
+}

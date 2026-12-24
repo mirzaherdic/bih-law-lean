@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1812",
+  "title": "Deputy prime minister of Hercegovačko-neretvanski kanton: part of the Government (Ustav HNK čl. 48 st. 1) vs a Government of the prime minister and the ministers only (Ustav Federacije BiH čl. V.8 st. 3; Zakon o Vladi HNK čl. 6 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "article": "čl. 48 st. 1",
+      "quote": "Vlada Kantona sastoji se od predsjednika, zamjenika predsjednika i ministara."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.8 st. 3",
+      "quote": "Ministri zajedno sa premijerom čine vladu kantona."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o Vladi Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 3/07, 5/09",
+      "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/hnk/17.pdf",
+      "article": "čl. 6 st. 1",
+      "quote": "Vladu čine predsjednik i jedanaest ministara koji rukovode ministarstvima."
+    }
+  ],
+  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: whoever forms the Government. Witness: a Government of a president and eleven ministers who head ministries, as the Zakon o Vladi has it, has no deputy president; a Government with a deputy president who heads no ministry is outside the federal rule and the law. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Inside the canton the Constitution stands above the law. Doubt, and the first thing to settle at certification: one of the ministers may also be deputy president (in the Federation's Government deputy prime ministers hold a ministry, čl. IV.B.7 d)); on that reading all three are met and nothing collides. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "found_in": "MH-1329",
+  "found_at": "2026-12-24"
+}

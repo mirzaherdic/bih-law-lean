@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1819",
+  "title": "Leadership of the Assembly of Hercegovačko-neretvanski kanton: a president and one deputy president (Ustav HNK čl. 30 st. 1) vs a chair and two deputies, one from each constituent people's club (Ustav Federacije BiH čl. V.7 st. 3 to 5)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "article": "čl. 30 st. 1",
+      "quote": "Skupština Kantona ima predsjednika i zamjenika predsjednika, koji se biraju između poslanika Skupštine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.7 st. 5",
+      "quote": "Tri kandidata koja potvrdi skupština kantona odlučuju između sebe ko će biti predsjedavajući."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.7 st. 3",
+      "quote": "Svaki klub delegata predlaže jednog kandidata iz reda svojih članova za izbor na mjesto predsjedavajućeg ili zamjenika predsjedavajućeg, koje potvrđuje zakonodavni organ kantona."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "article": "čl. 30 st. 2",
+      "quote": "Predsjednik i zamjenik predsjednika Skupštine ne mogu biti iz istog konstitutivnog naroda."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o Vladi Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 3/07, 5/09",
+      "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/hnk/17.pdf",
+      "article": "čl. 7 st. 1",
+      "quote": "Kandidata za mjesto predsjednika Vlade imenuje predsjedavajući Skupštine Kantona uz konsultacije sa zamjenicima predsjedavajućeg."
+    }
+  ],
+  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Assembly at its constitution. Witness: an Assembly with Bosniak, Croat and Serb deputies: the federal Constitution gives three offices, one for each club; the cantonal one two, so that one people is left out. Where one people has no deputies one place of deputy stays empty (čl. V.7 st. 4) and the two can agree in number. The canton's own Zakon o Vladi speaks of 'zamjenici predsjedavajućeg' in the plural. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) čl. 30 names one deputy but does not say 'samo'; (2) it does not say who decides which candidate presides, so only the number of offices is claimed. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "found_in": "MH-1329",
+  "found_at": "2026-12-24"
+}
