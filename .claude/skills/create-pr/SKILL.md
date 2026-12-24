@@ -22,3 +22,4 @@ The body has three short sections:
 End the body with `Linear: MH-123`.
 
 3. Merge it with `python3 scripts/merge_queue.py land <n>` (deliver skill, step 5), never with `gh pr merge`.
+   That works only on the runner host; elsewhere stop at the open PR and tell the user to land it there.

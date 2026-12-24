@@ -8,7 +8,8 @@
 `land` exits 0 when the PR is merged, 1 when it was not (the reason and what to do are printed), and 75 when it is still
 in the queue after --wait seconds: run the same command again; it keeps its place. Waiting needs no other polling.
 
-A detached worker, the only one on the host (a file lock), keeps a train of up to PARALLEL PRs. For each it
+All of it runs only on the runner host: a second queue elsewhere cannot see this one, and each would undo the other's CI runs.
+A detached worker, the only one there (a file lock), keeps a train of up to PARALLEL PRs. For each it
   1. merges the PR into the commit before it (main's tip for the first, else the candidate of the PR ahead) with
      scripts/integrate.py: derived files are rebuilt, a conflict in a canonical file is reported, nothing pushed;
   2. makes one commit of the result whose only parent is that commit (the candidate) and runs the preflight on it;
@@ -71,6 +72,11 @@ class ToolError(Exception):
 
 def state_dir() -> Path:
     return Path(os.environ.get("BIH_MERGE_QUEUE_DIR") or Path.home() / ".local/state/bih-law-merge-queue")
+
+
+def runner_state() -> Path:
+    """Where the agent runner keeps this project's state (its src/state.ts). Only the runner host has it."""
+    return Path(os.environ.get("AGENT_STATE_ROOT") or Path.home() / ".local/state/agent-runner") / "bih-law"
 
 
 def run(cmd: list[str], cwd: Path | None = None, timeout: int = 600) -> subprocess.CompletedProcess:
@@ -647,6 +653,16 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("work").add_argument("url")
     args = ap.parse_args(argv)
     folder = state_dir()
+    if not runner_state().is_dir():
+        reason = (f"the merge queue runs only on the runner host (the mini PC), and this is another machine: {runner_state()} does "
+                  "not exist. Nothing was merged. Leave the PR open and have it landed there: python3 scripts/merge_queue.py land <PR>. "
+                  "Do not merge it another way (documentation/merge-queue.md, Only on the runner host)")
+        if (folder / "queue.sqlite").exists():     # a queue begun here before this rule: whoever waits gets the reason
+            store = Store(folder)
+            for e in store.active():
+                store.set(e["pr"], state="failed", message=reason)
+        print(reason)
+        return 1
     store = Store(folder)
     try:
         if args.cmd == "land":

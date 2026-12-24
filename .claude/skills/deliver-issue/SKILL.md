@@ -118,6 +118,8 @@ is how the project keeps running without its owner.
    - **1**: not merged; it prints why and what to do. Settle a conflict or fix the failure as printed, run the checks of
      step 3, push (the same push command) and land again. It refuses a PR after five unsuccessful attempts: then hand back.
 
+   On a machine that is not the runner host it refuses: leave the PR open and say that it is to be landed there.
+
    How it works: `documentation/merge-queue.md`.
 
 An issue is `implemented` only when its PR is merged to `main`.

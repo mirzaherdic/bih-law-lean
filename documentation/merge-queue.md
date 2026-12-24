@@ -50,6 +50,17 @@ tip: it is merged as soon as its own CI passed, with no new run. Only the buildi
 Because candidates are on `merge-queue/<PR>`, a PR's own branch never holds unmerged work of another PR: a session that has to
 fix something finds its branch as it pushed it.
 
+## Only on the runner host
+
+`merge_queue.py` refuses every command on a machine without the agent runner's state of this project
+(`~/.local/state/agent-runner/bih-law`, or below `$AGENT_STATE_ROOT`). The lock and the queue are files, so a queue on another
+machine is a second one: each moves `main` under the other, which then builds and tests its PRs again. This happened on
+2026-12-24 with #981 and #1029.
+
+Changes made elsewhere are welcome as pull requests: open the PR there, then on the runner host, in the repository's checkout,
+`python3 scripts/merge_queue.py land <PR>`. An older checkout elsewhere is refused too, because its worker goes over to `main`'s
+script. When the runner moves to a new machine, its state folder for this project must exist there before the first `land`.
+
 ## What ends an attempt
 
 | Result | When | Then |

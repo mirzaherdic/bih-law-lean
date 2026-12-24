@@ -412,6 +412,48 @@ class Queue(Simulated):
         self.assertEqual([e["pr"] for e in self.store.active()], [1, 2])
 
 
+class Host(unittest.TestCase):
+    """The queue runs only where the agent runner keeps the state of this project."""
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.runner, self.folder = Path(tmp.name) / "runner", Path(tmp.name) / "queue"
+        env = mock.patch.dict(os.environ, {"AGENT_STATE_ROOT": str(self.runner), "BIH_MERGE_QUEUE_DIR": str(self.folder)})
+        env.start()
+        self.addCleanup(env.stop)
+
+    def call(self, *argv):
+        with mock.patch("builtins.print") as said, mock.patch.object(mq, "land", return_value=0) as land, \
+                mock.patch.object(mq, "work", return_value=0) as work:
+            code = mq.main(list(argv))
+        return code, land.called or work.called, str(said.call_args)
+
+    def test_another_machine_is_refused_and_leaves_nothing(self):
+        for argv in (["land", "1"], ["work", "url"], ["status"], ["cancel", "1"]):
+            with self.subTest(argv):
+                code, ran, said = self.call(*argv)
+                self.assertEqual((code, ran), (1, False))
+                self.assertIn("only on the runner host", said)
+        self.assertFalse(self.folder.exists())
+
+    def test_a_queue_already_begun_there_ends_with_the_reason(self):
+        store = mq.Store(self.folder)
+        store.add(1, "a", "pr-1", [])
+        self.assertEqual(self.call("work", "url")[:2], (1, False))     # also what an old checkout's `land` starts
+        self.assertEqual(store.get(1)["state"], "failed")
+        self.assertIn("only on the runner host", store.get(1)["message"])
+
+    def test_the_runner_host_is_served(self):
+        (self.runner / "bih-law").mkdir(parents=True)
+        for argv in (["land", "1"], ["work", "url"]):
+            self.assertEqual(self.call(*argv)[:2], (0, True))
+
+    def test_the_default_is_the_runner_s_own_folder(self):
+        del os.environ["AGENT_STATE_ROOT"]
+        self.assertEqual(mq.runner_state(), Path.home() / ".local/state/agent-runner/bih-law")
+
+
 class Protection(unittest.TestCase):
     def required(self, rules, protected=False, classic=None):
         hub = mq.GitHub("o/r")
