@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1309 · BIH-1802 to 1805 proved (cantonal bars on convicted founders of schools and preschools, school board members and ZDK police bodies with no limit of time vs the FBiH Krivični zakon čl. 117, 119, 121); cross-check filed
 - 2026-12-24 · MH-1578 · Norms of the FBiH bylaws on federal institutions of social protection: 107 (95/22), 33 (50/24), 759 (96/23, one per row of the staffing tables); every paragraph and item read; candidate search filed
 - 2026-12-24 · MH-1308 · BIH-1797 to 1801 proved (police boards, independent boards, police heads and entry into service in Kanton Sarajevo, Tuzla and Una-Sana vs the FBiH Krivični zakon čl. 117, 119, 121); BIH-1799 narrowed to fines and suspended sentences
 - 2026-12-24 · MH-1586 · FBiH rulebook on the percentage of military disability with its List of 308 points (41/04) ingested, 537 norms; amendments 17/13, 34/18 and 15/13 not found, so the conditions stay; leads noted; filed MH-1589 (veterans' law 33/04)

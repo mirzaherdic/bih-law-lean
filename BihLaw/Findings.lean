@@ -1914,6 +1914,10 @@ import BihLaw.Findings.Bih1798
 import BihLaw.Findings.Bih1799
 import BihLaw.Findings.Bih1800
 import BihLaw.Findings.Bih1801
+import BihLaw.Findings.Bih1802
+import BihLaw.Findings.Bih1803
+import BihLaw.Findings.Bih1804
+import BihLaw.Findings.Bih1805
 import BihLaw.Findings.Bih2046
 import BihLaw.Findings.Bih2165
 
