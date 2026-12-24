@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1136 · Blind cross-check of BIH-0787, BIH-0788 and BIH-0789 (Zapadnohercegovački kanton, secondary school law against the framework law): all three certified.
 - 2026-12-24 · MH-1135 · Cross-check: BIH-0781 to BIH-0785 (ŽZH primary school law against the framework law) certified; the readings left open in BIH-0782 (attendance, not only enrolment) and BIH-0785 (representatives, not residents) weighed
 - 2026-12-24 · MH-1134 · Cross-check: BIH-0780 certified (interim decision of the federal minister, HNK čl. 8 vs FBiH čl. 6), conditionally on two open terms
 - 2026-12-24 · MH-1133 · Cross-checked and certified BIH-0770, BIH-0771 (SBK spatial planning and building laws vs the FBiH framework law) and BIH-0772 (urban planning consent no body issues in a detailed-plan area)
