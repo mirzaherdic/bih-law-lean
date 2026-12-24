@@ -235,6 +235,15 @@ Act: `fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine` (60/23)
 - The planning law's čl. 100 st. 2 punishes approving such a connection and has no such exception. 60/23 is the later law of the same legal order: whether it takes these two cases out of
   the offence is open (BIH-0770, BIH-0946; the candidate search of 60/23).
 
+## Opšti uslovi za isporuku i snabdijevanje električnom energijom: buildings without a building permit (MH-1456)
+
+Act: `fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom` (59/24, 43/25)
+
+- čl. 44 repeats čl. 78 of the Zakon o električnoj energiji, all five paragraphs, with 'ODS' for 'operator distributivnog sistema': the ban, its two exceptions, and the end of a
+  temporary connection. čl. 17 st. (1) and čl. 21 st. (2) give such a building an approval (elektroenergetska saglasnost) of limited duration.
+- After 43/25, čl. 71 st. (1) has points a) to k), and čl. 74 st. (1) still cites 'od tačke e) do tačke j)', the old labels. FERK's decision of 22. 12. 2026 corrects it to f) to k).
+- The Prilog's čl. 1 st. (2) cites čl. 62 st. (4), which does not exist (the record of the inspection is in čl. 63 st. (4)). The linter does not read annexes.
+
 ## Zakon o električnoj energiji: norms (MH-1454)
 
 Act: `fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine` (60/23)

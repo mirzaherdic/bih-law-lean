@@ -248,9 +248,21 @@ Recipe: `scripts/corpus/administrative_fees.py --act fbih`; URLs and text fixes 
 | Act | Gazette | Source | Status |
 |---|---|---|---|
 | Zakon o električnoj energiji Federacije BiH | Službene novine FBiH 60/23 (9. 8. 2023) | Text: the Government's 2023 register (`fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine`). Compared with the gazette pages, text-layer PDFs posted by Elektroprivreda BiH (`epbih.ba/upload/documents/Zakon%20o%20elektricnoj%20energiji%20FBiH_%20br.%2060_2023%20od%2009.08.2023.pdf`, whole law) and the State Electricity Regulatory Commission (`derk.ba/DocumentsPDFs/Zakon-o-elektricnoj-energiji-FBiH-b.pdf`, to čl. 170 st. (1)): only two line-end hyphens differ | **Ingested**, 174 articles; recipe `scripts/corpus/fbih_electricity.py`; norms not extracted yet |
-| Opšti uslovi za isporuku i snabdijevanje električnom energijom (FERK, the energy regulator; bylaw under čl. 112) | 59/24 (31. 7. 2024), 43/25 (11. 6. 2025); a further amending decision adopted on 22. 12. 2026, not in the act lists yet | FERK, `https://www.ferk.ba/_ba/images/stories/`: `2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf`, `2025/odluka_izmjena_opstih_uslova_bs.pdf`, `2026/odluka_o_izmjenama_i_dopuna_opstih_uslova_bs.pdf` (text layers; list: `/_ba/index.php/akti-ferk-a/pravilnici/18555-opsti-uslovi-za-isporuku-elektricne-energije`). Elektroprivreda BiH's copy of 59/24 is a scan | **To ingest** (follow-up issue): they repeat the law's rule on buildings without a building permit and add an approval of limited duration for them |
+| Opšti uslovi za isporuku i snabdijevanje električnom energijom (FERK, the energy regulator; bylaw under čl. 112) | 59/24 (31. 7. 2024), 43/25 (11. 6. 2025) | Section "General conditions for supplying electricity (MH-1456)" below | **Ingested** (MH-1456) |
 | Zakon o energiji i regulaciji energetskih djelatnosti u FBiH | 60/23 | `epbih.ba`, `derk.ba/DocumentsPDFs/Zakon-o-energiji-i-regulaciji-energetskih-djelatnosti-u-FBiH-h.pdf` (Croatian) | Not ingested: a lead |
 
 - **Amendment check** (2026-12-24): the act lists of Službene novine FBiH 2002 to 2026 (`gazette_toc.py --match ELEKTRIČN`) list no act amending 60/23.
 - **Repealed** by 60/23 čl. 173: 66/13, 94/15, 54/19, 1/22, 61/22, except čl. 42 of that law. Not ingested.
 - `www.ferk.ba` itself answers with a script that redirects; use `/_ba/`.
+
+## General conditions for supplying electricity (MH-1456)
+
+| Act | Gazette | Source | Status |
+|---|---|---|---|
+| Opšti uslovi za isporuku i snabdijevanje električnom energijom (FERK) | Službene novine FBiH 59/24 (31. 7. 2024) | FERK, `https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf`: the gazette pages 33 to 56 with a text layer (end of the Cyrillic text, the whole Bosnian text, start of the Croatian one) | **Ingested**, 86 articles and the Prilog; recipe `scripts/corpus/fbih_electricity_supply.py`; norms: MH-1458 |
+| Odluka o izmjenama i dopunama | 43/25 (11. 6. 2025) | Gazette page 96, `https://mojaenergija.epbih.ba/wp-content/uploads/2023/12/FERK_Odluka-o-izmjenama-i-dopunama-Opstih-uslova-za-isporuku-i-snabdijevanje-el.-en.-Sl.-novine-FBiH-43-2025-od-11.06.2025-1.pdf` (text layer); FERK's own copy, `/_ba/images/stories/2025/odluka_izmjena_opstih_uslova_bs.pdf`, has the same words (Bosnian text, čl. 1 to 6) | **Applied** (`scripts/corpus/amendments/fbih-opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom.json`) |
+| Odluka o izmjenama i dopunama, adopted on 22. 12. 2026 (06-02-1-1164-14/26) | not published up to 100/26 (23. 12. 2026) | FERK, `/_ba/images/stories/2026/odluka_o_izmjenama_i_dopuna_opstih_uslova_bs.pdf` (text layer) | **Not applied**: in force on the eighth day after publication (MH-1459) |
+
+- **Amendment check** (2026-12-24): the act lists of Službene novine FBiH 2024 to 2026 (`gazette_toc.py --match ELEKTRI --match FERK --match REGULATORN`) show only 43/25.
+- FERK's list of the act's versions: `/_ba/index.php/akti-ferk-a/pravilnici/18555-opsti-uslovi-za-isporuku-elektricne-energije` (also the replaced Opšti uslovi 89/14, 7/18, 84/19, 101/22 and the explanatory notes).
+- **Quirks**: the extractor drops the hyphens of 'odgojno-obrazovnih', 'stambeno-poslovne', 'ODS-u' and 'ODS-a' at line ends and joins the items 'aa)', 'bb)' … to one line; the recipe restores both. Everything kept as published is in `meta.json`.

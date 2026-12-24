@@ -173,3 +173,4 @@ Every section of the source records in this directory and the files that hold it
 | High Judicial and Prosecutorial Council law (MH-1431) | `state` |
 | Electricity law (MH-1453) | `fbih` |
 | SBK: communal services law (MH-1453) | `canton-srednjobosanski` |
+| General conditions for supplying electricity (MH-1456) | `fbih` |

@@ -23700,7 +23700,7 @@ Who: a line ministry, canton, city or municipality that asks the Federation to b
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **120** · reference to a deleted provision: **25** · repeated word: **40**
+Total: broken reference to another act: **3** · broken internal reference: **120** · reference to a deleted provision: **25** · repeated word: **41**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -24075,6 +24075,12 @@ broken internal reference: 1 · repeated word: 1
 repeated word: 1
 
 - LINT-00105 (probable, repeated word) čl. 7: “i i”. 'i i' in čl. 7 st. 6, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonZenickoDobojskiZakonOSrednjojSkoli.lint_00105`
+
+### corpus/fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom
+
+repeated word: 1
+
+- LINT-00190 (certain, repeated word) čl. 46: “i i”. 'i i' in čl. 46 st. 3, the same word twice in a row. Checked: the gazette pages of Službene novine FBiH 59/24 print 'snosi troškove redovnog i i investicionog održavanja vlastitog priključka' (text layer of the copy on ferk.ba, read in MH-1456). Lean: `BihLaw.Lint.Generated.FbihOpstiUsloviZaIsporukuISnabdijevanjeElektricnomEnergijom.lint_00190`
 
 ### corpus/fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama
 

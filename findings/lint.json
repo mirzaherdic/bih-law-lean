@@ -3050,5 +3050,20 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.StatePravilnikOVodjenjuEvidencijaOSticanjuIPrestankuDrzavlja.lint_00189",
   "found_in": "MH-1415"
+ },
+ {
+  "id": "LINT-00190",
+  "category": "repeated_word",
+  "act": "fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom",
+  "article": "čl. 46",
+  "quote": "i i",
+  "target": "'i' twice",
+  "word": "i",
+  "paragraph": 3,
+  "offset": 217,
+  "evidence": "'i i' in čl. 46 st. 3, the same word twice in a row. Checked: the gazette pages of Službene novine FBiH 59/24 print 'snosi troškove redovnog i i investicionog održavanja vlastitog priključka' (text layer of the copy on ferk.ba, read in MH-1456).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.FbihOpstiUsloviZaIsporukuISnabdijevanjeElektricnomEnergijom.lint_00190",
+  "found_in": "MH-1456"
  }
 ]

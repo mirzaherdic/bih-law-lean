@@ -19,6 +19,13 @@ class ParserTest(unittest.TestCase):
         self.assertEqual(parse("u skladu sa članom 12. stav 2. ovog zakona."),
                          [("act", [{"art": ["12"], "par": ["2"]}], "članom 12. stav 2. ovog zakona")])
 
+    def test_general_conditions(self):
+        # FBiH Opšti uslovi za isporuku i snabdijevanje električnom energijom (59/24), MH-1456: Prilog čl. 1 st. (2)
+        title = "Opšti uslovi za isporuku i snabdijevanje električnom energijom"
+        text = "iz člana 62. stav (4) ovih Opštih uslova"
+        self.assertEqual(parse(text, title=title), [("act", [{"art": ["62"], "par": ["4"]}], text[3:])])
+        self.assertNotEqual(parse(text)[0][0], "act")   # another act's text
+
     def test_croatian_forms(self):
         # FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra … (5/20), Croatian text (MH-495): "članka", "točka",
         # "ovog(a) članka"

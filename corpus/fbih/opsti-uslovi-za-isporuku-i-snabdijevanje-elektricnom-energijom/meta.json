@@ -1,0 +1,28 @@
+{
+  "title": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+  "source_urls": [
+    "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+    "https://mojaenergija.epbih.ba/wp-content/uploads/2023/12/FERK_Odluka-o-izmjenama-i-dopunama-Opstih-uslova-za-isporuku-i-snabdijevanje-el.-en.-Sl.-novine-FBiH-43-2025-od-11.06.2025-1.pdf",
+    "https://www.ferk.ba/_ba/images/stories/2025/odluka_izmjena_opstih_uslova_bs.pdf"
+  ],
+  "fetched_at": "2026-12-24T14:23:32Z",
+  "consolidated": false,
+  "articles": 86,
+  "notes": [
+    "Bylaw of the Regulatorna komisija za energiju u Federaciji Bosne i Hercegovine (FERK) under čl. 112 of the Zakon o električnoj energiji Federacije Bosne i Hercegovine (60/23), adopted on 24. 7. 2024 (broj 06-02-1-632-18/24), Službene novine Federacije BiH 59/24 of 31. 7. 2024, in force on the eighth day after publication (čl. 86). It ended the Opšti uslovi za isporuku električne energije 89/14, 7/18, 84/19 and 101/22 (čl. 84, not ingested).",
+    "Text: the Bosnian text of the gazette pages 59/24 (p. 33 on), a text-layer PDF posted by FERK, split by scripts/corpus/fbih_electricity_supply.py. Not compared with a second copy.",
+    "43/25 (Odluka o izmjenama i dopunama, adopted on 29. 5. 2025, published on 11. 6. 2025, in force on the eighth day after publication, its čl. 6) is applied by the project, read on its gazette page 43/25 p. 96 (posted by Elektroprivreda BiH); FERK's own copy of the decision has the same wording: čl. 15, 24, 32, 40 and 71 (scripts/corpus/amendments/fbih-opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom.json).",
+    "NOT applied: a further amending decision FERK adopted on 22. 12. 2026 (broj 06-02-1-1164-14/26; čl. 7, 8, 14, 15, 32, 51, 56, 59, 62, 63, 66, 74, 81 and 82), in force on the eighth day after publication. The act lists of Službene novine FBiH up to 100/26 (23. 12. 2026) do not show it (gazette_toc.py --gazette fbih, read 2026-12-24, MH-1456); they show no other act amending 59/24.",
+    "Kept as published: Cyrillic 'ј' inside Latin words (čl. 51, 56, 57, 82); čl. 14 st. (3) and (4), of which (4) repeats (3) with two more rulebooks, and the unnumbered second sentence of st. (2); čl. 18 tač. h) 'faktorom snage (cos() nižim od 0,95', a lost letter φ; čl. 2 'Opštih uvjeta'; čl. 3 tač. x) and tt) without quotation marks; čl. 46 'i i investicionog'; čl. 71 st. (1) ends with a comma, as 43/25 deleted its last point only. The full stop and comma that end the Prilog ('godinu dana.,') are read as a full stop.",
+    "The Prilog (methodology for unauthorised consumption, čl. 85) numbers its own articles 1 to 6; they are paragraphs of the entry 'Prilog'. Its čl. 1 st. (2) cites 'zapisnika … iz člana 62. stav (4) ovih Opštih uslova'; čl. 62 has three paragraphs, and the record of the inspection is in čl. 63 st. (4).",
+    "43/25 čl. 5 moved the points of čl. 71 st. (1) by one but left čl. 74 st. (1) ('od tačke e) do tačke j)') as it was; the decision of 22. 12. 2026 (čl. 12) corrects it to 'od tačke f) do tačke k)'."
+  ],
+  "published": {
+    "issue": "59/24",
+    "date": "2024-07-31",
+    "source": "the gazette pages ('Srijeda, 31. 7. 2024.', Broj 59) and the act list on sluzbenilist.ba (MH-1456)"
+  }
+}

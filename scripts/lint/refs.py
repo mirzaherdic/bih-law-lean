@@ -75,6 +75,8 @@ RANGE_RE = re.compile(r"\s*(?:do\.?|–|-)\s*$", re.I)
 GROUP_GAP = re.compile(r"\s*,?\s*")
 # Anchors after a chain. "zakona" etc. are matched against the act's own kind (see act_nouns).
 ANCHOR_RE = re.compile(r"\s*,?\s*(?:ovog|ovoga|ove)\s+([a-zčćžšđ]+)", re.I)
+# "ovih Opštih uslova": an act titled in the plural (FERK's general conditions for supplying electricity, MH-1456).
+PLURAL_RE = re.compile(r"\s*,?\s*ovih\s+opštih\s+uslova\b", re.I)
 PREV_RE = re.compile(r"\s*,?\s*(?:prethodnog|prethodnih|narednog|sljedećeg|slijedećeg|istog|tog|navedenog)\b", re.I)
 # What may follow a paragraph printed "N)" (MH-540): another such label of a list ("st. 1), 2) i 3)", "st. 2) i 3)"), a
 # point or indent keyword, an article keyword ("stava 1) člana 5."), or an anchor ("ovog člana", "ovog zakona").
@@ -94,6 +96,8 @@ def act_nouns(title: str) -> set[str]:
                         ("protokol", "protokola"), ("krivični zakonik", "zakonika")):
         if t.startswith(start) or latin(t).startswith(start):
             nouns.add(noun)
+    if t.startswith("opšti uslovi"):
+        nouns.add("opštih uslova")  # matched as a phrase, PLURAL_RE
     if t.startswith("okvirni zakon"):
         nouns.add("okvirnog")  # "ovog okvirnog zakona" is matched as noun "okvirnog" followed by "zakona"
     return nouns
@@ -396,6 +400,9 @@ class Parser:
                 else:
                     anchor = "other"
                 end = a.end() if anchor != "other" else i
+            elif "opštih uslova" in self.nouns and PLURAL_RE.match(lat, i):
+                anchor = "act"
+                end = PLURAL_RE.match(lat, i).end()
             elif PREV_RE.match(lat, i):
                 anchor = "other"
             elif re.search(r"\(\s*$", lat[max(0, start - 3):start]) and re.match(r"\.?\s*\)", lat[i:]):

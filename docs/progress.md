@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1456 · FERK's general conditions for supplying electricity (59/24 with 43/25 applied, 86 articles and the Prilog) ingested; čl. 44 repeats the law's čl. 78 on buildings without a permit; the decision of 22. 12. 2026 is not published yet, not applied; linter reads 'ovih Opštih uslova'; MH-1458 (norms), MH-1459 (amendment) filed
 - 2026-12-24 · MH-1150 · Cross-check of BIH-0842, BIH-0843 and BIH-0844 (Kanton Sarajevo higher education law): all three certified; BIH-0843 on the ground 'drugi opravdani razlozi' only
 - 2026-12-24 · MH-1151 · Cross-check: BIH-0848 and BIH-0849 certified; BIH-0847 stays a candidate (on the infrastructure limb of KS čl. 48 st. 4 tač. a alone, lex specialis settles it for the Ministry)
 - 2026-12-24 · MH-1149 · Cross-check: BIH-0838, BIH-0839, BIH-0840, BIH-0841 certified after independent second formalizations; BIH-0839 also proved with the cantonal 'najmanje 360' as a bare floor, which separates it from BIH-0667 and BIH-0738

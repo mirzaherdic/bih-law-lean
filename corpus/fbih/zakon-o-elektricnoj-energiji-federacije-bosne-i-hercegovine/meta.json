@@ -15,7 +15,7 @@
     "Text: the law's page in the Government of FBiH's register for 2023 (fbihvlada.gov.ba), not a gazette page; split by scripts/corpus/fbih_electricity.py. Compared word by word (--compare) with the gazette pages 60/23 (text-layer PDF posted by the public company Elektroprivreda BiH): only the hyphens of 'odgojno-obrazovnih' and 'stambeno-poslovne', which the page breaks at a line end, differ. The State Electricity Regulatory Commission's copy of the same pages (derk.ba, to čl. 170 st. (1)) agrees too.",
     "Kept as published: čl. 166 'v) ovog zakonai'; no title on čl. 163 to 165; no comma after two items of čl. 171.",
     "Amendment check (2026-12-24, MH-1453): the act lists of Službene novine FBiH 2002 to 2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match ELEKTRIČN) show no act amending 60/23.",
-    "Connections: čl. 78 forbids connecting a building without a building permit to the distribution network (st. (1)) and allows a temporary connection where no planning documents were adopted or the building is being legalised (st. (2)). The Opšti uslovi za isporuku i snabdijevanje električnom energijom (59/24, 43/25; čl. 112) are not ingested (corpus/sources/fbih.md)."
+    "Connections: čl. 78 forbids connecting a building without a building permit to the distribution network (st. (1)) and allows a temporary connection where no planning documents were adopted or the building is being legalised (st. (2)). The Opšti uslovi za isporuku i snabdijevanje električnom energijom (59/24, 43/25; čl. 112), ingested in MH-1456, repeat both rules (their čl. 44)."
   ],
   "published": {
     "issue": "60/23",

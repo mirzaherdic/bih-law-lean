@@ -199,6 +199,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Uredba o uređenju gradilišta … and Uredba o tehničkim svojstvima … građevina (MH-912) | `notes/fbih--property-and-planning.md` |
 | Zakon o građevinskom zemljištu FBiH (MH-1195) | `notes/fbih--property-and-planning.md` |
 | Zakon o električnoj energiji: buildings without a building permit (MH-1453) | `notes/fbih--property-and-planning.md` |
+| Opšti uslovi za isporuku i snabdijevanje električnom energijom: buildings without a building permit (MH-1456) | `notes/fbih--property-and-planning.md` |
 | Zakon o električnoj energiji: norms (MH-1454) | `notes/fbih--property-and-planning.md` |
 | Правилник о условима за избор у научно-наставна … звања (MH-484) | `notes/rs.md` |
 | Zakon o poljoprivrednom zemljištu (MH-483) | `notes/rs.md` |

@@ -46,7 +46,7 @@ NOTES = [
     "(gazette_toc.py --gazette fbih --match ELEKTRIČN) show no act amending 60/23.",
     "Connections: čl. 78 forbids connecting a building without a building permit to the distribution network (st. (1)) and allows a "
     "temporary connection where no planning documents were adopted or the building is being legalised (st. (2)). The Opšti uslovi "
-    "za isporuku i snabdijevanje električnom energijom (59/24, 43/25; čl. 112) are not ingested (corpus/sources/fbih.md).",
+    "za isporuku i snabdijevanje električnom energijom (59/24, 43/25; čl. 112), ingested in MH-1456, repeat both rules (their čl. 44).",
 ]
 
 

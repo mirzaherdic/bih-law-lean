@@ -59,6 +59,9 @@ ROMAN = re.compile(r"[IVXLCDM]+")
 BREAKS = set(" \n,.;:()!?\"„“”-–")
 # repetitions read on the gazette page itself (act, article, quote) -> where
 GAZETTE_CHECKED = {
+    ("fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom", "čl. 46", "i i"):
+        "the gazette pages of Službene novine FBiH 59/24 print 'snosi troškove redovnog i i investicionog održavanja vlastitog "
+        "priključka' (text layer of the copy on ferk.ba, read in MH-1456)",
     ("fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-radnika-i-zdravstvenih-saradnika", "čl. 3", "godine godine"):
         "the gazette pages of Službene novine FBiH 75/20 print 'sa tri godine godine subspecijalističkog staža' in the Bosnian and the "
         "Croatian text (text layer of the copy on fmoh.gov.ba, read in MH-1159)",
