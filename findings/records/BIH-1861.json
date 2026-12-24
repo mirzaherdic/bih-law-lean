@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1861",
+  "title": "Detention of a deputy of the Assembly of Hercegovačko-neretvanski kanton: the police may arrest and the court may order detention on the grounds of the law alone (FBiH Zakon o krivičnom postupku čl. 153 st. 1, 146 st. 1, 148 st. 1) vs no authority in the Federation may detain or deprive a deputy of liberty without the Assembly's approval (Ustav HNK čl. 34 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 153 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Policijski organ može osobi oduzeti slobodu ako postoje osnovi sumnje da je ta osoba počinila krivično djelo i ako postoji bilo koji razlog predviđen u članu 146. ovog Zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 146 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako postoji osnovana sumnja da je određena osoba učinila krivično djelo pritvor joj se može odrediti:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 148 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Pritvor se određuje rješenjem suda, a na prijedlog tužitelja."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "article": "čl. 34 st. 2",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "quote": "Nijedan poslanik neće biti pritvoren ili lišen slobode od bilo kog organa vlasti u Federaciji, bez odobrenja Skupštine Kantona."
+    }
+  ],
+  "explanation": "Found in MH-1331 (documentation/leads/mh-1331-hnk-laws-constitution.md). Addressee: the police, the prosecutor and the court that act against a deputy of the cantonal Assembly. The federal law lets the police take the liberty of a person where there are grounds for suspicion and a reason of čl. 146 (flight, tampering with evidence, repetition), and lets the court order detention on the prosecutor's motion; it names no approval. The Constitution forbids both to every authority in the Federation until the Assembly approves. Witness: a deputy is suspected of taking a bribe outside the work of the Assembly and is about to leave the country; the Assembly has decided nothing; the police arrest the deputy and the judge orders detention within the 24 hours of čl. 153 st. 5 and 6. The federal law allows it, the Constitution forbids it. The provision on approvals does not reconcile them: čl. 223 stops the prosecutor from opening or continuing an investigation or filing an indictment where a law or an act based on the Constitution asks for approval 'za krivično gonjenje', and says nothing of arrest or detention. The immunity is wider than the federal one: Ustav Federacije čl. V.7 st. 8 frees deputies of cantonal legislatures only from liability for acts done in office and gives them no protection from detention. Priority: two legal orders and no clause of either yields, so lex specialis (deputies against everyone) does not order the pair. Doubts: (1) a cantonal constitution may have no power to bind federal and judicial authorities in criminal procedure; then the constitutional provision is the defective one, but the text still stands and collides; (2) čl. 223 could be applied by analogy to detention; (3) the law on immunity in the Federation is not in the corpus and may regulate the matter; (4) whether a court is an 'organ vlasti': the words are 'bilo kog organa vlasti', and for the police the question does not arise. The general right of anyone to hold a person caught in the act (čl. 147) is outside the pair: a private person is no authority. The cantonal Constitution was read in the Assembly's retyped copy, not in the gazette.",
+  "found_in": "MH-1331",
+  "found_at": "2026-12-24"
+}

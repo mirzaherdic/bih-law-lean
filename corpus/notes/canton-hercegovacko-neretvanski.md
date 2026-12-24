@@ -279,5 +279,7 @@ Acts: `canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona` 
 - **Leads, not searched (MH-1329):** those points against FBiH čl. V.5, V.7, V.8 and V.11 and Zakon o Vladi čl. 7; the mayor of Mostar (HNK čl. V.A
   tač. 7: only councillors; FBiH čl. VI.C tač. 7: any citizen entitled to vote there); the majority for decrees with the force of law (čl. 52
   st. 4 vs Zakon o Vladi čl. 12 st. 3); publication of municipal regulations (čl. 73 vs FBiH čl. VI.5 st. 3).
+- **Compared with the canton's laws and with the ZKP in MH-1331** (`documentation/leads/mh-1331-hnk-laws-constitution.md`). The approval of čl. 53 before a prosecution fits the
+  federal ZKP čl. 223; the approval of čl. 34 st. 2 before a detention does not (BIH-1861).
 - In a finding say that the Constitution was read in the Assembly's retyped copy, not in the gazette, and that the issue of Amendments
   XIII to XVIII (2. 8. 2021) is not confirmed.
