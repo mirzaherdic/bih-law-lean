@@ -24,3 +24,7 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
   `duration_over_days`. A missing minimum or maximum is the general one of čl. 43 st. 1 (30 days, 20 years); it is not written into the values.
 - Release from punishment ('može se osloboditi kazne') and orders with a suspended sentence are a `permission`, confiscation ('oduzet će se') an
   `obligation`, 'neće se kazniti' a `prohibition` for the court; 'nema krivičnog djela' and terms are a `definition`.
+- Property and economic offences (MH-1303, čl. 225–302): `threshold_km` is the amount the benefit, damage, value or evaded tax must exceed ('koja prelazi 10.000 KM').
+  Where the paragraph names other alternatives beside it (čl. 246 st. 3, 252 st. 2, 267 st. 1 and 2, 301 st. 2) the condition or action says so: below the amount
+  the paragraph can still apply. A paragraph whose items are offences (čl. 244 st. 1, 247 st. 1, 287 st. 1 and 2) has a norm of its own and one per item, all with
+  its penalty. A punishable attempt ('pokušaj će se kazniti', čl. 291 st. 2) is a `prohibition` without values.

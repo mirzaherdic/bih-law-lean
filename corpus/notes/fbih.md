@@ -1155,8 +1155,8 @@ Acts: `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine`
   Government's register, `corpus/sources/fbih.md`).
 - **The Law has no rule on whose revenue the fees are**: čl. 63 st. 3 fixes their use only. Leads: `documentation/leads/mh-1195-building-land.md`.
 
-- **Krivični zakon Federacije Bosne i Hercegovine** (MH-1292; 36/03 with eleven amending acts to 58/25). Conventions: `conventions/criminal-law.md`. Extracted: čl. 1–224 and
-  419–421 (čl. 149–224: MH-1302); the rest of the special part is MH-1303 and MH-1304.
+- **Krivični zakon Federacije Bosne i Hercegovine** (MH-1292; 36/03 with eleven amending acts to 58/25). Conventions: `conventions/criminal-law.md`. Extracted: čl. 1–302 and
+  419–421 (čl. 149–224: MH-1302; čl. 225–302: MH-1303); čl. 303–398 are MH-1304.
   - **Mixed words.** The law writes 'učinitelj', 42/10 'počinitelj', 58/25 'učinitelj' again; 'sigurnosna mjera' and 'mjera sigurnosti', 'oduzimanje' and 'lišenje' name the same thing.
   - **A child is a person under 18** (čl. 2 st. 12, since 58/25); 'dijete starije od 14 godina' is the former minor. Chapter X (čl. 79–109) is deleted; čl. 110–113 and čl. 14 st. 2
     still speak of juvenile imprisonment, governed by the law 7/14.
@@ -1181,3 +1181,26 @@ Acts: `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine`
     - čl. 195 st. 1 alone has a fine 'i' prison (elsewhere 'ili'). čl. 173b st. 3 names the death only after st. 1, čl. 173a st. 3 after st. 1 and 2.
     - Wording kept as published: čl. 183 st. 2 'život ili organ' (st. 1: 'tijelo'), čl. 163 st. 4 and 201 st. 1 'kaznit će kaznom' (without 'se'), čl. 199 'u Federaciji pri
       glasanju' (čl. 197: 'ili pri glasanju').
+  - **Leads of čl. 225–302 (MH-1303), not findings.** Search: MH-1312.
+    - čl. 240 st. 3 and 4 (grave or fatal outcome of a negligent offence) name čl. 229 st. 3 (doctors) but not st. 4 (other health workers), while st. 1 names čl. 229
+      st. 1 and 2: the negligent care of a nurse that kills falls outside čl. 240 (čl. 168, killing by negligence, may cover it).
+    - čl. 272 st. 1 (receiving property known to come from an offence: six months to five years) and čl. 300 st. 1 (buying or acquiring such a thing: fine or up to three
+      years) overlap; so do the negligent forms, čl. 272 st. 5 (fine or up to three years) and čl. 300 st. 2 (fine or up to six months).
+    - čl. 247 st. 1 tač. c (withholding taxes for the legal person's benefit: six months to five years, no lower amount) and čl. 273 st. 1 (evasion, only over 10,000 KM),
+      čl. 275 and 276 (fine or up to three years).
+    - Harming creditors: čl. 246 st. 2 (responsible person: untrue claim, false contract; six months to five years) and čl. 299 st. 2 (any person, the same acts: fine or up
+      to one year); čl. 244 st. 1 tač. b where bankruptcy follows (one to eight).
+    - False accounts: čl. 249 and čl. 247 st. 1 tač. b (six months to five years) and čl. 261 st. 1 (fine or up to three years).
+    - čl. 251 (fraud for a legal person: over 10,000 KM one to eight, over 50,000 KM one to ten) and čl. 294 (fraud: over 30,000 KM six months to five years, no higher band).
+    - Obstruction of a tax officer with light injury or threat of a weapon: čl. 277 st. 2 six months to three years; čl. 278 st. 2 (attack) and čl. 358 st. 2 (any official)
+      to five years.
+    - čl. 231 st. 7 raises the punishment of a doctor for st. 1–4 but not for st. 5 (dead person who opposed it) and 6 (for a reward).
+    - čl. 263: publishing another's design application (st. 2, fine and up to five years) is punished more than using the protected design (st. 1, up to three).
+    - čl. 235: the negligent form (st. 2) has the same maximum as the intentional one (st. 1), one year; only the fine is added.
+    - čl. 290 st. 6 (release after returning the thing) leaves out st. 2 and 3; čl. 286 st. 3 covers the whole of čl. 286.
+    - Against other laws: čl. 280, 284, 285 and the labour and safety laws' fines; čl. 273–276 and the tax laws' fines; čl. 226 and health regulations; čl. 237 and
+      cantonal misdemeanours; čl. 269 and the banking law.
+    - **Wrong references kept as published**: čl. 287 st. 3 cites 'tač. 2. i 3.' of st. 2, whose items are a) to c); čl. 271 st. 2 cites 'st. 1. i 2.', itself included.
+      The extracted norms name st. 1 and st. 2 as a whole for the first, st. 1 for the second.
+    - Wording kept as published: čl. 289 st. 1 'život ili organ' (čl. 288 st. 1: 'tijelo'), čl. 245 st. 3 'kaznit će ko' (without 'se'), čl. 241 st. 2 repeats a clause, čl. 277
+      st. 1 'službenu funkcija', čl. 257 st. 3 and 4 'pribavljena imovinsku korist', čl. 240 st. 1 'Zapošljavanje osoba' (heading of čl. 228: 'lica').
