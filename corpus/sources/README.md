@@ -195,4 +195,5 @@ Every section of the source records in this directory and the files that hold it
 | The law on federal institutions of social protection (MH-1549) | `fbih--social-protection` |
 | FBiH rulebook on applications for entry in the unified system of contributions (MH-1554) | `fbih--finance` |
 | Bylaws on civilian victims of war (MH-1561) | `fbih--social-protection` |
+| Bylaws under the law on federal institutions of social protection (MH-1565) | `fbih--social-protection` |
 | Own provisions of 14/09 amending the law on the basics of social protection (MH-1569) | `fbih--social-protection` |

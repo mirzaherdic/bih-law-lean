@@ -236,6 +236,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o hraniteljstvu (MH-1548) | `notes/fbih--social-protection.md` |
 | Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom (MH-1547) | `notes/fbih--social-protection.md` |
 | Zakon o ustanovama socijalne zaštite Federacije BiH (MH-1549) | `notes/fbih--social-protection.md` |
+| Bylaws on the federal institutions of social protection (MH-1565) | `notes/fbih--social-protection.md` |
 | Правилник о условима за избор у научно-наставна … звања (MH-484) | `notes/rs.md` |
 | Zakon o poljoprivrednom zemljištu (MH-483) | `notes/rs.md` |
 | Zakon o uređenju prostora i građenju (MH-502, MH-503) | `notes/rs.md` |

@@ -3247,6 +3247,25 @@
   "found_in": "MH-1548"
  },
  {
+  "id": "LINT-00204",
+  "category": "broken_internal_ref",
+  "act": "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite",
+  "article": "čl. 19",
+  "quote": "tačke f) stava (1) ovoga člana",
+  "target": "čl. 19 st. 1 tač. f",
+  "target_act": "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite",
+  "target_article": "čl. 19",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "f"
+  },
+  "evidence": "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite čl. 19 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point f. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihPravilnikOMinimalnimStandardimaZaPruzanjeUslugaSocijalno.lint_00204",
+  "found_in": "MH-1565"
+ },
+ {
   "id": "LINT-00205",
   "category": "repeated_word",
   "act": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo-4-24",

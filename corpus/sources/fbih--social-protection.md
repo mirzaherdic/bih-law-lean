@@ -41,6 +41,24 @@ Part of `corpus/sources/fbih.md`, which names the other parts. The law on the ba
 - **Bylaws seen there by title, not read or ingested**: Pravilnik o ocjenjivanju oštećenja organizma osoba sa invaliditetom 41/25 (4. 6. 2025); Uputstvo o načinu isplate novčanih primanja lica sa invaliditetom i o načinu vođenja evidencija o
   korisnicima prava 76/25 (3. 10. 2025). No title among the hits is a rule on the verification of čl. 40.
 
+## Bylaws under the law on federal institutions of social protection (MH-1565)
+
+Built by `scripts/corpus/fbih_social_institution_bylaws.py`. Read on 2026-12-24. The law is 64/22 (MH-1549).
+
+| Bylaw | Where | Use |
+|---|---|---|
+| Uredba on proving the conditions for appointment, 95/22 (30. 11. 2022) | `fbihvlada.gov.ba`, Bosnian and Croatian page, as kept by the Wayback Machine (addresses in `meta.json`) | whole, without forms 01–03 (images cut off after the heading) |
+| Pravilnik on minimum standards, 96/23 (13. 12. 2023) | `https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f` (SHA-256 `767dee87bdb2943e4723fdf3ecf05edac50dc804e6936bb2c74437ec7bb14dfa`), gazette pages with a text layer | whole, Bosnian |
+| Uredba on the boards' pay, 50/24 (3. 7. 2024) | `fbihvlada.gov.ba`, both pages, Wayback Machine | whole, without the form of the extract from the minutes (image) |
+| Pravilnik on records of users, 38/23 (24. 5. 2023) | **not found** | – |
+| Pravilnik on professional supervision, 87/26 (6. 11. 2026) | **not found** | – |
+
+- **Access.** The Government's site answers scripts with a browser check, which was not worked around. The Wayback Machine is offline for moments at a time; the script retries.
+- **Searched for 38/23 and 87/26**: the Ministry's page on the bylaws under this law (`https://fmrsp.gov.ba/zakon-o-ustanovama-socijalne-zastite-u-federaciji-bih--podzakonski-akti`, which lists only 96/23), its documents, notices,
+  open calls and drafts; the Wayback Machine's list of Government pages; a web search. Not conclusive: the Wayback Machine's list of the Ministry's pages (offline) and `fuzip.gov.ba` (no usable answer).
+- **Act lists** 2022–2026 (`gazette_toc.py --gazette fbih`): no amendment, correction or repeal of the five by title; 2022/004 and 005 gave no usable list (before the law).
+- **Seen there by title, not read**: Odluka o utvrđivanju visine novčane naknade za rad predsjedniku i članovima Nadzornog odbora u ustanovama socijalne zaštite FBiH, 90/25 (21. 11. 2025). It may change what 50/24 čl. 6 gives.
+
 ## Bylaws on civilian victims of war (MH-1561)
 
 `corpus/fbih/uputstvo-o-postupku-za-priznavanje-statusa-civilne-zrtve-rata`, `pravilnik-o-radu-komisije-za-davanje-strucnog-misljenja-radi-utvrdjivanja-statusa-posebne-kategorije-civilnih-zrtava-rata` and `pravilnik-o-ocjenjivanju-ostecenja-organizma-civilnih-zrtava-rata-i-nesposobnosti-za-privredjivanje-clanova-porodice-civilnih-zrtava-rata`, built by `scripts/corpus/fbih_civilian_victims_bylaws.py`. Read on 2026-12-24. The files are
@@ -70,7 +88,7 @@ Part of `corpus/sources/fbih.md`, which names the other parts. The law on the ba
   `ebdbbfe32561183674bfb7b1350107079de7ff2e6ce6e5a53c5e7bf1458c7903`, 19 pages): the whole Bosnian text, the Croatian one only to čl. 3. The recipe adds the server's missing
   Sectigo intermediate certificate and verifies the chain.
 - **Act lists** 2022–2026 (`gazette_toc.py --gazette fbih`): no amendment, correction or repeal; not conclusive 2022/004 and 005, before this law.
-- **Implementing acts seen in the lists, not ingested**: Uredba on proving the conditions for appointment 95/22 (30. 11. 2022; čl. 47, 55, 62); Pravilnik on records of users 38/23 (24. 5. 2023; čl. 35); Pravilnik on minimum standards of social
+- **Implementing acts seen in the lists** (95/22, 96/23 and 50/24 ingested later, section on MH-1565; the others not): Uredba on proving the conditions for appointment 95/22 (30. 11. 2022; čl. 47, 55, 62); Pravilnik on records of users 38/23 (24. 5. 2023; čl. 35); Pravilnik on minimum standards of social
   care and support 96/23 (13. 12. 2023; čl. 6); Uredba on the boards' pay 50/24 (3. 7. 2024; čl. 50, 58); Pravilnik on professional supervision 87/26 (6. 11. 2026; čl. 76). Rules of the institutions: Sarajevo 41/23, Bakovići 45/23, Drin 56/23,
   Pazarić 57/23. None of the other bylaws of čl. 89 was recognised by title (searched: 'USTANOVAMA SOCIJALNE ZAŠTITE', 'FIZIČKOG OGRANIČ', 'INDIVIDUALN', 'STRUČNI NADZOR', 'LIJEKOVA', 'DIJAGNOSTIČ', 'ZAVODSK').
 - The law it ended, 31/08 with 27/12 (čl. 93), was not looked for.

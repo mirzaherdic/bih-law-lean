@@ -24673,7 +24673,7 @@ Who: a beneficiary whose right depends on facts about other people. The duty cov
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **123** · reference to a deleted provision: **33** · repeated word: **45**
+Total: broken reference to another act: **3** · broken internal reference: **124** · reference to a deleted provision: **33** · repeated word: **45**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -25084,6 +25084,12 @@ broken internal reference: 1
 repeated word: 1
 
 - LINT-00033 (probable, repeated word) čl. 6: “i i”. 'i i' in čl. 6 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihPravilnikODodjeljivanjuIdentifikacionihBrojevaRegistraci.lint_00033`
+
+### corpus/fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite
+
+broken internal reference: 1
+
+- LINT-00204 (probable, broken internal reference) čl. 19: “tačke f) stava (1) ovoga člana” → čl. 19 st. 1 tač. f. fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite čl. 19 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point f. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.FbihPravilnikOMinimalnimStandardimaZaPruzanjeUslugaSocijalno.lint_00204`
 
 ### corpus/fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu
 
