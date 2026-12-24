@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **745** · Rejected: **314**
+Certified: **352** (cross-checked: **352**) · Candidates: **753** · Rejected: **314**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -13785,6 +13785,47 @@ Found in MH-1225 (documentation/leads/mh-1225-sbk-teacher-assessment.md). Text o
 - **Canton Srednjobosanski**, Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu, čl. 1 (Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25) [source](https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf)
   > u osnovnim i srednjim školama (u daljnjem tekstu: odgojno-obrazovne ustanove)
 
+### BIH-1664 · Government of a canton or a council setting the salary base without an agreement while the base in force is above the federal one: not lower than the base agreed before or in force (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 5 st. 3) vs not higher than the federal base (čl. 59 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Found in MH-941. Addressee: the governments of the cantons (and city and municipal councils) when negotiations with the union fail. Čl. 5 st. 3 orders them to set a base and forbids one below the base in force; čl. 59 st. 2 forbids one above the federal base. Witness: base in force in the canton 400 KM, federal base for the new year 380 KM, no agreement: at least 400 and at most 380. The figures are invented. MH-1031 left this clash inside the federal law to this issue; BIH-1492 is the cantonal provision of Tuzlanski kanton that joins the two bounds in one sentence. Priority: one act; čl. 59 carries the wording of 111/12, čl. 5 the text of 45/10. Doubts: (1) čl. 59 stands in the chapter on cantons and local units and may be read as special, but čl. 5 st. 3 names the same bodies and čl. 59 st. 1 refers back to čl. 5. (2) If every body keeps to čl. 59 st. 2 each year, the situation arises only when the federal base falls (by agreement, since čl. 5 st. 3 forbids the federal Government to lower it alone) or for a base set higher before 111/12 or unlawfully; 'važeće' may then mean a lawfully set base. (3) U-25/17 is reported in the corpus notes as saying that the law reaches pay matters of cantonal and local bodies only through the principles of čl. 3; if that covers the base, čl. 59 st. 2 is no strict limit. MH-982 settles that question for BIH-1280 to 1282.
+
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 5 st. 3 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > Ukoliko se ne postigne dogovor, Vlada FBiH, vlade kantona, odnosno gradska i opštinska vijeća će utvrditi osnovicu i bod, pri čemu visina osnovice ne može biti niža od prethodno dogovorene, odnosno važeće.
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 59 st. 2 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/40bos.html)
+  > Ne može se utvrditi veća osnovica od osnovice utvrđene na federalnom nivou.
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 59 st. 1 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/40bos.html)
+  > Vlade kantona, odnosno općinski načelnici i gradonačelnici u dogovoru sa sindikatom će utvrditi osnovicu za obračun plaća u skladu sa članom 5. ovog Zakona.
+
+### BIH-1666 · Paid leave of a federal civil servant or employee in a year: 30 days (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 29) vs five working days (Zakon o državnoj službi čl. 48 st. 1, 2) and at most seven working days (Zakon o namještenicima čl. 50 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Found in MH-941. Addressee: the head of a federal body deciding on paid leave. Čl. 29, headed 'Plaćeni dopust', gives every civil servant and employee 30 days at the net pay of the month before, without a ground and without a condition; the two service laws give five working days and up to seven. Witness: an employee who has used seven working days of paid leave this year asks for another ten days: čl. 29 grants them, ZN čl. 50 st. 1 has no more to give; for a civil servant the same after five. Priority: laws of one rank and legal order. The pay law is later than both texts (45/10; ZDS čl. 48 was not touched by 4/12), and names the same persons. Čl. 69 of the pay law ended only the pay and allowance provisions of the two laws, so čl. 48 and 50 still stand in the text. Doubts: (1) lex posterior may settle it for čl. 29, and the certifying session weighs that against the service laws being special on leave. (2) 'Plaćeni dopust' may be another institution than 'plaćeno odsustvo', or čl. 29 may fix only the pay during an annual or paid leave granted under other law; it says 'u dužini od 30 dana', though. (3) Čl. 28 lists the allowances as čl. 30 to 44 and leaves čl. 29 out. (4) ZDS čl. 48 may be a minimum. The collective agreement is not in corpus/.
+
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 29 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > Državni službenik i namještenik ima pravo na plaćeni dopust u dužini od 30 dana u visini svoje neto plaće iz prethodnog mjeseca.
+- **Federation of BiH**, Zakon o državnoj službi u Federaciji Bosne i Hercegovine, čl. 48 st. 1 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/34bos.htm)
+  > imaju pravo na godišnji odmor u trajanju od najmanje 20 radnih dana i na plaćeno odsustvo od pet radnih dana u jednoj kalendarskoj godini
+- **Federation of BiH**, Zakon o državnoj službi u Federaciji Bosne i Hercegovine, čl. 48 st. 2 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/34bos.htm)
+  > imaju pravo na godišnji odmor u trajanju od najmanje 25 radnih dana i na plaćeno odsustvo od pet radnih dana u jednoj kalendarskoj godini
+- **Federation of BiH**, Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine, čl. 50 st. 1 (Službene novine Federacije BiH 49/05, 103/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm)
+  > Namještenik ima pravo na plaćeno odsustvo do sedam radnih dana u jednoj kalendarskoj godini koje se može koristiti pod uvjetima utvrđenim kolektivnim ugovorom.
+
+### BIH-1668 · One-off aid for disability below 60 % of a civil servant, employee or close family member: due on any disability (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 37) vs only from an established degree of at least 60 % (Uredba o naknadama koje nemaju karakter plaće čl. 4 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-941. Addressee: the head of the body deciding on the aid. The law orders the aid in case of an injury at work, a serious illness or disability; 'teške' qualifies the illness, not the disability. The decree gives it for 'teška invalidnost' and only from 60 %. Witness: a civil servant with an established disability of 40 %, not from an injury at work and not from an illness on the decree's list: two average net salaries by the law, nothing by the decree. Priority: the law stands above the decree, and čl. 43 lets the Government set the procedure and the amount 'u skladu sa tim zakonskim odredbama', not a further condition. Doubts: (1) 'teške' may be read as belonging to both nouns ('teške bolesti ili invalidnosti'), and then the decree only fixes what is serious; čl. 37's heading, 'povrede na radu, teške bolesti i invalidnosti', repeats the ambiguity. (2) Setting a degree may be taken as part of the procedure for proving the right.
+
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 37 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > U slučaju povrede na radu, teške bolesti ili invalidnosti državnog službenika ili namještenika ili člana njegove uže porodice isplaćuje se jednokratna novčana pomoć u visini od dvije prosječne neto plaće isplaćene u Federaciji prema zadnjem objavljenom statističkom podatku.
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 43 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > Postupak ostvarivanja prava na naknade i visinu tih naknada, u skladu sa tim zakonskim odredbama, utvrđuje Vlada Federacije
+- **Federation of BiH**, Uredba o naknadama koje nemaju karakter plaće, čl. 4 st. 3 (Službene novine Federacije BiH 29/25, 48/25) [source](https://www.pufbih.ba/v1/public/upload/zakoni/7e91a-uredba-o-naknadama-koje-nemaju-karakter-place-29-25.pdf)
+  > Pravo na jednokratnu novčanu pomoć iz stava (1) ovog člana, na osnovu teške invalidnosti ostvaruje se za utvrđeni stepen invalidnosti od najmanje 60%.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -18843,6 +18884,81 @@ Found in MH-1225 (documentation/leads/mh-1225-sbk-teacher-assessment.md). Text o
   > nastavnici, stručni saradnici i saradnici ocjenjuju se jedanput u dvije godine
 - **Canton Srednjobosanski**, Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu, čl. 3 st. 1 (Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25) [source](https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf)
   > u periodu od dvije godine
+
+### BIH-1663 · Severance of a court police officer or prison guard dismissed as surplus with exactly 15 years of pensionable service: five months' pay for 'do 15 godina' (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 54 st. 1) vs ten monthly salaries for 'najmanje 15 godina' (čl. 54 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Found in MH-941. Addressee: the body paying the severance. The same shape as BIH-1283 (KS police) and BIH-1308 (ŽZH). Witness: an officer whose whole pensionable service, exactly 15 years, was served as a court police officer or prison guard: 'do 15' read inclusively gives five months' pay, 'najmanje 15' ten; one severance is paid. The discovery schedule fbih-zpnov-54 finds this point and no other (BihLaw/Discovery/FbihZpnov54.lean). Priority: one act and date, no clause. Doubts: (1) 'do 15 godina' may mean up to but not including 15, the more so as st. 2 begins with the same number; the police pay law uses 'do 15' and 'preko 15', which shows the inclusive use beside a different neighbour. (2) St. 2 counts only service as an officer and may be read as the special rule for long-serving officers, so that it prevails where both apply. Severity low: one year of service.
+
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 54 st. 1 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > otpušteni službenik sudske policije i zatvorski policajac – stražar koji ima do 15 godina penzijskog staža ima pravo na otpremninu koja odgovara iznosu plaće koju je primio u vrijeme kad je proglašen viškom, obračunate za period od pet mjeseci
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 54 st. 2 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > Otpremnina iz stava 1. ovog člana iznosi 10 mjesečnih plaća za službenike sudske policije i zatvorske policajce - stražare koji imaju najmanje 15 godina penzijskog staža kao službenici sudske policije i zatvorski policajci - stražari
+
+### BIH-1665 · 'Osnovna plaća' of a civil servant or employee who works under special conditions: base x point x coefficient raised for years of service (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 6 st. 1) vs an amount of which the supplements to pay are a component (čl. 22 st. 2)
+
+Severity: low · Kind: definition defect · Scope: intra act
+
+Found in MH-941. Addressees: the bodies that calculate the pay of civil servants and employees, and those employees. Čl. 6 st. 1 gives the basic salary by a closed formula of base, point, coefficient and seniority. Čl. 22 st. 2 makes the supplements of čl. 23 a part of that same basic salary, while čl. 23 st. 2 calculates the supplement on the basic salary and calls it part of the 'plaća'. It matters where an amount is measured by the basic salary: the pay for overtime and night work (čl. 24 st. 1, 3) and the floor of 70 % (čl. 6 st. 2). Doubts: (1) čl. 22 st. 2 may be a slip for 'plaće', as čl. 23 st. 2 and čl. 24 st. 3 say; then only the wording fails. (2) Čl. 22 may be read as adding a component for civil servants and employees to the general formula; the basic salary then has a value, since the supplement can be calculated on the amount before it is added. (3) Čl. 6 may be read as a rule of calculation and no definition. Severity low.
+
+- Term: Osnovna plaća
+- defined in: Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 6 st. 1; Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 22 st. 2
+- Failure: unsatisfiable
+- Why: Witness: a federal inspector with a supplement of 20 % under čl. 23 st. 1. By čl. 6 st. 1 the basic salary is the product of base, point and coefficient with the seniority increase, and nothing else; by čl. 22 st. 2 the supplement, an amount above zero, is a component of the basic salary. No single amount is the basic salary of this inspector under both.
+- Reading it rests on: Čl. 6, headed '(Utvrđivanje osnovne plaće)', is read as giving the whole of the basic salary for every group it names, civil servants and employees included. 'Čine sastavni dio osnovne plaće' is read as saying that the supplement is contained in that amount. If čl. 22 st. 2 only adds a component to the formula for these two groups, or means the 'plaća', nothing fails; the certify stage weighs both.
+
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 6 st. 1 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > Osnovna plaća utvrđuje se množenjem osnovice za plaću iz člana 5. ovog zakona i boda za obračun plaće sa utvrđenim koeficijentom platnog razreda i tako utvrđeni iznos uvećava se za 0,5% za svaku započetu godinu penzijskog staža
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 22 st. 2 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > Dodaci na plaću iz stava 1. ovog člana čine sastavni dio osnovne plaće.
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 23 st. 2 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > Poseban dodatak iz stava 1. ovog člana obračunava se na osnovnu plaću bez dijela plaće po osnovu radnog staža i čini sastavni dio plaće.
+
+### BIH-1667 · Official travel of a federal minister to a place less than 30 km from the seat: travel costs for any work outside the seat of the institution (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 17 st. 1, 2) vs official travel only to a place at least 30 km away (Uredba o naknadama troškova za službena putovanja čl. 3 st. 2, 17)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-941. Addressee: the body that pays the travel costs of the President, Vice-Presidents, Prime Minister, deputies and ministers. The law defines official travel for them as work outside the seat of the institution, with no distance, and gives a right to the costs; it leaves the Government the amounts and the way of calculating. The decree, applied to the same office-holders by its čl. 17, takes only a journey to a place at least 30 km away as official travel in BiH. Witness: a minister sent to work in a place 20 km from the seat, who has transport costs: the law gives the costs, the decree does not treat the journey as official travel. Priority: the law stands above the decree, and čl. 17 st. 3 delegates no power to narrow the term. Doubts: (1) the decree's definition speaks of a 'državni službenik' and may be adapted when applied to office-holders. (2) 'Izvan sjedišta' may be read as a place far enough to need travel, and 30 km as a rule of calculation. (3) The costs may be repaid on another ground. For civil servants the law leaves more to the Government and nothing is recorded. Severity low.
+
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 17 st. 2 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > Službenim putovanjem, u smislu ovog zakona, smatra se obavljanje poslova izvan sjedišta institucije u kome izabrani dužnosnik, nosilac izvršne funkcije i savjetnik obavlja svoju funkciju.
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 17 st. 1 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > Izabrani dužnosnici, nosioci izvršnih funkcija i savjetnici upućeni na službeno putovanje imaju pravo na naknadu troškova dnevnice, noćenja, prijevoza i ostalih izdataka nastalih u vezi sa službenim putovanjem.
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 17 st. 3 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > Visina dnevnica i drugih troškova službenog putovanja i način njihovog obračuna uređuje se aktom Vlade Federacije.
+- **Federation of BiH**, Uredba o naknadama troškova za službena putovanja, čl. 3 st. 2 (Službene novine Federacije BiH 44/16, 50/16, 31/23, 100/25) [source](https://www.pufbih.ba/v1/public/upload/zakoni/18b1d-uredba-o-naknadama-troskova-za-sluzbena-putovanja2.pdf)
+  > Pod službenim putovanjem na području Bosne i Hercegovine smatra se ono putovanje kada je državni službenik upućen u mjesto koje je udaljeno najmanje 30 km od mjesta rada državnog službenika
+- **Federation of BiH**, Uredba o naknadama troškova za službena putovanja, čl. 17 (Službene novine Federacije BiH 44/16, 50/16, 31/23, 100/25) [source](https://www.pufbih.ba/v1/public/upload/zakoni/18b1d-uredba-o-naknadama-troskova-za-sluzbena-putovanja2.pdf)
+  > odredbe ove uredbe primjenjuju se i na naknade troškova za službeno putovanje predsjednika Federacije, potpredsjednika Federacije, premijera Vlade Federacije, zamjenika premijera i ministara u Vladi Federacije
+
+### BIH-1669 · Lodging and separation allowance of a civil servant living more than 70 km away who owns a dwelling at the place of work: due on the distance alone (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 36 st. 1, 2) vs only with a declaration of owning no dwelling there (Uredba o naknadama koje nemaju karakter plaće čl. 3 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-941. Addressee: the head of the body deciding on the request. Čl. 36 ties both rights to one condition, a residence more than 70 km away, and leaves the Government only the amount. The decree adds a declaration that the person owns no house or flat at the place of work. Witness: a managing civil servant whose family home is 100 km away and who owns a flat in the town of the office: the law gives the separation allowance, the decree refuses it, since they cannot truthfully give the declaration. Priority: the law stands above the decree; čl. 36 and 43 delegate the amount and the procedure. Doubts: (1) the law speaks of 'naknada troškova smještaja', and an owner of a flat may have no lodging costs; for lodging the condition may only test whether there are costs. The pair is therefore strongest for the separation allowance of st. 1, which does not depend on lodging. (2) The declaration may be seen as procedure. Severity low.
+
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 36 st. 1 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > Rukovodeći državni službenici čije je mjesto prebivališta udaljeno više od 70 km od mjesta organa državne službe u kojem vrše službenu dužnost imaju pravo na naknadu troškova za odvojeni život od porodice i naknadu troškova smještaja u mjestu rada čiju visinu će svojim aktom urediti Vlada Federacije.
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 36 st. 2 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > Državni službenici i namještenici čije je mjesto prebivališta udaljeno više od 70 km od mjesta organa državne službe u kojem vrše službenu dužnost imaju pravo na naknadu troškova smještaja u mjestu rada čiju visinu će svojim aktom urediti Vlada Federacije.
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 43 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > Postupak ostvarivanja prava na naknade i visinu tih naknada, u skladu sa tim zakonskim odredbama, utvrđuje Vlada Federacije
+- **Federation of BiH**, Uredba o naknadama koje nemaju karakter plaće, čl. 3 st. 3 (Službene novine Federacije BiH 29/25, 48/25) [source](https://www.pufbih.ba/v1/public/upload/zakoni/7e91a-uredba-o-naknadama-koje-nemaju-karakter-place-29-25.pdf)
+  > Za ostvarivanje prava iz st. (1) i (2) ovog člana, državni službenik i namještenik podnose zahtjev i daju izjavu da u mjestu rada nemaju u vlasništvu stambenu jedinicu (kuću ili stan).
+
+### BIH-1670 · Coefficient of the assistant head of an independent administration in Kanton 10: 5,20 (K10 Zakon o plaćama i naknadama korisnika Proračuna čl. 21 st. 1, grade IV) vs the same coefficient as the federal law for the same post, 5,70 (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 60 st. 3, 20)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-941. Addressee: Kanton 10 setting coefficients in its pay law. The Kanton 10 twin of BIH-1496 (Tuzlanski kanton). Federal čl. 60 st. 3 (as replaced by 111/12) orders the same coefficients for the same posts of civil servants, in line with čl. 20 and 21. Čl. 20 gives the assistant head of a 'federalni organ uprave' 5,70 (grade III) and of a 'federalna upravna organizacija' 5,20 (grade IV). The K10 law puts the assistant head of an independent administration and of an administrative organisation together in grade IV, 5,20; its other rows carry the federal numbers. Witness: the assistant head of an independent administration of the canton; one coefficient applies. Priority: laws of different legal orders; the federal law says it binds the cantons (čl. 1, 57–63; upheld in U-30/11 as the corpus notes report). The K10 law is later. Doubts: (1) the posts may not be 'isto radno mjesto'. (2) Federal grade III may mean assistants to ministers only. (3) U-25/17, as the corpus notes report it, may leave only the principles of čl. 3 binding; MH-982 settles this for BIH-1280 to 1282, and this candidate follows its result. Severity low: few posts, half a point.
+
+- **Canton 10**, Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije, čl. 21 st. 1 (Narodne novine Hercegbosanske županije 8/22, 9/22, 1/24) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/narodne-novine-broj-8.pdf)
+  > pomoćnik rukovoditelja samostalne uprave i upravne organizacije … interni revizori, arhivar županijskog tužiteljstva, | 5,20
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 60 st. 3 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/40bos.html)
+  > Prilikom utvrđivanja koeficijenata kantoni, općine i gradovi će propisati iste koeficijente za ista radna mjesta u okviru istih platnih razreda za državne službenike i namještenike u skladu sa odredbama čl. 20. i 21. ovog Zakona.
+- **Federation of BiH**, Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine, čl. 20 (Službene novine Federacije BiH 45/10, 111/12, 20/17) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html)
+  > pomoćnik rukovodioca federalnog organa uprave, sekretar federalne upravne organizacije. | 5,70
 
 ## Rejected candidates
 

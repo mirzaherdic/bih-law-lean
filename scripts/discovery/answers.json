@@ -212918,5 +212918,79 @@
         }
       ]
     }
+  },
+  "fbih-zpnov-54": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                15
+              ],
+              "čl. 54 st. 1",
+              "čl. 54 st. 2"
+            ],
+            [
+              [
+                15
+              ],
+              "čl. 54 st. 2",
+              "čl. 54 st. 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c54_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c54_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                15
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c54_1 c54_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c54_2 c54_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

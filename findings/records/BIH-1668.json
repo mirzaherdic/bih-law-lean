@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1668",
+  "title": "One-off aid for disability below 60 % of a civil servant, employee or close family member: due on any disability (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 37) vs only from an established degree of at least 60 % (Uredba o naknadama koje nemaju karakter plaće čl. 4 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 37",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "U slučaju povrede na radu, teške bolesti ili invalidnosti državnog službenika ili namještenika ili člana njegove uže porodice isplaćuje se jednokratna novčana pomoć u visini od dvije prosječne neto plaće isplaćene u Federaciji prema zadnjem objavljenom statističkom podatku."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 43",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "Postupak ostvarivanja prava na naknade i visinu tih naknada, u skladu sa tim zakonskim odredbama, utvrđuje Vlada Federacije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o naknadama koje nemaju karakter plaće",
+      "gazette": "Službene novine Federacije BiH 29/25, 48/25",
+      "article": "čl. 4 st. 3",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7e91a-uredba-o-naknadama-koje-nemaju-karakter-place-29-25.pdf",
+      "quote": "Pravo na jednokratnu novčanu pomoć iz stava (1) ovog člana, na osnovu teške invalidnosti ostvaruje se za utvrđeni stepen invalidnosti od najmanje 60%."
+    }
+  ],
+  "explanation": "Found in MH-941. Addressee: the head of the body deciding on the aid. The law orders the aid in case of an injury at work, a serious illness or disability; 'teške' qualifies the illness, not the disability. The decree gives it for 'teška invalidnost' and only from 60 %. Witness: a civil servant with an established disability of 40 %, not from an injury at work and not from an illness on the decree's list: two average net salaries by the law, nothing by the decree. Priority: the law stands above the decree, and čl. 43 lets the Government set the procedure and the amount 'u skladu sa tim zakonskim odredbama', not a further condition. Doubts: (1) 'teške' may be read as belonging to both nouns ('teške bolesti ili invalidnosti'), and then the decree only fixes what is serious; čl. 37's heading, 'povrede na radu, teške bolesti i invalidnosti', repeats the ambiguity. (2) Setting a degree may be taken as part of the procedure for proving the right.",
+  "found_in": "MH-941",
+  "found_at": "2026-12-23"
+}

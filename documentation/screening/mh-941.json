@@ -1,0 +1,272 @@
+{
+ "issue": "MH-941",
+ "kind": "sweep",
+ "title": "Find candidates: FBiH Zakon o plaćama i naknadama u organima vlasti (45/10, 111/12, 20/17) within itself, against the civil service laws, the allowance decrees, the labour law and the pay laws of Kanton 10 and Zapadnohercegovački kanton",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine",
+   "fingerprint": "59303c285bf7a8a41adadbb2dade2191f5dc54a2301e91e1b7fcb108ad9e906f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije",
+   "fingerprint": "f9832ea68819de84fe12a049c4cc40b5a7934ca9505e26a60fdc5dcf474b04ce",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke",
+   "fingerprint": "7deea8116c01188f194bee893c14c6b6bf17338f59693f23991ac4759be75ac0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "45/10 čl. 1–70 (all)",
+     "ZDS čl. 27, 41, 47, 48, 53, 59",
+     "Zakon o namještenicima čl. 1–6, 34–81",
+     "Uredba 29/25 (all)",
+     "Uredba 44/16 (all)",
+     "Zakon o radu čl. 1, 32, 53, 75–81, 111",
+     "Zakon o zdravstvenom osiguranju čl. 1, 19, 42–53, 60"
+    ],
+    "evidence": [
+     "documentation/leads/mh-941-fbih-pay-law.md"
+    ],
+    "note": "Read whole, within itself and against the acts named in the leads file. The two provisions resting on čl. 59 and 60 depend on MH-982 (U-25/17). Dropped pairs are in the leads file. The two decrees have no norms.jsonl yet, so they are named here and not listed as acts; they were read against this law only.",
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-1664",
+     "BIH-1666",
+     "BIH-1667",
+     "BIH-1668",
+     "BIH-1669"
+    ],
+    "related": [
+     "BIH-1579",
+     "BIH-1520"
+    ],
+    "replaces": [
+     "MH-909"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Kanton 10 pay law čl. 5, 6, 10, 12, 21–40, 51–57 against 45/10"
+    ],
+    "evidence": [
+     "documentation/leads/mh-941-fbih-pay-law.md"
+    ],
+    "note": "Kanton 10 pay law of budget users against 45/10 čl. 5, 6, 57–63: one coefficient.",
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije"
+    ],
+    "findings": [
+     "BIH-1670"
+    ],
+    "related": [
+     "BIH-1496"
+    ],
+    "replaces": [
+     "MH-900"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH pay law čl. 1–45 against 45/10"
+    ],
+    "evidence": [
+     "documentation/leads/mh-941-fbih-pay-law.md"
+    ],
+    "note": "ŽZH pay law of budget users against 45/10 čl. 5, 6, 57–63: the federal numbers where the posts match; allowances are the canton's.",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "replaces": [
+     "MH-947"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "45/10 čl. 1–70 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-941-fbih-pay-law.md"
+    ],
+    "note": "Each post maps to one coefficient and each kind of work to one supplement; special and general rows of čl. 9, 20 and 21 were read by hand.",
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "45/10 čl. 54"
+    ],
+    "evidence": [
+     "documentation/leads/mh-941-fbih-pay-law.md",
+     "scripts/discovery/schedules/fbih-zpnov-54.json",
+     "BihLaw/Discovery/FbihZpnov54.lean"
+    ],
+    "note": "Severance by completed years of pensionable service: fresh Lean search, one overlap at 15, no gap.",
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zpnov-54"
+    ],
+    "findings": [
+     "BIH-1663"
+    ],
+    "related": [
+     "BIH-1283",
+     "BIH-1308"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "45/10 čl. 5, 6, 8, 10, 11, 16, 23, 30–40, 54 st. 2, 59"
+    ],
+    "evidence": [
+     "documentation/leads/mh-941-fbih-pay-law.md"
+    ],
+    "note": "Čl. 40: dash items without a number, which run.py cannot cite; read by hand, no overlap. The others are computed amounts (shares of a salary, percentages, a base against another base), single conditions, and the second measure of čl. 54 st. 2.",
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "45/10 čl. 1–70 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-941-fbih-pay-law.md"
+    ],
+    "note": "Every joined condition and reference read; none that can never hold.",
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "45/10 čl. 1–70 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-941-fbih-pay-law.md"
+    ],
+    "note": "The periods of čl. 63, 67 and 68 could be met. The floor and ceiling of the base stand in two articles and are recorded as a pair (BIH-1664).",
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "45/10 čl. 1–70 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-941-fbih-pay-law.md"
+    ],
+    "note": "definitions.py: nine definitions, no pair of one term, circles harmless. By hand: the basic salary of čl. 6 and čl. 22 st. 2.",
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-1665"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "45/10 čl. 1–70 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-941-fbih-pay-law.md"
+    ],
+    "note": "Čl. 40 between ten and eleven years in months and čl. 54 for officers with other service: the labour law applies subsidiarily (ZDS čl. 47, ZN čl. 2).",
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "45/10 čl. 1–70 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-941-fbih-pay-law.md"
+    ],
+    "note": "The text of 45/10 with 111/12 and 20/17 applied; the norms of every candidate govern together today.",
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "45/10 čl. 1–70 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-941-fbih-pay-law.md"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}

@@ -12,14 +12,14 @@ Acts: 539 (511 with extracted norms). Techniques: 10. Pairs: 5390.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 7 | 28 | 177 | 125 | 0 | 0 | 0 | 202 | 337 |
+| semantic | 7 | 28 | 177 | 124 | 0 | 0 | 0 | 203 | 336 |
 | finite_case | 7 | 28 | 219 | 138 | 1 | 16 | 116 | 14 | 392 |
-| threshold_grid | 9 | 28 | 235 | 98 | 33 | 67 | 63 | 6 | 370 |
-| dead_rule | 10 | 28 | 90 | 270 | 0 | 0 | 0 | 141 | 398 |
-| impossible_duty | 10 | 28 | 90 | 274 | 0 | 0 | 0 | 137 | 402 |
-| definition_defect | 7 | 0 | 111 | 40 | 0 | 0 | 22 | 359 | 158 |
-| gap | 10 | 28 | 94 | 290 | 0 | 0 | 0 | 117 | 422 |
-| temporal_scope | 9 | 28 | 92 | 310 | 0 | 0 | 4 | 96 | 439 |
+| threshold_grid | 9 | 28 | 235 | 98 | 34 | 67 | 62 | 6 | 370 |
+| dead_rule | 10 | 28 | 90 | 269 | 0 | 0 | 0 | 142 | 397 |
+| impossible_duty | 10 | 28 | 90 | 273 | 0 | 0 | 0 | 138 | 401 |
+| definition_defect | 7 | 0 | 111 | 39 | 0 | 0 | 22 | 360 | 157 |
+| gap | 10 | 28 | 94 | 289 | 0 | 0 | 0 | 118 | 421 |
+| temporal_scope | 9 | 28 | 92 | 309 | 0 | 0 | 4 | 97 | 438 |
 | joint_compliance | 9 | 28 | 237 | 130 | 0 | 40 | 95 | 0 | 404 |
 | amendment_regression | 2 | 0 | 167 | 2 | 0 | 110 | 231 | 27 | 171 |
 
@@ -36,7 +36,7 @@ Acts: 539 (511 with extracted norms). Techniques: 10. Pairs: 5390.
 | health | 17 | 8 | 94 | 154 | 3 | 19 | 59 | 146 | 273 |
 | internal-affairs | 15 | 0 | 29 | 140 | 14 | 15 | 58 | 29 | 184 |
 | labour | 2 | 24 | 55 | 79 | 0 | 8 | 10 | 32 | 160 |
-| other | 29 | 24 | 846 | 277 | 5 | 50 | 195 | 264 | 1176 |
+| other | 29 | 24 | 846 | 271 | 6 | 50 | 194 | 270 | 1170 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 72 | 136 | 0 | 7 | 20 | 45 | 208 |
 | property | 7 | 0 | 96 | 153 | 0 | 19 | 14 | 51 | 256 |
@@ -58,7 +58,7 @@ Acts: 539 (511 with extracted norms). Techniques: 10. Pairs: 5390.
 | canton-unsko-sanski | 0 | 0 | 9 | 113 | 1 | 9 | 15 | 23 | 122 |
 | canton-zapadnohercegovacki | 24 | 0 | 19 | 56 | 2 | 25 | 58 | 116 | 99 |
 | canton-zenicko-dobojski | 0 | 0 | 10 | 39 | 3 | 10 | 25 | 63 | 49 |
-| fbih | 30 | 96 | 499 | 344 | 2 | 38 | 86 | 155 | 969 |
+| fbih | 30 | 96 | 499 | 338 | 3 | 38 | 85 | 161 | 963 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 9 | 48 | 526 | 310 | 0 | 28 | 84 | 135 | 893 |
 
@@ -308,7 +308,7 @@ Acts: 539 (511 with extracted norms). Techniques: 10. Pairs: 5390.
 | `fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | unsupported | not_applicable |
 | `fbih/zakon-o-penzijskom-i-invalidskom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
-| `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | pending |
+| `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine` | searched | not_applicable | limited | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-porezu-na-dohodak` | searched | partial | partial | searched | partial | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-prekrsajima` | partial | partial | partial | partial | partial | not_applicable | partial | partial | partial | pending |
@@ -646,6 +646,7 @@ Acts: 539 (511 with extracted norms). Techniques: 10. Pairs: 5390.
 - `documentation/screening/mh-913.json (MH-913)`
 - `documentation/screening/mh-936.json (MH-936)`
 - `documentation/screening/mh-940.json (MH-940)`
+- `documentation/screening/mh-941.json (MH-941)`
 - `documentation/screening/mh-947.json (MH-947)`
 - `documentation/screening/mh-949.json (MH-949)`
 - `documentation/screening/mh-973.json (MH-973)`
@@ -655,4 +656,4 @@ Acts: 539 (511 with extracted norms). Techniques: 10. Pairs: 5390.
 - `documentation/screening/mh-987.json (MH-987)`
 - `documentation/screening/mh-995.json (MH-995)`
 
-Findings named by `searched` entries (new or related): 1037.
+Findings named by `searched` entries (new or related): 1045.

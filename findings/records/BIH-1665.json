@@ -1,0 +1,50 @@
+{
+  "id": "BIH-1665",
+  "title": "'Osnovna plaća' of a civil servant or employee who works under special conditions: base x point x coefficient raised for years of service (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 6 st. 1) vs an amount of which the supplements to pay are a component (čl. 22 st. 2)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 6 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "Osnovna plaća utvrđuje se množenjem osnovice za plaću iz člana 5. ovog zakona i boda za obračun plaće sa utvrđenim koeficijentom platnog razreda i tako utvrđeni iznos uvećava se za 0,5% za svaku započetu godinu penzijskog staža"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 22 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "Dodaci na plaću iz stava 1. ovog člana čine sastavni dio osnovne plaće."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 23 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "Poseban dodatak iz stava 1. ovog člana obračunava se na osnovnu plaću bez dijela plaće po osnovu radnog staža i čini sastavni dio plaće."
+    }
+  ],
+  "explanation": "Found in MH-941. Addressees: the bodies that calculate the pay of civil servants and employees, and those employees. Čl. 6 st. 1 gives the basic salary by a closed formula of base, point, coefficient and seniority. Čl. 22 st. 2 makes the supplements of čl. 23 a part of that same basic salary, while čl. 23 st. 2 calculates the supplement on the basic salary and calls it part of the 'plaća'. It matters where an amount is measured by the basic salary: the pay for overtime and night work (čl. 24 st. 1, 3) and the floor of 70 % (čl. 6 st. 2). Doubts: (1) čl. 22 st. 2 may be a slip for 'plaće', as čl. 23 st. 2 and čl. 24 st. 3 say; then only the wording fails. (2) Čl. 22 may be read as adding a component for civil servants and employees to the general formula; the basic salary then has a value, since the supplement can be calculated on the amount before it is added. (3) Čl. 6 may be read as a rule of calculation and no definition. Severity low.",
+  "found_in": "MH-941",
+  "found_at": "2026-12-23",
+  "defect": {
+    "term": "Osnovna plaća",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "Witness: a federal inspector with a supplement of 20 % under čl. 23 st. 1. By čl. 6 st. 1 the basic salary is the product of base, point and coefficient with the seniority increase, and nothing else; by čl. 22 st. 2 the supplement, an amount above zero, is a component of the basic salary. No single amount is the basic salary of this inspector under both.",
+    "reading": "Čl. 6, headed '(Utvrđivanje osnovne plaće)', is read as giving the whole of the basic salary for every group it names, civil servants and employees included. 'Čine sastavni dio osnovne plaće' is read as saying that the supplement is contained in that amount. If čl. 22 st. 2 only adds a component to the formula for these two groups, or means the 'plaća', nothing fails; the certify stage weighs both."
+  }
+}

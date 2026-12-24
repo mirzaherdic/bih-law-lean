@@ -3460,6 +3460,65 @@
       }
     },
     {
+      "schedule": "fbih-zpnov-54",
+      "pair": [
+        "čl. 54 st. 1",
+        "čl. 54 st. 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          15
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZpnov54",
+        "theorem": "BihLaw.Discovery.FbihZpnov54.genuine_c54_1_c54_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-1663",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o plaćama i naknadama u organima vlasti čl. 54: čl. 54 st. 1 and čl. 54 st. 2 both apply at penzijski staž = 15 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+            "article": "čl. 54 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+            "quote": "koji ima do 15 godina penzijskog staža ima pravo na otpremninu koja odgovara iznosu plaće koju je primio u vrijeme kad je proglašen viškom, obračunate za period od pet mjeseci"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+            "article": "čl. 54 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+            "quote": "Otpremnina iz stava 1. ovog člana iznosi 10 mjesečnih plaća za službenike sudske policije i zatvorske policajce - stražare koji imaju najmanje 15 godina penzijskog staža kao službenici sudske policije i zatvorski policajci - stražari"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zpnov-54: at penzijski staž = 15 godina both čl. 54 st. 1 and čl. 54 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'do 15 godina' is read as up to and including 15 (le), as the method reads it; 'najmanje 15' is 15 or more (ge). On that reading exactly 15 years falls under both paragraphs. The other reading, 'do' exclusive because st. 2 begins with the same number, removes the collision; the text does not choose. St. 1 counts all pensionable service, st. 2 only the service as a court police officer or prison guard. The schedule takes the officers for whom the two are the same number. An officer with more than 15 years in all but fewer than 15 as an officer is in neither paragraph; that case is read by hand (documentation/leads/mh-941-fbih-pay-law.md). Not modelled: čl. 54 st. 2 (officers with other pensionable service too: a second measure bounded by the first, which the gap search would leave unbounded; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-zrr-57",
       "pair": [
         "čl. 57 st. 2",

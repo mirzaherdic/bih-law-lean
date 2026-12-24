@@ -577,7 +577,7 @@ Acts: `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-her
   dužnosnik)`, `holder of executive function (nosilac izvršne funkcije)`, `adviser (savjetnik)`, `court police officer (službenik sudske
   policije)`, `prison guard (zatvorski policajac - stražar)`. Value keys as in MH-737, and `bases_max`, `salary_percent`,
   `duration_months`, `allowance_percent_min`, `service_years_min`, `times_per_month_max`, `distance_km_above`, `count_months`.
-- **Leads read at extraction, not searched:** čl. 7 st. 4 and 5 give holders of executive functions two different days; čl. 28 lists the
+- **Leads read at extraction, searched in MH-941** (`documentation/leads/mh-941-fbih-pay-law.md`)**:** čl. 7 st. 4 and 5 give holders of executive functions two different days; čl. 28 lists the
   allowances as čl. 30 to 44 and leaves out čl. 29; čl. 65 item 1 cites čl. 6 where čl. 18 sets pay by post; čl. 22 st. 2 makes supplements part of
   the basic salary, on which čl. 23 st. 2 calculates them, and calls them part of the 'plaća'; čl. 54 st. 1 'do 15' and st. 2 'najmanje 15'
   years of service both take exactly 15; čl. 40 leaves the service between 10 and 11 years open; čl. 16 severance is not said to

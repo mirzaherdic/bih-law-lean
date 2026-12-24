@@ -6457,6 +6457,75 @@
       "known": []
     },
     {
+      "id": "fbih-zpnov-54",
+      "title": "FBiH Zakon o plaćama i naknadama u organima vlasti čl. 54: severance of a court police officer or prison guard dismissed as surplus, by years of pensionable service",
+      "module": "BihLaw.Discovery.FbihZpnov54",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 54 st. 2",
+          "status": "unsupported",
+          "why": "officers with other pensionable service too: a second measure bounded by the first, which the gap search would leave unbounded; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 54 st. 1",
+                "čl. 54 st. 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  16
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-1663",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zpu-17",
       "title": "FBiH Zakon o Poreznoj upravi čl. 17 st. 1–6: the tax office a taxpayer registers with, by the kind of taxpayer (legal person or organisation, entrepreneur, separate organisational unit, representative office of a foreign legal person, investment fund unit), a seat in the Federation and a place where most business is carried on",
       "module": "BihLaw.Discovery.FbihZpu17",

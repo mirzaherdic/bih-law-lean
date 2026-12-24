@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1663",
+  "title": "Severance of a court police officer or prison guard dismissed as surplus with exactly 15 years of pensionable service: five months' pay for 'do 15 godina' (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 54 st. 1) vs ten monthly salaries for 'najmanje 15 godina' (čl. 54 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 54 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "otpušteni službenik sudske policije i zatvorski policajac – stražar koji ima do 15 godina penzijskog staža ima pravo na otpremninu koja odgovara iznosu plaće koju je primio u vrijeme kad je proglašen viškom, obračunate za period od pet mjeseci"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 54 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "Otpremnina iz stava 1. ovog člana iznosi 10 mjesečnih plaća za službenike sudske policije i zatvorske policajce - stražare koji imaju najmanje 15 godina penzijskog staža kao službenici sudske policije i zatvorski policajci - stražari"
+    }
+  ],
+  "explanation": "Found in MH-941. Addressee: the body paying the severance. The same shape as BIH-1283 (KS police) and BIH-1308 (ŽZH). Witness: an officer whose whole pensionable service, exactly 15 years, was served as a court police officer or prison guard: 'do 15' read inclusively gives five months' pay, 'najmanje 15' ten; one severance is paid. The discovery schedule fbih-zpnov-54 finds this point and no other (BihLaw/Discovery/FbihZpnov54.lean). Priority: one act and date, no clause. Doubts: (1) 'do 15 godina' may mean up to but not including 15, the more so as st. 2 begins with the same number; the police pay law uses 'do 15' and 'preko 15', which shows the inclusive use beside a different neighbour. (2) St. 2 counts only service as an officer and may be read as the special rule for long-serving officers, so that it prevails where both apply. Severity low: one year of service.",
+  "found_in": "MH-941",
+  "found_at": "2026-12-23"
+}

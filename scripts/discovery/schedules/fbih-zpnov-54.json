@@ -1,0 +1,72 @@
+{
+ "act_dir": "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine",
+ "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+ "version": "the corpus text of 45/10 with 111/12 and 20/17 applied (not an official consolidated text)",
+ "id": "fbih-zpnov-54",
+ "module": "FbihZpnov54",
+ "title": "FBiH Zakon o plaćama i naknadama u organima vlasti čl. 54: severance of a court police officer or prison guard dismissed as surplus, by years of pensionable service",
+ "situation": {
+  "name": "GuardSeverance",
+  "doc": "The severance of a court police officer or prison guard dismissed as surplus (čl. 54), whose whole pensionable service was served as such, by completed years."
+ },
+ "measures": [
+  {
+   "field": "years",
+   "name": "penzijski staž",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 54 st. 1",
+    "quote": "koji ima do 15 godina penzijskog staža"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "SeveranceMonths",
+  "doc": "the number of months' pay čl. 54 gives",
+  "values": [
+   {"ctor": "m5", "label": "pet"},
+   {"ctor": "m10", "label": "10"}
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every court police officer or prison guard dismissed as surplus whose pensionable service was all served as such",
+  "evidence": {
+   "article": "čl. 54 st. 1",
+   "quote": "U slučaju otpusta zbog viška službenika sudske policije i zatvorskih policajaca – stražara u skladu sa zakonom"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 54 st. 1",
+   "norm": "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine#cl-54-1",
+   "when": [["le", "years", 15]],
+   "out": "m5",
+   "evidence": "koji ima do 15 godina penzijskog staža ima pravo na otpremninu koja odgovara iznosu plaće koju je primio u vrijeme kad je proglašen viškom, obračunate za period od pet mjeseci"
+  },
+  {
+   "cite": "čl. 54 st. 2",
+   "norm": "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine#cl-54-2",
+   "when": [["ge", "years", 15]],
+   "out": "m10",
+   "evidence": "Otpremnina iz stava 1. ovog člana iznosi 10 mjesečnih plaća za službenike sudske policije i zatvorske policajce - stražare koji imaju najmanje 15 godina penzijskog staža kao službenici sudske policije i zatvorski policajci - stražari"
+  }
+ ],
+ "readings": [
+  "'do 15 godina' is read as up to and including 15 (le), as the method reads it; 'najmanje 15' is 15 or more (ge). On that reading exactly 15 years falls under both paragraphs. The other reading, 'do' exclusive because st. 2 begins with the same number, removes the collision; the text does not choose.",
+  "St. 1 counts all pensionable service, st. 2 only the service as a court police officer or prison guard. The schedule takes the officers for whom the two are the same number. An officer with more than 15 years in all but fewer than 15 as an officer is in neither paragraph; that case is read by hand (documentation/leads/mh-941-fbih-pay-law.md)."
+ ],
+ "outside": [
+  {
+   "article": "čl. 54 st. 2",
+   "quote": "penzijskog staža kao službenici sudske policije i zatvorski policajci - stražari",
+   "status": "unsupported",
+   "why": "officers with other pensionable service too: a second measure bounded by the first, which the gap search would leave unbounded; read by hand"
+  }
+ ],
+ "known": []
+}
