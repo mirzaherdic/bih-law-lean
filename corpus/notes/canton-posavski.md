@@ -61,6 +61,8 @@ Acts: `canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima
   own. The canton has its own Civil Service Commission (čl. 74) and Appeals Commission (čl. 76), not the federal Agency and Board. The pay provisions of
   the repealed laws (7/10, 5/11) stayed in force until a special law (čl. 44, 85 st. (1)): the pay law 9/23 with 2/25 (MH-986, below),
   whose čl. 49 ended them.
+- **The Appeals Commission exists** (MH-1012, from the texts of the issues 9/13 to 15/26): appointed in 2/14, 2/18, 6/19, 13/23 and last 8/24 (term to
+  21. 9. 2027), with changes in 3/15, 14/20 and 1/23. It decides employees' appeals too (čl. 77 st. (1) a)).
 - 2/14 exchanged čl. 26 (now the public competition) and čl. 27 (now the internal one) without adapting čl. 82 e).
 - **Leads, searched in MH-987** (`documentation/leads/mh-987-bpk-zp-civil-service.md`)**.** After 2/14 čl. 25a fills a post by public competition when čl. 23–25 fail, and čl. 27 st. (1) calls the internal
   competition when also 25a st. (1) fails, though čl. 25a st. (2) allows it only if the Government refuses its consent, and čl. 27 st. (2)

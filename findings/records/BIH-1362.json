@@ -21,6 +21,15 @@
       "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Županiji Posavskoj",
       "gazette": "Narodne novine Županije Posavske 9/13, 11/13, 2/14, 6/17",
       "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 77 st. 4",
+      "quote": "su konačne i podliježu svakom preispitivanju od nadležnog suda u radnom sporu."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 9/13, 11/13, 2/14, 6/17",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
       "article": "čl. 76 st. 1",
       "quote": "Vlada uspostavlja Povjerenstvo državne službe za prizive."
     },
@@ -43,7 +52,11 @@
       "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
     }
   ],
-  "explanation": "Found in MH-936. Addressee: the two bodies and the employee, who must file the appeal with one of them. Witness: the head of a cantonal body decides on an employee's leave; the employee appeals within 15 days. Under the cantonal law the case belongs to the canton's own Appeals Commission, under the federal law to the Appeals Board of the Federation; both decisions would be final. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and was left so when 103/21 amended it after U-27/09. That judgment struck the same words from čl. 1 of the Zakon o državnoj službi only. Main doubt: a law journal reports its reasoning as this: the matter is one of joint competence (Ustav FBiH čl. III.2, social policy) and the Parliament of the Federation regulated it for the cantons without their consent. On that ground the employees law would fall for the cantons too; no judgment says so in anything read here, and until one does the law stands as written. The judgment itself could not be read (the Court's site did not answer). If the federal law does not bind the canton, the pair falls. Priority: two legal orders, so specialis and posterior do not order the norms. Čl. 77 st. 1 tač. a names the employee among those at whose request it decides.",
+  "explanation": "Found in MH-936, formalized in MH-1012 (BihLaw.Findings.Bih1362.conflict). Addressee: the two bodies and the employee, who must file the appeal with one of them. Witness: the head of a cantonal body decides on an employee's leave; the employee appeals on day 10 (both laws give 15 days, cantonal čl. 20 st. 4 through čl. 72). Under the cantonal law the case belongs to the canton's own Appeals Commission, whose čl. 77 st. 1 tač. a names the employee among those at whose request it decides; under the federal law it belongs to the Appeals Board of the Federation. Each law makes its body's decision final (cantonal čl. 77 st. 4, federal čl. 16 st. 3). The Commission exists: Narodne novine Županije Posavske publish its appointment in 2/14, 2/18, 6/19, 13/23 and last 8/24 (decision of 17. 6. 2024, term to 21. 9. 2027), so the collision arises in practice. Outside the pair: disciplinary and suspension cases, which the federal law gives to a commission the cantonal government appoints (čl. 59, 62, 68), and appeals on admission, for which it has its own article (čl. 26, the same Board). Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1) and told the cantons to repeal their own laws on employees (čl. 79); 103/21 amended it after U-27/09 and left čl. 1 as it was. Settled as in MH-937, with the judgment read: it applies to the canton as long as the Constitutional Court of FBiH has not found that law itself unconstitutional (Ustav FBiH čl. IV.C.12 tač. b; a court that doubts a law refers it to that Court, čl. IV.C.11). U-27/09 (20. 4. 2010, 34/10) found only the words 'kantona, grada i općine' in čl. 1 st. 1 of the Zakon o državnoj službi unconstitutional. Main doubt: its reasons fit the employees law. The Court holds that the employment of officials is social policy, a joint competence (čl. III.2 tač. e), and that the Constitution does not let the Parliament of the Federation regulate it alone for levels other than the federal one. If the Court applied that to the employees law, this pair would fall; no such decision was found. The judgment was read in the Wayback Machine's copy of the Court's page (pid=95, capture of 10. 10. 2022), not in the gazette. Scope: the cantonal and municipal administration bodies (cantonal čl. 1 st. 2); for the services of čl. 81 the cantonal law applies only 'ako posebnim zakonom nije drugačije propisano', which may give way to the federal law. Priority: two legal orders, so specialis and posterior do not order the norms.",
   "found_in": "MH-936",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1362",
+    "theorem": "BihLaw.Findings.Bih1362.conflict"
+  }
 }

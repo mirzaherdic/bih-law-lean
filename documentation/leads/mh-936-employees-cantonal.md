@@ -134,6 +134,9 @@ Posavina 2013, Kanton 10 2014, ŽZH 2008, all after ZN). The laws' search within
 
 Certify batches: MH-1008, 1009 (TK), MH-1010, 1011 (USK), MH-1012, 1013 (Posavina, HNK decree), MH-1014, 1015 (Kanton 10), MH-1016, 1017 (ŽZH).
 
+MH-1012 proved the Posavina pairs BIH-1344, 1349, 1362, 1367, 1372 once (BIH-1344 now a permission conflict: čl. 62 does not forbid a voluntary
+internal advertisement). The canton's Appeals Commission exists: appointed in Narodne novine Županije Posavske 2/14, 2/18, 6/19, 13/23, 8/24.
+
 ## Clauses met while certifying (MH-1011, Unsko-sanski kanton)
 
 - **'u drugim slučajevima propisanim posebnim zakonom'** closes the list of grounds on which employment ends in USK čl. 52 (tač. o) and Kanton 10
