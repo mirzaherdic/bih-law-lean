@@ -1,0 +1,238 @@
+{
+ "issue": "MH-1006",
+ "kind": "sweep",
+ "title": "Find candidates: the interior laws of Srednjobosanski, Tuzlanski, Unsko-sanski, Zeničko-dobojski, Bosansko-podrinjski and Posavski kanton against the laws on identity documents, traffic, residence, aliens, registers and names",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/zakon-o-unutarnjim-poslovima",
+   "fingerprint": "66fdacd117a63920a29e37165958c87d862268d07cb8a0a579f9d5fe948b3a82",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona",
+   "fingerprint": "e728086c5ab539ee37a40acc022d00b68fd47fa04217c01906c9dcd580c2d0b8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+   "fingerprint": "4eea2438aec5919165d8325a664d45f4a67abf03266652842ee89fe10fd4583a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona",
+   "fingerprint": "f3992ab4d1d045d9a6cfc399fc54889961fef57e4f9177ecc2b54b7a6d17f189",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde",
+   "fingerprint": "978a6cc0448ea3ac5344d76ebda1e719a1afb143f1c404aeeb0928585df3b64a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-unutarnjim-poslovima-zupanije-posavske",
+   "fingerprint": "627960d0a78400e1933aa9cb33522518a8f502fe2656f189f9481cd3fa80e640",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "SBK čl. 2, 3, 23",
+     "TK čl. 8, 16",
+     "USK čl. 8, 21",
+     "ZDK čl. 9, 17",
+     "BPK čl. 8, 16",
+     "ŽP čl. 10, 19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1006-interior-tasks-six-cantons.md"
+    ],
+    "note": "Each listed task on identity documents, vehicles, drivers, residence, aliens, registers, names and the border was set beside the provision of the governing state or FBiH law that names the competent body. Three candidates: driving exams in SBK, control of driver training in TK (competence), subsequent entries and corrections of registers in TK. The other tasks agree or can stand side by side; reasons per task in the leads file. The lists' other tasks (public order, arms, explosives, fire, security agencies) were not compared here, and the governing laws were not searched within themselves (MH-951, MH-967, MH-971).",
+    "findings": [
+     "BIH-1806",
+     "BIH-1807",
+     "BIH-1808"
+    ],
+    "related": [
+     "BIH-0400",
+     "BIH-1260",
+     "BIH-1261",
+     "BIH-1430",
+     "BIH-1431"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SBK čl. 2, 3, 23",
+     "TK čl. 8, 16",
+     "USK čl. 8, 21",
+     "ZDK čl. 9, 17",
+     "BPK čl. 8, 16",
+     "ŽP čl. 10, 19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1006-interior-tasks-six-cantons.md"
+    ],
+    "note": "The provisions are lists of tasks of one ministry, each compared with one provision naming one body; no features sort cases with different outcomes."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SBK čl. 2, 3, 23",
+     "TK čl. 8, 16",
+     "USK čl. 8, 21",
+     "ZDK čl. 9, 17",
+     "BPK čl. 8, 16",
+     "ŽP čl. 10, 19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1006-interior-tasks-six-cantons.md"
+    ],
+    "note": "The task lists hold no amount, date limit, count or share."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK čl. 2, 3, 23",
+     "TK čl. 8, 16",
+     "USK čl. 8, 21",
+     "ZDK čl. 9, 17",
+     "BPK čl. 8, 16",
+     "ŽP čl. 10, 19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1006-interior-tasks-six-cantons.md"
+    ],
+    "note": "Read for conditions that exclude each other: lists of tasks, none. That TK čl. 8 tač. h may be left empty if it yields to the state law it cites is a doubt written in BIH-1807, not a dead rule."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK čl. 2, 3, 23",
+     "TK čl. 8, 16",
+     "USK čl. 8, 21",
+     "ZDK čl. 9, 17",
+     "BPK čl. 8, 16",
+     "ŽP čl. 10, 19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1006-interior-tasks-six-cantons.md"
+    ],
+    "note": "Read as duties of the ministries: no time limit and no document that cannot exist. Whether a ministry may do a task is a question of who is competent (BIH-1806 to 1808)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK čl. 2, 3, 23",
+     "TK čl. 8, 16",
+     "USK čl. 8, 21",
+     "ZDK čl. 9, 17",
+     "BPK čl. 8, 16",
+     "ŽP čl. 10, 19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1006-interior-tasks-six-cantons.md"
+    ],
+    "note": "9 definitions in the six acts, no circle and no two definitions of one term in one order; the lists themselves define nothing. The tool asked no question.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-unutarnjim-poslovima corpus/canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona corpus/canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona corpus/canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona corpus/canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde corpus/canton-posavski/zakon-o-unutarnjim-poslovima-zupanije-posavske"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK čl. 2, 3, 23",
+     "TK čl. 8, 16",
+     "USK čl. 8, 21",
+     "ZDK čl. 9, 17",
+     "BPK čl. 8, 16",
+     "ŽP čl. 10, 19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1006-interior-tasks-six-cantons.md"
+    ],
+    "note": "Domain: the internal affairs of each canton as its list names them. Each task compared has a law that governs it and a competent body; the lists hold a residual item for tasks other laws give the ministry (SBK čl. 3 st. 3 for the Administration)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK čl. 2, 3, 23",
+     "TK čl. 8, 16",
+     "USK čl. 8, 21",
+     "ZDK čl. 9, 17",
+     "BPK čl. 8, 16",
+     "ŽP čl. 10, 19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1006-interior-tasks-six-cantons.md"
+    ],
+    "note": "The provisions of each candidate govern together today: the traffic law čl. 177 as rewritten by 48/10 and čl. 179, and the register law 37/12, beside interior laws still in force. TK čl. 8 tač. h follows the traffic law as published in 6/06, which 48/10 changed after the TK law; written in BIH-1807. The register law before 37/12 is not in corpus/ and was not read."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SBK čl. 2, 3, 23",
+     "TK čl. 8, 16",
+     "USK čl. 8, 21",
+     "ZDK čl. 9, 17",
+     "BPK čl. 8, 16",
+     "ŽP čl. 10, 19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1006-interior-tasks-six-cantons.md"
+    ],
+    "note": "No duties on parts of one whole in the task lists."
+   }
+  ]
+ }
+}

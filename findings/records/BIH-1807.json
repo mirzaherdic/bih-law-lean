@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1807",
+  "title": "Control of driver training and driving exams in Tuzlanski kanton: a task of the Ministry of Internal Affairs (TK Zakon o unutarnjim poslovima čl. 8 tač. h, čl. 16 tač. e) vs of the authorities for education (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 177 st. 7, 239a st. 1)",
+  "kind": "competence",
+  "scope": "entity_vs_state",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 4/10, 5/11, 14/11, 2/12, 8/13, 10/14, 9/15, 13/16, 14/17, 11/18, 14/18",
+      "article": "čl. 8 tač. h",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/zakon-o-unutrasnjim-poslovima-tk/4%2010%20Zakon%20o%20unutrasnjim%20poslovima%20TK.pdf",
+      "quote": "kontrola i nadzor provedbe propisa o osposobljavanju kandidata za vozače i polaganje vozačkog ispita, sukladno odredbama Zakona o osnovama sigurnosti prometa na putevima u Bosni i Hercegovini"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 4/10, 5/11, 14/11, 2/12, 8/13, 10/14, 9/15, 13/16, 14/17, 11/18, 14/18",
+      "article": "čl. 16 tač. e",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/zakon-o-unutrasnjim-poslovima-tk/4%2010%20Zakon%20o%20unutrasnjim%20poslovima%20TK.pdf",
+      "quote": "kontrola i nadzor provedbe propisa o osposobljavanju kandidata za vozače i polaganje vozačkog ispita, sukladno odredbama Zakona o osnovama sigurnosti prometa na putevima u Bosni i Hercegovini"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 177 st. 7",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=bb3d215f-3977-4144-b9f8-b35c4249b412&langTag=bs",
+      "quote": "Kontrolu nad provođenjem propisa iz stava (1) ovog člana provode organi nadležni za obrazovanje, putem stručnog organa."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 239a st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=bb3d215f-3977-4144-b9f8-b35c4249b412&langTag=bs",
+      "quote": "organ nadležan za obrazovanje rješenjem će odrediti da se utvrđeni nedostaci otklone"
+    }
+  ],
+  "explanation": "Found in MH-1006 (documentation/leads/mh-1006-interior-tasks-six-cantons.md); of the kind of BIH-1261 (Zapadnohercegovački kanton). Text: the interior law is 4/10 (Croatian edition) with its ten amending laws to 14/18 applied in this project; none of them changed čl. 8 tač. h or čl. 16 tač. e. The state law is read in the Parliamentary Assembly's unofficial consolidation of July 2026 (corpus meta.json). The interior law gives the cantonal Ministry of Internal Affairs the control and supervision of the rules on driver training and the driving exam. The state law gives the control of driver training to the authorities for education (čl. 177 st. 7), which also order defects removed and can suspend training (čl. 239a st. 1–3), and makes them responsible for the exam (čl. 179 st. 1). How the difference arose: as published in 6/06, čl. 177 st. 4 of the state law gave this control to both ('Kontrolu i nadzor nad provođenjem propisa iz stava (1) ovog člana, putem zajedničkog stručnog tijela, vrše organi nadležni za obrazovanje i unutrašnje poslove'), and st. 1 covered training and the exam; the interior law of April 2010 took over those words and cites the state law only up to 84/09. The state amending law 48/10 (čl. 46, new čl. 177 st. 7) then dropped the interior authorities, and the interior law was not changed. The wording of 6/06 and 48/10 was read in the copies of iddeea.gov.ba listed in the corpus meta.json of the state law, not in articles.jsonl. Recorded as `competence`, not as a duty conflict: two supervisors can both visit one school unless the state law's allocation is exclusive; the change of 2010, which removed one of two named bodies, supports that it is. Doubts: (1) 'sukladno odredbama' of the state law may make the item yield to whatever that law now provides: the Ministry would then have no task left under it, and the item would be empty rather than contrary; (2) the item cites the state law with its amendments up to 84/09, which may be read as a fixed reference to a text no longer in force; (3) the police keep traffic control (čl. 2 st. 2). A `competence` finding is a candidate only.",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-1006",
+  "found_at": "2026-12-24"
+}

@@ -91959,5 +91959,161 @@
     "explanation": "Addressee: the body appointing the school board, or deciding on the founder. Witness: a person sentenced to six years of prison served it eleven years ago and has no later conviction. The conviction is deleted only after 15 years (KZ čl. 125 st. 1 tač. f), so the person is still a convicted one and the cantonal law bars them. Under KZ čl. 119 st. 2 a ban on acquiring a right as a consequence of a conviction ended a year ago, no security measure is left (at most ten years, čl. 76 st. 2), and čl. 121 st. 1 lets the person acquire every right. Second case: a person fined last year; KZ čl. 117 st. 2 says that no legal consequence can follow a fine, the cantonal law bars them all the same. The bar is of the kind KZ calls a legal consequence: a function in a legal person and an approval of a body of authority (čl. 118 st. 2 tač. a, c). The founder’s bar needs a prison sentence, so čl. 117 st. 2 matters there only for a suspended one; the bar for the school board looks at the punishment the offence may bring, not the one imposed, so it also covers a fine. Why the two do not add up as two conditions: KZ does not only stay silent, it sets the longest time ('najduže deset godina') and leaves other laws only a shorter one. Priority: two legal orders, no clause of either orders them; within one order the cantonal rule would be the special one, but čl. 119 st. 2 speaks to exactly such special laws. Doubts: (1) the condition may be read as a requirement of repute, not a legal consequence of the conviction; (2) once the conviction is deleted the person counts as not convicted (KZ čl. 125 st. 7), so 'osuđivan' can be read to end with deletion: the finding needs the time before it; (3) whether the federal general part binds the cantonal legislator outside criminal law (čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (4) convictions under the codes of BiH, RS or Brčko are not covered. Text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Found in MH-1292 (documentation/leads/mh-1292-convictions.md).",
     "found_in": "MH-1292",
     "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1806",
+    "title": "Driving exams in Srednjobosanski kanton: among the internal affairs for which the Ministry of Internal Affairs' Administration is responsible (SBK Zakon o unutarnjim poslovima čl. 2 tač. 6, čl. 3 st. 3) vs carried out and organised by the cantonal authority for education, which appoints the examination commission (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 179 st. 1–2)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o unutarnjim poslovima Kantona Središnja Bosna",
+        "gazette": "Službene novine Kantona Središnja Bosna 3/97, 8/02, 10/02, 17/02, 2/03, 4/05",
+        "article": "čl. 2 tač. 6",
+        "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-unutrasnjim-poslovima-SBK.pdf",
+        "quote": "Unutarnji poslovi iz nadležnosti Kantona su: … Poslovi i zadaci u vezi sa: … vozačkim ispitima i izdavanjem vozačkih dozvola"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o unutarnjim poslovima Kantona Središnja Bosna",
+        "gazette": "Službene novine Kantona Središnja Bosna 3/97, 8/02, 10/02, 17/02, 2/03, 4/05",
+        "article": "čl. 3 st. 3",
+        "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-unutrasnjim-poslovima-SBK.pdf",
+        "quote": "Uprava za administraciju i potporu odgovorna je za poslove i zadatke navedene u točki 6."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+        "article": "čl. 179 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=bb3d215f-3977-4144-b9f8-b35c4249b412&langTag=bs",
+        "quote": "Za poslove provođenja i organiziranja polaganja vozačkog ispita odgovorni su organi entiteta, kantona i Brčko Distrikta Bosne i Hercegovine, nadležni za obrazovanje."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+        "article": "čl. 179 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=bb3d215f-3977-4144-b9f8-b35c4249b412&langTag=bs",
+        "quote": "Polaganje vozačkog ispita vrši se pred komisijom koju imenuju organi iz stava (1) ovog člana"
+      }
+    ],
+    "explanation": "Found in MH-1006 (documentation/leads/mh-1006-interior-tasks-six-cantons.md); counterpart of BIH-1430 (Hercegovačko-neretvanski kanton, the same wording) and BIH-1260 (Zapadnohercegovački kanton). Text: the interior law is the Croatian edition of 3/97 with 8/02, 10/02, 17/02, 2/03 and 4/05 applied in this project (no official consolidated text). The state law is read in the Parliamentary Assembly's unofficial consolidation of July 2026 (corpus meta.json); it applies since six months after its entry into force (čl. 256). Interior law: tasks 'u vezi sa … vozačkim ispitima' are internal affairs of the canton, carried out by units of the Ministry (čl. 3 st. 1), and its Administration 'odgovorna je' for them (čl. 3 st. 3). State law: the authorities 'nadležni za obrazovanje' 'odgovorni su' for carrying out and organising the exam, which is taken before a commission they appoint. Witness: a candidate who has finished training in the canton applies to take the exam. Under the interior law the Ministry of Internal Affairs answers for the exam; under the state law the education authority does, before its own commission. If the interior law means holding the exam, one exam has one organiser and no conduct honours both. Priority: a cantonal and a state law, so neither specialis nor posterior settles the pair; the state law prevails as the higher one, and its čl. 255 st. 1 told the competent bodies to bring their laws into line within six months. Doubts for the certify session: (1) 'poslovi i zadaci u vezi sa' is wide and may mean only connected tasks (checking the exam certificate before a licence is issued); this is weaker wording than 'polaganje vozačkih ispita' in BIH-1260, though the item names the issuing of licences separately; (2) čl. 2 may be read as a list of fields whose content the special laws give, as BIH-0400 was; (3) traffic law čl. 9 tač. 37 leaves the choice of the competent body to cantonal law too, but the interior law does not make the Ministry the authority for education. Outcome of the counterpart: while this search was under way MH-1005 rejected BIH-1430 with a proof (BihLaw.Findings.Bih1430.compatible), reading 'u vezi sa' as connected tasks, because the same phrase governs the registers, which the municipalities keep (FBiH Zakon o matičnim knjigama čl. 7 st. 1). The SBK item has the same phrase over the same subjects, 'matičnim knjigama' included, so doubt (1) is strong and the same result is to be expected unless the SBK text differs in a point that matters. Which body holds the exams in practice was not checked.",
+    "status": "candidate",
+    "severity": "medium",
+    "found_in": "MH-1006",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1807",
+    "title": "Control of driver training and driving exams in Tuzlanski kanton: a task of the Ministry of Internal Affairs (TK Zakon o unutarnjim poslovima čl. 8 tač. h, čl. 16 tač. e) vs of the authorities for education (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 177 st. 7, 239a st. 1)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o unutarnjim poslovima Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 4/10, 5/11, 14/11, 2/12, 8/13, 10/14, 9/15, 13/16, 14/17, 11/18, 14/18",
+        "article": "čl. 8 tač. h",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/zakon-o-unutrasnjim-poslovima-tk/4%2010%20Zakon%20o%20unutrasnjim%20poslovima%20TK.pdf",
+        "quote": "kontrola i nadzor provedbe propisa o osposobljavanju kandidata za vozače i polaganje vozačkog ispita, sukladno odredbama Zakona o osnovama sigurnosti prometa na putevima u Bosni i Hercegovini"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o unutarnjim poslovima Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 4/10, 5/11, 14/11, 2/12, 8/13, 10/14, 9/15, 13/16, 14/17, 11/18, 14/18",
+        "article": "čl. 16 tač. e",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/zakon-o-unutrasnjim-poslovima-tk/4%2010%20Zakon%20o%20unutrasnjim%20poslovima%20TK.pdf",
+        "quote": "kontrola i nadzor provedbe propisa o osposobljavanju kandidata za vozače i polaganje vozačkog ispita, sukladno odredbama Zakona o osnovama sigurnosti prometa na putevima u Bosni i Hercegovini"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+        "article": "čl. 177 st. 7",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=bb3d215f-3977-4144-b9f8-b35c4249b412&langTag=bs",
+        "quote": "Kontrolu nad provođenjem propisa iz stava (1) ovog člana provode organi nadležni za obrazovanje, putem stručnog organa."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+        "article": "čl. 239a st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=bb3d215f-3977-4144-b9f8-b35c4249b412&langTag=bs",
+        "quote": "organ nadležan za obrazovanje rješenjem će odrediti da se utvrđeni nedostaci otklone"
+      }
+    ],
+    "explanation": "Found in MH-1006 (documentation/leads/mh-1006-interior-tasks-six-cantons.md); of the kind of BIH-1261 (Zapadnohercegovački kanton). Text: the interior law is 4/10 (Croatian edition) with its ten amending laws to 14/18 applied in this project; none of them changed čl. 8 tač. h or čl. 16 tač. e. The state law is read in the Parliamentary Assembly's unofficial consolidation of July 2026 (corpus meta.json). The interior law gives the cantonal Ministry of Internal Affairs the control and supervision of the rules on driver training and the driving exam. The state law gives the control of driver training to the authorities for education (čl. 177 st. 7), which also order defects removed and can suspend training (čl. 239a st. 1–3), and makes them responsible for the exam (čl. 179 st. 1). How the difference arose: as published in 6/06, čl. 177 st. 4 of the state law gave this control to both ('Kontrolu i nadzor nad provođenjem propisa iz stava (1) ovog člana, putem zajedničkog stručnog tijela, vrše organi nadležni za obrazovanje i unutrašnje poslove'), and st. 1 covered training and the exam; the interior law of April 2010 took over those words and cites the state law only up to 84/09. The state amending law 48/10 (čl. 46, new čl. 177 st. 7) then dropped the interior authorities, and the interior law was not changed. The wording of 6/06 and 48/10 was read in the copies of iddeea.gov.ba listed in the corpus meta.json of the state law, not in articles.jsonl. Recorded as `competence`, not as a duty conflict: two supervisors can both visit one school unless the state law's allocation is exclusive; the change of 2010, which removed one of two named bodies, supports that it is. Doubts: (1) 'sukladno odredbama' of the state law may make the item yield to whatever that law now provides: the Ministry would then have no task left under it, and the item would be empty rather than contrary; (2) the item cites the state law with its amendments up to 84/09, which may be read as a fixed reference to a text no longer in force; (3) the police keep traffic control (čl. 2 st. 2). A `competence` finding is a candidate only.",
+    "status": "candidate",
+    "severity": "medium",
+    "found_in": "MH-1006",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1808",
+    "title": "Subsequent entries and corrections of data in the registers of births, marriages and deaths in Tuzlanski kanton: a task of the Ministry of Internal Affairs (TK Zakon o unutarnjim poslovima čl. 8 tač. s, čl. 16 tač. f) vs decided by the municipal or city register service (FBiH Zakon o matičnim knjigama čl. 42 st. 2, čl. 47 st. 2 tač. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o unutarnjim poslovima Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 4/10, 5/11, 14/11, 2/12, 8/13, 10/14, 9/15, 13/16, 14/17, 11/18, 14/18",
+        "article": "čl. 8 tač. s",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/zakon-o-unutrasnjim-poslovima-tk/4%2010%20Zakon%20o%20unutrasnjim%20poslovima%20TK.pdf",
+        "quote": "promjena osobnog imena, naknadni upisi i ispravke podataka u matičnim knjigama"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o unutarnjim poslovima Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 4/10, 5/11, 14/11, 2/12, 8/13, 10/14, 9/15, 13/16, 14/17, 11/18, 14/18",
+        "article": "čl. 16 tač. f",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/zakon-o-unutrasnjim-poslovima-tk/4%2010%20Zakon%20o%20unutrasnjim%20poslovima%20TK.pdf",
+        "quote": "U okviru poslova iz članka 8. ovog zakona, Ministarstvo, preko svojih organizacionih jedinica, obavlja sljedeće poslove: … promjena osobnog imena, naknadni upisi i ispravke podataka u matičnim knjigama"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o matičnim knjigama",
+        "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+        "article": "čl. 42 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+        "quote": "obavlja se samo na osnovu rješenja o naknadnom upisu, koje donosi općinska i gradska služba za matične knjige za pitanja iz svoje nadležnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o matičnim knjigama",
+        "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+        "article": "čl. 47 st. 2 tač. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+        "quote": "ispravka se obavlja na osnovu rješenja koje donosi nadležna općinska, odnosno gradska služba za matične knjige"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uputstvo o načinu vođenja matičnih knjiga",
+        "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+        "article": "čl. 5 st. 2",
+        "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+        "quote": "kao i sve poslove koji se odnose na ispravku i naknadni upis podataka i činjenica za sve matične knjige"
+      }
+    ],
+    "explanation": "Found in MH-1006 (documentation/leads/mh-1006-interior-tasks-six-cantons.md). Text: the interior law is 4/10 (Croatian edition) with its ten amending laws to 14/18 applied in this project; none changed the two items. The FBiH law is 37/12 with 80/14 applied in this project (no official consolidated text). The interior law lists 'naknadni upisi i ispravke podataka u matičnim knjigama' among the internal affairs of the canton and has the Ministry of Internal Affairs carry them out (čl. 2 st. 1, čl. 16 tač. f). The FBiH law, two years later, has the municipal or city register service keep the registers (čl. 7), decide on subsequent entry (čl. 42 st. 2, čl. 49) and on the correction of data entered differently or copied wrongly from another register (čl. 47 st. 2 tač. 1); the federal instruction (Uputstvo 51/13 … 6/15, tač. 5 st. 2) says the service does all tasks of correction and subsequent entry, except those its tač. 8 leaves to the cantonal ministry. Witness: a person living in the canton asks for the correction of a date of birth copied wrongly from one register into another. The FBiH law has the municipal service decide; the interior law makes it a task of the Ministry. One request has one decision at first instance, so if the item means deciding, no conduct honours both. Priority: a cantonal and a federal law, so neither specialis nor posterior settles the pair; the federal law prevails as the higher one. Doubts for the certify session: (1) čl. 42 st. 2 itself leaves to the cantonal ministry the entries on questions within its competence (change of name, change of sex, čl. 44; identity and name, čl. 50a; the Uputstvo lists them in tač. 8), and the item, which begins with the change of name, may mean only those: then both hold for subsequent entries. For corrections the FBiH law leaves the ministry only the determination of a name (čl. 47 st. 4), which it sets apart from a correction; (2) the item names tasks, not decisions, and the Ministry keeps the second copy of the registers (čl. 58 st. 1), into which changes are entered automatically (čl. 59); (3) čl. 9 of the interior law has the Ministry apply federal law directly in shared matters, and čl. 8 may be read as a list of fields whose content the special laws give, as BIH-0400 was. The law before 37/12 (Službeni list RBiH 20/92, 13/94) was not read, so whether the item matched it in 2010 is not known. What the Ministry does in practice was not checked.",
+    "status": "candidate",
+    "severity": "medium",
+    "found_in": "MH-1006",
+    "found_at": "2026-12-24"
   }
 ]

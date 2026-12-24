@@ -14,7 +14,7 @@ Acts: 549 (519 with extracted norms). Techniques: 10. Pairs: 5490.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 10 | 30 | 163 | 127 | 0 | 0 | 0 | 219 | 330 |
 | finite_case | 8 | 30 | 207 | 123 | 1 | 18 | 144 | 18 | 368 |
-| threshold_grid | 11 | 30 | 224 | 90 | 36 | 64 | 87 | 7 | 355 |
+| threshold_grid | 11 | 30 | 224 | 90 | 36 | 63 | 88 | 7 | 355 |
 | dead_rule | 12 | 30 | 79 | 253 | 0 | 0 | 14 | 161 | 374 |
 | impossible_duty | 12 | 30 | 80 | 254 | 0 | 0 | 14 | 159 | 376 |
 | definition_defect | 10 | 0 | 103 | 46 | 0 | 0 | 23 | 367 | 159 |
@@ -34,7 +34,7 @@ Acts: 549 (519 with extracted norms). Techniques: 10. Pairs: 5490.
 | education | 10 | 0 | 131 | 269 | 11 | 58 | 127 | 394 | 410 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 85 | 154 | 3 | 20 | 61 | 152 | 264 |
-| internal-affairs | 12 | 0 | 27 | 136 | 15 | 15 | 60 | 35 | 175 |
+| internal-affairs | 12 | 0 | 27 | 136 | 15 | 14 | 61 | 35 | 175 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
 | other | 30 | 40 | 765 | 284 | 8 | 51 | 245 | 337 | 1119 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
@@ -53,7 +53,7 @@ Acts: 549 (519 with extracted norms). Techniques: 10. Pairs: 5490.
 | canton-hercegovacko-neretvanski | 0 | 0 | 8 | 32 | 2 | 10 | 32 | 46 | 40 |
 | canton-posavski | 0 | 0 | 12 | 17 | 2 | 4 | 46 | 99 | 29 |
 | canton-sarajevo | 0 | 0 | 9 | 47 | 5 | 9 | 38 | 52 | 56 |
-| canton-srednjobosanski | 0 | 0 | 10 | 30 | 3 | 9 | 28 | 50 | 40 |
+| canton-srednjobosanski | 0 | 0 | 10 | 30 | 3 | 8 | 29 | 50 | 40 |
 | canton-tuzlanski | 0 | 0 | 17 | 29 | 4 | 13 | 50 | 107 | 46 |
 | canton-unsko-sanski | 0 | 0 | 9 | 107 | 1 | 9 | 23 | 21 | 116 |
 | canton-zapadnohercegovacki | 21 | 0 | 19 | 51 | 2 | 23 | 67 | 117 | 91 |
@@ -173,7 +173,7 @@ Acts: 549 (519 with extracted norms). Techniques: 10. Pairs: 5490.
 | `canton-srednjobosanski/zakon-o-priznavanju-inostranih-obrazovnih-isprava` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-srednjobosanski/zakon-o-prostornom-uredjenju` | searched | partial | unsupported | partial | partial | not_applicable | partial | partial | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-srednjoj-skoli` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
-| `canton-srednjobosanski/zakon-o-unutarnjim-poslovima` | partial | not_applicable | unsupported | searched | searched | searched | searched | partial | not_applicable | pending |
+| `canton-srednjobosanski/zakon-o-unutarnjim-poslovima` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-visokom-obrazovanju` | searched | searched | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -526,6 +526,7 @@ Acts: 549 (519 with extracted norms). Techniques: 10. Pairs: 5490.
 - `documentation/ledger/seed.json (MH-394)`
 - `documentation/screening/mh-1003.json (MH-1003)`
 - `documentation/screening/mh-1004.json (MH-1004)`
+- `documentation/screening/mh-1006.json (MH-1006)`
 - `documentation/screening/mh-1007.json (MH-1007)`
 - `documentation/screening/mh-1020.json (MH-1020)`
 - `documentation/screening/mh-1022.json (MH-1022)`
@@ -689,4 +690,4 @@ Acts: 549 (519 with extracted norms). Techniques: 10. Pairs: 5490.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1165.
+Findings named by `searched` entries (new or related): 1168.
