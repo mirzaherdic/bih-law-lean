@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1469 · FBiH law on the survey and cadastre of real property: 455 norms from all 215 articles (provisions displaced by the land registers law čl. 93 marked, fines without amounts); 4 candidates (BIH-2042 to 2045)
 - 2026-12-24 · MH-1165 · Cross-check: BIH-0901 certified (K10 location permit, cadastral extract vs ZUP čl. 158 st. 4); BIH-0902 stays a candidate (whether K10 Zakon o građenju čl. 20 st. 4 binds every investor is open; on that reading st. 9 settles it by lex specialis)
 - 2026-12-24 · MH-1462 · The rest of the Brčko Statute extracted (8 to 416 norms, every paragraph and item read) and searched within itself and against the District's laws: 12 candidates (BIH-2030 to 2041), schedule brcko-statut-33 on the majorities of čl. 33 and 77, budget calendar and čl. 33a votes jointly compliable in Lean; certify batches MH-1467 and MH-1468
 - 2026-12-24 · MH-1464 · FBiH law on the survey and cadastre of real property (SRBiH 22/84, as amended to 1990 and by FBiH 61/22) ingested from the Federal Administration's scans: 215 articles, 55 edits; RBiH 4/93 and 13/94 not found; jbig2.py reads text regions; the law read for BIH-0852 (municipal administration keeps the record and issues copies; status unchanged); MH-1469 (norms), MH-1470 (land cadastre law), MH-1471 (gazette pages) filed

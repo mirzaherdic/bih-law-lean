@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2044",
+  "title": "Technical inspection of a building whose geodetic survey has not been done in Kanton Sarajevo: to be carried out within 15 days of the complete request, which needs only a copy of the cadastral plan (KS Zakon o prostornom uređenju čl. 118 st. 4, čl. 117 st. 2) vs no technical acceptance and no use permit until the structure has been surveyed (FBiH Zakon o premjeru i katastru nekretnina čl. 177 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+      "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+      "article": "čl. 118 st. 4",
+      "quote": "Tehnički pregled vrši se u roku od 15 dana od dana podnošenja potpunog zahtjeva za odobrenje za upotrebu, ili najviše osam dana od dana imenovanja komisije za tehnički pregled."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+      "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+      "article": "čl. 117 st. 2 tač. a",
+      "quote": "kopiju katastarskog plana"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o premjeru i katastru nekretnina",
+      "gazette": "Službeni list SRBiH 22/84, 12/87, 26/90, 36/90; Službeni list RBiH 4/93, 13/94 (not applied); Službene novine Federacije BiH 61/22",
+      "article": "čl. 177 st. 3",
+      "url": "https://www.fgu.com.ba/fgu-wp/wp-content/uploads/2026/11/Zakon-o-premjeru-i-katastru-nekretnina-SRBiH.pdf",
+      "quote": "Ne može se izvršiti tehnički prijem zgrade, niti izdati odobrenje za njenu upotrebu dok se ne izvrši geodetsko snimanje objekta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o premjeru i katastru nekretnina",
+      "gazette": "Službeni list SRBiH 22/84, 12/87, 26/90, 36/90; Službeni list RBiH 4/93, 13/94 (not applied); Službene novine Federacije BiH 61/22",
+      "article": "čl. 176 st. 2",
+      "url": "https://www.fgu.com.ba/fgu-wp/wp-content/uploads/2026/11/Zakon-o-premjeru-i-katastru-nekretnina-SRBiH.pdf",
+      "quote": "rješenje o provođenju promjene u katastru nekretnina u roku od 90 dana od dana podnesene prijave"
+    }
+  ],
+  "explanation": "Who: the authority that issued the building permit and its technical inspection commission in Kanton Sarajevo, and the investor who asks for the use permit. The cantonal law lists what the request must contain (čl. 117 st. 2: a copy of the cadastral plan, the contractor's statement, the supervision report, the energy certificate); none of it shows that the finished building was surveyed, and the inspection follows within 15 days of the complete request (čl. 118 st. 4). The federal cadastre law forbids the technical acceptance and the use permit until the geodetic survey of the structure is done; the municipal geodetic administration has up to 90 days for a reported change that needs a survey on the ground (čl. 176 st. 2), so the survey need not come within the 15. Witness: a complete request for a building the investor did not report for survey, or reported last week; on the 15th day the building is not surveyed. The same clash in Županija Posavska is BIH-2045. The laws of the other eight cantons (HNK čl. 50, K10 čl. 62, USK čl. 130, TK čl. 129, ZZH čl. 64, ZDK čl. 134, BPK čl. 130, SBK čl. 51) and the federal one (čl. 67) ask with the request for a survey of the built state or for a plan with the building drawn in, and raise no such clash. A cantonal law against a federal law: neither lex posterior nor lex specialis orders norms of two legal orders. Doubts: (1) 'kopija katastarskog plana' may be meant as a copy with the new building drawn in; then a request without the survey is not complete, the 15 days do not run and nothing collides (the text does not say so, while the SBK, BPK and federal laws do); (2) 'tehnički prijem' of 1984 is taken as the 'tehnički pregled' of today; if it means only the acceptance that ends in the permit, the clash moves to KS čl. 121 st. 1 (permit within eight days of the record); (3) čl. 118 st. 1 of the cantonal law refers to conditions 'utvrđenim posebnim propisima', but as the matter inspected, not as a condition for holding the inspection; (4) which cadastral municipalities of the Canton have a real property cadastre was not read. Text: corpus/fbih/zakon-o-premjeru-i-katastru-nekretnina, transcribed from the scans of 22/84 and of the commentary of 1991, with 61/22 applied; the amendments in \"Službeni list RBiH\" 4/93 and 13/94 were not found and are not applied. The law applies only where a real property cadastre has been established (čl. 198 st. 2, 211). Record: documentation/leads/mh-1469-cadastre.md.",
+  "found_in": "MH-1469",
+  "found_at": "2026-12-24"
+}

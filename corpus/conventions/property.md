@@ -101,3 +101,8 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   building permit`. The three fees are kept apart: `fee for the allotted land` (naknada za dodijeljeno zemljište, with the `rent`, renta), `fee for the
   development` (naknada za uređenje), `fee for the use` (naknada za korištenje). 'Samo na …', 'samo pod uslovima …' is a `prohibition` of the rest. Value keys
   besides those above: `reference_date` (an ISO date a right or state is measured on), `zone`, `interval_months`, `period_days_min`.
+
+- FBiH cadastre law (MH-1469, the Zakon o premjeru i katastru nekretnina) uses the MH-137 addressees and `cadastre authority (Republička uprava …)` / `cadastre authority (opštinska uprava …)`,
+  `municipal assembly (skupština opštine)`, `owner or user (vlasnik odnosno korisnik)`, `commission (komisija za izlaganje podataka)` / `(komisija za katastarsko klasiranje zemljišta)`,
+  `organ, enterprise or organisation carrying out the survey`, `body or organisation surveying for its own needs (premjeravanje)`, `independent entrepreneur (samostalni privrednik)`,
+  `builder (…)`. A time limit that runs backwards from an event ('najkasnije 15 dana prije') is `deadline_days_min` with `deadline_from` "before …". Lists are one norm naming every item, with a `coverage.jsonl` record.

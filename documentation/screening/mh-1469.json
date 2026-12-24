@@ -1,0 +1,235 @@
+{
+ "issue": "MH-1469",
+ "kind": "sweep",
+ "title": "FBiH law on the survey and cadastre of real property within itself, against the land registers law, the FBiH procedure law and the federal and cantonal planning and building laws",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-premjeru-i-katastru-nekretnina",
+   "fingerprint": "0a7bb907d54779cf6c1aa01bd841cef59c48ceec71bbdcc6d102f9c25205ac2c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "PKN čl. 36 st. 2–3",
+     "PKN čl. 37 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1469-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-nekretnina"
+    ],
+    "note": "The act read whole within itself (PKN = Zakon o premjeru i katastru nekretnina); other pairs dropped with reasons in the leads file.",
+    "findings": [
+     "BIH-2042"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "PKN čl. 176 st. 2–3",
+     "ZUP čl. 2, 3, 216 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1469-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-nekretnina"
+    ],
+    "note": "Against the FBiH procedure law, in the articles listed in the leads file.",
+    "findings": [
+     "BIH-2043"
+    ],
+    "related": [
+     "BIH-1150"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "PKN čl. 176 st. 2, 177 st. 3",
+     "KS planning law čl. 117, 118",
+     "ŽP planning law čl. 141, 142"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1469-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-nekretnina"
+    ],
+    "note": "Against the articles of the federal and the ten cantonal laws on the use permit and the technical inspection; the other cantons ask for a survey or a plan with the building drawn in.",
+    "findings": [
+     "BIH-2044",
+     "BIH-2045"
+    ],
+    "related": [
+     "BIH-0852"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKN čl. 7, 12–15, 77–82, 97–163, 202–205",
+     "Zakon o zemljišnim knjigama čl. 1–12, 84–94"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1469-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-nekretnina"
+    ],
+    "note": "Against the land registers law: its čl. 93 displaces the rules on recording and registering rights, so the differences are settled. Only the listed articles of that law were read."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "PKN čl. 176 st. 1–4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1469-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-nekretnina"
+    ],
+    "note": "Cases (inspection on the ground or not, received by 30 September or later) with a time limit as outcome; one outcome is a calendar day of the next year, which the tool does not take. Read by hand: the four cases cover each other without overlap."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "PKN čl. 1–175, 177–212"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1469-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-nekretnina"
+    ],
+    "note": "No further list of cases with one outcome each."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "PKN čl. 1–212 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1469-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-nekretnina"
+    ],
+    "note": "triage.py: seven single conditions (čl. 34, 69, 77, 127, 161, 165a, 198), none with another to compare on a grid. The fines of čl. 194–197 are not extracted, because amendments to them are missing."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKN čl. 1–212 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1469-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-nekretnina"
+    ],
+    "note": "Every condition read; the references to čl. 165 st. 3 left behind by the amendments still have one sense.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKN čl. 1–212 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1469-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-nekretnina"
+    ],
+    "note": "Every duty and period read. The date of čl. 198 st. 1 (2000) is a programme date.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKN čl. 1–212 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1469-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-nekretnina"
+    ],
+    "note": "Eight definitions. The one circle listed (čl. 2) is the term in its own abbreviation, harmless; no term is defined twice.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-premjeru-i-katastru-nekretnina"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKN čl. 1–212 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1469-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-nekretnina"
+    ],
+    "note": "Express domain of čl. 1; čl. 22 calls in the general procedure law, čl. 198–199 the earlier rules where no cadastre is established. What ZZK čl. 93 left without a rule was not searched beyond its text."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKN čl. 1–212 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1469-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-nekretnina"
+    ],
+    "note": "ZZK čl. 93 and its time limit, čl. 198–212 and the order of the acts (1984 to 2022) read; the open reading of the time limit is in the note on the act. The gazettes 4/93 and 13/94 are missing (MH-1471)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "PKN čl. 1–212 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1469-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-nekretnina"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

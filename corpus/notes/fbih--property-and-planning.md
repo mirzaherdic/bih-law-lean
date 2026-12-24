@@ -262,3 +262,17 @@ Act: `fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom` (59/2
   56, 59, 62, 63, 66, 74, 81 and 82 must be read again.
 - Read as printed: čl. 74 st. (1) with points e) to j) of čl. 71 st. (1); Prilog čl. 1 st. (2) with čl. 62 st. (4), which does not exist. čl. 14 st. (3) and (4) each have a norm, though (4) repeats (3).
 - čl. 54 st. (4) and čl. 73 st. (1) name no event their time runs from: no `deadline_from`.
+
+## Zakon o premjeru i katastru nekretnina (MH-1469)
+
+Acts: `fbih/zakon-o-premjeru-i-katastru-nekretnina`
+
+- **Where it applies.** Only where a real property cadastre is established (čl. 198 st. 2, 199, 211). No norm repeats this; a finding must.
+- **What the land registers law displaces.** Its čl. 93 leaves this law in force except for recording and registering rights, with a time limit whose reading is open
+  (`meta.json`). The norms say so in a condition: 'rule on recording and registering rights: displaced …' on čl. 7, 12, 77, 78, 80 st. 3, 81, 82, chapter IV
+  (čl. 97–163), 22, 173 st. 2, 177 st. 4, 199, 203–205, 207; 'in so far as it concerns the recording and registering of rights …' on provisions that also
+  govern the cadastre of land and buildings (čl. 1, 3, 5, 8, 13–15, 27 st. 3, 45, 46, 48, most of 68–75, 79, 83, 88–91, 93, 164, 171, 172, 202). The sorting is
+  the extraction's reading, not the law's.
+- **Fines** (čl. 194–197): one prohibition per item; the amounts are neither in `values` nor in the quotes, since 4/93 and 13/94 are missing.
+- **Paragraphs** by position; in čl. 47 and 172 the paragraphs of 61/22 are numbered, so the older ones are cited by the article alone.
+- **Bodies** are named as in the text (1984–1990); no act read says who took over which task. Leads: `documentation/leads/mh-1469-cadastre.md`.
