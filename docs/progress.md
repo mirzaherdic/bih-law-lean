@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1174 · Cross-check of the HNK police officials law: BIH-0912 (annual leave at exactly five years) and BIH-0913 (severance at exactly 15 years) certified; BIH-0914 (firearm against a fleeing vessel) stays a candidate, since it turns on an open reading of čl. 28 st. 2
 - 2026-12-24 · MH-1173 · FBiH planning methodology decree, batch 4: BIH-1613 to 1615 (accepted remarks on the pre-draft of a spatial plan, decree čl. 10 vs TK, ZDK, ŽZH) proved once, cross-check filed; BIH-1616, 1617 rejected (decree čl. 23 st. 5 is the Federation's programme of measures, not a canton's)
 - 2026-12-24 · MH-1152 · Judgments of the Constitutional Court of FBiH: 454 archived cases matched against the corpus; čl. 72a of the FBiH registers law and paragraphs of the HNK and ZZH constitutions no longer applied, BIH-1557, 1558, 1813, 1820 rejected as resolved, notes on the other acts; most judgments of 2011–2016 have no archived copy
 - 2026-12-24 · MH-1171 · BIH-1605, 1606, 1607 and 1608 rejected with Lean proofs: 'vezanim za ukupnu realizaciju planiranih namjena' (FBiH methodology decree čl. 56c) says what a zoning plan's period is set by reference to and does not fix it, so a period within the cap of the FBiH, BPK, TK or USK law honours both

@@ -28,7 +28,9 @@ What does not decide it.
   and collective agreements only 'ukoliko nije drugačije određeno ovim Zakonom', and čl. 19 st. 3 of the federal Zakon o
   radu does not choose between two paragraphs of one cantonal law.
 * BIH-0711 (Zeničko-dobojski) and BIH-0760 (Srednjobosanski), the same two paragraphs, were rejected because a later pay
-  law of the canton had ended them. No such law of this canton was found (none in `corpus/`; web search in MH-876). The federal Zakon o
+  law of the canton had ended them. No such law of this canton was found (web search in MH-876). Its decree on police pay
+  (13/08 to 5/25, read in MH-1174) leaves čl. 92 as it is: čl. 4 st. 1 'ako Zakonom o policijskim službenicima nije drukčije
+  određeno'. The federal Zakon o
   plaćama i naknadama policijskih službenika (Službene novine Federacije BiH 45/10) sets another severance in its čl. 18,
   but its čl. 40 ends provisions of the federal police law and decree, none of a canton.
 
