@@ -200,3 +200,28 @@ Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-dje
   2019/059, 061, 2022/004, 005 not conclusive).
 - The Ministry's regulations are the pages `https://mz.ks.gov.ba/node/<n>`, n about 7640–7720, one act each (the title is in `<title>`): a quick
   way to look for a federal health bylaw.
+
+## The law on the basics of social protection, civilian victims of war and families with children (MH-1536)
+
+`corpus/fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom`, built by `scripts/corpus/fbih_social_protection.py`. Probed on 2026-12-24.
+
+| Text | Where | Use |
+|---|---|---|
+| 36/99 (6. 9. 1999), Bosnian | Government's old register, `…/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm`, Wayback snapshot 20090501073421 | base text; it has no diacritics |
+| 36/99 retyped in Croatian; gazette pages of 54/04 (16. 10. 2004), 39/06 (26. 7. 2006), 14/09 (11. 3. 2009), 45/16 (10. 6. 2016, Croatian only), 40/18 (25. 5. 2018) | one PDF, `https://centar.ba/upload/modules/documents/2023/921353dd00a761bbca5aa293e5054ae3.pdf`; the same file (SHA-256 `001c510326e1e90ee80822b8a8eb463dd3cbd013d3ed3bbbda227a3a58584786`) on `https://api.fmrsp.gov.ba/files/159fa462-2bc1-4b88-bc3b-963e8732b7c0` | 54/04, 39/06, 14/09, 40/18 applied |
+| 45/16, Bosnian | old register, `…/2016/zakoni/13.html`, Wayback snapshot 20191025113647 | applied |
+| 16/23 (8. 3. 2023), not named in the issue | `https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2023/socijalna%20za%C5%A1tita-irfan-bos.pdf` | applied; as adopted, gazette page not read |
+
+**Laws that ended parts of it**: ending clauses read, **not ingested** except 52/22 (MH-1537). The files are `https://api.fmrsp.gov.ba/files/<id>` (Federal Ministry of Labour and Social Policy; it answers
+intermittently and sends no intermediate certificate: add the Sectigo one, do not switch verification off).
+
+| Law | File |
+|---|---|
+| Zakon o hraniteljstvu u FBiH 19/17 (15. 3. 2017), čl. 59, 61 | `ddef10da-49e2-4b5a-ba1a-2abae77f4e53` (scan, no text layer) |
+| Zakon o zaštiti civilnih žrtava rata u FBiH 60/23 (9. 8. 2023), čl. 57, 58 | `79b85d55-7aca-4617-8278-d57aac8a6ebc` |
+| Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u FBiH 13/25 (21. 2. 2025), čl. 53; amended by 36/26 (15. 5. 2026) | `15cd5886-d1e0-4075-a283-74f6f0d93d00`; the amendments as adopted: `https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2026/Prijedlog%20zakona%20jedinstvena%20nacela_invalidi-%20bos.pdf` |
+| Zakon o ustanovama socijalne zaštite FBiH 64/22 (12. 8. 2022): federal institutions, this law applied subsidiarily | `98090831-b9be-4e14-80d3-872682bea259` |
+
+- **Act lists** 1999–2026 (`gazette_toc.py --gazette fbih`): no other amendment; not conclusive 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.
+- **Bylaws seen, not ingested**: 46/05, 39/09, 73/10 (Pravilnik o ocjenjivanju oštećenja organizma, for čl. 18a ff.), 55/06. Constitutional Court of BiH U 9/12 on the old čl. 18d st. 4: not read.
+- `propisi.ks.gov.ba` answered 404; `fbihvlada.gov.ba` asks for a browser: Wayback copies used.

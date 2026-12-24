@@ -1,0 +1,417 @@
+{
+  "title": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+  "source_urls": [
+    "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+    "https://centar.ba/upload/modules/documents/2023/921353dd00a761bbca5aa293e5054ae3.pdf",
+    "https://web.archive.org/web/20191025113647id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/13.html",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2023/socijalna%20za%C5%A1tita-irfan-bos.pdf"
+  ],
+  "fetched_at": "2026-12-24T21:01:26Z",
+  "consolidated": false,
+  "articles": 133,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 36/99 (6. 9. 1999), in force on the eighth day after publication (čl. 109). Amended by 54/04, 39/06, 14/09, 45/16, 40/18 and 16/23.",
+    "WHAT STILL APPLIES (read 2026-12-24, MH-1536). In force: I (čl. 1-10), II (čl. 11-30 and 41-53, without čl. 18a-18p), V (čl. 97), VI (čl. 98-100) and VII (čl. 101-109). Ended by later federal laws, which say that these provisions 'prestaju se primjenjivati' or that their application ends: čl. 19 st. 1 item 3 and čl. 31-40, placement in another family (Zakon o hraniteljstvu 19/17 čl. 59, from the start of its application, twelve months after it entered into force: čl. 61); čl. 87-96, families with children, the whole of IV (Zakon o materijalnoj podršci porodicama s djecom 52/22 čl. 49, from the start of its application); čl. 54-67, 69, 71-85 with 65a, 76a, 79a, 79b and 80a, civilian victims of war, the rest of III (Zakon o zaštiti civilnih žrtava rata 60/23 čl. 57, from its entry into force); čl. 18a-18p, persons with disabilities (Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom 13/25 čl. 53, from its entry into force). Deleted by amending laws: čl. 68 and 86 (39/06), čl. 18lj and 70 (14/09). The ended articles are empty here and listed in 'repealed' with the words that ended them; their text as amended up to then can be rebuilt with amend.py from the edit list, without its last edits.",
+    "60/23 čl. 57 names 'član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4)'. Čl. 1 has one paragraph; its items 4 and 5 (civilian victims, families with children) are marked '(ne primjenjuje se)'. The paragraphs (2) to (4) exist in čl. 5, not in čl. 1, and there define the family of a civilian victim of war; čl. 5 is kept whole, because the clause does not name it. The same clause ends čl. 7 only 'u odnosu na civilne žrtve rata'; čl. 7 is kept whole.",
+    "Provisions that remain but refer to ended ones: čl. 6 st. 2 (child allowance), 26 st. 2 (allowance under čl. 18a ff.), 97 st. 2-5 (rights of čl. 58), 98 st. 1 (čl. 35), 99 (čl. 95), 100 (čl. 37), 106.",
+    "Base text: the Bosnian page of the Government of FBiH's old register of laws (Wayback Machine, snapshot of 1. 5. 2009), its copy of the law as published, not a gazette page. It prints no diacritics. They were restored (MH-1536) from the frequency of each word in the corpus and in the student edition of the Faculty of Law of the University of Sarajevo, every ambiguous word by hand, and the result read as a whole; the script checks that without diacritics it is the page word for word. A retyped Croatian copy of the 1999 law (the PDF below) was used to check misprints.",
+    "54/04, 39/06, 14/09 and 40/18: gazette pages in a PDF on the site of the municipality Centar Sarajevo, byte for byte the file on the site of the Federal Ministry of Labour and Social Policy (read 2026-12-24). It has 45/16 only in Croatian, so that law is taken from the Government's Bosnian page. 16/23 is the Parliament's text of the law as adopted (applied from 1. 4. 2023); its gazette page was not read.",
+    "Provisions of the amending laws that are not in this text: 39/06 čl. 31-34 and 36; 14/09 čl. 13 (review of persons already receiving rights), 20-23 (transition), 24 (a right lasts while its conditions do; the beneficiary reports a change within 15 days), 25 (repayment of amounts not due), 26 and 27. The fine of čl. 98a for breach of 'člana 24. ovog Zakona' fits čl. 24 of 14/09, not čl. 24 of this law, which is about medical commissions.",
+    "39/06 čl. 35 (words replaced throughout: 'tjelesno oštećenje' by 'oštećenje organizma', 'invalid' by 'civilna žrtva rata') and 54/04 čl. 2 ('invalidska udruženja' by 'udruženja lica sa invaliditetom') are applied word by word where the text had the word.",
+    "Act lists of Službene novine FBiH 1999-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-24): no other amending act. Not conclusive: 2012/072, 2018/090, 2019/059 and 061, 2022/004 and 005. The Constitutional Court of BiH decided on the former čl. 18d st. 4 in case U 9/12 (the decision was not read); 40/18 čl. 1 deleted that paragraph.",
+    "Kept as published: čl. 14 'lica u fizičkom i psihičkom razvoju' (the Croatian copy has 'ometene'), čl. 16 'bez porodičnog stanja' (čl. 12: 'staranja'), čl. 23 'narad', čl. 29 'radne sposobnosti' (Croatian: 'nesposobnosti'), čl. 43 'odpuštanje' and 'usluge korisnika', čl. 44 'ili rad primjene', čl. 46 'osvariti' and 'smatra se savjetodavnim rad', čl. 98 'u tom obliku' (Croatian: 'obimu') and 'smjesti lice i drugu porodicu', čl. 104 'druge oce akte'. One missing space was put in ('novčanihprimanja').",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana').",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom.json; every inserted text was found in the amending act's page): 54/04 čl. 1: insert_article čl. 18a; 54/04 čl. 1: insert_article čl. 18b; 54/04 čl. 1: insert_article čl. 18c; 54/04 čl. 1: insert_article čl. 18d; 54/04 čl. 1: insert_article čl. 18e; 54/04 čl. 1: insert_article čl. 18f; 54/04 čl. 1: insert_article čl. 18g; 54/04 čl. 1: insert_article čl. 18h; 54/04 čl. 1: insert_article čl. 18i; 54/04 čl. 1: insert_article čl. 18j; 54/04 čl. 1: insert_article čl. 18k; 54/04 čl. 1: insert_article čl. 18l; 54/04 čl. 1: insert_article čl. 18lj; 54/04 čl. 1: insert_article čl. 18m; 54/04 čl. 1: insert_article čl. 18n; 54/04 čl. 1: insert_article čl. 18nj; 54/04 čl. 1: insert_article čl. 18o; 54/04 čl. 1: insert_article čl. 18p; 54/04 čl. 2: replace *; 54/04 čl. 2: replace čl. 51; 54/04 čl. 2: replace čl. 51; 54/04 čl. 2: replace čl. 53; 54/04 čl. 2: replace_article čl. 52; 39/06 čl. 1: replace čl. 3; 39/06 čl. 2: replace_paragraph čl. 5; 39/06 čl. 2: insert_paragraph čl. 5; 39/06 čl. 2: replace_paragraph čl. 5; 39/06 čl. 3: replace_article čl. 9; 39/06 čl. 4: replace_article čl. 26; 39/06 čl. 5: replace_paragraph čl. 27; 39/06 čl. 6: replace_article čl. 54; 39/06 čl. 7: replace čl. 56; 39/06 čl. 7: insert_paragraph čl. 56; 39/06 čl. 8: replace_article čl. 58; 39/06 čl. 9: replace_article čl. 59; 39/06 čl. 10: replace_paragraph čl. 60; 39/06 čl. 11: replace_paragraph čl. 61; 39/06 čl. 12: replace_paragraph čl. 62; 39/06 čl. 13: replace čl. 63; 39/06 čl. 13: replace čl. 63; 39/06 čl. 13: replace_paragraph čl. 63; 39/06 čl. 14: replace_paragraph čl. 64; 39/06 čl. 14: replace_paragraph čl. 64; 39/06 čl. 15: replace_article čl. 65; 39/06 čl. 16: insert_article čl. 65a; 39/06 čl. 17: delete_title čl. 68; 39/06 čl. 17: set_title čl. 68; 39/06 čl. 17: repeal čl. 68; 39/06 čl. 18: insert_paragraph čl. 69; 39/06 čl. 19: replace_article čl. 70; 39/06 čl. 20: replace čl. 76; 39/06 čl. 20: replace čl. 76; 39/06 čl. 20: replace čl. 76; 39/06 čl. 21: insert_article čl. 76a; 39/06 čl. 22: replace_article čl. 78; 39/06 čl. 23: replace_article čl. 79; 39/06 čl. 24: insert_article čl. 79a; 39/06 čl. 25: replace_article čl. 80; 39/06 čl. 26: insert_article čl. 80a; 39/06 čl. 27: replace_article čl. 83; 39/06 čl. 28: replace_article čl. 84; 39/06 čl. 29: repeal čl. 86; 39/06 čl. 30: replace čl. 97; 39/06 čl. 30: insert_paragraph čl. 97; 39/06 čl. 30: insert_paragraph čl. 97; 39/06 čl. 30: insert_paragraph čl. 97; 39/06 čl. 30: insert_paragraph čl. 97; 39/06 čl. 35: replace čl. 14; 39/06 čl. 35: replace čl. 27; 39/06 čl. 35: replace čl. 56; 39/06 čl. 35: replace čl. 56; 39/06 čl. 35: replace čl. 57; 39/06 čl. 35: replace čl. 60; 39/06 čl. 35: replace čl. 61; 39/06 čl. 35: replace čl. 61; 39/06 čl. 35: replace čl. 67; 39/06 čl. 35: replace čl. 81; 39/06 čl. 35: replace čl. 81; 39/06 čl. 35: replace čl. 81; 39/06 čl. 35: replace čl. 81; 39/06 čl. 35: replace čl. 81; 39/06 čl. 35: replace čl. 82; 39/06 čl. 35: replace čl. 88; 14/09 čl. 1: replace čl. 1; 14/09 čl. 1: replace čl. 1; 14/09 čl. 2: replace_paragraph čl. 7; 14/09 čl. 2: insert_paragraph čl. 7; 14/09 čl. 3: replace_article čl. 18b; 14/09 čl. 4: replace_article čl. 18c; 14/09 čl. 5: replace_article čl. 18d; 14/09 čl. 6: replace_article čl. 18e; 14/09 čl. 7: replace_article čl. 18f; 14/09 čl. 8: replace čl. 18h; 14/09 čl. 9: replace čl. 18i; 14/09 čl. 10: repeal čl. 18lj; 14/09 čl. 11: replace_article čl. 18nj; 14/09 čl. 12: replace_article čl. 18o; 14/09 čl. 14: replace čl. 18p; 14/09 čl. 15: replace čl. 23; 14/09 čl. 16: replace_article čl. 26; 14/09 čl. 17: replace_article čl. 59; 14/09 čl. 18: repeal čl. 70; 14/09 čl. 19: insert_article čl. 98a; 45/16 čl. 1: replace_article čl. 18f; 45/16 čl. 2: replace_paragraph čl. 18n; 45/16 čl. 3: insert_article čl. 79b; 40/18 čl. 1: delete_paragraph čl. 18d; 40/18 čl. 2: replace čl. 62; 40/18 čl. 3: replace čl. 69; 40/18 čl. 3: delete_paragraph čl. 69; 40/18 čl. 4: replace čl. 97; 16/23 čl. 1: replace_article čl. 18f; 19/17 čl. 59: replace čl. 19; 19/17 čl. 59: repeal čl. 31; 52/22 čl. 49: repeal čl. 87; 60/23 čl. 57: replace čl. 1; 60/23 čl. 57: repeal čl. 54; 60/23 čl. 57: repeal čl. 69; 60/23 čl. 57: repeal čl. 71; 13/25 čl. 53: repeal čl. 18a; 13/25 čl. 53: repeal čl. 18m."
+  ],
+  "published": {
+    "issue": "36/99",
+    "date": "1999-09-06",
+    "source": "act list of Službene novine FBiH 36/99 on sluzbenilist.ba (gazette_toc.py, MH-1536)"
+  },
+  "repealed": {
+    "čl. 68": {
+      "by": "39/06 čl. 17",
+      "kind": "act",
+      "footnote": "Podnaslov: \"e) DODATAK NA DJECU\" i član 68., brišu se."
+    },
+    "čl. 86": {
+      "by": "39/06 čl. 29",
+      "kind": "act",
+      "footnote": "Član 86. briše se."
+    },
+    "čl. 18lj": {
+      "by": "14/09 čl. 10",
+      "kind": "act",
+      "footnote": "Član 18.lj se briše."
+    },
+    "čl. 70": {
+      "by": "14/09 čl. 18",
+      "kind": "act",
+      "footnote": "Član 70. se briše."
+    },
+    "čl. 31": {
+      "by": "19/17 čl. 59",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovog zakona prestaju se primjenjivati odredbe člana 19. stav (1) tačka 3. i čl. od 31. do 40. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom."
+    },
+    "čl. 32": {
+      "by": "19/17 čl. 59",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovog zakona prestaju se primjenjivati odredbe člana 19. stav (1) tačka 3. i čl. od 31. do 40. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom."
+    },
+    "čl. 33": {
+      "by": "19/17 čl. 59",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovog zakona prestaju se primjenjivati odredbe člana 19. stav (1) tačka 3. i čl. od 31. do 40. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom."
+    },
+    "čl. 34": {
+      "by": "19/17 čl. 59",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovog zakona prestaju se primjenjivati odredbe člana 19. stav (1) tačka 3. i čl. od 31. do 40. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom."
+    },
+    "čl. 35": {
+      "by": "19/17 čl. 59",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovog zakona prestaju se primjenjivati odredbe člana 19. stav (1) tačka 3. i čl. od 31. do 40. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom."
+    },
+    "čl. 36": {
+      "by": "19/17 čl. 59",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovog zakona prestaju se primjenjivati odredbe člana 19. stav (1) tačka 3. i čl. od 31. do 40. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom."
+    },
+    "čl. 37": {
+      "by": "19/17 čl. 59",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovog zakona prestaju se primjenjivati odredbe člana 19. stav (1) tačka 3. i čl. od 31. do 40. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom."
+    },
+    "čl. 38": {
+      "by": "19/17 čl. 59",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovog zakona prestaju se primjenjivati odredbe člana 19. stav (1) tačka 3. i čl. od 31. do 40. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom."
+    },
+    "čl. 39": {
+      "by": "19/17 čl. 59",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovog zakona prestaju se primjenjivati odredbe člana 19. stav (1) tačka 3. i čl. od 31. do 40. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom."
+    },
+    "čl. 40": {
+      "by": "19/17 čl. 59",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovog zakona prestaju se primjenjivati odredbe člana 19. stav (1) tačka 3. i čl. od 31. do 40. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom."
+    },
+    "čl. 87": {
+      "by": "52/22 čl. 49",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovoga zakona prestaje primjena odredbi iz čl. 87-96. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodica sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18) i člana 53. Zakona o hraniteljstvu …"
+    },
+    "čl. 88": {
+      "by": "52/22 čl. 49",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovoga zakona prestaje primjena odredbi iz čl. 87-96. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodica sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18) i člana 53. Zakona o hraniteljstvu …"
+    },
+    "čl. 89": {
+      "by": "52/22 čl. 49",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovoga zakona prestaje primjena odredbi iz čl. 87-96. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodica sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18) i člana 53. Zakona o hraniteljstvu …"
+    },
+    "čl. 90": {
+      "by": "52/22 čl. 49",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovoga zakona prestaje primjena odredbi iz čl. 87-96. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodica sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18) i člana 53. Zakona o hraniteljstvu …"
+    },
+    "čl. 91": {
+      "by": "52/22 čl. 49",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovoga zakona prestaje primjena odredbi iz čl. 87-96. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodica sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18) i člana 53. Zakona o hraniteljstvu …"
+    },
+    "čl. 92": {
+      "by": "52/22 čl. 49",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovoga zakona prestaje primjena odredbi iz čl. 87-96. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodica sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18) i člana 53. Zakona o hraniteljstvu …"
+    },
+    "čl. 93": {
+      "by": "52/22 čl. 49",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovoga zakona prestaje primjena odredbi iz čl. 87-96. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodica sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18) i člana 53. Zakona o hraniteljstvu …"
+    },
+    "čl. 94": {
+      "by": "52/22 čl. 49",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovoga zakona prestaje primjena odredbi iz čl. 87-96. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodica sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18) i člana 53. Zakona o hraniteljstvu …"
+    },
+    "čl. 95": {
+      "by": "52/22 čl. 49",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovoga zakona prestaje primjena odredbi iz čl. 87-96. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodica sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18) i člana 53. Zakona o hraniteljstvu …"
+    },
+    "čl. 96": {
+      "by": "52/22 čl. 49",
+      "kind": "act",
+      "footnote": "Danom početka primjene ovoga zakona prestaje primjena odredbi iz čl. 87-96. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodica sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18) i člana 53. Zakona o hraniteljstvu …"
+    },
+    "čl. 54": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 55": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 56": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 57": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 58": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 59": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 60": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 61": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 62": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 63": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 64": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 65": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 65a": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 66": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 67": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 69": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 71": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 72": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 73": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 74": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 75": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 76": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 76a": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 77": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 78": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 79": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 79a": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 79b": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 80": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 80a": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 81": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 82": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 83": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 84": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 85": {
+      "by": "60/23 čl. 57",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredbi: član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4), član 7. (u odnosu na civilne žrtve rata), čl. 54. do 65., član 65a, čl. 66. i 67., čl. 69. do 76., član 76a, čl. 77. do 79., čl. 79a i 79b, član 80., član 80a, čl. 81. do 85. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18)."
+    },
+    "čl. 18a": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18b": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18c": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18d": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18e": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18f": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18g": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18h": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18i": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18j": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18k": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18l": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18m": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18n": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18nj": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18o": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    },
+    "čl. 18p": {
+      "by": "13/25 čl. 53",
+      "kind": "act",
+      "footnote": "Danom stupanja na snagu ovog zakona, prestaje primjena odredaba čl. 18a., 18b., 18c.,18d., 18e., 18f., 18g., 18h., 18i., 18j., 18k., 18l., 18lj., 18m., 18n.,18nj., 18o. i 18p. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 14/09, 39/06, 45/16, 40/18 i 16/23)."
+    }
+  },
+  "paragraphs_by_position": true
+}

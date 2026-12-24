@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1536 · Ingested the FBiH law on the basics of social protection (36/99 with 54/04 to 16/23), with the chapters that 19/17, 52/22, 60/23 and 13/25 ended emptied and quoted; 4 lint errors (LINT-00194 to 00197); extraction, the KS comparison and four related laws filed (MH-1545 to 1549, 1551)
 - 2026-12-24 · MH-1274 · FBiH decrees on the building site and technical properties of buildings: BIH-1747, 1749, 1750 proved; BIH-1746, 1748 rejected with theorems; cross-check filed
 - 2026-12-24 · MH-1267 · Unsko-sanski, Zeničko-dobojski and Kanton 10 research laws against the state instructions: BIH-1717, 1718 proved once (statements of intent vs proof of employees); BIH-1720, 1721 rejected (conditions of election add up); BIH-1719 stays a candidate with its open question named
 - 2026-12-24 · MH-1268 · Certify: BIH-1722, 1723, 1724 (Tuzlanski kanton register of research organisations vs the research law) proved once as GenuineConflict; rulebook čl. 3 st. 2 c) and f) read as conditions for every research organisation, with controls for the other readings; čl. 17 st. 1 added to BIH-1723; cross-check filed

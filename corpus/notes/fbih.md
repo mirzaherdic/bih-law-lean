@@ -156,6 +156,18 @@ Acts: `fbih/pravilnik-o-posebnom-strucnom-ispitu-za-maticara`, `fbih/pravilnik-o
   (45/13) and st. 4 set two contents for the title page; čl. 6 st. 2 makes an exception from one-sided printing that is one-sided printing
   too, while st. 3 uses both pages of a sheet. Training: čl. 3 has no item 11. Prices: point II cites 'tačke l.'.
 
+## Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (MH-1536)
+
+Acts: `fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom`
+
+- **Which chapters are in force** (2026-12-24). In force: I (čl. 1–10), II without čl. 18a–18p, 19 st. 1 item 3 and 31–40 (so čl. 11–30 and 41–53), V (97), VI (98–100), VII (101–109).
+  Ended: placement in another family, čl. 31–40 (19/17 čl. 59); IV, families with children, čl. 87–96 (52/22 čl. 49); III, civilian victims of war, čl. 54–86 (60/23 čl. 57); persons with
+  disabilities, čl. 18a–18p (13/25 čl. 53). The ended articles are empty; `repealed` in `meta.json` quotes each ending clause.
+- **Never cite an ended article as current law.** Cantonal laws and KS čl. 27, 29 still refer to rights that now rest on 13/25 or 60/23. Čl. 6 st. 2, 26 st. 2, 97 st. 2–5, 98, 99 and 100 refer to ended articles.
+- **Text.** The register's 1999 page has no diacritics; they are restored by hand, so a doubtful diacritic is ours, a doubtful word is the source's (list in `meta.json`). 14/09 čl. 24 (15 days to report a
+  change) and 25 (repayment) are in force but not in the text: they are provisions of the amending law; the fine of čl. 98a belongs to čl. 24 of 14/09.
+- **Leads, not findings**: `documentation/leads/mh-1536-fbih-social-protection.md`.
+
 ## Zakon o udruženjima i fondacijama (MH-996)
 
 Acts: `fbih/zakon-o-udruzenjima-i-fondacijama`
