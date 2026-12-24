@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1213 · BIH-1034 cross-checked and certified (who heads the expert group of a preschool institution, Bosansko-podrinjski kanton Goražde vs the state framework law)
 - 2026-12-24 · MH-1209 · BIH-1633 to BIH-1637 (barriers in existing buildings, cantonal period against the FBiH accessibility decree) rejected with theorems: a period for performing a duty is an outer limit, not leave to wait; the reading is recorded for MH-1210 and MH-1217
 - 2026-12-24 · MH-1206 · Cross-check: BIH-0989 certified (governing board of a public research institute in Zeničko-dobojski kanton: five staff representatives, čl. 27 st. 1, vs three members of the founder's ranks and two researchers, st. 2); the second module agrees with the first on conditions, reading and witness class
 - 2026-12-24 · MH-1208 · Cross-check: BIH-1020 (governing board of the BPK Goražde health insurance institute: nine members vs a list of seven) and BIH-1021 (the same list vs the nine of the FBiH health insurance law) certified; both rest on reading 'sastoji se od' as the whole board

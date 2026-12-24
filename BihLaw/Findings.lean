@@ -1302,6 +1302,7 @@ import BihLaw.Findings.Bih1031
 import BihLaw.Findings.Bih1032
 import BihLaw.Findings.Bih1033
 import BihLaw.Findings.Bih1034
+import BihLaw.Findings.Bih1034CrossCheck
 import BihLaw.Findings.Bih1035
 import BihLaw.Findings.Bih1036
 import BihLaw.Findings.Bih1037
