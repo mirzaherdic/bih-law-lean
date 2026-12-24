@@ -92996,7 +92996,7 @@
     "title": "State Zakon o zaštiti tajnih podataka: 'tajni podatak' is only a datum in four fields that an authorised person has marked (čl. 4 st. 1 tač. a) and, under the heading 'Značenje izraza \"tajni podatak\"', any datum whose disclosure could threaten the integrity of Bosnia and Herzegovina, marked or not and also in other fields (čl. 8)",
     "kind": "definition_defect",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -93055,9 +93055,14 @@
       "why": "Čl. 4 st. 1 tač. a requires that an authorised person has marked the datum; čl. 8 st. 1 holds secret every datum whose disclosure could threaten the integrity of Bosnia and Herzegovina, without a marking. For a harmful datum not yet marked no single meaning of the term satisfies both: it is secret under čl. 8 and not under čl. 4.",
       "reading": "Čl. 8 is read as a definition for the whole act, as its heading 'Značenje izraza \"tajni podatak\"' says, and not as the criterion for the decision to classify. 'Koji je ovlaštena osoba označila oznakom tajnosti' in čl. 4 is read as a condition of the term."
     },
-    "explanation": "Found in MH-981. Affected: whoever comes to hold a harmful datum that nobody has marked yet, and the bodies that must decide whether the duties and sanctions of the act apply. Čl. 4 st. 1 tač. a makes the marking by an authorised person, and a relation to one of four fields, parts of the meaning. Čl. 8, headed as the meaning of the same term, asks neither: harm from disclosure is enough, 'naročito' (so not only) in the fields listed, among them scientific, technological, economic and financial affairs (tač. f). An unmarked financial datum whose disclosure could endanger the security of the institutions is therefore secret under čl. 8 and not secret under čl. 4. Doubts: (1) čl. 8 may be meant as the test by which the authorised person decides whether to classify (čl. 4 st. 1 tač. e, čl. 17, 19), and then the two work one after the other; its heading and 'Tajnim se smatra' speak against that; (2) čl. 11 st. 1 ends the duty of secrecy when the marking is removed, which supports čl. 4 as the governing meaning; (3) the four fields of čl. 4 can be read widely enough to take in those of čl. 8.",
+    "explanation": "Rejected in MH-1277 (see rejected_reason). The case considered: a datum whose disclosure could harm the state and which nobody has marked yet. Čl. 4 st. 1 tač. a makes the marking part of the meaning of 'tajni podatak'; čl. 8, headed as the meaning of the same term, speaks only of harm. The heading, 'Tajnim se smatra' and the use of the term in čl. 24 st. 1 for a datum still to be marked speak for two definitions; the rest of the act uses čl. 8 as the test for classifying. The wider list of fields in čl. 8 is part of that test and does not widen the four fields of čl. 4 and čl. 1. Text: the unofficial consolidated text of the Parliamentary Assembly. Found in MH-981 (documentation/leads/mh-981-classified-information.md).",
     "found_in": "MH-981",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1752",
+      "theorem": "BihLaw.Findings.Bih1752.test_satisfiable"
+    },
+    "rejected_reason": "Proved in Lean (MH-1277): BihLaw.Findings.Bih1752.test_satisfiable (and test_determined). On the candidate's reading, čl. 8 a second full definition, the term has no meaning (definition_unsatisfiable: a harmful datum not yet marked). But the act uses čl. 8 as the test by which the authorised person decides whether to classify, and has secrecy begin with that decision: a datum is made secret by a procedure (čl. 4 st. 1 tač. e 'određuje kao tajan'); the authorised person assesses the harm and 'Na osnovu ocjene' sets the level and marks the datum (čl. 17 st. 2 and 3); officials propose that data be made secret 'ako to ocijene potrebnim' (čl. 16); the data of čl. 8 are data with a level (čl. 19); the duty of secrecy lasts 'sve do skidanja oznake tajnosti' (čl. 11 st. 1), and a datum is treated as secret 'ako je označen stepenom tajnosti' (čl. 24 st. 2). Čl. 4 leaves room for the test itself ('koji je potrebno, u skladu s odredbama Zakona, zaštititi'). Read so, čl. 4 with čl. 8 fixes one meaning. What is left is a misleading heading, not definitions that fail."
   },
   {
     "id": "BIH-1753",
@@ -93883,7 +93888,7 @@
     "title": "Request to a state institution for a document with a secrecy marking: no decision is made, only a written notice within eight days (state Zakon o slobodi pristupa informacijama čl. 26 st. 2 tač. d, st. 3, with čl. 2 st. 2) vs the request is refused by a decision (čl. 26 st. 6 tač. a, with čl. 19 st. 4 tač. a and b)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -93968,16 +93973,29 @@
         "quote": "Za informacije iz člana 19. stav (4) tačka a) ovog zakona Žalbeno vijeće može zatražiti mišljenje od Ministarstva sigurnosti Bosne i Hercegovine"
       }
     ],
-    "explanation": "Found in MH-981. Addressee: the state institution holding the document. Situation: a journalist asks for a document lawfully marked TAJNO under the state law on classified information, whose disclosure would seriously harm national security. The document falls under čl. 2 st. 2, so čl. 26 st. 2 tač. d says that the institution 'ne donosi rješenje' and st. 3 orders a written notice within eight days. The same document bears a secrecy marking under čl. 19 st. 4 tač. a, so čl. 26 st. 6 tač. a says that the institution 'će rješenjem odbiti zahtjev', within the 15 days of čl. 25 st. 1. The two also part for the applicant: a refusal rests on the harm test of čl. 19 st. 4 and the public interest test of čl. 20, a notice on neither. Priority: one act, one article, no clause between the paragraphs. Doubts: (1) čl. 2 st. 2 may take marked information out of the act altogether, so that čl. 19 st. 4 tač. a is never reached; but then tač. a, tač. b and čl. 28 st. 8 and 9, which send exactly such cases to the appeals council and the Ministry of Security, would have no use; (2) čl. 2 st. 2 may be meant only for information classified under special regulations and čl. 19 st. 4 for a marking under a general act of the institution; its words 'u skladu sa zakonom ili općim aktom' name both; (3) 'može biti ograničen' in čl. 19 st. 4 leaves a choice, but čl. 26 st. 6 orders the refusal once the conditions are met; (4) čl. 26 st. 2 tač. d also cites čl. 2 st. 3, which does not exist.",
+    "explanation": "Rejected in MH-1277 (see rejected_reason). The case considered: a journalist asks the state institution that owns it for a document classified under the state law on classified information. Čl. 26 st. 2 tač. d has the institution give a written notice without a decision; čl. 26 st. 6 tač. a has it refuse by a decision when čl. 19 st. 4 is met. What still speaks for a clash: čl. 28 st. 8 names the authority of the law on classified information for the information of čl. 19 st. 4 tač. a, and čl. 23 st. 9 regulates requests for classified documents. Both can be followed beside the notice: the owner gives it, it can be appealed to the same council (čl. 26 st. 3, čl. 28 st. 3), and the Ministry can be asked about a marking made under another act. The open term matters only for the theorems on čl. 19 (refusal_has_cases, conflict_if_not_excluded), not for the rejection. Found in MH-981 (documentation/leads/mh-981-classified-information.md).",
     "found_in": "MH-981",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1763",
+      "theorem": "BihLaw.Findings.Bih1763.not_genuine"
+    },
+    "open_terms": [
+      {
+        "term": "ako se može razumno očekivati da bi omogućavanjem pristupa informaciji nastala ozbiljna šteta",
+        "article": "čl. 19 st. 4",
+        "decided_by": "the institution deciding on the request, under review by the appeals council and the court",
+        "why": "the act gives no measure of serious harm or of what can reasonably be expected"
+      }
+    ],
+    "rejected_reason": "No common case, proved in Lean (MH-1277): BihLaw.Findings.Bih1763.not_genuine (refusal_defeated). Čl. 2 st. 2 takes information 'za koje postoji obaveza čuvanja tajnosti, u skladu s posebnim propisima kojima se uređuje oblast tajnih podataka' out of the provisions of the act, čl. 19 and čl. 26 st. 6 included. A document classified under the law on classified information is such information as long as it is marked (its čl. 11 st. 1, 24 st. 2), and čl. 26 st. 2 tač. d says what the institution does then: a notice, by express reference to čl. 2 st. 2. Čl. 19 st. 4 tač. a and b keep cases of their own (refusal_has_cases): their words are wider, a marking under any law, or general act based on a law, that prescribes the secrecy of data. The rejection rests on čl. 2 st. 2 reaching čl. 26 st. 6: if it did not, the conflict would be genuine (conflict_if_not_excluded). Nothing in the act says that it does not."
   },
   {
     "id": "BIH-1764",
     "title": "Document with a valid secrecy marking held by a state institution: the institution may publish it despite the exception when the public interest justifies it (state Zakon o slobodi pristupa informacijama čl. 20 st. 1, with čl. 19 st. 4 tač. a) vs officials and employees must keep it secret until the marking is removed (state Zakon o zaštiti tajnih podataka čl. 11 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -94044,9 +94062,22 @@
         "quote": "ukidanjem tajnosti od strane ovlaštene osobe"
       }
     ],
-    "explanation": "Found in MH-981. Addressee: the state institution that holds the document, and its officials. Situation: a document marked by another body shows an abuse of public funds; the marking stands; the holder finds that the public interest prevails. Čl. 19 st. 4 tač. a makes the secrecy marking one of the exceptions of the act, and čl. 20 st. 1 lets the institution publish 'bez obzira na utvrđeni izuzetak propisan ovim zakonom'. The law on classified information binds everybody with access to keep the data secret 'sve do skidanja oznake tajnosti' (čl. 11 st. 1), and the marking ends only by the ways of čl. 22 and 25, with no public interest test for the holder. Priority: same rank; the freedom of information law is later (2023), the other special (2005, 2009). Doubts: (1) the main one: čl. 2 st. 2 takes information that must be kept secret under the special regulations out of the act, and if it governs, čl. 20 never reaches such a document and the pair is settled by an express clause; but čl. 19 st. 4 tač. a and čl. 28 st. 8 then have nothing to apply to (the same inconsistency is recorded as a candidate of its own within the act); (2) lex specialis would decide for the law on classified information; (3) an institution that marked the document itself may lift the marking first, and then there is no conflict.",
+    "explanation": "Rejected in MH-1277 (see rejected_reason), on the same reading of čl. 2 st. 2 as BIH-1763. The case considered: a document classified by another body shows an abuse of public funds, and the state institution that holds it finds that the public interest prevails. The freedom of information law lets it publish despite an exception of that law (čl. 20 st. 1); the law on classified information binds its officials to secrecy until the marking is removed (čl. 11 st. 1). The public interest in such a document has its way in the law on classified information: čl. 9 (no secrecy to hide an offence or an abuse of powers), čl. 22 (the person refused may ask for the secrecy to be lifted) and čl. 27. The open term is a condition of čl. 20 only; the rejection holds however it is decided. Found in MH-981 (documentation/leads/mh-981-classified-information.md).",
     "found_in": "MH-981",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1764",
+      "theorem": "BihLaw.Findings.Bih1764.not_genuine"
+    },
+    "open_terms": [
+      {
+        "term": "ako je to opravdano javnim interesom",
+        "article": "čl. 20 st. 1",
+        "decided_by": "the institution deciding on the request, under review by the appeals council and the court",
+        "why": "čl. 20 st. 2 lists circumstances to weigh, not a measure"
+      }
+    ],
+    "rejected_reason": "No common case, proved in Lean (MH-1277): BihLaw.Findings.Bih1764.not_genuine (publish_defeated). The duty of čl. 11 st. 1 of the law on classified information is a duty of secrecy 'u skladu s posebnim propisima kojima se uređuje oblast tajnih podataka', the very condition on which čl. 2 st. 2 of the freedom of information law takes the information out of its provisions. So čl. 20 st. 1 never governs a document while the duty lasts; and it sets aside only an exception 'propisan ovim zakonom', not a duty of another law. It keeps the other exceptions of čl. 19 and documents marked under other laws. If čl. 2 st. 2 did not reach čl. 20, there would still be no genuine conflict in the framework: the freedom of information law is the later one of the same rank, and the duty of secrecy is not the narrower norm (settled_if_not_excluded)."
   },
   {
     "id": "BIH-1765",

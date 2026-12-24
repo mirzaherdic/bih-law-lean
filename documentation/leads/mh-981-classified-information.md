@@ -70,3 +70,11 @@ Not searched: the rest of ZOSPI, which has no extracted norms (MH-1278); collect
 - dead_rule: čl. 79 g and i ('ovlaštena osoba') can be met, since heads of bodies are authorised persons and may also be users.
 - impossible_duty: every duty and time limit read; none.
 - definition_defect: `definitions.py`: 14 definitions, two harmless circles; BIH-1752 found by hand.
+
+## Settled in MH-1277
+
+BIH-1752, 1763 and 1764 are rejected with theorems. Two readings later sessions can use (reasons in the modules):
+
+- ZTP čl. 8 is the test for classifying; a datum is 'tajni podatak' only once an authorised person has marked it (čl. 4 st. 1 a).
+- ZOSPI čl. 2 st. 2 takes a document classified under the ZTP out of čl. 19, 20 and 26 st. 6; the institution answers by the notice of čl. 26 st. 2 d.
+  Čl. 19 st. 4 a and b remain for markings under other laws. Čl. 28 st. 8 fits this badly, but does not contradict it.

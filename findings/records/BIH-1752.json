@@ -3,7 +3,7 @@
   "title": "State Zakon o zaštiti tajnih podataka: 'tajni podatak' is only a datum in four fields that an authorised person has marked (čl. 4 st. 1 tač. a) and, under the heading 'Značenje izraza \"tajni podatak\"', any datum whose disclosure could threaten the integrity of Bosnia and Herzegovina, marked or not and also in other fields (čl. 8)",
   "kind": "definition_defect",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -62,7 +62,12 @@
     "why": "Čl. 4 st. 1 tač. a requires that an authorised person has marked the datum; čl. 8 st. 1 holds secret every datum whose disclosure could threaten the integrity of Bosnia and Herzegovina, without a marking. For a harmful datum not yet marked no single meaning of the term satisfies both: it is secret under čl. 8 and not under čl. 4.",
     "reading": "Čl. 8 is read as a definition for the whole act, as its heading 'Značenje izraza \"tajni podatak\"' says, and not as the criterion for the decision to classify. 'Koji je ovlaštena osoba označila oznakom tajnosti' in čl. 4 is read as a condition of the term."
   },
-  "explanation": "Found in MH-981. Affected: whoever comes to hold a harmful datum that nobody has marked yet, and the bodies that must decide whether the duties and sanctions of the act apply. Čl. 4 st. 1 tač. a makes the marking by an authorised person, and a relation to one of four fields, parts of the meaning. Čl. 8, headed as the meaning of the same term, asks neither: harm from disclosure is enough, 'naročito' (so not only) in the fields listed, among them scientific, technological, economic and financial affairs (tač. f). An unmarked financial datum whose disclosure could endanger the security of the institutions is therefore secret under čl. 8 and not secret under čl. 4. Doubts: (1) čl. 8 may be meant as the test by which the authorised person decides whether to classify (čl. 4 st. 1 tač. e, čl. 17, 19), and then the two work one after the other; its heading and 'Tajnim se smatra' speak against that; (2) čl. 11 st. 1 ends the duty of secrecy when the marking is removed, which supports čl. 4 as the governing meaning; (3) the four fields of čl. 4 can be read widely enough to take in those of čl. 8.",
+  "explanation": "Rejected in MH-1277 (see rejected_reason). The case considered: a datum whose disclosure could harm the state and which nobody has marked yet. Čl. 4 st. 1 tač. a makes the marking part of the meaning of 'tajni podatak'; čl. 8, headed as the meaning of the same term, speaks only of harm. The heading, 'Tajnim se smatra' and the use of the term in čl. 24 st. 1 for a datum still to be marked speak for two definitions; the rest of the act uses čl. 8 as the test for classifying. The wider list of fields in čl. 8 is part of that test and does not widen the four fields of čl. 4 and čl. 1. Text: the unofficial consolidated text of the Parliamentary Assembly. Found in MH-981 (documentation/leads/mh-981-classified-information.md).",
   "found_in": "MH-981",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1752",
+    "theorem": "BihLaw.Findings.Bih1752.test_satisfiable"
+  },
+  "rejected_reason": "Proved in Lean (MH-1277): BihLaw.Findings.Bih1752.test_satisfiable (and test_determined). On the candidate's reading, čl. 8 a second full definition, the term has no meaning (definition_unsatisfiable: a harmful datum not yet marked). But the act uses čl. 8 as the test by which the authorised person decides whether to classify, and has secrecy begin with that decision: a datum is made secret by a procedure (čl. 4 st. 1 tač. e 'određuje kao tajan'); the authorised person assesses the harm and 'Na osnovu ocjene' sets the level and marks the datum (čl. 17 st. 2 and 3); officials propose that data be made secret 'ako to ocijene potrebnim' (čl. 16); the data of čl. 8 are data with a level (čl. 19); the duty of secrecy lasts 'sve do skidanja oznake tajnosti' (čl. 11 st. 1), and a datum is treated as secret 'ako je označen stepenom tajnosti' (čl. 24 st. 2). Čl. 4 leaves room for the test itself ('koji je potrebno, u skladu s odredbama Zakona, zaštititi'). Read so, čl. 4 with čl. 8 fixes one meaning. What is left is a misleading heading, not definitions that fail."
 }

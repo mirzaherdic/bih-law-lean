@@ -3,7 +3,7 @@
   "title": "Request to a state institution for a document with a secrecy marking: no decision is made, only a written notice within eight days (state Zakon o slobodi pristupa informacijama čl. 26 st. 2 tač. d, st. 3, with čl. 2 st. 2) vs the request is refused by a decision (čl. 26 st. 6 tač. a, with čl. 19 st. 4 tač. a and b)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -88,7 +88,20 @@
       "quote": "Za informacije iz člana 19. stav (4) tačka a) ovog zakona Žalbeno vijeće može zatražiti mišljenje od Ministarstva sigurnosti Bosne i Hercegovine"
     }
   ],
-  "explanation": "Found in MH-981. Addressee: the state institution holding the document. Situation: a journalist asks for a document lawfully marked TAJNO under the state law on classified information, whose disclosure would seriously harm national security. The document falls under čl. 2 st. 2, so čl. 26 st. 2 tač. d says that the institution 'ne donosi rješenje' and st. 3 orders a written notice within eight days. The same document bears a secrecy marking under čl. 19 st. 4 tač. a, so čl. 26 st. 6 tač. a says that the institution 'će rješenjem odbiti zahtjev', within the 15 days of čl. 25 st. 1. The two also part for the applicant: a refusal rests on the harm test of čl. 19 st. 4 and the public interest test of čl. 20, a notice on neither. Priority: one act, one article, no clause between the paragraphs. Doubts: (1) čl. 2 st. 2 may take marked information out of the act altogether, so that čl. 19 st. 4 tač. a is never reached; but then tač. a, tač. b and čl. 28 st. 8 and 9, which send exactly such cases to the appeals council and the Ministry of Security, would have no use; (2) čl. 2 st. 2 may be meant only for information classified under special regulations and čl. 19 st. 4 for a marking under a general act of the institution; its words 'u skladu sa zakonom ili općim aktom' name both; (3) 'može biti ograničen' in čl. 19 st. 4 leaves a choice, but čl. 26 st. 6 orders the refusal once the conditions are met; (4) čl. 26 st. 2 tač. d also cites čl. 2 st. 3, which does not exist.",
+  "explanation": "Rejected in MH-1277 (see rejected_reason). The case considered: a journalist asks the state institution that owns it for a document classified under the state law on classified information. Čl. 26 st. 2 tač. d has the institution give a written notice without a decision; čl. 26 st. 6 tač. a has it refuse by a decision when čl. 19 st. 4 is met. What still speaks for a clash: čl. 28 st. 8 names the authority of the law on classified information for the information of čl. 19 st. 4 tač. a, and čl. 23 st. 9 regulates requests for classified documents. Both can be followed beside the notice: the owner gives it, it can be appealed to the same council (čl. 26 st. 3, čl. 28 st. 3), and the Ministry can be asked about a marking made under another act. The open term matters only for the theorems on čl. 19 (refusal_has_cases, conflict_if_not_excluded), not for the rejection. Found in MH-981 (documentation/leads/mh-981-classified-information.md).",
   "found_in": "MH-981",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1763",
+    "theorem": "BihLaw.Findings.Bih1763.not_genuine"
+  },
+  "open_terms": [
+    {
+      "term": "ako se može razumno očekivati da bi omogućavanjem pristupa informaciji nastala ozbiljna šteta",
+      "article": "čl. 19 st. 4",
+      "decided_by": "the institution deciding on the request, under review by the appeals council and the court",
+      "why": "the act gives no measure of serious harm or of what can reasonably be expected"
+    }
+  ],
+  "rejected_reason": "No common case, proved in Lean (MH-1277): BihLaw.Findings.Bih1763.not_genuine (refusal_defeated). Čl. 2 st. 2 takes information 'za koje postoji obaveza čuvanja tajnosti, u skladu s posebnim propisima kojima se uređuje oblast tajnih podataka' out of the provisions of the act, čl. 19 and čl. 26 st. 6 included. A document classified under the law on classified information is such information as long as it is marked (its čl. 11 st. 1, 24 st. 2), and čl. 26 st. 2 tač. d says what the institution does then: a notice, by express reference to čl. 2 st. 2. Čl. 19 st. 4 tač. a and b keep cases of their own (refusal_has_cases): their words are wider, a marking under any law, or general act based on a law, that prescribes the secrecy of data. The rejection rests on čl. 2 st. 2 reaching čl. 26 st. 6: if it did not, the conflict would be genuine (conflict_if_not_excluded). Nothing in the act says that it does not."
 }
