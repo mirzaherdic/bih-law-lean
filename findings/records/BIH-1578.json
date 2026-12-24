@@ -1,6 +1,6 @@
 {
   "id": "BIH-1578",
-  "title": "Membership of the federal attorney or a deputy in a municipal election commission: the state Izborni zakon lets an attorney be a member (čl. 2.12 st. 4) vs no other service or job (Zakon o Federalnom pravobranilaštvu čl. 26 st. 3)",
+  "title": "Membership of the federal attorney in a municipal election commission: the state Izborni zakon lets an attorney be a member (čl. 2.12 st. 4) vs the federal attorney and the deputies may do no other service or job (Zakon o Federalnom pravobranilaštvu čl. 26 st. 3)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
   "status": "candidate",
@@ -25,7 +25,19 @@
       "quote": "Federalni pravobranilac i njegov zamjenik ne mogu obavljati drugu službu ili posao."
     }
   ],
-  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). The federal counterpart of BIH-1539; read its explanation. Addressee: the federal attorney or a deputy, and the municipal council that appoints the commission (čl. 2.12 st. 5). Witness: a deputy federal attorney living in a municipality applies for its election commission. The membership is work with a standing monthly payment (čl. 2.12 st. 9). Priority: two legal orders and neither law mentions the other. Doubts: (1) the state provision lists who is eligible and may leave each profession's rules on incompatibility untouched; (2) membership in an election body may be a public duty and not a service or job. Unlike the cantonal law, the federal one has no rulebook that lists the incompatible jobs. Text of the attorney law: 2/95 with 12/98, 18/00 and 61/06 applied in the corpus.",
+  "explanation": "Proved in MH-1086 (BihLaw.Findings.Bih1578.conflict, GenuineConflict) for the case that membership in the commission is held to be 'druga služba ili posao' in the sense of čl. 26 st. 3: that is an open term and a hypothesis of the theorem (no_collision_if_not_job: otherwise nothing collides). Awaits the cross-check. The proof also rests on reading čl. 2.12 st. 4 as allowing the attorney it names to serve; read as a list of those eligible that leaves each profession's bans in force, nothing collides (no_collision_eligibility). The federal counterpart of BIH-1539. Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the federal attorney, and the municipal council that appoints the commission (čl. 2.12 st. 5). The state law names the 'pravobranilac', without a level of government, among those who may be members. Witness: the federal attorney, with electoral experience and no bar under čl. 2.3 or 2.12 st. 7, applies for the commission of the municipality of residence. A deputy is under the federal ban too, but the state law names only the 'pravobranilac', so the witness is the attorney. The membership is work with a standing monthly payment (čl. 2.12 st. 9), which supports reading it as 'posao'; that it is a public duty in an election body speaks against. Unlike the cantonal law of BIH-1539, the federal one has no list or rulebook of incompatible jobs. Priority: two legal orders and neither law mentions the other. Text of the attorney law: 2/95 with 12/98, 18/00 and 61/06 applied in the corpus.",
   "found_in": "MH-1075",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1578",
+    "theorem": "BihLaw.Findings.Bih1578.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "drugu službu ili posao",
+      "article": "čl. 26 st. 3",
+      "decided_by": "the minister of justice, who proposes a removal (čl. 29 st. 1), and the Premier, who decides on it (čl. 21), under court review",
+      "why": "the law neither defines it nor lists the incompatible services and jobs, and does not say whether a paid public duty in an election body is one"
+    }
+  ]
 }

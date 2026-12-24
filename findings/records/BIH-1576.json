@@ -3,7 +3,7 @@
   "title": "Legal advice and drafting of the claim before proceedings begin, for users of free legal aid in Zapadnohercegovački kanton: services start when proceedings are initiated (Pravilnik 14/08 čl. 9) vs the institute gives its users legal advice and draws up claims, requests and other submissions (Zakon o Županijskom zavodu za pravnu pomoć čl. 7 st. 1 tač. a, b, 8 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the institute. A claim is drawn up before the proceedings it opens, and advice is often sought to decide whether to open them. The law lists both among the institute's basic tasks for its users; the rulebook has it provide services from the initiation of proceedings. Witness: a poor person asks for a claim for maintenance to be drawn up; no proceedings are pending. Priority: the law is higher and the rulebook may only regulate the manner and conditions more closely (čl. 8 st. 3). Doubts: (1) 'počevši od pokretanja postupka' may include the drafting that initiates it; (2) the rulebook states from when services are given in a proceeding, without forbidding advice outside one; (3) lex superior.",
   "found_in": "MH-1075",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1576",
+    "theorem": "BihLaw.Findings.Bih1576.not_genuine"
+  },
+  "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-1086): BihLaw.Findings.Bih1576.not_genuine (no_collision). Čl. 9 of the rulebook puts a duty on the institute to give services over a span, from the initiation of proceedings to the final decision. It has no 'samo' or 'tek' and forbids nothing outside the span. It follows čl. 8, by which the user must meet the conditions throughout the period for which aid was granted, so the two articles say how long a granted aid runs. An institute that also gives advice and draws up the claim before the proceedings honours the law (čl. 7 st. 1, 8 st. 1) and the rulebook. The rulebook may only regulate the manner and conditions more closely (čl. 8 st. 3 of the law), so it is not to be read as taking away a task the law gives. Only if čl. 9 is read as fixing the sole time in which services are given, with the drafting of the claim lying before 'pokretanje postupka', is there a genuine conflict of a bylaw with its law (conflict_if_exclusive); the article does not say so."
 }

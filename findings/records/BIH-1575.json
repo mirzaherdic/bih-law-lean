@@ -50,9 +50,22 @@
       "article": "čl. 14",
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
       "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu i uvjetima pružanja pravne pomoći",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 14/08, 1/25",
+      "article": "čl. 5",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/pravilnik-prav-pomoc14-08-1-25.pdf",
+      "quote": "zahtijevat će se da ta osoba dostavi Zavodu dokaze o imovnom stanju"
     }
   ],
-  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Same family as BIH-1191. Addressee: the legal aid institute, which decides on the application by a ruling (čl. 7a st. 4; Zakon o Županijskom zavodu za pravnu pomoć čl. 8a), and the applicant. Residence, birth and marriage are facts in records kept by administrative bodies. The rulebook has the applicant bring the extracts, in the original or a certified copy; ZUP forbids the body to require them and has it obtain the data itself. Witness: the widow of a veteran from Posušje applies and is asked for an extract from the register of marriages kept by the municipality. Priority: the ZUP binds cantonal bodies and institutions with public powers (čl. 1) and lets only a special federal law depart from it (čl. 2). Doubts: (1) the list can be read as naming what the file must hold, which the institute can complete itself; (2) an applicant who already holds the extract obtains nothing new.",
+  "explanation": "Formalized and proved in MH-1086 (BihLaw.Findings.Bih1575.conflict : GenuineConflict); awaits the cross-check. Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Same family as BIH-1191. Addressees: the legal aid institute and the applicant. The rulebook has the applicant file the application with the proofs, in the original or a certified copy, and the institute recognises the right only on a complete application (čl. 7a st. 1 to 4). ZUP čl. 158 st. 4 forbids the body to require a party to obtain public documents on facts in official records and has it obtain the data itself (also čl. 14). Witness: the widow of a veteran from Posušje applies as a family member; the marriage is in the municipality's register, no extract is enclosed and the widow has none. A second theorem (conflict_means) proves the same for a person of poor means and the certificate of the Tax Administration, where the rulebook itself says 'zahtijevat će se' (čl. 5, 6 st. 1), except where a judge appoints the counsel. The ZUP binds the institute: it is an independent cantonal administrative organisation (Zakon o Županijskom zavodu za pravnu pomoć čl. 2) and decides by a ruling open to appeal (čl. 8a). Official records: the registers are 'osnovne službene evidencije' kept by the municipal administration and extracts from them public documents (Zakon o matičnim knjigama čl. 2 st. 1, 3 st. 1, 7 st. 1), and čl. 6 st. 3 of that law itself has the deciding body obtain the proof. Doubts: (1) the list of čl. 7a can be read as naming what the file must hold, which the institute may complete itself; then nothing collides (apart_if_anyone_may_supply). That reading was not taken, because the proofs are enclosures of the applicant's own application and no clause has the institute obtain them; it is not open for čl. 5. (2) An applicant who already holds the document, for residence an identity card, obtains nothing new; that case is left outside the federal norm (apart_if_held), as is a fact with no record here (apart_without_record). (3) The certificate of the social service (čl. 6 st. 1, first indent) is not formalized: it may be an assessment and not a fact in a record. Unsettled: two legal orders; the rulebook does not give way, and the ZUP gives way only to a special federal law (čl. 2). Text: the rulebook 14/08 with 1/25 applied in the corpus (no official consolidated text).",
   "found_in": "MH-1075",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1575",
+    "theorem": "BihLaw.Findings.Bih1575.conflict"
+  }
 }

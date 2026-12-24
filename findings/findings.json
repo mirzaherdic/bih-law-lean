@@ -81488,18 +81488,31 @@
         "article": "čl. 14",
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
         "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu i uvjetima pružanja pravne pomoći",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 14/08, 1/25",
+        "article": "čl. 5",
+        "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/pravilnik-prav-pomoc14-08-1-25.pdf",
+        "quote": "zahtijevat će se da ta osoba dostavi Zavodu dokaze o imovnom stanju"
       }
     ],
-    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Same family as BIH-1191. Addressee: the legal aid institute, which decides on the application by a ruling (čl. 7a st. 4; Zakon o Županijskom zavodu za pravnu pomoć čl. 8a), and the applicant. Residence, birth and marriage are facts in records kept by administrative bodies. The rulebook has the applicant bring the extracts, in the original or a certified copy; ZUP forbids the body to require them and has it obtain the data itself. Witness: the widow of a veteran from Posušje applies and is asked for an extract from the register of marriages kept by the municipality. Priority: the ZUP binds cantonal bodies and institutions with public powers (čl. 1) and lets only a special federal law depart from it (čl. 2). Doubts: (1) the list can be read as naming what the file must hold, which the institute can complete itself; (2) an applicant who already holds the extract obtains nothing new.",
+    "explanation": "Formalized and proved in MH-1086 (BihLaw.Findings.Bih1575.conflict : GenuineConflict); awaits the cross-check. Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Same family as BIH-1191. Addressees: the legal aid institute and the applicant. The rulebook has the applicant file the application with the proofs, in the original or a certified copy, and the institute recognises the right only on a complete application (čl. 7a st. 1 to 4). ZUP čl. 158 st. 4 forbids the body to require a party to obtain public documents on facts in official records and has it obtain the data itself (also čl. 14). Witness: the widow of a veteran from Posušje applies as a family member; the marriage is in the municipality's register, no extract is enclosed and the widow has none. A second theorem (conflict_means) proves the same for a person of poor means and the certificate of the Tax Administration, where the rulebook itself says 'zahtijevat će se' (čl. 5, 6 st. 1), except where a judge appoints the counsel. The ZUP binds the institute: it is an independent cantonal administrative organisation (Zakon o Županijskom zavodu za pravnu pomoć čl. 2) and decides by a ruling open to appeal (čl. 8a). Official records: the registers are 'osnovne službene evidencije' kept by the municipal administration and extracts from them public documents (Zakon o matičnim knjigama čl. 2 st. 1, 3 st. 1, 7 st. 1), and čl. 6 st. 3 of that law itself has the deciding body obtain the proof. Doubts: (1) the list of čl. 7a can be read as naming what the file must hold, which the institute may complete itself; then nothing collides (apart_if_anyone_may_supply). That reading was not taken, because the proofs are enclosures of the applicant's own application and no clause has the institute obtain them; it is not open for čl. 5. (2) An applicant who already holds the document, for residence an identity card, obtains nothing new; that case is left outside the federal norm (apart_if_held), as is a fact with no record here (apart_without_record). (3) The certificate of the social service (čl. 6 st. 1, first indent) is not formalized: it may be an assessment and not a fact in a record. Unsettled: two legal orders; the rulebook does not give way, and the ZUP gives way only to a special federal law (čl. 2). Text: the rulebook 14/08 with 1/25 applied in the corpus (no official consolidated text).",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1575",
+      "theorem": "BihLaw.Findings.Bih1575.conflict"
+    }
   },
   {
     "id": "BIH-1576",
     "title": "Legal advice and drafting of the claim before proceedings begin, for users of free legal aid in Zapadnohercegovački kanton: services start when proceedings are initiated (Pravilnik 14/08 čl. 9) vs the institute gives its users legal advice and draws up claims, requests and other submissions (Zakon o Županijskom zavodu za pravnu pomoć čl. 7 st. 1 tač. a, b, 8 st. 1)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -81532,14 +81545,19 @@
     ],
     "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the institute. A claim is drawn up before the proceedings it opens, and advice is often sought to decide whether to open them. The law lists both among the institute's basic tasks for its users; the rulebook has it provide services from the initiation of proceedings. Witness: a poor person asks for a claim for maintenance to be drawn up; no proceedings are pending. Priority: the law is higher and the rulebook may only regulate the manner and conditions more closely (čl. 8 st. 3). Doubts: (1) 'počevši od pokretanja postupka' may include the drafting that initiates it; (2) the rulebook states from when services are given in a proceeding, without forbidding advice outside one; (3) lex superior.",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1576",
+      "theorem": "BihLaw.Findings.Bih1576.not_genuine"
+    },
+    "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-1086): BihLaw.Findings.Bih1576.not_genuine (no_collision). Čl. 9 of the rulebook puts a duty on the institute to give services over a span, from the initiation of proceedings to the final decision. It has no 'samo' or 'tek' and forbids nothing outside the span. It follows čl. 8, by which the user must meet the conditions throughout the period for which aid was granted, so the two articles say how long a granted aid runs. An institute that also gives advice and draws up the claim before the proceedings honours the law (čl. 7 st. 1, 8 st. 1) and the rulebook. The rulebook may only regulate the manner and conditions more closely (čl. 8 st. 3 of the law), so it is not to be read as taking away a task the law gives. Only if čl. 9 is read as fixing the sole time in which services are given, with the drafting of the claim lying before 'pokretanje postupka', is there a genuine conflict of a bylaw with its law (conflict_if_exclusive); the article does not say so."
   },
   {
     "id": "BIH-1577",
     "title": "Appointment of the federal attorney and the deputies: by the Premier on the proposal of the minister of justice, with the Parliament's confirmation (Zakon o Federalnom pravobranilaštvu čl. 21, 23) vs no final appointment to a regulated body without the advertised open competition, and the first-ranked candidate appointed (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 3 st. 1, 6 st. 1, 8 st. 1, 12 st. 3)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -81599,11 +81617,16 @@
     ],
     "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). The shape of BIH-0399 and BIH-0992; read their explanations. Addressee: the minister of justice, who proposes, and the Premier, who appoints. The attorney law of 1995 prescribes a proposal and an appointment and no competition; the appointments law of 2003 allows no final appointment without an advertised competition and has the first-ranked candidate appointed. Witness: the minister proposes a lawyer of the minister's own choice, without an advertisement, and the Premier appoints. Priority: one legal order; the attorney law is special and earlier, the appointments law general and later, so specialis and posterior point different ways; its čl. 18 st. 1 keeps the appointing person unchanged and other laws only where they are not contrary to it. Doubts: (1) both can be followed if the minister proposes the winner of a competition; the attorney law neither requires nor forbids one; (2) čl. 9 st. 3 (special selection procedure in the founding law); (3) whether the attorney's office is a 'regulirani organ' (čl. 2). Text of the attorney law: 2/95 with 12/98, 18/00 and 61/06 applied in the corpus.",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1577",
+      "theorem": "BihLaw.Findings.Bih1577.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-1086): BihLaw.Findings.Bih1577.not_genuine (no_collision), decided as BIH-0992 and its siblings. Čl. 21 and 23 of the attorney law say that the minister of justice proposes and the Premier appoints with the consent of the deputy premiers and the confirmation of the Parliament; they do not say how the minister finds the person proposed and do not exclude a competition. The appointments law requires the advertisement, the ranking and the appointment of the first-ranked 'u skladu s postojećim zakonima, pravilima i propisima' (čl. 8 st. 1, 12 st. 3), does not forbid a proposal in between, supplements the existing laws and leaves the appointing person unchanged (čl. 18 st. 1). Both are honoured by advertising the post with the conditions of čl. 22 as criteria, having the minister propose the first-ranked, and the Premier appointing them with the consent and the confirmation; if these are refused there is no final appointment and neither law is breached. The norms collide only with the proposal taken as fixed on somebody else (collide_if_proposal_fixed), and no provision fixes it. The rejection does not decide whether the attorney's office is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5) or whether čl. 9 st. 3 ('posebni postupak izbora') covers such a proposal: if the appointments law does not reach the office or gives way, nothing collides either."
   },
   {
     "id": "BIH-1578",
-    "title": "Membership of the federal attorney or a deputy in a municipal election commission: the state Izborni zakon lets an attorney be a member (čl. 2.12 st. 4) vs no other service or job (Zakon o Federalnom pravobranilaštvu čl. 26 st. 3)",
+    "title": "Membership of the federal attorney in a municipal election commission: the state Izborni zakon lets an attorney be a member (čl. 2.12 st. 4) vs the federal attorney and the deputies may do no other service or job (Zakon o Federalnom pravobranilaštvu čl. 26 st. 3)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
     "status": "candidate",
@@ -81628,16 +81651,28 @@
         "quote": "Federalni pravobranilac i njegov zamjenik ne mogu obavljati drugu službu ili posao."
       }
     ],
-    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). The federal counterpart of BIH-1539; read its explanation. Addressee: the federal attorney or a deputy, and the municipal council that appoints the commission (čl. 2.12 st. 5). Witness: a deputy federal attorney living in a municipality applies for its election commission. The membership is work with a standing monthly payment (čl. 2.12 st. 9). Priority: two legal orders and neither law mentions the other. Doubts: (1) the state provision lists who is eligible and may leave each profession's rules on incompatibility untouched; (2) membership in an election body may be a public duty and not a service or job. Unlike the cantonal law, the federal one has no rulebook that lists the incompatible jobs. Text of the attorney law: 2/95 with 12/98, 18/00 and 61/06 applied in the corpus.",
+    "explanation": "Proved in MH-1086 (BihLaw.Findings.Bih1578.conflict, GenuineConflict) for the case that membership in the commission is held to be 'druga služba ili posao' in the sense of čl. 26 st. 3: that is an open term and a hypothesis of the theorem (no_collision_if_not_job: otherwise nothing collides). Awaits the cross-check. The proof also rests on reading čl. 2.12 st. 4 as allowing the attorney it names to serve; read as a list of those eligible that leaves each profession's bans in force, nothing collides (no_collision_eligibility). The federal counterpart of BIH-1539. Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the federal attorney, and the municipal council that appoints the commission (čl. 2.12 st. 5). The state law names the 'pravobranilac', without a level of government, among those who may be members. Witness: the federal attorney, with electoral experience and no bar under čl. 2.3 or 2.12 st. 7, applies for the commission of the municipality of residence. A deputy is under the federal ban too, but the state law names only the 'pravobranilac', so the witness is the attorney. The membership is work with a standing monthly payment (čl. 2.12 st. 9), which supports reading it as 'posao'; that it is a public duty in an election body speaks against. Unlike the cantonal law of BIH-1539, the federal one has no list or rulebook of incompatible jobs. Priority: two legal orders and neither law mentions the other. Text of the attorney law: 2/95 with 12/98, 18/00 and 61/06 applied in the corpus.",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1578",
+      "theorem": "BihLaw.Findings.Bih1578.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "drugu službu ili posao",
+        "article": "čl. 26 st. 3",
+        "decided_by": "the minister of justice, who proposes a removal (čl. 29 st. 1), and the Premier, who decides on it (čl. 21), under court review",
+        "why": "the law neither defines it nor lists the incompatible services and jobs, and does not say whether a paid public duty in an election body is one"
+      }
+    ]
   },
   {
     "id": "BIH-1579",
     "title": "Who sets the pay coefficients of the federal attorney and the deputies: the Government of the Federation by decision (Zakon o Federalnom pravobranilaštvu čl. 41 st. 2) vs the FBiH pay law itself, 7,60 and 7,00 (Zakon o plaćama i naknadama u organima vlasti Federacije BiH čl. 9 st. 1)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -81670,7 +81705,12 @@
     ],
     "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the Government of the Federation, which under the attorney law fixes the coefficients by its own decision, and whoever calculates the pay. Witness: the Government decides on 8,00 for the federal attorney; the pay law says 7,60. Priority: one legal order. The pay law of 2010 is later than čl. 41 (last amended by 61/06) and governs the attorney's pay expressly (čl. 1, 9), so lex posterior points to it; the attorney law is the special law on this office. The pay law's čl. 69 lists the laws whose pay provisions it ends (officials, civil servants, employees, court police) and does not name the attorney law, which is why the pair is recorded. Doubts: (1) lex posterior, with both laws special on the point, probably settles it: decide this first; (2) a Government decision that repeats 7,60 and 7,00 follows both.",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1579",
+      "theorem": "BihLaw.Findings.Bih1579.settled"
+    },
+    "rejected_reason": "Settled by lex posterior, proved in Lean (MH-1086): BihLaw.Findings.Bih1579.settled and not_genuine. The two do collide where the Government decides on another figure (collide: 8,00 against 7,60; a decision that repeats the table follows both, no_collision_if_same). But both are laws of the Federation, and the pay law (45/10, in force 30. 7. 2010) is later than čl. 41 st. 2 of the attorney law (added by 61/06, in force 17. 10. 2006), which no later act has changed. The attorney law is not the special one against it: the pay law names the attorney in its subject (čl. 1) and gives the federal attorney and the deputies their own rows in the table (čl. 9 st. 1), so it deals with exactly this case. That čl. 69 of the pay law does not list the attorney law among the provisions that cease to apply does not matter: lex posterior needs no express repeal, and the list does not say that it is complete. The rejection rests on reading the table as a rule for each post it names; only if the whole table is one general rule would specialis and posterior point opposite ways (unsettled_if_one_general_rule)."
   },
   {
     "id": "BIH-1580",

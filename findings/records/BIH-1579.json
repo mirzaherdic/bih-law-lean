@@ -3,7 +3,7 @@
   "title": "Who sets the pay coefficients of the federal attorney and the deputies: the Government of the Federation by decision (Zakon o Federalnom pravobranilaštvu čl. 41 st. 2) vs the FBiH pay law itself, 7,60 and 7,00 (Zakon o plaćama i naknadama u organima vlasti Federacije BiH čl. 9 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the Government of the Federation, which under the attorney law fixes the coefficients by its own decision, and whoever calculates the pay. Witness: the Government decides on 8,00 for the federal attorney; the pay law says 7,60. Priority: one legal order. The pay law of 2010 is later than čl. 41 (last amended by 61/06) and governs the attorney's pay expressly (čl. 1, 9), so lex posterior points to it; the attorney law is the special law on this office. The pay law's čl. 69 lists the laws whose pay provisions it ends (officials, civil servants, employees, court police) and does not name the attorney law, which is why the pair is recorded. Doubts: (1) lex posterior, with both laws special on the point, probably settles it: decide this first; (2) a Government decision that repeats 7,60 and 7,00 follows both.",
   "found_in": "MH-1075",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1579",
+    "theorem": "BihLaw.Findings.Bih1579.settled"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-1086): BihLaw.Findings.Bih1579.settled and not_genuine. The two do collide where the Government decides on another figure (collide: 8,00 against 7,60; a decision that repeats the table follows both, no_collision_if_same). But both are laws of the Federation, and the pay law (45/10, in force 30. 7. 2010) is later than čl. 41 st. 2 of the attorney law (added by 61/06, in force 17. 10. 2006), which no later act has changed. The attorney law is not the special one against it: the pay law names the attorney in its subject (čl. 1) and gives the federal attorney and the deputies their own rows in the table (čl. 9 st. 1), so it deals with exactly this case. That čl. 69 of the pay law does not list the attorney law among the provisions that cease to apply does not matter: lex posterior needs no express repeal, and the list does not say that it is complete. The rejection rests on reading the table as a rule for each post it names; only if the whole table is one general rule would specialis and posterior point opposite ways (unsettled_if_one_general_rule)."
 }
