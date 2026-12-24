@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1215 · Cross-check: BIH-1050, BIH-1051 (who appoints the director of the ZDK health insurance institute) and BIH-1053 (extended health insurance determined by the Government or by the Assembly) certified; second formalizations written blind
 - 2026-12-24 · MH-1477 · FBiH law on the survey and cadastre of land: 12/87 and 26/90 transcribed from the gazette pages and applied (fines, čl. 92–93); 4/93 and 13/94 still missing, so the fines stay uncited; the gazette of 14/78 not found on sistory.si
 - 2026-12-24 · MH-1207 · Cross-check: BIH-1013 (salary of the ZDK police commissioner: the minister or himself) and BIH-1632 (offence without a duty behind it) certified by second formalizations
 - 2026-12-24 · MH-1212 · Cross-check of BIH-1030 to BIH-1033 (Bosansko-podrinjski kanton Goražde preschool law vs the state framework law: director's degree, board parity, professional examination, educators' years of service): four certified
