@@ -1,0 +1,237 @@
+{
+ "issue": "MH-1112",
+ "kind": "sweep",
+ "title": "Find candidates: the eight bylaws of the FBiH debt law 45/25, second reading after MH-1090",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "cf2089415dd49f4f45ffa57bd4e0ca2dbfa9e627b0d1b0f9548d69b38bee7cc4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-postupku-izdavanja-garancija",
+   "fingerprint": "0a2fb7badb4a61a1abebfea57b086c00715a6878ccb39a6382c2f15e9a4fc082",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-sadrzaju-zahtjeva-i-postupku-stvaranja-vanjskog-duga",
+   "fingerprint": "b68d287a7da3b44e55ec86c5ad307df2c0b24b6ff98f81d1716a6031034897ed",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-postupku-naplate-potrazivanja-po-osnovu-izdatih-garancija",
+   "fingerprint": "0bb0bc2c73d0b13bca5ef0f892a7b7fb6ca15153d5d89f4b4ea9af1f915ab760",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-postupku-davanja-prethodne-saglasnosti-za-zaduzivanje-i-izdavanje-garancija",
+   "fingerprint": "9b347cbc9e3bcb564465bbc3337b94f6d534c4734ade7460a8bf75e1276425c8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-evidencijama-i-izvjestavanju-o-dugu-i-garancijama",
+   "fingerprint": "0d1d73cb37f5589654bbdd11d71baf680bebbaff5b2493f829df946edc241632",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-izvjestavanju-i-objavljivanju-informacija-o-dugu-i-garancijama",
+   "fingerprint": "0eda3665d56c0a35b2b5c89c97074fa44fe91eb943bd0604f0ced3d40864a765",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-godisnjem-pregledu-garancija",
+   "fingerprint": "3e68906a6f804e1927b18030673374f27d8e153e6cc78442acc302b1f413e5a7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/odluka-o-uspostavljanju-i-upravljanju-garancijskim-fondom",
+   "fingerprint": "7bef9d9e42867593e71a74b32ac3564cafc7812d1237b15db55135aecd1db2bf",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "the eight bylaws (all articles, with GR Prilog 2)",
+     "D čl. 1–72, 88–94"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1112-fbih-debt-bylaws.md"
+    ],
+    "note": "The bylaws read whole within themselves, against each other and against D čl. 1–72, 88–94 (čl. 73–87 are MH-1090's); every result of MH-1090 on the issue's leads checked.",
+    "findings": [
+     "BIH-2025",
+     "BIH-2026",
+     "BIH-2027",
+     "BIH-2028",
+     "BIH-2029"
+    ],
+    "related": [
+     "BIH-2001",
+     "BIH-2002",
+     "BIH-2003",
+     "BIH-2004",
+     "BIH-2005",
+     "BIH-2006"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the eight bylaws (all articles, with GR Prilog 2)",
+     "D čl. 1–72, 88–94"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1112-fbih-debt-bylaws.md"
+    ],
+    "note": "No two provisions sort one case by yes/no features to different outcomes, except the state aid exception of GR čl. 7 st. 1, read under semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "GR Prilog 2",
+     "review 97/25 čl. 7, 10",
+     "3/26 V, IX st. 3, 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1112-fbih-debt-bylaws.md"
+    ],
+    "note": "Rates and Z-scores are decimals, limits are shares of different bases. Read by hand at each bound; the results are under semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the eight bylaws (all articles, with GR Prilog 2)",
+     "D čl. 1–72, 88–94"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1112-fbih-debt-bylaws.md"
+    ],
+    "note": "Joined conditions and in-text references of the bylaws read; wrong references are mechanical."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the eight bylaws (all articles, with GR Prilog 2)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1112-fbih-debt-bylaws.md"
+    ],
+    "note": "Every time limit of the bylaws read with what starts it; each can be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the eight bylaws (all articles, with GR Prilog 2)",
+     "D čl. 1–72, 88–94"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1112-fbih-debt-bylaws.md"
+    ],
+    "note": "45 definitions; the pair 'državni dug' only adds, the circles are self-mentions. 'Bazna stopa' is used in GR Prilog 2 without a definition: see BIH-2026.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bosne-i-hercegovine corpus/fbih/pravilnik-o-postupku-izdavanja-garancija corpus/fbih/pravilnik-o-sadrzaju-zahtjeva-i-postupku-stvaranja-vanjskog-duga corpus/fbih/pravilnik-o-postupku-naplate-potrazivanja-po-osnovu-izdatih-garancija corpus/fbih/pravilnik-o-postupku-davanja-prethodne-saglasnosti-za-zaduzivanje-i-izdavanje-garancija corpus/fbih/pravilnik-o-evidencijama-i-izvjestavanju-o-dugu-i-garancijama corpus/fbih/pravilnik-o-izvjestavanju-i-objavljivanju-informacija-o-dugu-i-garancijama corpus/fbih/pravilnik-o-godisnjem-pregledu-garancija corpus/fbih/odluka-o-uspostavljanju-i-upravljanju-garancijskim-fondom"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "GR čl. 3–10, Prilog 2",
+     "ER čl. 4–13"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1112-fbih-debt-bylaws.md"
+    ],
+    "note": "The matrices of Prilog 2 and the documents and time limits of the request read for cases without an outcome; the class without a rate is already recorded.",
+    "related": [
+     "BIH-2007"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "D čl. 90–94",
+     "the final provisions of the eight bylaws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1112-fbih-debt-bylaws.md"
+    ],
+    "note": "All in force together: D since June 2025, the bylaws since the day after publication (September 2025 to January 2026)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "3/26 IX st. 3, 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1112-fbih-debt-bylaws.md"
+    ],
+    "note": "Shares of the Fund on different parts; by hand: at least 25 % in term deposits and at most 25 % with one bank can be met together."
+   }
+  ]
+ }
+}

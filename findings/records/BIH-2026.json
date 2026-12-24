@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2026",
+  "title": "Risk premium of an enterprise by its Z-score class: the base rate −20%, +20% or +30% (guarantee rulebook Prilog 2, Član 3, Z-score table) vs the different rates of the matrix (Član 3 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "article": "Prilog 2",
+      "quote": "2,7 ≤ Z < 3 | Prihvatljiva | Zadovoljavajuća pozicija, uz rizik pogoršanja | Bazna stopa"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "article": "Prilog 2",
+      "quote": "Z < 1,8 | Vrlo loša | Povećan rizik nelikvidnosti i smanjena sposobnost servisiranja obaveza | Bazna stopa +30%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "article": "Prilog 2",
+      "quote": "Stopa premije rizika se utvrđuje prema sljedećoj matrici: … Prihvatljiva | 1,00% | 1,20% | 1,40% | 1,60%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "article": "Prilog 2",
+      "quote": "Vrlo loša | 2,00% | 2,25% | 2,50% | 2,75%"
+    }
+  ],
+  "explanation": "Who: the body that sets the risk premium and an enterprise without a credit rating. Witness: a public enterprise with Z = 1,5 and a guaranteed loan of three years. The column 'Premija rizika' of the Z-score table gives the class 'Prihvatljiva' the base rate and 'Vrlo loša' the base rate +30%. With the base rate of the matrix, 1,00%, that is 1,30%; the matrix gives 'Vrlo loša' 2,00%. 'Visoka' (0,80% against 0,75%) and 'Loša' (1,20% against 1,50%) differ too. The body cannot charge both. Reading: 'bazna stopa' is the rate of the class whose premium is just 'Bazna stopa'; the annex defines the term nowhere else. Doubts for the certify session: (1) st. 3 calls 'bazna stopa' the rate 'utvrđenu prema klasifikaciji', so the table may be a second step on the rate of the class's own row (2,00% +30%), and the two rules then apply one after the other, although the matrix is said to set the 'stopa premije rizika' itself; (2) '+30%' may mean percentage points, which fits no row either. The overlap of 'Granična' and 'Loša' (BIH-2006) and the missing row (BIH-2007) are other defects of the same tables. Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md).",
+  "found_in": "MH-1112",
+  "found_at": "2026-12-24"
+}

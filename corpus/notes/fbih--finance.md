@@ -277,6 +277,7 @@ Acts: `fbih/pravilnik-o-postupku-davanja-prethodne-saglasnosti-za-zaduzivanje-i-
   Claims čl. 5 st. 3 counts 30 days from the delivery of the reminder and st. 4 60 days from the due date; čl. 6 counts both from the payment. The overlapping
   Z-score rows, the missing matrix row and the wrong references of 98/25 are in its `meta.json`.
 - **Searched (MH-1090).** BIH-2001 to BIH-2007; every lead above has its result in `documentation/leads/mh-1090-fbih-debt.md`.
+  Second reading (MH-1112): BIH-2025 to BIH-2029, `documentation/leads/mh-1112-fbih-debt-bylaws.md`.
 
 ## Zakon o budžetima u Federaciji Bosne i Hercegovine (MH-1068)
 

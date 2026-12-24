@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2025",
+  "title": "Risk premium after the first year of a reduced rate: the percentage fixed once at approval (FBiH Zakon o dugu čl. 52 st. 6) vs a reduction that lasts at most one fiscal year (guarantee rulebook Prilog 2, Član 2 st. 5, Član 3 st. 4, Član 4 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "article": "čl. 52 st. 6",
+      "quote": "Procenat premije rizika se utvrđuje jednokratno prilikom odobravanja izdavanja garancije, a premija rizika se utvrđuje i naplaćuje godišnje, primjenom utvrđenog procenta na ostatak duga koji garancija pokriva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "article": "Prilog 2",
+      "quote": "Umanjenje premije rizika se primjenjuje najduže za jednu fiskalnu godinu, uz obaveznu reviziju dokumentacije."
+    }
+  ],
+  "explanation": "Who: the issuer of a guarantee and the debtor who pays the yearly premium. Witness: a canton that meets four fiscal limits gets a federal guarantee for a loan of seven years; the base rate is 0,60% and the full reduction of 30% (Član 2 st. 3) makes it 0,42%, the percentage set when the guarantee is approved. In a later fiscal year, with no new reduction granted, čl. 52 st. 6 has the premium charged with the percentage set at approval, 0,42%; the annex ends the reduction after one fiscal year, so 0,60% is due. The decision on the Guarantee Fund (3/26, VIII st. 1) repeats the rule of the law. The annex has the same limit for enterprises (Član 3 st. 4) and banks (Član 4 st. 5). Čl. 44 of the law lets the minister prescribe how the premium is calculated, not that its percentage changes. Priority: the law is higher, which names the norm to apply but does not settle the pair. Doubts for the certify session: (1) 'utvrđeni procenat' may be read as the base rate alone, the reduction being a separate yearly step of the calculation ('u godišnjem obračunu premije rizika'); the annex itself speaks of the reduction of the 'premija' and of its use on the 'bazna stopa'; (2) the reduction can perhaps be renewed after the review of the documents, so the witness needs a year without one. Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md).",
+  "found_in": "MH-1112",
+  "found_at": "2026-12-24"
+}

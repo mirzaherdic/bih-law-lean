@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **381** (cross-checked: **381**) · Candidates: **995** · Rejected: **397**
+Certified: **381** (cross-checked: **381**) · Candidates: **1000** · Rejected: **397**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -16981,6 +16981,45 @@ Who: the employer of a worker with a severe injury, or after a collective or fat
 - **Federation of BiH**, Pravilnik o sadržaju i načinu podnošenja izvještaja o povredi na radu i profesionalnom oboljenju, čl. 7 (Službene novine Federacije BiH 9/23) [source](https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20sadrC5BEaju20i20naC48Dinu20podnoC5A1enja20izvjeC5A1taja20o20povredi20na20radu20i20profesionalnom20oboljenju.pdf)
   > Izvještaj u koji su upisani svi podaci propisani ovim pravilnikom poslodavac je dužan odmah, bez odlaganja, dostaviti
 
+### BIH-2025 · Risk premium after the first year of a reduced rate: the percentage fixed once at approval (FBiH Zakon o dugu čl. 52 st. 6) vs a reduction that lasts at most one fiscal year (guarantee rulebook Prilog 2, Član 2 st. 5, Član 3 st. 4, Član 4 st. 5)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Who: the issuer of a guarantee and the debtor who pays the yearly premium. Witness: a canton that meets four fiscal limits gets a federal guarantee for a loan of seven years; the base rate is 0,60% and the full reduction of 30% (Član 2 st. 3) makes it 0,42%, the percentage set when the guarantee is approved. In a later fiscal year, with no new reduction granted, čl. 52 st. 6 has the premium charged with the percentage set at approval, 0,42%; the annex ends the reduction after one fiscal year, so 0,60% is due. The decision on the Guarantee Fund (3/26, VIII st. 1) repeats the rule of the law. The annex has the same limit for enterprises (Član 3 st. 4) and banks (Član 4 st. 5). Čl. 44 of the law lets the minister prescribe how the premium is calculated, not that its percentage changes. Priority: the law is higher, which names the norm to apply but does not settle the pair. Doubts for the certify session: (1) 'utvrđeni procenat' may be read as the base rate alone, the reduction being a separate yearly step of the calculation ('u godišnjem obračunu premije rizika'); the annex itself speaks of the reduction of the 'premija' and of its use on the 'bazna stopa'; (2) the reduction can perhaps be renewed after the review of the documents, so the witness needs a year without one. Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md).
+
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 52 st. 6 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Procenat premije rizika se utvrđuje jednokratno prilikom odobravanja izdavanja garancije, a premija rizika se utvrđuje i naplaćuje godišnje, primjenom utvrđenog procenta na ostatak duga koji garancija pokriva.
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, Prilog 2 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > Umanjenje premije rizika se primjenjuje najduže za jednu fiskalnu godinu, uz obaveznu reviziju dokumentacije.
+
+### BIH-2026 · Risk premium of an enterprise by its Z-score class: the base rate −20%, +20% or +30% (guarantee rulebook Prilog 2, Član 3, Z-score table) vs the different rates of the matrix (Član 3 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the body that sets the risk premium and an enterprise without a credit rating. Witness: a public enterprise with Z = 1,5 and a guaranteed loan of three years. The column 'Premija rizika' of the Z-score table gives the class 'Prihvatljiva' the base rate and 'Vrlo loša' the base rate +30%. With the base rate of the matrix, 1,00%, that is 1,30%; the matrix gives 'Vrlo loša' 2,00%. 'Visoka' (0,80% against 0,75%) and 'Loša' (1,20% against 1,50%) differ too. The body cannot charge both. Reading: 'bazna stopa' is the rate of the class whose premium is just 'Bazna stopa'; the annex defines the term nowhere else. Doubts for the certify session: (1) st. 3 calls 'bazna stopa' the rate 'utvrđenu prema klasifikaciji', so the table may be a second step on the rate of the class's own row (2,00% +30%), and the two rules then apply one after the other, although the matrix is said to set the 'stopa premije rizika' itself; (2) '+30%' may mean percentage points, which fits no row either. The overlap of 'Granična' and 'Loša' (BIH-2006) and the missing row (BIH-2007) are other defects of the same tables. Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md).
+
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, Prilog 2 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > 2,7 ≤ Z < 3 | Prihvatljiva | Zadovoljavajuća pozicija, uz rizik pogoršanja | Bazna stopa
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, Prilog 2 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > Z < 1,8 | Vrlo loša | Povećan rizik nelikvidnosti i smanjena sposobnost servisiranja obaveza | Bazna stopa +30%
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, Prilog 2 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > Stopa premije rizika se utvrđuje prema sljedećoj matrici: … Prihvatljiva | 1,00% | 1,20% | 1,40% | 1,60%
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, Prilog 2 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > Vrlo loša | 2,00% | 2,25% | 2,50% | 2,75%
+
+### BIH-2027 · Informing the Government about a requested guarantee when the state aid decision has not arrived: within 90 days of the complete request (FBiH Zakon o dugu čl. 45 st. 8) vs exempted from the time limit (guarantee rulebook čl. 7 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: the Federal Ministry of Finance and an applicant for a federal guarantee. Witness: a public enterprise files every document of čl. 5 st. 3 of the rulebook; 90 days later the state aid body has not answered. Čl. 45 st. 8 of the law obliges the Ministry to finish the analysis and inform the Government within 90 days of the complete request; its only extension is for an outside adviser (čl. 45 st. 9). Čl. 7 st. 1 of the rulebook excepts the case in which the state aid decision or opinion has not been received, and so lets the Ministry wait. The state aid decision is not among the documents the applicant files (čl. 5 st. 3 to 4); the issuer's body obtains it in its own analysis (čl. 6 st. 1 i), so the request is complete without it. Priority: the law is higher, which does not settle the pair. Doubts for the certify session: a request may count as 'potpun' in the law's sense only with the state aid decision, since the rulebook makes it a criterion (čl. 3 st. 1 e) and čl. 39 st. 6 and 44 let the minister set the criteria and the documents; and the exception may be read as removing only the content of the file, not the time limit. Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md).
+
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 45 st. 8 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Federalno ministarstvo finansija dužno je, u roku ne kraćem od 30 dana i ne dužem od 90 dana od dana prijema potpunog zahtjeva za izdavanje garancije, izvršiti analizu dokumentacije i procjenu rizika, te Vladi Federacije, uz informaciju o traženoj garanciji, dostaviti:
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, čl. 7 st. 1 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > dostaviti nadležnoj vladi, odnosno, gradonačelniku ili načelniku izdavaoca garancije informaciju o traženoj garanciji, izuzev u slučaju kada nije zaprimljena odluka odnosno mišljenje organa nadležnog za dodjelu državne pomoći
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, čl. 6 st. 1 tač. i (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > provjeru usklađenosti sa pravilima o državnoj pomoći, uključujući pribavljanje mišljenja ili odluke nadležnog organa, ako je primjenjivo;
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -23220,6 +23259,32 @@ Prilog III describes risk 9 as non-ionising radiation 'mikrovalna, visokofrekven
   > 12 mjeseci za radnike izložene mikrovalnom i laserskom zračenju
 - **Federation of BiH**, Zakon o zaštiti na radu, čl. 60 st. 1 (Službene novine Federacije BiH 79/20) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf)
   > vrše se na način, po postupku i u rokovima koje utvrđuje federalni ministar u saradnji sa federalnim ministrom zdravstva
+
+### BIH-2028 · Informing the Government about a requested guarantee when an outside adviser assesses the risk: the 90 days are extended by the adviser's contract (FBiH Zakon o dugu čl. 45 st. 9) vs at most 90 days (guarantee rulebook čl. 7 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+Who: the Federal Ministry of Finance. Witness: the Ministry engages an outside adviser under čl. 45 st. 5 of the law and čl. 6 st. 4 of the rulebook; the contract gives the adviser 60 days, the state aid decision is in the file, and the Ministry informs the Government on day 120. Čl. 45 st. 9 of the law extends the 90 days by the contract's period, so this is in time; čl. 7 st. 1 of the rulebook has at most 90 days, with one exception (no state aid decision received), and is broken. Čl. 6 st. 4 of the rulebook provides for the adviser and čl. 7 says nothing of the extension. Priority: the law is higher, which does not settle the pair. Doubt for the certify session: the rulebook's čl. 6 st. 4 refers to čl. 45 st. 5 of the law, so its silence in čl. 7 may be read as leaving čl. 45 st. 9 to apply directly; and informing within 90 days would meet both. Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md).
+
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 45 st. 9 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > U slučaju angažovanja profesionalnog vanjskog savjetnika za procjenu rizika, rok iz stava (8) ovog člana bit će produžen za period potreban za procjenu rizika određen ugovorom sa profesionalnim vanjskim savjetnikom.
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, čl. 7 st. 1 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > Nadležno ministarstvo finansija, odnosno služba izdavaoca garancije dužni su, u roku ne kraćem od 30 dana i ne dužem od 90 dana od dana prijema propisno podnesenog zahtjeva i potpune dokumentacije, dostaviti nadležnoj vladi
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, čl. 6 st. 4 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > U slučaju potrebe, nadležni organ izdavaoca garancije može angažovati nezavisne stručnjake, revizore ili druge vanjske savjetnike radi dodatne procjene rizika
+
+### BIH-2029 · Internal check of a medium-value public investment project before a request for external debt: only recommended (external debt rulebook čl. 4 st. 4) vs its closing form of the Commission required with every such request (čl. 7 st. 2 tač. d, čl. 12 st. 1 tač. e)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Who: a line ministry, canton, city or municipality that asks the Federation to borrow abroad for a project of the public investment programme. Witness: a project of medium value, sent without the internal check. Čl. 4 st. 4 makes the check mandatory for projects of large value and only recommends it for medium ones, and čl. 5 st. 6 b repeats that for the ministry's opinion; the applicant may leave it out. Čl. 7 st. 2 d obliges the applicant to enclose the closing form of the Commission for the internal check with every request for a project of the programme, whatever its value, and čl. 12 st. 1 e makes the form a condition for using an active loan; a request with incomplete documents may be refused (čl. 10 st. 1 b). Priority: one act, one date, no express order. MH-1090 read čl. 4 st. 4 and dropped the pair as a special rule; it is kept here because no provision says which one gives way: čl. 4 st. 4 is narrower by the project's value, čl. 7 st. 2 by the request. Doubts for the certify session: that narrower rule may settle the pair for medium projects; the form (Prilog 4, not in the corpus) may allow an entry that no check was made; a recommendation has to be read as a permission not to check. The text is the Ministry's Word file, not the gazette page. Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md).
+
+- **Federation of BiH**, Pravilnik o sadržaju zahtjeva i postupku stvaranja vanjskog duga, čl. 4 st. 4 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102736)
+  > Interna provjera kvaliteta i spremnosti projekata je obavezna za projekte velike vrijednosti, a preporučena za projekte srednje vrijednosti.
+- **Federation of BiH**, Pravilnik o sadržaju zahtjeva i postupku stvaranja vanjskog duga, čl. 7 st. 2 tač. d (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102736)
+  > Ako se zahtjev odnosi na projekat iz programa javnih investicija, podnosilac je obavezan dostaviti i: … Zaključni obrazac Komisije za internu provjeru projekata javnih investicija iz Priloga 4 ovog pravilnika.
+- **Federation of BiH**, Pravilnik o sadržaju zahtjeva i postupku stvaranja vanjskog duga, čl. 12 st. 1 tač. e (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102736)
+  > je priložen Zaključni obrazac Komisije za internu provjeru projekata javnih investicija;
 
 ## Rejected candidates
 

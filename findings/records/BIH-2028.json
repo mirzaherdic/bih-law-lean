@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2028",
+  "title": "Informing the Government about a requested guarantee when an outside adviser assesses the risk: the 90 days are extended by the adviser's contract (FBiH Zakon o dugu čl. 45 st. 9) vs at most 90 days (guarantee rulebook čl. 7 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "article": "čl. 45 st. 9",
+      "quote": "U slučaju angažovanja profesionalnog vanjskog savjetnika za procjenu rizika, rok iz stava (8) ovog člana bit će produžen za period potreban za procjenu rizika određen ugovorom sa profesionalnim vanjskim savjetnikom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "article": "čl. 7 st. 1",
+      "quote": "Nadležno ministarstvo finansija, odnosno služba izdavaoca garancije dužni su, u roku ne kraćem od 30 dana i ne dužem od 90 dana od dana prijema propisno podnesenog zahtjeva i potpune dokumentacije, dostaviti nadležnoj vladi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "article": "čl. 6 st. 4",
+      "quote": "U slučaju potrebe, nadležni organ izdavaoca garancije može angažovati nezavisne stručnjake, revizore ili druge vanjske savjetnike radi dodatne procjene rizika"
+    }
+  ],
+  "explanation": "Who: the Federal Ministry of Finance. Witness: the Ministry engages an outside adviser under čl. 45 st. 5 of the law and čl. 6 st. 4 of the rulebook; the contract gives the adviser 60 days, the state aid decision is in the file, and the Ministry informs the Government on day 120. Čl. 45 st. 9 of the law extends the 90 days by the contract's period, so this is in time; čl. 7 st. 1 of the rulebook has at most 90 days, with one exception (no state aid decision received), and is broken. Čl. 6 st. 4 of the rulebook provides for the adviser and čl. 7 says nothing of the extension. Priority: the law is higher, which does not settle the pair. Doubt for the certify session: the rulebook's čl. 6 st. 4 refers to čl. 45 st. 5 of the law, so its silence in čl. 7 may be read as leaving čl. 45 st. 9 to apply directly; and informing within 90 days would meet both. Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md).",
+  "found_in": "MH-1112",
+  "found_at": "2026-12-24"
+}

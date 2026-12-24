@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2027",
+  "title": "Informing the Government about a requested guarantee when the state aid decision has not arrived: within 90 days of the complete request (FBiH Zakon o dugu čl. 45 st. 8) vs exempted from the time limit (guarantee rulebook čl. 7 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "article": "čl. 45 st. 8",
+      "quote": "Federalno ministarstvo finansija dužno je, u roku ne kraćem od 30 dana i ne dužem od 90 dana od dana prijema potpunog zahtjeva za izdavanje garancije, izvršiti analizu dokumentacije i procjenu rizika, te Vladi Federacije, uz informaciju o traženoj garanciji, dostaviti:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "article": "čl. 7 st. 1",
+      "quote": "dostaviti nadležnoj vladi, odnosno, gradonačelniku ili načelniku izdavaoca garancije informaciju o traženoj garanciji, izuzev u slučaju kada nije zaprimljena odluka odnosno mišljenje organa nadležnog za dodjelu državne pomoći"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "article": "čl. 6 st. 1 tač. i",
+      "quote": "provjeru usklađenosti sa pravilima o državnoj pomoći, uključujući pribavljanje mišljenja ili odluke nadležnog organa, ako je primjenjivo;"
+    }
+  ],
+  "explanation": "Who: the Federal Ministry of Finance and an applicant for a federal guarantee. Witness: a public enterprise files every document of čl. 5 st. 3 of the rulebook; 90 days later the state aid body has not answered. Čl. 45 st. 8 of the law obliges the Ministry to finish the analysis and inform the Government within 90 days of the complete request; its only extension is for an outside adviser (čl. 45 st. 9). Čl. 7 st. 1 of the rulebook excepts the case in which the state aid decision or opinion has not been received, and so lets the Ministry wait. The state aid decision is not among the documents the applicant files (čl. 5 st. 3 to 4); the issuer's body obtains it in its own analysis (čl. 6 st. 1 i), so the request is complete without it. Priority: the law is higher, which does not settle the pair. Doubts for the certify session: a request may count as 'potpun' in the law's sense only with the state aid decision, since the rulebook makes it a criterion (čl. 3 st. 1 e) and čl. 39 st. 6 and 44 let the minister set the criteria and the documents; and the exception may be read as removing only the content of the file, not the time limit. Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md).",
+  "found_in": "MH-1112",
+  "found_at": "2026-12-24"
+}
