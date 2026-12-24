@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1017 · Proved BIH-1369, 1374, 1379, 1388, 1391 (Zapadnohercegovački kanton employees rules vs the FBiH employees law: absence, sanction, exam, prison sentence, census), once each; BIH-1391 also against the FBiH Constitution; cross-check filed.
 - 2026-12-24 · MH-1015 · Proved BIH-1368, 1373, 1378, 1384 (Kanton 10 employees rules vs the FBiH employees law); BIH-1378 is now a permission conflict (čl. 95 st. 3 frees who passed elsewhere); BIH-1387 stays a candidate (čl. 66 tač. n may take in the federal case, as BIH-1385)
 - 2026-12-24 · MH-1299 · FBiH law on children and juveniles in criminal proceedings (7/14 with 74/20): 584 norms of čl. 1–123, every paragraph and item linked; ten leads in the notes; čl. 124–202 left to MH-1300
 - 2026-12-24 · MH-1316 · Norms of the FBiH Zakon o izvršenju krivičnih sankcija, part 2 (čl. 119–239): 332 norms, the act is extracted whole (739 norms, no unread paragraph); leads in the notes for the search MH-1317

@@ -1270,22 +1270,27 @@ import BihLaw.Findings.Bih1365
 import BihLaw.Findings.Bih1366
 import BihLaw.Findings.Bih1367
 import BihLaw.Findings.Bih1368
+import BihLaw.Findings.Bih1369
 import BihLaw.Findings.Bih1370
 import BihLaw.Findings.Bih1371
 import BihLaw.Findings.Bih1372
 import BihLaw.Findings.Bih1373
+import BihLaw.Findings.Bih1374
 import BihLaw.Findings.Bih1375
 import BihLaw.Findings.Bih1376
 import BihLaw.Findings.Bih1377
 import BihLaw.Findings.Bih1378
+import BihLaw.Findings.Bih1379
 import BihLaw.Findings.Bih1380
 import BihLaw.Findings.Bih1381
 import BihLaw.Findings.Bih1382
 import BihLaw.Findings.Bih1383
 import BihLaw.Findings.Bih1384
 import BihLaw.Findings.Bih1386
+import BihLaw.Findings.Bih1388
 import BihLaw.Findings.Bih1389
 import BihLaw.Findings.Bih1390
+import BihLaw.Findings.Bih1391
 import BihLaw.Findings.Bih1430
 import BihLaw.Findings.Bih1632
 

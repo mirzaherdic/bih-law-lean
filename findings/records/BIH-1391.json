@@ -32,9 +32,36 @@
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
       "article": "čl. 1",
       "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; of the later 32/07, 79/22, 80/22 and 31/23 only Amendment CXXVIII (79/22) touches a provision cited here, čl. IX.7, cited separately)",
+      "article": "čl. V.1 tač. c",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "U izvršavanju svojih nadležnosti utvrđenih u članovima III. 2. i 4. svaki kanton će: … c) osigurati da konstitutivni narodi i pripadnici grupe Ostalih budu proporcionalno zastupljeni u ministarstvima kantona. Takva proporcionalna zastupljenost u skladu je sa popisom stanovništva iz 1991. godine do potpune provedbe Aneksa 7."
     }
   ],
-  "explanation": "Found in MH-936. Addressee: the heads of the bodies, who must watch the composition when they employ (federal čl. 20 st. 2), and the cantonal Government, which supervises it. Witness: a body whose people has a different share in the canton in 2013 than in 1991, and Annex 7 not yet declared implemented: a composition true to one census is not true to the other. BIH-0390 (USK interior law, certified) is the same question for the Ministry of Internal Affairs. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and was left so when 103/21 amended it after U-27/09. That judgment struck the same words from čl. 1 of the Zakon o državnoj službi only. Main doubt: a law journal reports its reasoning as this: the matter is one of joint competence (Ustav FBiH čl. III.2, social policy) and the Parliament of the Federation regulated it for the cantons without their consent. On that ground the employees law would fall for the cantons too; no judgment says so in anything read here, and until one does the law stands as written. The judgment itself could not be read (the Court's site did not answer). If the federal law does not bind the canton, the pair falls. Priority: two legal orders, so specialis and posterior do not order the norms. Beside the federal law the 1991 basis also stands in the Constitution of the Federation (čl. IX.11a, for cantonal ministries), which does not depend on whether the employees law binds the cantons; a certify session should read BIH-0390's hypotheses and may rest the pair on it. Further doubt: 'okvirno' leaves some room, so the shares must differ by more than that word allows.",
+  "explanation": "Found in MH-936, formalized in MH-1017 (BihLaw.Findings.Bih1391.conflict). Addressee: the heads of the bodies, who must watch the composition when they employ (federal čl. 20 st. 2), and the cantonal Government and the mayors, who supervise it (cantonal čl. 4 st. 2). Witness: a cantonal ministry and a people whose share of the canton's population in the last census is far from its share in 1991, Annex 7 not fully implemented: a composition true to one census is not true to the other. The shares in the theorem are illustrative; the census figures are not in the corpus. BIH-0390 (USK interior law) is the same question for a Ministry of Internal Affairs, BIH-1569 for the canton's civil servants against the constitutions. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1) and told the cantons to repeal their own laws on employees (čl. 79); 103/21 amended it after U-27/09 and left čl. 1 as it was. Settled as in MH-937 and MH-1008: it applies to the canton as long as the Constitutional Court of FBiH has not found that law itself unconstitutional (Ustav FBiH čl. IV.C.12 tač. b; a court that doubts a law refers it to that Court, čl. IV.C.11). U-27/09 (20. 4. 2010, 34/10) found only the words 'kantona, grada i općine' in čl. 1 st. 1 of the Zakon o državnoj službi unconstitutional. Main doubt: its reasons fit the employees law (the employment of officials is social policy, a joint competence, čl. III.2 tač. e, which the Parliament may not regulate alone for other levels). If the Court applied them to that law, the pair with the employees law would fall; no such decision was found. The judgment was read (MH-1008, again in MH-1017) in the Wayback Machine's copy of the Court's page (pid=95), not in the gazette. The cantonal law's own order that the federal one stops applying (čl. 62) is the clash of BIH-1341, not a clause by which the federal law gives way. Priority: two legal orders, so specialis and posterior do not order the norms. The 1991 basis does not hang on that law for the cantonal ministries: the Constitution of the Federation sets it itself (čl. V.1 tač. c), and the same conflict is proved against it (conflict_constitution). The theorem takes two things as given: Annex 7 is not fully implemented, and the 1991 share does not 'okvirno' reflect the last census (both open terms). Where it does, one composition meets both laws (no_collision_if_roughly). Readings followed: the federal law does not say whose population is meant and is read as meaning the canton's; the Constitution speaks of ministries as a whole and is read as holding for their employees too (if only the whole staff counted, civil servants could make up for them). The federal law exempts the bodies of municipalities parts of which went to the other entity or another municipality (čl. 4 st. 2); that is encoded, and the witness is a cantonal body.",
   "found_in": "MH-936",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "open_terms": [
+    {
+      "term": "dok se Aneks 7. u potpunosti ne provede",
+      "article": "FBiH Zakon o namještenicima čl. 4 st. 2",
+      "decided_by": "not named by the law; in a dispute, the court",
+      "why": "neither the law nor the Constitution gives a criterion or a body for when Annex 7 is fully implemented"
+    },
+    {
+      "term": "okvirno odražava",
+      "article": "ŽZH Zakon o namještenicima čl. 4 st. 1",
+      "decided_by": "the cantonal Government and the mayors, who supervise the composition (čl. 4 st. 2)",
+      "why": "the law sets no permitted departure from the census shares; the theorem takes as given that the 1991 share does not roughly reflect the last census"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih1391",
+    "theorem": "BihLaw.Findings.Bih1391.conflict"
+  }
 }
