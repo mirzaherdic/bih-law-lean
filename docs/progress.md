@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1094 · FBiH rulebooks on safety at work (23/21, 34/21, 83/21, 42/25) searched within themselves and against the Zakon o zaštiti na radu: 12 candidates (BIH-2009 to BIH-2020)
 - 2026-12-24 · MH-1090 · FBiH debt law 45/25 and its eight bylaws searched; 12 candidates (BIH-1997 to 2008)
 - 2026-12-24 · MH-1096 · Cross-check: BIH-0655 certified (investor or holder of preparation chooses the maker of an investor-financed implementing plan, Županija Posavska vs FBiH); both modules agree
 - 2026-12-24 · MH-1095 · Cross-check of BIH-0651, BIH-0652, BIH-0653, BIH-0657 (Županija Posavska planning and building act): all four certified; second modules agree with the first on conditions, witness and priority

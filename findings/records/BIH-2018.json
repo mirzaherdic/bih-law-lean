@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2018",
+  "title": "Employer with its own professional staff: does the risk assessment itself (FBiH Zakon o zaštiti na radu čl. 23 st. 4, 33 st. 2) vs only an authorised organisation makes the risk assessment act (Pravila o procjeni rizika 23/21 čl. 5, 7, 8)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službene novine Federacije BiH 79/20",
+      "article": "čl. 23 st. 4",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+      "quote": "Poslodavac vrši procjenu rizika na osnovu pravila koja donosi federalni ministar u saradnji sa federalnim ministrom zdravstva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službene novine Federacije BiH 79/20",
+      "article": "čl. 33 st. 2",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+      "quote": "Ako se u nedostatku stručnog osoblja poslovi zaštite i prevencije ne mogu organizovati kod poslodavca, poslodavac će angažovati ovlaštenu organizaciju za zaštitu na radu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravila o procjeni rizika",
+      "gazette": "Službene novine Federacije BiH 23/21",
+      "article": "čl. 5",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravila20o20procjeni20rizika20FBiH.pdf",
+      "quote": "Akt o procjeni rizika može izraditi ovlaštena organizacija koja ima dozvolu Federalnog ministarstva rada i socijalne politike za obavljanje te vrste poslova."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravila o procjeni rizika",
+      "gazette": "Službene novine Federacije BiH 23/21",
+      "article": "čl. 7 tač. a",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravila20o20procjeni20rizika20FBiH.pdf",
+      "quote": "podatke o datumu podnošenja zahtjeva poslodavca za provođenje postupka procjene rizika upućenog ovlaštenoj organizaciji"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravila o procjeni rizika",
+      "gazette": "Službene novine Federacije BiH 23/21",
+      "article": "čl. 8 tač. e",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravila20o20procjeni20rizika20FBiH.pdf",
+      "quote": "naziv ovlaštene organizacije koja provodi postupak procjene rizika i vrši izradu akta o procjeni rizika"
+    }
+  ],
+  "explanation": "Who: any employer able to assess its risks with its own staff. Witness: a factory with a safety service of engineers and a contract with an occupational physician writes its own risk assessment act. The law says that the employer does the assessment (čl. 22 tač. b, 23 st. 4), gives the safety worker a part in it (čl. 35 st. 1 tač. a), and calls for an authorised organisation only where professional staff is missing (čl. 33 st. 2). Under the rules the act is made by a licensed organisation (čl. 5), and must hold the date of the request to it and its name (čl. 7 tač. a, 8 tač. e), so an act the employer made can never meet them. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) čl. 5 says 'može', and names no prohibition; the exclusion follows from čl. 6 st. 3, 7, 8 and 11 st. 2 read together; (2) čl. 64 st. 1 tač. d of the law makes the assessment of čl. 23 a licensed professional task, which may mean that the law itself reserves it; but it licenses training of workers too, which čl. 49 st. 2 lets the employer do with its own staff; (3) 'poslodavac vrši procjenu' may mean only that the employer has it done, and čl. 23 st. 4 binds the employer to the minister's rules. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+  "found_in": "MH-1094",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2019",
+  "title": "Equipment that fails the periodic inspection: the document states whether it complies (FBiH Zakon o zaštiti na radu čl. 67 st. 1–2) vs the document is a use permit stating that it complies (rulebook 23/21 on periodic inspections čl. 12)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službene novine Federacije BiH 79/20",
+      "article": "čl. 67 st. 1",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+      "quote": "O izvršenim periodičnim pregledima i ispitivanjima iz člana 64. stav (1) ovog zakona ovlaštena organizacija sačinjava zapisnik o stručnom nalazu, na osnovu kojeg izdaje ispravu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službene novine Federacije BiH 79/20",
+      "article": "čl. 67 st. 2",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+      "quote": "Zapisnik i isprava iz stava (1) ovog člana sadrži rezultat pregleda i ispitivanja i konstataciju da li pregledana sredstva za rad i sredstva i oprema lične zaštite udovoljavaju propisima donesenim na osnovu zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu, postupku i rokovima vršenja periodičnih pregleda i ispitivanja iz oblasti zaštite na radu",
+      "gazette": "Službene novine Federacije BiH 23/21",
+      "article": "čl. 12 st. 1",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20naC48Dinu2C20postupku20i20rokovima20vrC5A1enja20periodiC48Dnih20pregleda20i20ispitivanja20iz20oblasti20zaC5A1tite20na20radu20FBiH.pdf",
+      "quote": "Po sačinjavanju zapisnika iz čl. 9. i 11. ovog pravilnika ovlaštena organizacija sačinjava ispravu - upotrebnu dozvolu, kojom se dokazuje da pregledana i ispitana sredstva za rad ili sredstva i oprema lične zaštite udovoljavaju zahtjevima"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu, postupku i rokovima vršenja periodičnih pregleda i ispitivanja iz oblasti zaštite na radu",
+      "gazette": "Službene novine Federacije BiH 23/21",
+      "article": "čl. 12 st. 2",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20naC48Dinu2C20postupku20i20rokovima20vrC5A1enja20periodiC48Dnih20pregleda20i20ispitivanja20iz20oblasti20zaC5A1tite20na20radu20FBiH.pdf",
+      "quote": "konstataciju da pregledana i ispitana sredstva za rad i sredstva i oprema lične zaštite, te električne i gromobranske instalacije na objektima na kojima se primjenjuju mjere zaštite na radu, udovoljavaju zahtjevima utvrđenim zakonom"
+    }
+  ],
+  "explanation": "Who: the authorised organisation that has inspected equipment and found that it does not comply. Witness: a press whose guard fails; the record says so with the reasons (rulebook čl. 9 st. 2 item 24). The law makes the organisation issue a document on the basis of the record of every inspection, with the result and a finding whether ('da li') the equipment complies: here, that it does not. The rulebook knows one document, the use permit, issued after the record is made, and it must state that ('da') the equipment complies. No document honours both: one says the truth and is no permit in the rulebook's form, the other states a compliance the record denies. The same for work premises in čl. 24 of the rulebook. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) čl. 12 of the rulebook may be read as meant only for equipment that passed; then the failed press gets no document, which still leaves the duty of čl. 67 st. 1 of the law unmet, and the pair is an omission in the rulebook and not a clash of duties; (2) the law may be read as leaving the document for the passed cases, but st. 2 gives the record and the document the same content, 'da li'; (3) the inspection of defective equipment stops until the defect is removed (rulebook čl. 8 st. 5), yet čl. 9 st. 2 item 24 plainly expects records of failures. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+  "found_in": "MH-1094",
+  "found_at": "2026-12-24"
+}

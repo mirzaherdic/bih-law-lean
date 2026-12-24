@@ -1,0 +1,418 @@
+{
+ "issue": "MH-1094",
+ "kind": "sweep",
+ "title": "FBiH rulebooks on safety at work (23/21, 34/21, 83/21, 42/25) within themselves, against each other and against the law on safety at work",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/pravila-o-procjeni-rizika",
+   "fingerprint": "d0d35d57206a26d8ae3c7d7f8da4a7b7aa06f5b11acddf26dd6dbc816e0b4b52",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu",
+   "fingerprint": "6714219d1acbe03d84cfca8d256510028162a8d56261da5e9a9207abd0fe23f3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+   "fingerprint": "8ec89b1b1e2a9e75fb2cfa55805dd34905148354a44461d61282480972025192",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca",
+   "fingerprint": "2eedbdafe4697c5ef2e1516d62dd88cc781621921a0d7302119ef68654ddac97",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu",
+   "fingerprint": "c190d4e04afefac25419140897fa5ee03fd79fa284aa0951098ae61113e9d5cc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu",
+   "fingerprint": "da956a435899cab7279da13f4c306afba08db7bfe13380316daf13064f9785f7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu",
+   "fingerprint": "deb98adadee02550e6a4435cd64bf2dd3335a01d792b2458f5530747daf819f4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-zastiti-na-radu",
+   "fingerprint": "83775102ec4025210729562c1af3bdeb40153ee2b95a87b176b7e65607dfa3fb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "34/21 čl. 5 st. 1–2, čl. 9",
+     "ZZNR čl. 3, 33, 34"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca",
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "Who does the safety work; ZZNR = Zakon o zaštiti na radu.",
+    "findings": [
+     "BIH-2009",
+     "BIH-2010",
+     "BIH-2011"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "83/21 (safety workers) čl. 17, 20",
+     "83/21 (authorised organisations) čl. 16",
+     "ZZNR čl. 31, 34, 66"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu",
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "The professional examination: 48 months, and who pays.",
+    "findings": [
+     "BIH-2012",
+     "BIH-2013",
+     "BIH-2014"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "23/21 (organisations) čl. 21, 22",
+     "ZZNR čl. 64, 68, 74"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "Withdrawal of the licence and supervision.",
+    "findings": [
+     "BIH-2015",
+     "BIH-2016",
+     "BIH-2017"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "23/21 (rules on risk assessment) čl. 5, 7, 8",
+     "ZZNR čl. 23, 33"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravila-o-procjeni-rizika",
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "Who makes the risk assessment.",
+    "findings": [
+     "BIH-2018"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "23/21 (periodic inspections) čl. 12, 16, 17",
+     "ZZNR čl. 3, 14, 67"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu",
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "The document of the inspection, and new premises.",
+    "findings": [
+     "BIH-2019",
+     "BIH-2020"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the seven rulebooks whole (articles, annexes, programmes)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravila-o-procjeni-rizika",
+     "fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca",
+     "fbih/pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu",
+     "fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu"
+    ],
+    "note": "Read whole within themselves, against each other and against ZZNR beyond the pairs above; pairs dropped with reasons in the leads file.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZNR against the rulebooks 23/21, 34/21, 83/21, 42/25, beyond the pairs above"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "Closes the part MH-1088 deferred to this issue; ZZNR within itself is MH-1088."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the seven rulebooks whole (articles, annexes, programmes)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravila-o-procjeni-rizika",
+     "fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca",
+     "fbih/pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu",
+     "fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu"
+    ],
+    "note": "No list of cases with one outcome each; triage leads are contents of forms and decisions, read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "34/21 čl. 5 st. 3",
+     "34/21 čl. 8 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca"
+    ],
+    "note": "One more worker for every further 500, one for every 300: computed counts the grid does not take; read by hand."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "34/21 čl. 5 st. 1–2",
+     "83/21 (safety workers) čl. 5, 6",
+     "23/21 (organisations) čl. 8–11",
+     "the other periods and counts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravila-o-procjeni-rizika",
+     "fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca",
+     "fbih/pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu",
+     "fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu"
+    ],
+    "note": "triage.py: 14 groups, five eligible. Permissions beside each other or conditions that add up, with no outcome that changes along a measure; no schedule was written and no grid searched, the provisions were read."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the seven rulebooks whole (articles, annexes, programmes)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravila-o-procjeni-rizika",
+     "fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca",
+     "fbih/pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu",
+     "fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu"
+    ],
+    "note": "Every condition and reference read; 23/21 (organisations) čl. 12 st. 1 has an exception without a case, not a rule.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the seven rulebooks whole (articles, annexes, programmes)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravila-o-procjeni-rizika",
+     "fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca",
+     "fbih/pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu",
+     "fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu"
+    ],
+    "note": "Every duty and time limit read, 23/21 (periodic inspections) čl. 17 st. 2 with 22 st. 2 and 23/21 (organisations) čl. 19 st. 4 included; each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the seven rulebooks whole (articles, annexes, programmes)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravila-o-procjeni-rizika",
+     "fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca",
+     "fbih/pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu",
+     "fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu"
+    ],
+    "note": "Nine definitions, no circle; the terms defined twice belong to two different examinations.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravila-o-procjeni-rizika corpus/fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu corpus/fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu corpus/fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca corpus/fbih/pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu corpus/fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu corpus/fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the seven rulebooks whole (articles, annexes, programmes)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravila-o-procjeni-rizika",
+     "fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca",
+     "fbih/pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu",
+     "fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu"
+    ],
+    "note": "Domains of each čl. 1 read. 83/21 (safety workers) čl. 17 st. 1 does not name who pays when the registering employer does not: treated in BIH-2014, since čl. 8 st. 3 leaves the candidate.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the seven rulebooks whole (articles, annexes, programmes)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravila-o-procjeni-rizika",
+     "fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca",
+     "fbih/pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu",
+     "fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu"
+    ],
+    "note": "One version each, 78/23 applied to the two rulebooks 83/21. 24 against 48 months: the later rule prevails. The 48 months ended on 16. 10. 2025, stated in BIH-2012 and BIH-2013; 42/25 čl. 14–15 are transitional.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the seven rulebooks whole (articles, annexes, programmes)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1094-safety-rulebooks.md"
+    ],
+    "acts": [
+     "fbih/pravila-o-procjeni-rizika",
+     "fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca",
+     "fbih/pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu",
+     "fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu"
+    ],
+    "note": "The commissions (president and two members) are one composition rule each; no several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

@@ -188,6 +188,7 @@ Acts: `fbih/pravila-o-procjeni-rizika`, `fbih/pravilnik-o-periodicnim-pregledima
   (equipment, jobs and activities by risk) and the programmes are `definition`. Prilog 3 only gives examples ('i dr.'): it orders no
   equipment for a job by itself.
 - **Left out.** The other forms, so a norm that refers to them says only that they exist.
+- **Searched in MH-1094** (`documentation/leads/mh-1094-safety-rulebooks.md`): BIH-2009 to BIH-2020; it settles the leads below.
 - **Leads, not findings.** Examination deadline of the same workers: 24 months from the rulebook on examinations in 23/21 čl. 24
   (organisations), 48 months in 83/21 čl. 16 after 78/23. The worker who does safety work: a university degree, two
   years and a passed examination in 83/21 čl. 5 st. 1 (employers with jobs with increased risk), secondary education with five years, or a

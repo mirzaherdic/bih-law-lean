@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2009",
+  "title": "Employer with up to 30 workers outside the listed activities and without professional staff: may do the safety work itself (FBiH rulebook 34/21 čl. 5 st. 1, 'kao i u drugim djelatnostima') vs engages an authorised organisation (Zakon o zaštiti na radu čl. 33 st. 2, 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu i uvjetima obavljanja poslova zaštite na radu kod poslodavca",
+      "gazette": "Službene novine Federacije BiH 34/21",
+      "article": "čl. 5 st. 1",
+      "url": "https://feb.ba/wp-content/uploads/2022/06/Pravilnik-o-nacinu-i-uvjetima-obavljanja-poslova-zastite-na-radu-kod-poslodavca.pdf",
+      "quote": "Poslove zaštite na radu poslodavac može da obavlja sam u djelatnostima trgovine … kao i u drugim djelatnostima, ako ima do 30 radnika"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službene novine Federacije BiH 79/20",
+      "article": "čl. 33 st. 2",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+      "quote": "Ako se u nedostatku stručnog osoblja poslovi zaštite i prevencije ne mogu organizovati kod poslodavca, poslodavac će angažovati ovlaštenu organizaciju za zaštitu na radu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službene novine Federacije BiH 79/20",
+      "article": "čl. 33 st. 4",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+      "quote": "Poslove zaštite na radu poslodavac može da obavlja sam u djelatnostima trgovine, ugostiteljstva i turizma, finansijsko-tehničkih i poslovnih usluga, obrazovanja, nauke i informacija, zdravstvene i socijalne zaštite i u stambeno-komunalnim djelatnostima, ako ima do 30 radnika."
+    }
+  ],
+  "explanation": "Who: a small employer in an activity čl. 33 st. 4 of the law does not list. Witness: a garment workshop with ten workers, no job with increased risk by its internal act, and nobody with professional training in safety. The law lets an employer do the safety work itself only in the listed activities; elsewhere, where professional staff is missing, it 'will engage' an authorised organisation (st. 2). The rulebook copies the list and adds 'kao i u drugim djelatnostima', so the list no longer limits anything: the workshop may do the work itself and engage nobody. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) čl. 33 st. 5 lets the minister regulate the manner and conditions of the work 'u zavisnosti od rizika, djelatnosti i broja radnika', which may be read as a power to widen st. 4; it speaks of how the work is done, not of who is freed from st. 2; (2) st. 2 has the condition that the work 'cannot be organised' at the employer's: the witness has no professional staff, and outside st. 4 the law knows no work without it; (3) that st. 4 is a closed list is an a contrario reading. The other condition the rulebook adds (no jobs with increased risk) concerns BIH-1994. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+  "found_in": "MH-1094",
+  "found_at": "2026-12-24"
+}

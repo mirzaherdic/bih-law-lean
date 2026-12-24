@@ -102286,5 +102286,539 @@
     "explanation": "Who: the Institute's management board and director. Witness: the board decides to take a loan from a bank to keep the Institute liquid. The cantonal law gives the board that decision. The federal law forbids a public health institution to borrow. The Institute was founded by the canton's assembly, does the work of the canton's public health institute under the Zakon o zdravstvenoj zaštiti (čl. 2 st. 1) and succeeded it (čl. 3). Priority: čl. 14 st. 3 of the federal law gives itself precedence over a health care law, and the federal law is later; the two acts are of different legal orders, so the finding stays. Doubts: (1) čl. 14 st. 2 takes out institutions that the European Union's statistical method does not place in the general government sector, and the corpus does not say how the Institute is classified; (2) the Institute also does veterinary and plant health work, and the cantonal power may be read as subject to the general rules on borrowing. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
     "found_in": "MH-1090",
     "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2009",
+    "title": "Employer with up to 30 workers outside the listed activities and without professional staff: may do the safety work itself (FBiH rulebook 34/21 čl. 5 st. 1, 'kao i u drugim djelatnostima') vs engages an authorised organisation (Zakon o zaštiti na radu čl. 33 st. 2, 4)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu i uvjetima obavljanja poslova zaštite na radu kod poslodavca",
+        "gazette": "Službene novine Federacije BiH 34/21",
+        "article": "čl. 5 st. 1",
+        "url": "https://feb.ba/wp-content/uploads/2022/06/Pravilnik-o-nacinu-i-uvjetima-obavljanja-poslova-zastite-na-radu-kod-poslodavca.pdf",
+        "quote": "Poslove zaštite na radu poslodavac može da obavlja sam u djelatnostima trgovine … kao i u drugim djelatnostima, ako ima do 30 radnika"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 33 st. 2",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Ako se u nedostatku stručnog osoblja poslovi zaštite i prevencije ne mogu organizovati kod poslodavca, poslodavac će angažovati ovlaštenu organizaciju za zaštitu na radu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 33 st. 4",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Poslove zaštite na radu poslodavac može da obavlja sam u djelatnostima trgovine, ugostiteljstva i turizma, finansijsko-tehničkih i poslovnih usluga, obrazovanja, nauke i informacija, zdravstvene i socijalne zaštite i u stambeno-komunalnim djelatnostima, ako ima do 30 radnika."
+      }
+    ],
+    "explanation": "Who: a small employer in an activity čl. 33 st. 4 of the law does not list. Witness: a garment workshop with ten workers, no job with increased risk by its internal act, and nobody with professional training in safety. The law lets an employer do the safety work itself only in the listed activities; elsewhere, where professional staff is missing, it 'will engage' an authorised organisation (st. 2). The rulebook copies the list and adds 'kao i u drugim djelatnostima', so the list no longer limits anything: the workshop may do the work itself and engage nobody. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) čl. 33 st. 5 lets the minister regulate the manner and conditions of the work 'u zavisnosti od rizika, djelatnosti i broja radnika', which may be read as a power to widen st. 4; it speaks of how the work is done, not of who is freed from st. 2; (2) st. 2 has the condition that the work 'cannot be organised' at the employer's: the witness has no professional staff, and outside st. 4 the law knows no work without it; (3) that st. 4 is a closed list is an a contrario reading. The other condition the rulebook adds (no jobs with increased risk) concerns BIH-1994. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "found_in": "MH-1094",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2010",
+    "title": "Employer with jobs with increased risk and no professional staff for safety at work: may engage an authorised organisation only for the licensed professional tasks (FBiH rulebook 34/21 čl. 9) vs engages it for the safety work (Zakon o zaštiti na radu čl. 33 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu i uvjetima obavljanja poslova zaštite na radu kod poslodavca",
+        "gazette": "Službene novine Federacije BiH 34/21",
+        "article": "čl. 9",
+        "url": "https://feb.ba/wp-content/uploads/2022/06/Pravilnik-o-nacinu-i-uvjetima-obavljanja-poslova-zastite-na-radu-kod-poslodavca.pdf",
+        "quote": "Poslodavac kod kojeg postoje poslovi sa povećanim rizikom može angažovati ovlaštenu organizaciju za zaštitu na radu samo za obavljanje stručnih poslova iz oblasti zaštite na radu za koje se izdaje posebno ovlaštenje u skladu sa Zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 33 st. 2",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Ako se u nedostatku stručnog osoblja poslovi zaštite i prevencije ne mogu organizovati kod poslodavca, poslodavac će angažovati ovlaštenu organizaciju za zaštitu na radu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 64 st. 1",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "federalni ministar izdaje dozvolu za obavljanje sljedećih stručnih poslova: … periodičnih pregleda i ispitivanja fizičkih, hemijskih i bioloških štetnosti … osposobljavanje radnika za siguran rad … procjenu rizika na mjestima rada i radne okoline iz člana 23. ovog zakona."
+      }
+    ],
+    "explanation": "Who: an employer with at least one job with increased risk that has no staff able to do the safety work. Witness: a sawmill with 20 workers whose safety worker has left and cannot be replaced at once. Čl. 33 st. 2 of the law orders every employer in that position to engage an authorised organisation for the work of protection and prevention, without an exception for risk. Čl. 9 of the rulebook allows engagement 'samo' for the tasks that need a licence (inspections, training, risk assessment, čl. 64 st. 1 of the law), so the rest (internal supervision, plans, instructions, čl. 35) may not be given to it. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) čl. 34 st. 1 of the law makes such an employer designate a worker of its own; it may be read as the special rule that shuts out čl. 33 st. 2, which would make čl. 9 its mere consequence. But designating a worker and engaging an organisation do not exclude each other, and čl. 20 st. 3 and 43 tač. d of the law speak of engagement without that limit; (2) the lack of staff may be read as an unlawful state the employer must end, which does not remove the duty of st. 2 while it lasts. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "found_in": "MH-1094",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2011",
+    "title": "Employer with more than 30 workers and no jobs with increased risk: the worker entrusted with the safety work needs secondary education and five years, no professional examination (FBiH rulebook 34/21 čl. 5 st. 2) vs must have passed it (Zakon o zaštiti na radu čl. 3 st. 1 tač. f, 34 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu i uvjetima obavljanja poslova zaštite na radu kod poslodavca",
+        "gazette": "Službene novine Federacije BiH 34/21",
+        "article": "čl. 5 st. 2",
+        "url": "https://feb.ba/wp-content/uploads/2022/06/Pravilnik-o-nacinu-i-uvjetima-obavljanja-poslova-zastite-na-radu-kod-poslodavca.pdf",
+        "quote": "poslodavac može da obavlja poslove zaštite na radu sam ako ima više od 30 radnika, te ukoliko ima zaposlenog najmanje jednog radnika koji ima najmanje srednju stručnu spremu - IV stepen tehničkog usmjerenja i najmanje pet godina radnog iskustva na poslovima zaštite na radu"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 34 st. 4",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Radnik za zaštitu na radu mora biti odgovarajuće osposobljen i imati položen stručni ispit koji se odnosi na sigurnost i zaštitu zdravlja na radu"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 3 st. 1 tač. f",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "radnik za zaštitu na radu je lice kojem poslodavac povjeri izvršavanje stručnih poslova sigurnosti i zaštite zdravlja na radu"
+      }
+    ],
+    "explanation": "Who: an employer with more than 30 workers whose internal act finds no job with increased risk, and the worker it entrusts with the safety work. Witness: a trading company with 50 workers and a technician with secondary education and six years in safety work, who has not passed the professional examination. The rulebook lets the company organise the work with that worker. The law calls whoever is entrusted with the professional safety work a 'radnik za zaštitu na radu', and čl. 34 st. 4 asks every such worker for the examination. The rulebook 83/21 on the conditions for safety workers (čl. 5 st. 1) asks for a degree, two years and the examination too. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) čl. 34 st. 1 speaks of employers with jobs with increased risk, and st. 4 may be read as limited to the workers of st. 1; its words and the definition have no such limit; (2) čl. 33 st. 5 lets the minister set the conditions for the 'stručno osoblje' of čl. 33 st. 2, which may be a second kind of staff; the law does not say how it would differ from the safety worker; (3) the worker of čl. 5 st. 2 is taken to be the one entrusted with the work, which the rulebook implies. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "found_in": "MH-1094",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2012",
+    "title": "Worker for safety at work without the professional examination, 2021 to 2025: 48 months to pass it (FBiH rulebook 83/21, 78/23 čl. 20) vs must have passed it (Zakon o zaštiti na radu čl. 34 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o uvjetima koje moraju ispunjavati radnici za zaštitu na radu, programu, sadržaju, načinu i troškovima polaganja stručnog ispita",
+        "gazette": "Službene novine Federacije BiH 83/21, 78/23",
+        "article": "čl. 20",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-11/Pravilnik%20o%20izmjeni%20id%20op%20pravilnika%20o%20uvjetima%20za%20za%C5%A1titu%20na%20radu%2C%20programu%20itd%2078-23.pdf",
+        "quote": "Radnici koji obavljaju poslove radnika za zaštitu na radu kod poslodavaca kod kojih postoje poslovi sa povećanim rizikom, bit će u obavezi da stručni ispit polože najkasnije u roku od 48 mjeseci od dana stupanja na snagu ovog pravilnika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 34 st. 4",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Radnik za zaštitu na radu mora biti odgovarajuće osposobljen i imati položen stručni ispit koji se odnosi na sigurnost i zaštitu zdravlja na radu"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 34 st. 6",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "kao i uvjete pod kojim određena lica mogu biti oslobođena obaveze polaganja stručnog ispita"
+      }
+    ],
+    "explanation": "Who: a worker doing the safety work at an employer with jobs with increased risk, without the examination and without a decision freeing him or her from it. Witness: such a worker on 1. 3. 2024. The rulebook makes the examination due only 48 months after its entry into force (published 15. 10. 2021, in force the next day, so until 16. 10. 2025; 78/23 set 48 months), and so lets the worker do the work until then. The law, in force since 7. 11. 2020, requires a passed examination of whoever is a safety worker, and has no transitional period for these workers (čl. 87 to 91). Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Time: the 48 months are over, so the pair matters for work done until 16. 10. 2025. Doubts for the certify session: (1) čl. 20 states a duty with a deadline, not a permission; that the worker may work meanwhile is what the deadline means; (2) the law gives the minister the program and conditions of the examination (st. 6), and it could not be passed before the rulebook and the commission existed; that excuses the first months, not years in which it could be sat; (3) st. 6 lets the minister free 'određena lica' from the examination, which may be stretched to a postponement for all. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "found_in": "MH-1094",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2013",
+    "title": "Worker doing the licensed professional tasks in an authorised organisation without the professional examination, 2021 to 2025: 48 months to pass it (FBiH rulebook 83/21, 78/23 čl. 16) vs must have passed it (Zakon o zaštiti na radu čl. 66 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o sadržaju, programu, načinu i troškovima polaganja stručnog ispita radnika koji obavljaju stručne poslove iz oblasti zaštite na radu",
+        "gazette": "Službene novine Federacije BiH 83/21, 78/23",
+        "article": "čl. 16",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-11/Pravilnik%20o%20izmjenama%20i%20dopun%20Pravilnika%20o%20sadr%C5%BEaju%20%2C%20programu%20itd%2078-23.pdf",
+        "quote": "bit će u obavezi da stručni ispit polože najkasnije u roku od 48 mjeseci od dana stupanja na snagu ovog pravilnika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 66 st. 1",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Radnik koji u ovlaštenoj organizaciji obavlja stručne poslove iz člana 64. stav (1) ovog zakona mora imati odgovarajuću stručnu spremu i položen stručni ispit koji se odnosi na obavljanje tih poslova, u skladu sa ovim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o uvjetima koje moraju ispunjavati ovlaštene organizacije za obavljanje stručnih poslova iz oblasti zaštite na radu",
+        "gazette": "Službene novine Federacije BiH 23/21",
+        "article": "čl. 24",
+        "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20uvjetima20koje20moraju20ispunjavati20ovlaC5A1tene20organizacije20za20obavljanje20struC48Dnih20poslova20iz20oblasti20zaC5A1tite20na20radu.pdf",
+        "quote": "bit će u obavezi da stručni ispit polože najkasnije u roku od 24 mjeseca od dana stupanja na snagu posebnog pravilnika"
+      }
+    ],
+    "explanation": "Who: a worker who carries out periodic inspections, training or risk assessments in an authorised organisation and has not passed the examination. Witness: an engineer who signs an inspection record on 1. 3. 2024. The rulebook on the examination makes it due only 48 months after its entry into force (published 15. 10. 2021, in force the next day, so until 16. 10. 2025), and so lets the engineer work until then. The law requires the examination of every worker who does those tasks and, unlike čl. 34 st. 6 for safety workers, does not even let the minister free anyone from it. Čl. 88 of the law keeps the old organisations' authorisation until a decision on their application; it says nothing of the workers' examination. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. The third norm is the deadline the rulebook on authorised organisations gave the same workers (24 months); between the two rulebooks 78/23 is the later rule and prevails, so that pair is no finding, but both depart from the law. Time: the 48 months are over, so the pair matters for work and records until 16. 10. 2025. Doubts for the certify session: (1) čl. 16 states a duty with a deadline; that the worker may work meanwhile is what the deadline means; (2) the examination could not be passed before the rulebook and the commission existed, which excuses the first months only; (3) čl. 88 st. 2 of the law may be read as covering the staff of the old organisations while their applications were pending. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "found_in": "MH-1094",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2014",
+    "title": "Employer registers its safety worker for the professional examination: 'may' bear the costs, 200 KM (FBiH rulebook 83/21 čl. 17 st. 1) vs protective measures may cause the workers no financial obligations (Zakon o zaštiti na radu čl. 31)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o uvjetima koje moraju ispunjavati radnici za zaštitu na radu, programu, sadržaju, načinu i troškovima polaganja stručnog ispita",
+        "gazette": "Službene novine Federacije BiH 83/21, 78/23",
+        "article": "čl. 17 st. 1",
+        "url": "https://www.okfbih.com/images/preuzimanja/Pravilnik-o-uvjetima.pdf",
+        "quote": "Troškove polaganja stručnog ispita snosi kandidat koji se sam prijavi. Ukoliko poslodavac prijavi kandidata za polaganje stručnog ispita, poslodavac može da snosi troškove polaganja stručnog ispita."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 31",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Mjere zaštite koje provodi poslodavac i koje se odnose na sigurnost i zaštitu zdravlja na radu ne smiju radnicima prouzrokovati finansijske obaveze."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 34 st. 1",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Poslodavac kod kojeg postoje poslovi sa povećanim rizikom određuje jednog ili više radnika koji će obavljati poslove vezane za sprječavanje rizika na radu i zaštitu zdravlja radnika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 85 st. 2 tač. 5",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "ako od radnika zahtijeva sudjelovanje u troškovima provođenja mjera zaštite na radu, član 31."
+      }
+    ],
+    "explanation": "Who: an employer that designates one of its workers for the safety work and registers the worker for the examination. Witness: a foundry registers its worker and declines to pay the 200 KM. The rulebook only allows the employer to pay ('može da snosi'), so the foundry may leave the cost to the candidate. The law forbids that the employer's protective measures cause financial obligations for workers and fines the employer that makes workers share the costs (čl. 85 st. 2 tač. 5); designating a safety worker, who must have the examination, is such a measure (čl. 34 st. 1, 4). The rulebook of the same day on workers of authorised organisations says that the employer who registered the candidate bears the costs (čl. 13 st. 1). Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) the examination may be seen as the worker's own qualification, not as a measure of the employer; the law asks for it only for the task the employer assigns; (2) the rulebook does not say who pays when the registering employer does not; somebody must before the examination (čl. 8 st. 3), and only the candidate is left. The candidate who registers alone is outside this finding. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "found_in": "MH-1094",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2015",
+    "title": "Organisation that lost its licence for safety at work and meets all conditions again: no new application for 12 months (FBiH rulebook 23/21 čl. 21 st. 3) vs the minister issues the licence to whoever meets the conditions (Zakon o zaštiti na radu čl. 64 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o uvjetima koje moraju ispunjavati ovlaštene organizacije za obavljanje stručnih poslova iz oblasti zaštite na radu",
+        "gazette": "Službene novine Federacije BiH 23/21",
+        "article": "čl. 21 st. 3",
+        "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20uvjetima20koje20moraju20ispunjavati20ovlaC5A1tene20organizacije20za20obavljanje20struC48Dnih20poslova20iz20oblasti20zaC5A1tite20na20radu.pdf",
+        "quote": "Organizacija kojoj je dozvola za obavljanje stručnih poslova iz oblasti zaštite na radu oduzeta iz razloga navedenih u stavu (1) tač. b) do e) ovog člana, ne može podnijeti novi zahtjev za izdavanje dozvole u roku od 12 mjeseci od dana donošenja rješenja iz stava (2) ovog člana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 64 st. 1",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Privrednom društvu ili ustanovi koja ispunjava kadrovske, organizacijske, tehničke i druge uvjete (u daljnjem tekstu: ovlaštena organizacija), federalni ministar izdaje dozvolu za obavljanje sljedećih stručnih poslova"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 64 st. 4",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Dozvolu iz stava (1) ovog člana federalni ministar će oduzeti: … ako ne postupi u skladu sa obavezama propisanim u stavu (3) ovog člana."
+      }
+    ],
+    "explanation": "Who: a company or institution whose licence was withdrawn for one of the reasons of čl. 21 st. 1 tač. b to e. Witness: an organisation that sent its yearly documentation late, lost the licence, and three months later applies with proof of staff, equipment and premises. Under the law the minister issues the licence to whoever meets the conditions, and čl. 64 st. 4 attaches no waiting time to a withdrawal. The rulebook bars the application for 12 months, which is a sanction the law does not know. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) čl. 66 st. 3 lets the minister set 'druge uvjete' and the procedure; the ban may be read as such a condition, though it is stated as a consequence of the withdrawal and not as a property the organisation can prove; (2) the formal version must take from čl. 64 st. 1 that an organisation that meets the conditions may ask for and get the licence. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "found_in": "MH-1094",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2016",
+    "title": "Authorised organisation that did not report a change at once: the minister withdraws the licence (FBiH rulebook 23/21 čl. 21 st. 1 tač. e with čl. 19 st. 3) vs the grounds of withdrawal the law lists, which leave it out (Zakon o zaštiti na radu čl. 64 st. 2, 4)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o uvjetima koje moraju ispunjavati ovlaštene organizacije za obavljanje stručnih poslova iz oblasti zaštite na radu",
+        "gazette": "Službene novine Federacije BiH 23/21",
+        "article": "čl. 21 st. 1 tač. e",
+        "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20uvjetima20koje20moraju20ispunjavati20ovlaC5A1tene20organizacije20za20obavljanje20struC48Dnih20poslova20iz20oblasti20zaC5A1tite20na20radu.pdf",
+        "quote": "ako ne postupi u skladu sa obavezama propisanim u članu 19. st. (3) i (4) ovog pravilnika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o uvjetima koje moraju ispunjavati ovlaštene organizacije za obavljanje stručnih poslova iz oblasti zaštite na radu",
+        "gazette": "Službene novine Federacije BiH 23/21",
+        "article": "čl. 19 st. 3",
+        "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20uvjetima20koje20moraju20ispunjavati20ovlaC5A1tene20organizacije20za20obavljanje20struC48Dnih20poslova20iz20oblasti20zaC5A1tite20na20radu.pdf",
+        "quote": "dužna je Ministarstvu odmah prijaviti svaku promjenu u pogledu organizacijskih, kadrovskih, tehničkih i drugih uvjeta koji su propisani ovim pravilnikom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 64 st. 4",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Dozvolu iz stava (1) ovog člana federalni ministar će oduzeti: … ako ne postupi u skladu sa obavezama propisanim u stavu (3) ovog člana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 64 st. 2",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Dozvola iz stava (1) ovog člana se izdaje na određeno vrijeme u trajanju od četiri godine."
+      }
+    ],
+    "explanation": "Who: an authorised organisation that still meets every condition. Witness: one engineer is replaced by another equally qualified, and the organisation reports it only with the yearly documentation. Čl. 64 st. 4 of the law lists when the minister withdraws the licence; its tač. e covers only the yearly documentation and report of st. 3. The rulebook repeats the list but puts into tač. e also the duty to report every change at once, which only the rulebook sets. So it orders the withdrawal of a licence the law gives for four years. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) that the law's list is closed is an a contrario reading; (2) its tač. c (tasks not done in accordance with the law and the regulations made under it) may cover the breach of the rulebook's duty, but it speaks of how the professional tasks are done and of what supervision under čl. 68 finds; (3) the minister's power to regulate conditions and procedure (čl. 66 st. 3) does not name withdrawal. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "found_in": "MH-1094",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2017",
+    "title": "Supervision of authorised organisations' training and risk assessments: by the Ministry for all professional tasks (FBiH rulebook 23/21 čl. 22) vs by the Ministry only for inspections of work equipment and protective equipment (Zakon o zaštiti na radu čl. 68), the rest by the cantonal inspection (čl. 74 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o uvjetima koje moraju ispunjavati ovlaštene organizacije za obavljanje stručnih poslova iz oblasti zaštite na radu",
+        "gazette": "Službene novine Federacije BiH 23/21",
+        "article": "čl. 22",
+        "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20uvjetima20koje20moraju20ispunjavati20ovlaC5A1tene20organizacije20za20obavljanje20struC48Dnih20poslova20iz20oblasti20zaC5A1tite20na20radu.pdf",
+        "quote": "Nadzor nad zakonitošću rada ovlaštenih organizacija koje su dobile dozvolu iz člana 4. ovog pravilnika, u dijelu koji se odnosi na obavljanje stručnih poslova iz oblasti zaštite na radu, vrši Ministarstvo."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 68",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "u dijelu koji se odnosi na obavljanje periodičnih pregleda i ispitivanja sredstava za rad i sredstava i opreme lične zaštite, vrši ministarstvo."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 74 st. 1",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "vrši kantonalna uprava za inspekcijske poslove (u daljnjem tekstu: kantonalna uprava), osim nadzora koji je ovim zakonom stavljen u nadležnost Federalne uprave za inspekcijske poslove"
+      }
+    ],
+    "explanation": "Who: an authorised organisation that trains workers, assesses risks or tests harmful agents (čl. 64 st. 1 tač. a, c, d of the law). Witness: the Ministry supervises the lawfulness of a risk assessment and, on what it finds, withdraws the licence (čl. 21 st. 1 tač. c of the rulebook). The law gives the Ministry the supervision only 'u dijelu' on periodic inspections of work equipment and protective equipment, and the supervision of the rest of the law to the cantonal administration, save what it gives to the Federal administration for inspections. The rulebook gives the Ministry all professional tasks. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) that čl. 68 excludes the other tasks is an a contrario reading of 'u dijelu koji se odnosi na'; an administrative body needs a basis in law for supervision, which supports it; (2) the inspection of čl. 74 and the 'nadzor nad zakonitošću rada' may stand side by side, so čl. 74 alone gives no clash; (3) the omission in čl. 68 may be a drafting slip. This is about which body the law empowers, not constitutional competence. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "found_in": "MH-1094",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2018",
+    "title": "Employer with its own professional staff: does the risk assessment itself (FBiH Zakon o zaštiti na radu čl. 23 st. 4, 33 st. 2) vs only an authorised organisation makes the risk assessment act (Pravila o procjeni rizika 23/21 čl. 5, 7, 8)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 23 st. 4",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Poslodavac vrši procjenu rizika na osnovu pravila koja donosi federalni ministar u saradnji sa federalnim ministrom zdravstva."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 33 st. 2",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Ako se u nedostatku stručnog osoblja poslovi zaštite i prevencije ne mogu organizovati kod poslodavca, poslodavac će angažovati ovlaštenu organizaciju za zaštitu na radu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravila o procjeni rizika",
+        "gazette": "Službene novine Federacije BiH 23/21",
+        "article": "čl. 5",
+        "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravila20o20procjeni20rizika20FBiH.pdf",
+        "quote": "Akt o procjeni rizika može izraditi ovlaštena organizacija koja ima dozvolu Federalnog ministarstva rada i socijalne politike za obavljanje te vrste poslova."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravila o procjeni rizika",
+        "gazette": "Službene novine Federacije BiH 23/21",
+        "article": "čl. 7 tač. a",
+        "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravila20o20procjeni20rizika20FBiH.pdf",
+        "quote": "podatke o datumu podnošenja zahtjeva poslodavca za provođenje postupka procjene rizika upućenog ovlaštenoj organizaciji"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravila o procjeni rizika",
+        "gazette": "Službene novine Federacije BiH 23/21",
+        "article": "čl. 8 tač. e",
+        "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravila20o20procjeni20rizika20FBiH.pdf",
+        "quote": "naziv ovlaštene organizacije koja provodi postupak procjene rizika i vrši izradu akta o procjeni rizika"
+      }
+    ],
+    "explanation": "Who: any employer able to assess its risks with its own staff. Witness: a factory with a safety service of engineers and a contract with an occupational physician writes its own risk assessment act. The law says that the employer does the assessment (čl. 22 tač. b, 23 st. 4), gives the safety worker a part in it (čl. 35 st. 1 tač. a), and calls for an authorised organisation only where professional staff is missing (čl. 33 st. 2). Under the rules the act is made by a licensed organisation (čl. 5), and must hold the date of the request to it and its name (čl. 7 tač. a, 8 tač. e), so an act the employer made can never meet them. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) čl. 5 says 'može', and names no prohibition; the exclusion follows from čl. 6 st. 3, 7, 8 and 11 st. 2 read together; (2) čl. 64 st. 1 tač. d of the law makes the assessment of čl. 23 a licensed professional task, which may mean that the law itself reserves it; but it licenses training of workers too, which čl. 49 st. 2 lets the employer do with its own staff; (3) 'poslodavac vrši procjenu' may mean only that the employer has it done, and čl. 23 st. 4 binds the employer to the minister's rules. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "found_in": "MH-1094",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2019",
+    "title": "Equipment that fails the periodic inspection: the document states whether it complies (FBiH Zakon o zaštiti na radu čl. 67 st. 1–2) vs the document is a use permit stating that it complies (rulebook 23/21 on periodic inspections čl. 12)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 67 st. 1",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "O izvršenim periodičnim pregledima i ispitivanjima iz člana 64. stav (1) ovog zakona ovlaštena organizacija sačinjava zapisnik o stručnom nalazu, na osnovu kojeg izdaje ispravu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 67 st. 2",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Zapisnik i isprava iz stava (1) ovog člana sadrži rezultat pregleda i ispitivanja i konstataciju da li pregledana sredstva za rad i sredstva i oprema lične zaštite udovoljavaju propisima donesenim na osnovu zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu, postupku i rokovima vršenja periodičnih pregleda i ispitivanja iz oblasti zaštite na radu",
+        "gazette": "Službene novine Federacije BiH 23/21",
+        "article": "čl. 12 st. 1",
+        "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20naC48Dinu2C20postupku20i20rokovima20vrC5A1enja20periodiC48Dnih20pregleda20i20ispitivanja20iz20oblasti20zaC5A1tite20na20radu20FBiH.pdf",
+        "quote": "Po sačinjavanju zapisnika iz čl. 9. i 11. ovog pravilnika ovlaštena organizacija sačinjava ispravu - upotrebnu dozvolu, kojom se dokazuje da pregledana i ispitana sredstva za rad ili sredstva i oprema lične zaštite udovoljavaju zahtjevima"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu, postupku i rokovima vršenja periodičnih pregleda i ispitivanja iz oblasti zaštite na radu",
+        "gazette": "Službene novine Federacije BiH 23/21",
+        "article": "čl. 12 st. 2",
+        "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20naC48Dinu2C20postupku20i20rokovima20vrC5A1enja20periodiC48Dnih20pregleda20i20ispitivanja20iz20oblasti20zaC5A1tite20na20radu20FBiH.pdf",
+        "quote": "konstataciju da pregledana i ispitana sredstva za rad i sredstva i oprema lične zaštite, te električne i gromobranske instalacije na objektima na kojima se primjenjuju mjere zaštite na radu, udovoljavaju zahtjevima utvrđenim zakonom"
+      }
+    ],
+    "explanation": "Who: the authorised organisation that has inspected equipment and found that it does not comply. Witness: a press whose guard fails; the record says so with the reasons (rulebook čl. 9 st. 2 item 24). The law makes the organisation issue a document on the basis of the record of every inspection, with the result and a finding whether ('da li') the equipment complies: here, that it does not. The rulebook knows one document, the use permit, issued after the record is made, and it must state that ('da') the equipment complies. No document honours both: one says the truth and is no permit in the rulebook's form, the other states a compliance the record denies. The same for work premises in čl. 24 of the rulebook. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) čl. 12 of the rulebook may be read as meant only for equipment that passed; then the failed press gets no document, which still leaves the duty of čl. 67 st. 1 of the law unmet, and the pair is an omission in the rulebook and not a clash of duties; (2) the law may be read as leaving the document for the passed cases, but st. 2 gives the record and the document the same content, 'da li'; (3) the inspection of defective equipment stops until the defect is removed (rulebook čl. 8 st. 5), yet čl. 9 st. 2 item 24 plainly expects records of failures. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "found_in": "MH-1094",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2020",
+    "title": "New work premises before their first inspection for harmful agents: used up to six months without it (FBiH rulebook 23/21 on periodic inspections čl. 17 st. 2) vs means of work subject to periodic inspection, premises included, used only with the inspection record (Zakon o zaštiti na radu čl. 14 st. 3, 3 st. 1 tač. e)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu, postupku i rokovima vršenja periodičnih pregleda i ispitivanja iz oblasti zaštite na radu",
+        "gazette": "Službene novine Federacije BiH 23/21",
+        "article": "čl. 17 st. 2",
+        "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20naC48Dinu2C20postupku20i20rokovima20vrC5A1enja20periodiC48Dnih20pregleda20i20ispitivanja20iz20oblasti20zaC5A1tite20na20radu20FBiH.pdf",
+        "quote": "u novoizgrađenim radnim i pomoćnim prostorijama vrše se odmah nakon početka radnog procesa i kada nastanu uvjeti zbog kojih je ispitivanje obavezno, a najdalje u roku od šest mjeseci od dana početka radnog procesa."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu, postupku i rokovima vršenja periodičnih pregleda i ispitivanja iz oblasti zaštite na radu",
+        "gazette": "Službene novine Federacije BiH 23/21",
+        "article": "čl. 16",
+        "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20naC48Dinu2C20postupku20i20rokovima20vrC5A1enja20periodiC48Dnih20pregleda20i20ispitivanja20iz20oblasti20zaC5A1tite20na20radu20FBiH.pdf",
+        "quote": "Periodičnim pregledima i ispitivanjima iz člana 14. ovog pravilnika podliježu radne i pomoćne prostorije"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 14 st. 3",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Sredstva za rad, koja podliježu obavezi periodičnih pregleda i ispitivanja iz oblasti zaštite na radu, mogu se upotrebljavati samo ako posjeduju zapisnik, odnosno ispravu iz člana 67. stav (1) ovog zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 3 st. 1 tač. e",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "objekti namijenjeni za rad sa pripadajućim prostorijama, instalacijama i uređajima, prostorijama i površinama za kretanje radnika, te pomoćnim prostorijama"
+      }
+    ],
+    "explanation": "Who: an employer that starts work in a newly built hall. Witness: a paint shop in its third month, not yet inspected. The rulebook has the first inspection of new premises done after the work process begins, at the latest in six months, so the hall is used meanwhile. The law allows means of work subject to periodic inspection to be used only with the record or document of the inspection; its definition of 'sredstva za rad' begins with buildings meant for work with their premises, and the rulebook itself makes such premises subject to periodic inspection (čl. 16). Čl. 84 st. 1 tač. 2 of the law fines the use without the record. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. The rulebook cannot simply move the date: it has these inspections made while all technological capacities work (čl. 18 st. 1), so the record cannot exist before the use; the trouble is partly the law's own. Doubts for the certify session: (1) the law often names 'radne i pomoćne prostorije' beside 'sredstva rada' (čl. 22 tač. l, 64 st. 1 tač. a and b), which suggests that čl. 14 st. 3 means machines and not halls, against the words of the definition; (2) what is inspected in the premises are the harmful agents and the microclimate, not the building; (3) čl. 14 st. 3 speaks of a record that the 'sredstva za rad' comply, and čl. 67 st. 2 does the same. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "found_in": "MH-1094",
+    "found_at": "2026-12-24"
   }
 ]
