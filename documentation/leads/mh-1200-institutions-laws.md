@@ -10,7 +10,7 @@ Acts: `corpus/canton-posavski/zakon-o-ustanovama` ("ZP", čl. 1–71) and `corpu
   imenovanjima (all), the pharmacy rulebook 44/12 (čl. 41a–42b), the Constitution (čl. I.6, III.2, III.4, IV.C, V.11, VI.7).
 - **By search, not whole** (founder, founding, register, governing board, director, assessment of the founding act): each canton's preschool, primary, secondary, higher education, adult education and health laws, the
   Kanton 10 labour and research laws, and the FBiH Zakon o zdravstvenoj zaštiti.
-- **No law on culture, sport or social care of either canton is in the corpus.** Also missing: the FBiH law on courts (MH-1368 ingests it) and the two cantonal constitutions.
+- **No law on culture, sport or social care of either canton is in the corpus.** Also missing: the two cantonal constitutions. The FBiH law on courts was missing too; MH-1368 ingested it: čl. 24 gives the registers of legal persons to ten municipal courts.
 
 ## 2. Candidates (certify: MH-1369: BIH-1865, 1868 to 1871; MH-1370: BIH-1866, 1867, after MH-1368)
 

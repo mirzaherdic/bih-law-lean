@@ -1,0 +1,42 @@
+{
+  "title": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/18bos.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/44bos.html",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/44b.html",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/4.html",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/17.html",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon_sudovi_FBiH_Sarac_bos.pdf",
+    "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/125453",
+    "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/2685"
+  ],
+  "fetched_at": "2026-12-24T10:15:49Z",
+  "consolidated": false,
+  "articles": 84,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 38/05 (4. 7. 2005), in force on the eighth day after publication (čl. 81), that is 12. 7. 2005. It repealed the Zakon o Vrhovnom sudu Federacije BiH (2/95, 4/95, 9/96, 20/01, 44/01) and prevails over other laws in the Federation that are contrary to it (čl. 80 st. 1 and 2).",
+    "Text: the Government of FBiH's old register of laws (Bosnian pages), its copies of the acts as published, not gazette pages. A copy of the 2005 text on the judiciary's portal (portalfo1.pravosudje.ba) has the same words. The Croatian page was not used.",
+    "22/06 (8. 5. 2006), in force the day after publication, applied from the appointment of judges to the misdemeanour departments (its čl. 7): čl. 19, 23a, 27, 28, 36, 78a. The day of the appointments was not read.",
+    "63/10 (29. 9. 2010), in force the day after publication, applied from the start of the term of the judges of the new courts (its čl. 3): čl. 22, courts in Lukavac, Banovići, Jajce and Čitluk; they begin work when the High Judicial and Prosecutorial Council finds the conditions met (its čl. 2). Whether each court has begun work was not read. 63/10 čl. 1 as corrected by 72/10 (4. 11. 2010).",
+    "7/13 (25. 1. 2013), in force on the eighth day after publication: čl. 22 (new court in Srebrenik, departments in Ključ, Vitez, Novi Travnik and Prozor-Rama) and čl. 46a. 52/14 (2. 7. 2014), in force the day after publication: čl. 80 st. 3.",
+    "85/21 (22. 10. 2021), in force on the eighth day after publication: čl. 22 st. 10 and 11, new court in Tomislavgrad. Text: the Parliament's PDF of the law as adopted; the Government's register of 2021 lists the law without a link, and the gazette page was not read.",
+    "Places where an amending act does not say every word: 63/10 deletes 'Lukavac', 'Banovići', and (72/10) 'Jajce i Dobretići', and says nothing of the commas and the 'i' beside them, which are removed or put here so that the lists read on ('Tuzla i Čelić', 'Živinice i Kladanj', 'Gornji Vakuf-Uskoplje, Donji Vakuf'). 63/10 deletes 'i područje općine Čitluk' and puts a full stop after 'Mostara'; kept. 22/06 čl. 3 deletes subitem f) of čl. 27 (economic offences) and does not reletter g). The integral text of 2013 on the judiciary's portal, for internal use only, has the same consolidation up to 7/13 in čl. 19 to 36 and 46a.",
+    "22/06 čl. 3 makes item 4) of čl. 27 item 5), but čl. 76 st. 1 still cites 'tačka 4. podtačka g)' for the entry in registers of legal persons, which is now čl. 27 tač. 5 g). Kept as published: 'sporovie', 'prienošenju', 'tužlačkom', 'Sredstava za rad' (čl. 68 st. 2), 'Konjici' (čl. 22 st. 7 tač. 2, from 7/13).",
+    "Not an official consolidated text. The act lists of Službene novine FBiH 2005-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-24, MH-1368) name no other act amending the law. Issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'): each entry of 'paragraphs' is one paragraph, its list items joined to it (paragraphs_by_position).",
+    "The number and the title of each chapter, printed on two lines, joined.",
+    "Lines the page breaks before a capital letter joined (10×), in čl. 22 and the title of čl. 77.",
+    "Lines the register's page breaks inside a sentence joined (2×): 'propisa koji se odnose na' / 'organizaciju i poslovanje'; 'udova u Federaciji i daje' / 'uputstva sudovima za prik'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-sudovima-u-federaciji-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 22/06 čl. 1: replace čl. 19; 22/06 čl. 2: insert_article čl. 23a; 22/06 čl. 3: replace čl. 27; 22/06 čl. 3: replace čl. 27; 22/06 čl. 3: replace čl. 27; 22/06 čl. 3: replace čl. 27; 22/06 čl. 4: replace čl. 28; 22/06 čl. 4: replace čl. 28; 22/06 čl. 5: replace čl. 36; 22/06 čl. 5: insert_paragraph čl. 36; 22/06 čl. 5: insert_paragraph čl. 36; 22/06 čl. 5: insert_paragraph čl. 36; 22/06 čl. 5: insert_paragraph čl. 36; 22/06 čl. 6: insert_article čl. 78a; 63/10 čl. 1: replace čl. 22; 63/10 čl. 1: replace čl. 22; 63/10 čl. 1: replace čl. 22; 72/10 (ispravka 63/10 čl. 1): replace čl. 22; 63/10 čl. 1: replace čl. 22; 63/10 čl. 1: replace čl. 22; 63/10 čl. 1: replace čl. 22; 7/13 čl. 1: replace čl. 22; 7/13 čl. 1: replace čl. 22; 7/13 čl. 1: replace čl. 22; 7/13 čl. 1: replace čl. 22; 7/13 čl. 1: replace čl. 22; 7/13 čl. 1: replace čl. 22; 7/13 čl. 1: replace čl. 22; 7/13 čl. 1: replace čl. 22; 7/13 čl. 1: replace čl. 22; 7/13 čl. 1: insert_paragraph čl. 22; 7/13 čl. 2: insert_article čl. 46a; 52/14 čl. 1: insert_paragraph čl. 80; 85/21 čl. 1: replace_paragraph čl. 22; 85/21 čl. 1: replace čl. 22."
+  ],
+  "published": {
+    "issue": "38/05",
+    "date": "2005-07-04",
+    "source": "act list of Službene novine FBiH 38/05 on sluzbenilist.ba (gazette_toc.py, MH-1368)"
+  },
+  "paragraphs_by_position": true
+}

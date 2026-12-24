@@ -177,6 +177,28 @@ Acts: `fbih/zakon-o-upravnim-sporovima`
 - **Wrong references with one evident reading, not findings.** čl. 46 st. 3 names the panel of čl. 42 st. 3 (meant: čl. 6); čl. 74 cites čl. 73 st. 2
   for the bodies that stand in st. 3; čl. 62 st. 2 cites čl. 63–71 and leaves out čl. 72.
 
+## Zakon o sudovima u Federaciji BiH (MH-1368)
+
+Act: `fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine`
+
+- **Which court keeps the court register.** The ten municipal courts in Bihać, Orašje, Tuzla, Zenica, Goražde, Travnik, Mostar, Široki Brijeg, Sarajevo and
+  Livno, each for its whole canton: 'Poslove upisa u registre pravnih lica vrše općinski sudovi …' (čl. 24; čl. 27 tač. 5 g). Business entities
+  and institutions alike: the text says 'pravna lica' and makes no exception. The cantonal court has no such work (čl. 28 names none; its tač. 3 g
+  leaves 'druge poslove određene zakonom').
+- **Since when.** Since 12. 7. 2005, when 38/05 entered into force; no later amendment touches čl. 24. Čl. 76 moves the pending register cases whose
+  jurisdiction changed to the new courts. Which court kept the register before is not in the corpus: čl. 76 st. 3 points to the
+  Zakon o postupku upisa pravnih lica u sudski registar (4/00 and amendments).
+- **It is the law that Zakon o registraciji poslovnih subjekata čl. 8 st. 1 refers to.** Its čl. 80 st. 2 puts it before other laws in the Federation that are contrary
+  to it, except special jurisdiction of the Supreme Court under a federal law (st. 3); st. 4 gave the cantons 90 days to align theirs.
+- **Text.** Paragraphs are unnumbered and cited by position. Items 'a)' under 'N)' and dashes (čl. 27, 28) are further norms on `čl. N tač. T`. Courts of 63/10, 7/13 and 85/21
+  (Lukavac, Banovići, Jajce, Čitluk, Srebrenik, Tomislavgrad) begin work only when conditions are met: the norms' conditions say so; whether they have was not read.
+- **Addressees.** `municipal court (općinski sud)`, `cantonal court (kantonalni sud)`, `Supreme Court of the Federation (Vrhovni sud Federacije)`, `court (sud)` for all, `Municipal Court in <seat> (Općinski
+  sud)`, `president of the court (predsjednik suda)`, `High Judicial and Prosecutorial Council (…)`, `ministry of justice (Federal or cantonal; …)`. Value keys: `count_courts`,
+  `count_judges`, `experience_years_min`, `penalty_years_max`, `penalty_years_over`, `quorum_fraction_min`, `reduction_percent_max`, `wait_days`.
+- **Leads, not findings.** Čl. 24 against the laws that give the register of institutions to another court: cantonal laws on institutions čl. 66 st. 2 (BIH-1866, 1867) and the decree on institutions
+  čl. 47 st. 1 ('viši sud'). Čl. 37 st. 2 cites the criteria of čl. 41 (evaluation of judges) where čl. 42 has those on staff. Čl. 76 st. 1 cites čl. 27 tač. 4 g), since 22/06 tač. 5 g). Čl. 28 tač. 1 d) (all administrative
+  disputes) beside Zakon o udruženjima i fondacijama čl. 32. Čl. 27 tač. 1 (all proceedings against minors), čl. 9 and 79 (lay judges) beside the criminal procedure laws.
+
 ## Uredba sa zakonskom snagom o ustanovama (MH-1185)
 
 Act: `fbih/uredba-sa-zakonskom-snagom-o-ustanovama`

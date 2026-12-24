@@ -155,6 +155,28 @@ Attorney's Office (`https://pravobranilastvofbih.gov.ba/zakoni/`), folder `/wp-c
 - **Not found.** No official consolidated text. A draft of a new law (Nacrt, 2017) is known only from a search result: the Parliament's site did not
   answer, and no act list has such a law.
 
+## FBiH law on courts (MH-1368)
+
+`corpus/fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/fbih_courts.py` (edit list
+`scripts/corpus/amendments/fbih-zakon-o-sudovima-u-federaciji-bosne-i-hercegovine.json`). Read on 2026-12-24.
+
+| Gazette | Source | SHA-256 |
+|---|---|---|
+| 38/05 (4. 7. 2005) | `https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm` | `b75c85fac7bf21ad426c01aaeb34091e3f5959e2c3be4d2391b2000605165399` |
+| 22/06 (8. 5. 2006) | `https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/18bos.htm` | `f6e3aef987acc25d5680c67467aef78c7b68a94bb6c68d85b2a084eca103a18b` |
+| 63/10 (29. 9. 2010) | `https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/44bos.html` | `1d25bbac6281e6737e5b0cab01052143e9b10f1bd45100f73255338d643f65a0` |
+| 72/10 (4. 11. 2010), correction of 63/10 | `https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/44b.html` | `148f7542a78d7fe9fd63a6ffda93d0e2d4a4551c883e7e9a8691e18ff5e99550` |
+| 7/13 (25. 1. 2013) | `https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/4.html` | `7a0b04ae0173914c03a08deb74518852ba797fb03c270b4721cf07f5ea518221` |
+| 52/14 (2. 7. 2014) | `https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/17.html` | `fc67150df5efddfea0fdb6903109aed6af3edfc4997b15bb237694475dec816e` |
+| 85/21 (22. 10. 2021), as adopted | `https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon_sudovi_FBiH_Sarac_bos.pdf` | `77b8b8db60c99a4fc06b4231f2aa063476ae89cf56d6db02250f70a0d14ede55` |
+
+- **Compared.** 38/05 with a copy on the judiciary's portal, `https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/125453`: the same words. The consolidation with
+  the portal's integral text of February 2013 (`https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/2685`, a Word file, 'samo za internu upotrebu'): the same up to 7/13 but for punctuation and
+  inflection; it prints 'Konjic' where the register's page of 7/13 has 'Konjici'.
+- **85/21.** The Government's register of 2021 lists the law without a link. The PDF does not name its gazette number; the act list of 85/21 has the only law of this title.
+- **Amendment check.** Act lists of Službene novine FBiH 2005–2026 (`gazette_toc.py`): these six only. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Not read**: the gazette pages; the earlier laws (Zakon o Vrhovnom sudu FBiH 2/95; the cantonal laws on courts; the Zakon o postupku upisa pravnih lica u sudski registar 4/00).
+
 ## Local self-government law (MH-1043)
 
 `corpus/fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/fbih_local_self_government.py` (edit list

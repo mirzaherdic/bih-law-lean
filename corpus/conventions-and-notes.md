@@ -139,6 +139,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Rulebooks on the registrars' exam and training, technical protection, forms and birth and death reports; prices (MH-1055) | `notes/fbih.md` |
 | Zakon o udruženjima i fondacijama (MH-996) | `notes/fbih.md` |
 | Zakon o upravnim sporovima (MH-996) | `notes/fbih.md` |
+| Zakon o sudovima u Federaciji BiH (MH-1368) | `notes/fbih.md` |
 | Uredba sa zakonskom snagom o ustanovama (MH-1185) | `notes/fbih.md` |
 | Zakon o ustanovama: which canton has a law of its own (MH-1190) | `notes/fbih.md` |
 | Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih.md` |

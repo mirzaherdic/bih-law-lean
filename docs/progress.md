@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1368 · Ingested the FBiH Zakon o sudovima u Federaciji BiH (38/05, 22/06, 63/10, 72/10, 7/13, 52/14, 85/21): 84 articles, 311 norms, full coverage. Čl. 24: ten municipal courts keep the registers of legal persons, since 12. 7. 2005; added to BIH-1866 and 1867. New legal domain 'Courts and the judiciary'.
 - 2026-12-24 · MH-1381 · Srednjobosanski kanton law on the organisation of the cantonal administration (15/12, 11/19) searched within itself, against 35/05 and the canton's laws: 4 candidates (BIH-1886 to 1889) on fire inspection, pedagogical supervision, register corrections and the cantonal archive; schedule sbk-org-5.
 - 2026-12-24 · MH-1360 · Laws on local self-government of the FBiH cantons: four ingested (Unsko-sanski 8/11, Posavski 15/19, Zapadnohercegovački 3/09 with 18/11 and 11/17, Sarajevo 22/00 consolidated; 299 articles, 0 linter errors); Tuzlanski has none in force; Srednjobosanski and Hercegovačko-neretvanski are gaps; three laws in scans (MH-1379); norms MH-1375 to MH-1378
 - 2026-12-24 · MH-1373 · Norms of the office work rulebooks of the FBiH (96/19, 91/23; 499) and Zapadnohercegovački kanton (1/21; 491), every paragraph and list item linked; leads between them and inside each in `corpus/notes/`, search filed as MH-1385; notes files split off: `fbih--health.md`, `canton-zapadnohercegovacki--spatial-planning.md`
