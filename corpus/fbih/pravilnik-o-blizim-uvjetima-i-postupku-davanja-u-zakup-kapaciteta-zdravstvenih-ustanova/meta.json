@@ -1,0 +1,26 @@
+{
+  "title": "Pravilnik o bližim uvjetima i postupku davanja u zakup kapaciteta zdravstvenih ustanova, kao i vrsti kapaciteta zdravstvenih ustanova koji se mogu dati u zakup",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 28/12",
+  "source_urls": [
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/Pravilnik%2520o%2520uvjetima%2520i%2520postupku%2520davanja%2520u%2520zakup%2520slnfbih%252028-12.pdf",
+    "https://mz.ks.gov.ba/node/7663"
+  ],
+  "fetched_at": "2026-12-24T19:05:15Z",
+  "consolidated": false,
+  "articles": 13,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Rulebook of the Federal Minister of Health under čl. 134 st. 4 with čl. 236 st. 1 alineja 21 of the Zakon o zdravstvenoj zaštiti (46/10), no. 01-37-1933/12 of 22. 3. 2012, Službene novine Federacije BiH 28/12 of 30. 3. 2012 (act 570, pp. 22-23), in force on the eighth day after publication (čl. 13), 7. 4. 2012. The Zakon o apotekarskoj djelatnosti (40/10) čl. 54 st. 2 applies the health care rules accordingly to the lease of a pharmacy.",
+    "Text: gazette pages with a Unicode text layer posted by the Ministry of Health of Kanton Sarajevo (mz.ks.gov.ba, node 7663), as published (scripts/corpus/fbih_health_lease.py). The Bosnian text is taken. The file ends in čl. 8 st. 2 of the Croatian text; the script checks on every run that čl. 1 to 7 of the two have the same paragraphs, list items and numbers. Čl. 9 to 13 were read in the Bosnian text only; the third (Serbian) text is not in the file.",
+    "Amendments: none found in the act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match ZAKUP --match KAPACITET; read 2026-12-24, MH-1505; issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005). The lists give titles only, so a repeal inside another act would not show.",
+    "Corrected: the hyphen of 'medicinsko-tehničku' (čl. 11), printed at a line end. Kept as printed: 'do najmanje 50.000 KM' (čl. 8 st. 1, also in the Croatian text), 'donosi odluku kojom utvrđuje višak prostora …, odnosno viška nezdravstvenog prostora' (čl. 4 st. 4).",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'); list items ('–') follow after line breaks."
+  ],
+  "published": {
+    "issue": "28/12",
+    "date": "2012-03-30",
+    "source": "act list of Službene novine FBiH 28/12 on sluzbenilist.ba (gazette_toc.py, MH-1505)"
+  }
+}

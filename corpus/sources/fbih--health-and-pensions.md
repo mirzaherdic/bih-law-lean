@@ -184,3 +184,19 @@ Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-dje
   then 62/15 with 26/19, which 75/20 čl. 48 ended. The 62/15 text is on `ssdmis-zdk.ba` and `zdk.ba`, the 6/11 text on `ljkzedo.ba` (search results, not read).
 - **Seen on the same pages, not ingested**: 68/10, 81/10, 6/24 (specialisation at the applicant's own request), 69/12 (foreign nationals), 70/12, 106/21
   (recognition of training abroad), 102/13, 55/14, 99/19 (criteria for admitting trainees).
+
+## FBiH rulebook on leasing the capacities of health care institutions (MH-1505)
+
+`corpus/fbih/pravilnik-o-blizim-uvjetima-i-postupku-davanja-u-zakup-kapaciteta-zdravstvenih-ustanova`, Službene novine FBiH 28/12 (30. 3. 2012; in force
+7. 4. 2012), built by `scripts/corpus/fbih_health_lease.py`. The rulebook of the Zakon o zdravstvenoj zaštiti čl. 134 st. 4. Probed on 2026-12-24.
+
+- **Text used**: gazette pp. 22–23 posted by the Ministry of Health of Kanton Sarajevo, `https://mz.ks.gov.ba/node/7663`, file under
+  `sites/mz.ks.gov.ba/files/2023-08/`: `Pravilnik%2520o%2520uvjetima%2520i%2520postupku%2520davanja%2520u%2520zakup%2520slnfbih%252028-12.pdf`
+  (the `%25` is part of the file name; SHA-256 `322709bc81a8c5ceb1148bb272b096507c199e1fc2a467400edac0b8f143cf7e`). Unicode text layer: the whole
+  Bosnian text and the Croatian one up to čl. 8 st. 2, where the file ends; the Serbian text is not in it.
+- **Not found elsewhere**: the Federal Ministry of Health's page of the law (`https://fmoh.gov.ba/zakoni/3/zakon-o-zdravstvenoj-zastiti`) does not
+  post it; its list of regulations of 20. 7. 2023 cites it as 28/12 with no amendment. uip-zzh.com answered 503 (its lists were not read).
+- **Amendments**: none in the act lists 2010–2026 (`gazette_toc.py --gazette fbih --match ZAKUP --match KAPACITET`; issues 2012/072, 2018/090,
+  2019/059, 061, 2022/004, 005 not conclusive).
+- The Ministry's regulations are the pages `https://mz.ks.gov.ba/node/<n>`, n about 7640–7720, one act each (the title is in `<title>`): a quick
+  way to look for a federal health bylaw.
