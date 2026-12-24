@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1207 · Cross-check: BIH-1013 (salary of the ZDK police commissioner: the minister or himself) and BIH-1632 (offence without a duty behind it) certified by second formalizations
 - 2026-12-24 · MH-1212 · Cross-check of BIH-1030 to BIH-1033 (Bosansko-podrinjski kanton Goražde preschool law vs the state framework law: director's degree, board parity, professional examination, educators' years of service): four certified
 - 2026-12-24 · MH-1214 · Cross-check: BIH-1037 and BIH-1039 certified (Bosansko-podrinjski kanton Goražde, adult education); first modules completed with čl. 52, čl. 56 and the limit to vocational training.
 - 2026-12-24 · MH-1205 · Cross-check of BIH-0988: both formalizations prove the conflict, but only if the canton's later Zakon o osnovnoj školi čl. 5 st. 1 does not reach the adult programme; the text leaves that open, so it stays candidate
