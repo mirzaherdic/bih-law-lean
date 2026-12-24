@@ -82,3 +82,26 @@ A rulebook a canton has not adopted is non-implementation, not a conflict.
 - ZDK čl. 23 st. 1 tač. d (proof of at least ten employees before entry in the register) meets ACT čl. 5 st. 1 tač. a as in BIH-1265;
   BIH-0991 covers the order of steps within that law.
 - The research laws of the other cantons in `corpus/` against the four instructions.
+
+## 6. Certification (MH-969)
+
+- **BIH-1264 rejected** (`BihLaw.Findings.Bih1264.not_genuine`): TK čl. 75 adds the criteria ('mjerilima') to the conditions of čl. 70–72,
+  so the law's conditions and the points are cumulative. Its Kanton Sarajevo twin BIH-1336 turns on the same question: whether that law
+  also adds the rulebook's conditions to its own (its čl. 29, 30).
+- **BIH-1265 stays a candidate**: no article of ACT says that an organisation which files the listed proofs must be entered. The twin
+  BIH-1337 has the same open question.
+- **Whom the instructions bind.** Both address the ministries (TIT čl. 1, 11; ACT čl. 1, 2 st. 1, 6; FW čl. 12 st. 2). FW čl. 4 (BIH-0924)
+  names no addressee and is read there as binding directly; for all three, two legal orders, no deferring clause, and the State's power to
+  bind the cantons in this field left open.
+- **Cantonal rulebooks** (looked for on 2026-12-24; none in `corpus/`). The Ministry lists its research bylaws at
+  https://montk.gov.ba/obrazovanje-i-nauka/nauka/nauka-propisi/ (PDFs with a text layer that `scripts/corpus/pdf_text.py` reads):
+
+| Subject | Gazette (Službene novine TK) | File under `montk.gov.ba/wp-content/uploads/` |
+|---|---|---|
+| Entry of research organisations in the Register (law čl. 59 st. 4) | 15/18 (item 801), 18/22 (item 1111) | `2022/11/upis-u-registar-nir-pravilnik.pdf` |
+| Verification of the work of research organisations | 16/18 (item 901) | `2022/06/pravilnik-o-nacinu-provjere-rada-nio.pdf` |
+| Entry of persons in the Register of researchers | 17/18 (item 1023), 20/22 (item 1144) | `2022/06/Pravilnik-o-postupku-uspisa-lica-u-registar-istrazivaca.pdf`, `2022/11/pravilnik-upis-istrazivaca-i-zahtjev.pdf` |
+| Register of persons developing technology | 18/18 | `2022/06/Pravilnik-o-upisu-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologije.pdf` |
+
+  No rulebook with criteria for scientific titles (law čl. 75) is in that list or in the gazette's chronological registers for 2009–2013,
+  2015–2020 and 2022–2025 (none is linked for 2014 and 2021). The rulebook 10/24 (item 624) on academic titles concerns degrees gained by study.

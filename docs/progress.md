@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-969 · Tuzlanski kanton research law against the state instructions: BIH-1264 rejected (Lean: čl. 75 adds the criteria to the law's conditions, so they are cumulative); BIH-1265 stays a candidate with its open question named, waiting for the cantonal register rulebook (15/18, 18/22; MH-1265, then MH-1266)
 - 2026-12-24 · MH-872 · BIH-0909, 0910, 0911 (ŽZH police pay law 14/26) left as candidates: the gazette pages with the cited articles (pp. 847–851) are still not found, and nothing is certified on the bill's text
 - 2026-12-24 · MH-968 · Zapadnohercegovački kanton internal affairs, part 3: BIH-1260 (driving exams) and BIH-1263 (1991 census or the last one) proved, BIH-1262 (commissioner or minister) rejected as compatible
 - 2026-12-24 · MH-1256 · Searched for the correction 41/05 of the FBiH Family Law: its text is not openly available, so it is not applied; the places searched are in corpus/sources/fbih.md. The register's text predates it (PDF of 12. 7. 2005). Copies differ on čl. 387, the Croatian text agrees with the register; act and norms unchanged.
