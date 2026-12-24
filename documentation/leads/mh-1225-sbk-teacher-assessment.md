@@ -54,3 +54,12 @@ BIH-1072 is not changed here: MH-920 certifies it in an open PR.
 | R čl. 23 st. 1 (three days) / Zakon o radu čl. 114 (30 days), ZUP čl. 227 (15 days) | A request for a violated right and an appeal against an administrative decision are other remedies; the objection does not close them |
 | SS čl. 91 (graded unsatisfactory twice) / PS čl. 65 (twice in a row) | Different schools; R has no rule on it |
 | PRE čl. 48 after the repeal, as a gap | A bylaw nobody adopted is no `gap`; the clash of the two provisions is BIH-1662 |
+
+## 5. Certification (MH-1227)
+
+BIH-1658 to 1662 are each proved once, each on a reading the module names, with a control showing that nothing collides on the other.
+
+**Search for a newer act on assessing preschool staff (BIH-1662), 2026-12-24: none found.** Searched for titles on preschool or assessment: the chronological registers of 2021, 2022,
+2023, 2024 and 2025. Searched as full text, diacritics folded: the issues posted from 2021 to 14/26 (files as in MH-199 and MH-1365). The only acts on assessing
+teaching staff are 7/21, 4/22, 6/23 and 2/25. For preschool institutions the registers show the documentation forms (7/21), the law 11/21, amendments of the
+rulebook on the professional examination (2/22, 3/22) and decisions on money.

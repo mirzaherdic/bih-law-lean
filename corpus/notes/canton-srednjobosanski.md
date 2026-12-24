@@ -164,6 +164,7 @@ Act: `canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-s
 - The first paragraph of čl. 26 is unnumbered: its items are cited `čl. 26 tač. a`, the paragraphs of 6/23 `čl. 26 st. 2` and `st. 3`.
 - The forms are not in `articles.jsonl`; `meta.json` says where they depart from the articles (Obrazac 1 – SS still offers 0 to 6 points).
 - The repealed rulebook 9/13 covered preschool staff too and was adopted by the minister (`corpus/sources/canton-srednjobosanski.md`); 7/21 does not cover them.
+  No newer act on assessing them is in the gazette to 14/26 (searched in MH-1227; `documentation/leads/mh-1225-sbk-teacher-assessment.md`, section 5).
 
 ## Zakon o unutarnjim poslovima (MH-773)
 
