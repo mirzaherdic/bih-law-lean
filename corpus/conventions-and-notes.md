@@ -131,6 +131,9 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | A dashed list of benefits, tasks, sources or grounds in these laws is one norm whose action or conditions hold every item, with a covered record (MH-1535) | `conventions/social-protection.md` |
 | Disability support laws (MH-1558, FBiH 13/25) | `conventions/social-protection.md` |
 | Law on one legal order's own institutions (MH-1564, the FBiH law on federal institutions of social protection 64/22) | `conventions/social-protection.md` |
+| Bylaws of these institutions (MH-1578: decrees 95/22 and 50/24, rulebook 96/23) | `conventions/social-protection.md` |
+| Staffing tables (MH-1578, 96/23 čl. 78-97) | `conventions/social-protection.md` |
+| Other value keys of MH-1578 | `conventions/social-protection.md` |
 | Medical assessment (MH-1571, 63/21 and 41/04) | `conventions/social-protection.md` |
 | Military disability (MH-1586, 41/04) | `conventions/social-protection.md` |
 | Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for the tax laws) | `conventions/tax.md` |

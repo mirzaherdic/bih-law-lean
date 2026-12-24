@@ -11,3 +11,15 @@ Acts: the decrees 95/22 (appointment) and 50/24 (boards' pay) and the rulebook 9
 - **96/23 čl. 19 st. 3 and 4** cite item f) of st. 1, which has no items; it is in st. 2 (linter, `broken_internal_ref`).
 - **96/23 čl. 12 st. 2** makes an exception 'od stava (2) ovoga člana', that is from itself; the rule is in st. 1.
 - **96/23 čl. 90, V.2.14.4** refers the educators to the standards of čl. 4 item a), every other table to item c).
+
+## Noticed in the norm extraction (MH-1578)
+
+Not checked as conflicts either.
+
+- **96/23 čl. 43 st. 4 and čl. 93 st. 4, 94 st. 4**: support of degree III lasts at most 12 hours a day in the general rule, at most eight in the staffing standards for organised housing.
+- **96/23 čl. 48 st. 6** makes its exception from st. 2 (users of different sexes), but the numbers of beds it raises are in st. 5; the same slip in čl. 50 st. 6 (st. 3 for st. 5) and čl. 57 st. 9 (st. 7 for st. 8).
+- **96/23 čl. 48 st. 5 item a) and st. 6 item d)**: at most two beds for children with behavioural problems 'uključujući' organised housing, against at most three in any bedroom of organised housing; st. 6 is an exception, though it names st. 2.
+- **96/23 degrees of support**: under čl. 43 degree I is the greatest need, but čl. 53 st. 2 (meals in bed) and čl. 57 st. 4 and 10 (rails, anti-decubitus mattress) are for degrees III and IV. Perhaps the order was reversed.
+- **96/23 čl. 49 st. 4** gives two bathrooms and two toilets 'za najmanje 15' users (at least), so no upper limit; čl. 49 st. 8 counts 'do 15'.
+- **96/23 čl. 92** has staffing for children with disabilities in organised housing for degree I only; čl. 93 has all four degrees for adults.
+- **95/22 čl. 29** names no document for legal capacity (poslovna sposobnost), which čl. 48, 56 and 63 item a) of the Law require beside health capacity.

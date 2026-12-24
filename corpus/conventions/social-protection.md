@@ -42,6 +42,14 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
 - A reference wrong as printed stays in `refs` as printed, with the article meant beside it, and a condition says so ("the text cites čl. 26 …; … are in čl. 27").
 - Value keys: `consecutive_terms_max`, `period_years_max`, `arrears_months_over`, `absence_months_over`, `experience_years_min`, `experience_managing_years_min`, `ects_points`,
   `average_net_salaries_max`, `excess_percent_max`, `count_per_year`.
+- Bylaws of these institutions (MH-1578: decrees 95/22 and 50/24, rulebook 96/23) keep the MH-1564 addressees and add `candidate (kandidat …)`, `competition commission (komisija za provođenje konkursne procedure)`, `presidents and members of the
+  supervisory and governing boards`, `institution (professional team; stručni tim)`, and a post by its name (`social worker`, `head of the service for …`) where the act sets its qualification. A requirement on a building, room or lift is an
+  `obligation` of the institution. 'U pravilu' is a condition, `as a rule (u pravilu)`, and the paragraph with the exception is named.
+- **Staffing tables** (MH-1578, 96/23 čl. 78-97): one `obligation` per row, on the paragraph the table belongs to, its `quote` the whole row, the row's mark ('V.1.1.10') in `action`, the users and the form of care in `conditions`. Values:
+  `users_per_worker_max` ('1 na grupu do N'; `_half_day`, `_full_day`), `users_per_worker_degree_1` / `_degree_2` (general care by degree of support), `workers_per_unit` and `units_per_worker` (housing units), `workers_per_institution` (0.5 for '½'),
+  `workers` with `per_users` ('3 na 100'). A row that refers to the standards of other ministers has no value and `refs` čl. 4 tač. a or c.
+- Other value keys of MH-1578: `percent_of_base`, `increase_percent_of_base`, `area_m2_per_user_min`, `share_of_capacity_percent_min`, `share_of_users_percent_min`, `share_of_beds_percent_min`, `share_of_workers_percent_max`, `capacity_max`,
+  `hours_per_day` (`_min`, `_max`), `beds_count_max`, `users_per_bath`, `users_per_tea_kitchen`.
 - Medical assessment (MH-1571, 63/21 and 41/04): addressees `Institute for Medical Assessment of Health (Institut za medicinsko vještačenje zdravstvenog stanja)`, `assessing physician (ljekar vještak)`, `second-instance panel (vijeće u
   drugostepenom postupku)`, `internal medical controller (interni medicinski kontrolor)`, `internal review commission (Komisija za internu reviziju)`, `person assessed (lice čije se medicinsko vještačenje vrši)`; a rule with no named body
   ('utvrđuje se', 'cijeni se') binds the Institute. A percentage of a list is a `definition` with the addressee `percentage of disability (procenat invaliditeta)` and `damage_percent` or `damage_percent_min` and `damage_percent_max`
