@@ -327,6 +327,7 @@ file is in exactly one place.
 | The Kanton 10 / Hercegbosanska županija preschool, adult education, recognition, education inspection and research laws (MH-827)… | `conventions/education.md` |
 | The Ministry of Civil Affairs' instructions on scientific research (MH-886) | `conventions/education.md` |
 | The Tuzlanski kanton research bylaws (MH-1265) | `conventions/education.md` |
+| KS research register (MH-1288) | `conventions/education.md` |
 | Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o sre… | `conventions/education.md` |
 | Property and inheritance laws (MH-137) use these addressees where they… | `conventions/property.md` |
 | Property and inheritance bylaws (MH-138: the 16 bylaws in `corpus/`, B… | `conventions/property.md` |

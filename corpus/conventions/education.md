@@ -812,3 +812,8 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   rulebook have no `st.` form: the norm is on the article, the record on `¶4` / `¶3`. Keys `count_min_scientific_title`,
   `count_min_research_associate_or_higher`, `count_min_scientific_adviser_or_full_professor`, `count_min_tenants`, `count_min_members`,
   `count_of`, `period_months_max`, `width_mm`, `height_mm`.
+
+- The Kanton Sarajevo rulebook on the Register of research institutes (MH-1288: Službene novine KS 22/22) follows the research law's
+  conventions (MH-874), with `ministry (Ministarstvo za nauku, visoko obrazovanje i mlade Kantona Sarajevo)` as the rulebook names it and
+  `Register of research subjects (Registar naučnoistraživačkih subjekata)` for what the book contains and looks like (one `definition` per
+  column). The form is the entry `Prilog`, one paragraph per row, with one norm. Keys `count_leaves`, `count_pages`, `font_size_*`.

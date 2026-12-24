@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Kanton Sarajevo (`canton-sarajevo`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it. (The spatial planning law, MH-226, was ingested before these records existed; its sources are in its `meta.json` and `scripts/corpus/ks_spatial.py`.)
 
-## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053, MH-1211)
+## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053, MH-1211, MH-1288)
 
 One section for the canton's sweeps of roadmap phase 5, as `corpus/SOURCES.md`, which held the index until MH-768, had room for few index rows (as for HNK, ŽZH and ZDK): later sweeps add a subsection and their issue to this heading and its index row.
 
@@ -387,3 +387,16 @@ which repeats it almost word for word (108 word differences, each looked up on t
 
 **Amendment check.** The act lists of Službene novine KS 1999–2026 (`gazette_toc.py`) name no amending or repealing act; the issues whose lists
 could not be read are named in `meta.json`.
+
+### Kanton Sarajevo: rulebook on the Register of research institutes (MH-1288)
+
+Lead of MH-998. Recipe: `scripts/corpus/ks_research_register.py`. Read on 2026-12-24.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Pravilnik o postupku upisa i brisanja naučnoistraživačkog instituta kao ustanove iz Registra … (research law čl. 19 st. 8) | 22/22 of 2. 6. 2022, pp. 55–56 (Broj 27-02-35-19721/22) | **Ingested**, as published; 6 articles and the form, 31 norms |
+
+- **Where.** Gazette pages in the list of the Ministry for Science, Higher Education and Youth (`https://mon.ks.gov.ba/propisi`); file URL and
+  SHA-256 in `meta.json`. The fonts map č, Č, ž, Ž, đ to ĉ, Ĉ, ţ, Ţ, Ċ (put back by the recipe).
+- **The form** is a greyscale image on page 56 without text: transcribed. It has a row more than čl. 4 st. (2) has columns.
+- **Amendment check.** Act lists 2022 to 50/26 (`gazette_toc.py --gazette ks`; NAUČNOIST, REGISTRA NAUČ), every issue read: no other act.

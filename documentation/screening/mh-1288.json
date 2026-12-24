@@ -1,0 +1,343 @@
+{
+ "issue": "MH-1288",
+ "kind": "sweep",
+ "title": "Kanton Sarajevo: the rulebook on the Register of research institutes (22/22): within itself, against the cantonal research law and the state instruction 17/15",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata",
+   "fingerprint": "2226335bcb416d560d94b5e965be8e63aa4698ac9c0ea6754b2c76d77d748e48",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti",
+   "fingerprint": "3d45b6ab95fc4de01e11290c6f101d7ae7319bd505fff13d1b8756af610326dd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom",
+   "fingerprint": "5556a36c8e4c9c228c43e826d3b7d4dbc3aa83500708617d8c58d8c48d5a52e2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on the Register of research institutes 22/22 čl. 1–6 and its form (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "findings": [
+     "BIH-1785"
+    ],
+    "related": [
+     "BIH-1337"
+    ],
+    "note": "Read whole within itself and against the law and the instruction. The rulebook makes the start of work wait for the entry; pairs dropped are in the leads file, section 4."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 1, 5, 15–19, 34–37 against its rulebook",
+     "Uputstvo 17/15 čl. 1–7 against the rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "findings": [
+     "BIH-1785"
+    ],
+    "related": [
+     "BIH-1337"
+    ],
+    "note": "Only the provisions that meet the rulebook. The law was screened whole within itself in MH-949 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on the Register of research institutes 22/22 čl. 1–6 and its form (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "note": "No rule sorts cases by kind: one kind of applicant, one procedure. Triage finds no group."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 1, 5, 15–19, 34–37 against its rulebook",
+     "Uputstvo 17/15 čl. 1–7 against the rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "note": "The kinds in the provisions read (institute as an institution or as a unit) meet the rulebook only in the gap below. The law was screened whole within itself in MH-949 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on the Register of research institutes 22/22 čl. 1–6 and its form (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "note": "No amount, count or time limit but the size of the book (200 leaves, 400 pages) and font sizes. Triage finds no group."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 1, 5, 15–19, 34–37 against its rulebook",
+     "Uputstvo 17/15 čl. 1–7 against the rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "note": "The law's counts (čl. 19 st. 1) have no counterpart in the rulebook; the instruction states none. The law was screened whole within itself in MH-949 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on the Register of research institutes 22/22 čl. 1–6 and its form (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "note": "Every article read for conditions that cannot hold together: none."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 1, 5, 15–19, 34–37 against its rulebook",
+     "Uputstvo 17/15 čl. 1–7 against the rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "note": "No condition of the provisions read is made impossible by the rulebook as a matter of its words; staff 'upisano u Registar' (čl. 15 d), whom no rule enters, is recorded as the gap. The law was screened whole within itself in MH-949 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on the Register of research institutes 22/22 čl. 1–6 and its form (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "note": "The duties of the Ministry on entry, correction and deletion can be met; the form's extra row shifts the letters of čl. 4 st. 6, not the content."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 1, 5, 15–19, 34–37 against its rulebook",
+     "Uputstvo 17/15 čl. 1–7 against the rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "note": "The deletion of an organisational unit that was never entered (law čl. 35 st. 4) is recorded within the gap: the entry is what is missing. The law was screened whole within itself in MH-949 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on the Register of research institutes 22/22 čl. 1–6 and its form (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata corpus/canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti corpus/state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "note": "The run finds no definition in the rulebook."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 1, 5, 15–19, 34–37 against its rulebook",
+     "Uputstvo 17/15 čl. 1–7 against the rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata corpus/canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti corpus/state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "note": "One circle question, law čl. 7 st. 1: the term's name inside the sentence on what it covers, a mention. No pair. The law was screened whole within itself in MH-949 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on the Register of research institutes 22/22 čl. 1–6 and its form (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "findings": [
+     "BIH-1786"
+    ],
+    "note": "The rulebook could have regulated the entry of staff and units and does not."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 1, 5, 15–19, 34–37 against its rulebook",
+     "Uputstvo 17/15 čl. 1–7 against the rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "findings": [
+     "BIH-1786"
+    ],
+    "note": "The law names research staff entered in the Register and units deleted from it; no rule enters either. The law was screened whole within itself in MH-949 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on the Register of research institutes 22/22 čl. 1–6 and its form (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "note": "One version, in force since 2 June 2022."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 1, 5, 15–19, 34–37 against its rulebook",
+     "Uputstvo 17/15 čl. 1–7 against the rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "note": "The law (2016) and the instruction (2015) are older than the rulebook, both in force, one version each. The law was screened whole within itself in MH-949 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on the Register of research institutes 22/22 čl. 1–6 and its form (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "note": "No quotas or shares."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 1, 5, 15–19, 34–37 against its rulebook",
+     "Uputstvo 17/15 čl. 1–7 against the rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1288-ks-research-register.md"
+    ],
+    "note": "The law's shares of čl. 19 st. 1 have no counterpart in the rulebook. The law was screened whole within itself in MH-949 and the instruction in MH-886; not repeated."
+   }
+  ]
+ }
+}
