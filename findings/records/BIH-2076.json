@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2076",
+  "title": "Building permit in Bosansko-podrinjski kanton for a person allotted town building land who pays the development fee in instalments: may be issued on the instalment contract, before the fee is paid (Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde čl. 60 st. 3, čl. 115 st. 7) vs may not be issued before proof that the fee was paid (FBiH Zakon o građevinskom zemljištu čl. 62 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+      "article": "čl. 60 st. 3",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+      "quote": "nadležni organ Kantona ili služba jedinice lokalne samouprave i investitor mogu ugovorom regulisati plaćanje iznosa u ratama, pri čemu cjelokupna suma mora biti uplaćena prije izdavanja odobrenja za upotrebu i početka korištenja objekta, ali ne duže od tri godine od dana izdavanja odobrenja za građenje"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+      "article": "čl. 115 st. 7",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+      "quote": "ili fotokopiju ugovora sa jedinicom lokalne samouprave o plaćanju iznosa na rate do završetka gradnje građevine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 62 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "quote": "Licu kome je dodijeljeno gradsko građevinsko zemljište ne može se izdati odobrenje za građenje, niti se može izvršiti uknjižba prava korišćenja zemljišta radi građenja u katastru nekretnina, odnosno u zemljišnoj knjizi, dok ne podnese dokaz da je platilo naknadu za zemljište i naknadu za uređenje zemljišta."
+    }
+  ],
+  "explanation": "Found in MH-1197. Addressee: the body that issues building permits, and the investor. The cantonal law lets the investor and the competent service agree on instalments of the development fee, the last due before the use permit, so after the building permit; the permit procedure accepts the contract in place of proof of payment. The federal law forbids issuing the permit to a person allotted town building land until he proves that he has paid the fee for the land and the fee for its development, and has no exception for instalments. Witness: an investor with allotted town land and an instalment contract asks for the building permit with one instalment paid. The federal rule is narrower in persons (those allotted land) and of the higher rank; the cantonal rule is general; across the two legal orders neither settles the pair. Doubts: (1) an instalment contract might be read as a way of paying, so that the contract is the 'proof'; the federal text asks for proof 'da je platilo', in the past tense. (2) For investors who build on their own land čl. 62 st. 4 does not apply and nothing collides. Time: the FBiH Zakon o stvarnim pravima (66/13, applied six months after its entry into force) ended the application of older rules that dispose of state-owned immovables differently (čl. 370 st. 1), turned rights of use into ownership (čl. 339, 347 st. 4) and prevails in a collision (čl. 371 st. 3): persons allotted land before then remain the clear case, and whether later sales or rights of building count as 'dodjela' is open. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
+  "found_in": "MH-1197",
+  "found_at": "2026-12-24"
+}

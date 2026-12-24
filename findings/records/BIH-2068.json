@@ -1,0 +1,45 @@
+{
+  "id": "BIH-2068",
+  "title": "Fee for the use of built other building land that a municipal council introduced: to be set by the ruling of čl. 73 st. 4 (FBiH Zakon o građevinskom zemljištu čl. 83 st. 4), a provision without text since the judgment U-64/17 (94/18)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 83 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "quote": "naknada iz tačke 2. utvrđuje se rješenjem iz člana 73. stav 4. ovog zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 83 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "quote": "Općinsko vijeće može uvesti obavezu plaćanja naknada iz člana 63. ovog zakona za: … 2. korišćenje izgrađenog ostalog građevinskog zemljišta na kojem postoji pravo svojine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 63 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "quote": "Naknada za dodijeljeno gradsko građevinsko zemljište, naknada za uređenje gradskog građevinskog zemljišta utvrđuje se prema osnovama i mjerilima propisanim ovim zakonom i odlukom općinskog vijeća."
+    }
+  ],
+  "explanation": "Found in MH-1197. Addressee: the municipal body that sets the fee. Čl. 83 lets the council introduce the fees of čl. 63 also for other building land, item 2 for the use of built land, and st. 4 has that fee set by the ruling of čl. 73 st. 4. The judgment took the fee for use out of čl. 63 and found čl. 73–75 contrary to the FBiH Constitution, but did not name čl. 83, which stands as written. No ruling of čl. 73 st. 4 can be issued. Doubts: (1) with the fee for use gone from čl. 63, 'naknade iz člana 63' in čl. 83 st. 1 may no longer include it: the council then has nothing to introduce under items 1 and 2, the duty has no situation, and the defect is a rule left without object; the item names 'korišćenje' itself, and čl. 63 never listed a fee for other land. (2) For a decision made before the judgment the duty was possible then; the situation is a ruling to be made after it. (3) Whether a municipal decision outlived the judgment is not in corpus/. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
+  "found_in": "MH-1197",
+  "found_at": "2026-12-24",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A council decision under čl. 83 st. 1 item 2 on the fee for the use of built other building land applies, and the fee of an owner is to be set after the judgment U-64/17 (94/18) took effect.",
+    "why_impossible": "The fee must be set by the ruling of čl. 73 st. 4, and čl. 73 has no text since the judgment: no provision gives such a ruling, a body for it or its content."
+  }
+}

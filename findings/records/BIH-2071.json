@@ -1,0 +1,51 @@
+{
+  "id": "BIH-2071",
+  "title": "'Town building land' (gradsko građevinsko zemljište): only land in towns and settlements of town character, all other being 'other building land' (FBiH Zakon o građevinskom zemljištu čl. 2) vs also land outside them, for holiday homes or tourist centres, that the council so determines (čl. 12 st. 1 item 3)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 2 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "quote": "Gradskim građevinskim zemljištem u smislu ovog zakona smatra se izgrađeno i neizgrađeno zemljište u gradovima i naseljima gradskog karaktera"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 2 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "quote": "Ostalo građevinsko zemljište u smislu ovog zakona je izgrađeno i neizgrađeno zemljište namijenjeno za izgradnju objekata u skladu sa odredbama Zakona o prostornom uređenju, a koje se nalazi van zona gradskog građevinskog zemljišta, odnosno van gradova i naselja gradskog karaktera."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 12 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "quote": "Gradsko građevinsko zemljište određuje općinsko vijeće i može se odrediti kao: … 3. zemljište na drugim područjima predviđenim za stambenu i drugu izgradnju (prigradska naselja ili druga veća naselja, rekreaciono-turistički centri, područja namijenjena za izgradnju kuća za odmor i oporavak i druge slične namjene)."
+    }
+  ],
+  "explanation": "Found in MH-1197. Addressee: the municipal council, and everyone whose land it classifies. Čl. 2 defines both terms for the whole law by the place of the land: inside towns and settlements of town character, or outside them. Čl. 12 st. 1 item 3 lets the council determine as town building land also land in other areas: recreation and tourist centres, areas for holiday homes. The class decides which decision is made and how (čl. 12–14 or čl. 76, 77), and whether the fees are owed by law (čl. 62) or only if the council introduces them (čl. 83). Doubts: (1) čl. 12 may be the rule that decides the class and čl. 2 a description; 'van zona gradskog građevinskog zemljišta' in čl. 2 st. 2 points to zones the council draws, but 'odnosno van gradova i naselja gradskog karaktera' repeats the place. (2) Čl. 1 names the town areas and 'druga područja predviđena za stambenu i drugu kompleksnu izgradnju' side by side. (3) Čl. 78 applies the rules on town land to other building land too, which leaves little practical effect. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
+  "found_in": "MH-1197",
+  "found_at": "2026-12-24",
+  "defect": {
+    "term": "Gradsko građevinsko zemljište",
+    "definition_norms": [
+      1,
+      2,
+      3
+    ],
+    "failure": "unsatisfiable",
+    "why": "Land in a holiday-home area outside any town, meant for building by the plan and determined by the council under čl. 12 st. 1 item 3, is town building land by čl. 12 and not town building land by čl. 2, which counts land outside towns as other building land.",
+    "reading": "Čl. 2 st. 1 is read as an exhaustive definition ('smatra se'), with st. 2 as its complement, and čl. 12 st. 1 as saying of the same term what it covers once the council has decided. If čl. 12 alone decides the class, the definitions agree."
+  }
+}

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1197 · FBiH building land law (67/05, 94/18) searched within itself, against ten cantonal planning laws and the FBiH laws on real rights, planning and public revenue: 28 candidates (BIH-2063 to 2090); pairs with the real rights law settled by its čl. 370, 371; certify MH-1492 to 1494, rest MH-1495
 - 2026-12-24 · MH-1198 · Cross-check: BIH-0961 (Kanton 10 police supplement, 30 % for all vs by post; open term added) and BIH-0964 (Kanton 10 civil servants, end of employment at 65 vs appeal) certified
 - 2026-12-24 · MH-1201 · Cross-check: BIH-1005 certified (councils of the University of Zenica to adopt their rules of procedure within 30 days that ended in 2005, before 6/09 wrote the duty in 2009)
 - 2026-12-24 · MH-1196 · Cross-check: BIH-0928 (appeal period from posting), BIH-0929 (professional exam exemption), BIH-0930 (building-land fees as public revenue) and BIH-0932 (copy of the cadastral plan), Hercegovačko-neretvanski kanton, all certified

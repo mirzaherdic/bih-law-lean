@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2089",
+  "title": "Refund to an investor in Bosansko-podrinjski kanton who developed land later used by others: only by reducing or waiving the fee for the use of building land (Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde čl. 61 st. 4), a fee without a basis in the federal building-land law since the judgment U-64/17 (94/18)",
+  "kind": "impossible_duty",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+      "article": "čl. 61 st. 4",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+      "quote": "Povrat ovih sredstava će se obaviti kroz umanjenje ili oslobađanje od obaveze uplate naknade za korištenje građevinskog zemljišta za određeni vremenski period."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+      "article": "čl. 61 st. 3",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+      "quote": "priznat će se pravo na povrat uloženih sredstava"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+      "article": "čl. 59 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+      "quote": "naknada za uređenje, korištenje i pogodnost građevinskog zemljišta - u skladu sa Zakonom o građevinskom zemljištu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 63 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "quote": "Naknada za dodijeljeno gradsko građevinsko zemljište, naknada za uređenje gradskog građevinskog zemljišta utvrđuje se prema osnovama i mjerilima propisanim ovim zakonom i odlukom općinskog vijeća."
+    }
+  ],
+  "explanation": "Found in MH-1197. Addressee: the municipality that owes the refund. The investor who developed a site on which others later build has a right to his money back, and the law names one way: a reduction or waiver, for a time, of the fee for the use of building land. The canton takes that fee from the federal Zakon o građevinskom zemljištu (čl. 59 st. 1), and the Constitutional Court of FBiH found the federal provisions on it (parts of čl. 63 st. 1–3, čl. 73–75) contrary to the Constitution in 2018. Where no fee for use is owed there is nothing to reduce or waive, and the refund cannot be made as prescribed. Doubts: (1) the FBiH Zakon o pripadnosti javnih prihoda (čl. 13 st. 1 tač. b, st. 4) still names fees for the use of land and lets the councils set their amount; if that is a basis of its own, a municipality may still collect the fee and the duty can be met there. (2) The cantonal text was not touched by the judgment and also charges a fee for use in the building permit procedure (čl. 115 st. 7). (3) A refund in money may be read as allowed besides. The Hercegovačko-neretvanski law has the same way of refund (čl. 65 st. 8) but a fee resting on its own čl. 66, so it is not recorded. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
+  "found_in": "MH-1197",
+  "found_at": "2026-12-24",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "An investor developed a site with his own money, others later build on it, and the refund falls due after the judgment U-64/17 (94/18), in a municipality where no fee for the use of building land is owed.",
+    "why_impossible": "The refund must be made by reducing or waiving the fee for the use of building land; that fee has had no basis in the federal law the canton refers to since the judgment, so the investor owes nothing that could be reduced or waived."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2079",
+  "title": "Amount of the development fee for town building land in Županija Posavska: set by a separate act (Zakon o prostornom uređenju i građenju Županije Posavske čl. 62 st. 2) vs set in the ruling on the urban planning consent (FBiH Zakon o građevinskom zemljištu čl. 62 st. 3, čl. 72 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+      "article": "čl. 62 st. 2",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "utvrđuje se posebnim upravnim aktom koji donosi nadležna gradska/općinska služba"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+      "article": "čl. 127 st. 7",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "U postupku izdavanja odobrenja za građenje, nadležna gradska/općinska služba kao prethodno pitanje rješava naknadu za uređenje građevinskog zemljišta"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 62 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "quote": "iznos naknade za uređenje gradskog građevinskog zemljišta utvrđuje se rješenjem o urbanističkoj saglasnosti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 72 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "quote": "utvrđuje se rješenjem o urbanističkoj saglasnosti"
+    }
+  ],
+  "explanation": "Found in MH-1197. Addressee: the body that sets the amount owed by an investor. The federal law sets it in the ruling on the urban planning consent, twice; the cantonal law in a separate act, in the building permit procedure, that is after the consent. Witness: town building land without a detailed plan, for which an urban planning consent is issued: the amount stands either in that ruling or in another act, and the remedies and the moment it is known differ. Doubts: (1) the amount could be stated in both, or the separate act seen as carrying out the consent; 'posebnim' says it is not the consent. (2) Where a detailed plan exists the canton issues only a location information, no consent; the federal rule then has no ruling to stand in, and nothing is claimed for that case. (3) The cantonal law also refers to the building-land rules or council decisions for the fee, which may be read as leaving the federal rule in place. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
+  "found_in": "MH-1197",
+  "found_at": "2026-12-24"
+}

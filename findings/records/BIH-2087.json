@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2087",
+  "title": "Money from the building-land fees in Kanton 10: may be spent also on environmental protection and other purposes (Zakon o prostornom uređenju čl. 94 st. 5) vs is used for compensation of former owners, developing the land and planning documents (FBiH Zakon o građevinskom zemljištu čl. 63 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Hercegbosanske županije 12/14",
+      "article": "čl. 94 st. 5",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+      "quote": "mogu se koristiti isključivo za izradu planske dokumentacije, uređenje građevinskog zemljišta, zaštitu okoliša i dr."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Hercegbosanske županije 12/14",
+      "article": "čl. 94 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+      "quote": "sukladno Zakonom o građevinskom zemljištu Federacije Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 63 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "quote": "koriste se za troškove naknade ranijim vlasnicima, za troškove uređenja zemljišta i troškove izrade prostorno-planske dokumentacije"
+    }
+  ],
+  "explanation": "Found in MH-1197. Addressee: the municipality spending the money of the fees that the federal law prescribes. The federal law says what the money is used for: compensation to former owners, developing the land, planning documents. The cantonal law allows a further purpose, environmental protection, and 'other' ones left open. Witness: a municipality pays for an environmental project unrelated to developing building land from the development fee. Doubts: (1) čl. 63 st. 3 has no word 'samo' and may be read as naming the main uses; it is worded as a rule ('koriste se za'), and the fee covers actual costs of developing the land (čl. 70 st. 1). (2) Environmental measures that are part of developing the land fall under both. (3) The cantonal list leaves out compensation to former owners; settling property relations is part of preparing land in the other planning laws, so that difference is not claimed. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
+  "found_in": "MH-1197",
+  "found_at": "2026-12-24"
+}

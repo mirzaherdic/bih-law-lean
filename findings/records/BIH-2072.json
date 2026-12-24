@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2072",
+  "title": "Money from the development fee in Hercegovačko-neretvanski kanton: the fund's money may not pass into private ownership on any ground (Zakon o prostornom uređenju čl. 66 st. 3) vs it is used also for the compensation of former owners (FBiH Zakon o građevinskom zemljištu čl. 63 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+      "article": "čl. 66 st. 3",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+      "quote": "Sredstva fonda se ne mogu prenositi u privatno vlasništvo niti po kojemu osnovu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 63 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "quote": "Sredstva koja se ostvaruju iz naknade za dodijeljeno gradsko građevinsko zemljište na korištenje, naknade za uređenje gradskog građevinskog zemljišta, koriste se za troškove naknade ranijim vlasnicima, za troškove uređenja zemljišta i troškove izrade prostorno-planske dokumentacije."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+      "article": "čl. 66 st. 1",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+      "quote": "sredstvima ostvarenim iz nadoknade troškova za uređenje zemljišta za gradnju, iz nadoknade za korištenje zemljišta za gradnju, nadoknade za pogodnosti i iz drugih sredstava koja čine fond za uređenje zemljišta za gradnju"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+      "article": "čl. 66 st. 2",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+      "quote": "koriste s namjenski za uređenje zemljišta za gradnju i izradu dokumenata prostornog uređenja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 69 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "quote": "Naknadu za preuzeto zemljište plaća općina na čijem se području nalazi zemljište."
+    }
+  ],
+  "explanation": "Found in MH-1197. Addressee: the municipality in the canton that holds the money of the development fee. The federal law gives it three uses, the first being compensation to former owners, which the municipality pays (čl. 69 st. 3). The cantonal law puts the fee for development and the fee for advantages (the federal rent) into the fund and forbids passing the fund's money into private ownership on any ground; compensation paid to a natural person becomes that person's property. Witness: a municipality with only fee money pays compensation for a parcel taken over from its former owner. Doubts: (1) read literally st. 3 would also bar paying a building contractor, so it may mean only gifts or the privatisation of the fund's assets; the words 'niti po kojemu osnovu' speak against a narrow reading. (2) Preparing land includes settling property relations with owners (HNK čl. 63), so st. 2 alone would allow the compensation; only st. 3 forbids it. (3) A municipality may pay the compensation from other money, but the federal rule says what this money is used for. Time: the FBiH Zakon o stvarnim pravima (66/13, applied six months after its entry into force) ended the application of older rules that dispose of state-owned immovables differently (čl. 370 st. 1), turned rights of use into ownership (čl. 339, 347 st. 4) and prevails in a collision (čl. 371 st. 3); the case is compensation for land taken over before then, or still unpaid. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
+  "found_in": "MH-1197",
+  "found_at": "2026-12-24"
+}

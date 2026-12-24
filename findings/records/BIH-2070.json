@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2070",
+  "title": "Entry into force of the FBiH Zakon o građevinskom zemljištu published on 30 November 2005: on 16 May 2003 (čl. 97) vs laws enter into force not before their publication in the official gazette (FBiH Constitution čl. IV.A.20 st. 1 tač. d)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 97",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+      "quote": "Ovaj zakon stupa na snagu 16. maja 2003. godine i bez odlaganja se objavljuje u \"Službenim novinama Federacije BiH\"."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. IV.A.20 st. 1",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Zakoni stupaju na snagu kako je u njima utvrđeno, ali ne ranije nego što budu objavljeni u službenom glasilu Federacije"
+    }
+  ],
+  "explanation": "Found in MH-1197. Addressee: everyone who has to say from what day the law governs. Čl. 97 sets 16 May 2003; the Parliament's law was published in Službene novine FBiH 67/05 of 30 November 2005 (meta.json). The Constitution lets a law enter into force on the day it names, but not before publication. The day matters: čl. 39 (ownership of land under buildings), čl. 87 (revision of allotments 'do dana stupanja na snagu ovog zakona', requests within two years), čl. 92 and 93 (one year), čl. 95 (end of the older law). Counted from 16 May 2003 the periods of čl. 87 st. 3, 92 and 93 had ended before 67/05 appeared. Doubts: (1) the law had been imposed by the High Representative's Decision 147/03 of 16 May 2003 (25/03, published 12 June 2003) and applied since; the Parliament adopted it as the Decision asked, and the date may only confirm that the same text already governed. Even 25/03 was published after the day it names, and the text of the Decision is not in corpus/. (2) The higher rank of the Constitution names the rule to apply but does not make the clash disappear. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
+  "found_in": "MH-1197",
+  "found_at": "2026-12-24"
+}
