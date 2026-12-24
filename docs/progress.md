@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1114 · Cross-check of BIH-0701, BIH-0703, BIH-0704, BIH-0705 (framework law on higher education vs Zeničko-dobojski kanton): all certified; BIH-0704 rests on the open term 'mentorstvo', which the blind version had taken as settled.
 - 2026-12-24 · MH-1099 · Tuzlanski kanton (secondary, primary, civil service, police, research, internal affairs) and Goražde (civil service, police): the 25 triage groups left open for Cyrillic text searched with ten new schedules or recorded with their reason; no new candidate (the only collisions are BIH-0685); run.py cites tables printed one row a line
 - 2026-12-24 · MH-1112 · FBiH debt law's eight bylaws read a second time after MH-1090; 5 candidates (BIH-2025 to 2029)
 - 2026-12-24 · MH-1110 · Zapadnohercegovački kanton budget law against the 2026 budget execution law: BIH-1582, 1584, 1587, 1588 proved (one formalization each); the two priority clauses (čl. 102, čl. 63 st. 1) cancel out in all three findings they touch; cross-check issue filed

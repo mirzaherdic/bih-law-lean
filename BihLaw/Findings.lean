@@ -897,10 +897,14 @@ import BihLaw.Findings.Bih0699CrossCheck
 import BihLaw.Findings.Bih0700
 import BihLaw.Findings.Bih0700CrossCheck
 import BihLaw.Findings.Bih0701
+import BihLaw.Findings.Bih0701CrossCheck
 import BihLaw.Findings.Bih0702
 import BihLaw.Findings.Bih0703
+import BihLaw.Findings.Bih0703CrossCheck
 import BihLaw.Findings.Bih0704
+import BihLaw.Findings.Bih0704CrossCheck
 import BihLaw.Findings.Bih0705
+import BihLaw.Findings.Bih0705CrossCheck
 import BihLaw.Findings.Bih0706
 import BihLaw.Findings.Bih0707
 import BihLaw.Findings.Bih0708
