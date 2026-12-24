@@ -80,3 +80,9 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   refugee`, `Council of Ministers (Vijeće ministara BiH)`, and `Bosnia and Herzegovina citizenship` for how it is acquired or ends. Each condition of naturalisation is an
   `obligation` on the applicant, the kind of acquisition in `conditions`. Value keys: `age_from`, `age_until`, `age_under`, `age_over`, `min_residence_years`,
   `min_marriage_years`, `deadline_weeks`, `effect_after_months`, `validity_years`.
+
+- State rulebooks on evidence, records and persons of special benefit (MH-1415) add: `person of special benefit to BiH (lice od naročite koristi)`,
+  `Presidency of BiH (Predsjedništvo BiH)`, `person admitted on the initiative of the Presidency of BiH`, and a record itself (`record of acquiring
+  citizenship (evidencija sticanja državljanstva BiH)`, …). Each accepted proof of a condition is a `definition`, a duty to produce or obtain one an
+  `obligation`, a waiver a `permission`. The data a record holds are one `definition` that lists each datum. `refs` name the Law's articles by the numbers of
+  22/16. Value keys: `min_language_level`, `period_from`, `period_to`, `in_force_days`.

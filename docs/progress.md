@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1415 · Ingested and extracted three state rulebooks under the citizenship law: evidence for naturalisation (7/14, 13 norms), citizenship records (7/14, 14 norms) and persons of special benefit (67/09, 31 norms, from a ministry's copy not compared with the gazette); search filed as MH-1427, the Uputstvo 27/00 as MH-1428
 - 2026-12-24 · MH-1084 · Zapadnohercegovački kanton Constitution, Assembly, elections and the State: BIH-1563 to 1567 proved once (BIH-1563 now on the criminal procedure law čl. 333; BIH-1566: 75,939 registered voters in 2024); BIH-1568 left open
 - 2026-12-24 · MH-1083 · Zapadnohercegovački kanton Constitution, languages and courts: BIH-1557 to 1561 proved once (BIH-1559 and 1560 put on the pair with the federal Constitution, BIH-1558 now a permission conflict); BIH-1562 changed to competence, stays a candidate
 - 2026-12-24 · MH-1082 · FBiH budget law (102/13 … 6/26) searched within itself and against the debt law and the acts that set budget rules; 6 candidates (BIH-1985 to 1990)

@@ -102,6 +102,7 @@ PAGE_FAULTS = [
     ("95/14", "e) diplomatskom kuriru.", "e) diplomatskom kuriru;"),
     ("95/14", "odnosno entiteta sa liste A i B;", "odnosno entiteta sa liste A i B."),
     ("95/14", "osnovne organizacione jedinice u sjedištu Ministarstva;", "osnovne organizacione jedinice u sjedištu Ministarstva."),
+    ("7/14", "B1 stepena znanja jednog od tih jezika.", "B1 stepena znanja jednog od tih jezika;"),
 ]
 CYRILLIC = str.maketrans("аеојсрхАЕОЈСРХКМТВН", "aeojcpxAEOJCPXKMTBH")
 ARTICLE = re.compile(r"(?:Član|Članak) ?(\d+)\.$")

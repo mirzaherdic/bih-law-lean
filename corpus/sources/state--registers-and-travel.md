@@ -149,9 +149,9 @@ every line was found in the free PDF of the whole issue.
 | Zakon o državljanstvu Bosne i Hercegovine (službeni prečišćeni tekst) | 22/16 (`OqRXmg3Johz4nh78h77M8=`) | **Ingested** (50 articles, 160 norms): the Parliamentary Assembly's official consolidated text of 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13 |
 | Zakon o izmjenama i dopunama Zakona o državljanstvu BiH | 87/13 (`Eff8kNOnD6g=`) | Read to match the old and the new article numbers; not ingested, in the consolidated text |
 | Pravilnik o izdavanju garancije u postupku sticanja državljanstva BiH | 7/14 (`OWxnIBCX1CU=`) | **Ingested** (7 articles, 27 norms); the form in the annex is not on the act page |
-| Pravilnik o preciziranju dokaza o ispunjavanju uvjeta za sticanje državljanstva BiH naturalizacijom i olakšanom naturalizacijom | 7/14 (`KZPVK4yUqBE=`) | Not ingested: MH-1415 |
-| Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva BiH | 7/14 (`6EqXm2zVpMA=`) | Not ingested: MH-1415 |
-| Pravilnik o postupku prijema u državljanstvo BiH lica koja se smatraju od naročite koristi za BiH | 67/09 (earlier 38/06) | Not ingested: MH-1415; 2009 act lists carry no text |
+| Pravilnik o preciziranju dokaza o ispunjavanju uvjeta za sticanje državljanstva BiH naturalizacijom i olakšanom naturalizacijom | 7/14 (`KZPVK4yUqBE=`) | Ingested in MH-1415 (below) |
+| Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva BiH | 7/14 (`6EqXm2zVpMA=`) | Ingested in MH-1415 (below) |
+| Pravilnik o postupku prijema u državljanstvo BiH lica koja se smatraju od naročite koristi za BiH | 67/09 (earlier 38/06) | Ingested in MH-1415 (below); 2009 act lists carry no text |
 
 - **Not usable**: the Parliamentary Assembly's list of consolidated texts (`/law/Read?categoryId=3`, 14 pages) has no citizenship law. The copies of both acts on
   mup.ks.gov.ba and of the law on sps.gov.ba, which search engines list, answer with a web page, not a PDF (2026-12-24).
@@ -159,3 +159,24 @@ every line was found in the free PDF of the whole issue.
   for the law, and no act on the guarantee after 7/14. Issues that could not be checked (no act listed, PDF not conclusive): 2000: 25; 2007: 17, 25; 2013: 16;
   2014: 91; 2015: 15, 47, 49, 64, 66; 2016: 27, 50, 73; 2017: 31, 61, 63, 65; 2018: 73; 2019: 18, 31, 47, 49, 51, 57, 58, 67, 71; 2020: 3, 5, 9, 11, 19, 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61,
   63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
+
+## Evidence for naturalisation, citizenship records and persons of special benefit (MH-1415)
+
+`scripts/corpus/state_citizenship.py` (`--only SLUG` builds one act).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Pravilnik o preciziranju dokaza o ispunjavanju uvjeta za sticanje državljanstva BiH naturalizacijom i olakšanom naturalizacijom | 7/14 (`KZPVK4yUqBE=`) | **Ingested** (8 articles, 13 norms); every line found in the free PDF of the issue |
+| Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva BiH | 7/14 (`6EqXm2zVpMA=`) | **Ingested** (11 articles, 14 norms); every line found in the free PDF of the issue |
+| Pravilnik o postupku prijema u državljanstvo BiH lica koja se smatraju od naročite koristi za BiH | 67/09 | **Ingested** (8 articles, 31 norms) from the copy of the Ministry of Internal Affairs of Kanton Sarajevo (`mup.ks.gov.ba/propisi_svi?page=8`, full URL in `meta.json`); not compared with the gazette |
+| Uputstvo o vođenju centralne evidencije lica koja su stekla državljanstvo BiH putem naturalizacije | 27/00 | Not ingested: a copy is on mup.ks.gov.ba (`/sites/default/files/2023-05/uputstvo_o_vodjenju_centr._ev._lica_koja_su_stekla_drz._bih_naturalizacijom.pdf`); 67/09 čl. 6 cites it |
+| Pravilnik of the same title on persons of special benefit | 38/06 | Not ingested: repealed by 67/09 čl. 7 |
+
+- **Tried for 67/09**: sluzbenilist.ba (2009 act list: title only; the PDFs of 67/09 and 38/06 answer with a web page); the Wayback Machine for the Ministry of Civil Affairs, the
+  Ministry of Justice and the Council of Ministers (offline on 2026-12-24, not read); propisi.ks.gov.ba (404). A Croatian text with the explanatory
+  memorandum on advokat.attorney (a law firm) was read only to check the copy; the two agree but for the remark after čl. 4 (`corpus/notes/state.md`).
+- **PDF**: the copy prints '…Hercegovinu.(2) Od …' and '…lica:a) u oblasti …' with no line break; `unjoin` restores the breaks and changes no word.
+- **Amendments**: act lists 2009–2026 (`gazette_toc.py --gazette bih --match DRZAVLJANST --match "NAROCITE KORIST"`, 2026-12-24) show no act that amends or repeals the three,
+  only the Council of Ministers' single decisions on acquiring citizenship. Issues not checked: those the section above lists from 2013 on.
+- **mup.ks.gov.ba** (Ministry of Internal Affairs of Kanton Sarajevo): `/propisi_svi?page=N` lists the acts it applies, state and FBiH bylaws on citizenship, registers and documents
+  among them. Take the file address from the list (`/sites/default/files/…`): the `/sites/mup.ks.gov.ba/files/…` addresses that search engines give answer 404.

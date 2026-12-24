@@ -1,0 +1,25 @@
+{
+  "title": "Pravilnik o postupku prijema u državljanstvo Bosne i Hercegovine lica koja se smatraju od naročite koristi za Bosnu i Hercegovinu",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 67/09",
+  "source_urls": [
+    "https://mup.ks.gov.ba/sites/default/files/2023-05/pravilnik_o_post.prij_._u_drz._bih_lica_koja_se_smatraju_od_narochite_koristi_za_bih.pdf"
+  ],
+  "fetched_at": "2026-12-24T11:56:42Z",
+  "consolidated": false,
+  "articles": 8,
+  "published": {
+    "issue": "67/09",
+    "date": "2009-08-25",
+    "source": "the gazette's act list (sluzbenilist.ba, read with gazette_toc.py, MH-1415)"
+  },
+  "notes": [
+    "Issued by the Council of Ministers of BiH at its 94th session, 16. 7. 2009 (VM broj 174/09), under čl. 17 of the law on the Council of Ministers, in connection with čl. 13 (now čl. 15) of the Zakon o državljanstvu Bosne i Hercegovine; in force on the day after publication (čl. 8), 26. 8. 2009. It replaced the rulebook of the same title in 38/06 (čl. 7). The directory name is shortened. (MH-1415)",
+    "Source: the copy posted by the Ministry of Internal Affairs of Kanton Sarajevo among the acts it applies (Bosnian, PDF with a text layer, headed 'Službeni glasnik BiH, broj 67/09'). It is a retyped copy, NOT compared with the gazette page: sluzbenilist.ba lists only the title for 2009 and the issue's PDF needs a subscription.",
+    "The PDF prints paragraphs and list items one after another with no line break; state_citizenship.py puts the breaks back before the labels '(1)', 'a)', '1)', changing no word.",
+    "A Croatian text of the rulebook with its explanatory memorandum, on a law firm's site (read as a check only, not used), agrees in substance. It adds a remark in brackets at the end of čl. 4 (evidence of no conviction and no pending criminal proceedings in the country of origin is submitted too, 'nekada je to jedan akt, ovisno od države'), worded like an editor's comment; this copy does not have it. Compare čl. 4 with the gazette page before a finding relies on that evidence not being asked for.",
+    "Kept as published: 'odluka Vijeće ministara' (čl. 3 st. 4). The chapters have numbers but no titles.",
+    "Amendments: the act lists of Službeni glasnik BiH 2009–2026 (gazette_toc.py --gazette bih --match DRZAVLJANST, 2026-12-24) list no act that amends or repeals this one; issues whose page lists no act and whose PDF was not conclusive are not covered (corpus/sources/state--registers-and-travel.md, MH-1415)."
+  ]
+}

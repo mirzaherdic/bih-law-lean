@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
-"""Ingests the state law on citizenship of BiH and the state rulebook on the guarantee of citizenship (MH-1405).
+"""Ingests the state law on citizenship of BiH and the state rulebooks issued under it (MH-1405, MH-1415).
 
-  python3 scripts/corpus/state_citizenship.py [--offline]
+  python3 scripts/corpus/state_citizenship.py [--offline] [--only SLUG]
 
 - Zakon o državljanstvu Bosne i Hercegovine: the official consolidated text ('Službeni prečišćeni tekst') of 22/16;
-- Pravilnik o izdavanju garancije u postupku sticanja državljanstva Bosne i Hercegovine: 7/14.
+- Pravilnik o izdavanju garancije u postupku sticanja državljanstva Bosne i Hercegovine: 7/14;
+- Pravilnik o preciziranju dokaza o ispunjavanju uvjeta za sticanje državljanstva … (evidence): 7/14 (MH-1415);
+- Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva … (records): 7/14 (MH-1415);
+- Pravilnik o postupku prijema u državljanstvo … lica koja se smatraju od naročite koristi … (special benefit): 67/09 (MH-1415).
 
-Both are free act pages of sluzbenilist.ba. As in state_identity_bylaws.py, whose helpers are used, every line is looked
+The last one is read from the copy of the Ministry of Internal Affairs of Kanton Sarajevo (sluzbenilist.ba has no free text of
+2009); its PDF runs paragraphs and list items together, and `unjoin` puts the line breaks back before their labels. The others
+are free act pages of sluzbenilist.ba. As in state_identity_bylaws.py, whose helpers are used, every line is looked
 up (whitespace, dashes and quotation marks removed) in the free PDF of the whole issue, and a line that differs fails
 the run. The titles the law prints over groups of articles are kept as "section", its chapters as "part". --offline
 re-splits the originals in raw/. Python 3 standard library and the vendored pypdf.
@@ -14,17 +19,23 @@ re-splits the originals in raw/. Python 3 standard library and the vendored pypd
 import argparse
 import datetime as dt
 import json
+import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fetch_act  # noqa: E402
+import pdf_text  # noqa: E402
 import state_identity_bylaws as pages  # noqa: E402
 from state_citizenship_notes import NOTES  # noqa: E402
 
 LAW = "zakon-o-drzavljanstvu-bosne-i-hercegovine"
 GUARANTEE = "pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine"
+EVIDENCE = "pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine"
+RECORDS = "pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine"
+BENEFIT = "pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi"
 TOC = "the gazette's act list (sluzbenilist.ba, read with gazette_toc.py, MH-1405)"
+TOC_1415 = TOC.replace("MH-1405", "MH-1415")
 ACTS = {
     LAW: {
         "title": "Zakon o državljanstvu Bosne i Hercegovine", "rank": "law", "articles": 50, "issue": "22/16",
@@ -44,14 +55,38 @@ ACTS = {
         "title": "Pravilnik o izdavanju garancije u postupku sticanja državljanstva Bosne i Hercegovine", "rank": "bylaw",
         "articles": 7, "issue": "7/14", "akt": "OWxnIBCX1CU=", "gazette": "Službeni glasnik BiH 7/14",
         "published": {"issue": "7/14", "date": "2014-01-28", "source": TOC}, "sections": []},
+    EVIDENCE: {
+        "title": "Pravilnik o preciziranju dokaza o ispunjavanju uvjeta za sticanje državljanstva Bosne i Hercegovine "
+                 "naturalizacijom i olakšanom naturalizacijom", "rank": "bylaw",
+        "articles": 8, "issue": "7/14", "akt": "KZPVK4yUqBE=", "gazette": "Službeni glasnik BiH 7/14",
+        "published": {"issue": "7/14", "date": "2014-01-28", "source": TOC_1415}, "sections": []},
+    RECORDS: {
+        "title": "Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva Bosne i Hercegovine", "rank": "bylaw",
+        "articles": 11, "issue": "7/14", "akt": "6EqXm2zVpMA=", "gazette": "Službeni glasnik BiH 7/14",
+        "published": {"issue": "7/14", "date": "2014-01-28", "source": TOC_1415}, "sections": []},
+    BENEFIT: {
+        "title": "Pravilnik o postupku prijema u državljanstvo Bosne i Hercegovine lica koja se smatraju od naročite koristi za "
+                 "Bosnu i Hercegovinu", "rank": "bylaw",
+        "articles": 8, "issue": "67/09", "gazette": "Službeni glasnik BiH 67/09",
+        "pdf": "https://mup.ks.gov.ba/sites/default/files/2023-05/"
+               "pravilnik_o_post.prij_._u_drz._bih_lica_koja_se_smatraju_od_narochite_koristi_za_bih.pdf",
+        "published": {"issue": "67/09", "date": "2009-08-25", "source": TOC_1415}, "sections": []},
 }
+
+
+def unjoin(raw: bytes) -> list[str]:
+    """The lines of a PDF that prints '…Hercegovinu.(2) Od …', '…lica:a) u oblasti …' with no break before the label."""
+    text = "\n".join(pdf_text.pdf_lines(raw))
+    return re.sub(r"(?<=[^\s(])(?=(?:\(\d\)|\d\)|[a-f]\)) ?[A-ZČĆŠŽĐa-zčćšžđ])", "\n", text).split("\n")
 
 
 def split(lines: list[str], sections: list[str]) -> list[dict]:
     """state_identity_bylaws.split, with the chapter ("POGLAVLJE I." and its title) and the section title above each article."""
     kept, over, part, section, i = [], {}, "", "", 0
     while i < len(lines):
-        if lines[i].startswith("POGLAVLJE "):
+        if re.fullmatch(r"Poglavlje [IVX]+\.", lines[i]):   # 67/09: chapters without a title
+            part, section = lines[i], ""
+        elif lines[i].startswith("POGLAVLJE "):
             part, section = f"{lines[i]} - {lines[i + 1]}", ""
             i += 1
         elif lines[i] in sections:
@@ -70,15 +105,18 @@ def build(slug: str, offline: bool) -> list[str]:
     folder = pages.ROOT / "corpus" / "state" / slug
     (folder / "raw").mkdir(parents=True, exist_ok=True)
     number, year = act["issue"].split("/")
-    urls = {"akt.html": pages.AKT + act["akt"], "issue.pdf": pages.ISSUE.format(number, year)}
+    copy = "pdf" in act   # an official body's copy of the act instead of the gazette's own page
+    urls = {"copy.pdf": act["pdf"]} if copy else {
+        "akt.html": pages.AKT + act["akt"], "issue.pdf": pages.ISSUE.format(number, year)}
     for name, url in urls.items():
         if not offline:
             (folder / "raw" / name).write_bytes(fetch_act.download(url)[0])
-    lines = pages.page_lines((folder / "raw" / "akt.html").read_bytes(), act["issue"])
-    start = next(i for i, line in enumerate(lines) if line.startswith("POGLAVLJE ") or pages.ARTICLE.match(line))
-    end = next(i for i, line in enumerate(lines) if i > start and pages.SIGNED.match(line))
+    lines = (unjoin((folder / "raw" / "copy.pdf").read_bytes()) if copy
+             else pages.page_lines((folder / "raw" / "akt.html").read_bytes(), act["issue"]))
+    start = next(i for i, line in enumerate(lines) if line.upper().startswith("POGLAVLJE ") or pages.ARTICLE.match(line))
+    end = next(i for i, line in enumerate(lines) if i > start and (pages.SIGNED.match(line) or line.startswith("VM broj ")))
     lines = lines[start:end]
-    problems = pages.compare(slug, act["issue"], lines, (folder / "raw" / "issue.pdf").read_bytes())
+    problems = [] if copy else pages.compare(slug, act["issue"], lines, (folder / "raw" / "issue.pdf").read_bytes())
     problems += [f"{slug}: section title not found: {s!r}" for s in act["sections"] if s not in lines]
     articles = split(lines, act["sections"])
     if [a["article"] for a in articles] != [f"čl. {n}" for n in range(1, act["articles"] + 1)]:
@@ -103,8 +141,9 @@ def build(slug: str, offline: bool) -> list[str]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--offline", action="store_true", help="use the originals in raw/")
-    offline = parser.parse_args().offline
-    problems = [p for slug in ACTS for p in build(slug, offline)]
+    parser.add_argument("--only", action="append", choices=sorted(ACTS), help="build only this act (repeatable)")
+    args = parser.parse_args()
+    problems = [p for slug in args.only or ACTS for p in build(slug, args.offline)]
     print("\n".join(problems))
     return 1 if problems else 0
 

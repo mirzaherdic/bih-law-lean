@@ -3020,5 +3020,35 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.FbihZakonOKrivicnomPostupkuFederacijeBosneIHercegovine.lint_00187",
   "found_in": "MH-1289"
+ },
+ {
+  "id": "LINT-00188",
+  "category": "broken_external_ref",
+  "act": "state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine",
+  "article": "čl. 1",
+  "quote": "čl. 33a. i 33b. Zakona o državljanstvu Bosne i Hercegovine",
+  "target": "state/zakon-o-drzavljanstvu-bosne-i-hercegovine čl. 33a",
+  "target_act": "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+  "target_article": "čl. 33a",
+  "target_paragraph": null,
+  "evidence": "state/zakon-o-drzavljanstvu-bosne-i-hercegovine has 50 numbered articles, čl. 1 to čl. 50, and no čl. 33a (article list: state/zakon-o-drzavljanstvu-bosne-i-hercegovine/articles.jsonl).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StatePravilnikOVodjenjuEvidencijaOSticanjuIPrestankuDrzavlja.lint_00188",
+  "found_in": "MH-1415"
+ },
+ {
+  "id": "LINT-00189",
+  "category": "broken_external_ref",
+  "act": "state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine",
+  "article": "čl. 1",
+  "quote": "čl. 33a. i 33b. Zakona o državljanstvu Bosne i Hercegovine",
+  "target": "state/zakon-o-drzavljanstvu-bosne-i-hercegovine čl. 33b",
+  "target_act": "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+  "target_article": "čl. 33b",
+  "target_paragraph": null,
+  "evidence": "state/zakon-o-drzavljanstvu-bosne-i-hercegovine has 50 numbered articles, čl. 1 to čl. 50, and no čl. 33b (article list: state/zakon-o-drzavljanstvu-bosne-i-hercegovine/articles.jsonl).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StatePravilnikOVodjenjuEvidencijaOSticanjuIPrestankuDrzavlja.lint_00189",
+  "found_in": "MH-1415"
  }
 ]

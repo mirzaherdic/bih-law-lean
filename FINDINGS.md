@@ -23167,7 +23167,7 @@ Found in MH-1082. The first half of the sentence names its subject: proposals of
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **120** · reference to a deleted provision: **25** · repeated word: **40**
+Total: broken reference to another act: **3** · broken internal reference: **120** · reference to a deleted provision: **25** · repeated word: **40**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -23815,6 +23815,13 @@ repeated word: 1
 broken internal reference: 1
 
 - LINT-00032 (probable, broken internal reference) čl. 135: “stava 2, tačka 4. ovog člana” → čl. 135 st. 2 tač. 4. state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost čl. 135 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 4; its list has 4 lettered points (a, b, c, d). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.StatePravilnikOPrimjeniZakonaOPorezuNaDodatuVrijednost.lint_00032`
+
+### corpus/state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine
+
+broken reference to another act: 2
+
+- LINT-00188 (certain, broken reference to another act) čl. 1: “čl. 33a. i 33b. Zakona o državljanstvu Bosne i Hercegovine” → state/zakon-o-drzavljanstvu-bosne-i-hercegovine čl. 33a. state/zakon-o-drzavljanstvu-bosne-i-hercegovine has 50 numbered articles, čl. 1 to čl. 50, and no čl. 33a (article list: state/zakon-o-drzavljanstvu-bosne-i-hercegovine/articles.jsonl). Lean: `BihLaw.Lint.Generated.StatePravilnikOVodjenjuEvidencijaOSticanjuIPrestankuDrzavlja.lint_00188`
+- LINT-00189 (certain, broken reference to another act) čl. 1: “čl. 33a. i 33b. Zakona o državljanstvu Bosne i Hercegovine” → state/zakon-o-drzavljanstvu-bosne-i-hercegovine čl. 33b. state/zakon-o-drzavljanstvu-bosne-i-hercegovine has 50 numbered articles, čl. 1 to čl. 50, and no čl. 33b (article list: state/zakon-o-drzavljanstvu-bosne-i-hercegovine/articles.jsonl). Lean: `BihLaw.Lint.Generated.StatePravilnikOVodjenjuEvidencijaOSticanjuIPrestankuDrzavlja.lint_00189`
 
 ### corpus/state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini
 

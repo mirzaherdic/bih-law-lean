@@ -183,3 +183,24 @@ Acts: `state/zakon-o-drzavljanstvu-bosne-i-hercegovine`, `state/pravilnik-o-izda
   - rulebook: čl. 5 st. 2 (the 'competent authority' may exempt from the guarantee) with st. 3 (the Ministry takes the ruling); čl. 5 st. 1 with čl. 9
     st. 1 tač. l of the law (no exemption there for a state with an agreement); čl. 3 st. 1 (guarantee for čl. 10 and 11, which do not ask for one);
     čl. 2 st. 3 refers to the foreigner 'iz člana 2. stav 1.', named only in čl. 3 st. 1.
+
+## State rulebooks on evidence, records and persons of special benefit (MH-1415)
+
+Acts: `state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine`, `state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine`, `state/pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi`
+
+- **Article numbers.** All three cite the law by the numbers before 22/16 (table in the section above): čl. 9 st. 1 tač. 5 and 7 are now tač. e and g, 11a
+  is 12, 13 is 15, 33a to 33c are 35 to 37, 43b is 49.
+- **Text of 67/09.** It is a ministry's copy, not compared with the gazette page. A Croatian text on a law firm's site has a bracketed remark after čl. 4
+  st. 2 (evidence of no conviction and no proceedings), which reads like an editor's comment. Check čl. 4 in the gazette before a finding relies on its list.
+- **čl. 3 of the evidence rulebook** prints an exemption (citizens of Srbija, Hrvatska, Crna Gora) as item d) of a list of proofs; its norm is a `permission`.
+- **Leads, not findings** (read at extraction, not searched):
+  - evidence: čl. 3 tač. d frees the citizens of three states from the proof, while the law's čl. 9 st. 1 tač. c keeps the condition for every foreigner; čl. 7 st. 2
+    (an expulsion before the refugee status does not matter) with the law's čl. 12 st. 1, which does not free refugees from čl. 9 st. 1 tač. d; čl. 4 (evidence from
+    the country of origin without exception) with čl. 9 st. 1 tač. g (unless the evidence cannot reasonably be asked for); čl. 7 st. 1 counts the eight
+    years 'prije podnošenja zahtjeva', the law's tač. e 'od podnošenja zahtjeva';
+  - records: čl. 9 lists no JMB, while the law's čl. 35 st. 3 has the records of čl. 36 hold it if assigned; čl. 8 names two dates for the end of
+    citizenship (ruling served, ruling published), to compare with the law's čl. 24;
+  - special benefit: čl. 3 st. 4 (no special reasons) and st. 5 (the applicant is only informed) with the law's čl. 34 st. 1 (a refusal gives reasons in writing;
+    its first sentence names the bodies of čl. 31 st. 1 and 2, not the Council of Ministers of st. 3); the law's čl. 15 frees only from čl. 9 st. 1 tač. a, b and f, while čl. 4
+    asks for no evidence of the others (language, income, taxes, no conviction, guarantee); čl. 6 sends the records to the Uputstvo 27/00, the
+    records rulebook of 2014 (čl. 2 tač. c, 7) sets their content anew.
