@@ -8,6 +8,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fbih_cadastre as cadastre  # noqa: E402
+import fbih_land_cadastre as land  # noqa: E402
 import jbig2  # noqa: E402
 import zdk_health_insurance as law  # noqa: E402
 
@@ -153,6 +154,19 @@ class Cadastre(unittest.TestCase):
         self.assertTrue(text["čl. 194"][1].endswith("od 500 do 1.000 dinara."))
         self.assertIn("\n7) spisak obveznika", text["čl. 87"][0])
         self.assertIn("zahtjev nije podnijet", text["čl. 163"][1])
+
+    def test_fines_of_the_land_law(self):
+        """12/87 and 26/90 change the fines of čl. 92 and 93 one after the other (MH-1477)."""
+        path = Path(land.HERE) / "amendments" / f"{land.JURISDICTION}-{land.SLUG}.json"
+        edits = json.loads(path.read_text(encoding="utf8"))
+        old = [e for e in edits if not e["by"].startswith("61/22")]
+        land.usk.check_inserted(old, land.texts(land.SLUG, ("12/87", "26/90")))
+        articles = land.act_articles()
+        land.amend.apply(articles, edits)
+        text = {a["article"]: a["paragraphs"] for a in articles}
+        self.assertIn("od 1.200 do 12.000 dinara", text["čl. 92"][0])
+        self.assertIn("od 400 do 1.600 dinara", text["čl. 92"][1])
+        self.assertIn("od 120 do 400 dinara", text["čl. 93"][0])
 
 
 class Law(unittest.TestCase):

@@ -2,7 +2,7 @@
 
 ## 1. Read
 
-- **Whole:** Zakon o premjeru i katastru zemljišta ("PKZ", SRBiH 14/78 with FBiH 61/22; paragraphs counted by position; 12/87, 26/90, 4/93 and 13/94 not applied).
+- **Whole:** Zakon o premjeru i katastru zemljišta ("PKZ", SRBiH 14/78 with 12/87, 26/90 and FBiH 61/22; paragraphs counted by position; 4/93 and 13/94 not applied).
 - **In the articles that meet it:** Zakon o upravnom postupku ("ZUP": čl. 2–5, 7, 8, 57, 126, 134, 135, 139, 170, 216, 217, 225–231, 236, 244, 303–305).
 - **By search** ('katast', 'geodet', 'premjer'), only the paragraphs shown: Zakon o zemljišnim knjigama ("ZZK") and its rulebook, Zakon o stvarnim pravima, Zakon o
   građevinskom zemljištu, the federal planning law, the laws on local self-government and on the organisation of administration. In all cantonal acts: 'katastar zemljišta',
@@ -38,6 +38,6 @@
 ## 4. Leads that are not findings
 
 - **Čl. 92 st. 1 item 4 cites 'član 12. stav 2'**; the duty to use the data stands in čl. 12 st. 3 (st. 2 is about the copy of the plan). A wrong reference, no conflict.
-- **Čl. 76**: st. 1 and st. 2 both define 'oznake premjera'. An unofficial compilation reads 'biljegama' in st. 1 (`meta.json`). Deferred to MH-1488, after MH-1477 has the gazette text.
-- **Čl. 69 st. 2** 'troškove koji nisu nastali' puts the ordinary costs on the community and leaves the extra ones open; probably 'su'. To compare with the gazette of 14/78 (MH-1477).
+- **Čl. 76**: st. 1 and st. 2 both define 'oznake premjera'. An unofficial compilation reads 'biljegama' in st. 1 (`meta.json`). Deferred to MH-1488. MH-1477: 12/87 and 26/90 do not touch čl. 76 (only the fines of čl. 92–93); the gazette of 14/78 was not found, so 'oznakama' rests on the reprint.
+- **Čl. 69 st. 2** 'troškove koji nisu nastali' puts the ordinary costs on the community and leaves the extra ones open; probably 'su'. To compare with the gazette of 14/78 (not found in MH-1477).
 - **Fines** (čl. 92–94): in dinars and without the four amendments, so not compared with the Zakon o prekršajima.

@@ -125,8 +125,8 @@ AMENDMENT_CHECK = (
     "Administration's site).")
 
 
-def url(key: str) -> str:
-    return FILES[key].get("site", SITE) + FILES[key]["file"]
+def url(key: str, files: dict = FILES) -> str:
+    return files[key].get("site", SITE) + files[key]["file"]
 
 
 def lines_of(name: str, slug: str = SLUG) -> list[str]:
@@ -160,10 +160,10 @@ def act_articles() -> list[dict]:
     return articles
 
 
-def texts() -> dict[str, str]:
+def texts(slug: str = SLUG, acts: tuple = ("12/87", "26/90", "36/90")) -> dict[str, str]:
     """The amending laws of 1987 and 1990 in Latin letters, one line each (a quoted text ends at its closing mark)."""
-    return {act: cyrillic.read(" ".join(" ".join(lines_of(act.replace("/", "-"))).split()))
-            for act in ("12/87", "26/90", "36/90")}
+    return {act: cyrillic.read(" ".join(" ".join(lines_of(act.replace("/", "-"), slug)).split()))
+            for act in acts}
 
 
 def consolidated(gazette: str) -> tuple[list[dict], list[str]]:

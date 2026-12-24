@@ -1,4 +1,13 @@
 [
+ {"op": "replace", "by": "12/87 čl. 1", "article": "čl. 92", "paragraph": 1, "old": "3.000 do 50.000", "new": "30.000 do 300.000"},
+ {"op": "replace", "by": "12/87 čl. 1", "article": "čl. 92", "paragraph": 2, "old": "do 3.000", "new": "od 10.000 do 40.000"},
+ {"op": "replace", "by": "12/87 čl. 2", "article": "čl. 93", "paragraph": 1, "old": "300 do 3.000", "new": "3.000 do 10.000"},
+ {"op": "replace", "by": "26/90 čl. 1", "article": "čl. 92", "paragraph": 1, "old": "30.000", "new": "1.200", "word": true},
+ {"op": "replace", "by": "26/90 čl. 1", "article": "čl. 92", "paragraph": 1, "old": "300.000", "new": "12.000", "word": true},
+ {"op": "replace", "by": "26/90 čl. 1", "article": "čl. 92", "paragraph": 2, "old": "10.000", "new": "400", "word": true},
+ {"op": "replace", "by": "26/90 čl. 1", "article": "čl. 92", "paragraph": 2, "old": "40.000", "new": "1.600", "word": true},
+ {"op": "replace", "by": "26/90 čl. 2", "article": "čl. 93", "paragraph": 1, "old": "3.000", "new": "120", "word": true},
+ {"op": "replace", "by": "26/90 čl. 2", "article": "čl. 93", "paragraph": 1, "old": "10.000", "new": "400", "word": true},
  {"op": "insert_paragraph", "by": "61/22 čl. 1", "article": "čl. 26", "after": 3, "text": "(4) Katastar zemljišta se obavezno vodi u bazi podataka katastra nekretnina (u daljem tekstu: BPKN)."},
  {"op": "insert_paragraph", "by": "61/22 čl. 1", "article": "čl. 26", "after": 4, "text": "(5) Sadržaj, tehnički normativi, izrada, održavanje, distribucija, čuvanje i arhiviranje sadržaja BPKN propisuje direktor Federalne uprave za geodetske i imovinsko – pravne poslove Pravilnikom o BPKN."},
  {"op": "insert_paragraph", "by": "61/22 čl. 2", "article": "čl. 60", "after": 3, "text": "(4) Ako su podaci o nekretnini upisani u katastru zemljišta i zemljišnoj knjizi u svemu usaglašeni, kao podaci o korisniku u BPKN preuzimaju se podaci o vlasniku koji su rezultat postupka provođenja upisa promjene u zemljišnoj knjizi."}

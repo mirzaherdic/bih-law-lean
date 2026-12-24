@@ -245,7 +245,7 @@ The gazettes of 1984–1990 are whole issues, scanned, on `https://www.sistory.s
 - The Zakon o premjeru i katastru zemljišta, which governs the land cadastre where no real property cadastre is
   established, is the next section.
 
-## FBiH law on the survey and cadastre of land (MH-1470)
+## FBiH law on the survey and cadastre of land (MH-1470, MH-1477)
 
 `corpus/fbih/zakon-o-premjeru-i-katastru-zemljista`, built by `scripts/corpus/fbih_land_cadastre.py`. Probed on
 2026-12-24; same site and folder as the section above.
@@ -254,8 +254,13 @@ The gazettes of 1984–1990 are whole issues, scanned, on `https://www.sistory.s
 |---|---|---|
 | "Službeni list SRBiH" 14/78, as adopted | `Zakon-o-premjeru-i-katastru-zemljista.pdf`, scan with a poor OCR layer | **the text**, transcribed |
 | 61/22 (3. 8. 2022, item 1430) | `Zakon-o-dopunama-zakona-o-premjeru-i-katastru-zemljista.pdf`, gazette page, text layer; also the Government's register, item 36 of 2022 | **applied** |
-| "Službeni list SRBiH" 12/87 (act 121), 26/90 (act 706) | found by MH-1471: the sistory.si files of the section above | **not applied yet** |
+| "Službeni list SRBiH" 12/87 (20. 5. 1987), act 121, p. 368; 26/90 (25. 9. 1990), act 706, p. 764; Cyrillic | the sistory.si files of the section above, PDF pages 12 and 4 | **applied** (MH-1477): fines, čl. 92–93 |
 | "Službeni list RBiH" 4/93, 13/94 | not found (search: section above): not among the PDFs of the Administration's page, nor in the first 60 matching addresses of its archived site (Wayback Machine), nor by web search; act texts on sluzbenilist.ba need a subscription | **not applied**: the fines of čl. 92–93 at least |
 | An advocate's compilation listing 14/78 to 61/22 | advokat-prnjavorac.com | compared only, not a source |
 
-- MH-1471 found 12/87 and 26/90, which also amend this law; applying them here is a follow-up issue.
+- **The gazette of 14/78 was not found (MH-1477)**, so the reprint is not compared with it. On sistory.si a file's address needs
+  its id and the issue's date, and neither is known: web searches of the site gave issues of 1965–1971, 1984 and 1987–1990, none
+  of 1978, and the site's publication pages answer automated requests with a challenge (not worked around). Lead: 1970 no. N is
+  54654+N (nos. 9 and 32) and 1984 no. N is 55280+N, so 1978 should lie near 55000–55050. A person can open the
+  site's list of issues in a browser and take the file's address from there. A bibliography (Geodetski glasnik 23) cites the
+  law as 14/78, p. 516 (seen in a search result only).
