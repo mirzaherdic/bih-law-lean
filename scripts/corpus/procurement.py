@@ -639,6 +639,7 @@ def build_act(act: dict, offline: bool) -> None:
         lines, notes = prepare(act, reader(act)(labour_bylaws.source(act, offline)))
     articles = split_articles(lines, **act.get("layout", {}))
     twice = {f"{i} follows {i}" for i in act.get("numbered_twice", [])}   # two articles printed with one number (MH-324)
+    twice |= set(act.get("numbering_gaps", []))   # "čl. 45 follows čl. 43": the gazette prints no čl. 44 (MH-1571)
     problems = [p for p in check_sequence(articles) if p not in twice]
     if problems:
         raise SystemExit(f"{key}: irregular article sequence: {problems}")

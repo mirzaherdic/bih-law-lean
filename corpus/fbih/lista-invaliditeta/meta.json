@@ -1,0 +1,27 @@
+{
+  "title": "Lista invaliditeta",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 63/21",
+  "source_urls": [
+    "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40"
+  ],
+  "fetched_at": "2026-12-24T22:39:59Z",
+  "consolidated": false,
+  "articles": 14,
+  "notes": [
+    "List of the Management Board of the Institute for medical assessment of health, no. U.O. 10/21 of 20. 5. 2021, part of the rulebook U.O. 09/21 (its čl. 6 st. 3, 18 and 42), Službene novine Federacije BiH 63/21 (11. 8. 2021, printed under act 1537); in force 30 days after publication (čl. 14).",
+    "Text: gazette pages 51-65 of 63/21 (a PDF with a Unicode text layer) posted by the Federal Ministry of Labour and Social Policy; one language version only.",
+    "Act lists of Službene novine FBiH 2004-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-24, MH-1571; issues 2012/072, 2018/090, 2019/059, 061 and 2022/004, 005 list no act and stay unchecked): no act amending the List.",
+    "Čl. 1 cites 'Pravilnik o ortopedskom dodatku vojnih invalida (41/04, 17/13 i 34/18)'; the act lists show 17/13 and 34/18 only as amendments of the rulebook on the percentage of military disability, and 15/13 as the amendment of the orthopaedic one.",
+    "The table (points 1 to 252 in GLAVA I to XII) is printed between čl. 12 and čl. 13 and stored after the articles as the entry 'Prilog', a name and heading of the project's, not the act's: one paragraph per point, cited 'Prilog tač. 41' (the act says 'tačka 41.'), its items a), b), … on lines of their own, number, description and percentage joined by ' | '. A title is a row with an empty number. A 'DODATAK' or 'Napomena' is a paragraph of its own (fbih_disability_list.py).",
+    "Point 3 n): the page prints 8 %, 6 % and 4 % one line above the parts they belong to (8 % beside the lead-in 'Djelimični gubitak više prstiju:'); they are set beside 'Jedan članak palca', 'kažiprsta' and 'ostalih prstiju', in that order.",
+    "Point 90: the table of visual acuity printed under it keeps its cells; its first row is written by the project from the headings 'SLABIJE OKO', 'BOLJE OKO', 'Oštrina vida' and 'T.O. u %'. The raised 'o' after a number is written '°'.",
+    "Every word of the table was compared with the plain text layer (the same words, none missing or added; MH-1571)."
+  ],
+  "published": {
+    "issue": "63/21",
+    "date": "2021-08-11",
+    "source": "act list of Službene novine FBiH 63/21 on sluzbenilist.ba (gazette_toc.py, MH-1571), which names only the rulebook; the List follows it on the same pages"
+  }
+}

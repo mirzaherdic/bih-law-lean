@@ -16,7 +16,7 @@
     "53/24 (11. 7. 2024; no. 06-02/3-555/24 of 5. 7. 2024) replaced čl. 6 and 7 and is in force from the day after publication (its čl. 3), 12. 7. 2024.",
     "Text: the Bosnian print in the gazette pages (a PDF with a Unicode text layer) the Federal Ministry of Labour and Social Policy posts under the law (https://fmrsp.gov.ba/zakon-o-zastiti-civilnih-zrtava-rata-u-federaciji-bih); the Croatian and Serbian prints in the same file were not compared word for word.",
     "Act lists of Službene novine FBiH 2024-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-24, MH-1561): 53/24 and 7/25, no other amending act.",
-    "The rulebook has no list of percentages of its own: čl. 5 applies the Pravilnik o jedinstvenim kriterijima i pravilima postupka medicinskog vještačenja zdravstvenog stanja with the Lista invaliditeta (63/21), and čl. 6 and 7 the rulebooks on war invalids' allowances (41/04). None of them is in corpus/ (MH-1561). 'Pravilnik' in čl. 5 to 7 is 63/21.",
+    "The rulebook has no list of percentages of its own: čl. 5 applies the Pravilnik o jedinstvenim kriterijima i pravilima postupka medicinskog vještačenja zdravstvenog stanja with the Lista invaliditeta (63/21), and čl. 6 and 7 the rulebooks on war invalids' allowances (41/04), all in corpus/fbih/ since MH-1571. 'Pravilnik' in čl. 5 to 7 is 63/21.",
     "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-pravilnik-o-ocjenjivanju-ostecenja-organizma-civilnih-zrtava-rata-i-nesposobnosti-za-privredjivanje-clanova-porodice-civilnih-zrtava-rata.json; every inserted text was found in the amending act's page): 53/24 čl. 1: replace_article čl. 6; 53/24 čl. 2: replace_article čl. 7."
   ],
   "published": {

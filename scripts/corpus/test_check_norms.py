@@ -261,6 +261,20 @@ class CheckNorms(unittest.TestCase):
         self.assertEqual(self.run_check(lines), [])
         self.assertIn("#program", "\n".join(self.run_check(lines[:-2] + [dict(lines[-2], id=f"{rel}#prilog-1")])))
 
+    def test_notes_of_a_table_annex_without_numbered_titles(self):   # MH-1571: the FBiH Lista invaliditeta
+        annex = {"article": "Prilog", "heading": "", "paragraphs": ["R.B. | OPIS | %", " | GLAVA I", "1. | Ruka | 90%",
+                                                                    "DODATAK Prvi.", "2. | Šaka | 70%", "Napomena: Drugi."]}
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [annex]))
+        rel = f"{self.tmp.name}/probni-zakon"
+        lines = self.good() + [norm("Prilog tač. 1", "prilog-t1", "Ruka | 90%"), norm("Prilog napomena", "prilog-n", "DODATAK Prvi."),
+                               norm("Prilog tač. 2", "prilog-t2", "Šaka | 70%"), norm("Prilog napomena@2", "prilog-n@2", "Drugi.")]
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        self.assertEqual(self.run_check(lines), [])
+        self.assertIn("no norm for Prilog napomena@2", "\n".join(self.run_check(lines[:-1])))
+        for article in ("Prilog tač.", "Prilog napomena@", "Prilog@2"):
+            self.assertIsNone(check_norms.ANNEX.fullmatch(article))
+
     def test_annex_with_tables_inside_its_paragraphs(self):   # MH-1091: "Prilog 2" of the FBiH rulebook on issuing guarantees
         annex = {"article": "Prilog 2", "heading": "", "paragraphs": ["I. Predmet", "(1) Limiti:\nIndikator | Limit\n1. | Ukupni dug | < 40%"]}
         (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [annex]))

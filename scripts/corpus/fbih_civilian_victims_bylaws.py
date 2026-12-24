@@ -149,7 +149,7 @@ ACTS = [
             LISTS + "53/24 and 7/25, no other amending act.",
             "The rulebook has no list of percentages of its own: čl. 5 applies the Pravilnik o jedinstvenim kriterijima i pravilima postupka "
             "medicinskog vještačenja zdravstvenog stanja with the Lista invaliditeta (63/21), and čl. 6 and 7 the rulebooks on war "
-            "invalids' allowances (41/04). None of them is in corpus/ (MH-1561). 'Pravilnik' in čl. 5 to 7 is 63/21.",
+            "invalids' allowances (41/04), all in corpus/fbih/ since MH-1571. 'Pravilnik' in čl. 5 to 7 is 63/21.",
         ],
     },
 ]

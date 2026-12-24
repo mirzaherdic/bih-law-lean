@@ -25,7 +25,8 @@ Prints one line per problem and exits 1 if there is any. Checks (corpus/README.m
   joined by " | ", corpus/README.md "Annexes printed as tables", MH-462) also by row, `Prilog 1 tač. 5.2.3` (row
   "3." under the group title "5.2."; `@2` for a row number printed again under the same title), or by note,
   `Prilog 1 napomena 1.1.2` (a paragraph printed over the table's width after the rows of 1.1.2); ids
-  `#prilog-1`, `#prilog-1-t5.2.3`, `#prilog-1-n1.1.2`; an examination programme without a number is `Program`, `#program` (MH-1093). A table annex any norm cites needs a norm on each
+  `#prilog-1`, `#prilog-1-t5.2.3`, `#prilog-1-n1.1.2`; a note under no numbered title is `Prilog napomena`, the next
+  `Prilog napomena@2`, ids `#prilog-n`, `#prilog-n@2` (MH-1571); an examination programme without a number is `Program`, `#program` (MH-1093). A table annex any norm cites needs a norm on each
   row and note, in the annex's order.
 """
 import argparse
@@ -48,7 +49,7 @@ ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?(?:dž|lj|nj|(?P<dbl>[a-z])(?P
 # Annex entries after the articles (MH-462): "Prilog 1", "Prilog 1 tač. 5.2.3", "Prilog 1 napomena 1.1.2"; an annex the act
 # calls a list: "Lista A" (diplomatic passports, MH-1024); the only annex, without a number: "Prilog", "Prilog tač. 1.3.1"
 # (its printed point: Kanton Sarajevo accessibility decree 5/00, MH-1211).
-ANNEX = re.compile(r"(?P<name>Prilog(?: (?:\d+|[IVX]+))?|Lista [A-Z]|Program)(?: (?P<kind>tač\.|napomena) (?P<key>\d+(?:\.\d+)*(?:@\d+)?))?")
+ANNEX = re.compile(r"(?P<name>Prilog(?: (?:\d+|[IVX]+))?|Lista [A-Z]|Program)(?: (?P<kind>tač\.(?= )|napomena)(?: (?P<key>\d+(?:\.\d+)*(?:@\d+)?)|(?<=napomena)(?P<again>@\d+)?))?")
 ANNEX_ROW = re.compile(r"(\d+)\.")                                     # first cell of a table row: "3."
 ANNEX_TITLE = re.compile(r"(\d+(?:\.\d+)*)\.?\s*[^\W\d_]")             # "5.2. Ортодонски апарат", "1.4.1 Орт…", "1.3.2.1.1.Орт…"
 ANNEX_POINT = re.compile(r"(\d+(?:\.\d+)+)\.?\s")                      # a point of an annex printed as text: "1.3.1. Rampom …"
@@ -184,7 +185,7 @@ def annex_provision(paragraphs: list[str], match: re.Match) -> tuple[str | None,
         units = annex_points(paragraphs)
     if not units:
         return None, -1, f"{match['name']} is no table and has no numbered points: cite it by its name alone"
-    key = f"{match['kind']} {match['key']}"
+    key = match["kind"] + (f" {match['key']}" if match["key"] else match["again"] or "")
     for pos, (k, i) in enumerate(units):
         if k == key:
             return paragraphs[i], pos, None
@@ -197,7 +198,8 @@ def annex_id(match: re.Match, points: bool = False) -> str:
     kind, _, name = match["name"].partition(" ")
     base = f"{kind.lower()}-{name}" if name else kind.lower()
     if match["kind"]:
-        base += ("-t" if match["kind"] == "tač." else "-n") + (match["key"].replace(".", "-") if points else match["key"])
+        key = match["key"] or match["again"] or ""   # "Prilog napomena@2": a note under no numbered title (MH-1571)
+        base += ("-t" if match["kind"] == "tač." else "-n") + (key.replace(".", "-") if points else key)
     return base
 
 

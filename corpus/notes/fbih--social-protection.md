@@ -47,6 +47,20 @@ Acts: `fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa
   čl. 11 st. 1 have no `tač.` form and are further norms on the paragraph (`#cl-11-1`, `#cl-11-1.2`). The unnumbered second part of čl. 23 st. 2 is `#cl-23`. The exclusions of čl. 18 st. 3, 19 st. 2, 20 st. 2 and 21 st. 3 are prohibitions of the person with disability;
   passive duties with no named body have `competent authority`.
 
+## Medical assessment 63/21 with the Lista invaliditeta, and war invalids' allowances 41/04 (MH-1571)
+
+Acts: `fbih/pravilnik-o-jedinstvenim-kriterijima-i-pravilima-postupka-medicinskog-vjestacenja-zdravstvenog-stanja`, `fbih/lista-invaliditeta`,
+`fbih/pravilnik-o-dodatku-za-njegu-i-pomoc-od-strane-drugog-lica-vojnih-invalida`, `fbih/pravilnik-o-ortopedskom-dodatku-vojnih-invalida`
+
+- **Two lists of percentages.** The Lista invaliditeta (63/21) is not the Lista procenta vojnog invaliditeta (41/04, 17/13, 34/18; not in `corpus/`). The points čl. 2 of the care allowance rulebook names (56, 60, 157, …) are points of the military list: point 56 of
+  63/21 is another damage. Never look them up in `fbih/lista-invaliditeta`.
+- **15/13 is missing** from the orthopaedic allowance rulebook. Every norm of it carries the condition; do not certify a finding on it before 15/13 is read. Both 41/04 texts are the Ministry's copies: compare the gazette page before a finding quotes them.
+- **Citing the List.** Its table is the entry `Prilog`: a point is `Prilog tač. 41`, an explanation under a point `Prilog napomena`, the next `Prilog napomena@2`. One norm per printed percentage, in the order of the page (`#prilog-t41`, `#prilog-t41.2`);
+  the item letter is in `action`. An `obligation` of the Institute there is a rule printed without a percentage ('cijeniti analogijom …').
+- **Whose rules still apply.** List čl. 1 keeps the older rulebooks for those who acquired rights before it (st. 1) and applies the List to first applicants (st. 3); the rulebook's čl. 41 goes by the date of the request. It entered into force thirty days after 11. 8. 2021.
+- **Numbers.** 63/21 has no čl. 44. 'Institut' is the Institute for medical assessment of health; 'konačan' in čl. 29 st. 7 and čl. 36 st. 4 is said of its finding, not of a decision on a right.
+- **Leads, not findings**: `documentation/leads/mh-1571-medical-assessment.md`.
+
 ## Zakon o ustanovama socijalne zaštite Federacije BiH (MH-1549)
 
 Acts: `fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine`

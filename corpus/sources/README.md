@@ -197,3 +197,4 @@ Every section of the source records in this directory and the files that hold it
 | Bylaws on civilian victims of war (MH-1561) | `fbih--social-protection` |
 | Bylaws under the law on federal institutions of social protection (MH-1565) | `fbih--social-protection` |
 | Own provisions of 14/09 amending the law on the basics of social protection (MH-1569) | `fbih--social-protection` |
+| Medical assessment (63/21) and war invalids' allowances (41/04) (MH-1571) | `fbih--social-protection` |

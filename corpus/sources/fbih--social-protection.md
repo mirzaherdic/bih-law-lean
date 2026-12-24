@@ -71,14 +71,33 @@ Built by `scripts/corpus/fbih_social_institution_bylaws.py`. Read on 2026-12-24.
 | 5/24 (19. 1. 2024), rulebook on the Commission, the same | `f1b2825c-3189-44e0-9726-18ace93579f5` | ingested; the same Bosnian text word for word in `…/files/5_24_pravilnik.pdf` of that ministry |
 | 27/24 (12. 4. 2024), rulebook on damage to the organism, the same | `632b2259-b29f-411d-bc55-87d0d8630559` | base text |
 | 53/24 (11. 7. 2024), its amendment, the same | `3ee88482-21e8-4bd2-b41a-93bd8af8d92e` | applied (čl. 6 and 7) |
-| 7/25 (31. 1. 2025), 'Pravilnik o izmjeni Pravilnika o ocjenjivanju oštećenja organizma civilnih žrtava rata …' | title only, act list | **not found**: not in the Ministry's list (its files are of October 2024) nor among its 1,025 posts, not on the list of the Kanton Sarajevo ministry (`mrsri.ks.gov.ba/propisi`), not by web search; sluzbenilist.ba needs a subscription |
+| 7/25 (31. 1. 2025), 'Pravilnik o izmjeni Pravilnika o ocjenjivanju oštećenja organizma civilnih žrtava rata …' | title only, act list | **not found**: not in the Ministry's list (its files are of October 2024) nor among its 1,025 posts, not on the list of the Kanton Sarajevo ministry (`mrsri.ks.gov.ba/propisi`), not by web search; sluzbenilist.ba needs a subscription. Searched again in MH-1571, not found |
 
 - **Act lists** 2023–2026 (`gazette_toc.py --gazette fbih`; CIVILN, ŽRTAVA RATA, OŠTEĆENJA ORGANIZMA, VJEŠTAČENJ): no other act on the three.
-- **Seen, not ingested**: Pravilnik o jedinstvenim kriterijima i pravilima postupka medicinskog vještačenja … with the Lista invaliditeta 63/21 (`67983146-3365-4ab3-b9db-c0b9210c4f40`, text layer; the percentages 27/24 applies); the law on the
-  Institute (`ae5b410d-2b42-4773-b537-f387bddce114`) and its amendment (`e0fdc5a5-d405-4ef6-b9a2-4010903e1b0e`); Uputstvo o načinu povrata novčanih sredstava od kantona of August 2021, under the law 36/99 (`685e2e2f-226e-48a7-aca1-e7c13e01b0f1`);
-  the rulebooks on war invalids' allowances 41/04 (not looked for).
+- **Seen, not ingested**: the law on the Institute (`ae5b410d-2b42-4773-b537-f387bddce114`) and its amendment (`e0fdc5a5-d405-4ef6-b9a2-4010903e1b0e`); Uputstvo o načinu povrata novčanih sredstava od
+  kantona of August 2021, under the law 36/99 (`685e2e2f-226e-48a7-aca1-e7c13e01b0f1`). The rulebooks 63/21 and 41/04 that 27/24 applies: next section.
 - `fbihvlada.gov.ba` was not tried again (it asks for a browser, MH-1536).
 - `corpus/SOURCES.md` still says that fmrsp.gov.ba does not answer from the runner (its rows are kept word for word by a test); it answered on 2026-12-24.
+
+## Medical assessment (63/21) and war invalids' allowances (41/04) (MH-1571)
+
+Built by `scripts/corpus/fbih_medical_assessment.py` (the List's table by `fbih_disability_list.py`). Read on 2026-12-24. `FMBI` is `https://fmbi.gov.ba/wp-content/uploads/`, the site of the Federal Ministry for veterans.
+
+| Text | File | Use |
+|---|---|---|
+| 63/21 (11. 8. 2021), Pravilnik o jedinstvenim kriterijima … U.O. 09/21 and Lista invaliditeta U.O. 10/21, gazette pages 51–65, text layer | `https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40` | ingested as two acts |
+| 41/04 (31. 7. 2004), Pravilnik o dodatku za njegu i pomoć … vojnih invalida, the Ministry's copy | `FMBI/2004/05/Pravilnik-o-dodatku-za-njegu-i-pomoc.pdf`, Wayback Machine 20220106205954 | ingested; no gazette page seen |
+| 41/04, Pravilnik o ortopedskom dodatku vojnih invalida, the Ministry's copy | `FMBI/2004/05/Pravilnik-o-ortopedskom-dodatku.pdf`, Wayback Machine 20220106210015 | ingested; no gazette page seen |
+| 15/13 (22. 2. 2013), 'Pravilnik o izmjeni Pravilnika o ortopedskom dodatku vojnih invalida' | title only, act list | **not found**: not among the files of `fmbi.gov.ba` the Wayback Machine lists, not by web search |
+| 7/25 (31. 1. 2025), amendment of the rulebook 27/24 | title only, act list | **not found** (section above); the gazette's own PDF page asks for a login |
+
+- `corpus/sources/fbih--health-and-pensions.md` still says of 63/21 'No free official text found' (its rows are kept word for word by a test): it was found and is ingested; its 46/18 was not found.
+- **Site.** `fmbi.gov.ba` answers scripts with a browser check, which was not worked around; the Wayback Machine has its files (it is offline at times: run again).
+- **Act lists** 2004–2026 (`gazette_toc.py --gazette fbih`; VJEŠTAČENJ, INVALID, ORTOPEDSK, NJEGU; the issues 72/12, 90/18, 59/19, 61/19, 4/22 and 5/22 list no act and stay unchecked): no amendment of 63/21 or of the care allowance rulebook;
+  17/13 (4. 3. 2013) and 34/18 (4. 5. 2018) amend the rulebook on the percentage of military disability.
+- **Seen, not ingested** (Wayback Machine): `FMBI/2004/05/Pravilnik-o-utvrdjivanju-procenta-invaliditeta-i-Lista-procenta.pdf` (41/04; the list whose points čl. 2 of the care allowance rulebook names) and `Pravilnik-o-radu-ljekarskih-komisija.pdf`,
+  `FMBI/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf` (33/04). By title only: rulebooks on assessing damage to the organism of persons with disabilities 78/21 (1. 10. 2021) and 41/25 (4. 6. 2025); the law on the Institute 70/07, 26/14, 40/18, 25/22.
+- **Check of the table.** Every word of the parsed List was compared with the plain text layer of the PDF: the same words, none missing.
 
 ## The law on federal institutions of social protection (MH-1549)
 
