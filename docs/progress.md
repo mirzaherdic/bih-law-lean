@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1124 · Cross-check: BIH-0739 (arts university, Bosansko-podrinjski kanton Goražde) certified; BIH-0738 (integrated programmes 'најмање 300' ECTS) and BIH-0740 (full-time status continued on request) stay candidates on open readings, as BIH-0667 and BIH-0669.
 - 2026-12-24 · MH-1123 · Cross-check: BIH-0734, BIH-0735, BIH-0736 and BIH-0737 (Bosansko-podrinjski kanton Goražde higher education against the framework law) certified
 - 2026-12-24 · MH-1117 · Cross-check of BIH-0720 (ZDK spatial planning law, fences and retaining walls between 1,0 m and 1,6 m): certified
 - 2026-12-24 · MH-1119 · Cross-check: BIH-0722 (shortened procedure for amending a planning document, ZDK) and BIH-0725 (maker of a detailed plan without procurement, ZDK) proved a second time and certified
