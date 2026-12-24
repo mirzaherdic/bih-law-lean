@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1257 · Cross-check of BIH-1208, BIH-1209 (impossible duties, Kanton Sarajevo preschool law) and BIH-1210 (two fine ranges for one offence, Kanton Sarajevo adult education law): all three certified
 - 2026-12-24 · MH-1512 · Ingested the state Zakon o Upravi za indirektno oporezivanje (89/05, 70 articles, no amending act in the act lists 2005–2026); it prescribes no copy of an identity card, so BIH-1698 stands; norm extraction filed
 - 2026-12-24 · MH-1255 · BIH-1703 rejected: the FBiH names law (7/12) čl. 13 and čl. 6 settle the pair with Porodični zakon čl. 142 st. 1 as the later rule (`settled_change`, `settled_first`); no finding proved, so no cross-check
 - 2026-12-24 · MH-1253 · Cross-check certifies BIH-1204, BIH-1205 and BIH-1206 (preschool law of Kanton Sarajevo against the state framework law: professional examination, chair of the expert group, parents' participation in the compulsory year)
