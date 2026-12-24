@@ -1,0 +1,110 @@
+{
+ "issue": "MH-1168",
+ "kind": "sweep",
+ "title": "Certify issue with one lead: the 'rješenje o upisu u sudski registar' the building law of Županija Posavska asks of a craftsman contractor (čl. 139), twin of BIH-0903; only the provisions named were read again, MH-164's search of the act stands",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+   "fingerprint": "4230e204577f7c77e39d37d0de23918948fcad0e023d8014ac71b3fe38af71fb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 139 with čl. 2 st. 1 tač. 47, čl. 99, čl. 188 st. 1 and 4"
+    ],
+    "note": "Read for the lead. čl. 139 st. 2 is an exception to st. 1 of the same article, and čl. 188 st. 4 repeats the duty's addressee: no pair of norms collides beyond the duty that cannot be met. Only these provisions; the rest of the act is in mh-164.json."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 139 with čl. 2 st. 1 tač. 47, čl. 99, čl. 188 st. 1 and 4"
+    ],
+    "note": "The split between sites that owe every document and those that do not is an open term ('objekte manjeg značaja i mala gradilišta', čl. 139 st. 2), which no schedule takes. Only these provisions; the rest of the act is in mh-164.json."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 139 with čl. 2 st. 1 tač. 47, čl. 99, čl. 188 st. 1 and 4"
+    ],
+    "note": "The only bound is the useful area of 300 m2 (čl. 99 st. 2); m2 is no unit of run.py, and čl. 139 st. 2 turns on an open term. Only these provisions; the rest of the act is in mh-164.json."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 139 with čl. 2 st. 1 tač. 47, čl. 99, čl. 188 st. 1 and 4"
+    ],
+    "note": "The conditions of the duty and of its exception can hold: a registered and authorised company is a contractor, and small sites exist. Only these provisions; the rest of the act is in mh-164.json."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 139 with čl. 2 st. 1 tač. 47, čl. 99, čl. 188 st. 1 and 4"
+    ],
+    "note": "The first indent of čl. 139 st. 1 asks every contractor for the court's decision on entry, craftsmen included (čl. 99 st. 1, 2, 4; čl. 188 st. 4), and no such decision can exist for a craftsman (FBiH Zakon o obrtu i srodnim djelatnostima čl. 2, 11, 12; Zakon o registraciji poslovnih subjekata čl. 3, 5, 6). MH-754 left it open for čl. 139 st. 2; the witness is craft works on a large building (čl. 99 st. 4), the open term listed in the finding. Only these provisions; the rest of the act is in mh-164.json.",
+    "findings": [
+     "BIH-2046"
+    ],
+    "related": [
+     "BIH-0903"
+    ],
+    "evidence": [
+     "BihLaw/Findings/Bih2046.lean"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 139 with čl. 2 st. 1 tač. 47, čl. 99, čl. 188 st. 1 and 4"
+    ],
+    "note": "The run shows one definition of 'izvođač' (čl. 2 st. 1 tač. 47, a legal person); čl. 99 st. 1 gives the word again for legal and natural persons. Read as in MH-164: čl. 2 describes the ordinary contractor and chapter III says who may act, as čl. 188 st. 4 confirms by fining the craftsman as contractor. The reading is named in BIH-2046. Only these provisions; the rest of the act is in mh-164.json.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 139 with čl. 2 st. 1 tač. 47, čl. 99, čl. 188 st. 1 and 4"
+    ],
+    "note": "čl. 139 st. 2 leaves the minimum documentation to a decree of the Ministry that is not in corpus/: a matter left to a bylaw, not a case without an outcome. Only these provisions; the rest of the act is in mh-164.json."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 139 with čl. 2 st. 1 tač. 47, čl. 99, čl. 188 st. 1 and 4"
+    ],
+    "note": "The provisions are 6/16 text that 10/19 and 9/24 did not change (meta.json, edits applied); the two federal laws are the versions in corpus/. Only these provisions; the rest of the act is in mh-164.json."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "No duties on parts of one whole in these provisions. Only these provisions; the rest of the act is in mh-164.json."
+   }
+  ]
+ }
+}

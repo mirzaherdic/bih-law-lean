@@ -190,9 +190,10 @@ Acts: `fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovi
   poslovnih subjekata (čl. 3 tač. 9, 5, 6) enters legal persons and subjects a special federal law names, so a craftsman cannot have a
   'rješenje o upisu u sudski registar': BIH-0903 to BIH-0907 (ZDK, KS, ŽZH, TK, HNK building laws).
 - The cantonal building laws without a finding (MH-754): Unsko-sanski čl. 124 adds 'odnosno rješenje o obavljanju djelatnosti';
-  Bosansko-podrinjski čl. 128 says 'po pravilu'; Županija Posavska čl. 139 st. 2 frees 'objekte manjeg značaja i mala gradilišta' from
-  some documents, to be fixed by a decree of its Ministry that is not in `corpus/`, so whether a craftsman's site still owes
-  the court decision is open; the Srednjobosanski and Kanton 10 acts do not ask for the document.
+  Bosansko-podrinjski čl. 128 says 'po pravilu'; the Srednjobosanski and Kanton 10 acts do not ask for the document.
+- Županija Posavska (MH-1168): BIH-2046. čl. 139 st. 2 frees 'objekte manjeg značaja i mala gradilišta' from some documents, to be fixed
+  by a decree of its Ministry that is not in `corpus/`: an open term, which may cover the dwellings of up to 300 m2 of čl. 99 st. 2, but
+  not evidently the large buildings on which craftsmen do craft works under čl. 99 st. 4.
 - Searched for candidates in MH-845 (`documentation/screening/mh-845.json`, with the leads dropped and why). Whose work a craftsman may use
   depends on the occupation (čl. 7, 8, 23, 39 st. 2: 'samostalno' is set beside 'uz pomoć članova zajedničkog domaćinstva'). The Zakon o
   prekršajima claims priority over other laws (čl. 113 st. 2) although the crafts law is later: BIH-1600.

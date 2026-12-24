@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1168 · Proved BIH-2046 as an impossible duty (a craftsman doing craft works on a large building in Županija Posavska must keep a court-register decision on site, čl. 139 st. 1; none can exist for a craftsman), if the building is no 'objekt manjeg značaja' or small site (čl. 139 st. 2, an open term); houses of up to 300 m2 left as the less certain case; cross-check filed.
 - 2026-12-24 · MH-1167 · Cross-check of BIH-0903 to BIH-0907 (craftsmen as contractors asked for a court register decision, five cantonal building laws): all five proved again independently as impossible duties on the literal reading and certified
 - 2026-12-24 · MH-1466 · State Zakon o prekršajima (41/07 to 65/20, 53 articles) ingested from the Assembly's consolidation, compared with the five acts; docs/method/conflicts.md, 'Two fine ranges for one act', now covers fines of state acts (čl. 21 = FBiH čl. 24); norm extraction filed as MH-1475
 - 2026-12-24 · MH-1166 · FBiH Zakon o obrtu i srodnim djelatnostima: BIH-1597, 1599, 1600 proved; BIH-1598 rejected with a theorem (not_genuine)

@@ -105082,5 +105082,134 @@
     "explanation": "Twin of BIH-2044 (Kanton Sarajevo). Who: the municipal or city service that issued the building permit, its technical inspection commission, and the investor. The cantonal law lists three enclosures (čl. 141 st. 2: the final building permit, the contractor's statement, the supervising engineer's final report) and no cadastral document or survey; the inspection must be done within 30 days of the complete request (čl. 142 st. 4). The federal cadastre law forbids the technical acceptance and the use permit until the geodetic survey of the structure is done, and gives the municipal geodetic administration up to 90 days for a reported change that needs a survey on the ground (čl. 176 st. 2). Witness: a complete request for a building not reported for survey; on the 30th day it is still not surveyed. A cantonal law against a federal law: neither lex posterior nor lex specialis orders norms of two legal orders. Doubts: (1) 'tehnički prijem' of 1984 is taken as the 'tehnički pregled' of today; if it means only the acceptance that ends in the permit, the clash moves to the issue of the permit; (2) which cadastral municipalities of the Canton have a real property cadastre was not read; (3) čl. 142 st. 5 lets bodies take part under special regulations, which is no condition for holding the inspection. Text: corpus/fbih/zakon-o-premjeru-i-katastru-nekretnina, transcribed from the scans of 22/84 and of the commentary of 1991, with 61/22 applied; the amendments in \"Službeni list RBiH\" 4/93 and 13/94 were not found and are not applied. The law applies only where a real property cadastre has been established (čl. 198 st. 2, 211). Record: documentation/leads/mh-1469-cadastre.md.",
     "found_in": "MH-1469",
     "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2046",
+    "title": "Craftsman doing craft works on a building in Županija Posavska, alone or as a subcontractor (ŽP Zakon o prostornom uređenju i građenju čl. 99 st. 4), must keep a decision on entry in the court register on site (čl. 139 st. 1), but craftsmen are entered only in the Obrtni registar (FBiH Zakon o obrtu i srodnim djelatnostima čl. 2, 12) and the court register takes legal persons (FBiH Zakon o registraciji poslovnih subjekata čl. 3)",
+    "kind": "impossible_duty",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "article": "čl. 139 st. 1",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "quote": "rješenje o upisu u sudski registar te ovlaštenje Ministarstva za obavljanje djelatnosti građenja građevina ili pojedinih dijelova građevine"
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "article": "čl. 139 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "quote": "Za objekte manjeg značaja i mala gradilišta izvođač ne mora imati sve dokumente navedene u prethodnom stavku."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "article": "čl. 99 st. 1",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "quote": "Građenjem građevine i vršenjem drugih zahvata u postoru može se baviti samo pravna i fizička osoba registrirana za obavljanje te djelatnosti (u daljnjem tekstu: izvođač), uz uvjet da posjeduje ovlaštenje Ministarstva."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "article": "čl. 99 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "quote": "Fizičke osobe - obrtnici, registrirani za obavljanje djelatnosti građenja mogu se baviti građenjem individualnih stambenih objekata korisne površine do 300 m²"
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "article": "čl. 99 st. 4",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "quote": "mogu sudjelovati u građenju i samostalno ili kao podugovarači pravne osobe registrirane za djelatnost građenja samo ako imaju ovlaštenje za dotične vrste zanatskih radova."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "article": "čl. 188 st. 4",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "quote": "Za prekršaje iz stavka 1) ovog članka kaznit će se i fizička osoba – obrtnik kao izvođač radova novčanom kaznom od 500 do 1.500 KM."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "article": "čl. 2 st. 1 tač. 47",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "quote": "Izvođač je pravna osoba koja kao gospodarsku djelatnost obavlja usluge pri pripremi gradilišta, izvođenju građevinskih i drugih radova"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 85/21",
+        "article": "čl. 3 tač. 9",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Subjekt upisa - poslovni subjekt, odnosno pravno lice čiji je upis obavezan po ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 85/21",
+        "article": "čl. 5 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Subjekti iz stava (1) ovog člana su: svi oblici privrednih društava i njihovog povezivanja, javna preduzeća, institucije koje imaju javne ovlasti, ustanove, javne korporacije, poslovna udruženja, zadruge, zadružni savezi i drugi subjekti određeni posebnim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/21",
+        "article": "čl. 2 tač. c",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+        "quote": "Obrtni registar je informacioni sistem za upravljanje procesom registracije i obradu podataka o obrtima, kojim upravlja Federalno ministarstvo razvoja, poduzetništva i obrta"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/21",
+        "article": "čl. 12 st. 3",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+        "quote": "Konačno rješenje iz stava (1) ovog člana nadležni organ izdaje kroz Obrtni registar."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a plasterer, a craftsman registered in the Obrtni registar and authorised by the Ministry for that craft, plasters a hospital of 8.000 m2 in Orašje as the subcontractor of a building company (čl. 99 st. 4), the hospital being no object of minor importance and its site no small one (čl. 139 st. 2)",
+      "why_impossible": "the document asked for is the court's decision on entry in the court register. The FBiH Zakon o registraciji poslovnih subjekata enters there legal persons and subjects whose entry a special law of the Federation orders (čl. 3 tač. 9, čl. 5 st. 2, čl. 6), and the special law on craftsmen, the Zakon o obrtu i srodnim djelatnostima, orders entry in another register, the Obrtni registar run by the federal Ministry, by a decision of the municipal or city organ (čl. 2 tač. c and h, čl. 12 st. 1 and 3); no court decision on entry can exist for the craftsman, so none can be kept on site"
+    },
+    "open_terms": [
+      {
+        "term": "objekte manjeg značaja i mala gradilišta",
+        "article": "čl. 139 st. 2",
+        "decided_by": "the urban planning and building inspector, under court review; the Ministry's decree on the minimum documentation",
+        "why": "the act defines neither term and sets no area, value or kind of building for them; the theorem assumes that the hospital's site is not such a site"
+      }
+    ],
+    "explanation": "Twin of BIH-0903 to BIH-0907, found and proved in MH-1168 as an impossible duty on the literal reading of 'sudski registar', the register the courts keep. Situation: a plasterer, a craftsman registered in the Obrtni registar and authorised by the Ministry for that craft, works on a hospital of 8.000 m2 in Orašje as the subcontractor of a building company. čl. 99 st. 4 lets such craftsmen take part in building alone or as subcontractors, with no limit on the building, and calls them 'takvi izvođači'; čl. 139 st. 1 obliges the contractor on the site to have the 'rješenje o upisu u sudski registar'. The crafts law enters craftsmen only in the Obrtni registar, by a decision of the municipal or city organ (čl. 2 tač. c, h; čl. 12), and the FBiH law on registration enters in the court register legal persons and subjects whose entry a special federal law orders (čl. 3 tač. 9; čl. 5; čl. 6), so no such decision can exist for the craftsman. Sanction: čl. 188 st. 4 fines the craftsman as contractor with 500 to 1.500 KM for the offences of st. 1, among them having no documentation of čl. 139 on site. What the finding rests on: (1) čl. 139 st. 2 frees the contractor from having 'sve dokumente' for objects of minor importance and small sites. It defines neither term, does not say which documents fall away, and leaves the minimum to a decree of the Ministry that is not in corpus/. The proof takes the reading that favours the act, that the court decision is not owed there, and assumes that the hospital is no such object or site (open term). The individual dwellings of up to 300 m2 a craftsman may build (čl. 99 st. 2) are left as the less certain case: the act relieves them elsewhere (čl. 98 st. 8, čl. 140 st. 2), and an inspector may well treat them as objects of minor importance; theorem defect_house gives the same result if they are not. (2) čl. 2 st. 1 tač. 47 defines the contractor as a legal person. čl. 99 st. 1 defines the word again to include natural persons, and čl. 188 st. 4 fines the craftsman as contractor for the breach of čl. 139, so the act applies čl. 139 to craftsmen; on the definition of čl. 2 alone the duty can be met (theorem meetable_definition). (3) As in BIH-0903, on the looser readings (any decision registering the contractor for the activity; an item owed only by subjects of the court register) the duty can be met (theorem meetable), and an inspector may accept the crafts decision. The Federal decree on building sites (25a/22) asks for the same document (čl. 11 tač. a), but covers only sites whose permit the federal Ministry issues (čl. 1, 2) and defines the contractor as a legal person (čl. 5 st. 1 tač. j), so it does not decide this case. The state framework law on registration of business subjects (42/04) is not in corpus/ and was not read. Texts: corpus/canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske (the original act with 10/19 and 9/24 applied by this project; no official consolidated text) and the two federal laws in corpus/fbih/.",
+    "found_in": "MH-1168",
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2046",
+      "theorem": "BihLaw.Findings.Bih2046.defect"
+    }
   }
 ]
