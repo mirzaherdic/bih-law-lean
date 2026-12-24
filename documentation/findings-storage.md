@@ -15,7 +15,7 @@ before the split, byte for byte. Scripts read with `findings_store.load(root)`, 
 
 - a record is valid JSON without repeated keys, has only known fields, is named after its id and is in the stored format;
 - an id that is on `main` still exists and is the same finding (`found_in`, `found_at`). This compares with the commit the branch
-  has from `main`; CI's shallow checkout does not know it, the session's and the merge queue's preflight do;
+  has from `main`; CI's shallow checkout does not know it; the session's preflight and the merge queue's `integrate.py --merge` do;
 - `findings.json` is exactly what the records give.
 
 `scripts/check_findings.py` checks the content as before; `add` and `update` run its rules on the finding before writing it.

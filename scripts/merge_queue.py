@@ -12,8 +12,9 @@ All of it runs only on the runner host: a second queue elsewhere cannot see this
 A detached worker, the only one there (a file lock), keeps a train of up to PARALLEL PRs. For each it
   1. merges the PR into the commit before it (main's tip for the first, else the candidate of the PR ahead) with
      scripts/integrate.py: derived files are rebuilt, a conflict in a canonical file is reported, nothing pushed;
-  2. makes one commit of the result whose only parent is that commit (the candidate) and runs the preflight on it;
-  3. pushes the candidate to the branch merge-queue/<PR>, where CI runs on it, at the same time as on the others;
+  2. makes one commit of the result whose only parent is that commit (the candidate);
+  3. pushes the candidate to the branch merge-queue/<PR>, where CI runs on it, at the same time as on the others.
+     CI's first step is the preflight; it is not run here (MH-1463);
   4. when it is first and the required checks passed on that commit, pushes the same commit to the PR's branch and then,
      without force, to main.
 Git accepts step 4 only while main is still the candidate's parent, so nothing CI has not seen can get in. A PR that fails
@@ -333,14 +334,6 @@ class Worker:
         message = "\n\n".join(filter(None, [f"{pr['title']} (#{e['pr']})", subjects, "\n".join(authors)]))
         return self.git("commit-tree", tree, "-p", base, "-m", message)
 
-    def preflight(self, candidate: str) -> None:
-        self.clean(candidate)
-        r = run([sys.executable, "scripts/check_all.py", "--preflight"], self.repo, timeout=1800)
-        if r.returncode:
-            raise Rejected("failed", "the preflight fails on the PR merged into main; nothing was pushed. In your worktree: git fetch "
-                                     "origin && python3 scripts/integrate.py --merge origin/main, fix it, push, land again.\n"
-                                     + (r.stdout + r.stderr).strip()[-3000:])
-
     def ci_passed(self, e: dict, first: bool) -> bool:
         """Whether every required check, and every other check run, passed on exactly the candidate; False while they run."""
         candidate = e["candidate"]
@@ -362,7 +355,8 @@ class Worker:
         if bad:
             raise Rejected("failed", "CI failed on the PR merged into main: " + ", ".join(
                 f"{c['name']} {c['conclusion']} {c['url']}" for c in bad)
-                + ". In your worktree: git fetch origin && python3 scripts/integrate.py --merge origin/main, fix it, run the "
+                + ". In your worktree: git fetch origin && python3 scripts/integrate.py --merge origin/main, then python3 "
+                  "scripts/check_all.py --preflight (CI's first step; if it passes, read the failed step in CI), fix it, run the "
                   "checks, commit, push, land again")
         if len(done) == len(runs) and set(REQUIRED) <= good:
             if not first:
@@ -413,7 +407,6 @@ class Worker:
                        rebuilds=e["rebuilds"] + (not ahead))
         log(f"#{n}: candidate {candidate[:10]} on {f'#{ahead[-1]}' if ahead else 'main'} {base[:10]}")
         if candidate != pr["head"]:
-            self.preflight(candidate)
             self.git("push", "-q", "origin", f"+{candidate}:refs/heads/{QUEUE_BRANCH}{n}")
         self.placed.add(candidate)
 

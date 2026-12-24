@@ -200,7 +200,7 @@ def side(root: Path, commit: str) -> Side:
 
 def published_problems(root: Path, findings: dict[str, dict]) -> list[str]:
     """An id on main stays, and stays the same finding. Compared with the commit the branch has from main; nothing is
-    compared where that is not known (CI's shallow checkout: the merge queue's preflight knows it)."""
+    compared where that is not known (CI's shallow checkout; the merge queue's integrate.py --merge knows it)."""
     if not (rev(root, "HEAD") and rev(root, MAIN)):
         return []
     base = merge_base(root, "HEAD", MAIN)

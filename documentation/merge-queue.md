@@ -19,7 +19,8 @@ run. The queue therefore runs on the host where all delivery sessions run.
    in a canonical file, a finding id both took or invalid JSON ends the attempt as `conflict`, with the files listed and
    nothing pushed. The only canonical file it combines is `docs/progress.md`, and only when both sides did nothing but add
    session lines.
-3. The result becomes one commit on the base, the **candidate**. The preflight runs on it; a failure costs no CI run.
+3. The result becomes one commit on the base, the **candidate**. The worker runs no check
+   on it: the preflight is CI's first step ("Where the preflight runs").
 4. The candidate is pushed to the queue's own branch `merge-queue/<PR>`, where `ci.yml` runs on that commit. A newer
    candidate cancels the older run of the same PR, never another's. The PR's branch is not touched. A PR that already is one
    commit on its base is its own candidate: nothing is pushed or run again.
@@ -38,7 +39,7 @@ no finding and prints only file names and the output of failed checks.
 
 With A, B and C queued, the candidates are `main`+A, `main`+A+B and `main`+A+B+C, each one commit on the one before. CI runs on
 all of them at the same time (`PARALLEL`, 4). When A's passes, A is merged, and B's candidate, already tested, is on `main`'s
-tip: it is merged as soon as its own CI passed, with no new run. Only the building and the preflight are done one by one.
+tip: it is merged as soon as its own CI passed, with no new run. Only the building is done one by one.
 
 | What happens | Then |
 |---|---|
@@ -49,6 +50,21 @@ tip: it is merged as soon as its own CI passed, with no new run. Only the buildi
 
 Because candidates are on `merge-queue/<PR>`, a PR's own branch never holds unmerged work of another PR: a session that has to
 fix something finds its branch as it pushed it.
+
+## Where the preflight runs
+
+Sessions run it before every push of their own, and CI runs it first on every candidate. Until MH-1463 the worker also ran it on
+each candidate before pushing it, one candidate after the other on the runner host. Between 2026-12-24 09:10 and 15:11 UTC it
+stopped none of 133 candidates, and took most of the 48 s between a candidate's commit and its push.
+
+A candidate whose preflight fails in CI is handled like any failed check (the table above), and the message says how to repeat it
+in the worktree. It costs a CI run, and the candidates behind it are built again. Conflicts, invalid JSON and a published
+finding or lint id that is gone or changed are still found before the push, by `integrate.py --merge`; the ids can only be compared there and in
+the session, because CI's shallow checkout has no `main` to compare with. (A PR that already is one commit on its
+base is not merged by the worker, so only its session compared them; that was so before too.)
+
+To go back when merges per hour fall (many candidates failing in CI's preflight step): revert the MH-1463 commit, which restores
+`Worker.preflight` and its call before the push in `Worker.place`.
 
 ## Only on the runner host
 
@@ -67,7 +83,7 @@ script. When the runner moves to a new machine, its state folder for this projec
 |---|---|---|
 | `merged` | the candidate is on `main` | |
 | `conflict` | canonical files conflict, or the merged inputs are not valid | the session settles it in its worktree, pushes, lands again |
-| `failed` | preflight or CI failed; the branch changed after queueing; `main` moved 5 times; CI not done in 45 minutes; 5 tool errors; a PR it waits for was closed; a rule on `main` it would bypass | as printed |
+| `failed` | CI failed (its first step is the preflight); the branch changed after queueing; `main` moved 5 times; CI not done in 45 minutes; 5 tool errors; a PR it waits for was closed; a rule on `main` it would bypass | as printed |
 | `cancelled` | `cancel`, or the PR was closed | |
 
 Bounds: a PR is refused after 5 unsuccessful attempts, so no session loops on it. The session then finds the cause, fixes it

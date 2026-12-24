@@ -18,13 +18,15 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "scripts/integration"))
+import findings_store  # noqa: E402
 import integrate  # noqa: E402
 import merge_queue as mq  # noqa: E402
 from test_integrate import ENV, change_finding, make_repository  # noqa: E402
 
 PREFLIGHT = """import pathlib, sys
-sys.exit("BROKEN is here" if pathlib.Path("BROKEN").exists() else 0)
-"""
+pathlib.Path(__file__).resolve().parents[2].joinpath("preflight-ran").touch()
+sys.exit("the queue ran the preflight")
+"""     # CI's work (MH-1463): the queue never runs it
 LOG = "# Progress\n\nNewest first.\n\n- 2026-12-01 · MH-1 · First.\n"
 
 
@@ -106,6 +108,7 @@ class Simulated(unittest.TestCase):
     def tearDown(self):
         """No commit reached main that CI had not passed, whatever the test did."""
         mains = (self.origin / "mains").read_text().split() if (self.origin / "mains").exists() else []
+        self.assertFalse((self.folder / "preflight-ran").exists(), "the queue ran the preflight itself")
         for sha in mains:
             self.assertIn(sha, self.passed | self.outside, "a commit CI never passed reached main")
 
@@ -244,19 +247,31 @@ class Queue(Simulated):
         self.assertIn("main moved", self.store.get(1)["message"])
         self.assertLessEqual(len(self.hub.asked), mq.MAX_REBUILDS)
 
-    def test_failed_ci_and_failed_preflight_do_not_merge_and_do_not_stop_the_next(self):
-        self.push(1, lambda r: (r / "BROKEN").write_text("x"))
-        self.push(2, lambda r: (r / "fails-ci").write_text("x"), "origin/main")
-        self.push(3, self.note(9203))
+    def test_failed_ci_does_not_merge_and_does_not_stop_the_next(self):
+        self.push(1, lambda r: (r / "fails-ci").write_text("x"))
+        self.push(2, self.note(9202))
         self.hub.verdict = lambda sha: "failure" if "fails-ci" in self.origin_git("ls-tree", "--name-only", sha) else "success"
         self.outside_merge("moved.txt")
-        for n in (1, 2, 3):
+        for n in (1, 2):
             self.enqueue(n)
         self.worker.drain()
-        self.assertEqual([self.state(n) for n in (1, 2, 3)], ["failed", "failed", "merged"])
-        self.assertIn("BROKEN is here", self.store.get(1)["message"])
-        self.assertIn("CI failed", self.store.get(2)["message"])
-        self.assertEqual(len(self.hub.asked), 2)          # a failed preflight costs no CI run
+        self.assertEqual([self.state(n) for n in (1, 2)], ["failed", "merged"])
+        self.assertRegex(self.store.get(1)["message"],     # how the session repeats a failed preflight
+                         r"CI failed.*integrate\.py --merge origin/main.*check_all\.py --preflight")
+
+    def test_a_pr_that_removes_a_published_finding_is_stopped_before_ci(self):
+        """CI's shallow checkout cannot compare with main, so this must not depend on CI's preflight."""
+        def remove(root):
+            (root / "findings/records/BIH-9101.json").unlink()
+            path = root / "findings/findings.json"         # current, as `build` would write it
+            left = {f["id"]: f for f in json.loads(path.read_text(encoding="utf8")) if f["id"] != "BIH-9101"}
+            path.write_text(findings_store.render(left), encoding="utf8")
+        self.push(1, remove)
+        self.outside_merge("moved.txt")
+        self.enqueue(1)
+        self.worker.drain()
+        self.assertEqual((self.state(1), self.hub.asked), ("conflict", []))
+        self.assertIn("BIH-9101: is on main and has no record here", self.store.get(1)["message"])
 
     def test_missing_foreign_or_unfinished_check_never_counts(self):
         self.push(1, self.note(9201))
@@ -313,7 +328,15 @@ class Queue(Simulated):
         """The worker dies like a killed process: at `where`, with the lock's file left behind."""
         class Killed(BaseException):
             pass
-        with mock.patch.object(self.worker, where, side_effect=Killed), self.assertRaises(Killed):
+        real = self.worker.git
+
+        def git(*args, **kw):
+            if where == "push" and args[0] == "push":     # the candidate is recorded, not yet on GitHub
+                raise Killed
+            return real(*args, **kw)
+        at = mock.patch.object(self.worker, "git", git) if where == "push" else \
+            mock.patch.object(self.worker, where, side_effect=Killed)
+        with at, self.assertRaises(Killed):
             self.worker.drain()
         self.assertEqual(self.state(1), "working")
         (self.folder / "repo/.git/index.lock").touch()
@@ -321,7 +344,7 @@ class Queue(Simulated):
         self.assertEqual(self.state(1), "merged")
 
     def test_worker_killed_at_each_step_is_continued(self):
-        for where in ("build", "preflight", "ci_passed", "publish", "finish"):
+        for where in ("build", "push", "ci_passed", "publish", "finish"):
             with self.subTest(where):
                 self.setUp()
                 self.outside_merge("moved.txt")

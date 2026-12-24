@@ -96,6 +96,27 @@ class Train(simulated.Simulated):
         self.assertNotIn("MH-1:", self.origin_git("log", "--format=%B", "main"))
         self.assertEqual(self.origin_git("rev-parse", "pr-1").strip(), original)
 
+    def test_a_candidate_whose_preflight_fails_in_ci_never_reaches_main(self):
+        """The queue pushes it unchecked (MH-1463); CI's failed first step takes it out and those behind are built without it."""
+        self.outside_merge("moved.txt")
+        self.three(self.note(9201), lambda r: (r / "stale").write_text("x"), self.note(9203), self.note(9204))
+        self.fails_with("stale")
+        fails, self.hub.verdict = self.hub.verdict, lambda sha: None
+        self.worker.prepare()
+        self.steps_until(lambda: self.worker.train == [1, 2, 3, 4] and self.store.get(4)["candidate"])
+        first = {n: self.store.get(n)["candidate"] for n in (1, 2, 3, 4)}
+        self.assertEqual(self.origin_git("rev-parse", "merge-queue/2").strip(), first[2])     # pushed, so CI judges it
+        self.hub.verdict = fails
+        self.worker.drain()
+        self.assertEqual([self.state(n) for n in (1, 2, 3, 4)], ["merged", "failed", "merged", "merged"])
+        self.assertIn("check_all.py --preflight", self.store.get(2)["message"])
+        main = self.origin_git("rev-list", "main").split()
+        self.assertIn(first[1], main)
+        for n in (2, 3, 4):                                   # 3 and 4 were built on 2: other commits now
+            self.assertNotIn(first[n], main)
+        self.assertNotIn("stale", self.origin_git("ls-tree", "--name-only", "main").split())
+        self.assertEqual([self.store.get(n)["attempts"] for n in (2, 3, 4)], [1, 0, 0])
+
     def test_failure_in_the_middle_is_judged_once_the_ones_ahead_are_merged(self):
         self.outside_merge("moved.txt")
         self.three(self.note(9201), lambda r: (r / "bad").write_text("x"), self.note(9203))
