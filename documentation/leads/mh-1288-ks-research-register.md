@@ -48,3 +48,12 @@ with BIH-1265: does ACT bind the Ministry when it decides on the entry?
 - `scripts/bulk/triage.py`: no group. `scripts/corpus/definitions.py`: no definition in REG; the circle in RES čl. 7 st. 1 (the term 'obuhvata' its own parts) is
   a mention, not a definition by itself.
 - `scripts/lint/run.py`: 11 chains, no error.
+
+## 6. Certification (MH-1290)
+
+| Finding | Result | Ground |
+|---|---|---|
+| BIH-1785 | proved once | 'Registrovani' in RES čl. 15 c is the court register: tač. b uses the word for higher education institutions, tač. d names the Register of čl. 19 st. 7 where it means it, and the decree on institutions (RBiH 6/92, 8/93) tells the court register (čl. 46) from special ones (čl. 51). REG čl. 3 st. 4 is read as 'not before', as HE čl. 47 st. 4 and 53. Controls: `no_collision_if_ministry_register`, `no_collision_if_only_permission` |
+| BIH-1337 | proved once | Two rules on one file, as BIH-1265 and BIH-1717. REG čl. 2 supports reading (2) of BIH-1717: the entry is made in the procedure of the law, without an application of its own |
+
+The question left open in section 2 (does ACT bind the Ministry when it decides on the entry) is not answered: the proof of BIH-1337 does not need it.

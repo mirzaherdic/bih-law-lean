@@ -1548,6 +1548,7 @@ import BihLaw.Findings.Bih1333
 import BihLaw.Findings.Bih1334
 import BihLaw.Findings.Bih1335
 import BihLaw.Findings.Bih1336
+import BihLaw.Findings.Bih1337
 import BihLaw.Findings.Bih1338
 import BihLaw.Findings.Bih1340
 import BihLaw.Findings.Bih1341
@@ -1889,6 +1890,7 @@ import BihLaw.Findings.Bih1775
 import BihLaw.Findings.Bih1776
 import BihLaw.Findings.Bih1777
 import BihLaw.Findings.Bih1778
+import BihLaw.Findings.Bih1785
 import BihLaw.Findings.Bih2046
 
 /-!

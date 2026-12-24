@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1290 · BIH-1785 (start of work of a research institute in Kanton Sarajevo before the entry in the Register) and BIH-1337 (proofs of the number of researchers, twin of BIH-1265 and BIH-1717) proved once, with controls for the other readings; cross-check filed
 - 2026-12-24 · MH-1284 · Cantonal adult education laws (SBK, TK, USK) against čl. 32 st. 4 of the FBiH misdemeanour law: BIH-1767 (up to one year), 1768 and 1770 (permanent, mandatory), 1769 (one to three years, mandatory) proved; cross-check filed
 - 2026-12-24 · MH-1285 · Preschool closures without an end date (Kanton 10, Posavina), legal persons' fines under 500 KM (HNK, BPK) and a natural person's fine over 10.000 KM (BPK building law) against the FBiH misdemeanour law: BIH-1774 to 1778 proved; the limits of čl. 22 st. 4 and 5, worded for the legislator, meet the court's power to fine (čl. 113 st. 2, čl. 19); cross-check filed
 - 2026-12-24 · MH-1569 · Own provisions of the FBiH law 14/09 on social protection (čl. 13, 20–28) ingested as an act of their own: 10 articles, 13 norms; 39/06 čl. 31–34, 36 read and left out. The two leads of MH-1551: repayment BIH-2139 (candidate), KS čl. 179 and the fines of KS čl. 175 dropped (as BIH-0887); also BIH-2140 (reporting a change learned of late)
