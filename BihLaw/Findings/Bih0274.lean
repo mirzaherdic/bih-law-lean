@@ -105,4 +105,42 @@ theorem no_collision_per_programme : ¬ Collide range65 range66 { witness with n
   intro ⟨⟨⟨_, h⟩, _⟩, _⟩
   exact Bool.noConfusion h
 
+/-! ## The rule on several misdemeanours (MH-1161)
+
+FBiH Zakon o prekršajima (Službene novine Federacije BiH 63/14, 19/25) čl. 24 st. 1: 'Ukoliko okrivljeni jednom ili sa više radnji
+počini više prekršaja, novčana kazna utvrdit će se za svaki pojedini prekršaj, a onda će biti izrečena jedinstvena novčana kazna …'. It
+presupposes several misdemeanours; a misdemeanour is the breach of a regulation (čl. 2 st. 1).
+Both points punish, in the same words, one departure from the programme of čl. 32 by the same organiser. So there is one
+misdemeanour, described twice.
+Čl. 24 then has nothing to join, and the one fine is bound by both ranges. The theorem below shows that the finding rests on this reading. -/
+
+/-- Which article a fine is fixed under, were they two misdemeanours. -/
+inductive Offence where
+  | under65
+  | under66
+  deriving DecidableEq, Repr
+
+/-- A fine fixed for one of two misdemeanours (Zakon o prekršajima čl. 24 st. 1), in KM. -/
+structure Fixing where
+  offence : Offence
+  amount : FineKM
+  deriving DecidableEq, Repr
+
+/-- `range65`, bounding only the fine for its own misdemeanour. -/
+def range65IfTwo : Norm Case Fixing :=
+  { source := range65.source
+    scope := range65.scope
+    deontic := .permission fun _ f => f.offence = .under65 ∧ 2000 ≤ f.amount ∧ f.amount ≤ 10000 }
+
+/-- `range66`, bounding only the fine for its own misdemeanour. -/
+def range66IfTwo : Norm Case Fixing :=
+  { source := range66.source
+    scope := range66.scope
+    deontic := .duty fun _ f => f.offence = .under66 → 1000 ≤ f.amount ∧ f.amount ≤ 5000 }
+
+/-- On the reading not taken (čl. 65 and čl. 66 as two misdemeanours, each with its own fine) nothing collides. -/
+theorem no_collision_if_two (s : Case) : ¬ Collide range65IfTwo range66IfTwo s := by
+  intro ⟨_, _, f, ⟨h, _⟩, hn⟩
+  exact hn fun h' => Offence.noConfusion (h.symm.trans h')
+
 end BihLaw.Findings.Bih0274

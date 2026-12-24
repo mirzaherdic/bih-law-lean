@@ -124,4 +124,42 @@ theorem conflict : GenuineConflict range243 range246 :=
       (not_moreSpecific_of (t := bankShareholder) ⟨rfl, rfl, rfl⟩ (fun h => Bool.noConfusion h.2.1))
       (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
 
+/-! ## The rule on several misdemeanours (MH-1161)
+
+FBiH Zakon o prekršajima (Službene novine Federacije BiH 63/14, 19/25) čl. 24 st. 1: 'Ukoliko okrivljeni jednom ili sa više radnji
+počini više prekršaja, novčana kazna utvrdit će se za svaki pojedini prekršaj, a onda će biti izrečena jedinstvena novčana kazna …'. It
+presupposes several misdemeanours; a misdemeanour is the breach of a regulation (čl. 2 st. 1).
+Both articles punish the breach of one rule, čl. 29, by one acquisition; they differ only in how they name the offender, and
+for the legal person itself and for natural persons they set the same fines. So there is one misdemeanour, described twice.
+Čl. 24 then has nothing to join, and the one fine is bound by both ranges. The theorem below shows that the finding rests on this reading. -/
+
+/-- Which article a fine is fixed under, were they two misdemeanours. -/
+inductive Offence where
+  | under243
+  | under246
+  deriving DecidableEq, Repr
+
+/-- A fine fixed for one of two misdemeanours (Zakon o prekršajima čl. 24 st. 1), in KM. -/
+structure Fixing where
+  offence : Offence
+  amount : FineKM
+  deriving DecidableEq, Repr
+
+/-- `range243`, bounding only the fine for its own misdemeanour. -/
+def range243IfTwo : Norm Case Fixing :=
+  { source := range243.source
+    scope := range243.scope
+    deontic := .permission fun _ f => f.offence = .under243 ∧ 2000 ≤ f.amount ∧ f.amount ≤ 10000 }
+
+/-- `range246`, bounding only the fine for its own misdemeanour. -/
+def range246IfTwo : Norm Case Fixing :=
+  { source := range246.source
+    scope := range246.scope
+    deontic := .duty fun _ f => f.offence = .under246 → 1000 ≤ f.amount ∧ f.amount ≤ 5000 }
+
+/-- On the reading not taken (čl. 243 and čl. 246 as two misdemeanours, each with its own fine) nothing collides. -/
+theorem no_collision_if_two (s : Case) : ¬ Collide range243IfTwo range246IfTwo s := by
+  intro ⟨_, _, f, ⟨h, _⟩, hn⟩
+  exact hn fun h' => Offence.noConfusion (h.symm.trans h')
+
 end BihLaw.Findings.Bih0096

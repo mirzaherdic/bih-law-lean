@@ -46,6 +46,22 @@ zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon
 - **A federal law earlier than 63/14**: settled. The clause is later, of the same order and rank, and aimed at exactly this case.
 - **A federal law later than 63/14**: a candidate (`law_vs_law`). The later and special law and the clause point opposite ways (BIH-1600).
 
+## Two fine ranges for one act
+
+FBiH Zakon o prekršajima čl. 24: where one act is several misdemeanours ("više prekršaja"), a fine is fixed for each and a single one imposed
+from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the breach of a regulation). Decided in MH-831 and MH-1161:
+
+- **Laws of two bodies (canton and Federation)**: two. Each body may fine only breaches of its own regulations (čl. 12 st. 3), also where its
+  own duty is worded by reference to the other's law. Each range bounds its own fine: no collision, reject with `not_genuine` (BIH-0887, BIH-0709).
+- **Two points of one act that punish the breach of the same rule by the same act of the same offender**: one misdemeanour, described twice.
+  Čl. 24 has nothing to join and both ranges bound the one fine: a finding if specialis does not order them (BIH-0096, BIH-0274). Add the
+  control that nothing collides if they are two (`no_collision_if_two`).
+- **Two points that punish breaches of different rules**, though by one act: two misdemeanours, no collision.
+- **Two laws of one body**: čl. 12 st. 3 does not separate them. Apply the same-rule test; if they are one, specialis and posterior come next.
+- Čl. 19 lets a fine go below the minimum in mitigating circumstances: use a witness without them, or one above a ceiling.
+- This law covers misdemeanours of federal, cantonal and municipal regulations tried in the Federation. For fines of a state, RS or Brčko act
+  read that order's own misdemeanour law; until it is in `corpus/`, the doubt stays in `explanation`.
+
 ## A collective agreement against a law
 
 An agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1): it stands below the law (`rank` `bylaw`).
