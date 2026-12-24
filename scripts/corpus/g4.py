@@ -136,9 +136,17 @@ def decode_1d(data: bytes, width: int, height: int) -> list[list[int]]:
     return rows
 
 
+def is_ccitt(image) -> bool:
+    """Whether /CCITTFaxDecode is the image's only filter, given by name or as a list of one (46/22 on mrsri.ks.gov.ba, MH-1520)."""
+    filters = image.get("/Filter")
+    return image.get("/Subtype") == "/Image" and (filters == "/CCITTFaxDecode" or list(filters or ()) == ["/CCITTFaxDecode"])
+
+
 def image_rows(image, name: str) -> list[bytearray]:
     """A CCITT image as rows of 0/1: /K -1 (T.6) or /K 0 (T.4, one-dimensional), without /EncodedByteAlign."""
     parms, width, height = image["/DecodeParms"], image["/Width"], image["/Height"]
+    if isinstance(parms, list):
+        parms = parms[0]
     k = parms.get("/K", 0)
     if k not in (-1, 0) or parms.get("/EncodedByteAlign"):
         raise SystemExit(f"{name}: only /K -1 and /K 0 without /EncodedByteAlign are supported")
@@ -167,7 +175,7 @@ def page_rows(reader, index: int) -> list[bytearray]:
     rows: list[bytearray] = []
     for name in re.findall(rb"/(\w+) Do", page.get_contents().get_data()):
         image = xobjects["/" + name.decode()].get_object()
-        if image.get("/Subtype") != "/Image" or image.get("/Filter") != "/CCITTFaxDecode":
+        if not is_ccitt(image):
             continue
         rows += image_rows(image, name.decode())
     return rows
@@ -227,7 +235,7 @@ def page_canvas(reader, index: int, dark: int = 224) -> list[bytearray]:
                 raise SystemExit(f"{name}: only unrotated images are supported")
             backgrounds.append((image, (a, d, e, f)))
             continue
-        if image.get("/Subtype") != "/Image" or image.get("/Filter") != "/CCITTFaxDecode":
+        if not is_ccitt(image):
             continue
         if b or c or a <= 0 or d <= 0:
             raise SystemExit(f"{name}: only unrotated images are supported")
@@ -263,7 +271,7 @@ def needs_canvas(reader, index: int) -> bool:
     """True when the page's CCITT images are not strips of one width."""
     xobjects = reader.pages[index]["/Resources"].get_object()["/XObject"].get_object()
     widths = {xobjects[k].get_object()["/Width"] for k in xobjects
-              if xobjects[k].get_object().get("/Filter") == "/CCITTFaxDecode"}
+              if is_ccitt(xobjects[k].get_object())}
     return len(widths) > 1
 
 

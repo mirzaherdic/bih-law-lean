@@ -71,3 +71,18 @@ Acts: `canton-sarajevo/zakon-o-lokalnoj-samoupravi`
   itself does not say who elects the mayor. Čl. 28 st. 2 and 29 item 5 (the council dismisses the mayor) belong to the same question. The law on electing and recalling mayors (19/08, named by the USK law
   čl. 26) is not in the corpus. Čl. 27 st. 2 has an authentic interpretation (22/97), not read.
 - **Candidate search** done in MH-1380: `documentation/leads/mh-1380-local-self-government.md` says what became of each lead.
+
+## Subsidies for places in kindergartens (MH-1520)
+
+Acts: `canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo`, `canton-sarajevo/program-sufinansiranja-boravka-djece-predskolske-dobi-u-privatnim-predskolskim-ustanovama-na-podrucju-kantona-sarajevo-u-skolskoj-2026-27-godini`
+
+- **Two schemes, two ministries.** The Decree (Government, under the social protection law; Ministry for Labour and Social Policy) releases listed groups of children from 100, 50 or
+  30 % of the price, counted from the price of the public institution 'Djeca Sarajeva', in any registered institution. The Programme (Minister for Upbringing and Education, naming čl. 3 and
+  7 of the preschool law; one school year) pays fixed amounts for children in private institutions under contract. Neither mentions the other or the compulsory programme of čl. 17.
+- **The Programme has no articles.** It is the entry `Program` (`#program`, `#program.2` …); its titles have no numbers and its lists repeat 1, 2, 3, so each norm's `action` opens with the title it
+  stands under ('(Iznos i uvjeti) …', '(Opće napomene 3) …') and the quote fixes the place.
+- **Addressees.** `child` for the rights, though a parent files the request; `municipality (općina)`, which decides, and the two ministries by name.
+  Value keys: `percent`, `amount_km_per_month`, `count_children_min`, `percent_of_average_pay_max`, `absence_days_over`.
+- **Bar of čl. 8.** Every norm of čl. 5 to 7 carries it as a condition, as the text excepts no group.
+- **Not read**: the canton's social protection law (38/14 with its amendments), which defines the terms and the average pay of čl. 6 st. (2); the Instruction on enrolment 2026/2027.
+- **Leads**: `documentation/leads/mh-1520-ks-kindergarten-places.md`.

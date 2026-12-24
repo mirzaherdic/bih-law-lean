@@ -223,13 +223,13 @@ odgoja i obrazovanja') and čl. 67 st. 1 tač. b ('kriterije o finansiranju pred
 - **Government** (`vlada.ks.gov.ba`): `/propisi` answers 404; its site search gave no result that could be read. Web searches (four) found only the law's own
   words. The Wayback Machine was offline for part of the session: `mo` and `skupstina` were listed by file name, `vlada`, `mon` and `kurikulum` were not.
 
-Acts on neighbouring matters, read there and **not in the corpus** (ingestion filed as a follow-up of MH-1515); none is the criteria, and none shuts parents' money
+Acts on neighbouring matters, read there and not in the corpus then (the first two ingested in MH-1520, last section of this file); none is the criteria, and none shuts parents' money
 out of the compulsory programme in private institutions:
 
 | Act | Gazette | What it says on the point |
 |---|---|---|
 | Program sufinansiranja boravka djece predškolske dobi u privatnim predškolskim ustanovama … u školskoj 2026/27. godini (the Minister, 13. 4. 2026, Broj 11-04-34-6650-3/26) | 16/26, pp. 68–69 | Based on čl. 3 and 7 of the law, not čl. 17. For the 'Cjeloviti razvojni program', six months to school age: 235 KM a month for the full day, 120 KM for the half day (more for families of three or more children), on condition that the parents meet their own financial obligations to the kindergarten. Does not mention the compulsory programme. An earlier one: 24/23 |
-| Uredba o subvencioniranju boravka djece u predškolskim ustanovama na području Kantona Sarajevo (the Government, 28. 2. 2020) | 9/20, pp. 3–4; 16/21, 22/22, 46/22, 46/23 (amendments: titles only, not read) | Based on the social protection law. Subsidy of the price for listed groups of children, up to 100 %; does not mention the compulsory programme |
+| Uredba o subvencioniranju boravka djece u predškolskim ustanovama na području Kantona Sarajevo (the Government, 28. 2. 2020) | 9/20, pp. 3–4; 16/21, 22/22, 46/22, 46/23 (amendments, read in MH-1520) | Based on the social protection law. Subsidy of the price for listed groups of children, up to 100 %; does not mention the compulsory programme |
 | Odluka o pedagoškim standardima i normativima za predškolski odgoj i obrazovanje (the Government, 10. 11. 2016) | 46/16; 12/21, 20/22, 35/24, 3/25 | Based on čl. 67; the standards of tač. a. A word search for 'finansir' and 'particip' in 46/16 finds nothing; not read whole |
 
 How the programme is paid for in practice (statements, not law):
@@ -261,3 +261,23 @@ Source: Općina Centar Sarajevo's copy, https://www.centar.ba/upload/modules/doc
 351ffa1cb58192315f03e659249ac32f5253786a6ad33dbe6824bbbac2cb9c7a). It does not print the number 22/00, which the two bills and the association of municipalities cite.
 Amendment check (2026-12-24): the act lists 1997 to 2026 (`gazette_toc.py --gazette ks`) name no other act on the law; issues with an empty list are named in the act's `meta.json`. The Constitutional Court of the
 FBiH found (U-14/09, U-21/09) that the canton had not adapted its law to 49/06. **Norms**: extracted in MH-1378 (`corpus/notes/canton-sarajevo.md`).
+
+## Kanton Sarajevo: paying for places in kindergartens (MH-1520)
+
+Gap found in MH-1515. Recipe: `scripts/corpus/ks_kindergartens.py`; edit list `scripts/corpus/amendments/canton-sarajevo-uredba-o-subvencioniranju-boravka-djece-….json`. Read on 2026-12-24.
+
+| Act | Gazette (Službene novine KS) | Status |
+|---|---|---|
+| Uredba o subvencioniranju boravka djece u predškolskim ustanovama na području Kantona Sarajevo | 9/20 (12. 3. 2020), 16/21 (22. 4. 2021), 22/22 (2. 6. 2022), 46/22 (17. 11. 2022), 46/23 (2. 11. 2023) | **Ingested**, the four amending decrees applied (4 edits); 17 articles, 40 norms |
+| Program sufinansiranja boravka djece predškolske dobi u privatnim predškolskim ustanovama … u školskoj 2026/27. godini | 16/26 (23. 4. 2026), pp. 68–69 | **Ingested**, as published; one entry, 48 norms |
+| Uredba o subvencioniranju troškova boravka djece … | 23/02 | Repealed by 9/20 čl. 16; not ingested (`U23-02.pdf` on the list below) |
+| Program sufinansiranja … u školskoj 2023./2024. godini; Odluka o sufinansiranju boravka djece … sa liste čekanja JU "Djeca Sarajeva" za školsku 2021./2022. godinu | 24/23; 32/21 | Earlier school years; act lists only |
+| Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom (basis of the decree) | 38/14 – prečišćeni tekst, 38/16, 44/17, 28/18, 52/21, 40/22, 13/25 | **Gap**: filed as MH-1529 |
+
+- **Where.** 9/20 and 16/26: `https://mo.ks.gov.ba/propisi-ministarstvo?page=12` and `?page=2`. All five decrees stand in one row of the list of the Ministry for Labour, Social Policy,
+  Displaced Persons and Refugees, `https://mrsri.ks.gov.ba/propisi?page=2` (`16_21.pdf`, `22-22.pdf`, `46_22.pdf`; 46/23 is named `uredba.pdf`). That list has 11 pages (`?page=0` … `10`). File
+  URLs and SHA-256 are in each `meta.json`. The same Ministry posted the draft of 16/21 (`/node/1947`; not used).
+- **Kinds of file.** 9/20, 16/21, 22/22: Type 3 fonts; the MH-808 glyph table lacked five of their drawings (y, w; bold s, f, m), all outside the decree, added from the sheet. The
+  Ministry for Labour's own copy of 9/20 gives only parts of its text and was not used. 46/22: a scan of page 1 of the issue (JPEG background, CCITT masks), transcribed from renderings of `g4.py --place`,
+  which now reads a filter given as a list of one. 46/23: a text layer with ĉ, Ĉ, ţ, Ţ, Ċ for č, Č, ž, Ž, đ. 16/26: proper Unicode.
+- **Amendment check.** Act lists of 2020 to 50/26 (`gazette_toc.py --gazette ks`; SUBVENCION, SUFINANSIRANJ, PREDŠKOLSK; only 3/21 could not be checked): no other act.

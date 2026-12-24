@@ -184,3 +184,4 @@ Every section of the source records in this directory and the files that hold it
 | FBiH rulebook on leasing the capacities of health care institutions (MH-1505) | `fbih--health-and-pensions` |
 | The law on the Indirect Taxation Authority (MH-1512) | `state--finance` |
 | Civil service law (MH-1516) | `state` |
+| Kanton Sarajevo: paying for places in kindergartens (MH-1520) | `canton-sarajevo` |

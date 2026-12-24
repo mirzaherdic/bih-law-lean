@@ -1,0 +1,31 @@
+{
+  "title": "Uredba o subvencioniranju boravka djece u predškolskim ustanovama na području Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 9/20, 16/21, 22/22, 46/22, 46/23",
+  "published": {
+    "issue": "9/20",
+    "date": "2020-03-12",
+    "source": "the running header of the gazette page ('Četvrtak, 12. 3. 2020.') and the act list of the issue on sluzbenilist.ba"
+  },
+  "source_urls": [
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/uredba_o_subvencioniranju_boravka_djece_u_predskolskim_ustanovama_na_podrucju_kantona_sarajevo_sn_ks_9_20.pdf",
+    "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/16_21.pdf",
+    "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/22-22.pdf",
+    "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/46_22.pdf",
+    "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/uredba.pdf"
+  ],
+  "fetched_at": "2026-12-24T20:10:08Z",
+  "consolidated": false,
+  "articles": 17,
+  "notes": [
+    "Made by the Government of Kanton Sarajevo under čl. 26 and 28 st. (1) of the Zakon o Vladi Kantona Sarajevo (36/14, 37/14) and čl. 164 of the Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom (Službene novine Kantona Sarajevo 38/14 – prečišćeni tekst, 38/16, 44/17, 28/18), not under the preschool law; Broj 02-04-5509-26/20 of 28. 2. 2020; in force on publication (12. 3. 2020), applied from 1. 4. 2020 (čl. 17). It repealed the decree of 23/02 (čl. 16).",
+    "Amendments applied: 16/21 (22. 4. 2021; Broj 02-04-16490-3/21: čl. 5 tač. j), 22/22 (2. 6. 2022; Broj 02-04-20333-14/22: čl. 8), 46/22 (17. 11. 2022; Broj 02-04-45291-1/22: čl. 6 st. (2)), 46/23 (2. 11. 2023; Broj 02-04-44125-2/23: čl. 5 tač. k). The first three in force on publication, 46/23 the day after it. Final provisions of 16/21, 22/22 and 46/23 not kept in the text: proceedings not finally decided by their entry into force end under their rules; 46/22 has no such provision.",
+    "Kept as printed: the item i) of čl. 5 ends with a full stop and j) and k) after it have no punctuation (the amending acts print none inside the quotation marks); 46/22 prints no closing quotation mark after 'propisima.'; 'pozitivno - pravnim' with spaces.",
+    "Not read: the social protection law of the canton, on which the decree rests and to whose definitions and pay limit čl. 2 st. (5) and čl. 6 st. (2) refer; it is not in the corpus and was amended after the decree (52/21, 40/22, 13/25, act lists).",
+    "Amendment check (2026-12-24, MH-1520): the act lists of every issue of Službene novine Kantona Sarajevo 2020–2026 to 50/26 (scripts/corpus/gazette_toc.py --gazette ks; 3/21 lists no act) searched for 'SUBVENCION' and 'PREDŠKOLSK': the decree, the four amending acts, and no other act amending, correcting or repealing it.",
+    "Text as extracted (scripts/corpus/ks_kindergartens.py): 9/20, 16/21 and 22/22 are gazette pages in Type 3 fonts without Unicode maps, read by scripts/corpus/type3_text.py; 46/22 is a scan of the gazette's first page, transcribed from renderings; 46/23 has a text layer whose fonts give č, Č, ž, Ž, đ as ĉ, Ĉ, ţ, Ţ, Ċ, put back. Enacting clause, title and signature left out. Lines rejoined: ', zaštite civilnih žrtava' / 'rata i zaštite porodice s'; 'vine Federacije BiH\", br.' / '2/98 i 48/99).'. Titles printed over two lines, moved to the heading: čl. 5, čl. 7, čl. 8, čl. 12.",
+    "Edits applied: 16/21 čl. 1: replace čl. 5; 22/22 čl. 1: replace_paragraph čl. 8; 46/22 čl. 1: replace čl. 6; 46/23 čl. 1: replace čl. 5.",
+    "Read 2026-12-24. SHA-256: 9/20 d08f6f26d65d141904b52ef32095702f44db0f443d6f2dc91fe480dff8fbefdc; 16/21 11d55ffb93322ed8440631d68a9a8a81712c7aaf2a23cb83f0d9d0d198449c61; 22/22 3a1a31897189e5bc9cb2efd0a2cbe432b025ae2d3ec37f0b34cf1766c8465db2; 46/22 c4f2aaaa8b47e8b923d10e01eb8ab42499ef9c1f6b94e4b9380b186d420ea321; 46/23 031ff9d8924c924a291976ceb582e0554fc8ee21038a86d8ba93cfb91bc47ae9."
+  ]
+}

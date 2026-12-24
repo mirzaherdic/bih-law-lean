@@ -88,5 +88,15 @@ class Jpeg(unittest.TestCase):
             jpeg_gray.gray(b"\x89PNG")
 
 
+class Filters(unittest.TestCase):
+    def test_filter_name_or_list_of_one(self):
+        image = {"/Subtype": "/Image", "/Filter": "/CCITTFaxDecode"}
+        self.assertTrue(g4.is_ccitt(image))
+        self.assertTrue(g4.is_ccitt({**image, "/Filter": ["/CCITTFaxDecode"]}))   # 46/22 on mrsri.ks.gov.ba (MH-1520)
+        self.assertFalse(g4.is_ccitt({**image, "/Filter": ["/FlateDecode", "/DCTDecode"]}))
+        self.assertFalse(g4.is_ccitt({**image, "/Subtype": "/Form"}))
+        self.assertFalse(g4.is_ccitt({"/Subtype": "/Image"}))
+
+
 if __name__ == "__main__":
     unittest.main()
