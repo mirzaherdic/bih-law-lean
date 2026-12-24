@@ -64,7 +64,7 @@ NOTES = [
     "displaced (chapter IV and parts of others govern the registration of rights): read it beside that article.",
     "Where it applies: only where a real property cadastre has been established (čl. 198 st. 2, čl. 199, čl. 211)."
     " Elsewhere the Zakon o premjeru i katastru zemljišta (\"Službeni list SRBiH\" 14/78, 12/87, 26/90, \"Službeni "
-    "list RBiH\" 4/93, 13/94, Službene novine FBiH 61/22) governs the land cadastre; it is not in the corpus.",
+    "list RBiH\" 4/93, 13/94, Službene novine FBiH 61/22) governs the land cadastre (corpus/fbih/zakon-o-premjeru-i-katastru-zemljista, MH-1470).",
     "NOT a complete text of the law in force. The decree with the force of law 4/93 and the law 13/94 (\"Službeni "
     "list RBiH\") were not found on any official site and are not applied: at least the fines of čl. 194–197 differ"
     " in an advocate's compilation that lists 4/93 (e.g. 14.000 to 25.000 dinars in čl. 194), so do not cite those"
@@ -117,10 +117,10 @@ def url(key: str) -> str:
     return SITE + FILES[key]["file"]
 
 
-def lines_of(name: str) -> list[str]:
+def lines_of(name: str, slug: str = SLUG) -> list[str]:
     """A transcription's lines without comments and page markers, paragraphs broken at a page end joined."""
     lines: list[str] = []
-    path = HERE / "transcribed" / f"{JURISDICTION}-{SLUG}-{name}.txt"
+    path = HERE / "transcribed" / f"{JURISDICTION}-{slug}-{name}.txt"
     for line in path.read_text(encoding="utf8").splitlines():
         if line.startswith("#") or line.startswith("=== str. ") or line == "[...]" or not line.strip():
             continue

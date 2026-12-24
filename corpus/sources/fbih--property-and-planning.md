@@ -289,5 +289,19 @@ All files but the last two rows are on the Federal Administration's page `https:
 
 - **Amendment check**: act lists of Službene novine FBiH 1994–2026 (matches KATAST, PREMJER, GEODETSK): 61/22 only; the
   Government still publishes yearly plans for establishing the cadastre (20/26). A new law is a draft (14. 1. 2026).
-- **Not ingested**: the Zakon o premjeru i katastru zemljišta (14/78 … 61/22), which governs the land cadastre where no
-  real property cadastre is established; the same page posts 14/78 and the 61/22 page.
+- The Zakon o premjeru i katastru zemljišta, which governs the land cadastre where no real property cadastre is
+  established, is the next section.
+
+## FBiH law on the survey and cadastre of land (MH-1470)
+
+`corpus/fbih/zakon-o-premjeru-i-katastru-zemljista`, built by `scripts/corpus/fbih_land_cadastre.py`. Probed on
+2026-12-24; same site and folder as the section above.
+
+| Text | File or place | Use |
+|---|---|---|
+| "Službeni list SRBiH" 14/78, as adopted | `Zakon-o-premjeru-i-katastru-zemljista.pdf`, scan with a poor OCR layer | **the text**, transcribed |
+| 61/22 (3. 8. 2022, item 1430) | `Zakon-o-dopunama-zakona-o-premjeru-i-katastru-zemljista.pdf`, gazette page, text layer; also the Government's register, item 36 of 2022 | **applied** |
+| "Službeni list SRBiH" 12/87, 26/90; "Službeni list RBiH" 4/93, 13/94 | not found: not among the PDFs of the Administration's page, nor in the first 60 matching addresses of its archived site (Wayback Machine), nor by web search; act texts on sluzbenilist.ba need a subscription | **not applied**: the fines of čl. 92–93 at least |
+| An advocate's compilation listing 14/78 to 61/22 | advokat-prnjavorac.com | compared only, not a source |
+
+- The four missing issues also amend the law on real property: if MH-1471 finds their pages, apply them here too.

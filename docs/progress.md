@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1470 · FBiH Zakon o premjeru i katastru zemljišta ingested (SRBiH 14/78 transcribed from a scan, FBiH 61/22 applied; 99 articles); 12/87, 26/90, RBiH 4/93 and 13/94 not found, recorded; both cadastre laws now read for BIH-0852, status unchanged
 - 2026-12-24 · MH-1169 · Cross-checked BIH-0908 (SBK Zakon o unutarnjim poslovima čl. 64 vs the federal pension law): certified, conditional on the open term 'interes službe'; the second module proves it on the same reading of čl. 64
 - 2026-12-24 · MH-1168 · Proved BIH-2046 as an impossible duty (a craftsman doing craft works on a large building in Županija Posavska must keep a court-register decision on site, čl. 139 st. 1; none can exist for a craftsman), if the building is no 'objekt manjeg značaja' or small site (čl. 139 st. 2, an open term); houses of up to 300 m2 left as the less certain case; cross-check filed.
 - 2026-12-24 · MH-1167 · Cross-check of BIH-0903 to BIH-0907 (craftsmen as contractors asked for a court register decision, five cantonal building laws): all five proved again independently as impossible duties on the literal reading and certified
