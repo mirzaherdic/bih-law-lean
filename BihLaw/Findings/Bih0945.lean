@@ -61,7 +61,7 @@ structure Building where
   excludedPlace : Bool
   /-- it fits the planning documents (čl. 8 tač. b) or, where čl. 9 applies, the buildings around it -/
   fitsPlan : Bool
-  /-- it meets the building standards (čl. 8 tač. d) -/
+  /-- it meets the building standards, or was built by 1 June 1974 and is exempt from them (čl. 8 tač. d) -/
   meetsStandards : Bool
   deriving Repr
 

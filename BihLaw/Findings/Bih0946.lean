@@ -23,6 +23,12 @@ then two duties collide in the same situation (`conflict_as_duty`).
 **The conditions of LEG čl. 6** are encoded: st. 1–2 (a request filed in time, sound installations, the certified statement) and st. 3
 (the confirmation of the authority). That a connection follows the utility's technical rules is no condition of the text.
 
+**Electricity** (added in MH-1202, the cross-check). The FBiH Zakon o električnoj energiji (Službene novine Federacije BiH 60/23)
+čl. 78 st. 2 tač. b lets the operator connect a building without a permit temporarily "ako je izgrađeni objekat u postupku
+legalizacije", with a certificate of the body competent for building permits. It is a later federal law, special to electricity.
+Whether it takes the case out of the offence of čl. 100 st. 2 is not decided here; it is written as an exception of that norm, so
+the collision is proved for the water supply and the sewer only.
+
 **Priority.** Two legal orders, so *lex specialis* and *lex posterior* do not order the norms (`unsettled_of_order_ne`); no text yields.
 FBiH čl. 116a obliges the cantons to harmonise their laws and does not say which norm applies until they do.
 -/
@@ -113,19 +119,34 @@ do tri godine."
 
 Conditions encoded: a building built without a permit (not one built against its permit); water, sewer or electricity; the reach
 `r`. A criminal offence is read as a prohibition of the act it describes. The provision has no exception for a temporary connection
-or a pending request. Compliant: not approving. -/
+or a pending request. Exception from another law: the temporary electricity connection of a building being legalised (Zakon o
+električnoj energiji čl. 78 st. 2 tač. b; see the header). Compliant: not approving. -/
 def connectionPunished (r : Reach) : Norm Request Decision :=
   { source := { jurisdiction := .fbih, rank := .law,
                 act := "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
                 gazette := "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
                 article := "čl. 100 st. 2" }
     scope := fun s => s.irregularity = .noPermit ∧ s.network ≠ .other ∧ r.covers s
+    exceptions :=
+      [{ source := { jurisdiction := .fbih, rank := .law,
+                     act := "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+                     gazette := "Službene novine Federacije BiH 60/23", article := "čl. 78 st. 2 tač. b" },
+         holds := fun s => s.network = .electricity ∧ s.legalisationPending = true ∧ s.confirmation = true }]
     deontic := .duty fun _ c => c ≠ .approve }
 
-/-- Every case of the cantonal provision that the federal one reaches is a genuine conflict. -/
+/-- The federal provision governs a building without a permit within its reach, on a network other than electricity. -/
+theorem punished_applies (r : Reach) (s : Request) (hi : s.irregularity = .noPermit) (hn : s.network ≠ .other)
+    (he : s.network ≠ .electricity) (hr : r.covers s) : (connectionPunished r).applies s := by
+  refine ⟨⟨hi, hn, hr⟩, ?_⟩
+  intro e hm
+  rw [List.mem_singleton.mp hm]
+  exact fun h => he h.1
+
+/-- Every case of the cantonal provision that the federal one reaches, electricity apart, is a genuine conflict. -/
 theorem genuine_of (r : Reach) (s : Request) (h : connectionConditions s) (hi : s.irregularity = .noPermit)
-    (hn : s.network ≠ .other) (hr : r.covers s) : GenuineConflict connectionAllowed (connectionPunished r) :=
-  ⟨s, ⟨Norm.applies_of_no_exceptions rfl h, Norm.applies_of_no_exceptions rfl ⟨hi, hn, hr⟩,
+    (hn : s.network ≠ .other) (he : s.network ≠ .electricity) (hr : r.covers s) :
+    GenuineConflict connectionAllowed (connectionPunished r) :=
+  ⟨s, ⟨Norm.applies_of_no_exceptions rfl h, punished_applies r s hi hn he hr,
       ⟨.approve, rfl, fun hc => hc rfl⟩⟩,
     unsettled_of_order_ne (fun e => Jurisdiction.noConfusion e) (fun h => h) (fun h => h)⟩
 
@@ -142,17 +163,17 @@ are sound, the certified statement is signed and the authority's confirmation is
 to the water main is to be allowed. FBiH čl. 100 st. 2 punishes the utility's responsible person who approves it with one to three
 years in prison, since the house was built 'bez odobrenja nadležnog organa' and still has no permit. -/
 theorem conflict : GenuineConflict connectionAllowed (connectionPunished .anyBuilding) :=
-  genuine_of _ house ⟨rfl, rfl, rfl, rfl⟩ rfl (by decide) trivial
+  genuine_of _ house ⟨rfl, rfl, rfl, rfl⟩ rfl (by decide) (by decide) trivial
 
 /-- The same with čl. 6 st. 2 read as an order: approve, and do not approve. -/
 theorem conflict_as_duty : GenuineConflict connectionOrdered (connectionPunished .anyBuilding) :=
   ⟨house, ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl⟩,
-      Norm.applies_of_no_exceptions rfl ⟨rfl, by decide, trivial⟩, fun _ h => h.2 h.1⟩,
+      punished_applies _ _ rfl (by decide) (by decide) trivial, fun _ h => h.2 h.1⟩,
     unsettled_of_order_ne (fun e => Jurisdiction.noConfusion e) (fun h => h) (fun h => h)⟩
 
 /-- On the narrow reading of FBiH čl. 100 st. 2, for a building of federal competence, if LEG čl. 6 st. 2 covers it. -/
 theorem conflict_federalCompetence : GenuineConflict connectionAllowed (connectionPunished .federalCompetence) :=
-  genuine_of _ federalBuilding ⟨rfl, rfl, rfl, rfl⟩ rfl (by decide) rfl
+  genuine_of _ federalBuilding ⟨rfl, rfl, rfl, rfl⟩ rfl (by decide) (by decide) rfl
 
 /-- On the narrow reading, a building of cantonal competence is no case of the federal provision. -/
 theorem apart_if_narrow_and_cantonal (s : Request) (h : s.competence = .cantonal) :
@@ -165,6 +186,11 @@ theorem apart_if_narrow_and_cantonal (s : Request) (h : s.competence = .cantonal
 theorem apart_if_departed (r : Reach) (s : Request) (h : s.irregularity = .departedFromPermit) :
     ¬ Collide connectionAllowed (connectionPunished r) s :=
   fun ⟨_, hb, _⟩ => Irregularity.noConfusion (h.symm.trans hb.1.1)
+
+/-- Control: electricity, with the later electricity law as an exception. -/
+theorem apart_if_electricity (r : Reach) (s : Request) (h : s.network = .electricity) :
+    ¬ Collide connectionAllowed (connectionPunished r) s :=
+  fun ⟨ha, hb, _⟩ => hb.2 _ (List.mem_singleton.mpr rfl) ⟨h, ha.1.1, ha.1.2.2.2⟩
 
 /-- Control: a network the federal provision does not name. -/
 theorem apart_if_other_network (r : Reach) (s : Request) (h : s.network = .other) :

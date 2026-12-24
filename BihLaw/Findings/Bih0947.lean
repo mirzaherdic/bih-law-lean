@@ -27,8 +27,9 @@ body that obtains them itself, and nothing collides (`apart_if_anyone_may_supply
 
 **The documents.** Under ZUP čl. 169 st. 1 and 3 documents issued on facts in an official record, whatever their name, have the force of
 public documents. That an administrative body keeps an official record of the facts the document shows is a condition of the
-federal norm (`officialRecord`; čl. 169 st. 4: a record established by law or other regulation); the law on the cadastre is not in
-`corpus/` and is not relied on.
+federal norm (`officialRecord`; čl. 169 st. 4: a record established by law or other regulation). Read in MH-1202, the cross-check: the Zakon o
+premjeru i katastru zemljišta has the municipal administrative body keep the land cadastre (čl. 9 st. 2, 10 st. 1, 55 st. 1) and
+issue from it a 'kopiju plana, prepis podataka iz katastarskog operata ili drugu ispravu' (čl. 11 st. 1).
 
 **Buildings built by 1 June 1974** have their own list (čl. 7 st. 5, 'Iznimno'), which is an exception here; it asks for a copy of the
 cadastral plan too, with the building drawn in, and is not modelled.
