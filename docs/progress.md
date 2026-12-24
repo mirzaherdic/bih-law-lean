@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1145 · Cross-check: BIH-0823, 0824, 0825, 0826 (Kanton Sarajevo school law 27/24 against the framework law 18/03) certified; second formalizations written blind and committed first, then completed after the comparison
 - 2026-12-24 · MH-1454 · Extracted the norms of the FBiH electricity law (60/23): 924 norms on all 174 articles, every paragraph and item read; first energy conventions (corpus/conventions/energy-and-communal-services.md); leads for MH-1457
 - 2026-12-24 · MH-1144 · Cross-check: BIH-0819, 0820, 0821 and 0822 certified (Kanton Sarajevo school start, early enrolment, deferral, catchment area vs the framework law on education); for BIH-0821 the collision is proved on both readings of 'osloboditi upisa'
 - 2026-12-24 · MH-1143 · Unknown-investor clause of six cantons' spatial planning laws (appeal period from the posting) vs FBiH ZUP čl. 92, 227 st. 2: BIH-1591 to 1596 proved as GenuineConflict, as in BIH-0818, 0851, 0928; cross-checks filed
