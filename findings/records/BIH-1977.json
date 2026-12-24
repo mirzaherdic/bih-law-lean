@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1977",
+  "title": "Birth outside a health institution: to be reported within 15 days (FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 6 st. 1) vs within 30 days (Zakon o matičnim knjigama čl. 14 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti",
+      "gazette": "Službene novine Federacije BiH 68/12, 83/14",
+      "article": "čl. 6 st. 1",
+      "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20prijave%20rodjenja%20djeteta%20i%20potvrde%20o%20smrti.doc",
+      "quote": "Dijete koje je rođeno van zdravstvene ustanove bez prisustva ljekara ili babice dužan je prijaviti otac djeteta zdravstvenoj ustanovi … što se mora izvršiti u roku od 15 dana od dana rođenja djeteta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 14 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Rođenje djeteta u zdravstvenoj ustanovi mora se prijaviti u roku od 15 dana, a u ostalim slučajevima u roku od 30 dana od dana rođenja djeteta."
+    }
+  ],
+  "explanation": "A child is born at home without a doctor or midwife and the father reports the birth on the 20th day. Under the law he is in time (30 days for births outside an institution); under the rulebook he is five days late. Doubts: (1) the recipients may differ: the rulebook speaks of the report to the health institution, the law does not say to whom, and čl. 13 and 15 of the law point to the registrar; the two terms may be meant as stages (15 days for the parent, then 15 days for the doctor to fill in the form, čl. 5 st. 4 of the rulebook), which add up to the 30; (2) a father who reports within 15 days meets both, so the clash is between the freedom the law leaves and the shorter duty; (3) the rulebook names no consequence of being late; the instruction on keeping registers (tač. 72 st. 5) asks for a decision only after 30 days. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+  "found_in": "MH-1072",
+  "found_at": "2026-12-24"
+}

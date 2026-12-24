@@ -100621,5 +100621,364 @@
     "explanation": "Found in MH-1389 (documentation/leads/mh-1389-zdk-local-self-government.md). Witness: the post of secretary of a municipal council in the canton is to be filled. The cantonal law has the council elect the secretary on the councillors' proposal, and dismiss them; the Constitution makes the mayor competent to appoint and dismiss the municipal officials. The post is filled by one act of one organ. The reading this rests on: the secretary, who does the work professionally and is not a councillor by the text, is a 'općinski službenik'. Inside the cantonal law the pair is settled: čl. 23 st. 2 item 2 (the mayor appoints all officials) is general and čl. 17 st. 4 special; that does not reach the Constitution. Čl. 58 st. 4 of 49/06 did not end the provision: 49/06 does not mention the secretary (its čl. 13 st. 2 names only the chair and the deputy, in an open list). Text of the cantonal law: 13/98 with 8/00 and 2/05 applied in this project; no official consolidated text. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) the secretary may be an official of the council itself and not one of the 'općinski službenici' of čl. VI.6, whom the mayor leads; the civil service law (29/03, čl. 5 st. 3) exempts councillors and the mayor and does not mention the secretary; (2) the Constitution gives a competence and does not say 'only'; it is read as exclusive because one post has one appointing organ; (3) čl. VI.5 st. 1 lets the council adopt its own rules of procedure, which may be read to cover its secretary.",
     "found_in": "MH-1389",
     "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1976",
+    "title": "Daily copy of the electronic register data: may stay in another part of the same building as the server (FBiH Pravilnik o tehničkoj zaštiti čl. 10 st. 4) vs data on a medium may not be kept in the building where they are processed (Zakon o matičnim knjigama čl. 58 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o tehničkoj zaštiti objekata i prostora za smještaj i čuvanje matičnih knjiga, spisa i matičnog registra",
+        "gazette": "Službene novine Federacije BiH 68/12, 59/13",
+        "article": "čl. 10 st. 4",
+        "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20tehnickoj%20zastiti%20objekata%20i%20prostora%20za%20smjestaj%20i%20pohranu%20maticnih%20knjiga%2C%20spisa%20i%20maticnog%20registra.doc",
+        "quote": "Dnevna kopija zaštićenih podataka iz stava 1. ovog člana se mora nalaziti u drugom dijelu objekta u odnosu na prostor u kojem se nalazi server ili po mogućnosti u drugom objektu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o matičnim knjigama",
+        "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+        "article": "čl. 58 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+        "quote": "Podaci na magnetnom ili drugom mediju ne smiju se čuvati u zgradi u kojoj se vrši obrada podataka koji su predmet upisa u matične knjige."
+      }
+    ],
+    "explanation": "A municipality keeps the server and the registrar's office in its town hall and puts the daily backup in another room of the same town hall. The rulebook is satisfied: another part of the building is enough and another building is only preferred. The law forbids keeping data on any medium in the building where the register data are processed. The law was in force first and is the higher act; the rulebook was issued under its čl. 79. Doubts: (1) a municipality that uses another building meets both, so the clash is between what the rulebook allows and the law forbids, not between two duties; (2) čl. 58 st. 2 only bars keeping the written and the electronic original in the same room, which would be pointless if st. 3 already barred the electronic data from the building, so st. 3 may mean only portable media; a backup copy is the plainest case of those; (3) the rulebook čl. 11 st. 4 extends the same rule to the cantonal ministry, where it is less clear that register data are 'processed'. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+    "found_in": "MH-1072",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1977",
+    "title": "Birth outside a health institution: to be reported within 15 days (FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 6 st. 1) vs within 30 days (Zakon o matičnim knjigama čl. 14 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti",
+        "gazette": "Službene novine Federacije BiH 68/12, 83/14",
+        "article": "čl. 6 st. 1",
+        "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20prijave%20rodjenja%20djeteta%20i%20potvrde%20o%20smrti.doc",
+        "quote": "Dijete koje je rođeno van zdravstvene ustanove bez prisustva ljekara ili babice dužan je prijaviti otac djeteta zdravstvenoj ustanovi … što se mora izvršiti u roku od 15 dana od dana rođenja djeteta."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o matičnim knjigama",
+        "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+        "article": "čl. 14 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+        "quote": "Rođenje djeteta u zdravstvenoj ustanovi mora se prijaviti u roku od 15 dana, a u ostalim slučajevima u roku od 30 dana od dana rođenja djeteta."
+      }
+    ],
+    "explanation": "A child is born at home without a doctor or midwife and the father reports the birth on the 20th day. Under the law he is in time (30 days for births outside an institution); under the rulebook he is five days late. Doubts: (1) the recipients may differ: the rulebook speaks of the report to the health institution, the law does not say to whom, and čl. 13 and 15 of the law point to the registrar; the two terms may be meant as stages (15 days for the parent, then 15 days for the doctor to fill in the form, čl. 5 st. 4 of the rulebook), which add up to the 30; (2) a father who reports within 15 days meets both, so the clash is between the freedom the law leaves and the shorter duty; (3) the rulebook names no consequence of being late; the instruction on keeping registers (tač. 72 st. 5) asks for a decision only after 30 days. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+    "found_in": "MH-1072",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1978",
+    "title": "Registrar without the special exam: works on under the earlier authorisation, with six months from appointment to pass (FBiH Pravilnik o posebnom stručnom ispitu za matičara čl. 2 st. 3, čl. 16) vs only a person who has passed the exam can be a registrar (Zakon o matičnim knjigama čl. 9 st. 2, čl. 10 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+        "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+        "article": "čl. 16",
+        "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+        "quote": "Posebno ovlaštenje za obavljanje poslova vođenja matičnih knjiga kandidat stiče kada položi poseban stručni ispit za matičara … a do tada važi ovlaštenje za obavljanje poslova matičara koje je matičar (kandidat) imao na osnovu rješenja o rasporedu na radno mjesto."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+        "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+        "article": "čl. 2 st. 3",
+        "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+        "quote": "nakon zasnivanja radnog odnosa i raspoređivanja i postavljenja na radno mjesto matičara, s tim što se u ovom slučaju ispit mora položiti u roku od šest mjeseci od dana postavljenja na radno mjesto matičara."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o matičnim knjigama",
+        "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+        "article": "čl. 10 st. 1 tač. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+        "quote": "ima položen posebni stručni ispit za matičara kao uvjet za dobijanje ovlaštenja za obavljanje poslova matičara iz člana 9. stav 2. ovog zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o matičnim knjigama",
+        "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+        "article": "čl. 9 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+        "quote": "Posebno ovlaštenje iz stava 1. ovog člana utvrđuje se rješenjem koje donosi općinski načelnik, odnosno gradonačelnik nakon što matičar položi poseban stručni ispit za matičara"
+      }
+    ],
+    "explanation": "A municipality appoints a new registrar who has not yet passed the exam. The rulebook lets the registrar be appointed, gives six months to pass, and until then keeps the authorisation from the decision on the posting. The law makes the passed exam a condition for being a registrar at all, grants the authorisation to enter data and sign only after it, and fines the person who appoints a registrar who does not meet the conditions (čl. 74 st. 1 tač. 3). The law's own exception (čl. 80) covers only those already in post when it took effect and expired after two years. Doubts: (1) čl. 16 could be read as serving only the persons of čl. 80, whom čl. 2 st. 4 also names; it does not say so, and čl. 2 st. 3 is general; (2) čl. 9 st. 2 of the law says 'nakon što matičar položi', which seems to accept that somebody may hold the post before the exam and only lack the authorisation; then čl. 16, not čl. 2 st. 3, carries the clash. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+    "found_in": "MH-1072",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1979",
+    "title": "Application for the registrars' exam: the candidate must enclose a certificate from the register of births (FBiH Pravilnik o posebnom stručnom ispitu za matičara čl. 6 st. 3 tač. 3) vs the body obtains register data ex officio (Zakon o matičnim knjigama čl. 6 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+        "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+        "article": "čl. 6 st. 3",
+        "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+        "quote": "Kandidat je dužan uz zahtjev iz stava 1. ovog člana priložiti sljedeće akte:\n1) dokaz o završenoj stručnoj spremi iz člana 2. stav 2. ovog pravilnika;\n2) dokaz o radnom iskustvu;\n3) uvjerenje iz matične knjige rođenih koje sadrži lično ime (ime oca ili majke), datum i mjesto rođenja kandidata."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o matičnim knjigama",
+        "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+        "article": "čl. 6 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+        "quote": "Kada organi uprave i drugi organi ili pravna lica rješavaju po zahtjevu građana ili po službenoj dužnosti o određenim pravima i dužnostima građana, a za rješavanje tih zahtjeva potrebne su činjenice ili podaci iz matičnih knjiga, dužni su dokaz o tim činjenicama i podacima pribaviti po službenoj dužnosti od organa uprave općine i grada nadležnog za matične knjige"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 158 st. 4",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije."
+      }
+    ],
+    "explanation": "A candidate asks the Federal Ministry to be admitted to the exam and does not enclose the birth certificate. The rulebook makes the enclosure the candidate's duty; the law on registers makes the Ministry get the proof itself, and the procedure law forbids asking the party for it. The same pattern as BIH-1837, BIH-1701 and BIH-1941. Doubts: (1) both can be met if the candidate encloses the certificate and the Ministry also obtains it, so the clash lies in whether an application can be treated as incomplete for lack of it; against the procedure law it is direct, because that law forbids the demand; (2) a person born outside the Federation is in no register of a Federation body. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+    "found_in": "MH-1072",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1980",
+    "title": "Registrar appointed with under six months of work experience: must pass the exam within six months of appointment, but only a candidate with one year of experience is admitted (FBiH Pravilnik o posebnom stručnom ispitu za matičara čl. 2 st. 2, 3, čl. 6 st. 4)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+        "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+        "article": "čl. 2 st. 3",
+        "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+        "quote": "nakon zasnivanja radnog odnosa i raspoređivanja i postavljenja na radno mjesto matičara, s tim što se u ovom slučaju ispit mora položiti u roku od šest mjeseci od dana postavljenja na radno mjesto matičara."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+        "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+        "article": "čl. 2 st. 2",
+        "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+        "quote": "koja obavljaju poslove iz stava 1. ovog člana i koja imaju najmanje jednu godinu radnog iskustva."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+        "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+        "article": "čl. 6 st. 4",
+        "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+        "quote": "Federalni ministar donosi rješenje kojim odobrava polaganje ispita za matičara kandidatu koji ispunjava uvjete za polaganje ispita iz člana 2. ovog pravilnika, odnosno rješenje kojim odbija zahtjev za polaganje ispita kandidatu koji ne ispunjava propisane uvjete."
+      }
+    ],
+    "explanation": "A person with three months of work experience is appointed registrar. The exam must be passed within six months, that is with at most nine months of experience; the minister must refuse a candidate who does not meet čl. 2, which speaks of at least one year of experience. No act of the registrar can meet the duty in time. The FBiH law on employees (namještenici) lets such a person be appointed: its general conditions ask for no experience (čl. 24), and čl. 32 st. 2 speaks of staff with six months. Doubts: (1) čl. 2 st. 2 may describe who is under the duty rather than who is admitted; then a registrar under one year is not bound yet, but st. 3 fixes the six months from the appointment without that exception, and the law čl. 10 st. 1 still wants the exam; (2) a municipality can avoid the case by asking for a year of experience in the vacancy; (3) the finding does not cover a person appointed with six months of experience or more. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+    "found_in": "MH-1072",
+    "found_at": "2026-12-24",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "A person with three months of work experience is appointed to the post of registrar without having passed the special exam.",
+      "why_impossible": "At the end of the six months the registrar has nine months of experience; the minister has to refuse admission to a candidate with less than one year, so the exam cannot be passed within the time limit whatever the registrar does."
+    }
+  },
+  {
+    "id": "BIH-1981",
+    "title": "Minister's decision on admission to the registrars' exam: a rulebook gives an appeal and names the Appeals Board (FBiH Pravilnik o posebnom stručnom ispitu za matičara čl. 6 st. 6) vs the right of appeal and the body deciding on it are set by a federal law (Zakon o upravnom postupku čl. 222 st. 1, 4, čl. 224 st. 7)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+        "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+        "article": "čl. 6 st. 6",
+        "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+        "quote": "Protiv rješenja iz stava 4. ovog člana može se izjaviti žalba Odboru državne službe za žalbe Federacije Bosne i Hercegovine u roku od 15 dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 222 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "(1) Pravo žalbe protiv prvostepenih rješenja federalnih organa uprave i federalnih ustanova uređuje se federalnim zakonom iz odgovarajuće upravne oblasti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 222 st. 4",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "(4) Zakonima iz st. 1. i 2. ovog člana određuje se i organ koji će rješavati o žalbi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 224 st. 7",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "(7) O žalbi protiv prvostepenih rješenja federalnih organa uprave i federalne ustanove rješava federalni organ određen federalnim zakonom."
+      }
+    ],
+    "explanation": "A person not yet employed in a public body (čl. 2 st. 3 lets the exam be taken before employment) is refused admission and appeals to the Appeals Board, as the rulebook says. The procedure law leaves the right of appeal against a federal body's decision, and the choice of the deciding body, to a federal law. The law on registers names no appeal against first-instance decisions of the Federal Ministry (čl. 71 is about the municipal and cantonal bodies), and the law on the civil service (čl. 65 st. 7) opens the Board to a civil servant, a body or the Agency, not to an outside candidate. If there is no appeal, an administrative dispute is open at once (čl. 222 st. 6), so the choice of remedy decides whether the time limit for the court is kept. Doubts: (1) the candidate who is already a civil servant may come under the civil service law; the finding is limited to one who is not; (2) this is a question of who may make a rule as much as of its content; the clash in content is that the Board must decide the appeal under the rulebook and has no jurisdiction under the laws; (3) other laws were searched only for the Board, not read whole. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+    "found_in": "MH-1072",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1982",
+    "title": "Death certificate of a person who died in an institution in the Federation and is buried outside it: sent to the register office of the last residence (FBiH Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti čl. 12 st. 3) vs the death is reported to the registrar of the place of death (Zakon o matičnim knjigama čl. 27 st. 5)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti",
+        "gazette": "Službene novine Federacije BiH 68/12, 83/14",
+        "article": "čl. 12 st. 3",
+        "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20prijave%20rodjenja%20djeteta%20i%20potvrde%20o%20smrti.doc",
+        "quote": "Potvrdu o smrti iz stava 2. ovog člana zdravstvena ustanova dostavlja matičnoj službi općine i grada u kojoj umrlo lice ima posljednje prijavljeno prebivalište"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o matičnim knjigama",
+        "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+        "article": "čl. 27 st. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+        "quote": "Ako se lice koje je umrlo na teritoriji Federacije sahranjuje u inozemstvu ili u drugom entitetu ili Brčko Distriku činjenica smrti prijavljuje se matičaru matičnog područja u kojem je smrt nastupila i upisuje se u matičnu knjigu umrlih koja se vodi za to mjesto."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o matičnim knjigama",
+        "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+        "article": "čl. 28 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+        "quote": "Činjenicu smrti lica koje je umrlo u zdravstvenoj ustanovi, kasarni, kazneno-popravnoj ustanovi, hotelu, internatu ili drugoj ustanovi ili pravnom licu ili organizaciji - dužni su prijaviti pravni subjekti u kojima je lice umrlo."
+      }
+    ],
+    "explanation": "A resident of Zenica dies in a hospital in Sarajevo and is buried in Serbia. The rulebook makes the hospital send the death certificate to Zenica; under the law the hospital reports the death to the registrar in Sarajevo, who enters it there. The certificate is the basis of the entry (law čl. 29), so the registrar who has to make the entry is not the one who gets it. The rulebook repeats only the general rule of law čl. 27 st. 2 and leaves out the special cases of st. 3 to 5 (unknown place of death, death in transport or a traffic accident, burial outside the Federation). Related: BIH-1736, BIH-1737, which concern čl. 27 itself. Doubts: (1) the hospital can do both if it issues more than one copy, and the rulebook does not say how many there are; (2) the rulebook speaks of sending the certificate and st. 4 leaves the report to the persons of law čl. 28; for a death in a hospital they are the same subject; (3) the rulebook may be read together with čl. 27 st. 5 as the special rule of the higher act. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+    "found_in": "MH-1072",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1983",
+    "title": "Birth outside a health institution with a doctor or midwife present: no report form (FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 4 st. 2)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti",
+        "gazette": "Službene novine Federacije BiH 68/12, 83/14",
+        "article": "čl. 1",
+        "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20prijave%20rodjenja%20djeteta%20i%20potvrde%20o%20smrti.doc",
+        "quote": "Ovim pravilnikom propisuju se: postupak utvrđivanja činjenice rođenja djeteta i obrasci prijave rođenja djeteta u zdravstvenoj ustanovi i van zdravstvene ustanove radi upisa u matične knjige rođenih"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti",
+        "gazette": "Službene novine Federacije BiH 68/12, 83/14",
+        "article": "čl. 4 st. 2",
+        "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20prijave%20rodjenja%20djeteta%20i%20potvrde%20o%20smrti.doc",
+        "quote": "Prijava o rođenju djeteta u zdravstvenoj ustanovi izdaje se na Obrascu broj 1, a prijava o rođenju djeteta van zdravstvene ustanove bez prisustva ljekara ili babice izdaje se na Obrascu broj 2."
+      }
+    ],
+    "explanation": "A midwife attends a birth at home. Obrazac 1 is for a birth in an institution, Obrazac 2 for one outside it without a doctor or midwife; this birth is neither, and čl. 6, on who reports and within what time, is limited to the same case. The entry in the register may be made only on one of the two forms (instruction on keeping registers tač. 17), and the law čl. 15 st. 2 expects the midwife or doctor who took part to report the birth on the prescribed form. Doubts: (1) čl. 7 st. 2 seems to use Obrazac 1 for a birth in transport, which may show that a birth with staff present counts as one in the institution; (2) later bylaws call Obrazac 2 simply the form for a child born outside an institution (citizenship rulebook čl. 15 st. 1), and a registrar will in practice take it; (3) the printed forms are not in the corpus and may say more. The discovery schedule fbih-popr-4 lists this case as its only gap. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+    "found_in": "MH-1072",
+    "found_at": "2026-12-24",
+    "defect": {
+      "domain": "the report forms for a birth in a health institution and outside one",
+      "domain_norm": 1,
+      "situation": "A child is born at home with a midwife present.",
+      "searched": [
+        "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti, all articles (the forms in its annex are not in the corpus)",
+        "Zakon o matičnim knjigama čl. 13, 14, 15, 18, 79",
+        "Uputstvo o načinu vođenja matičnih knjiga tač. 17 and 72",
+        "Pravilnik o upisu državljanstva Federacije BiH u matične knjige: searched for \"prijava rođenja\""
+      ],
+      "not_discretion": "The rulebook assigns each form to a described case and gives nobody the choice of the form; čl. 1 says it prescribes the forms for births outside an institution without exception, and the law čl. 79 st. 2 orders it to."
+    }
+  },
+  {
+    "id": "BIH-1984",
+    "title": "Printing of the register sheets: one-sided (FBiH Pravilnik o obrascima matičnih knjiga čl. 6 st. 2) vs the sheet's second page holds the column for later entries (čl. 6 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o obrascima matičnih knjiga i drugim aktima iz matičnih knjiga",
+        "gazette": "Službene novine Federacije BiH 86/12, 25/13, 36/13, 45/13, 66/13, 8/15",
+        "article": "čl. 6 st. 2",
+        "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20maticnih%20knjiga%20dr_aktima%20iz%20maticnih%20knjiga.doc",
+        "quote": "Listovi izvornika matičnih knjiga se štampaju jednostrano, osim posebne matične knjige državljana kod Obrazac broj 2 i Obrazac broj 2A koji se štampaju jednostrano."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o obrascima matičnih knjiga i drugim aktima iz matičnih knjiga",
+        "gazette": "Službene novine Federacije BiH 86/12, 25/13, 36/13, 45/13, 66/13, 8/15",
+        "article": "čl. 6 st. 3",
+        "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20maticnih%20knjiga%20dr_aktima%20iz%20maticnih%20knjiga.doc",
+        "quote": "Jedna stranica lista matične knjige rođenih, matične knjige vjenčanih, matične knjige umrlih i posebne matične knjige državljana kod Obrasca broj 2B, predstavlja rubrike u koje se upisuju podaci u okviru osnovnog upisa, a druga stranica predstavlja samo rubriku za \"Naknadni upisi i zabilješke\"."
+      }
+    ],
+    "explanation": "The printer of the registers must print sheets on one side only, yet both pages of a sheet of the births, marriages and deaths registers have printed content: the columns of the basic entry on one and the column for later entries on the other. The exception in st. 2 is also 'jednostrano', the same as the rule, so it has no meaning; the amendment 36/13 čl. 1 replaced 'dvostrano' by the whole phrase, rule and exception, and wrote the present st. 3 at the same time. Doubts: (1) 'stranica lista' may be meant as the facing page of an open book, printed on the next sheet; then one-sided printing can be kept, at twice the number of sheets; (2) if it is only a slip of the amendment it is a mechanical error and not a conflict; a reader with the gazette 36/13 and the printed form should decide. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+    "found_in": "MH-1072",
+    "found_at": "2026-12-24"
   }
 ]

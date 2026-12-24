@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1979",
+  "title": "Application for the registrars' exam: the candidate must enclose a certificate from the register of births (FBiH Pravilnik o posebnom stručnom ispitu za matičara čl. 6 st. 3 tač. 3) vs the body obtains register data ex officio (Zakon o matičnim knjigama čl. 6 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+      "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+      "article": "čl. 6 st. 3",
+      "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+      "quote": "Kandidat je dužan uz zahtjev iz stava 1. ovog člana priložiti sljedeće akte:\n1) dokaz o završenoj stručnoj spremi iz člana 2. stav 2. ovog pravilnika;\n2) dokaz o radnom iskustvu;\n3) uvjerenje iz matične knjige rođenih koje sadrži lično ime (ime oca ili majke), datum i mjesto rođenja kandidata."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 6 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Kada organi uprave i drugi organi ili pravna lica rješavaju po zahtjevu građana ili po službenoj dužnosti o određenim pravima i dužnostima građana, a za rješavanje tih zahtjeva potrebne su činjenice ili podaci iz matičnih knjiga, dužni su dokaz o tim činjenicama i podacima pribaviti po službenoj dužnosti od organa uprave općine i grada nadležnog za matične knjige"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije."
+    }
+  ],
+  "explanation": "A candidate asks the Federal Ministry to be admitted to the exam and does not enclose the birth certificate. The rulebook makes the enclosure the candidate's duty; the law on registers makes the Ministry get the proof itself, and the procedure law forbids asking the party for it. The same pattern as BIH-1837, BIH-1701 and BIH-1941. Doubts: (1) both can be met if the candidate encloses the certificate and the Ministry also obtains it, so the clash lies in whether an application can be treated as incomplete for lack of it; against the procedure law it is direct, because that law forbids the demand; (2) a person born outside the Federation is in no register of a Federation body. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+  "found_in": "MH-1072",
+  "found_at": "2026-12-24"
+}

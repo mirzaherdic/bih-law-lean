@@ -1,0 +1,45 @@
+{
+  "id": "BIH-1980",
+  "title": "Registrar appointed with under six months of work experience: must pass the exam within six months of appointment, but only a candidate with one year of experience is admitted (FBiH Pravilnik o posebnom stručnom ispitu za matičara čl. 2 st. 2, 3, čl. 6 st. 4)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+      "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+      "article": "čl. 2 st. 3",
+      "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+      "quote": "nakon zasnivanja radnog odnosa i raspoređivanja i postavljenja na radno mjesto matičara, s tim što se u ovom slučaju ispit mora položiti u roku od šest mjeseci od dana postavljenja na radno mjesto matičara."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+      "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+      "quote": "koja obavljaju poslove iz stava 1. ovog člana i koja imaju najmanje jednu godinu radnog iskustva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+      "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+      "article": "čl. 6 st. 4",
+      "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+      "quote": "Federalni ministar donosi rješenje kojim odobrava polaganje ispita za matičara kandidatu koji ispunjava uvjete za polaganje ispita iz člana 2. ovog pravilnika, odnosno rješenje kojim odbija zahtjev za polaganje ispita kandidatu koji ne ispunjava propisane uvjete."
+    }
+  ],
+  "explanation": "A person with three months of work experience is appointed registrar. The exam must be passed within six months, that is with at most nine months of experience; the minister must refuse a candidate who does not meet čl. 2, which speaks of at least one year of experience. No act of the registrar can meet the duty in time. The FBiH law on employees (namještenici) lets such a person be appointed: its general conditions ask for no experience (čl. 24), and čl. 32 st. 2 speaks of staff with six months. Doubts: (1) čl. 2 st. 2 may describe who is under the duty rather than who is admitted; then a registrar under one year is not bound yet, but st. 3 fixes the six months from the appointment without that exception, and the law čl. 10 st. 1 still wants the exam; (2) a municipality can avoid the case by asking for a year of experience in the vacancy; (3) the finding does not cover a person appointed with six months of experience or more. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+  "found_in": "MH-1072",
+  "found_at": "2026-12-24",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A person with three months of work experience is appointed to the post of registrar without having passed the special exam.",
+    "why_impossible": "At the end of the six months the registrar has nine months of experience; the minister has to refuse admission to a candidate with less than one year, so the exam cannot be passed within the time limit whatever the registrar does."
+  }
+}

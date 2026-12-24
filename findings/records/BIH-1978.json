@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1978",
+  "title": "Registrar without the special exam: works on under the earlier authorisation, with six months from appointment to pass (FBiH Pravilnik o posebnom stručnom ispitu za matičara čl. 2 st. 3, čl. 16) vs only a person who has passed the exam can be a registrar (Zakon o matičnim knjigama čl. 9 st. 2, čl. 10 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+      "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+      "article": "čl. 16",
+      "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+      "quote": "Posebno ovlaštenje za obavljanje poslova vođenja matičnih knjiga kandidat stiče kada položi poseban stručni ispit za matičara … a do tada važi ovlaštenje za obavljanje poslova matičara koje je matičar (kandidat) imao na osnovu rješenja o rasporedu na radno mjesto."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+      "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+      "article": "čl. 2 st. 3",
+      "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+      "quote": "nakon zasnivanja radnog odnosa i raspoređivanja i postavljenja na radno mjesto matičara, s tim što se u ovom slučaju ispit mora položiti u roku od šest mjeseci od dana postavljenja na radno mjesto matičara."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 10 st. 1 tač. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "ima položen posebni stručni ispit za matičara kao uvjet za dobijanje ovlaštenja za obavljanje poslova matičara iz člana 9. stav 2. ovog zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 9 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Posebno ovlaštenje iz stava 1. ovog člana utvrđuje se rješenjem koje donosi općinski načelnik, odnosno gradonačelnik nakon što matičar položi poseban stručni ispit za matičara"
+    }
+  ],
+  "explanation": "A municipality appoints a new registrar who has not yet passed the exam. The rulebook lets the registrar be appointed, gives six months to pass, and until then keeps the authorisation from the decision on the posting. The law makes the passed exam a condition for being a registrar at all, grants the authorisation to enter data and sign only after it, and fines the person who appoints a registrar who does not meet the conditions (čl. 74 st. 1 tač. 3). The law's own exception (čl. 80) covers only those already in post when it took effect and expired after two years. Doubts: (1) čl. 16 could be read as serving only the persons of čl. 80, whom čl. 2 st. 4 also names; it does not say so, and čl. 2 st. 3 is general; (2) čl. 9 st. 2 of the law says 'nakon što matičar položi', which seems to accept that somebody may hold the post before the exam and only lack the authorisation; then čl. 16, not čl. 2 st. 3, carries the clash. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+  "found_in": "MH-1072",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,69 @@
+{
+ "act_dir": "fbih/pravilnik-o-obrascima-prijave-rodjenja-djeteta-i-potvrde-o-smrti",
+ "act": "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti",
+ "jurisdiction": "fbih",
+ "rank": "bylaw",
+ "gazette": "Službene novine Federacije BiH 68/12, 83/14",
+ "version": "68/12 with 83/14 applied here (no official consolidated text)",
+ "id": "fbih-popr-4",
+ "module": "FbihPopr4",
+ "title": "FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 4 st. 2: the form on which a birth is reported",
+ "situation": {
+  "name": "Birth",
+  "doc": "The birth of a child in the Federation, by whether it happened in a health institution and whether a doctor or midwife was present."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "inInstitution",
+   "kind": "bool",
+   "name": "rođenje u zdravstvenoj ustanovi",
+   "evidence": {"article": "čl. 4 st. 2", "quote": "Prijava o rođenju djeteta u zdravstvenoj ustanovi"}
+  },
+  {
+   "field": "attended",
+   "kind": "bool",
+   "name": "prisustvo ljekara ili babice",
+   "evidence": {"article": "čl. 4 st. 2", "quote": "bez prisustva ljekara ili babice"}
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Form",
+  "doc": "the form on which the report of the birth is issued",
+  "values": [
+   {"ctor": "obrazac1", "label": "Obrascu broj 1"},
+   {"ctor": "obrazac2", "label": "Obrascu broj 2"}
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every birth of a child, in a health institution or outside one",
+  "evidence": {"article": "čl. 1", "quote": "obrasci prijave rođenja djeteta u zdravstvenoj ustanovi i van zdravstvene ustanove radi upisa u matične knjige rođenih"}
+ },
+ "rules": [
+  {
+   "cite": "čl. 4 st. 2",
+   "norm": "fbih/pravilnik-o-obrascima-prijave-rodjenja-djeteta-i-potvrde-o-smrti#cl-4-2",
+   "given": [["inInstitution", true, "u zdravstvenoj ustanovi"]],
+   "when": [],
+   "out": "obrazac1",
+   "evidence": "Prijava o rođenju djeteta u zdravstvenoj ustanovi izdaje se na Obrascu broj 1"
+  },
+  {
+   "cite": "čl. 4",
+   "norm": "fbih/pravilnik-o-obrascima-prijave-rodjenja-djeteta-i-potvrde-o-smrti#cl-4-2",
+   "given": [["inInstitution", false, "van zdravstvene ustanove"], ["attended", false, "bez prisustva ljekara ili babice"]],
+   "when": [],
+   "out": "obrazac2",
+   "evidence": "prijava o rođenju djeteta van zdravstvene ustanove bez prisustva ljekara ili babice izdaje se na Obrascu broj 2"
+  }
+ ],
+ "readings": [
+  "A birth in a health institution is reported on Obrazac 1 whether or not staff were present: the first half of čl. 4 st. 2 has no further condition.",
+  "Birth in transport (čl. 7 st. 2) is a birth outside an institution here; čl. 7 st. 2 mentions Obrazac 1 only for the place where the mother's residence is entered."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

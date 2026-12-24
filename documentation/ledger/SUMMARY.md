@@ -12,15 +12,15 @@ Acts: 569 (542 with extracted norms). Techniques: 10. Pairs: 5690.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 10 | 27 | 131 | 165 | 0 | 0 | 0 | 236 | 333 |
-| finite_case | 8 | 27 | 171 | 126 | 1 | 21 | 192 | 23 | 332 |
-| threshold_grid | 11 | 27 | 189 | 96 | 35 | 64 | 140 | 7 | 323 |
-| dead_rule | 12 | 27 | 43 | 257 | 0 | 0 | 13 | 217 | 339 |
-| impossible_duty | 12 | 27 | 44 | 258 | 0 | 0 | 13 | 215 | 341 |
-| definition_defect | 10 | 0 | 66 | 44 | 0 | 0 | 37 | 412 | 120 |
-| gap | 12 | 27 | 44 | 308 | 1 | 0 | 13 | 164 | 391 |
-| temporal_scope | 11 | 27 | 44 | 321 | 0 | 0 | 20 | 146 | 403 |
-| joint_compliance | 10 | 27 | 187 | 127 | 0 | 41 | 177 | 0 | 351 |
+| semantic | 10 | 27 | 125 | 171 | 0 | 0 | 0 | 236 | 333 |
+| finite_case | 8 | 27 | 165 | 126 | 1 | 21 | 197 | 24 | 326 |
+| threshold_grid | 11 | 27 | 183 | 97 | 35 | 64 | 145 | 7 | 318 |
+| dead_rule | 12 | 27 | 37 | 257 | 0 | 0 | 13 | 223 | 333 |
+| impossible_duty | 12 | 27 | 38 | 259 | 0 | 0 | 13 | 220 | 336 |
+| definition_defect | 10 | 0 | 60 | 44 | 0 | 0 | 37 | 418 | 114 |
+| gap | 12 | 27 | 38 | 314 | 1 | 0 | 13 | 164 | 391 |
+| temporal_scope | 11 | 27 | 38 | 327 | 0 | 0 | 20 | 146 | 403 |
+| joint_compliance | 10 | 27 | 181 | 127 | 0 | 41 | 183 | 0 | 345 |
 | amendment_regression | 2 | 0 | 190 | 2 | 0 | 108 | 240 | 27 | 194 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 569 (542 with extracted norms). Techniques: 10. Pairs: 5690.
 | health | 17 | 8 | 85 | 154 | 3 | 20 | 61 | 152 | 264 |
 | internal-affairs | 12 | 0 | 20 | 130 | 15 | 18 | 64 | 41 | 162 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 30 | 16 | 483 | 378 | 8 | 64 | 387 | 584 | 907 |
+| other | 30 | 16 | 429 | 398 | 8 | 64 | 403 | 602 | 873 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 137 | 0 | 7 | 23 | 50 | 200 |
 | property | 7 | 0 | 96 | 147 | 0 | 19 | 20 | 51 | 250 |
@@ -58,7 +58,7 @@ Acts: 569 (542 with extracted norms). Techniques: 10. Pairs: 5690.
 | canton-unsko-sanski | 0 | 0 | 9 | 109 | 1 | 10 | 26 | 25 | 118 |
 | canton-zapadnohercegovacki | 21 | 0 | 31 | 56 | 2 | 26 | 73 | 131 | 108 |
 | canton-zenicko-dobojski | 0 | 0 | 11 | 36 | 3 | 10 | 32 | 68 | 47 |
-| fbih | 31 | 88 | 446 | 350 | 7 | 39 | 151 | 238 | 915 |
+| fbih | 31 | 88 | 392 | 370 | 7 | 39 | 167 | 256 | 881 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 29 | 48 | 157 | 358 | 0 | 30 | 205 | 333 | 592 |
 
@@ -274,6 +274,7 @@ Acts: 569 (542 with extracted norms). Techniques: 10. Pairs: 5690.
 | `fbih/krivicni-zakon-federacije-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma` | partial | searched | unsupported | partial | partial | partial | partial | partial | partial | not_applicable |
 | `fbih/naredba-o-standardima-i-normativima-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `fbih/odluka-o-cijeni-maticnih-knjiga-i-izvoda` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `fbih/odluka-o-izracunavanju-kapitala-banke` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
 | `fbih/odluka-o-sistemu-internog-upravljanja-u-banci` | pending | partial | partial | partial | partial | searched | partial | partial | pending | searched |
 | `fbih/odluka-o-superviziji-banaka-i-postupcima-agencije-za-bankarstvo-federacije-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
@@ -296,15 +297,20 @@ Acts: 569 (542 with extracted norms). Techniques: 10. Pairs: 5690.
 | `fbih/pravilnik-o-misljenjima-porezne-uprave` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-nacinu-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja` | pending | partial | pending | partial | partial | searched | partial | partial | pending | searched |
 | `fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine` | partial | searched | not_applicable | partial | partial | not_applicable | stale | partial | not_applicable | unsupported |
+| `fbih/pravilnik-o-obrascima-maticnih-knjiga` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
+| `fbih/pravilnik-o-obrascima-prijave-rodjenja-djeteta-i-potvrde-o-smrti` | partial | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja` | searched | partial | not_applicable | searched | searched | searched | searched | partial | partial | pending |
 | `fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06` | searched | partial | not_applicable | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/pravilnik-o-poreznim-prijavama` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `fbih/pravilnik-o-poreznoj-rezidentnosti` | searched | pending | partial | partial | partial | searched | partial | partial | partial | unsupported |
+| `fbih/pravilnik-o-posebnom-strucnom-ispitu-za-maticara` | partial | not_applicable | partial | searched | partial | searched | partial | partial | not_applicable | pending |
 | `fbih/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `fbih/pravilnik-o-postupku-povrata-preplacenih-javnih-prihoda-i-obracunu-zatezne-kamate-u-postupcima-povrata` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit` | partial | partial | partial | partial | partial | partial | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-procedurama-prinudne-naplate-poreznih-obaveza` | searched | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
+| `fbih/pravilnik-o-strucnoj-obuci-maticara` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
+| `fbih/pravilnik-o-tehnickoj-zastiti-maticnih-knjiga` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `fbih/pravilnik-o-transfernim-cijenama` | searched | partial | pending | partial | partial | searched | partial | partial | partial | searched |
 | `fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | pending |
 | `fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -600,6 +606,7 @@ Acts: 569 (542 with extracted norms). Techniques: 10. Pairs: 5690.
 - `documentation/screening/mh-1059.json (MH-1059)`
 - `documentation/screening/mh-1069.json (MH-1069)`
 - `documentation/screening/mh-1071.json (MH-1071)`
+- `documentation/screening/mh-1072.json (MH-1072)`
 - `documentation/screening/mh-1073.json (MH-1073)`
 - `documentation/screening/mh-1075.json (MH-1075)`
 - `documentation/screening/mh-1080.json (MH-1080)`
@@ -761,4 +768,4 @@ Acts: 569 (542 with extracted norms). Techniques: 10. Pairs: 5690.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1336.
+Findings named by `searched` entries (new or related): 1345.

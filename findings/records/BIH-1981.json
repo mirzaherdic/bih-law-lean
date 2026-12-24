@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1981",
+  "title": "Minister's decision on admission to the registrars' exam: a rulebook gives an appeal and names the Appeals Board (FBiH Pravilnik o posebnom stručnom ispitu za matičara čl. 6 st. 6) vs the right of appeal and the body deciding on it are set by a federal law (Zakon o upravnom postupku čl. 222 st. 1, 4, čl. 224 st. 7)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+      "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+      "article": "čl. 6 st. 6",
+      "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+      "quote": "Protiv rješenja iz stava 4. ovog člana može se izjaviti žalba Odboru državne službe za žalbe Federacije Bosne i Hercegovine u roku od 15 dana od dana prijema rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "(1) Pravo žalbe protiv prvostepenih rješenja federalnih organa uprave i federalnih ustanova uređuje se federalnim zakonom iz odgovarajuće upravne oblasti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "(4) Zakonima iz st. 1. i 2. ovog člana određuje se i organ koji će rješavati o žalbi."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 224 st. 7",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "(7) O žalbi protiv prvostepenih rješenja federalnih organa uprave i federalne ustanove rješava federalni organ određen federalnim zakonom."
+    }
+  ],
+  "explanation": "A person not yet employed in a public body (čl. 2 st. 3 lets the exam be taken before employment) is refused admission and appeals to the Appeals Board, as the rulebook says. The procedure law leaves the right of appeal against a federal body's decision, and the choice of the deciding body, to a federal law. The law on registers names no appeal against first-instance decisions of the Federal Ministry (čl. 71 is about the municipal and cantonal bodies), and the law on the civil service (čl. 65 st. 7) opens the Board to a civil servant, a body or the Agency, not to an outside candidate. If there is no appeal, an administrative dispute is open at once (čl. 222 st. 6), so the choice of remedy decides whether the time limit for the court is kept. Doubts: (1) the candidate who is already a civil servant may come under the civil service law; the finding is limited to one who is not; (2) this is a question of who may make a rule as much as of its content; the clash in content is that the Board must decide the appeal under the rulebook and has no jurisdiction under the laws; (3) other laws were searched only for the Board, not read whole. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+  "found_in": "MH-1072",
+  "found_at": "2026-12-24"
+}

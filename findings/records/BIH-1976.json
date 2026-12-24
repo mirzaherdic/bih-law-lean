@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1976",
+  "title": "Daily copy of the electronic register data: may stay in another part of the same building as the server (FBiH Pravilnik o tehničkoj zaštiti čl. 10 st. 4) vs data on a medium may not be kept in the building where they are processed (Zakon o matičnim knjigama čl. 58 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o tehničkoj zaštiti objekata i prostora za smještaj i čuvanje matičnih knjiga, spisa i matičnog registra",
+      "gazette": "Službene novine Federacije BiH 68/12, 59/13",
+      "article": "čl. 10 st. 4",
+      "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20tehnickoj%20zastiti%20objekata%20i%20prostora%20za%20smjestaj%20i%20pohranu%20maticnih%20knjiga%2C%20spisa%20i%20maticnog%20registra.doc",
+      "quote": "Dnevna kopija zaštićenih podataka iz stava 1. ovog člana se mora nalaziti u drugom dijelu objekta u odnosu na prostor u kojem se nalazi server ili po mogućnosti u drugom objektu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 58 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Podaci na magnetnom ili drugom mediju ne smiju se čuvati u zgradi u kojoj se vrši obrada podataka koji su predmet upisa u matične knjige."
+    }
+  ],
+  "explanation": "A municipality keeps the server and the registrar's office in its town hall and puts the daily backup in another room of the same town hall. The rulebook is satisfied: another part of the building is enough and another building is only preferred. The law forbids keeping data on any medium in the building where the register data are processed. The law was in force first and is the higher act; the rulebook was issued under its čl. 79. Doubts: (1) a municipality that uses another building meets both, so the clash is between what the rulebook allows and the law forbids, not between two duties; (2) čl. 58 st. 2 only bars keeping the written and the electronic original in the same room, which would be pointless if st. 3 already barred the electronic data from the building, so st. 3 may mean only portable media; a backup copy is the plainest case of those; (3) the rulebook čl. 11 st. 4 extends the same rule to the cantonal ministry, where it is less clear that register data are 'processed'. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+  "found_in": "MH-1072",
+  "found_at": "2026-12-24"
+}

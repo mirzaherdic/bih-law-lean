@@ -1,0 +1,43 @@
+{
+  "id": "BIH-1983",
+  "title": "Birth outside a health institution with a doctor or midwife present: no report form (FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 4 st. 2)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti",
+      "gazette": "Službene novine Federacije BiH 68/12, 83/14",
+      "article": "čl. 1",
+      "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20prijave%20rodjenja%20djeteta%20i%20potvrde%20o%20smrti.doc",
+      "quote": "Ovim pravilnikom propisuju se: postupak utvrđivanja činjenice rođenja djeteta i obrasci prijave rođenja djeteta u zdravstvenoj ustanovi i van zdravstvene ustanove radi upisa u matične knjige rođenih"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti",
+      "gazette": "Službene novine Federacije BiH 68/12, 83/14",
+      "article": "čl. 4 st. 2",
+      "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20prijave%20rodjenja%20djeteta%20i%20potvrde%20o%20smrti.doc",
+      "quote": "Prijava o rođenju djeteta u zdravstvenoj ustanovi izdaje se na Obrascu broj 1, a prijava o rođenju djeteta van zdravstvene ustanove bez prisustva ljekara ili babice izdaje se na Obrascu broj 2."
+    }
+  ],
+  "explanation": "A midwife attends a birth at home. Obrazac 1 is for a birth in an institution, Obrazac 2 for one outside it without a doctor or midwife; this birth is neither, and čl. 6, on who reports and within what time, is limited to the same case. The entry in the register may be made only on one of the two forms (instruction on keeping registers tač. 17), and the law čl. 15 st. 2 expects the midwife or doctor who took part to report the birth on the prescribed form. Doubts: (1) čl. 7 st. 2 seems to use Obrazac 1 for a birth in transport, which may show that a birth with staff present counts as one in the institution; (2) later bylaws call Obrazac 2 simply the form for a child born outside an institution (citizenship rulebook čl. 15 st. 1), and a registrar will in practice take it; (3) the printed forms are not in the corpus and may say more. The discovery schedule fbih-popr-4 lists this case as its only gap. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+  "found_in": "MH-1072",
+  "found_at": "2026-12-24",
+  "defect": {
+    "domain": "the report forms for a birth in a health institution and outside one",
+    "domain_norm": 1,
+    "situation": "A child is born at home with a midwife present.",
+    "searched": [
+      "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti, all articles (the forms in its annex are not in the corpus)",
+      "Zakon o matičnim knjigama čl. 13, 14, 15, 18, 79",
+      "Uputstvo o načinu vođenja matičnih knjiga tač. 17 and 72",
+      "Pravilnik o upisu državljanstva Federacije BiH u matične knjige: searched for \"prijava rođenja\""
+    ],
+    "not_discretion": "The rulebook assigns each form to a described case and gives nobody the choice of the form; čl. 1 says it prescribes the forms for births outside an institution without exception, and the law čl. 79 st. 2 orders it to."
+  }
+}

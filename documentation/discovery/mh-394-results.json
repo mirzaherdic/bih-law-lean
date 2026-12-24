@@ -2777,6 +2777,57 @@
       "known": []
     },
     {
+      "id": "fbih-popr-4",
+      "title": "FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 4 st. 2: the form on which a birth is reported",
+      "module": "BihLaw.Discovery.FbihPopr4",
+      "rules": 2,
+      "features": [
+        {
+          "field": "inInstitution",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 4 st. 2"
+        },
+        {
+          "field": "attended",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 4 st. 2"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 1,
+              "features": {
+                "inInstitution": false,
+                "attended": true
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-prekrsaji-50",
       "title": "FBiH Zakon o prekršajima čl. 50: limitation period for starting and conducting misdemeanour proceedings",
       "module": "BihLaw.Discovery.FbihPrekrsaji50",
