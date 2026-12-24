@@ -49,10 +49,20 @@ A period for performing a duty is an outer limit, not leave to wait. BIH-1633 to
 - **Against BIH-0632.** There the outer limit would have added nothing for anyone who builds, which spoke for a permission. Here it has work of
   its own: the cantonal clauses also cover blocks of flats, which čl. 65 st. 1 leaves out.
 - **The reading not taken.** As leave to wait the pairs would be genuine conflicts (`conflict_if_leave` in each module).
-- **For the second batch (BIH-1638 to 1641, MH-1210)**: follow this reading, after checking in each law that the clause is worded as a duty,
-  covers more than čl. 65 st. 1, and that no other provision lets the owner wait.
+- **Second batch (MH-1210)**: BIH-1638 to 1641 rejected on the same reading. Each clause commands and no other provision lets the owner wait. SBK, KS and
+  ŽP cover blocks of flats too. K10 (BIH-1640) does not: there the outer limit adds the public and business buildings below the decree's size
+  limits (čl. 5 st. 2) and the authority's order (K10 čl. 10 st. 4).
 - **BIH-1649 and 1650 (MH-1217)** rest on the same doubt, but not on the same argument: čl. 65 of the K10 decree is worded as the federal one, so
   check there what the later period adds as an outer limit.
+
+### The ramp and the lift, decided (MH-1210)
+
+- **BIH-1642 proved, on an open term.** Čl. 1 st. 2 is a clause by which the decree gives way to conditions of a greater degree of accessibility; the text
+  does not say whether a wider ramp is one ('tačno' against the minimums of the other widths). The conflict holds if it has not been determined to
+  be one. Also read: 'širina rampe' as the width the user has, not the outer width of the structure.
+- **BIH-1643 rejected, *lex specialis*.** Čl. 12 st. 2 (a storey, inside) is a narrower part of čl. 13 st. 1 (over 120 cm, anywhere). 'Kada se isto ne
+  rješava … liftom' describes the investor's choice and gives no leave where the lift is mandatory. BIH-1651 (K10) is another case: there the lift is
+  mandatory from 120 cm, where the platforms begin.
 
 ## The leads of MH-847, one by one
 

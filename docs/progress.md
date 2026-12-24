@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1210 · Barriers in existing buildings (SBK, KS, K10, ŽP) vs the FBiH accessibility decree: BIH-1638 to 1641 rejected (a period for a duty is an outer limit). BIH-1642 (ramp width, USK) proved on the open term of decree čl. 1 st. 2; BIH-1643 (lift or platform) rejected, lex specialis
 - 2026-12-24 · MH-1220 · Cross-check certifies BIH-1065 (SBK special primary school: enrolment to the end of September vs fine for not enrolling in May) and BIH-1067 (SBK primary school law čl. 4a st. 1: union of schools due on a day three years before the duty existed)
 - 2026-12-24 · MH-1218 · Kanton Sarajevo accessibility decree vs the FBiH decree: BIH-1652, 1653, 1654, 1655, 1657 proved (ramp width and slope, sockets, washbasin, stops; 1652, 1654, 1655, 1657 on open terms); BIH-1656 rejected (bell and cord are two parts of one device)
 - 2026-12-24 · MH-1217 · BIH-1645 (K10 decree ends the federal accessibility decree's application), BIH-1646 (ramp slope) and BIH-1647 (ramp width, open term on greater accessibility) proved; BIH-1648 (parking sizes), 1649, 1650 (periods as outer limits) and 1651 (ramp as special rule beside the lift) rejected with theorems
