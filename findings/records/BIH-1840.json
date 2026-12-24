@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1840",
+  "title": "First of several entries of one person, made by a body without competence: must be annulled (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 68 st. 2) vs the first entry stays valid and the later ones are annulled (FBiH Zakon o matičnim knjigama čl. 51 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uputstvo o načinu vođenja matičnih knjiga",
+      "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+      "article": "čl. 68 st. 2",
+      "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+      "quote": "Ako se utvrdi da je višestruki upis izvršio nenadležni organ, u tom slučaju taj upis mora se poništiti, nezavisno od toga da li je prvi ili kasniji"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 51 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "organ uprave općine i grada nadležan za matične knjige po službenoj dužnosti donosi rješenje kojim će poništiti sve posljednje upise, a ostaviti važeći samo prvi upis"
+    }
+  ],
+  "explanation": "A child is entered twice in the registers of one municipality; the first entry was made by an office that was not competent. The law makes the registry service annul the later entries and leave only the first valid; the instruction makes it annul the first one. Law čl. 51 st. 2 says the same for entries in several municipalities ('jedini ostaje važeći'). Doubts: the law may presuppose that the first entry was lawfully made, though it states no such condition; and st. 1 speaks of entries in the same municipality, where a lack of competence is rarer (another registry area, tač. 12 and 13) than under st. 2. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "found_in": "MH-1026",
+  "found_at": "2026-12-24"
+}

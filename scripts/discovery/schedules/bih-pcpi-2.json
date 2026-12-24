@@ -1,0 +1,147 @@
+{
+ "act_dir": "state/pravilnik-o-cijeni-putnih-isprava",
+ "act": "Pravilnik o cijeni putnih isprava",
+ "jurisdiction": "state",
+ "rank": "bylaw",
+ "gazette": "Službeni glasnik BiH 86/14",
+ "version": "86/14",
+ "id": "bih-pcpi-2",
+ "module": "BihPcpi2",
+ "title": "State Pravilnik o cijeni putnih isprava čl. 2 tač. a: price of an ordinary passport by its period of validity",
+ "situation": {
+  "name": "IssuedPassport",
+  "doc": "An ordinary passport issued to a citizen of BiH, by the period of validity with which it is issued."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "validity",
+   "kind": "enum",
+   "type": "ValidityPeriod",
+   "name": "rok važenja pasoša",
+   "evidence": {
+    "article": "čl. 2 st. 1 tač. a 1",
+    "quote": "1) Pasoš za državljane sa rokom važenja 10 godina 50 KM"
+   },
+   "values": [
+    {
+     "ctor": "ten",
+     "label": "sa rokom važenja 10 godina",
+     "evidence": {
+      "article": "čl. 2 st. 1 tač. a 1",
+      "quote": "1) Pasoš za državljane sa rokom važenja 10 godina 50 KM"
+     }
+    },
+    {
+     "ctor": "five",
+     "label": "sa rokom važenja od 5 godina",
+     "evidence": {
+      "article": "čl. 2 st. 1 tač. a 2",
+      "quote": "2) Pasoš za državljane u dobi od 3-18 godina sa rokom važenja od 5 godina 40 KM"
+     }
+    },
+    {
+     "ctor": "three",
+     "label": "sa rokom važenja od 3 godine",
+     "evidence": {
+      "article": "čl. 2 st. 1 tač. a 3",
+      "quote": "3) Pasoš za državljane koji nisu navršili 3 godine sa rokom važenja od 3 godine 30 KM"
+     }
+    },
+    {
+     "ctor": "other",
+     "label": "cijena putnih isprava",
+     "evidence": {
+      "article": "čl. 1",
+      "quote": "Ovim pravilnikom se propisuje cijena putnih isprava u Bosni i Hercegovini"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Price",
+  "doc": "the price of the passport",
+  "values": [
+   {
+    "ctor": "fifty",
+    "label": "50 KM"
+   },
+   {
+    "ctor": "forty",
+    "label": "40 KM"
+   },
+   {
+    "ctor": "thirty",
+    "label": "30 KM"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every ordinary passport, whatever its period of validity",
+  "evidence": {
+   "article": "čl. 1",
+   "quote": "Ovim pravilnikom se propisuje cijena putnih isprava u Bosni i Hercegovini"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 2 st. 1 tač. a 1",
+   "norm": "state/pravilnik-o-cijeni-putnih-isprava#cl-2-1-ta",
+   "given": [
+    [
+     "validity",
+     "ten",
+     "sa rokom važenja 10 godina"
+    ]
+   ],
+   "when": [],
+   "out": "fifty",
+   "evidence": "1) Pasoš za državljane sa rokom važenja 10 godina 50 KM"
+  },
+  {
+   "cite": "čl. 2 st. 1 tač. a 2",
+   "norm": "state/pravilnik-o-cijeni-putnih-isprava#cl-2-1-ta.2",
+   "given": [
+    [
+     "validity",
+     "five",
+     "sa rokom važenja od 5 godina"
+    ]
+   ],
+   "when": [],
+   "out": "forty",
+   "evidence": "2) Pasoš za državljane u dobi od 3-18 godina sa rokom važenja od 5 godina 40 KM"
+  },
+  {
+   "cite": "čl. 2 st. 1 tač. a 3",
+   "norm": "state/pravilnik-o-cijeni-putnih-isprava#cl-2-1-ta.3",
+   "given": [
+    [
+     "validity",
+     "three",
+     "sa rokom važenja od 3 godine"
+    ]
+   ],
+   "when": [],
+   "out": "thirty",
+   "evidence": "3) Pasoš za državljane koji nisu navršili 3 godine sa rokom važenja od 3 godine 30 KM"
+  }
+ ],
+ "readings": [
+  "Each row names the period of validity of the passport it prices; the ages of rows 2) and 3) are those to which Zakon o putnim ispravama čl. 29 st. 1 gives that period, so the period alone sorts the rows.",
+  "The value 'other' stands for a passport with a period of validity that čl. 2 tač. a does not name. The act does not mention such a passport; the state Zakon o putnim ispravama does: 2 years for a displaced person (čl. 29 st. 3) and a shorter period where fingerprints temporarily cannot be taken (čl. 29 st. 4; 1 year by čl. 3 of the Agency's instruction)."
+ ],
+ "outside": [
+  {
+   "article": "čl. 4 st. 1",
+   "quote": "pripada 34% prikupljenih novčanih sredstava",
+   "status": "unsupported",
+   "why": "a share of the money collected, not of a passport's price by a condition"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

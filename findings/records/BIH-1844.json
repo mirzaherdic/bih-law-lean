@@ -1,0 +1,62 @@
+{
+  "id": "BIH-1844",
+  "title": "Passport valid for two years (displaced person) or one year (fingerprints temporarily not taken): no price in the state Pravilnik o cijeni putnih isprava čl. 2",
+  "kind": "gap",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o cijeni putnih isprava",
+      "gazette": "Službeni glasnik BiH 86/14",
+      "article": "čl. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/PY6Tj32FaEk=",
+      "quote": "Ovim pravilnikom se propisuje cijena putnih isprava u Bosni i Hercegovini"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o cijeni putnih isprava",
+      "gazette": "Službeni glasnik BiH 86/14",
+      "article": "čl. 2 st. 1 tač. a",
+      "url": "https://www.sluzbenilist.ba/page/akt/PY6Tj32FaEk=",
+      "quote": "1) Pasoš za državljane sa rokom važenja 10 godina 50 KM\n2) Pasoš za državljane u dobi od 3-18 godina sa rokom važenja od 5 godina 40 KM\n3) Pasoš za državljane koji nisu navršili 3 godine sa rokom važenja od 3 godine 30 KM"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o putnim ispravama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13",
+      "article": "čl. 29 st. 3",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf",
+      "quote": "Državljaninu koji ima status raseljenog lica i ima prijavljeno boravište pasoš se izdaje sa rokom važenja od dvije godine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o postupanju u slučajevima kada se privremeno ne mogu uzeti otisci prstiju u postupku izdavanja putnih isprava",
+      "gazette": "Službeni glasnik BiH 83/13",
+      "article": "čl. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/Ldlg672JjZU=",
+      "quote": "izdaje se putna isprava sa rokom važenja od jedne godine"
+    }
+  ],
+  "explanation": "A displaced adult applies for a passport. The law gives it a validity of two years and makes the applicant prove that its price is paid (čl. 19 st. 1), but the price list knows only passports valid for ten, five and three years. The one-year passport of a person whose fingerprints temporarily cannot be taken is not priced either. The discovery schedule bih-pcpi-2 lists the uncovered period. Doubt: an authority may charge the price of the person's age group (50 KM for an adult), but each row of the list also names the period of validity. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "found_in": "MH-1026",
+  "found_at": "2026-12-24",
+  "defect": {
+    "domain": "the price of travel documents of Bosnia and Herzegovina",
+    "domain_norm": 1,
+    "situation": "An adult citizen with the status of displaced person and a registered temporary residence is issued a passport valid for two years (law čl. 29 st. 3).",
+    "searched": [
+      "Pravilnik o cijeni putnih isprava čl. 1–6 (all)",
+      "Zakon o putnim ispravama čl. 1–32, in particular čl. 19, 28 and 29",
+      "the 86/14 instruction on issue in a shorter time limit, čl. 1–6 (čl. 4 refers back to the regular price)",
+      "the Agency's instruction on fingerprints (83/13): searched for 'cijen' and 'rok važenja'",
+      "the state bylaws on travel documents in the corpus: searched for 'cijen' and 'raseljen'"
+    ],
+    "not_discretion": "The rulebook fixes amounts and gives nobody the power to set one; it has no residual row for other passports, and it says it prescribes the price of travel documents, so this is not silence on a matter outside its scope."
+  }
+}

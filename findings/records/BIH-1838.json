@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1838",
+  "title": "Wrong name of a settlement in a register: corrected by the registry service ex officio (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 27 st. 3) vs corrections are made on the party's written request (FBiH Zakon o matičnim knjigama čl. 47 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uputstvo o načinu vođenja matičnih knjiga",
+      "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+      "article": "čl. 27 st. 3",
+      "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+      "quote": "Ako je u matičnu knjigu naziv naseljenog mjesta upisan sa dva ili više različitih naziva ili je pogrešno upisan naziv naseljenog mjesta, u tom slučaju matična služba općine i grada može po službenoj dužnosti donositi rješenje o ispravci naziva tog mjesta"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 47 st. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Ispravke podataka iz st. 1. i 4. ovog člana obavljaju se na osnovu pismenog zahtjeva stranke."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 47 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "kada je isti podatak ili činjenica za isto lice različito upisan u matičnim knjigama"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 2 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Ta rješenja donose se na pismeni zahtjev stranaka, a izuzetno i po službenoj dužnosti u slučajevima utvrđenim ovim zakonom i po propisima donesenim na osnovu tog zakona."
+    }
+  ],
+  "explanation": "A person's birthplace is written under two names in two registers. The instruction lets the registry service decide the correction of its own motion; the law makes corrections of data entered differently on the party's written request. Tač. 30 st. 5 has the registrar start correction proceedings in all cases where comparison shows a difference, while tač. 50 st. 2 and 197 st. 3 want the party's request. Main doubt: law čl. 2 st. 3 allows decisions ex officio in cases laid down 'ovim zakonom i po propisima donesenim na osnovu tog zakona'; if that lets the instruction name such cases, there is no conflict. Against it, čl. 47 st. 5 is the special rule for corrections and names no exception. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "found_in": "MH-1026",
+  "found_at": "2026-12-24"
+}

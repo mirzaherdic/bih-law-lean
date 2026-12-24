@@ -1,0 +1,459 @@
+{
+ "issue": "MH-1026",
+ "kind": "sweep",
+ "title": "FBiH instruction on keeping registers (51/13 … 6/15) and the state acts on the price and urgent issue of travel documents (86/14): within themselves and against the laws they implement and the names, number, procedure and family laws",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+   "fingerprint": "d776329d178307f9c33a20092ec063a38047de3dee13527fbf1ba534b18e3f1f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-cijeni-putnih-isprava",
+   "fingerprint": "8cf5dad5b326ddb575f0dd9e3c6985cc9160234657f085bb3a42ae5ce6ffd012",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/uputstvo-o-postupku-cijeni-i-nadleznosti-organa-za-izdavanje-putnih-isprava-u-roku-kracem-od-propisanog",
+   "fingerprint": "d79f2d4b6e50e1dd85e6983d59a73eca14820e5486aa0ed6b58a40de7d70a723",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-maticnim-knjigama",
+   "fingerprint": "5e0a9a9323e0a12a0ee062f685f5a8662de6e8744dbcbaa2315f90f4af42b379",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+   "fingerprint": "032b56f2e1847c118d5351b33a1cfa77b1e4dc2d7720d779d959b3b2023fe7fd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-licnom-imenu",
+   "fingerprint": "4798b8b2ee0fb6499da0eecb6e881f0dfe75552ba470f864190208c255112bef",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-jedinstvenom-maticnom-broju",
+   "fingerprint": "12e6081647b0dda50ec8412e05cec0b10987a76756133496a3f3dd1a3a818030",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-upravnom-postupku",
+   "fingerprint": "817df384865d2adf3ce6bb5fb06e9cf7c607582bdbbff46aaabb137792d22118",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-upravnom-postupku",
+   "fingerprint": "0ede23b57d039b3bb3cd7e6f8838a061adb7f61aaf90148bc098bd076bb44fc6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+   "fingerprint": "db66b43227a8fd88927d7ecbba9bf7c470c862b5341d48e8c2bd7c750c1ca11c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Instruction tač. 1–199 (all)",
+     "Registers law čl. 1–85 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "The instruction read whole within itself and against the law it is issued under; the dropped pairs are in the leads file.",
+    "findings": [
+     "BIH-1835",
+     "BIH-1836",
+     "BIH-1837",
+     "BIH-1838",
+     "BIH-1839",
+     "BIH-1840",
+     "BIH-1841",
+     "BIH-1842",
+     "BIH-1843"
+    ],
+    "related": [
+     "BIH-1736",
+     "BIH-1737",
+     "BIH-1740"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Price rulebook čl. 1–6 (all)",
+     "Urgent issue čl. 1–6 (all)",
+     "Travel law čl. 1–32",
+     "State ZUP čl. 1, 2, 60, 127"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-cijeni-putnih-isprava",
+     "state/uputstvo-o-postupku-cijeni-i-nadleznosti-organa-za-izdavanje-putnih-isprava-u-roku-kracem-od-propisanog",
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+     "state/zakon-o-upravnom-postupku"
+    ],
+    "note": "The two travel acts read whole within themselves and against the travel law and the state procedure law.",
+    "findings": [
+     "BIH-1845"
+    ],
+    "related": [
+     "BIH-1725",
+     "BIH-1729"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Instruction tač. 1–199 (all)",
+     "Names law čl. 1–25 (all)",
+     "Number law čl. 3, 8–10, 12–23, 28",
+     "FBiH ZUP čl. 1, 2, 13, 14, 56–58, 65, 66, 129, 130, 158, 160, 164, 169, 210, 211, 260, 261, 265",
+     "Family law čl. 17, 22, 58–65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "fbih/zakon-o-licnom-imenu",
+     "state/zakon-o-jedinstvenom-maticnom-broju",
+     "fbih/zakon-o-upravnom-postupku",
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "note": "The instruction against the names law, and against the provisions of the other laws it refers to or that a search found; the rest of those laws was not compared."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "The instruction against the FBiH rulebooks on inspection, the electronic base and citizenship"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga"
+    ],
+    "note": "Those bylaws have their own candidate search; tač. 95 and 96 (which citizens go into Obrazac 2B) turn on the citizenship rulebook.",
+    "issue": "MH-1056"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "The instruction against the FBiH rulebooks on exam, training, protection, forms and reports"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga"
+    ],
+    "note": "Those bylaws have their own candidate search.",
+    "issue": "MH-1072"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "The two travel acts against the other state bylaws on travel documents"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-cijeni-putnih-isprava",
+     "state/uputstvo-o-postupku-cijeni-i-nadleznosti-organa-za-izdavanje-putnih-isprava-u-roku-kracem-od-propisanog"
+    ],
+    "note": "Read here only for prices and periods of validity.",
+    "issue": "MH-1052"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "Instruction tač. 113a st. 2"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-uvmk-113a.json",
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga"
+    ],
+    "note": "The register that takes a death; the collisions repeat law čl. 27 and those with item a) are settled by specialis.",
+    "related": [
+     "BIH-1736",
+     "BIH-1737"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-uvmk-113a bih-pcpi-2"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Price rulebook čl. 2 tač. a"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bih-pcpi-2.json",
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-cijeni-putnih-isprava"
+    ],
+    "note": "Price by period of validity: no two rows overlap. The uncovered period is under gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-uvmk-113a bih-pcpi-2"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Instruction tač. 1–112, 114–199",
+     "Price rulebook čl. 1, 3–6",
+     "Urgent issue čl. 1–6 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "state/pravilnik-o-cijeni-putnih-isprava",
+     "state/uputstvo-o-postupku-cijeni-i-nadleznosti-organa-za-izdavanje-putnih-isprava-u-roku-kracem-od-propisanog"
+    ],
+    "note": "No further list of cases with one outcome each that a schedule would sort; read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Price rulebook čl. 4 st. 1, čl. 6 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-cijeni-putnih-isprava"
+    ],
+    "note": "34 % of the money collected: a share of a sum, not a bound compared with another rule."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Instruction tač. 1–199 (all)",
+     "Price rulebook čl. 1–6 (all)",
+     "Urgent issue čl. 1–6 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "state/pravilnik-o-cijeni-putnih-isprava",
+     "state/uputstvo-o-postupku-cijeni-i-nadleznosti-organa-za-izdavanje-putnih-isprava-u-roku-kracem-od-propisanog"
+    ],
+    "note": "No rules sorted by amounts, counts or dates (triage.py: no eligible group); single time limits were compared by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Instruction tač. 1–199 (all)",
+     "Price rulebook čl. 1–6 (all)",
+     "Urgent issue čl. 1–6 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "state/pravilnik-o-cijeni-putnih-isprava",
+     "state/uputstvo-o-postupku-cijeni-i-nadleznosti-organa-za-izdavanje-putnih-isprava-u-roku-kracem-od-propisanog"
+    ],
+    "note": "Every condition read; none is unsatisfiable by the text of its act.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Instruction tač. 1–199 (all)",
+     "Price rulebook čl. 1–6 (all)",
+     "Urgent issue čl. 1–6 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "state/pravilnik-o-cijeni-putnih-isprava",
+     "state/uputstvo-o-postupku-cijeni-i-nadleznosti-organa-za-izdavanje-putnih-isprava-u-roku-kracem-od-propisanog"
+    ],
+    "note": "Every duty and period read; each can be met. Tač. 196 names a date before publication but asks for nothing after it.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Instruction tač. 1–199 (all)",
+     "Price rulebook čl. 1–6 (all)",
+     "Urgent issue čl. 1–6 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "state/pravilnik-o-cijeni-putnih-isprava",
+     "state/uputstvo-o-postupku-cijeni-i-nadleznosti-organa-za-izdavanje-putnih-isprava-u-roku-kracem-od-propisanog"
+    ],
+    "note": "definitions.py: 3 definitions, no circle, no term defined twice.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga corpus/state/pravilnik-o-cijeni-putnih-isprava corpus/state/uputstvo-o-postupku-cijeni-i-nadleznosti-organa-za-izdavanje-putnih-isprava-u-roku-kracem-od-propisanog"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "Price rulebook čl. 1, 2",
+     "Travel law čl. 29 st. 3, 4"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bih-pcpi-2.json",
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-cijeni-putnih-isprava",
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine"
+    ],
+    "note": "No price for a passport valid for two years or one.",
+    "findings": [
+     "BIH-1844"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Instruction tač. 1–199 (all)",
+     "Urgent issue čl. 1–6 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "state/uputstvo-o-postupku-cijeni-i-nadleznosti-organa-za-izdavanje-putnih-isprava-u-roku-kracem-od-propisanog"
+    ],
+    "note": "Express domains read (tač. 1, čl. 1); the instruction refers to the law and the FBiH procedure law for what it leaves out."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Instruction tač. 1–199 (all)",
+     "Price rulebook čl. 1–6 (all)",
+     "Urgent issue čl. 1–6 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "state/pravilnik-o-cijeni-putnih-isprava",
+     "state/uputstvo-o-postupku-cijeni-i-nadleznosti-organa-za-izdavanje-putnih-isprava-u-roku-kracem-od-propisanog"
+    ],
+    "note": "All acts compared are in force together; tač. 196–199 and the final articles of both travel acts read. The order of the 2014 and 2015 amendments is named in BIH-1839, where it may matter."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Instruction tač. 1–199 (all)",
+     "Price rulebook čl. 1–6 (all)",
+     "Urgent issue čl. 1–6 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1026-registers-instruction-travel-price.md"
+    ],
+    "acts": [
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "state/pravilnik-o-cijeni-putnih-isprava",
+     "state/uputstvo-o-postupku-cijeni-i-nadleznosti-organa-za-izdavanje-putnih-isprava-u-roku-kracem-od-propisanog"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

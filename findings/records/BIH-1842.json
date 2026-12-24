@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1842",
+  "title": "Parent's data wrongly copied into the child's entry: may be changed only on establishment of identity, a court decision or a change of name (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 84) vs corrected by the registry service (FBiH Zakon o matičnim knjigama čl. 47)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uputstvo o načinu vođenja matičnih knjiga",
+      "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+      "article": "čl. 84 st. 1",
+      "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+      "quote": "Podaci o ocu i majci djeteta upisani u matičnu knjigu rođenih djeteta mogu se mijenjati samo putem ispravke kada se radi o utvrđivanju identiteta prema tački 54. ovog uputstva, ili osporavanjem ili utvrđivanjem očinstva ili materinstva na osnovu odluke suda, ili promjenom ličnog imena na osnovu rješenja kantonalnog ministarstva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 47 st. 1 tač. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "kada je podatak pogrešno prepisan u matičnu knjigu iz druge matične knjige ili vjerske knjige, na osnovu kojih je obavljen upis tog podatka u matičnu knjigu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 47 st. 2 tač. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "ispravka se obavlja na osnovu rješenja koje donosi nadležna općinska, odnosno gradska služba za matične knjige"
+    }
+  ],
+  "explanation": "The mother's date of birth was miscopied from her own register entry into her child's. The law has such a datum corrected by a decision of the registry service; the instruction says the parents' data may be changed only in three other ways, none of which covers a miscopied date. Law čl. 12 st. 1 tač. 2 counts the parents' dates and places of birth, number and residence among the data entered. Doubts: tač. 84 may mean only who the parents are and their names, though it says 'podaci o ocu i majci'; and 'mijenjati' may be meant apart from correcting an error, though the point itself calls one of its ways 'ispravka'. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "found_in": "MH-1026",
+  "found_at": "2026-12-24"
+}

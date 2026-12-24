@@ -1,0 +1,131 @@
+{
+ "act_dir": "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+ "act": "Uputstvo o načinu vođenja matičnih knjiga",
+ "jurisdiction": "fbih",
+ "rank": "bylaw",
+ "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+ "version": "51/13 with 55/13, 82/13 and 6/15 applied here (no official consolidated text)",
+ "id": "fbih-uvmk-113a",
+ "module": "FbihUvmk113a",
+ "title": "FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 113a st. 2: the registry service that enters a death",
+ "situation": {
+  "name": "Death",
+  "doc": "A death on the territory of the Federation of a person whose last registered residence was in the Federation, by whether the place of death is unknown, whether it happened in a means of transport or because of a traffic accident, and whether the burial is outside the Federation."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "unknownPlace",
+   "kind": "bool",
+   "name": "ne zna se gdje je smrt nastupila",
+   "evidence": {
+    "article": "čl. 113a st. 2 tač. b",
+    "quote": "a nije poznato gdje je smrt nastupila"
+   }
+  },
+  {
+   "field": "traffic",
+   "kind": "bool",
+   "name": "smrt u saobraćajnom sredstvu ili zbog saobraćajne nezgode",
+   "evidence": {
+    "article": "čl. 113a st. 2 tač. c",
+    "quote": "ako je činjenica smrti nastupila u saobraćajnom sredstvu u toku prijevoza ili je smrt nastupila zbog saobraćajne nezgode"
+   }
+  },
+  {
+   "field": "buriedOutside",
+   "kind": "bool",
+   "name": "sahrana u inozemstvu, drugom entitetu ili Brčko Distriktu",
+   "evidence": {
+    "article": "čl. 113a st. 2 tač. d",
+    "quote": "ako se lice koje je umrlo u Federaciji sahranjuje u inozemstvu ili u Republici Srpskoj ili u Brčko Distriktu BiH"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Register",
+  "doc": "the place whose register of deaths takes the entry",
+  "values": [
+   {
+    "ctor": "residence",
+    "label": "posljednje prebivalište"
+   },
+   {
+    "ctor": "found",
+    "label": "gdje je tijelo umrlog lica nađeno"
+   },
+   {
+    "ctor": "burial",
+    "label": "mjesto gdje se umrli sahranjuje"
+   },
+   {
+    "ctor": "death",
+    "label": "u kojoj je smrt nastupila"
+   }
+  ]
+ },
+ "no_domain_why": "item a) is the general rule for every death, so each situation has a register; a gap search over the three features would list nothing",
+ "rules": [
+  {
+   "cite": "čl. 113a st. 2 tač. a",
+   "norm": "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga#cl-113a-2-ta",
+   "given": [],
+   "when": [],
+   "out": "residence",
+   "evidence": "za umrlo lice koje je imalo prijavljeno posljednje prebivalište - upis smrti tog lica u matičnu knjigu umrlih vrši matična služba općine i grada u mjestu u kojem je prijavljeno posljednje prebivalište umrlog lica"
+  },
+  {
+   "cite": "čl. 113a st. 2 tač. b",
+   "norm": "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga#cl-113a-2-tb",
+   "given": [
+    [
+     "unknownPlace",
+     true,
+     "a nije poznato gdje je smrt nastupila"
+    ]
+   ],
+   "when": [],
+   "out": "found",
+   "evidence": "ako se radi o nađenom tijelu umrlog lica, a nije poznato gdje je smrt nastupila - činjenica smrti tog lica upisuje se u matičnu knjigu umrlih općine ili grada gdje je tijelo umrlog lica nađeno"
+  },
+  {
+   "cite": "čl. 113a st. 2 tač. c",
+   "norm": "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga#cl-113a-2-tc",
+   "given": [
+    [
+     "traffic",
+     true,
+     "ako je činjenica smrti nastupila u saobraćajnom sredstvu u toku prijevoza ili je smrt nastupila zbog saobraćajne nezgode"
+    ]
+   ],
+   "when": [],
+   "out": "burial",
+   "evidence": "ako je činjenica smrti nastupila u saobraćajnom sredstvu u toku prijevoza ili je smrt nastupila zbog saobraćajne nezgode, u tom slučaju smrt tog lica upisuje se u matičnu knjigu umrlih općine ili grada koja se vodi za mjesto gdje se umrli sahranjuje"
+  },
+  {
+   "cite": "čl. 113a st. 2 tač. d",
+   "norm": "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga#cl-113a-2-td",
+   "given": [
+    [
+     "buriedOutside",
+     true,
+     "ako se lice koje je umrlo u Federaciji sahranjuje u inozemstvu ili u Republici Srpskoj ili u Brčko Distriktu BiH"
+    ]
+   ],
+   "when": [],
+   "out": "death",
+   "evidence": "ako se lice koje je umrlo u Federaciji sahranjuje u inozemstvu ili u Republici Srpskoj ili u Brčko Distriktu BiH - činjenica smrti tog lica upisuje se u matičnu knjigu umrlih općine ili grada u kojoj je smrt nastupila"
+  }
+ ],
+ "readings": [
+  "Every situation is the death of a person whose last registered residence was in the Federation, so only the first indent of item a) is used; the restriction applies to every rule alike.",
+  "Items b), c) and d) each name a special case of the deaths of item a), so their collisions with it are settled by lex specialis.",
+  "Items b), c) and d) repeat Zakon o matičnim knjigama čl. 27 st. 3, 4 and 5 and cite them; their collisions are those of the law (BIH-1736, BIH-1737), not new ones.",
+  "Item d) presupposes a known place of death, so the raw collision of b) and d) is not a finding.",
+  "A death is entered in one register of deaths, so two different places exclude each other (Outcomes.exact)."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

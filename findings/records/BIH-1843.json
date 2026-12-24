@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1843",
+  "title": "Family member's inspection of a relative's register entry: allowed (FBiH Zakon o matičnim knjigama čl. 67 st. 1, 64 st. 1) vs inspection only of data on the person who asks (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 173 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uputstvo o načinu vođenja matičnih knjiga",
+      "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+      "article": "čl. 173 st. 2",
+      "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+      "quote": "Uvid se dozvoljava samo za podatke koji se odnose na lice koje traži uvid, a druga lica uvid u knjige i spise mogu vršiti u skladu sa Zakonom o zaštiti ličnih podataka i Zakonom o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 67 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Pravo uvida u matične knjige, kao i spise i rješenja na osnovu kojih je izvršen upis u matične knjige dozvolit će se licima iz člana 64. stav 1. ovog zakona o čemu se ne donosi posebno rješenje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 64 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "izdaju se na usmeni ili pisani zahtjev lica na koje se odnose podaci, njegovog punomoćnika ili člana njegovem uže i šire porodice, usvojitelja ili staratelja"
+    }
+  ],
+  "explanation": "A grandson asks to see his grandmother's entry in the register of births. The law allows inspection to the persons of čl. 64 st. 1, among them members of the close and wider family; the instruction allows inspection only of data on the person who asks. Tač. 173 st. 1 names the same circle of persons as the law, so st. 2 takes back what st. 1 gives. Doubts: law čl. 67 st. 2 has the inspection follow the data protection law, which could narrow it; and st. 2 may be read as limiting inspection to the entry asked about, with 'druga lica' meaning those outside the family; tač. 174 (a copy of data on another person only on proof of a direct legal interest) shows inspection of others' data is thinkable. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "found_in": "MH-1026",
+  "found_at": "2026-12-24"
+}

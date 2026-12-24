@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1836",
+  "title": "Annulled entry in a register: crossed out with two lines (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 45, 68 st. 3) vs data in the registers may not be crossed out (FBiH Zakon o matičnim knjigama čl. 53)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uputstvo o načinu vođenja matičnih knjiga",
+      "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+      "article": "čl. 45 st. 1",
+      "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+      "quote": "Poništavanje osnovnog upisa iz tač. 43 i 44. ovog uputstva matičar vrši precrtavanjem tog upisa dvjema unakrsnim linijama"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uputstvo o načinu vođenja matičnih knjiga",
+      "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+      "article": "čl. 68 st. 3",
+      "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+      "quote": "Na osnovu rješenja iz stava 1. ove tačke matičar će izvršiti poništenje naknadnih upisa tako što će sa dvije unakrsne linije precrtati sve rubrike osnovnog upisa"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 53 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Podaci upisani u matične knjige ne smiju se precrtavati, brisati i prepravljati, već se mogu mijenjati samo na način utvrđen ovim zakonom."
+    }
+  ],
+  "explanation": "A person was entered twice in the register of births and the later entry is annulled by a decision. The instruction makes the registrar cross out all columns of that entry with two lines; the law forbids crossing out data entered in the registers and lets them be changed only as the law provides. Law čl. 51 orders the annulment but not how it is marked; a note in the column for later entries would do it. Tač. 118 st. 1 (declaration of death set aside) is the same. Doubt: the ban may be read as protecting valid data, not an entry a decision has annulled; the law makes no such exception. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "found_in": "MH-1026",
+  "found_at": "2026-12-24"
+}

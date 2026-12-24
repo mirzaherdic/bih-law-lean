@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1839",
+  "title": "Establishing one personal name for a person entered under different names: the names law is not applied (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 54 st. 9) vs done under the rules on personal names (FBiH Zakon o matičnim knjigama čl. 50 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uputstvo o načinu vođenja matičnih knjiga",
+      "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+      "article": "čl. 54 st. 9",
+      "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+      "quote": "U rješavanju zahtjeva iz ove tačke ne primjenjuje se Zakon o ličnom imenu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uputstvo o načinu vođenja matičnih knjiga",
+      "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+      "article": "čl. 54 st. 2",
+      "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+      "quote": "Za utvrđivanje činjenica iz odredbe člana 50a. stav 1. Zakona vodi se jedinstveni upravni postupak i donosi jedno rješenje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 50 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Utvrđivanje identiteta lica za koja su lična imena različito upisana u matičnim knjigama i identifikacionim dokumentima vrši kantonalno ministarstvo u skladu sa propisima o ličnom imenu"
+    }
+  ],
+  "explanation": "A person is 'Mehmed' in the register of births and 'Meho' in the identity card and asks the cantonal ministry to establish one name. The law says the ministry does so in accordance with the rules on personal names; the instruction says the names law is not applied to such a request. Doubts: (1) law čl. 50a (80/14) regulates the same matter anew, does not mention the names law, and its st. 5 leaves the procedure to this instruction, so čl. 50 st. 2 may have been superseded in part; tač. 54 st. 1 reconciles only čl. 50 st. 3 and 4 with čl. 50a, not st. 2; (2) 'propisi o ličnom imenu' may be thought wider than that one law, but the corpus holds no other. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "found_in": "MH-1026",
+  "found_at": "2026-12-24"
+}

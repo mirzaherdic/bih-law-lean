@@ -2,6 +2,7 @@ import BihLaw.Discovery.Core
 import BihLaw.Discovery.FeatureDemo
 import BihLaw.Discovery.PermissionDemo
 import BihLaw.Discovery.ShareDemo
+import BihLaw.Discovery.BihPcpi2
 import BihLaw.Discovery.BihZosbs185
 import BihLaw.Discovery.BihZpi29
 import BihLaw.Discovery.BihZs105
@@ -53,6 +54,7 @@ import BihLaw.Discovery.FbihUplata81
 import BihLaw.Discovery.FbihUplata91
 import BihLaw.Discovery.FbihUplata96
 import BihLaw.Discovery.FbihUredbaSume4
+import BihLaw.Discovery.FbihUvmk113a
 import BihLaw.Discovery.FbihVetNaknade10_1
 import BihLaw.Discovery.FbihVetNaknade10_3
 import BihLaw.Discovery.FbihVetNaknade11

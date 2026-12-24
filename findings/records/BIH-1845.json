@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1845",
+  "title": "Urgent travel document for illness or death in the family: the applicant must enclose proof of death and kinship (state instruction 86/14 čl. 2 st. 2) vs the body obtains data from official records ex officio (state Zakon o upravnom postupku čl. 127 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o postupku, cijeni i nadležnosti organa za izdavanje putnih isprava u roku kraćem od propisanog",
+      "gazette": "Službeni glasnik BiH 86/14",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/pgztz5k76kjn45hAEtODLhSo=",
+      "quote": "Podnosilac zahtjeva je dužan prilikom podnošenja zahtjeva priložiti potrebne dokaze (dokaz o smrti i dokaz o srodstvu ili uputnicu za liječenje u inozemstvu)."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "article": "čl. 127 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Na isti način postupit će službena osoba u pogledu činjenica o kojima službenu evidenciju vodi drugi organ, odnosno preduzeće (društvo), ustanova ili druga pravna osoba."
+    }
+  ],
+  "explanation": "A citizen applies to an embassy for an urgent passport because their father died in Zenica. The instruction makes the applicant enclose proof of the death and of kinship; both facts are in the registers of births and deaths, official records of another body, whose data the procedure law makes the official obtain. Compare BIH-1729 (proof of citizenship). Doubts: (1) both can be met if the applicant encloses the proof and the official also obtains the data, so the clash lies in whether the urgent procedure can be refused for lack of the proof; (2) the state procedure law binds the institutions of BiH, so the case is limited to applications decided by them; the entities' authorities follow their own procedure laws; (3) a death abroad may be in no record of a BiH body; (4) a 72-hour limit favours proof by the party, but the instruction is a bylaw and the procedure law čl. 2 lets only a law depart from it. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "found_in": "MH-1026",
+  "found_at": "2026-12-24"
+}

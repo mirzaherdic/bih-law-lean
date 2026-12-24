@@ -2398,6 +2398,330 @@
       }
     },
     {
+      "schedule": "fbih-uvmk-113a",
+      "pair": [
+        "čl. 113a st. 2 tač. a",
+        "čl. 113a st. 2 tač. d"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "unknownPlace": false,
+          "traffic": false,
+          "buriedOutside": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihUvmk113a",
+        "theorem": "BihLaw.Discovery.FbihUvmk113a.settled_c113a_2_a_c113a_2_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 113a st. 2: čl. 113a st. 2 tač. a and čl. 113a st. 2 tač. d both apply at  (unknownPlace = false, traffic = false, buriedOutside = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Uputstvo o načinu vođenja matičnih knjiga",
+            "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+            "article": "čl. 113a st. 2 tač. a",
+            "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+            "quote": "za umrlo lice koje je imalo prijavljeno posljednje prebivalište - upis smrti tog lica u matičnu knjigu umrlih vrši matična služba općine i grada u mjestu u kojem je prijavljeno posljednje prebivalište umrlog lica"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Uputstvo o načinu vođenja matičnih knjiga",
+            "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+            "article": "čl. 113a st. 2 tač. d",
+            "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+            "quote": "ako se lice koje je umrlo u Federaciji sahranjuje u inozemstvu ili u Republici Srpskoj ili u Brčko Distriktu BiH - činjenica smrti tog lica upisuje se u matičnu knjigu umrlih općine ili grada u kojoj je smrt nastupila"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-uvmk-113a: at  (unknownPlace = false, traffic = false, buriedOutside = true) both čl. 113a st. 2 tač. a and čl. 113a st. 2 tač. d apply and fix different outcomes. Priority: settled by lex specialis (čl. 113a st. 2 tač. d is strictly narrower): not a candidate. Readings taken as input: Every situation is the death of a person whose last registered residence was in the Federation, so only the first indent of item a) is used; the restriction applies to every rule alike. Items b), c) and d) each name a special case of the deaths of item a), so their collisions with it are settled by lex specialis. Items b), c) and d) repeat Zakon o matičnim knjigama čl. 27 st. 3, 4 and 5 and cite them; their collisions are those of the law (BIH-1736, BIH-1737), not new ones. Item d) presupposes a known place of death, so the raw collision of b) and d) is not a finding. A death is entered in one register of deaths, so two different places exclude each other (Outcomes.exact). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-uvmk-113a",
+      "pair": [
+        "čl. 113a st. 2 tač. a",
+        "čl. 113a st. 2 tač. c"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "unknownPlace": false,
+          "traffic": true,
+          "buriedOutside": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihUvmk113a",
+        "theorem": "BihLaw.Discovery.FbihUvmk113a.settled_c113a_2_a_c113a_2_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 113a st. 2: čl. 113a st. 2 tač. a and čl. 113a st. 2 tač. c both apply at  (unknownPlace = false, traffic = true, buriedOutside = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Uputstvo o načinu vođenja matičnih knjiga",
+            "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+            "article": "čl. 113a st. 2 tač. a",
+            "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+            "quote": "za umrlo lice koje je imalo prijavljeno posljednje prebivalište - upis smrti tog lica u matičnu knjigu umrlih vrši matična služba općine i grada u mjestu u kojem je prijavljeno posljednje prebivalište umrlog lica"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Uputstvo o načinu vođenja matičnih knjiga",
+            "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+            "article": "čl. 113a st. 2 tač. c",
+            "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+            "quote": "ako je činjenica smrti nastupila u saobraćajnom sredstvu u toku prijevoza ili je smrt nastupila zbog saobraćajne nezgode, u tom slučaju smrt tog lica upisuje se u matičnu knjigu umrlih općine ili grada koja se vodi za mjesto gdje se umrli sahranjuje"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-uvmk-113a: at  (unknownPlace = false, traffic = true, buriedOutside = false) both čl. 113a st. 2 tač. a and čl. 113a st. 2 tač. c apply and fix different outcomes. Priority: settled by lex specialis (čl. 113a st. 2 tač. c is strictly narrower): not a candidate. Readings taken as input: Every situation is the death of a person whose last registered residence was in the Federation, so only the first indent of item a) is used; the restriction applies to every rule alike. Items b), c) and d) each name a special case of the deaths of item a), so their collisions with it are settled by lex specialis. Items b), c) and d) repeat Zakon o matičnim knjigama čl. 27 st. 3, 4 and 5 and cite them; their collisions are those of the law (BIH-1736, BIH-1737), not new ones. Item d) presupposes a known place of death, so the raw collision of b) and d) is not a finding. A death is entered in one register of deaths, so two different places exclude each other (Outcomes.exact). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-uvmk-113a",
+      "pair": [
+        "čl. 113a st. 2 tač. c",
+        "čl. 113a st. 2 tač. d"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "unknownPlace": false,
+          "traffic": true,
+          "buriedOutside": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihUvmk113a",
+        "theorem": "BihLaw.Discovery.FbihUvmk113a.genuine_c113a_2_c_c113a_2_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 113a st. 2: čl. 113a st. 2 tač. c and čl. 113a st. 2 tač. d both apply at  (unknownPlace = false, traffic = true, buriedOutside = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Uputstvo o načinu vođenja matičnih knjiga",
+            "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+            "article": "čl. 113a st. 2 tač. c",
+            "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+            "quote": "ako je činjenica smrti nastupila u saobraćajnom sredstvu u toku prijevoza ili je smrt nastupila zbog saobraćajne nezgode, u tom slučaju smrt tog lica upisuje se u matičnu knjigu umrlih općine ili grada koja se vodi za mjesto gdje se umrli sahranjuje"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Uputstvo o načinu vođenja matičnih knjiga",
+            "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+            "article": "čl. 113a st. 2 tač. d",
+            "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+            "quote": "ako se lice koje je umrlo u Federaciji sahranjuje u inozemstvu ili u Republici Srpskoj ili u Brčko Distriktu BiH - činjenica smrti tog lica upisuje se u matičnu knjigu umrlih općine ili grada u kojoj je smrt nastupila"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-uvmk-113a: at  (unknownPlace = false, traffic = true, buriedOutside = true) both čl. 113a st. 2 tač. c and čl. 113a st. 2 tač. d apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is the death of a person whose last registered residence was in the Federation, so only the first indent of item a) is used; the restriction applies to every rule alike. Items b), c) and d) each name a special case of the deaths of item a), so their collisions with it are settled by lex specialis. Items b), c) and d) repeat Zakon o matičnim knjigama čl. 27 st. 3, 4 and 5 and cite them; their collisions are those of the law (BIH-1736, BIH-1737), not new ones. Item d) presupposes a known place of death, so the raw collision of b) and d) is not a finding. A death is entered in one register of deaths, so two different places exclude each other (Outcomes.exact). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-uvmk-113a",
+      "pair": [
+        "čl. 113a st. 2 tač. a",
+        "čl. 113a st. 2 tač. b"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "unknownPlace": true,
+          "traffic": false,
+          "buriedOutside": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihUvmk113a",
+        "theorem": "BihLaw.Discovery.FbihUvmk113a.settled_c113a_2_a_c113a_2_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 113a st. 2: čl. 113a st. 2 tač. a and čl. 113a st. 2 tač. b both apply at  (unknownPlace = true, traffic = false, buriedOutside = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Uputstvo o načinu vođenja matičnih knjiga",
+            "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+            "article": "čl. 113a st. 2 tač. a",
+            "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+            "quote": "za umrlo lice koje je imalo prijavljeno posljednje prebivalište - upis smrti tog lica u matičnu knjigu umrlih vrši matična služba općine i grada u mjestu u kojem je prijavljeno posljednje prebivalište umrlog lica"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Uputstvo o načinu vođenja matičnih knjiga",
+            "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+            "article": "čl. 113a st. 2 tač. b",
+            "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+            "quote": "ako se radi o nađenom tijelu umrlog lica, a nije poznato gdje je smrt nastupila - činjenica smrti tog lica upisuje se u matičnu knjigu umrlih općine ili grada gdje je tijelo umrlog lica nađeno"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-uvmk-113a: at  (unknownPlace = true, traffic = false, buriedOutside = false) both čl. 113a st. 2 tač. a and čl. 113a st. 2 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 113a st. 2 tač. b is strictly narrower): not a candidate. Readings taken as input: Every situation is the death of a person whose last registered residence was in the Federation, so only the first indent of item a) is used; the restriction applies to every rule alike. Items b), c) and d) each name a special case of the deaths of item a), so their collisions with it are settled by lex specialis. Items b), c) and d) repeat Zakon o matičnim knjigama čl. 27 st. 3, 4 and 5 and cite them; their collisions are those of the law (BIH-1736, BIH-1737), not new ones. Item d) presupposes a known place of death, so the raw collision of b) and d) is not a finding. A death is entered in one register of deaths, so two different places exclude each other (Outcomes.exact). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-uvmk-113a",
+      "pair": [
+        "čl. 113a st. 2 tač. b",
+        "čl. 113a st. 2 tač. d"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "unknownPlace": true,
+          "traffic": false,
+          "buriedOutside": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihUvmk113a",
+        "theorem": "BihLaw.Discovery.FbihUvmk113a.genuine_c113a_2_b_c113a_2_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 113a st. 2: čl. 113a st. 2 tač. b and čl. 113a st. 2 tač. d both apply at  (unknownPlace = true, traffic = false, buriedOutside = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Uputstvo o načinu vođenja matičnih knjiga",
+            "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+            "article": "čl. 113a st. 2 tač. b",
+            "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+            "quote": "ako se radi o nađenom tijelu umrlog lica, a nije poznato gdje je smrt nastupila - činjenica smrti tog lica upisuje se u matičnu knjigu umrlih općine ili grada gdje je tijelo umrlog lica nađeno"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Uputstvo o načinu vođenja matičnih knjiga",
+            "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+            "article": "čl. 113a st. 2 tač. d",
+            "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+            "quote": "ako se lice koje je umrlo u Federaciji sahranjuje u inozemstvu ili u Republici Srpskoj ili u Brčko Distriktu BiH - činjenica smrti tog lica upisuje se u matičnu knjigu umrlih općine ili grada u kojoj je smrt nastupila"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-uvmk-113a: at  (unknownPlace = true, traffic = false, buriedOutside = true) both čl. 113a st. 2 tač. b and čl. 113a st. 2 tač. d apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is the death of a person whose last registered residence was in the Federation, so only the first indent of item a) is used; the restriction applies to every rule alike. Items b), c) and d) each name a special case of the deaths of item a), so their collisions with it are settled by lex specialis. Items b), c) and d) repeat Zakon o matičnim knjigama čl. 27 st. 3, 4 and 5 and cite them; their collisions are those of the law (BIH-1736, BIH-1737), not new ones. Item d) presupposes a known place of death, so the raw collision of b) and d) is not a finding. A death is entered in one register of deaths, so two different places exclude each other (Outcomes.exact). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-uvmk-113a",
+      "pair": [
+        "čl. 113a st. 2 tač. b",
+        "čl. 113a st. 2 tač. c"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "unknownPlace": true,
+          "traffic": true,
+          "buriedOutside": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihUvmk113a",
+        "theorem": "BihLaw.Discovery.FbihUvmk113a.genuine_c113a_2_b_c113a_2_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 113a st. 2: čl. 113a st. 2 tač. b and čl. 113a st. 2 tač. c both apply at  (unknownPlace = true, traffic = true, buriedOutside = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Uputstvo o načinu vođenja matičnih knjiga",
+            "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+            "article": "čl. 113a st. 2 tač. b",
+            "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+            "quote": "ako se radi o nađenom tijelu umrlog lica, a nije poznato gdje je smrt nastupila - činjenica smrti tog lica upisuje se u matičnu knjigu umrlih općine ili grada gdje je tijelo umrlog lica nađeno"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Uputstvo o načinu vođenja matičnih knjiga",
+            "gazette": "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15",
+            "article": "čl. 113a st. 2 tač. c",
+            "url": "https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf",
+            "quote": "ako je činjenica smrti nastupila u saobraćajnom sredstvu u toku prijevoza ili je smrt nastupila zbog saobraćajne nezgode, u tom slučaju smrt tog lica upisuje se u matičnu knjigu umrlih općine ili grada koja se vodi za mjesto gdje se umrli sahranjuje"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-uvmk-113a: at  (unknownPlace = true, traffic = true, buriedOutside = false) both čl. 113a st. 2 tač. b and čl. 113a st. 2 tač. c apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is the death of a person whose last registered residence was in the Federation, so only the first indent of item a) is used; the restriction applies to every rule alike. Items b), c) and d) each name a special case of the deaths of item a), so their collisions with it are settled by lex specialis. Items b), c) and d) repeat Zakon o matičnim knjigama čl. 27 st. 3, 4 and 5 and cite them; their collisions are those of the law (BIH-1736, BIH-1737), not new ones. Item d) presupposes a known place of death, so the raw collision of b) and d) is not a finding. A death is entered in one register of deaths, so two different places exclude each other (Outcomes.exact). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-vet-naknade-11",
       "pair": [
         "čl. 11 st. 1 tač. 1",

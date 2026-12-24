@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **856** · Rejected: **355**
+Certified: **352** (cross-checked: **352**) · Candidates: **867** · Rejected: **355**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -15147,6 +15147,151 @@ Found in MH-1019 by reading; the federal counterpart, on the model text the cant
   > Upotreba vatrenog oružja nije dozvoljena ako bi ugrozila živote drugih ljudi, osim ako je to jedini način odbrane od izravnog napada ili opasnosti.
 - **Federation of BiH**, Zakon o policijskim službenicima Federacije Bosne i Hercegovine, čl. 30 st. 2 (Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf)
   > Upotreba vatrenog oružja nije dozvoljena prema maloljetniku, osim ako je to jedini način odbrane od napada ili opasnosti.
+
+### BIH-1835 · Wrong entry noticed before the basic entry is closed: crossed out with one line (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 47) vs data in the registers may not be crossed out (FBiH Zakon o matičnim knjigama čl. 53)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A registrar writes a wrong birthplace and notices it before closing the basic entry. The instruction makes them bracket the word and cross it out with one line; the law forbids crossing out data entered in the registers. Law čl. 46 lets the registrar correct such a mistake alone, with a note, and does not mention crossing out. The instruction itself repeats the ban and then reserves the cases 'predviđeni ovim uputstvom' (tač. 19 st. 2), an exception the law does not make. Tač. 48 (a whole entry crossed out diagonally) is the same. Doubts: the ban may be read as aimed at hiding the old data, which a single line leaves legible; and data in an entry not yet closed may be thought not yet 'upisani'. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).
+
+- **Federation of BiH**, Uputstvo o načinu vođenja matičnih knjiga, čl. 47 st. 1 (Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15) [source](https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf)
+  > Ispravka pogrešno upisanog podatka vrši se tako što se taj podatak treba staviti u zagradu i precrtati jednom linijom
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 53 st. 1 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Podaci upisani u matične knjige ne smiju se precrtavati, brisati i prepravljati, već se mogu mijenjati samo na način utvrđen ovim zakonom.
+
+### BIH-1836 · Annulled entry in a register: crossed out with two lines (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 45, 68 st. 3) vs data in the registers may not be crossed out (FBiH Zakon o matičnim knjigama čl. 53)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A person was entered twice in the register of births and the later entry is annulled by a decision. The instruction makes the registrar cross out all columns of that entry with two lines; the law forbids crossing out data entered in the registers and lets them be changed only as the law provides. Law čl. 51 orders the annulment but not how it is marked; a note in the column for later entries would do it. Tač. 118 st. 1 (declaration of death set aside) is the same. Doubt: the ban may be read as protecting valid data, not an entry a decision has annulled; the law makes no such exception. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).
+
+- **Federation of BiH**, Uputstvo o načinu vođenja matičnih knjiga, čl. 45 st. 1 (Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15) [source](https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf)
+  > Poništavanje osnovnog upisa iz tač. 43 i 44. ovog uputstva matičar vrši precrtavanjem tog upisa dvjema unakrsnim linijama
+- **Federation of BiH**, Uputstvo o načinu vođenja matičnih knjiga, čl. 68 st. 3 (Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15) [source](https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf)
+  > Na osnovu rješenja iz stava 1. ove tačke matičar će izvršiti poništenje naknadnih upisa tako što će sa dvije unakrsne linije precrtati sve rubrike osnovnog upisa
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 53 st. 1 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Podaci upisani u matične knjige ne smiju se precrtavati, brisati i prepravljati, već se mogu mijenjati samo na način utvrđen ovim zakonom.
+
+### BIH-1837 · Birth-register extract for a marriage: enclosed by the party (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 26 st. 5) vs register data obtained by the body ex officio (FBiH Zakon o matičnim knjigama čl. 6 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A couple gives notice of marriage in Tuzla; the bride was born in Mostar. The instruction makes the party enclose the birth-register extract; the law it is issued under makes the body obtain register data itself. The instruction relies on Porodični zakon čl. 17, whose own clash with this paragraph is BIH-1740; here the bylaw says expressly that the party is obliged, which the family law ('prilažu se') does not. Doubts: (1) both can be met if the party encloses the extract and the registrar also obtains the data, so the clash lies in whether the notice can be refused for lack of the extract; (2) if the family law prevails over the registers law (BIH-1740), the instruction only repeats it; (3) whether the registrar 'decides on rights' when taking the notice can be disputed. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).
+
+- **Federation of BiH**, Uputstvo o načinu vođenja matičnih knjiga, čl. 26 st. 5 (Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15) [source](https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf)
+  > kada se podnosi prijava za sklapanje braka, stranka je dužna uz zahtjev priložiti izvod iz matične knjige rođenih
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 6 st. 3 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > dužni su dokaz o tim činjenicama i podacima pribaviti po službenoj dužnosti od organa uprave općine i grada nadležnog za matične knjige
+
+### BIH-1838 · Wrong name of a settlement in a register: corrected by the registry service ex officio (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 27 st. 3) vs corrections are made on the party's written request (FBiH Zakon o matičnim knjigama čl. 47 st. 5)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+A person's birthplace is written under two names in two registers. The instruction lets the registry service decide the correction of its own motion; the law makes corrections of data entered differently on the party's written request. Tač. 30 st. 5 has the registrar start correction proceedings in all cases where comparison shows a difference, while tač. 50 st. 2 and 197 st. 3 want the party's request. Main doubt: law čl. 2 st. 3 allows decisions ex officio in cases laid down 'ovim zakonom i po propisima donesenim na osnovu tog zakona'; if that lets the instruction name such cases, there is no conflict. Against it, čl. 47 st. 5 is the special rule for corrections and names no exception. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).
+
+- **Federation of BiH**, Uputstvo o načinu vođenja matičnih knjiga, čl. 27 st. 3 (Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15) [source](https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf)
+  > Ako je u matičnu knjigu naziv naseljenog mjesta upisan sa dva ili više različitih naziva ili je pogrešno upisan naziv naseljenog mjesta, u tom slučaju matična služba općine i grada može po službenoj dužnosti donositi rješenje o ispravci naziva tog mjesta
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 47 st. 5 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Ispravke podataka iz st. 1. i 4. ovog člana obavljaju se na osnovu pismenog zahtjeva stranke.
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 47 st. 1 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > kada je isti podatak ili činjenica za isto lice različito upisan u matičnim knjigama
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 2 st. 3 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Ta rješenja donose se na pismeni zahtjev stranaka, a izuzetno i po službenoj dužnosti u slučajevima utvrđenim ovim zakonom i po propisima donesenim na osnovu tog zakona.
+
+### BIH-1839 · Establishing one personal name for a person entered under different names: the names law is not applied (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 54 st. 9) vs done under the rules on personal names (FBiH Zakon o matičnim knjigama čl. 50 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A person is 'Mehmed' in the register of births and 'Meho' in the identity card and asks the cantonal ministry to establish one name. The law says the ministry does so in accordance with the rules on personal names; the instruction says the names law is not applied to such a request. Doubts: (1) law čl. 50a (80/14) regulates the same matter anew, does not mention the names law, and its st. 5 leaves the procedure to this instruction, so čl. 50 st. 2 may have been superseded in part; tač. 54 st. 1 reconciles only čl. 50 st. 3 and 4 with čl. 50a, not st. 2; (2) 'propisi o ličnom imenu' may be thought wider than that one law, but the corpus holds no other. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).
+
+- **Federation of BiH**, Uputstvo o načinu vođenja matičnih knjiga, čl. 54 st. 9 (Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15) [source](https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf)
+  > U rješavanju zahtjeva iz ove tačke ne primjenjuje se Zakon o ličnom imenu.
+- **Federation of BiH**, Uputstvo o načinu vođenja matičnih knjiga, čl. 54 st. 2 (Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15) [source](https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf)
+  > Za utvrđivanje činjenica iz odredbe člana 50a. stav 1. Zakona vodi se jedinstveni upravni postupak i donosi jedno rješenje
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 50 st. 2 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Utvrđivanje identiteta lica za koja su lična imena različito upisana u matičnim knjigama i identifikacionim dokumentima vrši kantonalno ministarstvo u skladu sa propisima o ličnom imenu
+
+### BIH-1840 · First of several entries of one person, made by a body without competence: must be annulled (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 68 st. 2) vs the first entry stays valid and the later ones are annulled (FBiH Zakon o matičnim knjigama čl. 51 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A child is entered twice in the registers of one municipality; the first entry was made by an office that was not competent. The law makes the registry service annul the later entries and leave only the first valid; the instruction makes it annul the first one. Law čl. 51 st. 2 says the same for entries in several municipalities ('jedini ostaje važeći'). Doubts: the law may presuppose that the first entry was lawfully made, though it states no such condition; and st. 1 speaks of entries in the same municipality, where a lack of competence is rarer (another registry area, tač. 12 and 13) than under st. 2. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).
+
+- **Federation of BiH**, Uputstvo o načinu vođenja matičnih knjiga, čl. 68 st. 2 (Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15) [source](https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf)
+  > Ako se utvrdi da je višestruki upis izvršio nenadležni organ, u tom slučaju taj upis mora se poništiti, nezavisno od toga da li je prvi ili kasniji
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 51 st. 1 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > organ uprave općine i grada nadležan za matične knjige po službenoj dužnosti donosi rješenje kojim će poništiti sve posljednje upise, a ostaviti važeći samo prvi upis
+
+### BIH-1841 · Stillborn child, or child who dies in the maternity ward: birth entered where the child was born (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 78 st. 2) vs where the mother has her registered residence (FBiH Zakon o matičnim knjigama čl. 13 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A woman resident in Gračanica gives birth in Tuzla and the child dies in the maternity ward the next day. The law has the birth entered by the registrar of the mother's residence (Gračanica); the instruction has the registry service of the place of birth (Tuzla) enter it. The law lists other cases (čl. 13 st. 2 and 3, čl. 18 to 20) but none for a child who is stillborn or dies in hospital, and čl. 15 st. 1 treats a birth 'živo ili mrtvo' alike. For the entry of the death the same clash arises with law čl. 27 st. 2 if the child counts as having the mother's residence. Doubt: whether a newborn has a registered residence is not settled in the texts read, so only the entry of the birth is claimed. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).
+
+- **Federation of BiH**, Uputstvo o načinu vođenja matičnih knjiga, čl. 78 st. 2 (Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15) [source](https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf)
+  > kao i novorođeno dijete koje umre dok se nalazi u zdravstvenoj ustanovi (porodilištu), upis u matičnu knjigu rođenih i matičnu knjigu umrlih tog djeteta vrši matična služba općine i grada prema mjestu u kojem je dijete rođeno
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 13 st. 1 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Upis rođenja djeteta u matičnu knjigu rođenih obavlja matičar službe za matične knjige općine i grada u kojoj majka djeteta ima prijavljeno prebivalište
+
+### BIH-1842 · Parent's data wrongly copied into the child's entry: may be changed only on establishment of identity, a court decision or a change of name (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 84) vs corrected by the registry service (FBiH Zakon o matičnim knjigama čl. 47)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+The mother's date of birth was miscopied from her own register entry into her child's. The law has such a datum corrected by a decision of the registry service; the instruction says the parents' data may be changed only in three other ways, none of which covers a miscopied date. Law čl. 12 st. 1 tač. 2 counts the parents' dates and places of birth, number and residence among the data entered. Doubts: tač. 84 may mean only who the parents are and their names, though it says 'podaci o ocu i majci'; and 'mijenjati' may be meant apart from correcting an error, though the point itself calls one of its ways 'ispravka'. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).
+
+- **Federation of BiH**, Uputstvo o načinu vođenja matičnih knjiga, čl. 84 st. 1 (Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15) [source](https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf)
+  > Podaci o ocu i majci djeteta upisani u matičnu knjigu rođenih djeteta mogu se mijenjati samo putem ispravke kada se radi o utvrđivanju identiteta prema tački 54. ovog uputstva, ili osporavanjem ili utvrđivanjem očinstva ili materinstva na osnovu odluke suda, ili promjenom ličnog imena na osnovu rješenja kantonalnog ministarstva
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 47 st. 1 tač. 3 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > kada je podatak pogrešno prepisan u matičnu knjigu iz druge matične knjige ili vjerske knjige, na osnovu kojih je obavljen upis tog podatka u matičnu knjigu.
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 47 st. 2 tač. 1 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > ispravka se obavlja na osnovu rješenja koje donosi nadležna općinska, odnosno gradska služba za matične knjige
+
+### BIH-1843 · Family member's inspection of a relative's register entry: allowed (FBiH Zakon o matičnim knjigama čl. 67 st. 1, 64 st. 1) vs inspection only of data on the person who asks (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 173 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+A grandson asks to see his grandmother's entry in the register of births. The law allows inspection to the persons of čl. 64 st. 1, among them members of the close and wider family; the instruction allows inspection only of data on the person who asks. Tač. 173 st. 1 names the same circle of persons as the law, so st. 2 takes back what st. 1 gives. Doubts: law čl. 67 st. 2 has the inspection follow the data protection law, which could narrow it; and st. 2 may be read as limiting inspection to the entry asked about, with 'druga lica' meaning those outside the family; tač. 174 (a copy of data on another person only on proof of a direct legal interest) shows inspection of others' data is thinkable. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).
+
+- **Federation of BiH**, Uputstvo o načinu vođenja matičnih knjiga, čl. 173 st. 2 (Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15) [source](https://www.fmup.gov.ba/files/51%2013Uputstvo%20o%20na%C4%8Dinu%20vo%C4%91enja%20mati%C4%8Dnih%20knjiga.pdf)
+  > Uvid se dozvoljava samo za podatke koji se odnose na lice koje traži uvid, a druga lica uvid u knjige i spise mogu vršiti u skladu sa Zakonom o zaštiti ličnih podataka i Zakonom o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 67 st. 1 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Pravo uvida u matične knjige, kao i spise i rješenja na osnovu kojih je izvršen upis u matične knjige dozvolit će se licima iz člana 64. stav 1. ovog zakona o čemu se ne donosi posebno rješenje.
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 64 st. 1 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > izdaju se na usmeni ili pisani zahtjev lica na koje se odnose podaci, njegovog punomoćnika ili člana njegovem uže i šire porodice, usvojitelja ili staratelja
+
+### BIH-1844 · Passport valid for two years (displaced person) or one year (fingerprints temporarily not taken): no price in the state Pravilnik o cijeni putnih isprava čl. 2
+
+Severity: medium · Kind: gap · Scope: law vs bylaw · No Lean proof predicate for this kind yet: candidate only
+
+A displaced adult applies for a passport. The law gives it a validity of two years and makes the applicant prove that its price is paid (čl. 19 st. 1), but the price list knows only passports valid for ten, five and three years. The one-year passport of a person whose fingerprints temporarily cannot be taken is not priced either. The discovery schedule bih-pcpi-2 lists the uncovered period. Doubt: an authority may charge the price of the person's age group (50 KM for an adult), but each row of the list also names the period of validity. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).
+
+- Intended domain: the price of travel documents of Bosnia and Herzegovina
+- declared in: Pravilnik o cijeni putnih isprava, čl. 1
+- Situation with no applicable outcome: An adult citizen with the status of displaced person and a registered temporary residence is issued a passport valid for two years (law čl. 29 st. 3).
+- Provisions read: Pravilnik o cijeni putnih isprava čl. 1–6 (all); Zakon o putnim ispravama čl. 1–32, in particular čl. 19, 28 and 29; the 86/14 instruction on issue in a shorter time limit, čl. 1–6 (čl. 4 refers back to the regular price); the Agency's instruction on fingerprints (83/13): searched for 'cijen' and 'rok važenja'; the state bylaws on travel documents in the corpus: searched for 'cijen' and 'raseljen'
+- Why not silence or a discretion: The rulebook fixes amounts and gives nobody the power to set one; it has no residual row for other passports, and it says it prescribes the price of travel documents, so this is not silence on a matter outside its scope.
+
+- **BiH (state)**, Pravilnik o cijeni putnih isprava, čl. 1 (Službeni glasnik BiH 86/14) [source](https://www.sluzbenilist.ba/page/akt/PY6Tj32FaEk=)
+  > Ovim pravilnikom se propisuje cijena putnih isprava u Bosni i Hercegovini
+- **BiH (state)**, Pravilnik o cijeni putnih isprava, čl. 2 st. 1 tač. a (Službeni glasnik BiH 86/14) [source](https://www.sluzbenilist.ba/page/akt/PY6Tj32FaEk=)
+  > 1) Pasoš za državljane sa rokom važenja 10 godina 50 KM
+2) Pasoš za državljane u dobi od 3-18 godina sa rokom važenja od 5 godina 40 KM
+3) Pasoš za državljane koji nisu navršili 3 godine sa rokom važenja od 3 godine 30 KM
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 29 st. 3 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Državljaninu koji ima status raseljenog lica i ima prijavljeno boravište pasoš se izdaje sa rokom važenja od dvije godine.
+- **BiH (state)**, Uputstvo o postupanju u slučajevima kada se privremeno ne mogu uzeti otisci prstiju u postupku izdavanja putnih isprava, čl. 3 (Službeni glasnik BiH 83/13) [source](https://www.sluzbenilist.ba/page/akt/Ldlg672JjZU=)
+  > izdaje se putna isprava sa rokom važenja od jedne godine
+
+### BIH-1845 · Urgent travel document for illness or death in the family: the applicant must enclose proof of death and kinship (state instruction 86/14 čl. 2 st. 2) vs the body obtains data from official records ex officio (state Zakon o upravnom postupku čl. 127 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A citizen applies to an embassy for an urgent passport because their father died in Zenica. The instruction makes the applicant enclose proof of the death and of kinship; both facts are in the registers of births and deaths, official records of another body, whose data the procedure law makes the official obtain. Compare BIH-1729 (proof of citizenship). Doubts: (1) both can be met if the applicant encloses the proof and the official also obtains the data, so the clash lies in whether the urgent procedure can be refused for lack of the proof; (2) the state procedure law binds the institutions of BiH, so the case is limited to applications decided by them; the entities' authorities follow their own procedure laws; (3) a death abroad may be in no record of a BiH body; (4) a 72-hour limit favours proof by the party, but the instruction is a bylaw and the procedure law čl. 2 lets only a law depart from it. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).
+
+- **BiH (state)**, Uputstvo o postupku, cijeni i nadležnosti organa za izdavanje putnih isprava u roku kraćem od propisanog, čl. 2 st. 2 (Službeni glasnik BiH 86/14) [source](https://www.sluzbenilist.ba/page/akt/pgztz5k76kjn45hAEtODLhSo=)
+  > Podnosilac zahtjeva je dužan prilikom podnošenja zahtjeva priložiti potrebne dokaze (dokaz o smrti i dokaz o srodstvu ili uputnicu za liječenje u inozemstvu).
+- **BiH (state)**, Zakon o upravnom postupku, čl. 127 st. 3 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > Na isti način postupit će službena osoba u pogledu činjenica o kojima službenu evidenciju vodi drugi organ, odnosno preduzeće (društvo), ustanova ili druga pravna osoba.
 
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 

@@ -12,15 +12,15 @@ Acts: 553 (525 with extracted norms). Techniques: 10. Pairs: 5530.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 10 | 28 | 169 | 125 | 0 | 0 | 0 | 221 | 332 |
-| finite_case | 8 | 28 | 212 | 123 | 1 | 18 | 145 | 18 | 371 |
-| threshold_grid | 11 | 28 | 229 | 90 | 37 | 63 | 88 | 7 | 358 |
-| dead_rule | 12 | 28 | 84 | 253 | 0 | 0 | 14 | 162 | 377 |
-| impossible_duty | 12 | 28 | 85 | 254 | 0 | 0 | 14 | 160 | 379 |
-| definition_defect | 10 | 0 | 106 | 47 | 0 | 0 | 23 | 367 | 163 |
-| gap | 12 | 28 | 85 | 287 | 1 | 0 | 14 | 126 | 412 |
-| temporal_scope | 11 | 28 | 83 | 305 | 0 | 0 | 21 | 105 | 427 |
-| joint_compliance | 10 | 28 | 228 | 124 | 0 | 33 | 130 | 0 | 390 |
+| semantic | 10 | 28 | 166 | 128 | 0 | 0 | 0 | 221 | 332 |
+| finite_case | 8 | 28 | 209 | 123 | 1 | 18 | 146 | 20 | 368 |
+| threshold_grid | 11 | 28 | 226 | 90 | 37 | 64 | 90 | 7 | 355 |
+| dead_rule | 12 | 28 | 81 | 253 | 0 | 0 | 14 | 165 | 374 |
+| impossible_duty | 12 | 28 | 82 | 254 | 0 | 0 | 14 | 163 | 376 |
+| definition_defect | 10 | 0 | 103 | 47 | 0 | 0 | 23 | 370 | 160 |
+| gap | 12 | 28 | 82 | 290 | 1 | 0 | 14 | 126 | 412 |
+| temporal_scope | 11 | 28 | 80 | 308 | 0 | 0 | 21 | 105 | 427 |
+| joint_compliance | 10 | 28 | 225 | 124 | 0 | 33 | 133 | 0 | 387 |
 | amendment_regression | 2 | 0 | 181 | 2 | 0 | 106 | 235 | 27 | 185 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 553 (525 with extracted norms). Techniques: 10. Pairs: 5530.
 | health | 17 | 8 | 85 | 154 | 3 | 20 | 61 | 152 | 264 |
 | internal-affairs | 12 | 0 | 20 | 134 | 16 | 15 | 62 | 41 | 166 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 30 | 24 | 809 | 284 | 8 | 51 | 247 | 337 | 1147 |
+| other | 30 | 24 | 782 | 293 | 8 | 52 | 253 | 348 | 1129 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 72 | 136 | 0 | 7 | 20 | 45 | 208 |
 | property | 7 | 0 | 96 | 147 | 0 | 19 | 20 | 51 | 250 |
@@ -58,9 +58,9 @@ Acts: 553 (525 with extracted norms). Techniques: 10. Pairs: 5530.
 | canton-unsko-sanski | 0 | 0 | 9 | 107 | 1 | 9 | 23 | 21 | 116 |
 | canton-zapadnohercegovacki | 21 | 0 | 19 | 51 | 2 | 23 | 67 | 117 | 91 |
 | canton-zenicko-dobojski | 0 | 0 | 10 | 34 | 3 | 10 | 30 | 63 | 44 |
-| fbih | 31 | 96 | 472 | 317 | 7 | 39 | 130 | 208 | 916 |
+| fbih | 31 | 96 | 463 | 320 | 7 | 39 | 132 | 212 | 910 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
-| state | 29 | 48 | 462 | 314 | 0 | 28 | 103 | 156 | 853 |
+| state | 29 | 48 | 444 | 320 | 0 | 29 | 107 | 163 | 841 |
 
 ## Acts with recorded analysis
 
@@ -293,6 +293,7 @@ Acts: 553 (525 with extracted norms). Techniques: 10. Pairs: 5530.
 | `fbih/pravilnik-o-transfernim-cijenama` | searched | partial | pending | partial | partial | searched | partial | partial | partial | searched |
 | `fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine` | searched | searched | limited | searched | searched | searched | searched | searched | not_applicable | pending |
+| `fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga` | partial | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata` | searched | unsupported | unsupported | searched | searched | partial | searched | partial | not_applicable | pending |
 | `fbih/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-federaciji-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka` | searched | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | unsupported |
@@ -455,6 +456,7 @@ Acts: 553 (525 with extracted norms). Techniques: 10. Pairs: 5530.
 | `state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | partial | searched |
 | `state/pravila-o-postupku-registracije-korisnika-na-portalu-javnih-nabavki` | searched | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino` | searched | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
+| `state/pravilnik-o-cijeni-putnih-isprava` | partial | searched | unsupported | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava` | searched | partial | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `state/pravilnik-o-finansiranju-istrazivanja-razvoja-i-unapredjenja-sistema-javnih-nabavki-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | partial | not_applicable |
 | `state/pravilnik-o-formi-garancije-za-ozbiljnost-ponude-i-izvrsenje-ugovora` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -489,6 +491,7 @@ Acts: 553 (525 with extracted norms). Techniques: 10. Pairs: 5530.
 | `state/uputstvo-o-nacinu-iskazivanja-podataka-u-godisnjim-izvjestajima-u-organima-uprave-bosne-i-hercegovine-o-rjesavanju-upravnih-stvari-u-upravnom-postupku` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/uputstvo-o-nacinu-vodjenja-zapisnika-o-otvaranju-ponuda` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/uputstvo-o-postupku-cijeni-i-nadleznosti-organa-za-izdavanje-putnih-isprava-u-roku-kracem-od-propisanog` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `state/uputstvo-o-primjeni-ciljanih-i-proporcionalnih-mjera-prema-rizicnim-neprofitnim-organizacijama-s-ciljem-sprecavanja-zloupotrebe-neprofitnih-organizacija-za-finansiranje-teroristickih-aktivnosti` | searched | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/uputstvo-o-uslovima-i-nacinu-na-koji-sektorski-ugovorni-organ-dodjeljuje-ugovore-povezanom-preduzecu` | searched | pending | partial | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/uputstvo-o-uslovima-i-nacinu-objavljivanja-obavjestenja-i-dostavljanja-izvjestaja-o-postupcima-javnih-nabavki-na-portalu-javnih-nabavki` | pending | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -531,6 +534,7 @@ Acts: 553 (525 with extracted norms). Techniques: 10. Pairs: 5530.
 - `documentation/screening/mh-1019.json (MH-1019)`
 - `documentation/screening/mh-1020.json (MH-1020)`
 - `documentation/screening/mh-1022.json (MH-1022)`
+- `documentation/screening/mh-1026.json (MH-1026)`
 - `documentation/screening/mh-1031.json (MH-1031)`
 - `documentation/screening/mh-1036.json (MH-1036)`
 - `documentation/screening/mh-1037.json (MH-1037)`
@@ -691,4 +695,4 @@ Acts: 553 (525 with extracted norms). Techniques: 10. Pairs: 5530.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1174.
+Findings named by `searched` entries (new or related): 1185.

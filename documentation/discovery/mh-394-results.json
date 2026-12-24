@@ -2,6 +2,55 @@
   "issue": "MH-394",
   "schedules": [
     {
+      "id": "bih-pcpi-2",
+      "title": "State Pravilnik o cijeni putnih isprava čl. 2 tač. a: price of an ordinary passport by its period of validity",
+      "module": "BihLaw.Discovery.BihPcpi2",
+      "rules": 3,
+      "features": [
+        {
+          "field": "validity",
+          "kind": "enum",
+          "values": [
+            "ten",
+            "five",
+            "three",
+            "other"
+          ],
+          "article": "čl. 2 st. 1 tač. a 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 4 st. 1",
+          "status": "unsupported",
+          "why": "a share of the money collected, not of a passport's price by a condition"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 3,
+              "features": {
+                "validity": "other"
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bih-zosbs-185",
       "title": "State Zakon o osnovama sigurnosti saobraćaja na putevima čl. 185 st. 4, 6, 13: the driving licence category of a goods vehicle by its highest permitted mass",
       "module": "BihLaw.Discovery.BihZosbs185",
@@ -4398,6 +4447,262 @@
           "gap_points": [],
           "unreachable": [],
           "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uvmk-113a",
+      "title": "FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 113a st. 2: the registry service that enters a death",
+      "module": "BihLaw.Discovery.FbihUvmk113a",
+      "rules": 4,
+      "features": [
+        {
+          "field": "unknownPlace",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 113a st. 2 tač. b"
+        },
+        {
+          "field": "traffic",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 113a st. 2 tač. c"
+        },
+        {
+          "field": "buriedOutside",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 113a st. 2 tač. d"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 113a st. 2 tač. a",
+                "čl. 113a st. 2 tač. d"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "unknownPlace": false,
+                  "traffic": false,
+                  "buriedOutside": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 113a st. 2 tač. d",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "unknownPlace": false,
+                  "traffic": false,
+                  "buriedOutside": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 113a st. 2 tač. a",
+                "čl. 113a st. 2 tač. c"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "unknownPlace": false,
+                  "traffic": true,
+                  "buriedOutside": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 113a st. 2 tač. c",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "unknownPlace": false,
+                  "traffic": false,
+                  "buriedOutside": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 113a st. 2 tač. c",
+                "čl. 113a st. 2 tač. d"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "unknownPlace": false,
+                  "traffic": true,
+                  "buriedOutside": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "unknownPlace": false,
+                  "traffic": true,
+                  "buriedOutside": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "unknownPlace": false,
+                  "traffic": false,
+                  "buriedOutside": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 113a st. 2 tač. a",
+                "čl. 113a st. 2 tač. b"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "unknownPlace": true,
+                  "traffic": false,
+                  "buriedOutside": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 113a st. 2 tač. b",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "unknownPlace": false,
+                  "traffic": false,
+                  "buriedOutside": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 113a st. 2 tač. b",
+                "čl. 113a st. 2 tač. d"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "unknownPlace": true,
+                  "traffic": false,
+                  "buriedOutside": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "unknownPlace": true,
+                  "traffic": false,
+                  "buriedOutside": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "unknownPlace": false,
+                  "traffic": false,
+                  "buriedOutside": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 113a st. 2 tač. b",
+                "čl. 113a st. 2 tač. c"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "unknownPlace": true,
+                  "traffic": true,
+                  "buriedOutside": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "unknownPlace": true,
+                  "traffic": false,
+                  "buriedOutside": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "unknownPlace": false,
+                  "traffic": true,
+                  "buriedOutside": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
         }
       ],
       "removed_by_exceptions": [],
