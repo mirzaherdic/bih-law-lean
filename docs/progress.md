@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1270 · BIH-1730 (two fines for crossing on an invalid document) and BIH-1733 (third-instance appeal on the personal number) proved once; BIH-1731 rejected (two misdemeanours; if one, the later law prevails), BIH-1734 rejected (čl. 24 st. 2 carries out st. 1), BIH-1735 rejected (transitional čl. 46 is lex specialis)
 - 2026-12-24 · MH-1271 · Certify batch, FBiH law on registers and family law: BIH-1737 (death on a journey at an unknown place) and BIH-1740 (extracts for a marriage) proved, await the cross-check; BIH-1736, 1738, 1739, 1741 rejected with theorems
 - 2026-12-24 · MH-1272 · Cross-check: BIH-1270 (70% floor against the 90% cap on a Tuzlanski police officer's basic salary) and BIH-1271 (coefficient on a temporary higher post) certified; both blind modules prove the same conflicts on the same conditions
 - 2026-12-24 · MH-1269 · State travel documents law: BIH-1725 (who sets the price), BIH-1726 (who prescribes the travel certificate), BIH-1727 (passport of a displaced child) and BIH-1732 (copy of a passport for the FBiH tax records) proved; BIH-1728 and BIH-1729 (against the state procedure law) rejected with theorems. Cross-check filed.

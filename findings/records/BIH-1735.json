@@ -3,7 +3,7 @@
   "title": "Unique personal number of a foreigner who had none before the law: assigned by the authority of the place of residence (state Zakon o jedinstvenom matičnom broju čl. 46 st. 1) vs by the Ministry of Civil Affairs (čl. 31)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "A foreigner with permanent residence in Zenica has never had a number. čl. 31 has the Ministry of Civil Affairs assign it, within 15 days of the request (čl. 32 st. 5); čl. 46 has the competent authority of the place of residence assign it, within three months (st. 3), and that authority is by čl. 3 st. 1 a cantonal or entity ministry or the Brčko authority. One number is assigned by one body. čl. 40 st. 3 sends foreigners without a document showing their number to čl. 46 too. Doubts: (1) čl. 46 is a transitional rule with a six-month limit for the request, so it may be read as the special rule for persons present when the law began; the words of st. 1 have no such limit; (2) 'nadležni organ' may be read for foreigners as the Ministry. Text: the Parliamentary Assembly's unofficial consolidation; paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
   "found_in": "MH-971",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1735",
+    "theorem": "BihLaw.Findings.Bih1735.not_genuine"
+  },
+  "rejected_reason": "Settled by lex specialis within one act, proved in Lean (MH-1270): BihLaw.Findings.Bih1735.settled, not_genuine. Čl. 46 is a transitional provision for the persons the law found without a number: st. 2 obliges the persons of st. 1 to apply within six months of the entry into force. For foreigners it is strictly narrower than čl. 31, which governs every foreigner, also one who gets a status later. 'Državljaninu BiH ili strancu' names two kinds of person and is compared one by one (docs/method/conflicts.md, MH-1247). Readings not taken: compared whole, the conditions would cross and nothing would settle the pair (conflict_if_compared_whole); without the time limit, čl. 46 would cover every foreigner still without a number, the pair would be genuine (conflict_if_unlimited), and čl. 31 and 32 would have no case left. If čl. 46 is meant as the rulebook 39/02 čl. 5 st. 3 applies it (the authority of the residence asks the Ministry for the number), nothing collides (no_collision_if_ministry_decides)."
 }

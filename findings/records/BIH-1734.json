@@ -3,7 +3,7 @@
   "title": "Unique personal number of a person who lost citizenship: kept in the records as annulled (state Zakon o jedinstvenom matičnom broju čl. 24 st. 1) vs deleted within 15 days (čl. 24 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "A person renounces the citizenship of BiH and the decision reaches the authority that issued the number. st. 1 has the personal data deleted but the number itself kept in the central and local records, marked as annulled; st. 2 has the same authority delete the number within 15 days. A deleted number is not kept. The paragraphs concern the same case ('U slučaju iz prethodnog stava'), so nothing gives one of them priority. Doubt: 'briše JMB' may be shorthand for the operation of st. 1 (delete the data, annul the number); read so, the paragraphs agree. Text: the Parliamentary Assembly's unofficial consolidation; paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
   "found_in": "MH-971",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1734",
+    "theorem": "BihLaw.Findings.Bih1734.not_genuine"
+  },
+  "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-1270): BihLaw.Findings.Bih1734.not_genuine. Čl. 24 st. 2 says who carries out st. 1, by when and whom they inform; 'briše JMB' names that operation. It opens 'U slučaju iz prethodnog stava' and does not say what the records then hold; st. 1 does: the personal data go 'iz evidencije', the number stays 'kao poništen'. St. 2 speaks of the person 'čiji se JMB briše', not of removing it 'iz evidencije'. An annulled number may not be given to anyone else (čl. 28 st. 7), which presupposes that it stays on record, and the Ministry's rulebook 39/02 čl. 22 st. 1 and 2 repeats both paragraphs as one operation. An authority that deletes the data, marks the number annulled within 15 days and informs both meets both paragraphs. If 'briše' were read as removing the number itself from the records, the pair would be a genuine conflict (conflict_if_removed) and the finding should be reopened."
 }

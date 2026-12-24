@@ -91786,16 +91786,20 @@
         "quote": "Novčanom kaznom u iznosu od 100,00 KM do 500,00 KM kaznit će se za prekršaj fizičko lice ako pređe ili pokuša preći državnu granicu bez važeće putne isprave izdate na njegovo ime (član 9. stav (2))."
       }
     ],
-    "explanation": "A traveller tries to cross with an expired passport. A fine of 450 KM is allowed by the border control law and forbidden by the travel documents law. The travel documents law is narrower (an invalid document; the other also covers having none) and older, the border control law later (7/25), so specialis and posterior point apart. Doubts: (1) a fine of 100–400 KM meets both; the clash is only between the permission to go up to 500 KM and the ceiling of 400 KM (as in BIH-1688); (2) the later law may be read as replacing the older rule, though it does not repeal it; (3) MH-1161 examines whether the misdemeanour law's rules on joined offences settle such pairs. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
+    "explanation": "A traveller tries to cross the border on an expired passport. They cross with an invalid document (travel documents law, 100–400 KM) and without a valid one (border control law, 100–500 KM). A fine of 450 KM is allowed by the second and above the ceiling of the first. The ranges overlap at 100–400 KM: read only as duties, a fine in the overlap satisfies both; a range is read as leaving every amount in it to the court or officer, as in BIH-0096. The travel documents law has no rule of its own on the documents needed at the border and cites none, so both punish the breach of one rule (border control law čl. 9 st. 2): one misdemeanour, described twice. If a court held them to be two, state Zakon o prekršajima čl. 21 would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). Priority: the travel documents law is the narrower rule (the other also covers a person with no document or with another's) and the earlier one (33/08, in force 30. 4. 2008); the border control law is the later (7/25, in force 22. 2. 2025). Specialis and posterior point apart, and čl. 83 of 7/25 repeals only the earlier border control law. Doubts: (1) the document is read as the one relied on to cross. If a person who shows an expired passport but carries another valid document also fell under čl. 25a, the conditions would cross and the later law would prevail (settled_if_other_document). (2) A court may still take the later law to have replaced the older rule silently. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md); formalized in MH-1270.",
     "found_in": "MH-971",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1730",
+      "theorem": "BihLaw.Findings.Bih1730.conflict"
+    }
   },
   {
     "id": "BIH-1731",
     "title": "Using another person's travel document at the border: fine of 300–500 KM (state Zakon o putnim ispravama čl. 25b st. 1 tač. 1) vs 100–500 KM (state Zakon o graničnoj kontroli čl. 80 st. 3)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -91819,7 +91823,12 @@
     ],
     "explanation": "A person tries to cross the border with a relative's passport. The border control law punishes crossing without a valid document 'izdate na njegovo ime' and allows a fine of 150 KM; the travel documents law allows no less than 300 KM. The scopes cross: another's passport can be used elsewhere than at the border, and a person can cross with no passport at all. The border control law is later (7/25), so posterior would favour it, but the earlier rule is the more exact one for this act. Doubts: (1) a fine of 300–500 KM meets both (as in BIH-1688); (2) the two may be separate offences, fined together; MH-1161 examines that; (3) if the scopes merely cross, posterior alone may settle the pair for the later law, which the formalization must decide. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
     "found_in": "MH-971",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1731",
+      "theorem": "BihLaw.Findings.Bih1731.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-1270): BihLaw.Findings.Bih1731.not_genuine (and no_collision, honours_all). The two fines punish breaches of different rules: the travel documents law forbids using a document issued to another person, wherever it is used (čl. 8 st. 1), the border control law forbids crossing without a valid document of one's own (čl. 9 st. 2). Each can be broken without the other (each_without_the_other). Who crosses on a relative's passport commits two misdemeanours by one act, and state Zakon o prekršajima čl. 21 has a fine fixed for each in its own range and a single one imposed: 300 KM and 150 KM fixed, 400 KM imposed, honours everything (docs/method/conflicts.md, 'Two points that punish breaches of different rules'). If a court held them to be one misdemeanour, 150 KM would divide them, but the conditions cross, so lex specialis is silent and the later border control law prevails (settled_if_one, not_genuine_if_one). No genuine conflict on either reading."
   },
   {
     "id": "BIH-1732",
@@ -91892,16 +91901,20 @@
         "quote": "s tim da ne mogu biti protivna načelima ovog zakona."
       }
     ],
-    "explanation": "A cantonal ministry of the interior refuses to replace a person's number and refuses the appeal as the second-instance body (čl. 3 st. 3). st. 4 lets the party appeal once more, to the state ministry; the procedure law allows no appeal against a second-instance decision. Lex specialis would normally favour the number law, but čl. 2 of the procedure law lets a special law depart only exceptionally and not against its principles, and čl. 15 is one of them. The number law (32/01) is also the earlier one. The identity card law has the same three steps (BIH-1695). Doubts: (1) the first two decisions are made by cantonal or entity bodies, which may apply the entity procedure law; FBiH Zakon o upravnom postupku čl. 11 has the same rule; (2) whether one law can bind another by its principles is open. Text: the Parliamentary Assembly's unofficial consolidation; paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
+    "explanation": "The authority refuses to replace a person's number and refuses the appeal as the second instance (čl. 3 st. 3). Čl. 3 st. 4 lets them appeal once more, to the state Ministry of Civil Affairs; the state procedure law allows no appeal against a second-instance decision. The state procedure law governs the third step: the appeal is decided by a state ministry in a matter the state law gives it (čl. 1 st. 1), whichever procedure law the first two instances applied; in Brčko these are made by a body that acts as a state institution (number law čl. 3 st. 1). Priority: lex specialis points to the number law; lex posterior to the procedure law (32/01, in force 28 March 2002; 29/02, in force 20 October 2002). Čl. 3 of the procedure law gives way to special procedures, and čl. 2 forbids special laws to depart from its principles, among which čl. 15 stands. The proof holds whichever effect čl. 2 and 3 are given. It rests on čl. 3 st. 4 being a provision of 32/01: 63/08 rewrote st. 1 and 3 beside it, but in st. 4 changed only the name of the ministry. Were it taken as enacted anew in 2008, the conflict would remain only if čl. 2 protects the principles against other ordinary laws, which is open; otherwise the number law would prevail (settled_if_reenacted_and_unprotected). The identity card law (čl. 7 st. 4, BIH-1695) and the residence law (čl. 5 st. 3, BIH-1711) have the same three-step appeal. Text: the Parliamentary Assembly's unofficial consolidations of both laws; paragraphs of the number law are counted by position; 32/01 and 63/08 were also read in the copies of the Agency for Identification Documents. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md); formalized in MH-1270.",
     "found_in": "MH-971",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1733",
+      "theorem": "BihLaw.Findings.Bih1733.conflict"
+    }
   },
   {
     "id": "BIH-1734",
     "title": "Unique personal number of a person who lost citizenship: kept in the records as annulled (state Zakon o jedinstvenom matičnom broju čl. 24 st. 1) vs deleted within 15 days (čl. 24 st. 2)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -91925,14 +91938,19 @@
     ],
     "explanation": "A person renounces the citizenship of BiH and the decision reaches the authority that issued the number. st. 1 has the personal data deleted but the number itself kept in the central and local records, marked as annulled; st. 2 has the same authority delete the number within 15 days. A deleted number is not kept. The paragraphs concern the same case ('U slučaju iz prethodnog stava'), so nothing gives one of them priority. Doubt: 'briše JMB' may be shorthand for the operation of st. 1 (delete the data, annul the number); read so, the paragraphs agree. Text: the Parliamentary Assembly's unofficial consolidation; paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
     "found_in": "MH-971",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1734",
+      "theorem": "BihLaw.Findings.Bih1734.not_genuine"
+    },
+    "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-1270): BihLaw.Findings.Bih1734.not_genuine. Čl. 24 st. 2 says who carries out st. 1, by when and whom they inform; 'briše JMB' names that operation. It opens 'U slučaju iz prethodnog stava' and does not say what the records then hold; st. 1 does: the personal data go 'iz evidencije', the number stays 'kao poništen'. St. 2 speaks of the person 'čiji se JMB briše', not of removing it 'iz evidencije'. An annulled number may not be given to anyone else (čl. 28 st. 7), which presupposes that it stays on record, and the Ministry's rulebook 39/02 čl. 22 st. 1 and 2 repeats both paragraphs as one operation. An authority that deletes the data, marks the number annulled within 15 days and informs both meets both paragraphs. If 'briše' were read as removing the number itself from the records, the pair would be a genuine conflict (conflict_if_removed) and the finding should be reopened."
   },
   {
     "id": "BIH-1735",
     "title": "Unique personal number of a foreigner who had none before the law: assigned by the authority of the place of residence (state Zakon o jedinstvenom matičnom broju čl. 46 st. 1) vs by the Ministry of Civil Affairs (čl. 31)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -91956,7 +91974,12 @@
     ],
     "explanation": "A foreigner with permanent residence in Zenica has never had a number. čl. 31 has the Ministry of Civil Affairs assign it, within 15 days of the request (čl. 32 st. 5); čl. 46 has the competent authority of the place of residence assign it, within three months (st. 3), and that authority is by čl. 3 st. 1 a cantonal or entity ministry or the Brčko authority. One number is assigned by one body. čl. 40 st. 3 sends foreigners without a document showing their number to čl. 46 too. Doubts: (1) čl. 46 is a transitional rule with a six-month limit for the request, so it may be read as the special rule for persons present when the law began; the words of st. 1 have no such limit; (2) 'nadležni organ' may be read for foreigners as the Ministry. Text: the Parliamentary Assembly's unofficial consolidation; paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
     "found_in": "MH-971",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1735",
+      "theorem": "BihLaw.Findings.Bih1735.not_genuine"
+    },
+    "rejected_reason": "Settled by lex specialis within one act, proved in Lean (MH-1270): BihLaw.Findings.Bih1735.settled, not_genuine. Čl. 46 is a transitional provision for the persons the law found without a number: st. 2 obliges the persons of st. 1 to apply within six months of the entry into force. For foreigners it is strictly narrower than čl. 31, which governs every foreigner, also one who gets a status later. 'Državljaninu BiH ili strancu' names two kinds of person and is compared one by one (docs/method/conflicts.md, MH-1247). Readings not taken: compared whole, the conditions would cross and nothing would settle the pair (conflict_if_compared_whole); without the time limit, čl. 46 would cover every foreigner still without a number, the pair would be genuine (conflict_if_unlimited), and čl. 31 and 32 would have no case left. If čl. 46 is meant as the rulebook 39/02 čl. 5 st. 3 applies it (the authority of the residence asks the Ministry for the number), nothing collides (no_collision_if_ministry_decides)."
   },
   {
     "id": "BIH-1736",
