@@ -453,6 +453,7 @@ file is in exactly one place.
 | The ŽZH laws on the attorney's office and the legal aid institute (MH-994)… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH constitution, appointments law and the rulebooks on incompatible work and legal aid (MH-1066)… | `notes/canton-zapadnohercegovacki.md` |
 | The FBiH law on the Federal Attorney's Office (MH-1066)… | `notes/fbih.md` |
+| Cantons' laws on institutions (Zakon o ustanovama; MH-1190) | `notes/fbih.md` |
 | The ŽZH Zakon o inspekcijama (MH-992)… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH elected officials' rights and 2026 budget laws (MH-993)… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH Zakon o proračunima (MH-1038) | `notes/canton-zapadnohercegovacki.md` |

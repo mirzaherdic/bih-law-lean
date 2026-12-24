@@ -525,6 +525,13 @@ Quirks:
 - The enacting clause of the next act (item 638) follows čl. 111 with no item number of its own in the lines read: the act is cut
   at 'На основу члана 61. Колективног уговора'.
 
+## Zakon o ustanovama: whether the canton has a law of its own (MH-1190)
+
+None found; **not settled**. Searched on 2026-12-23.
+
+- The canton's laws say 'Zakon o ustanovama' with no gazette, so they do not show which law they mean.
+- The Government's list of cantonal laws (`https://vladatk.gov.ba/zakoni-tk`) names none on institutions. It is not a complete register: the Assembly's yearly registers of 1995 to 2010 would settle it and were not read for this.
+
 ## Tuzlanski kanton: pay law of the authorities (MH-980)
 
 Lead of MH-737 and MH-932. Recipe: `scripts/corpus/tk_pay.py` (reads the issue with `tk_education.py`'s layout functions); no edit list (one

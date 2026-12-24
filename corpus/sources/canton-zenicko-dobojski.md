@@ -335,6 +335,13 @@ registers of regulations (`https://zdk.ba/images/attachments/registar_propisa_19
 `…/registar_propisa_1996-2017.pdf`; a list by subject with gazette numbers) print '11/07, 2/98 i 11/09' and '11/97, 2/98 i
 11/09': misprints, as neither the registers nor the text of those issues has such a law.
 
+## Zakon o ustanovama: whether the canton has a law of its own (MH-1190)
+
+None found, and none cited. Searched on 2026-12-23.
+
+- The higher education law čl. 155 names the 'Zakon o ustanovama („Službeni list RBiH“, broj: 6/92, 8/93 i 13/94)', and so did the bill of the law founding the Institute for health and food safety (2015): the RBiH decree applies
+  here. The gazette's issues were not searched for a cantonal law.
+
 ## ZDK, SBK, HNK: the acts applying the FBiH civil service law (MH-935)
 
 Lead of MH-863. Recipe: `scripts/corpus/canton_civil_service_adoption.py`. Searched on 2026-12-22.

@@ -151,6 +151,16 @@ Acts: `canton-10/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-herc
   `degree_max_kinship`, `degree_max_affinity`.
 - Leads read at ingest: `documentation/leads/mh-974-kanton-10-public-employment.md`; judged in `documentation/leads/mh-1004-kanton-10-public-employment.md`.
 
+## Zakon o ustanovama (MH-1190)
+
+Acts: `canton-10/zakon-o-ustanovama`
+
+- The Kanton 10 Zakon o ustanovama (MH-1190; 10/98, as published) is what the canton's school, preschool and higher education laws call the 'Zakon o ustanovama'; they
+  name no gazette. Conventions and the comparison with the Posavina law: `notes/canton-posavski.md`, MH-1190. This law separates the `public institution (javna
+  ustanova)` from other institutions (čl. 6–8, 10, 37 st. 2, 40 st. 2, 51), and has transitional rules of its own (čl. 69–72): `institution (temporary governing
+  board; upravni odbor)`, `socially owned legal person (društvena pravna osoba)`.
+- Its copy runs some paragraphs together: `meta.json` lists them. Cite čl. 34 st. 3 for what the Posavina law has in st. 3 and 4.
+
 ## Decree on accessibility (MH-1211)
 
 Acts: `canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti`

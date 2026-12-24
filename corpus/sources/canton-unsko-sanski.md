@@ -95,6 +95,14 @@ Pravilnik o radu školskih odbora iz člana 143. stav (8) ovog propisa'). **No s
 |---|---|---|---|---|
 | canton-unsko-sanski | Pravilnik o radu školskih odbora (minister; Zakon o osnovnom odgoju i obrazovanju čl. 136 st. 8, Zakon o srednjem obrazovanju čl. 143 st. 8) | none found to 28/26 | — | **Not found** (MH-676): a gap, recorded here and in BIH-0275's `explanation`; look again in later issues before relying on its absence |
 
+## Zakon o ustanovama: whether the canton has a law of its own (MH-1190)
+
+None found, and none cited. Searched on 2026-12-23.
+
+- The canton's preschool law (čl. 13, 19 and on the end of an institution) and secondary education law (čl. 23, 40) name the 'Uredba sa zakonskom snagom o ustanovama („Službeni list RBiH“, broj: 6/92, 8/93 i 13/94)' as the
+  law under which institutions are founded: the RBiH decree applies here.
+- The adult education law čl. 5 says 'Zakonom o ustanovama BiH', with no gazette. The gazette's own lists need a login; its issues were not searched for this.
+
 ## Unsko-sanski kanton: civil service law (MH-933)
 
 Found by the web search of MH-863; the USK Zakon o unutrašnjim poslovima čl. 73 st. 3 refers to the canton's civil service law. The

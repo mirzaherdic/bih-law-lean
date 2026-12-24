@@ -277,6 +277,19 @@ above. Read on 2026-12-22.
   It also lists the decree on admission to employment in the public sector that čl. 20 st. (5) asks for, 4/23
   (`/sadrzaj/slike/objave/2023/05/Uredba-o-prijemu-u-radni-odnos-u-javnom-sektoru-HBZ.pdf`; ingested in MH-974, below). The site refuses most repeated connections.
 
+### Kanton 10: Zakon o ustanovama: whether the canton has a law of its own (MH-1190)
+
+It has. Recipe: `scripts/corpus/cantonal_institutions.py`. Source: the Government's archive, as above. Searched on 2026-12-23.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o ustanovama | Narodne novine Hercegbosanske županije 10/98 of 3. 7. 1998 (item 133, from p. 433) | **Ingested**, as published; 74 articles, 196 norms |
+
+- File: `/sadrzaj/dokumenti/narodne-novine/1998/broj%2010-98.pdf` (SHA-256 745036b89577d7d36ca434b644cb403cbf61cae3507d7ab923166a74547aef45), a text layer set anew from the print.
+- **Amendment check.** 300 files of the archive, 1996–2025, were searched in their text layers: no amending act, and '10/98' alone in acts from 1999 to July 2025 (8/25). What the search
+  does not cover (2000, 2021, seventeen files without a text layer, 2026) is listed in the act's `meta.json`.
+- The archive's 2022 issue 3 (`/sadrzaj/slike/objave/2022/05/Narodne-novine-broj-3.compressed-1.pdf`, PDF p. 61) also gives the citation of the ŽZH law.
+
 ### Kanton 10: decree on admission to public-sector employment (MH-974)
 
 Recipe: `scripts/corpus/hbz_employment.py` (notes: `scripts/corpus/hbz_employment_notes.py`). Source: the Government's archive, as

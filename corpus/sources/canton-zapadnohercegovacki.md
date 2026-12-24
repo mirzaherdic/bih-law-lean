@@ -453,6 +453,21 @@ posted scan is that version. The text in `corpus/` stays the bill's.
 - paragraf.ba's free contents list (a lead) names the acts of 27/2023: apart from this law only decisions, conclusions and appointments of the Assembly,
   local councils and a judgment (U-17/22), none found posted with its gazette pages.
 
+### ŽZH: Zakon o ustanovama: whether the canton has a law of its own (MH-1190)
+
+It has, and **its text was not found**. Searched on 2026-12-23.
+
+- **Citation:** 'Zakona o ustanovama („Narodne novine Županije Zapadnohercegovačke", broj: 7/98, 21/12 i 2/21)', in an act of the J.U. Zavod za odgoj i obrazovanje printed in Narodne novine
+  HBŽ of 2022 (issue 3, PDF p. 61; `canton-10.md`, MH-1190). '7/98 i 21/12' stands in HBŽ 4/18 and 6/19. The Assembly adopted the second amendment on 12. 2. 2021; the Government's report for 2022
+  (`skupstina-zzh.ba/Documents/2023/3871/`, p. 119) cites it as '22/21', against the date.
+- **What the reports say of it** (not the law's text): the public attorney's office had asked for a change of čl. 54, the founder's liability, and after the amendment the decree on the JU Ceste (26/21) limits
+  that liability to 2 000 KM. The Government's report for 2025 (`…/Documents/2026/7070/`, p. 70) says that further amendments were planned and not made. 2026 was not checked.
+- **Where it may be read:** the gazette archive (`skupstina-zzh.ba/NarodneNovineApp/nn.aspx`). It redirects to `/Login.aspx`, whose text says that others than subscribers may enter as guests, with no user name or password, by
+  the button 'Gost', and see all issues but those of the last 365 days. Not used: `corpus/SOURCES.md` excludes 'anything behind a login', and whether a guest's entry is one is the owner's decision. How far back the
+  archive goes is not known.
+- **Searched without finding it:** the media library of the Ministry of Education (`mozkszzh.gov.ba`, where the preschool law of 7/98 is; search 'ustanov'), pages of `vladazzh.gov.ba`, public documents of the Assembly, web
+  searches. `uip-zzh.com` answered every request with 429, so its 'Legislativa' was not read; `zavod-zzoo.com` answered 403 and was left alone.
+
 ### ŽZH: police salaries law and 27/23, third search (MH-946)
 
 Searched on 2026-12-24. **Not found: pp. 847–851 of 14/26, the words of the three amendments, and 27/23.** The texts in `corpus/` stay as they were, and

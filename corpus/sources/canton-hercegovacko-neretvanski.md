@@ -401,6 +401,14 @@ Lead of MH-863. Recipe: `scripts/corpus/canton_civil_service_adoption.py`; trans
 - The union's page also links civil service and pay laws of other cantons (mostly retyped); not used.
 - **No later cantonal law found:** the Assembly's lists 2012–2024 and its 68 posts of 2025–2026 name none.
 
+## Zakon o ustanovama: whether the canton has a law of its own (MH-1190)
+
+None found; **not settled for 1996 and 1997**. Searched on 2026-12-23.
+
+- The canton's laws say 'Zakon o ustanovama' with no gazette.
+- The Assembly's yearly lists of adopted acts, 1998 to 2024 (`https://skupstina-hnz-k.ba/popis-usvojenih-akata/`, text layers), name no law on institutions and no amendment of one. The lists were not
+  checked for gaps, and none covers 1996 and 1997.
+
 ## HNK: the decree on police pay (MH-1175, MH-1179)
 
 Searched on 2026-12-23. The bylaw of čl. 95 of the police officials law is on the Ministry's page `https://mup.hnzk.ba/bs/legislative`, table 'Uredbe'

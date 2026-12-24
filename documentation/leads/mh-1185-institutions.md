@@ -5,6 +5,9 @@ waited for a 'Zakon o ustanovama'. It searches nothing again and claims no gap: 
 
 ## 1. Which law a canton means
 
+**Since MH-1190:** the Posavina law and one of Kanton 10 (10/98) are in `corpus/`; UU does not decide the Kanton 10 leads. The table below is as MH-1185 left it: the current answer
+for each canton, and what the cantonal laws say on section 2, is in `mh-1190-cantonal-institutions.md`.
+
 | Canton | What its laws say | Consequence |
 |---|---|---|
 | Posavina | preschool čl. 19 st. 2: 'Zakonu o ustanovama ("Narodne novine Županije Posavske", broj 5/98)' | the cantonal law, not in `corpus/`; UU does not decide the MH-158 leads |

@@ -399,6 +399,14 @@ Quirks:
   '(c)' (čl. 73 st. (1)); kept as printed. Other slips and cross-references read in the extraction:
   `corpus/notes/canton-srednjobosanski.md`.
 
+## Zakon o ustanovama: whether the canton has a law of its own (MH-1190)
+
+None found; **not settled**. Searched on 2026-12-23.
+
+- The canton's laws name no gazette: the higher education law čl. 33 and the preschool law say 'zakon o ustanovama', the culture law čl. 40 'propisi o ustanovama'.
+- The registers on the Government's page (`https://www.sbk-ksb.gov.ba/index.php/dokumenti`) of 2016, 2020, 2022, 2023 and 2024 list no such law or amendment; the file of 2021 gave no text. The registers of the
+  1990s, when such a law would have been made, are not there.
+
 ## ZDK, SBK, HNK: the acts applying the FBiH civil service law (MH-935)
 
 Lead of MH-863. Srednjobosanski kanton's law was not found on 2026-12-22 (MH-935); **found and ingested on 2026-12-23 (MH-985)**.

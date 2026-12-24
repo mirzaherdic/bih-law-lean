@@ -149,6 +149,20 @@ The special law of čl. 44 and 85 of the civil servants law (MH-934). Recipe: `s
 Amendment check (2026-12-23): the share lists issues to 15/26. The text of the 76 files of 2023 to 15/26 (registers included) was searched
 for amending laws, corrections, consolidated texts, interpretations, repeals and judgments: 2/25 only. Not checked: issues after 15/26.
 
+## Zakon o ustanovama: whether the canton has a law of its own (MH-1190)
+
+It has. Recipe: `scripts/corpus/cantonal_institutions.py`. Searched on 2026-12-23.
+
+| Act | Gazette | Source | Status |
+|---|---|---|---|
+| Zakon o ustanovama | Narodne novine Županije Posavske 5/98 of 24. 8. 1998, pp. 261–270 | '1996-1999/1998/Broj 5-98.doc' in the share (SHA-256 7538e1f5818bf1a59178f99d4c7f026ed3efdcafad48c838f721eff8c251d164) | **Ingested**, as published; 71 articles, 186 norms |
+| Uredba o evidenciji ustanova i postupku upisa u Registar ustanova u Županiji Posavskoj (Government, 20. 10. 1998, under čl. 67 st. 2) | 7/98 | '1996-1999/1998/Broj 7-98.doc' | Read in part, not ingested |
+
+- **Amendment check.** The text of every issue file of the share from 5/98 to 15/26 (no number is missing between them; the issues of 'Službene objave', notices, were left out) and the yearly registers in
+  it were searched for the law's title: no act amends, corrects, interprets or repeals it, and acts cite '5/98' alone (last in 1/16). Issue 16/19 has no file extension in the share, so a listing by
+  extension misses it.
+- The canton's laws point here: the preschool law čl. 19 st. 2 cites the gazette number.
+
 ## Županija Posavska: law on the attorney's office (MH-1059)
 
 Recipe: `scripts/corpus/zp_attorney.py` (the layout functions of `zp_education.py`); edit list

@@ -103,3 +103,15 @@ Acts: `canton-posavski/zakon-o-pravobraniteljstvu`
 - **Searched in MH-1073** (`documentation/leads/mh-1073-zp-attorney.md`): BIH-1550 (čl. 32 st. (2) against the pay law), BIH-1551 (čl. 7 st. (3) against
   čl. 9), and two gaps left by 11/25 for the city attorney of Orašje, BIH-1552 (coefficient) and BIH-1553 (čl. 25 st. (2)).
 - **Items.** Čl. 6 and 9 number their items '1.', čl. 24 and 25 use dashes: norms sit on the article or paragraph (`.2`, `.3`).
+
+## Zakon o ustanovama (MH-1190)
+
+Acts: `canton-posavski/zakon-o-ustanovama`
+
+- The Posavina Zakon o ustanovama (MH-1190; 5/98, as published) is the subsidiary law of the canton's education and health laws; the RBiH decree
+  (`notes/fbih.md`, MH-1185) is not. The Kanton 10 law of the same name (`canton-10/zakon-o-ustanovama`) is nearly the same text with the same numbers to čl. 68:
+  the norms use the same words, so the two compare norm by norm. Where they part: `documentation/leads/mh-1190-cantonal-institutions.md`.
+- **Conventions.** `institution`, with its organs: `(governing board; upravno vijeće)`, `(director; ravnatelj)`, `(acting director; vršitelj dužnosti ravnatelja)`,
+  `(professional council; stručno vijeće)`, `(head of branch; predstojnik podružnice)`; `public institution` where the text says 'javna ustanova'; `branch of the
+  institution (podružnica)`; `founder`; `competent ministry (nadležno ministarstvo)`; `legislator (law)` for 'zakonom se može'. Items '1.' are further norms on
+  the paragraph, '(item N)' first in `action`; the eight offences of čl. 68 carry the institution's fine. Value keys: `term_years`, `duration_years_max`.

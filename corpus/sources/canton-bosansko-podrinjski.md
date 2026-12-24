@@ -304,6 +304,13 @@ misprint (the archive's 2024 volume ends with 12/24). The work programmes for 20
 plan amending laws; none was published after 5/24. Not checked: issues after 15/26. Quirk: 6/20 mixes Latin look-alike
 letters into its Cyrillic; a plain search for 'ДРЖАВНОЈ' misses its text (the table of contents has it).
 
+## Zakon o ustanovama: whether the canton has a law of its own (MH-1190)
+
+None found, and none cited. Searched on 2026-12-23.
+
+- The higher education law čl. 15 names the 'Закон о установама („Службени лист РБиХ“ број: 06/92, 08/93 и 13/94)': the RBiH decree applies here.
+- The Assembly's page of laws (`https://bpkg.gov.ba/skupstina/3145/zakoni/`, about 60 laws and bills) names no law on institutions; it is not a complete register, and the gazette's issues were not searched.
+
 ## BPK Goražde: pay law of the authorities (MH-986)
 
 The special law the civil service law refers to (MH-934). Recipe: `scripts/corpus/canton_pay.py` (with the issue-reading functions of
