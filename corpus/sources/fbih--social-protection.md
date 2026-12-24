@@ -36,3 +36,16 @@ Part of `corpus/sources/fbih.md`, which names the other parts. The law on the ba
   the rulebooks on war invalids' allowances 41/04 (not looked for).
 - `fbihvlada.gov.ba` was not tried again (it asks for a browser, MH-1536).
 - `corpus/SOURCES.md` still says that fmrsp.gov.ba does not answer from the runner (its rows are kept word for word by a test); it answered on 2026-12-24.
+
+## The law on federal institutions of social protection (MH-1549)
+
+`corpus/fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine`, built by `scripts/corpus/fbih_social_institutions.py`. Probed on 2026-12-24.
+
+- **Text**: 64/22 (12. 8. 2022, act 1502), gazette pages with a Unicode text layer, `https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259` (SHA-256
+  `ebdbbfe32561183674bfb7b1350107079de7ff2e6ce6e5a53c5e7bf1458c7903`, 19 pages): the whole Bosnian text, the Croatian one only to čl. 3. The recipe adds the server's missing
+  Sectigo intermediate certificate and verifies the chain.
+- **Act lists** 2022–2026 (`gazette_toc.py --gazette fbih`): no amendment, correction or repeal; not conclusive 2022/004 and 005, before this law.
+- **Implementing acts seen in the lists, not ingested**: Uredba on proving the conditions for appointment 95/22 (30. 11. 2022; čl. 47, 55, 62); Pravilnik on records of users 38/23 (24. 5. 2023; čl. 35); Pravilnik on minimum standards of social
+  care and support 96/23 (13. 12. 2023; čl. 6); Uredba on the boards' pay 50/24 (3. 7. 2024; čl. 50, 58); Pravilnik on professional supervision 87/26 (6. 11. 2026; čl. 76). Rules of the institutions: Sarajevo 41/23, Bakovići 45/23, Drin 56/23,
+  Pazarić 57/23. None of the other bylaws of čl. 89 was recognised by title (searched: 'USTANOVAMA SOCIJALNE ZAŠTITE', 'FIZIČKOG OGRANIČ', 'INDIVIDUALN', 'STRUČNI NADZOR', 'LIJEKOVA', 'DIJAGNOSTIČ', 'ZAVODSK').
+- The law it ended, 31/08 with 27/12 (čl. 93), was not looked for.

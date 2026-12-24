@@ -24659,7 +24659,7 @@ Municipalities decide at first instance on the rights of families with children 
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **122** · reference to a deleted provision: **32** · repeated word: **42**
+Total: broken reference to another act: **3** · broken internal reference: **123** · reference to a deleted provision: **32** · repeated word: **42**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -25200,6 +25200,12 @@ broken internal reference: 2
 repeated word: 1
 
 - LINT-00104 (probable, repeated word) čl. 77: “u u”. 'u u' in čl. 77, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonOSumama.lint_00104`
+
+### corpus/fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine
+
+broken internal reference: 1
+
+- LINT-00202 (certain, broken internal reference) čl. 89: “člana 6. stav (6) ovoga zakona” → čl. 6 st. 6. fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine čl. 6 has 5 paragraph(s) (numbered 1 to 5). Lean: `BihLaw.Lint.Generated.FbihZakonOUstanovamaSocijalneZastiteFederacijeBosneIHercegov.lint_00202`
 
 ### corpus/fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca
 

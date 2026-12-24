@@ -1,0 +1,24 @@
+{
+  "title": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 64/22",
+  "source_urls": [
+    "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259"
+  ],
+  "fetched_at": "2026-12-24T21:37:08Z",
+  "consolidated": false,
+  "articles": 94,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 64/22 of 12. 8. 2022 (act 1502), in force on the eighth day after publication (čl. 94), 20. 8. 2022. It governs the five federal institutions of čl. 4 only; what it does not regulate falls under the Zakon o osnovama socijalne zaštite (36/99) and the Zakon o ustanovama of RBiH (6/92, 8/93, 13/94) (čl. 86 st. 1). It ended the Zakon o preuzimanju prava i obaveza osnivača nad ustanovama socijalne zaštite u FBiH 31/08, 27/12 (čl. 93).",
+    "Text: gazette pages with a Unicode text layer posted by the Federal Ministry of Labour and Social Policy, as published (scripts/corpus/fbih_social_institutions.py). The Bosnian text is taken; the file goes on with the Croatian text only to čl. 3, so the other language versions were not compared.",
+    "Amendments: none found in the act lists of Službene novine FBiH 2022–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match '(UKAZ|ZAKON|ISPRAVK|TUMAČENJ|PRESUD).*(SOCIJALN|USTANOVA)', read 2026-12-24, MH-1549; issues 2022/004 and 005, before this law, are the only ones not conclusive). The lists give titles only, so a change made inside another act would not show.",
+    "Corrected: the hyphens of 'dijagnostičko-opservacijskog' (čl. 11 st. 2, 89 st. 3) and 'radno-okupacionih' (čl. 6 st. 3), printed at a line end. Kept as printed: a second paragraph '(3)' in čl. 15 and a second '(2)' in čl. 62 (followed by '(3)' and '(4)'); 'stručni rad koje se realizuje' (čl. 6 st. 3), 'u čije se nadzorni odbor' (čl. 56 i)), 'se dužne' (čl. 71 st. 1), 'podake' (čl. 83 n)).",
+    "References wrong as printed: čl. 86 st. 1 cites the amendment 54/04 of 36/99 as '59/04'; čl. 89 st. 1 cites čl. 6 st. 6 (it has five; the rulebook is in st. 5); čl. 66 st. 6 cites 'registra iz stava (2)' (it is in st. 5); čl. 69 st. 9, 10 and 11 cite st. 7, 7 and 8 where the plan is in st. 8 and the consent in st. 9 and 10; čl. 79 st. 2 cites tačka d) for the preventive activities of f); čl. 38 st. 6 gives the objection to the person 'iz stava (4)' where st. 5 names the persons; čl. 86 st. 2, 7, 8 and 14 cite čl. 26, 65, 71 and 21 for the subjects of čl. 27, 66, 72 and 22 (coercion, financing, audit, purchase of medicines)."
+  ],
+  "published": {
+    "issue": "64/22",
+    "date": "2022-08-12",
+    "source": "act list of Službene novine FBiH 64/22 on sluzbenilist.ba (gazette_toc.py, MH-1549)"
+  }
+}

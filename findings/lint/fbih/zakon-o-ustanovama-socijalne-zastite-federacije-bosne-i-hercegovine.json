@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00202",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine",
+  "article": "čl. 89",
+  "quote": "člana 6. stav (6) ovoga zakona",
+  "target": "čl. 6 st. 6",
+  "target_act": "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine",
+  "target_article": "čl. 6",
+  "target_paragraph": 6,
+  "evidence": "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine čl. 6 has 5 paragraph(s) (numbered 1 to 5).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOUstanovamaSocijalneZastiteFederacijeBosneIHercegov.lint_00202",
+  "found_in": "MH-1549"
+ }
+]

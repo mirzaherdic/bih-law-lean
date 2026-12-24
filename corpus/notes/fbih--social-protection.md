@@ -23,3 +23,13 @@ Acts: `fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa
 - **Readings in the norms.** Čl. 8 st. 2: 'na period koji je duži od 6 (šest) mjeseci' is read with leaving BiH only, where 36/26 put the words, not with leaving the residence ('napustilo svoje prebivalište'); the other reading is possible. Items lj) and nj) of
   čl. 11 st. 1 have no `tač.` form and are further norms on the paragraph (`#cl-11-1`, `#cl-11-1.2`). The unnumbered second part of čl. 23 st. 2 is `#cl-23`. The exclusions of čl. 18 st. 3, 19 st. 2, 20 st. 2 and 21 st. 3 are prohibitions of the person with disability;
   passive duties with no named body have `competent authority`.
+
+## Zakon o ustanovama socijalne zaštite Federacije BiH (MH-1549)
+
+Acts: `fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine`
+
+- **Reach.** Only the five federal institutions of čl. 4, not cantonal or municipal ones: for those 36/99 čl. 41–50 and the canton's law. 36/99, the decree on institutions and the appointments law fill gaps only (čl. 86 st. 1 and 3).
+- **Citing.** Paragraphs are numbered. Čl. 15 prints '(3)' twice and čl. 62 '(2)' twice, then '(3)' and '(4)': say which one is meant. Čl. 23, 48, 56, 63 and 83 have one unnumbered paragraph.
+- **Wrong references as printed** are listed in `meta.json` (čl. 38, 66, 69, 79, 86, 89): check there before a finding rests on one.
+- **Bylaws** (records, minimum standards, supervision, appointments, boards' pay) are not in the corpus: do not report as missing what they may hold (`corpus/sources/fbih--social-protection.md`).
+- **Leads, not findings**: `documentation/leads/mh-1549-fbih-social-institutions.md`, with the comparison with 36/99 čl. 41–50 and the decree.
