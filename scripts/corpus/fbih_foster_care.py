@@ -53,8 +53,8 @@ NOTES = [
     "ended its application from the start of its own (three months after its entry into force, čl. 50; published 1. 7. 2022). Čl. 54 still "
     "refers to the working body 'iz člana 53.'.",
     "Act lists of Službene novine FBiH 2017-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match HRANITELJ --match UDOMITELJ, read "
-    "2026-12-24): no amending act; the Federal Minister's rulebooks 31/18 (housing and material conditions) and 35/18 (central register), not "
-    "ingested. Not conclusive: 2018/090, 2019/059 and 061, 2022/004 and 005. The lists give titles only: the end of čl. 53 does not show in them. "
+    "2026-12-24): no amending act; the Federal Minister's rulebooks 31/18 (housing and material conditions) and 35/18 (central register), "
+    "ingested in MH-1568. Not conclusive: 2018/090, 2019/059 and 061, 2022/004 and 005. The lists give titles only: the end of čl. 53 does not show in them. "
     "A draft of a new Zakon o hraniteljstvu is on the Government's site (file of December 2025; not read); no new law is in the lists.",
     "Kept as printed in the gazette: 'voditelj individulanog plana' (čl. 2 j), 'UVJETI ZA OBAVLJENJE' (title of IV; also čl. 26 st. 2), 'obrascu … koju propisuju "
     "federalni ministar' (čl. 23 st. 1), 'iz stava (1) član 23.' (čl. 24 st. 1), 'iz st. (3) i (5) ovog zakona' (čl. 25 st. 6; the paragraphs of this "

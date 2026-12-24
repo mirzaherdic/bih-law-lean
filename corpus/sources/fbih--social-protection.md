@@ -24,7 +24,7 @@ Part of `corpus/sources/fbih.md`, which names the other parts. The law on the ba
 - **Not used**: the Federal Ministry's file `https://api.fmrsp.gov.ba/files/ddef10da-49e2-4b5a-ba1a-2abae77f4e53` (three attempts on 2026-12-24, no connection).
 - **Old register, 2017**: most pages are in the Wayback Machine only as redirects (2022); `4`, `4h`, `16h` and `26` have a real capture. `fbihvlada.gov.ba` itself asks for a browser.
 - **Act lists** 2017–2026 (`gazette_toc.py --gazette fbih --match HRANITELJ --match UDOMITELJ`): no amendment; not conclusive 2018/090, 2019/059, 061, 2022/004, 005.
-- **Bylaws seen there, not ingested** (MH-1568): Pravilnik o stambenim i materijalnim uslovima za obavljanje hraniteljstva 31/18 (25. 4. 2018), Pravilnik o centralnom registru u oblasti hraniteljstva 35/18 (9. 5. 2018).
+- **Bylaws seen there** (ingested in MH-1568, below): Pravilnik o stambenim i materijalnim uslovima za obavljanje hraniteljstva 31/18 (25. 4. 2018), Pravilnik o centralnom registru u oblasti hraniteljstva 35/18 (9. 5. 2018).
 - **A new law in preparation**: the Government posts a draft Zakon o hraniteljstvu, `https://fbihvlada.gov.ba/uploads/documents/nacrt-zakona-o-hraniteljstvu-b_1764846412.pdf` (a search result; the site did not serve the file). Look for a new law at each maintenance round.
 
 ## Material support of persons with disabilities (MH-1547)
@@ -111,3 +111,21 @@ Built by `scripts/corpus/fbih_medical_assessment.py` (the List's table by `fbih_
   care and support 96/23 (13. 12. 2023; čl. 6); Uredba on the boards' pay 50/24 (3. 7. 2024; čl. 50, 58); Pravilnik on professional supervision 87/26 (6. 11. 2026; čl. 76). Rules of the institutions: Sarajevo 41/23, Bakovići 45/23, Drin 56/23,
   Pazarić 57/23. None of the other bylaws of čl. 89 was recognised by title (searched: 'USTANOVAMA SOCIJALNE ZAŠTITE', 'FIZIČKOG OGRANIČ', 'INDIVIDUALN', 'STRUČNI NADZOR', 'LIJEKOVA', 'DIJAGNOSTIČ', 'ZAVODSK').
 - The law it ended, 31/08 with 27/12 (čl. 93), was not looked for.
+
+## Foster care bylaws (MH-1568)
+
+`corpus/fbih/pravilnik-o-stambenim-i-materijalnim-uslovima-za-obavljanje-hraniteljstva-u-federaciji-bosne-i-hercegovine` and
+`corpus/fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/fbih_foster_care_bylaws.py`. Read on 2026-12-24.
+
+| Text | Where | SHA-256 |
+|---|---|---|
+| 31/18 (25. 4. 2018), pp. 101–102, act no. 571: the whole Bosnian text, then the start of the Croatian one | Ministry of labour and social policy of Kanton Sarajevo, `https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/31_18.pdf` | `069f2c8dfb45e6c8f6d3de64166c76081b11df0a489dbe5fc4c6ada1429db9cc` |
+| 35/18 (9. 5. 2018), pp. 159–160: the Bosnian text from the title on, without the preamble | the same, `35_18.pdf`; the same file at `https://kuip.ks.gov.ba/sites/kuip.ks.gov.ba/files/2024-06/35_18.pdf` | `96810fa12f37405e8c1c649b6bc183c92b94214c998c6e905718c73474daa3b5` |
+| 35/18, p. 153: act no. 671, the preamble and first lines of the Croatian text (OCR) | Federal Ministry of Trade, `fmt.gov.ba/…/145-pravilnik-mtu-izmjene-i-dopune-052018/file.html`, Wayback snapshot of 2023; the live site asks for a browser | used for the legal basis only |
+
+- **How they were found.** By guessing the file name `<number>_<year>.pdf` in the folder where the Ministry keeps `9_18.pdf`; the page `mrsri.ks.gov.ba/propisi` has no link whose text names foster care. Try the pattern for other federal acts on social protection.
+- **The Federal Ministry's page** `https://fmrsp.gov.ba/zakon-o-hraniteljstvu-u-federaciji-bih--podzakonski-akti` does not list the two rulebooks. It lists (files at `https://api.fmrsp.gov.ba/files/<id>`; certificate: MH-1547 above):
+  the application form A-01 of čl. 58 st. 2 (`1ea2549f-b9e9-469a-a30c-e0df8a50eccb`, Word); forms A-02 to A-05 for the interviews, the expert assessment and its revision, all also in one PDF, 'Uputstvo o popunjavanju obrazaca …' (`8cebca28-ed65-4600-94a8-c07f01201f46`); training forms B-01 to B-07;
+  the training programme of čl. 58 st. 4 for 2025 (`ded75ac1-d362-475b-abd6-18ecd85733f3`) and 2026 (`c5a6a56b-f073-4b32-879c-90398e71ac7b`), scans of 12 and 24 pages.
+- **Not ingested.** The forms: blanks to fill in, with no rule in articles. The programme: a yearly act, to be transcribed by hand; it has an issue of its own (MH-1573). Pages 1–3 of the 2026 one were read.
+- **Not found**: the form for the foster carer's reports (čl. 36 st. 4, čl. 58 st. 3), neither on that page nor in the act lists.

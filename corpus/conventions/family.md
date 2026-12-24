@@ -21,3 +21,5 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `permission`; a right is one `permission` per item; a list that only names contents (a contract, training fields) is one norm with a `covered` record. Fined acts are `prohibition` with the fine.
   Other value keys: `percent_min` (of the average net pay of the previous year), `percent_increase` (per further person), `child_age_max`, `child_age_under`, `visits_per_week_min_first_month`, `interval_months_max`,
   `trainings_per_year_min`, `reports_per_year_min`, `notice_days_min`, `applies_after_months`.
+- Foster care bylaws (MH-1568, 31/18 and 35/18) use the addressees of MH-1548. A condition of the dwelling is an `obligation` of the foster carer ('have a dwelling …'), a limit per room a `prohibition`. A record's content is one `obligation` of the
+  Ministry with a `covered` record. Other value keys: `lease_years_min`, `fence_height_cm_min`, `bed_height_cm_min`, `meals_per_day_min`, `count_max_preschool`, `count_max_school_age`, `area_m2_per_child_min`, `cot_child_age_max`.

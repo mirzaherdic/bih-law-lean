@@ -85,3 +85,15 @@ Acts: `fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-
 - **Wrong references as printed** are listed in each `meta.json` (50/24 čl. 6; 96/23 čl. 12, 19, 90, 100, 101; 95/22 čl. 14): check there first. The linter reports only 96/23 čl. 19.
 - **Tables** of 96/23 (čl. 78–97) are lines with ' | ' between cells; a cell for several rows stands in the first row only.
 - **Leads, not findings**: `documentation/leads/mh-1565-fbih-social-institution-bylaws.md`. **No norms yet.**
+
+## Rulebooks on foster care: housing conditions 31/18, central register 35/18 (MH-1568)
+
+Acts: `fbih/pravilnik-o-stambenim-i-materijalnim-uslovima-za-obavljanje-hraniteljstva-u-federaciji-bosne-i-hercegovine`, `fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine`
+
+- **31/18 sets no income.** 'Materijalni uslovi' in its title are food, clothes, aids and equipment; the income conditions are only in the law (čl. 17 st. 5–8), also the exemption of kinship carers, which does not reach the housing conditions of 31/18.
+- **31/18 čl. 8 st. 1** ('najviše troje djece predškolske dobi, odnosno dvoje djece školske dobi istog spola'): the norm reads 'istog spola' with the school-age children only; the words can also be read with both groups. The provision says nothing on a preschool and a school-age child together.
+- **31/18 čl. 4** says 'treba da ispunjava' where other articles say 'mora'; the norms are obligations in both.
+- **35/18 čl. 4 st. 1** has no time limit for the centre's notification; the three days of st. 2 (law čl. 29) run from its receipt.
+- **35/18 čl. 5 and 7**: numbered groups '1.' with lettered items, so a citation is 'čl. 5 tačka 4. podtačka e)'; norms are on the article.
+- **Entry into force** by our count: 3. 5. 2018 and 17. 5. 2018, after the law began to apply (23. 3. 2018).
+- **Leads, not findings**: `documentation/leads/mh-1568-fbih-foster-care-bylaws.md`.

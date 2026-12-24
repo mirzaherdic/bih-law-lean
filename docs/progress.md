@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1568 · FBiH rulebooks on foster care ingested from gazette pages: housing and material conditions 31/18 (11 articles, 40 norms), central register 35/18 (8 articles, 16 norms); no contradiction with the law on income, the three-day deletion or the eight days; leads recorded; the yearly training programme (MH-1573) and a candidate search (MH-1574) filed
 - 2026-12-24 · MH-1298 · FBiH Zakon o krivičnom postupku searched whole against itself and the misdemeanour, police, citizenship and higher education acts: 13 candidates (BIH-2141 to 2153), one schedule (čl. 151 st. 2, no gap); the issue's leads settled (čl. 450 st. 1 is BIH-2145; čl. 149 st. 4 and 389 dropped); certify MH-1590, 1591, follow-up search MH-1592
 - 2026-12-24 · MH-1571 · FBiH rulebook on medical assessment (63/21, 125 norms) with the Lista invaliditeta (252 points, 559 norms) and the 41/04 rulebooks on war invalids' care (9) and orthopaedic (17) allowances ingested; amendments 7/25 and 15/13 not found; leads noted; filed MH-1586 (percentage of military disability, 15/13) and MH-1587 (candidate search)
 - 2026-12-24 · MH-1291 · BIH-1788 to 1791 (Kanton Sarajevo student organisations and minority associations vs the FBiH associations law) proved once; BIH-1787 (Supreme or cantonal court) rejected on the FBiH courts law with a theorem
