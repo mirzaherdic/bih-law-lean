@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1061 · Kanton 10 labour law against the FBiH laws 103/21 and 49/21, procedure: BIH-1532 (review after a year or 30 days) and BIH-1533 (which ministry decides) proved, conditional on K10 čl. 1; BIH-1534 (arbitral decision without reasons) rejected, settled by 49/21 čl. 18 st. 10; cross-check filed
 - 2026-12-24 · MH-1057 · Bosansko-podrinjski kanton and Županija Posavska pay laws against the FBiH pay law: BIH-1514 to 1519, 1522 and 1523 rejected, because 45/10 čl. 60 st. 2, 60 st. 3 and 61 do not bind a canton to the federal numbers (U-25/17; the reading of MH-982 extended to the floor of the basic salary and the ceiling for officials' coefficients)
 - 2026-12-24 · MH-1060 · Kanton 10 labour law against the FBiH representativeness law (batch 1): BIH-1528, 1529, 1530, 1531 proved on one open term (whether the special law 103/21 is a 'drugi zakon' in čl. 1 of the cantonal law); čl. 171 st. 2 has not ended the cantonal articles; cross-check filed
 - 2026-12-24 · MH-1385 · Candidate search of the office work rulebooks (FBiH 96/19, 91/23; Zapadnohercegovački kanton 1/21) within each, against each other and against the laws on administration and administrative procedure: 26 candidates (BIH-1910 to 1935); two schedules (zzh-pup-98, fbih-pkp-92); certify MH-1396 to MH-1400, laws on administrative fees MH-1395.
