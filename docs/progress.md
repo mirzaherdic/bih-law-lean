@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1272 · Cross-check: BIH-1270 (70% floor against the 90% cap on a Tuzlanski police officer's basic salary) and BIH-1271 (coefficient on a temporary higher post) certified; both blind modules prove the same conflicts on the same conditions
 - 2026-12-24 · MH-1269 · State travel documents law: BIH-1725 (who sets the price), BIH-1726 (who prescribes the travel certificate), BIH-1727 (passport of a displaced child) and BIH-1732 (copy of a passport for the FBiH tax records) proved; BIH-1728 and BIH-1729 (against the state procedure law) rejected with theorems. Cross-check filed.
 - 2026-12-24 · MH-1264 · Cross-check: BIH-1260 (driving exams, Zapadnohercegovački kanton) certified; BIH-1263 (national composition of the ŽZH Ministry of Internal Affairs) stays a candidate: the second module proves it too, but the measure (body by body or all bodies together) and the priority rest on readings the text leaves open
 - 2026-12-24 · MH-1266 · BIH-1265 proved once (state instruction 17/15 vs Tuzlanski kanton register rulebook 15/18, 18/22: statements of intent as proof of researchers in the application file), narrowed to the file, not the entry; cross-check filed. The twins BIH-1337 (MH-1290) and BIH-1717 to 1719 (MH-1267) can be decided on the same question.
