@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1070 · Kanton Sarajevo police collective agreement (13/26) against the police pay provisions: BIH-1542 to 1546 proved once (1542 on two open terms, 1545 on one); BIH-1547 stays a candidate with its open question; how an agreement stands against a law written into docs/method/conflicts.md
 - 2026-12-24 · MH-1065 · Certify the Zapadnohercegovački kanton attorney's office batch: BIH-1538 (language and script, now a permission conflict), 1539 (election commission; open term), 1540 (sick pay, 90 % against 100 %) and 1541 (who sets the position supplement) each proved once
 - 2026-12-24 · MH-1063 · Proved BIH-1507, 1508, 1509, 1510, 1512 (Zapadnohercegovački kanton inspections law: inspection without an order, the labour inspector's introduction, undercover checks, inspection outside working hours, fining a municipality), to be cross-checked; rejected BIH-1511 (each law's fines bound its own misdemeanour). Part VII of the FBiH Zakon o inspekcijama read as binding cantonal inspectors, as in MH-1062
 - 2026-12-24 · MH-1064 · Zapadnohercegovački kanton 2026 budget execution law and officials' sick pay: proved BIH-1536 (plan for the first quarter of 2026 due before the law was in force) and BIH-1537 (sick pay ended after six months; holds on both readings of 'odnosno do kraja mandata'); rejected BIH-1535 (čl. 63 st. 1 puts the budget execution law first)

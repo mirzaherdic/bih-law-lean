@@ -64,6 +64,7 @@ The Government's decree 10/09 was not found again. With KU čl. 29 in `corpus/`,
 
 ## Left
 
-- Certify: MH-1070 (BIH-1542 to 1547).
+- Certified once in MH-1070: BIH-1542 to 1546 (neither KU čl. 3 st. 3 nor ZPS čl. 93 settles them). BIH-1547 stays a candidate: whether KU čl. 74 st. 2 is
+  itself a prolongation under ZR čl. 140 st. 4 is open.
 - The agreement's other parts (čl. 1–21, 50–73, 75–80, 82), and čl. 55–63 against the Zakon o štrajku, not in `corpus/`: MH-1071, with the leads čl. 8 tač. i against ZPS čl. 96,
   čl. 20 st. 5–6 against ZPS čl. 77 st. 2, and čl. 53–54, which send disputes to articles of the ZR that ceased with 49/21.

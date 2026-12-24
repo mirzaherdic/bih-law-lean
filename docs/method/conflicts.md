@@ -45,3 +45,14 @@ zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon
 - **A federal decree or rulebook outside the limits**: a candidate (`law_vs_bylaw`); a higher rank never settles.
 - **A federal law earlier than 63/14**: settled. The clause is later, of the same order and rank, and aimed at exactly this case.
 - **A federal law later than 63/14**: a candidate (`law_vs_law`). The later and special law and the clause point opposite ways (BIH-1600).
+
+## A collective agreement against a law
+
+An agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1): it stands below the law (`rank` `bylaw`).
+Decided in MH-1070 on the Kanton Sarajevo police agreement (BIH-1543 to 1546):
+
+- **Its own clause for the most favourable right** does not settle a clash with a law: the clause stands in the lower act. Čl. 19 of the Zakon o radu
+  lets an agreement give more than **that** law only; another law needs its own clause (as the USK police law has, BIH-0392).
+- **A clause of the law** that agreements apply 'ukoliko nije drugačije određeno ovim zakonom' names the norm to apply. For an agreement made for the
+  very persons that law governs it is read like čl. 113 above: the lower rule stays a finding. Prove the other reading (an exception) as a control.
+- **Where the law's figure is a minimum**, or the law gives more than the agreement, nothing collides.
