@@ -133,3 +133,8 @@ The fines of the four acts wait for the FBiH Zakon o prekršajima (MH-939).
   Finite leads ADU čl. 12 st. 13, 16 st. 2, 17 st. 2–3, 22 st. 1 and joint-compliance leads ADU čl. 12 st. 4 and 10, PRE čl. 31, read
   by hand. No dead-rule lead.
 - `reading_leads.py --text`: transitional articles, entry-into-force deadlines and "i/ili" words read; no candidate.
+
+## Certification
+
+MH-942: BIH-1180, 1181, 1184 and 1187 are proved once and wait for their cross-check. The level of education of an educator is fixed
+by PRE čl. 23 st. 2; the minister's regulation under st. 3 sets only its kind, so that regulation does not affect BIH-1181.

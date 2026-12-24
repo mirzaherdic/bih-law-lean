@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-942 · Zapadnohercegovački kanton preschool law (batch 1): BIH-1180, 1181, 1184, 1187 proved once against the state framework law 88/07; cross-check filed
 - 2026-12-23 · MH-943 · Proved BIH-1182, 1183 and 1186 once (Zapadnohercegovački kanton preschool law: educators with viša education, unqualified persons as educators, fee for the compulsory year); rejected BIH-1185 (framework čl. 10 does not reach the script)
 - 2026-12-23 · MH-941 · Searched the FBiH pay law of the authorities (45/10) within itself, against the civil service laws, the decrees 29/25 and 44/16 and the Kanton 10 and ŽZH pay laws: 8 candidates (BIH-1663 to 1670), 1 discovery schedule; no pay law of the authorities in the corpus for USK, SBK, ZDK, HNK
 - 2026-12-23 · MH-937 · Certify batch, Hercegovačko-neretvanski kanton interior law, staff provisions: BIH-1160 (employment without a public advertisement) and BIH-1161 (leaving the workplace) proved; BIH-1162 (secrecy after employment) rejected as settled by čl. 79 st. 4, BIH-1163 (objection and appeal) rejected as compatible; the FBiH Zakon o namještenicima applies to the cantons until the Constitutional Court finds otherwise
