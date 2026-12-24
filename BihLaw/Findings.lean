@@ -1603,6 +1603,10 @@ import BihLaw.Findings.Bih1601
 import BihLaw.Findings.Bih1602
 import BihLaw.Findings.Bih1603
 import BihLaw.Findings.Bih1604
+import BihLaw.Findings.Bih1609
+import BihLaw.Findings.Bih1610
+import BihLaw.Findings.Bih1611
+import BihLaw.Findings.Bih1612
 import BihLaw.Findings.Bih1632
 import BihLaw.Findings.Bih2046
 

@@ -25,6 +25,10 @@ paragraph, the compared articles in full. Each law was screened whole within its
 The two/four-year leads of MH-751 come from the amendments: 50/07 changed two years to four in čl. 16 st. 8 and čl. 23 st.
 4–5; 84/10 returned only čl. 23 st. 4 to two; 4/10 changed the law's čl. 11 st. 2 from four to two.
 
+**MH-1172 (BIH-1609 to 1612, proved once).** Čl. 10 st. 3–4 and the cantonal pre-draft rules govern the same remarks as both are
+written: čl. 10 st. 4 names the draft, which follows the pre-draft (čl. 11), while čl. 8 st. 7 is limited to remarks on the draft.
+The conflict also holds if one of the two rules is narrowed to certain authors, not if both are (`no_collision_both_narrow`).
+
 **Where a canton has no such candidate.** Objections: KS čl. 36 st. 4 has the maker enter the accepted solutions, as the
 decree does; no such rule was found in the USK and HNK laws. Zoning plan period: KS čl. 22 st. 3–4 and ZDK čl. 36 st. 3–4
 repeat the decree.
