@@ -23,6 +23,10 @@ IV.C.11 a court that doubts another law refers it. So **ZN binds the cantons unt
 certify batches need not reopen this, only state the doubt. The same page carries the
 Court's ruling of 22. 2. 2011 that the judgment had not been carried out (MH-1014).
 
+**Zapadnohercegovački kanton (MH-1016).** U-27/09 read again with the same result. All six of its first batch are proved: BIH-1341, 1345, 1347,
+1351, 1357, 1364. BIH-1345 stands on the reading of ŽZH čl. 22 against its čl. 57 tač. e proved in BIH-1300; BIH-1347 falls if čl. 21 st. 2 is
+read as leaving the head free to list others.
+
 ## Candidates (53)
 
 | Id | Title | Kind |
