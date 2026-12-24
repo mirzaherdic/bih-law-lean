@@ -55,4 +55,6 @@ The FBiH police law (27/05 …) governs the officers of the Federal police and f
 
 ## Left
 
-- Certify: MH-1079. Strike, and safety at work (čl. 51, 52, 71; the law 79/20 is not in `corpus/`, MH-1078): MH-1080.
+- Proved once in MH-1079: BIH-1555 (cross-check: MH-1425). Rejected there with theorems: BIH-1554 (čl. 8 tač. i is a definition, and čl. 15 sorts the hours as ZPS čl. 94 st. 3 does) and
+  BIH-1556 (ZMR čl. 5 divides the costs of a council formed under ZMR, not of the parties' own).
+- Strike, and safety at work (čl. 51, 52, 71; the law 79/20 is not in `corpus/`, MH-1078): MH-1080.
