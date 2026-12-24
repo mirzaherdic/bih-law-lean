@@ -1088,11 +1088,29 @@ Acts: `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine`
   Government's register, `corpus/sources/fbih.md`).
 - **The Law has no rule on whose revenue the fees are**: čl. 63 st. 3 fixes their use only. Leads: `documentation/leads/mh-1195-building-land.md`.
 
-- **Krivični zakon Federacije Bosne i Hercegovine** (MH-1292; 36/03 with eleven amending acts to 58/25). Conventions: `conventions/criminal-law.md`. Extracted: čl. 1–148 and
-  419–421; the special part is MH-1302 to MH-1304.
+- **Krivični zakon Federacije Bosne i Hercegovine** (MH-1292; 36/03 with eleven amending acts to 58/25). Conventions: `conventions/criminal-law.md`. Extracted: čl. 1–224 and
+  419–421 (čl. 149–224: MH-1302); the rest of the special part is MH-1303 and MH-1304.
   - **Mixed words.** The law writes 'učinitelj', 42/10 'počinitelj', 58/25 'učinitelj' again; 'sigurnosna mjera' and 'mjera sigurnosti', 'oduzimanje' and 'lišenje' name the same thing.
   - **A child is a person under 18** (čl. 2 st. 12, since 58/25); 'dijete starije od 14 godina' is the former minor. Chapter X (čl. 79–109) is deleted; čl. 110–113 and čl. 14 st. 2
     still speak of juvenile imprisonment, governed by the law 7/14.
   - **Legal consequences of a conviction** (čl. 117–121, 125) bound other laws' bars on convicted persons: at most ten years, none after a fine or suspended sentence. Read
     `documentation/leads/mh-1292-convictions.md` before comparing a condition 'nije osuđivan'.
   - **Wrong references kept as published**: čl. 56 (čl. 53), čl. 75 st. 5 (čl. 65), čl. 77 st. 4 (čl. 66 st. 5), čl. 382b st. 10 (čl. 113, 114).
+  - **Leads of čl. 149–224 (MH-1302), not findings** (a year count without a bound: čl. 43 st. 1, 30 days to 20 years). Search: MH-1311.
+    - čl. 166a st. 1: gender-based killing of a woman is punished 'kaznom zatvora od deset godina', without 'najmanje' (so 58/25 čl. 26), or long-term prison; čl. 166
+      st. 1 (any killing) has at least five years, st. 2 (cruel, out of hatred, of a close person) at least ten. Read literally, no term between 10 and 21 years.
+    - čl. 210c st. 3 (a child under 15, by force) at least three years; čl. 203 st. 5 (rape by force of a child older than 15) five to 15 years.
+      For a relative the minimum is five in both (čl. 210c st. 4).
+    - čl. 222 st. 3 (domestic violence with grievous injury, or against a child) one to five years; čl. 172 st. 4 (grievous injury of a family member, close person
+      or child) one to eight, two to ten for the graver injury. čl. 219 st. 3 (ill-treatment of a child with grievous injury) three months to five years.
+    - čl. 165 (procuring means for any offence of chapter XV) at least three years; čl. 155 st. 2, 156 st. 3 and 157 st. 5 (procuring means for
+      those offences of the same chapter) one to ten. The special provision may settle it.
+    - čl. 210a st. 2 (recruiting or inducing a person under 18 for exploitation by prostitution) at least ten years; čl. 210g st. 1 (inducing a child to sexual services for
+      profit) one to eight, st. 4 (by force or deceit) three to 15.
+    - čl. 210h st. 1 (inducing a child to, or organising, the recording of child pornography) six months to five years; st. 2 (possessing it) one to eight.
+    - čl. 208 st. 2 (lewd act by a relative or person of trust, child older than 15) one to five years; čl. 210d st. 3 six months to five.
+    - čl. 186 st. 2 (unauthorised use of personal data from a computer database) up to six months; čl. 193 st. 1 (use in gross breach of the law) up to one year.
+    - čl. 163 st. 3 and 4: abuse of position has the same punishment for the basic and for the aggravated incitement.
+    - čl. 195 st. 1 alone has a fine 'i' prison (elsewhere 'ili'). čl. 173b st. 3 names the death only after st. 1, čl. 173a st. 3 after st. 1 and 2.
+    - Wording kept as published: čl. 183 st. 2 'život ili organ' (st. 1: 'tijelo'), čl. 163 st. 4 and 201 st. 1 'kaznit će kaznom' (without 'se'), čl. 199 'u Federaciji pri
+      glasanju' (čl. 197: 'ili pri glasanju').

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1302 · Norms of the FBiH Krivični zakon, special part 1 (čl. 149–224): 265 norms, no unread paragraph; leads in the notes, search filed as MH-1311
 - 2026-12-24 · MH-1289 · Ingest the FBiH criminal procedure law (35/03 with amendments to 74/20; 476 articles, norms filed as MH-1293 to MH-1296); reopening to the detriment (BIH-1783) and appeals without a fine answered; linter reads lists of offences as citing the criminal code
 - 2026-12-24 · MH-999 · FBiH associations and foundations law (45/02) searched within itself, against FBiH and state laws, the Kanton Sarajevo student organisation law and cantonal acts that name associations: 5 candidates (BIH-1787 to 1791), one schedule, certify batch MH-1291, criminal law ingest MH-1292.
 - 2026-12-24 · MH-1288 · Ingested the Kanton Sarajevo rulebook on the Register of research institutes (22/22): 6 articles and the form, 31 norms; compared with the research law and the state instruction 17/15; candidates BIH-1785, BIH-1786 (gap); BIH-1337 stays a candidate: the rulebook says nothing on proofs of the number of researchers

@@ -12,15 +12,15 @@ Acts: 547 (518 with extracted norms). Techniques: 10. Pairs: 5470.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 9 | 29 | 162 | 128 | 0 | 0 | 0 | 219 | 328 |
-| finite_case | 7 | 29 | 207 | 123 | 1 | 18 | 144 | 18 | 366 |
-| threshold_grid | 10 | 29 | 224 | 90 | 36 | 64 | 87 | 7 | 353 |
-| dead_rule | 11 | 29 | 78 | 254 | 0 | 0 | 14 | 161 | 372 |
-| impossible_duty | 11 | 29 | 79 | 255 | 0 | 0 | 14 | 159 | 374 |
-| definition_defect | 9 | 0 | 101 | 47 | 0 | 0 | 23 | 367 | 157 |
-| gap | 11 | 29 | 79 | 288 | 1 | 0 | 14 | 125 | 407 |
-| temporal_scope | 10 | 29 | 76 | 307 | 0 | 0 | 21 | 104 | 422 |
-| joint_compliance | 9 | 29 | 222 | 124 | 0 | 32 | 131 | 0 | 384 |
+| semantic | 10 | 29 | 162 | 127 | 0 | 0 | 0 | 219 | 328 |
+| finite_case | 8 | 29 | 206 | 123 | 1 | 18 | 144 | 18 | 366 |
+| threshold_grid | 11 | 29 | 223 | 90 | 36 | 64 | 87 | 7 | 353 |
+| dead_rule | 12 | 29 | 78 | 253 | 0 | 0 | 14 | 161 | 372 |
+| impossible_duty | 12 | 29 | 79 | 254 | 0 | 0 | 14 | 159 | 374 |
+| definition_defect | 10 | 0 | 101 | 46 | 0 | 0 | 23 | 367 | 157 |
+| gap | 12 | 29 | 79 | 287 | 1 | 0 | 14 | 125 | 407 |
+| temporal_scope | 11 | 29 | 76 | 306 | 0 | 0 | 21 | 104 | 422 |
+| joint_compliance | 10 | 29 | 222 | 124 | 0 | 32 | 130 | 0 | 385 |
 | amendment_regression | 2 | 0 | 177 | 2 | 0 | 106 | 233 | 27 | 181 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 547 (518 with extracted norms). Techniques: 10. Pairs: 5470.
 | health | 17 | 8 | 85 | 154 | 3 | 20 | 61 | 152 | 264 |
 | internal-affairs | 12 | 0 | 27 | 136 | 15 | 15 | 60 | 35 | 175 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 21 | 32 | 755 | 290 | 8 | 51 | 246 | 337 | 1098 |
+| other | 30 | 32 | 753 | 284 | 8 | 51 | 245 | 337 | 1099 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 72 | 136 | 0 | 7 | 20 | 45 | 208 |
 | property | 7 | 0 | 96 | 147 | 0 | 19 | 20 | 51 | 250 |
@@ -58,7 +58,7 @@ Acts: 547 (518 with extracted norms). Techniques: 10. Pairs: 5470.
 | canton-unsko-sanski | 0 | 0 | 9 | 107 | 1 | 9 | 23 | 21 | 116 |
 | canton-zapadnohercegovacki | 21 | 0 | 19 | 51 | 2 | 23 | 67 | 117 | 91 |
 | canton-zenicko-dobojski | 0 | 0 | 10 | 34 | 3 | 10 | 30 | 63 | 44 |
-| fbih | 22 | 104 | 453 | 325 | 6 | 38 | 130 | 202 | 904 |
+| fbih | 31 | 104 | 451 | 319 | 6 | 38 | 129 | 202 | 905 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 29 | 48 | 462 | 314 | 0 | 28 | 103 | 156 | 853 |
 
@@ -259,7 +259,7 @@ Acts: 547 (518 with extracted norms). Techniques: 10. Pairs: 5470.
 | `canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-uvjetima-koje-treba-ispunjavati-kantonalna-bolnica` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
-| `fbih/krivicni-zakon-federacije-bosne-i-hercegovine` | partial | pending | pending | partial | partial | partial | partial | partial | not_applicable | pending |
+| `fbih/krivicni-zakon-federacije-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma` | partial | searched | unsupported | partial | partial | partial | partial | partial | partial | not_applicable |
 | `fbih/naredba-o-standardima-i-normativima-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `fbih/odluka-o-izracunavanju-kapitala-banke` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |

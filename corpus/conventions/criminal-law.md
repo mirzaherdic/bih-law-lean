@@ -16,3 +16,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
   `daily_amounts_min`, `daily_amounts_max`, `fine_min_km`, `fine_max_km`, `probation_min_years`, `probation_max_years`, `ban_min_months`,
   `ban_min_years`, `ban_max_years`, `mitigated_min_years`, `mitigated_min_months`, `mitigated_min_days`, `age_min`, `age_over`, `age_under`. A
   `prison_…` value can be the punishment imposed, the one laid down or a condition: read `action` and `conditions` before comparing.
+- Offences of the special part (MH-1302, čl. 149–224): one norm per paragraph, one per item where the items are offences (čl. 166 st. 2), one per
+  punishment where a paragraph lays down several (čl. 172 st. 4: `.2`, `.3`). An aggravated or official's form names the basic offence in brackets and
+  has it in `refs`. 'Kaznom iz stava (1) … kaznit će se' takes the values of that paragraph.
+- Further value keys: `prison_min_months`, `prison_max_months`; `prison_years` (a punishment printed as a fixed term); `long_term_prison`:
+  "alternative" ('ili kaznom dugotrajnog zatvora'); `fine`: "alternative" ('novčanom kaznom ili …') or "cumulative" ('i'); `age_difference_max_years`,
+  `duration_over_days`. A missing minimum or maximum is the general one of čl. 43 st. 1 (30 days, 20 years); it is not written into the values.
+- Release from punishment ('može se osloboditi kazne') and orders with a suspended sentence are a `permission`, confiscation ('oduzet će se') an
+  `obligation`, 'neće se kazniti' a `prohibition` for the court; 'nema krivičnog djela' and terms are a `definition`.
