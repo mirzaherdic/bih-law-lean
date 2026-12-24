@@ -1,0 +1,172 @@
+"""The merge queue with CI running on several candidates at once: python3 -m unittest discover -s scripts/merge_train
+
+On the simulated repository and GitHub of scripts/merging/test_merge_queue.py. A folder of its own, so that CI runs it beside
+those tests and not after them."""
+import sys
+import unittest
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts/merging"))
+import test_merge_queue as simulated  # noqa: E402
+
+mq = simulated.mq
+
+
+class Train(simulated.Simulated):
+    def three(self, *changes):
+        for n, change in enumerate(changes, 1):
+            self.push(n, change)
+            self.enqueue(n)
+
+    def steps_until(self, done, limit=30):
+        for _ in range(limit):
+            if done():
+                return
+            self.worker.step()
+        self.fail("the queue did not get there")
+
+    def fails_with(self, name):
+        """CI fails every commit that has the file."""
+        self.hub.verdict = lambda sha: "failure" if name in self.origin_git("ls-tree", "--name-only", sha).split() else "success"
+
+    def test_ci_runs_on_several_at_once_and_each_is_tested_once(self):
+        self.outside_merge("moved.txt")
+        self.three(*(self.note(9200 + n) for n in range(1, 7)))
+        heads = {n: self.origin_git("rev-parse", f"pr-{n}").strip() for n in range(1, 7)}
+        self.hub.verdict = lambda sha: None                  # nothing has finished
+        self.worker.prepare()
+        for _ in range(12):
+            self.worker.step()
+        self.assertEqual(self.worker.train, [1, 2, 3, 4])      # PARALLEL
+        base = self.origin_git("rev-parse", "main").strip()
+        for n in (1, 2, 3, 4):                                # each candidate is one commit on the one ahead
+            self.assertEqual(self.origin_git("rev-parse", f"merge-queue/{n}^").strip(), base)
+            base = self.origin_git("rev-parse", f"merge-queue/{n}").strip()
+        self.assertEqual({n: self.origin_git("rev-parse", f"pr-{n}").strip() for n in heads}, heads)     # untouched
+        self.assertIn("together with #1, #2", self.store.get(3)["message"])
+
+        self.hub.verdict = lambda sha: "success"
+        self.worker.drain()
+        self.assertEqual([self.state(n) for n in heads], ["merged"] * 6)
+        self.assertEqual(self.origin_git("log", "--reverse", "--format=%s", "main~6..main").split("\n")[:6],
+                         [f"MH-{n}: change {n} (#{n})" for n in heads])
+        self.assertEqual(set(self.origin_git("rev-list", "main~6..main").split()), set(self.hub.asked))
+        self.assertNotIn("merge-queue", self.origin_git("branch"))
+
+    def test_a_pr_behind_passes_first_and_waits(self):
+        self.outside_merge("moved.txt")
+        self.three(self.note(9201), self.note(9202))
+        self.hub.verdict = lambda sha: None if sha == self.store.get(1)["candidate"] else "success"
+        self.worker.prepare()
+        for _ in range(8):
+            self.worker.step()
+        self.assertEqual([self.state(n) for n in (1, 2)], ["working", "working"])
+        self.assertEqual(self.origin_git("log", "-1", "--format=%s", "main").strip(), "MH-0: work")
+
+    def test_failure_of_the_first_takes_its_change_out_of_the_others(self):
+        self.outside_merge("moved.txt")
+        self.three(lambda r: (r / "bad").write_text("x"), self.note(9202), self.note(9203))
+        original = self.origin_git("rev-parse", "pr-1").strip()
+        self.fails_with("bad")
+        real, self.hub.verdict = self.hub.verdict, lambda sha: None
+        self.worker.prepare()
+        self.steps_until(lambda: len(self.worker.train) == 3 and self.store.get(3)["candidate"])
+        self.hub.verdict = real
+        self.worker.drain()
+        self.assertEqual([self.state(n) for n in (1, 2, 3)], ["failed", "merged", "merged"])
+        self.assertEqual([self.store.get(n)["attempts"] for n in (2, 3)], [0, 0])
+        self.assertNotIn("bad", self.origin_git("ls-tree", "--name-only", "main").split())
+        self.assertNotIn("MH-1:", self.origin_git("log", "--format=%B", "main"))
+        self.assertEqual(self.origin_git("rev-parse", "pr-1").strip(), original)
+
+    def test_failure_in_the_middle_is_judged_once_the_ones_ahead_are_merged(self):
+        self.outside_merge("moved.txt")
+        self.three(self.note(9201), lambda r: (r / "bad").write_text("x"), self.note(9203))
+        self.fails_with("bad")
+        fails = self.hub.verdict
+        self.hub.verdict = lambda sha: None if sha == self.store.get(1)["candidate"] else fails(sha)
+        self.worker.prepare()
+        self.steps_until(lambda: 2 in self.worker.doubts and self.worker.train == [1, 3])
+        for _ in range(4):
+            self.worker.step()
+        self.assertEqual(self.state(2), "queued")           # 1 may be the cause
+        self.assertEqual(self.store.get(3)["base"], self.store.get(1)["candidate"])
+        self.hub.verdict = fails
+        self.worker.drain()
+        self.assertEqual([self.state(n) for n in (1, 2, 3)], ["merged", "failed", "merged"])
+        self.assertEqual(self.store.get(2)["attempts"], 1)
+
+    def test_a_conflict_with_a_pr_that_fails_is_forgotten(self):
+        self.outside_merge("moved.txt")
+        self.three(lambda r: (self.title("Mine")(r), (r / "bad").write_text("x")), self.title("Theirs"))
+        self.fails_with("bad")
+        fails, self.hub.verdict = self.hub.verdict, lambda sha: None
+        self.worker.prepare()
+        self.steps_until(lambda: 2 in self.worker.doubts)
+        self.hub.verdict = fails
+        self.worker.drain()
+        self.assertEqual([self.state(n) for n in (1, 2)], ["failed", "merged"])
+        self.assertIn("Theirs", self.main_file("FINDINGS.md"))
+
+    def test_cancelling_the_first_rebuilds_the_others(self):
+        self.outside_merge("moved.txt")
+        self.three(self.note(9201), self.note(9202))
+        self.hub.verdict = lambda sha: None
+        self.worker.prepare()
+        self.steps_until(lambda: self.worker.train == [1, 2] and self.store.get(2)["candidate"])
+        self.store.set(1, cancel=1)
+        self.hub.verdict = lambda sha: "success"
+        self.worker.drain()
+        self.assertEqual([self.state(n) for n in (1, 2)], ["cancelled", "merged"])
+        self.assertNotIn("MH-1:", self.origin_git("log", "--format=%B", "main"))
+
+    def test_a_new_worker_goes_on_with_the_same_candidates(self):
+        self.outside_merge("moved.txt")
+        self.three(self.note(9201), self.note(9202), self.note(9203))
+        self.hub.verdict = lambda sha: None
+        self.worker.prepare()
+        self.steps_until(lambda: len(self.worker.train) == 3 and self.store.get(3)["candidate"])
+        before = [self.store.get(n)["candidate"] for n in (1, 2, 3)]
+        self.hub.verdict = lambda sha: "success"
+        self.new_worker().drain()
+        self.assertEqual(self.origin_git("rev-list", "--reverse", "main~3..main").split(), before)
+
+    def test_the_pr_shows_the_candidate_before_main_gets_it(self):
+        self.outside_merge("moved.txt")
+        self.three(self.note(9201))
+        real = self.worker.publish
+
+        def publish(candidate, base):
+            self.assertEqual(self.hub.pull(1)["sha"], candidate)
+            return real(candidate, base)
+        with mock.patch.object(self.worker, "publish", publish):
+            self.worker.drain()
+        self.assertEqual(self.state(1), "merged")
+
+    def test_a_dependency_ahead_in_the_train_is_enough(self):
+        self.outside_merge("moved.txt")
+        for n in (1, 2):
+            self.push(n, self.note(9200 + n))
+        self.enqueue(1)
+        self.enqueue(2, 1)
+        self.hub.verdict = lambda sha: None
+        self.worker.prepare()
+        self.steps_until(lambda: self.worker.train == [1, 2])
+        self.hub.verdict = lambda sha: "success"
+        self.worker.drain()
+        self.assertEqual([self.state(n) for n in (1, 2)], ["merged", "merged"])
+
+    def test_a_merge_that_changes_the_queue_ends_the_worker_s_version(self):
+        def change(root):
+            (root / "scripts/merge_queue.py").write_text("# another version\n")
+        self.three(change, self.note(9202))
+        self.worker.drain()
+        self.assertTrue(self.worker.outdated)
+        self.assertEqual(self.state(1), "merged")
+        self.assertIn(self.state(2), mq.ACTIVE)             # the new version goes on
+
+
+if __name__ == "__main__":
+    unittest.main()

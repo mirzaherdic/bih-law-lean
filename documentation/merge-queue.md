@@ -1,6 +1,7 @@
 # Merge queue (MH-957)
 
-Sessions work in parallel; their pull requests are merged one at a time by `scripts/merge_queue.py`. What it guarantees:
+Sessions work in parallel; their pull requests are merged in order by `scripts/merge_queue.py`, which has CI run on up to
+four of them at once. What it guarantees:
 **every commit it puts on `main` is a commit on which the whole CI passed**, with the `main` it was tested on as its parent.
 
 ## Why not GitHub's merge queue
@@ -12,24 +13,42 @@ run. The queue therefore runs on the host where all delivery sessions run.
 ## One pull request
 
 1. `land` records the PR and its head commit at the end of the queue and starts the worker if none runs.
-2. The worker fetches `main`, merges the PR into it with `main`'s own `scripts/integrate.py --merge`. Derived files are
-   rebuilt. A PR from before MH-958 has its changes of `findings/findings.json` moved into the records
-   (`documentation/findings-storage.md`). A conflict in a canonical file, a finding id both took or invalid JSON ends the attempt as `conflict`, with
-   the files listed and nothing pushed. The only canonical file it combines is `docs/progress.md`, and only when both
-   sides did nothing but add session lines.
-3. The result becomes one commit on `main`'s tip, the **candidate**. The preflight runs on it; a failure costs no CI run.
-4. The candidate replaces the PR's branch (`--force-with-lease` on the head it read). CI runs on that commit: `ci.yml`
-   checks out the PR's head, not GitHub's merge of it. The push cancels the PR's older run, never one of `main` or of
-   another PR. A PR that already is one commit on `main`'s tip is its own candidate: nothing is pushed or run again.
-5. When `check` (and any check a repository rule adds) succeeded on the candidate and no other check failed or is
-   unfinished, the worker pushes the candidate to `main` **without force**. Git accepts that only while `main` is still the
-   candidate's parent, so there is no moment between looking and merging. If `main` moved, back to 2, at most 5 times.
+2. The worker merges the PR into its **base** with the base's own `scripts/integrate.py --merge`. The base is `main`'s tip for
+   the first PR, and the candidate of the PR ahead for the others (next section). Derived files are rebuilt. A PR from before
+   MH-958 has its changes of `findings/findings.json` moved into the records (`documentation/findings-storage.md`). A conflict
+   in a canonical file, a finding id both took or invalid JSON ends the attempt as `conflict`, with the files listed and
+   nothing pushed. The only canonical file it combines is `docs/progress.md`, and only when both sides did nothing but add
+   session lines.
+3. The result becomes one commit on the base, the **candidate**. The preflight runs on it; a failure costs no CI run.
+4. The candidate is pushed to the queue's own branch `merge-queue/<PR>`, where `ci.yml` runs on that commit. A newer
+   candidate cancels the older run of the same PR, never another's. The PR's branch is not touched. A PR that already is one
+   commit on its base is its own candidate: nothing is pushed or run again.
+5. When the PR is first, and `check` (and any check a repository rule adds) succeeded on the candidate and no other check
+   failed or is unfinished, the worker pushes the candidate to the PR's branch (`--force-with-lease` on the head it read),
+   waits until GitHub shows it there, and pushes it to `main` **without force**. Git accepts that only while `main` is still
+   the candidate's parent, so there is no moment between looking and merging. If `main` moved, back to 2, at most 5 times.
 6. GitHub marks the PR as merged, because its head is on `main`; the runner's check (`MERGED`, base `main`, issue named)
-   is unchanged. The branch is deleted.
+   is unchanged. Both branches are deleted. (The push to the PR's branch starts one more CI run there; nothing waits for it.)
 
-The worker uses the script as it is on `main`, so a PR cannot change the rules it is merged by. A finding's status, the
-blind cross-check and the checks themselves are not touched: the queue reads no finding and prints only file names and
-the output of failed checks.
+A PR cannot change the rules by which the queue decides: that code is `main`'s, and a worker goes over to the new version
+when a merge changes it. A finding's status, the blind cross-check and the checks themselves are not touched: the queue reads
+no finding and prints only file names and the output of failed checks.
+
+## Several at once
+
+With A, B and C queued, the candidates are `main`+A, `main`+A+B and `main`+A+B+C, each one commit on the one before. CI runs on
+all of them at the same time (`PARALLEL`, 4). When A's passes, A is merged, and B's candidate, already tested, is on `main`'s
+tip: it is merged as soon as its own CI passed, with no new run. Only the building and the preflight are done one by one.
+
+| What happens | Then |
+|---|---|
+| A fails, conflicts with `main`, or is cancelled | A's attempt ends; B and C are built again without it. This costs them no attempt |
+| B fails or conflicts behind A | A may be the cause, so B leaves the train and C is built on A. When A is merged, B's result counts, as it is then a result on `main`; when A is not merged, B is tried again |
+| `main` moves from outside | all are built again; only the first one's count of 5 goes up |
+| a PR waits for another (`--after`) | it may follow it in the same train |
+
+Because candidates are on `merge-queue/<PR>`, a PR's own branch never holds unmerged work of another PR: a session that has to
+fix something finds its branch as it pushed it.
 
 ## What ends an attempt
 
@@ -52,7 +71,8 @@ worker uses). The lock belongs to the worker's process, so the kernel frees it w
 
 - **Session killed or timed out**: the worker goes on. The resumed session runs `land` again and gets the result.
 - **Worker killed, host restarted**: the next `land`, or one still waiting, starts a worker within a minute. It takes the
-  interrupted PR first: a candidate whose CI runs is not built again, one already on `main` is only recorded.
+  interrupted PRs first: a candidate whose CI runs is not built again, one already on `main` is only recorded.
+- **Branches `merge-queue/*` left on GitHub** (a PR cancelled while no worker ran): they can be deleted when the PR is not queued.
 - **Take a PR out**: `python3 scripts/merge_queue.py cancel <PR>`. **Look**: `… status`, and `worker.log`.
 - **Clone damaged**: when no worker runs, delete `repo/`; it is cloned again. The whole folder may be deleted too: queued
   sessions then land again.
@@ -61,6 +81,10 @@ worker uses). The lock belongs to the worker's process, so the kernel frees it w
 
 Nothing is installed: the queue is in use once the skill names it. Sessions that began before still run `gh pr merge`; their
 merges move `main`, which costs the PR in the queue a new candidate, never its guarantee. This ends when they end.
+
+A worker from before CI ran on several PRs at once goes on one by one until its queue is empty. To change over at once, end it on
+the runner host (`pkill -f 'merge_queue.py work'`): the sessions that wait start the new one within a minute, and nothing is lost.
+To go back to one at a time, set `PARALLEL = 1`.
 
 To go back, revert the MH-957 commit on `main`: the skill then says `gh pr merge` again. PRs in the queue stay open and
 can be merged by hand. Keep the `concurrency` block of `ci.yml` in any case. If `checkout` keeps testing the PR's head while
@@ -82,3 +106,6 @@ None is needed. These would make GitHub enforce what the queue does, also agains
 simulated GitHub: independent, stale and conflicting PRs, `main` moving after CI passed, a worker killed at each step,
 cancellation, dependencies, bounds. A hook records every commit `main` had, and each test ends by checking that CI had
 passed on it.
+
+`python3 -m unittest discover -s scripts/merge_train` does the same for several PRs at once: a failure of the first, one in the
+middle, a conflict with a PR that then fails, a cancellation, a new worker.

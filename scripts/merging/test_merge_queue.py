@@ -42,7 +42,7 @@ class FakeGitHub:
             t.last_head[n] = head
         merged = t.last_head.get(n) in t.origin_git("rev-list", "main").split()
         return {"state": "MERGED" if merged else "CLOSED" if n in self.closed else "OPEN", "draft": False, "base": "main",
-                "branch": branch, "title": f"MH-{n}: change {n}", "fork": False}
+                "branch": branch, "sha": head, "title": f"MH-{n}: change {n}", "fork": False}
 
     def required(self):
         return {"check"}
@@ -63,7 +63,9 @@ class FakeGitHub:
         self.reruns.append(sha)
 
 
-class Queue(unittest.TestCase):
+class Simulated(unittest.TestCase):
+    """The repository, GitHub and the worker; also for scripts/merge_train/test_merge_train.py."""
+
     @classmethod
     def setUpClass(cls):
         cls.base = tempfile.TemporaryDirectory()
@@ -164,6 +166,8 @@ class Queue(unittest.TestCase):
             subprocess.run([sys.executable, "scripts/findings_store.py", "build"], cwd=root, check=True, capture_output=True)
         return change
 
+
+class Queue(Simulated):
     # --- the acceptance case
     def test_stale_pr_lands_after_rebuild_and_conflicting_pr_stays_visible(self):
         self.push(1, self.note(9201))
@@ -316,7 +320,7 @@ class Queue(unittest.TestCase):
         self.assertEqual(self.state(1), "merged")
 
     def test_worker_killed_at_each_step_is_continued(self):
-        for where in ("build", "preflight", "wait_for_ci", "publish", "finish"):
+        for where in ("build", "preflight", "ci_passed", "publish", "finish"):
             with self.subTest(where):
                 self.setUp()
                 self.outside_merge("moved.txt")
@@ -324,7 +328,7 @@ class Queue(unittest.TestCase):
                 self.enqueue(1)
                 self.killed(where)
                 self.assertEqual(self.origin_git("rev-list", "--count", f"{self.start}..main").strip(), "2")
-                if where in ("wait_for_ci", "publish", "finish"):       # CI's work is not repeated
+                if where in ("ci_passed", "publish", "finish"):       # CI's work is not repeated
                     self.assertEqual(len(self.hub.asked), 1)
                 self.tearDown()
 
@@ -446,8 +450,13 @@ class Workflow(unittest.TestCase):
 
     def test_ci_runs_on_the_exact_commit_and_only_cancels_the_same_pr(self):
         self.assertIn("ref: ${{ github.event.pull_request.head.sha || github.sha }}", self.CI)
-        self.assertIn("format('pr-{0}', github.event.pull_request.number) || github.run_id }}", self.CI)
-        self.assertIn("cancel-in-progress: ${{ github.event_name == 'pull_request' }}", self.CI)
+        self.assertIn("format('pr-{0}', github.event.pull_request.number) || startsWith(github.ref_name, 'merge-queue/') "
+                      "&& github.ref_name || github.run_id }}", self.CI)
+        self.assertIn("cancel-in-progress: ${{ github.event_name == 'pull_request' || "
+                      "startsWith(github.ref_name, 'merge-queue/') }}", self.CI)
+
+    def test_ci_runs_on_the_queue_s_branches(self):
+        self.assertIn(f'branches: [main, "{mq.QUEUE_BRANCH}*"]', self.CI)
 
     def test_the_required_check_is_a_job(self):
         for name in mq.REQUIRED:
