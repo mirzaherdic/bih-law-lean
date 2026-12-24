@@ -41,6 +41,13 @@ sources in `corpus/sources/canton-sarajevo.md`.
   - čl. 27 st. (3) counts each started year ('započetu godinu') of insurance service, the laws each full year of service.
   - čl. 53 and 54 send conciliation and arbitration to the Zakon o radu; its articles on them ceased with 49/21.
   - čl. 68 st. (1) prints 'ovog ovog' (linter entry LINT-00178, read in the text layer of the gazette page).
+- The earlier agreements for the police, all ended (MH-1580; the same slug with `-14-20`, `-42-20`, `-6-22`, `-4-24`), for dismissals and pay of their time:
+  - One followed the other without a gap from 1. 4. 2020 on; the periods are in `corpus/sources/canton-sarajevo--police-and-pay.md`, 'MH-1580'.
+  - Each has the most-favourable-right clause in čl. 3 st. (3). 42/20 says only 'ugovorom', without naming a collective agreement; 14/20 'Ugovorom' is itself.
+  - Severance of surplus officers: five salaries up to 15 years of insurance, ten above: 14/20 čl. 37 for all three grounds of čl. 21; the later ones,
+    čl. 36, not for ground c) of čl. 20 st. (1) (a security obstacle for access to secret data).
+  - 6/22 is without its amendment 20/22, of which only the signature page was found: do not take its text for 2022–2023 as certain.
+  - 6/22 and 4/24 number their last two articles 'Član 81.' both; 14/20 čl. 53 has two paragraphs (2).
 
 ## Decree on architectural barriers (MH-1211)
 

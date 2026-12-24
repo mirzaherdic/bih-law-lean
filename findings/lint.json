@@ -3230,5 +3230,50 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.FbihZakonOUstanovamaSocijalneZastiteFederacijeBosneIHercegov.lint_00202",
   "found_in": "MH-1549"
+ },
+ {
+  "id": "LINT-00205",
+  "category": "repeated_word",
+  "act": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo-4-24",
+  "article": "čl. 68",
+  "quote": "ovog ovog",
+  "target": "'ovog' twice",
+  "word": "ovog",
+  "paragraph": 1,
+  "offset": 45,
+  "evidence": "'ovog ovog' in čl. 68, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoKolektivniUgovorIzmedjuVladeKantonaSar22aa6b20.lint_00205",
+  "found_in": "MH-1580"
+ },
+ {
+  "id": "LINT-00206",
+  "category": "repeated_word",
+  "act": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo-42-20",
+  "article": "čl. 68",
+  "quote": "ovog ovog",
+  "target": "'ovog' twice",
+  "word": "ovog",
+  "paragraph": 1,
+  "offset": 45,
+  "evidence": "'ovog ovog' in čl. 68, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoKolektivniUgovorIzmedjuVladeKantonaSar83e4e716.lint_00206",
+  "found_in": "MH-1580"
+ },
+ {
+  "id": "LINT-00207",
+  "category": "repeated_word",
+  "act": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo-6-22",
+  "article": "čl. 68",
+  "quote": "ovog ovog",
+  "target": "'ovog' twice",
+  "word": "ovog",
+  "paragraph": 1,
+  "offset": 45,
+  "evidence": "'ovog ovog' in čl. 68, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoKolektivniUgovorIzmedjuVladeKantonaSarfbc670cd.lint_00207",
+  "found_in": "MH-1580"
  }
 ]

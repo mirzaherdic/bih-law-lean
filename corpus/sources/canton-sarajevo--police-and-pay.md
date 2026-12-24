@@ -2,7 +2,7 @@
 
 Part of `corpus/sources/canton-sarajevo.md`, which names the other parts; moved here word for word.
 
-## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053, MH-1211, MH-1288)
+## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053, MH-1211, MH-1288, MH-1580)
 
 ### Kanton Sarajevo: internal affairs laws (MH-224)
 
@@ -175,11 +175,11 @@ A file saved under a name that says nothing of its content could have been misse
   name the regulation; its net salaries give a base of about 463 KM.
 
 **Collective agreements regulate the same matters.** The act lists 2022–50/26 (`--match 'SINDIKAT.*POLICIJ'`) name agreements between the Government and the
-Sindikat policije: 6/22 with 20/22, then 4/24 (1. 2. 2024), then 13/26 (2. 4. 2026). The lists of 2009–2021 were not read again for such agreements.
+Sindikat policije: 6/22 with 20/22, then 4/24 (1. 2. 2024), then 13/26 (2. 4. 2026). The lists of 2018–2021 were read in MH-1580 (below).
 
 | Agreement | Where | Read |
 |---|---|---|
-| 4/24, ended by 13/26 čl. 82 | `mup.ks.gov.ba/sites/default/files/2024-02/kolektivni%20ugovor%20%20Vlada%20i%20sindikat%20policije.pdf`, gazette pages with a text layer | čl. 3, 22–49, 76–81 read; not ingested |
+| 4/24, ended by 13/26 čl. 82 | `mup.ks.gov.ba/sites/default/files/2024-02/kolektivni%20ugovor%20%20Vlada%20i%20sindikat%20policije.pdf`, gazette pages with a text layer | čl. 3, 22–49, 76–81 read; ingested in MH-1580 (below) |
 | 13/26, applied 1. 1. 2026 to 31. 12. 2027 (čl. 81) | Its last page only (čl. 76–82), in `mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/13_26-Pravilnik-o-internim-kontrolama.pdf` | čl. 76–82; the rest was found in MH-1053 (next section) |
 
 Agreement 4/24 čl. 29 has the federal law's coefficients (2,70 to 6,95) and čl. 26 st. 3–4 a floor of 70% of the average net salary. 13/26 was found, ingested
@@ -192,7 +192,7 @@ Searched on 2026-12-23. Recipe: `scripts/corpus/ks_police_agreement.py` (SHA-256
 | Act | Gazette | Status |
 |---|---|---|
 | Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo (signed 25. 3. 2026) | 13/26 of 2. 4. 2026, pp. 27–38 | **Ingested**; 83 articles (čl. 1–82 with 37a), 276 norms |
-| The agreement it replaced, 4/24, and 6/22 with 20/22 | act lists | Ended (13/26 čl. 82); not ingested |
+| The agreement it replaced, 4/24, and 6/22 with 20/22 | act lists | Ended (13/26 čl. 82); 4/24 and 6/22 ingested in MH-1580 (next section), 20/22 not found |
 | Uredba o plaćama i naknadama plaća policijskih službenika, 10/09 | act list | Searched again by title and number on the web and in the union's and the Ministry's lists: **not found** |
 
 **The copy.** The union, a party to the agreement, posts the gazette's own pages with their text layer:
@@ -205,3 +205,32 @@ to it, both in 13/26, and nothing later.
 
 **A police pay law** is still only planned: the Assembly's site has a draft (nacrt) in its programme for June 2025 (`skupstina.ks.gov.ba/node/1084739`), and the act
 lists to 50/26 name no such law, so 38/18 čl. 133 st. 2 still keeps 25/06 čl. 84–96.
+
+### Kanton Sarajevo: the earlier collective agreements for the police (MH-1580)
+
+Searched on 2026-12-24. Recipe: `scripts/corpus/ks_police_agreements_earlier.py` (SHA-256 of all files checked). All have ended.
+
+| Agreement | Gazette | Applied | Status |
+|---|---|---|---|
+| Before 14/20 | 4/18 of 25. 1. 2018, 46/19 of 21. 11. 2019 | to 31. 3. 2020 (14/20 čl. 77 st. (3)) | **Not found** |
+| Signed 31. 3. 2020 | 14/20 of 16. 4. 2020 | from 1. 4. 2020, three months (čl. 77) and at most three more (čl. 74) | **Ingested**, 77 articles |
+| Signed 16. 10. 2020 | 42/20 of 22. 10. 2020 | 1. 10. 2020 to 31. 12. 2021 (čl. 78) | **Ingested**, 78 articles |
+| Signed 4. 2. 2022 | 6/22 of 10. 2. 2022 | 1. 1. 2022 to 31. 12. 2023 (first čl. 81) | **Ingested**, 82 articles |
+| Its amendment, signed 4. 4. 2022 | 20/22 of 19. 5. 2022 | | **Not found**, except its last page |
+| Signed 19. 1. 2024 | 4/24 of 1. 2. 2024 | 1. 1. 2024 to 31. 12. 2025 (first čl. 81) | **Ingested**, 83 articles (with 37a) |
+
+**The copies** are the gazette's own pages. 14/20, 42/20 and 6/22: `mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/14_20.pdf`,
+`42_20_kol_ugovor_sindikat_policije.pdf` and `6_22.pdf`, linked from `mrsri.ks.gov.ba/propisi?page=9`. 4/24: the Ministry of Internal Affairs (address in
+the table of MH-1028). The police union's copies of 6/22 (`sindikatpolicijeks.co.ba/v3/wp-content/uploads/2022/02/Kolektivni_ugovor_policija_2022.pdf`)
+and 4/24 (`…/2024/02/KU_policija_2024.pdf`) have the same words. 14/20 and 42/20 have no second copy. 42/20 is set in Type 3 fonts; six drawings were
+added to `scripts/corpus/outline_glyphs/ks-sluzbene-novine-type3.json`.
+
+**20/22.** The Government consented to the amending agreement in 14/22 (7. 4. 2022). Only page 19 of issue 20/22 was found, in a file of health agreements
+posted by the Faculty of Pharmacy (`sf.unsa.ba/wp-content/uploads/2023/01/Kolektivni-ugovori-zdravstvo-2022.pdf`): the end of the publication clause and the
+signatures (SPKS 132/22 and 02/01-30-1365/22, 4. 4. 2022). Page 18, with the changes, is missing. Looked for in the lists and guessed file names of
+`mrsri.ks.gov.ba` (its 20/22 files are the health agreements, pp. 28–49), the list 'Propisi MUP', `propisi.ks.gov.ba`, the union's posts, search and uploads,
+the Wayback Machine's file lists of these sites, and web searches. `sluzbenilist.ba` gives the text to subscribers only. The same places were tried for
+4/18 and 46/19; `4_18.pdf` of `mrsri.ks.gov.ba` is another act.
+
+**Act lists.** Those of 2018–2025 were read for POLICIJ (`gazette_toc.py --gazette ks`): no other agreement and no amendment of 14/20, 42/20 or 4/24. The lists
+gave nothing for issues 28/18, 43/18, 8/19 and 3/21.

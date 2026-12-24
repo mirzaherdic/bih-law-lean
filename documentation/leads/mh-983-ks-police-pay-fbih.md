@@ -70,7 +70,7 @@ The text of 10/09 was not found (`corpus/sources/canton-sarajevo.md`, 'the decre
 
 The comparison would no longer rest on the decree alone. Since 2022 at the latest a collective agreement between the Government and the police union
 regulates the same matters: 6/22 with 20/22, 4/24, and now 13/26 (applied 1. 1. 2026 to 31. 12. 2027). Of 13/26 only čl. 76–82 were found. The agreement it replaced,
-4/24, was read (not in `corpus/`), and says:
+4/24, was read (in `corpus/` since MH-1580), and says:
 
 | 4/24 | Bears on |
 |---|---|

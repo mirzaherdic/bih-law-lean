@@ -277,6 +277,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | The KS Zakon o državnoj službi u Kantonu Sarajevo (MH-822; 31/16 with 45/19 and 6/25, canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo) | `notes/canton-sarajevo.md` |
 | The KS Zakon o plaćama i naknadama u organima vlasti and the kept police pay provisions (MH-881 …) | `notes/canton-sarajevo.md` |
 | The KS collective agreement for the police (MH-1053; 13/26, canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo) | `notes/canton-sarajevo.md` |
+| The earlier agreements for the police, all ended (MH-1580; the same slug with -14-20, -42-20, -6-22, -4-24) | `notes/canton-sarajevo.md` |
 | Decree on architectural barriers (MH-1211) | `notes/canton-sarajevo.md` |
 | Zakon o lokalnoj samoupravi (MH-1378) | `notes/canton-sarajevo.md` |
 | Subsidies for places in kindergartens (MH-1520) | `notes/canton-sarajevo.md` |

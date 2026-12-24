@@ -59,8 +59,8 @@ NOTES = [
     "displaced persons and refugees (mrsri.ks.gov.ba): no difference. The other pages were not found on an official site. The act list on "
     "sluzbenilist.ba has the agreement and the Government's decision consenting to its text in 13/26.",
     "Signed on 25. 3. 2026 (Broj SPKS-61/26 and 02/01-30-10073-1/26), in force from that day, applied from 1. 1. 2026 to 31. 12. 2027 (čl. 81) and, without a "
-    "new agreement, at most three months longer (čl. 74 st. (2)). It replaced the agreement 4/24 (čl. 82), which replaced 6/22 with 20/22; those are "
-    "not in corpus/.",
+    "new agreement, at most three months longer (čl. 74 st. (2)). It replaced the agreement 4/24 (čl. 82), which replaced 6/22 with 20/22; 4/24, 6/22 "
+    "and the two before them are in corpus/ (MH-1580).",
     "Amendment check (2026-12-23): the act lists of Službene novine KS 2026 to 50/26 (scripts/corpus/gazette_toc.py --gazette ks --match POLICIJ) "
     "name no amendment.",
     "Kept as printed: čl. 37a between čl. 37 and 38; 'ovog ovog' (čl. 68 st. (1)), 'prekovremni' (čl. 15 st. (4)), 'incijativu' (čl. 73, 76), 'šrajka' and "
