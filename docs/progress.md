@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1009 · Certify Tuzlanski kanton employees rules against the FBiH Zakon o namještenicima, batch 2: BIH-1365 (two days' unexcused absence), 1370 (pay cut for a light breach), 1375 (who prescribes and holds the professional exam) and 1380 (pay during suspension; doubt on 45/10 čl. 69 recorded) proved once; cross-check filed
 - 2026-12-24 · MH-1304 · Norms of the FBiH Krivični zakon, special part 3 (čl. 303–398): 274 norms, the act is extracted whole (1189 norms, no unread paragraph); leads in the notes, search filed as MH-1313
 - 2026-12-24 · MH-1001 · Kanton 10 labour law against the FBiH labour law (batch 1): a cantonal general labour law is no 'drugi zakon' in čl. 1; proved BIH-1320, 1321 and, on open terms, 1323 ('objektivni razlozi') and 1324 ('smatra se'); rejected BIH-1325 (K10 čl. 19 st. 1); cross-check MH-1314
 - 2026-12-24 · MH-1297 · Ingest the FBiH law on children and juveniles in criminal proceedings (7/14 with 74/20; 202 articles, norms filed as MH-1299, MH-1300); its relation to Glava XXVII of the criminal procedure law written down in the notes
