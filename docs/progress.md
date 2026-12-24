@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1001 · Kanton 10 labour law against the FBiH labour law (batch 1): a cantonal general labour law is no 'drugi zakon' in čl. 1; proved BIH-1320, 1321 and, on open terms, 1323 ('objektivni razlozi') and 1324 ('smatra se'); rejected BIH-1325 (K10 čl. 19 st. 1); cross-check MH-1314
 - 2026-12-24 · MH-1297 · Ingest the FBiH law on children and juveniles in criminal proceedings (7/14 with 74/20; 202 articles, norms filed as MH-1299, MH-1300); its relation to Glava XXVII of the criminal procedure law written down in the notes
 - 2026-12-24 · MH-1005 · BIH-1430 (Hercegovačko-neretvanski kanton, driving exams) rejected with a proof that the two laws are compatible: 'zadaće i poslovi u vezi sa … vozačkim ispitima' means connected tasks, unlike 'polaganje vozačkih ispita' in BIH-1260.
 - 2026-12-24 · MH-1002 · Kanton 10 labour law against the FBiH labour law, batch 2: BIH-1322, 1326, 1327 proved; BIH-1328 rejected (two minimum-wage floors set by two bodies do not clash); BIH-1329 proved as written and kept a candidate on the doubt of its twin BIH-0054

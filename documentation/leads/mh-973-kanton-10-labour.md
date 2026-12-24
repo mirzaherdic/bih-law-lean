@@ -28,7 +28,9 @@ kept a candidate on the doubt of BIH-0054.
 - FBiH čl. 181 orders the cantons to adopt or align regulations with it. It leaves to them: čl. 20a st. 4 (admission in the cantonal public sector),
   53 st. 6 (paid leave), 63 st. 1 (longer half-time work), 81, 138–138a, 145, 146, 152 (conciliation council), 161 (inspection).
 - **The common doubt.** Čl. 1 of both laws applies 'ako drugim zakonom … nije drugačije određeno'. MH-189 and MH-947 read cantonal *special* laws (police, civil
-  service) as such another law. Whether a cantonal *general* labour law is one is open; the candidates say so, and MH-1001 decides it first.
+  service) as such another law. Whether a cantonal *general* labour law is one was open. Decided in
+  MH-1001: it is not, in either direction (reasons in `BihLaw/Findings/Bih1320.lean`); the clause covers special laws. BIH-1320, 1321, 1323 and 1324 are proved on that, and
+  BIH-1325 is rejected for a reason of its own (K10 čl. 19 st. 1).
 
 ## Differences read and dropped (K10 against FBiH)
 
