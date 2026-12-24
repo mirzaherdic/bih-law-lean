@@ -184,6 +184,27 @@ Acts: `state/zakon-o-drzavljanstvu-bosne-i-hercegovine`, `state/pravilnik-o-izda
     st. 1 tač. l of the law (no exemption there for a state with an agreement); čl. 3 st. 1 (guarantee for čl. 10 and 11, which do not ask for one);
     čl. 2 st. 3 refers to the foreigner 'iz člana 2. stav 1.', named only in čl. 3 st. 1.
 
+## Zakon o Visokom sudskom i tužilačkom vijeću BiH (MH-1431)
+
+Acts: `state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine`
+
+- **One Council.** Čl. 91 abolished the councils of BiH, of RS and of the Federation on 1. 6. 2004; čl. 92 ended their laws; the present Council is
+  their successor. 'Visoko sudsko i tužilačko vijeće Federacije' in the FBiH Constitution (čl. V.11, VI.7) and in cantonal texts names an abolished body.
+- **Relation to other laws.** Čl. 93 ends provisions of the laws of the entities and of Brčko that do not agree with this law. It says nothing of
+  constitutions. Check it as an override before recording a collision with an entity or cantonal law.
+- **Addressees.** 'Vijeće' is always the Council. The disciplinary bodies are the prvostepena and drugostepena disciplinska komisija, the Ured
+  disciplinskog tužioca (čl. 64 and after) and, in the last instance, the Council. 'Odjel' in čl. 86b and after is the department of the Secretariat
+  that runs the procedure on property reports.
+- **Points of čl. 17** are printed '(1)' to '(31)' and cited here as `čl. 17 tač. 22`.
+- **Two versions of the offences.** Čl. 56 and 57 stand in the wording of 63/23, for offences from 23. 12. 2023; earlier ones fall under the wording
+  of 25/04, which is not in `articles.jsonl`. Čl. 86 to 86e apply from 28. 2. 2025. See `meta.json`.
+- **What it answers for judges in the cantons**: appointment of judges and court presidents čl. 17 tač. 1, 27, 28, 36; retirement at 70 čl. 90; end of
+  the mandate čl. 88; cut in pay up to 50% for up to a year as a disciplinary measure čl. 58 st. 1 tač. c; immunity for opinions and decisions
+  only čl. 87 (used in BIH-0029, 1562, 1816, 1817, 1818).
+- **Leads, not findings** (read at extraction, not searched): čl. 48 st. 2 sends the additional judge to čl. 46 for the solemn declaration, which is in
+  čl. 47; čl. 86g tač. d cites čl. 86d st. 7 where the other bodies are in st. 8; čl. 87 (immunity for opinions and decisions) with cantonal
+  constitutions that free judges from liability for any act done in office.
+
 ## State rulebooks on evidence, records and persons of special benefit (MH-1415)
 
 Acts: `state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine`, `state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine`, `state/pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi`

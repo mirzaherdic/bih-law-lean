@@ -9,6 +9,7 @@ Acts, both read in full: `canton-hercegovacko-neretvanski/ustav-hercegovacko-ner
 
 Not in the corpus: the laws on the courts, the High Judicial and Prosecutorial Council, immunity and local self-government in the Federation, the Statute of Mostar,
 the rules of procedure of the Assembly, the census of 1991 and the numbers of registered voters.
+Since then the laws on the courts (MH-1368) and on the Council (MH-1431) are in the corpus; what they settle is in the explanations of the findings and in `corpus/notes/state.md`.
 
 ## Candidates added (20)
 

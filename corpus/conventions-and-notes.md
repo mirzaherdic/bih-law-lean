@@ -133,6 +133,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o graničnoj kontroli, Zakon o Graničnoj policiji, Zakon o prebivalištu i boravištu, Zakon o strancima (MH-878) | `notes/state.md` |
 | Zakon o zaštiti tajnih podataka (MH-899) | `notes/state.md` |
 | Zakon o državljanstvu BiH and the guarantee rulebook (MH-1405) | `notes/state.md` |
+| Zakon o Visokom sudskom i tužilačkom vijeću BiH (MH-1431) | `notes/state.md` |
 | State rulebooks on evidence, records and persons of special benefit (MH-1415) | `notes/state.md` |
 | Zakon o organizaciji organa uprave u FBiH (MH-513) | `notes/fbih.md` |
 | Zakon o inspekcijama FBiH (MH-530) | `notes/fbih.md` |

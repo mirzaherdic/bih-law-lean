@@ -10,6 +10,7 @@ Acts, all read in full: `canton-zapadnohercegovacki/ustav-zupanije-zapadnoherceg
 - the State: Constitution; Izborni zakon čl. 1.1, 1.8, 2.12, 5.32, 9.5–9.10, 10.1, 10.6, 10.7, 13.1–13.7, 13.10–13.13.
 
 Not in the corpus: the laws on the courts, on the High Judicial and Prosecutorial Council, on immunity and on local self-government in the Federation; the criminal and civil procedure laws (MH-1067).
+Since then the laws on the courts (MH-1368) and on the Council (MH-1431) are in the corpus; what they settle is in the explanations of the findings and in `corpus/notes/state.md`.
 
 ## Candidates added (23)
 

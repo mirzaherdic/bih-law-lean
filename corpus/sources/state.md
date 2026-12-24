@@ -232,3 +232,21 @@ every thin horizontal rectangle, line and strike-out annotation gave no stroke t
 - **Strokes over spaces only** (ministries law čl. 2, enforced collection law čl. 3, administrative procedure law čl. 3) hide no words.
 - **Findings.** None quotes deleted text. BIH-0538 quotes čl. 20 st. 1 of the enforced collection law and BIH-0016 čl. 214 st. 4 and 6 of the
   administrative procedure law; those paragraphs stand.
+
+## High Judicial and Prosecutorial Council law (MH-1431)
+
+| Act | Text taken | Checked against |
+|---|---|---|
+| Zakon o Visokom sudskom i tužilačkom vijeću BiH, 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24 | parlament.ba, unofficial consolidated text of January 2025 (`lawId=1224`, `DownloadDocument` URL in `meta.json`) | 25/04, 93/05, 48/07, 15/08: the Ministry of Justice's library, through the Wayback Machine; 63/23, 9/24, 50/24: their act pages on sluzbenilist.ba |
+
+- **Recipe**: `scripts/corpus/state_judicial_council.py` compares every paragraph with the acts and stops on one that is neither found nor listed in `EDITED`.
+- **Ministry of Justice library.** mpr.gov.ba does not answer the runner, but the Wayback Machine holds its files of state laws, for example
+  `web.archive.org/web/2020id_/http://www.mpr.gov.ba/biblioteka/zakoni/bs/VSTV%2025%2004.pdf`. Try it for state laws from before 2009, whose act pages
+  are not free.
+- **Act lists 2004–2026** (`gazette_toc.py --gazette bih`, read 2026-12-24): no later amending act. 32/07 (30. 4. 2007) has a law of the Assembly adopting
+  a law that amends a council law; the consolidation does not list it and its text was not found. By its title it may adopt the High
+  Representative's law 10/04 on the earlier law 15/02; not verified.
+- **Struck-through words** were left out with `struck_text.py` (čl. 6, 9, 14, 15).
+- **Not read**: the earlier laws 15/02 (state) and 22/02 (Federation) on the councils, both ended by čl. 92; decisions of the Constitutional Court on
+  this law; the Council's bylaws.
+- **FBiH law on courts**, the other act of this issue, was already in the corpus (MH-1368); nothing was changed in it.
