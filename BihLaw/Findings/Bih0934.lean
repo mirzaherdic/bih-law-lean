@@ -21,6 +21,10 @@ instance (čl. 69 st. 1), and the ZUP for making and delivering decisions on rig
 st. 5 orders delivery only to the Agency; the situation therefore records whether the decision was delivered to the
 appellant, and the ZUP norm governs only if it was.
 
+ZUP čl. 1 st. 1 binds them "u upravnim stvarima". No provision says in terms that a promotion is one, so it is an open term
+(`administrativeMatter`), taken as given in `conflict` (added in the cross-check, MH-1191, as in BIH-1442; until then only
+this comment said it).
+
 **The conduct** is the day from which the Appeals Board counts the period, in days after the making of the decision. The
 length, 15 days, is the same in both laws (ZUP čl. 227 st. 1), so whether a cantonal law may set another *length* (BIH-0381,
 BIH-0396, BIH-0857) does not matter here.
@@ -79,11 +83,19 @@ def fromMaking : Norm Appealed Counting :=
     scope := fun a => a.promotion = true ∧ a.dissatisfiedCivilServant = true,
     deontic := .duty fun _ c => c.fromDay = 0 }
 
-/-- ZUP čl. 227 st. 2 (quoted above). Condition encoded: the decision was delivered to the appellant. Gives way to a special
+/-- ZUP čl. 1 st. 1: the act binds the bodies "kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima,
+obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka". -/
+def administrativeMatter : OpenTerm Appealed :=
+  { term := "u upravnim stvarima", source := zupSrc "čl. 1 st. 1"
+    decidedBy := "the Appeals Board deciding on the appeal, under court review"
+    why := "the act does not define an administrative matter, nor say whether a decision on a civil servant's promotion is one" }
+
+/-- ZUP čl. 227 st. 2 with čl. 1 st. 1 (quoted above). Conditions encoded: an administrative matter (open term); the decision
+was delivered to the appellant. Gives way to a special
 federal law (čl. 2). Compliant: the period runs from the day of delivery. -/
 def fromDelivery : Norm Appealed Counting :=
   { source := zupSrc "čl. 227 st. 2",
-    scope := fun a => a.deliveredOn.isSome = true,
+    scope := fun a => administrativeMatter.Holds a ∧ a.deliveredOn.isSome = true,
     yields := fun src => src.jurisdiction = .fbih ∧ src.rank = .law ∧ src.act ≠ "Zakon o upravnom postupku",
     deontic := .duty fun a c => a.deliveredOn = some c.fromDay }
 
@@ -91,10 +103,11 @@ def fromDelivery : Norm Appealed Counting :=
 def witness : Appealed :=
   { maker := .municipalMayor, promotion := true, dissatisfiedCivilServant := true, deliveredOn := some 5 }
 
-/-- The norms collide on every promotion decision delivered to the appellant on a later day than it was made. -/
+/-- In an administrative matter the norms collide on every promotion decision delivered to the appellant on a later day than it was made. -/
 theorem collide_of (a : Appealed) (d : Nat) (hp : a.promotion = true) (hc : a.dissatisfiedCivilServant = true)
-    (hd : a.deliveredOn = some d) (hpos : 0 < d) : Collide fromMaking fromDelivery a := by
-  refine ⟨Norm.applies_of_no_exceptions rfl ⟨hp, hc⟩, Norm.applies_of_no_exceptions rfl ?_, ?_⟩
+    (hd : a.deliveredOn = some d) (hpos : 0 < d)
+    (hm : administrativeMatter.Holds a) : Collide fromMaking fromDelivery a := by
+  refine ⟨Norm.applies_of_no_exceptions rfl ⟨hp, hc⟩, Norm.applies_of_no_exceptions rfl ⟨hm, ?_⟩, ?_⟩
   · show a.deliveredOn.isSome = true
     rw [hd]
     rfl
@@ -110,10 +123,11 @@ theorem unsettled : ¬ Settled fromMaking fromDelivery ∧ ¬ Settled fromDelive
 
 /-- The witness in words: a municipal mayor promotes one of the civil servants who applied to the internal advertisement; the
 decision is delivered to another applicant five days after it was made, who appeals. ZDS čl. 43 st. 6 counts the period from
-the making, ZUP čl. 227 st. 2 from the delivery. The Appeals Board counts from one day. Two legal orders; the cantonal norm
+the making, ZUP čl. 227 st. 2 from the delivery. The Appeals Board counts from one day. Taken as given: the
+promotion is an administrative matter (open term). Two legal orders; the cantonal norm
 does not give way, and the ZUP gives way only to a special federal law. -/
-theorem conflict : GenuineConflict fromMaking fromDelivery :=
-  ⟨witness, collide_of witness 5 rfl rfl rfl (by decide), unsettled⟩
+theorem conflict (h : Determined [administrativeMatter] witness) : GenuineConflict fromMaking fromDelivery :=
+  ⟨witness, collide_of witness 5 rfl rfl rfl (by decide) (h _ (List.Mem.head _)), unsettled⟩
 
 /-- An appeal lodged on `day` (after the making) is in time when the 15 days have not ended. -/
 def inTime (c : Counting) (day : Nat) : Prop := day ≤ c.fromDay + 15
@@ -137,7 +151,7 @@ theorem apart_if_same_day (a : Appealed) (h : a.deliveredOn = some 0) : ¬ Colli
 /-- Control: where the decision was not delivered to the appellant, the ZUP norm does not govern. -/
 theorem apart_if_not_delivered (a : Appealed) (h : a.deliveredOn = none) : ¬ Collide fromMaking fromDelivery a := by
   intro ⟨_, hb, _⟩
-  have hs : a.deliveredOn.isSome = true := hb.1
+  have hs : a.deliveredOn.isSome = true := hb.1.2
   rw [h] at hs
   cases hs
 
