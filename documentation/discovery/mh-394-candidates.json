@@ -1625,6 +1625,65 @@
       }
     },
     {
+      "schedule": "brcko-statut-33",
+      "pair": [
+        "čl. 33 st. 3",
+        "čl. 77 st. 3"
+      ],
+      "witness": {
+        "assignment": 7,
+        "features": {
+          "matter": "ugovor"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BrckoStatut33",
+        "theorem": "BihLaw.Discovery.BrckoStatut33.settled_c33_3_c77_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2030",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Statut Brčko distrikta čl. 33, 46, 47, 61 and 77: čl. 33 st. 3 and čl. 77 st. 3 both apply at  (matter = ugovor)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "constitution",
+            "act": "Statut Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+            "article": "čl. 33 st. 3",
+            "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+            "quote": "Odluke vezane za usvajanje, te izmjene i dopune ovog statuta, kao i odluke donesene prema članu 77(3) ovog statuta zahtijevaju tročetvrtinsku većinu glasova od ukupnog broja izabranih zastupnika."
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "constitution",
+            "act": "Statut Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+            "article": "čl. 77 st. 3",
+            "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+            "quote": "Po preporuci gradonačelnika ili na inicijativu pet (5) zastupnika, Skupština može, postupajući prema odluci donesenoj u skladu s članom 33(2) ovog statuta, otkazati bilo koje od ovih ugovora ili sporazuma."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on brcko-statut-33: at  (matter = ugovor) both čl. 33 st. 3 and čl. 77 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 77 st. 3 is strictly narrower): not a candidate. Readings taken as input: The three majorities are three different outcomes: three fifths of the deputies present and voting, three fifths of all elected deputies, three quarters of all elected deputies. Meeting the strictest one meets the others; the search asks whether the Statute states one majority for one matter. A provision that states the majority by reference ('u skladu s članom 33(2)') is read as stating the majority of the paragraph it names. Čl. 33 st. 1 tač. d covers the dismissal of the Assembly's president, its vice-president and the mayor by its words (they are persons the Assembly elects, čl. 22 st. 2 tač. f) and its exception names only their election (čl. 29 and 57). Čl. 33 st. 2 tač. a and b name the dismissals themselves and are read as special (the unless); the noexc variant drops that reading. Exceptions read: čl. 33 st. 1 unless čl. 33 st. 2 (read by lex specialis: st. 2 names this one dismissal, st. 1 tač. d every person the Assembly elects); čl. 33 st. 1 unless čl. 33 st. 2 (read by lex specialis: st. 2 names this one dismissal, st. 1 tač. d every person the Assembly elects). Not modelled: čl. 33a st. 1 (an additional condition on who votes for the decision, cumulative with the majority of čl. 33 ('Pored potrebne većine'); searched in BihLaw/Collective/BrckoStatute.lean).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-igre-odobrenje",
       "pair": [
         "čl. 8 st. 2",

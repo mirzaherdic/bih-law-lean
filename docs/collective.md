@@ -210,3 +210,11 @@ people can take no decision (`council_needs_each_people`), a fact of the appoint
 'Farmaceutski fakulteti entiteta predlažu po jednog člana' (čl. 26 st. 2) is read as one member from each faculty, the
 pharmacopoeia commission's rules can be met together exactly when the entities have two pharmacy faculties in all
 (`pharmacopoeia_perFaculty_iff`), a beyond-pairwise shape that turns on a fact outside the corpus. Nothing recorded.
+
+## Brčko Statute (MH-1462)
+
+`BihLaw/Collective/BrckoStatute.lean` asks two questions of the Statut Brčko distrikta. The yearly budget (čl. 41 st. 1–3): submission at least 90 days
+and adoption at least 30 days before the fiscal year ends leave room for up to 60 days of consideration (`budget_compliable`), so for the month Amendment
+I sets. If čl. 43 sent budget amendments to those day limits too, an amendment could answer only a shortfall known 90 days before the year ends
+(`amendment_literal_iff`); the module does not take that reading. The vote on changing the Statute (čl. 33 st. 3, 33a): the bands of čl. 33a neither overlap
+nor leave a gap from three deputies on, and 24 deputies present with three of each constituent people can meet every rule (`vote_compliable`). Nothing recorded.

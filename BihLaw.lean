@@ -16,6 +16,7 @@ import BihLaw.Validity.Generated
 import BihLaw.Maintenance
 import BihLaw.Collective
 import BihLaw.CollectiveDemo
+import BihLaw.Collective.BrckoStatute
 import BihLaw.Collective.Composition
 import BihLaw.Collective.Medicines
 import BihLaw.Threshold

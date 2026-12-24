@@ -104251,5 +104251,593 @@
     "explanation": "Who: a line ministry, canton, city or municipality that asks the Federation to borrow abroad for a project of the public investment programme. Witness: a project of medium value, sent without the internal check. Čl. 4 st. 4 makes the check mandatory for projects of large value and only recommends it for medium ones, and čl. 5 st. 6 b repeats that for the ministry's opinion; the applicant may leave it out. Čl. 7 st. 2 d obliges the applicant to enclose the closing form of the Commission for the internal check with every request for a project of the programme, whatever its value, and čl. 12 st. 1 e makes the form a condition for using an active loan; a request with incomplete documents may be refused (čl. 10 st. 1 b). Priority: one act, one date, no express order. MH-1090 read čl. 4 st. 4 and dropped the pair as a special rule; it is kept here because no provision says which one gives way: čl. 4 st. 4 is narrower by the project's value, čl. 7 st. 2 by the request. Doubts for the certify session: that narrower rule may settle the pair for medium projects; the form (Prilog 4, not in the corpus) may allow an entry that no check was made; a recommendation has to be read as a permission not to check. The text is the Ministry's Word file, not the gazette page. Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md).",
     "found_in": "MH-1112",
     "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2030",
+    "title": "Cancelling a pre-District municipal contract: the Statute requires three quarters of all elected deputies (čl. 33 st. 3) and three fifths of them (čl. 77 st. 3 with čl. 33 st. 2) for the same decision",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 33 st. 3",
+        "quote": "odluke donesene prema članu 77(3) ovog statuta zahtijevaju tročetvrtinsku većinu glasova od ukupnog broja izabranih zastupnika"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 77 st. 3",
+        "quote": "Skupština može, postupajući prema odluci donesenoj u skladu s članom 33(2) ovog statuta, otkazati bilo koje od ovih ugovora ili sporazuma"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 33 st. 2",
+        "quote": "Skupština donosi odluke tropetinskom većinom glasova od ukupnog broja izabranih zastupnika u slučajevima kada se odluke tiču:"
+      }
+    ],
+    "explanation": "Candidate only, not formalized (MH-1462). Situation: the Assembly votes on cancelling a contract that one of the former municipal authorities concluded and that was submitted to the mayor in time. Čl. 33 st. 3 names decisions under čl. 77 st. 3 and asks for three quarters of all elected deputies (24 of 31); čl. 77 st. 3 lets the Assembly cancel by a decision taken under čl. 33 st. 2, three fifths of all elected deputies (19 of 31). With 19 to 23 votes one provision has the contract cancelled and the other has no valid decision. Found also by the finite-case search (scripts/discovery/schedules/brcko-statut-33.json). Each provision points at the other by number, so neither is the narrower one, and both stand in the same consolidated text. Doubts: (1) čl. 33 st. 2 lists its matters and čl. 77 st. 3 is not among them, so 'u skladu s članom 33(2)' may be a cross-reference left unchanged when čl. 33 was rewritten; the reading that the stricter čl. 33 st. 3 alone states the majority is possible. (2) The rule is transitional: contracts had to be submitted within 30 days of the mayor taking office, so few or no contracts can still be cancelled. (3) Meeting the stricter majority satisfies both texts; the collision is about whether 19 votes are enough.",
+    "found_in": "MH-1462",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2031",
+    "title": "Outgoing mayor elected to the new Assembly: the mayor stays in office until the new mayor is elected (čl. 46 st. 1), while a deputy may hold no other public office (čl. 26 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 46 st. 1",
+        "quote": "Gradonačelnik obavlja svoje dužnosti za vrijeme mandata Skupštine koja ga je izabrala i ostaje na funkciji do izbora novog gradonačelnika."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 26 st. 1",
+        "quote": "Zastupnici ne mogu vršiti nikakvu drugu javnu dužnost u Distriktu"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 26 st. 2",
+        "quote": "objavit će u roku od osam (8) dana od datuma potvrđivanja izbornih rezultata svoj izbor između funkcije zastupnika i službe koja je nespojiva s funkcijom zastupnika. Ukoliko to ne učine, smatrat će se nepodobnim za obavljanje funkcije zastupnika."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 56 st. 1",
+        "quote": "Kandidati moraju biti iz reda članova Skupštine."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 24 st. 1",
+        "quote": "Skupština će se sastati u roku od dvije (2) sedmice od datuma potvrđivanja rezultata izbora"
+      }
+    ],
+    "explanation": "Candidate only, not formalized (MH-1462). Situation: a sitting mayor stands for the Assembly, wins a seat and wants a second term ('može biti ponovo izabran', čl. 46 st. 1). Only a member of the Assembly can be a candidate for mayor (čl. 56 st. 1), and the election is at the Assembly's first session (čl. 56 st. 2), up to two weeks after the results are certified (čl. 24 st. 1). Until then čl. 46 st. 1 keeps the mayor in office; čl. 26 st. 1 forbids a deputy any other public office and st. 2 asks for the choice within eight days. From the eighth day to the first session the person must be mayor and may not be both; keeping the seat, without which re-election is impossible, means leaving the office čl. 46 st. 1 says the mayor keeps. Čl. 57 st. 5 solves the reverse case only (a deputy elected mayor loses the seat). Doubts: (1) the mayor may resign (čl. 59 st. 1) and the deputy mayor then leads the Government until a new mayor is elected (čl. 59 st. 2), so one lawful way out exists. (2) Čl. 46 st. 1 may be read as the special rule for the handover, displacing čl. 26. (3) If a deputy takes up the function only with the oath at the first session (čl. 24 st. 1), the two offices do not overlap. (4) The window is days long, or empty when the first session is held within eight days.",
+    "found_in": "MH-1462",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2032",
+    "title": "Public enterprises managing public property: a law may transfer that competence to them (čl. 60 st. 1), while the Public Property Office alone is responsible for managing public property (čl. 49 st. 1) and no enterprise may exercise another institution's powers",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 60 st. 1",
+        "quote": "Zakonom Distrikta može se propisati prijenos nadležnosti Vlade Distrikta i javne uprave na javna preduzeća koja pružaju usluge stanovnicima Distrikta ili koja u njihovo ime upravljaju javnim finansijskim sredstvima ili javnom imovinom."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 60 st. 1",
+        "quote": "Nijedno javno preduzeće ne može vršiti ovlaštenja koja su ovim statutom data nekoj drugoj instituciji Distrikta."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 49 st. 1",
+        "quote": "Uspostavlja se Kancelarija za upravljanje javnom imovinom koja je isključivo odgovorna za upravljanje javnom imovinom koja se nalazi na teritoriji Distrikta."
+      }
+    ],
+    "explanation": "Candidate only, not formalized (MH-1462). Situation: a District law gives a public enterprise the management of public property (a market, a business zone) on the inhabitants' behalf. The first sentence of čl. 60 st. 1 allows transferring competences of the public administration to enterprises that manage public property. Čl. 49 st. 1 makes the Public Property Office, a part of the public administration, exclusively responsible for managing public property, and the second sentence of čl. 60 st. 1 forbids an enterprise the powers the Statute gives another institution. For the management of public property the permission is given and taken away. Doubts: (1) the two sentences can be reconciled: the transfer covers competences set by law, not those the Statute itself assigns, and 'upravljaju … javnom imovinom' then only describes the enterprise. (2) Čl. 60 st. 1 may be the special rule for enterprises, an exception to the Office's exclusivity. (3) 'Isključivo odgovorna' may mean responsibility within the administration, or oversight, not every act of management. No District law making such a transfer was read.",
+    "found_in": "MH-1462",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2033",
+    "title": "Income tax misdemeanour committed under the earlier law: proceedings end under the new Income Tax Act (Zakon o porezu na dohodak čl. 47 st. 3) vs punishable acts are judged by the law in force when committed (Statut čl. 39 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o porezu na dohodak",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf",
+        "article": "čl. 47 st. 3",
+        "quote": "Prekršajni postupci koji su započeti prije stupanja na snagu ovog zakona, a za koje nije izrečena prekršajna sankcija, završit će se po odredbama ovog zakona."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o porezu na dohodak",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf",
+        "article": "čl. 46",
+        "quote": "Fizička i pravna lica, koja postupe suprotno odredbama ovog zakona i time učine prekršaj, kažnjavaju se u skladu sa Zakonom o Poreznoj upravi."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 39 st. 1",
+        "quote": "krivična i druga kažnjiva djela biti utvrđena i presude donijete u skladu sa zakonom ili propisom koji je na snazi u vrijeme kada je djelo počinjeno"
+      }
+    ],
+    "explanation": "Candidate only, not formalized (MH-1462). Situation: a taxpayer breached the income tax law then in force before the new act took effect; misdemeanour proceedings were open and unsanctioned on that day. The act's transitional rule has them ended under the new act, whatever it says of the breach; the Statute has 'krivična i druga kažnjiva djela' established and judged under the law in force when the act was committed, and allows a retroactive law only where it is more favourable to the offender. Čl. 47 st. 3 has no such limit, so where the new act is stricter the two require different law for one judgment. The Statute is the higher act; that names the norm to apply and does not remove the defect of the law. Doubts: (1) 'završit će se po odredbama ovog zakona' may mean procedure only; but the act has no rules on misdemeanour procedure, and čl. 46 only refers to the Zakon o Poreznoj upravi for the penalties. (2) Whether a misdemeanour is one of the 'druga kažnjiva djela' is read from the words, not from case law. (3) Where the new act is as favourable or more, there is no collision. (4) The rule concerns proceedings open when the act took effect and is probably spent.",
+    "found_in": "MH-1462",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2034",
+    "title": "Schooling of foreign and stateless pupils: they pay the costs of education (Zakon o obrazovanju u osnovnim i srednjim školama čl. 61) vs education is an equal right of every person in the District, primary and secondary free (Statut čl. 15 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o obrazovanju u osnovnim i srednjim školama Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 27/26, 35/26 (ispravka)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama/10B21-24%20Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 61",
+        "quote": "Strani državljanin i lice bez državljanstva plaćaju troškove obrazovanja, ukoliko međunarodnim ugovorima, sporazumima ili drugim aktima nije drugačije utvrđeno."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 15 st. 1",
+        "quote": "Svako lice u Distriktu ima jednako pravo na obrazovanje bez diskriminacije."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 15 st. 1",
+        "quote": "Osnovno obrazovanje je obavezno i besplatno. Srednjoškolsko obrazovanje je besplatno"
+      }
+    ],
+    "explanation": "Candidate only, not formalized (MH-1462). Situation: a stateless child, or a foreign child whose State has no agreement on schooling with BiH, attends a public secondary school in Brčko District. The law makes the pupil pay the costs of education; the Statute gives 'svako lice u Distriktu' the equal right to education without discrimination and says that primary and secondary education are free, with no limit to citizens. The pupil cannot both owe the costs and have free schooling. Čl. 61 stands in the part on enrolling in secondary school, so it may concern secondary schools only; the Statute makes both levels free, so the collision holds on either reading. Doubts: (1) 'ili drugim aktima nije drugačije utvrđeno' may be read as yielding to the Statute itself, which would remove the collision; the words name international treaties, agreements 'ili drugim aktima', which reads more naturally as acts of the same kind on the pupil's status. (2) 'Besplatno' may be read as addressed to residents only, against the words 'Svako lice u Distriktu'. (3) Related to BIH-0352, which sets čl. 61 against the state framework law; this one rests on the Statute alone and also covers secondary education.",
+    "found_in": "MH-1462",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2035",
+    "title": "Filling a vacant teaching post: contract for temporary work with the Government's consent and without a competition (Zakon o obrazovanju u osnovnim i srednjim školama čl. 117a, 117b) vs every District public employee is chosen by open competition and a binding decision of an independent commission (Statut čl. 20 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o obrazovanju u osnovnim i srednjim školama Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 27/26, 35/26 (ispravka)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama/10B21-24%20Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 117a st. 2",
+        "quote": "na radno mjesto nastavnika, stručnog saradnika i saradnika u nastavi, može se angažovati i lice, zaključivanjem ugovora o obavljanju privremenih i povremenih poslova"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o obrazovanju u osnovnim i srednjim školama Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 27/26, 35/26 (ispravka)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama/10B21-24%20Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 117b st. 1",
+        "quote": "Angažovanje lica po osnovu ugovora o obavljanju privremenih i povremenih poslova vrši se na osnovu saglasnosti Vlade Brčko distrikta BiH, u slučaju: … nedostatka, odnosno upražnjenih pozicija nastavnika, stručnog saradnika i saradnika u nastavi;"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o obrazovanju u osnovnim i srednjim školama Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 27/26, 35/26 (ispravka)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama/10B21-24%20Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 117b st. 2",
+        "quote": "Angažovanje lica po osnovu ugovora o obavljanju privremenih i povremenih poslova može trajati do popunjavanja pozicije putem javnog konkursa"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 20 st. 2",
+        "quote": "Svaki javni zaposlenik Distrikta … biraju se na osnovu otvorenog konkursa uz javni oglas za upražnjeno radno mjesto koji se objavljuje kako u Distriktu tako i na teritoriji Bosne i Hercegovine, nakon čega će nezavisna komisija za izbor donijeti obavezujuću odluku o kandidatima"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 20 st. 4",
+        "quote": "izraz “javni zaposlenik” odnosi se na sve zaposlenike čija se plaća isplaćuje iz budžeta Distrikta … kao i na direktore, članove rukovodećih organa i zaposlene u drugim institucijama Distrikta koje su osnovane zakonom"
+      }
+    ],
+    "explanation": "Candidate only, not formalized (MH-1462). Situation: a teaching post in a public school falls vacant and the school engages a teacher on a contract for temporary and occasional work, with the Government's consent, until the competition is finished. The law allows this for vacant posts ('upražnjenih pozicija') without a public notice or a selection commission; the Statute has every public employee chosen by open competition with public notice in the District and BiH and a binding decision of an independent commission, and lists the persons exempted, teachers not among them. Doubts: (1) such a contract may not create employment, and pay under it may not be a 'plaća' in the sense of čl. 20 st. 4; the definition also covers 'zaposlene u drugim institucijama Distrikta koje su osnovane zakonom', and 'uključuje … savjetnike, konsultante'. (2) The engagement is a stopgap: the department must publish the competition within three months. The Statute has no exception for it. (3) Čl. 20 st. 3 leaves the regulation of employment to District law, which may be read as room for such an exception.",
+    "found_in": "MH-1462",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2036",
+    "title": "Filling a vacant preschool post: contract for temporary work with the Government's consent and without a competition (Zakon o predškolskom vaspitanju i obrazovanju čl. 33b, 33c) vs every District public employee is chosen by open competition and a binding decision of an independent commission (Statut čl. 20 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o predškolskom vaspitanju i obrazovanju u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 13/07, 19/07, 39/08, 21/10, 48/16, 22/17, 24/20, 13/21, 13/22, 31/23, 31/25",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preds--kolskom%20odgoju%20i%20obrazovanju/01B13-07%20Zakon%20o%20preds--kolskom%20obrazovanju%20Brc--ko%20Distrikta%20BiH.pdf",
+        "article": "čl. 33b",
+        "quote": "na radno mjesto odgajatelja, stručnog saradnika i kuhara može se angažovati lice, zaključivanjem ugovora o obavljanju privremenih i povremenih poslova"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o predškolskom vaspitanju i obrazovanju u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 13/07, 19/07, 39/08, 21/10, 48/16, 22/17, 24/20, 13/21, 13/22, 31/23, 31/25",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preds--kolskom%20odgoju%20i%20obrazovanju/01B13-07%20Zakon%20o%20preds--kolskom%20obrazovanju%20Brc--ko%20Distrikta%20BiH.pdf",
+        "article": "čl. 33c st. 1",
+        "quote": "Angažovanje lica po osnovu ugovora o obavljanju privremenih i povremenih poslova vrši se na osnovu saglasnosti Vlade Brčko distrikta BiH, u slučaju: … nedostatka, odnosno upražnjenih pozicija odgajatelja, stručnog saradnika i kuhara."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o predškolskom vaspitanju i obrazovanju u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 13/07, 19/07, 39/08, 21/10, 48/16, 22/17, 24/20, 13/21, 13/22, 31/23, 31/25",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preds--kolskom%20odgoju%20i%20obrazovanju/01B13-07%20Zakon%20o%20preds--kolskom%20obrazovanju%20Brc--ko%20Distrikta%20BiH.pdf",
+        "article": "čl. 33c st. 2",
+        "quote": "Angažovanje lica po osnovu ugovora o obavljanju privremenih i povremenih poslova može trajati do popunjavanja pozicije putem javnog konkursa"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 20 st. 2",
+        "quote": "Svaki javni zaposlenik Distrikta … biraju se na osnovu otvorenog konkursa uz javni oglas za upražnjeno radno mjesto koji se objavljuje kako u Distriktu tako i na teritoriji Bosne i Hercegovine, nakon čega će nezavisna komisija za izbor donijeti obavezujuću odluku o kandidatima"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 20 st. 4",
+        "quote": "izraz “javni zaposlenik” odnosi se na sve zaposlenike čija se plaća isplaćuje iz budžeta Distrikta … kao i na direktore, članove rukovodećih organa i zaposlene u drugim institucijama Distrikta koje su osnovane zakonom"
+      }
+    ],
+    "explanation": "Candidate only, not formalized (MH-1462). Situation: a preschool teacher's post in a public preschool falls vacant and a person is engaged on a contract for temporary and occasional work with the Government's consent, without a public notice or a commission, until the competition is finished. The same shape as the school law's čl. 117a and 117b, in another act. Doubts: (1) such a contract may not create employment or pay a 'plaća' (Statut čl. 20 st. 4). (2) It is a stopgap; the department must publish the competition within three months. The Statute has no exception for it. (3) Čl. 20 st. 3 leaves the regulation of employment to District law. (4) It concerns public preschools only; a private one does not employ public employees.",
+    "found_in": "MH-1462",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2037",
+    "title": "Vacant school post filled by an internal advertisement before any public competition (Zakon o obrazovanju u osnovnim i srednjim školama čl. 117 st. 3) vs open competition with public notice in the District and in BiH for every public employee (Statut čl. 20 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o obrazovanju u osnovnim i srednjim školama Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 27/26, 35/26 (ispravka)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama/10B21-24%20Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 117 st. 3",
+        "quote": "Prije raspisivanja javnog konkursa, slobodno radno mjesto se može popuniti raspisivanjem internog oglasa u slučaju prekobrojnosti, u skladu s odredbama Zakona o državnoj službi."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 20 st. 2",
+        "quote": "Svaki javni zaposlenik Distrikta … biraju se na osnovu otvorenog konkursa uz javni oglas za upražnjeno radno mjesto koji se objavljuje kako u Distriktu tako i na teritoriji Bosne i Hercegovine, nakon čega će nezavisna komisija za izbor donijeti obavezujuću odluku o kandidatima"
+      }
+    ],
+    "explanation": "Candidate only, not formalized (MH-1462). Situation: a school post is vacant while other employees are surplus, and it is filled by an internal advertisement. The Statute has every public employee chosen for the vacant post ('za upražnjeno radno mjesto') by an open competition with public notice in the District and in BiH; an internal advertisement is neither open nor public outside the service. Doubts: (1) the strongest: a surplus employee was already chosen by open competition for the first post, and čl. 20 st. 2 may govern entry into the public service only, not a transfer within it. (2) The rule refers to the Zakon o državnoj službi, which is not in the corpus and was not read.",
+    "found_in": "MH-1462",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2038",
+    "title": "Appointing the director of a public health institution: chosen by the managing board with the Government's consent (Zakon o zdravstvenoj zaštiti čl. 79) vs a binding decision of an independent selection commission (Statut čl. 20 st. 2, 4)",
+    "kind": "competence",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 79 st. 1",
+        "quote": "Direktora javne zdravstvene ustanove imenuje upravni odbor, javnim konkursom"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 79 st. 2",
+        "quote": "Vlada daje saglasnost na imenovanje direktora javne zdravstvene ustanove."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 79 st. 4",
+        "quote": "Upravni odbor donosi odluku o izboru i imenovanju najuspješnijeg kandidata za direktora javne zdravstvene ustanove."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 20 st. 2",
+        "quote": "Svaki javni zaposlenik Distrikta … biraju se na osnovu otvorenog konkursa uz javni oglas za upražnjeno radno mjesto koji se objavljuje kako u Distriktu tako i na teritoriji Bosne i Hercegovine, nakon čega će nezavisna komisija za izbor donijeti obavezujuću odluku o kandidatima"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 20 st. 4",
+        "quote": "izraz “javni zaposlenik” odnosi se na sve zaposlenike čija se plaća isplaćuje iz budžeta Distrikta … kao i na direktore, članove rukovodećih organa i zaposlene u drugim institucijama Distrikta koje su osnovane zakonom"
+      }
+    ],
+    "explanation": "Candidate only, not formalized (MH-1462). Situation: the post of director of a public health institution of the District is filled by public competition. The law has the managing board select, interview, rank and appoint, with the Government's consent to the appointment; the Statute has an independent selection commission take the binding decision on the candidates and counts directors of District institutions among the public employees; its list of exemptions does not name them. A choice that needs the Government's consent is not settled by a commission's binding decision. Doubts: (1) the managing board may itself be the 'nezavisna komisija' for this post. (2) Čl. 20 st. 4 covers directors of institutions 'koje su osnovane zakonom'; a health institution may be founded by a decision, not by a law, and its salaries may come from the Health Insurance Fund, not the budget (čl. 67 of the law lists both). (3) Consent may be read as a later control of legality that does not replace the choice.",
+    "found_in": "MH-1462",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2039",
+    "title": "Costs of adult secondary education: borne by the participants, employers or others (Zakon o obrazovanju odraslih čl. 57 st. 3) vs secondary education is free (Statut čl. 15 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 50/18",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20obrazovanju%20odraslih/001%2050-18%20Zakon%20o%20obrazovanju%20odraslih%20B.pdf",
+        "article": "čl. 57 st. 3",
+        "quote": "Za sticanje ostalih vidova obrazovanja i osposobljavanja odraslih troškove obrazovanja snose polaznici programa obrazovanja, poslodavci, zavod, odnosno službe za zapošljavanje ili druga zainteresovana pravna i fizička lica."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 50/18",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20obrazovanju%20odraslih/001%2050-18%20Zakon%20o%20obrazovanju%20odraslih%20B.pdf",
+        "article": "čl. 9 st. 2 tač. b",
+        "quote": "za sticanje srednjeg obrazovanja"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 15 st. 1",
+        "quote": "Svako lice u Distriktu ima jednako pravo na obrazovanje bez diskriminacije."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 15 st. 1",
+        "quote": "Osnovno obrazovanje je obavezno i besplatno. Srednjoškolsko obrazovanje je besplatno"
+      }
+    ],
+    "explanation": "Candidate only, not formalized (MH-1462). Situation: an adult without a secondary school diploma, employed and not sent by the employment service, enrols in a public school's formal programme for acquiring secondary education (čl. 9 st. 2 tač. b). It is one of the 'ostalih vidova' of čl. 57 st. 3, since st. 1 covers only primary education and st. 2 only persons sent by the service, so the participant can be made to bear the costs; the Statute says secondary education is free and the right to education belongs to every person equally. Doubts: (1) the Statute may mean regular schooling only; its words set no age. (2) St. 3 lists alternative bearers ('ili'), so it does not always charge the participant; it leaves out the budget, though, so somebody pays where the Statute says nobody owes a price for the pupil. (3) BIH-0378 (rejected) concerned this article within the act; this one concerns the Statute.",
+    "found_in": "MH-1462",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2040",
+    "title": "Dismissing a member of a public enterprise's board: the company's general meeting by two thirds of the shares represented (Zakon o preduzećima čl. 207 with čl. 392) vs only the District Assembly by three fifths (Statut čl. 61 st. 1)",
+    "kind": "competence",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o preduzećima Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 49/11, 11/20",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf",
+        "article": "čl. 207",
+        "quote": "Skupština može smijeniti članove nadzornog odbora prije isteka njihovog mandata, u skladu sa statutom. Za odluku o smjenjivanju potrebna je dvotrećinska (2/3) većina zastupljenih dionica sa pravom glasa"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o preduzećima Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 49/11, 11/20",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf",
+        "article": "čl. 392",
+        "quote": "Vlada može osnovati dioničko društvo ili društvo sa ograničenom odgovornošću, za vršenje poslova od javnog interesa, kao javno preduzeće."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 61 st. 1",
+        "quote": "rad svakog javnog preduzeća nadgleda upravni odbor"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 61 st. 1",
+        "quote": "Oni mogu biti razriješeni s dužnosti prije isteka mandata samo odlukom Skupštine donesenom tropetinskom većinom u skladu s članom 33(1) ovog statuta."
+      }
+    ],
+    "explanation": "Candidate only, not formalized (MH-1462). Situation: the Government founded a joint-stock company as a public enterprise (Zakon o preduzećima čl. 392) and a member of its supervisory board is to be dismissed before the term ends. The company law lets the shareholders' general meeting do it with two thirds of the shares represented, and makes no exception for a public enterprise; the Statute lets only the District Assembly do it. 'Skupština' is the general meeting in the law and the District Assembly in the Statute. Doubts: (1) the Statute's board that supervises the enterprise is called 'upravni odbor', the law's 'nadzorni odbor'; they are read as one body by their function ('nadgleda'). (2) A special law on public enterprises, not in the corpus, may regulate the boards and displace the company law. (3) Čl. 207 says 'u skladu sa statutom' (the company's), which could repeat the Statute's rule.",
+    "found_in": "MH-1462",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2041",
+    "title": "Dismissing the director of a public enterprise: the founder or the members of the limited liability company at any time (Zakon o preduzećima čl. 372 tač. 4, 382 st. 3, 391 with čl. 392) vs only the managing board (Statut čl. 61 st. 2)",
+    "kind": "competence",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o preduzećima Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 49/11, 11/20",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf",
+        "article": "čl. 382 st. 3",
+        "quote": "Skupština članova može u bilo koje vrijeme opozvati upravu, bez obzira na koje je vrijeme imenovana."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o preduzećima Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 49/11, 11/20",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf",
+        "article": "čl. 391",
+        "quote": "Osnivač ili član jednočlanog društva samostalno odlučuje o svim pitanjima navedenim u članu 372 ovog zakona."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o preduzećima Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 49/11, 11/20",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf",
+        "article": "čl. 372 tač. 4",
+        "quote": "imenuju i razrješavaju upravu"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o preduzećima Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 49/11, 11/20",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf",
+        "article": "čl. 392",
+        "quote": "Vlada može osnovati dioničko društvo ili društvo sa ograničenom odgovornošću, za vršenje poslova od javnog interesa, kao javno preduzeće."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 61 st. 2",
+        "quote": "Upravni odbor imenuje direktora i određuje njegov mandat u skladu s članom 20 ovog statuta. Direktor može biti razriješen s dužnosti prije isteka mandata samo odlukom upravnog odbora u skladu sa zakonom."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 61 st. 4",
+        "quote": "Javna preduzeća su nezavisna od Vlade Distrikta i javne uprave."
+      }
+    ],
+    "explanation": "Candidate only, not formalized (MH-1462). Situation: the Government founded a single-member limited liability company as a public enterprise and wants its director replaced. The company law lets the founder or member decide alone on appointing and dismissing the management, at any time; the Statute gives both to the enterprise's managing board and makes the enterprise independent of the Government. Doubts: (1) čl. 382 st. 4 of the law gives the appointment and dismissal to the supervisory board where the company has one; the Statute requires a board in every public enterprise, so a company set up as the Statute wants falls under st. 4 and the collision is left only where the company law's optional board was not set up. (2) A special law on public enterprises, not in the corpus, may regulate this. (3) 'U skladu sa zakonom' in čl. 61 st. 2 concerns the board's decision and does not open another decision-maker.",
+    "found_in": "MH-1462",
+    "found_at": "2026-12-24"
   }
 ]

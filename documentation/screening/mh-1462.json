@@ -1,0 +1,248 @@
+{
+ "issue": "MH-1462",
+ "kind": "sweep",
+ "title": "The Brčko Statute: norms of the whole act, search within itself and against the District's laws",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "brcko/statut-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "7c99eedf932a1ec47a32278e7a176e819ec0b35958eed8c3b068eadc7c272b3d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "whole_act": true,
+    "replaces": [
+     "MH-1153",
+     "MH-509",
+     "MH-533"
+    ],
+    "provisions": [
+     "Statut čl. 1–79, 33a (all)",
+     "and, found by word search in corpus/brcko and then read: income tax čl. 46, 47; schools čl. 30, 61, 117–119a; preschools čl. 33b, 33c, 38; health care čl. 67, 79; adult education čl. 9, 57; companies čl. 207, 372, 382, 391, 392; and the others named in the leads file"
+    ],
+    "findings": [
+     "BIH-2030",
+     "BIH-2031",
+     "BIH-2032",
+     "BIH-2033",
+     "BIH-2034",
+     "BIH-2035",
+     "BIH-2036",
+     "BIH-2037",
+     "BIH-2038",
+     "BIH-2039",
+     "BIH-2040",
+     "BIH-2041"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1462-brcko-statute.md"
+    ],
+    "note": "The Statute was read whole within itself. The District's laws were not read whole: they were searched by word for the matters the Statute regulates and each hit was read, so a conflicting law in other words is not excluded. The record names only the Statute as its act: the laws' own searches are not closed by it, and six of them (income tax, profit tax, tax administration, companies, business registration, administrative disputes) have no norms.jsonl. Dropped pairs with reasons: the leads file."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "replaces": [
+     "MH-1153",
+     "MH-509",
+     "MH-533"
+    ],
+    "provisions": [
+     "čl. 33 st. 1–3 with 46 st. 3, 47 st. 1, 61 st. 1, 77 st. 3 (the majority by the matter decided, eight matters)"
+    ],
+    "findings": [
+     "BIH-2030"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/brcko-statut-33.json",
+     "BihLaw/Discovery/BrckoStatut33.lean",
+     "documentation/leads/mh-1462-brcko-statute.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only brcko-statut-33"
+    ],
+    "note": "Fresh Lean search. One raw collision, čl. 33 st. 3 against čl. 77 st. 3 on cancelling a municipal contract (BIH-2030). The tool labels it settled because the st. 3 rule of the schedule also covers the change of the Statute; reread, st. 3 names čl. 77 st. 3 itself, so neither rule is the narrower and the label is not followed. In the variant without exceptions čl. 33 st. 1 tač. d meets st. 2 tač. a and b on dismissing the president and the mayor: settled, st. 2 names that dismissal. No gap among the listed matters."
+   },
+   {
+    "state": "not_applicable",
+    "whole_act": true,
+    "provisions": [
+     "the other provisions of the Statute, among them the triage leads čl. 1 st. 6, 4 st. 2, 7, 14 st. 4, 38 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1462-brcko-statute.md"
+    ],
+    "note": "No second rule gives another outcome on the same small set of cases: each lead is one list or one category. Read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "replaces": [
+     "MH-1153",
+     "MH-509",
+     "MH-533"
+    ],
+    "provisions": [
+     "čl. 33a st. 1–5 (votes needed by the number of a people's deputies present)",
+     "čl. 41 st. 1–2 (90 days, 30 days, one month)"
+    ],
+    "evidence": [
+     "BihLaw/Collective/BrckoStatute.lean",
+     "documentation/leads/mh-1462-brcko-statute.md"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build BihLaw.Collective.BrckoStatute"
+    ],
+    "note": "In Lean by hand, for every number: no attendance falls under both st. 4 and 5 (bands_disjoint), from three to eight one of them speaks (bands_cover), from nine on st. 1 with st. 2 gives three (third_above). Not a schedule: run.py does not read 'od šest (6) do (8) zastupnika' or 'nema više od dva'. The time limits of čl. 41 are on one timetable, see joint_compliance."
+   },
+   {
+    "state": "not_applicable",
+    "whole_act": true,
+    "provisions": [
+     "every other number of the Statute: čl. 22–24, 26, 29, 30, 46, 47, 56, 57, 59, 61 st. 5, 77 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1462-brcko-statute.md"
+    ],
+    "note": "Single limits, counts and shares, each for its own case; no two provisions sort cases by one measure. triage.py finds no eligible group."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "evidence": [
+     "documentation/leads/mh-1462-brcko-statute.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-1153",
+     "MH-509",
+     "MH-533"
+    ],
+    "provisions": [
+     "Statut čl. 1–79, 33a (all)"
+    ],
+    "note": "By reading: every condition can be met. čl. 77 st. 3 is spent, not dead."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "evidence": [
+     "documentation/leads/mh-1462-brcko-statute.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-1153",
+     "MH-509",
+     "MH-533"
+    ],
+    "provisions": [
+     "Statut čl. 1–79, 33a (all)"
+    ],
+    "note": "By reading: no duty that cannot be performed. The outgoing mayor's position (BIH-2031) is two duties, recorded as a conflict."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "evidence": [
+     "documentation/leads/mh-1462-brcko-statute.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-1153",
+     "MH-509",
+     "MH-533"
+    ],
+    "provisions": [
+     "every definition of the act (3)"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/statut-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "3 definitions, 5 aliases, no circle and no term defined twice."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "evidence": [
+     "documentation/leads/mh-1462-brcko-statute.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-1153",
+     "MH-509",
+     "MH-533"
+    ],
+    "provisions": [
+     "Statut čl. 1–79, 33a (all)"
+    ],
+    "note": "By reading: čl. 33a st. 3 with a people having fewer than three elected deputies was considered and dropped (leads file); čl. 59 st. 2 covers the time without a mayor."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "evidence": [
+     "documentation/leads/mh-1462-brcko-statute.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-1153",
+     "MH-509",
+     "MH-533"
+    ],
+    "provisions": [
+     "Statut čl. 1–79, 33a (all)"
+    ],
+    "note": "čl. 38, 39, 76–79 read, and čl. 38 st. 2 compared with the final articles of the District's laws in the corpus. The pending misdemeanours of the Income Tax Act against čl. 39 st. 1 are recorded under semantic (BIH-2033)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "searched_no_defect",
+    "replaces": [
+     "MH-1153",
+     "MH-509",
+     "MH-533"
+    ],
+    "provisions": [
+     "čl. 41 st. 1–3 (the budget calendar), with čl. 43",
+     "čl. 23 st. 1, 33 st. 3, 33a st. 1–5 (the vote on changing the Statute)"
+    ],
+    "evidence": [
+     "BihLaw/Collective/BrckoStatute.lean",
+     "BihLaw/Collective.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build BihLaw.Collective.BrckoStatute"
+    ],
+    "note": "budget_compliable: with submission and adoption on the latest days allowed, up to 60 days of consideration fit, so a month does. amendment_literal_iff: if čl. 43 took over the day limits, an amendment would be possible exactly when the shortfall appears 90 days or more before the year ends; čl. 43 is read as taking over the way of discussing and deciding, so no finding. vote_compliable: with 24 deputies present, three of each constituent people among them, one vote meets every rule."
+   },
+   {
+    "state": "not_applicable",
+    "whole_act": true,
+    "provisions": [
+     "the rest of the Statute"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1462-brcko-statute.md"
+    ],
+    "note": "No other provisions put several quotas, shares or time limits on one body or one act."
+   }
+  ]
+ }
+}

@@ -2459,6 +2459,192 @@
       "known": []
     },
     {
+      "id": "brcko-statut-33",
+      "title": "Statut Brčko distrikta čl. 33, 46, 47, 61 and 77: the majority by which the Assembly adopts a decision, by the matter decided",
+      "module": "BihLaw.Discovery.BrckoStatut33",
+      "rules": 7,
+      "features": [
+        {
+          "field": "matter",
+          "kind": "enum",
+          "values": [
+            "zakon",
+            "predsjednik",
+            "gradonacelnik",
+            "vetoZamjenik",
+            "vetoSavjetnik",
+            "odbor",
+            "statut",
+            "ugovor"
+          ],
+          "article": "čl. 33 st. 1"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [
+        {
+          "rule": "čl. 33 st. 1",
+          "exception": "čl. 33 st. 2",
+          "when": {
+            "matter": "predsjednik"
+          },
+          "reading": "read by lex specialis: st. 2 names this one dismissal, st. 1 tač. d every person the Assembly elects"
+        },
+        {
+          "rule": "čl. 33 st. 1",
+          "exception": "čl. 33 st. 2",
+          "when": {
+            "matter": "gradonacelnik"
+          },
+          "reading": "read by lex specialis: st. 2 names this one dismissal, st. 1 tač. d every person the Assembly elects"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 33a st. 1",
+          "status": "unsupported",
+          "why": "an additional condition on who votes for the decision, cumulative with the majority of čl. 33 ('Pored potrebne većine'); searched in BihLaw/Collective/BrckoStatute.lean"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 33 st. 3",
+                "čl. 77 st. 3"
+              ],
+              "witness": {
+                "assignment": 7,
+                "features": {
+                  "matter": "ugovor"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 77 st. 3",
+              "x_not_y": {
+                "assignment": 6,
+                "features": {
+                  "matter": "statut"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2030",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 33 st. 1",
+                "čl. 33 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "matter": "predsjednik"
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "matter": "zakon"
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "matter": "vetoZamjenik"
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 33 st. 3",
+                "čl. 77 st. 3"
+              ],
+              "witness": {
+                "assignment": 7,
+                "features": {
+                  "matter": "ugovor"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 77 st. 3",
+              "x_not_y": {
+                "assignment": 6,
+                "features": {
+                  "matter": "statut"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2030",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 33 st. 1",
+            "čl. 33 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "matter": "predsjednik"
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "fbih-igre-odobrenje",
       "title": "FBiH Zakon o igrama na sreću čl. 8, 9, 10, 14, 19 and 48: the approval under which a game of chance is organised, by organiser (Lutrija BiH or another legal person) and kind of game (classic, tombola-bingo in closed premises, special)",
       "module": "BihLaw.Discovery.FbihIgreOdobrenje",

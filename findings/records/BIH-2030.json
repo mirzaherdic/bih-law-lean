@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2030",
+  "title": "Cancelling a pre-District municipal contract: the Statute requires three quarters of all elected deputies (čl. 33 st. 3) and three fifths of them (čl. 77 st. 3 with čl. 33 st. 2) for the same decision",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "constitution",
+      "act": "Statut Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+      "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+      "article": "čl. 33 st. 3",
+      "quote": "odluke donesene prema članu 77(3) ovog statuta zahtijevaju tročetvrtinsku većinu glasova od ukupnog broja izabranih zastupnika"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "constitution",
+      "act": "Statut Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+      "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+      "article": "čl. 77 st. 3",
+      "quote": "Skupština može, postupajući prema odluci donesenoj u skladu s članom 33(2) ovog statuta, otkazati bilo koje od ovih ugovora ili sporazuma"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "constitution",
+      "act": "Statut Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+      "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+      "article": "čl. 33 st. 2",
+      "quote": "Skupština donosi odluke tropetinskom većinom glasova od ukupnog broja izabranih zastupnika u slučajevima kada se odluke tiču:"
+    }
+  ],
+  "explanation": "Candidate only, not formalized (MH-1462). Situation: the Assembly votes on cancelling a contract that one of the former municipal authorities concluded and that was submitted to the mayor in time. Čl. 33 st. 3 names decisions under čl. 77 st. 3 and asks for three quarters of all elected deputies (24 of 31); čl. 77 st. 3 lets the Assembly cancel by a decision taken under čl. 33 st. 2, three fifths of all elected deputies (19 of 31). With 19 to 23 votes one provision has the contract cancelled and the other has no valid decision. Found also by the finite-case search (scripts/discovery/schedules/brcko-statut-33.json). Each provision points at the other by number, so neither is the narrower one, and both stand in the same consolidated text. Doubts: (1) čl. 33 st. 2 lists its matters and čl. 77 st. 3 is not among them, so 'u skladu s članom 33(2)' may be a cross-reference left unchanged when čl. 33 was rewritten; the reading that the stricter čl. 33 st. 3 alone states the majority is possible. (2) The rule is transitional: contracts had to be submitted within 30 days of the mayor taking office, so few or no contracts can still be cancelled. (3) Meeting the stricter majority satisfies both texts; the collision is about whether 19 votes are enough.",
+  "found_in": "MH-1462",
+  "found_at": "2026-12-24"
+}

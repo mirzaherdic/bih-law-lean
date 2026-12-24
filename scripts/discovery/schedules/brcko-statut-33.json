@@ -1,0 +1,342 @@
+{
+  "act_dir": "brcko/statut-brcko-distrikta-bosne-i-hercegovine",
+  "act": "Statut Brčko distrikta Bosne i Hercegovine",
+  "jurisdiction": "brcko",
+  "rank": "constitution",
+  "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+  "version": "the corpus text of the consolidated Statute (39/09) with Amendment I (40/26), which changed only čl. 41 st. 2",
+  "id": "brcko-statut-33",
+  "module": "BrckoStatut33",
+  "title": "Statut Brčko distrikta čl. 33, 46, 47, 61 and 77: the majority by which the Assembly adopts a decision, by the matter decided",
+  "situation": {
+    "name": "AssemblyDecision",
+    "doc": "One decision put to the vote of the Assembly of Brčko District, by the matter it decides. The matters listed are those for which more than one provision of the Statute states or could state the majority, with the adoption of laws as the ordinary case."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "matter",
+      "kind": "enum",
+      "type": "Matter",
+      "name": "the matter the Assembly decides",
+      "evidence": {
+        "article": "čl. 33 st. 1",
+        "quote": "Skupština donosi odluke tropetinskom većinom glasova zastupnika koji su prisutni i glasaju u slučajevima kada se odluke tiču:"
+      },
+      "values": [
+        {
+          "ctor": "zakon",
+          "label": "usvajanja i izmjena zakona Distrikta",
+          "evidence": {
+            "article": "čl. 33 st. 1",
+            "quote": "usvajanja i izmjena zakona Distrikta"
+          }
+        },
+        {
+          "ctor": "predsjednik",
+          "label": "razrješenja sa dužnosti predsjednika ili potpredsjednika Skupštine",
+          "evidence": {
+            "article": "čl. 33 st. 2",
+            "quote": "razrješenja sa dužnosti predsjednika ili potpredsjednika Skupštine"
+          }
+        },
+        {
+          "ctor": "gradonacelnik",
+          "label": "razrješenja sa dužnosti gradonačelnika",
+          "evidence": {
+            "article": "čl. 33 st. 2",
+            "quote": "razrješenja sa dužnosti gradonačelnika"
+          }
+        },
+        {
+          "ctor": "vetoZamjenik",
+          "label": "prava veta Skupštine na imenovanje i razrješenje zamjenika gradonačelnika, glavnog koordinatora Vlade ili šefova odjeljenja",
+          "evidence": {
+            "article": "čl. 33 st. 2",
+            "quote": "prava veta Skupštine na imenovanje i razrješenje zamjenika gradonačelnika, glavnog koordinatora Vlade ili šefova odjeljenja"
+          }
+        },
+        {
+          "ctor": "vetoSavjetnik",
+          "label": "prava veta Skupštine na imenovanje savjetnika gradonačelnika",
+          "evidence": {
+            "article": "čl. 33 st. 2",
+            "quote": "prava veta Skupštine na imenovanje savjetnika gradonačelnika"
+          }
+        },
+        {
+          "ctor": "odbor",
+          "label": "razrješenju članova upravnih odbora javnih preduzeća",
+          "evidence": {
+            "article": "čl. 33 st. 1",
+            "quote": "razrješenju članova upravnih odbora javnih preduzeća"
+          }
+        },
+        {
+          "ctor": "statut",
+          "label": "usvajanje, te izmjene i dopune ovog statuta",
+          "evidence": {
+            "article": "čl. 33 st. 3",
+            "quote": "usvajanje, te izmjene i dopune ovog statuta"
+          }
+        },
+        {
+          "ctor": "ugovor",
+          "label": "odluke donesene prema članu 77(3) ovog statuta",
+          "evidence": {
+            "article": "čl. 33 st. 3",
+            "quote": "odluke donesene prema članu 77(3) ovog statuta"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Majority",
+    "doc": "the majority the decision needs",
+    "values": [
+      {
+        "ctor": "petinePrisutnih",
+        "label": "tropetinskom većinom glasova zastupnika koji su prisutni i glasaju",
+        "spellings": [
+          "tropetinskom većinom glasova zastupnika koji su prisutni i glasaju",
+          "u skladu s članom 33(1)"
+        ]
+      },
+      {
+        "ctor": "petineUkupno",
+        "label": "tropetinskom većinom glasova od ukupnog broja izabranih zastupnika",
+        "spellings": [
+          "tropetinskom većinom glasova od ukupnog broja izabranih zastupnika",
+          "ne manje od tri petine ukupnog broja izabranih zastupnika",
+          "u skladu s članom 33(2)"
+        ]
+      },
+      {
+        "ctor": "cetvrtineUkupno",
+        "label": "tročetvrtinsku većinu glasova od ukupnog broja izabranih zastupnika"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every decision on one of the listed matters",
+    "evidence": {
+      "article": "čl. 33 st. 1",
+      "quote": "Skupština donosi odluke tropetinskom većinom glasova zastupnika koji su prisutni i glasaju u slučajevima kada se odluke tiču:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 33 st. 1",
+      "norm": "brcko/statut-brcko-distrikta-bosne-i-hercegovine#cl-33-1",
+      "given": [
+        [
+          "matter",
+          "zakon",
+          "usvajanja i izmjena zakona Distrikta"
+        ]
+      ],
+      "when": [],
+      "out": "petinePrisutnih",
+      "evidence": "Skupština donosi odluke tropetinskom većinom glasova zastupnika koji su prisutni i glasaju u slučajevima kada se odluke tiču:\na. Poslovnika o radu Skupštine;\nb. budžeta Distrikta;\nc. usvajanja i izmjena zakona Distrikta;\nd. izbora i razrješenja svih osoba koje bira Skupština u skladu sa Statutom i zakonom, izuzev članova 29 i 57 ovog statuta;\ne. saglasnosti koje daje Skupština na imenovanje ili razrješenje zvaničnika u skladu sa Statutom i zakonom;\nf. prava veta Skupštine na imenovanje i razrješenje zvaničnika u skladu sa Statutom i zakonom, izuzev članova 46(3) i 47(1) ovog statuta;\ng. odluka o razrješenju članova upravnih odbora javnih preduzeća u skladu s članom 61(1) ovog statuta;\nh. odluka o formiranju posebnih komisija donesenih u skladu s članom 22(2)(g) ovog statuta.",
+      "or": [
+        {
+          "given": [
+            [
+              "matter",
+              "predsjednik",
+              "razrješenja svih osoba koje bira Skupština"
+            ]
+          ],
+          "when": [],
+          "evidence": "Skupština donosi odluke tropetinskom većinom glasova zastupnika koji su prisutni i glasaju u slučajevima kada se odluke tiču:\na. Poslovnika o radu Skupštine;\nb. budžeta Distrikta;\nc. usvajanja i izmjena zakona Distrikta;\nd. izbora i razrješenja svih osoba koje bira Skupština u skladu sa Statutom i zakonom, izuzev članova 29 i 57 ovog statuta;\ne. saglasnosti koje daje Skupština na imenovanje ili razrješenje zvaničnika u skladu sa Statutom i zakonom;\nf. prava veta Skupštine na imenovanje i razrješenje zvaničnika u skladu sa Statutom i zakonom, izuzev članova 46(3) i 47(1) ovog statuta;\ng. odluka o razrješenju članova upravnih odbora javnih preduzeća u skladu s članom 61(1) ovog statuta;\nh. odluka o formiranju posebnih komisija donesenih u skladu s članom 22(2)(g) ovog statuta."
+        },
+        {
+          "given": [
+            [
+              "matter",
+              "gradonacelnik",
+              "razrješenja svih osoba koje bira Skupština"
+            ]
+          ],
+          "when": [],
+          "evidence": "Skupština donosi odluke tropetinskom većinom glasova zastupnika koji su prisutni i glasaju u slučajevima kada se odluke tiču:\na. Poslovnika o radu Skupštine;\nb. budžeta Distrikta;\nc. usvajanja i izmjena zakona Distrikta;\nd. izbora i razrješenja svih osoba koje bira Skupština u skladu sa Statutom i zakonom, izuzev članova 29 i 57 ovog statuta;\ne. saglasnosti koje daje Skupština na imenovanje ili razrješenje zvaničnika u skladu sa Statutom i zakonom;\nf. prava veta Skupštine na imenovanje i razrješenje zvaničnika u skladu sa Statutom i zakonom, izuzev članova 46(3) i 47(1) ovog statuta;\ng. odluka o razrješenju članova upravnih odbora javnih preduzeća u skladu s članom 61(1) ovog statuta;\nh. odluka o formiranju posebnih komisija donesenih u skladu s članom 22(2)(g) ovog statuta."
+        },
+        {
+          "given": [
+            [
+              "matter",
+              "odbor",
+              "razrješenju članova upravnih odbora javnih preduzeća"
+            ]
+          ],
+          "when": [],
+          "evidence": "Skupština donosi odluke tropetinskom većinom glasova zastupnika koji su prisutni i glasaju u slučajevima kada se odluke tiču:\na. Poslovnika o radu Skupštine;\nb. budžeta Distrikta;\nc. usvajanja i izmjena zakona Distrikta;\nd. izbora i razrješenja svih osoba koje bira Skupština u skladu sa Statutom i zakonom, izuzev članova 29 i 57 ovog statuta;\ne. saglasnosti koje daje Skupština na imenovanje ili razrješenje zvaničnika u skladu sa Statutom i zakonom;\nf. prava veta Skupštine na imenovanje i razrješenje zvaničnika u skladu sa Statutom i zakonom, izuzev članova 46(3) i 47(1) ovog statuta;\ng. odluka o razrješenju članova upravnih odbora javnih preduzeća u skladu s članom 61(1) ovog statuta;\nh. odluka o formiranju posebnih komisija donesenih u skladu s članom 22(2)(g) ovog statuta."
+        }
+      ],
+      "unless": [
+        {
+          "field": "matter",
+          "is": "predsjednik",
+          "cite": "čl. 33 st. 2",
+          "words": "razrješenja sa dužnosti predsjednika ili potpredsjednika Skupštine",
+          "reading": "read by lex specialis: st. 2 names this one dismissal, st. 1 tač. d every person the Assembly elects"
+        },
+        {
+          "field": "matter",
+          "is": "gradonacelnik",
+          "cite": "čl. 33 st. 2",
+          "words": "razrješenja sa dužnosti gradonačelnika",
+          "reading": "read by lex specialis: st. 2 names this one dismissal, st. 1 tač. d every person the Assembly elects"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 33 st. 2",
+      "norm": "brcko/statut-brcko-distrikta-bosne-i-hercegovine#cl-33-2",
+      "given": [
+        [
+          "matter",
+          "predsjednik",
+          "razrješenja sa dužnosti predsjednika ili potpredsjednika Skupštine"
+        ]
+      ],
+      "when": [],
+      "out": "petineUkupno",
+      "evidence": "Skupština donosi odluke tropetinskom većinom glasova od ukupnog broja izabranih zastupnika u slučajevima kada se odluke tiču:\na. razrješenja sa dužnosti predsjednika ili potpredsjednika Skupštine u skladu s članom 30 ovog statuta;\nb. razrješenja sa dužnosti gradonačelnika u skladu s članom 59(1) ovog statuta;\nc. prava veta Skupštine na imenovanje i razrješenje zamjenika gradonačelnika, glavnog koordinatora Vlade ili šefova odjeljenja od gradonačelnika u skladu s članom 47(1) ovog statuta;\nd. prava veta Skupštine na imenovanje savjetnika gradonačelnika u skladu s članom 46(3) ovog statuta.",
+      "or": [
+        {
+          "given": [
+            [
+              "matter",
+              "gradonacelnik",
+              "razrješenja sa dužnosti gradonačelnika"
+            ]
+          ],
+          "when": [],
+          "evidence": "Skupština donosi odluke tropetinskom većinom glasova od ukupnog broja izabranih zastupnika u slučajevima kada se odluke tiču:\na. razrješenja sa dužnosti predsjednika ili potpredsjednika Skupštine u skladu s članom 30 ovog statuta;\nb. razrješenja sa dužnosti gradonačelnika u skladu s članom 59(1) ovog statuta;\nc. prava veta Skupštine na imenovanje i razrješenje zamjenika gradonačelnika, glavnog koordinatora Vlade ili šefova odjeljenja od gradonačelnika u skladu s članom 47(1) ovog statuta;\nd. prava veta Skupštine na imenovanje savjetnika gradonačelnika u skladu s članom 46(3) ovog statuta."
+        },
+        {
+          "given": [
+            [
+              "matter",
+              "vetoZamjenik",
+              "prava veta Skupštine na imenovanje i razrješenje zamjenika gradonačelnika, glavnog koordinatora Vlade ili šefova odjeljenja"
+            ]
+          ],
+          "when": [],
+          "evidence": "Skupština donosi odluke tropetinskom većinom glasova od ukupnog broja izabranih zastupnika u slučajevima kada se odluke tiču:\na. razrješenja sa dužnosti predsjednika ili potpredsjednika Skupštine u skladu s članom 30 ovog statuta;\nb. razrješenja sa dužnosti gradonačelnika u skladu s članom 59(1) ovog statuta;\nc. prava veta Skupštine na imenovanje i razrješenje zamjenika gradonačelnika, glavnog koordinatora Vlade ili šefova odjeljenja od gradonačelnika u skladu s članom 47(1) ovog statuta;\nd. prava veta Skupštine na imenovanje savjetnika gradonačelnika u skladu s članom 46(3) ovog statuta."
+        },
+        {
+          "given": [
+            [
+              "matter",
+              "vetoSavjetnik",
+              "prava veta Skupštine na imenovanje savjetnika gradonačelnika"
+            ]
+          ],
+          "when": [],
+          "evidence": "Skupština donosi odluke tropetinskom većinom glasova od ukupnog broja izabranih zastupnika u slučajevima kada se odluke tiču:\na. razrješenja sa dužnosti predsjednika ili potpredsjednika Skupštine u skladu s članom 30 ovog statuta;\nb. razrješenja sa dužnosti gradonačelnika u skladu s članom 59(1) ovog statuta;\nc. prava veta Skupštine na imenovanje i razrješenje zamjenika gradonačelnika, glavnog koordinatora Vlade ili šefova odjeljenja od gradonačelnika u skladu s članom 47(1) ovog statuta;\nd. prava veta Skupštine na imenovanje savjetnika gradonačelnika u skladu s članom 46(3) ovog statuta."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 33 st. 3",
+      "norm": "brcko/statut-brcko-distrikta-bosne-i-hercegovine#cl-33-3",
+      "given": [
+        [
+          "matter",
+          "statut",
+          "usvajanje, te izmjene i dopune ovog statuta"
+        ]
+      ],
+      "when": [],
+      "out": "cetvrtineUkupno",
+      "evidence": "Odluke vezane za usvajanje, te izmjene i dopune ovog statuta, kao i odluke donesene prema članu 77(3) ovog statuta zahtijevaju tročetvrtinsku većinu glasova od ukupnog broja izabranih zastupnika.",
+      "or": [
+        {
+          "given": [
+            [
+              "matter",
+              "ugovor",
+              "odluke donesene prema članu 77(3) ovog statuta"
+            ]
+          ],
+          "when": [],
+          "evidence": "Odluke vezane za usvajanje, te izmjene i dopune ovog statuta, kao i odluke donesene prema članu 77(3) ovog statuta zahtijevaju tročetvrtinsku većinu glasova od ukupnog broja izabranih zastupnika."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 46 st. 3",
+      "norm": "brcko/statut-brcko-distrikta-bosne-i-hercegovine#cl-46-3.3",
+      "given": [
+        [
+          "matter",
+          "vetoSavjetnik",
+          "veto na gradonačelnikov izbor njegovih savjetnika"
+        ]
+      ],
+      "when": [],
+      "out": "petineUkupno",
+      "evidence": "Skupština može staviti veto na gradonačelnikov izbor njegovih savjetnika odlukom koju podrži ne manje od tri petine ukupnog broja izabranih zastupnika u roku od petnaest dana nakon što odluka gradonačelnika o njihovom imenovanju bude proslijeđena Skupštini."
+    },
+    {
+      "cite": "čl. 47 st. 1",
+      "norm": "brcko/statut-brcko-distrikta-bosne-i-hercegovine#cl-47-1.3",
+      "given": [
+        [
+          "matter",
+          "vetoZamjenik",
+          "veto na gradonačelnikov izbor ili smjenu zamjenika gradonačelnika, glavnog koordinatora Vlade ili šefa odjeljenja"
+        ]
+      ],
+      "when": [],
+      "out": "petineUkupno",
+      "evidence": "Skupština može staviti veto na gradonačelnikov izbor ili smjenu zamjenika gradonačelnika, glavnog koordinatora Vlade ili šefa odjeljenja odlukom koju podrži ne manje od tri petine ukupnog broja izabranih zastupnika u roku od petnaest (15) dana nakon što odluka gradonačelnika o njihovom imenovanju bude proslijeđena Skupštini."
+    },
+    {
+      "cite": "čl. 61 st. 1",
+      "norm": "brcko/statut-brcko-distrikta-bosne-i-hercegovine#cl-61-1.5",
+      "given": [
+        [
+          "matter",
+          "odbor",
+          "Oni mogu biti razriješeni s dužnosti prije isteka mandata"
+        ]
+      ],
+      "when": [],
+      "out": "petinePrisutnih",
+      "evidence": "Oni mogu biti razriješeni s dužnosti prije isteka mandata samo odlukom Skupštine donesenom tropetinskom većinom u skladu s članom 33(1) ovog statuta."
+    },
+    {
+      "cite": "čl. 77 st. 3",
+      "norm": "brcko/statut-brcko-distrikta-bosne-i-hercegovine#cl-77-3.4",
+      "given": [
+        [
+          "matter",
+          "ugovor",
+          "otkazati bilo koje od ovih ugovora ili sporazuma"
+        ]
+      ],
+      "when": [],
+      "out": "petineUkupno",
+      "evidence": "Po preporuci gradonačelnika ili na inicijativu pet (5) zastupnika, Skupština može, postupajući prema odluci donesenoj u skladu s članom 33(2) ovog statuta, otkazati bilo koje od ovih ugovora ili sporazuma."
+    }
+  ],
+  "readings": [
+    "The three majorities are three different outcomes: three fifths of the deputies present and voting, three fifths of all elected deputies, three quarters of all elected deputies. Meeting the strictest one meets the others; the search asks whether the Statute states one majority for one matter.",
+    "A provision that states the majority by reference ('u skladu s članom 33(2)') is read as stating the majority of the paragraph it names.",
+    "Čl. 33 st. 1 tač. d covers the dismissal of the Assembly's president, its vice-president and the mayor by its words (they are persons the Assembly elects, čl. 22 st. 2 tač. f) and its exception names only their election (čl. 29 and 57). Čl. 33 st. 2 tač. a and b name the dismissals themselves and are read as special (the unless); the noexc variant drops that reading."
+  ],
+  "outside": [
+    {
+      "article": "čl. 33a st. 1",
+      "quote": "Pored potrebne većine propisane ovim statutom, potrebni su afirmativni glasovi najmanje jedne trećine zastupnika svakog od konstitutivnih naroda koji su prisutni i glasaju",
+      "status": "unsupported",
+      "why": "an additional condition on who votes for the decision, cumulative with the majority of čl. 33 ('Pored potrebne većine'); searched in BihLaw/Collective/BrckoStatute.lean"
+    }
+  ]
+}
