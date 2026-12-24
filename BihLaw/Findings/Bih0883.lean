@@ -24,7 +24,8 @@ ovog zakona.' Two readings (`Reading`):
   approving body included; čl. 154 st. 3 waits. Encoded as an exception to it while no regulation is adopted.
 * `rulesOnly`: the clause bridges only the matters the special regulation is to settle (čl. 153 st. 2, čl. 155 st. 2:
   branches, programme, criteria, course of the training); the law's own rule on who approves applies from the start.
-Whether the regulation has been adopted was not read (none is in `corpus/`; čl. 236 st. 1 gave the minister 18 months). So it
+The regulation has been adopted: the federal minister's rulebook on specialisations, Službene novine Federacije BiH 75/20, in
+force since 27 October 2020 (in `corpus/` since MH-1159, after this module was written). Its adoption
 is a fact of the situation (`regulationAdopted`), true in the witness: `conflict` is proved for both readings on a case
 after its adoption, and `conflict_before_regulation` shows that on `rulesOnly` it also holds before. If no regulation has
 been adopted and `suspends` is right, nothing collides yet (`no_collision_suspended`). Stated in `explanation`.
