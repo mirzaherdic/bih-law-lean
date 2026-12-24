@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1228 · Cross-check: BIH-1087 certified (impossible duty, Srednjobosanski kanton adult education law čl. 47a st. 1); 10/21 reread in the gazette, no transitional period of its own
 - 2026-12-24 · MH-1231 · Cross-checked BIH-1130, BIH-1131 and BIH-1132 (Zapadnohercegovački kanton vocational education law): all three certified on independent second proofs
 - 2026-12-24 · MH-1230 · Cross-check: BIH-1110 (HNK, excellent pupils of vocational schools exempt from the final exam against the state framework law) certified; BIH-1112 (HNK professional exam, 'akt iz člana 97. stava 4.') stays a candidate: both modules prove it dead on the present numbering, but a regulation of 2002 (3/02) shows the reference may point to an act that exists
 - 2026-12-24 · MH-1227 · BIH-1658 to BIH-1662 (Srednjobosanski kanton, rulebook on assessing teachers against the school laws) proved once, each on a named reading; no newer act on assessing preschool staff in the canton's gazette to 14/26
