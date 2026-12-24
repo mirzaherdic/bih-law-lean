@@ -34,7 +34,11 @@
       "quote": "između dvadeset (20) i dvadeset pet (25) članova, za kantone sa brojem registriranih birača manjim od sedamdeset pet hiljada (75.000)"
     }
   ],
-  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the authorities that call and carry out the election of the Assembly. The cantonal Constitution fixes 23 deputies whatever the number of voters; the state law asks for 25 to 30 once a canton has 75,000 registered voters. Witness: an election year in which the Central Voters Register shows 80,000 voters for the canton: 23 seats meet čl. 19 and break čl. 13.3 tač. 2. Below 75,000 the two agree (20 to 25). Main doubt: the number of registered voters of the canton is not in the corpus; if it stays below 75,000 no case arises, so this is the first thing to check at certification. Priority: different legal orders. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md); proved once in MH-1084. Addressee: the authorities that call and carry out the election of the Assembly. The cantonal Constitution fixes 23 deputies whatever the number of voters; the state law asks for 25 to 30 once a canton has 75,000 registered voters. The number of voters was looked up on 2026-12-24 in the results service of the Central Election Commission (www.izbori.ba/api_2018): 72,947 at the general elections of 2018 and 74,553 at those of 2022, so both provisions could be met; 75,939 at the local elections of 2024, as the sum of the four municipalities (Posušje 15,081, Grude 13,842, Široki Brijeg 23,890, Ljubuški 23,126), which is the witness. For the general elections of 4. 10. 2026 the press gives 76,815 registered voters and 23 seats (posusje.net and ljportal.com, preliminary results); the Commission's own 2026 figure could not be read. Below 75,000 voters 23 seats meet both (no_collision_below). The election law does not say on which day the voters are counted; the theorem's collision holds for every number in the band (collide_in_band). Priority: different legal orders, neither yields. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
   "found_in": "MH-1075",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1566",
+    "theorem": "BihLaw.Findings.Bih1566.conflict"
+  }
 }

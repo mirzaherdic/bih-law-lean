@@ -80772,7 +80772,7 @@
   },
   {
     "id": "BIH-1563",
-    "title": "Decisions of the cantonal court of Zapadnohercegovački kanton on appeals against municipal courts: final and binding (Ustav Županije Zapadnohercegovačke čl. 51) vs open to appeal to the Supreme Court on questions of federal law (Ustav Federacije BiH čl. IV.C.15 st. 1)",
+    "title": "Decisions of the cantonal court of Zapadnohercegovački kanton on appeals against municipal courts: final and binding (Ustav Županije Zapadnohercegovačke čl. 51) vs open to appeal to the Supreme Court where the cantonal court convicts a person acquitted at first instance (Zakon o krivičnom postupku FBiH čl. 333 st. 1; Ustav Federacije BiH čl. IV.C.15 st. 1)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -80789,6 +80789,24 @@
       },
       {
         "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 333 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Protiv presude vijeća žalbenog odjeljenja dozvoljena je žalba u slučaju ako je: … a) vijeće žalbenog odjeljenja preinačilo prvostepenu presudu kojom je optuženi oslobođen od optužbe i izreklo presudu kojom se optuženi proglašava krivim"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 333 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "O žalbi protiv drugostepene presude odlučuje Vrhovni sud Federacije u vijeću sastavljenom od trojice sudija."
+      },
+      {
+        "jurisdiction": "fbih",
         "rank": "constitution",
         "act": "Ustav Federacije Bosne i Hercegovine",
         "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
@@ -80797,9 +80815,13 @@
         "quote": "Vrhovni sud najviši je žalbeni sud Federacije, uključujući i odlučivanje o žalbama na odluke kantonalnih sudova u vezi sa pitanjima koja se tiču Ustava, zakona i drugih propisa Federacije i drugim pitanjima utvrđenim zakonodavstvom Federacije, osim onih iz nadležnosti Ustavnog suda."
       }
     ],
-    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: a party to a case decided on appeal by the cantonal court, and the courts. Čl. 51 closes the case with the cantonal court's decision; the federal Constitution has the Supreme Court decide appeals against decisions of cantonal courts on questions of the Federation's Constitution, laws and other regulations, without excepting those given on appeal. Witness: the cantonal court decides an appeal in a dispute over a federal law and the party turns to the Supreme Court. Priority: the federal Constitution is higher. Doubts: (1) 'konačne' may mean only that no ordinary appeal lies, leaving extraordinary remedies (revision) to the procedure laws, which are not in the corpus (MH-1067); (2) čl. IV.C.15 may cover only decisions the cantonal courts give at first instance; (3) both provisions may leave the detail to the procedure laws. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md); proved once in MH-1084. Addressee: a person convicted for the first time on appeal by the cantonal court, and the courts. Čl. 51 makes the cantonal court's decision on an appeal final; čl. 333 of the criminal procedure law allows an appeal against it, decided by the Supreme Court of the Federation, when the cantonal court turned an acquittal into a conviction. Witness: the municipal court acquits, the cantonal court on the prosecutor's appeal alters the judgment and convicts. That the second-instance court is then the cantonal one follows from the FBiH law on courts (čl. 27 tač. 1 a, 28 tač. 2 a, 25 tač. 8). The search had only the federal Constitution (čl. IV.C.15 st. 1); the criminal procedure law came into the corpus later and is the firmer ground, since the constitutional article may leave to the procedure laws which decisions can be appealed. The module proves that pair too (conflict_constitution), on the reading that the article itself opens the appeal. Readings: 'konačne' as closed to a further ordinary appeal; čl. 333 stands among the ordinary remedies, so the reading that extraordinary remedies stay open does not remove the case. Only if 'konačne' meant no more than enforceable would nothing collide. Priority: different legal orders; court procedure is for the Federation's laws (Ustav FBiH čl. IV.C.3) and cantonal constitutions must accord with the federal one (čl. V.4), which names the norm to apply, the defect stays. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1563",
+      "theorem": "BihLaw.Findings.Bih1563.conflict"
+    }
   },
   {
     "id": "BIH-1564",
@@ -80846,9 +80868,13 @@
         "quote": "Dopredsjednike iz reda konstitutivnih naroda biraju između sebe klubovi naroda a Skupština ih potvrđuje većinom glasova zastupnika u Skupštini."
       }
     ],
-    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the Assembly of the canton at its constitution. Under čl. 22 st. 2 the deputies elect the president by a majority; under čl. V.7 each club of a constituent people proposes one candidate, the assembly confirms the three, and the three decide among themselves who presides. Witness: the three confirmed candidates choose the Bosniak one as president, and the majority of the deputies votes for the Croat one: each provision names another person. Čl. 22 has its present words from Amendment XLIX (17/11). Priority: the federal Constitution is higher; lex superior names the norm to apply but the collision stays. Both can be met only when the two choices happen to coincide. Doubts: (1) 'bira ... većinom glasova' might be read as the confirmation of čl. V.7 st. 4, though čl. 22 keeps 'potvrđuje' for the vice-presidents; (2) where a people has no deputies the three candidates are fewer (čl. V.7 st. 4), which changes the count and not the rule. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md); proved once in MH-1084. Addressee: the Assembly of the canton at its constitution. Under čl. 22 st. 2 the deputies elect the president by a majority; under čl. V.7 each club of a constituent people proposes one candidate, the assembly confirms the three, and the three decide among themselves who presides. Witness: 23 deputies confirm the three; 15 vote for the Croat candidate as president, the three choose the Bosniak one: each provision seats another person. Čl. 22 has its present words from Amendment XLIX (17/11). Where the two choices coincide nothing collides (no_collision_if_same). Reading: 'bira ... većinom glasova' is an election and not the confirmation of čl. V.7 st. 4, since the next paragraph uses 'potvrđuje' for the vice-presidents; read as a confirmation, both can be met (no_collision_if_confirmation). Where a people has no deputies there are fewer than three candidates (čl. V.7 st. 4); that case is outside the model. Priority: the cantonal constitution must accord with the federal one (čl. V.4), which names the norm to apply, the collision stays. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1564",
+      "theorem": "BihLaw.Findings.Bih1564.conflict"
+    }
   },
   {
     "id": "BIH-1565",
@@ -80904,9 +80930,13 @@
         "quote": "Kantonalni poslanici bit će birani sa vrha liste te stranke prema broju dobivenih glasova. Zamjene za poslanike vrše se od osoba koje slijede na ostatku liste."
       }
     ],
-    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the election authority that allots the seats of a list. The cantonal Constitution, like čl. V.5 st. 4 of the federal one, fills them from the top of the party's list; the state election law gives them first to the candidates who themselves got at least 20 % of the list's valid votes. Witness: a list wins two seats and its tenth candidate has 25 % of the list's votes, no other candidate 20 %: the constitutions seat candidates 1 and 2, the election law candidates 10 and 1. The same holds for replacements. Priority: different legal orders; the state law governs elections at all levels (its čl. 1.1) and the constitutions of an entity and a canton must conform to the state Constitution and the decisions of its institutions (Ustav BiH čl. III st. 3 tač. b). Doubts: (1) 'prema broju dobijenih glasova' is read as the votes of the party, which fix how many persons are taken from the top; read as the votes of the candidates it would come close to the election law; (2) čl. 1.1 speaks of 'principles' for elections below the State. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md); proved once in MH-1084. Addressee: the election authority that allots the seats of a list. The cantonal Constitution, like čl. V.5 st. 4 of the federal one, fills them from the top of the party's list; the state election law gives them first to the candidates who themselves got at least 20 % of the list's valid votes. Witness: a real list of the general elections of 2022 in canton 8 (results service of the Central Election Commission, www.izbori.ba/api_2018, read 2026-12-24): 3,068 votes and two seats. The candidates at positions 20 and 10 (1,004 and 951 votes) are marked there as elected, as the election law asks; čl. 21 st. 4 seats positions 1 and 2. Readings of 'prema broju dobijenih glasova': as the party's votes, which fix how many persons are taken from the top (theorem conflict); as the candidates' own votes, the two agree among those over 20 % but still collide on the seats left, which the law gives by the order of the list (conflict_votes_reading). Čl. 21 st. 1 ('sukladno Ustavu Federacije i zakonu') speaks of the voters' election and is not read as making st. 4 give way. Replacements (st. 5, čl. 13.6 st. 1) follow the same two rules and are not modelled. Priority: different legal orders; the state law sets the principles for elections at all levels (čl. 1.1) and rules on cantonal assemblies in chapter 13, and the entities and their units must comply with the decisions of the State's institutions (Ustav BiH čl. III st. 3 tač. b). That čl. 1.1 speaks of 'principles' only does not take chapter 13 away. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1565",
+      "theorem": "BihLaw.Findings.Bih1565.conflict"
+    }
   },
   {
     "id": "BIH-1566",
@@ -80944,9 +80974,13 @@
         "quote": "između dvadeset (20) i dvadeset pet (25) članova, za kantone sa brojem registriranih birača manjim od sedamdeset pet hiljada (75.000)"
       }
     ],
-    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the authorities that call and carry out the election of the Assembly. The cantonal Constitution fixes 23 deputies whatever the number of voters; the state law asks for 25 to 30 once a canton has 75,000 registered voters. Witness: an election year in which the Central Voters Register shows 80,000 voters for the canton: 23 seats meet čl. 19 and break čl. 13.3 tač. 2. Below 75,000 the two agree (20 to 25). Main doubt: the number of registered voters of the canton is not in the corpus; if it stays below 75,000 no case arises, so this is the first thing to check at certification. Priority: different legal orders. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md); proved once in MH-1084. Addressee: the authorities that call and carry out the election of the Assembly. The cantonal Constitution fixes 23 deputies whatever the number of voters; the state law asks for 25 to 30 once a canton has 75,000 registered voters. The number of voters was looked up on 2026-12-24 in the results service of the Central Election Commission (www.izbori.ba/api_2018): 72,947 at the general elections of 2018 and 74,553 at those of 2022, so both provisions could be met; 75,939 at the local elections of 2024, as the sum of the four municipalities (Posušje 15,081, Grude 13,842, Široki Brijeg 23,890, Ljubuški 23,126), which is the witness. For the general elections of 4. 10. 2026 the press gives 76,815 registered voters and 23 seats (posusje.net and ljportal.com, preliminary results); the Commission's own 2026 figure could not be read. Below 75,000 voters 23 seats meet both (no_collision_below). The election law does not say on which day the voters are counted; the theorem's collision holds for every number in the band (collide_in_band). Priority: different legal orders, neither yields. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1566",
+      "theorem": "BihLaw.Findings.Bih1566.conflict"
+    }
   },
   {
     "id": "BIH-1567",
@@ -80975,9 +81009,13 @@
         "quote": "Mandati za gradsko vijeće, odnosno skupštinu grada dodjeljuju se kandidatskim listama po sistemu proporcionalne zastupljenosti političkih stranaka, koalicija, listi nezavisnih kandidata ili grupa članova, kao što je utvrđeno u članu 13.5 ovog zakona."
       }
     ],
-    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: a municipal council that elects councillors of a city made up of several municipalities. Under the cantonal provision each councillor is elected by the majority; under the state law the seats go to lists in proportion to their votes. Witness: a council of 25 in which one party has 15 members elects five city councillors: by majority all five can come from that party, by proportion about two belong to the others. Priority: different legal orders. Doubts: (1) the canton's present cities may each be one municipality, whose council is elected directly, so that the rule may have no case today (no text in the corpus was read on this); (2) 'većinom glasova' may be met by a vote that confirms the proportional result. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md); proved once in MH-1084. Addressee: a municipal council that elects councillors of a city made up of several municipalities. Under the cantonal provision each councillor is elected by the majority of the council; under the state law the seats go to lists in proportion to their votes (čl. 13.10 st. 2, 13.5 st. 1, 9.5). Witness: a council of 25 fills five seats, 15 members vote for one list and 10 for the other: the quotients give three seats and two, while the second list has no majority and gets none under čl. 62 st. 2. No such city exists in the texts read: a city can be formed by two or more municipalities (Zakon o lokalnoj samoupravi ŽZH čl. 7 st. 2; Ustav FBiH čl. VI.A st. 1), but no act in the corpus shows one in this canton, so the clash is one of the texts and dormant until one is formed; hence the low severity. Reading: 'većinom glasova' as what each elected councillor needs; read as a vote that confirms the result of the lists, both can be met (no_collision_if_confirmation). Priority: different legal orders, neither yields. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
     "found_in": "MH-1075",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1567",
+      "theorem": "BihLaw.Findings.Bih1567.conflict"
+    }
   },
   {
     "id": "BIH-1568",
@@ -81006,7 +81044,7 @@
         "quote": "Kada se aktima institucija Bosne i Hercegovine ili aktima Federacije, protivno Ustavu Županije, Ustavu Federacije i Ustavu Bosne i Hercegovine narušava ravnopravnost Županije, ili se na drugi način ugrožavaju njezina prava i zakoniti interesi, a pri tome nije osigurana njihova zaštita, tijela Županije, privremeno do odluke Ustavnog suda Federacije odnosno Ustavnog suda Bosne i Hercegovine, a u slučajevima kada mogu nastupiti neotklonjive štetne posljedice, donose akte i poduzimaju mjere radi zaštite prava i interesa Županije."
       }
     ],
-    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the bodies of the canton. Čl. 79a has them adopt acts and take measures against an act of the State's institutions which they hold to be contrary to the constitutions, until the constitutional court decides. The state Constitution binds the entities and all their administrative units to comply fully with the decisions of those institutions and makes no exception while a review is pending. Witness: a state institution takes a decision that the Government of the canton holds unconstitutional and harmful; before any court ruling the Government orders cantonal bodies not to carry it out. Priority: the state Constitution is of higher rank; lex superior names the norm to apply, the collision stays. Doubts: (1) čl. 79a does not say that the measures may depart from the challenged act; measures of protection within the law (a request for an interim measure, a cantonal programme) comply with both; (2) an unconstitutional act may be held not to be a decision that binds under tač. b, which compares conduct before any ruling; (3) the text says 'donose', which may be a duty and not a permission. The part on acts of the Federation has no provision so direct in the federal Constitution and is not claimed. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+    "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the bodies of the canton. Čl. 79a has them adopt acts and take measures against an act of the State's institutions which they hold to be contrary to the constitutions, until the constitutional court decides. The state Constitution binds the entities and all their administrative units to comply fully with the decisions of those institutions and makes no exception while a review is pending. Witness: a state institution takes a decision that the Government of the canton holds unconstitutional and harmful; before any court ruling the Government orders cantonal bodies not to carry it out. Priority: the state Constitution is of higher rank; lex superior names the norm to apply, the collision stays. Read again in MH-1084 and left open, neither proved nor rejected: everything turns on doubt (1), whether 'akte i mjere radi zaštite' include leaving the challenged act unapplied. For it: the measures answer an act of the State, are 'privremeno do odluke Ustavnog suda' and are meant to prevent harm that act would do, which a mere petition does not. Against it: the text names the aim of the measures and no power to depart from the act, and a general permission to act is not a permission to break another duty. A formalization must state this reading as an open term or prove the pair on both readings. Doubts: (1) čl. 79a does not say that the measures may depart from the challenged act; measures of protection within the law (a request for an interim measure, a cantonal programme) comply with both; (2) an unconstitutional act may be held not to be a decision that binds under tač. b, which compares conduct before any ruling; (3) the text says 'donose', which may be a duty and not a permission. The part on acts of the Federation has no provision so direct in the federal Constitution and is not claimed. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
     "found_in": "MH-1075",
     "found_at": "2026-12-23"
   },

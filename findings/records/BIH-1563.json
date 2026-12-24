@@ -1,6 +1,6 @@
 {
   "id": "BIH-1563",
-  "title": "Decisions of the cantonal court of Zapadnohercegovački kanton on appeals against municipal courts: final and binding (Ustav Županije Zapadnohercegovačke čl. 51) vs open to appeal to the Supreme Court on questions of federal law (Ustav Federacije BiH čl. IV.C.15 st. 1)",
+  "title": "Decisions of the cantonal court of Zapadnohercegovački kanton on appeals against municipal courts: final and binding (Ustav Županije Zapadnohercegovačke čl. 51) vs open to appeal to the Supreme Court where the cantonal court convicts a person acquitted at first instance (Zakon o krivičnom postupku FBiH čl. 333 st. 1; Ustav Federacije BiH čl. IV.C.15 st. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -17,6 +17,24 @@
     },
     {
       "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 333 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Protiv presude vijeća žalbenog odjeljenja dozvoljena je žalba u slučaju ako je: … a) vijeće žalbenog odjeljenja preinačilo prvostepenu presudu kojom je optuženi oslobođen od optužbe i izreklo presudu kojom se optuženi proglašava krivim"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 333 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "O žalbi protiv drugostepene presude odlučuje Vrhovni sud Federacije u vijeću sastavljenom od trojice sudija."
+    },
+    {
+      "jurisdiction": "fbih",
       "rank": "constitution",
       "act": "Ustav Federacije Bosne i Hercegovine",
       "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
@@ -25,7 +43,11 @@
       "quote": "Vrhovni sud najviši je žalbeni sud Federacije, uključujući i odlučivanje o žalbama na odluke kantonalnih sudova u vezi sa pitanjima koja se tiču Ustava, zakona i drugih propisa Federacije i drugim pitanjima utvrđenim zakonodavstvom Federacije, osim onih iz nadležnosti Ustavnog suda."
     }
   ],
-  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: a party to a case decided on appeal by the cantonal court, and the courts. Čl. 51 closes the case with the cantonal court's decision; the federal Constitution has the Supreme Court decide appeals against decisions of cantonal courts on questions of the Federation's Constitution, laws and other regulations, without excepting those given on appeal. Witness: the cantonal court decides an appeal in a dispute over a federal law and the party turns to the Supreme Court. Priority: the federal Constitution is higher. Doubts: (1) 'konačne' may mean only that no ordinary appeal lies, leaving extraordinary remedies (revision) to the procedure laws, which are not in the corpus (MH-1067); (2) čl. IV.C.15 may cover only decisions the cantonal courts give at first instance; (3) both provisions may leave the detail to the procedure laws. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md); proved once in MH-1084. Addressee: a person convicted for the first time on appeal by the cantonal court, and the courts. Čl. 51 makes the cantonal court's decision on an appeal final; čl. 333 of the criminal procedure law allows an appeal against it, decided by the Supreme Court of the Federation, when the cantonal court turned an acquittal into a conviction. Witness: the municipal court acquits, the cantonal court on the prosecutor's appeal alters the judgment and convicts. That the second-instance court is then the cantonal one follows from the FBiH law on courts (čl. 27 tač. 1 a, 28 tač. 2 a, 25 tač. 8). The search had only the federal Constitution (čl. IV.C.15 st. 1); the criminal procedure law came into the corpus later and is the firmer ground, since the constitutional article may leave to the procedure laws which decisions can be appealed. The module proves that pair too (conflict_constitution), on the reading that the article itself opens the appeal. Readings: 'konačne' as closed to a further ordinary appeal; čl. 333 stands among the ordinary remedies, so the reading that extraordinary remedies stay open does not remove the case. Only if 'konačne' meant no more than enforceable would nothing collide. Priority: different legal orders; court procedure is for the Federation's laws (Ustav FBiH čl. IV.C.3) and cantonal constitutions must accord with the federal one (čl. V.4), which names the norm to apply, the defect stays. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
   "found_in": "MH-1075",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1563",
+    "theorem": "BihLaw.Findings.Bih1563.conflict"
+  }
 }

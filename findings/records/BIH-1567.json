@@ -25,7 +25,11 @@
       "quote": "Mandati za gradsko vijeće, odnosno skupštinu grada dodjeljuju se kandidatskim listama po sistemu proporcionalne zastupljenosti političkih stranaka, koalicija, listi nezavisnih kandidata ili grupa članova, kao što je utvrđeno u članu 13.5 ovog zakona."
     }
   ],
-  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: a municipal council that elects councillors of a city made up of several municipalities. Under the cantonal provision each councillor is elected by the majority; under the state law the seats go to lists in proportion to their votes. Witness: a council of 25 in which one party has 15 members elects five city councillors: by majority all five can come from that party, by proportion about two belong to the others. Priority: different legal orders. Doubts: (1) the canton's present cities may each be one municipality, whose council is elected directly, so that the rule may have no case today (no text in the corpus was read on this); (2) 'većinom glasova' may be met by a vote that confirms the proportional result. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md); proved once in MH-1084. Addressee: a municipal council that elects councillors of a city made up of several municipalities. Under the cantonal provision each councillor is elected by the majority of the council; under the state law the seats go to lists in proportion to their votes (čl. 13.10 st. 2, 13.5 st. 1, 9.5). Witness: a council of 25 fills five seats, 15 members vote for one list and 10 for the other: the quotients give three seats and two, while the second list has no majority and gets none under čl. 62 st. 2. No such city exists in the texts read: a city can be formed by two or more municipalities (Zakon o lokalnoj samoupravi ŽZH čl. 7 st. 2; Ustav FBiH čl. VI.A st. 1), but no act in the corpus shows one in this canton, so the clash is one of the texts and dormant until one is formed; hence the low severity. Reading: 'većinom glasova' as what each elected councillor needs; read as a vote that confirms the result of the lists, both can be met (no_collision_if_confirmation). Priority: different legal orders, neither yields. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
   "found_in": "MH-1075",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1567",
+    "theorem": "BihLaw.Findings.Bih1567.conflict"
+  }
 }

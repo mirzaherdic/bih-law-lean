@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1084 · Zapadnohercegovački kanton Constitution, Assembly, elections and the State: BIH-1563 to 1567 proved once (BIH-1563 now on the criminal procedure law čl. 333; BIH-1566: 75,939 registered voters in 2024); BIH-1568 left open
 - 2026-12-24 · MH-1083 · Zapadnohercegovački kanton Constitution, languages and courts: BIH-1557 to 1561 proved once (BIH-1559 and 1560 put on the pair with the federal Constitution, BIH-1558 now a permission conflict); BIH-1562 changed to competence, stays a candidate
 - 2026-12-24 · MH-1082 · FBiH budget law (102/13 … 6/26) searched within itself and against the debt law and the acts that set budget rules; 6 candidates (BIH-1985 to 1990)
 - 2026-12-24 · MH-1072 · Searched the six FBiH register bylaws (registrars' exam, training, technical protection, forms, birth and death reports, prices) within themselves and against the law on registers, the other register bylaws and the procedure, service, residence and number laws: 9 candidates (BIH-1976 to 1984); schedule fbih-popr-4; not compared with the data protection law, which is not in the corpus (MH-1424)
