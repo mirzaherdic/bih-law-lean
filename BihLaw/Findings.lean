@@ -1248,11 +1248,16 @@ import BihLaw.Findings.Bih1334
 import BihLaw.Findings.Bih1335
 import BihLaw.Findings.Bih1336
 import BihLaw.Findings.Bih1338
+import BihLaw.Findings.Bih1340
+import BihLaw.Findings.Bih1342
 import BihLaw.Findings.Bih1343
+import BihLaw.Findings.Bih1348
 import BihLaw.Findings.Bih1352
 import BihLaw.Findings.Bih1354
 import BihLaw.Findings.Bih1356
 import BihLaw.Findings.Bih1358
+import BihLaw.Findings.Bih1359
+import BihLaw.Findings.Bih1361
 import BihLaw.Findings.Bih1365
 import BihLaw.Findings.Bih1366
 import BihLaw.Findings.Bih1370

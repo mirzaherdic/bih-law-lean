@@ -15,6 +15,13 @@ the matter is a joint competence (Ustav FBiH čl. III.2, social policy) and the 
 103/21 amended the law and left them, and no judgment on ZN was found. So the pairs are compared, each says it falls if ZN does not bind
 the canton, and certifying them should start with BIH-1340 and BIH-1341 (the two laws that say ZN stops applying in the canton).
 
+**Settled in MH-1008, with the judgment read** (Wayback copy of the Court's page `pid=95`; address in `corpus/sources/fbih.md`). It confirms the
+reported ground: the employment of civil servants is social policy, a joint competence (čl. III.2 tač. e), and the Constitution gives the
+Parliament no power to regulate it alone for levels other than the federal one; čl. III.4 (public services) is recalled too. The operative
+part names only čl. 1 st. 1 of the ZDS. By Ustav FBiH čl. IV.C.12 tač. b the law the Court found unconstitutional is not applied, and by čl.
+IV.C.11 a court that doubts another law refers it. So **ZN binds the cantons until the Court decides on ZN itself**, as MH-937 held; the
+certify batches need not reopen this, only state the doubt.
+
 ## Candidates (53)
 
 | Id | Title | Kind |
