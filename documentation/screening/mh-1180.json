@@ -1,0 +1,483 @@
+{
+ "issue": "MH-1180",
+ "kind": "sweep",
+ "title": "Find candidates: seniority by insurance service and the minister's compensation for night and weekend work in the cantons' police laws, against the FBiH police pay law (45/10)",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona",
+   "fingerprint": "416d2f9bf00d4722cd3a3604f2a82ef113cf8fc85d2ce43b9063f6ae11e1355a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+   "fingerprint": "fbfdb943244fb86374cd45c62932951a754d0dbebb5ea6b3b6b9219aa9b2ea49",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+   "fingerprint": "ea06ce528afaedbe08218113fb6b1f213bc5f16389c55e405740681b8b74c428",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+   "fingerprint": "7d505f2aeb9a5a8031580c8c4739aac89734a510ac5cb4314d6dc5c620d8afa1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+   "fingerprint": "a797c8de8ee1a917048843e627448f72668f817aeb4daf14a586671f58153e3d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona",
+   "fingerprint": "d8929f759e06b45ebfdaf2d4668d1110c0065082b19e4f930c070e9058512287",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+   "fingerprint": "dc70b1c3e3bd256494a85a48c60933a1df08f1b28e78e4d91372888774739190",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+   "fingerprint": "51fe6db15dc478816344e595dcf503d0488b68d068ebac54e723e7a02c3b5c4f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+   "fingerprint": "27ee7e851569bdbe20fa6bc2298cc3b524967402d63dca1338d13c4a6ebc2886",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+   "fingerprint": "6419b2ffea2c850e50c8523633fc578107c1e587e067a564219430c1132e2728",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+   "fingerprint": "11321fe6a52e80482f696cf183f3c12451081be6d9c6d5588d8752f58988efc6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+   "fingerprint": "96468a565e10ed4fcc0089dc739a24ccdc818942aae3bda14efdd1e469c998b0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+   "fingerprint": "a139613a6a154e133bdb69d0713ccc73fa23e87eecddf4bc7e0458854a92cce8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH police pay law čl. 7 st. 3, 16 st. 1, 31 st. 1, 34",
+     "TK pay law čl. 9, 18, 36; police law čl. 92, 105, 110",
+     "ZP police law čl. 94, 96, 106, 111",
+     "USK police law čl. 86, 99, 104",
+     "SBK police law čl. 99, 104; pay law čl. 7, 17, 29, 31, 35",
+     "K10 pay law čl. 6, 17; police law čl. 99, 104",
+     "ŽZH pay law čl. 6, 7, 17, 35; police law čl. 99, 104",
+     "ZDK pay law čl. 7, 17, 36; police law čl. 99, 104",
+     "BPK police law čl. 98, 110, 115"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona",
+     "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+     "canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1180-cantons-police-pay-fbih.md"
+    ],
+    "note": "Two points in nine cantons' police laws (Sarajevo and HNK have their own findings). Seniority by a longer count of years: TK and ZP added, K10 and ŽZH already in BIH-1432 and BIH-1744. The minister instead of the cantonal government: USK, and SBK for weekend work; in TK, ZDK and ŽZH the pay law displaces the paragraph. Reasons in the leads file.",
+    "findings": [
+     "BIH-2047",
+     "BIH-2048",
+     "BIH-2049",
+     "BIH-2050"
+    ],
+    "related": [
+     "BIH-1432",
+     "BIH-1744",
+     "BIH-1619",
+     "BIH-1620",
+     "BIH-1310"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "USK police law čl. 84–96",
+     "ZP police law čl. 93–103",
+     "BPK police law čl. 97–107, 110"
+    ],
+    "acts": [
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1180-cantons-police-pay-fbih.md"
+    ],
+    "note": "The other pay rules of the three cantons without a police pay law (floor, cap, coefficients, amounts) were not compared with the federal frame.",
+    "issue": "MH-1485"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Police laws of USK, SBK, TK, ZDK, ŽZH čl. 99 st. 5 (TK čl. 105 st. 5)",
+     "FBiH police pay law čl. 34"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona",
+     "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+     "canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1180-cantons-police-pay-fbih.md"
+    ],
+    "note": "One question, which body sets an amount, with one answer in each law; no features or categories sort the cases."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "TK pay law čl. 9 st. 3 with police law čl. 110",
+     "ZP police law čl. 94, 111",
+     "K10 pay law čl. 6 st. 1",
+     "ŽZH pay law čl. 6 st. 1, 7 st. 3",
+     "FBiH police pay law čl. 7 st. 3"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona",
+     "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+     "canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1180-cantons-police-pay-fbih.md"
+    ],
+    "note": "A percentage times the years counted in two measures (insurance service and service, one 16/12 of the other), with a ceiling: a computed value the grid does not take. Compared by hand; the collisions are under semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 7 st. 3, 16 st. 1, 31 st. 1, 34",
+     "TK pay law čl. 9, 18, 36; police law čl. 92, 105, 110",
+     "ZP police law čl. 94, 96, 106, 111",
+     "USK police law čl. 86, 99, 104",
+     "SBK police law čl. 99, 104; pay law čl. 7, 17, 29, 31, 35",
+     "K10 pay law čl. 6, 17; police law čl. 99, 104",
+     "ŽZH pay law čl. 6, 7, 17, 35; police law čl. 99, 104",
+     "ZDK pay law čl. 7, 17, 36; police law čl. 99, 104",
+     "BPK police law čl. 98, 110, 115"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona",
+     "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+     "canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1180-cantons-police-pay-fbih.md"
+    ],
+    "note": "Read whether a condition of these provisions can never hold: none. A paragraph a later pay law displaces is ended, not dead."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 7 st. 3, 16 st. 1, 31 st. 1, 34",
+     "TK pay law čl. 9, 18, 36; police law čl. 92, 105, 110",
+     "ZP police law čl. 94, 96, 106, 111",
+     "USK police law čl. 86, 99, 104",
+     "SBK police law čl. 99, 104; pay law čl. 7, 17, 29, 31, 35",
+     "K10 pay law čl. 6, 17; police law čl. 99, 104",
+     "ŽZH pay law čl. 6, 7, 17, 35; police law čl. 99, 104",
+     "ZDK pay law čl. 7, 17, 36; police law čl. 99, 104",
+     "BPK police law čl. 98, 110, 115"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona",
+     "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+     "canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1180-cantons-police-pay-fbih.md"
+    ],
+    "note": "Read whether any of these duties cannot be met: the canton can count years, and the named body can adopt the bylaw."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 2",
+     "TK pay law čl. 2",
+     "definitions of the TK, ZP, USK and SBK police laws"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona",
+     "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1180-cantons-police-pay-fbih.md"
+    ],
+    "note": "definitions.py: 32 definitions in the six acts of the four cantons' candidates and the federal law, no pair of one term in one legal order. The circle in federal čl. 2 is names mentioned, harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona corpus/canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona corpus/canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske corpus/canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona corpus/canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna corpus/fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 7 st. 3, 16 st. 1, 31 st. 1, 34",
+     "TK pay law čl. 9, 18, 36; police law čl. 92, 105, 110",
+     "ZP police law čl. 94, 96, 106, 111",
+     "USK police law čl. 86, 99, 104",
+     "SBK police law čl. 99, 104; pay law čl. 7, 17, 29, 31, 35",
+     "K10 pay law čl. 6, 17; police law čl. 99, 104",
+     "ŽZH pay law čl. 6, 7, 17, 35; police law čl. 99, 104",
+     "ZDK pay law čl. 7, 17, 36; police law čl. 99, 104",
+     "BPK police law čl. 98, 110, 115"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona",
+     "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+     "canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1180-cantons-police-pay-fbih.md"
+    ],
+    "note": "Every canton that promises the compensation says who sets it or gives the rates; every law gives a seniority rule."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 7 st. 3, 16 st. 1, 31 st. 1, 34",
+     "TK pay law čl. 9, 18, 36; police law čl. 92, 105, 110",
+     "ZP police law čl. 94, 96, 106, 111",
+     "USK police law čl. 86, 99, 104",
+     "SBK police law čl. 99, 104; pay law čl. 7, 17, 29, 31, 35",
+     "K10 pay law čl. 6, 17; police law čl. 99, 104",
+     "ŽZH pay law čl. 6, 7, 17, 35; police law čl. 99, 104",
+     "ZDK pay law čl. 7, 17, 36; police law čl. 99, 104",
+     "BPK police law čl. 98, 110, 115"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona",
+     "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+     "canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1180-cantons-police-pay-fbih.md"
+    ],
+    "note": "The repeal clauses of the pay laws (TK čl. 36, ZDK čl. 36, SBK čl. 35, ŽZH čl. 35) decide which cantonal rule governs. The federal law is in force unamended since 2010; no clause orders the federal and the cantonal rule."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH police pay law čl. 7 st. 3, 16 st. 1, 31 st. 1, 34",
+     "TK pay law čl. 9, 18, 36; police law čl. 92, 105, 110",
+     "ZP police law čl. 94, 96, 106, 111",
+     "USK police law čl. 86, 99, 104",
+     "SBK police law čl. 99, 104; pay law čl. 7, 17, 29, 31, 35",
+     "K10 pay law čl. 6, 17; police law čl. 99, 104",
+     "ŽZH pay law čl. 6, 7, 17, 35; police law čl. 99, 104",
+     "ZDK pay law čl. 7, 17, 36; police law čl. 99, 104",
+     "BPK police law čl. 98, 110, 115"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona",
+     "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+     "canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1180-cantons-police-pay-fbih.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

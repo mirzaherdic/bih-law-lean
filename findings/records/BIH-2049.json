@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2049",
+  "title": "Compensation of USK police officers for work at night, on weekends and on holidays: its amount and manner of payment set by the minister's bylaw (USK Zakon o policijskim službenicima čl. 99 st. 5, 2) vs by the cantonal government (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 34, 16 st. 1)",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "article": "čl. 99 st. 5",
+      "quote": "Za poslove iz stava (2) i (3) ovog člana policijski službenici imaju pravo na naknadu u novcu ili slobodnim satima. Na prijedlog direktora Uprave policije ministar će podzakonskim aktom utvrditi način isplate i iznos ovih naknada."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "article": "čl. 99 st. 2",
+      "quote": "Posebnim uvjetima smatraju se: rad po vanrednom rasporedu, rad u dvokratnoj smjeni, rad u smjenama, rad subotom, nedjeljom, blagdanima i ostalim slobodnim danima, rad noću i rad na pojedinim lokacijama."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "article": "čl. 34",
+      "quote": "Dodaci na plaću i naknade utvrđene ovim zakonom odnose se i na policijske službenike u kantonalnim ministarstvima, čiju visinu i način ostvarivanja utvrđuje vlada kantona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "article": "čl. 16 st. 1",
+      "quote": "U slučaju prekovremenog rada, rada u neradne dane, noćnog rada i rada u dane državnih praznika, policijski službenik ima pravo na naknadu osnovne plaće srazmjerno vremenu trajanja tog rada uvećanu za postotak"
+    }
+  ],
+  "explanation": "Found in MH-1180; the Unsko-sanski counterpart of BIH-1620 (HNK), in the same words. The federal law binds the canton through čl. 1 and 31 to 35 (U-36/11, 17 April 2012, as the act's corpus notes report it, found them not contrary to the Constitution, as a frame of principles). Situation: the amount of the compensation of USK police officers for night, weekend and holiday work is to be laid down. USK čl. 99 st. 5 (with st. 2 and čl. 133 st. 1 tač. n, which lists the bylaw among the minister's) orders the minister to set the manner of payment and the amount by a bylaw, on the proposal of the director of the Police Administration; no provision of the law fixes a rate or a ceiling for it. Federal čl. 16 st. 1 names the compensation for night work, work on non-working days and on state holidays, and čl. 34 extends the federal allowances to cantonal officers and has their amount and manner of exercise set by the government of the canton. One general act sets the amount, and it is adopted either by the minister or by the government. The canton has no police pay law that would displace the paragraph, unlike Tuzla, Zenica-Doboj and Zapadna Hercegovina: the search of the gazettes to 28/26 found none (corpus/sources/canton-unsko-sanski.md, MH-152). The collision is limited to what both name; čl. 90 (overtime) has its rates in the law. Not included: the supplement of čl. 87, whose percentages stand in the law. Priority: the cantonal rule goes back to 14/06 and is the more special (one canton's police), the federal one is later (July 2010) and general for all cantons; the consolidated text of 2024 is not a new enactment; no clause decides. Doubts: (1) the government could be read as setting the amount when it lets its minister do so; the words 'utvrđuje vlada kantona' name the body, but the federal law is a frame of principles. (2) If the later federal law is read as replacing the cantonal rule on who decides, the pair is settled. (3) Čl. 97 st. 2 gives the officer the most favourable right where the law, a collective agreement or the labour law regulate it differently; that concerns the amount, not who sets it. (4) The bylaws on pay are not in corpus/, so who in fact set the amounts is not known. Text: official consolidated text 27/24; the amending laws 5/08, 3/14 and 31/18 were not read (meta.json), so the date of the paragraph is taken from the act's first publication.",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "found_in": "MH-1180",
+  "found_at": "2026-12-24"
+}

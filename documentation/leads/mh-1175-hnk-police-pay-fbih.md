@@ -62,4 +62,4 @@ No collective agreement of the canton's police was found.
 
 ## Other cantons
 
-The words behind both candidates stand in other police laws: MH-1180. Certify batch: MH-1181.
+The words behind both candidates stand in other police laws: MH-1180 (`mh-1180-cantons-police-pay-fbih.md`; BIH-2047 to 2050). Certify batch: MH-1181.

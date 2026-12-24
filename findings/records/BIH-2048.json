@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2048",
+  "title": "Seniority increase of a Posavski police officer's basic salary: 0,5% for each started year of insurance service, where 12 months of police work count as 16 (ZP Zakon o policijskim službenicima čl. 94 tač. b, čl. 111) vs 0,5% for each full year of service, with which the cantonal rule must be aligned (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 31 st. 1, 7 st. 3)",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 17/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+      "article": "čl. 94 st. 1 tač. b",
+      "quote": "temeljna plaća se uvećava za 0,5% za svaku započetu godinu staža osiguranja policijskog službenika, s tim da ukupno uvećanje ne može biti veće od 20%."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 17/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+      "article": "čl. 111",
+      "quote": "Policijskim službenicima svakih efektivno provedenih 12 mjeseci na poslovima i zadacima računa se kao 16 mjeseci staža osiguranja sa uvećanim trajanjem."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "article": "čl. 31 st. 1",
+      "quote": "utvrdit će se kantonalnim propisom koji će sadržavati načela iz člana 4. ovog zakona i biti usklađen sa članom 3. stav 2. i čl. 6., 7. i 9. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "article": "čl. 7 st. 3",
+      "quote": "Plaća iz stava 2. ovog člana se povećava za 0,5 % za svaku punu godinu radnog staža, s tim da ukupno povećanje ne može biti veće od 20 %."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "article": "čl. 23",
+      "quote": "Pod stažom osiguranja podrazumijeva se staž osiguranja sa efektivnim trajanjem i staž osiguranja sa uvećanim trajanjem."
+    }
+  ],
+  "explanation": "Found in MH-1180; the counterpart of BIH-1432 (Kanton 10, the same words) and BIH-1619 (HNK). The federal law binds the canton through čl. 1 and 31 to 35 (U-36/11, 17 April 2012, as the act's corpus notes report it, found them not contrary to the Constitution, as a frame of principles). Addressee: the canton, which sets by its law, and pays, the seniority increase of its police officers. Federal čl. 31 st. 1 orders the cantonal rule to be aligned with čl. 7, whose st. 3 raises the salary by 0,5% for each full year ('punu godinu') of 'radni staž', at most 20%. ZP čl. 94 tač. b) raises it by 0,5% for each started year ('započetu godinu') of 'staž osiguranja', at most 20%. The two differ twice. Started against full years: an officer with 10 years and 3 months of service, all of it before joining the police and insured month for month, has 11 started years, 5,5%, and 10 full years, 5%. Insurance service against service: čl. 111 counts 12 months effectively spent on police work as 16, so an officer with exactly 10 years in the police and no other service has 13 years and 4 months of insurance, 14 started years, 7% against 5%. One salary is paid. That čl. 94 means increased duration too is supported by the law itself, which says 'staž osiguranja sa efektivnim trajanjem' where it wants only that (čl. 83 st. 5, 99 st. 2–3, 108 st. 2, 131 st. 1), and by the FBiH pension law čl. 23. The two agree only where the years counted are the same in both (exactly full years, insured month for month) and from 40 full years of service up, where both reach the ceiling. Priority: the cantonal law is later (17/25, in force 28. 12. 2025) but does not mention the federal rule, and the federal law states itself that it binds the cantons' rules, so neither date nor speciality settles the pair. Doubts: (1) 'usklađen' may ask only for the same elements (0,5% by years, a ceiling of 20%) and leave the counting to the canton, or the 0,5% may be a minimum: the open term on which BIH-1432 is proved. (2) 'Radni staž' is not defined in the federal police pay law; if it covers service of increased duration, only the difference of started and full years remains. (3) The federal increase is stated on the whole salary (čl. 7 st. 2–3) and as part of the basic salary (čl. 6 st. 1), the ZP one on the basic salary; the percentages differ on either sum. Text: the original act of 17/25, not amended (MH-161, meta.json).",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "found_in": "MH-1180",
+  "found_at": "2026-12-24"
+}

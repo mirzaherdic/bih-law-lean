@@ -94,7 +94,7 @@ BIH-1490, `duty_conflict`, `cross_jurisdiction`; doubts in its explanation. BIH-
 | ZUP čl. 55 (general pay rules unless a law says otherwise), 63 (funds raised by up to 30%) | čl. 55 yields; čl. 63 is on the Ministry's funds, not on an officer's pay |
 | ZUP čl. 65, 66 (death on duty; sick pay as the month before, with the difference) vs čl. 14, 20 | can be met together |
 | SBK čl. 16, 18 st. 2, 20, 23, 26 vs federal čl. 15, 17, 19, 22, 25 | amounts and manner are the canton's (čl. 34) |
-| SBK čl. 17 st. 1 (free hours or money) vs federal čl. 16 st. 1; no increase for weekends | manner of exercise; weekends stay under ZPS čl. 99 st. 5 |
+| SBK čl. 17 st. 1 (free hours or money) vs federal čl. 16 st. 1; no increase for weekends | manner of exercise; weekends stay under ZPS čl. 99 st. 5, where the minister and not the Government sets the amount: BIH-2050 (MH-1180) |
 
 ## Single-provision techniques
 
