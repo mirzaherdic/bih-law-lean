@@ -1,0 +1,265 @@
+{
+ "issue": "MH-1089",
+ "kind": "sweep",
+ "title": "Find candidates: FBiH Zakon o štrajku (14/00), within itself and against the labour, labour dispute, health care and civil service laws",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-strajku",
+   "fingerprint": "26011b9eb2878987e1c418156834090f434410af9b6948edd3bf48cf660b3dcb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-mirnom-rjesavanju-radnih-sporova",
+   "fingerprint": "31c81b6ea7b8022bce20a7cee4dc0079af69b4684b0dfc3e5286f6f3eed185cc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-zdravstvenoj-zastiti",
+   "fingerprint": "50972066c165a666f38af56b3794f9554963db0df7de5227a8e16bd7754a9a04",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "1e2ca061ccf7ff320f6326f78d5ed7964b5bffae877b0e985aa78a56e156ed41",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "0a5b2cad6c0f58b58774137cd1494afffeecb4fb43552024bf4359f4e4c10450",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-radu",
+   "fingerprint": "9b49464921c0ce6360b165380d05eb337002c646fb9b9cb769334cead1088493",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH Zakon o štrajku čl. 1–16"
+    ],
+    "acts": [
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1089-fbih-strike-law.md"
+    ],
+    "note": "Read whole, within itself and against the counterparts of the next entry. Every pair is dropped with its reason in the leads file: the labour law and the labour dispute law yield to another law by their čl. 1, the health care law's ban on strikes (čl. 190) is later and special, and the time limits for conciliation are maxima. The one candidate is an impossible duty.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH Zakon o radu čl. 1, 81, 150–157, 171, 175",
+     "FBiH Zakon o mirnom rješavanju radnih sporova čl. 1–22, 26–34",
+     "FBiH Zakon o zdravstvenoj zaštiti čl. 186–190, 225–227",
+     "FBiH Zakon o državnoj službi čl. 18, 47",
+     "FBiH Zakon o namještenicima čl. 2, 5",
+     "Kanton 10 Zakon o radu čl. 1, 81, 150–157, 168, 171"
+    ],
+    "acts": [
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-mirnom-rjesavanju-radnih-sporova",
+     "fbih/zakon-o-zdravstvenoj-zastiti",
+     "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine",
+     "canton-10/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1089-fbih-strike-law.md"
+    ],
+    "note": "Read only as counterparts of the strike law; the acts within themselves and against other laws are not searched here (labour disputes: MH-1042; Kanton 10 labour law: MH-973, MH-1003)."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH Zakon o štrajku čl. 1–16"
+    ],
+    "acts": [
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1089-fbih-strike-law.md"
+    ],
+    "note": "The law sorts strikes into a few kinds (warning, army and administration, other) only to say whether it applies; no two provisions fix a value for the same case. triage.py finds no category to compare.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH Zakon o štrajku čl. 1–6, čl. 7 st. 1, 2, 4, 5, čl. 8–16"
+    ],
+    "acts": [
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1089-fbih-strike-law.md"
+    ],
+    "note": "triage.py: one period condition (čl. 6 st. 2) and no eligible group. The periods of čl. 2, 4, 5, 6, 7 and 12 each concern another act, and the fines of čl. 13 and 14 other persons and conduct, so no two provisions share a measure."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "FBiH Zakon o štrajku čl. 7 st. 3"
+    ],
+    "acts": [
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1089-fbih-strike-law.md"
+    ],
+    "note": "The number of excluded workers is limited to half the number on strike: a measure against another measure, which the grid does not take. Not searched by a tool; read by hand, and no other provision limits that number."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH Zakon o štrajku čl. 1–16"
+    ],
+    "acts": [
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1089-fbih-strike-law.md"
+    ],
+    "note": "Conditions reread. Čl. 6 st. 1 and 3 name the conciliation and arbitration of a repealed law, but st. 1 keeps the branch of another agreed procedure; st. 3 is an outdated reference. Čl. 7 st. 1–4 can hold together in a strike longer than eight days; čl. 2 st. 3 keeps čl. 5 st. 8 alive for warning strikes.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH Zakon o štrajku čl. 1–16"
+    ],
+    "acts": [
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1089-fbih-strike-law.md"
+    ],
+    "note": "Čl. 5 st. 8: the union must publish by the day of the announcement an agreement that is made only on the employer's proposal (st. 1). Doubt: the duty may presuppose an agreement. The other duties (čl. 4, 5 st. 4–7, 7 st. 5, 12) can be met.",
+    "findings": [
+     "BIH-1992"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH Zakon o štrajku čl. 1–16"
+    ],
+    "acts": [
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1089-fbih-strike-law.md"
+    ],
+    "note": "definitions.py: no definition in the strike law and no pair of one term in one legal order among the seven acts; its only circle (health care law čl. 46) is outside this issue. The text describes a warning strike and the arbitration once each (čl. 2 st. 3, 5 st. 5).",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-strajku corpus/fbih/zakon-o-radu corpus/fbih/zakon-o-mirnom-rjesavanju-radnih-sporova corpus/fbih/zakon-o-zdravstvenoj-zastiti corpus/fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine corpus/canton-10/zakon-o-radu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH Zakon o štrajku čl. 1–16"
+    ],
+    "acts": [
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1089-fbih-strike-law.md"
+    ],
+    "note": "Čl. 1 st. 1 names the domain; st. 2 takes out the army, the ministries of internal affairs and the administration and leaves them to a special law, which was not found: a law not adopted, not a gap, and the Zakon o radu čl. 156–157 reaches civil servants and employees. Conduct without a fine (čl. 7 st. 4) is silence.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH Zakon o štrajku čl. 1–16"
+    ],
+    "acts": [
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1089-fbih-strike-law.md"
+    ],
+    "note": "One version, in force since 2. 5. 2000, no amendment found. It governs together with the labour law of 2016, the labour dispute law of 2021, the health care law of 2010 and the Kanton 10 law of 2022. Its čl. 6 refers to the labour law 43/99, repealed in 2016, whose successor conciliation (26/16 čl. 150–155) ended with 49/21 čl. 32.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH Zakon o štrajku čl. 1–16"
+    ],
+    "acts": [
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1089-fbih-strike-law.md"
+    ],
+    "note": "One composition rule (čl. 5 st. 5, arbitration of three) and one share (čl. 7 st. 3); no several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

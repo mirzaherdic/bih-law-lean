@@ -143,20 +143,13 @@ Act: `fbih/zakon-o-strajku`
   warning strike).
 - **Who it leaves out.** čl. 1 st. 2 leaves the strike in the Army, of members of the ministries of internal affairs and of administration
   bodies to a special law. No act with 'štrajk' in its title other than this law and a trade union's rules (54/01, 57/03) is in the act lists.
-- **Leads, not findings.**
-  - The Zakon o državnoj službi čl. 18 and the Zakon o namještenicima čl. 5 give a right to strike 'u skladu sa zakonom', the case
-    čl. 1 st. 2 leaves to a special law. A police collective agreement that applies this law meets the same clause.
-    (KS police agreement 13/26: read in MH-1080, no candidate, `documentation/leads/mh-1080-ks-police-agreement-strike-safety.md`.)
-  - čl. 5 st. 8 has the union publish the agreement on minimum service by the day of notice, but st. 1 has the employer propose it: what if
-    the employer proposes nothing (MH-1080, for MH-1089)?
-  - čl. 6 st. 1 and 3 rest on the conciliation and arbitration of the Zakon o radu 43/99, repealed by 26/16 čl. 183; those of 26/16 (čl. 150–155)
-    were ended by 49/21 čl. 32.
-  - čl. 6 st. 2 lets conciliation last five days from the request. 49/21 gives five days only to answer a proposal (čl. 11 st. 6) and 15 days from
-    the hearing to reach an agreement (čl. 17 st. 5).
-  - The arbitration of čl. 5 (five days, chair appointed by the court) and the arbitration council of 49/21 (čl. 18, 20: 30 days, chair
-    appointed by the minister) are different bodies; they may meet where the jobs in a strike are disputed.
-  - The Zakon o zdravstvenoj zaštiti čl. 190 bans strikes in emergency care, transfusion and public health institutes; čl. 5 st. 2 counts health
-    care among the activities that agree on a minimum, and čl. 5 st. 3 forbids that agreement to restrict the right.
+- **Leads settled (MH-1089).** Every lead of the ingest is answered in `documentation/leads/mh-1089-fbih-strike-law.md`; the police agreement of
+  Kanton Sarajevo in `documentation/leads/mh-1080-ks-police-agreement-strike-safety.md` (no candidate).
+  - Candidate: čl. 5 st. 8 has the union publish an agreement that st. 1 makes depend on the employer's proposal (BIH-1992).
+  - Čl. 6 rests on the conciliation and arbitration of the Zakon o radu 43/99, repealed by 26/16 čl. 183; those of 26/16 (čl. 150–155) were ended by
+    49/21 čl. 32. An outdated reference, no finding.
+  - The Zakon o radu (čl. 1) and 49/21 (čl. 1 st. 1) yield to another law; this law and the Zakon o zdravstvenoj zaštiti čl. 190 have no such clause.
+    That settles the pairs on conciliation, arbitration and strikes in emergency care.
 
 ## Zakon o zaštiti na radu (79/20) (MH-1078)
 

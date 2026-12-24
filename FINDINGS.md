@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **996** · Rejected: **396**
+Certified: **352** (cross-checked: **352**) · Candidates: **997** · Rejected: **396**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -16447,6 +16447,27 @@ Found in MH-1082. A court asks to move 5 % of one position of its budget to anot
   > U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon.
 - **Federation of BiH**, Zakon o sudovima u Federaciji Bosne i Hercegovine, čl. 80 st. 2 (Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm)
   > U slučaju da je ovaj Zakon u suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon.
+
+### BIH-1992 · Agreement on the jobs that may not be interrupted in a strike: the trade union must publish it by the day it announces the strike (FBiH Zakon o štrajku čl. 5 st. 8), but the agreement is made only on the employer's proposal (čl. 5 st. 1); where the employer proposes nothing there is none to publish
+
+Severity: medium · Kind: impossible duty · Scope: intra act
+
+Who: a trade union that calls a strike. Witness: the union announces a strike to an employer who has made no proposal on the jobs that may not be interrupted, and no collective agreement settles them (čl. 5 st. 9). The union must publish the agreement on those jobs at the latest that day, without any 'if' in the text, and is fined 500 to 2,500 KM if it does not (čl. 13 tač. 2). The agreement comes about on the employer's proposal (st. 1) and with the employer's consent. The arbitration that replaces a failed agreement starts only five days after the negotiation began (st. 4), so it does not help where the employer never opens one. The order of steps makes the case ordinary: the law tells the employer of the strike only by the announcement (čl. 4), and by that day the agreement must already be public. In a warning strike of up to two hours the duty of st. 8 is the only provision of the law that applies (čl. 2 st. 3), so there st. 1 and 4, which bring the agreement about, do not apply at all. Doubts: (1) the main one: st. 8 can be read as presupposing an agreement, so that it governs only when one was made; then nothing is impossible and the candidate is to be rejected; čl. 13 tač. 2 has the same words and settles nothing; (2) the union chooses the day of the announcement and can wait, but waiting does not help while the employer is silent; if it must wait, the employer decides whether there may be a strike; (3) the law does not forbid the union to propose an agreement itself, and 'na prijedlog poslodavca' can be read as not excluding it, but an employer who does not respond still leaves no agreement, and whether the negotiation of st. 4 has then begun is open. Text: the copy of 14/00 of the Federal Administration for Inspection Affairs, not a gazette page; its paragraphs are not numbered and are cited by position. Found in MH-1089 (documentation/leads/mh-1089-fbih-strike-law.md); the question was noted in MH-1080.
+
+- Duty: Zakon o štrajku, čl. 5 st. 8
+- Situation in its scope: a trade union announces a strike, the employer has proposed no agreement on the jobs that may not be interrupted, and no collective agreement settles them
+- Why it cannot be met: the agreement to be published is made on the employer's proposal and with the employer's consent (čl. 5 st. 1), and the arbitration in its place needs a negotiation already begun (čl. 5 st. 4); on the day of the announcement no agreement exists and the union cannot bring one about alone
+
+- **Federation of BiH**, Zakon o štrajku, čl. 5 st. 8 (Službene novine Federacije BiH 14/00) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_strajku_sl_novine_fbih_br_14_00-2.pdf)
+  > Najkasnije na dan najave štrajka, sindikat je dužan objaviti sporazum o poslovima na kojima se rad ne može prekidati za vrijeme štrajka.
+- **Federation of BiH**, Zakon o štrajku, čl. 5 st. 1 (Službene novine Federacije BiH 14/00) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_strajku_sl_novine_fbih_br_14_00-2.pdf)
+  > Na prijedlog poslodavca, sindikat i poslodavac sporazumno utvrđuju poslove koji se ne mogu prekidati za vrijeme štrajka.
+- **Federation of BiH**, Zakon o štrajku, čl. 5 st. 4 (Službene novine Federacije BiH 14/00) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_strajku_sl_novine_fbih_br_14_00-2.pdf)
+  > Ako sindikat i poslodavac ne postignu sporazum iz stava 1. ovog člana u roku od pet dana, od dana početka sporazumjevanja, rješavanje nastalog spora povjerava se arbitraži.
+- **Federation of BiH**, Zakon o štrajku, čl. 13 tač. 2 (Službene novine Federacije BiH 14/00) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_strajku_sl_novine_fbih_br_14_00-2.pdf)
+  > najkasnije na dan najave štrajka ne objavi sporazum o poslovima na kojima se rad ne može prekidati
+- **Federation of BiH**, Zakon o štrajku, čl. 2 st. 3 (Službene novine Federacije BiH 14/00) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_strajku_sl_novine_fbih_br_14_00-2.pdf)
+  > Odredbe ovog zakona ne primjenjuju se u slučajevima kada sindikat organizira štrajk upozorenja ukoliko isti traje najduže dva sata, izuzev odredbe stava 8. člana 5.
 
 ### BIH-1993 · Occupational disease established more than seven days after it arose: the employer must deliver the report within seven days from the day the disease arose (FBiH Zakon o zaštiti na radu čl. 62 st. 1, fined under čl. 86 st. 1 tač. 9)
 
