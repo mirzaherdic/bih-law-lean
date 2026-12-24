@@ -34,7 +34,19 @@
       "quote": "Odredbe ove Uredbe ne mogu predstavljati ograničenje za primjenu uvjeta većeg stepena pristupačnosti"
     }
   ],
-  "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds an accessible toilet in a hotel, school, health centre or other public building in Kanton Sarajevo. All three standard types of the cantonal decree must have a washbasin of 30 × 50 cm; the federal decree asks for one at least 60 cm wide. Both put it at 80 cm. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, so its age alone does not end it. A basin of 30 × 50 cm is not 60 cm wide. Doubts: (1) the cantonal size may be read as a minimum, and then a basin of 60 cm meets both; the text gives it as a fixed size, while the same decree says 'najmanja' or 'minimalna' where it means a minimum; (2) a wider basin may be a condition of a greater degree of accessibility, which the federal decree (čl. 1 st. 2) protects only against its own provisions; (3) in the smallest cantonal type (155 × 225 cm) a wider basin takes room from the turning space.",
+  "explanation": "Found in MH-1211, proved in MH-1218. Who is affected: an investor who builds the accessible toilet of a school, health centre or other public building in Kanton Sarajevo. All three standard types of the cantonal decree must have a washbasin of 30 × 50 cm; the federal decree asks for one at least 60 cm wide. Both put it at 80 cm. Neither side of the cantonal basin is 60 cm. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, and the two acts belong to two legal orders with no clause that gives way, so neither age nor speciality settles the pair. What it rests on: (1) the cantonal size is read as fixed: it is a mark of a 'standardised type', and the decree writes 'najmanja', 'minimalna' or 'minimum' where it means a minimum. Against that, the same list gives the door as 'širine 90 cm' while points 4.2.1 and 5.3 use 90 cm as a minimum for other doors. Read as a minimum, a basin of 60 cm meets both (not_genuine_if_minimum); (2) both items are read as describing the one washbasin of the cabin; two basins, one of each size, would have what each names (two_basins) but would not be a standard type; (3) whether the smaller basin is a condition of a greater degree of accessibility (čl. 1 st. 2 of the federal decree) is an open term. The federal decree rests on a law on planning at the level of the Federation; its reach to buildings under cantonal permits follows from its own čl. 5 and čl. 59 (supervision also by the cantonal inspection).",
   "found_in": "MH-1211",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1655",
+    "theorem": "BihLaw.Findings.Bih1655.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "uvjeta većeg stepena pristupačnosti",
+      "article": "FBiH Uredba 48/09 čl. 1 st. 2",
+      "decided_by": "the authority deciding on the building permit and the inspection (čl. 59), under court review",
+      "why": "the decree gives no scale for comparing two measures; the conflict rests on the authority not having found the smaller basin, which leaves more room to turn, to be such a condition (a hypothesis of the theorem)"
+    }
+  ]
 }

@@ -25,7 +25,19 @@
       "quote": "a širinu najmanje 200 cm"
     }
   ],
-  "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: whoever builds bus, tram or trolleybus stops in Kanton Sarajevo, and the wheelchair users who wait and turn there. Both decrees ask for a width of at least 200 cm. The cantonal one adds an exception down to 140 cm; the federal one has none. A stop 150 cm wide is allowed by one and forbidden by the other. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, so its age alone does not end it. Doubts: (1) a stop of 200 cm honours both; the clash is between a permission and a prohibition; (2) the condition of the exception is printed 'if there is room' ('ukoliko postoje prostorne mogućnosti'), which makes no sense for a narrower stop and is probably a slip for 'if there is no room'; under either reading there are stops to which it applies; (3) the federal decree is later and may be read as replacing the exception, but nothing says so.",
+  "explanation": "Found in MH-1211, proved in MH-1218. Who is affected: whoever builds bus, tram or trolleybus stops in Kanton Sarajevo, and the wheelchair users who wait and turn there. Both decrees ask for a width of at least 200 cm. The cantonal one adds that a stop 'može biti uža', down to 140 cm; the federal one has no exception for the width. A stop 150 cm wide is allowed by one and forbidden by the other. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, and the two acts belong to two legal orders with no clause that gives way, so neither age nor speciality settles the pair. What it rests on: (1) the clash is between a permission and a prohibition; a stop of 200 cm honours both; (2) the exception applies 'if there is room' ('ukoliko postoje prostorne mogućnosti'), an open term. As printed it makes little sense for a narrower stop and is probably a slip for 'if there is no room'. The conflict is proved on both readings (conflict, conflict_if_slip); (3) čl. 1 st. 2 of the federal decree protects conditions of a greater degree of accessibility, and leave to build a narrower stop is not one. The federal decree rests on a law on planning at the level of the Federation; its reach to buildings under cantonal permits follows from its own čl. 5 and čl. 59 (supervision also by the cantonal inspection).",
   "found_in": "MH-1211",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1657",
+    "theorem": "BihLaw.Findings.Bih1657.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "ukoliko postoje prostorne mogućnosti",
+      "article": "KS Uredba 5/00 Prilog tač. 2.1",
+      "decided_by": "the authority deciding on the urban-planning consent and the building permit, under court review",
+      "why": "the decree gives no measure of the room a site must have; the conflict rests on the authority finding the condition met (a hypothesis of the theorem)"
+    }
+  ]
 }

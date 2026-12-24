@@ -25,7 +25,11 @@
       "quote": "dopušteni nagib do max. 6%"
     }
   ],
-  "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds an access ramp in Kanton Sarajevo, and the wheelchair user who climbs it. The cantonal decree prefers a slope of 5 % and allows up to 8,3 %, whatever the height; the federal decree allows at most 6 %. A ramp of 8 % is allowed by one and forbidden by the other. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, so its age alone does not end it. The federal clause on a greater degree of accessibility (čl. 1 st. 2) does not help: a steeper ramp is less accessible. Doubts: (1) a ramp of 6 % or less honours both; the clash is between a permission and a prohibition; (2) the federal decree is later and may be read as replacing the cantonal limit, but nothing says so and the cantonal law of 2017 applies the cantonal decree without a reservation; (3) the drawings in the federal annex show '5–8,3 %' (seen as images in MH-911); they are examples and the text is the rule.",
+  "explanation": "Found in MH-1211, proved in MH-1218. Who is affected: an investor who builds an access ramp in Kanton Sarajevo, and the wheelchair user who climbs it. The cantonal decree calls a slope of 5 % desirable and allows up to 8,3 %, whatever the height; the federal decree allows at most 6 %. A ramp of 8 % is allowed by one and forbidden by the other. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, and the two acts belong to two legal orders with no clause that gives way, so neither age nor speciality settles the pair. The federal clause on a greater degree of accessibility (čl. 1 st. 2) does not help: it protects stricter conditions, and leave to build a steeper ramp is not one. What it rests on: the cantonal clause is read as a permission, because it sets a desirable slope and beside it a steeper 'dopušteni' one, so it says in words that the steeper may be chosen. Read only as a ceiling, a ramp of at most 6 % honours both and there is no conflict (not_genuine_if_only_ceiling); two ceilings between duties never collide. The drawings in the federal annex show '5–8,3 %' (seen as images in MH-911); they are examples and the text is the rule. The federal decree rests on a law on planning at the level of the Federation; its reach to buildings under cantonal permits follows from its own čl. 5 and čl. 59 (supervision also by the cantonal inspection).",
   "found_in": "MH-1211",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1653",
+    "theorem": "BihLaw.Findings.Bih1653.conflict"
+  }
 }

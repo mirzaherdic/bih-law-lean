@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1218 · Kanton Sarajevo accessibility decree vs the FBiH decree: BIH-1652, 1653, 1654, 1655, 1657 proved (ramp width and slope, sockets, washbasin, stops; 1652, 1654, 1655, 1657 on open terms); BIH-1656 rejected (bell and cord are two parts of one device)
 - 2026-12-24 · MH-1217 · BIH-1645 (K10 decree ends the federal accessibility decree's application), BIH-1646 (ramp slope) and BIH-1647 (ramp width, open term on greater accessibility) proved; BIH-1648 (parking sizes), 1649, 1650 (periods as outer limits) and 1651 (ramp as special rule beside the lift) rejected with theorems
 - 2026-12-24 · MH-1215 · Cross-check: BIH-1050, BIH-1051 (who appoints the director of the ZDK health insurance institute) and BIH-1053 (extended health insurance determined by the Government or by the Assembly) certified; second formalizations written blind
 - 2026-12-24 · MH-1477 · FBiH law on the survey and cadastre of land: 12/87 and 26/90 transcribed from the gazette pages and applied (fines, čl. 92–93); 4/93 and 13/94 still missing, so the fines stay uncited; the gazette of 14/78 not found on sistory.si
