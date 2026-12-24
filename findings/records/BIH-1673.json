@@ -1,7 +1,7 @@
 {
   "id": "BIH-1673",
-  "title": "Verification of a pharmacy (health care institution): the request must enclose a positive opinion of the chamber and, for a public pharmacy, of the public health institute (FBiH pharmacy rulebook 44/12 čl. 41 st. 2 with čl. 46 st. 1) vs the law asks only for an opinion (FBiH Zakon o zdravstvenoj zaštiti čl. 56) and ties the decision to the conditions the law sets (čl. 57 st. 1; Zakon o apotekarskoj djelatnosti čl. 12 st. 1)",
-  "kind": "duty_conflict",
+  "title": "Verification of a pharmacy (health care institution) after an unfavourable opinion: the request must enclose a positive opinion of the chamber and, for a public pharmacy, of the public health institute (FBiH pharmacy rulebook 44/12 čl. 41 st. 2 with čl. 45 st. 1, 46 st. 1) vs the laws ask only for an opinion (FBiH Zakon o zdravstvenoj zaštiti čl. 56) and let the minister find the conditions met when those the law sets are (čl. 57; Zakon o apotekarskoj djelatnosti čl. 12 st. 1)",
+  "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
   "severity": "medium",
@@ -14,6 +14,15 @@
       "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
       "article": "čl. 57 st. 1",
       "quote": "Zdravstvena ustanova može obavljati zdravstvenu djelatnost, ako nadležno ministarstvo zdravstva rješenjem utvrdi da su ispunjeni uslovi propisani zakonom za obavljanje zdravstvene djelatnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 57 st. 3",
+      "quote": "Ispunjenost uslova za zdravstvene ustanove iz člana 53. st. 4., 5. i 6. ovog zakona rješenjem utvrđuje nadležni kantonalni ministar."
     },
     {
       "jurisdiction": "fbih",
@@ -57,11 +66,33 @@
       "act": "Pravilnik o bližim uvjetima u pogledu prostora, opreme i kadra, kriterijima za osnivanje i obavljanje apotekarske djelatnosti u svim organizacionim oblicima, kao i načinu i postupku njihove verifikacije",
       "gazette": "Službene novine Federacije BiH 44/12, 23/13, 27/14, 36/19",
       "url": "https://fmoh.gov.ba/uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf",
+      "article": "čl. 45 st. 1",
+      "quote": "Po prijemu uredno dokumentiranih zahtjeva iz čl. 41, 42. i 43. ovog pravilnika"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima u pogledu prostora, opreme i kadra, kriterijima za osnivanje i obavljanje apotekarske djelatnosti u svim organizacionim oblicima, kao i načinu i postupku njihove verifikacije",
+      "gazette": "Službene novine Federacije BiH 44/12, 23/13, 27/14, 36/19",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf",
       "article": "čl. 46 st. 1",
       "quote": "Na osnovu podnijetog dokumentiranog zahtjeva iz čl. 41, 42. i 43. ovog pravilnika"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 162 st. 1 tač. 9",
+      "quote": "da pribavi pozitivno mišljenje nadležne komore o opravdanosti osnivanja privatne prakse."
     }
   ],
-  "explanation": "Found in MH-950 (documentation/leads/mh-950-fbih-pharmacy-rulebooks.md). Addressee: the cantonal minister of health (and ministry) deciding a founder's request. The pharmacy twin of BIH-0415 and BIH-0389, both still candidates. Situation: a pharmacy institution meets every condition of premises, equipment, staff, stock, safety, waste and the geographic and demographic criteria; it encloses the chamber's opinion, and the opinion is negative. Why it collides: under the health care law the ministry finds by ruling whether 'uslovi propisani zakonom' are met (čl. 57 st. 1); the pharmacy law lists them for an institution in čl. 12 st. 1, six items with no opinion among them; the founder's duty is to enclose an opinion (čl. 56 st. 1), which this one did. Under the rulebook the request must carry a 'pozitivno mišljenje' and the ruling is made on the documented request, so it is refused. What this pair adds to BIH-0415: the pharmacy law itself asks for a 'pozitivno mišljenje' of the chamber where it wants one, for private practice (čl. 20 st. 1 tač. 9), and not for an institution (čl. 12), which speaks against reading a positive opinion into čl. 56. Doubts, as for BIH-0415: (1) čl. 57 st. 1 does not say what a negative opinion does, and MH-646 and MH-667 left the twin unproved for that reason; (2) the rulebook rests on čl. 12 st. 4 of the pharmacy law, which lets the minister set also 'kriterije za osnivanje' (wider than čl. 55 st. 4 of the health care law behind 5/20), and a favourable opinion might be read as such a criterion. The rulebook asks the same for the international pharmacy, a branch and a depot (čl. 41a, 42a, 42b). Priority: a law and a federal minister's rulebook of one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, no express clause gives way. Dates: the rulebook is in force from 31. 5. 2012 (44/12), the pharmacy law from 22. 7. 2010; no amendment of the provisions cited was found.",
+  "explanation": "Formalized and proved in MH-1244 (BihLaw.Findings.Bih1673.conflict on the chamber's opinion; conflict_institute on the public health institute's, for a public pharmacy); a second, blind formalization is due before it can be certified. The kind was changed from duty_conflict to permission_conflict: the claim is that the laws LET the minister find the conditions met after a negative opinion and the rulebook does not. It does not claim that the minister must, the point on which MH-646 and MH-667 left BIH-0389 and BIH-0415. Do čl. 12 and čl. 20 st. 1 tač. 9 of the pharmacy law decide it? Yes for this claim: čl. 12 st. 1 is a closed list ('i to:') with no opinion in it, and čl. 20 st. 1 tač. 9 asks for a 'pozitivno mišljenje' for private practice only. The health care law makes the same difference inside one act: 'pozitivno mišljenje' in čl. 162 st. 1 tač. 9, 'saglasnost' in čl. 59 st. 1, only 'mišljenje' in čl. 56; the chamber gives its opinion to the minister (čl. 222 st. 1 alineja 3), who decides. The certified BIH-0842 reads 'mišljenje' against 'pozitivno mišljenje' the same way. They do not decide whether the minister must rule favourably. Delegation: čl. 12 st. 4 lets the rulebook detail the conditions and criteria 'iz stava 1.', where the criteria are the geographic and demographic ones (rulebook čl. 3-5); the rulebook rests the opinion on čl. 56, not on čl. 12. Remaining doubt: a reader who takes 'kriterije za osnivanje' in čl. 12 st. 4 as free of st. 1 may see a favourable opinion as such a criterion. Controls: no_collision_positive, no_collision_earlier (rulebook čl. 52). Notes from the candidate search follow; they argue the duty shape. Found in MH-950 (documentation/leads/mh-950-fbih-pharmacy-rulebooks.md). Addressee: the cantonal minister of health (and ministry) deciding a founder's request. The pharmacy twin of BIH-0415 and BIH-0389, both still candidates. Situation: a pharmacy institution meets every condition of premises, equipment, staff, stock, safety, waste and the geographic and demographic criteria; it encloses the chamber's opinion, and the opinion is negative. Why it collides: under the health care law the ministry finds by ruling whether 'uslovi propisani zakonom' are met (čl. 57 st. 1); the pharmacy law lists them for an institution in čl. 12 st. 1, six items with no opinion among them; the founder's duty is to enclose an opinion (čl. 56 st. 1), which this one did. Under the rulebook the request must carry a 'pozitivno mišljenje' and the ruling is made on the documented request, so it is refused. What this pair adds to BIH-0415: the pharmacy law itself asks for a 'pozitivno mišljenje' of the chamber where it wants one, for private practice (čl. 20 st. 1 tač. 9), and not for an institution (čl. 12), which speaks against reading a positive opinion into čl. 56. Doubts, as for BIH-0415: (1) čl. 57 st. 1 does not say what a negative opinion does, and MH-646 and MH-667 left the twin unproved for that reason; (2) the rulebook rests on čl. 12 st. 4 of the pharmacy law, which lets the minister set also 'kriterije za osnivanje' (wider than čl. 55 st. 4 of the health care law behind 5/20), and a favourable opinion might be read as such a criterion. The rulebook asks the same for the international pharmacy, a branch and a depot (čl. 41a, 42a, 42b). Priority: a law and a federal minister's rulebook of one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, no express clause gives way. Dates: the rulebook is in force from 31. 5. 2012 (44/12), the pharmacy law from 22. 7. 2010; no amendment of the provisions cited was found.",
   "found_in": "MH-950",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1673",
+    "theorem": "BihLaw.Findings.Bih1673.conflict"
+  }
 }
