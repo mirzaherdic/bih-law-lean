@@ -13,7 +13,7 @@
       "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
       "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
       "article": "čl. 93 st. 3",
-      "quote": "prijem namještenika u radni odnos na određeno vrijeme do tri mjeseca može se izvršiti bez javnog oglasa"
+      "quote": "prijem namještenika u radni odnos na određeno vrijeme do tri mjeseca može se izvršiti bez javnog oglasa u slučaju kada se zbog žurnog i neodložnog vršenja određenih poslova nije mogao pravodobno provesti javni oglas"
     },
     {
       "jurisdiction": "fbih",
@@ -43,7 +43,19 @@
       "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
     }
   ],
-  "explanation": "Found in MH-936. Addressee: the head of the body. Witness: work is urgent and the head employs a person from outside for urgent work for up to three months, publishing nothing before the person starts. The cantonal law allows that; the federal law has the admission to fixed-term employment follow čl. 23 to 26, that is a public advertisement, and fines employment contrary to čl. 30 (čl. 74 st. 1 tač. 8). The federal law has no exception for urgency. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and was left so when 103/21 amended it after U-27/09. That judgment struck the same words from čl. 1 of the Zakon o državnoj službi only. Main doubt: a law journal reports its reasoning as this: the matter is one of joint competence (Ustav FBiH čl. III.2, social policy) and the Parliament of the Federation regulated it for the cantons without their consent. On that ground the employees law would fall for the cantons too; no judgment says so in anything read here, and until one does the law stands as written. The judgment itself could not be read (the Court's site did not answer). If the federal law does not bind the canton, the pair falls. Priority: two legal orders, so specialis and posterior do not order the norms. Čl. 30 st. 7 could be read as the procedure once a vacancy is advertised; it says without limit that the admission is carried out by those articles.",
+  "explanation": "Found in MH-936, formalized in MH-1014 (BihLaw.Findings.Bih1350.conflict). Addressee: the head of the body. Witness: an employee of a cantonal ministry falls ill, the work cannot wait, and the head admits a person for two months, publishing nothing first. The cantonal law allows that; the federal law has the admission to fixed-term employment follow čl. 23 to 26, that is a public advertisement, and fines employment contrary to čl. 30 (čl. 74 st. 1 tač. 8). Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1) and told the cantons to repeal their own laws on employees (čl. 79); 103/21 amended it after U-27/09 and left čl. 1 as it was. Settled as in MH-937, MH-1008 and MH-1010: it applies to the canton as long as the Constitutional Court of FBiH has not found that law itself unconstitutional (Ustav FBiH čl. IV.C.12 tač. b; a court that doubts a law refers it to that Court, čl. IV.C.11). The canton's own law shows that the federal one was applied to its employees after that judgment (čl. 115: pending cases end under 49/05). U-27/09 (20. 4. 2010, 34/10), read in MH-1014, found only the words 'kantona, grada i općine' in čl. 1 st. 1 of the Zakon o državnoj službi unconstitutional. Main doubt: its reasons fit the employees law. The Court holds that the employment of officials is social policy, a joint competence (čl. III.2 tač. e), that the Constitution does not let the Parliament of the Federation regulate it alone for levels other than the federal one, and it recalls the cantons' competence for public services (čl. III.4). If the Court applied that to the employees law, this pair would fall; no such decision was found. Readings followed: the theorem takes as a hypothesis that the work is urgent within the cantonal čl. 93 st. 3 (open term, judged by the head). The federal law has no exception for urgency; it knows fixed-term employment for temporary work of at most two years and to replace an absent employee (čl. 30 st. 1, 6). Čl. 30 st. 7 could be read as the procedure once a vacancy is advertised; it says without limit that the admission is carried out by those articles, and it does not name čl. 21 and 22 on the internal advertisement. Scope: the canton's own bodies (cantonal čl. 1 st. 1) and employees doing supplementary work, the only ones the cantonal law calls namještenici (čl. 1 st. 4, 79, 81). For local self-government and other services the cantonal čl. 1 st. 2 and čl. 112 apply the law only 'ako posebnim zakonom nije drukčije propisano', so there it may give way to the federal law; they are outside the claim. The cantonal čl. 118 ends the application of 'drugi propisi koji su u suprotnosti s odredbama ovog Zakona'; it names no federal law and is not read as ending the federal one. Priority: two legal orders, so specialis and posterior do not order the norms. The judgment was read in the Wayback Machine's copy of the Court's page (pid=95), not in the gazette.",
   "found_in": "MH-936",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1350",
+    "theorem": "BihLaw.Findings.Bih1350.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "zbog žurnog i neodložnog vršenja određenih poslova nije mogao pravodobno provesti javni oglas",
+      "article": "Zakon o državnim službenicima i namještenicima (Kanton 10) čl. 93 st. 3",
+      "decided_by": "the head of the body, under administrative inspection and court review",
+      "why": "the law gives no criteria for which work is urgent and cannot wait"
+    }
+  ]
 }

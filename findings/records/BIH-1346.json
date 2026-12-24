@@ -16,6 +16,15 @@
       "quote": "Pravo prijavljivanja na ovaj oglas imaju namještenici iz tijela državne službe u Županiji."
     },
     {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+      "article": "čl. 3 st. 2",
+      "quote": "Upošljavanje u tijelima državne službe, državnih službenika i namještenika bez javnog natječaja odnosno javnog oglasa moguće je samo u slučajevima i prema uvjetima izričito propisanim ovim Zakonom."
+    },
+    {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
@@ -34,7 +43,11 @@
       "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
     }
   ],
-  "explanation": "Found in MH-936. Addressee: the head of the body and the commission that sorts the applications. Witness: an employee of a federal body, or of another canton, who meets the conditions of the post applies in time. The federal law gives that person the right to apply, so the application must be considered; under the cantonal list of those entitled it must be put among those that do not qualify. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and was left so when 103/21 amended it after U-27/09. That judgment struck the same words from čl. 1 of the Zakon o državnoj službi only. Main doubt: a law journal reports its reasoning as this: the matter is one of joint competence (Ustav FBiH čl. III.2, social policy) and the Parliament of the Federation regulated it for the cantons without their consent. On that ground the employees law would fall for the cantons too; no judgment says so in anything read here, and until one does the law stands as written. The judgment itself could not be read (the Court's site did not answer). If the federal law does not bind the canton, the pair falls. Priority: two legal orders, so specialis and posterior do not order the norms. Further doubt: the cantonal sentence may be read as a statement of who has a right, not as a ban on considering others.",
+  "explanation": "Found in MH-936, formalized in MH-1014 (BihLaw.Findings.Bih1346.conflict). Addressee: the head of the body and the commission that sorts the applications. Witness: an employee of a ministry of another canton, who meets the conditions of the post, applies in time to the internal advertisement of a Kanton 10 ministry. The federal law gives that person the right to apply, so the commission must list the applicant among those from whom the head may admit (čl. 22 st. 2, 3); the cantonal law gives the right only to employees of bodies in the canton. The same holds for an employee of a federal body outside the canton (collide). Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1) and told the cantons to repeal their own laws on employees (čl. 79); 103/21 amended it after U-27/09 and left čl. 1 as it was. Settled as in MH-937, MH-1008 and MH-1010: it applies to the canton as long as the Constitutional Court of FBiH has not found that law itself unconstitutional (Ustav FBiH čl. IV.C.12 tač. b; a court that doubts a law refers it to that Court, čl. IV.C.11). The canton's own law shows that the federal one was applied to its employees after that judgment (čl. 115: pending cases end under 49/05). U-27/09 (20. 4. 2010, 34/10), read in MH-1014, found only the words 'kantona, grada i općine' in čl. 1 st. 1 of the Zakon o državnoj službi unconstitutional. Main doubt: its reasons fit the employees law. The Court holds that the employment of officials is social policy, a joint competence (čl. III.2 tač. e), that the Constitution does not let the Parliament of the Federation regulate it alone for levels other than the federal one, and it recalls the cantons' competence for public services (čl. III.4). If the Court applied that to the employees law, this pair would fall; no such decision was found. Readings followed: the cantonal sentence excludes others and does not only name who has a right, because an admission by internal advertisement is an employment without a public one, which čl. 3 st. 2 of the same law allows only in the cases and under the conditions it expressly lays down, and čl. 113 st. 1 a), e) fines the head who acts otherwise. If it were read as leaving the head free to consider others, the pair would fall. Whether 'u Županiji' takes in the offices of federal bodies in the canton is left open; they are outside the claim. Scope: the canton's own bodies (cantonal čl. 1 st. 1) and employees doing supplementary work, the only ones the cantonal law calls namještenici (čl. 1 st. 4, 79, 81). For local self-government and other services the cantonal čl. 1 st. 2 and čl. 112 apply the law only 'ako posebnim zakonom nije drukčije propisano', so there it may give way to the federal law; they are outside the claim. The cantonal čl. 118 ends the application of 'drugi propisi koji su u suprotnosti s odredbama ovog Zakona'; it names no federal law and is not read as ending the federal one. Priority: two legal orders, so specialis and posterior do not order the norms. The judgment was read in the Wayback Machine's copy of the Court's page (pid=95), not in the gazette.",
   "found_in": "MH-936",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1346",
+    "theorem": "BihLaw.Findings.Bih1346.conflict"
+  }
 }

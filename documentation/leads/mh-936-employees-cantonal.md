@@ -20,7 +20,8 @@ reported ground: the employment of civil servants is social policy, a joint comp
 Parliament no power to regulate it alone for levels other than the federal one; čl. III.4 (public services) is recalled too. The operative
 part names only čl. 1 st. 1 of the ZDS. By Ustav FBiH čl. IV.C.12 tač. b the law the Court found unconstitutional is not applied, and by čl.
 IV.C.11 a court that doubts another law refers it. So **ZN binds the cantons until the Court decides on ZN itself**, as MH-937 held; the
-certify batches need not reopen this, only state the doubt.
+certify batches need not reopen this, only state the doubt. The same page carries the
+Court's ruling of 22. 2. 2011 that the judgment had not been carried out (MH-1014).
 
 ## Candidates (53)
 
