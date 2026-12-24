@@ -91410,7 +91410,25 @@
         "quote": "dokaz da naučnoistraživačka organizacija u radnom odnosu sa punim radnim vremenom ima potreban broj naučnih radnika u skladu sa članom 3. stav (2) tačka c), odnosno stav (3) ovog pravilnika"
       }
     ],
-    "explanation": "Addressees: a research centre applying for entry in the register and the Ministry that decides on it. Čl. 54 lets a centre do research in the general interest when it has a programme, three researchers employed full time (one in a scientific title, two research associates or higher) and premises and equipment. Without entry in the register it cannot take part in the programmes of čl. 16 (čl. 59 st. 2). The rulebook states its conditions for every 'naučnoistraživačka organizacija' and gives only the numbers of the institutes: four researchers (čl. 39 of the law) or, after the slash, five (čl. 41); its čl. 3 st. 3 makes one exception, for institutes in the social sciences and humanities. Witness: a centre with a programme, premises and exactly three such researchers. Under the law it may do the research; under the rulebook its application is refused, so it may not. Priority: the rulebook is a bylaw of the minister under čl. 59 st. 4 of the law, so the law is the higher rule; the conflict asks whether the bylaw took away what the law gives. Čl. 59 st. 4 lets the minister regulate 'bliže' the conditions and procedure of entry; čl. 59 st. 1 ties the entry to the conditions 'u skladu sa ovim zakonom'. The same centre must also show results of research (čl. 3 st. 2 b) and documentation or a library (f), which čl. 54 does not ask, and a statute (čl. 3 st. 1), although under čl. 53 it is an organisational unit governed by the statute of the legal person it belongs to. Doubts: (1) item c) speaks of 'oblast nauke kojom se institut bavi', so it may be read as addressed to institutes only; then a centre would be entered without any condition on staff in the rulebook, and the Ministry would apply čl. 54 of the law directly; the lead-in of st. 2, the proof of čl. 4 st. 3 ('naučnoistraživačka organizacija … u skladu sa članom 3. stav (2) tačka c)') and item d), the only one limited in words to institutes, speak against that reading; (2) the slash gives no rule for which number applies to which organisation. Text: the rulebook with 18/22 applied by hand; the law with its amendments to 18/25. Search and comparison: documentation/leads/mh-1265-tk-research-bylaws.md."
+    "explanation": "Addressees: a research centre applying for entry in the register and the Ministry that decides on it. Čl. 54 lets a centre do research in the general interest when it has a programme, three researchers employed full time (one in a scientific title, two research associates or higher) and premises and equipment. Without entry in the register it cannot take part in the programmes of čl. 16 (čl. 59 st. 2). The rulebook states its conditions for every 'naučnoistraživačka organizacija' and gives only the numbers of the institutes: four researchers (čl. 39 of the law) or, after the slash, five (čl. 41); its čl. 3 st. 3 makes one exception, for institutes in the social sciences and humanities. Witness: a centre with a programme, premises and exactly three such researchers. Under the law it may do the research; under the rulebook its application is refused, so it may not. Priority: the rulebook is a bylaw of the minister under čl. 59 st. 4 of the law, so the law is the higher rule; the conflict asks whether the bylaw took away what the law gives. Čl. 59 st. 4 lets the minister regulate 'bliže' the conditions and procedure of entry; čl. 59 st. 1 ties the entry to the conditions 'u skladu sa ovim zakonom'. The same centre must also show results of research (čl. 3 st. 2 b) and documentation or a library (f), which čl. 54 does not ask, and a statute (čl. 3 st. 1), although under čl. 53 it is an organisational unit governed by the statute of the legal person it belongs to. Reading (decided in MH-1268): item c) says 'oblast nauke kojom se institut bavi', but it is read as a condition for every research organisation: the lead-in of st. 2 names 'naučnoistraživačka organizacija'; item d), which is for institutes only, says so ('za naučnoistraživačke institute') and item c) does not; čl. 4 st. 3 has every applicant file proof that the 'naučnoistraživačka organizacija' has the number of čl. 3 st. 2 c) or st. 3, and an incomplete application is rejected (čl. 5 st. 4); the rulebook states no other number for centres or associations. The finding rests on that reading: were item c) for institutes only, nothing would collide (theorem no_collision_if_institutes_only). The slash in item c) does not say which number is for whom; the proof takes the reading most favourable to the applicant, that either number is enough. The proof takes as given that the Ministry finds the centre's three researchers competent and its premises and means sufficient (open terms). Text: the rulebook with 18/22 applied by hand; the law with its amendments to 18/25. Search and comparison: documentation/leads/mh-1265-tk-research-bylaws.md.",
+    "open_terms": [
+      {
+        "term": "kompetentna za istraživanje i razvoj iz oblasti istraživanja koja su od interesa za pravno lice u čijem je sastavu istraživački centar",
+        "article": "čl. 54 st. 1 tač. b",
+        "decided_by": "the Ministry of Education and Science of Tuzlanski kanton, after the opinion of the Cantonal Council",
+        "why": "the law gives no measure of competence beyond the titles it counts separately"
+      },
+      {
+        "term": "prostor, opremu i druga potrebna sredstva za ostvarivanje programa i projekata",
+        "article": "čl. 54 st. 1 tač. c",
+        "decided_by": "the Ministry of Education and Science of Tuzlanski kanton, after the opinion of the Cantonal Council",
+        "why": "what is needed depends on the centre's programme; the law names no list"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih1722",
+      "theorem": "BihLaw.Findings.Bih1722.conflict"
+    }
   },
   {
     "id": "BIH-1723",
@@ -91430,6 +91448,15 @@
         "article": "čl. 57 st. 1",
         "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
         "quote": "Udruženje mora imati najmanje dva člana u naučnom zvanju da bi moglo obavljati naučnoistraživačku djelatnost radi ostvarenja općeg interesa iz člana 16. ovog zakona."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 17 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "Programe iz člana 16. stav (1) ovog zakona mogu ostvarivati: ANU BiH, visokoškolske ustanove, naučnoistraživačke organizacije … na način i pod uslovima utvrđenim ovim zakonom."
       },
       {
         "jurisdiction": "canton:Tuzlanski",
@@ -91486,7 +91513,11 @@
         "quote": "dokaz da naučnoistraživačka organizacija u radnom odnosu sa punim radnim vremenom ima potreban broj naučnih radnika u skladu sa članom 3. stav (2) tačka c), odnosno stav (3) ovog pravilnika"
       }
     ],
-    "explanation": "Addressees: a scientific association applying for entry in the register and the Ministry that decides on it. The law counts associations among the research organisations (čl. 34) and sets one condition for research in the general interest: two members in a scientific title. They need not be employed by it. Without entry it cannot take part in the programmes of čl. 16 (čl. 59 st. 2). The rulebook requires of every 'naučnoistraživačka organizacija' four or five researchers employed full time, and proof of it with the application. Witness: an association of university teachers with two members in a scientific title and no employees. Under the law it may do the research; under the rulebook it cannot be entered, so it may not. Priority: the rulebook is a bylaw of the minister under čl. 59 st. 4 of the law, so the law is the higher rule; the conflict asks whether the bylaw took away what the law gives. Čl. 59 st. 4 lets the minister regulate 'bliže' the conditions and procedure of entry; čl. 59 st. 1 ties the entry to the conditions 'u skladu sa ovim zakonom'. The rulebook also asks an association for a research programme, results, premises and equipment, and documentation or a library, none of which čl. 57 names. Doubts: (1) čl. 57 is worded as a necessary condition ('mora imati … da bi moglo'), so it does not say in terms that two members are sufficient; but čl. 57 st. 2 has the Ministry establish that condition and no other; (2) item c) speaks of what 'institut' deals with and may be read as addressed to institutes only (see BIH-1722). Text: the rulebook with 18/22 applied by hand; the law with its amendments to 18/25. Search and comparison: documentation/leads/mh-1265-tk-research-bylaws.md."
+    "explanation": "Addressees: a scientific association applying for entry in the register and the Ministry that decides on it. The law counts associations among the research organisations (čl. 34) and sets one condition for research in the general interest: two members in a scientific title. They need not be employed by it. Without entry it cannot take part in the programmes of čl. 16 (čl. 59 st. 2). The rulebook requires of every 'naučnoistraživačka organizacija' four or five researchers employed full time, and proof of it with the application. Witness: an association of university teachers with two members in a scientific title and no employees. Under the law it may do the research; under the rulebook it cannot be entered, so it may not. Priority: the rulebook is a bylaw of the minister under čl. 59 st. 4 of the law, so the law is the higher rule; the conflict asks whether the bylaw took away what the law gives. Čl. 59 st. 4 lets the minister regulate 'bliže' the conditions and procedure of entry; čl. 59 st. 1 ties the entry to the conditions 'u skladu sa ovim zakonom'. The rulebook also asks an association for a research programme, results, premises and equipment, and documentation or a library, none of which čl. 57 names. The permission: čl. 57 st. 1 is worded as a necessary condition ('mora imati … da bi moglo'), so by itself it does not say that two members are enough. The permission is that of čl. 17 st. 1: research organisations may carry out the programmes of čl. 16 'na način i pod uslovima utvrđenim ovim zakonom', associations are research organisations (čl. 34 g), and the only condition this law sets for them is čl. 57, whose fulfilment the Ministry establishes (st. 2). On the reading that čl. 17 and 57 leave room for further conditions in a bylaw there would be no conflict. Reading (decided in MH-1268): item c) says 'oblast nauke kojom se institut bavi', but it is read as a condition for every research organisation: the lead-in of st. 2 names 'naučnoistraživačka organizacija'; item d), which is for institutes only, says so ('za naučnoistraživačke institute') and item c) does not; čl. 4 st. 3 has every applicant file proof that the 'naučnoistraživačka organizacija' has the number of čl. 3 st. 2 c) or st. 3, and an incomplete application is rejected (čl. 5 st. 4); the rulebook states no other number for centres or associations. The finding rests on that reading: were item c) for institutes only, nothing would collide (theorem no_collision_if_institutes_only). The slash in item c) does not say which number is for whom; the proof takes the reading most favourable to the applicant, that either number is enough. Text: the rulebook with 18/22 applied by hand; the law with its amendments to 18/25. Search and comparison: documentation/leads/mh-1265-tk-research-bylaws.md.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1723",
+      "theorem": "BihLaw.Findings.Bih1723.conflict"
+    }
   },
   {
     "id": "BIH-1724",
@@ -91571,7 +91602,31 @@
         "quote": "pored uslova utvrđenih u stavu (1) i stavu (2) tačke a), b), d) i e) ovog člana"
       }
     ],
-    "explanation": "Addressees: a research institute (naučnoistraživački institut) in the natural, technical, medical or biotechnical sciences applying for entry in the register, and the Ministry that decides on it. Čl. 39 st. 1 lists five conditions: programme, results, four researchers, a programme for young researchers, premises and equipment. Scientific documentation or a library is a condition only of the research and development institute (čl. 41 st. 1 e). The rulebook puts the two lists together and requires the documentation or library of every research organisation; st. 3 exempts only institutes in the social sciences and humanities from it, and čl. 5 st. 6 has the commission check it on the spot. Witness: an institute of chemistry that meets čl. 39 a) to e) and has neither. Under the law it may do research in the general interest; under the rulebook it is not entered, and without entry it may not (čl. 59 st. 2). Priority: the rulebook is a bylaw of the minister under čl. 59 st. 4 of the law, so the law is the higher rule; the conflict asks whether the bylaw took away what the law gives. Čl. 59 st. 4 lets the minister regulate 'bliže' the conditions and procedure of entry; čl. 59 st. 1 ties the entry to the conditions 'u skladu sa ovim zakonom'. Doubts: (1) 'druga potrebna sredstva' in čl. 39 st. 1 e) could cover documentation, but čl. 41 lists the two separately; (2) 'naučno-informativna dokumentacija' is easily met in practice, so few institutes would be refused; (3) items a) to c) mark by a slash what is for which institute and item f) could be meant for the second kind only, but it carries no such mark, and st. 3 would then not need to leave f) out. Text: the rulebook with 18/22 applied by hand; the law with its amendments to 18/25. Search and comparison: documentation/leads/mh-1265-tk-research-bylaws.md."
+    "explanation": "Addressees: a research institute (naučnoistraživački institut) in the natural, technical, medical or biotechnical sciences applying for entry in the register, and the Ministry that decides on it. Čl. 39 st. 1 lists five conditions: programme, results, four researchers, a programme for young researchers, premises and equipment. Scientific documentation or a library is a condition only of the research and development institute (čl. 41 st. 1 e). The rulebook puts the two lists together and requires the documentation or library of every research organisation; st. 3 exempts only institutes in the social sciences and humanities from it, and čl. 5 st. 6 has the commission check it on the spot. Witness: an institute of chemistry that meets čl. 39 a) to e) and has neither. Under the law it may do research in the general interest; under the rulebook it is not entered, and without entry it may not (čl. 59 st. 2). Priority: the rulebook is a bylaw of the minister under čl. 59 st. 4 of the law, so the law is the higher rule; the conflict asks whether the bylaw took away what the law gives. Čl. 59 st. 4 lets the minister regulate 'bliže' the conditions and procedure of entry; čl. 59 st. 1 ties the entry to the conditions 'u skladu sa ovim zakonom'. Readings (decided in MH-1268): (1) the documentation is not part of the 'druga potrebna sredstva' of čl. 39 st. 1 e): čl. 41 asks development institutes for the same means in item d) and for the documentation separately in item e), and the rulebook also lists the two apart; were it always part of them, nothing would collide (no_collision_if_means_include_it). (2) Item f) is for every research organisation: the lead-in of st. 2 names them all, item d) is marked for its institutes and f) is not, and čl. 5 st. 6 has the commission check it at the organisation that applied; were it for development institutes only, nothing would collide (no_collision_if_development_only). The practical effect is small, since the documentation is easily met. The proof takes as given that the Ministry finds the institute's results, staff and means sufficient (open terms). Text: the rulebook with 18/22 applied by hand; the law with its amendments to 18/25. Search and comparison: documentation/leads/mh-1265-tk-research-bylaws.md.",
+    "open_terms": [
+      {
+        "term": "rezultatima naučnoistraživačkog rada doprinosi razvoju nauke",
+        "article": "čl. 39 st. 1 tač. b",
+        "decided_by": "the Ministry of Education and Science of Tuzlanski kanton, after the opinion of the Cantonal Council",
+        "why": "a judgment of scientific value; the law gives no measure"
+      },
+      {
+        "term": "kompetentna za oblast nauke kojom se institut bavi",
+        "article": "čl. 39 st. 1 tač. c",
+        "decided_by": "the Ministry of Education and Science of Tuzlanski kanton, after the opinion of the Cantonal Council",
+        "why": "the law gives no measure of competence beyond the titles it counts separately"
+      },
+      {
+        "term": "prostor, opremu i druga potrebna sredstva za ostvarivanje programa i projekta",
+        "article": "čl. 39 st. 1 tač. e",
+        "decided_by": "the Ministry of Education and Science of Tuzlanski kanton, after the opinion of the Cantonal Council",
+        "why": "what is needed depends on the institute's programme; the law names no list"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih1724",
+      "theorem": "BihLaw.Findings.Bih1724.conflict"
+    }
   },
   {
     "id": "BIH-1725",

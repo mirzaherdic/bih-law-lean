@@ -34,6 +34,8 @@
 | BIH-1723 | LAW čl. 57 (association: two members in a scientific title) vs REG čl. 3 st. 2 c) | čl. 57 is worded as a necessary condition |
 | BIH-1724 | LAW čl. 39 (institute: no library) vs REG čl. 3 st. 2 f) (documentation or library) | 'druga potrebna sredstva' |
 
+MH-1268 formalized the three findings (`BihLaw/Findings/Bih1722.lean` to `Bih1724.lean`).
+
 Conditions by kind of organisation:
 
 | Condition | Institute, čl. 39 | Social-science institute, čl. 39 st. 2 | Development institute, čl. 41 | Centre, čl. 54 | Association, čl. 57 | REG čl. 3 |
