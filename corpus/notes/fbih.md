@@ -178,7 +178,7 @@ Acts: `fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-za
   disabilities, čl. 18a–18p (13/25 čl. 53). The ended articles are empty; `repealed` in `meta.json` quotes each ending clause.
 - **Never cite an ended article as current law.** Cantonal laws and KS čl. 27, 29 still refer to rights that now rest on 13/25 or 60/23. Čl. 6 st. 2, 26 st. 2, 97 st. 2–5, 98, 99 and 100 refer to ended articles.
 - **Text.** The register's 1999 page has no diacritics; they are restored by hand, so a doubtful diacritic is ours, a doubtful word is the source's (list in `meta.json`). 14/09 čl. 24 (15 days to report a
-  change) and 25 (repayment) are in force but not in the text: they are provisions of the amending law; the fine of čl. 98a belongs to čl. 24 of 14/09.
+  change) and 25 (repayment) are in force but not in the text: they are in an act of their own (MH-1569, `corpus/notes/fbih--social-protection.md`); the fine of čl. 98a belongs to čl. 24 of 14/09.
 - **Norms** (MH-1545): 142, conventions in `corpus/conventions/social-protection.md`. Norms on čl. 6 st. 2, 26 st. 2, 97 st. 2–5, 98 st. 1 (third item), 98a, 99, 100 and 106 carry
   a condition naming the ended or misprinted reference.
 - **Leads, not findings**: `documentation/leads/mh-1536-fbih-social-protection.md`; searched against the Kanton Sarajevo law in MH-1551 (`documentation/leads/mh-1551-ks-against-federal-social-protection.md`).

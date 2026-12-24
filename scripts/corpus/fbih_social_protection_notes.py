@@ -57,10 +57,11 @@ NOTES = [
     "54/04, 39/06, 14/09 and 40/18: gazette pages in a PDF on the site of the municipality Centar Sarajevo, byte for byte the file on the site of the "
     "Federal Ministry of Labour and Social Policy (read 2026-12-24). It has 45/16 only in Croatian, so that law is taken from the Government's "
     "Bosnian page. 16/23 is the Parliament's text of the law as adopted (applied from 1. 4. 2023); its gazette page was not read.",
-    "Provisions of the amending laws that are not in this text: 39/06 čl. 31-34 and 36; 14/09 čl. 13 (review of persons already "
-    "receiving rights), 20-23 (transition), 24 (a right lasts while its conditions do; the beneficiary reports a change within 15 days), 25 "
-    "(repayment of amounts not due), 26 and 27. The fine of čl. 98a for breach of 'člana 24. ovog Zakona' fits čl. 24 of 14/09, not čl. 24 of "
-    "this law, which is about medical commissions.",
+    "Provisions of the amending laws that are not in this text: 39/06 čl. 31-34 and 36 (read in MH-1569, not ingested: costs, transitional "
+    "decisions, returnees and bylaws for civilian victims of war, whose rights now rest on 60/23); 14/09 čl. 13 and 20-28, an act of their "
+    "own since MH-1569 (fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-…-14-09): among them čl. 24 (a right lasts while "
+    "its conditions do; the beneficiary reports a change within 15 days) and 25 (repayment of amounts not due). The fine of čl. 98a for "
+    "breach of 'člana 24. ovog Zakona' fits čl. 24 of 14/09, not čl. 24 of this law, which is about medical commissions.",
     "39/06 čl. 35 (words replaced throughout: 'tjelesno oštećenje' by 'oštećenje organizma', 'invalid' by 'civilna žrtva rata') and 54/04 čl. 2 "
     "('invalidska udruženja' by 'udruženja lica sa invaliditetom') are applied word by word where the text had the word.",
     "Act lists of Službene novine FBiH 1999-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-24): no other amending act. Not "

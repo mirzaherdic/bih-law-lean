@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **630** (cross-checked: **630**) · Candidates: **798** · Rejected: **459**
+Certified: **630** (cross-checked: **630**) · Candidates: **800** · Rejected: **459**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -11813,6 +11813,19 @@ Who: a home in Kanton Sarajevo with 100 places, 20 of them free, where 3 residen
   > Ustanova je dužna primiti na smještaj lice koje uputi centar za socijalni rad.
 - **Federation of BiH**, Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom, čl. 43 st. 3 (Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23) [source](https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm)
   > Izuzetno od odredbe stava 2. ovog člana, ustanova može uskratiti prijem upućenog lica u slučaju popunjenosti kapaciteta, kao i u slučaju da, s obzirom na svoju djelatnost, nije u mogućnosti pružiti odgovarajuće usluge korisnika.
+
+### BIH-2139 · Benefit paid without a right and without any fault of the beneficiary: must be returned (Kanton Sarajevo social protection law čl. 13a st. 3) vs return only in three named cases (FBiH law 14/09 čl. 25)
+
+Severity: high · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: a person in Kanton Sarajevo who receives the permanent allowance (federal čl. 22) under a decision, gave true data and reported every change, but had no right to it because the centre misjudged the facts. The amount paid is the one the decision set. Kanton Sarajevo čl. 13a st. 3 makes the beneficiary return it: the only condition is that there was no right. Čl. 25 of 14/09 makes a person return a benefit 'ako je' one of three cases holds: data the person knew or had to know were wrong (or another unlawful way), a change not reported though known, or more than the decision set. None holds here, so under the federal law no duty to return arises. The canton also makes the guardian, the proxy and whoever collected the money return it, while čl. 25 speaks of the person paid. Main doubt: čl. 25 does not say 'samo'; that a faultless person may keep the money follows from the closed list of cases, not from an express permission. For the closed reading: items 1 and 2 ask for knowledge with care, which would be pointless if everyone had to return everything. Other doubts: (1) čl. 25 speaks of a benefit 'prema ovom Zakonu'; the permanent allowance is a right of the law of 1999, but its amount is set by the canton (čl. 27 st. 1). For a right only the canton gives (čl. 19 st. 3) nothing collides. (2) Čl. 19 st. 2 leaves conditions and procedure to the canton only 'ukoliko to nije uređeno ovim zakonom'; repayment is regulated, but by a provision of the amending law. (3) The general law on unjust enrichment is not in corpus/ and was not read. Priority: the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (čl. 8); that names the norm to apply but does not settle a cross-order pair. KS čl. 179 (return where the payment was made through the person's own fault) does not collide with čl. 25 and is not part of this finding. Text: 14/09 from its gazette pages; the KS law from the canton's consolidated text 38/14 with later amendments applied by the project (čl. 13a: 38/16, 28/18, 52/21). Lead of MH-1536 and MH-1551 (documentation/leads/mh-1569-own-provisions-14-09.md). Same question as BIH-2125 to 2127 and 2132: how far the canton may add to what the federal law regulates.
+
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 13a st. 3 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf)
+  > Osobe iz stava 1. ovog člana, odnosno osoba koja je preuzimala isplatu novčanih primanja u ime korisnika, a na koje korisnik nije imao pravo, dužne su vratiti primljeni iznos
+- **Federation of BiH**, Zakon o izmjenama i dopunama Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom, čl. 25 (Službene novine Federacije BiH 14/09) [source](https://centar.ba/upload/modules/documents/2023/921353dd00a761bbca5aa293e5054ae3.pdf)
+  > Lice kojem je isplaćeno novčano primanje prema ovom Zakonu a na koje nije imalo pravo, dužno je vratiti primljeni iznos ako je: 1. na osnovu netačnih podataka za koje je znalo ili moralo znati da su netačni … 2. ostvarilo novčano primanje zato što nije prijavilo nastale promjene … a znalo je ili moralo znati za te promjene; 3. primilo novčani iznos veći od iznosa koji mu je određen rješenjem.
+- **Federation of BiH**, Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom, čl. 19 st. 2 (Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23) [source](https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm)
+  > Propisom kantona utvrđuju se iznosi novčanih i drugih davanja, iz stava 1. ovog člana, uvjeti i postupak za sticanje tih prava i njihovo korištenje, ukoliko to nije uređeno ovim zakonom.
 
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
@@ -24192,6 +24205,25 @@ Municipalities decide at first instance on the rights of families with children 
   > Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice.
 - **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
   > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-2140 · Change the beneficiary learns of only later: must be reported within 15 days from the day it occurred (FBiH law 14/09 on social protection čl. 24 st. 2)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Who: a beneficiary whose right depends on facts about other people. The duty covers 'svaku promjenu' and its time limit runs 'od dana nastale promjene', with no word on learning of it. The law itself reckons with changes the beneficiary does not know of: čl. 25 item 2 asks for repayment only if the person 'znalo je ili moralo znati za te promjene'. The Kanton Sarajevo law, čl. 13a st. 1, sets the same 15 days 'od dana nastale promjene, odnosno saznanja o nastaloj promjeni', which avoids the defect. Same wording as here, not recorded apart: 13/25 čl. 42 and 60/23 čl. 45. Doubts for the certify session: (1) a duty to report may be read as presupposing knowledge, so that it does not govern the unknown change; then the duty is possible and the finding is to be rejected; (2) that a report needs knowledge of the change is a fact of the world, shown in the text only by čl. 25 item 2. Effect: small; no repayment follows (čl. 25), and a misdemeanour needs fault (Zakon o prekršajima čl. 2 st. 2 and 3). The fine of čl. 98a names čl. 24 'ovog Zakona', which fits this article; čl. 24 of the law of 1999 is on medical commissions. Compare BIH-1993. Text: gazette pages of 14/09 (documentation/leads/mh-1569-own-provisions-14-09.md).
+
+- Duty: Zakon o izmjenama i dopunama Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom, čl. 24 st. 2
+- Situation in its scope: A person receives the permanent allowance because the child who must support them has no income. The child, who lives abroad and is not in touch, finds work in March, so the ground of čl. 22 st. 1 item 3 ends. The person neither knew nor had to know, and learns of it in June.
+- Why it cannot be met: The 15 days run from the day the change occurred and ended in March. Until June the person had nothing to report, as they did not know of the change; from June every report is late.
+
+- **Federation of BiH**, Zakon o izmjenama i dopunama Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom, čl. 24 st. 2 (Službene novine Federacije BiH 14/09) [source](https://centar.ba/upload/modules/documents/2023/921353dd00a761bbca5aa293e5054ae3.pdf)
+  > Korisnik prava, prema ovom Zakonu, dužan je u roku od 15 dana od dana nastale promjene prijaviti svaku promjenu koja utiče na korištenje, obim i prestanak tih prava.
+- **Federation of BiH**, Zakon o izmjenama i dopunama Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom, čl. 25 (Službene novine Federacije BiH 14/09) [source](https://centar.ba/upload/modules/documents/2023/921353dd00a761bbca5aa293e5054ae3.pdf)
+  > ostvarilo novčano primanje zato što nije prijavilo nastale promjene koje utiču na gubitak, prestanak ili smanjenje obima nekog prava, a znalo je ili moralo znati za te promjene;
+- **Federation of BiH**, Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom, čl. 22 st. 1 tač. 3 (Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23) [source](https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm)
+  > da nemaju članova porodice koji su po zakonu obavezni da ih izdržavaju ili ako ih imaju, da ta lica nisu u mogućnosti da izvršavaju obavezu izdržavanja.
+- **Federation of BiH**, Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom, čl. 98a (Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23) [source](https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm)
+  > Lice, korisnik prava, koje postupi suprotno odredbama člana 24. ovog Zakona kaznit će se za prekršaj novčanom kaznom u iznosu od 100 do 400 KM.
 
 ## Rejected candidates
 

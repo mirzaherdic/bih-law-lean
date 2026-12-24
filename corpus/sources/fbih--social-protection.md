@@ -2,6 +2,15 @@
 
 Part of `corpus/sources/fbih.md`, which names the other parts. The law on the basics of social protection (MH-1536), with the list of the laws that ended parts of it, is in `corpus/sources/fbih--health-and-pensions.md`.
 
+## Own provisions of 14/09 amending the law on the basics of social protection (MH-1569)
+
+`corpus/fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09`, built by `scripts/corpus/fbih_social_protection_14_09.py`. Read on 2026-12-24.
+
+- **Text**: 14/09 (11. 3. 2009), pp. 1–3, Bosnian print, in the PDF of gazette pages of MH-1536 (`https://centar.ba/upload/modules/documents/2023/921353dd00a761bbca5aa293e5054ae3.pdf`, SHA-256 checked by the script).
+  Čl. 13 and 20–28 only; čl. 1–12 and 14–19 are applied in the law of 1999.
+- **39/06 čl. 31–34 and 36** are in the same PDF, read and not ingested: civilian victims of war, now under 60/23 (`documentation/leads/mh-1569-own-provisions-14-09.md`).
+- **Amendments**: the later amending laws 45/16, 40/18 and 16/23 name no own provision of 14/09. Act lists: as MH-1536.
+
 ## Material support of persons with disabilities (MH-1547)
 
 `corpus/fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa-invaliditetom-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/fbih_disability_support.py`. Read on 2026-12-24.

@@ -2,6 +2,17 @@
 
 Part of `corpus/notes/fbih.md`, which names the other parts and holds the note on the law on the basics of social protection (36/99, MH-1536).
 
+## Own provisions of 14/09 on social protection (MH-1569)
+
+Acts: `fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09`
+
+- **What it is.** The provisions of an amending law that never entered the text of 36/99: čl. 13 (renewed procedure after two years), 20–23 (transition), 24 (a right lasts while its conditions do; report a change within 15 days), 25 (repayment
+  in three cases), 26–28. In force: čl. 13, 24, 25 and 27; the rest is spent.
+- **'Ovaj Zakon'** in čl. 13, 24 and 25 means the amended law of 1999, whose rights they govern; in čl. 20–23, 26 and 28 it means 14/09.
+- **Which rights.** Those left in 36/99 (social protection). Persons with disabilities: 13/25 čl. 35, 42, 44. Civilian victims of war: 60/23 čl. 45, 48.
+- **The fine** for a change not reported is čl. 98a of 36/99, whose 'člana 24. ovog Zakona' fits čl. 24 here.
+- **Citing.** Paragraphs by position; the cases of čl. 25 ('1.' to '3.') have no `tač.` form: cite `čl. 25`.
+
 ## Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom (MH-1547)
 
 Acts: `fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa-invaliditetom-u-federaciji-bosne-i-hercegovine`

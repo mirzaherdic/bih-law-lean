@@ -95,17 +95,24 @@ def set_titles(act: dict, articles: list[dict]) -> list[str]:
     return []
 
 
-def amending() -> list[dict]:
-    lines = [yu_font.decode(line) for line in labour_bylaws.text_lines({}, raw("gazette.pdf"))]
+def gazette_laws(pdf: bytes) -> dict[str, str]:
+    """The Bosnian text of each amending law of IN_GAZETTE, from its title to the signatures."""
+    lines = [yu_font.decode(line) for line in labour_bylaws.text_lines({}, pdf)]
     starts = [i for i, line in enumerate(lines) if line == "ZAKON"]
-    out = []
+    out = {}
     for act, n in IN_GAZETTE.items():
         i = starts[n - 1]
         end = next(k for k in range(i, len(lines)) if lines[k].startswith("Predsjedavajuć"))
         text = "\n".join(PAGE_HEAD.sub("", line) for line in lines[i:end])
         for old, new in LAYER:
             text = text.replace(old, new)
-        out.append({"act": act, "file": "gazette.pdf", "url": GAZETTE, "transcription": text})
+        out[act] = text
+    return out
+
+
+def amending() -> list[dict]:
+    out = [{"act": act, "file": "gazette.pdf", "url": GAZETTE, "transcription": text}
+           for act, text in gazette_laws(raw("gazette.pdf")).items()]
     out.append({"act": "45/16", "file": "45-16.html", "url": LAW_2016,
                 "transcription": "\n".join(fbih_register.text_lines(raw("45-16.html")))})
     out.append({"act": "16/23", "file": "16-23.pdf", "url": LAW_2023,

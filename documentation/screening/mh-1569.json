@@ -1,0 +1,192 @@
+{
+ "issue": "MH-1569",
+ "kind": "sweep",
+ "title": "Own provisions of the FBiH law 14/09 on social protection, within themselves and against the Kanton Sarajevo social protection law",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09",
+   "fingerprint": "62cadd5b16a84fccf3df7ddd4af8d166c5898048177a68628916d29409518b0b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+   "fingerprint": "3882fbea2ba2deed5c2fe1e9dce53efe97e32031c8c0bca9cf78f6fb6a7eac67",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "14/09 čl. 13, 20-28 against KS čl. 13, 13a, 175, 179"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1569-own-provisions-14-09.md"
+    ],
+    "note": "Read against the KS law's articles on review, reporting, repayment and the fine. BIH-2139 added; KS čl. 179 against čl. 25 and KS čl. 175 against federal čl. 98a dropped with their reasons in the leads file (the fines as in BIH-0887).",
+    "findings": [
+     "BIH-2139"
+    ],
+    "related": [
+     "BIH-0887"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "14/09 čl. 13, 20-28"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1569-own-provisions-14-09.md"
+    ],
+    "note": "The own provisions among themselves: no two outcomes for one case.",
+    "acts": [
+     "fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "14/09 čl. 25 with KS čl. 13a, 179"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1569-own-provisions-14-09.md"
+    ],
+    "note": "Yes/no conditions (knowledge, fault, more than the decision) of two acts of two legal orders; a schedule takes one act. Read by hand: BIH-2139. Within 14/09 the three cases of čl. 25 have one outcome.",
+    "acts": [
+     "fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "14/09 čl. 24 with KS čl. 13a st. 1",
+     "federal čl. 98a with KS čl. 175"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1569-own-provisions-14-09.md"
+    ],
+    "note": "A time limit and a fine range of one law against another law of another order; a schedule takes one act. Read by hand. Within 14/09 each time limit (čl. 13, 20, 24, 26) stands alone.",
+    "acts": [
+     "fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "14/09 čl. 13, 20-28"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1569-own-provisions-14-09.md"
+    ],
+    "note": "Read. The transitional rules (čl. 20-23, 26) are spent, not contradictory; no rule joins conditions that exclude each other.",
+    "acts": [
+     "fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "14/09 čl. 13, 20-28"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1569-own-provisions-14-09.md"
+    ],
+    "note": "Čl. 24 st. 2 counts from the change, also where the beneficiary learns of it later: BIH-2140. The other duties (čl. 25, 26) could be met.",
+    "acts": [
+     "fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09"
+    ],
+    "findings": [
+     "BIH-2140"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "14/09 čl. 13, 20-28"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1569-own-provisions-14-09.md"
+    ],
+    "note": "definitions.py finds no definition in the act; read: it defines no term.",
+    "acts": [
+     "fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "14/09 čl. 13, 20-28"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1569-own-provisions-14-09.md"
+    ],
+    "note": "Read. The act states no domain of its own. Benefits paid without a right outside the three cases of čl. 25 are left without a duty to return, which is an outcome (BIH-2139), not a gap.",
+    "acts": [
+     "fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "14/09 čl. 13, 24, 25 with 13/25 čl. 35, 42, 44, 53 and 60/23 čl. 45, 48, 57",
+     "KS čl. 13a (38/16, 28/18, 52/21)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1569-own-provisions-14-09.md"
+    ],
+    "note": "No later law ends the own provisions; for persons with disabilities and civilian victims the later laws have rules of their own. Čl. 24 and 25 govern the rights left in the law of 1999, together with KS čl. 13a since 2016.",
+    "acts": [
+     "fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-1569-own-provisions-14-09.md"
+    ],
+    "note": "No shares or quotas.",
+    "acts": [
+     "fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09"
+    ]
+   }
+  ]
+ }
+}
