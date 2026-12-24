@@ -1,0 +1,239 @@
+{
+ "issue": "MH-970",
+ "kind": "sweep",
+ "title": "The Unsko-sanski, Kanton 10 and Zeničko-dobojski research laws against the Ministry of Civil Affairs' four instructions on scientific research (47/12, 17/15, 10/18)",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti",
+   "fingerprint": "74c7b6facbf93172bf415a0e507279b5b8166f2e4b1c48aed59a36d36a238ae4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti",
+   "fingerprint": "23f792acb289247e67791d9c49884929df98a5fa141e8c7e772fe8b1725150b8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti",
+   "fingerprint": "938e4a421dd02cc925b1e0ebccd3f98d73c3035663254ef413662fba3cb8c3da",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom",
+   "fingerprint": "5556a36c8e4c9c228c43e826d3b7d4dbc3aa83500708617d8c58d8c48d5a52e2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana",
+   "fingerprint": "02ad4d0059523f3679870dbefaf64c9727b0c102435c8610abd3a63a2816a119",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja",
+   "fingerprint": "c3ecdbca20d85eef4b63fe2d1a647187b693aedb84aea28c44471c3cba79c332",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini",
+   "fingerprint": "3fcdbf74af99e2733f56e5617fa55beb633144bfddf2deae586aedfb5963ebf4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Unsko-sanski Zakon o naučnoistraživačkoj djelatnosti čl. 1–38 against the four state instructions",
+     "Kanton 10 Zakon o znanstvenoistraživačkoj djelatnosti čl. 1–48 against the four state instructions",
+     "Zeničko-dobojski Zakon o naučnoistraživačkoj djelatnosti čl. 1–45 against the four state instructions",
+     "the four state instructions (all articles) against the three cantonal research laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-970-research-laws.md"
+    ],
+    "note": "Each law and each instruction read whole and compared with the framework law's čl. 12, 13, 14 and 21 in mind. Dropped pairs with reasons in the leads file, section 3. The laws were screened within themselves in MH-533, MH-883 and MH-841; that is not repeated.",
+    "findings": [
+     "BIH-1717",
+     "BIH-1718",
+     "BIH-1719",
+     "BIH-1720",
+     "BIH-1721"
+    ],
+    "related": [
+     "BIH-1264",
+     "BIH-1265",
+     "BIH-1336",
+     "BIH-1337",
+     "BIH-1252"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Unsko-sanski Zakon o naučnoistraživačkoj djelatnosti čl. 1–38 against the four state instructions",
+     "Kanton 10 Zakon o znanstvenoistraživačkoj djelatnosti čl. 1–48 against the four state instructions",
+     "Zeničko-dobojski Zakon o naučnoistraživačkoj djelatnosti čl. 1–45 against the four state instructions",
+     "the four state instructions (all articles) against the three cantonal research laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-970-research-laws.md"
+    ],
+    "note": "No cantonal provision maps kinds of works or organisations to values that an instruction maps otherwise. Triage leads (USK čl. 12 st. 9, ZDK čl. 15 st. 1, classification čl. 4 st. 2, titles čl. 3, 4, 8, 9 st. 2) read; no schedule written, this is reading, not a tool search."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Kanton 10 čl. 24 st. 2, 4 and Unsko-sanski čl. 31 st. 1 d–f (numbers of papers) against the titles instruction čl. 7, 9, 10 (points)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-970-research-laws.md"
+    ],
+    "note": "Papers and points are different measures joined by a computed value, across two acts; no schedule takes that. Read by hand: BIH-1720, and the Unsko-sanski pair dropped in the leads file."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other provisions with counts, shares and periods of the seven acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-970-research-laws.md"
+    ],
+    "note": "The instructions hold no other number that a cantonal number meets: the research activity instruction sets no number of researchers. Unsko-sanski čl. 19 and 32, the eligible triage groups, measure different things within the act; read by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Unsko-sanski Zakon o naučnoistraživačkoj djelatnosti čl. 1–38 against the four state instructions",
+     "Kanton 10 Zakon o znanstvenoistraživačkoj djelatnosti čl. 1–48 against the four state instructions",
+     "Zeničko-dobojski Zakon o naučnoistraživačkoj djelatnosti čl. 1–45 against the four state instructions",
+     "the four state instructions (all articles) against the three cantonal research laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-970-research-laws.md"
+    ],
+    "note": "Read for conditions that the instruction and the law together leave no case for. Unsko-sanski čl. 32 st. 2 (earlier election) stays alive for a person elected a second time. The laws were screened within themselves in MH-533, MH-883 and MH-841; that is not repeated."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Unsko-sanski Zakon o naučnoistraživačkoj djelatnosti čl. 1–38 against the four state instructions",
+     "Kanton 10 Zakon o znanstvenoistraživačkoj djelatnosti čl. 1–48 against the four state instructions",
+     "Zeničko-dobojski Zakon o naučnoistraživačkoj djelatnosti čl. 1–45 against the four state instructions",
+     "the four state instructions (all articles) against the three cantonal research laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-970-research-laws.md"
+    ],
+    "note": "Read for duties of the ministries, founders and candidates that an instruction makes impossible. The proof of ten employees before the start of work can be met by employing them first; it is recorded as a pair with the statements of intent (semantic). The laws were screened within themselves in MH-533, MH-883 and MH-841; that is not repeated."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Unsko-sanski Zakon o naučnoistraživačkoj djelatnosti čl. 1–38 against the four state instructions",
+     "Kanton 10 Zakon o znanstvenoistraživačkoj djelatnosti čl. 1–48 against the four state instructions",
+     "Zeničko-dobojski Zakon o naučnoistraživačkoj djelatnosti čl. 1–45 against the four state instructions",
+     "the four state instructions (all articles) against the three cantonal research laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-970-research-laws.md"
+    ],
+    "note": "14 definitions, two circles (Unsko-sanski čl. 7 st. 1, Zeničko-dobojski čl. 8 st. 1: research activity mentioned in its own description), harmless; no same-scope pair.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti corpus/canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti corpus/canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti corpus/state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom corpus/state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana corpus/state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja corpus/state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Unsko-sanski Zakon o naučnoistraživačkoj djelatnosti čl. 1–38 against the four state instructions",
+     "Kanton 10 Zakon o znanstvenoistraživačkoj djelatnosti čl. 1–48 against the four state instructions",
+     "Zeničko-dobojski Zakon o naučnoistraživačkoj djelatnosti čl. 1–45 against the four state instructions",
+     "the four state instructions (all articles) against the three cantonal research laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-970-research-laws.md"
+    ],
+    "note": "Read for matters the instructions send to the cantons and the laws leave open. Registers of projects and equipment and rulebooks not found are silence or non-implementation, not a gap in a domain the laws expressly govern. The laws were screened within themselves in MH-533, MH-883 and MH-841; that is not repeated."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Unsko-sanski Zakon o naučnoistraživačkoj djelatnosti čl. 1–38 against the four state instructions",
+     "Kanton 10 Zakon o znanstvenoistraživačkoj djelatnosti čl. 1–48 against the four state instructions",
+     "Zeničko-dobojski Zakon o naučnoistraživačkoj djelatnosti čl. 1–45 against the four state instructions",
+     "the four state instructions (all articles) against the three cantonal research laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-970-research-laws.md"
+    ],
+    "note": "Final and transitional articles and dates read. The instructions (2012, 2015, 2018) and the three laws (1999, 2017 with 2022, 2021) apply today; the Kanton 10 law is older than the instructions, which is a doubt of BIH-1719 to 1721, not an end of its validity. Zeničko-dobojski čl. 43 st. 6 (titles kept for one more period) was compared with the titles instruction čl. 10."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Unsko-sanski Zakon o naučnoistraživačkoj djelatnosti čl. 1–38 against the four state instructions",
+     "Kanton 10 Zakon o znanstvenoistraživačkoj djelatnosti čl. 1–48 against the four state instructions",
+     "Zeničko-dobojski Zakon o naučnoistraživačkoj djelatnosti čl. 1–45 against the four state instructions",
+     "the four state instructions (all articles) against the three cantonal research laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-970-research-laws.md"
+    ],
+    "note": "The instructions hold no quota, share or composition rule to meet together with those of the laws (Unsko-sanski čl. 19, Zeničko-dobojski čl. 23, 27), which were screened in MH-538, MH-548 and MH-841."
+   }
+  ]
+ }
+}

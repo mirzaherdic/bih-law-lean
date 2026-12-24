@@ -13,14 +13,14 @@ Acts: 540 (512 with extracted norms). Techniques: 10. Pairs: 5400.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 9 | 28 | 166 | 126 | 0 | 0 | 0 | 211 | 329 |
-| finite_case | 7 | 28 | 211 | 124 | 1 | 17 | 138 | 14 | 370 |
-| threshold_grid | 10 | 28 | 228 | 92 | 35 | 58 | 83 | 6 | 358 |
+| finite_case | 7 | 28 | 211 | 123 | 1 | 17 | 139 | 14 | 369 |
+| threshold_grid | 10 | 28 | 228 | 90 | 35 | 65 | 78 | 6 | 356 |
 | dead_rule | 11 | 28 | 82 | 254 | 0 | 0 | 15 | 150 | 375 |
 | impossible_duty | 11 | 28 | 83 | 255 | 0 | 0 | 15 | 148 | 377 |
 | definition_defect | 9 | 0 | 104 | 44 | 0 | 0 | 24 | 359 | 157 |
 | gap | 11 | 28 | 84 | 283 | 0 | 0 | 15 | 119 | 406 |
 | temporal_scope | 10 | 28 | 82 | 301 | 0 | 0 | 19 | 100 | 421 |
-| joint_compliance | 9 | 28 | 227 | 126 | 0 | 33 | 117 | 0 | 390 |
+| joint_compliance | 9 | 28 | 227 | 124 | 0 | 32 | 120 | 0 | 388 |
 | amendment_regression | 2 | 0 | 172 | 2 | 0 | 106 | 231 | 27 | 176 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,12 +31,12 @@ Acts: 540 (512 with extracted norms). Techniques: 10. Pairs: 5400.
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 9 | 0 | 1 | 1 | 2 | 7 | 49 |
 | constitutions | 0 | 24 | 26 | 35 | 0 | 6 | 7 | 12 | 85 |
-| education | 10 | 0 | 130 | 274 | 11 | 53 | 113 | 379 | 414 |
+| education | 10 | 0 | 130 | 269 | 11 | 58 | 113 | 379 | 409 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 85 | 154 | 3 | 20 | 61 | 152 | 264 |
 | internal-affairs | 12 | 0 | 29 | 134 | 15 | 15 | 60 | 35 | 175 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 21 | 24 | 788 | 276 | 6 | 50 | 236 | 299 | 1109 |
+| other | 21 | 24 | 788 | 276 | 6 | 51 | 235 | 299 | 1109 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 72 | 136 | 0 | 7 | 20 | 45 | 208 |
 | property | 7 | 0 | 96 | 147 | 0 | 19 | 20 | 51 | 250 |
@@ -55,12 +55,12 @@ Acts: 540 (512 with extracted norms). Techniques: 10. Pairs: 5400.
 | canton-sarajevo | 0 | 0 | 9 | 47 | 5 | 11 | 30 | 48 | 56 |
 | canton-srednjobosanski | 0 | 0 | 10 | 30 | 3 | 9 | 28 | 50 | 40 |
 | canton-tuzlanski | 0 | 0 | 14 | 29 | 4 | 10 | 40 | 83 | 43 |
-| canton-unsko-sanski | 0 | 0 | 9 | 110 | 1 | 8 | 21 | 21 | 119 |
+| canton-unsko-sanski | 0 | 0 | 9 | 107 | 1 | 9 | 23 | 21 | 116 |
 | canton-zapadnohercegovacki | 21 | 0 | 19 | 51 | 2 | 23 | 67 | 117 | 91 |
-| canton-zenicko-dobojski | 0 | 0 | 10 | 34 | 3 | 9 | 31 | 63 | 44 |
+| canton-zenicko-dobojski | 0 | 0 | 10 | 34 | 3 | 10 | 30 | 63 | 44 |
 | fbih | 22 | 96 | 467 | 315 | 4 | 38 | 132 | 186 | 900 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
-| state | 29 | 48 | 485 | 310 | 0 | 25 | 96 | 147 | 872 |
+| state | 29 | 48 | 485 | 308 | 0 | 29 | 94 | 147 | 870 |
 
 ## Acts with recorded analysis
 
@@ -102,7 +102,7 @@ Acts: 540 (512 with extracted norms). Techniques: 10. Pairs: 5400.
 | `canton-10/zakon-o-unutarnjim-poslovima-kantona-10` | partial | not_applicable | not_applicable | partial | partial | searched | partial | partial | not_applicable | not_applicable |
 | `canton-10/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-10/zakon-o-zdravstvenoj-zastiti` | searched | unsupported | unsupported | partial | partial | partial | partial | partial | partial | pending |
-| `canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | not_applicable |
+| `canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
 | `canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde` | partial | not_applicable | limited | searched | searched | searched | partial | partial | unsupported | pending |
 | `canton-bosansko-podrinjski/zakon-o-kantonalnom-zavodu-zdravstvenog-osiguranja` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
@@ -197,7 +197,7 @@ Acts: 540 (512 with extracted norms). Techniques: 10. Pairs: 5400.
 | `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
 | `canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu` | searched | unsupported | limited | searched | searched | searched | partial | partial | unsupported | pending |
-| `canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
+| `canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti` | partial | not_applicable | unsupported | partial | partial | searched | partial | partial | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-obrazovanju-odraslih` | pending | partial | pending | partial | partial | searched | partial | partial | partial | not_applicable |
 | `canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
@@ -240,7 +240,7 @@ Acts: 540 (512 with extracted norms). Techniques: 10. Pairs: 5400.
 | `canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | pending |
-| `canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-institut-za-zdravlje-i-sigurnost-hrane-zenica` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-kantonalni-zavod-za-zdravstveno-osiguranje` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
@@ -475,12 +475,12 @@ Acts: 540 (512 with extracted norms). Techniques: 10. Pairs: 5400.
 | `state/protokol-13-evropske-konvencije-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne-u-svim-okolnostima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/protokol-broj-6-uz-konvenciju-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/sporazum-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
-| `state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja` | searched | not_applicable | partial | searched | searched | searched | searched | searched | partial | not_applicable |
+| `state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-o-nacinu-iskazivanja-podataka-u-godisnjim-izvjestajima-u-organima-uprave-bosne-i-hercegovine-o-rjesavanju-upravnih-stvari-u-upravnom-postupku` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/uputstvo-o-nacinu-vodjenja-zapisnika-o-otvaranju-ponuda` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
-| `state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-o-primjeni-ciljanih-i-proporcionalnih-mjera-prema-rizicnim-neprofitnim-organizacijama-s-ciljem-sprecavanja-zloupotrebe-neprofitnih-organizacija-za-finansiranje-teroristickih-aktivnosti` | searched | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/uputstvo-o-uslovima-i-nacinu-na-koji-sektorski-ugovorni-organ-dodjeljuje-ugovore-povezanom-preduzecu` | searched | pending | partial | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/uputstvo-o-uslovima-i-nacinu-objavljivanja-obavjestenja-i-dostavljanja-izvjestaja-o-postupcima-javnih-nabavki-na-portalu-javnih-nabavki` | pending | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -662,6 +662,7 @@ Acts: 540 (512 with extracted norms). Techniques: 10. Pairs: 5400.
 - `documentation/screening/mh-950.json (MH-950)`
 - `documentation/screening/mh-951.json (MH-951)`
 - `documentation/screening/mh-967.json (MH-967)`
+- `documentation/screening/mh-970.json (MH-970)`
 - `documentation/screening/mh-973.json (MH-973)`
 - `documentation/screening/mh-975.json (MH-975)`
 - `documentation/screening/mh-978.json (MH-978)`
@@ -671,4 +672,4 @@ Acts: 540 (512 with extracted norms). Techniques: 10. Pairs: 5400.
 - `documentation/screening/mh-987.json (MH-987)`
 - `documentation/screening/mh-995.json (MH-995)`
 
-Findings named by `searched` entries (new or related): 1086.
+Findings named by `searched` entries (new or related): 1091.
