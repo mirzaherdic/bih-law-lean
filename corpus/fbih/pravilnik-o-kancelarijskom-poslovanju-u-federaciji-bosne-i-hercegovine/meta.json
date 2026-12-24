@@ -1,0 +1,28 @@
+{
+  "title": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+  "source_urls": [
+    "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+    "http://www.fup.gov.ba/wp-content/uploads/2025/03/PRAVILNIK-O-IZMJENAMA-I-DOPUNAMA-PRAVILNIKA-O-KANCELARIJSKOM-POSLOVANJU-U-FEDERACIJI-BOSNE-I-HERCEGOVINE-BOS.pdf"
+  ],
+  "fetched_at": "2026-12-24T10:09:51Z",
+  "consolidated": false,
+  "articles": 100,
+  "notes": [
+    "Bylaw of the Federal Minister of Justice under čl. 153 of the Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine (35/05), Broj 01/03-49-1137/19 of 8. 4. 2019; in force on the eighth day after publication, applied from 1. 1. 2020 (čl. 100). It replaced the rulebook of the same title 73/19 (čl. 99), whose text was not found and is not in the corpus.",
+    "Amendment check: act lists of Službene novine FBiH 2019–2026 (gazette_toc.py, 24. 12. 2026): 73/19, 96/19 and 91/23 only; issues 2019/059, 061, 2022/004, 005 not conclusive.",
+    "No consolidated text: the base is 96/19, and the Pravilnik o izmjenama i dopunama 91/23 (Broj 01-02-2-3194/23 of 16. 11. 2023, in force on the eighth day after publication, its čl. 13) was applied by scripts/corpus/amend.py from scripts/corpus/amendments/; every inserted text was found in the amending act, edits marked 'unquoted' join the quoted words to the text or carry out a renumbering.",
+    "Source: the Bosnian copies of both acts on the site of the Federal Police Administration (fup.gov.ba), headed 'Službene novine Federacije BiH, broj 96/19' and '… broj 91/23', text layer; not the gazette pages, which need a subscription. The Croatian copy of 96/19 (szzhnz-k.ba, 'Pravilnik o uredskom poslovanju') has the same articles and the same classification codes 01 to 45 (čl. 9).",
+    "91/23 as applied: čl. 1 speaks of 'stav (1)' of čl. 2, which printed one paragraph without a number: the number was added. Čl. 4 replaces 'član 6.' in čl. 11 st. (4), which prints 'iz člana 6.': the case form is that of the text. Čl. 12 leaves the verb of čl. 97 st. (2) as 'vrši se u skladu …'. Čl. 6 adds its sentence at the end of čl. 20 st. (2).",
+    "Kept as published: 'hronološkom redosljedu', 'dostavljuju', 'organizacionoj jednici', 'invensticijskih', 'tijela za', the unlettered first item of čl. 51 st. (4), 'u aktu … (npr. 03/12.05/18)', 'Document Managment System', and compounds written together ('geodetskokartografske', 'stručnomedicinskog'). 'zdravstvene u stanove' (čl. 9) is read as 'ustanove'. The second sentence block of čl. 19 st. (1) and of čl. 14 st. (1) has no number and stays in its paragraph.",
+    "The forms (obrasci 1 to 18, čl. 92 st. (5)) are not ingested.",
+    "Edits applied: 91/23 čl. 1 st. 1: replace čl. 2; 91/23 čl. 1 st. 2: insert_paragraph čl. 2; 91/23 čl. 2: replace čl. 4; 91/23 čl. 3 st. 1: replace_paragraph čl. 7; 91/23 čl. 3 st. 2: insert_paragraph čl. 7; 91/23 čl. 4 st. 1: replace čl. 11; 91/23 čl. 4 st. 3: replace čl. 11; 91/23 čl. 4 st. 3: replace čl. 11; 91/23 čl. 4 st. 2: insert_paragraph čl. 11; 91/23 čl. 5: set_title čl. 14; 91/23 čl. 5: replace_article čl. 14; 91/23 čl. 6: replace čl. 20; 91/23 čl. 7 st. 2: replace čl. 29; 91/23 čl. 7 st. 2: replace čl. 29; 91/23 čl. 7 st. 2: replace čl. 29; 91/23 čl. 7 st. 1: insert_paragraph čl. 29; 91/23 čl. 8 st. 1: replace čl. 39; 91/23 čl. 8 st. 2: delete_paragraph čl. 39; 91/23 čl. 9 st. 1: replace čl. 52; 91/23 čl. 9 st. 2, 3: replace čl. 52; 91/23 čl. 10: replace čl. 62; 91/23 čl. 11 st. 2: replace čl. 76; 91/23 čl. 11 st. 1: insert_paragraph čl. 76; 91/23 čl. 12: replace čl. 97."
+  ],
+  "published": {
+    "issue": "96/19",
+    "date": "2019-12-20",
+    "source": "act list of Službene novine FBiH 96/19 on sluzbenilist.ba (gazette_toc.py, MH-1355)"
+  }
+}

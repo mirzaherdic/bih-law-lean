@@ -1,0 +1,203 @@
+[
+ {
+  "op": "replace",
+  "by": "91/23 čl. 1 st. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "Kancelarijsko poslovanje obuhvaća",
+  "new": "(1) Kancelarijsko poslovanje, uključujući elektronsko kancelarijsko poslovanje obuhvaća",
+  "unquoted": true
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "91/23 čl. 1 st. 2",
+  "article": "čl. 2",
+  "after": 1,
+  "text": "(2) Postupanje s aktima u elektronskom obliku vrši se shodnom primjenom radnji iz stava (1) ovog člana."
+ },
+ {
+  "op": "replace",
+  "by": "91/23 čl. 2",
+  "article": "čl. 4",
+  "paragraph": 1,
+  "old": "svrstavaju u jednu grupu.",
+  "new": "svrstavaju u jednu grupu.\nl) Elektronski sistem za upravljanje dokumentima (Document Managment System - DMS) je sistem kancelarijskog poslovanja u digitalnom obliku, u svim njegovim fazama.",
+  "unquoted": true
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "91/23 čl. 3 st. 1",
+  "article": "čl. 7",
+  "paragraph": 6,
+  "expect": "(6) Knjige evidencija",
+  "text": "(6) Knjige evidencija i obrasci utvrđeni ovim pravilnikom vode se i u elektronskom obliku, s tim da izgled, sadržaj i način vođenja, te tehničke karakteristike odgovaraju uslovima propisanim zakonom, kao i ovim pravilnikom."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "91/23 čl. 3 st. 2",
+  "article": "čl. 7",
+  "after": 6,
+  "text": "(7) Elektronski sistem za upravljanje dokumentima omogućava ispis knjiga evidencija i obrazaca iz stava (6) ovog člana."
+ },
+ {
+  "op": "replace",
+  "by": "91/23 čl. 4 st. 1",
+  "article": "čl. 11",
+  "paragraph": 4,
+  "old": "člana 6.",
+  "new": "člana 7. stav (6)"
+ },
+ {
+  "op": "replace",
+  "by": "91/23 čl. 4 st. 3",
+  "article": "čl. 11",
+  "paragraph": 5,
+  "old": "(5) ",
+  "new": "(6) ",
+  "unquoted": true
+ },
+ {
+  "op": "replace",
+  "by": "91/23 čl. 4 st. 3",
+  "article": "čl. 11",
+  "paragraph": 6,
+  "old": "(6) ",
+  "new": "(7) ",
+  "unquoted": true
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "91/23 čl. 4 st. 2",
+  "article": "čl. 11",
+  "after": 4,
+  "text": "(5) Organi i pravne osobe na koje se primjenjuje ovaj pravilnik su dužni na svojoj web stranici objaviti adresu elektronske pošte za primanje akata, te navesti druge načine elektronskog i konvencionalnog prijema akata.",
+  "renumber": "Dosadašnji st. (5) i (6) postaju st. (6) i (7)."
+ },
+ {
+  "op": "set_title",
+  "by": "91/23 čl. 5",
+  "article": "čl. 14",
+  "field": "heading",
+  "text": "(Postupanje sa poštom dostavljenom elektronskim putem)"
+ },
+ {
+  "op": "replace_article",
+  "by": "91/23 čl. 5",
+  "article": "čl. 14",
+  "expect": "(1) Akti dostavljeni",
+  "paragraphs": [
+   "(1) Akti i podnesci dostavljeni u elektronskom obliku, u skladu sa propisima kojima se uređuje elektronski dokument i potpis, smatraju se svojeručno potpisanim.\nElektronskim putem dostavljeni akti i podnesci smatraju se podnesenim organima i pravnim osobama na koje se primjenjuje ovaj pravilnik u trenutku kad je zabilježen na poslužitelju za primanje takvih poruka. Akti i podnesci koji su dostavljeni elektronskim putem u skladu s posebnim propisima smatraju se dostavljenim u trenutku kad je organ stranci poslao potvrdu o prijemu akta ili podneska.",
+   "(2) Ako se iz tehničkih razloga ne može pročitati akt ili podnesak primljen elektronskim putem, o tome će se bez odlaganja obavijestiti pošiljalac akta ili podneska elektronskim putem ili na drugi odgovarajući način. U tom slučaju, dužan je ponovo poslati akt ili podnesak u ispravnom elektronskom obliku koji je u upotrebi u organima i pravnim osobama na koje se primjenjuje ovaj pravilnik a u koje se šalje akt ili podnesak ili ga dostaviti na drugi propisani način. Ako i u tom slučaju nije moguće pročitati primljeni akt ili podnesak, smatrat će se da akt ili podnesak nije ni podnesen. O toj činjenici službenik koji je primio akt ili podnesak sačinjava službenu zabilješku i o istom obavještava podnosioca."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "91/23 čl. 6",
+  "article": "čl. 20",
+  "paragraph": 2,
+  "old": "objasni kako će ih otkloniti.",
+  "new": "objasni kako će ih otkloniti. Na isti način će biti postupljeno i u slučajevima kada se podnesci dostavljaju elektronskim putem.",
+  "unquoted": true
+ },
+ {
+  "op": "replace",
+  "by": "91/23 čl. 7 st. 2",
+  "article": "čl. 29",
+  "paragraph": 5,
+  "old": "(5) ",
+  "new": "(6) ",
+  "unquoted": true
+ },
+ {
+  "op": "replace",
+  "by": "91/23 čl. 7 st. 2",
+  "article": "čl. 29",
+  "paragraph": 4,
+  "old": "(4) ",
+  "new": "(5) ",
+  "unquoted": true
+ },
+ {
+  "op": "replace",
+  "by": "91/23 čl. 7 st. 2",
+  "article": "čl. 29",
+  "paragraph": 3,
+  "old": "(3) ",
+  "new": "(4) ",
+  "unquoted": true
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "91/23 čl. 7 st. 1",
+  "article": "čl. 29",
+  "after": 2,
+  "text": "(3) U slučaju kada je pošta dostavljena elektronskim putem nakon isteka radnog vremena organa i pravnih osoba na koje se primjenjuje ovaj pravilnik ili u dane kada ne rade, ta pošta se zavodi i upisuje u odgovarajuću evidenciju predmeta prvog narednog radnog dana.",
+  "renumber": "Dosadašnji st. (3), (4) i (5) postaju st. (4), (5) i (6)."
+ },
+ {
+  "op": "replace",
+  "by": "91/23 čl. 8 st. 1",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "adekvatan softver koji je",
+  "new": "pretpostavke koje su"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "91/23 čl. 8 st. 2",
+  "article": "čl. 39",
+  "paragraph": 3,
+  "expect": "(3) Ukoliko rukovodilac"
+ },
+ {
+  "op": "replace",
+  "by": "91/23 čl. 9 st. 1",
+  "article": "čl. 52",
+  "paragraph": 1,
+  "old": "d) Na kraju sadržaja teksta akta",
+  "new": "d) U tekstu akta",
+  "unquoted": true
+ },
+ {
+  "op": "replace",
+  "by": "91/23 čl. 9 st. 2, 3",
+  "article": "čl. 52",
+  "paragraph": 1,
+  "old": "e) Na samom dnu službenog akta mogu se, ispod upisane vodoravne crte, upisati i adresa, sjedište, brojevi telefona, telefaksa, mail i druge adrese institucije koja je donijela akt.",
+  "new": "e) Na kraju sadržaja teksta arhivskog primjerka akta s lijeve strane ispod oznake \"Dostavljeno\" upisuje se tekst \"Akt pripremio: ime i prezime službene osobe koja je pripremila akt\", a ispod ovog teksta tekst \"Akt pregledao: ime i prezime službene osobe koja je pregledala akt\" i ove službene osobe se svojeručno potpisuju pored imena i prezimena.\nf) Na samom dnu službenog akta mogu se, ispod upisane vodoravne crte, upisati i adresa, sjedište, brojevi telefona, telefaksa, mail i drugi podaci institucije koja je donijela akt."
+ },
+ {
+  "op": "replace",
+  "by": "91/23 čl. 10",
+  "article": "čl. 62",
+  "paragraph": 1,
+  "old": "putem interne dostavne knjige.",
+  "new": "putem interne dostavne knjige, odnosno putem elektronskog sistema za upravljanje dokumentima.",
+  "unquoted": true
+ },
+ {
+  "op": "replace",
+  "by": "91/23 čl. 11 st. 2",
+  "article": "čl. 76",
+  "paragraph": 2,
+  "old": "(2) ",
+  "new": "(3) ",
+  "unquoted": true
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "91/23 čl. 11 st. 1",
+  "article": "čl. 76",
+  "after": 1,
+  "text": "(2) Ukoliko organi i pravne osobe na koje se primjenjuje ovaj pravilnik vrše elektronsko kancelarijsko poslovanje, u slučaju potrebe čuvanja podataka izvan elektronskog sistema za upravljanje dokumentima, organi i pravne osobe na koje se primjenjuje ovaj pravilnik su dužni osigurati zaštitu izvornosti, cjelovitosti, vjerodostojnosti porijekla, čitljivosti i povjerljivosti građe.",
+  "renumber": "Dosadašnji stav (2) postaje stav (3)."
+ },
+ {
+  "op": "replace",
+  "by": "91/23 čl. 12",
+  "article": "čl. 97",
+  "paragraph": 2,
+  "old": "Federalno ministarstvo pravde putem upravne inspekcije.",
+  "new": "se u skladu sa Zakonom o organizaciji organa uprave u Federaciji Bosne i Hercegovine (\"Službene novine Federacije BiH\", broj 35/05)."
+ }
+]

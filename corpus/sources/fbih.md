@@ -170,5 +170,22 @@ Attorney's Office (`https://pravobranilastvofbih.gov.ba/zakoni/`), folder `/wp-c
   High Representative without their subject. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
 - **Bill, not adopted as far as found**: a draft amending law of 2020 (čl. 20a–20c, local communities), parlamentfbih.gov.ba.
 - **Not read**: the gazette pages; the judgments of the Constitutional Court of FBiH on the law. **Norms**: extracted in MH-1354 (`corpus/notes/fbih.md`).
-- **Office work rulebooks, not found on an official site** (for BIH-1455): the Federal Minister of Justice's Pravilnik o kancelarijskom poslovanju u FBiH (73/19, listed again in 96/19, amended
-  91/23), and the ŽZH rulebook under ZOTU čl. 131 st. 4, which was to replace the Uredba o uredskom poslovanju (Narodne novine ŽZH 11/09, 1/20).
+- **Office work rulebooks** (for BIH-1455), not found by MH-1043: ingested by MH-1355 (`fbih.md`).
+
+## Office work rulebook (MH-1355)
+
+Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine (Federal Minister of Justice, 35/05 čl. 153 st. 1). Recipe:
+`scripts/corpus/office_work_rulebooks.py`.
+
+| Text | Where | What was used |
+|---|---|---|
+| 96/19 (20. 12. 2019) | Federal Police Administration, `http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf`, SHA-256 `0dee5ed9a9c8f913c7b0627bdbd6943c6a3f29a4b02d8869db9ab57f4de1b4bd` | The Bosnian text, 100 articles; the forms (obrasci 1–18) are not ingested. Compared: the Croatian copy, `https://szzhnz-k.ba/pdf/pravilnici/Pravilnik-o-uredskom-poslovanju-u-FBiH.pdf` |
+| 91/23 (24. 11. 2023) | The same site, `http://fup.gov.ba/wp-content/uploads/2025/03/PRAVILNIK-O-IZMJENAMA-I-DOPUNAMA-PRAVILNIKA-O-KANCELARIJSKOM-POSLOVANJU-U-FEDERACIJI-BOSNE-I-HERCEGOVINE-BOS.pdf`, SHA-256 `aaa5289bbfc6662a7d3881f9800272d70afbfc1c377e073fcb7598bcf201a6ca` | All 12 amending articles applied; every inserted text was found in the act |
+
+- **73/19 not ingested**: its text was not found. 96/19 čl. 99 repealed it on 28. 12. 2019; 96/19 is a new rulebook, not a second publication, and it
+  has been applied since 1. 1. 2020.
+- **Tried**: arhivfbih.gov.ba and mup.ks.gov.ba (404). The gazette pages need a subscription.
+- **Amendment check**: act lists of Službene novine FBiH 2019–2026 (`gazette_toc.py --match "KANCELARIJSKOM POSL" --match "UREDSKOM POSL"`, 24. 12. 2026): 73/19
+  (4. 10. 2019), 96/19 and 91/23 only. Issues 2019/059, 061, 2022/004, 005 not conclusive.
+- `several.md`, "Administrative procedure bylaws (MH-58)", left the legal basis open: it is 35/05 čl. 153 st. 1 (preamble of 96/19).
+- **Norms**: not extracted yet.

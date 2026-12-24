@@ -238,6 +238,20 @@ SHA-256 `eae4a180e920d0bb3e11fd69d9e9b4198f0ce2bd75a40af3f2e58b5c8a1bf711`, unch
 - paragraf.ba's free contents page (a lead): the newest issue it lists is 25/2026 of 4. 12. 2026, before the adoption.
 - Wayback Machine: offline (503). Two web searches: press reports of the session and the bill, no gazette text.
 
+## ŽZH: office work rulebook (MH-1355)
+
+Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj (Minister of Justice and Administration, ZOTU čl. 131
+st. 4), Narodne novine ŽZH 1/21 of 15. 1. 2021, item 20, pp. 9–30, forms after them. Recipe: `scripts/corpus/office_work_rulebooks.py`.
+
+- **Source**: the Ministry's list of rulebooks (`https://www.mpiuzzh.gov.ba/Pravilnici.aspx`),
+  `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf` (51 pages), SHA-256
+  `f0605776d93eb91373fbab8038ff74f1e38878396a913eaa69422d10c4d3ad38`.
+- **Reading**: the letters are filled outlines without a text layer, and `scripts/corpus/outline_text.py` cannot read this file's page structure. The
+  outlines were matched with 236 labelled shapes; the result is `scripts/corpus/transcribed/canton-zapadnohercegovacki-pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-1-21.txt`.
+- **Amendments**: none on the Ministry's list on 24. 12. 2026. The gazette's archive needs a login; uip-zzh.com answered 503.
+- **Replaced acts**: Uredba o uredskom poslovanju (11/09, 1/20) and the Naputak (14/09, 6/14), čl. 108; not looked for.
+- **Not ingested**: the forms (obrasci 1–16). **Norms**: not extracted yet.
+
 ## ŽZH: law on institutions (MH-1199)
 
 Recipe: `scripts/corpus/zzh_institutions.py`. Found on 2026-12-24 by a web search for the title with the gazette's name.
