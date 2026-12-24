@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1133 · Cross-checked and certified BIH-0770, BIH-0771 (SBK spatial planning and building laws vs the FBiH framework law) and BIH-0772 (urban planning consent no body issues in a detailed-plan area)
 - 2026-12-24 · MH-1131 · Cross-check: BIH-0766, BIH-0767, BIH-0768 (Srednjobosanski kanton: roof solar panels, building ban, shortened plan amendment) certified
 - 2026-12-24 · MH-1130 · Cross-check: BIH-0759, BIH-0761 certified; at 20 years the 30-day ceiling hides the overlap of BIH-0759's bands (first module's note corrected)
 - 2026-12-24 · MH-1128 · Cross-check: BIH-0750, BIH-0751, BIH-0755 certified (Bosansko-podrinjski building law); the change-of-purpose exception of čl. 139 st. 1 added to the first module of BIH-0751
