@@ -800,3 +800,15 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `research work (R11)` for a row of a table of points: one norm per row, its quote the row as transcribed. Keys `points_min`,
   `points_min_table_1`, `points_min_table_2`, `points_group_1` to `points_group_3` (the groups of sciences of čl. 5),
   `share_percent`, `count_authors*`, `count_per_month_min`. An annex that is a classification gets no norms.
+
+- The Tuzlanski kanton research bylaws (MH-1265: Službene novine TK 15/18 with 18/22, 16/18, 17/18 with 20/22 and 4/26, 18/18 with
+  3/26) follow the research law's conventions (MH-697) and add `research organisation (…; applicant for entry in the Register)`, `commission
+  (komisija for establishing the conditions of entry)`, `evaluation commission (komisija za ocjenu rada)`, `research organisation (registered;
+  registrirana znanstvenoistraživačka organizacija)`, `other expert (ostali stručnjak, čl. 3 item e)`, `person entered in the Register of
+  researchers` / `of technology developers`, and `legal person` / `natural person (applicant for entry …)`. A condition of entry is an
+  `obligation` of the applicant ('mora da ima'), one norm per item; its action starts with 'condition'. In the register of organisations
+  čl. 3 st. 2 c) the two numbers joined by a slash are two norms. Lists with dashes and the contents of forms and registers are one
+  norm with a `covered` record. The second 'čl. 2 st. (3)' of the technology rulebook and the paragraph '3)' of čl. 6 of the researchers'
+  rulebook have no `st.` form: the norm is on the article, the record on `¶4` / `¶3`. Keys `count_min_scientific_title`,
+  `count_min_research_associate_or_higher`, `count_min_scientific_adviser_or_full_professor`, `count_min_tenants`, `count_min_members`,
+  `count_of`, `period_months_max`, `width_mm`, `height_mm`.

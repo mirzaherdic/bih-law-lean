@@ -1,0 +1,72 @@
+[
+ {
+  "op": "replace",
+  "by": "18/22 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "old": ", te obezbijeđena sredstva za osnivanje i početak rada",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "18/22 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 2,
+  "old": "prilikom provjere upisa",
+  "new": "prilikom upisa"
+ },
+ {
+  "op": "replace",
+  "by": "18/22 čl. 2",
+  "article": "čl. 3",
+  "paragraph": 2,
+  "old": "b) Rezultate naučnoistraživačkog rada doprinosu i razvoju nauke/rezultate istraživanja, doprinos u osvajanja novih proizvoda i uređaja, sorti i vrsta, kao i uvođenje novih ili poboljšanju postojećih tehnoloških postupaka, sistema i usluga,",
+  "new": "b) rezultate naučnoistraživačkog rada koji doprinose razvoju nauke/rezultate istraživanja koji doprinose u razvoju novih proizvoda i uređaja, sorti i vrsta, kao i uvođenju novih i poboljšanju postojećih tehnoloških postupaka, sistema i usluga."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "18/22 čl. 2",
+  "article": "čl. 3",
+  "after": 2,
+  "text": "(3) Naučnoistraživački institut u oblasti društvenih i humanističkih nauka pored uslova utvrđenih u stavu (1) i stavu (2) tačke a), b), d) i e) ovog člana, prilikom upisa u Registar mora da ima u radnom odnosu sa punim radnim vremenom najmanje dva naučna radnika, kompetentnih za oblast kojom se institut bavi, od kojih najmanje jednog istraživača u naučnom zvanju."
+ },
+ {
+  "op": "replace",
+  "by": "18/22 čl. 2",
+  "article": "čl. 3",
+  "paragraph": 4,
+  "old": "(3) Postupak",
+  "new": "(4) Postupak",
+  "added": "(4)"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "18/22 čl. 3",
+  "article": "čl. 4",
+  "paragraph": 3,
+  "expect": "(3) Uz zahtjev prilažu",
+  "text": "(3) Uz zahtjev se prilaže sljedeća dokumentacija:\n-akt o osnivanju,\n- odluka o imenovanju lica ovlaštenog za zastupanje i predstavljanje naučnoistraživačke organizacije,\n- statut,\n- program naučnoistraživačkog/istraživačko razvojnog rada,\n- izvještaj o rezultatima naučnoistraživačkog rada koji doprinose razvoju nauke/rezultate istraživanja koji doprinose u razvoju novih proizvoda i uređaja, sorti i vrsta, kao i uvođenju novih i poboljšanju postojećih tehnoloških postupaka, sistema i usluga,\n- dokaz da naučnoistraživačka organizacija u radnom odnosu sa punim radnim vremenom ima potreban broj naučnih radnika u skladu sa članom 3. stav (2) tačka c), odnosno stav (3) ovog pravilnika,\n- program razvoja naučnoistraživačkog podmlatka (za naučnoistraživačke institute),\n- dokaz o izvršenoj uplati troškova provođenja postupka utvrđivanja ispunjenosti uslova za upis u iznosu od 600 KM (šest stotina konvertibilnih maraka),\n- rješenje o upisu u sudski ili drugi registar,\n- porezni broj."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "18/22 čl. 4",
+  "article": "čl. 5",
+  "after": 5,
+  "text": "(6) Ispunjavanje uslova za upis u Registar utvrđenih članom 3. stav (2) tačke e) i f) komisija utvrđuje neposrednim uvidom prilikom posjete naučnoistraživačkoj organizaciji po čijem zahtjevu za upis u Registar postupa."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "18/22 čl. 5",
+  "article": "čl. 6",
+  "paragraph": 3,
+  "expect": "(3) Komisiju čine predstavnici",
+  "text": "(3) Komisiju čine dva predstavnika ministarstva i jedan predstavnik Kantonalnog savjeta kojeg za svaki postupak upisa delegira Kantonalni savjet iz reda svojih članova."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "18/22 čl. 6",
+  "article": "čl. 9",
+  "paragraph": 3,
+  "expect": "(3) Naučnoistraživačka organizacija može početi"
+ }
+]

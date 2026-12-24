@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1265 · Ingested four Tuzlanski kanton research bylaws (register of research organisations 15/18, 18/22; verification 16/18; register of researchers 17/18, 20/22, 4/26; technology register 18/18, 3/26): 70 articles, 276 norms; compared with the research law and the state instruction 17/15; candidates BIH-1722 to 1724; BIH-1265 cites the rulebook
 - 2026-12-24 · MH-970 · Unsko-sanski, Kanton 10 and Zeničko-dobojski research laws compared with the four state instructions on scientific research; 5 candidates (BIH-1717–1721); Unsko-sanski papers-vs-points pair dropped with its reason
 - 2026-12-24 · MH-978 · Candidates: FBiH decrees on the building site (25a/22 … 59/25) and technical properties of buildings (29/07, 51/08, 99/14) read whole, against the spatial planning, procedure, inspections and offences laws and the cantonal building laws; 6 candidates (BIH-1746 to 1751), every lead of MH-912 dispositioned; certify batch MH-1274.
 - 2026-12-24 · MH-975 · Searched the FBiH police pay law (45/10) within itself, against the labour, interior and authorities' pay laws, and its frame for the cantons against the ŽZH police pay law (bill text): BIH-1742 (floor against cap), BIH-1743 (no base after 90 days, gap), BIH-1744 and 1745 (ŽZH); schedule fbih-zpnps-18, no overlap. Certify: MH-1273; the police officials law stays with MH-1019

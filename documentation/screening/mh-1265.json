@@ -1,0 +1,515 @@
+{
+ "issue": "MH-1265",
+ "kind": "sweep",
+ "title": "Tuzlanski kanton: the rulebooks on the registers of research organisations, researchers and technology developers and on verification (15/18, 16/18, 17/18, 18/18): within each, against the cantonal research law and the state instruction 17/15",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija",
+   "fingerprint": "cc9cdf2730565b1bc439e75c07aedb766f64436d390d9358da207e2bd168c1c9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija",
+   "fingerprint": "6164e5e21d76c1830400735feed4ef129c6d95f3ea036ebc2082574b913076e6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca",
+   "fingerprint": "e69c7885afc3cbf7d71327662dc6271a5cae99bf1965d4acf26cdc0a9c74f8af",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija",
+   "fingerprint": "8ea676cb73ebc38c50e061ebc4b699b9aa7276ac6fdf32e2f4bcb870e8e38099",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+   "fingerprint": "8040015b45721ddd86a3449703804246e4b4122dd7f095839b6430d00ed84dde",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom",
+   "fingerprint": "5556a36c8e4c9c228c43e826d3b7d4dbc3aa83500708617d8c58d8c48d5a52e2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on the register of research organisations 15/18 čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "findings": [
+     "BIH-1722",
+     "BIH-1723",
+     "BIH-1724"
+    ],
+    "related": [
+     "BIH-1265"
+    ],
+    "note": "Read whole within itself and against the law čl. 34, 38–42, 53–61 and the instruction čl. 2–5: the rulebook asks research institutes, centres and associations for more than the law."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija",
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca",
+     "canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on verification 16/18 čl. 1–11 (all)",
+     "Pravilnik on the register of researchers 17/18 čl. 1–10a (all)",
+     "Pravilnik on the technology register 18/18 čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "Each read whole within itself and against the law (čl. 58, 62–64; 77, 80, 87; 88–98). Compatible pairs in the leads file, section 4."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 16, 34, 38–42, 53–64, 77, 80, 87–98 against its rulebooks",
+     "Uputstvo 17/15 čl. 1–7 against the cantonal register rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "findings": [
+     "BIH-1722",
+     "BIH-1723",
+     "BIH-1724"
+    ],
+    "related": [
+     "BIH-1265"
+    ],
+    "note": "Only the provisions that meet the four rulebooks. The law was screened whole within itself in MH-167 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija"
+    ],
+    "whole_act": false,
+    "provisions": [
+     "Pravilnik on the register of research organisations čl. 3, 4 st. 3 (kinds of organisation)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "Kinds of organisation against conditions of entry, in two acts (the rulebook and the law): crossed by hand in the leads file, section 3; no tool run."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija"
+    ],
+    "whole_act": false,
+    "provisions": [
+     "Pravilnik on the register of research organisations čl. 1, 2, 5–22"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "The other articles sort no cases (keeping the Register, corrections, deletion)."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija",
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca",
+     "canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on verification 16/18 čl. 1–11 (all)",
+     "Pravilnik on the register of researchers 17/18 čl. 1–10a (all)",
+     "Pravilnik on the technology register 18/18 čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "Lists of who is entered, documents and conditions; no second rule in the same act gives the same kind another outcome. Triage's leads (verification čl. 5; researchers čl. 4 st. 1; technology čl. 11 e) read by hand."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 16, 34, 38–42, 53–64, 77, 80, 87–98 against its rulebooks",
+     "Uputstvo 17/15 čl. 1–7 against the cantonal register rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "No finite-case material beyond the kinds of organisation, recorded under the rulebook. The law was screened whole within itself in MH-167 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija"
+    ],
+    "whole_act": false,
+    "provisions": [
+     "Pravilnik on the register of research organisations čl. 3 st. 2 tač. c, st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "Numbers of researchers against the law's: two acts and the units 'istraživač' and 'naučni radnik', which run.py does not take (one act per schedule). Compared by hand: the new findings."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija"
+    ],
+    "whole_act": false,
+    "provisions": [
+     "Pravilnik on the register of research organisations čl. 1, 2, 4–22"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "A fee and single time limits; no two rules on one measure."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija",
+     "canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija",
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on the technology register 18/18 čl. 1–25 (all)",
+     "Pravilnik on verification 16/18 čl. 1–11 (all)",
+     "Pravilnik on the register of researchers 17/18 čl. 1–10a (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "Triage's two eligible groups (technology čl. 16, 17) hold single minimums of different measures (staff, members; employed, engaged), as do verification čl. 5 and 8: nothing to compare on a grid. The researchers' rulebook has no threshold."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 16, 34, 38–42, 53–64, 77, 80, 87–98 against its rulebooks",
+     "Uputstvo 17/15 čl. 1–7 against the cantonal register rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "The law's numbers (čl. 39, 41, 54, 57) are the other side of the rulebook's; the instruction states none. The law was screened whole within itself in MH-167 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija",
+     "canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija",
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca",
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on verification 16/18 čl. 1–11 (all)",
+     "Pravilnik on the technology register 18/18 čl. 1–25 (all)",
+     "Pravilnik on the register of researchers 17/18 čl. 1–10a (all)",
+     "Pravilnik on the register of research organisations 15/18 čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "Every article read for conditions that cannot hold together. The researchers' rulebook čl. 6 st. 1 b) d) asks experts without a title for proof of one, but 'ako postoji'; čl. 9 st. 3 names an item f) that does not exist beside e), which does."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 16, 34, 38–42, 53–64, 77, 80, 87–98 against its rulebooks",
+     "Uputstvo 17/15 čl. 1–7 against the cantonal register rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "No condition of the provisions read is made impossible by a rulebook. The law was screened whole within itself in MH-167 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija",
+     "canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija",
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca",
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on verification 16/18 čl. 1–11 (all)",
+     "Pravilnik on the technology register 18/18 čl. 1–25 (all)",
+     "Pravilnik on the register of researchers 17/18 čl. 1–10a (all)",
+     "Pravilnik on the register of research organisations 15/18 čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "Duties read with their time limits and documents. A centre without a statute of its own: its founder may apply (register of organisations čl. 4 st. 2)."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 16, 34, 38–42, 53–64, 77, 80, 87–98 against its rulebooks",
+     "Uputstvo 17/15 čl. 1–7 against the cantonal register rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "The duties read (law čl. 60, 61, 63; instruction čl. 2, 6) can be met beside the rulebooks. The law was screened whole within itself in MH-167 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija",
+     "canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija",
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca",
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on verification 16/18 čl. 1–11 (all)",
+     "Pravilnik on the technology register 18/18 čl. 1–25 (all)",
+     "Pravilnik on the register of researchers 17/18 čl. 1–10a (all)",
+     "Pravilnik on the register of research organisations 15/18 čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija corpus/canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija corpus/canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca corpus/canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "note": "The run finds no definition, circle or pair in the rulebooks; triage's signals are lists of contents and conditions. Technology čl. 2 repeats the law čl. 88 and 90."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 16, 34, 38–42, 53–64, 77, 80, 87–98 against its rulebooks",
+     "Uputstvo 17/15 čl. 1–7 against the cantonal register rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija corpus/canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija corpus/canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca corpus/canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "note": "The run's circle and three same-scope pairs lie within the law itself (čl. 2, 3, 10, 66), not against a rulebook; no term of the provisions compared is defined again in a rulebook. The law was screened whole within itself in MH-167 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija",
+     "canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija",
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca",
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on verification 16/18 čl. 1–11 (all)",
+     "Pravilnik on the technology register 18/18 čl. 1–25 (all)",
+     "Pravilnik on the register of researchers 17/18 čl. 1–10a (all)",
+     "Pravilnik on the register of research organisations 15/18 čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "Read for cases a rule opens and leaves without an outcome. A person with a title elected in an organisation not registered in the canton (researchers čl. 3, 5) has no applicant named: not proposed, since the text does not say which register and the ZUP lets a party apply."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 16, 34, 38–42, 53–64, 77, 80, 87–98 against its rulebooks",
+     "Uputstvo 17/15 čl. 1–7 against the cantonal register rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "The conditions for a centre of excellence are left to another regulation (law čl. 58 st. 3): silence, not a case opened. The law was screened whole within itself in MH-167 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija",
+     "canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija",
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca",
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on verification 16/18 čl. 1–11 (all)",
+     "Pravilnik on the technology register 18/18 čl. 1–25 (all)",
+     "Pravilnik on the register of researchers 17/18 čl. 1–10a (all)",
+     "Pravilnik on the register of research organisations 15/18 čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "One version in force each, with the amendments 18/22, 20/22, 3/26 and 4/26 applied; 18/22 čl. 7 finishes pending procedures under itself. The rulebooks and the law apply together."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 16, 34, 38–42, 53–64, 77, 80, 87–98 against its rulebooks",
+     "Uputstvo 17/15 čl. 1–7 against the cantonal register rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "The law (2017) and the instruction (2015) are older than the rulebooks and still in force. The law was screened whole within itself in MH-167 and the instruction in MH-886; not repeated."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija"
+    ],
+    "whole_act": false,
+    "provisions": [
+     "Pravilnik on verification čl. 2 st. 2, čl. 5 tač. a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "No Shares module was written. Checked by hand: twelve staff, all scientific advisers, meet the seven, the four and the 60 % together; three members are two of the Ministry and one of the Council."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija"
+    ],
+    "whole_act": false,
+    "provisions": [
+     "Pravilnik on verification čl. 1, 3, 4, 6–11"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "No quotas or shares elsewhere."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija",
+     "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca",
+     "canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik on the register of research organisations 15/18 čl. 1–22 (all)",
+     "Pravilnik on the register of researchers 17/18 čl. 1–10a (all)",
+     "Pravilnik on the technology register 18/18 čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "No shares of one whole that could clash: the commission of three is two and one (register of organisations čl. 6); the staff minimums of technology čl. 15–17 have no maximum."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 16, 34, 38–42, 53–64, 77, 80, 87–98 against its rulebooks",
+     "Uputstvo 17/15 čl. 1–7 against the cantonal register rulebook"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1265-tk-research-bylaws.md"
+    ],
+    "note": "Minimums without a maximum in the provisions read. The law was screened whole within itself in MH-167 and the instruction in MH-886; not repeated."
+   }
+  ]
+ }
+}

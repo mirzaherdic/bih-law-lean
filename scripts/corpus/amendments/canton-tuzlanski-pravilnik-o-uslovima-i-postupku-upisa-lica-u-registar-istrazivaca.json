@@ -1,0 +1,199 @@
+[
+ {
+  "op": "replace",
+  "by": "20/22 čl. 1",
+  "article": "čl. 3",
+  "old": "zvanja istraživački saradnik",
+  "new": "zvanja istraživač saradnik"
+ },
+ {
+  "op": "replace",
+  "by": "20/22 čl. 1",
+  "article": "čl. 3",
+  "old": "na teritoriji Kantona",
+  "new": "na teritoriji Tuzlanskog kantona"
+ },
+ {
+  "op": "replace",
+  "by": "20/22 čl. 2",
+  "article": "čl. 4",
+  "old": " (djevojačko prezime)",
+  "new": "",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "20/22 čl. 2",
+  "article": "čl. 4",
+  "old": " (duže od godinu dana)",
+  "new": "",
+  "paragraph": 1
+ },
+ {
+  "op": "replace_article",
+  "by": "20/22 čl. 3",
+  "article": "čl. 6",
+  "expect": "Uz zahtjev za upis",
+  "paragraphs": [
+   "(1) Uz zahtjev za upis u Registar prilaže se sljedeća dokumentacija, u originalu ili ovjerenoj kopiji:\na) izvod iz matične knjige rođenih,\nb) uvjerenje o državljanstvu,\nc) dokaz o prijavljenom mjestu prebivališta/boravišta,\nd) dokaz o završenom školovanju,\ne) dokaz o izboru u naučno-nastavno, saradničko ili istraživačko zvanje,\nf) dokaz o eventualnom članstvu u ANU BiH kao i drugim relevantnim domaćim i međunarodnim organizacijama i društvima i\ng) izjava o saglasnosti za korištenje ličnih podataka u postupku upisa u Registar.",
+   "(2) Pored dokumentacije navedene u stavu (1) ovog člana, prilikom upisa u Registar, ukoliko se za istim ukaže potreba, može se tražiti i dodatna dokumentacija kojom se potvrđuje ispunjavanje uslova za upis."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "4/26 čl. 1",
+  "article": "čl. 3",
+  "old": "e) ostali stručnjaci koji se bave istraživanjem i razvojem ukoliko imaju prijavljeno boravište na teritoriji Tuzlanskog kantona (u daljem tekstu: ostali stručnjaci).",
+  "new": "e) ostali stručnjaci koji se bave istraživanjem i razvojem ukoliko imaju prijavljeno boravište na teritoriji Kantona, a koji nisu izabrani u znanstvenoistraživačko, znanstvenonastavno ili suradničko zvanje, ukoliko na temelju odgovarajuće dokumentacije dokažu da učestvuju u realizaciji znanstvenoistraživačkih ili razvojnih projekata, imaju objavljene ili prihvaćene znanstvene ili stručne radove, ostvarene rezultate u istraživačko-razvojnom radu ili patentom zaštićene pronalaske (u daljnjem tekstu: ostali stručnjaci).",
+  "added": "ostali stručnjaci koji se bave istraživanjem i razvojem ukoliko imaju prijavljeno boravište na teritoriji Kantona, a koji nisu izabrani u znanstvenoistraživačko, znanstvenonastavno ili suradničko zvanje, ukoliko na temelju odgovarajuće dokumentacije dokažu da učestvuju u realizaciji znanstvenoistraživačkih ili razvojnih projekata, imaju objavljene ili prihvaćene znanstvene ili stručne radove, ostvarene rezultate u istraživačko-razvojnom radu ili patentom zaštićene pronalaske (u daljnjem tekstu: ostali stručnjaci)."
+ },
+ {
+  "op": "replace",
+  "by": "4/26 čl. 2",
+  "article": "čl. 4",
+  "old": "5) JMBG;",
+  "new": "5) JMBG - koristi se isključivo za internu identifikaciju i nije predmet javnog objavljivanja;",
+  "paragraph": 1,
+  "added": "koristi se isključivo za internu identifikaciju i nije predmet javnog objavljivanja"
+ },
+ {
+  "op": "replace",
+  "by": "4/26 čl. 2",
+  "article": "čl. 4",
+  "old": "5) telefon/telefaks;",
+  "new": "5) telefon;",
+  "paragraph": 1,
+  "added": ""
+ },
+ {
+  "op": "replace",
+  "by": "4/26 čl. 2",
+  "article": "čl. 4",
+  "old": "38) potpis podnosioca zahtjeva;",
+  "new": "38) potpis podnosioca zahtjeva ili ovlaštene osobe;",
+  "paragraph": 1,
+  "added": "ili ovlaštene osobe;"
+ },
+ {
+  "op": "replace",
+  "by": "4/26 čl. 2",
+  "article": "čl. 4",
+  "old": "(„Službeni glasnik Bosne i Hercegovine“, br. 49/06, 76/11 i 89/11).",
+  "new": "(,,Službeni glasnik BiH”, broj: 12/25).",
+  "paragraph": 1
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "4/26 čl. 2",
+  "article": "čl. 4",
+  "after": 2,
+  "text": "(3) Izjava o suglasnosti za obradu i korištenje osobnih podataka sukladno Zakonu o zaštiti osobnih podataka podnosi se na obrascu 6, koji je sastavni dio ovog pravilnika."
+ },
+ {
+  "op": "replace",
+  "by": "4/26 čl. 2",
+  "article": "čl. 4",
+  "old": "(3) Registar",
+  "new": "(4) Registar",
+  "paragraph": 4
+ },
+ {
+  "op": "insert_article",
+  "by": "4/26 čl. 3",
+  "after": "čl. 4",
+  "article": {
+   "article": "čl. 4a",
+   "heading": "(Zaštita i obrada osobnih podataka)",
+   "paragraphs": [
+    "(1) Ministarstvo vodi, obrađuje i čuva podatke sadržane u Registru istraživača sukladno Zakonu o zaštiti osobnih podataka i drugim relevantnim propisima.",
+    "(2) Podaci iz Registra koriste se isključivo u svrhu vođenja, ažuriranja i javnog objavljivanja osnovnih podataka o istraživačima radi unapređenja znanstvenoistraživačke djelatnosti.",
+    "(3) Pristup Registru može biti javan u dijelu osnovnih podataka, te ograničen u dijelu osobnih podataka koji nisu predmet javnog objavljivanja.",
+    "(4) Svaka osoba upisana u Registar ima pravo na uvid, ispravku i brisanje svojih podataka, sukladno zakonu."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "4/26 čl. 4",
+  "article": "čl. 5",
+  "expect": "(1) Upis lica",
+  "paragraphs": [
+   "(1) Za osobe iz članka 3. točke a) do d) ovog pravilnika zahtjev za upis u Registar podnosi registrirana znanstvenoistraživačka organizacija u kojoj su te osobe izabrane u odgovarajuće zvanje.",
+   "(2) U slučaju da je osoba angažirana u više registriranih znanstvenoistraživačkih organizacija, zahtjev podnosi samo jedna registrirana znanstvenoistraživačka organizacija kod koje je osoba izabrana u znanstvenonastavno ili istraživačko zvanje.",
+   "(3) Upis osoba iz članka 3. ovog pravilnika u Registar provodi se na temelju odluke o izboru u odgovarajuće znanstveno, suradničko ili istraživačko zvanje, odnosno na temelju dokaza o ispunjavanju uvjeta za upis sukladno ovom pravilniku.",
+   "(4) Registrirana znanstvenoistraživačka organizacija iz stavka (1) ovog članka dužna je:\na) prilikom podnošenja zahtjeva za upis u Registar dostavi zbirni spisak osoba iz članka 3. točke a) do d), zajedno sa pojedinačno ispunjenim obrascima zahtjeva za upis i pratećom dokumentacijom propisanom člankom 6. ovog pravilnika,\nb) redovito, a najmanje jednom u šest mjeseci, pratiti i ažurirati podatke o osobama koje su upisane u Registar, te podnositi zahtjeve za upis novih osoba najkasnije u roku od 30 dana od izbora u zvanje.\nc) osigurati točnost, istinitost i potpunost podataka unesenih u zahtjeve, te snositi odgovornost za eventualne nepravilnosti u dostavljenim podacima.",
+   "(5) Osobe iz članka 3. točke e) ovog pravilnika (ostali stručnjaci), zahtjev za upis u Registar podnose osobno.",
+   "(6) Osobe iz članka 3. točka e) ovog pravilnika mogu podnijeti zahtjev za upis u Registar ukoliko dostave dokaze da se bave istraživanjem i razvojem.",
+   "(7) Ministarstvo može, po potrebi, zatražiti dodatnu dokumentaciju ili pojašnjenja u svezi sa podnesenim zahtjevima.",
+   "(8) Ukoliko se utvrdi da je registrirana znanstvenoistraživačka organizacija ili pojedinac dostavila netočne ili nepotpune podatke, Ministarstvo može odbiti upis ili zatražiti ispravku, a o uočenim nepravilnostima obavijestiti nadležni organ ili ustanovu."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "4/26 čl. 5",
+  "article": "čl. 6",
+  "expect": "(1) Uz zahtjev",
+  "paragraphs": [
+   "(1) Za osobe iz članka 3. točke a) do d) ovog pravilnika, za koje zahtjev za upis u Registar podnosi registrirana znanstvenoistraživačka organizacija u kojoj su te osobe izabrane u odgovarajuće zvanje, uz zahtjev za upis u Registar prilaže se sljedeća dokumentacija, u originalu ili ovjerenoj kopiji:\na) Za registrirane znanstvenoistraživačke organizacije:\n1) pojedinačna izjava o suglasnosti za korištenje osobnih podataka u postupku upisa u Registar osoba koje se upisuju.\nb) Za osobe iz članka 3. točka e):\na) uvjerenje o državljanstvu,\nb) dokaz o prijavljenom mjestu prebivališta/boravišta na teritoriji Kantona,\nc) dokaz o završenom prvom, drugom ili trećem ciklusu studija na akreditiranoj visokoškolskoj ustanovi,\nd) dokaz o izboru u znanstvenonastavno, suradničko ili istraživačko zvanje na akreditiranoj visokoškolskoj ustanovi na teritoriji Kantona (ako postoji),\ne) potvrdu/uvjerenje o statusu studenta II. ili III. ciklusa studija ili drugu potvrdu/uvjerenje o akademskom ili stručnom angažmanu (ako postoji),\nf) dokaz o statusu ili angažmanu u okviru visokoškolske ustanove ili drugog oblika organiziranog istraživačkog rada,\ng) dokaz o učešću u znanstvenoistraživačkom ili razvojnom projektu, konferencijama ili drugim oblicima istraživačkog rada,\nh) bibliografiju objavljenih ili prihvaćenih radova,\ni) dokaz o drugim mjerljivim rezultatima znanstvenoistraživačkog ili istraživačko-razvojnog rada.",
+   "(2) Ostali istraživači dužni su u roku od 30 dana od nastale promjene (npr. završetak studija, promjena prebivališta ili statusa), obavijestiti Ministarstvo radi ažuriranja podataka u Registru.",
+   "3) Pored dokumentacije navedene u stavku (1) ovog članka, prilikom upisa u Registar, ukoliko se za istim ukaže potreba, može se tražiti i dodatna dokumentacija kojom se potvrđuje ispunjavanje uvjeta za upis."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "4/26 čl. 5",
+  "article": "čl. 6",
+  "old": "(Dokumetacija koja",
+  "new": "(Dokumentacija koja",
+  "field": "heading"
+ },
+ {
+  "op": "replace_article",
+  "by": "4/26 čl. 6",
+  "article": "čl. 7",
+  "expect": "Zahtjev za upis promjene",
+  "paragraphs": [
+   "(1) Zahtjev za upis promjene podataka iz članka 4. ovog pravilnika podnosi se na isti način kao i zahtjev za upis u Registar.",
+   "(2) Registrirane znanstvenoistraživačke organizacije dužne su redovito pratiti i ažurirati podatke o osobama iz članka 3. točke a) do d) koje su upisane u Registar, te najmanje jednom u šest mjeseci ili 30 dana od promjene statusa podnositi zahtjeve za:\na) upis novih osoba,\nb) brisanje osoba koje više ne ispunjavaju uvjete za upis,\nc) izmjenu ili dopunu podataka kod postojećih upisa.",
+   "(3) Uz zahtjev za promjenu podataka, registrirana znanstvenoistraživačka organizacija prilaže odgovarajući dokument kojim se dokazuje promjena (npr. odluka o izboru u zvanje ili promjena radnog mjesta).",
+   "(4) Pojedinci koji sami podnose zahtjev za upis u Registar, sukladno članku 5. stavak (5), podnose zahtjev za promjenu podataka osobno, prilažući odgovarajuće dokaze o promjeni statusa ili drugih podataka shodno članku 6. točke b) i c).",
+   "(5) Ministarstvo zadržava pravo zatražiti dodatno pojašnjenje ili dopunu dokumentacije u svezi sa zahtjevom za promjenu podataka."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "4/26 čl. 7",
+  "article": "čl. 9",
+  "paragraph": 2,
+  "expect": "(2) Ministarstvo provodi",
+  "text": "(2) Brisanje upisa osoba iz članka 3. točke c) i d) ovog pravilnika vrši se na temelju obavijesti registrirane znanstvenoistraživačke organizacije ili druge pravne osobe kod koje je osoba uposlena, u slučaju:\na) prestanka radnog odnosa ili isteka ugovora o radu,\nb) promjene statusa osobe koja onemogućava daljnje vođenje evidencije u Registru."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "4/26 čl. 7",
+  "article": "čl. 9",
+  "paragraph": 3,
+  "expect": "(3) Ministarstvo provodi",
+  "text": "(3) Brisanje upisa osoba iz članka 3. točke e) i f) ovog pravilnika (ostali istraživači) vrši se na temelju zahtjeva same osobe i dokaza o promjeni boravišta ili prestanku statusa koji je osnova za upis u Registar, ili po službenoj dužnosti od strane Ministarstva, a po saznanju za postojanje činjenice koja povlači brisanje iz Registra."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "4/26 čl. 7",
+  "article": "čl. 9",
+  "after": 3,
+  "text": "(4) Ministarstvo ima pravo zatražiti dodatno pojašnjenje ili dokumentaciju prije brisanja iz Registra, kako bi se osigurala točnost i pravodobnost evidencije."
+ },
+ {
+  "op": "insert_article",
+  "by": "4/26 čl. 8",
+  "after": "čl. 10",
+  "article": {
+   "article": "čl. 10a",
+   "heading": "(Usklađivanje postojećih podataka)",
+   "paragraphs": [
+    "(1) Znanstvenoistraživačke organizacije su dužne osigurati točnost, potpunost i ažurnost podataka, te snose odgovornost za eventualne nepravilnosti u dostavljenim informacijama.",
+    "(2) Ministarstvo može izdati dodatne upute, obrasce ili smjernice za olakšanu prilagodbu, te zahtijevati dopunu podataka ukoliko utvrdi nedostatke."
+   ]
+  }
+ }
+]

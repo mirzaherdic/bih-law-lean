@@ -550,3 +550,27 @@ Quirks:
 - The text layer gives each table (čl. 9, 22, 23) as cells on lines of their own: the recipe puts one pay grade per line (`table_rows`,
   whitespace only, the number of grades checked).
 - Five lines broken inside a sentence before '(1)', '(2)', '(3)', 'čiji' and 'Zakon' are rejoined by the layout step.
+
+## Tuzlanski kanton: research bylaws (MH-1265)
+
+Lead of MH-969. Recipe: `scripts/corpus/tk_research_bylaws.py` (data: `tk_research_bylaws_acts.json`; edit lists
+`scripts/corpus/amendments/canton-tuzlanski-<slug>.json`). Searched on 2026-12-24.
+
+| Act | Gazette (Službene novine TK) | Status |
+|---|---|---|
+| Pravilnik o uslovima i postupku upisa naučnoistraživačkih organizacija u Registar … (research law čl. 59 st. 4) | 15/18 (item 801, 19. 10. 2018), 18/22 (item 1111, 2. 11. 2022) | **Ingested**, 9 edits; 22 articles, 68 norms |
+| Pravilnik o načinu provjere rada naučnoistraživačkih organizacija (čl. 62 st. 3) | 16/18 (item 901, 29. 11. 2018) | **Ingested** as published; 11 articles, 43 norms |
+| Pravilnik o uslovima i postupku upisa lica u Registar istraživača … (čl. 87 st. 3) | 17/18 (item 1023, 25. 12. 2018), 20/22 (item 1144, 21. 11. 2022), 4/26 (item 352, 23. 3. 2026) | **Ingested**, 21 edits; 12 articles, 61 norms |
+| Pravilnik o postupku upisa u Registar pravnih i fizičkih lica koja se bave razvojem tehnologija … (čl. 98 st. 2) | 18/18 (item 1087, 28. 12. 2018), 3/26 (item 284, 26. 2. 2026) | **Ingested**, 1 edit; 25 articles, 104 norms |
+| Decision on the fees of the entry commission | 1/23 (item 147) | Read, not ingested |
+
+Files: the whole issues on the Assembly's site (`https://skupstinatk.gov.ba/Dokumenti/sl_novine/<year>/…`; URLs and SHA-256 in the recipe and each
+`meta.json`). The Ministry's copies (https://montk.gov.ba/obrazovanje-i-nauka/nauka/nauka-propisi/) were compared with them line by line:
+15/18, 18/22, 16/18, 17/18 and 18/18 agree; 20/22 differs in one word of čl. 2 ('alineja' / 'alineji', the gazette's taken).
+**The Ministry does not list the amendments 3/26 and 4/26**: they were found in the gazette.
+
+How the versions were found: the chronological registers 2018–2025 (the 2020 one from its raw text layer) and the text of 1/26 to 14/26 were
+searched for acts naming the rulebooks or their registers. Not read: issues after 14/26 (15/26 to 18/26 return 404).
+
+Quirks: running headers and the mastheads inside the text column are dropped by position and pattern; 4/26 has 'Č' as two characters (joined,
+NFC); 3/26 and 4/26 are Croatian editions, so the consolidated texts mix 'članka' and 'člana'.
