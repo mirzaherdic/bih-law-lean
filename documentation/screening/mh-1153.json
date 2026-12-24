@@ -1,0 +1,256 @@
+{
+ "issue": "MH-1153",
+ "kind": "sweep",
+ "title": "Maintenance: Amendment I to the Brčko Statute (40/26)",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "brcko/statut-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "fbfeadfa8023d57af6cca88bd176a805d0eab157f1aa09b1ed580ac264ba7898",
+   "coverage": {
+    "paragraphs_unread": 221,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 60,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "221 paragraphs and 60 items of the Statute are not extracted (norms_partial, MH-63): only the provisions named in the entries were read; MH-1462 extracts the rest."
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 41 st. 2 (as Amendment I left it), with čl. 22 st. 2, 33 st. 1, 34 st. 3, 41 st. 1 and 3–7, 42, 43, 48 and 53 st. 2 of the Statute"
+    ],
+    "note": "Read: the changed paragraph and the Statute's other provisions on adopting the budget. Submission at least 90 days and adoption at least 30 days before the fiscal year ends (st. 1 and 2) are unchanged; considering the proposal at the regular sessions during one month before approval fits between them, and no other provision of the Statute sets a period for it. No other act of the District in the corpus was found to set a period for adopting the budget (text search).",
+    "evidence": [
+     "documentation/maintenance/mh-1153.md"
+    ]
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-1462",
+    "acts": [
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533"
+    ],
+    "note": "The rest of the Statute, and the Statute against the District's laws, were not read in this issue; MH-1462 extracts the norms and searches them."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "issue": "MH-1462",
+    "acts": [
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533"
+    ],
+    "note": "Tool-backed technique; the Statute's norms are not extracted (8 norms, čl. 1 and 12). MH-1462 extracts them and does this search."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "issue": "MH-1462",
+    "acts": [
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533"
+    ],
+    "note": "Tool-backed technique; the Statute's norms are not extracted (8 norms, čl. 1 and 12). MH-1462 extracts them and does this search. It includes the time limits of čl. 41 st. 1–2 (90 days, 30 days, one month)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "issue": "MH-1462",
+    "acts": [
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533"
+    ],
+    "note": "Tool-backed technique; the Statute's norms are not extracted (8 norms, čl. 1 and 12). MH-1462 extracts them and does this search."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 13 st. 1–9 (lead st. 3)"
+    ],
+    "note": "Untouched by the amendment (documentation/maintenance/mh-1153.md): Amendment I (40/26) changed only čl. 41 st. 2, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-1153.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "no leads; čl. 77 st. 3 read under temporal_scope"
+    ],
+    "note": "Untouched by the amendment (documentation/maintenance/mh-1153.md): Amendment I (40/26) changed only čl. 41 st. 2, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-1153.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "no leads"
+    ],
+    "note": "Untouched by the amendment (documentation/maintenance/mh-1153.md): Amendment I (40/26) changed only čl. 41 st. 2, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-1153.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 1 st. 1–7, čl. 38 st. 1–2, čl. 76, čl. 77 st. 1–3, čl. 78, čl. 79 st. 1–3"
+    ],
+    "note": "Untouched by the amendment (documentation/maintenance/mh-1153.md): Amendment I (40/26) changed only čl. 41 st. 2, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-1153.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 41 st. 2 (40/26)"
+    ],
+    "note": "Read the amendment's entry-into-force clause: it replaces the paragraph from the eighth day after publication, with no transitional rule, so one wording ends when the other starts. The day itself is unknown in meta.json validity (the day of issue 40/26 was not read officially).",
+    "evidence": [
+     "documentation/maintenance/mh-1153.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every definition of the act (3)"
+    ],
+    "note": "definitions.py run on the text before and after the amendment gives the same 3 definitions and 5 aliases (only the version line differs); čl. 41 st. 2 defines no term.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/statut-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/maintenance/mh-1153.md"
+    ],
+    "replaces": [
+     "MH-533"
+    ]
+   }
+  ],
+  "amendment_regression": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list",
+     "čl. 41 st. 2 (40/26)"
+    ],
+    "note": "The delta run rebuilds the text before Amendment I and compares: no lint defect introduced, no reference shifted; čl. 43, the only provision that cites čl. 41, was read.",
+    "command": [
+     "python3 scripts/maintenance/delta.py --issue MH-1153 --md documentation/maintenance/mh-1153.md --json documentation/maintenance/mh-1153.json --lean BihLaw/Maintenance/Mh1153.lean"
+    ],
+    "evidence": [
+     "documentation/maintenance/mh-1153.md"
+    ],
+    "replaces": [
+     "MH-509"
+    ]
+   }
+  ]
+ }
+}

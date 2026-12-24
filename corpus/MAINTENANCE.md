@@ -39,6 +39,21 @@ Every round runs these steps on the acts it re-ingested; they come with the roun
 
 Bills and drafts are not amendments: they stay in `scripts/lint/drafts/` and out of this procedure.
 
+## Brčko Statute, Amendment I (MH-1153, 2026-12-24)
+
+One act. The Assembly's page Važni dokumenti (skupstinabd.ba) now has **Amandman I na Statut Brčko distrikta BiH**, No.
+01-02-1735-K/26 of 16 December 2026, labelled **40-26**, its gazette issue. It replaces čl. 41 st. 2: the Assembly considers
+the proposed budget during **one month** before approval, not two. The duty to adopt the budget at least 30 days before the
+fiscal year ends stays, so the news items' "deadline for adoption cut from 60 to 30 days" is not what the text says. Applied
+with one `amend.py` edit (`scripts/corpus/constitutions.py`).
+
+- **Dates.** In force on the eighth day after publication. The day of 40/26 was not found on an official site (bdcentral.net
+  does not answer), so `validity` has it `unknown`. The earliest day possible is 24 December 2026, the day a commercial contents
+  list (a lead only) also leads to. For the next round: read the day of 40/26 and fill in the dates.
+- **Delta** (`documentation/maintenance/mh-1153.md`): one paragraph changed, no lint defect, no finding affected. BIH-0028, 0333,
+  0334 and 0335 cite the Statute, none of them čl. 41. The ledger's one entry to recheck (definitions) is redone.
+- **Not searched:** the Statute has 8 norms (čl. 1 and 12); extraction and search of the rest is MH-1462.
+
 ## Round 1 after the cantons (MH-238, 2026-12-23)
 
 All acts in `INDEX.md` (531 in the ledger). The complete free act lists were dumped with `gazette_toc.py --match .` and
@@ -77,7 +92,7 @@ U-4/20, U-5/12; Zeničko-dobojski kanton U-8/26, U-39/25, U-9/22, U-10/21; Tuzla
 ingested, older laws, or changes already in the corpus.
 
 **Adopted, not found in the gazette.** Brčko Statute, Amendment I (čl. 41 st. 2, budget period 60 to 30 days), second
-reading on 16 December 2026: MH-1153.
+reading on 16 December 2026: MH-1153 (applied, above).
 
 Not checked, for the next round:
 

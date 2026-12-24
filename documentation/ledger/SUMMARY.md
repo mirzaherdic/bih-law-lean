@@ -12,16 +12,16 @@ Acts: 577 (548 with extracted norms). Techniques: 10. Pairs: 5770.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 10 | 29 | 98 | 186 | 0 | 0 | 0 | 254 | 323 |
-| finite_case | 8 | 29 | 146 | 130 | 1 | 22 | 215 | 26 | 313 |
-| threshold_grid | 11 | 29 | 152 | 112 | 38 | 76 | 152 | 7 | 304 |
+| semantic | 10 | 29 | 97 | 187 | 0 | 0 | 0 | 254 | 323 |
+| finite_case | 9 | 29 | 145 | 130 | 1 | 22 | 215 | 26 | 313 |
+| threshold_grid | 12 | 29 | 151 | 112 | 38 | 76 | 152 | 7 | 304 |
 | dead_rule | 12 | 29 | 21 | 260 | 0 | 0 | 13 | 242 | 322 |
 | impossible_duty | 12 | 29 | 22 | 262 | 0 | 0 | 13 | 239 | 325 |
 | definition_defect | 10 | 0 | 46 | 47 | 0 | 0 | 55 | 419 | 103 |
 | gap | 12 | 29 | 22 | 327 | 1 | 0 | 13 | 173 | 390 |
 | temporal_scope | 11 | 29 | 22 | 322 | 0 | 0 | 38 | 155 | 384 |
-| joint_compliance | 10 | 29 | 165 | 138 | 0 | 42 | 193 | 0 | 342 |
-| amendment_regression | 2 | 0 | 191 | 2 | 0 | 109 | 246 | 27 | 195 |
+| joint_compliance | 11 | 29 | 164 | 138 | 0 | 42 | 193 | 0 | 342 |
+| amendment_regression | 2 | 0 | 191 | 2 | 0 | 108 | 246 | 28 | 195 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
@@ -30,7 +30,7 @@ Acts: 577 (548 with extracted norms). Techniques: 10. Pairs: 5770.
 | administrative-procedure | 9 | 8 | 10 | 18 | 0 | 4 | 11 | 10 | 45 |
 | banking | 0 | 0 | 32 | 130 | 0 | 5 | 18 | 25 | 162 |
 | company | 0 | 40 | 9 | 0 | 1 | 1 | 2 | 7 | 49 |
-| constitutions | 0 | 24 | 27 | 38 | 0 | 7 | 10 | 14 | 89 |
+| constitutions | 3 | 24 | 23 | 39 | 0 | 6 | 10 | 15 | 89 |
 | education | 10 | 0 | 127 | 271 | 12 | 53 | 139 | 388 | 408 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 75 | 159 | 3 | 20 | 71 | 147 | 259 |
@@ -47,7 +47,7 @@ Acts: 577 (548 with extracted norms). Techniques: 10. Pairs: 5770.
 
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| brcko | 12 | 48 | 46 | 97 | 0 | 9 | 9 | 19 | 203 |
+| brcko | 15 | 48 | 42 | 98 | 0 | 8 | 9 | 20 | 203 |
 | canton-10 | 5 | 0 | 6 | 46 | 5 | 10 | 49 | 79 | 57 |
 | canton-bosansko-podrinjski | 0 | 0 | 9 | 31 | 5 | 7 | 30 | 38 | 40 |
 | canton-hercegovacko-neretvanski | 0 | 0 | 10 | 32 | 0 | 13 | 49 | 46 | 42 |
@@ -68,7 +68,7 @@ Acts: 577 (548 with extracted norms). Techniques: 10. Pairs: 5770.
 |---|---|---|---|---|---|---|---|---|---|---|
 | `brcko/pravilnik-o-nacinu-vodjenja-registra-testamenata-i-drugih-nasljednopravnih-poslova-u-brcko-distriktu-bih` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
 | `brcko/pravilnik-o-visini-nagrade-i-naknade-troskova-notara-kao-povjerenika-suda-u-ostavinskom-postupku` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
-| `brcko/statut-brcko-distrikta-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `brcko/statut-brcko-distrikta-bosne-i-hercegovine` | partial | stale | stale | partial | partial | searched | partial | partial | stale | searched |
 | `brcko/uputstvo-o-primjeni-pravilnika-o-nacinu-vodjenja-registra-testamenata-i-drugih-nasljednopravnih-poslova-u-brcko-distriktu-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `brcko/zakon-o-koncesijama-u-brcko-distriktu-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
@@ -640,6 +640,7 @@ Acts: 577 (548 with extracted norms). Techniques: 10. Pairs: 5770.
 - `documentation/screening/mh-1099.json (MH-1099)`
 - `documentation/screening/mh-1100.json (MH-1100)`
 - `documentation/screening/mh-1112.json (MH-1112)`
+- `documentation/screening/mh-1153.json (MH-1153)`
 - `documentation/screening/mh-1175.json (MH-1175)`
 - `documentation/screening/mh-1179.json (MH-1179)`
 - `documentation/screening/mh-1200.json (MH-1200)`

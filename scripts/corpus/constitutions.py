@@ -6,13 +6,22 @@
 Each act's source, layout options, corrections of the extracted text and notes are recorded here, so the
 ingest can be repeated when an act is amended (roadmap phase 6). --offline re-splits the originals already
 downloaded to corpus/<jurisdiction>/<slug>/raw/ instead of downloading them again.
+
+An act with "amendments" gets them applied afterwards (amend.py, scripts/corpus/amendments/<jurisdiction>-<slug>.json;
+MH-1153): each amendment's text is read from its own PDF, every inserted paragraph must stand in it word for word, and
+it is written to amending_acts.jsonl with its entry-into-force clause.
 """
 import argparse
+import json
 import subprocess
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import amend  # noqa: E402
+import fetch_act  # noqa: E402
+
 ROOT = HERE.parents[1]
 
 RS_XCI = ("Od datuma usvajanja amandmana na Ustave entiteta, Ustavna komisija Republike Srpske (koju je formirao "
@@ -181,8 +190,21 @@ ACTS = [
         "slug": "statut-brcko-distrikta-bosne-i-hercegovine",
         "title": "Statut Brčko distrikta Bosne i Hercegovine",
         "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, "
-                   "14. 1. 2010.)",
-        "consolidated": True,
+                   "14. 1. 2010.), 40/26 (Amandman I)",
+        "consolidated": False,   # the consolidated text of 2010 with Amendment I applied by amend.py
+        "amendments": [
+            {
+                "act": "40/26",
+                "url": "https://skupstinabd.ba/images/dokumenti/ba/1735._Amandman_I_na_Statut_Brcko_distrikta_Bosne_i_"
+                       "Hercegovine_BOS.pdf",
+                "title": "Amandman I na Statut Brčko distrikta Bosne i Hercegovine",
+                "number": "01-02-1735-K/26",
+                "article": "Amandman I",
+                "from": "U Statutu Brčko distrikta",
+                "to": "Broj: 01-02-1735-K/26",
+                "issue": "MH-1153",
+            },
+        ],
         "options": ["--translate", "ţŢĉĈĎĊ", "žŽčČđđ", "--preamble", "U namjeri da",
                     "--replace", "6. Budžet Distrikta Član 41 Godišnji budžet Distrikta",
                     "6. Budžet Distrikta\nČlan 41 Godišnji budžet Distrikta"],
@@ -193,14 +215,21 @@ ACTS = [
             "Statute in force since 6 May 2008 (Službeni glasnik BD 17/08) and the amendments by the Supervisor's "
             "order of 21 December 2009 (Službeni glasnik BD 39/09). Later laws of the District cite the "
             "consolidated Statute as Službeni glasnik BD 2/10; that gazette issue was not read.",
-            "No later amendment was found: the Statute is not in the Assembly's laws register, and the Supervisor's "
-            "orders amending the Statute found on ohr.int amend the 2000 Statute (after four and five years of "
-            "implementation), before the 2008 revision. Not checked against the Brčko gazette (bdcentral.net is "
-            "unreachable from the runner).",
-            "MH-238 (23 December 2026): the Assembly adopted Amandman I na Statut in second reading on 16 "
-            "December 2026 (43rd session; skupstinabd.ba, news item 5970): it shortens the period for "
-            "adopting the budget in čl. 41 st. 2 from 60 to 30 days. Its text and its publication in the "
-            "gazette were not found, so it is not applied and the text here is the one before it.",
+            "Not an official consolidated text since Amendment I: Amandman I na Statut Brčko distrikta Bosne i "
+            "Hercegovine (No. 01-02-1735-K/26), adopted by the Assembly at its 43rd regular session on 16 December "
+            "2026, replaces čl. 41 st. 2: the Assembly considers the proposed budget at its regular sessions during "
+            "one month before approval, not two; the duty to adopt it at least 30 days before the fiscal year ends is "
+            "repeated unchanged. Applied by amend.py (one edit) from the Assembly's Bosnian text (skupstinabd.ba, "
+            "Važni dokumenti, 'Amandman I na Statut Brčko distrikta Bosne i Hercegovine 40-26'; PDF with a text layer, "
+            "file of 18 December 2026; MH-1153); the Croatian text on the same site makes the same change. The second "
+            "sentence of st. 2 stands on its own line, as the amendment prints it.",
+            "Amendment I enters into force on the eighth day after publication in the gazette. The Assembly's page "
+            "gives the issue, 40/26, but not its day, and the issue itself was not read (bdcentral.net does not answer "
+            "from the runner), so the dates are 'unknown' in `validity`. Until that day the earlier wording governs: "
+            "'… u toku perioda od dva mjeseca prije odobravanja budžeta.'",
+            "No other later amendment was found: the Statute is not in the Assembly's laws register, and the "
+            "Supervisor's orders amending the Statute found on ohr.int amend the 2000 Statute (after four and five "
+            "years of implementation), before the 2008 revision. Not checked against the Brčko gazette.",
             "The Assembly's note on the consolidation before the preamble is not part of the Statute and is left "
             "out. Section '6. Budžet Distrikta' is printed on the same line as the heading of čl. 41 and is split "
             "off.",
@@ -216,7 +245,7 @@ def command(act: dict, offline: bool) -> list[str]:
     if act.get("consolidated"):
         cmd.append("--consolidated")
     if offline:
-        raws = sorted((ROOT / "corpus" / act["jurisdiction"] / act["slug"] / "raw").glob("*"))
+        raws = sorted(p for p in (ROOT / "corpus" / act["jurisdiction"] / act["slug"] / "raw").glob("*") if p.is_file())
         if len(raws) != 1:
             raise SystemExit(f"--offline: expected one file in raw/ for {act['slug']}, found {len(raws)}")
         cmd += ["--file", str(raws[0])]
@@ -226,6 +255,42 @@ def command(act: dict, offline: bool) -> list[str]:
     for art, by, footnote in act.get("repealed", []):
         cmd += ["--repealed", art, by, footnote]
     return cmd
+
+
+def apply_amendments(act: dict, offline: bool) -> None:
+    """Applies the act's amendments to the articles fetch_act.py wrote, each checked against its own official text."""
+    folder = ROOT / "corpus" / act["jurisdiction"] / act["slug"]
+    edits = json.loads((HERE / "amendments" / f"{act['jurisdiction']}-{act['slug']}.json").read_text(encoding="utf8"))
+    path = folder / "articles.jsonl"
+    articles = [json.loads(line) for line in path.read_text(encoding="utf8").splitlines()]
+    raw_dir = folder / "raw" / "amendments"   # apart from the act's own original, which --offline expects alone
+    rows = []
+    for a in act["amendments"]:
+        file = raw_dir / a["url"].rsplit("/", 1)[-1]
+        if offline:
+            raw = file.read_bytes()
+        else:
+            raw = fetch_act.download(a["url"])[0]
+            raw_dir.mkdir(parents=True, exist_ok=True)
+            file.write_bytes(raw)
+        lines = [" ".join(line.split()) for line in fetch_act.lines_of(raw, file.name, "", False)]
+        lines = [line for line in lines if line]
+        start = next(i for i, line in enumerate(lines) if line.startswith(a["from"]))
+        end = next(i for i, line in enumerate(lines) if i > start and line.startswith(a["to"]))
+        printed = lines[start:end]
+        for e in edits:
+            text = e.get("text", e.get("new", ""))
+            if e["by"].split(" ")[0] == a["act"] and " ".join(text.split()) not in " ".join(printed):
+                raise SystemExit(f"{a['act']}: the text of the edit {e['by']!r} is not in {file.name}")
+        rows.append({"act": a["act"], "title": a["title"], "number": a["number"], "article": a["article"],
+                     "paragraphs": printed, "source": a["url"], "issue": a["issue"]})
+    amend.apply(articles, edits)
+    path.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in articles), encoding="utf8")
+    (folder / "amending_acts.jsonl").write_text(
+        "".join(json.dumps(x, ensure_ascii=False) + "\n" for x in rows), encoding="utf8")
+    meta = json.loads((folder / "meta.json").read_text(encoding="utf8"))
+    meta["source_urls"] += [a["url"] for a in act["amendments"]]
+    (folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
 
 
 def main() -> int:
@@ -242,6 +307,8 @@ def main() -> int:
                 print(line, file=sys.stderr)
         if result.returncode:
             return result.returncode
+        if act.get("amendments"):
+            apply_amendments(act, args.offline)
     return 0
 
 

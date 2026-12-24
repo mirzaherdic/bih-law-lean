@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1153 · Amendment I to the Brčko Statute (Službeni glasnik BD 40/26) applied from the Assembly's text: čl. 41 st. 2, the period for considering the budget is one month instead of two; validity recorded (day of 40/26 unknown), delta and ledger run, no finding affected; follow-up MH-1462 (extract the rest of the Statute's norms and search it)
 - 2026-12-24 · MH-1157 · Cross-check: BIH-0860 (Kanton Sarajevo police officers law čl. 129 st. 2, police board due by 21. 12. 2018 under conditions of 2019) certified on the literal reading after an independent second formalization
 - 2026-12-24 · MH-1155 · Cross-checked BIH-0853 (annual leave at exactly five years) and BIH-0854 (firearm against a fleeing vessel), Kanton Sarajevo police officers law: both certified
 - 2026-12-24 · MH-1456 · FERK's general conditions for supplying electricity (59/24 with 43/25 applied, 86 articles and the Prilog) ingested; čl. 44 repeats the law's čl. 78 on buildings without a permit; the decision of 22. 12. 2026 is not published yet, not applied; linter reads 'ovih Opštih uslova'; MH-1458 (norms), MH-1459 (amendment) filed

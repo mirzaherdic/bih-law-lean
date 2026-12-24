@@ -2,26 +2,59 @@
   "title": "Statut Brčko distrikta Bosne i Hercegovine",
   "jurisdiction": "brcko",
   "rank": "constitution",
-  "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.)",
+  "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
   "source_urls": [
-    "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf"
+    "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+    "https://skupstinabd.ba/images/dokumenti/ba/1735._Amandman_I_na_Statut_Brcko_distrikta_Bosne_i_Hercegovine_BOS.pdf"
   ],
-  "fetched_at": "2026-12-13T19:59:13Z",
-  "consolidated": true,
-  "consolidation": {
-    "status": "not_stated",
-    "by": "professional service of the Assembly of Brčko District",
-    "by_bs": "Stručna služba Skupštine Brčko distrikta BiH",
-    "evidence": "Later laws of the District cite the consolidated Statute as Službeni glasnik BD 2/10; that gazette issue was not read."
-  },
+  "fetched_at": "2026-12-24T14:57:43Z",
+  "consolidated": false,
   "articles": 81,
   "notes": [
     "Text: Assembly of Brčko District (skupstinabd.ba, Važni dokumenti / 'Statut Brčko Distrikta'), the consolidated text ('prečišćeni tekst') that the Assembly's professional service established on 14 January 2010 (No. 02-02-36/10) on the Supervisor's letter of 30 December 2009, made of the Revised Statute in force since 6 May 2008 (Službeni glasnik BD 17/08) and the amendments by the Supervisor's order of 21 December 2009 (Službeni glasnik BD 39/09). Later laws of the District cite the consolidated Statute as Službeni glasnik BD 2/10; that gazette issue was not read.",
-    "No later amendment was found: the Statute is not in the Assembly's laws register, and the Supervisor's orders amending the Statute found on ohr.int amend the 2000 Statute (after four and five years of implementation), before the 2008 revision. Not checked against the Brčko gazette (bdcentral.net is unreachable from the runner).",
-    "MH-238 (23 December 2026): the Assembly adopted Amandman I na Statut in second reading on 16 December 2026 (43rd session; skupstinabd.ba, news item 5970): it shortens the period for adopting the budget in čl. 41 st. 2 from 60 to 30 days. Its text and its publication in the gazette were not found, so it is not applied and the text here is the one before it.",
+    "Not an official consolidated text since Amendment I: Amandman I na Statut Brčko distrikta Bosne i Hercegovine (No. 01-02-1735-K/26), adopted by the Assembly at its 43rd regular session on 16 December 2026, replaces čl. 41 st. 2: the Assembly considers the proposed budget at its regular sessions during one month before approval, not two; the duty to adopt it at least 30 days before the fiscal year ends is repeated unchanged. Applied by amend.py (one edit) from the Assembly's Bosnian text (skupstinabd.ba, Važni dokumenti, 'Amandman I na Statut Brčko distrikta Bosne i Hercegovine 40-26'; PDF with a text layer, file of 18 December 2026; MH-1153); the Croatian text on the same site makes the same change. The second sentence of st. 2 stands on its own line, as the amendment prints it.",
+    "Amendment I enters into force on the eighth day after publication in the gazette. The Assembly's page gives the issue, 40/26, but not its day, and the issue itself was not read (bdcentral.net does not answer from the runner), so the dates are 'unknown' in `validity`. Until that day the earlier wording governs: '… u toku perioda od dva mjeseca prije odobravanja budžeta.'",
+    "No other later amendment was found: the Statute is not in the Assembly's laws register, and the Supervisor's orders amending the Statute found on ohr.int amend the 2000 Statute (after four and five years of implementation), before the 2008 revision. Not checked against the Brčko gazette.",
     "The Assembly's note on the consolidation before the preamble is not part of the Statute and is left out. Section '6. Budžet Distrikta' is printed on the same line as the heading of čl. 41 and is split off.",
     "Characters the PDF's fonts map to wrong code points were corrected: 'ţ' to 'ž' (281×), 'Ţ' to 'Ž' (4×), 'ĉ' to 'č' (12×), 'Ĉ' to 'Č' (85×), 'Ď' to 'đ' (103×), 'Ċ' to 'đ' (4×).",
     "Extracted line '6. Budžet Distrikta Član 41 Godišnji budžet Distrikta' replaced by '6. Budžet Distrikta' / 'Član 41 Godišnji budžet Distrikta' (1×)."
   ],
-  "norms_partial": "MH-63: only the provisions compared for the entity-vs-state and competence candidates are extracted, not every article."
+  "norms_partial": "MH-63: only the provisions compared for the entity-vs-state and competence candidates are extracted, not every article.",
+  "validity": {
+    "in_force": {
+      "unknown": "čl. 78 ties the Statute's entry into force to its publication, and the day of issue 17/08 was not read; the Assembly's note on the consolidated text says the Revised Statute is in force since 6 May 2008",
+      "decided_by": "Službeni glasnik Brčko distrikta BiH 17/08"
+    },
+    "applies_from": {
+      "unknown": "the Statute names no day of application apart from its entry into force, whose day is unknown",
+      "decided_by": "Službeni glasnik Brčko distrikta BiH 17/08"
+    },
+    "ends": {
+      "unrepealed": "the Assembly's page Važni dokumenti (skupstinabd.ba, read 2026-12-24, MH-1153) lists this Statute with Amendment I and no later Statute; the Brčko gazette has no free official act list"
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 41 st. 2"
+        ],
+        "by": "40/26",
+        "published": {
+          "issue": "40/26",
+          "unknown": "the Assembly's page names the issue but not its day; the amendment was adopted on 16 December 2026 and the Assembly's file is of 18 December 2026",
+          "decided_by": "the day of Službeni glasnik Brčko distrikta BiH 40/26, in the gazette itself (Government of the District, bdcentral.net) or an official act list"
+        },
+        "in_force": {
+          "unknown": "the amendment enters into force on the eighth day after publication, and the day of issue 40/26 was not read on an official source",
+          "decided_by": "the day of Službeni glasnik Brčko distrikta BiH 40/26, in the gazette itself (Government of the District, bdcentral.net) or an official act list"
+        },
+        "applies_from": {
+          "unknown": "the amendment names no other day of application; the amendment enters into force on the eighth day after publication, and the day of issue 40/26 was not read on an official source",
+          "decided_by": "the day of Službeni glasnik Brčko distrikta BiH 40/26, in the gazette itself (Government of the District, bdcentral.net) or an official act list"
+        },
+        "note": "Adopted on 16 December 2026, so the new wording can govern from 24 December 2026 at the earliest. A commercial contents list (a lead only, corpus/SOURCES.md) dates issue 40/26 to 16 December 2026, which would give that day."
+      }
+    ],
+    "note": "The dates of the amendments by 39/09, part of the consolidated text, are described in `notes`, not here.",
+    "issue": "MH-1153"
+  }
 }

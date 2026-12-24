@@ -1,0 +1,152 @@
+{
+ "issue": "MH-1153",
+ "base": "312e54f4e5474f63933cbb95ad88b0cea7f90134",
+ "acts": [
+  {
+   "act": "brcko/statut-brcko-distrikta-bosne-i-hercegovine",
+   "title": "Statut Brčko distrikta Bosne i Hercegovine",
+   "version_before": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.)",
+   "version_now": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+   "mode": "validated",
+   "amending_acts": [
+    "40/26"
+   ],
+   "gazette_new": [
+    "40/26"
+   ],
+   "problem": null,
+   "edits": 1,
+   "affected": [
+    {
+     "provision": "čl. 41 st. 2",
+     "effect": "changed",
+     "by": "40/26",
+     "edit": "40/26 Amandman I replace"
+    }
+   ],
+   "lint": {
+    "new": [],
+    "persisting": [],
+    "resolved": [],
+    "unresolved": {
+     "before": 7,
+     "after": 7,
+     "new": [],
+     "gone": []
+    },
+    "renumbering": [],
+    "unstated_shifts": [],
+    "followed": {
+     "before": 1,
+     "paragraph_before": 0,
+     "item_before": 0,
+     "after": 1,
+     "paragraph_after": 0,
+     "item_after": 0
+    }
+   },
+   "validity": {
+    "recorded": true,
+    "problems": [],
+    "unknown": [
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine: published (no record from the gazette's act list)",
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine: in_force: čl. 78 ties the Statute's entry into force to its publication, and the day of issue 17/08 was not read; the Assembly's note on the consolidated text says the Revised Statute is in force since 6 May 2008",
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine: applies_from: the Statute names no day of application apart from its entry into force, whose day is unknown",
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine: provisions[0] (40/26): published: the Assembly's page names the issue but not its day; the amendment was adopted on 16 December 2026 and the Assembly's file is of 18 December 2026",
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine: provisions[0] (40/26): in_force: the amendment enters into force on the eighth day after publication, and the day of issue 40/26 was not read on an official source",
+     "brcko/statut-brcko-distrikta-bosne-i-hercegovine: provisions[0] (40/26): applies_from: the amendment names no other day of application; the amendment enters into force on the eighth day after publication, and the day of issue 40/26 was not read on an official source"
+    ],
+    "groups": {
+     "40/26": {
+      "recorded": true,
+      "provisions": [
+       "čl. 41 st. 2"
+      ],
+      "missing": [],
+      "dates": {
+       "published": "unknown",
+       "in_force": "unknown",
+       "applies_from": "unknown"
+      }
+     }
+    },
+    "lean": "BihLaw/Validity/Generated/BrckoStatutBrckoDistriktaBosneIHercegovine.lean: current"
+   },
+   "findings": [],
+   "norms": {
+    "extracted": true,
+    "affected": [],
+    "articles_without_norms": []
+   },
+   "ledger": [
+    {
+     "technique": "dead_rule",
+     "issue": "MH-533",
+     "state": "searched",
+     "provisions": [
+      "čl. 13 st. 1–9 (lead st. 3)"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "definition_defect",
+     "issue": "MH-533",
+     "state": "searched",
+     "provisions": [
+      "every definition of each act (948)"
+     ],
+     "whole_act": true,
+     "verdict": "recheck"
+    },
+    {
+     "technique": "gap",
+     "issue": "MH-533",
+     "state": "searched",
+     "provisions": [
+      "no leads"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "impossible_duty",
+     "issue": "MH-533",
+     "state": "searched",
+     "provisions": [
+      "no leads; čl. 77 st. 3 read under temporal_scope"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    },
+    {
+     "technique": "temporal_scope",
+     "issue": "MH-533",
+     "state": "searched",
+     "provisions": [
+      "čl. 1 st. 1–7, čl. 38 st. 1–2, čl. 76, čl. 77 st. 1–3, čl. 78, čl. 79 st. 1–3"
+     ],
+     "whole_act": false,
+     "verdict": "untouched"
+    }
+   ],
+   "actions": [
+    {
+     "kind": "reanalyse",
+     "what": "recheck in the round's applicable-analysis record: definition_defect (MH-533)"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "acts": 1,
+  "amending_acts": 1,
+  "unsupported": 0,
+  "affected_provisions": 1,
+  "defects_new": 0,
+  "defects_resolved": 0,
+  "findings_affected": 0,
+  "ledger_rechecks": 1,
+  "open_records": 0
+ }
+}
