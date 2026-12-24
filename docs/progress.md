@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1259 · Cross-check: BIH-1240, BIH-1241 (on the open term 'posebno educirani') and BIH-1243 (on two stated readings) certified; Kanton 10 preschool law against the state framework law and within itself
 - 2026-12-24 · MH-1258 · Cross-check of BIH-1211 (Kanton Sarajevo adult education, qualification by recognition of prior learning): proved blind a second time, certified
 - 2026-12-24 · MH-1254 · FBiH Family Law searched whole, with the inheritance, registers, property, land register, misdemeanour and pension laws: 10 candidates (BIH-2093 to 2102), 5 discovery schedules, two certify batches filed
 - 2026-12-24 · MH-1505 · Ingested the FBiH rulebook on leasing the capacities of health care institutions (28/12, 13 articles; mz.ks.gov.ba); it does not say whether a leased room is still part of a pharmacy's premises, so BIH-1676 stays a candidate; follow-up for its norms and candidates
