@@ -3,7 +3,7 @@
   "title": "Salary of two Kanton 10 budget users who do work of equal value and have different years of service: equal pay (K10 Zakon o plaćama i naknadama korisnika Proračuna čl. 3 tač. a) vs a basic salary raised by 0,5% for each started year of service, up to 20% (čl. 6 st. 1)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-900. The counterpart of BIH-1305 (Zapadnohercegovački kanton) and BIH-0960 (the police of Kanton 10). Addressee: the head of the body, who sets each salary by decision (čl. 43 st. 2). Čl. 3 a) orders, 'pri određivanju iznosa plaća', equal pay for work of equal value and lists what makes work equal: qualification, ability, responsibility, physical and intellectual work, skills, conditions and results. Years of service are not in the list. Čl. 6 st. 1 puts them into the basic salary: base x point x coefficient, raised by 0,5% for each started year. Witness: two expert associates (stručni suradnik, coefficient 3,70, čl. 21) with the same degree whose work is equal in every element of čl. 3 a), one in the first and one in the 21st started year of service, both above the floor of čl. 6 st. 2–3: increases of 0,5% and 10,5%, so no setting of the two salaries honours both. Priority: one act and date, both for every budget user, no clause. Doubts: (1) čl. 3 may be read as a principle that čl. 6 carries out, so that 'jednaka plaća' means pay by the same rules; (2) experience may be read into 'radnu sposobnost' or 'vještine', and then the two works are not of equal value; this doubt is stronger than in BIH-1305, where the rule speaks of the same post and the same basic salary; (3) čl. 3 may be read as the ban on discrimination of the labour law, whose čl. 77 has the same definition.",
   "found_in": "MH-900",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1435",
+    "theorem": "BihLaw.Findings.Bih1435.not_genuine"
+  },
+  "rejected_reason": "No conflict, proved in Lean (MH-1021): BihLaw.Findings.Bih1435.not_genuine (and compatible: no collision for any two budget users with work of equal value in one pay grade). Decided as BIH-1305 and BIH-0960, on this act's own words. Čl. 3 tač. a compares the work: every element it lists belongs to the work done. Čl. 6 st. 1 builds the salary in two steps, a product that pays the work, by post (base x point x coefficient), and an increase that depends on the person's years of service; the principle is read as asking that the first be equal. The act keeps the two apart: čl. 3 tač. b has the 'pripadajuća osnovna neto plaća' of an advertised post published before anyone has applied; čl. 6 st. 3 and 4 have the basic salary given by the multiplication and stated 'prema radnom mjestu i odgovarajućem platnom razredu'; čl. 41 st. 2 calls the amount 'bez dijela plaće na temelju radnog staža' the 'početna osnovna plaća', and čl. 25 st. 2, 27 st. 3 and 42 st. 2 take that part out too. The act also uses 'osnovna plaća' for the sum (čl. 6 st. 1), and on the literal reading, equal salaries after the increase, the two would collide (literal_genuine, kept for the reader). That reading is not taken: it would forbid the seniority increase wherever two people with work of equal value differ in seniority, and so leave the second step of čl. 6 st. 1, enacted on the same day, almost without application. The other gives both provisions an effect."
 }

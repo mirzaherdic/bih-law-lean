@@ -3,7 +3,7 @@
   "title": "Yearly reward of 30% for a Kanton 10 civil servant whose work was graded 'naročito uspješan' (K10 Zakon o plaćama i naknadama korisnika Proračuna čl. 40 st. 2): no such grade exists, the highest one is 'izuzetno uspješno' (K10 Zakon o državnim službenicima i namještenicima čl. 46 st. 7)",
   "kind": "dead_rule",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -32,5 +32,10 @@
   },
   "explanation": "Found in MH-900. The pay law gives the higher yearly reward to a civil servant or employee whose work in the past year got the grade 'naročito uspješan'. The civil servants law, which governs the grading, has four grades: nezadovoljavajuće, zadovoljavajuće, uspješno, izuzetno uspješno; its čl. 98 extends the rules on grading to employees, and its čl. 47 st. 3 also calls the highest grade 'Izuzetno uspješan'. So no decision on grading can fulfil the condition as written, and the reward of 30% is never due. Witness: a civil servant graded 'izuzetno uspješno' for the past year gets, by the words, neither the 30% (another grade is named) nor the 20% (that is for 'uspješan'), while a colleague with the lower grade 'uspješan' gets 20%. Both laws are in force together since the pay law applies (1 August 2022); 1/24 rewrote čl. 40 st. 1 and left st. 2. Doubts: (1) the two names are near synonyms and both stand for the highest grade, so a court or the head of a body would very likely read them as one; then the rule is alive and this is a slip in the words; (2) čl. 46 st. 7 leaves details to a rulebook of the Ministry, which is not in corpus/; it could use the other name, but it may not add a grade to the law's list.",
   "found_in": "MH-900",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1436",
+    "theorem": "BihLaw.Findings.Bih1436.live"
+  },
+  "rejected_reason": "Not a dead rule, proved in Lean (MH-1021): BihLaw.Findings.Bih1436.live. 'Naročito uspješan' is an established name of the highest of the same four grades: the FBiH Zakon o namještenicima u organima državne službe (49/05, 103/21) čl. 34 st. 3 has 'nezadovoljava, zadovoljava, uspješan i naročito uspješan' for employees of the bodies of the Federation, the cantons, cities and municipalities (čl. 1), was applied to this canton's employees until the civil servants law of 2014 (its čl. 115), and in čl. 42 st. 1 ties a rise in pay to the same pair of grades, 'naročito uspješan' and 'uspješan', that čl. 40 st. 2 uses. The pay law has one rule for civil servants and employees and took the employees' name for both. The laws name grades by their place in the scale and not to the letter: 'uspješan' in the second indent is not the word of ZDS čl. 46 st. 7 either ('uspješno'), and ZDS čl. 47 st. 3 writes 'Izuzetno uspješan'. Read by the letters alone, the best graded would get nothing and the second best 20%, against the rule's own purpose of rewarding results. So the condition is that the work got the highest grade, and a civil servant graded 'izuzetno uspješno' meets it. Letter by letter the rule has no case under ZDS (dead_by_letters, kept for the reader), but has one where an employee is graded under the federal law (live_federal); which of the two laws now governs the grading of cantonal employees is not decided here. The two names remain a slip of drafting."
 }
