@@ -31,7 +31,7 @@
       "gazette": "Službene novine Federacije BiH 35/05",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
       "article": "čl. 117",
-      "quote": "Odredbe čl. od 118. do 134. ovog Zakona primjenjuju se na inspekcije koje su organizirane u organima uprave"
+      "quote": "Odredbe čl. od 118. do 134. ovog Zakona primjenjuju se na inspekcije koje su organizirane u organima uprave, kao i na inspekcije organizirane u okviru posebnih uprava za inspekcije, ali samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena."
     },
     {
       "jurisdiction": "fbih",
@@ -41,9 +41,31 @@
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
       "article": "čl. 154",
       "quote": "Kanton, općina i grad dužni su svoje propise o upravi uskladiti sa odredbama ovog Zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 18 st. 2",
+      "quote": "Inspekcijski nadzor vrše inspekcije organa uprave, kao i inspekcije koje su posebnim zakonom organizirane u okviru posebnih uprava za inspekcije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 144 st. 2",
+      "quote": "U vršenju inspekcijskog nadzora iz stava 1. ovog člana kantonalna upravna inspekcija postupa u skladu sa odredbama čl. od 117. do 143. ovog Zakona."
     }
   ],
-  "explanation": "Found in MH-995. Addressee: the head of the cantonal body who issues the card and the inspector who shows it. Witness: a municipal inspector, or an inspector of the cantonal administrative inspection, is appointed and gets one card; two ministers prescribe its form and content. Applicability: 35/05 governs the organs of administration at every level in the Federation (čl. 1) and told the cantons to bring their own administration regulations into line with it within three months (čl. 154). Its chapter XII names cantonal inspectors and the cantonal administrative inspection (čl. 126 st. 2 tač. 2, 144). Limit: čl. 117 yields where the law organising the inspections regulates the point otherwise. The canton's Zakon o inspekcijama (4/09, 12/25) does so for the inspections in the Županijska uprava za inspekcijske poslove (čl. 49 st. 2: a rulebook of the cantonal minister of justice), so for them the pair is settled; it does not organise the municipal inspectors or the administrative inspection. Main doubt: whether the cantonal law on administration, which organises the administrative inspection (čl. 124), is itself such a law; its own čl. 105 makes the same reservation for others. Related: BIH-0453 (rejected: the same federal provision yields to the later federal Zakon o inspekcijama for federal inspectors). The regulations themselves were not read, so a clash of content is not claimed. Priority: two legal orders, so specialis and posterior do not order the norms.",
+  "explanation": "Formalized and proved in MH-1044 on a stated reading (BihLaw.Findings.Bih1453.conflict, on Reading.specialAdministrations; genuine: cantonal against federal law, unsettled_of_order_ne); awaits the cross-check. Found in MH-995. Addressees: the two ministers named to prescribe one form, and the head of the body who issues the card. Witness: a cantonal administrative inspector is appointed in the Ministry of Justice and Administration and gets one card; the federal law has the Federal Minister of Justice prescribe its form and content, the cantonal law the cantonal minister. The same holds for a municipal inspector (conflict_municipal). Applicability: 35/05 governs the organs of administration at every level in the Federation (čl. 1), names cantonal and municipal inspectors in its chapter on inspection (čl. 126 st. 2, 132, 135, 136), applies čl. 117 to 143 to the cantonal administrative inspection (čl. 144 st. 2) and told the cantons to align their rules with it (čl. 154). The reading, and the main doubt: čl. 117 applies these provisions to inspections in the organs of administration and to those in special administrations, 'ali samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena'. Taken: 'tih inspekcija' are the special administrations' inspections, the only ones čl. 18 st. 2 describes as organised by a special law. If the reservation covers every inspection, and the cantonal law on administration (which organises the administrative inspection, čl. 124, 125) and the canton's Zakon o inspekcijama (4/09, 12/25: čl. 189 applies its čl. 49 'shodno' to municipal inspectors) are such laws, the federal provision gives way and nothing collides (no_collision_everyInspection). Earlier leads that dropped the education inspectors' card (MH-866, MH-883) took the wide reading for a law that organises only that inspection. The text does not settle it, and a cross-check that takes the wide reading should not certify. For the Županijska uprava za inspekcijske poslove there is no conflict on either reading (Zakon o inspekcijama čl. 49; no_collision_zupanijskaUprava). Related: BIH-0453 (rejected: the federal Zakon o inspekcijama prevails for the Federalna uprava). The ministers' regulations were not read (the federal ones, 73/06 and 15/08, are known only from the gazette's act lists), so no difference of content is claimed.",
   "found_in": "MH-995",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1453",
+    "theorem": "BihLaw.Findings.Bih1453.conflict"
+  }
 }

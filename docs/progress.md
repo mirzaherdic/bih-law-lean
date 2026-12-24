@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1044 · Certify batch 2 of MH-995 (Zapadnohercegovački kanton administration law): BIH-1453 (inspector's card), BIH-1454 (inspectors' record) and BIH-1456 (appeal against the administrative inspection) proved on stated readings (cross-check: MH-1351); BIH-1458 (ranges of fines) rejected with a proof, as BIH-0887.
 - 2026-12-24 · MH-1026 · Searched the FBiH instruction on keeping registers (51/13 … 6/15) and the state acts on the price and urgent issue of travel documents (86/14) within themselves and against the laws they implement: 11 candidates (BIH-1835 to 1845, one a gap); certify batches MH-1344 and MH-1345.
 - 2026-12-24 · MH-1033 · Civil service laws of BPK and Posavina against federal law: BIH-1442 and BIH-1449 proved (cross-check filed); BIH-1447 and BIH-1448 stay candidates with BIH-0381, 0396 and 1401
 - 2026-12-23 · MH-1190 · Ingested the laws on institutions of Posavina (5/98; 186 norms) and Kanton 10 (10/98, not known before; 196 norms), and recorded for each canton whether it has one: Zapadnohercegovački kanton has (7/98, 21/12, 2/21; text not found), four cantons apply the RBiH decree, three are not settled.

@@ -40,7 +40,7 @@
       "gazette": "Službene novine Federacije BiH 35/05",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
       "article": "čl. 117",
-      "quote": "Odredbe čl. od 118. do 134. ovog Zakona primjenjuju se na inspekcije koje su organizirane u organima uprave"
+      "quote": "Odredbe čl. od 118. do 134. ovog Zakona primjenjuju se na inspekcije koje su organizirane u organima uprave, kao i na inspekcije organizirane u okviru posebnih uprava za inspekcije, ali samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena."
     },
     {
       "jurisdiction": "fbih",
@@ -52,7 +52,11 @@
       "quote": "Kanton, općina i grad dužni su svoje propise o upravi uskladiti sa odredbama ovog Zakona"
     }
   ],
-  "explanation": "Found in MH-995. Addressee: the inspector who must keep the record, and the ministers who prescribe it. Witness: a municipal inspector enters one inspection in the record; a federal minister and a cantonal minister are each to prescribe what the entry holds. Applicability: 35/05 governs the organs of administration at every level in the Federation (čl. 1) and told the cantons to bring their own administration regulations into line with it within three months (čl. 154). The duty of čl. 131 st. 1 binds every inspector. Main doubts: 'svaki u oblasti iz svoje nadležnosti' may confine the federal ministers to the matters of federal inspections and leave the cantonal record free; and čl. 117 yields to the law organising the inspections: the canton's Zakon o inspekcijama (4/09, 12/25) čl. 30 st. 3 gives the record to a rulebook of the director of the Županijska uprava, so for the inspections in that body the pair is settled and only the others (municipal inspectors, the administrative inspection) remain. The regulations themselves were not read, so a clash of content is not claimed; an inspector could keep a record that meets both. Priority: two legal orders, so specialis and posterior do not order the norms.",
+  "explanation": "Formalized and proved in MH-1044 on a stated reading (BihLaw.Findings.Bih1454.conflict, on Field.subjectMatter; genuine: cantonal against federal law, unsettled_of_order_ne); awaits the cross-check. Found in MH-995. Addressees: the ministers named to prescribe the record and the inspector who keeps it. Witness: a municipal inspector carries out an inspection under a federal law that authorises municipal inspectors (35/05 čl. 126 st. 2 tač. 3 and čl. 135 provide for such laws), in a field in which both levels have a minister; what the entry holds is for the federal minister to prescribe under 35/05 čl. 131 st. 2 and for the cantonal minister under the cantonal law. No federal law that names municipal inspectors was found in the corpus, so the law applied is not named. The reading, and the main doubt: 'svaki u oblasti iz svoje nadležnosti' is taken to divide the task among the federal ministers by subject: the record is that of st. 1, kept by every inspector, and the law names the level where it means one level only (čl. 126, 132). If the words confine the ministers to federal inspections, the canton's record is its own and nothing collides (no_collision_federalInspections); a cross-check that takes that reading should not certify. In a field without a federal minister's competence there is no conflict (no_collision_cantonal_field). The reservation of 35/05 čl. 117 for the law organising the inspection does not affect the witness: the canton's Zakon o inspekcijama (4/09, 12/25) čl. 189 applies to municipal inspections its chapters I, II, IV, VI, VII, VIII, X and XI, not chapter III with čl. 30 on the record. For the cantonal administrative inspection there is the same conflict only if the reservation is about special administrations (conflict_administrative, no_collision_administrative_wide; the question of BIH-1453). For the Županijska uprava za inspekcijske poslove there is none (Zakon o inspekcijama čl. 30 st. 3; no_collision_zupanijskaUprava). The regulations themselves were not read, so a clash of content is not claimed; an inspector could keep a record that meets both.",
   "found_in": "MH-995",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1454",
+    "theorem": "BihLaw.Findings.Bih1454.conflict"
+  }
 }

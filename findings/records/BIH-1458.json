@@ -3,7 +3,7 @@
   "title": "Fines for the same breaches of the rules on administration in Zapadnohercegovački kanton: a legal person 3,000–20,000 KM and its responsible person 300–2,000 KM (FBiH Zakon o organizaciji organa uprave čl. 149, 150) vs 2,000–20,000 KM and 200–2,000 KM (Zakon o organizaciji tijela uprave čl. 135, 136)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -59,9 +59,32 @@
       "url": "https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf",
       "article": "čl. 136 st. 1",
       "quote": "Novčanom kaznom od 200 do 2.000 KM kaznit će se za prekršaj odgovorna osoba u tijelu uprave i upravnoj organizaciji:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 12 st. 3",
+      "quote": "mogu propisivati prekršajne kazne i zaštitne mjere samo za povrede propisa koje oni donose"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 24 st. 1",
+      "quote": "Ukoliko okrivljeni jednom ili sa više radnji počini više prekršaja, novčana kazna utvrdit će se za svaki pojedini prekršaj, a onda će biti izrečena jedinstvena novčana kazna na osnovu tako utvrđenih novčanih kazni."
     }
   ],
-  "explanation": "Found in MH-995. Addressee: the court or authority that sets the fine. Witness: a legal person in the canton obstructs a cantonal inspector (35/05 čl. 149 st. 1 tač. 8; cantonal čl. 135 st. 1 tač. 8). A fine of 2,500 KM is within the cantonal range and below the federal minimum; for a responsible person 250 KM likewise. The lists of breaches in the two laws match point by point, but for the federal law's additional point on requests of a federal body. Main doubt: each law may punish only the breach of its own provisions, so a case under the cantonal law never meets the federal minimum; then the ranges stand side by side. But the conduct is the same and the federal law also binds legal persons and bodies in the canton (čl. 1), so one act breaks both laws and may be punished once. The comparison of the canton's fines with the limits of the FBiH Zakon o prekršajima is another question (MH-988). Priority: two legal orders, so specialis and posterior do not order the norms.",
+  "explanation": "Compared in MH-1044; found in MH-995. The federal law punishes a legal person with 3.000 to 20.000 KM and its responsible person, or that of a body of administration, with 300 to 2.000 KM; the cantonal law, for breaches that match point by point but for the federal law's additional point on requests of a federal body, with 2.000 to 20.000 and 200 to 2.000 KM. The candidate's case: a legal person in the canton obstructs a cantonal inspector (35/05 čl. 149 st. 1 tač. 8, for a breach of its čl. 122; cantonal čl. 135 st. 1 tač. 8, for a breach of its čl. 110) and is fined 2.500 KM, within the cantonal range and below the federal minimum. Decided against it: each range bounds only the fine for the breach of its own law (Zakon o prekršajima čl. 12 st. 3), and the act has a rule for one act that is several misdemeanours (čl. 24). So the lower cantonal minimum allows nothing the federal law forbids. Mitigation below the minimum (čl. 19) only widens what the court may do. Whether the cantonal fines keep to the limits of the Zakon o prekršajima is another question (MH-988).",
   "found_in": "MH-995",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1458",
+    "theorem": "BihLaw.Findings.Bih1458.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1044): BihLaw.Findings.Bih1458.not_genuine (and no_collision, honours_all); decided as BIH-0887. The candidate assumed one fine bound by both ranges. Under the FBiH Zakon o prekršajima (63/14, 19/25) each body may prescribe fines only for breaches of its own regulations (čl. 12 st. 3), and each point of both laws' lists names the article of its own law that is breached: one act that breaches both is two misdemeanours. The court fixes a fine for each and imposes a single one, higher than each and not above their sum (čl. 24 st. 1, 2): 2.500 KM for the cantonal and 3.000 KM for the federal misdemeanour, 5.000 KM imposed, honours all the provisions (for the responsible person 250, 300 and 500 KM). If a court held that one misdemeanour absorbs the other, for which the act has no rule, it would apply one range only."
 }

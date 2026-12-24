@@ -50,9 +50,31 @@
       "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
       "article": "čl. 224 st. 4",
       "quote": "O žalbi protiv prvostepenih rješenja kantonalnih organa uprave i kantonalnih ustanova donesenih na osnovu federalnih zakona i drugih federalnih propisa rješavaju nadležni federalni organ uprave odnosno federalna ustanova iz odgovarajuće upravne oblasti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 117",
+      "quote": "Odredbe čl. od 118. do 134. ovog Zakona primjenjuju se na inspekcije koje su organizirane u organima uprave, kao i na inspekcije organizirane u okviru posebnih uprava za inspekcije, ali samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 18 st. 2",
+      "quote": "Inspekcijski nadzor vrše inspekcije organa uprave, kao i inspekcije koje su posebnim zakonom organizirane u okviru posebnih uprava za inspekcije."
     }
   ],
-  "explanation": "Found in MH-995. Addressee: the body that decides the appeal, and the head of the inspected body who must send it there within eight days. Witness: the cantonal administrative inspection finds that a municipal service breaks the FBiH Zakon o upravnom postupku and orders it, by a decision, to correct this. The mayor appeals: the cantonal law sends the appeal to the cantonal minister whatever law was applied, the federal law to a federal inspector because a federal law was applied. Within the cantonal law čl. 128 is special to čl. 114 st. 2 tač. 1, which would send it to the federal inspector too, so there is no second clash. Applicability: the canton's Zakon o inspekcijama (4/09, 12/25) does not list the administrative inspection among those it organises (čl. 50), so its čl. 152 on appeals does not settle this. The federal čl. 144 organises the cantonal administrative inspection itself, also for matters regulated by federal regulations (st. 1 tač. 1, 3). Main doubt: čl. 144 st. 2 applies čl. 117 to 143, so also čl. 141 (appeal against the federal administrative inspector to the Federal Minister of Justice); read by analogy it would send the cantonal inspection's cases to the cantonal minister, as the cantonal law does. Against that, čl. 141 names only the federal inspector, and čl. 126 st. 2 tač. 2 names the cantonal one. Priority: two legal orders, so specialis and posterior do not order the norms.",
+  "explanation": "Formalized and proved in MH-1044 on stated readings (BihLaw.Findings.Bih1456.conflict, on 'taken'; genuine: cantonal against federal law, unsettled_of_order_ne); awaits the cross-check. Found in MH-995. Addressees: the body that decides the appeal, and whoever must send it there. Witness: the cantonal administrative inspection finds that a municipal service breaks the FBiH Zakon o upravnom postupku and orders it, by a decision, to correct this. The mayor appeals: the cantonal law sends the appeal to the cantonal minister whatever law was applied, the federal law to the competent federal inspector because a federal law was applied. Readings, each other choice proved to remove the collision. (1) Main doubt: 35/05 čl. 117 applies čl. 118 to 134, so also čl. 126, 'ali samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena'. Taken: 'tih inspekcija' are those in special administrations, which čl. 18 st. 2 describes as organised by a special law; the administrative inspection sits in a ministry. If the reservation covers every inspection, the cantonal law, which organises this one (čl. 124, 125), regulates the appeal otherwise and the federal rule gives way (no_collision_reservationEvery; the question of BIH-1453). (2) čl. 144 st. 2 also applies čl. 141 (appeal against the federal administrative inspector to the Federal Minister of Justice); by analogy it would send these cases to the cantonal minister. Not taken: čl. 141 repeats čl. 126 st. 2 tač. 1 for one federal inspector, and the cantonal inspector who applies a federal law is regulated by name in tač. 2, so there is no gap to fill (no_collision_article141). (3) The cantonal čl. 114 st. 2 tač. 1 itself sends such an appeal to the federal inspector; čl. 128 is taken as special to it, since it names every decision of this inspection (no_collision_article128Narrow). A cross-check that takes one of the other readings should not certify. Zakon o upravnom postupku čl. 224 st. 4 points the same way (conflict_zup), but gives way to a special federal law (its čl. 2), so it does not remove doubts 1 and 2. Zakon o inspekcijama FBiH čl. 137 st. 2 (the director of the Federalna uprava decides; BIH-0451) is not used: that law supervises legal and natural persons, not municipal bodies (čl. 2), and does not list administrative inspection (čl. 25); it too names a federal body. The canton's Zakon o inspekcijama (4/09, 12/25) does not list the administrative inspection (čl. 50), so its čl. 152 on appeals does not settle this. No clash for decisions under cantonal law (no_collision_cantonal_law) or in cantonal bodies, where 35/05 čl. 144 st. 1 tač. 2 gives this inspection only matters of cantonal law.",
   "found_in": "MH-995",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1456",
+    "theorem": "BihLaw.Findings.Bih1456.conflict"
+  }
 }
