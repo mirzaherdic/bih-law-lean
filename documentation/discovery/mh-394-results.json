@@ -6678,6 +6678,38 @@
       "known": []
     },
     {
+      "id": "fbih-zpnps-18",
+      "title": "FBiH Zakon o plaćama i naknadama policijskih službenika čl. 18: severance of a police officer dismissed as surplus, by pensionable service and by pensionable service as a police officer",
+      "module": "BihLaw.Discovery.FbihZpnps18",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                16,
+                0
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zpu-17",
       "title": "FBiH Zakon o Poreznoj upravi čl. 17 st. 1–6: the tax office a taxpayer registers with, by the kind of taxpayer (legal person or organisation, entrepreneur, separate organisational unit, representative office of a foreign legal person, investment fund unit), a seat in the Federation and a place where most business is carried on",
       "module": "BihLaw.Discovery.FbihZpu17",

@@ -213250,5 +213250,77 @@
         ]
       }
     }
+  },
+  "fbih-zpnps-18": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c18_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "c18_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16,
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c18_1 c18_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                16
+              ]
+            ]
+          }
+        ],
+        "c18_2 c18_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16,
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              16,
+              0
+            ]
+          ]
+        }
+      ]
+    }
   }
 }

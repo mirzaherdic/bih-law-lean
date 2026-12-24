@@ -1,0 +1,383 @@
+{
+ "issue": "MH-975",
+ "kind": "sweep",
+ "title": "FBiH police pay law (45/10) within itself, against the FBiH labour, interior and authorities' pay laws, and its frame for the cantons (čl. 31–35) against the Zapadnohercegovački kanton police pay law",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+   "fingerprint": "27ee7e851569bdbe20fa6bc2298cc3b524967402d63dca1338d13c4a6ebc2886",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine",
+   "fingerprint": "7d6ea6b5ebc5471a239931f3389c3dd18616658d632e6ed15089a2ba32a8762f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine",
+   "fingerprint": "59303c285bf7a8a41adadbb2dade2191f5dc54a2301e91e1b7fcb108ad9e906f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH police pay law čl. 1–41 (all)"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "Within itself and against the labour, interior and authorities' pay laws. The floor and the cap the law sets for the cantons collide (BIH-1742); the leads of MH-896 and the others are dropped with reasons in the leads file. The other three laws yield, refer to this one or govern other groups.",
+    "findings": [
+     "BIH-1742"
+    ],
+    "related": [
+     "BIH-1270",
+     "BIH-1311",
+     "BIH-1433",
+     "BIH-1490"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ŽZH police pay law čl. 1–37 against FBiH police pay law čl. 1–34"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "The federal frame set beside each ŽZH provision: seniority by started years and twice (BIH-1744), floor against cap (BIH-1745). Amounts and manner of allowances are the canton's (čl. 34). The ŽZH text is mostly the Government's bill (MH-867).",
+    "findings": [
+     "BIH-1744",
+     "BIH-1745"
+    ],
+    "related": [
+     "BIH-0909",
+     "BIH-1432"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o radu čl. 1, 36–42, 62–69, 75–83, 111, 140",
+     "Zakon o unutrašnjim poslovima čl. 12, 22, 43, 54, 85, 86, 93, 96",
+     "authorities' pay law čl. 1–7, 20, 23–64"
+    ],
+    "acts": [
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "Read only against the FBiH police pay law: no pair in which both govern one situation and cannot both be met."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "FBiH police pay law čl. 14, 16, 17, 40 against the FBiH Zakon o policijskim službenicima"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "The comparison with the police officials law, ingested after this issue was filed, is that law's own search. Single points were looked at here (leads file).",
+    "issue": "MH-1019"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH police pay law čl. 9, 10, 15, 16, 19, 23",
+     "ŽZH police pay law čl. 9, 10, 16, 17, 20, 23"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "The categories map to one value each: rank to coefficient (ten ranks equal in both laws, the eleventh only federal), special unit to its ceiling, death on or off duty to its payment.",
+    "replaces": [
+     "MH-896"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 18 st. 1–2"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zpnps-18.json",
+     "BihLaw/Discovery/FbihZpnps18.lean",
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "Severance by pensionable service and by service as a police officer: fresh Lean search, no overlap at any value; raw gap above 15 years of service with at most 15 as a police officer, reread and dropped: Zakon o radu čl. 111 applies through čl. 97 of the Zakon o policijskim službenicima.",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only fbih-zpnps-18"
+    ],
+    "replaces": [
+     "MH-896"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "FBiH police pay law čl. 3 st. 2, 6 st. 1, 3–5, 7 st. 3, 8, 10, 11 st. 1, 14–16, 19, 24, 25, 33",
+     "FBiH police pay law čl. 20 (ages)",
+     "ŽZH police pay law čl. 6 st. 1, 3–5, 7 st. 3, 10, 11, 25"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "Computed amounts: shares of a salary that is itself a product, an increase per year with a ceiling, a floor by the average salary against a share of the federal salary. The ages 18 and 26 depend on schooling and support inside one definition. Read by hand; the collisions are under semantic."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH police pay law čl. 2 tač. 6, 6 st. 6, 11 st. 2, 14, 17, 22, 27, 30, 35, 37, 38"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "One threshold per measure and right, or amounts and periods that are outcomes. The 70 km of čl. 17, 22 and 27 measure different distances for different rights."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 1–41 (all)"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "Every joined condition and reference read. Čl. 19 st. 3 cites st. 1 where st. 2 is meant, but costs under st. 1 can be repaid to a relative. Čl. 16 st. 3 beside the night rate of the police officials law: dropped, reasons in the leads file.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH police pay law čl. 1–37 against FBiH police pay law čl. 31–35"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "No federal rule empties one of the canton's. The ŽZH text is mostly the Government's bill (MH-867)."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 1–41 (all)"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "Čl. 5 st. 3 and 30 (30 days from entry into force) could be met; čl. 35 ran out in 2010; čl. 37 and 38 fine each body for its own duties. Floor and cap together are recorded once, as the conflict BIH-1742.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH police pay law čl. 6, 9 against FBiH police pay law čl. 31, 33"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "Floor and cap together are recorded once, as the conflict BIH-1745. The ŽZH text is mostly the Government's bill (MH-867)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 2, 6 st. 1, 7 st. 2–3, 16 st. 3, 20",
+     "ŽZH police pay law čl. 2, 21"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "14 definitions, no pair of one term in one legal order; the circles are names mentioned inside čl. 2 (post, pay grade, coefficient), harmless. By hand: basic salary, salary and seniority refer to each other (federal čl. 6 st. 1, 7 st. 2–3) but fix one amount.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine corpus/canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH police pay law čl. 1–41 (all)"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "Domain of čl. 1 (pay and allowances of the federal police officers). Čl. 8 st. 3 ends the earlier base after 90 days and nothing gives another. Čl. 9 covers all eleven ranks; the open case of čl. 18 has an outcome in the labour law; čl. 10 st. 2 names no body, but čl. 12 st. 2 does.",
+    "findings": [
+     "BIH-1743"
+    ],
+    "related": [
+     "BIH-0962",
+     "BIH-1011"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH police pay law čl. 6, 8, 19"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "Without agreement čl. 8 st. 4 gives the base and point to the Government; the open case of čl. 19 was dropped in MH-804. The ŽZH text is mostly the Government's bill (MH-867)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 1–41 (all)"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "One version, in force since 30. 7. 2010. Čl. 23 and 24 apply from a day set by the Collective Agreement (čl. 39), unknown here; no candidate rests on them. Čl. 35 is spent; čl. 40 ends older rules.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH police pay law čl. 35–37 against FBiH police pay law čl. 35, 39–41"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "Both laws govern since 1. 6. 2026; neither replaces the other."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH police pay law čl. 1–41 (all)"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽZH police pay law čl. 1–37 against FBiH police pay law čl. 31–35"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-975-fbih-police-pay.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

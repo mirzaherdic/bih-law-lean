@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1743",
+  "title": "Salary base of a federal police officer when the Government of the Federation and the union have not agreed for more than 90 days: the earlier base stays in force 'a najduže 90 dana', and no provision gives a base afterwards (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 8 st. 3)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "article": "čl. 1",
+      "quote": "Ovim zakonom uređuju se plaće, platni razredi i koeficijenti za platne razrede policijskih službenika Federacije Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "article": "čl. 6 st. 1",
+      "quote": "Osnovnu plaću policijskog službenika određuje osnovica iz člana 8. ovog zakona pomnožena sa koeficijentom platnog razreda iz člana 9. ovog zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "article": "čl. 8 st. 1",
+      "quote": "Visina osnovice za obračun plaće utvrđuje se na osnovu najniže netosatnice dogovorene između Vlade Federacije i sindikata"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "article": "čl. 8 st. 3",
+      "quote": "Ukoliko se Vlada Federacije i sindikat ne dogovore o osnovici iz stava 1. ovog člana, ranije dogovorena osnovica ostaje na snazi do dogovora Vlade Federacije i sindikata a najduže 90 dana."
+    }
+  ],
+  "defect": {
+    "domain": "the pay of the police officers of the Federation (čl. 1); within it the base for the calculation of the basic salary, which čl. 6 st. 1 needs for every officer and čl. 8 sets",
+    "domain_norm": 1,
+    "situation": "The Government of the Federation and the union do not agree the lowest net hourly wage for a new year. The earlier base stays in force under čl. 8 st. 3. On day 91 there is still no agreement. The police director must set an officer's salary (čl. 12 st. 2), and čl. 6 st. 1 asks for a base that no provision gives any more.",
+    "searched": [
+      "Pay law čl. 3 st. 2 (a single payment coefficient, a percentage of salaries: not a base)",
+      "Pay law čl. 6 st. 3–4 (floor of 70% of the average net salary: a bound on the product, not a base)",
+      "Pay law čl. 8 st. 1–2 (the base only from an agreed wage; set before the budget and aligned with it)",
+      "Pay law čl. 28, 30 (Collective Agreement on other allowances; the minister's rulebook)",
+      "FBiH Zakon o policijskim službenicima čl. 84–86, 95 (deleted by 44/11), 97 (labour law applies), 127 (the decree of 2005, transitional sums)",
+      "FBiH Zakon o radu čl. 75, 78, 140 st. 3 (pay by collective agreement, rulebook and contract; the lowest pay; an expired agreement applies at most 90 days)",
+      "FBiH Zakon o plaćama i naknadama u organima vlasti (45/10, 111/12, 20/17) čl. 1, 2, 4, 5 st. 3 (without agreement the Government sets the base, but čl. 1, 2 and 4 do not name police officers)",
+      "FBiH Zakon o unutrašnjim poslovima čl. 12, 43, 85 (funds, the director's decisions, the law that applies to officers: no base)",
+      "FBiH Zakon o budžetima čl. 54 (payment up to the planned funds, on a base already set)",
+      "not in corpus/ and not read: the Collective Agreement and the yearly agreements on the base"
+    ],
+    "not_discretion": "St. 1 derives the base only from a wage agreed with the union, and st. 3 regulates the lack of agreement itself, with an end date. No provision of the pay law lets the Government set the base alone after that date, so the open amount is not left to anyone's choice; the labour law gives a lowest pay, not the base of čl. 6."
+  },
+  "explanation": "Found in MH-975. A `gap` is a candidate only. The federal model of BIH-0962 (Kanton 10) and BIH-1011 (Zeničko-dobojski kanton), whose laws copy the sentence. Every basic salary is a product whose first factor is the base of čl. 8 (čl. 6 st. 1). Čl. 8 st. 1 builds the base from an hourly wage the Government and the union agree; st. 3 covers the case of no agreement: the earlier base stays in force until the agreement, 'a najduže 90 dana'. When the 90 days end without agreement, the earlier base has ended and no rule names another. It reaches further than the federal police: the Tuzlanski law sets its base at 90% of this one (čl. 6; authentic interpretation 7/24, point III), so without a federal base it has no measure either. Doubts: the main one is čl. 5 st. 3 of the law on pay in the authorities (as replaced by 20/17), by which 'Vlada FBiH' sets the base, not lower than the one agreed before, where no agreement is reached; it is read here as not covering the police, because čl. 1, 2 and 4 of that law list its groups without them and this law was published for them in the same gazette issue, but its čl. 46 st. 1 still names the 'policijski službenik'. The words 'do dogovora' may be read as keeping the earlier base and the 90 days as an order to finish the talks. The start of the 90 days is not stated. The floor of 70% secures a minimum, not the base. The Government's consents to agreements on the base (33/22 to 8/26, titles in the act lists) show that the parties have agreed in recent years.",
+  "found_in": "MH-975",
+  "found_at": "2026-12-24"
+}

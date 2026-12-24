@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1742",
+  "title": "Basic salary a canton must set for its lowest-ranked police officers when the federal salary for the same post is below 7/9 of the average net salary: at least 70% of the average net salary (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 31 st. 1 with čl. 6 st. 3–4) vs at most 90% of the federal salary for such a post (čl. 33 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "article": "čl. 31 st. 1",
+      "quote": "utvrdit će se kantonalnim propisom koji će sadržavati načela iz člana 4. ovog zakona i biti usklađen sa članom 3. stav 2. i čl. 6., 7. i 9. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "article": "čl. 6 st. 3",
+      "quote": "Osnovna plaća ne može biti manja od 70 % od prosječne netoplaće isplaćene u Federaciji Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "article": "čl. 6 st. 4",
+      "quote": "osnovna plaća iznosi manje od 70 % od prosječne plaće, policijskom službeniku će se isplatiti plaća u navedenom postotku."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "article": "čl. 33 st. 1",
+      "quote": "osnovna plaća za ista ili slična radna mjesta u kantonu ne može prijeći 90% od plaće za takva radna mjesta na federalnom nivou"
+    }
+  ],
+  "explanation": "Found in MH-975. The two sides stand in one act. The federal law binds the canton as rule-maker through čl. 1 and 31 to 35 (U-36/11, 17 April 2012, as the act's corpus notes report it, found them not contrary to the Constitution, as a frame of principles). Addressee: any canton that sets the basic salary of its police officers. Čl. 31 st. 1 orders the cantonal rule to be aligned with čl. 6, whose st. 3 forbids a basic salary below 70% of the average net salary in the Federation (A) and whose st. 4 orders that amount paid where the product of base and coefficient is lower. Čl. 33 st. 1 forbids the cantonal rule a basic salary above 90% of the federal salary for the same or a similar post (F). When F is below 7/9 of A (about 77,8%), 90% of F is less than 70% of A and no cantonal rule honours both. Witness: A = 1.000 KM, federal base 250 KM, an officer in the lowest rank (policajac, coefficient 2,70) with no years of service and no supplement: the federal product is 675 KM, so the federal floor gives F = 700 KM; the canton must give at least 700 KM and at most 630 KM. BIH-1270 (Tuzlanski), BIH-1311 (Zeničko-dobojski), BIH-1433 (Kanton 10) and BIH-1490 (Srednjobosanski kanton) record what the clash does in cantonal laws that copy the floor; this finding is the source in the federal law, which also binds the cantons whose laws have no floor (Kanton Sarajevo, BIH-1411; Hercegovačko-neretvanski). Priority: one act and one date; both provisions address the cantonal rule for every post, and neither mentions the other. Doubts: (1) 'usklađen' may ask only for the same elements of pay, with the floor scaled to the cantonal level; (2) čl. 33 st. 1 sets the canton's 'osnovna plaća' against the federal 'plaća', which by čl. 7 st. 2 also holds the supplement of čl. 10 and pay for overtime: read so, the clash remains only while those are small (in the witness below about 11% of F); (3) the cap may limit only the coefficients the canton prescribes, since the sentence begins with them, with the floor applied afterwards; the text says 'osnovna plaća'; (4) either rule may be read as the special one, the floor for the lowest salaries or the cap for the cantons (specialis), but the act does not say so; (5) whether the federal salary of any rank is so low in a given year depends on the agreed base and the published average, which were not looked up.",
+  "found_in": "MH-975",
+  "found_at": "2026-12-24"
+}

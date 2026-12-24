@@ -598,7 +598,7 @@ Acts: `fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-
 - Citation: paragraphs by position; čl. 2, 38 (items 1, 2) and 40 have `tač.`; dash items, the unlabelled items of čl. 38 and the rows of čl. 9
   are further norms on the article. Addressees and value keys: the police salaries laws (`corpus/conventions/internal-affairs.md`, MH-737,
   MH-750), with `percent_max_of_federal_salary`, `percent_min_of_federal_coefficient`, `percent_of_average_salary`, `reference_months`.
-- **Leads read at extraction, not searched** (the follow-up issue is named in `documentation/screening/mh-896.json`): čl. 6 st. 1 puts the years
+- **Leads read at extraction** (searched in MH-975, `documentation/leads/mh-975-fbih-police-pay.md`: BIH-1742 and 1743, the rest dropped with reasons): čl. 6 st. 1 puts the years
   of service into the basic salary and čl. 7 st. 3 raises the salary that contains it by them again; čl. 4 'ista plaća za isti čin' against
   both; čl. 10 st. 1 a right of every officer against st. 3; čl. 8 st. 3 gives no base after 90 days (as BIH-0962, BIH-1011); čl. 31 st. 1 with
   čl. 6 st. 3 (floor) against čl. 33 st. 1 (cap), see BIH-1270; čl. 31 (cantonal rule) against čl. 34 (cantonal government); čl. 19 st. 3 cites
@@ -613,7 +613,7 @@ Acts: `fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine`
   laws of their own on the same model; the article numbers mostly agree with the FBiH text of 2005, not always with its amended paragraphs.
 - **Pay.** 44/11 deleted čl. 84–88 and 91–96; čl. 40 of the pay law 45/10 (MH-896) ended the pay provisions here that it regulates
   differently. Weigh it before relying on čl. 89, 90, 99 st. 5, 112 or 127.
-- **Leads read at extraction, not searched** (MH-1019): references the amendments left behind (čl. 74 st. 3, 76 st. 1, 114 st. 3, 4, 6, 130, 131,
+- **Leads read at extraction, not searched** (MH-1019; what MH-975 noticed on čl. 90 and 64 against the pay law: `documentation/leads/mh-975-fbih-police-pay.md`, "Left"): references the amendments left behind (čl. 74 st. 3, 76 st. 1, 114 st. 3, 4, 6, 130, 131,
   132; LINT-00166 to 00169 are four of them); čl. 116 and 136 still name the 'Odjel za unutrašnju kontrolu'; čl. 82 st. 1 item 2 (one failed
   repeat) against čl. 122 item 5 (two consecutive); čl. 113 st. 2 (30 days) against čl. 124 st. 5 (20 days); čl. 117 (limitation) against the
   length of the procedure in čl. 116 st. 2; čl. 133 st. 4 against čl. 46; pay law čl. 17 (70 km) against čl. 64 st. 2 (60 km).
