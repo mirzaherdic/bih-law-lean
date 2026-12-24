@@ -210,6 +210,8 @@ Acts: `canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju`
   and may have lost paragraphs (čl. 52), and a second consolidation says other things in čl. 14, 22, 22a, 30 st. 2, 37, 37a, 37b, 52, 65
   st. 5, 90, 92, 95 and 101 st. 2 (meta.json notes list each). A broken reference or a missing rule there can be the copy's fault:
   čl. 37 st. 3 ('članku 16. stavak 4'), čl. 104a st. 3 ('člankom 25. točka d.') and čl. 30 st. 2 ('otkloni' for 'ne otkloni').
+- Compared again in MH-1229: čl. 54, 55, 73 and 75 say the same in both consolidations. The schools' copy of čl. 22a repeats framework čl. 12 st. 3
+  (the Ministry's exemption on the parents' request); whether it is in force decides how čl. 55 reads. BIH-1102 and BIH-1103 wait for the gazette.
 - čl. 97 st. 4 (the director's term) is the text of 7/22 as read into the Assembly's minutes of 2. 8. 2022; its norms say so in a
   condition. The limit of one reappointment, which the consolidation still prints, ended with 7/22. Its day of publication is unknown.
 - čl. 93 and 94 (adults) are repealed by 4/18 čl. 60; norms of čl. 2 and 32 st. 2 that mention adults say so in a condition.
