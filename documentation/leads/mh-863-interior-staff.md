@@ -16,6 +16,10 @@ found, so ZN čl. 1 stands. The pairs fall only if the Court extends the reasoni
 questions to the federal law (čl. 79 st. 4), so the one-year maximum applies. BIH-1163 rejected: the 'prigovor' of čl. 70 is not the
 'žalba' of ZN. For the SBK twins (BIH-1166, BIH-1167, MH-938) and BIH-1484 check first whether the SBK law has a clause like čl. 79 st. 4.
 
+**Outcome of the SBK batch (MH-938).** ZN applies, as above. BIH-1164, BIH-1165 and BIH-1168 proved. BIH-1166 and BIH-1167 rejected as compatible: čl. 60 names no
+period, and the 'prigovor' of čl. 71 is not the 'žalba' of ZN. The SBK law has no clause like HNK čl. 79 st. 4; neither rejection needs one.
+BIH-1484 (MH-1047) rests on the same reading of čl. 71 as BIH-1167, and BIH-1480 (MH-1048) on the same reading of čl. 56 as BIH-1164.
+
 ## Which civil service law each canton has (web search, texts not read)
 
 | Canton | Act | Issue |
