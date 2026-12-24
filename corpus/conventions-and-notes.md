@@ -120,6 +120,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Public procurement and concession laws (MH-112) | `conventions/public-procurement.md` |
 | Public procurement bylaws (MH-113) | `conventions/public-procurement.md` |
 | Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for the tax laws) | `conventions/tax.md` |
+| Law on the Indirect Taxation Authority (MH-1514, state 89/05; Bosnian) | `conventions/tax.md` |
 | Road traffic law (MH-870, the state Zakon o osnovama sigurnosti saobraćaja na putevima) | `conventions/traffic-and-identity.md` |
 | Identity cards and personal names (MH-870, the state Zakon o ličnoj karti and the FBiH Zakon o ličnom imenu) | `conventions/traffic-and-identity.md` |
 | Travel documents, the unique personal number and registers (MH-890, the state Zakon o putnim ispravama and Zakon o jedinstvenom matičnom broju and the FBiH Zakon o matičnim knjigama) | `conventions/traffic-and-identity.md` |
@@ -147,6 +148,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | State rulebooks on evidence, records and persons of special benefit (MH-1415) | `notes/state.md` |
 | Uputstvo on the central record of naturalised citizens (MH-1428) | `notes/state.md` |
 | Zakon o prekršajima BiH (MH-1466) | `notes/state.md` |
+| Zakon o Upravi za indirektno oporezivanje (MH-1514) | `notes/state.md` |
 | Zakon o organizaciji organa uprave u FBiH (MH-513) | `notes/fbih.md` |
 | Zakon o inspekcijama FBiH (MH-530) | `notes/fbih.md` |
 | Porodični zakon FBiH (MH-1251) | `notes/fbih.md` |

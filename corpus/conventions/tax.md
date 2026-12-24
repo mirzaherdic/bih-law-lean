@@ -26,3 +26,13 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   provisions name the body that acts, the content of a form or register is one norm on the paragraph, alternative
   cases one norm each; a provision that restates the law it implements is extracted like any other, the law cited in
   `refs` ("Zakon o porezu na dobit čl. 12") where the bylaw names it.
+- Law on the Indirect Taxation Authority (MH-1514, state 89/05; Bosnian) uses the tax addressees `tax authority (Uprava za indirektno oporezivanje)`
+  (with `head office (Glavni ured)` or `regional centre (regionalni centar)` where the text gives the work to one), `Governing Board (Upravni odbor
+  UIO)`, `director (direktor UIO)`, `official (ovlašteno službeno lice)`, `tax inspector (inspektor)`, and for the staff the labour ones: `worker
+  (zaposleni)` for all staff (čl. 2 st. 1 tač. a), `civil servant (državni službenik)` or `employee (zaposlenik)` where the text names one group,
+  `trainee (pripravnik)`, `trainee civil servant (stažista)`, `direct superior (neposredni rukovodilac)`, `first-instance disciplinary commission (…)`,
+  `second-instance disciplinary commission (…)`. A list has a norm for its lead-in and one per item; items 'aa)' and 'bb)' have no `tač.` form and sit
+  on the paragraph, '(item aa)' in `action`. Serious breaches of duty (čl. 58 st. 2) are `prohibition` norms. The powers of čl. 29 ('pravo i obavezu')
+  are `competence`. 'Failure results in disciplinary liability' is a `definition`. Passive provisions carry 'the text names no actor (passive)'. Value
+  keys: `validity_months`, `interval_months_max`, `interval_months_below`, `months`, `months_below`, `extension_months`, `period_months`,
+  `period_months_max`, `period_years_max`, `absence_days_above`, `percent_min` / `percent_max` (of a monthly salary), `deadline_months_max`.
