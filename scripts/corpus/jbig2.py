@@ -7,12 +7,16 @@ with no text layer.
 The gazette archive of Zeničko-dobojski kanton (zdk.ba) posts the issues and registers of 1997–2005 as scans, each page
 one /JBIG2Decode image, and the runner has no Pillow, poppler, jbig2dec or OCR (MH-746). Those images use one kind of
 segment beside the page information: an immediate lossless generic region (type 38), arithmetic coding, template 0, no
-typical prediction. This decodes exactly that (ITU-T T.88: the MQ arithmetic decoder of Annex E, the generic region
-of 6.2 with its adaptive pixels) and refuses anything else: symbol dictionaries, text, halftone and refinement
-regions, MMR, other templates. A generic region is coded pixel by pixel, so no character is substituted for another
-(as symbol coding can do). PAGE counts from 0. The image is turned as the page's /Rotate asks unless --rotate gives
-another clockwise turn; --crop is in pixels of the turned image (origin top left), and --scale enlarges it by a whole
-number with linear interpolation, in grey. It does not recognise text.
+typical prediction. This decodes that (ITU-T T.88: the MQ arithmetic decoder of Annex E, the generic region
+of 6.2 with its adaptive pixels) and, since MH-1464, the symbol dictionaries (6.5, type 0) and text regions (6.4, types
+4, 6 and 7) of Acrobat's 'Paper Capture' scans, arithmetic coding without refinement (the Federal Geodetic
+Administration's copy of the law on the survey and cadastre of real property 22/84). It refuses anything else: Huffman
+coding, refinement, halftone, MMR, other templates. A generic region is coded pixel by pixel, so no character is
+substituted for another; a text region draws every like-looking character with one shared bitmap, so a character can
+stand for another: check doubtful letters and digits against a second text. PAGE counts from 0. An image stored
+inverted (/Decode [1 0]) is turned back. The image is turned as the page's /Rotate asks unless --rotate gives another
+clockwise turn; --crop is in pixels of the turned image (origin top left), and --scale enlarges it by a whole number
+with linear interpolation, in grey. It does not recognise text.
 
 Python 3 standard library plus the vendored pypdf wheel (requirements.txt).
 """
@@ -103,12 +107,116 @@ class Arithmetic:
                 return value
 
 
-def generic_region(data: bytes, width: int, height: int, adaptive: list) -> list[bytearray]:
-    """The bitmap of a template 0 generic region, one byte (0 or 1, 1 is black) per pixel."""
+class Integers:
+    """The arithmetic integer decoders (T.88 Annex A), one set of contexts per procedure name, and the symbol id's."""
+
+    # (bits of the value, offset) by the length of the prefix 0, 10, 110, …
+    RANGES = [(2, 0), (4, 4), (6, 20), (8, 84), (12, 340), (32, 4436)]
+
+    def __init__(self, decoder: Arithmetic):
+        self.decoder = decoder
+        self.contexts = {}
+
+    def read(self, name: str) -> int | None:
+        """The next integer of the procedure, None for the out-of-band value."""
+        index, mps = self.contexts.setdefault(name, ([0] * 512, [0] * 512))
+        previous = 1
+
+        def bit() -> int:
+            nonlocal previous
+            value = self.decoder.bit(index, mps, previous)
+            previous = previous << 1 | value if previous < 256 else ((previous << 1 | value) & 511) | 256
+            return value
+
+        sign, prefix = bit(), 0
+        while prefix < 5 and bit():
+            prefix += 1
+        length, value = self.RANGES[prefix][0], 0
+        for _ in range(length):
+            value = value << 1 | bit()
+        value += self.RANGES[prefix][1]
+        if sign:
+            return -value if value else None
+        return value
+
+    def symbol(self, length: int) -> int:
+        index, mps = self.contexts.setdefault("IAID", ([0] * (1 << length + 1), [0] * (1 << length + 1)))
+        previous = 1
+        for _ in range(length):
+            previous = previous << 1 | self.decoder.bit(index, mps, previous)
+        return previous - (1 << length)
+
+
+def symbol_dictionary(body: bytes) -> list:
+    """The bitmaps a symbol dictionary segment exports (6.5), one that builds on no other dictionary."""
+    flags = struct.unpack(">H", body[:2])[0]
+    if flags:
+        raise ValueError(f"symbol dictionary flags {flags:#x} not supported")
+    pairs = struct.unpack(">8b", body[2:10])
+    exported, new = struct.unpack(">II", body[10:18])
+    decoder = Arithmetic(body[18:])
+    integers, contexts = Integers(decoder), ([0] * 65536, [0] * 65536)
+    symbols, height = [], 0
+    while len(symbols) < new:
+        height += integers.read("IADH")
+        width = 0
+        while (step := integers.read("IADW")) is not None:
+            width += step
+            symbols.append(generic_region(b"", width, height, list(zip(pairs[::2], pairs[1::2])), decoder, contexts))
+    out, at, keep = [], 0, False
+    while at < len(symbols):
+        run = integers.read("IAEX")
+        out += symbols[at:at + run] if keep else []
+        at, keep = at + run, not keep
+    if len(out) != exported or len(symbols) != new:
+        raise ValueError(f"symbol dictionary: {len(out)} symbols exported, {exported} expected")
+    return out
+
+
+def text_region(body: bytes, symbols: list, page: list) -> None:
+    """Draws a text region (6.4) on the page: strips of one row, symbols placed by their top left corner."""
+    width, height, left, top, operator, flags, count = struct.unpack(">IIIIBHI", body[:23])
+    if flags != 0x10 or operator & 7 not in (0, 2):
+        raise ValueError(f"text region flags {flags:#x}, operator {operator} not supported")
+    integers = Integers(Arithmetic(body[23:]))
+    length = (len(symbols) - 1).bit_length()
+    region = [bytearray(width) for _ in range(height)]
+    row, first, drawn = -integers.read("IADT"), 0, 0
+    while drawn < count:
+        row += integers.read("IADT")
+        first += integers.read("IAFS")
+        at = first
+        while True:
+            symbol = symbols[integers.symbol(length)]
+            for dy, line in enumerate(symbol):
+                for dx, value in enumerate(line):
+                    if value and 0 <= row + dy < height and 0 <= at + dx < width:
+                        region[row + dy][at + dx] = 1
+            drawn += 1
+            step = integers.read("IADS")
+            if step is None:
+                break
+            at += (len(symbol[0]) if symbol else 0) - 1 + step
+    combine(page, region, left, top, operator)
+
+
+def combine(page: list, region: list, left: int, top: int, operator: int) -> None:
+    """Puts a region on the page: OR, or XOR when the operator is 2."""
+    for y, row in enumerate(region[:max(0, len(page) - top)]):
+        line = page[top + y]
+        for x, value in enumerate(row[:max(0, len(line) - left)]):
+            line[left + x] = line[left + x] ^ value if operator & 7 else line[left + x] | value
+
+
+def generic_region(data: bytes, width: int, height: int, adaptive: list, decoder=None,
+                   contexts=None) -> list[bytearray]:
+    """The bitmap of a template 0 generic region, one byte (0 or 1, 1 is black) per pixel. A symbol of a dictionary is
+    read from the dictionary's own `decoder` and `contexts`."""
     pixels = [adaptive[int(p[1]) - 1] if isinstance(p, str) else p for p in FIXED]
     if any(dy > 0 or dy < -2 or (dy == 0 and dx >= 0) or abs(dx) > 8 for dx, dy in pixels):
         raise ValueError(f"adaptive pixels not supported: {adaptive}")
-    decoder, index, mps = Arithmetic(data), [0] * 65536, [0] * 65536
+    decoder = decoder or Arithmetic(data)
+    index, mps = contexts or ([0] * 65536, [0] * 65536)
     pad = 8
     blank = bytearray(width + 2 * pad)
     rows = [blank, blank]
@@ -152,8 +260,8 @@ def segments(data: bytes):
 
 
 def decode(data: bytes) -> list[bytearray]:
-    """The page bitmap of an embedded JBIG2 stream made of generic regions."""
-    page = None
+    """The page bitmap of an embedded JBIG2 stream made of generic regions and text regions."""
+    page, symbols = None, []
     for kind, body in segments(data):
         if kind == 48:
             width, height = struct.unpack(">II", body[:8])
@@ -166,10 +274,13 @@ def decode(data: bytes) -> list[bytearray]:
                 raise ValueError(f"generic region flags {body[17]:#x}, operator {operator} not supported")
             pairs = struct.unpack(">8b", body[18:26])
             region = generic_region(body[26:], width, height, list(zip(pairs[::2], pairs[1::2])))
-            for y, row in enumerate(region[:max(0, len(page) - top)]):
-                line = page[top + y]
-                for x, value in enumerate(row[:max(0, len(line) - left)]):
-                    line[left + x] = line[left + x] ^ value if operator & 7 else line[left + x] | value
+            combine(page, region, left, top, operator)
+        elif kind == 0:
+            if symbols:
+                raise ValueError("more than one symbol dictionary is not supported")
+            symbols = symbol_dictionary(body)
+        elif kind in (4, 6, 7) and page is not None and symbols:
+            text_region(body, symbols, page)
         elif kind not in (49, 50, 51):
             raise ValueError(f"JBIG2 segment type {kind} is not supported")
     if page is None:
@@ -196,6 +307,8 @@ def page_bitmap(path, number: int, degrees: int | None = None) -> list[bytearray
     shared = shared.get_object() if shared is not None else None
     prefix = shared.get_data() if hasattr(shared, "get_data") else b""
     rows = decode(prefix + images[0]._data)
+    if [int(v) for v in images[0].get("/Decode", (0, 1))] == [1, 0]:
+        rows = [bytearray(1 - v for v in row) for row in rows]
     return turn(rows, page.get("/Rotate", 0) if degrees is None else degrees)
 
 

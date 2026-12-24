@@ -272,3 +272,22 @@ this court as 'PRESUDU' without the law's name; the judgments not matched yet: M
 - **Bills, not adopted**: a draft of 2019 (`https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2019/zakon%20o%20gradjevinskom%20zemljistu%20-%20nacrt%20-%20bos.pdf`; its
   explanation says U-64/17 found the fee for use, the 'trajna renta', contrary to the Constitution) and a proposal of 2021
   (`…/Materijali%20u%20proceduri_2021/Prijedlog-zakona-grad-zemljiste-Federacije-BiH-bos.pdf`).
+
+## FBiH law on the survey and cadastre of real property (MH-1464)
+
+`corpus/fbih/zakon-o-premjeru-i-katastru-nekretnina`, built by `scripts/corpus/fbih_cadastre.py`. Probed on 2026-12-24.
+All files but the last two rows are on the Federal Administration's page `https://www.fgu.com.ba/zakoni-i-pravilnici/`
+(PDFs under `/fgu-wp/wp-content/uploads/2026/11/`, open to the runner, some scans; `jbig2.py` renders them).
+
+| Text | File or place | Use |
+|---|---|---|
+| "Službeni list SRBiH" 22/84, as adopted | `Zakon-o-premjeru-i-katastru-nekretnina-SRBiH.pdf`, scan | **the text**, transcribed |
+| 12/87, 26/90, 36/90 | not found; the law as amended by them is printed in the 1991 commentary, `Komentari-zakona.pdf`, scan | **applied** from the book's text of the law |
+| 61/22 (3. 8. 2022) | gazette page, text layer; also the Government's register, item 37 of 2022 | **applied** |
+| "Službeni list RBiH" 4/93, 13/94 | not found on an official site | **not applied**: the fines of čl. 194–197 at least |
+| An advocate's compilation listing 22/84 to 61/22, without 13/94 | advokat-prnjavorac.com | compared only, not a source |
+
+- **Amendment check**: act lists of Službene novine FBiH 1994–2026 (matches KATAST, PREMJER, GEODETSK): 61/22 only; the
+  Government still publishes yearly plans for establishing the cadastre (20/26). A new law is a draft (14. 1. 2026).
+- **Not ingested**: the Zakon o premjeru i katastru zemljišta (14/78 … 61/22), which governs the land cadastre where no
+  real property cadastre is established; the same page posts 14/78 and the 61/22 page.

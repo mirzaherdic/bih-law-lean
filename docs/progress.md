@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1464 · FBiH law on the survey and cadastre of real property (SRBiH 22/84, as amended to 1990 and by FBiH 61/22) ingested from the Federal Administration's scans: 215 articles, 55 edits; RBiH 4/93 and 13/94 not found; jbig2.py reads text regions; the law read for BIH-0852 (municipal administration keeps the record and issues copies; status unchanged); MH-1469 (norms), MH-1470 (land cadastre law), MH-1471 (gazette pages) filed
 - 2026-12-24 · MH-1164 · Cross-check: BIH-0897, BIH-0898 and BIH-0899 (Kanton 10 spatial planning against the FBiH framework law) certified after independent formalizations; differences recorded in their explanations
 - 2026-12-24 · MH-1163 · Cross-check of two Kanton 10 police-law findings: BIH-0890 (annual leave at exactly four years, čl. 101 st. 2) and BIH-0891 (firearm against a fleeing vessel, čl. 32 st. 2 vs 29 st. 2) certified
 - 2026-12-24 · MH-1162 · Cross-check of BIH-0877 to BIH-0880 (health care law of Kanton 10): BIH-0877, BIH-0879 and BIH-0880 certified; BIH-0878 stays a candidate (whether a suspension of private practice needs the ministry's decision is an open reading of čl. 100 st. 2)
