@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1221 · Cross-check: BIH-1070 (exemption from the final exam) and BIH-1073 (who sets the school's part of the curriculum) certified; BIH-1072 (who adopts the teacher-assessment rulebook) stays a candidate: with each provision's whole range of staff the later law prevails, with the shared staff only it does not
 - 2026-12-24 · MH-1223 · Cross-check: BIH-1075 certified (Srednjobosanski kanton Zakon o srednjoj školi čl. 9a st. 1: schools sharing a building to unite their management on a day in 2001, by a duty written in 2004); same reading, conditions and witness in both modules.
 - 2026-12-24 · MH-1210 · Barriers in existing buildings (SBK, KS, K10, ŽP) vs the FBiH accessibility decree: BIH-1638 to 1641 rejected (a period for a duty is an outer limit). BIH-1642 (ramp width, USK) proved on the open term of decree čl. 1 st. 2; BIH-1643 (lift or platform) rejected, lex specialis
 - 2026-12-24 · MH-1220 · Cross-check certifies BIH-1065 (SBK special primary school: enrolment to the end of September vs fine for not enrolling in May) and BIH-1067 (SBK primary school law čl. 4a st. 1: union of schools due on a day three years before the duty existed)

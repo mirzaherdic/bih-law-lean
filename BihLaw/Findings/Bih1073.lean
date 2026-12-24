@@ -31,6 +31,10 @@ Modelling choices.
 * Situation: a school's specific contents for one subject are set: whether the school is one of VET čl. 2 tač. b, whether the subject
   is vocational. Conduct: the organ that sets them ('utvrđuje', the same verb in both acts). One part is set by one organ: SS gives the
   council a proposal only, and VET gives the board nothing here (čl. 16 st. 1 lists its tasks without the curriculum).
+* The shares (30% in VET čl. 9 st. 2, 20% or 40% in SS čl. 25 st. 1 and 3) limit the contents, not who sets them: the situation is
+  contents within both. Ordinary contents stay under 20%.
+* SS čl. 37 st. 2: for an experimental school 'može se donijeti odluka o odstupanju od odredaba ovoga zakona u primjeni … nastavnog
+  plana i programa': an exception to the cantonal norm (`experimental`, added after the cross-check, MH-1221).
 * The minister's approval (VET) against the Ministry's opinion (SS) is not relied on: the Ministry can give both.
 * Priority: two legal orders, no deferring clause. Whether the State could bind the cantons in secondary education is a
   constitutional question this module does not decide, as in BIH-0559.
@@ -44,6 +48,8 @@ structure Contents where
   vetSchool : Bool
   /-- 'stručni predmet' -/
   vocationalSubject : Bool
+  /-- a decision for an experimental school departs from SS on the curriculum (SS čl. 37 st. 2) -/
+  experimentalDeparture : Bool
   deriving Repr
 
 /-- The organ that sets them. -/
@@ -70,6 +76,13 @@ def framework (r : Reading) : Norm Contents Organ :=
     scope := fun s => r = .samePart ∧ s.vetSchool = true ∧ s.vocationalSubject = true
     deontic := .duty fun _ o => o = .teachersCouncil }
 
+/-- SS čl. 37 st. 2 (quoted above): a decision for an experimental school may depart from the law. -/
+def experimental : Exception Contents :=
+  { source :=
+      { jurisdiction := .canton "Srednjobosanski", rank := .law, act := "Zakon o srednjoj školi",
+        gazette := "Službene novine Srednjobosanskog kantona 11/01, 17/04", article := "čl. 37 st. 2" }
+    holds := fun s => s.experimentalDeparture = true }
+
 /-- SS čl. 25 st. 2 (quoted above). It has no condition beyond the situation: every secondary school, every subject. Compliant: the
 governing board sets them. -/
 def canton : Norm Contents Organ :=
@@ -77,22 +90,32 @@ def canton : Norm Contents Organ :=
       { jurisdiction := .canton "Srednjobosanski", rank := .law, act := "Zakon o srednjoj školi",
         gazette := "Službene novine Srednjobosanskog kantona 11/01, 17/04", article := "čl. 25 st. 2" }
     scope := fun _ => True
+    exceptions := [experimental]
     deontic := .duty fun _ o => o = .governingBoard }
 
 /-- A technical school in Vitez sets the specific contents of a vocational subject for 2027/28. -/
-def witness : Contents := { vetSchool := true, vocationalSubject := true }
+def witness : Contents := { vetSchool := true, vocationalSubject := true, experimentalDeparture := false }
 
 /-- If the board sets them, VET čl. 9 st. 3 is broken; if the teachers' council does, SS čl. 25 st. 2 is. Different legal orders and
 no deferring clause: genuine. -/
 theorem conflict : GenuineConflict (framework .samePart) canton :=
   ⟨witness,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩, Norm.applies_of_no_exceptions rfl trivial,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩,
+      ⟨trivial, fun e he h => by
+        have he' : e = experimental := List.mem_singleton.1 he
+        subst he'
+        exact Bool.noConfusion (show false = true from h)⟩,
       fun _ ⟨h1, h2⟩ => Organ.noConfusion (h1.symm.trans h2)⟩,
     unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- On the reading not taken nothing collides anywhere. -/
 theorem no_collision_additional (s : Contents) : ¬ Collide (framework .additional) canton s :=
   fun ⟨⟨h, _⟩, _⟩ => Reading.noConfusion h.1
+
+/-- Control: an experimental school for which a decision departs from the cantonal law. -/
+theorem no_collision_experimental (r : Reading) (s : Contents) (h : s.experimentalDeparture = true) :
+    ¬ Collide (framework r) canton s :=
+  not_collide_of_defeated_right ⟨experimental, List.mem_singleton.2 rfl, h⟩
 
 /-- Control: a gymnasium. -/
 theorem no_collision_outside_vet (r : Reading) (s : Contents) (h : s.vetSchool = false) : ¬ Collide (framework r) canton s :=
