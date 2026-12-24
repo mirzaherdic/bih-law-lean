@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-960 · Certify Kanton Sarajevo preschool law, staff and financing: BIH-1204 (professional examination), 1205 (chair of the expert group) and 1206 (parents' contribution to the compulsory year in a private kindergarten) proved once; BIH-1207 (sanitary examinations of staff) rejected like BIH-1035; cross-check filed
 - 2026-12-24 · MH-959 · Kanton Sarajevo preschool law, director and board: BIH-1200 (director's degree), 1201 (who appoints a private institution's director) and 1202 (board of the canton's own kindergarten) proved once; BIH-1203 (the Ministry's member in a municipal kindergarten's board) rejected: a board can honour both articles; cross-check filed.
 - 2026-12-24 · MH-956 · CI report from the Actions API (`scripts/telemetry/ci_report.py`, `documentation/telemetry/ci.md`): failures by category and signature, first pass, reruns, durations, lost minutes, baseline comparison. PR runs failed: 5.1% of 1,311 before MH-954, 1.2% of 329 in the 23 hours after MH-957
 - 2026-12-24 · MH-951 · Searched the state traffic safety law, the state identity card law and the FBiH law on personal names: 24 candidates (BIH-1679 to 1702), one new schedule; certify batches MH-1247 to 1250, Family Law ingest MH-1251
