@@ -1,0 +1,195 @@
+{
+ "issue": "MH-1473",
+ "kind": "sweep",
+ "title": "FBiH law on the survey and cadastre of land within itself, against the FBiH procedure law, and by search against the land register, real rights, building land and planning laws",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-premjeru-i-katastru-zemljista",
+   "fingerprint": "dcb5a2fcfbc0f8ee28aa9d513f1e6d128c9d2c5a955b53cbd7e8a16e52a15425",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "PKZ čl. 59 st. 1, 60",
+     "ZUP čl. 2, 3, 216 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "Against the FBiH procedure law, in the articles listed in the leads file (PKZ = Zakon o premjeru i katastru zemljišta).",
+    "findings": [
+     "BIH-2062"
+    ],
+    "related": [
+     "BIH-2043"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKZ čl. 1–99 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "The act read whole within itself; pairs dropped with reasons in the leads file. Against the land registers law, the laws on real rights, building land, planning and local self-government and the cantonal acts only the paragraphs a search showed were read. The fines (čl. 92–94) were not compared: amendments are missing. The laws on notaries, access to information and agricultural land are not in the corpus."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "PKZ čl. 1–99 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "No list of cases with one outcome each. triage.py names čl. 77, which only says that the kind of mark is notified."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "PKZ čl. 1–99 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "triage.py: five single conditions (čl. 24, 48, 67, 79, 89), none with another in the act to compare on a grid. The fines are not extracted."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKZ čl. 1–99 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "Every condition read; the wrong paragraph cited in čl. 92 st. 1 item 4 leaves the item a sense.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKZ čl. 1–99 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "Every duty and period read; the periods before the survey, the display and the works can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "PKZ čl. 76 st. 1–2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "Two definitions of 'oznake premjera' in one scope; whether the text in force has them depends on the gazette of 14/78 and on 12/87 and 26/90, which are not applied yet.",
+    "issue": "MH-1488"
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKZ čl. 1–75, 77–99"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "Four definitions listed, no circle; the only term defined twice is that of čl. 76, deferred above.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKZ čl. 1–99 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "Express domain of čl. 1; the general procedure law applies where the act is silent (ZUP čl. 3). Reports received after 31 August (čl. 59 st. 2) and in December (čl. 60) have no date of their own, and ZUP čl. 216 gives one."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKZ čl. 1–99 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "Čl. 95–99, the later law on the real property cadastre (čl. 198, 211: this law ceases to apply where that cadastre is established) and the order of the acts (1978 to 2022) read. Four amending acts are not applied (MH-1477)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "PKZ čl. 1–99 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "The commissions of čl. 41 and 46 have three members: a chair and two others, which adds up. No other duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

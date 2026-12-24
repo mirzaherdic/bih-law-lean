@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **514** (cross-checked: **514**) · Candidates: **873** · Rejected: **412**
+Certified: **514** (cross-checked: **514**) · Candidates: **874** · Rejected: **412**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -18237,6 +18237,23 @@ Found in MH-1180; the counterpart of BIH-1432 (Kanton 10, the same words) and BI
   > Plaća iz stava 2. ovog člana se povećava za 0,5 % za svaku punu godinu radnog staža, s tim da ukupno povećanje ne može biti veće od 20 %.
 - **Federation of BiH**, Zakon o penzijskom i invalidskom osiguranju, čl. 23 (Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm)
   > Pod stažom osiguranja podrazumijeva se staž osiguranja sa efektivnim trajanjem i staž osiguranja sa uvećanim trajanjem.
+
+### BIH-2062 · Report of a change on the land that needs an inspection and survey on the spot: decided by 31 October when received by 31 August (FBiH Zakon o premjeru i katastru zemljišta čl. 59 st. 1) vs a decision on a party's request within 60 days at the latest, a special regulation being able only to shorten it (FBiH Zakon o upravnom postupku čl. 216 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: a land user who reports a change (čl. 57 st. 1: possession, culture, shape, a building) that needs an inspection and survey on the spot, and the municipal administrative body that keeps the land cadastre. For a report received by 31 August čl. 59 st. 1 leaves the body until 31 October, up to ten months for one received in January; čl. 60 (third paragraph) lets the decision (rješenje) on the changes entered in a year come as late as the end of March of the next. ZUP čl. 216 st. 2 requires decision and service within 60 days and yields only to a shorter period. As in BIH-2043, its twin in the law on the real property cadastre (90 days or 31 May), čl. 59 is read as a permission to decide up to its limit: two ceilings do not clash as duties, since a decision within 60 days honours both. Witness: a report received on 1 March and decided on 15 October of the same year: in time under čl. 59 and čl. 60, late under ZUP, so that the party could already appeal as if refused (čl. 216 st. 3). Priority, the point to decide: the cadastre law is special and older (14/78), ZUP general and later (2/98). For the cadastre law: ZUP čl. 3 applies the special procedure a federal law lays down. If a law of 1978, in force in the Federation and amended by its Parliament in 61/22, is such a 'federalni zakon' and čl. 59 such a 'poseban postupak', the pair is settled: reject with that theorem, as BIH-2043. For ZUP: čl. 216 st. 2 says itself which special time limits it admits, only shorter ones; čl. 2 admits departures only exceptionally; čl. 304 st. 1 ends the application of 'drugih propisa o upravnom postupku' applied before it. Further doubt: the report is a duty of the user (čl. 57 st. 1); it is taken as a request of the party, or a procedure in the party's interest, both of which čl. 216 covers. Text: corpus/fbih/zakon-o-premjeru-i-katastru-zemljista, 14/78 with 61/22 applied; "Službeni list SRBiH" 12/87 and 26/90 (found, MH-1477) and "Službeni list RBiH" 4/93 and 13/94 (not found) are not applied: reread čl. 59 and 60 once they are. The law governs only where no real property cadastre has been established (Zakon o premjeru i katastru nekretnina čl. 198 st. 2, 211). Record: documentation/leads/mh-1473-land-cadastre.md.
+
+- **Federation of BiH**, Zakon o premjeru i katastru zemljišta, čl. 59 st. 1 (Službeni list SRBiH 14/78, 12/87, 26/90 (the last two not applied); Službeni list RBiH 4/93, 13/94 (not applied); Službene novine Federacije BiH 61/22) [source](https://www.fgu.com.ba/fgu-wp/wp-content/uploads/2026/11/Zakon-o-premjeru-i-katastru-zemljista.pdf)
+  > Prijave o promjenama na zemljištu primljene do 31. avgusta za čije rješenje je potrebno izvršiti uviđaj i premjer na licu mjesta, nadležni opštinski organ uprave dužan je da riješi do 31. oktobra tekuće godine.
+- **Federation of BiH**, Zakon o premjeru i katastru zemljišta, čl. 60 (Službeni list SRBiH 14/78, 12/87, 26/90 (the last two not applied); Službeni list RBiH 4/93, 13/94 (not applied); Službene novine Federacije BiH 61/22) [source](https://www.fgu.com.ba/fgu-wp/wp-content/uploads/2026/11/Zakon-o-premjeru-i-katastru-zemljista.pdf)
+  > Nadležni opštinski organ uprave dužan je da najdalje do konca marta svake godine donese rješenje o svim provedenim promjenama na radnim originalima i katastarskom operatu u prethodnoj godini i dostavi ga korisniku zemljišta.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 216 st. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > nadležni organ je dužan donijeti rješenje i dostaviti ga stranci najkasnije u roku od 60 dana, ako posebnim propisom nije određen kraći rok
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 3 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > U upravnim oblastima za koje je federalnim zakonom propisan poseban postupak, postupa se po odredbama tog zakona
 
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 

@@ -114,6 +114,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Property and inheritance bylaws (MH-138: the 16 bylaws in corpus/, Brčko 3, FBiH 1, RS 12) | `conventions/property.md` |
 | Building land law (MH-1195, the FBiH Zakon o građevinskom zemljištu 67/05, 94/18; Bosnian) | `conventions/property.md` |
 | FBiH cadastre law (MH-1469, the Zakon o premjeru i katastru nekretnina) | `conventions/property.md` |
+| FBiH land cadastre law (MH-1473, the Zakon o premjeru i katastru zemljišta) | `conventions/property.md` |
 | Budget law (MH-1068, the FBiH Zakon o budžetima u Federaciji Bosne i Hercegovine 102/13 … 6/26; Bosnian) | `conventions/public-finance.md` |
 | Debt law (MH-1081, the FBiH Zakon o dugu, zaduživanju i garancijama u Federaciji BiH 45/25; Bosnian) | `conventions/public-finance.md` |
 | Public procurement and concession laws (MH-112) | `conventions/public-procurement.md` |
@@ -209,6 +210,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o električnoj energiji: norms (MH-1454) | `notes/fbih--property-and-planning.md` |
 | Opšti uslovi za isporuku i snabdijevanje električnom energijom: norms (MH-1458) | `notes/fbih--property-and-planning.md` |
 | Zakon o premjeru i katastru nekretnina (MH-1469) | `notes/fbih--property-and-planning.md` |
+| Zakon o premjeru i katastru zemljišta (MH-1473) | `notes/fbih--property-and-planning.md` |
 | Правилник о условима за избор у научно-наставна … звања (MH-484) | `notes/rs.md` |
 | Zakon o poljoprivrednom zemljištu (MH-483) | `notes/rs.md` |
 | Zakon o uređenju prostora i građenju (MH-502, MH-503) | `notes/rs.md` |

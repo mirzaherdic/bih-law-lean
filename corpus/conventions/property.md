@@ -106,3 +106,5 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `municipal assembly (skupština opštine)`, `owner or user (vlasnik odnosno korisnik)`, `commission (komisija za izlaganje podataka)` / `(komisija za katastarsko klasiranje zemljišta)`,
   `organ, enterprise or organisation carrying out the survey`, `body or organisation surveying for its own needs (premjeravanje)`, `independent entrepreneur (samostalni privrednik)`,
   `builder (…)`. A time limit that runs backwards from an event ('najkasnije 15 dana prije') is `deadline_days_min` with `deadline_from` "before …". Lists are one norm naming every item, with a `coverage.jsonl` record.
+- FBiH land cadastre law (MH-1473, the Zakon o premjeru i katastru zemljišta) follows MH-1469, with `cadastre authority (Republička geodetska uprava)` / `cadastre authority (nadležni opštinski organ uprave)`,
+  `land user (korisnik zemljišta: user, owner, possessor or usufructuary)` (the act's own definition, čl. 24 st. 1), `geodetic organisation (geodetska organizacija)`, `commission (komisija za razgraničenje)`. Value keys: `interval_years`, `interval_years_max`.

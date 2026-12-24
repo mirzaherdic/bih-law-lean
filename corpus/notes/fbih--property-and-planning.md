@@ -277,3 +277,13 @@ Acts: `fbih/zakon-o-premjeru-i-katastru-nekretnina`
 - **Fines** (čl. 194–197): one prohibition per item; the amounts are neither in `values` nor in the quotes, since 4/93 and 13/94 are missing.
 - **Paragraphs** by position; in čl. 47 and 172 the paragraphs of 61/22 are numbered, so the older ones are cited by the article alone.
 - **Bodies** are named as in the text (1984–1990); no act read says who took over which task. Leads: `documentation/leads/mh-1469-cadastre.md`.
+
+## Zakon o premjeru i katastru zemljišta (MH-1473)
+
+Acts: `fbih/zakon-o-premjeru-i-katastru-zemljista`
+
+- **Where it applies.** Only where no real property cadastre is established (`meta.json`). No norm repeats this; a finding must.
+- **Text.** 12/87, 26/90 (found, MH-1477), 4/93 and 13/94 are not applied. After an amendment is applied, reread the norms of the articles it changes.
+- **Fines** (čl. 92–94): one prohibition per item; the amounts, those of 14/78, are neither in `values` nor in the quotes of čl. 92 and 93.
+- **Paragraphs** by position; in čl. 26 and 60 the paragraphs of 61/22 are numbered, so the older ones are cited by the article alone.
+- **Bodies** are named as in the text (1978); no act read says who took over which task. Leads: `documentation/leads/mh-1473-land-cadastre.md`.
