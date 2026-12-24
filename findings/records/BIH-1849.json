@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1849",
+  "title": "Fine for a craftsman (obrtnik) who is the employer in a labour dispute and refuses documents to the conciliator or the arbitration council: from 50 KM as a natural person (FBiH Zakon o mirnom rješavanju radnih sporova čl. 31 st. 1) vs no fine below 100 KM may be prescribed for a person with an independent business activity (FBiH Zakon o prekršajima čl. 22 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o mirnom rješavanju radnih sporova",
+      "gazette": "Službene novine Federacije BiH 49/21",
+      "article": "čl. 31 st. 1",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20mirnom%20rjesavanju%20radnih%20sporova%20bos.pdf",
+      "quote": "Novčanom kaznom od 50,00 KM do 500,00 KM bit će kažnjene za prekršaj strane u individualnom, odnosno kolektivnom sporu – fizička lica"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 22 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Novčana kazna za fizičko lice ne može se propisati u iznosu nižem od 30,00 KM, za odgovornu osobu u pravnom licu u iznosu nižem od 50,00 KM, za pravno lice u iznosu nižem od 500,00 KM, a za osobu koja obavlja samostalnu poslovnu djelatnost - obrt u iznosu nižem od 100,00 KM."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 12 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 5",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Poslodavac, u smislu ovog zakona, je fizičko ili pravno lice koje radniku daje posao na osnovu ugovora o radu."
+    }
+  ],
+  "explanation": "The BIH-1776 shape. Who: the misdemeanour court or the labour inspectorate and a craftsman who employs workers. Witness: a baker who runs a craft business expressly refuses the documents the arbitration council needs in a dispute with his worker (čl. 31 st. 1 tač. b) and is fined 60 KM. The law on labour disputes knows two kinds of party, natural persons (from 50 KM) and legal persons (from 500 KM); a craftsman is a natural person and an employer (Zakon o radu čl. 5), so the first range applies and allows 60 KM. The Zakon o prekršajima has a separate lowest fine for a person with an independent business activity, 100 KM. From 100 to 500 KM the two agree. Priority: the law on labour disputes is later (2021) and special, but čl. 113 st. 2 of the Zakon o prekršajima says that it applies where other laws of the Federation are contrary to it, and čl. 12 st. 2 keeps prescribed fines within its limits; the rules point opposite ways. Doubts: (1) čl. 113 st. 2 and čl. 12 st. 2 of an earlier law may be held not to bind the later legislator, which would settle the pair for the law on labour disputes; (2) čl. 22 st. 4 addresses the legislator, not the court; (3) a craftsman may be held to be an ordinary natural person in a labour dispute, with the limit of 30 KM, though an employer's dispute with his worker belongs to the business. Text: the laws as adopted, from the Parliament's and the Government's copies in corpus/, not gazette pages. Found in MH-1042 (documentation/leads/mh-1042-fbih-labour-disputes-representativeness.md).",
+  "found_in": "MH-1042",
+  "found_at": "2026-12-24"
+}

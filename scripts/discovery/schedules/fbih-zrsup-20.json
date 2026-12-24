@@ -1,0 +1,157 @@
+{
+  "act_dir": "fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca",
+  "act": "Zakon o reprezentativnosti sindikata i udruženja poslodavaca",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 103/21",
+  "version": "the corpus text of 103/21 (no amending act found)",
+  "id": "fbih-zrsup-20",
+  "module": "FbihZrsup20",
+  "title": "FBiH Zakon o reprezentativnosti čl. 20 st. 6-7 and 21 st. 1-2: which ministry decides on representativeness",
+  "situation": {
+    "name": "Request",
+    "doc": "A request that a ministry establish representativeness, by the level it is asked for."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "nivo",
+      "kind": "enum",
+      "type": "Level",
+      "name": "nivo za koji se traži reprezentativnost",
+      "evidence": {
+        "article": "čl. 20 st. 5",
+        "quote": "o reprezentativnosti sindikata kod poslodavca može, na zahtjev tog sindikata, da odlučuje federalno odnosno kantonalno ministarstvo nadležno za rad"
+      },
+      "values": [
+        {
+          "ctor": "fedPoslodavac",
+          "label": "kod poslodavaca u kojima Vlada Federacije Bosne i Hercegovine vrši ovlaštenja",
+          "evidence": {
+            "article": "čl. 20 st. 6",
+            "quote": "kod poslodavaca u kojima Vlada Federacije Bosne i Hercegovine vrši ovlaštenja"
+          }
+        },
+        {
+          "ctor": "drugiPoslodavac",
+          "label": "kod svih drugih poslodavaca",
+          "evidence": {
+            "article": "čl. 20 st. 7",
+            "quote": "kod svih drugih poslodavaca"
+          }
+        },
+        {
+          "ctor": "federacija",
+          "label": "na teritoriji Federacije",
+          "evidence": {
+            "article": "čl. 21 st. 1",
+            "quote": "na teritoriji Federacije"
+          }
+        },
+        {
+          "ctor": "kanton",
+          "label": "za područje kantona",
+          "evidence": {
+            "article": "čl. 21 st. 2",
+            "quote": "za područje kantona"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "DecidingMinistry",
+    "doc": "the ministry that decides",
+    "values": [
+      {
+        "ctor": "federalno",
+        "label": "federalno ministarstvo nadležno za rad"
+      },
+      {
+        "ctor": "kantonalno",
+        "label": "kantonalno ministarstvo nadležno za rad"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every level the act establishes representativeness for: an employer (čl. 6, 20), a canton or an activity in it, the Federation or an activity in it (čl. 7-9, 14-16, 21)",
+    "evidence": {
+      "article": "čl. 1 st. 1",
+      "quote": "Ovim zakonom uređuju se kriteriji, uvjeti i postupak utvrđivanja reprezentativnosti sindikata i udruženja poslodavaca"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 20 st. 6",
+      "norm": "fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca#cl-20-6",
+      "given": [
+        [
+          "nivo",
+          "fedPoslodavac",
+          "kod poslodavaca u kojima Vlada Federacije Bosne i Hercegovine vrši ovlaštenja"
+        ]
+      ],
+      "when": [],
+      "out": "federalno",
+      "evidence": "U slučajevima iz stava (5) ovog člana federalno ministarstvo nadležno za rad odlučuje kada se radi o utvrđivanju reprezentativnosti kod poslodavaca u kojima Vlada Federacije Bosne i Hercegovine vrši ovlaštenja na osnovu državnog kapitala iz nadležnosti Federacije, u federalnim organima uprave, upravnim organizacijama, pravnim licima s javnim ovlaštenjima na teritoriji Federacije, kao i javnim ustanovama i javnim preduzećima čiji je osnivač Federacija."
+    },
+    {
+      "cite": "čl. 20 st. 7",
+      "norm": "fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca#cl-20-7",
+      "given": [
+        [
+          "nivo",
+          "drugiPoslodavac",
+          "kod svih drugih poslodavaca"
+        ]
+      ],
+      "when": [],
+      "out": "kantonalno",
+      "evidence": "U slučajevima iz stava (5) ovog člana kantonalno ministarstvo nadležno za rad odlučuje kada se radi o utvrđivanju reprezentativnosti kod svih drugih poslodavaca prema mjestu sjedišta poslodavca."
+    },
+    {
+      "cite": "čl. 21 st. 1",
+      "norm": "fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca#cl-21-1",
+      "given": [
+        [
+          "nivo",
+          "federacija",
+          "na teritoriji Federacije"
+        ]
+      ],
+      "when": [],
+      "out": "federalno",
+      "evidence": "Reprezentativnost sindikata, odnosno udruženja poslodavaca na teritoriji Federacije, odnosno za područje ili oblast djelatnosti na teritoriji Federacije, na zahtjev sindikata, odnosno udruženja poslodavaca utvrđuje federalno ministarstvo nadležno za rad."
+    },
+    {
+      "cite": "čl. 21 st. 2",
+      "norm": "fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca#cl-21-2",
+      "given": [
+        [
+          "nivo",
+          "kanton",
+          "za područje kantona"
+        ]
+      ],
+      "when": [],
+      "out": "kantonalno",
+      "evidence": "Reprezentativnost sindikata, odnosno udruženja poslodavaca za područje kantona, odnosno za područje ili oblast djelatnosti na području kantona, na zahtjev sindikata, odnosno udruženja poslodavaca utvrđuje kantonalno ministarstvo nadležno za rad."
+    }
+  ],
+  "readings": [
+    "Čl. 20 st. 7 speaks of all other employers, so the two kinds of employer exclude each other by the text.",
+    "At an employer the ministry decides only after the employer did not (čl. 20 st. 5); the first decision is the employer's and is outside this schedule.",
+    "An activity in the Federation goes with the Federation, an activity in a canton with the canton, as čl. 21 st. 1 and 2 join them ('odnosno')."
+  ],
+  "outside": [
+    {
+      "article": "čl. 6 st. 1",
+      "quote": "ima najmanje 20% članova u odnosu na ukupan broj zaposlenih kod poslodavca",
+      "status": "unsupported",
+      "why": "a share of employees is no counted unit of the grid"
+    }
+  ],
+  "known": []
+}

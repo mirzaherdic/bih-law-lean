@@ -3785,6 +3785,67 @@
       }
     },
     {
+      "schedule": "fbih-zmrrs-8",
+      "pair": [
+        "čl. 8 st. 2",
+        "čl. 8 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "ugovor": "federacija",
+          "osnivac": false,
+          "sjediste": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZmrrs8",
+        "theorem": "BihLaw.Discovery.FbihZmrrs8.genuine_c8_2_c8_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-1846",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o mirnom rješavanju radnih sporova čl. 8 st. 2 and 3: čl. 8 st. 2 and čl. 8 st. 3 both apply at  (ugovor = federacija, osnivac = false, sjediste = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o mirnom rješavanju radnih sporova",
+            "gazette": "Službene novine Federacije BiH 49/21",
+            "article": "čl. 8 st. 2",
+            "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20mirnom%20rjesavanju%20radnih%20sporova%20bos.pdf",
+            "quote": "Mirovno vijeće formirano za teritoriju Federacije nadležno je za: kolektivne radne sporove koji proizlaze iz kolektivnih ugovora zaključenih za teritoriju Federacije ili područje dvaju ili više kantona, te za individualne i kolektivne radne sporove u kojima je jedna od strana federalni organ uprave, federalna upravna organizacija, javna ustanova, javno preduzeće, privredno društvo i drugo pravno lice čiji je osnivač Federacija."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o mirnom rješavanju radnih sporova",
+            "gazette": "Službene novine Federacije BiH 49/21",
+            "article": "čl. 8 st. 3",
+            "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20mirnom%20rjesavanju%20radnih%20sporova%20bos.pdf",
+            "quote": "Mirovno vijeće formirano za područje kantona nadležno je za: kolektivne radne sporove koji proizlaze iz kolektivnih ugovora zaključenih za područje jednog kantona, te za individualne i kolektivne radne sporove u kojima je jedna od strana poslodavac čije je sjedište na području tog kantona."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zmrrs-8: at  (ugovor = federacija, osnivac = false, sjediste = true) both čl. 8 st. 2 and čl. 8 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Each paragraph names two groups of disputes joined by 'te za': two alternatives, each enough. 'Nadležno je' gives the dispute to the council named; one conciliation is conducted by one council (čl. 6 st. 3, 7 st. 3), so two councils for one dispute clash (Outcomes.exact). Whether both may be competent and the parties choose is a reading the text does not state; it is left to the finding. 'Sjediste' is a seat in the canton in question; an employer founded by the Federation also has a seat in some canton, and a party to a dispute from an agreement for the Federation may be a single employer (čl. 2 tač. b, f). The third value of the first feature stands for every dispute that does not arise from an agreement of the first two kinds; an individual dispute is the act's plainest case. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-zo-7",
       "pair": [
         "čl. 7 st. 2",

@@ -1080,7 +1080,8 @@ Acts: `fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca`, `fbih
 - **Changed against the Zakon o radu.** The share for an activity and for the Federation was 30 % (čl. 124, 125); now 15 % and 20 % with
   five activities and three cantons (103/21 čl. 7, 9). The arbitration decision had the effect of a collective agreement always (čl.
   155 st. 4); now only where one is concluded between the parties (49/21 čl. 20 st. 4).
-- **Leads, not findings.** Zakon o radu čl. 156 st. 3 still bars a strike before the end of the conciliation 'predviđenog ovim zakonom', which
+- **Leads, settled in MH-1042** (`documentation/leads/mh-1042-fbih-labour-disputes-representativeness.md`; none became a finding, BIH-1846 to
+  1849 came from the reading). Zakon o radu čl. 156 st. 3 still bars a strike before the end of the conciliation 'predviđenog ovim zakonom', which
   no longer applies. 49/21 čl. 11 st. 1 sends every proposal to the Federal Ministry, also for a canton's council (čl. 8 st. 3). 49/21 čl. 2
   tač. g says the parties found the conciliation council by agreement; the minister forms it (čl. 9 st. 2) and may start it ex officio
   (čl. 15 st. 3). 49/21 čl. 28 gives leave for conciliation only, though it names the arbitrator too. 103/21 čl. 23 lets a review be

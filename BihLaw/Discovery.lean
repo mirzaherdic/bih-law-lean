@@ -66,6 +66,7 @@ import BihLaw.Discovery.FbihVetNaknade20
 import BihLaw.Discovery.FbihVetNaknade8
 import BihLaw.Discovery.FbihVetNaknade9
 import BihLaw.Discovery.FbihZmk27
+import BihLaw.Discovery.FbihZmrrs8
 import BihLaw.Discovery.FbihZo35
 import BihLaw.Discovery.FbihZo7
 import BihLaw.Discovery.FbihZod8
@@ -80,6 +81,7 @@ import BihLaw.Discovery.FbihZpnps18
 import BihLaw.Discovery.FbihZps101
 import BihLaw.Discovery.FbihZpu17
 import BihLaw.Discovery.FbihZrr57
+import BihLaw.Discovery.FbihZrsup20
 import BihLaw.Discovery.FbihZuf26
 import BihLaw.Discovery.Fpio140
 import BihLaw.Discovery.Fpio81

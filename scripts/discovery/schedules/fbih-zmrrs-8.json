@@ -1,0 +1,152 @@
+{
+  "act_dir": "fbih/zakon-o-mirnom-rjesavanju-radnih-sporova",
+  "act": "Zakon o mirnom rješavanju radnih sporova",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 49/21",
+  "version": "the corpus text of 49/21 (no amending act found)",
+  "id": "fbih-zmrrs-8",
+  "module": "FbihZmrrs8",
+  "title": "FBiH Zakon o mirnom rješavanju radnih sporova čl. 8 st. 2 and 3: which conciliation council is competent for a labour dispute",
+  "situation": {
+    "name": "LabourDispute",
+    "doc": "A labour dispute, by the collective agreement it arises from, whether a party is a body or legal person of the Federation, and whether a party is an employer seated in the canton in question."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "ugovor",
+      "kind": "enum",
+      "type": "Agreement",
+      "name": "kolektivni ugovor iz kojeg spor proizlazi",
+      "evidence": {
+        "article": "čl. 8 st. 2",
+        "quote": "kolektivne radne sporove koji proizlaze iz kolektivnih ugovora"
+      },
+      "values": [
+        {
+          "ctor": "federacija",
+          "label": "zaključenih za teritoriju Federacije ili područje dvaju ili više kantona",
+          "evidence": {
+            "article": "čl. 8 st. 2",
+            "quote": "zaključenih za teritoriju Federacije ili područje dvaju ili više kantona"
+          }
+        },
+        {
+          "ctor": "kanton",
+          "label": "zaključenih za područje jednog kantona",
+          "evidence": {
+            "article": "čl. 8 st. 3",
+            "quote": "zaključenih za područje jednog kantona"
+          }
+        },
+        {
+          "ctor": "bez",
+          "label": "individualni radni spor",
+          "evidence": {
+            "article": "čl. 2 st. 1 tač. e",
+            "quote": "individualni radni spor je spor koji se vodi u vezi sa prestankom ugovora o radu"
+          }
+        }
+      ]
+    },
+    {
+      "field": "osnivac",
+      "kind": "bool",
+      "name": "jedna od strana je organ ili pravno lice Federacije",
+      "evidence": {
+        "article": "čl. 8 st. 2",
+        "quote": "federalni organ uprave, federalna upravna organizacija, javna ustanova, javno preduzeće, privredno društvo i drugo pravno lice čiji je osnivač Federacija"
+      }
+    },
+    {
+      "field": "sjediste",
+      "kind": "bool",
+      "name": "jedna od strana je poslodavac sa sjedištem na području kantona",
+      "evidence": {
+        "article": "čl. 8 st. 3",
+        "quote": "poslodavac čije je sjedište na području tog kantona"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Council",
+    "doc": "the conciliation council competent for the dispute",
+    "values": [
+      {
+        "ctor": "federalno",
+        "label": "Mirovno vijeće formirano za teritoriju Federacije"
+      },
+      {
+        "ctor": "kantonalno",
+        "label": "Mirovno vijeće formirano za područje kantona"
+      }
+    ]
+  },
+  "no_domain_why": "the act does not say that čl. 8 distributes every dispute; the case with no limb met (an employer of no canton) is not one the act names",
+  "rules": [
+    {
+      "cite": "čl. 8 st. 2",
+      "norm": "fbih/zakon-o-mirnom-rjesavanju-radnih-sporova#cl-8-2",
+      "given": [
+        [
+          "ugovor",
+          "federacija",
+          "zaključenih za teritoriju Federacije ili područje dvaju ili više kantona"
+        ]
+      ],
+      "when": [],
+      "out": "federalno",
+      "evidence": "Mirovno vijeće formirano za teritoriju Federacije nadležno je za: kolektivne radne sporove koji proizlaze iz kolektivnih ugovora zaključenih za teritoriju Federacije ili područje dvaju ili više kantona, te za individualne i kolektivne radne sporove u kojima je jedna od strana federalni organ uprave, federalna upravna organizacija, javna ustanova, javno preduzeće, privredno društvo i drugo pravno lice čiji je osnivač Federacija.",
+      "or": [
+        {
+          "given": [
+            [
+              "osnivac",
+              true,
+              "čiji je osnivač Federacija"
+            ]
+          ],
+          "when": [],
+          "evidence": "Mirovno vijeće formirano za teritoriju Federacije nadležno je za: kolektivne radne sporove koji proizlaze iz kolektivnih ugovora zaključenih za teritoriju Federacije ili područje dvaju ili više kantona, te za individualne i kolektivne radne sporove u kojima je jedna od strana federalni organ uprave, federalna upravna organizacija, javna ustanova, javno preduzeće, privredno društvo i drugo pravno lice čiji je osnivač Federacija."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 8 st. 3",
+      "norm": "fbih/zakon-o-mirnom-rjesavanju-radnih-sporova#cl-8-3",
+      "given": [
+        [
+          "ugovor",
+          "kanton",
+          "zaključenih za područje jednog kantona"
+        ]
+      ],
+      "when": [],
+      "out": "kantonalno",
+      "evidence": "Mirovno vijeće formirano za područje kantona nadležno je za: kolektivne radne sporove koji proizlaze iz kolektivnih ugovora zaključenih za područje jednog kantona, te za individualne i kolektivne radne sporove u kojima je jedna od strana poslodavac čije je sjedište na području tog kantona.",
+      "or": [
+        {
+          "given": [
+            [
+              "sjediste",
+              true,
+              "poslodavac čije je sjedište na području tog kantona"
+            ]
+          ],
+          "when": [],
+          "evidence": "Mirovno vijeće formirano za područje kantona nadležno je za: kolektivne radne sporove koji proizlaze iz kolektivnih ugovora zaključenih za područje jednog kantona, te za individualne i kolektivne radne sporove u kojima je jedna od strana poslodavac čije je sjedište na području tog kantona."
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "Each paragraph names two groups of disputes joined by 'te za': two alternatives, each enough.",
+    "'Nadležno je' gives the dispute to the council named; one conciliation is conducted by one council (čl. 6 st. 3, 7 st. 3), so two councils for one dispute clash (Outcomes.exact). Whether both may be competent and the parties choose is a reading the text does not state; it is left to the finding.",
+    "'Sjediste' is a seat in the canton in question; an employer founded by the Federation also has a seat in some canton, and a party to a dispute from an agreement for the Federation may be a single employer (čl. 2 tač. b, f).",
+    "The third value of the first feature stands for every dispute that does not arise from an agreement of the first two kinds; an individual dispute is the act's plainest case."
+  ],
+  "outside": [],
+  "known": []
+}

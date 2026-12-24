@@ -5740,6 +5740,104 @@
       "known": []
     },
     {
+      "id": "fbih-zmrrs-8",
+      "title": "FBiH Zakon o mirnom rješavanju radnih sporova čl. 8 st. 2 and 3: which conciliation council is competent for a labour dispute",
+      "module": "BihLaw.Discovery.FbihZmrrs8",
+      "rules": 2,
+      "features": [
+        {
+          "field": "ugovor",
+          "kind": "enum",
+          "values": [
+            "federacija",
+            "kanton",
+            "bez"
+          ],
+          "article": "čl. 8 st. 2"
+        },
+        {
+          "field": "osnivac",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 8 st. 2"
+        },
+        {
+          "field": "sjediste",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 8 st. 3"
+        }
+      ],
+      "assignments": 12,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 8 st. 2",
+                "čl. 8 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "ugovor": "federacija",
+                  "osnivac": false,
+                  "sjediste": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "ugovor": "federacija",
+                  "osnivac": false,
+                  "sjediste": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "ugovor": "kanton",
+                  "osnivac": false,
+                  "sjediste": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-1846",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zo-35",
       "title": "FBiH Zakon o obrtu čl. 35 st. 1–3 and čl. 37 tač. g: a temporary suspension by its length and reason",
       "module": "BihLaw.Discovery.FbihZo35",
@@ -8197,6 +8295,47 @@
               "related": []
             }
           ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-zrsup-20",
+      "title": "FBiH Zakon o reprezentativnosti čl. 20 st. 6-7 and 21 st. 1-2: which ministry decides on representativeness",
+      "module": "BihLaw.Discovery.FbihZrsup20",
+      "rules": 4,
+      "features": [
+        {
+          "field": "nivo",
+          "kind": "enum",
+          "values": [
+            "fedPoslodavac",
+            "drugiPoslodavac",
+            "federacija",
+            "kanton"
+          ],
+          "article": "čl. 20 st. 5"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 6 st. 1",
+          "status": "unsupported",
+          "why": "a share of employees is no counted unit of the grid"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
         }
       ],
       "removed_by_exceptions": [],

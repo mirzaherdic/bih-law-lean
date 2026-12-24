@@ -1,0 +1,216 @@
+{
+ "issue": "MH-1042",
+ "kind": "sweep",
+ "title": "Find candidates: FBiH laws on representativeness (103/21) and on the peaceful settlement of labour disputes (49/21) within themselves and against the FBiH labour, procedure and misdemeanour laws",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca",
+   "fingerprint": "6e9bc2a473fe90a763630f49afa91db9f69cd05e1130a40b9f7da5e05830addf",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-mirnom-rjesavanju-radnih-sporova",
+   "fingerprint": "31c81b6ea7b8022bce20a7cee4dc0079af69b4684b0dfc3e5286f6f3eed185cc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "103/21 čl. 1–36",
+     "49/21 čl. 1–34"
+    ],
+    "note": "Both laws read whole, within themselves and against the articles of the labour, administrative procedure, administrative dispute, misdemeanour, civil service and employees' laws the leads file lists. Pairs dropped, with reasons, are there. Other acts, the Kanton 10 law (MH-1003) and the strike law's own search (MH-1089) are not covered.",
+    "evidence": [
+     "documentation/leads/mh-1042-fbih-labour-disputes-representativeness.md"
+    ],
+    "findings": [
+     "BIH-1846",
+     "BIH-1847",
+     "BIH-1848",
+     "BIH-1849"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "49/21 čl. 8 st. 2",
+     "49/21 čl. 8 st. 3"
+    ],
+    "note": "Which conciliation council: collisions found, genuine at the witness (genuine_c8_2_c8_3).",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zmrrs-8.json",
+     "BihLaw/Discovery/FbihZmrrs8.lean",
+     "documentation/leads/mh-1042-fbih-labour-disputes-representativeness.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zmrrs-8 fbih-zrsup-20"
+    ],
+    "findings": [
+     "BIH-1846"
+    ],
+    "acts": [
+     "fbih/zakon-o-mirnom-rjesavanju-radnih-sporova"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "103/21 čl. 20 st. 6",
+     "103/21 čl. 20 st. 7",
+     "103/21 čl. 21 st. 1",
+     "103/21 čl. 21 st. 2"
+    ],
+    "note": "Which ministry decides: no overlap and no gap over the four levels.",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zrsup-20.json",
+     "BihLaw/Discovery/FbihZrsup20.lean",
+     "documentation/leads/mh-1042-fbih-labour-disputes-representativeness.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zmrrs-8 fbih-zrsup-20"
+    ],
+    "acts": [
+     "fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "103/21 čl. 6 st. 2",
+     "103/21 čl. 8 st. 3",
+     "103/21 čl. 10",
+     "103/21 čl. 15 st. 3",
+     "103/21 čl. 17",
+     "103/21 čl. 33",
+     "49/21 čl. 15",
+     "49/21 čl. 31"
+    ],
+    "note": "Conditions deemed met, a comparison with other unions (the most members) and fine ranges by offender: outcomes that are no single fixed value. No tool searched them; read by hand for the semantic entry.",
+    "evidence": [
+     "documentation/leads/mh-1042-fbih-labour-disputes-representativeness.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "103/21 čl. 5–9",
+     "103/21 čl. 13–16",
+     "49/21 čl. 6 st. 2",
+     "49/21 čl. 7 st. 2",
+     "49/21 čl. 17 st. 5",
+     "49/21 čl. 24"
+    ],
+    "note": "Shares of employees are no counted unit; the 30 and 15 days run from different events, whose distance is computed; the years of service in čl. 24 belong to two different roles with one stated outcome each. No tool searched them; read by hand for the semantic entry.",
+    "evidence": [
+     "documentation/leads/mh-1042-fbih-labour-disputes-representativeness.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "103/21 čl. 1–36",
+     "49/21 čl. 1–34"
+    ],
+    "note": "Conditions reread: each rule has a case. 49/21 čl. 28 names the arbitrator for the time of conciliation, but applies to conciliators; the labour law čl. 156 st. 3 keeps its second case.",
+    "evidence": [
+     "documentation/leads/mh-1042-fbih-labour-disputes-representativeness.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "103/21 čl. 1–36",
+     "49/21 čl. 1–34"
+    ],
+    "note": "Time limits and their starting points reread, step by step for 49/21 čl. 9, 11–17: each step can be done in time, and the 30 days can be kept by acting sooner than the maxima.",
+    "evidence": [
+     "documentation/leads/mh-1042-fbih-labour-disputes-representativeness.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "103/21 čl. 1–36",
+     "49/21 čl. 1–34"
+    ],
+    "note": "Nine definitions with the labour law, no circle and no pair of one term. By hand: 49/21 čl. 2 tač. g against the forming of the council (čl. 9 st. 2, 12, 15 st. 3), which define nothing; 103/21 čl. 2 and 5 st. 2 name the same employees.",
+    "evidence": [
+     "documentation/leads/mh-1042-fbih-labour-disputes-representativeness.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca corpus/fbih/zakon-o-mirnom-rjesavanju-radnih-sporova corpus/fbih/zakon-o-radu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "103/21 čl. 1–36",
+     "49/21 čl. 1–34"
+    ],
+    "note": "Read against the domains of čl. 1 of both laws. An employer's request for a review (103/21 čl. 23) has no procedure of its own, but čl. 26 sends it to the administrative procedure law; leave during arbitration is left to the labour law čl. 54.",
+    "evidence": [
+     "documentation/leads/mh-1042-fbih-labour-disputes-representativeness.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "103/21 čl. 34–36",
+     "49/21 čl. 32–34"
+    ],
+    "note": "One version of each law. The labour law čl. 122–136 and 150–155 ended with them and are not compared; čl. 1, 116, 118, 138–149 and 156 stand. The laws compared in the candidates are all in force since 30. 12. 2021 at the latest.",
+    "evidence": [
+     "documentation/leads/mh-1042-fbih-labour-disputes-representativeness.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "103/21 čl. 6–9",
+     "103/21 čl. 14–16",
+     "49/21 čl. 9 st. 1",
+     "49/21 čl. 18 st. 2"
+    ],
+    "note": "Shares that qualify a union are conditions, not duties on parts of one whole; the councils have one composition rule each. No tool searched them. Read: nothing to combine.",
+    "evidence": [
+     "documentation/leads/mh-1042-fbih-labour-disputes-representativeness.md"
+    ]
+   }
+  ]
+ }
+}
