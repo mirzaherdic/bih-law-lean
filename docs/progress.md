@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1088 · Searched the FBiH Zakon o zaštiti na radu (79/20) within itself and against the FBiH and Kanton 10 labour laws and the FBiH inspection, health, misdemeanour and building site acts: 4 candidates (BIH-1993 report on an occupational disease, BIH-1994 who does the safety work, BIH-1995 and 1996 fines for natural persons)
 - 2026-12-24 · MH-1086 · Certify batch 4 of MH-1075: BIH-1575 (proofs for free legal aid in Zapadnohercegovački kanton against ZUP čl. 158 st. 4) and BIH-1578 (federal attorney in a municipal election commission, on an open term) proved once; BIH-1576 (help before proceedings), BIH-1577 (appointment without a competition) and BIH-1579 (pay coefficients, lex posterior) rejected with theorems.
 - 2026-12-24 · MH-1085 · Zapadnohercegovački kanton: BIH-1569 (census of 1991 or the last one), BIH-1570 (federal appointments law shut out) and BIH-1574 (attorneys teaching) proved once; BIH-1571, 1572, 1573 rejected with theorems; new candidate BIH-1991 (acting director of the legal aid institute vs the canton's own appointments law)
 - 2026-12-24 · MH-1415 · Ingested and extracted three state rulebooks under the citizenship law: evidence for naturalisation (7/14, 13 norms), citizenship records (7/14, 14 norms) and persons of special benefit (67/09, 31 norms, from a ministry's copy not compared with the gazette); search filed as MH-1427, the Uputstvo 27/00 as MH-1428

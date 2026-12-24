@@ -1,0 +1,63 @@
+{
+  "id": "BIH-1993",
+  "status": "candidate",
+  "found_in": "MH-1088",
+  "found_at": "2026-12-24",
+  "title": "Occupational disease established more than seven days after it arose: the employer must deliver the report within seven days from the day the disease arose (FBiH Zakon o zaštiti na radu čl. 62 st. 1, fined under čl. 86 st. 1 tač. 9)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službene novine Federacije BiH 79/20",
+      "article": "čl. 62 st. 1",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+      "quote": "profesionalnom oboljenju koje nastane na radnom mjestu, poslodavac je dužan dostaviti … u roku od sedam dana od dana pretrpljene povrede odnosno nastanka oboljenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu podnošenja izvještaja o povredi na radu i profesionalnom oboljenju",
+      "gazette": "Službene novine Federacije BiH 9/23",
+      "article": "čl. 5 st. 1 tač. f",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20sadrC5BEaju20i20naC48Dinu20podnoC5A1enja20izvjeC5A1taja20o20povredi20na20radu20i20profesionalnom20oboljenju.pdf",
+      "quote": "nalaz i mišljenje zdravstvene ustanove koja je utvrdila postojanje profesionalnog oboljenja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu podnošenja izvještaja o povredi na radu i profesionalnom oboljenju",
+      "gazette": "Službene novine Federacije BiH 9/23",
+      "article": "čl. 6 st. 2",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20sadrC5BEaju20i20naC48Dinu20podnoC5A1enja20izvjeC5A1taja20o20povredi20na20radu20i20profesionalnom20oboljenju.pdf",
+      "quote": "Izvještaj popunjava poslodavac na način da odmah, a najkasnije u roku od tri dana od saznanja da je došlo do povrede na radu ili da je zdravstvena ustanova utvrdila postojanje profesionalnog oboljenja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 50",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Profesionalne bolesti u smislu ovog zakona su određene bolesti nastale u toku osiguranja, prouzrokovane dužim neposrednim uticajem procesa rada i uslova rada"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službene novine Federacije BiH 79/20",
+      "article": "čl. 86 st. 1 tač. 9",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+      "quote": "ako ne dostavi izvještaj iz odredbe člana 62. ovog zakona"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A worker's hearing loss from noise at work arises in March; the health institution establishes it as an occupational disease in June, and the employer learns of it then.",
+    "why_impossible": "The seven days run from the day the disease arose and ended in March. The report must hold the finding of the health institution that established the disease (rulebook 9/23 čl. 5 st. 1 tač. f), which exists only from June. Before that there is nothing to report, and after it the time limit has passed."
+  },
+  "explanation": "Who: the employer of a worker with an occupational disease. Čl. 62 st. 1 sets one time limit for injuries and diseases: seven days from the injury 'odnosno nastanka oboljenja'. An injury has a day; an occupational disease is caused by longer influence of the work (Zakon o penzijskom i invalidskom osiguranju čl. 50) and is known only when a health institution establishes it. The rulebook made under čl. 62 st. 2 (9/23) counts from the employer's learning that the institution established it, and its form needs that institution's finding, so it does not follow the law's starting day; as a bylaw it cannot change it. The Zakon o zdravstvenom osiguranju čl. 28 st. 3 also counts from the establishing ('odnosno utvrđivanja oboljenja'). Doubts for the certify session: (1) 'nastanak' may be read as the day the disease is established, which would make the duty possible; čl. 40 st. 2 of the same law says 'utvrđenog slučaja profesionalnog oboljenja' where it means that, and čl. 62 does not; (2) the definition in the pension law is given for that law, and is used here only to show how such diseases arise; (3) the formal version must take from the rulebook that the report cannot exist before the finding. The rulebooks against the law are searched in MH-1098. Text: 79/20 as adopted (Parliament of FBiH's PDF, compared with the Government's register copy); the gazette page was not read. Found in MH-1088 (documentation/leads/mh-1088-safety-at-work.md)."
+}

@@ -172,7 +172,7 @@ Act: `fbih/zakon-o-zastiti-na-radu`
   section (MH-1087).
 - **Inspection.** Cantonal, except the activities and works of čl. 75, which are federal; appeals from the cantonal inspector go to the
   federal inspector (čl. 82 st. 1).
-- **Leads, not findings.** Work with increased risk is 'utvrđeni aktom o procjeni rizika' in čl. 3 st. 1 tač. m, but identified by the
+- **Leads (decided in MH-1088, `documentation/leads/mh-1088-safety-at-work.md`: only the last became a finding, BIH-1995).** Work with increased risk is 'utvrđeni aktom o procjeni rizika' in čl. 3 st. 1 tač. m, but identified by the
   internal act in čl. 57 st. 2 (čl. 23 st. 1 and 2 link the two acts). Čl. 64 st. 3 asks for the documentation 'na kraju svake kalendarske
   godine, najkasnije do 15. januara'. Čl. 24 st. 2 asks for a medical certificate before any employment, čl. 57 st. 1 for a prior
   examination only for work with increased risk. Čl. 71 st. 2 has working time shortened in the listed cases, čl. 72 st. 2 leaves the

@@ -101472,5 +101472,242 @@
     "explanation": "Found in MH-1085 while rejecting BIH-1572 (the same acting director against the federal appointments law). Addressee: the Government of the canton. The canton's own appointments law does reach the director of the institute: since 17/20 its definition of a 'regulirano tijelo' no longer leaves out bodies under the civil service law, and its čl. 4 leaves out appointments covered by that law except those it expressly exempts, and the civil service law exempts this director by name (čl. 5 st. 1). Its čl. 4 takes only appointments shorter than six months out of the open procedure. The institute's law lets the Government appoint an acting director until the director is appointed and names no length and no procedure. Witness: the competition drags on and an acting director appointed without one serves for eight months. Priority: čl. 10 st. 4 is special (one office) and dates from 5/08; the appointments law is general and later (21/12, čl. 4 from 17/20), so specialis and posterior point opposite ways. Doubts: (1) the acting appointment may be no 'konačno imenovanje' (čl. 2 st. 1 tač. 1.3); then only the first half of čl. 6 st. 1 ('sva imenovanja') speaks; (2) čl. 10 st. 2 of the institute's law, which since 20/13 sends the director's competition to the appointments law, stands beside st. 4, which may be read as its exception; (3) čl. 9 st. 3 of the appointments law follows the founding law's 'poseban postupak izbora' (reach open, BIH-0399), while its čl. 17 st. 1 keeps other laws only where they are not contrary to it; (4) st. 4 does not say that no competition is needed.",
     "found_in": "MH-1085",
     "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1993",
+    "status": "candidate",
+    "found_in": "MH-1088",
+    "found_at": "2026-12-24",
+    "title": "Occupational disease established more than seven days after it arose: the employer must deliver the report within seven days from the day the disease arose (FBiH Zakon o zaštiti na radu čl. 62 st. 1, fined under čl. 86 st. 1 tač. 9)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 62 st. 1",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "profesionalnom oboljenju koje nastane na radnom mjestu, poslodavac je dužan dostaviti … u roku od sedam dana od dana pretrpljene povrede odnosno nastanka oboljenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o sadržaju i načinu podnošenja izvještaja o povredi na radu i profesionalnom oboljenju",
+        "gazette": "Službene novine Federacije BiH 9/23",
+        "article": "čl. 5 st. 1 tač. f",
+        "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20sadrC5BEaju20i20naC48Dinu20podnoC5A1enja20izvjeC5A1taja20o20povredi20na20radu20i20profesionalnom20oboljenju.pdf",
+        "quote": "nalaz i mišljenje zdravstvene ustanove koja je utvrdila postojanje profesionalnog oboljenja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o sadržaju i načinu podnošenja izvještaja o povredi na radu i profesionalnom oboljenju",
+        "gazette": "Službene novine Federacije BiH 9/23",
+        "article": "čl. 6 st. 2",
+        "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20sadrC5BEaju20i20naC48Dinu20podnoC5A1enja20izvjeC5A1taja20o20povredi20na20radu20i20profesionalnom20oboljenju.pdf",
+        "quote": "Izvještaj popunjava poslodavac na način da odmah, a najkasnije u roku od tri dana od saznanja da je došlo do povrede na radu ili da je zdravstvena ustanova utvrdila postojanje profesionalnog oboljenja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 50",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Profesionalne bolesti u smislu ovog zakona su određene bolesti nastale u toku osiguranja, prouzrokovane dužim neposrednim uticajem procesa rada i uslova rada"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 86 st. 1 tač. 9",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "ako ne dostavi izvještaj iz odredbe člana 62. ovog zakona"
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "A worker's hearing loss from noise at work arises in March; the health institution establishes it as an occupational disease in June, and the employer learns of it then.",
+      "why_impossible": "The seven days run from the day the disease arose and ended in March. The report must hold the finding of the health institution that established the disease (rulebook 9/23 čl. 5 st. 1 tač. f), which exists only from June. Before that there is nothing to report, and after it the time limit has passed."
+    },
+    "explanation": "Who: the employer of a worker with an occupational disease. Čl. 62 st. 1 sets one time limit for injuries and diseases: seven days from the injury 'odnosno nastanka oboljenja'. An injury has a day; an occupational disease is caused by longer influence of the work (Zakon o penzijskom i invalidskom osiguranju čl. 50) and is known only when a health institution establishes it. The rulebook made under čl. 62 st. 2 (9/23) counts from the employer's learning that the institution established it, and its form needs that institution's finding, so it does not follow the law's starting day; as a bylaw it cannot change it. The Zakon o zdravstvenom osiguranju čl. 28 st. 3 also counts from the establishing ('odnosno utvrđivanja oboljenja'). Doubts for the certify session: (1) 'nastanak' may be read as the day the disease is established, which would make the duty possible; čl. 40 st. 2 of the same law says 'utvrđenog slučaja profesionalnog oboljenja' where it means that, and čl. 62 does not; (2) the definition in the pension law is given for that law, and is used here only to show how such diseases arise; (3) the formal version must take from the rulebook that the report cannot exist before the finding. The rulebooks against the law are searched in MH-1098. Text: 79/20 as adopted (Parliament of FBiH's PDF, compared with the Government's register copy); the gazette page was not read. Found in MH-1088 (documentation/leads/mh-1088-safety-at-work.md)."
+  },
+  {
+    "id": "BIH-1994",
+    "status": "candidate",
+    "found_in": "MH-1088",
+    "found_at": "2026-12-24",
+    "title": "Employer with up to 30 workers and jobs with increased risk, in trade, education, health care and the other listed activities: may do the safety work itself (FBiH Zakon o zaštiti na radu čl. 33 st. 4) vs designates one or more workers for it (čl. 34 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 33 st. 4",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Poslove zaštite na radu poslodavac može da obavlja sam u djelatnostima trgovine, ugostiteljstva i turizma, finansijsko-tehničkih i poslovnih usluga, obrazovanja, nauke i informacija, zdravstvene i socijalne zaštite i u stambeno-komunalnim djelatnostima, ako ima do 30 radnika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 34 st. 1",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Poslodavac kod kojeg postoje poslovi sa povećanim rizikom određuje jednog ili više radnika koji će obavljati poslove vezane za sprječavanje rizika na radu i zaštitu zdravlja radnika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 34 st. 4",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Radnik za zaštitu na radu mora biti odgovarajuće osposobljen i imati položen stručni ispit"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 85 st. 2 tač. 7",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "ako ne odredi jednog ili više radnika za zaštitu na radu i ne osigura im uvjete za rad, član 34. st. (1) i (2)"
+      }
+    ],
+    "explanation": "Who: an employer in one of the activities of čl. 33 st. 4 with up to 30 workers and at least one job with increased risk. Witness: a private clinic with twelve workers whose risk assessment names the X-ray work as a job with increased risk. Čl. 33 st. 4 lets the employer carry out the safety work itself, with no condition about risk. Čl. 34 st. 1 makes every employer with such jobs designate one or more workers for it, who must have passed the professional exam (st. 4), and čl. 85 st. 2 tač. 7 fines the employer who does not. An owner who does the work alone uses the permission and breaks the duty. Priority: one law, so neither later nor higher; neither is the special rule, since čl. 33 st. 4 is narrower by activity and size and čl. 34 st. 1 by risk; no clause orders them. The rulebook 34/21 čl. 5 st. 1 adds the missing condition (no jobs with increased risk) and čl. 8 st. 1 repeats the duty: the minister reads čl. 34 as prevailing, but a bylaw does not change the law's text. Doubts for the certify session: (1) čl. 34 st. 1 may be read as a rule for the internal organisation that stands beside čl. 33, so that 'sam' means only 'without an authorised organisation' (čl. 33 st. 2); then a designated worker is still 'the employer itself' and the pair would be compatible; (2) 'poslovi zaštite na radu' and 'poslovi vezani za sprječavanje rizika na radu' are taken as the same work (čl. 35). The rulebook against the law is searched in MH-1094. Text: 79/20 as adopted (Parliament of FBiH's PDF, compared with the Government's register copy); the gazette page was not read. Found in MH-1088 (documentation/leads/mh-1088-safety-at-work.md)."
+  },
+  {
+    "id": "BIH-1995",
+    "status": "candidate",
+    "found_in": "MH-1088",
+    "found_at": "2026-12-24",
+    "title": "Employer, producer or importer who is a natural person and no craftsman: fined 4.000–15.000 KM for the offences of čl. 84 st. 1 (FBiH Zakon o zaštiti na radu) vs at most 10.000 KM for a natural person (FBiH Zakon o prekršajima čl. 22 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 84 st. 1 tač. 2",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Novčanom kaznom od 4.000,00 do 15.000,00 KM kaznit će se za prekršaj: … poslodavac ako stavi u upotrebu sredstva za rad, koja podliježu obavezi periodičnih pregleda i ispitivanja, bez pribavljenog zapisnika"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 3 st. 1 tač. a",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "poslodavac je pravno ili fizičko lice koje zapošljava jednog ili više radnika"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 22 st. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "Za prekršaj propisan zakonom novčana kazna može se propisati za fizičko lice do 10.000,00 KM"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 12 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 113 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: the court fining a natural person who employs workers, for example a farmer, and is not a craftsman (obrtnik). Witness: a farmer with two workers puts a machine into use without the record of its periodic inspection, and is fined 12.000 KM. Čl. 84 st. 1 allows it: the range goes to 15.000 KM for the 'poslodavac', who by čl. 3 st. 1 tač. a may be a natural person. Čl. 83 st. 3, 85 st. 3 and 86 st. 2 give employers who are natural persons a lower range of their own; čl. 84 does not. Čl. 22 st. 5 of the Zakon o prekršajima allows at most 10.000 KM for a natural person. A fine of 4.000 to 10.000 KM honours both; the clash is in what lies above. Priority: two laws of the same order and rank. The law on safety at work (2020) is later than čl. 22 of the Zakon o prekršajima (63/14; the amendment 19/25 changed čl. 18, 56, 75 and 97 only) and special to its offences, but čl. 113 st. 2 of the Zakon o prekršajima says that it applies where other laws of the Federation are contrary to it, and čl. 12 st. 2 binds whoever prescribes offences to its limits. The rules point opposite ways (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'; the same question in BIH-1600). Čl. 22 st. 2, which names safety at work, allows more only for fines set as a multiple or a percentage, which these are not. Doubts for the certify session: (1) čl. 84 may be read as meant for legal persons only, its st. 2 adding only the responsible person in a legal person, so that a natural person is not fined at all; the definition of čl. 3 speaks against it; (2) a craftsman is outside this finding (čl. 22 st. 6 allows up to 20.000 KM). Text: 79/20 as adopted (Parliament of FBiH's PDF, compared with the Government's register copy); the gazette page was not read. Found in MH-1088 (documentation/leads/mh-1088-safety-at-work.md)."
+  },
+  {
+    "id": "BIH-1996",
+    "status": "candidate",
+    "found_in": "MH-1088",
+    "found_at": "2026-12-24",
+    "title": "Investor who is a natural person and does not provide the single site plan (elaborat o uređenju radilišta) where two employers share a site: fined 4.000–15.000 KM (FBiH Zakon o zaštiti na radu čl. 85 st. 1) vs at most 10.000 KM for a natural person (FBiH Zakon o prekršajima čl. 22 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 85 st. 1",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Novčanom kaznom od 4.000,00 do 15.000,00 KM kaznit će se za prekršaj investitor ili glavni izvođač ako ne obezbijedi jedinstveni elaborat o uređenju radilišta u slučaju da dva ili više poslodavaca koriste isti prostor za radilište, član 13."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 13",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Ako dva ili više poslodavaca koriste isti prostor za radilište, svaki od njih provodi mjere zaštite na radu, a glavni izvođač odnosno investitor je obavezan da obezbijedi jedinstveni elaborat o uređenju radilišta."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "article": "čl. 85 st. 3",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "quote": "Za prekršaj iz st. (1) i (2) ovog člana kaznit će se i poslodavac fizičko lice novčanom kaznom od 500,00 do 1.000,00 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 22 st. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "Za prekršaj propisan zakonom novčana kazna može se propisati za fizičko lice do 10.000,00 KM"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 12 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 113 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: the court fining a natural person who has a building put up and employs nobody. Witness: the owner of a future family house hires two builders who share the site, provides no single site plan, and is fined 12.000 KM. Čl. 85 st. 1 allows it for 'investitor', without limiting it to legal persons. The lower range of st. 3 is only for the 'poslodavac fizičko lice', and an investor without workers is no employer (čl. 3 st. 1 tač. a). Čl. 22 st. 5 of the Zakon o prekršajima allows at most 10.000 KM for a natural person. A fine of 4.000 to 10.000 KM honours both; the clash is in what lies above. Priority: two laws of the same order and rank. The law on safety at work (2020) is later than čl. 22 of the Zakon o prekršajima (63/14; the amendment 19/25 changed čl. 18, 56, 75 and 97 only) and special to its offences, but čl. 113 st. 2 of the Zakon o prekršajima says that it applies where other laws of the Federation are contrary to it, and čl. 12 st. 2 binds whoever prescribes offences to its limits. The rules point opposite ways (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'; the same question in BIH-1600). Čl. 22 st. 2, which names safety at work, allows more only for fines set as a multiple or a percentage, which these are not. The same shape as BIH-1778 (a cantonal law). Doubts for the certify session: (1) čl. 85 st. 1 does not say 'fizičko lice', and the law does not define the investor; the site decree 25a/22 čl. 40 st. 1 has 'pravno ili fizičko lice', but only for its own purposes; (2) st. 3 names the offence of st. 1 and may be stretched to any natural person, which would give 500 to 1.000 KM and no clash; (3) 'glavni izvođač odnosno investitor' does not say when the duty is the investor's. Text: 79/20 as adopted (Parliament of FBiH's PDF, compared with the Government's register copy); the gazette page was not read. Found in MH-1088 (documentation/leads/mh-1088-safety-at-work.md)."
   }
 ]

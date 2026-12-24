@@ -1,0 +1,286 @@
+{
+ "issue": "MH-1088",
+ "kind": "sweep",
+ "title": "FBiH law on safety at work (79/20) within itself and against the FBiH and Kanton 10 labour laws and the FBiH inspection, health, misdemeanour and building site acts",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-zastiti-na-radu",
+   "fingerprint": "83775102ec4025210729562c1af3bdeb40153ee2b95a87b176b7e65607dfa3fb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZZNR čl. 33 st. 4",
+     "ZZNR čl. 34 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "Within the law; ZZNR = FBiH Zakon o zaštiti na radu.",
+    "findings": [
+     "BIH-1994"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZZNR čl. 84 st. 1",
+     "ZZNR čl. 85 st. 1",
+     "Zakon o prekršajima čl. 22 st. 5, 113 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "Upper limit of a fine for a natural person.",
+    "findings": [
+     "BIH-1995",
+     "BIH-1996"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZNR čl. 1–93 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "Read whole within itself beyond the pairs above, the MH-1078 leads included; pairs dropped with reasons in the leads file.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZNR against the FBiH and Kanton 10 labour laws, the FBiH inspections, health care, health insurance and misdemeanour laws and the decree on building sites, beyond the pairs above"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "The articles that meet ZZNR were read (listed in the leads file), not those acts whole."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZZNR against the rulebooks 23/21, 34/21, 83/21, 42/25"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "Rulebooks under the law.",
+    "issue": "MH-1094"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZZNR against the rulebooks 24/21 and 9/23"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "Rulebooks under the law.",
+    "issue": "MH-1098"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZZNR čl. 33 st. 4",
+     "ZZNR čl. 34 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "Activity and increased risk decide who does the safety work, but the discovery runner takes no duty stated by 'određuje'; compared by reading (BIH-1994)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZZNR čl. 1–32, 35–93"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "No list of cases with one outcome each; triage leads čl. 26 st. 5 (an order of steps) and čl. 85 st. 2 (a list of offences) are none."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZZNR čl. 33 st. 4",
+     "ZZNR čl. 34 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "The 30-worker threshold meets čl. 34 st. 1, whose duty word 'određuje' the runner does not take; compared by reading (BIH-1994)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZZNR čl. 1–32, 35–93"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "triage.py: six groups with a measure, none eligible: single conditions with nothing to compare on a grid; the fines are ranges, read under semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZNR čl. 1–93 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "Every condition and reference read; none can never hold.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZZNR čl. 62 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "Seven days from the day an occupational disease arose.",
+    "findings": [
+     "BIH-1993"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZNR čl. 1–93 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "Every other duty and time limit read, čl. 12 st. 2, 64 st. 3, 78 st. 2 and 88 included; each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZNR čl. 1–93 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "18 definitions, no term defined twice, two harmless circles; čl. 3 st. 1 tač. m read with čl. 57 st. 2–3 by hand.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-zastiti-na-radu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZNR čl. 1–93 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "Express domain of čl. 1 and the persons of čl. 5: st. 2 names who protects each of them; čl. 84 without a range for natural persons is covered by its st. 1.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZNR čl. 1–93 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "One version, in force since 7. 11. 2020; čl. 87–92 are transitional. The order of enactment is named for each pair with another law.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZZNR čl. 1–93 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1088-safety-at-work.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "note": "Čl. 7 st. 2 is one composition rule, and its members add up to nine; no several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}
