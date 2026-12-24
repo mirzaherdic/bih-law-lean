@@ -10,7 +10,7 @@ namespace BihLaw.Lint.Generated.StateZakonOAkcizamaUBosniIHercegovini
 
 open BihLaw.Lint BihLaw.Lint.Generated
 
-/-- LINT-00024 (broken_internal_ref, certain): čl. 23 cites čl. 23 st. 6. state/zakon-o-akcizama-u-bosni-i-hercegovini čl. 23 has 5 paragraph(s) (numbered 1 to 5). -/
+/-- LINT-00024 (broken_internal_ref, probable): čl. 23 cites čl. 23 st. 6. state/zakon-o-akcizama-u-bosni-i-hercegovini čl. 23 has 5 paragraph(s) (numbered 1 to 5). Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
 theorem lint_00024 : BrokenRef Facts.StateZakonOAkcizamaUBosniIHercegovini.act
     { act := "state/zakon-o-akcizama-u-bosni-i-hercegovini", article := "čl. 23",
       quote := "st. (2) do (6) ovog člana",

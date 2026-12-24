@@ -4,7 +4,9 @@
   "rank": "law",
   "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
   "source_urls": [
-    "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs"
+    "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+    "http://web.archive.org/web/20110823134738id_/http://www.tuzilastvobih.gov.ba/files/docs/Zakon_o_upravnom_postupku_izmjene_i_dopune_93_09_bos.pdf",
+    "https://www.sluzbenilist.ba/page/akt/3UosiIWgztz5k76kjn45hosg="
   ],
   "fetched_at": "2026-12-13T19:28:59Z",
   "consolidated": true,
@@ -19,6 +21,8 @@
   "notes": [
     "Text: Parliamentary Assembly of BiH, 'Neslužbeni prečišćeni tekst (august 2016.)' (parlament.ba lawId=1075), which includes 29/02, 12/04, 88/07, 93/09, 41/13 and 53/16. Its footnote says it is for internal use; findings cite the gazette numbers.",
     "No later amendment: the act lists of all Službeni glasnik BiH issues from 2016 to 2026-12-13 on sluzbenilist.ba name only 53/16 (Zakon o izmjenama i dopunama Zakona o upravnom postupku) and a 2018 Ministry of Justice instruction on reporting; checked 2026-12-13 (MH-53).",
-    "The final articles of the amending laws, which the consolidated text quotes after '***', are cut; the source's own chapter number 'IX - NADZOR NAD PROVOĐENJEM OVOG ZAKONA' (for XIX) is kept as published."
+    "The final articles of the amending laws, which the consolidated text quotes after '***', are cut; the source's own chapter number 'IX - NADZOR NAD PROVOĐENJEM OVOG ZAKONA' (for XIX) is kept as published.",
+    "Deleted text taken out (MH-952): the Assembly's PDF prints words that amending laws deleted with a line drawn over them, and the first extraction read them as law. They were found with scripts/corpus/struck_text.py and each deletion was read in the amending law: 93/09 (the Prosecutor's Office's copy, through the Wayback Machine) and 41/13 (its act page). Čl. 14 st. 2 keeps the comma after 'propise', which 93/09 does not delete and the PDF does not strike.",
+    "Amendments applied (edits in scripts/corpus/amendments/state-zakon-o-upravnom-postupku.json): 93/09 čl. 3: replace čl. 9; 93/09 čl. 4: replace čl. 14; 93/09 čl. 4: replace čl. 14; 93/09 čl. 4: replace čl. 14; 93/09 čl. 6: delete_paragraph čl. 15; 93/09 čl. 8: replace_article čl. 19; 93/09 čl. 8: delete_title čl. 19; 93/09 čl. 15: replace čl. 38; 93/09 čl. 17: replace čl. 43; 93/09 čl. 28: replace čl. 72; 93/09 čl. 36: delete_paragraph čl. 132; 41/13 čl. 11: replace čl. 214; 41/13 čl. 13: replace_article čl. 251; 41/13 čl. 13: delete_title čl. 251."
   ]
 }

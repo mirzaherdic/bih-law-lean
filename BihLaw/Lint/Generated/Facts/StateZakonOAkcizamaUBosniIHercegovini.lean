@@ -107,7 +107,6 @@ def act : ActFacts where
     ⟨"čl. 21a", 1, [.letter]⟩,
     ⟨"čl. 21a", 2, [.letter]⟩,
     ⟨"čl. 22", 1, [.letter]⟩,
-    ⟨"čl. 23", 4, [.number]⟩,
     ⟨"čl. 30", 1, [.letter]⟩,
     ⟨"čl. 35", 2, [.letter]⟩,
     ⟨"čl. 39", 2, [.number]⟩,

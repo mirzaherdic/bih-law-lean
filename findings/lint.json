@@ -75,21 +75,6 @@
   "found_in": "MH-258"
  },
  {
-  "id": "LINT-00006",
-  "category": "broken_internal_ref",
-  "act": "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine",
-  "article": "čl. 73",
-  "quote": "člana 95. stav 4. ovoga zakona",
-  "target": "čl. 95 st. 4",
-  "target_act": "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine",
-  "target_article": "čl. 95",
-  "target_paragraph": 4,
-  "evidence": "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine čl. 95 has 1 paragraph(s) (a single paragraph, unnumbered).",
-  "certainty": "certain",
-  "lean": "BihLaw.Lint.Generated.StateZakonORaduUInstitucijamaBosneIHercegovine.lint_00006",
-  "found_in": "MH-258"
- },
- {
   "id": "LINT-00007",
   "category": "broken_internal_ref",
   "act": "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine",
@@ -386,8 +371,8 @@
   "target_act": "state/zakon-o-akcizama-u-bosni-i-hercegovini",
   "target_article": "čl. 23",
   "target_paragraph": 6,
-  "evidence": "state/zakon-o-akcizama-u-bosni-i-hercegovini čl. 23 has 5 paragraph(s) (numbered 1 to 5).",
-  "certainty": "certain",
+  "evidence": "state/zakon-o-akcizama-u-bosni-i-hercegovini čl. 23 has 5 paragraph(s) (numbered 1 to 5). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.StateZakonOAkcizamaUBosniIHercegovini.lint_00024",
   "found_in": "MH-73"
  },

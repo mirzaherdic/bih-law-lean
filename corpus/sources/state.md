@@ -458,3 +458,27 @@ full URLs in each `meta.json`). Every act the issue asked for was found.
   Authority (38/06) and on the information security bodies (31/10); its rulebooks 97/06 (internal supervision; officials with access
   without vetting; clearances for foreign data, amended 18/11; markings and protection measures); the Ministry of Security's rulebook on
   the form of clearances and questionnaires 61/14, amended 96/15; the Zakon o Obavještajno-sigurnosnoj agenciji BiH 12/04, 20/04.
+
+## Struck-through text in the parlament.ba consolidations (MH-952)
+
+The Parliamentary Assembly's 'Neslužbeni prečišćeni tekst' PDFs can print words an amending law deleted with a line drawn over them. The
+seven acts taken from such PDFs before that was known (MH-870) were downloaded again on 2026-12-24 (the `DownloadDocument` URL in each
+`meta.json`, each file as long as its `Content-Length`) and read with `python3 scripts/corpus/struck_text.py FILE.pdf`. A second count of
+every thin horizontal rectangle, line and strike-out annotation gave no stroke the tool misses.
+
+| Act | Struck through | Done |
+|---|---|---|
+| Izborni zakon BiH (May 2024) | nothing | nothing to correct |
+| Zakon o porezu na dodatu vrijednost (April 2025) | nothing | nothing to correct |
+| Zakon o ministarstvima i drugim organima uprave BiH (January 2019) | čl. 17 st. 1, the second item '9.' (83/17 čl. 2) | already deleted in MH-479 |
+| Zakon o akcizama u BiH (August 2022) | čl. 23, old st. 5 on tobacco (50/22 čl. 2) | taken out; the act has no norms |
+| Zakon o postupku prinudne naplate indirektnih poreza (October 2016) | čl. 20 st. 2 (62/11 čl. 6) | taken out; the act has no norms |
+| Zakon o radu u institucijama BiH (June 2025) | čl. 72 to 78 (60/10 čl. 25), čl. 101 (60/10 čl. 38) | '(brisano)'; 18 norms removed |
+| Zakon o upravnom postupku (August 2016) | čl. 19, 251, čl. 15 st. 2, čl. 132 st. 2, words in čl. 9, 14, 38, 43, 72 (93/09 čl. 3, 4, 6, 8, 15, 17, 28, 36) and in čl. 214 (41/13 čl. 11, 13) | taken out; 12 norms removed, 6 corrected |
+
+- **Each deletion was read in the amending law**: 50/22, 62/11, 60/10 and 41/13 on their act pages of sluzbenilist.ba (URLs in `meta.json`),
+  93/09 in the copy of the Prosecutor's Office of BiH (`tuzilastvobih.gov.ba/files/docs/Zakon_o_upravnom_postupku_izmjene_i_dopune_93_09_bos.pdf`,
+  through the Wayback Machine, capture 20110823134738). The edits are in `scripts/corpus/amendments/state-<act>.json`.
+- **Strokes over spaces only** (ministries law čl. 2, enforced collection law čl. 3, administrative procedure law čl. 3) hide no words.
+- **Findings.** None quotes deleted text. BIH-0538 quotes čl. 20 st. 1 of the enforced collection law and BIH-0016 čl. 214 st. 4 and 6 of the
+  administrative procedure law; those paragraphs stand.

@@ -12,22 +12,22 @@ Acts: 539 (511 with extracted norms). Techniques: 10. Pairs: 5390.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 7 | 28 | 175 | 124 | 0 | 0 | 0 | 205 | 334 |
-| finite_case | 7 | 28 | 217 | 138 | 1 | 17 | 117 | 14 | 390 |
-| threshold_grid | 9 | 28 | 233 | 98 | 34 | 68 | 63 | 6 | 368 |
-| dead_rule | 10 | 28 | 88 | 269 | 0 | 0 | 0 | 144 | 395 |
-| impossible_duty | 10 | 28 | 88 | 273 | 0 | 0 | 0 | 140 | 399 |
-| definition_defect | 7 | 0 | 109 | 39 | 0 | 0 | 22 | 362 | 155 |
-| gap | 10 | 28 | 92 | 289 | 0 | 0 | 0 | 120 | 419 |
-| temporal_scope | 9 | 28 | 90 | 309 | 0 | 0 | 4 | 99 | 436 |
-| joint_compliance | 9 | 28 | 235 | 130 | 0 | 40 | 97 | 0 | 402 |
-| amendment_regression | 2 | 0 | 167 | 2 | 0 | 110 | 231 | 27 | 171 |
+| semantic | 9 | 28 | 175 | 122 | 0 | 0 | 0 | 205 | 334 |
+| finite_case | 9 | 28 | 216 | 137 | 1 | 17 | 117 | 14 | 390 |
+| threshold_grid | 11 | 28 | 233 | 96 | 34 | 68 | 63 | 6 | 368 |
+| dead_rule | 12 | 28 | 88 | 267 | 0 | 0 | 0 | 144 | 395 |
+| impossible_duty | 12 | 28 | 88 | 271 | 0 | 0 | 0 | 140 | 399 |
+| definition_defect | 11 | 0 | 109 | 39 | 0 | 0 | 22 | 358 | 159 |
+| gap | 12 | 28 | 92 | 287 | 0 | 0 | 0 | 120 | 419 |
+| temporal_scope | 11 | 28 | 90 | 307 | 0 | 0 | 4 | 99 | 436 |
+| joint_compliance | 11 | 28 | 235 | 128 | 0 | 40 | 97 | 0 | 402 |
+| amendment_regression | 2 | 0 | 171 | 2 | 0 | 106 | 231 | 27 | 175 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
 | Domain | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| administrative-procedure | 0 | 8 | 18 | 31 | 0 | 6 | 1 | 6 | 57 |
+| administrative-procedure | 9 | 8 | 19 | 23 | 0 | 5 | 1 | 5 | 59 |
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 9 | 0 | 1 | 1 | 2 | 7 | 49 |
 | constitutions | 0 | 24 | 26 | 35 | 0 | 6 | 7 | 12 | 85 |
@@ -35,13 +35,13 @@ Acts: 539 (511 with extracted norms). Techniques: 10. Pairs: 5390.
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 85 | 154 | 3 | 20 | 61 | 152 | 264 |
 | internal-affairs | 15 | 0 | 29 | 140 | 14 | 15 | 58 | 29 | 184 |
-| labour | 2 | 24 | 55 | 79 | 0 | 8 | 10 | 32 | 160 |
+| labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
 | other | 29 | 24 | 837 | 271 | 6 | 51 | 196 | 276 | 1161 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 72 | 136 | 0 | 7 | 20 | 45 | 208 |
 | property | 7 | 0 | 96 | 153 | 0 | 19 | 14 | 51 | 256 |
 | spatial-planning | 0 | 0 | 19 | 66 | 0 | 23 | 25 | 27 | 85 |
-| taxes | 0 | 96 | 61 | 154 | 0 | 16 | 12 | 61 | 311 |
+| taxes | 2 | 96 | 63 | 154 | 0 | 14 | 12 | 59 | 315 |
 
 ## By legal order
 
@@ -60,7 +60,7 @@ Acts: 539 (511 with extracted norms). Techniques: 10. Pairs: 5390.
 | canton-zenicko-dobojski | 0 | 0 | 10 | 39 | 3 | 10 | 25 | 63 | 49 |
 | fbih | 30 | 96 | 481 | 338 | 3 | 40 | 89 | 173 | 945 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
-| state | 9 | 48 | 526 | 310 | 0 | 28 | 84 | 135 | 893 |
+| state | 29 | 48 | 529 | 295 | 0 | 24 | 84 | 131 | 901 |
 
 ## Acts with recorded analysis
 
@@ -481,7 +481,7 @@ Acts: 539 (511 with extracted norms). Techniques: 10. Pairs: 5390.
 | `state/uputstvo-o-uslovima-i-nacinu-objavljivanja-obavjestenja-i-dostavljanja-izvjestaja-o-postupcima-javnih-nabavki-na-portalu-javnih-nabavki` | pending | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/uputstvo-za-pripremu-modela-tenderske-dokumentacije-i-ponuda` | pending | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/ustav-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | partial | not_applicable |
-| `state/zakon-o-akcizama-u-bosni-i-hercegovini` | blocked | blocked | blocked | blocked | blocked | searched | blocked | blocked | blocked | unsupported |
+| `state/zakon-o-akcizama-u-bosni-i-hercegovini` | blocked | blocked | blocked | blocked | blocked | stale | blocked | blocked | blocked | pending |
 | `state/zakon-o-azilu` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
 | `state/zakon-o-centralnoj-banci-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/zakon-o-javnim-nabavkama` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -492,11 +492,11 @@ Acts: 539 (511 with extracted norms). Techniques: 10. Pairs: 5390.
 | `state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini` | partial | partial | partial | partial | partial | partial | pending | pending | pending | pending |
 | `state/zakon-o-porezu-na-dodatu-vrijednost` | blocked | blocked | blocked | blocked | blocked | searched | blocked | blocked | blocked | pending |
 | `state/zakon-o-postupku-indirektnog-oporezivanja` | blocked | blocked | blocked | blocked | blocked | searched | blocked | blocked | blocked | pending |
-| `state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza` | blocked | blocked | blocked | blocked | blocked | searched | blocked | blocked | blocked | unsupported |
-| `state/zakon-o-radu-u-institucijama-bosne-i-hercegovine` | partial | pending | partial | partial | partial | searched | partial | partial | partial | unsupported |
+| `state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza` | blocked | blocked | blocked | blocked | blocked | stale | blocked | blocked | blocked | pending |
+| `state/zakon-o-radu-u-institucijama-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini` | blocked | blocked | blocked | blocked | blocked | searched | blocked | blocked | blocked | pending |
 | `state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
-| `state/zakon-o-upravnom-postupku` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
+| `state/zakon-o-upravnom-postupku` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `state/zakon-o-zastiti-tajnih-podataka` | partial | pending | pending | partial | partial | partial | pending | pending | pending | unsupported |
 
 ## Sources

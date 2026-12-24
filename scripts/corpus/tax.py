@@ -179,6 +179,8 @@ ACTS = {
         "gazette": "Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22",
         "consolidated": True,
         "layout": {},
+        "edits": "state-zakon-o-akcizama-u-bosni-i-hercegovini.json",   # words the PDF prints struck through (MH-952)
+        "amendment_urls": ["https://www.sluzbenilist.ba/page/akt/uFjzlhAmTZk="],
         "join": [
             "(3) Odluka Upravnog odbora o specifičnoj akcizi iz stava (2) ovog člana",
             "(1) Uz novčanu kaznu pravnom licu i poduzetniku izreći će se zaštitna mjera",
@@ -196,6 +198,9 @@ ACTS = {
             "The act lists of Službeni glasnik BiH 2011–2026 (gazette_toc.py) show no act amending the law after 50/22 "
             "(checked 2026-12-14); the Indirect Taxation Authority (uino.gov.ba, 'Propisi / Porezi') lists the same "
             "amending acts.",
+            "Deleted text taken out (MH-952): the Assembly's PDF prints words that amending laws deleted with a "
+            "line drawn over them, and the first extraction read them as law. They were found with "
+            "scripts/corpus/struck_text.py and each deletion was read in the amending law: 50/22 (its act page).",
         ],
     },
     "state-enforced": {
@@ -207,6 +212,8 @@ ACTS = {
         "gazette": "Službeni glasnik BiH 89/05, 62/11",
         "consolidated": True,
         "layout": {},
+        "edits": "state-zakon-o-postupku-prinudne-naplate-indirektnih-poreza.json",   # words the PDF prints struck through (MH-952)
+        "amendment_urls": ["https://www.sluzbenilist.ba/page/akt/nPUAICqWacE="],
         "join": [],
         "replace": [
             ("DIO III. POSTUPAK PROTIV ODGOVORNIH LICA OSIM GLAVNOG DU@NIKA I",
@@ -224,6 +231,11 @@ ACTS = {
             "The act lists of Službeni glasnik BiH 2011–2026 (gazette_toc.py) show no act amending the law after 62/11 "
             "(checked 2026-12-14); the Indirect Taxation Authority (uino.gov.ba, 'Propisi / Prinudna naplata') lists "
             "89/05 and 62/11 only.",
+            "Deleted text taken out (MH-952): the Assembly's PDF prints words that amending laws deleted with a "
+            "line drawn over them, and the first extraction read them as law. They were found with "
+            "scripts/corpus/struck_text.py and each deletion was read in the amending law: 62/11 (its act page). "
+            "The PDF also strikes the number '(1)' of čl. 20 st. 1; 62/11 čl. 6 gives the paragraph as '(1)', so "
+            "it stays.",
         ],
     },
     "state-procedure": {

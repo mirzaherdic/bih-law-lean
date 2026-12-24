@@ -19399,7 +19399,7 @@ Found in MH-950 (documentation/leads/mh-950-fbih-pharmacy-rulebooks.md). Who is 
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **119** · reference to a deleted provision: **25** · repeated word: **40**
+Total: broken reference to another act: **1** · broken internal reference: **118** · reference to a deleted provision: **25** · repeated word: **40**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -20046,7 +20046,7 @@ repeated word: 1
 
 broken internal reference: 4
 
-- LINT-00024 (certain, broken internal reference) čl. 23: “st. (2) do (6) ovog člana” → čl. 23 st. 6. state/zakon-o-akcizama-u-bosni-i-hercegovini čl. 23 has 5 paragraph(s) (numbered 1 to 5). Lean: `BihLaw.Lint.Generated.StateZakonOAkcizamaUBosniIHercegovini.lint_00024`
+- LINT-00024 (probable, broken internal reference) čl. 23: “st. (2) do (6) ovog člana” → čl. 23 st. 6. state/zakon-o-akcizama-u-bosni-i-hercegovini čl. 23 has 5 paragraph(s) (numbered 1 to 5). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateZakonOAkcizamaUBosniIHercegovini.lint_00024`
 - LINT-00025 (probable, broken internal reference) čl. 35: “člana 4. stav (1) tačka g) ovog zakona” → čl. 4 st. 1 tač. g. state/zakon-o-akcizama-u-bosni-i-hercegovini čl. 4 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point g. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.StateZakonOAkcizamaUBosniIHercegovini.lint_00025`
 - LINT-00026 (probable, broken internal reference) čl. 45: “člana 1. stav (1) tač. b) i c) ovog zakona” → čl. 1 st. 1 tač. b. state/zakon-o-akcizama-u-bosni-i-hercegovini čl. 1 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.StateZakonOAkcizamaUBosniIHercegovini.lint_00026`
 - LINT-00027 (probable, broken internal reference) čl. 45: “člana 1. stav (1) tač. b) i c) ovog zakona” → čl. 1 st. 1 tač. c. state/zakon-o-akcizama-u-bosni-i-hercegovini čl. 1 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point c. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.StateZakonOAkcizamaUBosniIHercegovini.lint_00027`
@@ -20072,9 +20072,8 @@ broken reference to another act: 1
 
 ### corpus/state/zakon-o-radu-u-institucijama-bosne-i-hercegovine
 
-broken internal reference: 3
+broken internal reference: 2
 
-- LINT-00006 (certain, broken internal reference) čl. 73: “člana 95. stav 4. ovoga zakona” → čl. 95 st. 4. state/zakon-o-radu-u-institucijama-bosne-i-hercegovine čl. 95 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.StateZakonORaduUInstitucijamaBosneIHercegovine.lint_00006`
 - LINT-00016 (probable, broken internal reference) čl. 12: “stava 2. tač. od g) do k) ovog člana” → čl. 12 st. 2 tač. g. state/zakon-o-radu-u-institucijama-bosne-i-hercegovine čl. 12 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point g. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.StateZakonORaduUInstitucijamaBosneIHercegovine.lint_00016`
 - LINT-00017 (probable, broken internal reference) čl. 12: “stava 2. tač. od g) do k) ovog člana” → čl. 12 st. 2 tač. k. state/zakon-o-radu-u-institucijama-bosne-i-hercegovine čl. 12 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point k. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.StateZakonORaduUInstitucijamaBosneIHercegovine.lint_00017`
 

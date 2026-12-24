@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-952 · Checked the seven state acts taken from parlament.ba consolidations for struck-through text: none in the election and VAT laws; the ministries law's was already deleted; deleted text taken out of the labour law of the BiH institutions (čl. 72-78, 101), the administrative procedure law (čl. 19, 251, čl. 15 st. 2, čl. 132 st. 2, words in čl. 9, 14, 38, 43, 72, 214), the excise law (old čl. 23 st. 5) and the enforced collection law (čl. 20 st. 2), each read in the amending law; 30 norms removed, 6 corrected; no finding quotes deleted text
 - 2026-12-24 · MH-950 · Candidate search in the FBiH pharmacy rulebooks (44/12 with 23/13, 27/14, 36/19; 41/12) within themselves and against the pharmacy, health care and state medicines laws: 8 candidates (BIH-1671 to 1678), none within a rulebook; two certify batches filed
 - 2026-12-23 · MH-944 · Certify Zapadnohercegovački kanton education inspection and recognition (batch 3): BIH-1188, 1189, 1191 proved; BIH-1190 rejected (an objection is not the appeal of ZUP čl. 227)
 - 2026-12-24 · MH-945 · Zapadnohercegovački kanton adult education law (batch 4): BIH-1192 (free primary education under 18), BIH-1193 (price of the master's exam) and BIH-1194 (form of its document, on the reading of one document) proved once; cross-check filed

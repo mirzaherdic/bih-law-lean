@@ -1,0 +1,16 @@
+[
+  {"op": "replace", "by": "93/09 čl. 3", "article": "čl. 9", "paragraph": 1, "old": "se mora utvrditi pravo stanje stvari, i u tom cilju ", "new": "", "count": 1},
+  {"op": "replace", "by": "93/09 čl. 4", "article": "čl. 14", "paragraph": 1, "old": "vodi upravni postupak", "new": "vodi postupak", "count": 1},
+  {"op": "replace", "by": "93/09 čl. 4", "article": "čl. 14", "paragraph": 1, "old": " i općim aktima", "new": "", "count": 1},
+  {"op": "replace", "by": "93/09 čl. 4", "article": "čl. 14", "paragraph": 2, "old": "odnosno opće akte ", "new": "", "count": 1},
+  {"op": "delete_paragraph", "by": "93/09 čl. 6", "article": "čl. 15", "paragraph": 2, "expect": "(2) Ako nema organa uprave drugog stepena"},
+  {"op": "replace_article", "by": "93/09 čl. 8", "article": "čl. 19", "expect": "Pod organom koji vodi postupak, odnosno rješa", "paragraphs": ["(brisano)"]},
+  {"op": "delete_title", "by": "93/09 čl. 8", "article": "čl. 19", "field": "section", "expect": "19. Upotreba izraza \"organ\""},
+  {"op": "replace", "by": "93/09 čl. 15", "article": "čl. 38", "paragraph": 3, "old": ", a o izuzeću rukovodioca organa koji se nalazi u sastavu drugog organa uprave odlučuje rukovodilac organa u čijem se sastavu nalazi taj organ", "new": "", "count": 1},
+  {"op": "replace", "by": "93/09 čl. 17", "article": "čl. 43", "paragraph": 1, "old": ", društvena organizacija", "new": "", "count": 1},
+  {"op": "replace", "by": "93/09 čl. 28", "article": "čl. 72", "paragraph": 2, "old": " kao i društvena organizacija i udruženje građana, ako za to postoji opravdan interes.", "new": "", "count": 1},
+  {"op": "delete_paragraph", "by": "93/09 čl. 36", "article": "čl. 132", "paragraph": 2, "expect": "(2) Rješenja iz tač. 1. i 2."},
+  {"op": "replace", "by": "41/13 čl. 11", "article": "čl. 214", "paragraph": 2, "old": "iz st. 1. i 2. ovog", "new": "iz st. 1. ovog", "count": 1},
+  {"op": "replace_article", "by": "41/13 čl. 13", "article": "čl. 251", "expect": "(1) Protiv pravomoćnog rješenja donesenog u s", "paragraphs": ["(brisano)"]},
+  {"op": "delete_title", "by": "41/13 čl. 13", "article": "čl. 251", "field": "section", "expect": "2. Zahtjev za zaštitu zakonitosti"}
+]

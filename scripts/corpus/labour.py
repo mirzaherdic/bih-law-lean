@@ -74,6 +74,9 @@ ACTS = {
         "gazette": "Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23",
         "start": "I - OSNOVNE ODREDBE",
         "numbered_paragraphs": True,
+        "consolidated": True,
+        "edits": "state-zakon-o-radu-u-institucijama-bosne-i-hercegovine.json",   # articles the PDF prints struck through (MH-952)
+        "amendment_urls": ["https://www.sluzbenilist.ba/page/akt/CS2tnHcaBzU="],
         "corrections": [("penzionoinvalidskog", "penziono-invalidskog")],
         # Čl. 46 st. 3 printed on the line of st. 2's last words, with no space ('sposobnosti.3. Ako'; MH-277).
         "line_breaks": [("reintegraciju njegove radne sposobnosti.", "3. Ako poslodavac nema mogućnosti")],
@@ -104,6 +107,11 @@ ACTS = {
             "45/24, 76/24, 19/25, 27/25, 55/25, 61/25, 80/25, 1/26, 5/26). The "
             "Zakon o plaćama i naknadama u institucijama BiH, the Zakon o državnoj službi u institucijama BiH and the "
             "entity laws on health and pension insurance (čl. 104) govern related matters and are not ingested.",
+            "Deleted text taken out (MH-952): the Assembly's PDF prints words that amending laws deleted with a "
+            "line drawn over them, and the first extraction read them as law. They were found with "
+            "scripts/corpus/struck_text.py and each deletion was read in the amending law: 60/10 (its act page). "
+            "The PDF also strikes the sub-titles 'b) Otkaz ugovora o radu' and 'c) Forma i trajanje otkaznog "
+            "roka'; 60/10 deletes the articles only, so the titles stay.",
         ],
     },
     "fbih": {
@@ -843,7 +851,7 @@ def build(key: str, offline: bool) -> None:
         "gazette": act["gazette"],
         "source_urls": [act["url"], act["page"]] + act.get("amendment_urls", []),
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "consolidated": not act.get("edits"),
+        "consolidated": act.get("consolidated", not act.get("edits")),
         "articles": count_articles(articles),
         "notes": notes,
     }

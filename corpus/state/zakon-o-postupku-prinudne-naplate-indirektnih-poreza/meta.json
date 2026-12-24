@@ -5,7 +5,8 @@
   "gazette": "Službeni glasnik BiH 89/05, 62/11",
   "source_urls": [
     "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=e023cdc1-8f2e-4edc-9c39-006b8af9552c&langTag=bs",
-    "https://www.parlament.ba/law/LawDetails?lawId=1120"
+    "https://www.parlament.ba/law/LawDetails?lawId=1120",
+    "https://www.sluzbenilist.ba/page/akt/nPUAICqWacE="
   ],
   "fetched_at": "2026-12-14T22:07:14Z",
   "consolidated": true,
@@ -24,6 +25,8 @@
     "The act lists of Službeni glasnik BiH 2011–2026 (gazette_toc.py) show no act amending the law after 62/11 (checked 2026-12-14); the Indirect Taxation Authority (uino.gov.ba, 'Propisi / Prinudna naplata') lists 89/05 and 62/11 only.",
     "Extracted line 'DIO III. POSTUPAK PROTIV ODGOVORNIH LICA OSIM GLAVNOG DU@NIKA I' replaced by 'DIO III. POSTUPAK PROTIV ODGOVORNIH LICA OSIM GLAVNOG DUŽNIKA I' (1×).",
     "Extracted line 'DIO IV. POSEBNE I ZAVR[NE ODREDBE' replaced by 'DIO IV. POSEBNE I ZAVRŠNE ODREDBE' (1×).",
-    "Article titles printed on one line with the first sentence, put on their own line: Član 7. (Privremena obustava postupka prinudne naplate); Član 24. (Rok za donošenje podzakonskih akata); Član 25. (Stupanje na snagu)."
+    "Article titles printed on one line with the first sentence, put on their own line: Član 7. (Privremena obustava postupka prinudne naplate); Član 24. (Rok za donošenje podzakonskih akata); Član 25. (Stupanje na snagu).",
+    "Deleted text taken out (MH-952): the Assembly's PDF prints words that amending laws deleted with a line drawn over them, and the first extraction read them as law. They were found with scripts/corpus/struck_text.py and each deletion was read in the amending law: 62/11 (its act page). The PDF also strikes the number '(1)' of čl. 20 st. 1; 62/11 čl. 6 gives the paragraph as '(1)', so it stays.",
+    "Amendments applied (edits in scripts/corpus/amendments/state-zakon-o-postupku-prinudne-naplate-indirektnih-poreza.json): 62/11 čl. 6: delete_paragraph čl. 20."
   ]
 }
