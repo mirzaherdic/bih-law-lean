@@ -789,7 +789,7 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
 
 - **Text.** 35/03 with ten amending laws and two corrections applied here, to 74/20; the amendments' literal results that read badly are listed in
   `meta.json` notes. čl. 144a–144e (house arrest) apply six months after 74/20 entered into force. Norms: čl. 1–64 and 162–227 (MH-1293),
-  čl. 65–161 (MH-1294), the rest by MH-1295 and MH-1296; words for the persons in `corpus/conventions/criminal-procedure.md`.
+  čl. 65–161 (MH-1294), čl. 228–349 (MH-1295), the rest by MH-1296; words for the persons in `corpus/conventions/criminal-procedure.md`.
 - **Terms.** The amending laws change the words, not the persons: 'tužilac' = 'tužitelj', 'branilac' = 'branitelj', 'glavna rasprava' = 'glavni pretres',
   'pravosnažan' = 'pravomoćan'. 'Vijeće apelacionog odjeljenja', 'vijeće žalbenog odjeljenja' and 'drugostepeni sud' are the same court.
 - **Use in misdemeanour cases.** Zakon o prekršajima čl. 18 st. 2 applies the chapters it lists, mutatis mutandis and unless it says otherwise itself; st. 3 gives it
@@ -833,6 +833,26 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
 - **Misdemeanour cases, čl. 65–161.** Zakon o prekršajima čl. 18 st. 2 lists Glava VIII Odjeljak 1, 2 and 4 to 7, not Odjeljak 3 (čl. 89–90), Glava IX (čl. 130–136) and X
   (čl. 137–161). So the fine of up to 50,000 KM and the imprisonment of up to 90 days for not handing over objects (čl. 79 st. 5) and the fines of witnesses of up to 5,000 and
   30,000 KM (čl. 95 st. 5 and 7) come within the reference, mutatis mutandis, unless that law says otherwise: to be compared with its own fines (MH-1298).
+- **Leads of čl. 228–349 (MH-1295), not findings.**
+  - čl. 231 st. 1 has an investigation ordered on 'osnovana sumnja' (9/09), but st. 2 has the order state the circumstances confirming 'osnove sumnje' and st. 3 refuses one only where there are no
+    'osnovi sumnje': with grounds for suspicion that are not yet a reasonable suspicion, neither order is provided. čl. 233 st. 3 likewise binds the official on 'osnovi sumnje' and counts the
+    seven days from learning of 'osnovana sumnja'.
+  - čl. 241 st. 5 has actions under čl. 238 proposed to the judge for the preliminary hearing; čl. 238 gives them to the judge for preliminary proceedings.
+  - čl. 306 st. 2 delivers a correction 'to the persons of čl. 303', who are told of the right to appeal; the persons to whom a judgment is delivered are in čl. 304. čl. 347 st. 3 (9/09) has the request
+    for reopening decided 'in the manner of čl. 348 st. 2', which is about the co-accused; granting and refusing are in st. 1.
+  - čl. 321 (8/13) limits the examination ex officio to violations of the criminal code to the detriment of the accused; čl. 329 st. 1 (8/13) lets the court alter the judgment ex officio also for
+    čl. 312 st. 1 f), g) and j) (procedure). Read together, those three may still need an appeal on that ground.
+  - čl. 331a st. 4 and 332 st. 2 (8/13) admit earlier testimony where the witness could be cross-examined 'te ukoliko' evidence ordered by the court (čl. 276 st. 2 e)) is concerned: read literally a
+    cumulative condition, so evidence of the parties would never qualify; 'and also where' is the likely meaning. The norms keep the words.
+  - čl. 329 st. 2 and 330 st. 5 give the appeal on detention to a 'third-instance panel' of the Supreme Court; čl. 25 names no such panel, čl. 333 st. 2 only one for judgments.
+  - čl. 281 st. 1 has 'all witnesses' take the oath; čl. 103 forbids it for minors and others, čl. 274 st. 2 exempts the accused.
+  - A witness who refuses to testify: a fine of up to 30,000 KM on the prosecutor's proposal in čl. 95 st. 7, the same fine without a proposal and then up to 30 days' imprisonment in čl. 283.
+  - čl. 257 st. 3 reports a removed prosecutor to the High Judicial and Prosecutorial Council 'of the Federation', čl. 260 st. 1 (absence) to that 'of Bosnia and Herzegovina' (as čl. 226 and 164 above).
+  - čl. 261 st. 2 and 4 allow detention of up to 30 days for avoiding the trial, beside the grounds of čl. 146 and the longer limits of čl. 151 st. 2.
+  - Reopening because the prosecutor desisted: čl. 342 st. 2 asks for the offence of abuse of official position, čl. 344 st. 1 for corruption or any offence against official duty.
+- **Misdemeanour cases, čl. 228–349.** Zakon o prekršajima čl. 18 st. 2 lists Glava XXI, XXIII Odjeljak 1 and XXIV, not Glava XIX, XX, XXII and XXIII Odjeljak 2 and 3 (investigation, indictment, judgment,
+  appeals against second-instance judgments and against procedural decisions). So the fines of up to 5,000, 10,000 and 30,000 KM (čl. 257, 260, 263, 264, 283), the 30 days' imprisonment of a witness (čl. 283) and
+  the ban on trial in absentia (čl. 262) come within the reference unless that law says otherwise: for MH-1298.
 - **Misdemeanour cases, chapters left out.** Of čl. 1–64 and 162–227, Zakon o prekršajima čl. 18 st. 2 does not list Glava II (čl. 21), IV Odjeljak 1, 4 and 5
   (čl. 24–25, 34–38), VI (čl. 45–52), XIII (čl. 177–181), XV (čl. 192–198) and XVIII (čl. 219–227): a norm of theirs is not a norm of misdemeanour
   proceedings by that reference. Restoration to the previous state (čl. 174–176) is in Glava XII, which it lists, beside its own čl. 93–95 (three months, no eight days).

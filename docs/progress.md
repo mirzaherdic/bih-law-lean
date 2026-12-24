@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1295 · Extract norms of the FBiH Zakon o krivičnom postupku, part 3: čl. 228–349 (investigation, indictment, trial, judgment, appeals, reopening), 599 norms, every paragraph and list item linked; leads in corpus/notes/fbih.md (order of investigation, wrong references in čl. 306 and 347, ex officio review in čl. 321 and 329); part 4 is MH-1296
 - 2026-12-24 · MH-1035 · Lint entries storage: one canonical file per act (findings/lint/, 104 acts, 186 entries), findings/lint.json generated from them byte for byte as before; ids reserved under a lock over all branches; scripts/lint_store.py takes over branches from before the split
 - 2026-12-24 · MH-1032 · Bosansko-podrinjski kanton and Županija Posavska civil service laws, within the laws: BIH-1443 (end of employment after a failed probation) and BIH-1446 (reserve list) proved, cross-check filed; BIH-1440, 1441, 1444, 1445 rejected with Lean theorems
 - 2026-12-24 · MH-1030 · USK civil service law against federal and state acts: BIH-1421 (last census vs 1991) and BIH-1425 (failed security check: dismissal vs surplus and placement) proved; BIH-1420 stays a candidate with the ZUP appeal-period group; cross-check filed

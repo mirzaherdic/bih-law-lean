@@ -39,3 +39,13 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
 - **Longest times.** 'Može trajati najduže' is a `definition` with `duration_months_max` or `duration_days_max` (years in months: 'dvije godine' 24) and `period_from`; a power to
   extend is a `permission` with `extension_months_max` (`count_max` where it may be used more than once). They are not `deadline_…` keys: compare them only with each other, on the same
   measure, stage and penalty. `penalty_years_above` is 'preko pet godina', `penalty_years_min` 'pet godina ili teža kazna'; `interval_months` a periodic review.
+- **Investigation to reopening (MH-1295, čl. 228–349).** Further persons: `second-instance court (drugostepeni sud)`, the addressee of čl. 319–332, is the `panel of the appellate department`
+  of čl. 25 st. 3 (compare the norms of both); `first-instance court (prvostepeni sud)` only where the article sets it against the second instance (čl. 331a, 340a), otherwise `court (sud)`;
+  `appellant (žalitelj)`, `reporting judge (sudija izvjestitelj)`, `president of the appellate panel (predsjednik apelacionog vijeća)`, `opposing party (protivna stranka)`,
+  `judge or president of the panel (sudija, odnosno predsjednik vijeća)` directs the trial, `judge or panel (sudija, odnosno vijeće)` decides where the article says 'vijeće'.
+- `glavni pretres` / `glavna rasprava` main trial, `pretres` (second instance) hearing, `sjednica vijeća` session of the panel, `ukinuti` quash, `preinačiti` alter, `sporazum o priznanju krivnje` plea
+  agreement, `prethodni prigovori` preliminary objections. 'Presuda kojom se optužba odbija' is a judgment rejecting the charge, though the verb is 'odbiti' (as in čl. 152 st. 2).
+- What an indictment or an appeal contains, and what the court pronounces in a judgment or checks before accepting a plea, is an `obligation` per list item; grounds of appeal (čl. 311–315), the
+  objections (čl. 248 st. 1) and the order of evidence (čl. 276 st. 2, with `order`) are `definition`s; each ground of reopening (čl. 343) is a `permission` of the court.
+- Value keys: a time limit another person sets within a bound is `deadline_months_max`, `deadline_days_max` or `deadline_days_min` (čl. 240, 241, 263 st. 3); `adjournment_days_max` and
+  `interruption_days_max` are the pauses after which a trial starts anew (čl. 266, 267); `duration_hours_max` is keeping persons at the scene.
