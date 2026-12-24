@@ -1,0 +1,26 @@
+{
+  "title": "Uputstvo o postupku za priznavanje statusa civilne žrtve rata",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 6/24",
+  "source_urls": [
+    "https://api.fmrsp.gov.ba/files/9ca1768a-8aa4-4790-91ea-664cda233cb8",
+    "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/6_24_uputstvo.pdf"
+  ],
+  "fetched_at": "2026-12-24T21:55:32Z",
+  "consolidated": false,
+  "articles": 31,
+  "notes": [
+    "Instruction of the Federal Minister of Labour and Social Policy under čl. 40 st. 5 of the Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine (60/23, MH-1546), no. 06-02/3-3713/23 of 13. 12. 2023, Službene novine Federacije BiH 6/24 (24. 1. 2024, act 121); in force on the day after publication (point 31), 25. 1. 2024. Point 30 ends the instruction of the same subject 47/17.",
+    "The instruction is divided into points ('1.' … '31.'), not articles; each point is stored as the entry 'čl. N' (labour_bylaws.points_as_articles, MH-395). Cite them as points: 'čl. 7' here is 'tačka 7.', and 'tačke 7. a) ovog uputstva' is čl. 7 tač. a.",
+    "Text: the Bosnian print in the gazette pages (a PDF with a Unicode text layer) the Federal Ministry of Labour and Social Policy posts under the law (https://fmrsp.gov.ba/zakon-o-zastiti-civilnih-zrtava-rata-u-federaciji-bih); the Croatian and Serbian prints in the same file were not compared word for word. The copy the Ministry for Labour, Social Policy, Displaced Persons and Refugees of Kanton Sarajevo posts (6_24_uputstvo.pdf) has the same Bosnian text word for word (compared in MH-1561).",
+    "Act lists of Službene novine FBiH 2024-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-24, MH-1561): no amending act.",
+    "Form Z-U (request for accreditation; points 17 and 19), 'sastavni dio' of the instruction, is not in articles.jsonl. The Ministry also posts it alone (https://api.fmrsp.gov.ba/files/96f02ab4-153c-402c-97ff-c79ba5888696); it asks for, among others, an extract from the register not older than three months and the balance sheet, which point 18 does not name.",
+    "Kept as published: 'civilinih' (point 1), 'nalaz ocjena i mišljenje' (point 7), 'akreditovanih' beside 'akreditiranih'."
+  ],
+  "published": {
+    "issue": "6/24",
+    "date": "2024-01-24",
+    "source": "act list of Službene novine FBiH 6/24 on sluzbenilist.ba (gazette_toc.py, MH-1561)"
+  }
+}

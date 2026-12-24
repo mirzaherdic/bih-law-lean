@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1561 · FBiH bylaws on civilian victims of war ingested: instruction on recognising the status (6/24, 49 norms), rulebook on the Commission (5/24, 57), rulebook on damage to the organism (27/24 with 53/24, 11); its amendment 7/25 not found; leads noted; filed MH-1571 (63/21 with the List of disabilities, 41/04, 7/25) and MH-1572 (candidate search)
 - 2026-12-24 · MH-1551 · Kanton Sarajevo social protection law searched against the federal law 36/99: 8 candidates (BIH-2125 to 2132); fines and delegated conditions dropped with reasons; 14/09's own provisions filed as MH-1569, certification as MH-1570
 - 2026-12-24 · MH-1546 · FBiH law on the protection of civilian victims of war ingested (60/23, no amendment; 58 articles, 200 norms, every paragraph and item read, validity dates 17. 8. 2023 / 1. 1. 2024); leads noted, first of them the Kanton Sarajevo rule that the review does not postpone enforcement; candidate search and the bylaws filed
 - 2026-12-24 · MH-1535 · Norms of the Kanton Sarajevo social protection law (38/14 with amendments to 13/25) extracted in full: 376 norms, 337 paragraphs read, conventions for social protection laws, further leads for MH-1551 and MH-1563

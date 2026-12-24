@@ -15,3 +15,24 @@ Part of `corpus/sources/fbih.md`, which names the other parts. The law on the ba
 - **Act lists** 2025 and 2026 (`gazette_toc.py --gazette fbih`, 100 issues each; INVALIDITET, MEDICINSKO VJEŠTAČENJE, OŠTEĆENJA ORGANIZMA): no other amendment.
 - **Bylaws seen there by title, not read or ingested**: Pravilnik o ocjenjivanju oštećenja organizma osoba sa invaliditetom 41/25 (4. 6. 2025); Uputstvo o načinu isplate novčanih primanja lica sa invaliditetom i o načinu vođenja evidencija o
   korisnicima prava 76/25 (3. 10. 2025). No title among the hits is a rule on the verification of čl. 40.
+
+## Bylaws on civilian victims of war (MH-1561)
+
+`corpus/fbih/uputstvo-o-postupku-za-priznavanje-statusa-civilne-zrtve-rata`, `pravilnik-o-radu-komisije-za-davanje-strucnog-misljenja-radi-utvrdjivanja-statusa-posebne-kategorije-civilnih-zrtava-rata` and `pravilnik-o-ocjenjivanju-ostecenja-organizma-civilnih-zrtava-rata-i-nesposobnosti-za-privredjivanje-clanova-porodice-civilnih-zrtava-rata`, built by `scripts/corpus/fbih_civilian_victims_bylaws.py`. Read on 2026-12-24. The files are
+`https://api.fmrsp.gov.ba/files/<id>`; the Federal Ministry's list of bylaws under the law 60/23 is the JSON `https://api.fmrsp.gov.ba/api/posts/zakon-o-zastiti-civilnih-zrtava-rata-u-federaciji-bih` (page:
+`https://fmrsp.gov.ba/zakon-o-zastiti-civilnih-zrtava-rata-u-federaciji-bih`), and `…/api/posts/categories/oblast-socijalne-zastite` lists the posts of the field: quicker than searching the web for a file id.
+
+| Text | File | Use |
+|---|---|---|
+| 6/24 (24. 1. 2024), instruction, gazette pages, text layer | `9ca1768a-8aa4-4790-91ea-664cda233cb8` | ingested; the same Bosnian text word for word in `https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/6_24_uputstvo.pdf` |
+| 5/24 (19. 1. 2024), rulebook on the Commission, the same | `f1b2825c-3189-44e0-9726-18ace93579f5` | ingested; the same Bosnian text word for word in `…/files/5_24_pravilnik.pdf` of that ministry |
+| 27/24 (12. 4. 2024), rulebook on damage to the organism, the same | `632b2259-b29f-411d-bc55-87d0d8630559` | base text |
+| 53/24 (11. 7. 2024), its amendment, the same | `3ee88482-21e8-4bd2-b41a-93bd8af8d92e` | applied (čl. 6 and 7) |
+| 7/25 (31. 1. 2025), 'Pravilnik o izmjeni Pravilnika o ocjenjivanju oštećenja organizma civilnih žrtava rata …' | title only, act list | **not found**: not in the Ministry's list (its files are of October 2024) nor among its 1,025 posts, not on the list of the Kanton Sarajevo ministry (`mrsri.ks.gov.ba/propisi`), not by web search; sluzbenilist.ba needs a subscription |
+
+- **Act lists** 2023–2026 (`gazette_toc.py --gazette fbih`; CIVILN, ŽRTAVA RATA, OŠTEĆENJA ORGANIZMA, VJEŠTAČENJ): no other act on the three.
+- **Seen, not ingested**: Pravilnik o jedinstvenim kriterijima i pravilima postupka medicinskog vještačenja … with the Lista invaliditeta 63/21 (`67983146-3365-4ab3-b9db-c0b9210c4f40`, text layer; the percentages 27/24 applies); the law on the
+  Institute (`ae5b410d-2b42-4773-b537-f387bddce114`) and its amendment (`e0fdc5a5-d405-4ef6-b9a2-4010903e1b0e`); Uputstvo o načinu povrata novčanih sredstava od kantona of August 2021, under the law 36/99 (`685e2e2f-226e-48a7-aca1-e7c13e01b0f1`);
+  the rulebooks on war invalids' allowances 41/04 (not looked for).
+- `fbihvlada.gov.ba` was not tried again (it asks for a browser, MH-1536).
+- `corpus/SOURCES.md` still says that fmrsp.gov.ba does not answer from the runner (its rows are kept word for word by a test); it answered on 2026-12-24.

@@ -168,6 +168,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Rulebooks on inspection of registers, the electronic base and entry of citizenship (MH-1025) | `notes/fbih.md` |
 | Zakon o državljanstvu Federacije BiH (MH-1404) | `notes/fbih.md` |
 | Rulebooks on the registrars' exam and training, technical protection, forms and birth and death reports; prices (MH-1055) | `notes/fbih.md` |
+| Bylaws on civilian victims of war (MH-1561) | `notes/fbih.md` |
 | Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (MH-1536) | `notes/fbih.md` |
 | Zakon o zaštiti civilnih žrtava rata (MH-1546) | `notes/fbih.md` |
 | Zakon o udruženjima i fondacijama (MH-996) | `notes/fbih.md` |

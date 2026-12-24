@@ -157,6 +157,18 @@ Acts: `fbih/pravilnik-o-posebnom-strucnom-ispitu-za-maticara`, `fbih/pravilnik-o
   (45/13) and st. 4 set two contents for the title page; čl. 6 st. 2 makes an exception from one-sided printing that is one-sided printing
   too, while st. 3 uses both pages of a sheet. Training: čl. 3 has no item 11. Prices: point II cites 'tačke l.'.
 
+## Bylaws on civilian victims of war (MH-1561)
+
+Acts: `fbih/uputstvo-o-postupku-za-priznavanje-statusa-civilne-zrtve-rata`, `fbih/pravilnik-o-radu-komisije-za-davanje-strucnog-misljenja-radi-utvrdjivanja-statusa-posebne-kategorije-civilnih-zrtava-rata`,
+`fbih/pravilnik-o-ocjenjivanju-ostecenja-organizma-civilnih-zrtava-rata-i-nesposobnosti-za-privredjivanje-clanova-porodice-civilnih-zrtava-rata`
+
+- **7/25 is missing** from the rulebook 27/24 (text of 27/24 and 53/24). Every norm of it carries the condition; do not certify a finding on it before 7/25 is read.
+- **Points.** The instruction 6/24 has points, stored as `čl. N`: 'tačka 7. a) ovog uputstva' is `čl. 7 tač. a`. The sub-items 1) to 3) of point 7 are further norms on their letter.
+- **Terms.** 'Nadležni općinski organ' is `first-instance authority`, as in the norms of the law 60/23. 'Zakon' is 60/23. 'Pravilnik' inside 27/24 čl. 5–7 is the rulebook 63/21. Two words for one thing in 6/24: 'akreditovano' and 'akreditirano' udruženje.
+- **Dates.** In force 25. 1. 2024 (6/24), 27. 1. 2024 (5/24), 13. 4. 2024 (27/24), 12. 7. 2024 (53/24). No `validity`: `validity.py` has no rule for 'narednog dana od dana objavljivanja'.
+- **Forms** Z1, SM and Z-U are parts of the acts but not in `articles.jsonl` (`meta.json` notes).
+- **Leads, not findings**: `documentation/leads/mh-1561-civilian-victims-bylaws.md`.
+
 ## Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (MH-1536)
 
 Acts: `fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom`

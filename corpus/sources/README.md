@@ -191,3 +191,4 @@ Every section of the source records in this directory and the files that hold it
 | The law on the protection of civilian victims of war (MH-1546) | `fbih--health-and-pensions` |
 | Material support of persons with disabilities (MH-1547) | `fbih--social-protection` |
 | FBiH rulebook on applications for entry in the unified system of contributions (MH-1554) | `fbih--finance` |
+| Bylaws on civilian victims of war (MH-1561) | `fbih--social-protection` |

@@ -1,0 +1,27 @@
+{
+  "title": "Pravilnik o ocjenjivanju oštećenja organizma civilnih žrtava rata i nesposobnosti za privređivanje članova porodice civilnih žrtava rata",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 27/24, 53/24 (7/25 not included)",
+  "source_urls": [
+    "https://api.fmrsp.gov.ba/files/632b2259-b29f-411d-bc55-87d0d8630559",
+    "https://api.fmrsp.gov.ba/files/3ee88482-21e8-4bd2-b41a-93bd8af8d92e"
+  ],
+  "fetched_at": "2026-12-24T21:55:33Z",
+  "consolidated": false,
+  "articles": 11,
+  "notes": [
+    "Rulebook of the Federal Minister of Labour and Social Policy under čl. 21 of the Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine (60/23, MH-1546), no. 06-02/3-555/24 of 25. 3. 2024, Službene novine Federacije BiH 27/24 (12. 4. 2024, act 573); in force on the day after publication (čl. 11), 13. 4. 2024. Čl. 10 ends the rulebook of the same subject 55/06.",
+    "**Not the text in force since February 2025**: 'Pravilnik o izmjeni Pravilnika …', Službene novine Federacije BiH 7/25 (31. 1. 2025), was found by title only. Its text is not on the Ministry's site, on the page of the Kanton Sarajevo ministry or by web search (2026-12-24, MH-1561); which article it changes is not known. Check it before citing any article.",
+    "53/24 (11. 7. 2024; no. 06-02/3-555/24 of 5. 7. 2024) replaced čl. 6 and 7 and is in force from the day after publication (its čl. 3), 12. 7. 2024.",
+    "Text: the Bosnian print in the gazette pages (a PDF with a Unicode text layer) the Federal Ministry of Labour and Social Policy posts under the law (https://fmrsp.gov.ba/zakon-o-zastiti-civilnih-zrtava-rata-u-federaciji-bih); the Croatian and Serbian prints in the same file were not compared word for word.",
+    "Act lists of Službene novine FBiH 2024-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-24, MH-1561): 53/24 and 7/25, no other amending act.",
+    "The rulebook has no list of percentages of its own: čl. 5 applies the Pravilnik o jedinstvenim kriterijima i pravilima postupka medicinskog vještačenja zdravstvenog stanja with the Lista invaliditeta (63/21), and čl. 6 and 7 the rulebooks on war invalids' allowances (41/04). None of them is in corpus/ (MH-1561). 'Pravilnik' in čl. 5 to 7 is 63/21.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-pravilnik-o-ocjenjivanju-ostecenja-organizma-civilnih-zrtava-rata-i-nesposobnosti-za-privredjivanje-clanova-porodice-civilnih-zrtava-rata.json; every inserted text was found in the amending act's page): 53/24 čl. 1: replace_article čl. 6; 53/24 čl. 2: replace_article čl. 7."
+  ],
+  "published": {
+    "issue": "27/24",
+    "date": "2024-04-12",
+    "source": "act list of Službene novine FBiH 27/24 on sluzbenilist.ba (gazette_toc.py, MH-1561)"
+  }
+}
