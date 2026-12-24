@@ -13,6 +13,11 @@ traffic safety; state Zakon o ministarstvima čl. 14; FBiH laws on personal name
 | BIH-1430 | ZUP čl. 2 tač. 6, 3 st. 3 vs traffic law čl. 179 st. 1–2 (who holds driving exams) | duty_conflict; counterpart of BIH-1260 |
 | BIH-1431 | ZUP čl. 12 tač. 17 vs border control law čl. 7 st. 1–2 (police control of crossing the state border) | competence, candidate only |
 
+**Outcome (MH-1005).** BIH-1430 rejected as compatible: 'zadaće i poslovi u vezi sa' is read as connected tasks, because the same words
+cover the registers, which the municipalities keep (FBiH Zakon o matičnim knjigama čl. 7 st. 1), and the holding of public gatherings.
+BIH-1260 rests on other words ('polaganje vozačkih ispita', in a list of things the Ministry does itself). For a canton with a
+like list, look first at whether it says 'u vezi sa' or names the exam itself, and whether it names subjects another body handles.
+
 ## Each task of the list
 
 | ZUP | Law | Result |
@@ -24,7 +29,7 @@ traffic safety; state Zakon o ministarstvima čl. 14; FBiH laws on personal name
 | tač. 6, registers | FBiH register law čl. 7, 44, 47 st. 4, 50a, 58 st. 1, 72 st. 4 | no collision: municipalities keep the registers (čl. 7), but the cantonal ministry keeps the second copy, decides on change of sex and on the identity of names, and inspects the municipal bodies. 'Poslovi u vezi sa matičnim knjigama' fits those tasks; ZUP does not say the Ministry keeps the registers |
 | tač. 6, vehicle registration | state traffic law čl. 216 st. 1 | agree: 'organi nadležni za unutrašnje poslove' |
 | tač. 6, driving licences | state traffic law čl. 186 st. 2 | agree: only 'nadležni organ' |
-| tač. 6, driving exams | state traffic law čl. 179 | BIH-1430 |
+| tač. 6, driving exams | state traffic law čl. 179 | BIH-1430 (rejected in MH-1005: connected tasks only) |
 | tač. 6, 12 tač. 17, 23 st. 1, movement and stay of aliens | state aliens law čl. 3 st. 1 tač. g, st. 5, 13, 14 st. 2, 101 st. 2–3, 103, 118; Ustav FBiH čl. III.2 tač. f | agree: 'ostali policijski organi u BiH' are among the bodies that apply the law (identity checks, registration of stay, reporting under supervision). Decisions on stay belong to the Service for Foreigners' Affairs (čl. 98 for its cancellation), and ZUP claims none |
 | 12 tač. 17, crossing the border | border control law čl. 7 | BIH-1431 |
 | 12 tač. 17, movement and stay in the border belt | border control law čl. 54 st. 2; Border Police law čl. 8 st. 1, 9 st. 3 | no collision: Border Police officers may stop and check people there, and čl. 9 st. 3 leaves other police bodies their own competences in the area |

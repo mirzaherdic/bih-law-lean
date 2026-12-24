@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1005 · BIH-1430 (Hercegovačko-neretvanski kanton, driving exams) rejected with a proof that the two laws are compatible: 'zadaće i poslovi u vezi sa … vozačkim ispitima' means connected tasks, unlike 'polaganje vozačkih ispita' in BIH-1260.
 - 2026-12-24 · MH-1002 · Kanton 10 labour law against the FBiH labour law, batch 2: BIH-1322, 1326, 1327 proved; BIH-1328 rejected (two minimum-wage floors set by two bodies do not clash); BIH-1329 proved as written and kept a candidate on the doubt of its twin BIH-0054
 - 2026-12-24 · MH-1293 · Extract norms of the FBiH criminal procedure law, part 1 of 4: 494 norms of čl. 1–64 and 162–227; conventions for the persons of criminal procedure; six leads in the notes
 - 2026-12-24 · MH-1302 · Norms of the FBiH Krivični zakon, special part 1 (čl. 149–224): 265 norms, no unread paragraph; leads in the notes, search filed as MH-1311

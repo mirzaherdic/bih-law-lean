@@ -1243,6 +1243,7 @@ import BihLaw.Findings.Bih1334
 import BihLaw.Findings.Bih1335
 import BihLaw.Findings.Bih1336
 import BihLaw.Findings.Bih1338
+import BihLaw.Findings.Bih1430
 import BihLaw.Findings.Bih1632
 
 /-!
