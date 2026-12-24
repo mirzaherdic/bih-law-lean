@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1455 · Norms of the Srednjobosanski kanton Zakon o komunalnim djelatnostima (13/13): 231 norms on all 61 articles, every paragraph and list item read; conventions for communal services laws
 - 2026-12-24 · MH-1161 · BIH-0709 rejected (`not_genuine`: two misdemeanours, a fine for each, FBiH Zakon o prekršajima čl. 12 st. 3 and 24); BIH-0096 and BIH-0274 rechecked and kept certified (one misdemeanour described twice; control `no_collision_if_two`); rule "Two fine ranges for one act" in docs/method/conflicts.md; ingest of the state misdemeanour law filed.
 - 2026-12-24 · MH-1463 · The merge queue pushes candidates without running the preflight itself; CI's first step judges them (0 of 133 candidates had failed it locally on 2026-12-24).
 - 2026-12-24 · MH-1160 · Cross-check of four Kanton 10 health-law findings (second formalizations written blind): BIH-0881 (dead rule, on the dynamic reading of 'federalni Zakon'), BIH-0884, BIH-0885 and BIH-0886 certified

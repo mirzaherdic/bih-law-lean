@@ -54,6 +54,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Penal provisions of electricity laws (MH-1454) | `conventions/energy-and-communal-services.md` |
 | General conditions for supplying electricity (MH-1458, FERK's Opšti uslovi 59/24, 43/25) | `conventions/energy-and-communal-services.md` |
 | The Annex (Prilog) of such an act, which numbers its own articles 1 to 6 (MH-1458) | `conventions/energy-and-communal-services.md` |
+| Communal services laws (MH-1455, Srednjobosanski kanton 13/13) | `conventions/energy-and-communal-services.md` |
 | Family law (MH-1251, the FBiH Porodični zakon) | `conventions/family.md` |
 | Health insurance and health care laws (MH-125) | `conventions/health.md` |
 | Health insurance bylaws (MH-126) | `conventions/health.md` |
@@ -260,6 +261,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o plaćama i naknadama policijskih službenika (MH-977) | `notes/canton-srednjobosanski.md` |
 | Law on the organisation of the cantonal administration (MH-1365) | `notes/canton-srednjobosanski.md` |
 | Zakon o komunalnim djelatnostima (MH-1453) | `notes/canton-srednjobosanski.md` |
+| Zakon o komunalnim djelatnostima: reading of the norms (MH-1455) | `notes/canton-srednjobosanski.md` |
 | Zakon o zdravstvenoj zaštiti Tuzlanskog kantona (MH-168) | `notes/canton-tuzlanski.md` |
 | Zakon o prostornom uređenju i građenju (MH-172) | `notes/canton-tuzlanski.md` |
 | Health institutions and the health insurance institute (MH-731) | `notes/canton-tuzlanski.md` |

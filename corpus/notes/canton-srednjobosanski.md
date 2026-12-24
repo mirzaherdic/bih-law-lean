@@ -249,3 +249,14 @@ Act: `canton-srednjobosanski/zakon-o-komunalnim-djelatnostima` (13/13, as publis
   spatial planning and building, other regulations and the municipal decisions; st. (2) names the building permit as one example of the enclosures ('kao što su … i slično').
   So the Zakon o građenju čl. 45 st. (2) can be met for the water supply (BIH-0770). A municipal decision (čl. 14, 59) may ask for more; none was read.
 - **Numbering**: every article numbers its paragraphs or has one; čl. 8 st. (2) has sub-items '1)' under 'a)' and 'b)'.
+
+## Zakon o komunalnim djelatnostima: reading of the norms (MH-1455)
+
+Act: `canton-srednjobosanski/zakon-o-komunalnim-djelatnostima` (13/13). Conventions: `corpus/conventions/energy-and-communal-services.md`.
+
+- **Addressee not named.** The act names nobody in čl. 37 st. (2) (building in a cemetery), 39 st. (2) (mowing) and 40 st. (2) (the fence); the norms name the
+  cemetery manager of čl. 36 st. (1), read from čl. 39 st. (1) and 40 st. (1). In čl. 30 (emergency funds in the municipal budget) they name the municipality.
+- **References kept as printed.** čl. 19 st. (2) cites čl. 34 st. (2) and (3) for loans for strategic projects, but čl. 34 is on meters.
+- **Leads for MH-1457, not searched here.** čl. 18 st. (1) names the activities of čl. 3 st. (1) without items l) and m). čl. 5 st. (4) binds the municipality too, but čl. 54 fines only the
+  provider. čl. 53 st. (1) item e) fines the provider for čl. 39 and 40, whose duties lie on the cemetery manager. čl. 55 st. (1) item b) fines the provider for čl. 32, whose duties lie on
+  the owner or user of the building.

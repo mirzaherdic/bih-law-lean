@@ -35,3 +35,19 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `deadline`, a string. A right the final customer has against the operator is a `permission` of the customer; the matching duty is a norm only where the act states it.
 - The Annex (Prilog) of such an act, which numbers its own articles 1 to 6 (MH-1458): norms on `Prilog` (`#prilog`, `.2`, …) with "(čl. 2 st. 1) …", the Annex's
   own article, at the start of `action`. `coverage.py` leaves annexes out, so every paragraph is read by hand.
+- Communal services laws (MH-1455, Srednjobosanski kanton 13/13) use these addressees where they fit (the act's own term
+  in parentheses): `communal service provider` (davalac komunalne usluge; `, legal person` / `, natural person` in the
+  penal provisions), `responsible person of the communal service provider`, `communal enterprise` / `public communal
+  enterprise` (javno komunalno preduzeće), `user of communal services` (korisnik komunalne usluge; also where the act says
+  potrošač), `payer of the communal fee` (obveznik komunalne naknade), `owner of the building` (vlasnik građevine), `owner
+  of the dwelling unit` (vlasnik stambene jedinice), `building manager` (upravitelj / upravnik), `investor`, `cemetery
+  manager`, `municipality`, `municipal council`, `municipal mayor`, `municipal authority for communal affairs`,
+  `municipal communal inspector` (komunalni inspektor), `communal warden` (komunalni redar), `canton`, `Ministry`,
+  `competent court`. A term or activity the act defines is itself the addressee of its `definition`; the communal fee is
+  `communal fee (komunalna naknada)`. Value keys besides deadlines and fines: `notice_days_min` (notice of an
+  interruption), `period_months` (months of unpaid bills before the service may be denied), `period_years` (the period of a
+  price calculation), `times_per_year_min`, `count_min`, `deadline_date_annual` (`12-31`). A list of activities, sources of
+  funds or contract contents is one norm on the paragraph whose action names every item, with a `covered` record; each
+  ground for denying the service, duty, power and fined conduct is a norm on its item, the fine repeated on each. The
+  general ban on denying the service is a `prohibition` and each ground a `permission` whose conditions repeat those of
+  the paragraph that limits it.
