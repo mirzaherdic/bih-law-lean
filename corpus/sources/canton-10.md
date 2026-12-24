@@ -323,3 +323,9 @@ links it as `uredba-1.pdf` (text layer, 51 pages); the gazette issue is in the G
 the gazette's is taken) and a stretch of čl. 44 st. (1) that the gazette's layer lacks. Drawings are not transcribed.
 
 **Amendment check.** The text layers of the free issues 3/17 to 10/25 (123 files) name no later act on the decree. 2026 needs a subscription.
+
+## Kanton 10: local self-government law (MH-1360)
+
+Zakon o lokalnoj samoupravi, Narodne novine HBŽ 4/98 (27. 3. 1998, items 49 and 50, from p. 89), amended by 13/00 (items 241 and 242) and 10/05 (20. 11. 2005, item 200, p. 307). **Not ingested** (2026-12-24): 4/98 is a scan with a
+recognised text without diacritics and 10/05 has a text layer, but 13/00 was not found among the files read from vladahbz.com (`/sadrzaj/dokumenti/narodne-novine/2000/`), so the text in force cannot be built yet (MH-1379). Later issues with a text layer show no
+other amendment or repeal; 16 or 17 files, among them 13 to 15/99 and 1 to 3/01, have none. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".

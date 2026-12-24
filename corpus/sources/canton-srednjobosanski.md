@@ -225,6 +225,11 @@ Lead of MH-863. Srednjobosanski kanton's law was not found on 2026-12-22 (MH-935
 - **Still to request** from the Government's gazette office (Ured za zakonodavstvo), the Assembly in Travnik or a library: 11/01 pp. 466 and 482 (MH-851)
   and 15/12 (MH-854).
 
+## Srednjobosanski kanton: local self-government law (MH-1360)
+
+Zakon o lokalnoj samoupravi, Službene novine SBK 1/98. **Gap** (2026-12-24): the gazette is online from 2013 only, and no official site with the text was found; a commercial database that lists it was not used. In the 105 issue texts
+read, 5/16 cites the law of 1998 as in force; no amendment or repeal was found. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
+
 ## SBK: organisation of the administration (MH-1365)
 
 Recipe: `scripts/corpus/sbk_administration.py`; edit list `scripts/corpus/amendments/canton-srednjobosanski-zakon-o-organizovanju-i-djelokrugu-kantonalnih-ministarstava-i-drugih-tijela-kantonalne-uprave-srednjobosanskog-kantona.json` (3 edits). Searched on 2026-12-24.

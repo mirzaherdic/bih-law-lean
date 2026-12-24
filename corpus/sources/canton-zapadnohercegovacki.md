@@ -140,6 +140,22 @@ Recipe: `scripts/corpus/zzh_inspections.py` (`zakon-o-inspekcijama-zupanije-zapa
 lists need a login and were not read. The page images were not rendered: the words of 4/09 rest on two text layers. The fine of 2.000,00 KM
 in čl. 179 is illegible in the scan's recognised text and rests on the inspection administration's copy alone.
 
+## ŽZH: local self-government law (MH-1360)
+
+Recipe: `scripts/corpus/cantonal_local_self_government.py`. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)". Edit list:
+`scripts/corpus/amendments/canton-zapadnohercegovacki-zakon-o-lokalnoj-samoupravi-zupanije-zapadnohercegovacke.json` (12 edits).
+
+| Act | Gazette (Narodne novine ŽZH) | Status |
+|---|---|---|
+| Zakon o lokalnoj samoupravi Županije Zapadnohercegovačke (Assembly, 27. 2. 2009, Broj 01-XXII-117/09) | 3/09 (3. 3. 2009), item 56, pp. 70–78 | **Ingested**; 74 articles, 76 with the inserted čl. 17a and 26a |
+| Zakon o izmjenama i dopunama (29. 12. 2011, Broj 01-02-1-XI-1084/11) | 18/11 (29. 12. 2011), item 368, p. 430 | **Applied** |
+| Zakon o izmjenama i dopunama (10. 8. 2017, Broj 01-02-1-XXVI-855/17) | 11/17 (10. 8. 2017), item 279, pp. 374–375 | **Applied** |
+| Zakon o lokalnoj samoupravi (the law before) | 2/99, 9/00, 5/03, 10/04 | Not ingested: ended by 3/09 čl. 73 |
+
+Source: one file of the Ministry of Justice and Administration, https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-011.pdf (13 pages, scan with a recognised text
+layer, SHA-256 e7e182db54fb5b6d841029ccf73c7b24d734f74343be04ccedb708107501235d). Every page of the three laws was rendered and read. Amendment check (2026-12-24): the
+Ministry's list of laws names 3/09, 18/11 and 11/17 only; the issues after 11/17 were not searched.
+
 ## ŽZH: elected officials' rights and 2026 budget execution laws (MH-993)
 
 Recipe: `scripts/corpus/zzh_officials_budget.py` (`zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj`, `zakon-o-izvrsavanju-proracuna-zupanije-zapadnohercegovacke-za-2026-godinu`). Read on 2026-12-23; neither act has an official consolidated text.

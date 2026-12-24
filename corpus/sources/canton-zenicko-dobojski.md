@@ -355,3 +355,8 @@ Files (`https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=<id
 `af6cb1a940beacf9810b3956ea3266a2954c4d64bf2211cb1a7522736d3cf2a3`; Croatian edition 7272), 9/10 fileId 7217
 (`884329b47a768603fcf55d96e0e1b6a767f0569ee0707a9782df6dbb2167b9b8`). Amendment check: the act's `meta.json` notes. The register of
 2012 does not give the law's title in one piece in its text layer; the issue itself was read.
+
+## Zeničko-dobojski kanton: local self-government law (MH-1360)
+
+Zakon o lokalnoj samoupravi, Službene novine ZDK 13/98, amended by 8/00 and 2/05. **Not ingested** (2026-12-24): the registers of 1997 to 2003 and the old issues are scans without a text layer, to be read page
+by page (MH-1379). No repeal or new law was found in the text of the issues of 2006 to 2026 (not readable as text: the registers of 1997 to 2005 and of 2013–2014, and the issues of 2006); 4/16 still cites 'kantonalni Zakon iz 1998'. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".

@@ -326,3 +326,9 @@ Quirks:
 - The text layer gives each table (čl. 9, 22, 23) as cells on lines of their own: the recipe puts one pay grade per line (`table_rows`,
   whitespace only, the number of grades checked).
 - Five lines broken inside a sentence before '(1)', '(2)', '(3)', 'čiji' and 'Zakon' are rejoined by the layout step.
+
+## Tuzlanski kanton: local self-government law (MH-1360)
+
+The canton has **no law on local self-government in force** (checked 2026-12-24). The law 6/98 (Službene novine Tuzlansko-podrinjskog kantona), amended by 13/99 and
+7/02, was ended by the Zakon o prestanku važenja Zakona o lokalnoj samoupravi, Službene novine TK 13/07 (item 398, p. 1151). The gazette's registers to 2022 list no new law; the association of municipalities says that the canton applies the FBiH law
+49/06 directly. Nothing to ingest. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".

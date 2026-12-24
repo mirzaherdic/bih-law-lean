@@ -179,3 +179,14 @@ SHA-256 in the act's `meta.json`.
 
 Amendment check (2026-12-23): the text of the issues of 4/21 to 15/26 in the share and the registers of 2021 to 2025 were searched for 'pravobran': 11/25
 only. Not checked: issues after 15/26.
+
+## Županija Posavska: local self-government law (MH-1360)
+
+Recipe: `scripts/corpus/cantonal_local_self_government.py`. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
+
+| Act | Gazette | Source | Status |
+|---|---|---|---|
+| Zakon o lokalnoj samoupravi Županije Posavske (Assembly, 23. 12. 2019, Broj 01-02-112/19) | Narodne novine ŽP 15/19 (23. 12. 2019), from p. 847 | '2010-2019/2019/Narodne novine ŽP broj 15_.pdf' in the Government's share (text layer; fonts draw č, ž, đ wrong) | **Ingested**, as published; 65 articles |
+| Zakon o lokalnoj samoupravi (the law before) | 7/00 | the share | Not ingested: ended by 15/19 čl. 64 |
+
+Amendment check (2026-12-24): the text of the share's issues to 15/26 was searched for the law; nothing after 15/19. Not checked: issues after 15/26.

@@ -1,0 +1,25 @@
+{
+  "title": "Zakon o lokalnoj samoupravi Županije Zapadnohercegovačke",
+  "jurisdiction": "canton-zapadnohercegovacki",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Zapadnohercegovačke 3/09, 18/11, 11/17",
+  "source_urls": [
+    "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-011.pdf"
+  ],
+  "fetched_at": "2026-12-24T10:02:45Z",
+  "consolidated": false,
+  "published": {
+    "issue": "3/09",
+    "date": "2009-03-03",
+    "source": "the masthead of the gazette page ('STRANICA 70 - BROJ 3 … UTORAK, 3. OŽUJKA 2009.')"
+  },
+  "articles": 76,
+  "notes": [
+    "Not an official consolidated text (none was found): the law of Narodne novine ŽZH 3/09 (3. 3. 2009, item 56, pp. 70-78; adopted at the continuation of the 22nd session on 27. 2. 2009, Broj 01-XXII-117/09; in force on the eighth day after publication, čl. 74, 11. 3. 2009) with the amending laws 18/11 (29. 12. 2011, item 368, p. 430; Broj 01-02-1-XI-1084/11; in force 6. 1. 2012) and 11/17 (10. 8. 2017, item 279, pp. 374-375; Broj 01-02-1-XXVI-855/17; in force 18. 8. 2017) applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-zapadnohercegovacki-zakon-o-lokalnoj-samoupravi-zupanije-zapadnohercegovacke.json; every word inserted is in an amending law. Čl. 73 ended the law 2/99, 9/00, 5/03 and 10/04 (not ingested). Framework law: the FBiH Zakon o principima lokalne samouprave u Federaciji BiH 49/06 (corpus/fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine), whose čl. 58 st. 2 told the cantons to bring their laws into line within six months and whose st. 4 ended the provisions of cantonal laws on local self-government contrary to it.",
+    "Source: the Ministry of Justice and Administration's file of the gazette pages (13022023-zakon-011.pdf in its list of laws), a scan with a recognised text layer. All its pages of the three laws were rendered and read against the text layer; the misread words are corrected in scripts/corpus/cantonal_local_self_government_notes.py (fixes).",
+    "Amendment check (2026-12-24, MH-1360): the Ministry's list gives the law with 3/09, 18/11 and 11/17 and no other issue. The gazette's issues after 11/17 were not searched for it.",
+    "Applying the amendments: 18/11 čl. 2 deletes čl. 26 st. (3), the financing until a new budget is adopted, and čl. 3 adds čl. 26a on the same matter, with seven unnumbered paragraphs, whose 'stavka 1. ovog članka' is the first. 11/17 čl. 1 changes 'jedinica' to 'jedinice' and 'može' to 'mogu' in čl. 15: read as the subject and its verb, not the genitive plural 'jedinica' at the end. 11/17 čl. 2 adds a st. (2) to čl. 16 'iza stavka (1)'; the first paragraph carries no number. 11/17 čl. 4 adds its words after 'samouprave' in čl. 19 st. (2) tač. b), before the semicolon.",
+    "Kept as published: 'samostalno upravljaju' with a singular subject (čl. 5 st. (2)), 'po jedincu lokalne samouprave' (čl. 29 st. (1)), 'stvaranju uvjete' (čl. 36 tač. e)), 'Članaka 37.' and 'Članaka 38.', 'u skupni' (čl. 39 st. (3)), no full stop at the end of čl. 41 and 56, 'drugih pitanja iz tijela jedinica' (čl. 58), 'do 31. 12 tekuće godine' and 'prohodi i primici' (čl. 26a). The enacting clauses and the signatures are left out.",
+    "Edits applied: 12."
+  ]
+}

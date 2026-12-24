@@ -121,3 +121,16 @@ follow each other without a gap from 30/18 (id 453) to 28/26, so none of the lat
 | canton-unsko-sanski | Presuda Ustavnog suda FBiH U-58/17 (23. 10. 2018) on 16/17 | 33/18 (item 933, 6. 12. 2018); Službene novine FBiH 96/18 (cited by 18/19, not read) | Whole issue, id 456 (`files/5c08f8f0ac927_33.pdf`) | **Read**: the law was adopted by the shortened procedure in breach of the Assembly's rules |
 | canton-unsko-sanski | Zakon o prestanku važenja Zakona o dopunama Zakona o državnoj službi USK (Assembly, 12. 7. 2019) | 18/19 (item 547, 19. 7. 2019) | Whole issue, id 478 (`files/5d31acf6e4f52_18.pdf`) | **Read**: 16/17 'prestao je važiti danom objavljivanja Presude' |
 | canton-unsko-sanski | The Government's and the Ministry's bylaws under the law (e.g. decrees on kinds of posts, disciplinary liability, the Code of Ethics, exams; mostly 22/17 to 3/18) | ids 405, 407, 408, 410, 414, 417 and others | Whole issues | Not ingested (bylaws) |
+
+## Unsko-sanski kanton: local self-government law (MH-1360)
+
+Recipe: `scripts/corpus/cantonal_local_self_government.py`. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
+
+| Act | Gazette | Source | Status |
+|---|---|---|---|
+| Zakon o lokalnoj samoupravi Unsko-sanskog kantona (Assembly, 29. 4. 2011, Broj 01-02-1-89/11) | Službeni glasnik USK 8/11 (20. 5. 2011), item 174, from p. 317 | gazette archive, id 122: files/sl_glasnik_2011/sl_gl_br_8.pdf (text layer) | **Ingested**, as published; 101 articles |
+| Zakon o lokalnoj samoupravi (the law before) | 5/97, 1/98, 2/00, 13/04 | the archive | Not ingested: ended by 8/11 čl. 100 |
+
+Amendment check (2026-12-24): the text of the archive's 697 readable files (to 28/26) was searched for the law; nothing after 8/11 amends, corrects or ends it, and it is
+cited as '8/11' alone (to 28/23). The Assembly's work programmes of 2013 to 2022 plan an amendment 'po donošenju federalnog zakona': not found published. Not searched: about 60
+files without a text layer (mostly ids 311 to 374).

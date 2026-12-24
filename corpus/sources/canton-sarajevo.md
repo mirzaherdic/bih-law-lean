@@ -208,3 +208,19 @@ Lead of MH-998. Recipe: `scripts/corpus/ks_research_register.py`. Read on 2026-1
   SHA-256 in `meta.json`. The fonts map č, Č, ž, Ž, đ to ĉ, Ĉ, ţ, Ţ, Ċ (put back by the recipe).
 - **The form** is a greyscale image on page 56 without text: transcribed. It has a row more than čl. 4 st. (2) has columns.
 - **Amendment check.** Act lists 2022 to 50/26 (`gazette_toc.py --gazette ks`; NAUČNOIST, REGISTRA NAUČ), every issue read: no other act.
+
+## Kanton Sarajevo: local self-government law (MH-1360)
+
+Recipe: `scripts/corpus/cantonal_local_self_government.py`. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
+
+| Act | Gazette (Službene novine KS) | Status |
+|---|---|---|
+| Zakon o lokalnoj samoupravi, prečišćeni tekst (Zakonodavno-pravna komisija, 24. 10. 2000, Broj 01-05-315/00) | 22/00 (24. 10. 2000) | **Ingested**, official consolidated text; 57 articles |
+| Zakon o lokalnoj samoupravi and its amending law | 19/97 (21. 10. 1997), 14/00 (10. 7. 2000) | In 22/00; not read by themselves |
+| Autentično tumačenje člana 27. stav 2. | 22/97 (12. 12. 1997) | **Gap**: known from the act list only |
+| Bills of a new law | 2013, 2017 | Not adopted |
+
+Source: Općina Centar Sarajevo's copy, https://www.centar.ba/upload/modules/documents/2023/b657e1d509a6da8e5172cf95d010e7e4.pdf (12 pages, text layer, SHA-256
+351ffa1cb58192315f03e659249ac32f5253786a6ad33dbe6824bbbac2cb9c7a). It does not print the number 22/00, which the two bills and the association of municipalities cite.
+Amendment check (2026-12-24): the act lists 1997 to 2026 (`gazette_toc.py --gazette ks`) name no other act on the law; issues with an empty list are named in the act's `meta.json`. The Constitutional Court of the
+FBiH found (U-14/09, U-21/09) that the canton had not adapted its law to 49/06.

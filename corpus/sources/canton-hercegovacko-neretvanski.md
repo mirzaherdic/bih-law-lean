@@ -299,3 +299,8 @@ lists under `scripts/corpus/amendments/`. Searched on 2026-12-24.
 - **The issue of Amendments XIII–XVIII is not confirmed:** in the Assembly's list of 2021 the heading with the number is missing before items 338–342.
 - **Decision 180/04** of the High Representative (1/04, item 333), which first enacted Amendments III–VIII, is on ohr.int; read, not ingested.
 - The Government's pages `vlada.hnzk.ba/hr/ustav` and `/hr/zakoni-i-strategije` show no document.
+
+## Hercegovačko-neretvanski kanton: local self-government law (MH-1360)
+
+Zakon o lokalnoj samoupravi, Službene novine HNK 4/00 (item 52, from p. 1; adopted 27. 6. 2000). **Gap** (2026-12-24): the gazette's text is not free, and no official copy was found. The Assembly's lists of adopted acts 1998 to 2024 show no
+amendment; its programme of 2015 planned one 'po presudi Ustavnog suda F BiH'. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".

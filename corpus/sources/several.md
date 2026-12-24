@@ -268,3 +268,25 @@ on vladars.rs and www.vladars.net) and its captures of the pages 'Средње �
 October 2026); the Republic Pedagogical Institute (rpz-rs.org: 'Документациони центар', 'Корисни материјали', no
 bylaws); web searches for each title; the HEA's page of accreditation documents. vladars.rs refuses connections from the
 runner and from the fetch tool (2026-12-16), so only archived copies could be read.
+
+## FBiH cantons: laws on local self-government (MH-1360)
+
+The cantonal laws under the FBiH Zakon o principima lokalne samouprave 49/06 (framework law; čl. 58 st. 2 gave the cantons six
+months to adapt their laws, st. 4 ended the contrary provisions of cantonal laws). Searched on 2026-12-24, on official
+sites only; each canton's section in its own file gives files and checks. As a cross-check, the FBiH association of municipalities'
+analysis of the status of the local communities of 12. 10. 2022
+(https://www.sogfbih.ba/sites/default/files/javni_dokument/2022-12/Analiza%20regulatornog%20statusa%20MZ%2012102022.pdf) lists the ten cantons' laws with
+the same first numbers and says that only Unsko-sanski, Posavski and Zapadnohercegovački were adapted to 49/06.
+
+| Canton | Law and gazette numbers | Status |
+|---|---|---|
+| Unsko-sanski | 8/11 (ended 5/97, 1/98, 2/00, 13/04) | **Ingested** |
+| Posavski | 15/19 (ended 7/00) | **Ingested** |
+| Tuzlanski | none in force: 6/98, 13/99, 7/02 ended by the law 13/07 | Settled: 49/06 applies directly |
+| Zeničko-dobojski | 13/98, 8/00, 2/05 | Not ingested: scans to be read (MH-1379) |
+| Bosansko-podrinjski | 8/97, 17/00 | Not ingested: scans to be read (MH-1379) |
+| Srednjobosanski | 1/98 | **Gap**: no official text online |
+| Hercegovačko-neretvanski | 4/00 | **Gap**: the gazette's text is not free |
+| Zapadnohercegovački | 3/09, 18/11, 11/17 (ended 2/99, 9/00, 5/03, 10/04) | **Ingested**, amendments applied |
+| Sarajevo | 22/00 – prečišćeni tekst (19/97, 14/00) | **Ingested**: the official consolidated text |
+| Kanton 10 | 4/98, 13/00, 10/05 | Not ingested: 4/98 and 10/05 found, 13/00 not (MH-1379) |

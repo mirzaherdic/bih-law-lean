@@ -356,3 +356,8 @@ its contents page. The volumes for 1997 to 2004 hold only such pages, not whole 
 **Amendment check.** The text layers of all 331 files in the archive (1997 to 15/26) were searched for 'barijer' and the Cyrillic form, also divided at a line end. No act amends, repeals or
 applies the decree. Not covered: the 1997–2004 volumes hold only some pages, with poor OCR, and the text
 layer of 2, 3, 5, 6, 7 and 13/05 and 10/06 is unreadable (no usable character codes). An act in any of these could be missed.
+
+## Bosansko-podrinjski kanton: local self-government law (MH-1360)
+
+Zakon o lokalnoj samoupravi, Službene novine BPK 8/97, amended by 17/00. **Not ingested** (2026-12-24): the yearly volumes 1997 and 2000 on bpkg.gov.ba are scans with a poor recognised text, in which the law's title was not found; the pages
+must be read (MH-1379). The text of the issues 1997 to 2026 (495 files) shows no other amendment, repeal or new law: programmes of 2008 to 2017 plan a new law or a repeal, and an act of 2012 still cites '8/97 i 17/00'. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1360 · Laws on local self-government of the FBiH cantons: four ingested (Unsko-sanski 8/11, Posavski 15/19, Zapadnohercegovački 3/09 with 18/11 and 11/17, Sarajevo 22/00 consolidated; 299 articles, 0 linter errors); Tuzlanski has none in force; Srednjobosanski and Hercegovačko-neretvanski are gaps; three laws in scans (MH-1379); norms MH-1375 to MH-1378
 - 2026-12-24 · MH-1373 · Norms of the office work rulebooks of the FBiH (96/19, 91/23; 499) and Zapadnohercegovački kanton (1/21; 491), every paragraph and list item linked; leads between them and inside each in `corpus/notes/`, search filed as MH-1385; notes files split off: `fbih--health.md`, `canton-zapadnohercegovacki--spatial-planning.md`
 - 2026-12-24 · MH-1329 · Hercegovačko-neretvanski kanton: the Constitution and the Zakon o Vladi searched against each other, the FBiH and state Constitutions and the state election law; 20 candidates (BIH-1809–1828: Assembly term and leadership, governor and Government, judges, vital interest, decrees, publication, elections, asylum); the mayor of Mostar is no conflict (Decision 44/07, 32/07); certify MH-1330, 1332 to 1334, canton's laws and criminal procedure MH-1331
 - 2026-12-24 · MH-1367 · ŽZH law on institutions (7/98, 21/12, 2/21) searched: 4 candidates (BIH-1872 to 1875); the leads of MH-1199 and the foreign-founder lead of MH-212 decided
