@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1282 · Cross-check: BIH-1283 certified (Kanton Sarajevo police severance at exactly 15 years), title limited to dismissals to which no collective agreement applies the most favourable right
 - 2026-12-24 · MH-1549 · Ingested the FBiH law on federal institutions of social protection (64/22, 94 articles, no amendment found), compared with 36/99 čl. 41–50 and the decree on institutions (leads); 1 lint error (LINT-00202); extraction, bylaws and candidate search filed (MH-1564 to 1566)
 - 2026-12-24 · MH-1531 · Kanton Sarajevo social protection law searched against the kindergarten subsidy decree (9/20) and čl. 58 of the preschool law: 2 candidates (BIH-2123, 2124), no gap in March 2020, the doubt of BIH-2106 not settled by the text; certification filed as MH-1562, the search of the law within itself as MH-1563
 - 2026-12-24 · MH-1563 · Kanton Sarajevo social protection law searched within itself and against the preschool and misdemeanour laws: 6 candidates (BIH-2133 to 2138), schedule ks-szz-149 (no overlap, no gap); čl. 179 against čl. 13a dropped (settled by the later rule)
