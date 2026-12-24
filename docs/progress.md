@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1132 · Cross-check: BIH-0773, 0774, 0775 (HNK higher education law) certified; BIH-0776 stays a candidate (both modules prove it, but only on one of two open readings of 'od dana donošenja odluke')
 - 2026-12-24 · MH-1137 · Cross-check: BIH-0790, 0791, 0792 and 0793 (Zapadnohercegovački kanton higher education law vs the framework law) certified; BIH-0793 holds for private institutions only (čl. 82 st. 1)
 - 2026-12-24 · MH-1136 · Blind cross-check of BIH-0787, BIH-0788 and BIH-0789 (Zapadnohercegovački kanton, secondary school law against the framework law): all three certified.
 - 2026-12-24 · MH-1135 · Cross-check: BIH-0781 to BIH-0785 (ŽZH primary school law against the framework law) certified; the readings left open in BIH-0782 (attendance, not only enrolment) and BIH-0785 (representatives, not residents) weighed
