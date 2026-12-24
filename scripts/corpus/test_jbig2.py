@@ -131,7 +131,7 @@ class Decode(unittest.TestCase):
 
 
 class Cadastre(unittest.TestCase):
-    """The law on the survey and cadastre of real property, transcribed from such a scan (MH-1464)."""
+    """The law on the survey and cadastre of real property, transcribed from such a scan (MH-1464, MH-1471)."""
 
     def test_articles_and_amendments(self):
         articles = cadastre.act_articles()
@@ -139,14 +139,20 @@ class Cadastre(unittest.TestCase):
         self.assertEqual(articles[129]["section"], "2. Vrste upisa / c. Zabilježba")
         self.assertEqual(articles[130]["section"], "2. Vrste upisa / c. Zabilježba / a) Zabilježba prvenstvenog reda")
         path = Path(cadastre.HERE) / "amendments" / f"{cadastre.JURISDICTION}-{cadastre.SLUG}.json"
-        log = cadastre.amend.apply(articles, json.loads(path.read_text(encoding="utf8")))
+        edits = json.loads(path.read_text(encoding="utf8"))
+        old = [e for e in edits if not e["by"].startswith("61/22")]
+        cadastre.usk.check_inserted(old, cadastre.texts())   # 12/87, 26/90 and 36/90, word for word (MH-1471)
+        log = cadastre.amend.apply(articles, edits)
         text = {a["article"]: a["paragraphs"] for a in articles}
-        self.assertEqual((len(articles), len(log)), (cadastre.EXPECTED, 55))
+        self.assertEqual((len(articles), len(old), len(log)), (cadastre.EXPECTED, 109, 112))
         self.assertTrue(text["čl. 47"][3].endswith("Pravilnikom o BPKN."))
         self.assertEqual(text["čl. 96"][0], "Izvodi, uvjerenja, kopije i drugi podaci iz katastra nekretnina imaju "
                                             "značaj javne isprave.")
         self.assertEqual(len(text["čl. 97"][0].split("\n")), 14)
         self.assertFalse([a for a, p in text.items() if any("Izvršno vijeće" in x for x in p)])
+        self.assertTrue(text["čl. 194"][1].endswith("od 500 do 1.000 dinara."))
+        self.assertIn("\n7) spisak obveznika", text["čl. 87"][0])
+        self.assertIn("zahtjev nije podnijet", text["čl. 163"][1])
 
 
 class Law(unittest.TestCase):

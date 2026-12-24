@@ -74,11 +74,11 @@ Every section of the source records in this directory and the files that hold it
 | FBiH Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (MH-688) | `fbih--finance` |
 | FBiH Zakon o pripadnosti javnih prihoda (MH-695) | `fbih--finance` |
 | Tuzlanski kanton: preschool, adult education and research laws (MH-697) | `canton-tuzlanski--education` |
-| FBiH Zakon o šumama and Uredba o šumama (MH-699) | `fbih--property-and-planning` |
+| FBiH Zakon o šumama and Uredba o šumama (MH-699) | `fbih--forests-and-veterinary` |
 | Tuzlanski kanton: Zakon o Univerzitetu u Tuzli (MH-701) | `canton-tuzlanski--education` |
 | FBiH Zakon o igrama na sreću (MH-703) | `fbih--finance` |
-| FBiH Naputak 44/10 on the forest charges (MH-705) | `fbih--property-and-planning` |
-| FBiH veterinary charge rulebooks (MH-707) | `fbih--property-and-planning` |
+| FBiH Naputak 44/10 on the forest charges (MH-705) | `fbih--forests-and-veterinary` |
+| FBiH veterinary charge rulebooks (MH-707) | `fbih--forests-and-veterinary` |
 | State framework law on scientific research (MH-730) | `state`, `fbih` |
 | Tuzlanski kanton: health institutions and the health insurance institute (MH-731) | `canton-tuzlanski--health` |
 | Tuzlanski kanton: Zakon o plaćama i naknadama policijskih službenika (MH-737) | `canton-tuzlanski` |
@@ -176,6 +176,7 @@ Every section of the source records in this directory and the files that hold it
 | Electricity law (MH-1453) | `fbih` |
 | SBK: communal services law (MH-1453) | `canton-srednjobosanski` |
 | General conditions for supplying electricity (MH-1456) | `fbih` |
-| FBiH law on the survey and cadastre of real property (MH-1464) | `fbih--property-and-planning` |
+| FBiH law on the survey and cadastre of real property (MH-1464, MH-1471) | `fbih--property-and-planning` |
 | Misdemeanour law (MH-1466) | `state` |
 | FBiH law on the survey and cadastre of land (MH-1470) | `fbih--property-and-planning` |
+| Službeni list SRBiH 1984–1990: scanned issues on sistory.si (MH-1471) | `fbih` |

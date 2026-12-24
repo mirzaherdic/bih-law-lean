@@ -6,7 +6,8 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/fbih--finance.md`: taxes, contributions, revenue, budget, debt.
 `corpus/sources/fbih--health-and-pensions.md`: health insurance, health institutions and workers, pharmacies, pensions.
 `corpus/sources/fbih--labour-and-civil-service.md`: labour, safety at work, civil service and pay.
-`corpus/sources/fbih--property-and-planning.md`: property, land, spatial planning, forests, veterinary charges, crafts.
+`corpus/sources/fbih--property-and-planning.md`: property, land, cadastre, spatial planning, crafts.
+`corpus/sources/fbih--forests-and-veterinary.md`: forests, forest charges, veterinary charges.
 `corpus/sources/fbih--business.md`: banking, companies, procurement and concessions.
 `corpus/sources/fbih--criminal-law-and-registers.md`: criminal law and procedure, misdemeanours, family, names, registers, citizenship.
 
@@ -266,6 +267,12 @@ Recipe: `scripts/corpus/administrative_fees.py --act fbih`; URLs and text fixes 
 - **Amendment check** (2026-12-24): the act lists of Službene novine FBiH 2024 to 2026 (`gazette_toc.py --match ELEKTRI --match FERK --match REGULATORN`) show only 43/25.
 - FERK's list of the act's versions: `/_ba/index.php/akti-ferk-a/pravilnici/18555-opsti-uslovi-za-isporuku-elektricne-energije` (also the replaced Opšti uslovi 89/14, 7/18, 84/19, 101/22 and the explanatory notes).
 - **Quirks**: the extractor drops the hyphens of 'odgojno-obrazovnih', 'stambeno-poslovne', 'ODS-u' and 'ODS-a' at line ends and joins the items 'aa)', 'bb)' … to one line; the recipe restores both. Everything kept as published is in `meta.json`.
+
+## Službeni list SRBiH 1984–1990: scanned issues on sistory.si (MH-1471)
+
+| Source | URL | Format | Script | Consolidated | Runner access | Notes |
+|---|---|---|---|---|---|---|
+| Službeni list SRBiH 1984–1990, scans of the Slovenian digital library SIstory | https://www.sistory.si/media/legacy/publikacije/55001-56000/ | PDF per issue, scan with a rough OCR layer | Latin and Cyrillic by turns | No | **Yes** (files; the search page is closed to automated requests: do not work around it) | For laws taken over from SR BiH (MH-1471). Path `<id>/<file>`: 1984 no. N is 55280+N, `SL_SR_BIH_YYYY-MM-DD_NNN.pdf`; 1987 no. 12 is 55439; 1988 no. 1 is 55473 (`SL_BIH_…`); 1989 no. N is 55519+N; 1990 no. N is 55567+N (`SV_SR_BIH_…`). The file name needs the issue's date. Read the page image: the OCR of Cyrillic is poor. No RBiH issue (1992–1995) was found. |
 
 ## Judgments of the Constitutional Court of FBiH (MH-1152)
 

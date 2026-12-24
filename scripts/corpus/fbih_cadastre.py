@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""Ingests the law on the survey and cadastre of real property in force in the Federation of BiH (MH-1464).
+"""Ingests the law on the survey and cadastre of real property in force in the Federation of BiH (MH-1464, MH-1471).
 
   python3 scripts/corpus/fbih_cadastre.py [--offline]
 
 Zakon o premjeru i katastru nekretnina, "Službeni list SRBiH" 22/84 (11 July 1984), taken over from the Socialist
-Republic, with the wording of its amendments 12/87, 26/90 and 36/90 and with the Federation's Zakon o dopunama 61/22
-applied by amend.py (scripts/corpus/amendments/fbih-<slug>.json).
+Republic, with its amendments 12/87, 26/90 and 36/90 and the Federation's Zakon o dopunama 61/22 applied by amend.py
+(scripts/corpus/amendments/fbih-<slug>.json).
 
-Sources: the page of laws of the Federal Administration for Geodetic and Property-Legal Affairs (fgu.com.ba), which
-posts a scan of the law as adopted, a scan of the 1991 commentary that prints the law's text as amended to 1990, and the
-gazette pages of 61/22. The scans were rendered by jbig2.py and the law's text transcribed by hand
-(scripts/corpus/transcribed/). This script checks that the downloaded files are the ones that were read (SHA-256),
-splits the transcription into articles and applies the edits, each inserted text checked word for word against the
-transcribed commentary or the gazette page. What is not in the text: meta.json, notes.
+Sources: the issues of "Službeni list SRBiH", scanned by the digital library of the Slovenian Institute of Contemporary
+History (sistory.si), the reprint of the law as adopted (from which it was first transcribed) and the gazette page of
+61/22 on the site of the Federal Administration for Geodetic and Property-Legal Affairs (fgu.com.ba). The scans were
+read and transcribed by hand (scripts/corpus/transcribed/; the three amending laws in Cyrillic, as printed). This script
+checks that the downloaded files are the ones that were read (SHA-256), splits the transcription into articles and
+applies the edits, each inserted text checked word for word against the amending law it names (Cyrillic read in Latin).
+What is not in the text: meta.json, notes.
 
 --offline uses the files already in the act's raw/ folder.
 """
@@ -27,8 +28,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(HERE.parent))
 
 import amend  # noqa: E402
+import cyrillic  # noqa: E402
 import usk_education as usk  # noqa: E402
 from fetch_act import count_articles, split_articles  # noqa: E402
 from jbig2 import pypdf  # noqa: E402
@@ -37,13 +40,20 @@ JURISDICTION = "fbih"
 SLUG = "zakon-o-premjeru-i-katastru-nekretnina"
 TITLE = "Zakon o premjeru i katastru nekretnina"
 SITE = "https://www.fgu.com.ba/fgu-wp/wp-content/uploads/2026/11/"
+SISTORY = "https://www.sistory.si/media/legacy/publikacije/55001-56000/"
 EXPECTED = 215
 
 FILES = {
     "22/84": {"file": "Zakon-o-premjeru-i-katastru-nekretnina-SRBiH.pdf",
               "sha256": "8cc1dec875b2c6c9469dbf77a1bb930aab69aea84bcc407f2eeae0ba1ec3fe82"},
-    "komentar": {"file": "Komentari-zakona.pdf",
-                 "sha256": "2a893de38d607f7c25a6d91d275652891b3fa6e8afadfdb78aa6dc436cc12165"},
+    "gazette 22/84": {"site": SISTORY + "55302/", "file": "SL_SR_BIH_1984-07-11_022.pdf",
+              "sha256": "49ef4115ae5e382cfd35c146c83c4a9a1ecb2a2657a916e12f3e0dadd1777ac1"},
+    "12/87": {"site": SISTORY + "55439/", "file": "SL_SR_BIH_1987-05-20_012.pdf",
+              "sha256": "58b43da4abbb9cf66076e44a4b01054766e53ffaba21c9225c7955f63de16706"},
+    "26/90": {"site": SISTORY + "55593/", "file": "SV_SR_BIH_1990-09-25_026.pdf",
+              "sha256": "80fa05bb88d019c4225851a25eec2997115e7d90442a0af7b82f59696685963b"},
+    "36/90": {"site": SISTORY + "55603/", "file": "SV_SR_BIH_1990-11-22_036.pdf",
+              "sha256": "986639c17d15a75b94ce1593d1f8b66dbe272e4a27c40456f26bd428a443d20c"},
     "61/22": {"file": "Zakon-o-dopunama-zakona-o-premjeru-i-katastru-nekretnina.pdf",
               "sha256": "1c9058887983085a2867dd3ed9115aab88f4ae379a48a30242911e5d7c0a3124"},
 }
@@ -66,34 +76,36 @@ NOTES = [
     " Elsewhere the Zakon o premjeru i katastru zemljišta (\"Službeni list SRBiH\" 14/78, 12/87, 26/90, \"Službeni "
     "list RBiH\" 4/93, 13/94, Službene novine FBiH 61/22) governs the land cadastre (corpus/fbih/zakon-o-premjeru-i-katastru-zemljista, MH-1470).",
     "NOT a complete text of the law in force. The decree with the force of law 4/93 and the law 13/94 (\"Službeni "
-    "list RBiH\") were not found on any official site and are not applied: at least the fines of čl. 194–197 differ"
-    " in an advocate's compilation that lists 4/93 (e.g. 14.000 to 25.000 dinars in čl. 194), so do not cite those"
-    " amounts from here. Compared word by word, that compilation differs from this text in nothing else of "
-    "substance. The amending laws 12/87, 26/90 and 36/90 were not found either; their result is taken from the "
-    "text of the law printed in the commentary (next note).",
-    "Base text: \"Službeni list SRBiH\" 22/84 of 11 July 1984 as reprinted in the scan on fgu.com.ba (50 pages, "
-    "printed 5–54), transcribed by hand from the rendered pages and compared word by word with the scan's OCR "
-    "layer. Amendments of 1987 and 1990: the law's text printed article by article in Lukić, Begić, Imamović, "
-    "Teorijski i praktični komentar Zakona o premjeru i katastru nekretnina (SID Struka, Sarajevo 1991), posted on"
-    " the same page, whose note to čl. 212 names 22/84 of 11 July 1984, 12/87 of 20 May 1987, 26/90 and 36/90 of "
-    "22 November 1990. Only the law's text was used, not the comments. The book does not say which amending law "
-    "made which change, so the edits name all three.",
-    "How the commentary was read. Every article was compared with 22/84. Changes of substance are applied; "
-    "differences that are only the book's typing (e.g. 'osnovnog prava' for 'osporenog prava' in čl. 78 st. 3) are"
-    " not, and the misprints of 22/84 stay in articles the amendments did not touch. In three places the book "
-    "prints a newer name or gazette reference where the advocate's compilation keeps the words of 22/84: čl. 29 "
-    "st. 2 ('Ministarstva za narodnu odbranu'), čl. 207 st. 1 ('br. 8/90 i 22/90') and čl. 211 al. 1 ('br. 14/78, "
-    "12/87 i 26/90'). They look like the authors' own updating, and 22/84 is kept. In čl. 118 st. 1 the book cites"
-    " the Zakon o prometu nepokretnosti as 'br. 38/78, 4/89 i 29/90' (the compilation: '38/78 i 4/89'); the book "
-    "is followed. In čl. 87 the book numbers the three items left 1) to 3) (22/84 had nine; the compilation keeps "
-    "the number 7 for the last).",
-    "Printed as in the sources (not corrected). 22/84: 'katasatrskim', 'zemljilšte' (čl. 46), 'Katasatrska' (čl. "
-    "52), 'katastarskrih' (čl. 86), 'na području i čuva se' without 'opštine' (čl. 93), 'suvalasnika' (čl. 99), "
-    "'zhatjevu' (čl. 140), 'premize' (čl. 145), 'potupno' (čl. 152), 'Služlenom' (čl. 162), 'ivzršiti' (čl. 187), "
-    "'izvrži' (čl. 195), 'povesti' for 'provesti' (čl. 205), 'člana 38. stav.' without a number and 'propisa za "
-    "prethodnog člana' (čl. 211), and others. The commentary: 'predhodnog', 'djelova' (čl. 46 st. 2), and čl. 97 "
-    "item 5, whose short name in brackets is '(prvenstveno pravo korišćenja)', the name of item 4, though the "
-    "right is 'privremeno pravo korišćenja'.",
+    "list RBiH\") were searched for in MH-1471 (places: corpus/sources/fbih--property-and-planning.md), not found,"
+    " and are not applied: at least the fines of čl. 194–197 differ in an advocate's compilation that lists 4/93 "
+    "(e.g. 14.000 to 25.000 dinars in čl. 194), so do not cite those amounts from here. Compared word by word in "
+    "MH-1464, that compilation differed from the text in nothing else of substance.",
+    "Base text: the gazette itself, \"Službeni list SRBiH\" 22/84 of 11 July 1984, act 175, pp. 649–667 (scan of "
+    "the digital library sistory.si). First transcribed from the reprint on fgu.com.ba (MH-1464), then compared "
+    "with the OCR layer of the gazette scan, and with its page images where the OCR did not settle a difference "
+    "(MH-1471). The reprint has typing errors, some of substance: in čl. 163 st. 2 it prints 'bude podnesen' "
+    "where the gazette has 'nije podnijet'; about 47 places were corrected. Differences in punctuation, and "
+    "differences in which the OCR gave no word, were not each checked.",
+    "Amendments: each edit names its law and article. 12/87 of 20 May 1987, act 122, p. 368 (fines, čl. 194–197);"
+    " 26/90 of 25 September 1990, act 705, p. 764 (the same fines again); 36/90 of 22 November 1990, act 825, pp."
+    " 992–994 (all the rest). The three laws are printed in Cyrillic; their transcriptions were compared with the"
+    " scans' OCR layer and the page images (p. 992 with the OCR layer only). They replace the text of the law "
+    "printed in a commentary of 1991, which stood in for them before MH-1471.",
+    "26/90 čl. 1 changes the fine of čl. 194 st. 2 from '20.000' to '1.000' dinars, but 12/87 had already made "
+    "that figure 50.000. Applied to the upper limit, the only figure it can mean; the commentary of 1991 prints "
+    "the same result (500 to 1.000).",
+    "36/90 čl. 31 changes the name of the Republic's Administration to 'Republička uprava za geodetske i "
+    "imovinsko-pravne poslove' only in the provisions it lists. čl. 62 st. 3 and čl. 65 st. 1 are not in the list"
+    " and keep the old name. 36/90 čl. 14 deletes items 3–6, 8 and 9 of čl. 87 without renumbering, so item 7 "
+    "keeps its number.",
+    "Where the commentary of 1991 differed from 22/84 without a visible amendment, the gazettes settle it: no law"
+    " of 1987 or 1990 changes 'Republičkog sekretarijata za narodnu odbranu' (čl. 29 st. 2), 'br. 38/78, 13/82 i "
+    "40/82' (čl. 207 st. 1) or 'broj 14/78' (čl. 211 al. 1), so the words of 22/84 stay; čl. 118 st. 1 cites 'br."
+    " 38/78 i 4/89' (36/90 čl. 17), without the '29/90' the book adds.",
+    "Printed as in the gazette (not corrected). 22/84: 'trigometrijske' (čl. 40), 'izmještenja' (čl. 43), "
+    "'Katarskoknjižni' (čl. 88), 'korištenja' beside 'korišćenja' (čl. 97 item 4), 'kastarskog' (čl. 175), "
+    "'kastarskom' (čl. 179). 36/90: 'upostavljanje' (čl. 32), 'kastastra' (čl. 198), no comma after 'preduzeća' "
+    "and 'preduzeće' in čl. 191.",
     "The act numbers no paragraph and cites them by position (paragraphs_by_position); 61/22 numbers the "
     "paragraphs it adds ('(3)', '(4)' in čl. 47, '(2)' in čl. 172), kept. In čl. 77 the sentence 'Smatra se da ne "
     "odgovara stvarnom stanju …' is printed as a paragraph inside item 1 and is joined to it. Quotation marks and "
@@ -114,7 +126,7 @@ AMENDMENT_CHECK = (
 
 
 def url(key: str) -> str:
-    return SITE + FILES[key]["file"]
+    return FILES[key].get("site", SITE) + FILES[key]["file"]
 
 
 def lines_of(name: str, slug: str = SLUG) -> list[str]:
@@ -148,10 +160,16 @@ def act_articles() -> list[dict]:
     return articles
 
 
+def texts() -> dict[str, str]:
+    """The amending laws of 1987 and 1990 in Latin letters, one line each (a quoted text ends at its closing mark)."""
+    return {act: cyrillic.read(" ".join(" ".join(lines_of(act.replace("/", "-"))).split()))
+            for act in ("12/87", "26/90", "36/90")}
+
+
 def consolidated(gazette: str) -> tuple[list[dict], list[str]]:
     articles = act_articles()
     edits = json.loads((HERE / "amendments" / f"{JURISDICTION}-{SLUG}.json").read_text(encoding="utf8"))
-    usk.check_inserted(edits, {"komentar": " ".join(" ".join(lines_of("komentar-1991")).split()), "61/22": gazette})
+    usk.check_inserted(edits, {**texts(), "61/22": gazette})
     return articles, amend.apply(articles, edits)
 
 
@@ -187,7 +205,7 @@ def main() -> int:
         "articles": count_articles(articles),
         "paragraphs_by_position": True,
         "published": {"issue": "22/84", "date": "1984-07-11",
-                      "source": "the commentary's note to čl. 212 ('broj 22/84 od 11. jula 1984. godine')"},
+                      "source": "the running header ('Strana 650 — Broj 22 SLUŽBENI LIST SRBiH Srijeda, 11. jula 1984.')"},
         "notes": NOTES + [
             "61/22: Službene novine Federacije BiH 61/22 of 3 August 2022, item 1431, p. 26 (Ukaz Broj "
             "01-02-1-359-01/22 of 29 July 2022), in force on the eighth day after publication (its čl. 3). The gazette "

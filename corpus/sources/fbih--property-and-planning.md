@@ -1,4 +1,4 @@
-# Sources: Federation of BiH: property, land, spatial planning, forests, veterinary charges, crafts
+# Sources: Federation of BiH: property, land, spatial planning, crafts
 
 Part of `corpus/sources/fbih.md`, which names the other parts; moved here word for word.
 
@@ -82,77 +82,6 @@ of Spatial Planning's page of laws (`fmpu.gov.ba/legislativa/zakoni/`); act list
 | fbih | Zakon o dopunama 85/21, Zakon o dopuni 92/21, Zakon o izmjenama i dopunama 72/24 (Parliament) | 85/21, 92/21, 72/24 | Gazette pages on the Ministry's site (`wp-content/uploads/2021/12/…-85-21.pdf`, `…-92-21.pdf`, `2024/09/Zakon_prostorno_izmjene_i_dopune_72-24.pdf`; text layers). 92/21's page is set in three columns whose text layer interleaves the three versions; its Bosnian text was read from pypdf's layout extraction (transcription in the recipe). 72/24 breaks words with an en dash and a space ('dokume– nata') and three compounds after their hyphen | **Applied** (MH-501) |
 | fbih | Unofficial consolidated text (the Ministry, 13 September 2024, through 72/24) | — | `wp-content/uploads/2024/09/Zakon_prostorno_precisceni_nesluzbeno_sept2024.doc` (legacy Word, `doc_text.py`) | Compared, not used: it rewords the text in places (ekavian 'opštine', 'urediće'; 'regulacionih') and numbers lists the amending law prints without labels |
 | fbih | Constitutional Court of FBiH decisions on the law | — | Not searched | — |
-
-## FBiH Zakon o šumama and Uredba o šumama (MH-699)
-
-The acts the payment rulebook's tač. 5.8.1 and 5.8.8 name for the arrears of forest charges (MH-692 and MH-695 deferred tač. 5.8,
-`documentation/screening/mh-692.json`, `mh-695.json`). Recipe: `scripts/corpus/fbih_forests.py` (edits
-`scripts/corpus/amendments/fbih-zakon-o-sumama.json`, `fbih-uredba-o-sumama.json`). Searched on 2026-12-20: the Government's old register
-(`fbih_register.py list YEAR --match '(?i)šum|sum'`, 2002-2014: the law 20/02 and its two amending acts; no other forest law); the act lists of
-Službene novine FBiH 2002-2013 (`gazette_toc.py --gazette fbih --match SUMAMA --match SUMSK --match "^ISPRAVK"`; 2012/072 unchecked; the lists
-from 2014 were not read, the Uredba having ended in 2011); the Federal Ministry of Agriculture, Water Management and Forestry
-(fmpvs.gov.ba: WordPress media search `/wp-json/wp/v2/media?search=uredb`, which lists its forestry decrees under
-`/wp-content/uploads/2017/Sumarstvo-lovstvo/sumarstvo-uredbe/`; the page 'Šumarstvo uredbe' itself, `/sumarstvo-uredbe/`, shows no links
-through the API); the Constitutional Court of FBiH (ustavnisudfbih.ba, judgments U-26/08 and U-28/10 with its decisions on their execution,
-read as published on its pages). The Government's `/bs/propisi` lists were not needed. The Ministry's server sends no intermediate
-certificate (curl: 'unable to get local issuer certificate'); its files are read without checking the chain (`fbih_forests.py` `fetch`).
-
-| Legal order | Act | Gazette | Source | Status |
-|---|---|---|---|---|
-| fbih | Zakon o šumama | 20/02 (29. 5. 2002) | Government register `https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/13%20boszakon%20o%20sumama.htm` (Bosnian; `13%20hrv_zakon%20o%20sumama.htm` Croatian, not used) | **Ingested** (MH-699) as the base text; repeated word 'da u u roku' (čl. 77) as on the page (LINT-00104) |
-| fbih | Zakon o izmjenama i dopunama Zakona o šumama | 29/03 (30. 6. 2003) | Register `2003/zakoni/30bos.htm` | Applied (čl. 4 st. 9, 26 st. 3-4, 28 st. 3, 30 st. 4, 36 st. 2, 42 st. 2, 43 st. 5, 45 st. 3, 47 st. 1, 59 st. 2, 60 st. 1 and 4, 62 st. 1, 71 st. 1: the earmarked funds become the budgets; čl. 60 st. 6 inserted) |
-| fbih | Zakon o izmjeni Zakona o šumama | 37/04 (10. 7. 2004) | Register `2004/zakoni/23bos.htm` | Applied (čl. 49 st. 9) |
-| fbih | Presuda Ustavnog suda FBiH U-26/08 (14. 4. 2009) | 36/09 (27. 5. 2009) | `https://www.ustavnisudfbih.ba/bs/open_page_nw.php?l=bs&pid=97` (with the decision of 22. 2. 2011 that it was not executed) | Read: the law may apply six months from publication (point 2); recorded in `meta.json` notes |
-| fbih | Uredba o šumama | 83/09 (30. 12. 2009) | Ministry `https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/sumarstvo-uredbe/Uredba-o-sumama.pdf` (gazette pages, Latin YU font, `yu_fonts.py`: CCTimesRoman latin-yu) | **Ingested** (MH-699) as the base text |
-| fbih | Uredba o izmjenama i dopunama Uredbe o šumama | 26/10 (5. 5. 2010) | Ministry `…/sumarstvo-uredbe/Uredba-o-izmjenama-i-dopunama-Uredbe.pdf` (retyped, headed with the gazette number) | Applied (čl. 3 st. 6, 6 st. 3 with renumbering, 30 st. 4, 39 st. 4, 40 st. 5, 45 st. 7, 46 st. 5, 52 st. 6-8, 59 st. 2, 61) |
-| fbih | (correction, untitled 'ISPRAVKU') | 33/10 (7. 6. 2010) | Act list only (text needs a subscription); the Constitutional Court cites the Uredba as '83/09, 26/10, 33/10 i 38/10' | **Not read, not applied** |
-| fbih | Uredba o izmjenama Uredbe o šumama | 38/10 (30. 6. 2010) | Ministry `…/sumarstvo-uredbe/Uredba-sum-38-10.pdf` (gazette page, Latin YU font) | Applied (čl. 61) |
-| fbih | Uputstvo (Naputak) o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unapređenje šuma | 44/10 (28. 7. 2010) | Ministry `https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf` (Croatian text) | Read as a lead; **ingested** in MH-705 (section below); point 14 pays the state forest charge '1,0 % od osnovice' etc. |
-| fbih | Presuda Ustavnog suda FBiH U-28/10 (23. 3. 2011) | 34/11 (6. 6. 2011) | `https://www.ustavnisudfbih.ba/hr/open_page_nw.php?l=hr&pid=190` (with the decision of 6. 3. 2012 that it was not executed) | Read: the Uredba may apply six months from publication (point 2); recorded in `meta.json` notes |
-| fbih | Uredba o izmjenama i dopunama Uredbe o šumama | 60/11 (adopted 5. 9. 2011) | Ministry `…/sumarstvo-uredbe/uredba-sum-60-11.pdf` (retyped, headed '60/11'); the act list of 60/11 (14. 9. 2011) does not list it | Applied (čl. 4 st. 2-3, 31 st. 1) |
-
-## FBiH Naputak 44/10 on the forest charges (MH-705)
-
-The instruction the Uredba o šumama's čl. 46 st. 5 (26/10) calls for: payer, place, time limit, base, amount and accounts of each of the
-Uredba's charges (MH-699 read it as a lead for BIH-0619 and BIH-0620; MH-704 rejected both on temporal scope before this ingest). Recipe:
-`scripts/corpus/fbih_forests.py --only instruction`; act `corpus/fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma`. Searched on 2026-12-20: the Ministry's WordPress media API
-(`https://fmpvs.gov.ba/wp-json/wp/v2/media?search=…`: 'naputak', 'uputstvo', 'naknad', 'obracun', '4410', '44-10', 'sumarstvo-pravilnici';
-only the Croatian copy below, no Bosnian one); the act lists of Službene novine FBiH 2010-2026 (`gazette_toc.py --gazette fbih --match
-"NAKNADA ZA ZASTITU" --match NAPUTAK --match "UPUTSTV.*SUM" --match "NACINU OBRACUNAVANJA, ROKOVIMA"`: 44/10 of 28. 7. 2010 under the
-Bosnian title 'UPUTSTVO O NAČINU OBRAČUNAVANJA, ROKOVIMA I POSTUPKU PLAĆANJA NAKNADA ZA ZAŠTITU I UNAPREĐENJE ŠUMA', no amending or
-repealing act; the other matches are unrelated veterinary, plant health, railway and medical instructions; issues 2012/072, 2018/090,
-2019/059, 061, 2022/004, 005 list no act and stay unchecked). The gazette's own text on sluzbenilist.ba needs a subscription.
-
-| Legal order | Act | Gazette | Source | Status |
-|---|---|---|---|---|
-| fbih | Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unaprjeđenje šuma | 44/10 (28. 7. 2010) | Ministry `https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf` (6 pages, Croatian, text layer in Segoe UI, PDF dated 25. 9. 2015; headed 'Službene novine Federacije BiH, broj 44/10'; a retyped copy, not the gazette page) | **Ingested** (MH-705) as the text, points 1-54 as entries `čl. 1` … `čl. 54`; the form Obrazac ONŠ (page 5, a JPEG image, no text layer) read and not ingested |
-
-## FBiH veterinary charge rulebooks (MH-707)
-
-The two rulebooks the payment rulebook cites for the kinds of tač. 5.12.1 rbr. 1 and 4 (tač. 5.12.2, 5.12.5), which MH-700's schedule
-`fbih-uplata-512` left with raw gaps (examinations not by the cantonal inspection). Recipe: `scripts/corpus/fbih_veterinary_charges.py`
-(edits `scripts/corpus/amendments/fbih-pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine.json`;
-norms `scripts/corpus/fbih_veterinary_charges_norms.py`). Searched on 2026-12-20: the Federal Ministry of Agriculture, Water Management
-and Forestry (fmpvs.gov.ba): the WordPress media search (`/wp-json/wp/v2/media?search=naknad`, `…=pregled`, `…=svjedod`) finds only a draft
-new rulebook on the charges ('Propisi u pripremi', `/wp-content/uploads/2017/Veterinarstvo/Propisi-priprema/4-NOVI-PRAVILNIK-O-VISINI-NAKNADE-11-02-2019-bos-za-web-site.pdf`,
-not read) and a draft amendment of 2018 (`IZMJENA-PRAVILNIKA-O-NADOKNADI-2018-.pdf`, not read); the page 'Veterinarstvo pravilnici'
-(`https://fmpvs.gov.ba/veterinarstvo-pravilnici/`, whose body the pages API returns empty, read as HTML) lists each rulebook with its
-gazette number and a PDF of the gazette pages. The same page lists state rulebooks with the same gazette numbers in Službeni glasnik BiH
-(51/11 and 6/12 on classical swine fever, 55/12 on BSE status): their files (`7-1vet-prav5111.pdf`, `10-1vet-prav5512.pdf`) are not these
-acts. The act lists of Službene novine Federacije BiH 2009-2026 (`gazette_toc.py --gazette fbih --match 'ZDRAVSTVENE PREGLEDE' --match
-SVJEDO --match 'STANJU ZIVOTINJA' --match 'VISINI NAKNAD' --match VETERINARSTV`; the act list prints 51/11's title 'VETERINARSKO-
-ZDRAVSTVENE' with a space, so match on 'ZDRAVSTVENE PREGLEDE'; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 list no act):
-the four acts below, the rulebooks they replaced (18/09 both; 57/09, 66/09, 5/10, 28/10 the examinations one) and no later amending or
-repealing act. The Government's registers (fbihvlada.gov.ba) were not searched: the Ministry's copies are gazette pages. The Ministry's server sends no
-intermediate certificate; its files are read without checking the chain (as `fbih_forests.py`).
-
-| Legal order | Act | Gazette | Source | Status |
-|---|---|---|---|---|
-| fbih | Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine | 51/11 (10. 8. 2011) | Ministry `https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5111.pdf` (gazette pages 22-, Bosnian, Croatian and Serbian texts; Latin YU font CC-TimesRoman, the Serbian in Times-C; also a decision of the Ministry of Finance on the same pages) | **Ingested** (MH-707) as the base text, Bosnian; read with a word gap of 0.08 em (the Bosnian columns are justified tightly); 'od5do10t' and like spots set apart, checked against the Croatian text |
-| fbih | Pravilnik o izmjenama i dopunama Pravilnika o visini naknade … | 55/12 (27. 6. 2012), no. 1212 | Ministry `…/Veterinarstvo-pravilnici/vet-prav5512a.pdf` (gazette pages, Unicode; also holds no. 1213 below) | Applied (čl. 21 st. 1, 22, 23 deleted, 24, 25, 28); čl. 7-8 change the forms, not applied |
-| fbih | Pravilnik o izmjenama i dopunama Pravilnika o visini naknade … | 5/16 (22. 1. 2016), no. 107 | Ministry `…/Veterinarstvo-pravilnici/vet-prav516a.pdf` (gazette page 121) | Applied (čl. 3 alineja 2, 24 st. 2, new st. 3) |
-| fbih | Pravilnik o izmjenama Pravilnika o visini i načinu raspodjele sredstava … (title without 'naknade') | 62/21 (6. 8. 2021) | Ministry `https://fmpvs.gov.ba/wp-content/uploads/2021/08/vet-prav6221.pdf` (two gazette pages; the first cut by the crop box, the second holds the act in three languages) | Applied (čl. 27 alineja 2 deleted, čl. 28 replaced); čl. 3-4 change the forms, not applied. Not cited by the payment rulebook |
-| fbih | Pravilnik o visini i načinu raspodjele naknada za svjedodžbu o zdravstvenom stanju životinja | 55/12 (27. 6. 2012), no. 1213 | Ministry `…/Veterinarstvo-pravilnici/vet-prav5512.pdf` (gazette pages 76-, three languages; the Bosnian text agrees line for line with the copy in `vet-prav5512a.pdf`) | **Ingested** (MH-707) as published; the table of čl. 3 set back to its rows by the baselines of the page |
 
 ## FBiH planning decrees (MH-751, MH-848)
 
@@ -273,20 +202,44 @@ this court as 'PRESUDU' without the law's name; all archived judgments were matc
   explanation says U-64/17 found the fee for use, the 'trajna renta', contrary to the Constitution) and a proposal of 2021
   (`…/Materijali%20u%20proceduri_2021/Prijedlog-zakona-grad-zemljiste-Federacije-BiH-bos.pdf`).
 
-## FBiH law on the survey and cadastre of real property (MH-1464)
+## FBiH law on the survey and cadastre of real property (MH-1464, MH-1471)
 
 `corpus/fbih/zakon-o-premjeru-i-katastru-nekretnina`, built by `scripts/corpus/fbih_cadastre.py`. Probed on 2026-12-24.
-All files but the last two rows are on the Federal Administration's page `https://www.fgu.com.ba/zakoni-i-pravilnici/`
-(PDFs under `/fgu-wp/wp-content/uploads/2026/11/`, open to the runner, some scans; `jbig2.py` renders them).
+The gazettes of 1984–1990 are whole issues, scanned, on `https://www.sistory.si/media/legacy/publikacije/55001-56000/`
+(`corpus/sources/fbih.md`, section on sistory.si). The Federal Administration's page is
+`https://www.fgu.com.ba/zakoni-i-pravilnici/` (PDFs under `/fgu-wp/wp-content/uploads/2026/11/`; `jbig2.py` renders the scans).
 
 | Text | File or place | Use |
 |---|---|---|
-| "Službeni list SRBiH" 22/84, as adopted | `Zakon-o-premjeru-i-katastru-nekretnina-SRBiH.pdf`, scan | **the text**, transcribed |
-| 12/87, 26/90, 36/90 | not found; the law as amended by them is printed in the 1991 commentary, `Komentari-zakona.pdf`, scan | **applied** from the book's text of the law |
-| 61/22 (3. 8. 2022) | gazette page, text layer; also the Government's register, item 37 of 2022 | **applied** |
-| "Službeni list RBiH" 4/93, 13/94 | not found on an official site | **not applied**: the fines of čl. 194–197 at least |
+| "Službeni list SRBiH" 22/84 (11. 7. 1984), act 175, pp. 649–667 | sistory.si `55302/SL_SR_BIH_1984-07-11_022.pdf` | **the text**, transcribed |
+| 12/87 (20. 5. 1987), act 122, p. 368, Cyrillic | sistory.si `55439/SL_SR_BIH_1987-05-20_012.pdf` | **applied**: fines, čl. 194–197 |
+| 26/90 (25. 9. 1990), act 705, p. 764, Cyrillic | sistory.si `55593/SV_SR_BIH_1990-09-25_026.pdf` | **applied**: the same fines |
+| 36/90 (22. 11. 1990), act 825, pp. 992–994, Cyrillic | sistory.si `55603/SV_SR_BIH_1990-11-22_036.pdf` | **applied**: everything else |
+| 61/22 (3. 8. 2022) | fgu.com.ba, gazette page, text layer; also the Government's register, item 37 of 2022 | **applied** |
+| "Službeni list RBiH" 4/93, 13/94 | **not found** (below) | **not applied**: the fines of čl. 194–197 at least |
+| 22/84, a reprint | fgu.com.ba `Zakon-o-premjeru-i-katastru-nekretnina-SRBiH.pdf`, scan | first transcription; has typing errors, corrected from the gazette |
+| Commentary of 1991 with the law's text | fgu.com.ba `Komentari-zakona.pdf`, scan | used in MH-1464, replaced by the gazettes |
 | An advocate's compilation listing 22/84 to 61/22, without 13/94 | advokat-prnjavorac.com | compared only, not a source |
 
+- **What the gazettes changed in the text**: about 47 places of 22/84 (čl. 163 st. 2 'nije podnijet', not 'bude podnesen');
+  čl. 62 st. 3 and 65 st. 1 keep the Administration's old name (36/90 čl. 31 does not list them); čl. 87 keeps the number
+  7; čl. 97 item 5 'privremeno pravo korišćenja'; čl. 118 'br. 38/78 i 4/89'. In čl. 29, 207 and 211, where the commentary
+  was not followed, no law of 1987 or 1990 changes the words of 22/84.
+- **Search for 4/93 and 13/94 (MH-1471)**. No copy found in:
+  - fgu.com.ba: all PDFs linked on the laws page (its Wayback listing gave a service error);
+  - sistory.si: the issues seen end in 1990; its own search page is closed to automated requests, so only a web search of the site;
+  - Internet Archive: 12 issues of the SRBiH gazette, none of RBiH;
+  - sluzbenilist.ba (publisher): home page, registers of published gazettes (seen back to 2012), first 600 files of its Wayback listing;
+  - Archive of FBiH (arhivfbih.gov.ba, 'Službena glasila'): lists "Službeni list SR BiH" 1994–1997 and the Službene novine
+    FBiH, on paper only: **may hold 13/94**;
+  - Archive of BiH: home page only (Wayback listing: service error); National and University Library: the collection menu of
+    kolekcije.nub.ba shows no gazettes (its search was not used), digital.nub.ba does not answer;
+  - fmeri.gov.ba and zavidovici.ba post single pages of the RBiH gazette (39/93; 6/92, 8/93), not these;
+  - FAOLEX (bih145408) is a commercial database's copy, not used; Google Books has 1993–1996 without a readable text;
+    Scribd has 44 and 49/1990; the catalogues of the University of Chicago and Stanford list the SRBiH gazette in print.
+  - Lead, not verified: other sources cite 13/94 as the law confirming decrees with the force of law (9. 6. 1994), so
+    it may only confirm 4/93. The pages are for a library or the Archive of FBiH.
+- **Also in these issues**: 12/87 (act 121) and 26/90 (act 706) amend the Zakon o premjeru i katastru zemljišta (MH-1470).
 - **Amendment check**: act lists of Službene novine FBiH 1994–2026 (matches KATAST, PREMJER, GEODETSK): 61/22 only; the
   Government still publishes yearly plans for establishing the cadastre (20/26). A new law is a draft (14. 1. 2026).
 - The Zakon o premjeru i katastru zemljišta, which governs the land cadastre where no real property cadastre is
@@ -301,7 +254,8 @@ All files but the last two rows are on the Federal Administration's page `https:
 |---|---|---|
 | "Službeni list SRBiH" 14/78, as adopted | `Zakon-o-premjeru-i-katastru-zemljista.pdf`, scan with a poor OCR layer | **the text**, transcribed |
 | 61/22 (3. 8. 2022, item 1430) | `Zakon-o-dopunama-zakona-o-premjeru-i-katastru-zemljista.pdf`, gazette page, text layer; also the Government's register, item 36 of 2022 | **applied** |
-| "Službeni list SRBiH" 12/87, 26/90; "Službeni list RBiH" 4/93, 13/94 | not found: not among the PDFs of the Administration's page, nor in the first 60 matching addresses of its archived site (Wayback Machine), nor by web search; act texts on sluzbenilist.ba need a subscription | **not applied**: the fines of čl. 92–93 at least |
+| "Službeni list SRBiH" 12/87 (act 121), 26/90 (act 706) | found by MH-1471: the sistory.si files of the section above | **not applied yet** |
+| "Službeni list RBiH" 4/93, 13/94 | not found (search: section above): not among the PDFs of the Administration's page, nor in the first 60 matching addresses of its archived site (Wayback Machine), nor by web search; act texts on sluzbenilist.ba need a subscription | **not applied**: the fines of čl. 92–93 at least |
 | An advocate's compilation listing 14/78 to 61/22 | advokat-prnjavorac.com | compared only, not a source |
 
-- The four missing issues also amend the law on real property: if MH-1471 finds their pages, apply them here too.
+- MH-1471 found 12/87 and 26/90, which also amend this law; applying them here is a follow-up issue.

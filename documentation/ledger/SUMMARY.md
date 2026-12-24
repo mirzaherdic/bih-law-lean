@@ -12,15 +12,15 @@ Acts: 580 (553 with extracted norms). Techniques: 10. Pairs: 5800.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 10 | 27 | 97 | 201 | 0 | 0 | 0 | 245 | 335 |
-| finite_case | 7 | 27 | 146 | 125 | 2 | 19 | 227 | 27 | 305 |
-| threshold_grid | 10 | 27 | 152 | 111 | 38 | 74 | 160 | 8 | 300 |
-| dead_rule | 12 | 27 | 22 | 259 | 0 | 0 | 6 | 254 | 320 |
-| impossible_duty | 12 | 27 | 23 | 261 | 0 | 0 | 6 | 251 | 323 |
-| definition_defect | 10 | 0 | 45 | 48 | 0 | 0 | 58 | 419 | 103 |
-| gap | 12 | 27 | 22 | 330 | 1 | 0 | 6 | 182 | 391 |
-| temporal_scope | 11 | 27 | 23 | 324 | 0 | 0 | 31 | 164 | 385 |
-| joint_compliance | 9 | 27 | 165 | 136 | 0 | 35 | 207 | 1 | 337 |
+| semantic | 11 | 27 | 97 | 200 | 0 | 0 | 0 | 245 | 335 |
+| finite_case | 8 | 27 | 146 | 125 | 2 | 18 | 227 | 27 | 306 |
+| threshold_grid | 11 | 27 | 152 | 111 | 38 | 74 | 159 | 8 | 301 |
+| dead_rule | 13 | 27 | 22 | 259 | 0 | 0 | 6 | 253 | 321 |
+| impossible_duty | 13 | 27 | 23 | 261 | 0 | 0 | 6 | 250 | 324 |
+| definition_defect | 11 | 0 | 45 | 48 | 0 | 0 | 58 | 418 | 104 |
+| gap | 13 | 27 | 22 | 329 | 1 | 0 | 6 | 182 | 391 |
+| temporal_scope | 12 | 27 | 23 | 323 | 0 | 0 | 31 | 164 | 385 |
+| joint_compliance | 10 | 27 | 165 | 136 | 0 | 35 | 206 | 1 | 338 |
 | amendment_regression | 3 | 0 | 190 | 2 | 0 | 109 | 246 | 30 | 195 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -39,7 +39,7 @@ Acts: 580 (553 with extracted norms). Techniques: 10. Pairs: 5800.
 | other | 30 | 16 | 308 | 446 | 9 | 80 | 458 | 693 | 800 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 61 | 138 | 0 | 7 | 25 | 49 | 199 |
-| property | 4 | 0 | 87 | 155 | 0 | 21 | 33 | 60 | 246 |
+| property | 13 | 0 | 87 | 152 | 0 | 20 | 31 | 57 | 252 |
 | spatial-planning | 0 | 0 | 10 | 36 | 0 | 5 | 76 | 33 | 46 |
 | taxes | 2 | 96 | 62 | 154 | 0 | 14 | 14 | 58 | 314 |
 
@@ -58,7 +58,7 @@ Acts: 580 (553 with extracted norms). Techniques: 10. Pairs: 5800.
 | canton-unsko-sanski | 0 | 0 | 9 | 108 | 1 | 10 | 24 | 28 | 117 |
 | canton-zapadnohercegovacki | 21 | 0 | 30 | 56 | 2 | 23 | 77 | 131 | 107 |
 | canton-zenicko-dobojski | 0 | 0 | 11 | 37 | 3 | 8 | 30 | 71 | 48 |
-| fbih | 28 | 88 | 195 | 427 | 8 | 56 | 223 | 365 | 738 |
+| fbih | 37 | 88 | 195 | 424 | 8 | 55 | 221 | 362 | 744 |
 | rs | 0 | 32 | 305 | 473 | 0 | 42 | 83 | 125 | 810 |
 | state | 29 | 48 | 211 | 358 | 0 | 32 | 209 | 333 | 646 |
 
@@ -373,7 +373,7 @@ Acts: 580 (553 with extracted norms). Techniques: 10. Pairs: 5800.
 | `fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-porezu-na-dohodak` | searched | partial | partial | searched | partial | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-prekrsajima` | searched | searched | limited | searched | searched | searched | limited | searched | not_applicable | pending |
-| `fbih/zakon-o-premjeru-i-katastru-nekretnina` | partial | unsupported | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
+| `fbih/zakon-o-premjeru-i-katastru-nekretnina` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `fbih/zakon-o-premjeru-i-katastru-zemljista` | partial | not_applicable | not_applicable | searched | searched | partial | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | not_applicable | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
