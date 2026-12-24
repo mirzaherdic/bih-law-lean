@@ -92,6 +92,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Tuzlanski kanton pay law of the authorities (MH-980, the Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona 2/25; Croatian) | `conventions/internal-affairs--civil-service.md` |
 | Kanton 10 / Hercegbosanska županija budget users' pay law (MH-885, the Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije 8/22 with 9/22, 1/24; Croatian) | `conventions/internal-affairs--civil-service.md` |
 | Hercegovačko-neretvanski kanton Constitution and Zakon o Vladi (MH-1326; Bosnian) | `conventions/internal-affairs--civil-service.md` |
+| Office work rulebooks (MH-1373, FBiH 96/19 with 91/23, Bosnian; Zapadnohercegovački kanton 1/21, Croatian) | `conventions/internal-affairs--civil-service.md` |
 | Labour laws (MH-69) | `conventions/labour.md` |
 | Labour bylaws (MH-70) | `conventions/labour.md` |
 | Representativeness and peaceful settlement of labour disputes (MH-1000, the FBiH laws 103/21 and 49/21) | `conventions/labour.md` |
@@ -128,24 +129,21 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Bylaws on the personal number, subsequent entry and special travel documents (MH-1024) | `notes/state.md` |
 | Zakon o graničnoj kontroli, Zakon o Graničnoj policiji, Zakon o prebivalištu i boravištu, Zakon o strancima (MH-878) | `notes/state.md` |
 | Zakon o zaštiti tajnih podataka (MH-899) | `notes/state.md` |
-| Pravilnik o bližim uvjetima prostora, opreme i kadra … u zdravstvenim ustanovama (MH-514, MH-515) | `notes/fbih.md` |
 | Zakon o organizaciji organa uprave u FBiH (MH-513) | `notes/fbih.md` |
 | Zakon o inspekcijama FBiH (MH-530) | `notes/fbih.md` |
-| Zakon o apotekarskoj djelatnosti (MH-802) | `notes/fbih.md` |
 | Porodični zakon FBiH (MH-1251) | `notes/fbih.md` |
 | Zakon o ličnom imenu (MH-870) | `notes/fbih.md` |
 | Zakon o matičnim knjigama (MH-890) | `notes/fbih.md` |
 | Uputstvo o načinu vođenja matičnih knjiga (MH-972) | `notes/fbih.md` |
 | Rulebooks on inspection of registers, the electronic base and entry of citizenship (MH-1025) | `notes/fbih.md` |
 | Rulebooks on the registrars' exam and training, technical protection, forms and birth and death reports; prices (MH-1055) | `notes/fbih.md` |
-| Pharmacy rulebooks (MH-873) | `notes/fbih.md` |
 | Zakon o udruženjima i fondacijama (MH-996) | `notes/fbih.md` |
 | Zakon o upravnim sporovima (MH-996) | `notes/fbih.md` |
 | Uredba sa zakonskom snagom o ustanovama (MH-1185) | `notes/fbih.md` |
 | Zakon o ustanovama: which canton has a law of its own (MH-1190) | `notes/fbih.md` |
 | Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih.md` |
-| Rulebook on specialisations of health workers and health associates (MH-1159) | `notes/fbih.md` |
 | Zakon o principima lokalne samouprave (MH-1354) | `notes/fbih.md` |
+| Pravilnik o kancelarijskom poslovanju (MH-1373) | `notes/fbih.md` |
 | Zakon o prekršajima (MH-939) | `notes/fbih--criminal-law.md` |
 | Zakon o izvršenju krivičnih sankcija FBiH (MH-1310) | `notes/fbih--criminal-law.md` |
 | Krivični zakon FBiH (MH-1292) | `notes/fbih--criminal-law.md` |
@@ -162,6 +160,10 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o dugu, zaduživanju i garancijama u Federaciji BiH (MH-1081) | `notes/fbih--finance.md` |
 | Bylaws of the debt law 45/25 (MH-1091) | `notes/fbih--finance.md` |
 | Zakon o budžetima u Federaciji Bosne i Hercegovine (MH-1068) | `notes/fbih--finance.md` |
+| Pravilnik o bližim uvjetima prostora, opreme i kadra … u zdravstvenim ustanovama (MH-514, MH-515) | `notes/fbih--health.md` |
+| Zakon o apotekarskoj djelatnosti (MH-802) | `notes/fbih--health.md` |
+| Pharmacy rulebooks (MH-873) | `notes/fbih--health.md` |
+| Rulebook on specialisations of health workers and health associates (MH-1159) | `notes/fbih--health.md` |
 | Zakon o državnoj službi and Zakon o namještenicima (MH-792) | `notes/fbih--labour-and-civil-service.md` |
 | Zakon o plaćama i naknadama u organima vlasti (MH-864) | `notes/fbih--labour-and-civil-service.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-896) | `notes/fbih--labour-and-civil-service.md` |
@@ -249,7 +251,6 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Health care laws (MH-213) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o unutarnjim poslovima and Zakon o policijskim službenicima (MH-215) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-797) | `notes/canton-zapadnohercegovacki.md` |
-| Spatial planning and construction laws (MH-217) | `notes/canton-zapadnohercegovacki.md` |
 | Preschool, adult education, recognition and education inspection laws (MH-795) | `notes/canton-zapadnohercegovacki.md` |
 | Textbook law (MH-865) | `notes/canton-zapadnohercegovacki.md` |
 | Civil service laws and the budget users' pay law (MH-869) | `notes/canton-zapadnohercegovacki.md` |
@@ -260,6 +261,8 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Elected officials' rights law and the 2026 budget execution law (MH-993) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o proračunima (MH-1038) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o ustanovama (MH-1199) | `notes/canton-zapadnohercegovacki.md` |
+| Pravilnik o uredskom poslovanju (MH-1373) | `notes/canton-zapadnohercegovacki.md` |
+| Spatial planning and construction laws (MH-217) | `notes/canton-zapadnohercegovacki--spatial-planning.md` |
 | Health care laws (MH-177) | `notes/canton-zenicko-dobojski.md` |
 | Zakon o prostornom uređenju i građenju (MH-181) | `notes/canton-zenicko-dobojski.md` |
 | Internal affairs laws (MH-179) | `notes/canton-zenicko-dobojski.md` |

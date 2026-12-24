@@ -188,4 +188,4 @@ Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine (Federal 
 - **Amendment check**: act lists of Službene novine FBiH 2019–2026 (`gazette_toc.py --match "KANCELARIJSKOM POSL" --match "UREDSKOM POSL"`, 24. 12. 2026): 73/19
   (4. 10. 2019), 96/19 and 91/23 only. Issues 2019/059, 061, 2022/004, 005 not conclusive.
 - `several.md`, "Administrative procedure bylaws (MH-58)", left the legal basis open: it is 35/05 čl. 153 st. 1 (preamble of 96/19).
-- **Norms**: not extracted yet.
+- **Norms**: 499 (MH-1373; `corpus/notes/fbih.md`).

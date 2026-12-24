@@ -10,68 +10,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/fbih--criminal-law.md`: criminal code, execution of sanctions, misdemeanours.
 `corpus/notes/fbih--property-and-planning.md`: land, spatial planning, building, forests, veterinary charges, crafts.
 `corpus/notes/fbih--labour-and-civil-service.md`: labour, safety at work, civil service and pay.
-
-## Pravilnik o bližim uvjetima prostora, opreme i kadra … u zdravstvenim ustanovama (MH-514, MH-515)
-
-Acts: `fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama`
-
-- The FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u
-  zdravstvenim ustanovama (5/20, Croatian text: 'članak', 'stavak', 'točka'; MH-514 čl. 1–88, MH-515 čl. 89–222) follows MH-477. Addressees: `health care institution (zdravstvena ustanova)` for the general conditions (čl. 1–17),
-  `health care institution (dom zdravlja)` with the activity, room or centre after a semicolon (`…; djelatnost obiteljske
-  medicine`, `…; zubotehnički laboratorij`, `…; Centar za rani rast i razvoj`), `health care institution (ustanova za
-  palijativnu njegu)`, `health care institution (inpatient; stacionarna ustanova)` (čl. 5 st. 4), `health care institution
-  (bolnica)` (čl. 13 st. 2), and `secondary health care (sekundarna razina zdravstvene zaštite)` for the definitions of čl. 88.
-  General building conditions (čl. 2) have one norm per item; a room list (čl. 19 st. 2, 20, 25 st. 1, 27, 30 st. 1 and 4,
-  35, 38, 42, 45, 54, 57 st. 1, 60 st. 1, 63, 67 st. 1, 72 st. 1, 78 st. 2, 85 st. 1) is one norm on the paragraph naming every
-  item in order, with a `covered` record, and an item that carries its own condition or number (čl. 19 st. 2 tač. g, h; 45
-  tač. a; 67 st. 1 tač. a, g; 85 st. 1 tač. f) has a further norm of its own. An equipment inventory printed in one paragraph
-  is one norm whose `action` names every item in order (in English, the act's misprints noted: 'Ischiara', 'ortoreter'), with
-  the condition 'inventory of equipment (minimum, čl. 1 st. 2)'; inventories lettered by room (čl. 31, 58) have one norm per
-  item. A staffing standard is one norm per paragraph or item (MH-126): `<profession>_count` (`doctor_count`, `nurse_count`,
-  `nurse_higher_education_count`, `nurse_secondary_education_count`, `doctor_specialist_paediatrics_count`, …; `_min` where
-  the text says 'najmanje'; one of each post read, with a condition, where the text lists posts without numbers), and ratios
-  as `beds_per_doctor`, `beds_per_nurse`, `patients_per_doctor`, `patients_per_nurse_team`, `patients_per_physiotherapist`,
-  `hours_per_day`, `nurse_higher_education_percent`. 'U pravilu' is the condition 'as a rule (u pravilu)' on an obligation;
-  'preporučena' oprema (čl. 34 st. 1 tač. a) a `permission` with the condition 'recommended (preporučena), not required'.
-  Lighting is `lux_min` / `lux_max` (`lux` for a single figure; čl. 4 st. 2 prints the unit once, at the end), areas
-  `area_m2_min` / `area_m2_above`, further keys `width_cm_min`, `air_changes_per_hour_min` / `_max`, `probes_count_min`,
-  `instrument_sets_count_min`, `tube_sizes_count_min`, `bathtubs_count_min`, `beds_count_max`, `current_ma_min` / `_max`,
-  `voltage_kv_min` / `_max`, `rectifiers_count_min` / `_max`, `wavelength_nm_min` / `_max`, `analyses_per_hour_min`. The
-  provisions the Pravilnik o izmjenama i dopunama 1/26 wrote (applied in MH-516, its Bosnian text: 'član', 'stav', 'tačka')
-  carry a condition naming the 1/26 article, its entry into force (17 January 2026) and day of application (1 January 2027,
-  `applies_from`; čl. 118a, 155 st. 3 and 157 st. 3 from 17 January 2026, čl. 76 st. 2 tač. d from 1 July 2027) and that the
-  5/20 wording, not in the corpus, applies until then, as the Naredba's 1/26 norms do (MH-411); `health care institution
-  (dom zdravlja; …)` takes the activity as 1/26 names it (`patronažna djelatnost / zdravstvena njega u zajednici`,
-  `djelatnost imunizacije`, `centar za unapređenje mentalnog zdravlja djece i omladine`, `Centar za promociju zdravlja i
-  prevenciju bolesti`), čl. 118a has `health care institution (ordinacija za minimalne invazivne i nehirurške zahvate)` and
-  `chamber (…)`, and čl. 217 and 218 as 1/26 wrote them have `minister (cantonal or federal minister of health, by
-  competence; …)` and the appeal of 15 days as a `permission`; čl. 89 st. 7 (the old st. 8, renumbered by 1/26) keeps its
-  norm with a condition saying so. References that name another title or no existing paragraph (čl. 52 st. 1
-  'Zakonom o zaštiti od zračenja i radijacijskoj sigurnosti'; čl. 31 'stavak (1)' in an article without paragraphs) are
-  quoted as printed with a condition 'reference as printed: …'.
-  Chapters IV–VII (MH-515) add `health care institution (poliklinika)`, `(stomatološka poliklinika)`, `(bolnica)`,
-  `(kantonalna bolnica)`, `(opća bolnica)`, `(specijalna bolnica)`, `(lječilište)`, `(zavod)`, `(Zavod za javno zdravstvo
-  Federacije BiH)`, `(Zavod za transfuzijsku medicinu Federacije BiH)`, `(zavod za javno zdravstvo kantona)`, `(zavod za
-  medicinu rada kantona)`, `(zavod za bolesti ovisnosti kantona)`, `(zavod za sportsku medicinu kantona)`, each with the
-  surgery, laboratory, department or space after a semicolon as the text names it (`(poliklinika; ordinacija interne
-  medicine)`, `(bolnica; operacijski blok)`, `(opća bolnica; odjel pedijatrije)`); the verification procedure (čl. 215–218)
-  has `health care institution (zdravstvena ustanova)`, `competent ministry of health (nadležno ministarstvo zdravstva)`,
-  `minister (competent minister of health; nadležni ministar zdravstva)` and `expert commission (stručno povjerenstvo)`. A
-  definition article ('Bolnica je zdravstvena ustanova koja …') is a `definition` norm on the institution. Hospital numbers
-  are values (MH-496 compares them with the USK rulebook): per-bed areas `area_m2_min` (čl. 145, one norm per item, item f)
-  with `distance_between_beds_cm` / `distance_from_wall_cm`), theatres `count_min` with `beds` / `beds_per_additional_theatre`
-  (čl. 139 st. 3, the USK keys), `beds_count_min` / `beds_count_max`, `beds_per_bathtub`, `icu_beds_count`,
-  `area_m2_per_bed_min`, `area_m2_per_additional_bed_pair`. Staffing lists whose lead-in says 'najmanje' (čl. 155 st. 1, 194,
-  205) give every post as `<profession>_count_min` and ratios as `patients_per_<post>_max` / `beds_per_nurse_max`; čl. 155 st. 1
-  is a `permission` on the lead-in ('može se oformiti … ukoliko glede kadra ima najmanje', as čl. 21) and one `obligation` per
-  item, items f)–q) with the condition that the hospital has that department (čl. 149 requires only five). Dash lists inside
-  lettered items are one norm per dash on the item, named "(item N)"; the documents of a verification request (čl. 215 st. 2)
-  one norm per item and per dash. Temperatures whose degree sign the text layer lost ('+40C' for +4 °C, čl. 121 st. 2) are
-  read with a condition; čl. 191 'hladnjak na 30°C' (no sign) is left unclear. References with no article (čl. 97 'u domu
-  zdravlja', čl. 124, 146 st. 1) give the articles read in `refs` with a condition; 'reference as printed' marks čl. 130 tač. b
-  ('točkom a) stavka 1.' in an article without paragraphs) and čl. 215 st. 3 ('stavka (1) točka d)'; st. (2) tač. d) meant);
-  čl. 202 (headed 'Oprema zavoda za medicinu rada', naming the zavod za javno zdravstvo kantona) is read as the zavod za
-  medicinu rada with a condition 'addressee as printed: …'.
+`corpus/notes/fbih--health.md`: health institutions, pharmacies, specialisations of health workers..
 
 ## Zakon o organizaciji organa uprave u FBiH (MH-513)
 
@@ -118,27 +57,6 @@ Acts: `fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine`
   norms on the numbered item. Items printed '1.' (čl. 23) or '-' (čl. 121 st. 2, čl. 133) have no `tač.` form. Penal provisions
   (čl. 165–167): one norm per listed conduct with the paragraph's fine range. Further value keys: `days_per_year_max`,
   `duration_days`, `experience_years_min`, `count_max`.
-
-## Zakon o apotekarskoj djelatnosti (MH-802)
-
-Acts: `fbih/zakon-o-apotekarskoj-djelatnosti`
-
-- The FBiH Zakon o apotekarskoj djelatnosti (MH-802, 40/10) uses the MH-125 addressees of `corpus/conventions/health.md` in the words of
-  the ŽZH pharmacy law (MH-213), so that the two compare: `health care institution (pharmacy; apoteka zdravstvena ustanova)`, `private
-  practice (pharmacy in private practice; apoteka u privatnoj praksi)`, `health care institution (hospital pharmacy; bolnička apoteka)`,
-  `specialised shop for retail trade in medical devices (…)`, `health worker (master of pharmacy; magistar farmacije)`, `(pharmaceutical
-  technician; farmaceutski tehničar)`, `(pharmacy worker; apotekarski radnik)`, `minister (federal minister of health; …)` and `(cantonal
-  minister of health; …)`, `cantonal ministry of health`, `ministry (Federalno ministarstvo zdravstva)`, `expert commission`,
-  `pharmaceutical inspector (farmaceutski inspektor)` with `(cantonal; …)` or `(federal; …)`, `accreditation agency (AKAZ)`, `chamber`.
-- Paragraphs are cited by position. Items 'a)' and '1)' have `tač.` ids; items '1.' (čl. 4, 61, 65, 66, 68, 69, 73) and '–' (which the
-  act cites as 'alineja') are further norms on the paragraph, named "(item k) …". 'državni Zakon' is the Zakon o lijekovima i medicinskim
-  sredstvima (Službeni glasnik BiH 58/08).
-- References that seem to name another provision than the one meant are kept as printed with a condition "reference as printed: …":
-  čl. 15 st. 1 ('člana 3.', the products are in čl. 4), čl. 52 st. 4 ('st. 1. i 2.', the records are in st. 2 and 3), čl. 65 st. 1
-  item 5 ('član 25. alineja 11.', the substances for galenic medicines are item 12), čl. 66 st. 1 item 3 ('član 25.', the conditions in
-  health care institutions are in čl. 26). All of them exist in the text, so the linter reports none.
-- In force 22. 7. 2010 (published 14. 7. 2010, eighth day). Deadlines from the entry into force: čl. 70 and 72 st. 2 twelve months,
-  čl. 71 sixteen months.
 
 ## Porodični zakon FBiH (MH-1251)
 
@@ -226,24 +144,6 @@ Acts: `fbih/pravilnik-o-posebnom-strucnom-ispitu-za-maticara`, `fbih/pravilnik-o
   (45/13) and st. 4 set two contents for the title page; čl. 6 st. 2 makes an exception from one-sided printing that is one-sided printing
   too, while st. 3 uses both pages of a sheet. Training: čl. 3 has no item 11. Prices: point II cites 'tačke l.'.
 
-## Pharmacy rulebooks (MH-873)
-
-Acts: `fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti`, `fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo`
-
-- The FBiH pharmacy rulebooks (MH-873, 44/12 and 41/12) use the addressees of the Zakon o apotekarskoj djelatnosti (MH-802, above). Added:
-  `health care institution (branch of a pharmacy; ogranak apoteke)`, `(depot of a pharmacy; depo apoteke)`, `(international pharmacy;
-  internacionalna apoteka)`, `(pharmacy; galenic laboratory, galenski laboratorij)`; `pharmacy (apoteka; every organisational form, čl. 2
-  st. 2)` where 44/12 says only 'apoteka'; `founder (osnivač of the pharmacy)`; for 41/12 `person responsible for retail trade in medical
-  devices (…)`.
-- Paragraphs are cited by position; dash items ('alineja') are further norms on the paragraph, named "(item k) …". The items a) to j) of
-  čl. 41a are under its item 3.
-- Measures are in `value`: `area_m2_min`, `distance_m_min`, `population*`, `*_count_min`, `temperature_c_min`/`max`, `lux_min`/`max`, `applies_from`.
-- The inserted čl. 39a, 39b, 41a, 42a, 42b (27/14, from 17. 4. 2014), 47a, 47b (23/13, from 30. 3. 2013) and 47c (36/19, from 6. 6. 2019) carry the
-  amending act as a condition. 27/14 čl. 3 and 5 stay in `amending_acts.jsonl`: čl. 38 and 45–48 apply accordingly to the international
-  pharmacy, čl. 45–48 to the verification of branches and depots; the norms on those articles name this as a condition.
-- References kept as printed with a condition: čl. 41 st. 3 and 4, čl. 42 st. 3, čl. 43 st. 3 (items of 'stav 1.', the list is in st. 2), čl. 46
-  st. 1 ('članom 46.', the procedure is in čl. 45).
-
 ## Zakon o udruženjima i fondacijama (MH-996)
 
 Acts: `fbih/zakon-o-udruzenjima-i-fondacijama`
@@ -316,36 +216,6 @@ Acts: `fbih/zakon-o-federalnom-pravobranilastvu-federalnom-pravobraniteljstvu`
   (bodies without legal personality) against čl. 10 st. 2 and 15 ('pravna lica iz člana 8.'). Čl. 32 cites items 3 and 4 of čl. 28,
   printed as dashes. Čl. 16a (binding instructions to cantonal offices) against the cantons' laws and FBiH Constitution čl. III.
 
-## Rulebook on specialisations of health workers and health associates (MH-1159)
-
-Act: `fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-radnika-i-zdravstvenih-saradnika`
-
-- **Who decides.** The Federal Ministry sets the annual plan on the cantonal ministries' proposal (čl. 11 st. 1 and 4); the federal minister approves
-  each specialisation by a rješenje (čl. 14 st. 4). The cantonal ministry only proposes (čl. 11 st. 2 and 3).
-- **Addressees.** The health addressees of MH-125, and `Federal Minister of Health (federalni ministar zdravstva)`, `Federal Ministry of Health
-  (Ministarstvo)`, `chief mentor (glavni mentor)`, `co-mentor (komentor)`, `trainee specialist or subspecialist (specijalizant, subspecijalizant)`,
-  `applicant for the approval of the specialisation (podnositelj zahtjeva)`, `authorised institution (ovlaštena ustanova)`, `examination commission`.
-  A passive provision that names no body gets the body that acts under the rulebook, with a condition saying so.
-- **Citing.** Paragraphs are numbered '(1)', items 'a)'. The four dashes of čl. 17 st. 4 are conditions of one norm. Čl. 44 has items a), b) and no
-  paragraph number (`čl. 44 tač. a`). Čl. 38 st. 1 begins with b).
-- **99/21 is applied in part.** Čl. 45b and 45c are its Serbian text (Cyrillic), the only part read; čl. 45a and the change its čl. 1 makes are missing
-  (`corpus/sources/fbih.md`). A finding on a provision of this rulebook says so until they are read.
-- **Language versions differ.** Čl. 5 st. 7 cites čl. 110 st. (3) of the law, the Croatian text st. (2) (st. 3 is the one on teaching institutes). Čl. 17
-  st. 4 cites čl. 3, the Croatian čl. 3 and 4; its st. 6 and 8 cite 'alineja četiri', the Croatian 'alineja tri' (the form is in the fourth). Čl. 21 st. 6
-  cites čl. 38 st. (2), the Croatian čl. 37.
-- **Transitional.** The 48 months of čl. 43 st. 2, 44 and 45 ran out on 27. 10. 2024.
-- **Annexes (MH-1177).** Prilog 1–3 hold one row per branch (name, title, duration, conditions as printed); the rows have no numbers, so the norms cite the
-  annex (`Prilog 2`, `#prilog-2.17`) and the quote is the row. `definition`, the trainee as addressee, `duration_months`; two norms where a row prints two
-  durations (family medicine 48 and 36, intensive care medicine 24 and 18). The branches of clinical radiology carry `applies_from` (53/26, 84/26). They are
-  written by `scripts/corpus/fbih_specialisations_annex_norms.py`: rerun it after a rebuild. The teaching programmes are left out.
-- **Leads in the annexes, not findings.** Prilog 2 keeps 'Interventna radiologija' (26 months, neurosurgeons or radiologists; title for radiologists
-  'interventne neuroradiologije') beside 'Intervencijska neuroradiologija' and 'Intervencijska radiologija' (24 months, radiologists) of 53/26. The 36 months of
-  family medicine do not say for whom ('*' unexplained). Abdominal, thoracic, cardiac and vascular surgery, endocrinology, haematology, cardiology, nephrology,
-  rheumatology and pulmonology are both a specialisation (60 months) and a subspecialisation (24).
-- **Leads, not findings.** Čl. 25 st. 2 lets the minister approve a part of the training abroad, while st. 1 and 3 a) and čl. 32 st. 2 d) speak of the whole.
-  Čl. 35 st. 4 and 39 st. 2 cite the applicant 'iz člana 12.' (the application is in čl. 14). Who sets the plan and who approves in the cantonal laws:
-  Posavina čl. 84, Zapadnohercegovački čl. 131 st. 2, Kanton 10 čl. 88 (BIH-0883).
-
 ## Zakon o principima lokalne samouprave (MH-1354)
 
 Acts: `fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine`
@@ -363,3 +233,15 @@ Acts: `fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovi
 - **Spent**: čl. 60a (1. 4. to 30. 9. 2009) and the periods of čl. 58 and 60 st. 2.
 - **Leads, not findings**: čl. 15 st. 1 alineje 7 and 8 against 35/05 čl. 49 st. 4, 50 and 52 st. 1 tač. 3 and 4 (the council founds the services and consents to the
   rulebook); čl. 18 against the Zakon o budžetima čl. 35 (whether and how that article reaches municipalities was not read here).
+
+## Pravilnik o kancelarijskom poslovanju (MH-1373)
+
+Acts: `fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovine`
+
+- 96/19 with 91/23 applied; conventions with the ŽZH rulebook in `corpus/conventions/internal-affairs--civil-service.md` (MH-1373). Provisions 91/23 wrote
+  carry 'as amended / inserted / replaced by 91/23 čl. N (in force 2. 12. 2023)', not where it only renumbered (čl. 11 st. 6, 7; 29 st. 4 to 6; 76 st. 3).
+- **References that miss as printed** (the norms say so): čl. 54 st. 2 sends the recording of the facsimile to čl. 55, but čl. 56 regulates it; čl. 81 st. 3 speaks
+  of the folders 'iz stava (1)', which st. 2 names; čl. 20 st. 4 speaks of a note 'propisan u stavu (1)', which st. 3 describes.
+- **Leads, not findings**: čl. 7 st. 6 ('vode se i u elektronskom obliku', 91/23) against čl. 39 st. 1 ('mogu se voditi elektronski'); čl. 54 st. 2 (the head who uses
+  the facsimile records it at once) against čl. 56 st. 7 (that use is not separately recorded); čl. 9 st. 7 gives '03-1 Državljanstvo' as an example, while
+  čl. 9 st. 3 lists citizenship under 10. The pairs with the ŽZH rulebook are in that canton's notes.

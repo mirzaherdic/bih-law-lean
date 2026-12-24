@@ -221,3 +221,11 @@ Part of `corpus/conventions/internal-affairs.md`, which names the other parts; m
   item have a norm; dashed items are further norms on the article. The points of Amendment VIII are `čl. V.A tač. 1` to `8`. The paragraph
   5/09 added to čl. 3 of the law is printed without a number: its norm stands on `čl. 3`. Value keys: `count`, `count_max`, `term_years`,
   `consecutive_terms_max`, `deadline_days`, `deadline_days_min`, `period_months_min`, `age_years_max`, `percent_max`.
+- Office work rulebooks (MH-1373, FBiH 96/19 with 91/23, Bosnian; Zapadnohercegovački kanton 1/21, Croatian) use one English word for the same thing in both:
+  `body applying the rulebook (organ iz člana 1.)` / `office-work keeper (obveznik vođenja uredskog poslovanja)`, `head of the body (rukovodilac organa)` / `head of
+  the office-work keeper (rukovoditelj)`, `authorised registry employee (ovlašteni zaposlenik pisarnice)` / `registry employee (uposlenik pisarnice)`, `case officer
+  (postupajući službenik / uposlenik obrađivač predmeta)`, `person authorised to use the facsimile (…)`, `commission for the handover (…)`; in `action` `journal`
+  (djelovodnik), `register` (upisnik), `receipt stamp` (prijemni štambilj), `deadline file` (rokovnik), `archive room` (pismohrana), `cover` (omot). A passive
+  provision names the employee whose task it is and carries 'the text names no actor (passive)'. Each classification code is a `definition` norm with its number in
+  `code`, its action opening 'classification code NN (title)', so that codes compare by title. Further value keys: `form_number`, `form_count`, `code_min`,
+  `code_max`, `width_cm`, `height_cm`, `copies`, `checks_per_month_min`, `deadline_working_days`, `applies_from`.
