@@ -13,6 +13,9 @@ osiguranju čl. 22, 36–38; FBiH Zakon o organizaciji organa uprave čl. 31–4
 cantonal government. How čl. 60 and 61 fit U-25/17 (only the principles of čl. 3 bind) is open: MH-982 settles it, and the eight candidates
 below that cite these articles stand or fall with it.
 
+MH-982 settled it (`corpus/notes/fbih.md`, "What binds cantons and local units"): čl. 60 st. 3 and 61 do not bind the canton to the federal numbers.
+MH-1051 rejected BIH-1493 to 1500 with that reason; the weaker rows below (grades V and VI) are not reopened.
+
 ## Candidates added (11)
 
 | Id | Provisions | Kind |
