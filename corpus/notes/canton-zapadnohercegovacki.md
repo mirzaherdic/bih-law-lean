@@ -301,6 +301,9 @@ Acts: `canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja
 - **The base of the salary.** Budget law čl. 29 st. (2) (14/26) sets for 2026 680,00 KM gross and the point 1,00 (1,10 for employees), the two
   figures čl. 5 of the budget users' pay law leaves to it. The Government still sets the meal allowance and the regres (st. (10)).
 - **One fiscal year.** The budget execution law applies to 2026 only (čl. 65); a law for 2027 will replace the base.
+- **Pending amendment (MH-1243).** On 23. 12. 2026 the Assembly adopted an amending law whose bill deletes čl. 50 (borrowing up to 2.000.000 KM in
+  2026), in force the day after publication and applied to the fiscal year 2026. Its gazette text was not found on 2026-12-24, so čl. 50 and its
+  norm stay as 14/26 left them. Before resting a finding on čl. 50, or on čl. 51 for borrowing in 2026 (BIH-1585), look for the published law.
 - **Not in the articles**: 18/11 čl. 9 (ends the earlier rules on advisers), in `meta.json`.
 - **Searched in MH-1037** (BIH-1535 to 1537; `documentation/leads/mh-1037-zzh-officials-budget.md`, with the pairs dropped).
 

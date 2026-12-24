@@ -645,3 +645,22 @@ gives a year for it (to 30. 3. 2025). **No such act was found, so none is ingest
   up to 5/26, no regulation on accessibility.
 - Web searches for the regulation by subject and by the law's wording: nothing.
 - Not read: the gazette's archive (`skupstina-zzh.ba/NarodneNovineApp/nn.aspx`, login) and the inspection administration's site (`uip-zzh.com`, error 522 that day).
+
+## ŽZH: December 2026 amendment of the 2026 budget execution law, not found yet (MH-1243)
+
+Searched on 2026-12-24, the day after the adoption. **No gazette text was found, so nothing is applied**: the act stays at 28/25 with 14/26.
+
+What is known: on 23. 12. 2026 the Assembly adopted, at its 3rd session and by urgent procedure, the 'Prijedlog zakona o izmjeni Zakona o izvršavanju
+Proračuna ŽZH za 2026. godinu' (press release, `https://www.skupstina-zzh.ba/Opsirnije.aspx?id=8092`; it says nothing on the content or on amendments).
+The Government's bill (`https://www.skupstina-zzh.ba/Documents/2026/8089/Prijedlog%20Zakona%20o%20izvrsavanju%20Proracuna%20Zupanije%20Zapadnohercegovacke%20za%202026.%20godi...pdf`,
+SHA-256 `eae4a180e920d0bb3e11fd69d9e9b4198f0ce2bd75a40af3f2e58b5c8a1bf711`, unchanged; p. 3 as read in MH-946) deletes čl. 50. It is a lead, not the law.
+
+- Inspection administration (`https://uip-zzh.com/zakoni-detaljno?id=6` and the home page): 503, server maintenance, at every try. So the police pay law's
+  pp. 847–851 of 14/26 and 27/23 (MH-946) were not looked for there again either.
+- Ministry of Finance (`mfzzh.gov.ba`): register of regulations, budget documents, newest media files and a search for 'izvršavanju': the budget
+  execution laws of 2009, 2013 and 2023 only; the newest media file is of 19. 11. 2026.
+- Assembly: the home page, the budget page (`Default.aspx?id=9`, newest 2024), the call for the session (`Opsirnije.aspx?id=8091`) and the posts
+  8093 to 8100, 8105 and 8110 (empty): the bill only. The gazette's archive needs a login; none was tried.
+- Government (`vladazzh.gov.ba`, 'Dokumenti'): budgets to 2022. Ministry of Justice and Administration (`mpiuzzh.gov.ba/Zakoni.aspx`): not listed.
+- paragraf.ba's free contents page (a lead): the newest issue it lists is 25/2026 of 4. 12. 2026, before the adoption.
+- Wayback Machine: offline (503). Two web searches: press reports of the session and the bill, no gazette text.
