@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1264 · Cross-check: BIH-1260 (driving exams, Zapadnohercegovački kanton) certified; BIH-1263 (national composition of the ŽZH Ministry of Internal Affairs) stays a candidate: the second module proves it too, but the measure (body by body or all bodies together) and the priority rest on readings the text leaves open
 - 2026-12-24 · MH-1266 · BIH-1265 proved once (state instruction 17/15 vs Tuzlanski kanton register rulebook 15/18, 18/22: statements of intent as proof of researchers in the application file), narrowed to the file, not the entry; cross-check filed. The twins BIH-1337 (MH-1290) and BIH-1717 to 1719 (MH-1267) can be decided on the same question.
 - 2026-12-24 · MH-1263 · Certify batch, state residence and identity card laws: BIH-1711 (third appeal), BIH-1712 and 1713 (deregistration due before the identity card may be issued), BIH-1714, 1715 and 1716 (periods counted from 'ovog zakona' that ended before the duty was written) proved once
 - 2026-12-24 · MH-1516 · Ingested the state Zakon o državnoj službi u institucijama BiH (19/02 to 18/24, 80 articles, 12 of them deleted): the Assembly's consolidated text to 93/17 compared with the gazette pages, 18/24 applied by the project; two stale references (čl. 19 to čl. 32 st. 4) found by the linter; norm extraction filed
