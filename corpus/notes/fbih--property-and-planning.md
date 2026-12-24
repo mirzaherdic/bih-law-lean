@@ -234,3 +234,12 @@ Act: `fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine` (60/23)
   planning documents were adopted or the building is being legalised. st. (4) ends it with the conditions for a permanent connection or the removal of the building.
 - The planning law's čl. 100 st. 2 punishes approving such a connection and has no such exception. 60/23 is the later law of the same legal order: whether it takes these two cases out of
   the offence is open (BIH-0770, BIH-0946; the candidate search of 60/23).
+
+## Zakon o električnoj energiji: norms (MH-1454)
+
+Act: `fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine` (60/23)
+
+- Norms of the whole act; conventions: `corpus/conventions/energy-and-communal-services.md`; leads for the candidate search: `documentation/leads/mh-1454-electricity.md`.
+- The penal provisions cite articles without numbered paragraphs as "stav (1)" (čl. 35, 52, 96); `refs` cite them without a paragraph (`čl. 35 tač. d`).
+- čl. 171 st. (4) names no event its year runs from, unlike st. (1), (2), (3) and (5): its norms have no `deadline_from`.
+- čl. 100 applies also to the public supplier and the supplier of last resort (st. (2)); the norms of st. (1) name only the supplier.

@@ -48,6 +48,10 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | The Zeničko-dobojski kanton University law (MH-745: Zakon o Javnoj ustanovi Univerzitet u Zenici, 1/18 – prečišćeni tekst with 10/18, 13/21 and 12/26; Bosnian, Latin) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal education laws of Bosansko-podrinjski kanton Goražde (MH-184 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal preschool and adult education laws of Bosansko-podrinjski kanton Goražde (MH-759 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
+| Electricity laws (MH-1454, the FBiH Zakon o električnoj energiji 60/23) | `conventions/energy-and-communal-services.md` |
+| Value keys of electricity laws (MH-1454) | `conventions/energy-and-communal-services.md` |
+| Lists in electricity laws (MH-1454) | `conventions/energy-and-communal-services.md` |
+| Penal provisions of electricity laws (MH-1454) | `conventions/energy-and-communal-services.md` |
 | Family law (MH-1251, the FBiH Porodični zakon) | `conventions/family.md` |
 | Health insurance and health care laws (MH-125) | `conventions/health.md` |
 | Health insurance bylaws (MH-126) | `conventions/health.md` |
@@ -195,6 +199,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Uredba o uređenju gradilišta … and Uredba o tehničkim svojstvima … građevina (MH-912) | `notes/fbih--property-and-planning.md` |
 | Zakon o građevinskom zemljištu FBiH (MH-1195) | `notes/fbih--property-and-planning.md` |
 | Zakon o električnoj energiji: buildings without a building permit (MH-1453) | `notes/fbih--property-and-planning.md` |
+| Zakon o električnoj energiji: norms (MH-1454) | `notes/fbih--property-and-planning.md` |
 | Правилник о условима за избор у научно-наставна … звања (MH-484) | `notes/rs.md` |
 | Zakon o poljoprivrednom zemljištu (MH-483) | `notes/rs.md` |
 | Zakon o uređenju prostora i građenju (MH-502, MH-503) | `notes/rs.md` |
