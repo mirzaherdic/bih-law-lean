@@ -21,6 +21,8 @@ FBiH Zakon o namještenicima (ZN):
   ispunjavaju sve uvjete internog oglasa o čemu se donosi pisano rješenje'.
 * čl. 23 st. 1: a public advertisement follows only 'ako se upražnjeno radno mjesto namještenika ne može popuniti putem internog
   oglasa'.
+* čl. 30 st. 7: admission for a fixed term goes 'prema odredbama čl. od 23. do 26.', by the public advertisement only (an exception;
+  added by the cross-check, MH-1236).
 
 Does ZN bind the canton? By its own čl. 1, yes. U-27/09 struck the cantons from čl. 1 of another law, the Zakon o državnoj
 službi. Ustav FBiH čl. IV.C.12 takes a law out of application when the Constitutional Court finds *that* law unconstitutional, and
@@ -57,6 +59,8 @@ structure Case where
   employeeOfOtherBody : Bool
   /-- The person is on the list of those who meet all conditions of the internal advertisement (ZN čl. 22 st. 2, 3). -/
   onList : Bool
+  /-- Employment for a fixed term (ZN čl. 30). -/
+  fixedTerm : Bool
   deriving DecidableEq, Repr
 
 /-- What the minister does. -/
@@ -93,18 +97,27 @@ def federal : Norm Case Decision :=
     enacted := 20050816
     scope := fun c => c.inMinistry = true ∧ c.employeePost = true ∧ c.vacant = true ∧
       (∃ n, c.internalAdvertisementDays = some n ∧ 10 ≤ n) ∧ c.employeeOfOtherBody = true ∧ c.onList = true
+    exceptions :=
+      [{ source :=
+           { jurisdiction := .fbih, rank := .law,
+             act := "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+             gazette := "Službene novine Federacije BiH 49/05, 103/21", article := "čl. 30 st. 7" }
+         holds := fun c => c.fixedTerm = true }]
     deontic := .permission fun _ d => d.employs = true ∧ d.afterPublicAdvertisement = false }
 
 /-- Witness: a vacant post of an administrative employee in the Ministry; the internal advertisement was open for ten days; an
-employee of a municipal body applied and meets all its conditions. -/
+employee of a municipal body applied for permanent employment and meets all its conditions. -/
 def witness : Case :=
   { inMinistry := true, foundsEmployment := true, employeePost := true, vacant := true, internalAdvertisementDays := some 10,
-    employeeOfOtherBody := true, onList := true }
+    employeeOfOtherBody := true, onList := true, fixedTerm := false }
 
-/-- The federal law lets the minister employ the person from the list of the internal advertisement; the cantonal law forbids any
+/-- The federal law lets the minister employ the person permanently from the list of the internal advertisement; the cantonal law forbids any
 employment in the Ministry that no public advertisement preceded. Two legal orders, no clause giving way: genuine. -/
 theorem conflict : GenuineConflict federal cantonal :=
-  ⟨witness, ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, ⟨10, rfl, Nat.le_refl _⟩, rfl, rfl⟩,
+  ⟨witness, ⟨⟨⟨rfl, rfl, rfl, ⟨10, rfl, Nat.le_refl _⟩, rfl, rfl⟩,
+      fun _ he => by cases he with
+        | head => exact fun h => Bool.noConfusion h
+        | tail _ h => cases h⟩,
     Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩,
     ⟨true, false⟩, ⟨rfl, rfl⟩, fun h => Bool.noConfusion (h rfl)⟩,
     unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩

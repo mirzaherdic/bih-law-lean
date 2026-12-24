@@ -15,6 +15,8 @@ FBiH Zakon o namještenicima (ZN), which governs the employees of cantonal bodie
 * čl. 52: 'Namještenik disciplinski odgovara za povrede službene dužnosti utvrđene ovim ili drugim zakonom …'.
 * čl. 53 st. 1: 'Povrede službene dužnosti mogu biti lahke i teške.' St. 2: 'Lahke povrede službene dužnosti su: … 2) napuštanje
   posla u toku radnog vremena bez odobrenja, ili iz neopravdanih razloga;'.
+* čl. 53 st. 3: severe breaches are those the Zakon o državnoj službi sets for civil servants; leaving that is also such a breach
+  is severe here too (an exception; added by the cross-check, MH-1236).
 * čl. 54 st. 1: tač. 1 for light breaches 'opomena', 'javna opomena'; tač. 2 for severe ones a fine, suspension of the right to a
   pay rise, or the end of employment.
 
@@ -51,6 +53,8 @@ structure Act where
   permitted : Bool
   /-- 'iz neopravdanih razloga' -/
   unjustifiedReasons : Bool
+  /-- The act is also a breach the Zakon o državnoj službi (čl. 55) sets for civil servants (ZN čl. 53 st. 3). -/
+  civilServiceBreach : Bool
   deriving DecidableEq, Repr
 
 /-- The class of a breach (ZN čl. 53 st. 1). -/
@@ -85,17 +89,26 @@ def federal : Norm Act Class :=
     enacted := 20050816
     scope := fun a => a.inMinistry = true ∧ a.employee = true ∧ a.leftWorkplace = true ∧ a.duringWorkingHours = true ∧
       (a.permitted = false ∨ a.unjustifiedReasons = true)
+    exceptions :=
+      [{ source :=
+           { jurisdiction := .fbih, rank := .law,
+             act := "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+             gazette := "Službene novine Federacije BiH 49/05, 103/21", article := "čl. 53 st. 3" }
+         holds := fun a => a.civilServiceBreach = true }]
     deontic := .duty fun _ c => c = .light }
 
 /-- Witness: an administrative employee of the Ministry leaves the workplace for two hours of working time on a private errand,
 without asking. -/
 def witness : Act :=
   { inMinistry := true, employee := true, leftWorkplace := true, duringWorkingHours := true, ownDecision := true,
-    permitted := false, unjustifiedReasons := true }
+    permitted := false, unjustifiedReasons := true, civilServiceBreach := false }
 
 theorem collide : Collide cantonal federal witness :=
   ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl⟩,
-    Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl, Or.inl rfl⟩,
+    ⟨⟨rfl, rfl, rfl, rfl, Or.inl rfl⟩,
+      fun _ he => by cases he with
+        | head => exact fun h => Bool.noConfusion h
+        | tail _ h => cases h⟩,
     fun _ ⟨h, h'⟩ => Class.noConfusion (h.symm.trans h')⟩
 
 /-- The employee left on their own decision and without permission: a severe breach by čl. 69 tač. 2, a light one by čl. 53 st. 2

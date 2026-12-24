@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1236 · Cross-check: BIH-1164 (employee chosen by an internal advertisement), BIH-1165 (leaving the workplace, severe or light breach) and BIH-1168 (who prescribes the trainee's exam), SBK interior law vs FBiH employees law, proved a second time blind and certified; two federal exceptions added to the first modules of BIH-1164 and BIH-1165
 - 2026-12-24 · MH-1232 · Cross-check certifies BIH-1142, 1143, 1146, 1147 and 1148 (Hercegovačko-neretvanski kanton preschool law: four against the state framework law, one within the act)
 - 2026-12-24 · MH-1233 · Cross-check: BIH-1140, BIH-1141, BIH-1144 and BIH-1145 (Hercegovačko-neretvanski kanton, preschool law) certified; no error found in the first modules
 - 2026-12-24 · MH-1239 · FBiH pay law of the authorities: BIH-1664 (salary base, floor of čl. 5 st. 3 vs ceiling of čl. 59 st. 2) proved once; BIH-1670 (Kanton 10 coefficient) rejected

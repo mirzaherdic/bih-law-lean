@@ -1418,10 +1418,13 @@ import BihLaw.Findings.Bih1161CrossCheck
 import BihLaw.Findings.Bih1162
 import BihLaw.Findings.Bih1163
 import BihLaw.Findings.Bih1164
+import BihLaw.Findings.Bih1164CrossCheck
 import BihLaw.Findings.Bih1165
+import BihLaw.Findings.Bih1165CrossCheck
 import BihLaw.Findings.Bih1166
 import BihLaw.Findings.Bih1167
 import BihLaw.Findings.Bih1168
+import BihLaw.Findings.Bih1168CrossCheck
 import BihLaw.Findings.Bih1180
 import BihLaw.Findings.Bih1180CrossCheck
 import BihLaw.Findings.Bih1181
