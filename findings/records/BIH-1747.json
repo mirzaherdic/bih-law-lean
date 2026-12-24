@@ -5,7 +5,7 @@
   "scope": "intra_act",
   "status": "candidate",
   "severity": "low",
-  "explanation": "Found in MH-978. Situation: the Federal Ministry of Spatial Planning withdraws a designer's or contractor's authorisation. By čl. 58 st. (1) and 70 st. (1) the Ministry keeps a register of the designers, contractors and natural persons to whom an authorisation was issued, extended, changed 'i oduzeto', so the person stays in it as one whose authorisation was withdrawn. By čl. 74 st. (8) the Ministry must delete withdrawn authorisations from the register of authorisations, and by čl. 5 st. (1) tač. f) the registers list authorised persons who have an authorisation. Same body, same register, same event; no later or higher norm among them. Doubts: the entry of a person could stay while the authorisation itself is deleted; čl. 58 st. (2)–(3) and 70 st. (2)–(3) list no field for a withdrawal, so a register without the authorisation (its date and kind of work) would show nothing about it; the internal register and the published table of čl. 5 could also be told apart.",
+  "explanation": "Formalized and proved in MH-1274 (BihLaw.Findings.Bih1747.conflict : GenuineConflict); awaits the cross-check. Čl. 58 st. 1 and 70 st. 1 name the persons whose authorisation was withdrawn as persons the register covers, and for the persons of st. 1 the register contains the date and the kind of the authorisation (st. 2 and 3; for a natural person nothing else). Čl. 74 st. 8 has the Ministry delete withdrawn authorisations from the register. The condition is the same, a withdrawal, and no clause of the act orders the two (unsettled_within_act). Witness: an architect's authorisation to design, withdrawn because its data were untrue. The finding rests on three readings. (1) The 'registar ovlaštenja' of čl. 74 st. 8 is the registers of čl. 58 and 70: čl. 1 names one 'registar ovlaštenja izdanih pravnim i fizičkim osobama', and the decree sets up no other. (2) The withdrawal in čl. 58 and 70 is a case of its own; were they one general duty to register authorisations issued, čl. 74 st. 8 would be the special rule and prevail (settled_if_general), but the word 'oduzeto' would then have no case. (3) The entry shows the authorisation, not only the person; if only the person had to stay listed, both could be met (apart_if_person_only), but the entry of a natural person would then be empty. A cross-check that takes the other reading on (2) or (3) rejects the finding or leaves it a candidate. Earlier note: Found in MH-978. Situation: the Federal Ministry of Spatial Planning withdraws a designer's or contractor's authorisation. By čl. 58 st. (1) and 70 st. (1) the Ministry keeps a register of the designers, contractors and natural persons to whom an authorisation was issued, extended, changed 'i oduzeto', so the person stays in it as one whose authorisation was withdrawn. By čl. 74 st. (8) the Ministry must delete withdrawn authorisations from the register of authorisations, and by čl. 5 st. (1) tač. f) the registers list authorised persons who have an authorisation. Same body, same register, same event; no later or higher norm among them. Doubts: the entry of a person could stay while the authorisation itself is deleted; čl. 58 st. (2)–(3) and 70 st. (2)–(3) list no field for a withdrawal, so a register without the authorisation (its date and kind of work) would show nothing about it; the internal register and the published table of čl. 5 could also be told apart.",
   "found_in": "MH-978",
   "found_at": "2026-12-24",
   "norms": [
@@ -45,5 +45,9 @@
       "article": "čl. 5 st. 1 tač. f",
       "quote": "Registri su popisi ovlaštenih fizičkih i pravnih lica koje imaju rješenje o izdatim ovlaštenjima"
     }
-  ]
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih1747",
+    "theorem": "BihLaw.Findings.Bih1747.conflict"
+  }
 }

@@ -3,9 +3,9 @@
   "title": "Supervision of the use and maintenance of buildings under the Government's decree: by the 'urbanističko-ekološka inspekcija' (Uredba o tehničkim svojstvima čl. 18) vs by the federal building inspector (FBiH Zakon o prostornom planiranju čl. 89 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
-  "explanation": "Found in MH-978. Situation: an owner does not maintain a building as the decree on technical properties (29/07, 51/08, 99/14) requires, and an inspection has to act. Čl. 18 of the decree gives supervision over all its provisions to the 'nadležna urbanističko-ekološka inspekcija'. The decree is the Government's regulation on use, maintenance and technical properties that čl. 81 st. 4 of the FBiH Zakon o prostornom planiranju i korištenju zemljišta orders, and čl. 89 st. 2 of that law gives inspection of maintenance under the regulation made on čl. 81 st. 2 and 4 to the federal building inspector. Čl. 83 names a 'Federalna urbanističko-građevinska inspekcija', and čl. 24 of the FBiH Zakon o inspekcijama lists a town-planning, a building and an environmental inspector as separate inspectors; none of the acts names an 'urbanističko-ekološka' inspection. The law is the higher act and prevails. Doubts: 'nadležna' may refer to whichever inspection the law makes competent, with an outdated name; the decree also covers buildings outside the federal Ministry's permits, where a cantonal inspection may be meant; two inspections could both supervise.",
+  "explanation": "Rejected in MH-1274 (see rejected_reason). The statement in the earlier note that none of the acts names an 'urbanističko-ekološka' inspection is wrong: čl. 23 and 25 of the Zakon o inspekcijama were overlooked. That law does not print which inspectors belong to which inspectorate; the assignment of the building inspector follows from the names, and the rejection does not depend on it. Earlier note: Found in MH-978. Situation: an owner does not maintain a building as the decree on technical properties (29/07, 51/08, 99/14) requires, and an inspection has to act. Čl. 18 of the decree gives supervision over all its provisions to the 'nadležna urbanističko-ekološka inspekcija'. The decree is the Government's regulation on use, maintenance and technical properties that čl. 81 st. 4 of the FBiH Zakon o prostornom planiranju i korištenju zemljišta orders, and čl. 89 st. 2 of that law gives inspection of maintenance under the regulation made on čl. 81 st. 2 and 4 to the federal building inspector. Čl. 83 names a 'Federalna urbanističko-građevinska inspekcija', and čl. 24 of the FBiH Zakon o inspekcijama lists a town-planning, a building and an environmental inspector as separate inspectors; none of the acts names an 'urbanističko-ekološka' inspection. The law is the higher act and prevails. Doubts: 'nadležna' may refer to whichever inspection the law makes competent, with an outdated name; the decree also covers buildings outside the federal Ministry's permits, where a cantonal inspection may be meant; two inspections could both supervise.",
   "found_in": "MH-978",
   "found_at": "2026-12-24",
   "norms": [
@@ -53,6 +53,29 @@
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
       "article": "čl. 24",
       "quote": "urbanistički inspektor, … građevinski inspektor, … inspektor zaštite okoliša"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 25 st. 1",
+      "quote": "Federalni urbanističko-ekološki inspektorat"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 23",
+      "quote": "urbanističko-ekološki inspektor"
     }
-  ]
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih1748",
+    "theorem": "BihLaw.Findings.Bih1748.not_genuine"
+  },
+  "rejected_reason": "One act of supervision honours both norms, proved in Lean (MH-1274): BihLaw.Findings.Bih1748.not_genuine. The candidate rested on the statement that no act names an 'urbanističko-ekološka' inspection. The FBiH Zakon o inspekcijama does: a chief federal 'urbanističko-ekološki inspektor' (čl. 23) and the 'Federalni urbanističko-ekološki inspektorat' (čl. 25), the only one of the eleven federal inspectorates that a building inspector (čl. 24 tač. 11) fits. The decree names the inspection, the planning law the inspector who acts for it. Even if the building inspector did not belong to it, neither provision excludes the other body, and both can supervise (apart_if_separate_bodies); čl. 18 speaks of the competent ('nadležna') inspection and so takes the competence from the laws."
 }

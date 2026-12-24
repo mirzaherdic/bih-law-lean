@@ -75,3 +75,9 @@ decides. In BIH-1748 to 1751 the law is the higher act.
   supervision to those the canton or its municipalities permit, so the situations do not overlap. BPK čl. 127 takes over principles of the
   former site decree 48/09, ended by 25a/22 čl. 82. The technical decree covers all buildings; the cantonal duties to
   maintain say the same, and the persons they name (owner, user) can all be bound.
+
+## Decided in MH-1274
+
+- **Proved, awaiting the cross-check**: BIH-1747, BIH-1749, BIH-1750.
+- **Rejected**: BIH-1746 (čl. 62 sets the staff for the contractor's authorisation, čl. 79 the person appointed on a site; both can be met) and
+  BIH-1748. The latter rested on a wrong statement: the FBiH Zakon o inspekcijama does name the town-planning and ecology inspection (čl. 23, 25).

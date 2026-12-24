@@ -5,7 +5,7 @@
   "scope": "law_vs_bylaw",
   "status": "candidate",
   "severity": "low",
-  "explanation": "Found in MH-978; the shape of BIH-1627, here a decree against the law. Situation: a construction company from the Federation asks the Federal Ministry of Spatial Planning for an authorisation. Čl. 65 st. (1) tač. e) (for a designer čl. 51 st. (2) tač. b)) has it enclose a certified copy of the list of insured persons issued by the competent body, not older than 30 days. The decree does not name that body; it issues the list from its own record of insured persons. Čl. 158 st. 4 of the Zakon o upravnom postupku forbids requiring a party to obtain such documents; the body obtains the data itself (also čl. 14). The decree says the procedure runs under that law (čl. 56 st. (3), 68 st. (4)), and by čl. 2 only a special federal law may depart from it. The law is the higher act and prevails. Doubts: that the record is kept by an administrative body or an institution with public powers is to be confirmed from the law that sets it up, which was not read here; 'prilaže' may be read as what the file must hold, whoever obtains it. The extract from the court register (čl. 51 st. (2) tač. a), 65 st. (1) tač. a)) is not included: a court keeps that register.",
+  "explanation": "Formalized and proved in MH-1274 (BihLaw.Findings.Bih1750.conflict : GenuineConflict), as BIH-0852, 0901, 0932, 0947 and 1627; awaits the cross-check. Conduct: what the Ministry does about the missing list (requires it of the applicant, obtains the data itself). Witness: a construction company from Zenica without a list; collide_designer proves the same for a designer. Who keeps the record, checked in corpus/: the Tax Administration, a federal administration (Zakon o Poreznoj upravi čl. 4 st. 1). Insured persons are registered in its 'Jedinstveni sistem' (Zakon o penzijskom i invalidskom osiguranju čl. 11 st. 1 tač. d, 16), the health insurance institute takes its data from that database (Zakon o zdravstvenom osiguranju čl. 18 st. 3), and another act speaks of the certificate of the number of insured persons of the 'nadležne porezne uprave' (Zakon o reprezentativnosti sindikata i udruženja poslodavaca čl. 11 st. 1 tač. g). The law that sets the system up (42/09) is not in corpus/, so the record stays a condition of the federal norm (apart_without_record). The doubt on 'prilaže se' was weighed as in BIH-0947: the documents are enclosures of the applicant's own request, the committee proposes the authorisation only if all conditions are met (čl. 55 st. 2, 67 st. 3), and no clause has the Ministry obtain them. On the other reading nothing collides (apart_if_anyone_may_supply). The decree's clause that the procedure 'vodi se po odredbama Zakona o upravnom postupku' confirms that the ZUP governs and is not read as making the enclosure give way; read so, it would settle the pair (settled_if_reference_yields), as a differently worded pair of clauses did in BIH-1631. An applicant who already holds the document is left outside the federal norm (apart_if_held). Unsettled: a decree against a law; the ZUP gives way only to a special federal law (čl. 2). For contractors čl. 65 st. 1 itself names the applicant as the one who encloses ('izvođač podnosi … i prilaže'). A legal person whose insured persons are on record only in the other entity is outside the finding. Earlier note: Found in MH-978; the shape of BIH-1627, here a decree against the law. Situation: a construction company from the Federation asks the Federal Ministry of Spatial Planning for an authorisation. Čl. 65 st. (1) tač. e) (for a designer čl. 51 st. (2) tač. b)) has it enclose a certified copy of the list of insured persons issued by the competent body, not older than 30 days. The decree does not name that body; it issues the list from its own record of insured persons. Čl. 158 st. 4 of the Zakon o upravnom postupku forbids requiring a party to obtain such documents; the body obtains the data itself (also čl. 14). The decree says the procedure runs under that law (čl. 56 st. (3), 68 st. (4)), and by čl. 2 only a special federal law may depart from it. The law is the higher act and prevails. Doubts: that the record is kept by an administrative body or an institution with public powers is to be confirmed from the law that sets it up, which was not read here; 'prilaže' may be read as what the file must hold, whoever obtains it. The extract from the court register (čl. 51 st. (2) tač. a), 65 st. (1) tač. a)) is not included: a court keeps that register.",
   "found_in": "MH-978",
   "found_at": "2026-12-24",
   "norms": [
@@ -71,6 +71,28 @@
       "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
       "article": "čl. 2",
       "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "article": "čl. 11 st. 1 tač. d",
+      "quote": "Jedinstveni sistem registracije, kontrole i naplate doprinosa Porezne uprave Federacije Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "article": "čl. 16",
+      "quote": "Status osiguranika u obaveznom osiguranju stiče se podnošenjem prijave u Jedinstveni sistem koju je podnio obaveznik uplate doprinosa"
     }
-  ]
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih1750",
+    "theorem": "BihLaw.Findings.Bih1750.conflict"
+  }
 }
