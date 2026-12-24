@@ -12620,6 +12620,58 @@
       }
     },
     {
+      "schedule": "zdk-ls-18",
+      "pair": [
+        "čl. 18 st. 1",
+        "čl. 18 st. 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "decision": "statute"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkLs18",
+        "theorem": "BihLaw.Discovery.ZdkLs18.settled_c18_1_c18_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "ZDK law on local self-government čl. 18: čl. 18 st. 1 and čl. 18 st. 2 both apply at  (decision = statute)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o lokalnoj samoupravi",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 13/98, 8/00, 2/05",
+            "article": "čl. 18 st. 1",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=6885",
+            "quote": "Općinsko vijeće donosi odluke većinom glasova općinskih vijećnika."
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o lokalnoj samoupravi",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 13/98, 8/00, 2/05",
+            "article": "čl. 18 st. 2",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=6885",
+            "quote": "Statut općine donosi se dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-ls-18: at  (decision = statute) both čl. 18 st. 1 and čl. 18 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 18 st. 2 is strictly narrower): not a candidate. Readings taken as input: čl. 18 st. 1 is written without a condition, so it collides with čl. 18 st. 2; st. 2 is narrower and lex specialis decides. The two majorities are read as the least majority the decision needs, of which there is one. Whether the majority of st. 1 is counted from all elected councillors or from those present is left open by the text and does not matter here. The text is read as printed. If st. 1 meant only those present, čl. 18 st. 1 of the FBiH law 49/06 (a majority of all councillors for the budget) ended it for the budget on 7. 9. 2006 (49/06 čl. 58 st. 4). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "zdk-os-53",
       "pair": [
         "čl. 53 st. 2",

@@ -247,3 +247,4 @@ Acts: `canton-zenicko-dobojski/zakon-o-lokalnoj-samoupravi`
   čl. 43 st. 2 (budget by the end of the year) with st. 4; čl. 22 item 13 (the council decides on 'initiatives' for street names) against 49/06 čl. 13 st. 2 indent 9;
   čl. 23 st. 1 (the mayor answers to the council) beside direct election (čl. 26; FBiH Constitution čl. VI.3 st. 3); čl. 23 st. 2 item 2 against the civil service law taken over by 3/12;
   item 5 (judges of a municipal misdemeanour court): whether such courts still exist was not checked; čl. 26 names the law 20/04, whose present status was not checked.
+- **Candidate search** done in MH-1389: `documentation/leads/mh-1389-zdk-local-self-government.md` says what became of each lead.

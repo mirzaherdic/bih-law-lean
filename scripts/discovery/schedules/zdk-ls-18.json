@@ -1,0 +1,101 @@
+{
+  "act_dir": "canton-zenicko-dobojski/zakon-o-lokalnoj-samoupravi",
+  "act": "Zakon o lokalnoj samoupravi",
+  "jurisdiction": "canton-zenicko-dobojski",
+  "canton_name": "Zeničko-dobojski",
+  "rank": "law",
+  "gazette": "Službene novine Zeničko-dobojskog kantona 13/98, 8/00, 2/05",
+  "version": "13/98 with 8/00 and 2/05 applied in corpus/ (no official consolidated text)",
+  "id": "zdk-ls-18",
+  "module": "ZdkLs18",
+  "title": "ZDK law on local self-government čl. 18: the majority a decision of the municipal council needs",
+  "situation": {
+    "name": "CouncilDecision",
+    "doc": "One decision of a municipal council in Zeničko-dobojski kanton, by its subject."
+  },
+  "features": [
+    {
+      "field": "decision",
+      "kind": "enum",
+      "type": "DecisionKind",
+      "name": "the subject of the decision",
+      "evidence": {
+        "article": "čl. 18 st. 2",
+        "quote": "Statut općine donosi se dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+      },
+      "values": [
+        {
+          "ctor": "statute",
+          "label": "Statut",
+          "evidence": {
+            "article": "čl. 18 st. 2",
+            "quote": "Statut općine donosi se dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+          }
+        },
+        {
+          "ctor": "other",
+          "label": "odluke",
+          "evidence": {
+            "article": "čl. 18 st. 1",
+            "quote": "Općinsko vijeće donosi odluke većinom glasova općinskih vijećnika."
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Majority",
+    "doc": "the majority of the councillors",
+    "values": [
+      {
+        "ctor": "simple",
+        "label": "većinom glasova općinskih vijećnika"
+      },
+      {
+        "ctor": "twoThirds",
+        "label": "dvotrećinsk"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every decision of the municipal council: čl. 18 st. 1 gives the rule for its decisions",
+    "evidence": {
+      "article": "čl. 18 st. 1",
+      "quote": "Općinsko vijeće donosi odluke većinom glasova općinskih vijećnika."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 18 st. 1",
+      "norm": "canton-zenicko-dobojski/zakon-o-lokalnoj-samoupravi#cl-18-1",
+      "when": [],
+      "out": "simple",
+      "evidence": "Općinsko vijeće donosi odluke većinom glasova općinskih vijećnika."
+    },
+    {
+      "cite": "čl. 18 st. 2",
+      "norm": "canton-zenicko-dobojski/zakon-o-lokalnoj-samoupravi#cl-18-2",
+      "given": [
+        [
+          "decision",
+          "statute",
+          "Statut"
+        ]
+      ],
+      "when": [],
+      "out": "twoThirds",
+      "evidence": "Statut općine donosi se dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+    }
+  ],
+  "readings": [
+    "čl. 18 st. 1 is written without a condition, so it collides with čl. 18 st. 2; st. 2 is narrower and lex specialis decides.",
+    "The two majorities are read as the least majority the decision needs, of which there is one. Whether the majority of st. 1 is counted from all elected councillors or from those present is left open by the text and does not matter here.",
+    "The text is read as printed. If st. 1 meant only those present, čl. 18 st. 1 of the FBiH law 49/06 (a majority of all councillors for the budget) ended it for the budget on 7. 9. 2006 (49/06 čl. 58 st. 4)."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

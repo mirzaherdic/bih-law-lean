@@ -19587,6 +19587,66 @@
       "known": []
     },
     {
+      "id": "zdk-ls-18",
+      "title": "ZDK law on local self-government čl. 18: the majority a decision of the municipal council needs",
+      "module": "BihLaw.Discovery.ZdkLs18",
+      "rules": 2,
+      "features": [
+        {
+          "field": "decision",
+          "kind": "enum",
+          "values": [
+            "statute",
+            "other"
+          ],
+          "article": "čl. 18 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 18 st. 1",
+                "čl. 18 st. 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "decision": "statute"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 18 st. 2",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "decision": "other"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zdk-os-53",
       "title": "ZDK Zakon o osnovnoj školi čl. 53 st. 2, 3, 5, 6, 7: whether a pupil of grades II–IX moves up, repeats or completes elsewhere, by grade and number of failing grades at the end of the second half-year",
       "module": "BihLaw.Discovery.ZdkOs53",

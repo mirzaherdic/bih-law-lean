@@ -99740,5 +99740,85 @@
       ],
       "not_discretion": "acquisition by descent follows from the law alone, on fixed conditions; no body may grant it outside them, and naturalisation is for foreigners who apply"
     }
+  },
+  {
+    "id": "BIH-1974",
+    "title": "Decision on a municipality's temporary financing in Zeničko-dobojski kanton: taken by the municipal council (ZDK Zakon o lokalnoj samoupravi čl. 43 st. 5) vs by the executive (FBiH Zakon o budžetima čl. 35 st. 2 with čl. 38)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o lokalnoj samoupravi",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 13/98, 8/00, 2/05",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=6885",
+        "article": "čl. 43 st. 5",
+        "quote": "Odluku o privremenom finansiranju donosi općinsko vijeće u skladu sa zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "article": "čl. 35 st. 2",
+        "quote": "Odluku o privremenom finansiranju donosi Vlada."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "article": "čl. 38",
+        "quote": "Odredbe člana 32. i čl. od 34. do 37. ovog zakona shodno primjenjuju kantoni, gradovi, općine i vanbudžetski fondovi."
+      }
+    ],
+    "explanation": "Found in MH-1389 (documentation/leads/mh-1389-zdk-local-self-government.md). Witness: a municipality in the canton begins the year without a budget and needs the decision on temporary financing. The cantonal law has the council take it, the federal law the executive. The reading this rests on: applied 'shodno' to a municipality, 'Vlada' is the mayor, the executive organ (49/06 čl. 14; čl. 12 st. 2 of the cantonal law), as 'Parlament' is the council; čl. 2 item 38 of the budget law pairs the minister of finance with the mayor in the same way. Čl. 58 st. 4 of 49/06 did not end this paragraph: 49/06 does not say who takes the decision, and it speaks of provisions contrary to 49/06, not to the budget law of 2013. Text of the cantonal law: 13/98 with 8/00 and 2/05 applied in this project; no official consolidated text. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) 'shodno' may leave the organ to the law on local self-government; (2) 'u skladu sa zakonom' in čl. 43 st. 5 may refer to the budget law for the organ too, though it names the council. The same defect stands in the laws of three other cantons (MH-1380).",
+    "found_in": "MH-1389",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1975",
+    "title": "Appointment and dismissal of the secretary of a municipal council in Zeničko-dobojski kanton: by the council (ZDK Zakon o lokalnoj samoupravi čl. 17 st. 4, 22 item 4) vs by the mayor, who appoints and dismisses the municipal officials (Ustav Federacije BiH čl. VI.6 tač. a)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o lokalnoj samoupravi",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 13/98, 8/00, 2/05",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=6885",
+        "article": "čl. 17 st. 4",
+        "quote": "Općinsko vijeće bira, na prijedlog izabranih općinskih vijećnika, sekretara općinskog vijeća, koji tu dužnost obavlja profesionalno."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o lokalnoj samoupravi",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 13/98, 8/00, 2/05",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=6885",
+        "article": "čl. 22 tač. 4",
+        "quote": "bira i smjenjuje predsjedavajućeg vijeća i njegovog zamjenika, sekretara i članove radnih tijela općinskog vijeća"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. VI.6 tač. a",
+        "quote": "imenovanje i smjenjivanje općinskih službenika"
+      }
+    ],
+    "explanation": "Found in MH-1389 (documentation/leads/mh-1389-zdk-local-self-government.md). Witness: the post of secretary of a municipal council in the canton is to be filled. The cantonal law has the council elect the secretary on the councillors' proposal, and dismiss them; the Constitution makes the mayor competent to appoint and dismiss the municipal officials. The post is filled by one act of one organ. The reading this rests on: the secretary, who does the work professionally and is not a councillor by the text, is a 'općinski službenik'. Inside the cantonal law the pair is settled: čl. 23 st. 2 item 2 (the mayor appoints all officials) is general and čl. 17 st. 4 special; that does not reach the Constitution. Čl. 58 st. 4 of 49/06 did not end the provision: 49/06 does not mention the secretary (its čl. 13 st. 2 names only the chair and the deputy, in an open list). Text of the cantonal law: 13/98 with 8/00 and 2/05 applied in this project; no official consolidated text. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) the secretary may be an official of the council itself and not one of the 'općinski službenici' of čl. VI.6, whom the mayor leads; the civil service law (29/03, čl. 5 st. 3) exempts councillors and the mayor and does not mention the secretary; (2) the Constitution gives a competence and does not say 'only'; it is read as exclusive because one post has one appointing organ; (3) čl. VI.5 st. 1 lets the council adopt its own rules of procedure, which may be read to cover its secretary.",
+    "found_in": "MH-1389",
+    "found_at": "2026-12-24"
   }
 ]
