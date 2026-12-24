@@ -3170,5 +3170,20 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.FbihZakonOOsnovamaSocijalneZastiteZastiteCivilnihZrtavaRataI.lint_00197",
   "found_in": "MH-1536"
+ },
+ {
+  "id": "LINT-00201",
+  "category": "repeated_word",
+  "act": "fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa-invaliditetom-u-federaciji-bosne-i-hercegovine",
+  "article": "čl. 18",
+  "quote": "propisima propisima",
+  "target": "'propisima' twice",
+  "word": "propisima",
+  "paragraph": 3,
+  "offset": 145,
+  "evidence": "'propisima propisima' in čl. 18 st. 3, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOJedinstvenimNacelimaIOkviruMaterijalnePodrskeLicim.lint_00201",
+  "found_in": "MH-1547"
  }
 ]

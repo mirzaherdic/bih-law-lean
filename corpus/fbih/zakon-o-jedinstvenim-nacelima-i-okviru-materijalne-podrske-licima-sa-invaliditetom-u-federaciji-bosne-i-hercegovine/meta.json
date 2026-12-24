@@ -1,0 +1,31 @@
+{
+  "title": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+  "source_urls": [
+    "https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2026/Prijedlog%20zakona%20jedinstvena%20nacela_invalidi-%20bos.pdf"
+  ],
+  "fetched_at": "2026-12-24T21:25:41Z",
+  "consolidated": false,
+  "articles": 54,
+  "notes": [
+    "Sources: 13/25 (21. 2. 2025), Bosnian: the gazette pages with a text layer, posted by the Federal Ministry of Labour and Social Policy; 36/26 (15. 5. 2026): the Parliament's text of the law as adopted ('Usvojeni materijali_2026'), its gazette page was not read. The issues and dates are those of the act lists on sluzbenilist.ba.",
+    "In force: 13/25 on the eighth day after 21. 2. 2025 (čl. 54), 1. 3. 2025; 36/26 on the eighth day after 15. 5. 2026 (its čl. 13), 23. 5. 2026. 36/26 has no transitional provision.",
+    "Act lists of Službene novine FBiH 2025-2026 (gazette_toc.py --gazette fbih, read 2026-12-24): no other amending act.",
+    "Čl. 53 ended čl. 18a-18p of the law on the basics of social protection (36/99), corpus/fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom.",
+    "36/26 čl. 2 ('U članu 11. stav (3) riječ „o“ briše se') is read as deleting the item letter 'o)' (the work assistant) from the list of items, since the new st. 4 gives that right to cantonal rules with item n); 'o' in 'propisima o socijalnoj zaštiti' cannot be meant.",
+    "36/26 čl. 3 inserts 'kantonalnim propisima' after 'mogu ostvariti prema' in čl. 18 st. 3 with no comma, so the text reads 'prema kantonalnim propisima propisima o pravima boraca'; the same way čl. 21 st. 3 reads 'zaštiti civilnih žrtava rata kantonalnim ili drugim propisima' and čl. 31 st. 4 item c) 'civilnim žrtvama rata kantonalnim ili drugim propisima i penzijsko-invalidskom osiguranju'. The insertions are kept word for word.",
+    "36/26 čl. 10 adds 'stav (2)' to čl. 36, whose only paragraph has no printed number and is left without one; the new paragraph says 'stava (1) ovog zakona' where 'ovog člana' is meant.",
+    "Repairs of the text layer: words joined over a line break in čl. 1, 10 (item h), 27, 36 and 52; 'zdravstve-ne' in čl. 10, a Cyrillic 'о' in 'po' in čl. 7; items lj) and nj) of čl. 11 put on their own lines, as the page prints them.",
+    "Kept as published: čl. 23 st. 2 has a second, unnumbered paragraph ('Zadržana polovina …'); čl. 19 st. 1 letters as items b) and d) what explains the groups of items a) and c); 'Uslovi za ostvarivanjem', 'će se obavit', 'lica koja ličnu'.",
+    "The titles of the divisions lettered 'Odjeljak A.' to 'D.' are in 'section'; Odjeljak D begins at čl. 26, and nothing marks where C ends, so čl. 22 to 25 stand under C as printed.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa-invaliditetom-u-federaciji-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 36/26 čl. 1: replace čl. 8; 36/26 čl. 1: insert_paragraph čl. 8; 36/26 čl. 2: replace čl. 11; 36/26 čl. 2: replace_paragraph čl. 11; 36/26 čl. 3: replace čl. 18; 36/26 čl. 3: replace čl. 18; 36/26 čl. 4: replace čl. 19; 36/26 čl. 5: replace čl. 20; 36/26 čl. 6: replace čl. 21; 36/26 čl. 7: replace čl. 23; 36/26 čl. 8: replace čl. 31; 36/26 čl. 8: replace čl. 31; 36/26 čl. 8: replace čl. 31; 36/26 čl. 8: replace čl. 31; 36/26 čl. 9: replace čl. 33; 36/26 čl. 10: insert_paragraph čl. 36; 36/26 čl. 11: insert_paragraph čl. 46; 36/26 čl. 12: replace čl. 49."
+  ],
+  "published": {
+    "issue": "13/25",
+    "date": "2025-02-21",
+    "source": "gazette page of Službene novine FBiH 13/25; act list on sluzbenilist.ba (gazette_toc.py, MH-1547)"
+  }
+}

@@ -212,7 +212,7 @@ Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-dje
 | 45/16, Bosnian | old register, `…/2016/zakoni/13.html`, Wayback snapshot 20191025113647 | applied |
 | 16/23 (8. 3. 2023), not named in the issue | `https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2023/socijalna%20za%C5%A1tita-irfan-bos.pdf` | applied; as adopted, gazette page not read |
 
-**Laws that ended parts of it**: ending clauses read, **not ingested** except 52/22 (MH-1537). The files are `https://api.fmrsp.gov.ba/files/<id>` (Federal Ministry of Labour and Social Policy; it answers
+**Laws that ended parts of it**: ending clauses read, **not ingested** except 52/22 (MH-1537) and 13/25 (MH-1547). The files are `https://api.fmrsp.gov.ba/files/<id>` (Federal Ministry of Labour and Social Policy; it answers
 intermittently and sends no intermediate certificate: add the Sectigo one, do not switch verification off).
 
 | Law | File |

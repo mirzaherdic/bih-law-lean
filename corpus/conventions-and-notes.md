@@ -219,6 +219,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Opšti uslovi za isporuku i snabdijevanje električnom energijom: norms (MH-1458) | `notes/fbih--property-and-planning.md` |
 | Zakon o premjeru i katastru nekretnina (MH-1469) | `notes/fbih--property-and-planning.md` |
 | Zakon o premjeru i katastru zemljišta (MH-1473) | `notes/fbih--property-and-planning.md` |
+| Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom (MH-1547) | `notes/fbih--social-protection.md` |
 | Правилник о условима за избор у научно-наставна … звања (MH-484) | `notes/rs.md` |
 | Zakon o poljoprivrednom zemljištu (MH-483) | `notes/rs.md` |
 | Zakon o uređenju prostora i građenju (MH-502, MH-503) | `notes/rs.md` |
