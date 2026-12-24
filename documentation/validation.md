@@ -62,6 +62,8 @@ from nothing.
 
 ## Measurements
 
+Failure rates and durations over time: `python3 scripts/telemetry/ci_report.py` (`documentation/telemetry/ci.md`).
+
 Before (CI run 51161817635, 2026-12-22): the missing site domain was reported 354 s after the job started. The largest
 steps were the screening check with its tests (183 s), discovery (50 s), corpus tests (37 s) and the ledger (30 s).
 

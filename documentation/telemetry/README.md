@@ -30,6 +30,7 @@ place ("Rule map" below; `scripts/telemetry/test_instructions.py` keeps it so).
   of an act; since MH-639 also `articles` (whole entries by name or range, paged under the inline limit, each page
   ending with the command for the next), `toc` (an act's entries with sizes and headings) and `search` (matching
   paragraphs across acts).
+- `python3 scripts/telemetry/ci_report.py`: how often CI fails, why, and the minutes lost, from the Actions API (MH-956, `documentation/telemetry/ci.md`).
 - `python3 scripts/check_all.py`: the validation delivery sessions and CI share (MH-954, `documentation/validation.md`),
   one line per passing step, the whole output of a failing one.
 
