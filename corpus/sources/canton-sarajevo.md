@@ -12,7 +12,7 @@ None found, and none cited. Searched on 2026-12-23.
 - The higher education law čl. 178 names the 'Zakon o ustanovama ("Službeni list RBiH", br.: 6/92, 8/93 i 13/94)', and so does the decision founding the JU Memorijalni centar
   (`https://ks105.ks.gov.ba/sites/default/files/2024-08/odluka_osnivanje_ju_memorijalni_centar.pdf`): the RBiH decree applies here. The act lists were not searched for a cantonal law.
 
-## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053, MH-1211, MH-1288)
+## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053, MH-1211, MH-1288, MH-1515)
 
 One section for the canton's sweeps of roadmap phase 5, as `corpus/SOURCES.md`, which held the index until MH-768, had room for few index rows (as for HNK, ŽZH and ZDK): later sweeps add a subsection and their issue to this heading and its index row.
 
@@ -208,6 +208,43 @@ Lead of MH-998. Recipe: `scripts/corpus/ks_research_register.py`. Read on 2026-1
   SHA-256 in `meta.json`. The fonts map č, Č, ž, Ž, đ to ĉ, Ĉ, ţ, Ţ, Ċ (put back by the recipe).
 - **The form** is a greyscale image on page 56 without text: transcribed. It has a row more than čl. 4 st. (2) has columns.
 - **Amendment check.** Act lists 2022 to 50/26 (`gazette_toc.py --gazette ks`; NAUČNOIST, REGISTRA NAUČ), every issue read: no other act.
+
+### Kanton Sarajevo: Government criteria on financing the compulsory preschool year (MH-1515)
+
+**Not found, nothing ingested.** Wanted: the criteria of the Government under čl. 17 st. 3 ('Uvjeti i načini finansiranja obaveznog predškolskog
+odgoja i obrazovanja') and čl. 67 st. 1 tač. b ('kriterije o finansiranju predškolskih ustanova', due within six months) of the preschool law
+26/08, on which BIH-1206 depends. Searched on 2026-12-24. That none was found does not show that none was adopted.
+
+- **Act lists** of Službene novine KS 2008 to 50/26 (`gazette_toc.py --gazette ks`; KRITERIJ, PREDŠKOLSK, OBAVEZN… PROGRAM / PRED…, PRED POLAZAK,
+  PARTICIPACIJ, SUFINANSIRANJ, SUBVENCION, VRTIĆ, OBDANI, DJECA SARAJEVA; for 2008–2013 also OBRAZOV, ODGOJ, STANDARD, ŠKOL, FINANSIRANJ): no act with such
+  a title. Unchecked issues (no act listed, PDF not conclusive): 18/08, 14, 15 and 17/09, 31/10, 14/13, 26–53/14, 5, 27, 36–43, 45, 46 and 49/15, 28 and
+  29/16, 20, 28 and 40/17, 28 and 43/18, 8/19, 3/21. The programme started in the school year 2010/2011, so 31/10 is the gap that matters most.
+- **Ministry for Upbringing and Education**: all 13 pages of `https://mo.ks.gov.ba/propisi-ministarstvo?page=0` … `12`: none.
+- **Government** (`vlada.ks.gov.ba`): `/propisi` answers 404; its site search gave no result that could be read. Web searches (four) found only the law's own
+  words. The Wayback Machine was offline for part of the session: `mo` and `skupstina` were listed by file name, `vlada`, `mon` and `kurikulum` were not.
+
+Acts on neighbouring matters, read there and **not in the corpus** (ingestion filed as a follow-up of MH-1515); none is the criteria, and none shuts parents' money
+out of the compulsory programme in private institutions:
+
+| Act | Gazette | What it says on the point |
+|---|---|---|
+| Program sufinansiranja boravka djece predškolske dobi u privatnim predškolskim ustanovama … u školskoj 2026/27. godini (the Minister, 13. 4. 2026, Broj 11-04-34-6650-3/26) | 16/26, pp. 68–69 | Based on čl. 3 and 7 of the law, not čl. 17. For the 'Cjeloviti razvojni program', six months to school age: 235 KM a month for the full day, 120 KM for the half day (more for families of three or more children), on condition that the parents meet their own financial obligations to the kindergarten. Does not mention the compulsory programme. An earlier one: 24/23 |
+| Uredba o subvencioniranju boravka djece u predškolskim ustanovama na području Kantona Sarajevo (the Government, 28. 2. 2020) | 9/20, pp. 3–4; 16/21, 22/22, 46/22, 46/23 (amendments: titles only, not read) | Based on the social protection law. Subsidy of the price for listed groups of children, up to 100 %; does not mention the compulsory programme |
+| Odluka o pedagoškim standardima i normativima za predškolski odgoj i obrazovanje (the Government, 10. 11. 2016) | 46/16; 12/21, 20/22, 35/24, 3/25 | Based on čl. 67; the standards of tač. a. A word search for 'finansir' and 'particip' in 46/16 finds nothing; not read whole |
+
+How the programme is paid for in practice (statements, not law):
+
+- the Ministry's guidelines of 2017 (`https://kurikulum.ks.gov.ba/sites/default/files/2021-04/smjernice.pdf`, pp. 8–10): 150 hours a year, 'a finansira se u cjelosti iz budžeta
+  Kantona Sarajevo', in the kindergartens of the public institution 'Djeca Sarajeva' and in primary schools;
+- a statement of the Ministry reported by Radio Sarajevo on 20. 3. 2013 (`https://radiosarajevo.ba/metromahala/teme/predskolsko-obrazovanje-je-obavezno/106635`): parents choose
+  between 'Djeca Sarajeva' ('besplatno pohađanje Obaveznog programa') and the registered private kindergartens ('troškove boravka djece snose roditelji');
+- the public call of 'Djeca Sarajeva' for 2026/2027 (31. 7. 2026, Broj 02-01-822/26): a child who attends the 'cjeloviti razvojni program' of any preschool institution need not be
+  enrolled in the compulsory programme;
+- the Ministry's instructions on the yearly work programme (file 'Uputstvo - predškolski odgoj i obrazovanje 20.08.2025.'): the compulsory programme 'vodi se samo u JU "Djeca Sarajeva"'.
+
+The last two raise a doubt of fact: a private kindergarten may today run no separate compulsory programme, the child meeting the duty there in the ordinary one. File
+hashes (SHA-256): 16/26 `3eb5220ed5c6b6fd00fad2507f9e855a9f61b185fb7408f2aef28cfbedde97bc`, 9/20 `d08f6f26d65d141904b52ef32095702f44db0f443d6f2dc91fe480dff8fbefdc`, 46/16
+`57e06db5cb17bff399b4736f074aca62c7be29d1b0343a425995b205f2273cc4`. 9/20 and 46/16 are set in the Type 3 fonts of MH-808; the glyph table lacks one and seven of their drawings.
 
 ## Kanton Sarajevo: local self-government law (MH-1360)
 
