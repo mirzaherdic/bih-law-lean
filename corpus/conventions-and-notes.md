@@ -127,6 +127,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | An amount is a share of a named base, and the key says which (MH-1535) | `conventions/social-protection.md` |
 | Value keys of the cantonal laws besides those above (MH-1535) | `conventions/social-protection.md` |
 | A dashed list of benefits, tasks, sources or grounds in these laws is one norm whose action or conditions hold every item, with a covered record (MH-1535) | `conventions/social-protection.md` |
+| Disability support laws (MH-1558, FBiH 13/25) | `conventions/social-protection.md` |
 | Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for the tax laws) | `conventions/tax.md` |
 | Law on the Indirect Taxation Authority (MH-1514, state 89/05; Bosnian) | `conventions/tax.md` |
 | Road traffic law (MH-870, the state Zakon o osnovama sigurnosti saobraćaja na putevima) | `conventions/traffic-and-identity.md` |

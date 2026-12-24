@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1558 · Norms of the FBiH law on material support of persons with disabilities (13/25 with 36/26) extracted: 192 norms on all 54 articles, 126 paragraphs and 63 items linked, none unread; the notes list the norms 36/26 changed.
 - 2026-12-24 · MH-1537 · FBiH law on material support to families with children ingested (52/22 with 58/24 applied; 50 articles, 130 norms, every paragraph and item read); its income limit, definition of family and time limits compared with the Kanton Sarajevo social protection law; leads noted, candidate search filed
 - 2026-12-24 · MH-1561 · FBiH bylaws on civilian victims of war ingested: instruction on recognising the status (6/24, 49 norms), rulebook on the Commission (5/24, 57), rulebook on damage to the organism (27/24 with 53/24, 11); its amendment 7/25 not found; leads noted; filed MH-1571 (63/21 with the List of disabilities, 41/04, 7/25) and MH-1572 (candidate search)
 - 2026-12-24 · MH-1551 · Kanton Sarajevo social protection law searched against the federal law 36/99: 8 candidates (BIH-2125 to 2132); fines and delegated conditions dropped with reasons; 14/09's own provisions filed as MH-1569, certification as MH-1570

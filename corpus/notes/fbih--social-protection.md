@@ -16,4 +16,10 @@ Acts: `fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa
 - **Terms.** 'Ministarstvo' is the Federal Ministry of Labour and Social Policy (second instance and payer), 'Institut' the Institute for medical assessment of health (Institut za medicinsko vještačenje zdravstvenog stanja), 'centri za socijalni
   rad' also the municipal social protection services (čl. 27).
 - **Citing.** Paragraphs are numbered '(1)'. Čl. 36 has an unnumbered first paragraph and a '(2)'; čl. 23 st. 2 has a second, unnumbered part. Čl. 19 st. 1 letters as items b) and d) explanations of the groups in a) and c).
-- **Leads, not findings**: `documentation/leads/mh-1547-fbih-disability-support.md`. **No norms yet.**
+- **Leads, not findings**: `documentation/leads/mh-1547-fbih-disability-support.md`.
+- **Norms (MH-1558): 192, all 54 articles.** Written on the text with 36/26. Norms 36/26 changed (from 23. 5. 2026; for earlier facts read them with the edit list above): `#cl-8-2` (absence from BiH longer than 6 months), `#cl-8-3` (new),
+  `#cl-11-1-to` and `#cl-11-3` (item o) left st. 3), `#cl-11-1-tn` and `#cl-11-4` (personal and work assistant by cantonal regulations), `#cl-18-3`, `#cl-19-2`, `#cl-21-3` and `#cl-31-4-tc` (cantonal or other regulations also exclude), `#cl-20-2` (institution of a
+  prison type), `#cl-23-1` (only crimes of čl. 22), `#cl-31-4-ta`, `#cl-31-4-tb`, `#cl-31-4-tg` (new), `#cl-33-1` (18, before 15), `#cl-36` and `#cl-36-2` (children up to 18 exempt from verification, new), `#cl-46-5` and `#cl-46-5.2` (new), `#cl-49-1-td` and `#cl-49-1-te` (new).
+- **Readings in the norms.** Čl. 8 st. 2: 'na period koji je duži od 6 (šest) mjeseci' is read with leaving BiH only, where 36/26 put the words, not with leaving the residence ('napustilo svoje prebivalište'); the other reading is possible. Items lj) and nj) of
+  čl. 11 st. 1 have no `tač.` form and are further norms on the paragraph (`#cl-11-1`, `#cl-11-1.2`). The unnumbered second part of čl. 23 st. 2 is `#cl-23`. The exclusions of čl. 18 st. 3, 19 st. 2, 20 st. 2 and 21 st. 3 are prohibitions of the person with disability;
+  passive duties with no named body have `competent authority`.
