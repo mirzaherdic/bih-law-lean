@@ -3,7 +3,7 @@
   "title": "Programme and plan of activities for a planning document: made by the holder of preparation before the decision to start the document is adopted (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 5), but the holder is appointed only by that decision (čl. 3)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -32,5 +32,10 @@
   },
   "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). The person who owes the duty comes into being with the decision before which the duty must be done. Situation: a municipality has no regulation naming a standing holder of preparation, so its council will name one in the decision to start a regulation plan, a case the USK Zakon o prostornom uređenju i građenju čl. 47 st. 4 provides for ('utvrđuje se općinskim propisom, odnosno odlukom o pristupanju izradi planskog dokumenta'). Until then there is no holder who could make the programme. Doubts: (1) where a statute fixes the holder in advance (FBiH law čl. 24 st. 2: the Ministry; most cantonal laws for cantonal plans), the known holder can act earlier; (2) 'nosioc pripreme' in čl. 5 can be read as the body that will be appointed.",
   "found_in": "MH-849",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1603",
+    "theorem": "BihLaw.Findings.Bih1603.meetable"
+  },
+  "rejected_reason": "The duty can be met, proved in Lean (MH-1170): BihLaw.Findings.Bih1603.meetable (¬ ImpossibleDuty). Čl. 5 asks that the programme be made before the decision and that its maker be the holder of preparation, the body the decision names (čl. 3; law čl. 23 st. 2 tač. 8). No provision read keeps the council from naming the body that prepared the programme: a municipal service makes it, and the decision then names that service. Where a law or a municipal regulation fixes the holder in advance (law čl. 24 st. 2; USK čl. 47 st. 4), that body makes it. If čl. 5 bound only a body that already is the holder, it would bind nobody in the candidate's situation and could be met everywhere else (meetable_if_binds_only_holder). It is impossible only if it governs every plan and also asks that the maker already have the status when making the programme (impossible_if_status_needed_before); čl. 5 names the maker and does not say from when it must have been appointed."
 }

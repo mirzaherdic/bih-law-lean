@@ -84164,7 +84164,7 @@
     "title": "Report on the state of space after the FBiH Spatial Plan is adopted: made after two years (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 11 st. 2) vs made after four years, \"in accordance with\" that same article (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 23 st. 5)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -84197,7 +84197,12 @@
     ],
     "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Amendment-born. The law said four years until 4/10 (čl. 4) made it two. The decree said two years, was changed to four by 50/07 (čl. 8), and 84/10 changed only čl. 23 st. 4, so st. 5 still says four while it claims to follow čl. 11 of the law. Situation: two years have passed since the FBiH Spatial Plan was adopted and the body in charge must decide whether the report is now due. By the law it is; by čl. 23 st. 5 it is due only after four. Priority: the law is the higher rule, so it may prevail; that names the norm to apply and does not remove the wrong text. Doubts: (1) both can be honoured by a report at two years and another at four, if st. 5 is read as adding a report; (2) 'po isteku dvije godine' may be read as any time after two years, which includes four; (3) čl. 23 st. 3 of the decree itself has the report made every two years, which agrees with the law.",
     "found_in": "MH-849",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1601",
+      "theorem": "BihLaw.Findings.Bih1601.not_genuine"
+    },
+    "rejected_reason": "Both provisions can be honoured, proved in Lean (MH-1170): BihLaw.Findings.Bih1601.not_genuine (and compatible). Each asks that a report be made at a time; neither forbids a report at another time. Čl. 23 st. 3 of the decree has the reports of čl. 11 of the law made every two years, so the decree itself knows several reports, and one after two years and another after four follow the law and both paragraphs. Only if st. 5 fixed the time of the only report would the decree collide with its law (conflict_if_only_report), but then it would also contradict st. 3 of its own article (only_report_breaks_st3). The 'četiri godine' left in st. 5 by 84/10, beside a law changed to two years by 4/10, stays a drafting slip."
   },
   {
     "id": "BIH-1602",
@@ -84244,16 +84249,20 @@
         "quote": "dinamika realizacije Urbnanističkog plana, sa posebno razrađenom prvom etapom realizacije u dvogodišnjem periodu"
       }
     ],
-    "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Amendment-born. 50/07 changed two years to four in both provisions (čl. 7 for čl. 16 st. 8, čl. 8 for čl. 23 st. 4); 84/10 (čl. 2) put čl. 23 st. 4 back to two years and left čl. 16 st. 8. Situation: the maker of a municipal spatial plan draws up the basic concept for the first stage and then the programme of measures for that stage. The concept must cover four years 'za koji se donosi program mjera'; the programme for the first stage must cover two. One programme cannot be made for both periods. The urban plan has the same split: čl. 47 st. 1 applies čl. 16 to its spatial basis, čl. 52 st. 3 sets the first stage at two years. Doubts: (1) the projection of the concept (čl. 16) and the programme (čl. 23) are two documents, and a four-year projection can be followed by two two-year programmes, although both provisions speak of the programme for the first stage; (2) for the urban plan čl. 47 st. 1 speaks of the way the basis is made, not clearly of its periods.",
+    "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Amendment-born. 50/07 changed two years to four in both provisions (čl. 7 for čl. 16 st. 8, čl. 8 for čl. 23 st. 4); 84/10 (čl. 2) put čl. 23 st. 4 back to two years and left čl. 16 st. 8. Situation: the maker of a municipal spatial plan draws up the basic concept for the first stage and then the programme of measures for that stage. The concept must cover four years 'za koji se donosi program mjera'; the programme for the first stage must cover two. One programme cannot be made for both periods. The urban plan has the same split: čl. 47 st. 1 applies čl. 16 to its spatial basis, čl. 52 st. 3 sets the first stage at two years. Doubts: (1) the projection of the concept (čl. 16) and the programme (čl. 23) are two documents, and a four-year projection can be followed by two two-year programmes, although both provisions speak of the programme for the first stage; (2) for the urban plan čl. 47 st. 1 speaks of the way the basis is made, not clearly of its periods. Proved in MH-1170 (theorem conflict: GenuineConflict, unsettled_within_act; no open term). Both provisions speak of the first stage ('prva etapa') of one spatial plan and of the programme of measures for it, and fix its length at four and at two years; one act, the same conditions, no clause of either gives way. The programme is not the four-year 'Program mjera za unapređenje stanja u prostoru' of čl. 23 st. 5, which is adopted on the later report. Doubt (1): it is enough that both fix the length of the stage (clash_on_stage) or that both fix the period of its programme (clash_on_programme); only if čl. 16 st. 8 fixed nothing but the projection and čl. 23 st. 4 nothing but the programme could both be followed (compatible_if_unrelated), and the words 'za koji se donosi program mjera' and 'za prvu etapu realizacije, odnosno' say more. Doubt (2) concerns only the urban plan (conflict_urban), which rests on reading 'na način' in čl. 47 st. 1 as taking in the length of the stage; the main theorem is about the spatial plan and does not need it.",
     "found_in": "MH-849",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1602",
+      "theorem": "BihLaw.Findings.Bih1602.conflict"
+    }
   },
   {
     "id": "BIH-1603",
     "title": "Programme and plan of activities for a planning document: made by the holder of preparation before the decision to start the document is adopted (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 5), but the holder is appointed only by that decision (čl. 3)",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -84282,14 +84291,19 @@
     },
     "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). The person who owes the duty comes into being with the decision before which the duty must be done. Situation: a municipality has no regulation naming a standing holder of preparation, so its council will name one in the decision to start a regulation plan, a case the USK Zakon o prostornom uređenju i građenju čl. 47 st. 4 provides for ('utvrđuje se općinskim propisom, odnosno odlukom o pristupanju izradi planskog dokumenta'). Until then there is no holder who could make the programme. Doubts: (1) where a statute fixes the holder in advance (FBiH law čl. 24 st. 2: the Ministry; most cantonal laws for cantonal plans), the known holder can act earlier; (2) 'nosioc pripreme' in čl. 5 can be read as the body that will be appointed.",
     "found_in": "MH-849",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1603",
+      "theorem": "BihLaw.Findings.Bih1603.meetable"
+    },
+    "rejected_reason": "The duty can be met, proved in Lean (MH-1170): BihLaw.Findings.Bih1603.meetable (¬ ImpossibleDuty). Čl. 5 asks that the programme be made before the decision and that its maker be the holder of preparation, the body the decision names (čl. 3; law čl. 23 st. 2 tač. 8). No provision read keeps the council from naming the body that prepared the programme: a municipal service makes it, and the decision then names that service. Where a law or a municipal regulation fixes the holder in advance (law čl. 24 st. 2; USK čl. 47 st. 4), that body makes it. If čl. 5 bound only a body that already is the holder, it would bind nobody in the candidate's situation and could be met everywhere else (meetable_if_binds_only_holder). It is impossible only if it governs every plan and also asks that the maker already have the status when making the programme (impossible_if_status_needed_before); čl. 5 names the maker and does not say from when it must have been appointed."
   },
   {
     "id": "BIH-1604",
     "title": "Building ban for the area of a regulation plan: must be part of the decision on implementing the adopted plan where the starting decision set it (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 66 st. 3) vs a ban applies only until the plan is adopted, at most two years (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 23 st. 4)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -84313,7 +84327,12 @@
     ],
     "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a council sets a building ban when it starts a regulation plan, and later adopts the plan with its implementing decision. The decree makes the ban a mandatory part of the implementing decision, which sets the conditions for building under the adopted plan (čl. 66 st. 1); under the law the ban stops applying when the plan is adopted. Priority: the law is the higher rule and may prevail; the decree's text stays wrong. Doubts: (1) čl. 66 st. 3 may only want the earlier decision kept with the plan's papers, as čl. 68 lists it in the documentation; but čl. 66 speaks of the content of the implementing decision; (2) a ban included may be worded so that it has already ended; (3) the draft implementing decision is made while the ban still runs.",
     "found_in": "MH-849",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1604",
+      "theorem": "BihLaw.Findings.Bih1604.not_genuine"
+    },
+    "rejected_reason": "Both provisions can be honoured, proved in Lean (MH-1170): BihLaw.Findings.Bih1604.not_genuine. Čl. 66 st. 3 is not only about the documentation: it says what the implementing decision contains, that decision is a part of the plan's text (čl. 63), and čl. 68 lists the ban among the papers separately. But it says only that the decision contains the ban set by the starting decision, not how long the ban applies; the law says how long it applies ('do donošenja planskog dokumenta a najduže u trajanju od dvije godine'), not where it is reproduced. A decision that contains the ban, whose application has ended as the law says, follows both. Only if 'sadrži' made the ban apply after the adoption of the plan would the decree collide with its law (conflict_if_ban_continues); the words do not say so. That the rule is then of little use is no conflict."
   },
   {
     "id": "BIH-1605",

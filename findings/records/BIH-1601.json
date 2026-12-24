@@ -3,7 +3,7 @@
   "title": "Report on the state of space after the FBiH Spatial Plan is adopted: made after two years (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 11 st. 2) vs made after four years, \"in accordance with\" that same article (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 23 st. 5)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Amendment-born. The law said four years until 4/10 (čl. 4) made it two. The decree said two years, was changed to four by 50/07 (čl. 8), and 84/10 changed only čl. 23 st. 4, so st. 5 still says four while it claims to follow čl. 11 of the law. Situation: two years have passed since the FBiH Spatial Plan was adopted and the body in charge must decide whether the report is now due. By the law it is; by čl. 23 st. 5 it is due only after four. Priority: the law is the higher rule, so it may prevail; that names the norm to apply and does not remove the wrong text. Doubts: (1) both can be honoured by a report at two years and another at four, if st. 5 is read as adding a report; (2) 'po isteku dvije godine' may be read as any time after two years, which includes four; (3) čl. 23 st. 3 of the decree itself has the report made every two years, which agrees with the law.",
   "found_in": "MH-849",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1601",
+    "theorem": "BihLaw.Findings.Bih1601.not_genuine"
+  },
+  "rejected_reason": "Both provisions can be honoured, proved in Lean (MH-1170): BihLaw.Findings.Bih1601.not_genuine (and compatible). Each asks that a report be made at a time; neither forbids a report at another time. Čl. 23 st. 3 of the decree has the reports of čl. 11 of the law made every two years, so the decree itself knows several reports, and one after two years and another after four follow the law and both paragraphs. Only if st. 5 fixed the time of the only report would the decree collide with its law (conflict_if_only_report), but then it would also contradict st. 3 of its own article (only_report_breaks_st3). The 'četiri godine' left in st. 5 by 84/10, beside a law changed to two years by 4/10, stays a drafting slip."
 }

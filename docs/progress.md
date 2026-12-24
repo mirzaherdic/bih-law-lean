@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1170 · FBiH planning methodology decree (MH-849 batch 1): BIH-1602 proved (first stage and its programme of measures, four years in čl. 16 st. 8 vs two in čl. 23 st. 4); BIH-1601, 1603, 1604 rejected with theorems (both norms can be honoured, or the duty can be met). Cross-check of BIH-1602 filed.
 - 2026-12-24 · MH-1470 · FBiH Zakon o premjeru i katastru zemljišta ingested (SRBiH 14/78 transcribed from a scan, FBiH 61/22 applied; 99 articles); 12/87, 26/90, RBiH 4/93 and 13/94 not found, recorded; both cadastre laws now read for BIH-0852, status unchanged
 - 2026-12-24 · MH-1169 · Cross-checked BIH-0908 (SBK Zakon o unutarnjim poslovima čl. 64 vs the federal pension law): certified, conditional on the open term 'interes službe'; the second module proves it on the same reading of čl. 64
 - 2026-12-24 · MH-1168 · Proved BIH-2046 as an impossible duty (a craftsman doing craft works on a large building in Županija Posavska must keep a court-register decision on site, čl. 139 st. 1; none can exist for a craftsman), if the building is no 'objekt manjeg značaja' or small site (čl. 139 st. 2, an open term); houses of up to 300 m2 left as the less certain case; cross-check filed.
