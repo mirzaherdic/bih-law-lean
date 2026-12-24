@@ -3,7 +3,7 @@
   "title": "School in Kanton Sarajevo that uses a textbook the Ministry has not approved in place of the chosen one: fined 2.000–7.000 KM, its director 1.000–3.000 KM (Zakon o udžbenicima čl. 34 st. 1 tač. a, st. 3) vs 2.000–5.000 KM, its responsible person 500–1.500 KM (Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi čl. 133 st. 3 tač. b, st. 4)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -52,7 +52,20 @@
       "quote": "U osnovnim i srednjim školama koriste se samo oni udžbenici, radni udžbenici i druga nastavna sredstva koje odobri Ministarstvo, odnosno oni naslovi koji se nalaze na Kantonalnom spisku."
     }
   ],
-  "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). The shape of the certified BIH-0274 and of BIH-1290, rejected as settled in Zapadnohercegovački kanton. Addressee: the misdemeanour court that fines the school or its head. Witness: in the school year 2025/2026 or later a primary school teaches mathematics from a textbook the Ministry never approved and does not use the chosen one. A fine of 6.000 KM for the school is allowed by the textbook law and above the ceiling of the school law; a fine of 800 KM for the director is allowed by the school law and below the floor of the textbook law, and one of 2.000 KM the reverse. Priority: here the two rules point apart, unlike BIH-1290. The school law is later (in force July 2024, the textbook law August 2019, last amended 2021); the textbook law is the special act on textbooks. By conditions neither offence contains the other: čl. 34 st. 1 a also covers not using the chosen textbook at all, čl. 133 st. 3 b also covers an unapproved textbook used beside the chosen one. No clause orders them: čl. 140 of the school law repeals only the former primary and secondary laws. Doubts: (1) čl. 34 st. 1 a punishes an omission and čl. 133 st. 3 b an act, so a court might see two offences; (2) čl. 133 st. 1 lets a fine follow only after a time limit to put things right, which the textbook law does not ask for; (3) the reference to čl. 5 st. 4 suits titles approved before the law, čl. 5 st. 2 carries the offence; (4) the FBiH Zakon o prekršajima was not compared (MH-988). Text: corpus/canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo (31/19 with 34/20 and 33/21 applied, not an official consolidated text) and zakon-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-skoli-u-kantonu-sarajevo (27/24).",
+  "explanation": "Rejected in MH-997: the collision is settled for the later school law. That the textbook law is special by its subject does not make its offence narrower in its conditions; the two offences cross. The textbook law applies only from the school year 2025/2026, but it was enacted in 2019 and last amended in 2021, so it is not the later act. Doubt left: a court could treat the textbook law as the special act by subject; then the rules would point apart. Candidate notes: Found in MH-949 (documentation/leads/mh-949-ks-education.md). The shape of the certified BIH-0274 and of BIH-1290, rejected as settled in Zapadnohercegovački kanton. Addressee: the misdemeanour court that fines the school or its head. Witness: in the school year 2025/2026 or later a primary school teaches mathematics from a textbook the Ministry never approved and does not use the chosen one. A fine of 6.000 KM for the school is allowed by the textbook law and above the ceiling of the school law; a fine of 800 KM for the director is allowed by the school law and below the floor of the textbook law, and one of 2.000 KM the reverse. Priority (the candidate search took the two rules to point apart; MH-997 found that only lex posterior points anywhere): The school law is later (in force July 2024, the textbook law August 2019, last amended 2021); the textbook law is the special act on textbooks. By conditions neither offence contains the other: čl. 34 st. 1 a also covers not using the chosen textbook at all, čl. 133 st. 3 b also covers an unapproved textbook used beside the chosen one. No clause orders them: čl. 140 of the school law repeals only the former primary and secondary laws. Doubts: (1) čl. 34 st. 1 a punishes an omission and čl. 133 st. 3 b an act, so a court might see two offences; (2) čl. 133 st. 1 lets a fine follow only after a time limit to put things right, which the textbook law does not ask for; (3) the reference to čl. 5 st. 4 suits titles approved before the law, čl. 5 st. 2 carries the offence; (4) the limits of the FBiH Zakon o prekršajima on both ranges are MH-988's subject. Text: corpus/canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo (31/19 with 34/20 and 33/21 applied, not an official consolidated text) and zakon-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-skoli-u-kantonu-sarajevo (27/24).",
   "found_in": "MH-949",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1330",
+    "theorem": "BihLaw.Findings.Bih1330.settled"
+  },
+  "open_terms": [
+    {
+      "term": "iz neopravdanih razloga",
+      "article": "čl. 133 st. 1",
+      "decided_by": "the education inspector, under the misdemeanour court's review",
+      "why": "the law gives no criteria for a justified reason"
+    }
+  ],
+  "rejected_reason": "Proved in Lean (MH-997): BihLaw.Findings.Bih1330.settled (Settled: school law čl. 133 st. 3 tač. b and st. 4 over textbook law čl. 34 st. 1 tač. a and st. 3) and not_genuine, as BIH-1290. The ranges collide (collide_school, collide_head), but the school law is the later act of the same order and rank (in force 19 July 2024, the textbook law 2 August 2019) and no rule points back: the textbook law's offence is not the narrower one, since it also covers a school that uses no textbook at all (textbook_not_special), and no clause orders the two. The later ranges apply. If a court saw two separate offences instead, each would be fined in its own range and one joint fine imposed (FBiH Zakon o prekršajima čl. 24), which is no collision either."
 }

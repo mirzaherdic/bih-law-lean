@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-997 · Kanton Sarajevo textbook and student organisation laws: BIH-1331, 1332, 1333, 1334 proved once (each on a named reading); BIH-1330 rejected as settled for the later school law, BIH-1335 rejected (no collision)
 - 2026-12-24 · MH-990 · Certify (Zapadnohercegovački kanton budget users' pay law and civil servants law): BIH-1304 (one school post, two coefficients) and BIH-1308 (revision severance at exactly 5 or 10 years) proved; BIH-1305 (seniority in the basic salary, as BIH-0960) and BIH-1306 (advisers' pay after the office, lex specialis) rejected with theorems.
 - 2026-12-24 · MH-991 · Zeničko-dobojski kanton police pay law against the FBiH police pay law: BIH-1311 proved as its twin BIH-1270 (floor of 70% of the average net salary vs cap of 90% of the federal salary); BIH-1310 (0,6% vs 0,5% a year) proved on the open term 'usklađen' (FBiH čl. 31 st. 1), with controls for the readings on which nothing collides; cross-check filed
 - 2026-12-24 · MH-989 · Zapadnohercegovački kanton civil service laws, batch 1: proved BIH-1301 (appeal body for decisions of the disciplinary council, once the Odbor za prizive works; on a stated reading) and BIH-1302 (70% or full pay in a double suspension); rejected BIH-1300 (čl. 57 e read with its bracket), BIH-1303 (8/13 čl. 17 gives three months for the bylaw) and BIH-1307 (day of the end and execution of the decision are two things)
