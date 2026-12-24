@@ -223,3 +223,20 @@ Act: `canton-srednjobosanski/zakon-o-organizovanju-i-djelokrugu-kantonalnih-mini
 - **Who decides on civil servants**: not said. čl. 22 leaves the management of ministries, administrations and organisations to the federal law on the
   organisation of the administration (35/05), čl. 23 the internal organisation to rulebooks. The rulebook of the Ministry of Internal Affairs was not read.
 - The statement 'Uprava policije je kantonalna uprava u sastavu Ministarstva' in 8/26 is a court's account of Kanton Sarajevo's law, not of this canton's.
+- **Norms** (MH-1371, 234): one per area of a body's scope. The missing 17/12 may touch any provision taken from 15/12, all but čl. 4 and 12, which 11/19 wrote anew:
+  read a norm on them with that doubt. čl. 5 prints 'stavljanje u promet opojnih droga i druga krivična djela' as an item of its own; the norm says how it is read.
+- **Leads read at extraction, not searched** (MH-1371):
+  - *Appeals against a cantonal urban planning inspector.* Zakon o prostornom uređenju čl. 103 st. (3) sends them to the 'resorni ministar', while čl. 13, 14 st. (2) d) and 25 c)
+    put the inspection in an independent administration outside every ministry; 35/05 čl. 126 st. 2 tač. 2 sends them to the 'kantonalni ministar čiji je inspektor' (cantonal law) or the federal inspector (federal law).
+  - *Fire inspection given twice inside the law*: čl. 5 (Ministry of Internal Affairs, 'zaštita od požara i eksplozija') and čl. 16 (civil protection, 'zaštita od požara te vatrogastvo');
+    the interior law čl. 2 tač. 6 has the Ministry supervise the fire protection rules too.
+  - *Driving exam*: čl. 12 gives holding it to the Ministry of Education, čl. 5 only the licences to the Ministry of Internal Affairs; the interior law čl. 2 tač. 6 names
+    'vozački ispiti' among tasks 'u vezi sa'. The canton's own later law sides with the state law here: for BIH-1806.
+  - *Inspections*: čl. 25 lists no nature protection or hunting inspection and only a 'građevinska', not an urban planning, inspection, where čl. 14 st. (2) has d) and g); its
+    'Inspekcija postrojenja pod tlakom' has no namesake there. The education inspection stays in the ministry (čl. 12), as the higher education law čl. 148 has it.
+  - *Names of ministries*: the primary and secondary school, preschool and higher education laws write 'Ministarstvo obrazovanja, nauke, kulture i sporta', without 'mladih'
+    (čl. 4 h) since 11/19); the adult education law prints both names (čl. 8). The other ministries named in the canton's laws agree with čl. 4.
+  - *Bodies the law does not found*: the Pedagoški zavod of the school laws is in neither čl. 13 nor čl. 18; the secondary school law čl. 98 st. 4 still speaks of its future founding.
+  - *Against 35/05*: čl. 47 st. 2 knows cantonal institutes, directorates and agencies, and čl. 48 does not extend to the cantons the leave of čl. 40 st. 2 to use other names: the
+    Kantonalni arhiv (čl. 18 st. (1) a)). The rulebook of čl. 24 st. (3) needs the government's consent under čl. 52 st. 1 tač. 2, which the 60 days do not mention. No conflict seen
+    in čl. 18 st. (2) (čl. 34 st. 4), čl. 22 and čl. 23.

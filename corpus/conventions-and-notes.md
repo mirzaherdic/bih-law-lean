@@ -75,6 +75,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija police officials law (MH-785, the Zakon o policijskim službenicima 9/07 with 9/12, 7/19, 5/22, 12/22, 5/23, 12/25; Croatian edition) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
 | Zapadnohercegovački kanton / Županija Zapadnohercegovačka civil service laws and budget users' pay law (MH-869 …) | `conventions/internal-affairs--civil-service.md` |
 | Zapadnohercegovački kanton law on the organisation of administration bodies (MH-948, 9/06 with 6/20; Croatian) | `conventions/internal-affairs--civil-service.md` |
+| Srednjobosanski kanton law on the organisation of the cantonal administration (MH-1371, 15/12 with 11/19; Bosnian) | `conventions/internal-affairs--civil-service.md` |
 | Zapadnohercegovački kanton laws on the attorney's office and the legal aid institute (MH-994, 13/07 with 17/11, 21/17, 20/19; 5/08 with 4/09, 20/13, 10/17, 26/24; Croatian) | `conventions/internal-affairs--civil-service.md` |
 | FBiH law on the Federal Attorney's Office and four ŽZH acts (MH-1066) | `conventions/internal-affairs--civil-service.md` |
 | Zapadnohercegovački kanton inspections law (MH-992, 4/09 with 12/25; Croatian) | `conventions/internal-affairs--civil-service.md` |

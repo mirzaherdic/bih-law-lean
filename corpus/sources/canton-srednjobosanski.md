@@ -231,7 +231,7 @@ Recipe: `scripts/corpus/sbk_administration.py`; edit list `scripts/corpus/amendm
 
 | Act | Gazette | Status |
 |---|---|---|
-| Zakon o organizovanju i djelokrugu kantonalnih ministarstava i drugih tijela kantonalne uprave (Croatian edition: Zakon o ustrojstvu i djelokrugu …) | 15/12 (item 473; Broj: 01-02-533/12, 2. 11. 2012), Zakon o izmjeni i dopuni 11/19 (31. 10. 2019, item 695, pp. 2931–2932; Broj: 01-02-779/19) | **Ingested** (Bosnian edition, 11/19 applied): 34 articles, no norms yet |
+| Zakon o organizovanju i djelokrugu kantonalnih ministarstava i drugih tijela kantonalne uprave (Croatian edition: Zakon o ustrojstvu i djelokrugu …) | 15/12 (item 473; Broj: 01-02-533/12, 2. 11. 2012), Zakon o izmjeni i dopuni 11/19 (31. 10. 2019, item 695, pp. 2931–2932; Broj: 01-02-779/19) | **Ingested** (Bosnian edition, 11/19 applied): 34 articles, 234 norms (MH-1371) |
 | Correction of the text ('ispravka teksta') | 17/12 | **Not found, not applied**; what it corrects is unknown |
 | Zakon o kantonalnim ministarstvima i drugim tijelima kantonalne uprave | 8/03 (consolidated), 14/03 | Not looked for: repealed by 15/12 čl. 33 |
 | Zakon o kantonalnoj upravi | 5/98, 10/01, 15/01 | **Not ingested, a lead**: 15/12 does not repeal it, and acts of the canton still cite it (road programmes, health rulebooks). Not in the issues posted |

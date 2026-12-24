@@ -34,6 +34,14 @@ Part of `corpus/conventions/internal-affairs.md`, which names the other parts; m
   per item; the dash lists (čl. 31, 59, 120) one per indent. Misdemeanours (čl. 135, 136) are `prohibition` norms. Provisions 6/20
   wrote carry 'as inserted / replaced / amended by 6/20 čl. N (in force 19. 3. 2020)', not where it only changed 'rukovodni' to 'rukovodeći'.
 
+- Srednjobosanski kanton law on the organisation of the cantonal administration (MH-1371, 15/12 with 11/19; Bosnian) follows the block of
+  MH-948 with one more rule: a body's scope ('djelokrug') printed as one paragraph with semicolons has one `competence` norm per area, on the
+  paragraph's id (`.2`, `.3`), the lead-in and the area in the quote, and one more for the closing 'druge poslove'. The addressee is the
+  body by name (`Ministry of Internal Affairs (Ministarstvo unutrašnjih poslova)`, `Cantonal Administration for Inspection (Kantonalna uprava
+  za inspekcijske poslove)`), or the kinds together, `cantonal ministry (…); cantonal administration (…); cantonal administrative
+  organisation (…)`. The list of a law's bodies is a `definition` with `count`. Items '1)' inside a lettered item (čl. 25) are norms on
+  the letter, '(item N))' in the action. čl. 4 and 12 carry 'as replaced by 11/19 …'.
+
 - Zapadnohercegovački kanton laws on the attorney's office and the legal aid institute (MH-994, 13/07 with 17/11, 21/17, 20/19; 5/08
   with 4/09, 20/13, 10/17, 26/24; Croatian) use `attorney's office (pravobraniteljstvo)`, `cantonal attorney's office (Županijsko
   pravobraniteljstvo)`, `city or municipal attorney's office (…)`, `attorney (pravobranitelj)`, `deputy attorney (zamjenik
