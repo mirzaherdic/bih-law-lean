@@ -1,0 +1,25 @@
+[
+ {
+  "op": "replace",
+  "by": "11/19 čl. 1",
+  "article": "čl. 4",
+  "old": "nauke, kulture",
+  "new": "nauke, mladih, kulture"
+ },
+ {
+  "op": "set_title",
+  "by": "11/19 čl. 2",
+  "article": "čl. 12",
+  "field": "heading",
+  "text": "(Ministarstvo obrazovanja, nauke, mladih, kulture i sporta)"
+ },
+ {
+  "op": "replace_article",
+  "by": "11/19 čl. 2",
+  "article": "čl. 12",
+  "expect": "Ministarstvo obrazovanja, nauke, kulture i sporta obavlja",
+  "paragraphs": [
+   "Ministarstvo obrazovanja, nauke, mladih, kulture i sporta obavlja upravne, stručne i druge poslove utvrđene zakonom koji se odnose na ostvarivanje nadležnosti Kantona u oblasti obrazovanja, nauke, pitanja mladih, kulture i sporta, i to: sistem predškolskog odgoja, osnovnoškolskog i srednjoškolskog odgoja i obrazovanja te visokog obrazovanja; naučnoistraživačke djelatnosti i naučnotehničke informacije i komunikacije; razvoj i unapređenje sporta i tjelesne kulture te bavljenje sportom i tjelesnom kulturom; pitanja mladih u vezi s poboljšanjem statusa mladih te objedinjavanje mjera i aktivnosti na poboljšanju statusa mladih u saradnji s drugim ministarstvima i organima uprave, kao i praćenje provođenja mjera iz strategije za mlade Kantona; razvoj i unapređenje kulture, kulturnog i umjetničkog stvaralaštva, kulturnoga života i kulturnih djelatnosti te javnog informisanja; provođenje i organizovanje polaganja vozačkog ispita; kontrolu nad provođenjem propisa o osposobljavanju kandidata za vozača motornih vozila; inspekcijski i stručno-pedagoški nadzor; vođenje registara; učestvovanje u pripremi programa i projekata te provođenje projekata iz programa Evropske unije i ostalih oblika međunarodne pomoći, te obavlja i druge poslove utvrđene zakonom."
+  ]
+ }
+]

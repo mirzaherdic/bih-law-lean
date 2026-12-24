@@ -43,8 +43,9 @@ staff. For SBK the texts say something else:
   organisation of its administration (čl. 46); the director of one within a ministry exercises the powers of a head independently
   (čl. 60 st. 4), the minister heads the ministry and decides on its civil servants (čl. 56).
 So the Police Administration is read as a unit of the Ministry, whose head is the minister (`Reading.unit`). SBK's own law on the
-organisation of administration is not in `corpus/`; if it founds the Police Administration as an administration within the Ministry, the
-commissioner is the head and the pair falls as in BIH-1262 (`compatible_if_body`). The finding rests on this reading.
+organisation of its administration (15/12, 11/19; read in MH-1365) does not found it as an administration within the Ministry (čl. 5, 9, 13);
+had it done so, the commissioner would be the head and the pair would fall as in BIH-1262 (`compatible_if_body`). Its correction 17/12
+was not found. The finding rests on this reading.
 
 **'Službenici u njegovoj mjerodavnosti'** are not police officers only: čl. 62 st. 1 uses 'službenika Ministarstva' for all the staff and
 splits them the same way ('za službenike u njegovoj mjerodavnosti, a za druge službenike, ministar'), and čl. 19b st. 3 (IV.) speaks of

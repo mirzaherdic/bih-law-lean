@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1365 · Ingested the Srednjobosanski kanton law on the organisation of the cantonal administration (15/12, 11/19; 34 articles; the correction 17/12 not found): it does not found the Police Administration, which supports the reading BIH-1487 rests on
 - 2026-12-24 · MH-1200 · Searched the laws on institutions of Posavina (5/98) and Kanton 10 (10/98): 7 candidates (BIH-1865 to 1871) on private founders, the court that keeps the register, disputes against the Government and the Latin script; the FBiH law on courts is missing (MH-1368).
 - 2026-12-24 · MH-1354 · FBiH Zakon o principima lokalne samouprave (49/06, 51/09): 210 norms, all 62 articles covered; candidate search and ingest of the cantonal laws on local self-government filed
 - 2026-12-24 · MH-1331 · Hercegovačko-neretvanski kanton: laws and decrees searched against the canton's Constitution, and its čl. 34, 51 e), 53 against the FBiH criminal procedure law; 4 candidates (BIH-1861 to 1864)

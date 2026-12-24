@@ -210,3 +210,16 @@ Acts: `canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika
   none is in `corpus/`.
 - **Leads read at extraction, not searched** (MH-1020): the floor of 70% (čl. 6 st. (3)) against the federal cap (45/10 čl. 33 st. 1); čl. 4 c)
   (payment only up to the budget's funds) against that floor; čl. 13 and 33 d) cite a range with the deleted čl. 21; čl. 17 st. (3)–(5); čl. 26.
+
+## Law on the organisation of the cantonal administration (MH-1365)
+
+Act: `canton-srednjobosanski/zakon-o-organizovanju-i-djelokrugu-kantonalnih-ministarstava-i-drugih-tijela-kantonalne-uprave-srednjobosanskog-kantona`
+
+- 15/12 with 11/19 applied; **the correction 17/12 is missing** (`corpus/sources/canton-srednjobosanski.md`): say so in a finding that quotes 15/12.
+- **The Police Administration.** The law does not name it. čl. 5 gives the internal affairs, the organisation of the police among them, to the Ministarstvo
+  unutrašnjih poslova. The cantonal administrations it founds are the four independent ones of čl. 13 and the forest administration within a ministry (čl. 9 st. (2)).
+  So the Uprava policije is no cantonal administration founded by the law that 35/05 čl. 46 asks for; it stays a unit of the Ministry (interior law čl. 3 st. 1), and
+  35/05 čl. 60 st. 4 (the independent powers of a director within a ministry) does not reach the police commissioner. Unlike Zapadnohercegovački kanton (BIH-1262).
+- **Who decides on civil servants**: not said. čl. 22 leaves the management of ministries, administrations and organisations to the federal law on the
+  organisation of the administration (35/05), čl. 23 the internal organisation to rulebooks. The rulebook of the Ministry of Internal Affairs was not read.
+- The statement 'Uprava policije je kantonalna uprava u sastavu Ministarstva' in 8/26 is a court's account of Kanton Sarajevo's law, not of this canton's.

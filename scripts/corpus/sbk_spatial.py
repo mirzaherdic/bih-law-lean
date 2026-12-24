@@ -141,7 +141,8 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
     kept = sorted({f"{a}-{b}" for a, b in hyphens if f"{a}-{b}" in text})
     if kept != sorted(act["compounds"]):
         raise SystemExit(f"{act['title']}: line-end hyphens {kept}, listed {sorted(act['compounds'])}")
-    articles = usk.unmask(split_articles(usk.mask(lines)))
+    # lettered_titles: divisions titled "A. Kantonalna ministarstva" (sbk_administration.py)
+    articles = usk.unmask(split_articles(usk.mask(lines), lettered_titles=act.get("lettered_titles", False)))
     problems = check_sequence(articles)
     if problems:
         raise SystemExit(f"{act['title']}: {problems[:5]}")

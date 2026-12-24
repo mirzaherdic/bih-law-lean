@@ -60,7 +60,8 @@ the takeover law 7/11 (all three articles); ZDS all articles.
   is no such clause (it orders alignment, it does not repeal). Where the interior norm is strictly narrower, specialis against posterior keeps the pair open
   without the clauses too; where the conditions only cross (BIH-1483), the result rests on the clauses.
 - BIH-1482, 1483, 1485, 1487 proved. BIH-1484 rejected: the objection of čl. 71 is not the appeal of the ZDS (as BIH-1167).
-- BIH-1487 rests on the Police Administration being a unit of the Ministry (čl. 3 st. 1); the canton's law on the organisation of administration was not read.
+- BIH-1487 rests on the Police Administration being a unit of the Ministry (čl. 3 st. 1); the canton's law on the organisation of the administration
+  (15/12, 11/19), read in MH-1365, does not found it as an administration, which supports that reading.
 
 ## Other techniques
 

@@ -224,3 +224,24 @@ Lead of MH-863. Srednjobosanski kanton's law was not found on 2026-12-22 (MH-935
   the municipal sites read before the law was found (Travnik, Vitez, Kiseljak, Kreševo, Dobretići; Fojnica in part) show no file of it; several other hosts did not answer.
 - **Still to request** from the Government's gazette office (Ured za zakonodavstvo), the Assembly in Travnik or a library: 11/01 pp. 466 and 482 (MH-851)
   and 15/12 (MH-854).
+
+## SBK: organisation of the administration (MH-1365)
+
+Recipe: `scripts/corpus/sbk_administration.py`; edit list `scripts/corpus/amendments/canton-srednjobosanski-zakon-o-organizovanju-i-djelokrugu-kantonalnih-ministarstava-i-drugih-tijela-kantonalne-uprave-srednjobosanskog-kantona.json` (3 edits). Searched on 2026-12-24.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o organizovanju i djelokrugu kantonalnih ministarstava i drugih tijela kantonalne uprave (Croatian edition: Zakon o ustrojstvu i djelokrugu …) | 15/12 (item 473; Broj: 01-02-533/12, 2. 11. 2012), Zakon o izmjeni i dopuni 11/19 (31. 10. 2019, item 695, pp. 2931–2932; Broj: 01-02-779/19) | **Ingested** (Bosnian edition, 11/19 applied): 34 articles, no norms yet |
+| Correction of the text ('ispravka teksta') | 17/12 | **Not found, not applied**; what it corrects is unknown |
+| Zakon o kantonalnim ministarstvima i drugim tijelima kantonalne uprave | 8/03 (consolidated), 14/03 | Not looked for: repealed by 15/12 čl. 33 |
+| Zakon o kantonalnoj upravi | 5/98, 10/01, 15/01 | **Not ingested, a lead**: 15/12 does not repeal it, and acts of the canton still cite it (road programmes, health rulebooks). Not in the issues posted |
+
+- **15/12**: the Government's extract with the Ukaz and the law, a text-layer PDF, in the Wayback Machine (capture 20191015160754 of
+  `sbk-ksb.gov.ba/images/Propisi_Min.Obnove/Zakon_o_organizovanju_i_djelokrugu_…_SBK_SN_15_2012.pdf`, SHA-256 `3c130644…8681`; 404 on the
+  site today). MH-854 had seen it. It prints no issue number or date: '15/12' comes from the file name and the later citations.
+- **11/19**: the whole issue, `/media/documents/sluzbene/2019/Sluzbene%20novine%20SBK%20br.11.pdf` (`964c9bb3…53cd`), Bosnian text on the first
+  two pages; the masthead stands inside čl. 2 and is left out.
+- **17/12**: the Government's gazette list starts in 2013; the archived URLs of its site read for MH-195 and MH-854 name no such file; one web
+  search found none. To request with 15/12 (MH-854) from the Government's gazette office.
+- **Amendment check**: the text of the 225 issue files of 2013 to 13/26 (MH-199) and of 14/26, searched for the title in both editions: 11/19 only.
+  Later acts cite '15/12, 17/12 i 11/19'. Amending laws planned in the work programmes to 4/26 were not adopted: look in each maintenance round.

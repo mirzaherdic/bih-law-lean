@@ -232,6 +232,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o unutarnjim poslovima (MH-773) | `notes/canton-srednjobosanski.md` |
 | Civil service: the law taking over the FBiH law (MH-935, MH-985) | `notes/canton-srednjobosanski.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-977) | `notes/canton-srednjobosanski.md` |
+| Law on the organisation of the cantonal administration (MH-1365) | `notes/canton-srednjobosanski.md` |
 | Zakon o zdravstvenoj zaštiti Tuzlanskog kantona (MH-168) | `notes/canton-tuzlanski.md` |
 | Zakon o prostornom uređenju i građenju (MH-172) | `notes/canton-tuzlanski.md` |
 | Health institutions and the health insurance institute (MH-731) | `notes/canton-tuzlanski.md` |

@@ -148,3 +148,4 @@ Every section of the source records in this directory and the files that hold it
 | FBiH law on children and juveniles in criminal proceedings (MH-1297) | `fbih--criminal-law-and-registers` |
 | Execution of criminal sanctions (MH-1310) | `fbih--criminal-law-and-registers` |
 | HNK: Constitution and Government law (MH-1326) | `canton-hercegovacko-neretvanski` |
+| SBK: organisation of the administration (MH-1365) | `canton-srednjobosanski` |
