@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **357** (cross-checked: **357**) · Candidates: **992** · Rejected: **396**
+Certified: **357** (cross-checked: **357**) · Candidates: **1004** · Rejected: **396**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -16566,6 +16566,82 @@ Who: the court fining a natural person who employs workers, for example a farmer
 - **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
   > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
 
+### BIH-1997 · Consent to borrowing by a city's or municipality's extra-budgetary user: the council's (FBiH Zakon o dugu čl. 17 st. 1 tač. a) vs the mayor's (čl. 15 st. 4 tač. c, čl. 81 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: an extra-budgetary user of a city that wants a loan, the council and the mayor. Witness: the user has the mayor's written consent, given with the prior consent of the Federal Ministry, and not the council's. Čl. 17 st. 1 forbids the borrowing without the council's prior written consent (čl. 26 st. 5 repeats it for external debt and čl. 89 st. 1 fines the user). Čl. 81 st. 3 gives the consent to the mayor, and čl. 15 st. 4 c treats the mayor as the one who gives the prior consent. Čl. 81 st. 4 applies the rule to municipalities. For federal and cantonal users čl. 15, 16 and 81 st. 1, 2 name the same body both times, so only the city level differs. Priority: one act, one date, no express order between the articles. Doubt for the certify session: the two consents may be read together, the user then needing both; nothing in the text says so, but both can be obtained. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).
+
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 17 st. 1 tač. a (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > U skladu sa odredbama ovog Zakona bez prethodne pisane saglasnosti gradskog odnosno općinskog vijeća ne mogu se zaduživati: … vanbudžetski korisnici grada odnosno općine
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 15 st. 4 tač. c (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Bez prethodne pisane saglasnosti Federalnog ministarstva finansija … gradonačelnik odnosno načelnik ne može davati prethodnu saglasnost za zaduživanje vanbudžetskim korisnicima grada, odnosno općine.
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 81 st. 3 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Gradonačelnik daje saglasnost za nova zaduženja vanbudžetskih korisnika grada i javnih preduzeća iz nadležnosti grada koja su posljednje dvije godine uzastopno iskazala negativan finansijski rezultat.
+
+### BIH-1998 · Decision on a city's borrowing when no budget is adopted by 31 March: the mayor is authorised to take it (FBiH Zakon o dugu čl. 12 st. 4) vs the council takes the borrowing decision also under čl. 12 st. 4 (čl. 19 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the mayor and the council of a city or municipality without a budget after 31 March. Witness: the mayor takes the decision to borrow for debt falling due this year; the council has decided nothing. Čl. 12 st. 4 authorises the mayor to take the borrowing decision ('donositi odluke o zaduženju'). Čl. 19 st. 2 says the special borrowing decision under the same čl. 12 st. 4 is taken by the council, and čl. 19 st. 4 leaves the mayor its execution. For the Federation and the cantons both articles name the government, so only the city level differs. The cantonal laws on local self-government that give the council the decision on borrowing are the same question and are not recorded again. Doubts: (1) čl. 19 st. 1 calls the provisions of čl. 12 a general authorisation, so the mayor's decision may be read as the general one and the council's as the special one; but čl. 12 st. 4 authorises the borrowing itself, for the case where the council does not act; (2) čl. 12 st. 4 may be the special rule for the time after 31 March, though čl. 19 st. 2 names it expressly. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).
+
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 12 st. 4 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Ukoliko se u periodu privremenog finansiranja budžet ne donese do 31. marta, Vlada Federacije, vlada kantona, gradonačelnik i načelnik ovlašteni su donositi odluke o zaduženju i zaduživanjem osiguravati sredstva za otplatu duga koji dospijeva tokom fiskalne godine.
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 19 st. 2 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > U skladu sa odredbama propisa iz člana 12. st. (1), (2) i (4) Zakona Vlada Federacije, vlada kantona, gradsko odnosno općinsko vijeće donose posebnu odluku o zaduženju kojom se utvrđuje visina i svrha zaduženja, forma i uslovi zaduženja, rok dospijeća, ovlaštenja za davanje instrumenata osiguranja, te drugi relevantni elementi.
+
+### BIH-2001 · Guarantee for the rescue or restructuring of an enterprise in financial difficulty: allowed (FBiH Zakon o dugu čl. 41 st. 1 tač. b) vs excluded, as the applicant may not be in financial difficulty (guarantee rulebook čl. 3 st. 1 tač. a, st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: the issuer of a guarantee and a public enterprise that asks for one. Witness: a city's heating company cannot stop its losses without public help; its rescue programme agrees with the State aid rules and the council has approved it. Čl. 41 st. 1 b of the law names the financing of just such a programme as a purpose for which a guarantee may be issued. Čl. 3 st. 1 a of the rulebook allows a guarantee only if the applicant is not in financial difficulty, defined in st. 2 almost word for word as in čl. 2 tač. 28 of the law. An enterprise that needs a rescue is as a rule in that state. The rulebook itself asks for the approved programme of restructuring or rescue (čl. 5 st. 3 a, l). Priority: the law prevails over the rulebook, which does not remove the finding. Doubts: (1) čl. 44 gives the minister the criteria of the applicant's eligibility, and 'mogu' in čl. 41 gives nobody a right to a guarantee; (2) a restructuring may be done before the enterprise reaches the state of st. 2, so some guarantees under tač. b stay possible. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).
+
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 41 st. 1 tač. b (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Federacija, kanton, grad i općina mogu izdavati garancije u sljedeće svrhe: … za finansiranje programa restrukturiranja ili finansijske sanacije privrednog subjekta koji pruža usluge od javnog interesa, ukoliko je takav program u skladu s propisima o državnoj pomoći i prethodno odobren od strane nadležnog zakonodavnog ili predstavničkog tijela.
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, čl. 3 st. 1 tač. a (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > samo ukoliko su kumulativno ispunjeni sljedeći kriteriji: … tražilac garancije nije u finansijskim poteškoćama ili procesu likvidacije;
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, čl. 3 st. 2 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > U smislu ovog pravilnika smatra se da je tražilac garancije, odnosno vanbudžetski korisnik, javno preduzeće, banka ili drugi subjekt u finansijskim poteškoćama ako nije u stanju da, bilo svojim vlastitim sredstvima ili sredstvima koja može dobiti od svojih vlasnika ili povjerilaca, zaustavi gubitke koji bi bez intervencije javnih organa, gotovo sigurno doveli do prestanka njegovog djelovanja u kratkom ili srednjem roku.
+
+### BIH-2003 · Administrative fee for a request for a guarantee of a canton, city or municipality: the amount set by the issuer's own act (FBiH Zakon o dugu čl. 51 st. 1, 54) vs 5.000 KM for every issuer (guarantee rulebook čl. 8 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: a canton's government that regulates its guarantee fund, and an applicant for its guarantee. Witness: the government sets the fee at 1.000 KM. Under čl. 51 st. 1, which cantons apply accordingly (čl. 54), the government's act sets the amount of the fee; čl. 52 st. 2 says so again. The rulebook of the federal minister fixes 5.000 KM for the guarantees of every issuer, so the applicant must prove a payment of 5.000 KM. Čl. 44 lets the minister prescribe how the premium and the commission are calculated and collected, and does not name the fee. Priority: the law prevails over the rulebook, which does not remove the finding. Doubts: (1) 'na odgovarajući način' may leave the fee to the Federal Government's act for everybody, and then the canton has no such power, though the minister has none either; (2) for the Federation's own guarantees the fee is the same question of who sets it, with no other amount seen in the corpus (the decision 3/26 sets none). Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).
+
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 51 st. 1 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Vlada Federacije donosi propis kojim se utvrđuje uspostavljanje, način finansiranja i upravljanja Garancijskim fondom, iznos i način naplate administrativne takse
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 54 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Odredbe čl. 50. do 53. na odgovarajući način primjenjuju kantoni, gradovi i općine.
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, čl. 8 st. 1 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > Uz zahtjev za izdavanje garancije, tražilac garancije je dužan dostaviti dokaz o uplati administrativne takse za obradu zahtjeva u iznosu od 5.000,00 KM.
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, čl. 1 st. 2 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > Odredbe ovog pravilnika primjenjuju se na sve garancije koje izdaje Federacija, kanton, grad ili općina, u skladu sa Zakonom
+
+### BIH-2004 · Extra-budgetary users and public enterprises of cantons, cities and municipalities as debtors of the Federation for its external debt: the Ministry prepares a sub-agreement with them (FBiH Zakon o dugu čl. 25 st. 8) vs they cannot be direct debtors (external debt rulebook čl. 5 st. 4)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Who: the Federal Ministry of Finance and a canton's public enterprise. Witness: the obligation from an external loan of the Federation is allocated to a cantonal water company. Čl. 25 st. 8 of the law has the Ministry prepare a sub-agreement that passes the rights and obligations to the enterprise, which makes it the Federation's debtor; the law names public enterprises and extra-budgetary users without limiting them to federal ones. Čl. 5 st. 4 of the rulebook says that such an enterprise founded by a canton, city or municipality cannot be a direct debtor to the Federation. Priority: the law prevails over the rulebook, which does not remove the finding. Doubts: (1) čl. 25 st. 8 starts from a debt already allocated, and the rulebook may be read as only keeping such an allocation from being made, the canton standing between; (2) čl. 25 st. 12 lets the minister regulate the request and its documents only, so whether the rule is within the minister's power is a further question. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).
+
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 25 st. 8 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > U slučaju indirektnog duga, odnosno kada je finansijska obaveza na osnovu vanjskog duga Federacije alocirana na kanton, općinu, grad, vanbudžetskog korisnika ili javno preduzeće, Federalno ministarstvo finansija pripremit će prijedlog podugovora kojim prenosi prava i obaveze na kanton, općinu, grad, vanbudžetskog korisnika ili javno preduzeće.
+- **Federation of BiH**, Pravilnik o sadržaju zahtjeva i postupku stvaranja vanjskog duga, čl. 5 st. 4 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102736)
+  > Vanbudžetski korisnici, javna preduzeća i drugi subjekti čiji su osnivači kantoni, gradovi i općine ne mogu biti direktni dužnici prema Federaciji
+
+### BIH-2008 · Loans of the Zenica Institute for Health and Food Safety, the canton's public health institute: its management board decides on them (ZDK Zakon o osnivanju Instituta čl. 20) vs a public health institution may not borrow (FBiH Zakon o dugu čl. 14 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the Institute's management board and director. Witness: the board decides to take a loan from a bank to keep the Institute liquid. The cantonal law gives the board that decision. The federal law forbids a public health institution to borrow. The Institute was founded by the canton's assembly, does the work of the canton's public health institute under the Zakon o zdravstvenoj zaštiti (čl. 2 st. 1) and succeeded it (čl. 3). Priority: čl. 14 st. 3 of the federal law gives itself precedence over a health care law, and the federal law is later; the two acts are of different legal orders, so the finding stays. Doubts: (1) čl. 14 st. 2 takes out institutions that the European Union's statistical method does not place in the general government sector, and the corpus does not say how the Institute is classified; (2) the Institute also does veterinary and plant health work, and the cantonal power may be read as subject to the general rules on borrowing. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).
+
+- **Canton Zeničko-dobojski**, Zakon o osnivanju javne ustanove Institut za zdravlje i sigurnost hrane Zenica, čl. 20 (Službene novine Zeničko-dobojskog kantona 5/15, 10/18) [source](https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7369)
+  > Upravni odbor obavlja sljedeće poslove i zadatke: … p) na prijedlog direktora, odlučuje o korištenju zajmova i kredita za investicijska ulaganja i održanje tekuće likvidnosti,
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 14 st. 1 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Vanbudžetskom fondu i javnoj zdravstvenoj ustanovi nije dozvoljeno zaduživanje, odnosno stvaranje unutrašnjeg ili vanjskog duga.
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 2 tač. 20 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Javna zdravstvena ustanova je ustanova koja obavlja zdravstvenu djelatnost u javnom interesu u skladu sa propisima o zdravstvenoj zaštiti i registraciji ustanova u Federaciji čiji je osnivač Parlament Federacije, skupština kantona, gradsko ili općinsko vijeće.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -22791,6 +22867,98 @@ Who: the court fining a natural person who has a building put up and employs nob
   > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
 - **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
   > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1999 · Notice of late payment of indirect debt at least 30 days before the due date, also when the inability becomes certain later (FBiH Zakon o dugu čl. 31 st. 2)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Who: a debtor for whom the Federation borrowed. The duty to notify starts when it is certain that the debtor cannot pay in full on the due date; the last day for it is 30 days before that date. If an enterprise's account is blocked 10 days before the due date, the inability becomes certain then and the last day has passed. Čl. 89 st. 5 fines the enterprise for not acting under čl. 31 st. 2. Doubts: (1) the duty may be read as arising only where the certainty exists 30 days ahead, and then nothing is owed in the witness case; (2) misdemeanour liability needs fault, which the debtor would lack. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).
+
+- Duty: Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 31 st. 2
+- Situation in its scope: A public enterprise's inability to pay an instalment becomes certain only 10 days before the due date.
+- Why it cannot be met: the notice was due at the latest 30 days before the due date, 20 days before the inability that triggers the duty became certain; no notice sent after that can meet it
+
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 31 st. 2 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > U slučaju kada je izvjesno da dužnik neće biti u mogućnosti na dan dospijeća u potpunosti platiti svoje obaveze po osnovu indirektnog duga Federacije, dužan je obavijestiti Federalno ministarstvo finansija o mogućnosti takvog kašnjenja najkasnije 30 dana prije roka dospijeća duga.
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 89 st. 5 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Novčanom kaznom u iznosu od 5.000 KM do 10.000 KM kaznit će se za prekršaj vanbudžetski korisnik, javno preduzeće, banka, mikrokreditno društvo i privredno društvo u čije ime se zadužila Federacija, kanton, grad i općina ako ne postupi u skladu sa članom 31. st. (2), (3) i (4) Zakona.
+
+### BIH-2000 · Debt repaid in exactly one year is neither short-term nor long-term (FBiH Zakon o dugu čl. 2 tač. 13 and 24)
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: the Federation, a canton, city or municipality that takes a loan repaid exactly one year after it was taken. The definitions say 'longer than one year' and 'shorter than one year'. Čl. 9 st. 1 allows borrowing in these two classes; the ceiling and purposes of short-term debt (čl. 9 st. 2, 10, 18) and the guarantees for long-term debt (čl. 40 st. 1) attach to one of them. The loan falls in neither. Doubt: a court may close the boundary by reading one definition to include the year; the law does not say which. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).
+
+- Intended domain: the borrowing of the Federation, cantons, cities and municipalities, short-term and long-term
+- declared in: Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 9 st. 1
+- Situation with no applicable outcome: A city takes a loan repaid exactly one year from the day of borrowing.
+- Provisions read: Zakon o dugu, zaduživanju i garancijama u Federaciji BiH, all 94 articles; the eight bylaws of the debt law 45/25 (74/25, 92/25, 97/25, 98/25, 3/26); Zakon o budžetima u Federaciji BiH čl. 67–70
+- Why not silence or a discretion: The class of a debt follows from the definitions alone; no provision lets a body choose the class for the loan of exactly one year.
+
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 9 st. 1 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Federacija kanton, grad i općina se mogu zaduživati kratkoročno i dugoročno.
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 2 tač. 13 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Dugoročni dug je dug koji se otplaćuje u roku dužem od jedne godine od dana zaduženja.
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 2 tač. 24 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Kratkoročni dug je dug koji se otplaćuje u roku kraćem od jedne godine od dana zaduženja.
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 40 st. 1 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Federacija, kanton, grad i općina mogu izdavati direktne i indirektne, vanjske i unutrašnje garancije za dugoročni dug u obliku zajma, kredita ili obveznica.
+
+### BIH-2002 · Commission paid for a guarantee that is then not issued: non-refundable (FBiH Zakon o dugu čl. 52 st. 3) vs returned to the applicant (guarantee rulebook čl. 9 st. 7)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+Who: the Federal Ministry of Finance, as manager of the Guarantee Fund, and the applicant. Witness: the applicant pays the commission into the Fund before issue, as čl. 9 st. 6 of the rulebook wants, and the guarantee is then not issued. The rulebook orders the commission returned. The law calls it non-refundable, a precondition of the issue, and lets the Fund pay out only for activated guarantees and returned earmarked deposits; the commission goes to the Fund (čl. 50 st. 2, čl. 52 st. 7). Čl. 9 st. 1 of the rulebook also calls the commission non-refundable. Priority: the law prevails over the rulebook, which does not remove the finding. Doubts: (1) čl. 52 st. 1 has the commission charged 'za svaku izdatu garanciju', so where none is issued no commission may be owed and what was paid is returned as not owed; (2) 'bespovratna' may mean only that it is not returned once the guarantee is issued. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).
+
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 52 st. 3 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Federalno ministarstvo finansija je ovlašteno naplatiti bespovratnu proviziju, kao preduslov za izdavanje garancije, na osnovu iznosa garancije koja se izdaje.
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 50 st. 3 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Sredstva iz Garancijskog fonda se isplaćuju isključivo novčanim odlivima po aktiviranim garancijama, povratom namjenskih novčanih depozita i ne mogu se koristiti u druge svrhe.
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, čl. 9 st. 7 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > U slučaju da se garancija ne izda, iznos uplaćene provizije se vraća tražiocu garancije, umanjen za iznos administrativne takse iz člana 8. ovog pravilnika.
+
+### BIH-2005 · Risk premium for a guaranteed debt with a maturity of exactly 10 (or 15) years: two rates, as the bands '5 do 10', '10 do 15' and '15 do 25' years share their ends (guarantee rulebook Prilog 2, matrices of Član 2, 3 and 4)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the body that sets the risk premium and the applicant who pays it. Witness: a canton meets four of the fiscal limits and the guaranteed loan has a maturity of exactly 10 years. The matrix of Član 2 st. 2 gives 0,60% in the column '5 do 10 god.' and 0,75% in the column '10 do15 god.'; at exactly 15 years 0,75% and 0,90%. The same columns stand over the matrices for enterprises (Član 3 st. 1; 1,20% and 1,40% in the row 'Prihvatljiva') and banks (Član 4 st. 2), with different rates in every row. Neither band is narrower in kind and the act states no rule for the shared ends. The lower end is clear: '< 5 god.' leaves exactly five years to the second column. Recorded once for the three matrices, as one drafting of the same columns. Doubt: 'do 10' may be read as up to but not including 10, which the first column's '<' could support or, by contrast, speak against. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).
+
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, Prilog 2 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > Stopa premije rizika se određuje na osnovu broja zadovoljenih fiskalnih limita iz stava (1) ovog člana i ročnosti garantiranog duga, prema sljedećoj matrici: … Ročnost 5 do 10 god. | Ročnost 10 do15 god. | Ročnost 15 do 25 god. … ≥4 | 0,50% | 0,60% | 0,75% | 0,90%
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, Prilog 2 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > Stopa premije rizika se utvrđuje prema sljedećoj matrici: … Ročnost 5 do 10 god. | Ročnost 10 do15 god. | Ročnost 15 do 25 god. … Prihvatljiva | 1,00% | 1,20% | 1,40% | 1,60%
+
+### BIH-2006 · Creditworthiness of an enterprise with a Z-score from 2,4 to under 2,7: 'Granična' with the base rate +10% vs 'Loša' with +20% (guarantee rulebook Prilog 2, Član 3)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the body that sets the risk premium and an enterprise that asks for a guarantee. Witness: a public enterprise with Z = 2,5. The row 'Granična' covers 2,4 to under 2,7 and gives the base rate +10%; the row 'Loša' covers 1,8 to under 2,7 and gives +20%. Both hold for the same score and the premium differs. The other limits of the table meet without overlap, so the upper end of 'Loša' was probably meant to be 2,4. Doubt for the certify session: 'Granična' lies wholly inside 'Loša', so the narrower row may be taken as the special rule; against it, the classes of one table are meant to exclude each other, not to be a rule and its exception. The matrix that follows has no row for 'Granična' (a separate candidate of MH-1090). Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).
+
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, Prilog 2 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > 2,4 ≤ Z < 2,7 | Granična | Fiskalno oslabljena pozicija; potrebna dodatna analiza | Bazna stopa +10%
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, Prilog 2 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > 1,8 ≤ Z < 2,7 | Loša | Povećan rizik nelikvidnosti i smanjena sposobnost servisiranja obaveza | Bazna stopa +20%
+
+### BIH-2007 · No risk premium rate for an enterprise whose creditworthiness is 'Granična': the matrix has rows for the four other classes only (guarantee rulebook Prilog 2, Član 3 st. 1)
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: the body that sets the premium for an enterprise without a credit rating. Witness: Z = 2,5, a loan of seven years. Član 1 st. 1 and 3 of the annex have the premium set from the class and the maturity with the annex's own matrix. The Z-score table has five classes; the matrix has rows for Visoka, Prihvatljiva, Loša and Vrlo loša and none for Granična. Doubts: (1) the table gives Granična 'Bazna stopa +10%', and if the row Prihvatljiva is the base rate the premium could be computed from it, though the other rows of the matrix are not the base rate plus the table's percentages (Loša is 1,50%, not 1,20%); (2) the same score is also in 'Loša' (1,8 to under 2,7), whose row exists: the overlap is a separate candidate of MH-1090. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).
+
+- Intended domain: the risk premium of applicants without an international credit rating, enterprises among them
+- declared in: Pravilnik o postupku izdavanja garancija, Prilog 2
+- Situation with no applicable outcome: A public enterprise with a Z-score of 2,5 asks for a guarantee of a seven-year loan.
+- Provisions read: Pravilnik o postupku izdavanja garancija, all articles and Prilog 2; Zakon o dugu, zaduživanju i garancijama u Federaciji BiH čl. 44, 50–54; Odluka o uspostavljanju i upravljanju Garancijskim fondom, all points
+- Why not silence or a discretion: The annex fixes the rate by class and maturity ('primjenom … pripadajućih matrica'); it lets nobody choose a rate for a class without a row.
+
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, Prilog 2 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > Premija rizika se utvrđuje na osnovu procjene kreditne sposobnosti i ročnosti garantiranog duga, primjenom klasifikacijskih kriterija i pripadajućih matrica iz ovog priloga.
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, Prilog 2 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > 2,4 ≤ Z < 2,7 | Granična | Fiskalno oslabljena pozicija; potrebna dodatna analiza | Bazna stopa +10%
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, Prilog 2 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > Prihvatljiva | 1,00% | 1,20% | 1,40% | 1,60%
+- **Federation of BiH**, Pravilnik o postupku izdavanja garancija, Prilog 2 (Službene novine Federacije BiH 98/25) [source](https://fmf.gov.ba/Content/Open/102882)
+  > Loša | 1,50% | 1,75% | 2,00% | 2,25%
 
 ## Rejected candidates
 

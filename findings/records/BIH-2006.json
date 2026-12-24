@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2006",
+  "title": "Creditworthiness of an enterprise with a Z-score from 2,4 to under 2,7: 'Granična' with the base rate +10% vs 'Loša' with +20% (guarantee rulebook Prilog 2, Član 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "article": "Prilog 2",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "quote": "2,4 ≤ Z < 2,7 | Granična | Fiskalno oslabljena pozicija; potrebna dodatna analiza | Bazna stopa +10%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "article": "Prilog 2",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "quote": "1,8 ≤ Z < 2,7 | Loša | Povećan rizik nelikvidnosti i smanjena sposobnost servisiranja obaveza | Bazna stopa +20%"
+    }
+  ],
+  "explanation": "Who: the body that sets the risk premium and an enterprise that asks for a guarantee. Witness: a public enterprise with Z = 2,5. The row 'Granična' covers 2,4 to under 2,7 and gives the base rate +10%; the row 'Loša' covers 1,8 to under 2,7 and gives +20%. Both hold for the same score and the premium differs. The other limits of the table meet without overlap, so the upper end of 'Loša' was probably meant to be 2,4. Doubt for the certify session: 'Granična' lies wholly inside 'Loša', so the narrower row may be taken as the special rule; against it, the classes of one table are meant to exclude each other, not to be a rule and its exception. The matrix that follows has no row for 'Granična' (a separate candidate of MH-1090). Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
+  "found_in": "MH-1090",
+  "found_at": "2026-12-24"
+}

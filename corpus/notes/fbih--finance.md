@@ -244,6 +244,7 @@ Acts: `fbih/zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bosne-i-hercegov
   člana 70', while čl. 70 covers the data of čl. 65 and 66, not of čl. 68; it also names only a ministry, though a city's enterprise reports to the city service
   (čl. 68 st. 3). čl. 89 st. 5 fines acting against čl. 31 st. 4, which only lets the Ministry approve a rescheduling. čl. 75 st. 1 and 76 st. 1 set
   an upper limit, st. 5 of each lets debt grow past it with the Parliament's approval. Wrong references of čl. 26 st. 6, 39 st. 3 and 53 st. 2: `meta.json`.
+- **Searched (MH-1090).** BIH-1997 to BIH-2000 and BIH-2008; every lead above has its result in `documentation/leads/mh-1090-fbih-debt.md`.
 
 ## Bylaws of the debt law 45/25 (MH-1091)
 
@@ -252,8 +253,8 @@ Acts: `fbih/pravilnik-o-postupku-davanja-prethodne-saglasnosti-za-zaduzivanje-i-
 - **Reach.** Seven rulebooks of the federal minister of finance and the Government's decision on the Guarantee Fund. The rulebooks bind cantons, cities and
   municipalities too; the fund decision (3/26) is about the Federation's fund only, and the others need their own under čl. 54 of the law.
 - **Where they depart from the law** (articles of 45/25 in brackets; leads for a candidate search, not findings).
-  - Consents 74/25: nothing on the consent a canton or mayor needs before it consents to borrowing by its own users (čl. 15 st. 4 b), c)); čl. 5 adds a ban
-    on consent for arrears of indirect debt that the law does not have; no time limit for the Ministry's decision.
+  - Consents 74/25: nothing on the consent a canton or mayor needs before it consents to borrowing by its own users (čl. 15 st. 4 b), c)); čl. 5 bars
+    consent for arrears of indirect debt, as čl. 32 st. 2 and 3 of the law do; no time limit for the Ministry's decision.
   - Records 92/25: čl. 7 also covers public enterprises, though čl. 70 sends only the data of čl. 65 and 66 to the rulebook, and leaves out the line ministry to
     which federal and cantonal enterprises report as well (čl. 68). čl. 1 and 10 also regulate publication, which čl. 72 gives to the other rulebook.
   - Reports 97/25: the Federation's yearly report goes to the Government by 30 April (čl. 6 st. 2), but 92/25 čl. 10 st. 2 has it published by 31 March; quarterly
@@ -275,6 +276,7 @@ Acts: `fbih/pravilnik-o-postupku-davanja-prethodne-saglasnosti-za-zaduzivanje-i-
   deposits (st. 3) and at most 25 % with one bank (st. 4). Review čl. 9 st. 2 and čl. 10 st. 2 want reserves 30 days ahead, čl. 10 st. 3 less for low risk.
   Claims čl. 5 st. 3 counts 30 days from the delivery of the reminder and st. 4 60 days from the due date; čl. 6 counts both from the payment. The overlapping
   Z-score rows, the missing matrix row and the wrong references of 98/25 are in its `meta.json`.
+- **Searched (MH-1090).** BIH-2001 to BIH-2007; every lead above has its result in `documentation/leads/mh-1090-fbih-debt.md`.
 
 ## Zakon o budžetima u Federaciji Bosne i Hercegovine (MH-1068)
 

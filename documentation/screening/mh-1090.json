@@ -1,0 +1,256 @@
+{
+ "issue": "MH-1090",
+ "kind": "sweep",
+ "title": "Find candidates: the FBiH debt law 45/25 and its eight bylaws, within themselves and against the acts with borrowing and guarantee rules",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "cf2089415dd49f4f45ffa57bd4e0ca2dbfa9e627b0d1b0f9548d69b38bee7cc4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-postupku-izdavanja-garancija",
+   "fingerprint": "0a2fb7badb4a61a1abebfea57b086c00715a6878ccb39a6382c2f15e9a4fc082",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-sadrzaju-zahtjeva-i-postupku-stvaranja-vanjskog-duga",
+   "fingerprint": "b68d287a7da3b44e55ec86c5ad307df2c0b24b6ff98f81d1716a6031034897ed",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-postupku-naplate-potrazivanja-po-osnovu-izdatih-garancija",
+   "fingerprint": "0bb0bc2c73d0b13bca5ef0f892a7b7fb6ca15153d5d89f4b4ea9af1f915ab760",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-postupku-davanja-prethodne-saglasnosti-za-zaduzivanje-i-izdavanje-garancija",
+   "fingerprint": "9b347cbc9e3bcb564465bbc3337b94f6d534c4734ade7460a8bf75e1276425c8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-evidencijama-i-izvjestavanju-o-dugu-i-garancijama",
+   "fingerprint": "0d1d73cb37f5589654bbdd11d71baf680bebbaff5b2493f829df946edc241632",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-izvjestavanju-i-objavljivanju-informacija-o-dugu-i-garancijama",
+   "fingerprint": "0eda3665d56c0a35b2b5c89c97074fa44fe91eb943bd0604f0ced3d40864a765",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-godisnjem-pregledu-garancija",
+   "fingerprint": "3e68906a6f804e1927b18030673374f27d8e153e6cc78442acc302b1f413e5a7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/odluka-o-uspostavljanju-i-upravljanju-garancijskim-fondom",
+   "fingerprint": "7bef9d9e42867593e71a74b32ac3564cafc7812d1237b15db55135aecd1db2bf",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "D čl. 1–94 (all)",
+     "the eight bylaws (all articles, with GR Prilog 2)",
+     "ZDK Institute law čl. 20"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1090-fbih-debt.md"
+    ],
+    "note": "Every article read; the law on the belonging of public revenues whole; the other acts by search on borrowing, loans, debt and guarantees. Pairs dropped are in the leads file.",
+    "findings": [
+     "BIH-1997",
+     "BIH-1998",
+     "BIH-2001",
+     "BIH-2002",
+     "BIH-2003",
+     "BIH-2004",
+     "BIH-2005",
+     "BIH-2006",
+     "BIH-2008"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "D čl. 1–94 (all)",
+     "the eight bylaws (all articles, with GR Prilog 2)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1090-fbih-debt.md"
+    ],
+    "note": "The categories (budget level, extra-budgetary fund or user, enterprise) name who a rule binds; no two provisions sort one case by yes/no features to different outcomes."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "GR Prilog 2 (matrices of Član 2, 3, 4; Z-score table)",
+     "D čl. 73–80",
+     "3/26 IX st. 3, 4",
+     "review 97/25 čl. 10"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1090-fbih-debt.md"
+    ],
+    "note": "The premium matrix is by 'god.' and by class, the Z-scores are decimals, the limits are shares of different computed bases; a schedule on one measure does not take them. Read by hand at each bound: the shared ends of the maturity columns and the overlapping Z-score rows are BIH-2005 and BIH-2006 (listed under semantic)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "D čl. 1–72, 81–94",
+     "the other provisions of the eight bylaws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1090-fbih-debt.md"
+    ],
+    "note": "triage.py: the remaining groups are day limits on different acts (čl. 32, 42) or have one provision."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "D čl. 1–94 (all)",
+     "the eight bylaws (all articles, with GR Prilog 2)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1090-fbih-debt.md"
+    ],
+    "note": "Joined conditions and in-text references read. Čl. 89 st. 5 names čl. 31 st. 4, which has no duty, but works for st. 2 and 3; the wrong references are mechanical.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "D čl. 1–94 (all)",
+     "the eight bylaws (all articles, with GR Prilog 2)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1090-fbih-debt.md"
+    ],
+    "note": "Every time limit read with what starts it. Čl. 31 st. 2 cannot be met when the inability becomes certain later; the others can.",
+    "findings": [
+     "BIH-1999"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "D čl. 1–94 (all)",
+     "the eight bylaws (all articles, with GR Prilog 2)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1090-fbih-debt.md"
+    ],
+    "note": "45 definitions; six circles that are self-mentions; one same-scope pair ('državni dug', čl. 2 tač. 8 and čl. 4 st. 1), where čl. 4 only adds. The boundary of čl. 2 tač. 13 and 24 is recorded as a gap.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bosne-i-hercegovine corpus/fbih/pravilnik-o-postupku-izdavanja-garancija corpus/fbih/pravilnik-o-sadrzaju-zahtjeva-i-postupku-stvaranja-vanjskog-duga corpus/fbih/pravilnik-o-postupku-naplate-potrazivanja-po-osnovu-izdatih-garancija corpus/fbih/pravilnik-o-postupku-davanja-prethodne-saglasnosti-za-zaduzivanje-i-izdavanje-garancija corpus/fbih/pravilnik-o-evidencijama-i-izvjestavanju-o-dugu-i-garancijama corpus/fbih/pravilnik-o-izvjestavanju-i-objavljivanju-informacija-o-dugu-i-garancijama corpus/fbih/pravilnik-o-godisnjem-pregledu-garancija corpus/fbih/odluka-o-uspostavljanju-i-upravljanju-garancijskim-fondom"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "D čl. 1, 2, 8–20, 39–42, 50–54, 65–70, 89",
+     "GR čl. 3, 8–10, Prilog 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1090-fbih-debt.md"
+    ],
+    "note": "The express domains read against their outcomes: debt of exactly one year, and the class without a premium rate.",
+    "findings": [
+     "BIH-2000",
+     "BIH-2007"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "D čl. 90–94",
+     "the final provisions of the eight bylaws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1090-fbih-debt.md"
+    ],
+    "note": "D is in force since the eighth day after 18. 6. 2025, the bylaws since the day after their publication (September 2025 to January 2026); procedures under way go on under D (čl. 90 st. 3). The norms of every candidate are in force together."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "D čl. 73–80",
+     "3/26 IX st. 3, 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1090-fbih-debt.md"
+    ],
+    "note": "Ceilings on shares of different bases, which no tool of the corpus takes together. By hand: all are upper limits but for 3/26 IX st. 3 (at least 25 % in term deposits), which can be met with st. 4 (at most 25 % with one bank)."
+   }
+  ]
+ }
+}

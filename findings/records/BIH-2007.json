@@ -1,0 +1,60 @@
+{
+  "id": "BIH-2007",
+  "title": "No risk premium rate for an enterprise whose creditworthiness is 'Granična': the matrix has rows for the four other classes only (guarantee rulebook Prilog 2, Član 3 st. 1)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "article": "Prilog 2",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "quote": "Premija rizika se utvrđuje na osnovu procjene kreditne sposobnosti i ročnosti garantiranog duga, primjenom klasifikacijskih kriterija i pripadajućih matrica iz ovog priloga."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "article": "Prilog 2",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "quote": "2,4 ≤ Z < 2,7 | Granična | Fiskalno oslabljena pozicija; potrebna dodatna analiza | Bazna stopa +10%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "article": "Prilog 2",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "quote": "Prihvatljiva | 1,00% | 1,20% | 1,40% | 1,60%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "article": "Prilog 2",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "quote": "Loša | 1,50% | 1,75% | 2,00% | 2,25%"
+    }
+  ],
+  "explanation": "Who: the body that sets the premium for an enterprise without a credit rating. Witness: Z = 2,5, a loan of seven years. Član 1 st. 1 and 3 of the annex have the premium set from the class and the maturity with the annex's own matrix. The Z-score table has five classes; the matrix has rows for Visoka, Prihvatljiva, Loša and Vrlo loša and none for Granična. Doubts: (1) the table gives Granična 'Bazna stopa +10%', and if the row Prihvatljiva is the base rate the premium could be computed from it, though the other rows of the matrix are not the base rate plus the table's percentages (Loša is 1,50%, not 1,20%); (2) the same score is also in 'Loša' (1,8 to under 2,7), whose row exists: the overlap is a separate candidate of MH-1090. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
+  "found_in": "MH-1090",
+  "found_at": "2026-12-24",
+  "defect": {
+    "domain": "the risk premium of applicants without an international credit rating, enterprises among them",
+    "domain_norm": 1,
+    "situation": "A public enterprise with a Z-score of 2,5 asks for a guarantee of a seven-year loan.",
+    "searched": [
+      "Pravilnik o postupku izdavanja garancija, all articles and Prilog 2",
+      "Zakon o dugu, zaduživanju i garancijama u Federaciji BiH čl. 44, 50–54",
+      "Odluka o uspostavljanju i upravljanju Garancijskim fondom, all points"
+    ],
+    "not_discretion": "The annex fixes the rate by class and maturity ('primjenom … pripadajućih matrica'); it lets nobody choose a rate for a class without a row."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2005",
+  "title": "Risk premium for a guaranteed debt with a maturity of exactly 10 (or 15) years: two rates, as the bands '5 do 10', '10 do 15' and '15 do 25' years share their ends (guarantee rulebook Prilog 2, matrices of Član 2, 3 and 4)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "article": "Prilog 2",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "quote": "Stopa premije rizika se određuje na osnovu broja zadovoljenih fiskalnih limita iz stava (1) ovog člana i ročnosti garantiranog duga, prema sljedećoj matrici: … Ročnost 5 do 10 god. | Ročnost 10 do15 god. | Ročnost 15 do 25 god. … ≥4 | 0,50% | 0,60% | 0,75% | 0,90%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku izdavanja garancija",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "article": "Prilog 2",
+      "url": "https://fmf.gov.ba/Content/Open/102882",
+      "quote": "Stopa premije rizika se utvrđuje prema sljedećoj matrici: … Ročnost 5 do 10 god. | Ročnost 10 do15 god. | Ročnost 15 do 25 god. … Prihvatljiva | 1,00% | 1,20% | 1,40% | 1,60%"
+    }
+  ],
+  "explanation": "Who: the body that sets the risk premium and the applicant who pays it. Witness: a canton meets four of the fiscal limits and the guaranteed loan has a maturity of exactly 10 years. The matrix of Član 2 st. 2 gives 0,60% in the column '5 do 10 god.' and 0,75% in the column '10 do15 god.'; at exactly 15 years 0,75% and 0,90%. The same columns stand over the matrices for enterprises (Član 3 st. 1; 1,20% and 1,40% in the row 'Prihvatljiva') and banks (Član 4 st. 2), with different rates in every row. Neither band is narrower in kind and the act states no rule for the shared ends. The lower end is clear: '< 5 god.' leaves exactly five years to the second column. Recorded once for the three matrices, as one drafting of the same columns. Doubt: 'do 10' may be read as up to but not including 10, which the first column's '<' could support or, by contrast, speak against. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
+  "found_in": "MH-1090",
+  "found_at": "2026-12-24"
+}

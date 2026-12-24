@@ -1,0 +1,60 @@
+{
+  "id": "BIH-2000",
+  "title": "Debt repaid in exactly one year is neither short-term nor long-term (FBiH Zakon o dugu čl. 2 tač. 13 and 24)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "article": "čl. 9 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "quote": "Federacija kanton, grad i općina se mogu zaduživati kratkoročno i dugoročno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "article": "čl. 2 tač. 13",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "quote": "Dugoročni dug je dug koji se otplaćuje u roku dužem od jedne godine od dana zaduženja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "article": "čl. 2 tač. 24",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "quote": "Kratkoročni dug je dug koji se otplaćuje u roku kraćem od jedne godine od dana zaduženja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "article": "čl. 40 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "quote": "Federacija, kanton, grad i općina mogu izdavati direktne i indirektne, vanjske i unutrašnje garancije za dugoročni dug u obliku zajma, kredita ili obveznica."
+    }
+  ],
+  "explanation": "Who: the Federation, a canton, city or municipality that takes a loan repaid exactly one year after it was taken. The definitions say 'longer than one year' and 'shorter than one year'. Čl. 9 st. 1 allows borrowing in these two classes; the ceiling and purposes of short-term debt (čl. 9 st. 2, 10, 18) and the guarantees for long-term debt (čl. 40 st. 1) attach to one of them. The loan falls in neither. Doubt: a court may close the boundary by reading one definition to include the year; the law does not say which. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
+  "found_in": "MH-1090",
+  "found_at": "2026-12-24",
+  "defect": {
+    "domain": "the borrowing of the Federation, cantons, cities and municipalities, short-term and long-term",
+    "domain_norm": 1,
+    "situation": "A city takes a loan repaid exactly one year from the day of borrowing.",
+    "searched": [
+      "Zakon o dugu, zaduživanju i garancijama u Federaciji BiH, all 94 articles",
+      "the eight bylaws of the debt law 45/25 (74/25, 92/25, 97/25, 98/25, 3/26)",
+      "Zakon o budžetima u Federaciji BiH čl. 67–70"
+    ],
+    "not_discretion": "The class of a debt follows from the definitions alone; no provision lets a body choose the class for the loan of exactly one year."
+  }
+}

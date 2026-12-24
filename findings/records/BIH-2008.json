@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2008",
+  "title": "Loans of the Zenica Institute for Health and Food Safety, the canton's public health institute: its management board decides on them (ZDK Zakon o osnivanju Instituta čl. 20) vs a public health institution may not borrow (FBiH Zakon o dugu čl. 14 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o osnivanju javne ustanove Institut za zdravlje i sigurnost hrane Zenica",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 5/15, 10/18",
+      "article": "čl. 20",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7369",
+      "quote": "Upravni odbor obavlja sljedeće poslove i zadatke: … p) na prijedlog direktora, odlučuje o korištenju zajmova i kredita za investicijska ulaganja i održanje tekuće likvidnosti,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "article": "čl. 14 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "quote": "Vanbudžetskom fondu i javnoj zdravstvenoj ustanovi nije dozvoljeno zaduživanje, odnosno stvaranje unutrašnjeg ili vanjskog duga."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "article": "čl. 2 tač. 20",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "quote": "Javna zdravstvena ustanova je ustanova koja obavlja zdravstvenu djelatnost u javnom interesu u skladu sa propisima o zdravstvenoj zaštiti i registraciji ustanova u Federaciji čiji je osnivač Parlament Federacije, skupština kantona, gradsko ili općinsko vijeće."
+    }
+  ],
+  "explanation": "Who: the Institute's management board and director. Witness: the board decides to take a loan from a bank to keep the Institute liquid. The cantonal law gives the board that decision. The federal law forbids a public health institution to borrow. The Institute was founded by the canton's assembly, does the work of the canton's public health institute under the Zakon o zdravstvenoj zaštiti (čl. 2 st. 1) and succeeded it (čl. 3). Priority: čl. 14 st. 3 of the federal law gives itself precedence over a health care law, and the federal law is later; the two acts are of different legal orders, so the finding stays. Doubts: (1) čl. 14 st. 2 takes out institutions that the European Union's statistical method does not place in the general government sector, and the corpus does not say how the Institute is classified; (2) the Institute also does veterinary and plant health work, and the cantonal power may be read as subject to the general rules on borrowing. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
+  "found_in": "MH-1090",
+  "found_at": "2026-12-24"
+}
