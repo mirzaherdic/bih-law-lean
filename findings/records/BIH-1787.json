@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1787",
+  "title": "Court for a dispute over the Federal Ministry of Justice's ruling on an association or foundation (entry in the register refused, change of entry): the Supreme Court of the Federation (Zakon o udruženjima i fondacijama čl. 32) vs the cantonal court at the seat of the first-instance body (Zakon o upravnim sporovima čl. 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o udruženjima i fondacijama",
+      "gazette": "Službene novine Federacije BiH 45/02",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/47_bos.htm",
+      "article": "čl. 32",
+      "quote": "ali se može pokrenuti upravni spor tužbom kod Vrhovnog suda Federacije odnosno kantonalnog suda protiv rješenja kantonalnog organa"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "article": "čl. 5",
+      "quote": "Upravne sporove rješava kantonalni sud i to prema sjedištu prvostepenog organa odnosno njegove organizacione jedinice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "article": "čl. 75 st. 3",
+      "quote": "Postupak po tužbama podnesenim Vrhovnom sudu Federacije nakon 31.12.2003. godine, koji nije završen do stupanja na snagu ovog Zakona, nastavit će se pred nadležnim kantonalnim sudom prema odredbama ovog Zakona."
+    }
+  ],
+  "explanation": "Found in MH-999 (documentation/leads/mh-999-associations.md). Who: an association or foundation whose entry the Federal Ministry of Justice refuses or rejects, and the court that receives the claim. Witness: in 2026 the Ministry, with its seat in Sarajevo, refuses to enter an association that is to work in two cantons (čl. 26 st. 2, čl. 31 st. 3). Čl. 32 makes the ruling final and sends the claim to the Supreme Court; čl. 5 of the law on administrative disputes gives administrative disputes to the cantonal court by the seat of the first-instance body, with no exception, and leaves the Supreme Court only conflicts of competence and extraordinary review (čl. 7, 41). One claim has one competent court. For rulings of a cantonal body the two laws agree. Priority: same order and rank; čl. 32 is the special and earlier rule (2002), čl. 5 the general and later one (2005): lex specialis and lex posterior point opposite ways and neither law names the other (čl. 77 repeals only the former law on administrative disputes). Doubts: (1) the transitional čl. 75 sends to the cantonal courts every claim lodged with the Supreme Court after 31. 12. 2003, without an exception for special laws, which speaks for the later law having meant to take over all such claims; (2) the FBiH law on courts is not in corpus/ and may settle the competence of the Supreme Court; (3) the Constitution lets federal laws give the Supreme Court original jurisdiction (čl. IV.C.15 st. 2), so it does not decide. Text: corpus/fbih/zakon-o-udruzenjima-i-fondacijama and corpus/fbih/zakon-o-upravnim-sporovima, the Government's copies; no amending law found.",
+  "status": "candidate",
+  "found_in": "MH-999",
+  "found_at": "2026-12-24"
+}

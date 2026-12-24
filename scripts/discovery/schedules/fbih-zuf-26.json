@@ -1,0 +1,179 @@
+{
+  "act_dir": "fbih/zakon-o-udruzenjima-i-fondacijama",
+  "act": "Zakon o udruženjima i fondacijama",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 45/02",
+  "version": "45/02 (no amending law found)",
+  "id": "fbih-zuf-26",
+  "module": "FbihZuf26",
+  "title": "FBiH Zakon o udruženjima i fondacijama čl. 26 st. 2–3 and čl. 36 st. 1: the authority that keeps the register in which an organisation is entered",
+  "situation": {
+    "name": "Registration",
+    "doc": "The entry of an organisation in a register under the FBiH law, by its kind (association, foundation, foreign non-governmental organisation) and by whether its statute provides for work in two or more cantons or in one."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "organisation",
+      "kind": "enum",
+      "type": "Organisation",
+      "name": "vrsta organizacije",
+      "values": [
+        {
+          "ctor": "association",
+          "label": "Registar udruženja",
+          "evidence": {
+            "article": "čl. 26 st. 2",
+            "quote": "Registar udruženja vodi Federalno ministarstvo"
+          }
+        },
+        {
+          "ctor": "foundation",
+          "label": "fondacija",
+          "evidence": {
+            "article": "čl. 26 st. 3",
+            "quote": "Registar svih fondacija i svih stranih nevladinih organizacija vodi Federalno ministarstvo."
+          }
+        },
+        {
+          "ctor": "foreignNgo",
+          "label": "stranih nevladinih organizacija",
+          "evidence": {
+            "article": "čl. 26 st. 3",
+            "quote": "Registar svih fondacija i svih stranih nevladinih organizacija vodi Federalno ministarstvo."
+          }
+        }
+      ],
+      "evidence": {
+        "article": "čl. 26 st. 3",
+        "quote": "Registar svih fondacija i svih stranih nevladinih organizacija vodi Federalno ministarstvo."
+      }
+    },
+    {
+      "field": "severalCantons",
+      "kind": "bool",
+      "name": "statutom se predviđa djelovanje na području dva ili više kantona",
+      "evidence": {
+        "article": "čl. 26 st. 2",
+        "quote": "ako se statutom udruženja predvidi da će udruženje djelovati na području dva ili više kantona"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Keeper",
+    "doc": "the authority that keeps the register",
+    "values": [
+      {
+        "ctor": "federal",
+        "label": "Federalno ministarstvo",
+        "spellings": [
+          "Federalno ministarstvo",
+          "Federalnog ministarstva"
+        ]
+      },
+      {
+        "ctor": "cantonal",
+        "label": "kantonalni organ"
+      }
+    ]
+  },
+  "no_domain_why": "the act does not say that every statute names the cantons of its work (čl. 14 does not ask for it), so a domain of the three kinds and two areas would assume what is in question; the association whose statute is silent on the area was read by hand (documentation/leads/mh-999-associations.md)",
+  "rules": [
+    {
+      "cite": "čl. 26 st. 2 clause 1",
+      "norm": "fbih/zakon-o-udruzenjima-i-fondacijama#cl-26-2",
+      "given": [
+        [
+          "organisation",
+          "association",
+          "Registar udruženja"
+        ],
+        [
+          "severalCantons",
+          true,
+          "na području dva ili više kantona"
+        ]
+      ],
+      "when": [],
+      "out": "federal",
+      "evidence": "Registar udruženja vodi Federalno ministarstvo ako se statutom udruženja predvidi da će udruženje djelovati na području dva ili više kantona"
+    },
+    {
+      "cite": "čl. 26 st. 2 clause 2",
+      "norm": "fbih/zakon-o-udruzenjima-i-fondacijama#cl-26-2.2",
+      "given": [
+        [
+          "organisation",
+          "association",
+          "registar udruženja"
+        ],
+        [
+          "severalCantons",
+          false,
+          "na području jednog kantona"
+        ]
+      ],
+      "when": [],
+      "out": "cantonal",
+      "evidence": "ako se statutom predvidi da će udruženje djelovati na području jednog kantona, registar udruženja će vodit kantonalni organ"
+    },
+    {
+      "cite": "čl. 26 st. 3",
+      "norm": "fbih/zakon-o-udruzenjima-i-fondacijama#cl-26-3",
+      "given": [
+        [
+          "organisation",
+          "foundation",
+          "svih fondacija"
+        ]
+      ],
+      "when": [],
+      "out": "federal",
+      "evidence": "Registar svih fondacija i svih stranih nevladinih organizacija vodi Federalno ministarstvo.",
+      "or": [
+        {
+          "given": [
+            [
+              "organisation",
+              "foreignNgo",
+              "svih stranih nevladinih organizacija"
+            ]
+          ],
+          "when": [],
+          "evidence": "Registar svih fondacija i svih stranih nevladinih organizacija vodi Federalno ministarstvo."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 36 st. 1",
+      "norm": "fbih/zakon-o-udruzenjima-i-fondacijama#cl-36-1",
+      "given": [
+        [
+          "organisation",
+          "foreignNgo",
+          "strane i međunarodne nevladine organizacije"
+        ]
+      ],
+      "when": [],
+      "out": "federal",
+      "evidence": "U registar Federalnog ministarstva upisuju se strane i međunarodne nevladine organizacije."
+    }
+  ],
+  "readings": [
+    "Every situation is a registration in which the statute names the area of work, one canton or more; an association whose statute is silent on it is outside the grid, for every rule alike.",
+    "An organisation is entered in the register of one keeper, so the Federal Ministry and the cantonal body exclude each other (Outcomes.exact).",
+    "The associations of Republika Srpska (čl. 5) are entered in the same registers 'u skladu sa članom 26', so they are not a further category."
+  ],
+  "outside": [
+    {
+      "article": "čl. 5 st. 2",
+      "quote": "rješenje o upisu u registar udruženja odnosno fondacija u Federalnom ministarstvu pravde",
+      "status": "unsupported",
+      "why": "names both keepers without a condition of its own and refers to čl. 26 for the choice"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

@@ -1,0 +1,301 @@
+{
+ "issue": "MH-999",
+ "kind": "sweep",
+ "title": "FBiH law on associations and foundations within itself, against FBiH and state laws that meet it, the Kanton Sarajevo student organisation law and other cantonal acts that name associations",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-udruzenjima-i-fondacijama",
+   "fingerprint": "1f7ed919211a89183371085559aff3559b4dd411de30577429b5d1b79f11928f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo",
+   "fingerprint": "21303287bbd3bedc42f5cd4a3047b08b0535f96338edf376409f2c072b2842c0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUF čl. 1–57 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-udruzenjima-i-fondacijama"
+    ],
+    "note": "Read whole within itself (ZUF = FBiH Zakon o udruženjima i fondacijama); pairs dropped with reasons in the leads file.",
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZUF čl. 32",
+     "Zakon o upravnim sporovima čl. 5, 75"
+    ],
+    "evidence": [
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-udruzenjima-i-fondacijama"
+    ],
+    "note": "Court for a dispute over a federal registration ruling. The rest of the law on administrative disputes is MH-1045.",
+    "findings": [
+     "BIH-1787"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZUF čl. 3 st. 3",
+     "Izborni zakon BiH čl. 13.14"
+    ],
+    "evidence": [
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-udruzenjima-i-fondacijama"
+    ],
+    "note": "State laws that name associations, found by search and read in the articles concerned only.",
+    "findings": [
+     "BIH-1791"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o studentskom organizovanju čl. 8, 12, 16, 21 st. 3, 26, 31 st. 3, 48"
+    ],
+    "evidence": [
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo"
+    ],
+    "note": "STU = Kanton Sarajevo Zakon o studentskom organizovanju: the provisions MH-949 deferred here, compared with ZUF; čl. 21 st. 3 and 31 st. 3 only with ZUF and the misdemeanour law (criminal law: MH-1292).",
+    "findings": [
+     "BIH-1788",
+     "BIH-1789",
+     "BIH-1790"
+    ],
+    "related": [
+     "BIH-1333",
+     "BIH-1334",
+     "BIH-1335"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZUF čl. 11, 14, 26, 28–32, 38, 39, 47, 51"
+    ],
+    "evidence": [
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-udruzenjima-i-fondacijama"
+    ],
+    "note": "The same comparison seen from ZUF; STU čl. 2, 6, 7, 10, 11, 46, 47 read with it.",
+    "findings": [
+     "BIH-1788",
+     "BIH-1789",
+     "BIH-1790"
+    ],
+    "related": [
+     "BIH-1333",
+     "BIH-1334",
+     "BIH-1335"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUF čl. 3, 4, 7–11, 26, 31, 44, 47–51 against the FBiH procedure, misdemeanour, administration, labour, crafts and health laws",
+     "ZUF against the higher education, research, health and other cantonal acts that name associations"
+    ],
+    "evidence": [
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-udruzenjima-i-fondacijama"
+    ],
+    "note": "Found by search over corpus/fbih and corpus/canton-*, read in the articles that name associations."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "STU čl. 21 st. 3, 31 st. 3 against the rules on rehabilitation and legal consequences of a conviction"
+    ],
+    "evidence": [
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo"
+    ],
+    "note": "The FBiH Krivični zakon is not in the corpus.",
+    "issue": "MH-1292"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUF čl. 26 st. 2–3, 36 st. 1"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zuf-26.json",
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-udruzenjima-i-fondacijama"
+    ],
+    "note": "Who keeps the register, by kind of organisation and area of work: no collision, every rule reachable. An association whose statute names no area is outside the grid and was read by hand.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zuf-26"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUF čl. 1–25, 27–35, 37–57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-udruzenjima-i-fondacijama"
+    ],
+    "note": "No further list of cases with one outcome each."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUF čl. 1–57 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-udruzenjima-i-fondacijama"
+    ],
+    "note": "triage.py: three single conditions (čl. 11, 21, 25), none with another to compare on a grid.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUF čl. 1–57 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-udruzenjima-i-fondacijama"
+    ],
+    "note": "Every condition read. čl. 44 st. 1 tač. 2–3 cite čl. 50 for the penalties of čl. 51: a wrong reference with one evident reading, not a dead rule.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUF čl. 1–57 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-udruzenjima-i-fondacijama"
+    ],
+    "note": "Every duty and period read; each can be met. The six months of čl. 52 are over and not preclusive (85/07).",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUF čl. 1–57 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-udruzenjima-i-fondacijama"
+    ],
+    "note": "definitions.py found no definition of ZUF's own form; čl. 1, 2 and 3 st. 2 were read: 'Federacija' is defined twice with one meaning.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-udruzenjima-i-fondacijama corpus/canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUF čl. 1–57 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-udruzenjima-i-fondacijama"
+    ],
+    "note": "Express domain of čl. 1: founding, organisation, registration, end. The association whose statute names no area of work has the residual competence rule of ZUP čl. 19 st. 5.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUF čl. 1–57 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-udruzenjima-i-fondacijama"
+    ],
+    "note": "One version; čl. 52–56 are transitional. ZUF and the laws compared are in force together; the order of enactment is named in BIH-1787.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUF čl. 1–57 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-999-associations.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-udruzenjima-i-fondacijama"
+    ],
+    "note": "No several duties on parts of one whole; čl. 25 only sets a minimum of three members and who may not be one.",
+    "whole_act": true
+   }
+  ]
+ }
+}

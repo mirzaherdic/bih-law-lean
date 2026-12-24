@@ -7629,6 +7629,55 @@
       "known": []
     },
     {
+      "id": "fbih-zuf-26",
+      "title": "FBiH Zakon o udruženjima i fondacijama čl. 26 st. 2–3 and čl. 36 st. 1: the authority that keeps the register in which an organisation is entered",
+      "module": "BihLaw.Discovery.FbihZuf26",
+      "rules": 4,
+      "features": [
+        {
+          "field": "organisation",
+          "kind": "enum",
+          "values": [
+            "association",
+            "foundation",
+            "foreignNgo"
+          ],
+          "article": "čl. 26 st. 3"
+        },
+        {
+          "field": "severalCantons",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 26 st. 2"
+        }
+      ],
+      "assignments": 6,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 5 st. 2",
+          "status": "unsupported",
+          "why": "names both keepers without a condition of its own and refers to čl. 26 for the choice"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fpio-140",
       "title": "FBiH Zakon o penzijskom i invalidskom osiguranju čl. 140 st. 2–3: the increase of the statutory pension of earlier beneficiaries, by the date on which they acquired the right",
       "module": "BihLaw.Discovery.Fpio140",

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1790",
+  "title": "Students' association in Kanton Sarajevo whose statute provides for work in two or more cantons: entered in the register kept by the Federal Ministry of Justice (FBiH Zakon o udruženjima i fondacijama čl. 26 st. 2) vs in the register at the canton's Ministry of Justice and Administration (Zakon o studentskom organizovanju čl. 8 st. 4, čl. 12 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o udruženjima i fondacijama",
+      "gazette": "Službene novine Federacije BiH 45/02",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/47_bos.htm",
+      "article": "čl. 26 st. 2",
+      "quote": "Registar udruženja vodi Federalno ministarstvo ako se statutom udruženja predvidi da će udruženje djelovati na području dva ili više kantona"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 11/10",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+      "article": "čl. 8 st. 4",
+      "quote": "Studentska organizacija stiče svojstvo pravnog lica upisom u registar kod Ministarstva pravde i uprave Kantona Sarajevo"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 11/10",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+      "article": "čl. 12 st. 1",
+      "quote": "Studentska organizacija može početi da obavlja djelatnost nakon registracije kod Ministarstva pravde i uprave Kantona Sarajevo"
+    }
+  ],
+  "explanation": "Found in MH-999 (documentation/leads/mh-999-associations.md). Who: the founders and the two ministries. Witness: students of the University of Sarajevo found an association with its seat at a faculty in Sarajevo; its statute provides for work in Kanton Sarajevo and in Zeničko-dobojski kanton. The federal law gives its registration to the Federal Ministry of Justice, and the cantonal body keeps only the register of associations that work in one canton. The cantonal law makes legal personality and the start of work depend on registration with the canton's ministry, for every student organisation in its scope and without an exception. An association is entered in one register of associations. Priority: two legal orders, so the later and the special rule do not order them; the canton's own čl. 6 applies the federal law only 'ukoliko ovim zakonom nije drugačije određeno', but a cantonal clause cannot settle a clash with a federal law of a higher order, and the federal law has no clause that lets a canton depart. Doubts: (1) the cantonal law speaks of student organisations at institutions in the canton (čl. 1), and may be read as assuming that they work in one canton only; nothing in it limits their statutes so, and čl. 14 lets them join associations at the level of BiH; (2) čl. 2 tač. d asks for entry 'u propisane evidencije' under the law on associations, which would let the federal register count. Text: corpus/fbih/zakon-o-udruzenjima-i-fondacijama (45/02, the Government's copy; no amending law found); 11/10 transcribed from a scan.",
+  "status": "candidate",
+  "found_in": "MH-999",
+  "found_at": "2026-12-24"
+}

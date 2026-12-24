@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1788",
+  "title": "Students' association in Kanton Sarajevo entered in the register of associations but not yet in the Register of student organisations: a legal person from the day of entry (FBiH Zakon o udruženjima i fondacijama čl. 11 st. 3, čl. 26 st. 4) vs a legal person only by entry in both registers (Zakon o studentskom organizovanju čl. 8 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o udruženjima i fondacijama",
+      "gazette": "Službene novine Federacije BiH 45/02",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/47_bos.htm",
+      "article": "čl. 26 st. 4",
+      "quote": "Danom upisa u registar udruženje ili fondacija stiče svojstvo pravnog lica."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 11/10",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+      "article": "čl. 8 st. 4",
+      "quote": "Studentska organizacija stiče svojstvo pravnog lica upisom u registar kod Ministarstva pravde i uprave Kantona Sarajevo i u registar kod Ministarstva obrazovanja i nauke"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o udruženjima i fondacijama",
+      "gazette": "Službene novine Federacije BiH 45/02",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/47_bos.htm",
+      "article": "čl. 11 st. 3",
+      "quote": "Udruženje stiče svojstvo pravnog lica upisom u registar."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 11/10",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+      "article": "čl. 2 st. 1 tač. d",
+      "quote": "Udruženje studenata je udruženje građana osnovano na principu dobrovoljnosti i upisano u propisane evidencije, u skladu sa Zakonom o udruženjima i fondacijama Kantona i ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-999 (documentation/leads/mh-999-associations.md). Who: a students' association, and anyone who must treat it as a legal person or not (a bank, a court, a contracting party). Witness: on 2 March 2026 the cantonal ministry of justice enters a students' association of the University of Sarajevo in the register of associations; the ministry of education has up to 30 days to enter it in its own Register (čl. 12 st. 5). On 10 March it signs a lease. Under the federal law it is a legal person; under the cantonal law it is not one yet, and by čl. 11 st. 3 of the federal law acts before legal personality bind only those who did them. A student organisation is an association: čl. 2 tač. d says so for students' associations and čl. 7 st. 1 has all student organisations founded in the manner of the federal law. Priority: two legal orders, so the later and the special rule do not order them; the canton's own čl. 6 applies the federal law only 'ukoliko ovim zakonom nije drugačije određeno', but a cantonal clause cannot settle a clash with a federal law of a higher order, and the federal law has no clause that lets a canton depart. Doubts: (1) the cantonal rule may be read as adding a registration, with legal personality still arising from the first; its words tie the personality to both; (2) the students' parliaments and councils of čl. 13 may be bodies of the university and not associations, so the witness is a students' association; (3) čl. 12 st. 1 (work may start only after both entries) is a further limit, for which the federal law has no express counterpart, so it is not cited. Text: corpus/fbih/zakon-o-udruzenjima-i-fondacijama (45/02, the Government's copy; no amending law found); 11/10 transcribed from a scan.",
+  "status": "candidate",
+  "found_in": "MH-999",
+  "found_at": "2026-12-24"
+}
