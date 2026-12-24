@@ -2,7 +2,7 @@
 
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"), moved here unchanged by
 MH-638. Read it, after the README, to extract norms from acts of this kind; notes on single acts are in
-`corpus/notes/` (index at the end of `corpus/README.md`).
+`corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
 - Education laws (MH-144) use these addressees where they fit: `school` (škola; the kind follows where the text names
   one: `school (primary; osnovna škola)`, `school (secondary)`, `school (vocational; stručna škola)`, `school (music)`,

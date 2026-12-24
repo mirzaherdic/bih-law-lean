@@ -1330,6 +1330,10 @@ Acts: `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine`
   Government's register, `corpus/sources/fbih.md`).
 - **The Law has no rule on whose revenue the fees are**: čl. 63 st. 3 fixes their use only. Leads: `documentation/leads/mh-1195-building-land.md`.
 
+## Krivični zakon FBiH (MH-1292)
+
+Acts: `fbih/krivicni-zakon-federacije-bosne-i-hercegovine`
+
 - **Krivični zakon Federacije Bosne i Hercegovine** (MH-1292; 36/03 with eleven amending acts to 58/25). Conventions: `conventions/criminal-law.md`. Extracted whole
   (čl. 149–224: MH-1302; čl. 225–302: MH-1303; čl. 303–398: MH-1304).
   - **Mixed words.** The law writes 'učinitelj', 42/10 'počinitelj', 58/25 'učinitelj' again; 'sigurnosna mjera' and 'mjera sigurnosti', 'oduzimanje' and 'lišenje' name the same thing.

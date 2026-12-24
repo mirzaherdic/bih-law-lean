@@ -184,7 +184,7 @@ Act: `canton-srednjobosanski/zakon-o-unutarnjim-poslovima`
 - Provisions tied to the UN Mission and the IPTF (čl. 19c st. 2 and 4, 19d st. 2, 19e st. 1, 19h st. 2, 19k) mostly apply only during its
   mandate, as they say themselves; the corpus holds no text on when it ended.
 
-## Civil service: the law taking over the FBiH law (MH-935)
+## Civil service: the law taking over the FBiH law (MH-935, MH-985)
 
 Act: `canton-srednjobosanski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine` (7/11, in force 2. 7. 2011; ingested in MH-985).
 

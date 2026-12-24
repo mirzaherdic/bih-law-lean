@@ -4,7 +4,7 @@ Part of the method (`docs/method.md`). Read for every ingest and every norm-extr
 themselves are in `corpus/README.md` (layout, text rules, the `norms.jsonl` conventions, "Coverage by paragraph and
 list item", "Validity dates"; read it whole); the norm conventions for each kind of act (the addressees and value keys
 of a domain's laws and bylaws) in `corpus/conventions/<domain>.md`; notes on single acts in
-`corpus/notes/<jurisdiction>.md` (MH-638; the README's last section lists every block and its file); sources per legal
+`corpus/notes/<jurisdiction>.md` (MH-638; `corpus/conventions-and-notes.md`, generated, lists every block and its file); sources per legal
 order in `corpus/SOURCES.md` (licence, sites, URL patterns, access limits, gaps; read it whole) and the records of
 the sources of single acts in `corpus/sources/<jurisdiction>.md`, with the blocks of a sweep over several legal orders in
 `corpus/sources/several.md` (MH-642; `corpus/sources/README.md` lists every section and its files); the linter run after ingesting in `mechanical-errors.md`.
@@ -28,7 +28,10 @@ generated Lean files (`mechanical-errors.md`).
 Read `corpus/README.md`, the conventions file of the acts' kind and the notes on the acts first. Read every article;
 write `norms.jsonl`. Quotes are verbatim. Link every paragraph and list item to a norm or a review
 record and run `python3 scripts/corpus/coverage.py --summary <act dirs>` (`corpus/README.md`, "Coverage by paragraph
-and list item"); say in the PR what is left unread and why.
+and list item"); say in the PR what is left unread and why. New norm conventions are a list item of
+`corpus/conventions/<domain>.md` that opens with the kind of act and the issue ("- Labour laws (MH-69) …"), notes on an act a
+section "## <act> (MH-…)" of `corpus/notes/<jurisdiction>.md`; their index is generated (`python3 scripts/integrate.py`; MH-1039),
+the README gets no row.
 
 Read the act page by page with `python3 scripts/show.py articles <act dir>` (each page ends with the command for
 the next; `show.py toc <act dir>` shows its size first) rather than with an ad-hoc script whose output is saved to a

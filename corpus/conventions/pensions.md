@@ -2,7 +2,7 @@
 
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"), moved here unchanged by
 MH-638. Read it, after the README, to extract norms from acts of this kind; notes on single acts are in
-`corpus/notes/` (index at the end of `corpus/README.md`).
+`corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
 - Pension and disability insurance laws (MH-131) use these addressees where they fit: `insured person` (osiguranik;
   the category the act names follows: `insured person (employee; osiguranik zaposlenik / osiguranik radnik)`, `insured

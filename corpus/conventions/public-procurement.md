@@ -2,7 +2,7 @@
 
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"), moved here unchanged by
 MH-638. Read it, after the README, to extract norms from acts of this kind; notes on single acts are in
-`corpus/notes/` (index at the end of `corpus/README.md`).
+`corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
 - Public procurement and concession laws (MH-112) use these addressees where they fit: `contracting authority`
   (ugovorni organ), `sectoral contracting authority` (sektorski ugovorni organ), `contracting authority or sectoral

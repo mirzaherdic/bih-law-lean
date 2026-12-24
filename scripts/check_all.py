@@ -64,7 +64,7 @@ STEPS = [
     Step("instructions", "fast", tests("telemetry"),
          "source index and records, method split and routing, blind view, telemetry, validation manifest (MH-637)"),
     Step("indexes", "fast", "python3 scripts/indexes.py --check",
-         "import indexes and the source index are current (MH-953)"),
+         "import indexes, the source index and the conventions and notes index are current (MH-953, MH-1039)"),
     Step("report", "fast", "python3 scripts/render_report.py --check", "FINDINGS.md is current"),
     Step("findings file", "fast", "python3 scripts/findings_store.py build --check",
          "finding records are well formed, published ids stay, findings.json is current (MH-958)"),

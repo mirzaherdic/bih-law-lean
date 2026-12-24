@@ -1,7 +1,7 @@
 # Norm conventions: public finance
 
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"). Read it, after the README, to extract norms
-from acts of this kind; notes on single acts are in `corpus/notes/` (index at the end of `corpus/README.md`).
+from acts of this kind; notes on single acts are in `corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
 - Budget law (MH-1068, the FBiH Zakon o budžetima u Federaciji Bosne i Hercegovine 102/13 … 6/26; Bosnian) uses `budget users (budžetski korisnici)`,
   `head of a budget user (rukovodilac budžetskog korisnika)`, `Ministry of Finance (Federalno ministarstvo finansija)`, `minister of finance

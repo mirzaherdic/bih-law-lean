@@ -1,7 +1,7 @@
 # Norm conventions: family law
 
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"). Read it, after the README, to extract norms
-from acts of this kind; notes on single acts are in `corpus/notes/` (index at the end of `corpus/README.md`).
+from acts of this kind; notes on single acts are in `corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
 - Family law (MH-1251, the FBiH Porodični zakon) uses these addressees: `guardianship authority (organ starateljstva)`, `court`,
   `registrar (matičar)`, `parents`, `child`, `spouses (bračni partneri)`, `future spouses (budući bračni partneri)`, `extramarital partners`,

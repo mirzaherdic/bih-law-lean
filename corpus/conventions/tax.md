@@ -2,7 +2,7 @@
 
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"), moved here unchanged by
 MH-638. Read it, after the README, to extract norms from acts of this kind; notes on single acts are in
-`corpus/notes/` (index at the end of `corpus/README.md`).
+`corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
 - Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for the tax laws) use these addressees where they
   fit: `taxpayer` (the act's own term follows: porezni obveznik, poreski obveznik, obveznik PDV-a, obveznik akcize,

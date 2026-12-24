@@ -1,7 +1,7 @@
 # Norm conventions: border control, Border Police and residence
 
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"). Read it, after the README, to extract norms
-from acts of this kind; notes on single acts are in `corpus/notes/` (index at the end of `corpus/README.md`).
+from acts of this kind; notes on single acts are in `corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
 - Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj policiji BiH) use these
   addressees: `Border Police (Granična policija BiH)` (`…, GPBiH)` in its own law), `police officer of the Border Police

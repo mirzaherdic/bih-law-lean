@@ -1,7 +1,7 @@
 # Norm conventions: criminal law
 
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"). Read it, after the README, to extract norms
-from acts of this kind; notes on single acts are in `corpus/notes/` (index at the end of `corpus/README.md`).
+from acts of this kind; notes on single acts are in `corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
 - Criminal codes (MH-1292, the FBiH Krivični zakon) use these addressees: `court (sud)`, `perpetrator (učinitelj)`, `convicted person
   (osuđeni)`, `convicted minor (osuđeni maloljetnik)`, `injured party (oštećeni)`, `prosecutor (tužitelj)`, `legislator (organ ovlašten za

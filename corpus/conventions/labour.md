@@ -2,7 +2,7 @@
 
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"), moved here unchanged by
 MH-638. Read it, after the README, to extract norms from acts of this kind; notes on single acts are in
-`corpus/notes/` (index at the end of `corpus/README.md`).
+`corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
 - Labour laws (MH-69): addressees `employer` (poslodavac), `worker` (the act's own term follows: radnik,
   zaposlenik, uposlenik), `job applicant` (kandidat), `trade union` (sindikat), `representative trade union`,

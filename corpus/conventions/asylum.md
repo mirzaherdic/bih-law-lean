@@ -2,7 +2,7 @@
 
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"), moved here unchanged by
 MH-638. Read it, after the README, to extract norms from acts of this kind; notes on single acts are in
-`corpus/notes/` (index at the end of `corpus/README.md`).
+`corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
 - Asylum law (MH-415, state Zakon o azilu) uses these addressees: `Ministry (Ministarstvo sigurnosti BiH)` (the law's
   "Ministarstvo"), `Ministry for Human Rights and Refugees (Ministarstvo za ljudska prava i izbjeglice BiH)`, `Ministry of

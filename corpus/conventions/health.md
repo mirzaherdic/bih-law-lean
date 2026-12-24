@@ -2,7 +2,7 @@
 
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"), moved here unchanged by
 MH-638. Read it, after the README, to extract norms from acts of this kind; notes on single acts are in
-`corpus/notes/` (index at the end of `corpus/README.md`).
+`corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
 - Health insurance and health care laws (MH-125) use these addressees where they fit: `insured person` (osiguranik /
   osigurano lice, the act's own term follows), `family member of the insured person` (član porodice osiguranika),

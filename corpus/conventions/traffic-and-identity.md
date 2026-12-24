@@ -1,7 +1,7 @@
 # Norm conventions: road traffic, identity documents and personal names
 
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"). Read it, after the README, to extract norms
-from acts of this kind; notes on single acts are in `corpus/notes/` (index at the end of `corpus/README.md`).
+from acts of this kind; notes on single acts are in `corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
 - Road traffic law (MH-870, the state Zakon o osnovama sigurnosti saobraćaja na putevima) uses these addressees: `driver`,
   `road user (učesnik u saobraćaju)`, `pedestrian`, `vehicle owner`, `road manager (institucija koja upravlja putevima)`,

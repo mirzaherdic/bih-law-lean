@@ -1,7 +1,7 @@
 # Norm conventions: criminal procedure law
 
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"). Read it, after the README, to extract norms
-from acts of this kind; notes on single acts are in `corpus/notes/` (index at the end of `corpus/README.md`).
+from acts of this kind; notes on single acts are in `corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
 - Criminal procedure (MH-1293, the FBiH Zakon o krivičnom postupku) names the **persons of the proceedings** so, whichever word the article
   uses ('tužilac', 'branilac' of the amending laws included): `court (sud)`, `judge for preliminary proceedings (sudija za prethodni

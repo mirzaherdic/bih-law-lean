@@ -1,7 +1,7 @@
 # Norm conventions: misdemeanour law
 
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"). Read it, after the README, to extract norms
-from acts of this kind; notes on single acts are in `corpus/notes/` (index at the end of `corpus/README.md`).
+from acts of this kind; notes on single acts are in `corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
 - Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) uses these addressees: `body that lays down misdemeanours (organ ovlašten za
   donošenje propisa o prekršajima)`, `court (sud)` (the municipal court, čl. 3), `second-instance court (drugostepeni sud)` (the cantonal
