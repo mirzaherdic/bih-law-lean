@@ -1,6 +1,6 @@
 {
   "id": "BIH-1791",
-  "title": "Registered association of a national minority that stands candidates for the seat reserved for minorities in a municipal council and campaigns for them: it has the right to apply and to propose candidates (Izborni zakon BiH čl. 13.14 st. 4 tač. a, st. 5) vs an association's aims and activity may not include engagement in the election campaign of candidates (FBiH Zakon o udruženjima i fondacijama čl. 3 st. 3)",
+  "title": "Registered association of a national minority that stands a candidate for the seat reserved for minorities in a municipal council and campaigns for them: as a participant in the election it is free to carry out election activities during the campaign (Izborni zakon BiH čl. 7.1a with čl. 13.14 st. 4 tač. a) vs an association's aims and activity may not include engagement in the election campaign of candidates (FBiH Zakon o udruženjima i fondacijama čl. 3 st. 3)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
   "severity": "medium",
@@ -11,8 +11,8 @@
       "act": "Izborni zakon Bosne i Hercegovine",
       "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
-      "article": "čl. 13.14 st. 4 tač. a",
-      "quote": "Pravo prijave za učešće na izborima za popunu garantiranih mandata za pripadnike nacionalnih manjina ima i: … registrirano udruženje ili drugi registrirani organizirani oblik djelovanja nacionalnih manjina"
+      "article": "čl. 7.1a",
+      "quote": "nezavisni kandidati i drugi učesnici u izbornom procesu, imaju potpunu slobodu da tokom izborne kampanje vrše izborne aktivnosti na teritoriji cijele Bosne i Hercegovine"
     },
     {
       "jurisdiction": "fbih",
@@ -29,12 +29,25 @@
       "act": "Izborni zakon Bosne i Hercegovine",
       "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 13.14 st. 4 tač. a",
+      "quote": "Pravo prijave za učešće na izborima za popunu garantiranih mandata za pripadnike nacionalnih manjina ima i: … registrirano udruženje ili drugi registrirani organizirani oblik djelovanja nacionalnih manjina"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
       "article": "čl. 13.14 st. 5",
       "quote": "Kandidati koje predloži udruženje odnosno drugi registrirani organizirani oblik djelovanja nacionalnih manjina"
     }
   ],
-  "explanation": "Found in MH-999 (documentation/leads/mh-999-associations.md). Who: a registered association of a national minority in the Federation, for example of Roma, and the body that supervises it. Witness: at the local elections it applies for the election to the guaranteed seat in a municipal council, proposes a candidate and presents the candidate to the voters. The election law gives it the right to take part in the election; the federal law forbids an association to engage in a candidate's campaign and to finance candidates, fines it 300 to 3.000 KM (čl. 51 st. 1 tač. 1) and has its registration refused if such activity is among its aims (čl. 31 st. 3). Taking part in an election as the proposer of candidates without any campaign for them empties the right. Priority: two legal orders (state and entity); the state law is also the later on this point and the narrower. Neither names the other. Doubts: (1) the right in čl. 13.14 is to apply and to propose; it does not mention campaigning, so the federal ban may be read as leaving the application untouched and forbidding only the campaign, which the candidate, who has the status of an independent candidate, can lead alone; (2) 'kandidata' in čl. 3 st. 3 may mean candidates of others and not those the association itself proposes. Text: the election law from the Parliamentary Assembly's technical consolidated text of May 2024; corpus/fbih/zakon-o-udruzenjima-i-fondacijama (45/02).",
+  "explanation": "Found in MH-999 (documentation/leads/mh-999-associations.md). Who: a registered association of a national minority in the Federation, for example of Roma, and the body that supervises it. Witness: at the local elections it applies for the election to the guaranteed seat in a municipal council, proposes a candidate and presents the candidate to the voters. The election law gives it the right to take part in the election (čl. 13.14 st. 4) and gives the parties' and independent candidates 'i drugi učesnici u izbornom procesu' full freedom of election activity during the campaign (čl. 7.1a); the federal law forbids an association to engage in a candidate's campaign and to finance candidates, fines it 300 to 3.000 KM (čl. 51 st. 1 tač. 1) and has its registration refused if such activity is among its aims (čl. 31 st. 3). Taking part in an election as the proposer of candidates without any campaign for them empties the right. Priority: two legal orders (state and entity); the state law is also the later on this point and the narrower. Neither names the other. Decided in MH-1291: čl. 13.14 alone does not reach a campaign (it speaks of applying and proposing; no_collision_if_only_application), but čl. 7.1a, not cited when the candidate was found, does: an association that applied 'za učešće na izborima' is a participant in the election process, and the general provisions apply to the minority seats (čl. 13.14 st. 18). Doubts: (1) the conflict rests on reading 'drugi učesnici' so; čl. 7.1b st. 1 gives the right to 'voditi izbornu kampanju' to parties, coalitions, lists and independent candidates without naming associations, and čl. 7.1a may be read as being about freedom of movement over the territory, so that the candidate, who has the status of an independent candidate, would campaign alone; (2) 'kandidata' in čl. 3 st. 3 may mean candidates of others and not those the association itself proposes. Text: the election law from the Parliamentary Assembly's technical consolidated text of May 2024; corpus/fbih/zakon-o-udruzenjima-i-fondacijama (45/02).",
   "status": "candidate",
   "found_in": "MH-999",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1791",
+    "theorem": "BihLaw.Findings.Bih1791.conflict"
+  }
 }

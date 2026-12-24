@@ -31,10 +31,33 @@
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
       "article": "čl. 75 st. 3",
       "quote": "Postupak po tužbama podnesenim Vrhovnom sudu Federacije nakon 31.12.2003. godine, koji nije završen do stupanja na snagu ovog Zakona, nastavit će se pred nadležnim kantonalnim sudom prema odredbama ovog Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "article": "čl. 29 st. 2",
+      "quote": "Vrhovni sud Federacije može imati i izvorne nadležnosti, ako su utvrđene federalnim zakonima."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/17.html",
+      "article": "čl. 80 st. 3",
+      "quote": "Izuzetno, odredba stava 2. ovog člana neće se primjenjivati u slučaju propisivanja posebnih nadležnosti Vrhovnog suda ako je to predviđeno posebnim federalnim zakonom."
     }
   ],
-  "explanation": "Found in MH-999 (documentation/leads/mh-999-associations.md). Who: an association or foundation whose entry the Federal Ministry of Justice refuses or rejects, and the court that receives the claim. Witness: in 2026 the Ministry, with its seat in Sarajevo, refuses to enter an association that is to work in two cantons (čl. 26 st. 2, čl. 31 st. 3). Čl. 32 makes the ruling final and sends the claim to the Supreme Court; čl. 5 of the law on administrative disputes gives administrative disputes to the cantonal court by the seat of the first-instance body, with no exception, and leaves the Supreme Court only conflicts of competence and extraordinary review (čl. 7, 41). One claim has one competent court. For rulings of a cantonal body the two laws agree. Priority: same order and rank; čl. 32 is the special and earlier rule (2002), čl. 5 the general and later one (2005): lex specialis and lex posterior point opposite ways and neither law names the other (čl. 77 repeals only the former law on administrative disputes). Doubts: (1) the transitional čl. 75 sends to the cantonal courts every claim lodged with the Supreme Court after 31. 12. 2003, without an exception for special laws, which speaks for the later law having meant to take over all such claims; (2) the FBiH law on courts is not in corpus/ and may settle the competence of the Supreme Court; (3) the Constitution lets federal laws give the Supreme Court original jurisdiction (čl. IV.C.15 st. 2), so it does not decide. Text: corpus/fbih/zakon-o-udruzenjima-i-fondacijama and corpus/fbih/zakon-o-upravnim-sporovima, the Government's copies; no amending law found.",
-  "status": "candidate",
+  "explanation": "Found in MH-999 (documentation/leads/mh-999-associations.md). Who: an association or foundation whose entry the Federal Ministry of Justice refuses or rejects, and the court that receives the claim. Witness: in 2026 the Ministry, with its seat in Sarajevo, refuses to enter an association that is to work in two cantons (čl. 26 st. 2, čl. 31 st. 3). Čl. 32 makes the ruling final and sends the claim to the Supreme Court; čl. 5 of the law on administrative disputes gives administrative disputes to the cantonal court by the seat of the first-instance body, with no exception, and leaves the Supreme Court only conflicts of competence and extraordinary review (čl. 7, 41). One claim has one competent court. For rulings of a cantonal body the two laws agree. Priority: same order and rank; čl. 32 is the special and earlier rule (2002), čl. 5 the general and later one (2005): lex specialis and lex posterior point opposite ways and neither law names the other (čl. 77 repeals only the former law on administrative disputes). Doubts: (1) the transitional čl. 75 sends to the cantonal courts every claim lodged with the Supreme Court after 31. 12. 2003, without an exception for special laws, which speaks for the later law having meant to take over all such claims; (2) the FBiH law on courts, since read, settles the competence of the Supreme Court (rejected_reason); (3) the Constitution lets federal laws give the Supreme Court original jurisdiction (čl. IV.C.15 st. 2), so it does not decide. Text: corpus/fbih/zakon-o-udruzenjima-i-fondacijama and corpus/fbih/zakon-o-upravnim-sporovima, the Government's copies; no amending law found.",
+  "status": "rejected",
   "found_in": "MH-999",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1787",
+    "theorem": "BihLaw.Findings.Bih1787.not_genuine"
+  },
+  "rejected_reason": "Settled by the FBiH law on courts (38/05 to 85/21, added to the corpus after this candidate was found), proved in Lean (MH-1291): BihLaw.Findings.Bih1787.not_genuine, not_genuine_since_2014. That law is later than both provisions. Čl. 29 st. 2 lets the Supreme Court have original competence 'ako su utvrđene federalnim zakonima'; čl. 80 st. 2 makes the courts law prevail over laws contrary to it; and čl. 80 st. 3 (52/14, in force 3. 7. 2014) leaves out of that priority the special competences of the Supreme Court provided by a special federal law. So the claims čl. 32 of the associations law gives to the Supreme Court are carved out of the general competence of the cantonal courts, written in čl. 28 tač. 1 d of the courts law and in čl. 5 of the disputes law, and one court is competent: the Supreme Court. For claims of 12. 7. 2005 to 2. 7. 2014 the courts law decided the pair as well, for one court or the other (not_genuine with the earlier start, or not_genuine_supremacy); only claims lodged from 26. 3. to 11. 7. 2005 had no such rule, all closed cases. Reading not followed: čl. 80 st. 3 only switches off the priority of the courts law and leaves čl. 5 of the disputes law to compete with čl. 32 (then genuine_without_courts_law); but a čl. 5 that excluded every original competence of the Supreme Court would contradict čl. 29 st. 2 and give way to it under čl. 80 st. 2."
 }

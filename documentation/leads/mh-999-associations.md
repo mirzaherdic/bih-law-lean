@@ -23,6 +23,10 @@
 | BIH-1790 | ZUF čl. 26 st. 2 vs STU čl. 8 st. 4, 12 st. 1 | Association working in two cantons: federal vs cantonal register |
 | BIH-1791 | Izborni zakon čl. 13.14 vs ZUF čl. 3 st. 3 | Minority association that stands candidates vs the ban on campaigning |
 
+Outcome (MH-1291): BIH-1788, 1789, 1790 and 1791 proved once. BIH-1791 rests on Izborni zakon čl. 7.1a (freedom of election activity of the 'drugi
+učesnici u izbornom procesu'), because čl. 13.14 alone does not reach a campaign. BIH-1787 rejected: the FBiH law on courts, since ingested, keeps the
+special competences of the Supreme Court (čl. 29 st. 2, čl. 80 st. 2 and 3).
+
 ## 3. Compared and dropped
 
 ### ZUF within itself
