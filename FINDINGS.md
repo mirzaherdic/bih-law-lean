@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **820** · Rejected: **341**
+Certified: **352** (cross-checked: **352**) · Candidates: **840** · Rejected: **341**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -14552,6 +14552,255 @@ Found in MH-981. Addressee: the state institution that holds the document, and i
 - **BiH (state)**, Zakon o zaštiti tajnih podataka, čl. 25 st. 1 tač. d (Službeni glasnik BiH 54/05, 12/09) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs)
   > ukidanjem tajnosti od strane ovlaštene osobe
 
+### BIH-1765 · Ban on running adult education programmes imposed on the organiser, a legal person: one to three years (BPK Zakon o obrazovanju odraslih čl. 77 st. 5) vs a ban on a legal person's activity of at most six months (FBiH Zakon o prekršajima čl. 32 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the misdemeanour court and an adult education institution of the canton that is a legal person. Witness: the institution charges participants for primary education (st. 2 tač. c) and the court considers a ban of one year. The cantonal law allows it, and allows no shorter one; the federal law gives the court at most six months, so the two ranges do not meet. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubt: čl. 28 st. 3 lets laws set 'dodatne vrste zaštitnih mjera'; the ban on running programmes is read here as the ban on an activity that čl. 28 st. 2 tač. 2 and čl. 32 st. 4 already regulate, not as an additional kind. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- **Canton Bosansko-podrinjski**, Закон о образовању одраслих Босанско-подрињског кантона Горажде, čl. 77 st. 5 (Službene novine Bosansko-podrinjskog kantona Goražde 5/15, 12/19, 7/26) [source](https://www.bpkg.gov.ba/media/images/2011/07/novine-5-151.pdf)
+  > За прекршаје из ставова (1) и (2) овог члана институцији може се изрећи и заштитна мјера забране извођења програма у трајању од једне до три године.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1766 · Ban on running adult education programmes imposed on the organiser, a legal person: one to three years (KS Zakon o obrazovanju odraslih čl. 64 st. 4) vs a ban on a legal person's activity of at most six months (FBiH Zakon o prekršajima čl. 32 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the misdemeanour court and an organiser of adult education in Kanton Sarajevo; organisers are 'ustanove, organizacije i drugi pravni subjekti' (čl. 13 st. 1). Witness: an institution, a legal person, keeps no database (st. 1 tač. b) and the court considers a ban of one year. The cantonal law allows it, and allows no shorter one; the federal law gives the court at most six months, so the two ranges do not meet. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubt: čl. 28 st. 3 lets laws set 'dodatne vrste zaštitnih mjera'; the ban on running programmes is read here as the ban on an activity that čl. 28 st. 2 tač. 2 and čl. 32 st. 4 already regulate, not as an additional kind. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- **Canton Sarajevo**, Zakon o obrazovanju odraslih, čl. 64 st. 4 (Službene novine Kantona Sarajevo 40/15, 40/20) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf)
+  > Za prekršaje iz st. (1) i (2) ovog člana instituciji može se izreći i zaštitna mjera zabrane izvođenja Programa u trajanju od jedne do tri godine.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1767 · Ban on running adult education programmes imposed on the organiser, a legal person: up to one year (SBK Zakon o obrazovanju odraslih osoba čl. 43 st. 3) vs a ban on a legal person's activity of at most six months (FBiH Zakon o prekršajima čl. 32 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the misdemeanour court and an adult education institution of the canton, a legal person ('ustanove, organizacije i drugi pravni subjekti', čl. 8). Witness: the institution spends public money on other purposes (st. 1 tač. g) and the court considers a ban of nine months. The cantonal law allows it; the federal law gives the court at most six months. Up to six months both laws agree. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubt: čl. 28 st. 3 lets laws set 'dodatne vrste zaštitnih mjera'; the ban on running programmes is read here as the ban on an activity that čl. 28 st. 2 tač. 2 and čl. 32 st. 4 already regulate, not as an additional kind. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- **Canton Srednjobosanski**, Zakon o obrazovanju odraslih osoba, čl. 43 st. 3 (Službene novine Srednjobosanskog kantona 5/17, 10/21) [source](https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2017/Sluzbene_novine_SBK_5_2017.pdf)
+  > Za prekršaje iz stava (1) ovoga člana ustanovi za obrazovanje odraslih osoba može se izreći zaštitna mjera zabrana izvođenja programa u trajanju do jedne godine.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1768 · Ban on running adult education programmes imposed on the organiser, a legal person: permanent and mandatory (TK Zakon o obrazovanju odraslih čl. 58 st. 3) vs a ban on a legal person's activity of at most six months (FBiH Zakon o prekršajima čl. 32 st. 4)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the misdemeanour court and an organiser of adult education in Tuzlanski kanton that is a legal person. Witness: an association runs a programme shorter than prescribed (st. 1 tač. e). The cantonal law orders the court to impose a permanent ban ('izriče se'); under the federal law a ban on a legal person's activity ends within six months, and the court 'može' impose it. No ban honours both. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). The deletion from the Register, an administrative consequence, is not part of the finding. Doubt: čl. 28 st. 3 lets laws set 'dodatne vrste zaštitnih mjera'; the ban on running programmes is read here as the ban on an activity that čl. 28 st. 2 tač. 2 and čl. 32 st. 4 already regulate, not as an additional kind. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- **Canton Tuzlanski**, Закон о образовању одраслих, čl. 58 st. 3 (Službene novine Tuzlanskog kantona 9/15, 5/22) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2015/SluzbeneNovineTK%20BR%209%202015.pdf)
+  > Za prekršaje iz stavka (1) ovog članka organizatoru naobrazbe odraslih izriče se zaštitna mjera trajne zabrane izvođenja programa naobrazbe odraslih i briše se iz Registra organizatora naobrazbe odraslih.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1769 · Ban on running adult education programmes imposed on the organiser, a legal person: one to three years and mandatory (TK Zakon o obrazovanju odraslih čl. 58a st. 3) vs a ban on a legal person's activity of at most six months (FBiH Zakon o prekršajima čl. 32 st. 4)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the misdemeanour court and an organiser of adult education in Tuzlanski kanton that is a legal person. Witness: an association keeps no records (st. 1 tač. f). The cantonal law orders the court to impose a ban of at least one year ('izriče se'); under the federal law a ban on a legal person's activity lasts at most six months. No ban honours both. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubt: čl. 28 st. 3 lets laws set 'dodatne vrste zaštitnih mjera'; the ban on running programmes is read here as the ban on an activity that čl. 28 st. 2 tač. 2 and čl. 32 st. 4 already regulate, not as an additional kind. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- **Canton Tuzlanski**, Закон о образовању одраслих, čl. 58a st. 3 (Službene novine Tuzlanskog kantona 9/15, 5/22) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2015/SluzbeneNovineTK%20BR%209%202015.pdf)
+  > Za prekršaje iz stavka (1) ovog članka organizatoru naobrazbe odraslih izriče se zaštitna mjera zabrane izvođenja programa naobrazbe odraslih u trajanju od jedne do tri godine.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1770 · Ban on running adult education programmes imposed on the organiser, a legal person: permanent and mandatory (USK Zakon o obrazovanju odraslih čl. 65 st. 3) vs a ban on a legal person's activity of at most six months (FBiH Zakon o prekršajima čl. 32 st. 4)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the misdemeanour court and an organiser of adult education in Unsko-sanski kanton; organisers are 'ustanove, organizacije i drugi pravni subjekti' (čl. 16 st. 1). Witness: an institution starts new programmes before the decision that the conditions are met (st. 1 tač. c). The cantonal law orders the court to impose a permanent ban ('izriče se'); under the federal law a ban on a legal person's activity ends within six months, and the court 'može' impose it. No ban honours both. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). BIH-0274 (certified) is the clash of čl. 65 and 66 within the cantonal law; this finding is about the federal limit. Doubt: čl. 28 st. 3 lets laws set 'dodatne vrste zaštitnih mjera'; the ban on running programmes is read here as the ban on an activity that čl. 28 st. 2 tač. 2 and čl. 32 st. 4 already regulate, not as an additional kind. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- **Canton Unsko-sanski**, Zakon o obrazovanju odraslih, čl. 65 st. 3 (Službeni glasnik Unsko-sanskog kantona 15/21) [source](https://www.sluzbeniglasnikusk.com/files/60be1cd2be445_15.pdf)
+  > Za prekršaje iz stava (1) ovog člana organizatoru obrazovanja odraslih izriče se zaštitna mjera trajne zabrane izvođenja programa obrazovanja odraslih i briše se iz Registra obrazovanja odraslih.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1771 · Ban on running adult education programmes imposed on the organiser, a legal person: one to three years (USK Zakon o obrazovanju odraslih čl. 66 st. 3) vs a ban on a legal person's activity of at most six months (FBiH Zakon o prekršajima čl. 32 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the misdemeanour court and an organiser of adult education in Unsko-sanski kanton; organisers are 'ustanove, organizacije i drugi pravni subjekti' (čl. 16 st. 1). Witness: an institution keeps no database (st. 1 tač. b) and the court considers a ban of one year. The cantonal law allows it, and allows no shorter one; the federal law gives the court at most six months, so the two ranges do not meet. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubt: čl. 28 st. 3 lets laws set 'dodatne vrste zaštitnih mjera'; the ban on running programmes is read here as the ban on an activity that čl. 28 st. 2 tač. 2 and čl. 32 st. 4 already regulate, not as an additional kind. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- **Canton Unsko-sanski**, Zakon o obrazovanju odraslih, čl. 66 st. 3 (Službeni glasnik Unsko-sanskog kantona 15/21) [source](https://www.sluzbeniglasnikusk.com/files/60be1cd2be445_15.pdf)
+  > Za prekršaje iz stava (1) ovog člana organizatoru obrazovanja odraslih mogu se izreći i zaštitne mjere zabrane izvođenja programa obrazovanja u trajanju od jedne do tri godine.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1772 · Ban on running adult education programmes imposed on the organiser, a legal person: one to two years (ŽZH Zakon o obrazovanju odraslih čl. 37 st. 3) vs a ban on a legal person's activity of at most six months (FBiH Zakon o prekršajima čl. 32 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the misdemeanour court and an adult education institution of the canton that is a legal person. Witness: the institution spends public money on other purposes (st. 1 tač. b) and the court considers a ban of one year. The cantonal law allows it, and allows no shorter one; the federal law gives the court at most six months, so the two ranges do not meet. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubt: čl. 28 st. 3 lets laws set 'dodatne vrste zaštitnih mjera'; the ban on running programmes is read here as the ban on an activity that čl. 28 st. 2 tač. 2 and čl. 32 st. 4 already regulate, not as an additional kind. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- **Canton Zapadnohercegovački**, Zakon o obrazovanju odraslih, čl. 37 st. 3 (Narodne novine Županije Zapadnohercegovačke 17/15) [source](https://mozkszzh.gov.ba/wp-content/uploads/2025/07/Zakon-o-obrazovanju-odraslih.pdf)
+  > Za prekršaje iz stavka (1) ovoga članka ustanovi za obrazovanje odraslih može se izreći i zaštitna mjera zabrane izvođenja programa u trajanju od jedne do dvije godine.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1773 · Ban on running adult education programmes imposed on the organiser, a legal person: one to three years (ZDK Zakon o obrazovanju odraslih čl. 50 st. 3) vs a ban on a legal person's activity of at most six months (FBiH Zakon o prekršajima čl. 32 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the misdemeanour court and an adult education institution of the canton that is a legal person. Witness: the institution spends public money on other purposes (st. 1 tač. b) and the court considers a ban of one year. The cantonal law allows it, and allows no shorter one; the federal law gives the court at most six months, so the two ranges do not meet. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubt: čl. 28 st. 3 lets laws set 'dodatne vrste zaštitnih mjera'; the ban on running programmes is read here as the ban on an activity that čl. 28 st. 2 tač. 2 and čl. 32 st. 4 already regulate, not as an additional kind. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- **Canton Zeničko-dobojski**, Zakon o obrazovanju odraslih, čl. 50 st. 3 (Službene novine Zeničko-dobojskog kantona 5/14, 13/18) [source](https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349)
+  > Za prekršaje iz stava (1) ovoga člana ustanovi za obrazovanje odraslih može se izreći zaštitna mjera zabrane izvođenja programa u trajanju od jedne do tri godine.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1776 · Minimum fine for a kindergarten, a legal person: 200 and 100 KM (HNK Zakon o predškolskom odgoju čl. 72–77, st. 1) vs no fine for a legal person may be prescribed below 500 KM (FBiH Zakon o prekršajima čl. 22 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the authorised body or the court fining a kindergarten ('dječji vrtić'), a legal person. Witness: a kindergarten does not make its Statute public (čl. 76) and is fined 200 KM. The cantonal law allows that fine; under the federal law a fine for a legal person cannot be prescribed below 500 KM. The two laws share the amounts from 500 KM up (in čl. 75–77 only 500 KM itself). Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). The canton was to align its fines within six months of the federal law's entry into force (čl. 113 st. 4); this law of 2000 was not changed. Doubts: (1) čl. 22 st. 4 addresses the legislator, so the clash can be put as the canton keeping a range it may not prescribe; (2) the law is read as in force because no later one was found (documentation/leads/mh-860-hnk-education.md). Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- **Canton Hercegovačko-neretvanski**, Zakon o predškolskom odgoju, čl. 72 st. 1 (Narodne novine Hercegovačko-neretvanske županije 5/00) [source](https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf)
+  > kaznit će se za prekršaj novčanom kaznom od 200 do 2.000 KM.
+- **Canton Hercegovačko-neretvanski**, Zakon o predškolskom odgoju, čl. 73 st. 1 (Narodne novine Hercegovačko-neretvanske županije 5/00) [source](https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf)
+  > kaznit će se za prekršaj novčanom kaznom od 200 do 1.000 KM.
+- **Canton Hercegovačko-neretvanski**, Zakon o predškolskom odgoju, čl. 74 st. 1 (Narodne novine Hercegovačko-neretvanske županije 5/00) [source](https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf)
+  > kaznit će se za prekršaj novčanom kaznom od 200 do 800 KM.
+- **Canton Hercegovačko-neretvanski**, Zakon o predškolskom odgoju, čl. 75 st. 1 (Narodne novine Hercegovačko-neretvanske županije 5/00) [source](https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf)
+  > kaznit će se za prekršaj novčanom kaznom od 100 do 500 KM.
+- **Canton Hercegovačko-neretvanski**, Zakon o predškolskom odgoju, čl. 76 st. 1 (Narodne novine Hercegovačko-neretvanske županije 5/00) [source](https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf)
+  > kaznit će se za prekršaj novčanom kaznom od 100 do 500 KM.
+- **Canton Hercegovačko-neretvanski**, Zakon o predškolskom odgoju, čl. 77 st. 1 (Narodne novine Hercegovačko-neretvanske županije 5/00) [source](https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf)
+  > kaznit će se za prekršaj novčanom kaznom od 100 do 500 KM.
+- **Federation of BiH**, Zakon o prekršajima, čl. 22 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Novčana kazna za fizičko lice ne može se propisati u iznosu nižem od 30,00 KM, za odgovornu osobu u pravnom licu u iznosu nižem od 50,00 KM, za pravno lice u iznosu nižem od 500,00 KM
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1777 · Minimum fine for a preschool institution, a legal person: 300 and 200 KM (BPK Zakon o predškolskom odgoju i obrazovanju čl. 73 st. 1 and čl. 74 st. 1) vs no fine for a legal person may be prescribed below 500 KM (FBiH Zakon o prekršajima čl. 22 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the authorised body or the court fining a preschool institution or another legal person. Witness: a company runs short programmes without the Ministry's approval (čl. 74) and is fined 300 KM. The cantonal law allows that fine; under the federal law a fine for a legal person cannot be prescribed below 500 KM. From 500 KM up the two laws agree. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). The canton was to align its fines within six months of the federal law's entry into force (čl. 113 st. 4). Doubt: čl. 22 st. 4 addresses the legislator, so the clash can be put as the canton keeping a range it may not prescribe. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- **Canton Bosansko-podrinjski**, Zakon o predškolskom odgoju i obrazovanju Bosansko-podrinjskog kantona Goražde, čl. 73 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 15/09, 7/14) [source](https://www.bpkg.gov.ba/dokumenti/sluzbene_novine/2009/novine-15-09.pdf)
+  > Novčanom kaznom od 300 KM do 2.400 KM kaznit će se za prekršaj predškolska ustanova
+- **Canton Bosansko-podrinjski**, Zakon o predškolskom odgoju i obrazovanju Bosansko-podrinjskog kantona Goražde, čl. 74 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 15/09, 7/14) [source](https://www.bpkg.gov.ba/dokumenti/sluzbene_novine/2009/novine-15-09.pdf)
+  > Novčanom kaznom od 200 KM do 2000 KM kaznit će se predškolska ustanova i drugo pravno lice koje realizuje kraće i druge specijalizovane programe bez odobrenja Ministarstva za obrazovanje.
+- **Federation of BiH**, Zakon o prekršajima, čl. 22 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Novčana kazna za fizičko lice ne može se propisati u iznosu nižem od 30,00 KM, za odgovornu osobu u pravnom licu u iznosu nižem od 50,00 KM, za pravno lice u iznosu nižem od 500,00 KM
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1778 · Investor who is a natural person and goes on building after the site was closed: fined 10.000–15.000 KM (BPK Zakon o prostornom uređenju i građenju čl. 178) vs at most 10.000 KM for a natural person (FBiH Zakon o prekršajima čl. 22 st. 5)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the court fining a natural person who builds a family house and goes on after the inspection closed the site. Witness: a fine of 12.000 KM. The cantonal law allows it for 'svaki od sudionika' and an investor may be a natural person; the federal law allows fines for natural persons up to 10.000 KM. The two ranges meet only in 10.000 KM. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubts: (1) čl. 178 does not say 'fizičko lice', and may be read as covering natural persons only up to 10.000 KM or not at all; (2) a craftsman is outside this finding (čl. 22 st. 6 has its own limit). Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- **Canton Bosansko-podrinjski**, Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde, čl. 178 (Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26) [source](https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf)
+  > Novčanom kaznom u iznosu od 10.000 do 15.000 KM kaznit će se za prekršaj svaki od sudionika: i investitor i izvođač ako se nastavi gradnja, odnosno izvođenje pojedinih radova nakon zatvaranja gradilišta
+- **Canton Bosansko-podrinjski**, Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde, čl. 94 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26) [source](https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf)
+  > Investitor je pravno ili fizičko lice u čije ime i za čiji račun se gradi građevina
+- **Federation of BiH**, Zakon o prekršajima, čl. 22 st. 5 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Za prekršaj propisan zakonom novčana kazna može se propisati za fizičko lice do 10.000,00 KM
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1779 · Ban on the activity for misdemeanours with games of chance: 'izreći će se' in every case (FBiH Zakon o igrama na sreću čl. 129 st. 3 and čl. 132 st. 2) vs the court may impose it, on a natural person only if it finds a danger of new offences (FBiH Zakon o prekršajima čl. 32 st. 3–4)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+The BIH-1600 shape. Who: the misdemeanour court and an organiser of games of chance. Witness: a company that did not publish the draw report once (čl. 129 st. 1 tač. 6) and has since put this right; the court finds no measure needed to prevent new offences. Čl. 129 st. 3 orders the ban with every fine; čl. 32 st. 4 leaves it to the court. For a natural person (čl. 132) the court may impose a ban only after finding a danger of new offences. Priority: the games of chance law (48/15) is later than 63/14 and special, but čl. 113 st. 2 says the Zakon o prekršajima applies where other laws of the Federation are contrary to it; the rules point opposite ways. Doubts: (1) čl. 113 st. 2 of the earlier law may be held not to bind the later legislator, which would settle the pair for the games of chance law; (2) the games of chance law gives no length for the ban, which čl. 32 can supply; that part is not a conflict; (3) čl. 28 st. 1 lets laws prescribe protective measures. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+Rests on a human determination: 'ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti' (čl. 32 st. 3), decided by the misdemeanour court: the law leaves the forecast to the court in each case
+
+- **Federation of BiH**, Zakon o igrama na sreću, čl. 129 st. 3 (Službene novine Federacije BiH 48/15, 60/15) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/5.html)
+  > Pored novčane kazne pravnom i fizičkom licu za učinjene prekršaje iz ovog člana, izreći će se i zaštitna mjera oduzimanja sredstava i predmeta koji su korišteni ili koji se mogu upotrijebiti za priređivanje igara na sreću, kao i zabrana obavljanja djelatnosti.
+- **Federation of BiH**, Zakon o igrama na sreću, čl. 132 st. 2 (Službene novine Federacije BiH 48/15, 60/15) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/5.html)
+  > Pored novčane kazne fizičkom licu za učinjene prekršaje iz stava 1. ovog člana izreći će se i zaštitna mjera oduzimanja svih sredstava i predmeta koji su korišteni ili koji se mogu upotrijebiti za priređivanje igara na sreću, kao i zabrana obavljanja djelatnosti priređivanja igara na sreću.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 3 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može okrivljenom fizičkom licu zabraniti vršenje poziva, djelatnosti ili dužnosti ako je počinilo prekršaj vršeći takav poziv, djelatnost ili dužnost i ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1782 · Limitation period for enforcing a fine: čl. 52 st. 1 says when it starts and čl. 104 st. 3 tač. 2 relies on its running out, but no provision says how long it is (FBiH Zakon o prekršajima čl. 50–52)
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Čl. 50 gives the periods for starting and conducting the proceedings and čl. 51 one year for protective measures. For a fine the law names a limitation period, fixes its start and tells the body to seek forced collection when it threatens to run out, but gives no length; čl. 52 st. 3 only doubles the periods 'u čl. 50. i 51.'. Doubts: (1) the deletion from the Register after five years (čl. 102 st. 4) may be read as the end of enforcement, though it speaks of the record; (2) the periods for criminal fines might be applied by analogy; the Criminal Code's rules were not relied on. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- Intended domain: the limitation periods for proceedings and for the enforcement of fines and protective measures
+- declared in: Zakon o prekršajima, čl. 52 st. 1
+- Situation with no applicable outcome: a fine of 1.000 KM final for three years and not paid: may it still be enforced?
+- Provisions read: čl. 50–52 (all provisions on limitation); čl. 101–106 (enforcement of fines, Register, forced collection); the whole text of the law for zastar- and its forms; amending law 19/25
+- Why not silence or a discretion: The law treats limitation as fixed by law ('nastupanja zastarjelosti'); no provision lets the court or the body set the period.
+
+- **Federation of BiH**, Zakon o prekršajima, čl. 52 st. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > a zastara za izvršenje novčane kazne i zaštitne mjere od dana pravomoćnosti rješenja ili konačnog i izvršnog prekršajnog naloga kojim je novčana kazna i zaštitna mjera izrečena.
+- **Federation of BiH**, Zakon o prekršajima, čl. 51 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Zastara izvršenja zaštitnih mjera propisanih ovim zakonom nastupa kada prođe jedna godina od dana pravomoćnosti rješenja ili konačnog i izvršnog prekršajnog naloga kojim su te zaštitne mjere izrečene.
+- **Federation of BiH**, Zakon o prekršajima, čl. 104 st. 3 tač. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > ako postoji opasnost od nastupanja zastarjelosti za izvršenje novčane kazne.
+- **Federation of BiH**, Zakon o prekršajima, čl. 102 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Novčana kazna i troškovi postupka u svakom slučaju bit će brisani iz Registra novčanih kazni po isteku pet godina od dana kada je prekršajni nalog postao konačan i izvršan ili je rješenje o prekršaju postalo pravomoćno i izvršno.
+
+### BIH-1784 · Accused who misses the hearing whose date the misdemeanour order set, before the time to ask for a court decision ends: the order becomes final on the day of the hearing (FBiH Zakon o prekršajima čl. 66 tač. 1 with čl. 55 st. 6) vs eight days from delivery to ask for a court decision (čl. 55 st. 1 tač. 12, čl. 58 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: a person served with an order that sets a hearing. Witness: the order is issued on day 0 and sets the hearing for day 9; the post delivers it on day 5, so the time to ask for a court decision runs to day 13. The person does not appear on day 9 and asks for a court decision on day 11. Under čl. 66 the order became final on day 9; under čl. 55 and 58 the request on day 11 is in time and the order is not final. The hearing is counted from issue, the request from delivery, which is what makes the overlap possible. Doubts for the certify session: (1) čl. 66 may be read as covering only a person who has already asked for a court decision, since without a request there is nothing to hear; then the two never meet; (2) čl. 66 may be read as the special rule for orders that set a hearing; its closing words 'u skladu sa članom 58.' point back to the general rule instead. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- **Federation of BiH**, Zakon o prekršajima, čl. 66 tač. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Okrivljeni koji se ne pojavi na dan i u vrijeme određeno za usmeni pretres u skladu sa članom 55. stav (6) … smatrat će se da je prihvatio odgovornost propuštanjem da se pojavi, ako je: … prekršajni postupak pokrenut putem prekršajnog naloga, prekršajni nalog postat će konačan i izvršan s danom kada je usmeni pretres trebao biti održan
+- **Federation of BiH**, Zakon o prekršajima, čl. 55 st. 6 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Ako postoji dogovor između ovlaštenog organa i suda prekršajnim nalogom može se odrediti datum i vrijeme usmenog pretresa koji ne može biti kraći od osam dana od datuma izdavanja prekršajnog naloga.
+- **Federation of BiH**, Zakon o prekršajima, čl. 55 st. 1 tač. 12 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > okrivljeni mora zatražiti sudsko odlučivanje o prekršajnom nalogu u roku osam dana od dana uručenja;
+- **Federation of BiH**, Zakon o prekršajima, čl. 58 st. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > ako okrivljeni u roku koji je određen u prekršajnom nalogu ne prihvati odgovornost za prekršaj u skladu sa odredbama člana 57. ovog zakona, ili ne zatraži odlučivanje o predmetu pred sudom, smatrat će se da je okrivljeni prihvatio odgovornost propuštanjem i prekršajni nalog će postati konačan i izvršan.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -20078,6 +20327,83 @@ Found in MH-978. Situation: a laboratory asks for an authorisation for geotechni
   > Ovlaštenje za obavljanje poslova iz stava 1. ovoga člana daje i oduzima Ministar.
 - **Federation of BiH**, Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine, čl. 81 st. 2 (Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm)
   > Pitanja koja se odnose na uređenje gradilišta, obaveznu dokumentaciju na gradilištu i ko su sudionici u građenju provedbenim propisom uređuje Vlada.
+
+### BIH-1774 · Ban on the work of a preschool institution without approval: 'do otklanjanja nedostataka', with no end date (HBŽ Zakon o predškolskom odgoju i obrazovanju čl. 72 st. 3) vs at most six months for a legal person (FBiH Zakon o prekršajima čl. 32 st. 4)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the misdemeanour court and a preschool institution of Kanton 10, a legal person, that works without meeting the conditions. Witness: the institution still lacks the required rooms seven months after the ban. Under the cantonal law the court may impose a ban that lasts until the defects are removed, so it still runs; the federal law limits a ban on a legal person's activity to six months. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubts: (1) the cantonal words may be read within the federal limit, as a ban that ends when the defects are removed and at the latest after six months; the text sets no such end; (2) after the ban ends the institution still may not work without approval, so the practical difference is small. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- **Canton 10**, Zakon o predškolskom odgoju i obrazovanju u Hercegbosanskoj županiji, čl. 72 st. 3 (Narodne novine Hercegbosanske županije 8/09) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20pred%C5%A1kolskom%20odgoju%20i%20obrazovanju.pdf)
+  > Za prekršaj propisan ovim člankom uz novčanu kaznu može se izreći i određena zaštitna mjera zabrane rada predškolskoj ustanovi do otklanjanja nedostataka.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1775 · Ban on the work of a preschool institution without approval: 'do otklanjanja nedostataka', with no end date (ŽP Zakon o predškolskom odgoju i obrazovanju čl. 87 st. 3) vs at most six months for a legal person (FBiH Zakon o prekršajima čl. 32 st. 4)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the misdemeanour court and a preschool institution of Posavski kanton, a legal person, that works without meeting the conditions. Witness: the institution still lacks the required rooms seven months after the ban. Under the cantonal law the court may impose a ban that lasts until the defects are removed, so it still runs; the federal law limits a ban on a legal person's activity to six months. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubts: (1) the cantonal words may be read within the federal limit, as a ban that ends when the defects are removed and at the latest after six months; the text sets no such end; (2) after the ban ends the institution still may not work without approval, so the practical difference is small. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- **Canton Posavski**, Zakon o predškolskom odgoju i obrazovanju u Županiji Posavskoj, čl. 87 st. 3 (Narodne novine Županije Posavske 8/08, 10/16, 11/22, 6/26) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
+  > Za prekršaj propisan ovim člankom uz novčanu kaznu može se izreći i određena zaštitna mjera zabrane rada predškolskoj ustanovi do otklanjanja nedostataka.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-1780 · Notice to the vehicle owner that a misdemeanour order becomes final in ten days (FBiH Zakon o prekršajima čl. 58 st. 3): applies to orders delivered under 'član 56. stav (2) tačka 3)', a way of delivery that 19/25 removed
+
+Severity: low · Kind: dead rule · Scope: amendment
+
+Since 19/25 čl. 56 st. 2 has no items and knows two ways of delivery, in person and by post. The third, leaving the order on the vehicle, is gone, and with it every case čl. 58 st. 3 covers. LINT-00164 records the reference that leads nowhere; this finding is that the rule itself has lost its cases. Doubt: an order left on a vehicle before 19/25 entered into force could still meet the condition; none can since. Text: 63/14 with 19/25 from the Government's register. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- Condition no situation meets: prekršajni nalog uručen u skladu sa članom 56. stav (2) tačka 3) ovog zakona
+- in: Zakon o prekršajima, čl. 58 st. 3
+- Why: čl. 56 st. 2 as amended by 19/25 has no tačka 3 and allows only delivery in person and by post
+
+- **Federation of BiH**, Zakon o prekršajima, čl. 58 st. 3 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju kada je prekršajni nalog uručen u skladu sa članom 56. stav (2) tačka 3) ovog zakona ovlašteni organ obavijestit će vlasnika vozila ličnim uručenjem ili putem pošte da takav prekršajni nalog postaje konačan i izvršan u roku 10 dana od datuma obavještavanja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 56 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Prekršajni nalog može se uručiti okrivljenom osobnim uručenjem ili uručenjem putem pošte.
+
+### BIH-1781 · Misdemeanour order must contain the date of its delivery 'kao što je određeno u članu 56. stav (3)' (FBiH Zakon o prekršajima čl. 55 st. 1 tač. 5): with delivery by post that date is unknown when the order is issued, and st. 3 no longer exists
+
+Severity: low · Kind: impossible duty · Scope: amendment
+
+Čl. 56 st. 3 used to fix the date of delivery by a presumption (the Constitutional Court of BiH found parts of it not in conformity, U-18/22) and 19/25 removed it. The order must still state the date of delivery. Delivered by post, the date depends on when the addressee receives the letter, so the issuing body cannot write it into the order it sends. Doubts: (1) the date may be entered on the copy kept by the body, or on delivery; (2) in personal delivery the duty can be met. Text: 63/14 with 19/25 from the Government's register. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- Duty: Zakon o prekršajima, čl. 55 st. 1 tač. 5
+- Situation in its scope: an order issued since 19/25 and delivered to the person by post
+- Why it cannot be met: the date of delivery by post is only known after the order has been issued and sent, and the rule that fixed the date in advance (čl. 56 st. 3) no longer exists
+
+- **Federation of BiH**, Zakon o prekršajima, čl. 55 st. 1 tač. 5 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Prekršajni nalog izdaje se u pisanoj formi i mora sadržavati sljedeće podatke: … datum izdavanja i datum uručenja kao što je određeno u članu 56. stav (3) ovog zakona;
+- **Federation of BiH**, Zakon o prekršajima, čl. 56 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Prekršajni nalog može se uručiti okrivljenom osobnim uručenjem ili uručenjem putem pošte.
+
+### BIH-1783 · No damages where new proceedings after a reopening 'na štetu okrivljenog' were stopped because of death or illness (FBiH Zakon o prekršajima čl. 107 tač. 1): the law allows reopening only at the punished person's request and in their favour
+
+Severity: low · Kind: dead rule · Scope: intra act
+
+The exception needs a request for reopening to the detriment of the accused. Only the punished person may ask for reopening (čl. 96), and the court grants it only for a change in that person's favour (čl. 98 st. 4), so the case cannot arise. Doubt: čl. 18 st. 2 applies the chapter on reopening of the FBiH Zakon o krivičnom postupku (Glava XXIV) mutatis mutandis 'ukoliko nije drugačije propisano'; if that chapter allows reopening to the detriment of the accused, the exception could have cases. That law is not in corpus/ and was not read. Against it: čl. 96 and 98 regulate who may ask and with what effect, and čl. 18 st. 3 gives this law precedence. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).
+
+- Condition no situation meets: povodom zahtjeva za ponavljanje prekršajnog postupka na štetu okrivljenog
+- in: Zakon o prekršajima, čl. 107 tač. 1
+- Why: only the punished person may ask for reopening (čl. 96) and it is granted only for a change in their favour (čl. 98 st. 4)
+
+- **Federation of BiH**, Zakon o prekršajima, čl. 107 tač. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > ako je povodom zahtjeva za ponavljanje prekršajnog postupka na štetu okrivljenog novi postupak obustavljen uslijed smrti ili kakvog trajnog duševnog oboljenja okrivljenog nakon učinjenog prekršaja;
+- **Federation of BiH**, Zakon o prekršajima, čl. 96 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Kažnjenik koji je rješenjem o prekršaju oglašen odgovornim može sudu podnijeti zahtjev za ponavljanje prekršajnog postupka
+- **Federation of BiH**, Zakon o prekršajima, čl. 98 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud će usvojiti zahtjev za ponavljanje prekršajnog postupka samo ako novi dokazi navedeni u zahtjevu mogu voditi značajnijoj promjeni odluke suda u korist kažnjenika.
 
 ## Rejected candidates
 

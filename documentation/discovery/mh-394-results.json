@@ -2324,6 +2324,198 @@
       "known": []
     },
     {
+      "id": "fbih-prekrsaji-50",
+      "title": "FBiH Zakon o prekršajima čl. 50: limitation period for starting and conducting misdemeanour proceedings",
+      "module": "BihLaw.Discovery.FbihPrekrsaji50",
+      "rules": 3,
+      "features": [
+        {
+          "field": "special",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 50 tač. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 50 tač. 1",
+          "exception": "čl. 50 tač. 3",
+          "when": {
+            "special": true
+          },
+          "reading": "tač. 3 is read as an exception to tač. 1 and 2: it names the fields, whatever the fine, and tač. 1 and 2 yield where 'ovim zakonom nije drugačije propisano'. Read without the exception, tač. 3 and tač. 1 or 2 give two periods for one misdemeanour."
+        },
+        {
+          "rule": "čl. 50 tač. 2",
+          "exception": "čl. 50 tač. 3",
+          "when": {
+            "special": true
+          },
+          "reading": "tač. 3 is read as an exception to tač. 1 and 2: it names the fields, whatever the fine, and tač. 1 and 2 yield where 'ovim zakonom nije drugačije propisano'. Read without the exception, tač. 3 and tač. 1 or 2 give two periods for one misdemeanour."
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 50 tač. 1",
+                "čl. 50 tač. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "special": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "special": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "special": true
+                },
+                "point": [
+                  3001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 50 tač. 2",
+                "čl. 50 tač. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "special": true
+                },
+                "point": [
+                  3001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "special": false
+                },
+                "point": [
+                  3001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "special": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 50 tač. 1",
+            "čl. 50 tač. 3"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "special": true
+            },
+            "point": [
+              0
+            ]
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 50 tač. 2",
+            "čl. 50 tač. 3"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "special": true
+            },
+            "point": [
+              3001
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "fbih-prekrsaji-88",
+      "title": "FBiH Zakon o prekršajima čl. 88 st. 2: single judge or panel on appeal, by the fine imposed",
+      "module": "BihLaw.Discovery.FbihPrekrsaji88",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-pripadnost-dobit",
       "title": "FBiH Zakon o pripadnosti javnih prihoda čl. 4 tač. b and čl. 10 tač. a: which level the profit tax of each kind of taxpayer belongs to",
       "module": "BihLaw.Discovery.FbihPripadnostDobit",

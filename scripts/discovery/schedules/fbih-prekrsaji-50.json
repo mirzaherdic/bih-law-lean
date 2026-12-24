@@ -1,0 +1,132 @@
+{
+  "act_dir": "fbih/zakon-o-prekrsajima",
+  "act": "Zakon o prekršajima",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+  "version": "63/14 with 19/25 applied (not an official consolidated text; 19/25 left this article as it was)",
+  "id": "fbih-prekrsaji-50",
+  "module": "FbihPrekrsaji50",
+  "title": "FBiH Zakon o prekršajima čl. 50: limitation period for starting and conducting misdemeanour proceedings",
+  "situation": {
+    "name": "Misdemeanour",
+    "doc": "A misdemeanour, by the fine prescribed for it and whether it is in one of the fields of tač. 3."
+  },
+  "measures": [
+    {
+      "field": "fine",
+      "name": "propisana novčana kazna",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 50 tač. 1",
+        "quote": "prekršaje za koje je propisana novčana kazna u iznosu do 3.000,00 KM"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "special",
+      "kind": "bool",
+      "name": "prekršaj u oblasti poreza, carina, finansija, rada, zaštite na radu, zaštite okoliša i koncesija",
+      "evidence": {
+        "article": "čl. 50 tač. 3",
+        "quote": "prekršaje u oblasti poreza, carina, finansija, rada, zaštite na radu, zaštite okoliša i koncesija"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Period",
+    "doc": "the time after which proceedings can no longer be started or conducted",
+    "values": [
+      {
+        "ctor": "dvije",
+        "label": "dvije godine"
+      },
+      {
+        "ctor": "tri",
+        "label": "tri godine"
+      },
+      {
+        "ctor": "pet",
+        "label": "pet godina"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every misdemeanour, whatever the fine prescribed for it",
+    "evidence": {
+      "article": "čl. 50",
+      "quote": "Prekršajni postupak ne može se pokrenuti ni voditi za:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 50 tač. 1",
+      "norm": "fbih/zakon-o-prekrsajima#cl-50-t1",
+      "when": [
+        [
+          "le",
+          "fine",
+          3000
+        ]
+      ],
+      "out": "dvije",
+      "evidence": "prekršaje za koje je propisana novčana kazna u iznosu do 3.000,00 KM kad prođu dvije godine od dana kada je prekršaj izvršen",
+      "unless": [
+        {
+          "field": "special",
+          "is": true,
+          "cite": "čl. 50 tač. 3",
+          "words": "prekršaje u oblasti poreza, carina, finansija, rada, zaštite na radu, zaštite okoliša i koncesija kada prođe pet godina od dana kada je prekršaj izvršen",
+          "reading": "tač. 3 is read as an exception to tač. 1 and 2: it names the fields, whatever the fine, and tač. 1 and 2 yield where 'ovim zakonom nije drugačije propisano'. Read without the exception, tač. 3 and tač. 1 or 2 give two periods for one misdemeanour."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 50 tač. 2",
+      "norm": "fbih/zakon-o-prekrsajima#cl-50-t2",
+      "when": [
+        [
+          "gt",
+          "fine",
+          3000
+        ]
+      ],
+      "out": "tri",
+      "evidence": "prekršaje za koje je propisana novčana kazna u iznosu većem od 3.000,00 KM kad prođu tri godine od dana kada je prekršaj izvršen",
+      "unless": [
+        {
+          "field": "special",
+          "is": true,
+          "cite": "čl. 50 tač. 3",
+          "words": "prekršaje u oblasti poreza, carina, finansija, rada, zaštite na radu, zaštite okoliša i koncesija kada prođe pet godina od dana kada je prekršaj izvršen",
+          "reading": "tač. 3 is read as an exception to tač. 1 and 2: it names the fields, whatever the fine, and tač. 1 and 2 yield where 'ovim zakonom nije drugačije propisano'. Read without the exception, tač. 3 and tač. 1 or 2 give two periods for one misdemeanour."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 50 tač. 3",
+      "norm": "fbih/zakon-o-prekrsajima#cl-50-t3",
+      "when": [],
+      "given": [
+        [
+          "special",
+          true,
+          "prekršaje u oblasti poreza, carina, finansija, rada, zaštite na radu, zaštite okoliša i koncesija"
+        ]
+      ],
+      "out": "pet",
+      "evidence": "prekršaje u oblasti poreza, carina, finansija, rada, zaštite na radu, zaštite okoliša i koncesija kada prođe pet godina od dana kada je prekršaj izvršen"
+    }
+  ],
+  "readings": [
+    "Amounts in whole KM; 'do 3.000,00 KM' inclusive, 'većem od 3.000,00 KM' strict.",
+    "For a fine prescribed as a range the measure is read as its upper end; the article does not say which end counts. Every amount has a period either way.",
+    "The time runs from the day of the misdemeanour in all three points; interruption and the double period (čl. 52) are not modelled."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

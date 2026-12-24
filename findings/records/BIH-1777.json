@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1777",
+  "title": "Minimum fine for a preschool institution, a legal person: 300 and 200 KM (BPK Zakon o predškolskom odgoju i obrazovanju čl. 73 st. 1 and čl. 74 st. 1) vs no fine for a legal person may be prescribed below 500 KM (FBiH Zakon o prekršajima čl. 22 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 15/09, 7/14",
+      "article": "čl. 73 st. 1",
+      "url": "https://www.bpkg.gov.ba/dokumenti/sluzbene_novine/2009/novine-15-09.pdf",
+      "quote": "Novčanom kaznom od 300 KM do 2.400 KM kaznit će se za prekršaj predškolska ustanova"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 15/09, 7/14",
+      "article": "čl. 74 st. 1",
+      "url": "https://www.bpkg.gov.ba/dokumenti/sluzbene_novine/2009/novine-15-09.pdf",
+      "quote": "Novčanom kaznom od 200 KM do 2000 KM kaznit će se predškolska ustanova i drugo pravno lice koje realizuje kraće i druge specijalizovane programe bez odobrenja Ministarstva za obrazovanje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 22 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Novčana kazna za fizičko lice ne može se propisati u iznosu nižem od 30,00 KM, za odgovornu osobu u pravnom licu u iznosu nižem od 50,00 KM, za pravno lice u iznosu nižem od 500,00 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 12 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the authorised body or the court fining a preschool institution or another legal person. Witness: a company runs short programmes without the Ministry's approval (čl. 74) and is fined 300 KM. The cantonal law allows that fine; under the federal law a fine for a legal person cannot be prescribed below 500 KM. From 500 KM up the two laws agree. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). The canton was to align its fines within six months of the federal law's entry into force (čl. 113 st. 4). Doubt: čl. 22 st. 4 addresses the legislator, so the clash can be put as the canton keeping a range it may not prescribe. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+  "found_in": "MH-988",
+  "found_at": "2026-12-24"
+}

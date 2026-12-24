@@ -1,0 +1,94 @@
+{
+  "id": "BIH-1776",
+  "title": "Minimum fine for a kindergarten, a legal person: 200 and 100 KM (HNK Zakon o predškolskom odgoju čl. 72–77, st. 1) vs no fine for a legal person may be prescribed below 500 KM (FBiH Zakon o prekršajima čl. 22 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00",
+      "article": "čl. 72 st. 1",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf",
+      "quote": "kaznit će se za prekršaj novčanom kaznom od 200 do 2.000 KM."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00",
+      "article": "čl. 73 st. 1",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf",
+      "quote": "kaznit će se za prekršaj novčanom kaznom od 200 do 1.000 KM."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00",
+      "article": "čl. 74 st. 1",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf",
+      "quote": "kaznit će se za prekršaj novčanom kaznom od 200 do 800 KM."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00",
+      "article": "čl. 75 st. 1",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf",
+      "quote": "kaznit će se za prekršaj novčanom kaznom od 100 do 500 KM."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00",
+      "article": "čl. 76 st. 1",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf",
+      "quote": "kaznit će se za prekršaj novčanom kaznom od 100 do 500 KM."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00",
+      "article": "čl. 77 st. 1",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf",
+      "quote": "kaznit će se za prekršaj novčanom kaznom od 100 do 500 KM."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 22 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Novčana kazna za fizičko lice ne može se propisati u iznosu nižem od 30,00 KM, za odgovornu osobu u pravnom licu u iznosu nižem od 50,00 KM, za pravno lice u iznosu nižem od 500,00 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 12 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the authorised body or the court fining a kindergarten ('dječji vrtić'), a legal person. Witness: a kindergarten does not make its Statute public (čl. 76) and is fined 200 KM. The cantonal law allows that fine; under the federal law a fine for a legal person cannot be prescribed below 500 KM. The two laws share the amounts from 500 KM up (in čl. 75–77 only 500 KM itself). Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). The canton was to align its fines within six months of the federal law's entry into force (čl. 113 st. 4); this law of 2000 was not changed. Doubts: (1) čl. 22 st. 4 addresses the legislator, so the clash can be put as the canton keeping a range it may not prescribe; (2) the law is read as in force because no later one was found (documentation/leads/mh-860-hnk-education.md). Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+  "found_in": "MH-988",
+  "found_at": "2026-12-24"
+}

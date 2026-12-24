@@ -1,0 +1,45 @@
+{
+  "id": "BIH-1783",
+  "title": "No damages where new proceedings after a reopening 'na štetu okrivljenog' were stopped because of death or illness (FBiH Zakon o prekršajima čl. 107 tač. 1): the law allows reopening only at the punished person's request and in their favour",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 107 tač. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "ako je povodom zahtjeva za ponavljanje prekršajnog postupka na štetu okrivljenog novi postupak obustavljen uslijed smrti ili kakvog trajnog duševnog oboljenja okrivljenog nakon učinjenog prekršaja;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 96",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Kažnjenik koji je rješenjem o prekršaju oglašen odgovornim može sudu podnijeti zahtjev za ponavljanje prekršajnog postupka"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 98 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Sud će usvojiti zahtjev za ponavljanje prekršajnog postupka samo ako novi dokazi navedeni u zahtjevu mogu voditi značajnijoj promjeni odluke suda u korist kažnjenika."
+    }
+  ],
+  "explanation": "The exception needs a request for reopening to the detriment of the accused. Only the punished person may ask for reopening (čl. 96), and the court grants it only for a change in that person's favour (čl. 98 st. 4), so the case cannot arise. Doubt: čl. 18 st. 2 applies the chapter on reopening of the FBiH Zakon o krivičnom postupku (Glava XXIV) mutatis mutandis 'ukoliko nije drugačije propisano'; if that chapter allows reopening to the detriment of the accused, the exception could have cases. That law is not in corpus/ and was not read. Against it: čl. 96 and 98 regulate who may ask and with what effect, and čl. 18 st. 3 gives this law precedence. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+  "found_in": "MH-988",
+  "found_at": "2026-12-24",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "povodom zahtjeva za ponavljanje prekršajnog postupka na štetu okrivljenog",
+    "why_unsatisfiable": "only the punished person may ask for reopening (čl. 96) and it is granted only for a change in their favour (čl. 98 st. 4)"
+  }
+}

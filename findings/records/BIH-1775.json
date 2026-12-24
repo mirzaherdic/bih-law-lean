@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1775",
+  "title": "Ban on the work of a preschool institution without approval: 'do otklanjanja nedostataka', with no end date (ŽP Zakon o predškolskom odgoju i obrazovanju čl. 87 st. 3) vs at most six months for a legal person (FBiH Zakon o prekršajima čl. 32 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 8/08, 10/16, 11/22, 6/26",
+      "article": "čl. 87 st. 3",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "Za prekršaj propisan ovim člankom uz novčanu kaznu može se izreći i određena zaštitna mjera zabrane rada predškolskoj ustanovi do otklanjanja nedostataka."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 32 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 12 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the misdemeanour court and a preschool institution of Posavski kanton, a legal person, that works without meeting the conditions. Witness: the institution still lacks the required rooms seven months after the ban. Under the cantonal law the court may impose a ban that lasts until the defects are removed, so it still runs; the federal law limits a ban on a legal person's activity to six months. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubts: (1) the cantonal words may be read within the federal limit, as a ban that ends when the defects are removed and at the latest after six months; the text sets no such end; (2) after the ban ends the institution still may not work without approval, so the practical difference is small. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+  "found_in": "MH-988",
+  "found_at": "2026-12-24"
+}

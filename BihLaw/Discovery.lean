@@ -24,6 +24,8 @@ import BihLaw.Discovery.BpkZvo75
 import BihLaw.Discovery.FbihIgreOdobrenje
 import BihLaw.Discovery.FbihNaputakSume47
 import BihLaw.Discovery.FbihPbu145
+import BihLaw.Discovery.FbihPrekrsaji50
+import BihLaw.Discovery.FbihPrekrsaji88
 import BihLaw.Discovery.FbihPripadnostDobit
 import BihLaw.Discovery.FbihPripadnostNaknade
 import BihLaw.Discovery.FbihPripadnostOstalo

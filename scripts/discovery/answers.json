@@ -214418,6 +214418,404 @@
       }
     }
   },
+  "fbih-prekrsaji-50": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c50_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c50_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c50_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c50_1 c50_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c50_1 c50_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c50_2 c50_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ],
+        "c50_2 c50_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c50_3 c50_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ],
+        "c50_3 c50_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ]
+    },
+    "noexc": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                0
+              ],
+              "čl. 50 tač. 1",
+              "čl. 50 tač. 3"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 50 tač. 3",
+              "čl. 50 tač. 1"
+            ],
+            [
+              [
+                3001
+              ],
+              "čl. 50 tač. 2",
+              "čl. 50 tač. 3"
+            ],
+            [
+              [
+                3001
+              ],
+              "čl. 50 tač. 3",
+              "čl. 50 tač. 2"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c50_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c50_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ],
+        "c50_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c50_1 c50_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c50_1 c50_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c50_2 c50_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ],
+        "c50_2 c50_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c50_3 c50_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ],
+        "c50_3 c50_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "fbih-prekrsaji-88": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c88_2_s1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c88_2_s2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c88_2_s1 c88_2_s2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c88_2_s2 c88_2_s1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
   "fbih-zpnps-18": {
     "text": {
       "overlaps": [

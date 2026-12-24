@@ -1,0 +1,36 @@
+{
+  "id": "BIH-1781",
+  "title": "Misdemeanour order must contain the date of its delivery 'kao što je određeno u članu 56. stav (3)' (FBiH Zakon o prekršajima čl. 55 st. 1 tač. 5): with delivery by post that date is unknown when the order is issued, and st. 3 no longer exists",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 55 st. 1 tač. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Prekršajni nalog izdaje se u pisanoj formi i mora sadržavati sljedeće podatke: … datum izdavanja i datum uručenja kao što je određeno u članu 56. stav (3) ovog zakona;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 56 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Prekršajni nalog može se uručiti okrivljenom osobnim uručenjem ili uručenjem putem pošte."
+    }
+  ],
+  "explanation": "Čl. 56 st. 3 used to fix the date of delivery by a presumption (the Constitutional Court of BiH found parts of it not in conformity, U-18/22) and 19/25 removed it. The order must still state the date of delivery. Delivered by post, the date depends on when the addressee receives the letter, so the issuing body cannot write it into the order it sends. Doubts: (1) the date may be entered on the copy kept by the body, or on delivery; (2) in personal delivery the duty can be met. Text: 63/14 with 19/25 from the Government's register. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+  "found_in": "MH-988",
+  "found_at": "2026-12-24",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "an order issued since 19/25 and delivered to the person by post",
+    "why_impossible": "the date of delivery by post is only known after the order has been issued and sent, and the rule that fixed the date in advance (čl. 56 st. 3) no longer exists"
+  }
+}

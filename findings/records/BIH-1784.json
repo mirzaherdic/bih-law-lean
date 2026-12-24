@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1784",
+  "title": "Accused who misses the hearing whose date the misdemeanour order set, before the time to ask for a court decision ends: the order becomes final on the day of the hearing (FBiH Zakon o prekršajima čl. 66 tač. 1 with čl. 55 st. 6) vs eight days from delivery to ask for a court decision (čl. 55 st. 1 tač. 12, čl. 58 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 66 tač. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Okrivljeni koji se ne pojavi na dan i u vrijeme određeno za usmeni pretres u skladu sa članom 55. stav (6) … smatrat će se da je prihvatio odgovornost propuštanjem da se pojavi, ako je: … prekršajni postupak pokrenut putem prekršajnog naloga, prekršajni nalog postat će konačan i izvršan s danom kada je usmeni pretres trebao biti održan"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 55 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Ako postoji dogovor između ovlaštenog organa i suda prekršajnim nalogom može se odrediti datum i vrijeme usmenog pretresa koji ne može biti kraći od osam dana od datuma izdavanja prekršajnog naloga."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 55 st. 1 tač. 12",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "okrivljeni mora zatražiti sudsko odlučivanje o prekršajnom nalogu u roku osam dana od dana uručenja;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 58 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "ako okrivljeni u roku koji je određen u prekršajnom nalogu ne prihvati odgovornost za prekršaj u skladu sa odredbama člana 57. ovog zakona, ili ne zatraži odlučivanje o predmetu pred sudom, smatrat će se da je okrivljeni prihvatio odgovornost propuštanjem i prekršajni nalog će postati konačan i izvršan."
+    }
+  ],
+  "explanation": "Who: a person served with an order that sets a hearing. Witness: the order is issued on day 0 and sets the hearing for day 9; the post delivers it on day 5, so the time to ask for a court decision runs to day 13. The person does not appear on day 9 and asks for a court decision on day 11. Under čl. 66 the order became final on day 9; under čl. 55 and 58 the request on day 11 is in time and the order is not final. The hearing is counted from issue, the request from delivery, which is what makes the overlap possible. Doubts for the certify session: (1) čl. 66 may be read as covering only a person who has already asked for a court decision, since without a request there is nothing to hear; then the two never meet; (2) čl. 66 may be read as the special rule for orders that set a hearing; its closing words 'u skladu sa članom 58.' point back to the general rule instead. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+  "found_in": "MH-988",
+  "found_at": "2026-12-24"
+}

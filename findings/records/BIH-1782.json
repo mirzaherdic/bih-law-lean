@@ -1,0 +1,61 @@
+{
+  "id": "BIH-1782",
+  "title": "Limitation period for enforcing a fine: čl. 52 st. 1 says when it starts and čl. 104 st. 3 tač. 2 relies on its running out, but no provision says how long it is (FBiH Zakon o prekršajima čl. 50–52)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 52 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "a zastara za izvršenje novčane kazne i zaštitne mjere od dana pravomoćnosti rješenja ili konačnog i izvršnog prekršajnog naloga kojim je novčana kazna i zaštitna mjera izrečena."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 51",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Zastara izvršenja zaštitnih mjera propisanih ovim zakonom nastupa kada prođe jedna godina od dana pravomoćnosti rješenja ili konačnog i izvršnog prekršajnog naloga kojim su te zaštitne mjere izrečene."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 104 st. 3 tač. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "ako postoji opasnost od nastupanja zastarjelosti za izvršenje novčane kazne."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 102 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Novčana kazna i troškovi postupka u svakom slučaju bit će brisani iz Registra novčanih kazni po isteku pet godina od dana kada je prekršajni nalog postao konačan i izvršan ili je rješenje o prekršaju postalo pravomoćno i izvršno."
+    }
+  ],
+  "explanation": "Čl. 50 gives the periods for starting and conducting the proceedings and čl. 51 one year for protective measures. For a fine the law names a limitation period, fixes its start and tells the body to seek forced collection when it threatens to run out, but gives no length; čl. 52 st. 3 only doubles the periods 'u čl. 50. i 51.'. Doubts: (1) the deletion from the Register after five years (čl. 102 st. 4) may be read as the end of enforcement, though it speaks of the record; (2) the periods for criminal fines might be applied by analogy; the Criminal Code's rules were not relied on. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+  "found_in": "MH-988",
+  "found_at": "2026-12-24",
+  "defect": {
+    "domain": "the limitation periods for proceedings and for the enforcement of fines and protective measures",
+    "domain_norm": 1,
+    "situation": "a fine of 1.000 KM final for three years and not paid: may it still be enforced?",
+    "searched": [
+      "čl. 50–52 (all provisions on limitation)",
+      "čl. 101–106 (enforcement of fines, Register, forced collection)",
+      "the whole text of the law for zastar- and its forms",
+      "amending law 19/25"
+    ],
+    "not_discretion": "The law treats limitation as fixed by law ('nastupanja zastarjelosti'); no provision lets the court or the body set the period."
+  }
+}

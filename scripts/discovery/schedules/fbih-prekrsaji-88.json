@@ -1,0 +1,84 @@
+{
+  "act_dir": "fbih/zakon-o-prekrsajima",
+  "act": "Zakon o prekršajima",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+  "version": "63/14 with 19/25 applied (not an official consolidated text; 19/25 left this article as it was)",
+  "id": "fbih-prekrsaji-88",
+  "module": "FbihPrekrsaji88",
+  "title": "FBiH Zakon o prekršajima čl. 88 st. 2: single judge or panel on appeal, by the fine imposed",
+  "situation": {
+    "name": "Appeal",
+    "doc": "An appeal against a decision that imposed a fine, by the amount of the fine."
+  },
+  "measures": [
+    {
+      "field": "fine",
+      "name": "izrečena novčana kazna",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 88 st. 2",
+        "quote": "kojim je izrečena novčana kazna u iznosu do 3.000,00 KM"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Bench",
+    "doc": "who decides the appeal in the second-instance court",
+    "values": [
+      {
+        "ctor": "sudija",
+        "label": "sudija pojedinac"
+      },
+      {
+        "ctor": "vijece",
+        "label": "vijeću"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every appeal against a decision that imposed a fine",
+    "evidence": {
+      "article": "čl. 88 st. 2",
+      "quote": "Po žalbama na rješenja prvostepenog suda kojim je izrečena novčana kazna"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 88 st. 2 sentence 1",
+      "norm": "fbih/zakon-o-prekrsajima#cl-88-2",
+      "when": [
+        [
+          "le",
+          "fine",
+          3000
+        ]
+      ],
+      "out": "sudija",
+      "evidence": "Po žalbama na rješenja prvostepenog suda kojim je izrečena novčana kazna u iznosu do 3.000,00 KM odlučuje sudija pojedinac drugostepenog suda"
+    },
+    {
+      "cite": "čl. 88 st. 2 sentence 2",
+      "norm": "fbih/zakon-o-prekrsajima#cl-88-2.2",
+      "when": [
+        [
+          "gt",
+          "fine",
+          3000
+        ]
+      ],
+      "out": "vijece",
+      "evidence": "kojim je izrečena novčana kazna u iznosu većem od 3.000,00 KM drugostepeni sud odlučuje u vijeću sastavljenom od trojice sudija"
+    }
+  ],
+  "readings": [
+    "Amounts in whole KM; 'do 3.000,00 KM' inclusive, 'većem od 3.000,00 KM' strict.",
+    "The paragraph speaks only of decisions that imposed a fine; appeals against other decisions are outside the domain and noted in the leads file."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

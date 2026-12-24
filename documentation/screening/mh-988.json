@@ -1,0 +1,213 @@
+{
+ "issue": "MH-988",
+ "kind": "sweep",
+ "title": "Find candidates: FBiH Zakon o prekršajima (63/14, 19/25) against the fines and protective measures of the cantonal laws, and within itself",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-prekrsajima",
+   "fingerprint": "f74a87f3b53a727c244b137208e28d7d61372cbd73c25f7489efd3f6e3ef50f7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZP čl. 1–114 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md"
+    ],
+    "note": "Every article read and compared within the act. Outside it: every cantonal and FBiH fine norm (3,586 in 163 acts) by query against čl. 22, and every protective measure, limitation, court and on-the-spot fine by text search against čl. 3, 12, 28, 32, 50, 54; each hit read in its article, the other acts not read whole. Dropped pairs in the leads file.",
+    "findings": [
+     "BIH-1765",
+     "BIH-1766",
+     "BIH-1767",
+     "BIH-1768",
+     "BIH-1769",
+     "BIH-1770",
+     "BIH-1771",
+     "BIH-1772",
+     "BIH-1773",
+     "BIH-1774",
+     "BIH-1775",
+     "BIH-1776",
+     "BIH-1777",
+     "BIH-1778",
+     "BIH-1779",
+     "BIH-1784"
+    ],
+    "related": [
+     "BIH-0274",
+     "BIH-1512",
+     "BIH-1600"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZP čl. 50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md",
+     "scripts/discovery/schedules/fbih-prekrsaji-50.json"
+    ],
+    "note": "The special fields of tač. 3 as a yes/no feature: no overlap, no gap. Without the exception reading tač. 3 overlaps tač. 1 and 2, as expected."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZP čl. 1–49, 51–114"
+    ],
+    "evidence": [
+     "documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md"
+    ],
+    "note": "The other categories (natural, responsible or legal person, craftsman; order or request) each have one rule; no second provision sorts the same case."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZP čl. 50",
+     "ZP čl. 88 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md",
+     "scripts/discovery/schedules/fbih-prekrsaji-50.json",
+     "scripts/discovery/schedules/fbih-prekrsaji-88.json"
+    ],
+    "note": "Amounts of the fine at 3.000,00 KM: every amount has one limitation period and one bench."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZP čl. 22 st. 4–7"
+    ],
+    "evidence": [
+     "documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md"
+    ],
+    "note": "The limits bind the amounts other acts prescribe; a schedule takes the provisions of one act. Compared by query over norms.jsonl and read (BIH-1776 to BIH-1778)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZP čl. 20, 27"
+    ],
+    "evidence": [
+     "documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md"
+    ],
+    "note": "Single conditions (1.000 and 3.000 KM) with no second provision sorting by the same amount."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZP čl. 1–114 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md"
+    ],
+    "note": "Every condition and in-text reference read against the text after 19/25.",
+    "findings": [
+     "BIH-1780",
+     "BIH-1783"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZP čl. 1–114 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md"
+    ],
+    "note": "Every duty with a time limit or prescribed content read with what makes it possible.",
+    "findings": [
+     "BIH-1781"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the act's definitions (čl. 3, 27)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md"
+    ],
+    "note": "definitions.py: 11 definitions, no pair of one term; the one circle ('sud' is the 'općinski sud …') names the kind of court. By hand: no defect.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-prekrsajima"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZP čl. 50–52, 102, 104"
+    ],
+    "evidence": [
+     "documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md"
+    ],
+    "note": "Limitation: the period for enforcing a fine has no length.",
+    "findings": [
+     "BIH-1782"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZP čl. 88 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md"
+    ],
+    "note": "Who decides appeals against decisions without a fine depends on the FBiH criminal procedure law (čl. 18 st. 2), which is not in corpus/; not decided."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZP čl. 113, 114",
+     "19/25"
+    ],
+    "evidence": [
+     "documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md"
+    ],
+    "note": "Čl. 113 st. 2 and 4 read against each other act's dates: earlier federal laws settled; the FBiH decree on forests (83/09) and the law on forests (20/02) stopped applying before 63/14. The rules 19/25 left without an object are BIH-1780 and BIH-1781."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZP čl. 1–114 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md"
+    ],
+    "note": "The act has no quotas, shares or composition rules that parts of one whole must meet together; the clashes found are pairs."
+   }
+  ]
+ }
+}
