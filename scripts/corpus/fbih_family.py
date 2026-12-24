@@ -5,7 +5,7 @@ the Constitutional Court of FBiH's judgment U-22/16, 32/19; MH-1251).
   python3 scripts/corpus/fbih_family.py [--offline]
 
 Text: the Government of FBiH's old register of laws, Bosnian PDF of 35/05. The amending law and the judgment
-are applied by scripts/corpus/amendments/fbih-<slug>.json; the correction 41/05 was not read (NOTES). --compare prints
+are applied by scripts/corpus/amendments/fbih-<slug>.json; the correction 41/05 was not found (NOTES, MH-1256). --compare prints
 every word difference between the built text and the Federal inspectorate's consolidated text. The build is procurement.py's (build_act). Python 3 standard library and the
 vendored pypdf (pdf_text).
 """
@@ -33,12 +33,17 @@ NOTES = [
     "Consolidated here (amend.py, scripts/corpus/amendments/fbih-porodicni-zakon-federacije-bosne-i-hercegovine.json): the "
     "amending law 31/14 and the judgment U-22/16 (32/19). No official consolidated text was found.",
     "Correction 41/05 (13. 7. 2005, 'Ispravka Porodičnog zakona … (objavljenog na bosanskom jeziku)'): NOT applied, because its text was "
-    "not read (the gazette needs a subscription) and copies differ. The Federal Administration for Inspection Affairs' consolidated text, which "
-    "lists '41/2005 – ispr.', prints čl. 387 'Danom početka primjene ovog Zakona prestaje primjena …' where the register (Bosnian and "
-    "Croatian) prints 'Danom stupanja na snagu'; it is the only difference of substance from the register that 31/14 and the judgment do "
-    "not explain, so it may be the correction. The unofficial consolidated text on the judiciary's portal (portalfo2.pravosudje.ba, "
-    "vijest/download/162209), which cites 41/05 too, keeps 'Danom stupanja na snagu'. The register's words are kept. The two readings differ "
-    "only for the six months of 2005 before the law applied.",
+    "not found (MH-1256; the places searched are in corpus/sources/fbih.md) and the gazette needs a subscription. The register's PDF was made "
+    "on 12. 7. 2005 from a file last changed on 29. 6. 2005 (its metadata), before the correction came out, so it does not contain it. "
+    "What it corrected is not known. Copies that cite 41/05 differ in one place of substance, čl. 387: the Federal Administration for "
+    "Inspection Affairs' and other copies print 'Danom početka primjene ovog Zakona prestaje primjena …'; the judiciary's portal "
+    "(portalfo2.pravosudje.ba, vijest/download/162209) and others keep 'Danom stupanja na snagu', as the register does in Bosnian and in "
+    "Croatian. The register's words are kept. The two readings differ only for the six months of 2005 before the law applied.",
+    "The register's Bosnian and Croatian texts, compared article by article (MH-1256): the same 388 articles, with the same numbers "
+    "(paragraphs, cited articles, time limits, amounts) in each; no missing paragraph or wrong reference of the Bosnian text shows that way. "
+    "Words were not compared.",
+    "The Constitutional Court of BiH cites for this law also '94/20 – rješenje USFBiH' (AP 2279/21, Službeni glasnik BiH 67/21; AP 94/21, "
+    "14/21), a ruling of the Constitutional Court of FBiH; not read (the act list of 94/20 names nine rulings without their subject; MH-1152).",
     "Amending law 31/14 (23. 4. 2014), in force on the day after publication: deletes čl. 43 (the husband's bar on suing for divorce; "
     "meta.json 'repealed') and rewrites čl. 45 st. 1.",
     "Judgment of the Constitutional Court of FBiH U-22/16 of 6. 3. 2019 (32/19, 15. 5. 2019), operative part 5: čl. 258 st. 2 (the marriage "

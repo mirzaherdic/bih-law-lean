@@ -643,7 +643,7 @@ Acts: `fbih/zakon-o-apotekarskoj-djelatnosti`
 
 Acts: `fbih/porodicni-zakon-federacije-bosne-i-hercegovine`
 
-- **Text.** 35/05 with 31/14 and the judgment U-22/16 (32/19) applied here; the correction 41/05 was not read. A finding that rests on čl. 387 must
+- **Text.** 35/05 with 31/14 and the judgment U-22/16 (32/19) applied here; the correction 41/05 was not found (MH-1256), and what it changed is not known. A finding that rests on čl. 387 must
   say so. čl. 43 is deleted; čl. 258 has only st. 1, so no form is prescribed for the marriage contract since the judgment.
 - čl. 383 st. 1 lists fifteen offences a) to n) with `lj)`, which `tač.` cannot cite: they are norms of `čl. 383 st. 1`, the item named in `action`.
 - **Several rules can look like one.** The procedural part repeats the substantive one (čl. 153 and 350, 154 and 351, 192 and 325, 15 and 342):

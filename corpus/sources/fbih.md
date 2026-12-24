@@ -1230,10 +1230,26 @@ this court as 'PRESUDU' without the law's name; the judgments not matched yet: M
 | 35/05 (20. 6. 2005), Bosnian | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf` (PDF with a text layer; Croatian `25hrv.pdf`) | The text; a copy, not a gazette page |
 | 31/14 (23. 4. 2014) | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/10.html` (Croatian `10h.html`) | Applied: čl. 43 deleted, čl. 45 st. 1 rewritten |
 | 32/19 (15. 5. 2019), judgment U-22/16 | `https://www.ustavnisudfbih.ba/hr/open_page_nw.php?l=hr&pid=592`; the site did not answer, the Internet Archive's copy was read | Applied: čl. 258 st. 2 removed |
-| 41/05 (13. 7. 2005), 'Ispravka' of the Bosnian text | the act list only; its text is behind the gazette's subscription | **Not read, not applied**; it may be 'početka primjene' in čl. 387 (`meta.json`) |
+| 41/05 (13. 7. 2005), 'Ispravka' of the Bosnian text | the act list only; its text is behind the gazette's subscription | **Not found, not applied** (MH-1256, below) |
 | Unofficial consolidated texts | Federal Administration for Inspection Affairs, `https://fuzip.gov.ba/wp-content/uploads/2022/10/Porodicni_zakon_fbih_sl_novine_fbih_br_35_05_32_19-2.pdf`; the judiciary's portal, `portalfo2.pravosudje.ba/vstvfo-api/vijest/download/162209` | Compared (`fbih_family.py --compare`), not used |
 
 - **Amendments**: no other in the act lists 2005–2026 (`gazette_toc.py --gazette fbih`; issues 2012/072, 2018/090, 2019/059, 061, 2022/004,
   005 not conclusive). Bills of 2019, 2020, 2024 and March 2026 exist; no list shows an act adopting one.
+- **Correction 41/05, places searched** (MH-1256, 2026-12-24). Its text was found in none:
+  - `sluzbenilist.ba` (also `sllist.ba`, `sluzbenenovine.ba`): the act list of 41/05 has the title without a link; the issue's PDF
+    (`/page/PdfDownload?BrojIzdanja=41&NivoIzdavanja_FK=2&GodinaIzdanja=2005`) answers with a web page, not a PDF. Single acts are open there
+    and in search engines, but a search limited to these sites gave only decisions that cite 41/05.
+  - The Government's register of 2005 (`zakoni%20registar%202005.htm`) lists no correction. Its PDF of the law was made on 12. 7. 2005 from a file
+    last changed on 29. 6. 2005 (metadata), so it is the text **before** the correction; the Internet Archive's copies are the same file since 2009.
+  - The Internet Archive's captures of the gazette's old site (`sluzbenenovine.ba` 2005–2007): no issue 41/05. Its list for `sllist.ba` was read
+    only in part (the first 80 addresses of 2005–2006): the service kept answering 'temporarily offline'.
+  - Kanton Sarajevo's database of regulations (`propisi.ks.gov.ba/content/porodični-zakon-federacije-bih`, a search result): the page is gone, and
+    the Internet Archive has no copy.
+  - Nine decisions of the Constitutional Court of BiH (Službeni glasnik BiH 71/15 to 74/21) that quote the law: they cite 41/05, none says what it changed.
+  - Web searches for the correction's words, commentaries and collections: nothing. Printed collections and libraries cannot be reached from here.
+- **Copies that cite 41/05**, against the register's text. čl. 387 'početka primjene': the inspectorate, `paragraf.ba`, `anwalt-bih.de`,
+  `advokat-prnjavorac.com`. The first three share the slip 'sronika' (čl. 113), so they are not independent. 'stupanja na snagu': the judiciary's
+  portal, `licodu.cois.it`, `advokat-hrvacic.ba`, and the register's Croatian text. The judiciary's copy also repeats čl. 369 inside čl. 373 st. 1, a copying
+  slip. Whether 41/05 changed čl. 387 stays open. What would settle it: the page of 41/05 from a subscriber or a library.
 - **Not ingested**: the bylaws the law calls for (rulebooks on mediation, the adoption register, guardianship records), the separate FBiH law
   on protection from violence in the family (čl. 382), and the Family Laws of Republika Srpska and Brčko District.
