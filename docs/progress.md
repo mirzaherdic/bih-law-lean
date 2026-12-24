@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1206 · Cross-check: BIH-0989 certified (governing board of a public research institute in Zeničko-dobojski kanton: five staff representatives, čl. 27 st. 1, vs three members of the founder's ranks and two researchers, st. 2); the second module agrees with the first on conditions, reading and witness class
 - 2026-12-24 · MH-1208 · Cross-check: BIH-1020 (governing board of the BPK Goražde health insurance institute: nine members vs a list of seven) and BIH-1021 (the same list vs the nine of the FBiH health insurance law) certified; both rest on reading 'sastoji se od' as the whole board
 - 2026-12-24 · MH-1186 · FBiH rulebook on specialisations of health workers: 99/21 čl. 1 and čl. 45a still unavailable on 2026-12-24 (uip-zzh.com 503, Internet Archive offline, not on the Ministry's page); nothing applied, gap left to the maintenance rounds (corpus/MAINTENANCE.md)
 - 2026-12-24 · MH-1202 · BIH-0944, 0945, 0946 and 0947 (Tuzlanski kanton legalisation law) cross-checked and certified; BIH-0946 narrowed to the water supply and the sewer, because the FBiH electricity law (60/23, čl. 78 st. 2) itself allows the temporary connection to electricity.
