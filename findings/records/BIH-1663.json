@@ -25,7 +25,11 @@
       "quote": "Otpremnina iz stava 1. ovog člana iznosi 10 mjesečnih plaća za službenike sudske policije i zatvorske policajce - stražare koji imaju najmanje 15 godina penzijskog staža kao službenici sudske policije i zatvorski policajci - stražari"
     }
   ],
-  "explanation": "Found in MH-941. Addressee: the body paying the severance. The same shape as BIH-1283 (KS police) and BIH-1308 (ŽZH). Witness: an officer whose whole pensionable service, exactly 15 years, was served as a court police officer or prison guard: 'do 15' read inclusively gives five months' pay, 'najmanje 15' ten; one severance is paid. The discovery schedule fbih-zpnov-54 finds this point and no other (BihLaw/Discovery/FbihZpnov54.lean). Priority: one act and date, no clause. Doubts: (1) 'do 15 godina' may mean up to but not including 15, the more so as st. 2 begins with the same number; the police pay law uses 'do 15' and 'preko 15', which shows the inclusive use beside a different neighbour. (2) St. 2 counts only service as an officer and may be read as the special rule for long-serving officers, so that it prevails where both apply. Severity low: one year of service.",
+  "explanation": "Found in MH-941. Addressee: the body paying the severance. The same shape as BIH-1283 (KS police) and BIH-1308 (ŽZH). Witness: an officer whose whole pensionable service, exactly 15 years, was served as a court police officer or prison guard: 'do 15' read inclusively gives five months' pay, 'najmanje 15' ten; one severance is paid. The discovery schedule fbih-zpnov-54 finds this point and no other (BihLaw/Discovery/FbihZpnov54.lean). Priority: one act and date, no clause. Doubts: (1) 'do 15 godina' may mean up to but not including 15, the more so as st. 2 begins with the same number; the police pay law uses 'do 15' and 'preko 15', which shows the inclusive use beside a different neighbour. (2) St. 2 counts only service as an officer and may be read as the special rule for long-serving officers, so that it prevails where both apply. Severity low: one year of service. MH-1238 (formalized, as its twins BIH-1283 and BIH-1308): BihLaw.Findings.Bih1663.conflict, a GenuineConflict; only_at_fifteen shows that it needs exactly 15 years, all served as an officer or guard. On doubt (2): st. 2 is not the narrower rule, since the two conditions cross (four years: st. 1 only; twenty as an officer: st. 2 only), so lex specialis does not decide. Doubt (1) remains: with 'do 15' read as below 15 the paragraphs never meet (apart_if_exclusive).",
   "found_in": "MH-941",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1663",
+    "theorem": "BihLaw.Findings.Bih1663.conflict"
+  }
 }

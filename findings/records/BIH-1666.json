@@ -3,7 +3,7 @@
   "title": "Paid leave of a federal civil servant or employee in a year: 30 days (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 29) vs five working days (Zakon o državnoj službi čl. 48 st. 1, 2) and at most seven working days (Zakon o namještenicima čl. 50 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-941. Addressee: the head of a federal body deciding on paid leave. Čl. 29, headed 'Plaćeni dopust', gives every civil servant and employee 30 days at the net pay of the month before, without a ground and without a condition; the two service laws give five working days and up to seven. Witness: an employee who has used seven working days of paid leave this year asks for another ten days: čl. 29 grants them, ZN čl. 50 st. 1 has no more to give; for a civil servant the same after five. Priority: laws of one rank and legal order. The pay law is later than both texts (45/10; ZDS čl. 48 was not touched by 4/12), and names the same persons. Čl. 69 of the pay law ended only the pay and allowance provisions of the two laws, so čl. 48 and 50 still stand in the text. Doubts: (1) lex posterior may settle it for čl. 29, and the certifying session weighs that against the service laws being special on leave. (2) 'Plaćeni dopust' may be another institution than 'plaćeno odsustvo', or čl. 29 may fix only the pay during an annual or paid leave granted under other law; it says 'u dužini od 30 dana', though. (3) Čl. 28 lists the allowances as čl. 30 to 44 and leaves čl. 29 out. (4) ZDS čl. 48 may be a minimum. The collective agreement is not in corpus/.",
   "found_in": "MH-941",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1666",
+    "theorem": "BihLaw.Findings.Bih1666.settled_servant"
+  },
+  "rejected_reason": "Proved in Lean (MH-1238): BihLaw.Findings.Bih1666.settled_servant and settled_employee (Settled, lex posterior), with not_genuine for both pairs. Čl. 29 has two readings. If it grants 30 days of leave, it regulates the same leave of the same persons as Zakon o državnoj službi čl. 48 (in force 1 July 2003, not touched by 4/12) and Zakon o namještenicima čl. 50 (16 August 2005, not touched by 103/21), in a law of the same order and rank that is later (30 July 2010), so it prevails. If it fixes only the pay during a leave granted elsewhere, as the act's čl. 14 ('naknadu za plaćeni dopust u dužini od 30 dana') and čl. 51 ('naknadu plaće za vrijeme … plaćenog dopusta', under čl. 29) suggest, nothing collides (no_collision_if_pay_only). Weighed against it: written as one rule for both groups, čl. 29 would be the later general law against earlier special ones, which nothing settles (unsettled_if_one_rule). That reading is not taken, because čl. 29 names each group and gives the right to each member: two rules in one sentence, each with exactly the persons of the service law beside it."
 }

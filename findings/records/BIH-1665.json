@@ -3,7 +3,7 @@
   "title": "'Osnovna plaća' of a civil servant or employee who works under special conditions: base x point x coefficient raised for years of service (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 6 st. 1) vs an amount of which the supplements to pay are a component (čl. 22 st. 2)",
   "kind": "definition_defect",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -46,5 +46,10 @@
     "failure": "unsatisfiable",
     "why": "Witness: a federal inspector with a supplement of 20 % under čl. 23 st. 1. By čl. 6 st. 1 the basic salary is the product of base, point and coefficient with the seniority increase, and nothing else; by čl. 22 st. 2 the supplement, an amount above zero, is a component of the basic salary. No single amount is the basic salary of this inspector under both.",
     "reading": "Čl. 6, headed '(Utvrđivanje osnovne plaće)', is read as giving the whole of the basic salary for every group it names, civil servants and employees included. 'Čine sastavni dio osnovne plaće' is read as saying that the supplement is contained in that amount. If čl. 22 st. 2 only adds a component to the formula for these two groups, or means the 'plaća', nothing fails; the certify stage weighs both."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih1665",
+    "theorem": "BihLaw.Findings.Bih1665.satisfiable"
+  },
+  "rejected_reason": "Proved in Lean (MH-1238): BihLaw.Findings.Bih1665.satisfiable (and determined). On the candidate's reading, čl. 6 st. 1 exclusive and the supplement of čl. 22 st. 2 inside the same amount, the term has no meaning (closed_unsatisfiable: an inspector with a supplement). But the act does not read the two so. It takes the basic pay as an amount without the supplement: čl. 23 st. 1, 49 st. 3 and 50 st. 1 measure supplements 'od osnovne plaće', čl. 23 st. 2 calculates the same supplement 'na osnovnu plaću' and says it 'čini sastavni dio plaće', as čl. 24 st. 3 says of the overtime pay. So 'osnovne plaće' in čl. 22 st. 2 stands for 'plaće', and čl. 6 alone fixes the basic pay. If čl. 22 st. 2 is instead taken at its word as an addition for civil servants and employees, the term has one meaning too: the product with the supplement, which is calculated on the amount before it is added. What is left is a badly worded provision, not definitions that fail."
 }

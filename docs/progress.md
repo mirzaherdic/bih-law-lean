@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1238 · FBiH pay law of the authorities: BIH-1663 (severance at exactly 15 years), 1667 (minister's travel under 30 km), 1668 (aid for a disability below 60 %), 1669 (owner of a dwelling at the place of work) proved; BIH-1665 ('osnovna plaća') and BIH-1666 (paid leave) rejected with theorems; cross-check issue filed
 - 2026-12-24 · MH-1242 · Cross-check: BIH-1192, BIH-1193 and BIH-1194 certified (Zapadnohercegovački kanton adult education law against the framework law on free primary education and the FBiH crafts law on the master's exam)
 - 2026-12-24 · MH-1240 · Cross-check of BIH-1182, BIH-1183 and BIH-1186 (preschool law of Zapadnohercegovački kanton against the state framework law): all three certified; differences between the formalizations in each explanation
 - 2026-12-24 · MH-1236 · Cross-check: BIH-1164 (employee chosen by an internal advertisement), BIH-1165 (leaving the workplace, severe or light breach) and BIH-1168 (who prescribes the trainee's exam), SBK interior law vs FBiH employees law, proved a second time blind and certified; two federal exceptions added to the first modules of BIH-1164 and BIH-1165

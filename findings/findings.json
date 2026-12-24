@@ -88098,9 +88098,13 @@
         "quote": "Otpremnina iz stava 1. ovog člana iznosi 10 mjesečnih plaća za službenike sudske policije i zatvorske policajce - stražare koji imaju najmanje 15 godina penzijskog staža kao službenici sudske policije i zatvorski policajci - stražari"
       }
     ],
-    "explanation": "Found in MH-941. Addressee: the body paying the severance. The same shape as BIH-1283 (KS police) and BIH-1308 (ŽZH). Witness: an officer whose whole pensionable service, exactly 15 years, was served as a court police officer or prison guard: 'do 15' read inclusively gives five months' pay, 'najmanje 15' ten; one severance is paid. The discovery schedule fbih-zpnov-54 finds this point and no other (BihLaw/Discovery/FbihZpnov54.lean). Priority: one act and date, no clause. Doubts: (1) 'do 15 godina' may mean up to but not including 15, the more so as st. 2 begins with the same number; the police pay law uses 'do 15' and 'preko 15', which shows the inclusive use beside a different neighbour. (2) St. 2 counts only service as an officer and may be read as the special rule for long-serving officers, so that it prevails where both apply. Severity low: one year of service.",
+    "explanation": "Found in MH-941. Addressee: the body paying the severance. The same shape as BIH-1283 (KS police) and BIH-1308 (ŽZH). Witness: an officer whose whole pensionable service, exactly 15 years, was served as a court police officer or prison guard: 'do 15' read inclusively gives five months' pay, 'najmanje 15' ten; one severance is paid. The discovery schedule fbih-zpnov-54 finds this point and no other (BihLaw/Discovery/FbihZpnov54.lean). Priority: one act and date, no clause. Doubts: (1) 'do 15 godina' may mean up to but not including 15, the more so as st. 2 begins with the same number; the police pay law uses 'do 15' and 'preko 15', which shows the inclusive use beside a different neighbour. (2) St. 2 counts only service as an officer and may be read as the special rule for long-serving officers, so that it prevails where both apply. Severity low: one year of service. MH-1238 (formalized, as its twins BIH-1283 and BIH-1308): BihLaw.Findings.Bih1663.conflict, a GenuineConflict; only_at_fifteen shows that it needs exactly 15 years, all served as an officer or guard. On doubt (2): st. 2 is not the narrower rule, since the two conditions cross (four years: st. 1 only; twenty as an officer: st. 2 only), so lex specialis does not decide. Doubt (1) remains: with 'do 15' read as below 15 the paragraphs never meet (apart_if_exclusive).",
     "found_in": "MH-941",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1663",
+      "theorem": "BihLaw.Findings.Bih1663.conflict"
+    }
   },
   {
     "id": "BIH-1664",
@@ -88151,7 +88155,7 @@
     "title": "'Osnovna plaća' of a civil servant or employee who works under special conditions: base x point x coefficient raised for years of service (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 6 st. 1) vs an amount of which the supplements to pay are a component (čl. 22 st. 2)",
     "kind": "definition_defect",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -88194,14 +88198,19 @@
       "failure": "unsatisfiable",
       "why": "Witness: a federal inspector with a supplement of 20 % under čl. 23 st. 1. By čl. 6 st. 1 the basic salary is the product of base, point and coefficient with the seniority increase, and nothing else; by čl. 22 st. 2 the supplement, an amount above zero, is a component of the basic salary. No single amount is the basic salary of this inspector under both.",
       "reading": "Čl. 6, headed '(Utvrđivanje osnovne plaće)', is read as giving the whole of the basic salary for every group it names, civil servants and employees included. 'Čine sastavni dio osnovne plaće' is read as saying that the supplement is contained in that amount. If čl. 22 st. 2 only adds a component to the formula for these two groups, or means the 'plaća', nothing fails; the certify stage weighs both."
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih1665",
+      "theorem": "BihLaw.Findings.Bih1665.satisfiable"
+    },
+    "rejected_reason": "Proved in Lean (MH-1238): BihLaw.Findings.Bih1665.satisfiable (and determined). On the candidate's reading, čl. 6 st. 1 exclusive and the supplement of čl. 22 st. 2 inside the same amount, the term has no meaning (closed_unsatisfiable: an inspector with a supplement). But the act does not read the two so. It takes the basic pay as an amount without the supplement: čl. 23 st. 1, 49 st. 3 and 50 st. 1 measure supplements 'od osnovne plaće', čl. 23 st. 2 calculates the same supplement 'na osnovnu plaću' and says it 'čini sastavni dio plaće', as čl. 24 st. 3 says of the overtime pay. So 'osnovne plaće' in čl. 22 st. 2 stands for 'plaće', and čl. 6 alone fixes the basic pay. If čl. 22 st. 2 is instead taken at its word as an addition for civil servants and employees, the term has one meaning too: the product with the supplement, which is calculated on the amount before it is added. What is left is a badly worded provision, not definitions that fail."
   },
   {
     "id": "BIH-1666",
     "title": "Paid leave of a federal civil servant or employee in a year: 30 days (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 29) vs five working days (Zakon o državnoj službi čl. 48 st. 1, 2) and at most seven working days (Zakon o namještenicima čl. 50 st. 1)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -88243,7 +88252,12 @@
     ],
     "explanation": "Found in MH-941. Addressee: the head of a federal body deciding on paid leave. Čl. 29, headed 'Plaćeni dopust', gives every civil servant and employee 30 days at the net pay of the month before, without a ground and without a condition; the two service laws give five working days and up to seven. Witness: an employee who has used seven working days of paid leave this year asks for another ten days: čl. 29 grants them, ZN čl. 50 st. 1 has no more to give; for a civil servant the same after five. Priority: laws of one rank and legal order. The pay law is later than both texts (45/10; ZDS čl. 48 was not touched by 4/12), and names the same persons. Čl. 69 of the pay law ended only the pay and allowance provisions of the two laws, so čl. 48 and 50 still stand in the text. Doubts: (1) lex posterior may settle it for čl. 29, and the certifying session weighs that against the service laws being special on leave. (2) 'Plaćeni dopust' may be another institution than 'plaćeno odsustvo', or čl. 29 may fix only the pay during an annual or paid leave granted under other law; it says 'u dužini od 30 dana', though. (3) Čl. 28 lists the allowances as čl. 30 to 44 and leaves čl. 29 out. (4) ZDS čl. 48 may be a minimum. The collective agreement is not in corpus/.",
     "found_in": "MH-941",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1666",
+      "theorem": "BihLaw.Findings.Bih1666.settled_servant"
+    },
+    "rejected_reason": "Proved in Lean (MH-1238): BihLaw.Findings.Bih1666.settled_servant and settled_employee (Settled, lex posterior), with not_genuine for both pairs. Čl. 29 has two readings. If it grants 30 days of leave, it regulates the same leave of the same persons as Zakon o državnoj službi čl. 48 (in force 1 July 2003, not touched by 4/12) and Zakon o namještenicima čl. 50 (16 August 2005, not touched by 103/21), in a law of the same order and rank that is later (30 July 2010), so it prevails. If it fixes only the pay during a leave granted elsewhere, as the act's čl. 14 ('naknadu za plaćeni dopust u dužini od 30 dana') and čl. 51 ('naknadu plaće za vrijeme … plaćenog dopusta', under čl. 29) suggest, nothing collides (no_collision_if_pay_only). Weighed against it: written as one rule for both groups, čl. 29 would be the later general law against earlier special ones, which nothing settles (unsettled_if_one_rule). That reading is not taken, because čl. 29 names each group and gives the right to each member: two rules in one sentence, each with exactly the persons of the service law beside it."
   },
   {
     "id": "BIH-1667",
@@ -88299,9 +88313,13 @@
         "quote": "odredbe ove uredbe primjenjuju se i na naknade troškova za službeno putovanje predsjednika Federacije, potpredsjednika Federacije, premijera Vlade Federacije, zamjenika premijera i ministara u Vladi Federacije"
       }
     ],
-    "explanation": "Found in MH-941. Addressee: the body that pays the travel costs of the President, Vice-Presidents, Prime Minister, deputies and ministers. The law defines official travel for them as work outside the seat of the institution, with no distance, and gives a right to the costs; it leaves the Government the amounts and the way of calculating. The decree, applied to the same office-holders by its čl. 17, takes only a journey to a place at least 30 km away as official travel in BiH. Witness: a minister sent to work in a place 20 km from the seat, who has transport costs: the law gives the costs, the decree does not treat the journey as official travel. Priority: the law stands above the decree, and čl. 17 st. 3 delegates no power to narrow the term. Doubts: (1) the decree's definition speaks of a 'državni službenik' and may be adapted when applied to office-holders. (2) 'Izvan sjedišta' may be read as a place far enough to need travel, and 30 km as a rule of calculation. (3) The costs may be repaid on another ground. For civil servants the law leaves more to the Government and nothing is recorded. Severity low.",
+    "explanation": "Found in MH-941. Addressee: the body that pays the travel costs of the President, Vice-Presidents, Prime Minister, deputies and ministers. The law defines official travel for them as work outside the seat of the institution, with no distance, and gives a right to the costs; it leaves the Government the amounts and the way of calculating. The decree, applied to the same office-holders by its čl. 17, takes only a journey to a place at least 30 km away as official travel in BiH. Witness: a minister sent to work in a place 20 km from the seat, who has transport costs: the law gives the costs, the decree does not treat the journey as official travel. Priority: the law stands above the decree, and čl. 17 st. 3 delegates no power to narrow the term. Doubts: (1) the decree's definition speaks of a 'državni službenik' and may be adapted when applied to office-holders. (2) 'Izvan sjedišta' may be read as a place far enough to need travel, and 30 km as a rule of calculation. (3) The costs may be repaid on another ground. For civil servants the law leaves more to the Government and nothing is recorded. Severity low. MH-1238 (formalized): BihLaw.Findings.Bih1667.conflict, a GenuineConflict on the transport costs. On doubt (1): čl. 17 of the decree applies 'odredbe ove uredbe' to the office-holders, without the 'shodno' that čl. 20 uses for advisers, so čl. 3 st. 2 is read as carried over; if it is not, nothing collides (apart_if_not_carried_over). On doubt (2): law čl. 17 st. 2 defines official travel without a distance, and st. 3 leaves the Government only the amounts and the calculation. The decree has no words that forbid the payment: it is read as refusing costs of a journey it does not take as official travel.",
     "found_in": "MH-941",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1667",
+      "theorem": "BihLaw.Findings.Bih1667.conflict"
+    }
   },
   {
     "id": "BIH-1668",
@@ -88339,9 +88357,13 @@
         "quote": "Pravo na jednokratnu novčanu pomoć iz stava (1) ovog člana, na osnovu teške invalidnosti ostvaruje se za utvrđeni stepen invalidnosti od najmanje 60%."
       }
     ],
-    "explanation": "Found in MH-941. Addressee: the head of the body deciding on the aid. The law orders the aid in case of an injury at work, a serious illness or disability; 'teške' qualifies the illness, not the disability. The decree gives it for 'teška invalidnost' and only from 60 %. Witness: a civil servant with an established disability of 40 %, not from an injury at work and not from an illness on the decree's list: two average net salaries by the law, nothing by the decree. Priority: the law stands above the decree, and čl. 43 lets the Government set the procedure and the amount 'u skladu sa tim zakonskim odredbama', not a further condition. Doubts: (1) 'teške' may be read as belonging to both nouns ('teške bolesti ili invalidnosti'), and then the decree only fixes what is serious; čl. 37's heading, 'povrede na radu, teške bolesti i invalidnosti', repeats the ambiguity. (2) Setting a degree may be taken as part of the procedure for proving the right.",
+    "explanation": "Found in MH-941. Addressee: the head of the body deciding on the aid. The law orders the aid in case of an injury at work, a serious illness or disability; 'teške' qualifies the illness, not the disability. The decree gives it for 'teška invalidnost' and only from 60 %. Witness: a civil servant with an established disability of 40 %, not from an injury at work and not from an illness on the decree's list: two average net salaries by the law, nothing by the decree. Priority: the law stands above the decree, and čl. 43 lets the Government set the procedure and the amount 'u skladu sa tim zakonskim odredbama', not a further condition. Doubts: (1) 'teške' may be read as belonging to both nouns ('teške bolesti ili invalidnosti'), and then the decree only fixes what is serious; čl. 37's heading, 'povrede na radu, teške bolesti i invalidnosti', repeats the ambiguity. (2) Setting a degree may be taken as part of the procedure for proving the right. MH-1238 (formalized): BihLaw.Findings.Bih1668.conflict, a GenuineConflict on the reading that 'teške' in čl. 37 belongs to the illness only. For that reading: the police pay law of the same gazette issue (45/10) čl. 15 writes the same aid as 'teške invalidnosti ili teške bolesti', repeating the adjective where it wants it for both. On the other reading a disability that comes from no injury at work gives no collision (apart_if_both), so doubt (1) remains open. A second theorem, conflict_injury, holds on either reading: the law gives the aid for every injury at work, a ground the decree leaves out, so an injury that is no serious bodily injury and leaves 40 % gives the aid under the law and not under the decree. It rests on reading the decree's čl. 4 as the whole of the conditions; if the decree is only silent on injuries at work, the law applies beside it.",
     "found_in": "MH-941",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1668",
+      "theorem": "BihLaw.Findings.Bih1668.conflict"
+    }
   },
   {
     "id": "BIH-1669",
@@ -88388,9 +88410,13 @@
         "quote": "Za ostvarivanje prava iz st. (1) i (2) ovog člana, državni službenik i namještenik podnose zahtjev i daju izjavu da u mjestu rada nemaju u vlasništvu stambenu jedinicu (kuću ili stan)."
       }
     ],
-    "explanation": "Found in MH-941. Addressee: the head of the body deciding on the request. Čl. 36 ties both rights to one condition, a residence more than 70 km away, and leaves the Government only the amount. The decree adds a declaration that the person owns no house or flat at the place of work. Witness: a managing civil servant whose family home is 100 km away and who owns a flat in the town of the office: the law gives the separation allowance, the decree refuses it, since they cannot truthfully give the declaration. Priority: the law stands above the decree; čl. 36 and 43 delegate the amount and the procedure. Doubts: (1) the law speaks of 'naknada troškova smještaja', and an owner of a flat may have no lodging costs; for lodging the condition may only test whether there are costs. The pair is therefore strongest for the separation allowance of st. 1, which does not depend on lodging. (2) The declaration may be seen as procedure. Severity low.",
+    "explanation": "Found in MH-941. Addressee: the head of the body deciding on the request. Čl. 36 ties both rights to one condition, a residence more than 70 km away, and leaves the Government only the amount. The decree adds a declaration that the person owns no house or flat at the place of work. Witness: a managing civil servant whose family home is 100 km away and who owns a flat in the town of the office: the law gives the separation allowance, the decree refuses it, since they cannot truthfully give the declaration. Priority: the law stands above the decree; čl. 36 and 43 delegate the amount and the procedure. Doubts: (1) the law speaks of 'naknada troškova smještaja', and an owner of a flat may have no lodging costs; for lodging the condition may only test whether there are costs. The pair is therefore strongest for the separation allowance of st. 1, which does not depend on lodging. (2) The declaration may be seen as procedure. Severity low. MH-1238 (formalized): BihLaw.Findings.Bih1669.conflict, a GenuineConflict on the separation allowance of st. 1, which does not depend on lodging costs; conflict_lodging shows the same for an owner who does have lodging costs (the flat is let). The declaration is read as a condition of the right, since an owner cannot truthfully give it; that is doubt (2), which remains. The income census of law čl. 42 is encoded as an exception; the law that was to set it was not found.",
     "found_in": "MH-941",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1669",
+      "theorem": "BihLaw.Findings.Bih1669.conflict"
+    }
   },
   {
     "id": "BIH-1670",
