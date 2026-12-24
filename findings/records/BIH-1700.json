@@ -3,7 +3,7 @@
   "title": "Identity card after a change of name: replacement to be requested within 15 days, on pain of a fine and annulment of the change (FBiH Zakon o ličnom imenu čl. 17 st. 3–4, 22 tač. 2) vs within 60 days (state Zakon o ličnoj karti čl. 15 st. 2)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,12 @@
       "quote": "ako je došlo do promjene podataka koji su o imaocu lične karte navedeni u ličnoj karti"
     }
   ],
-  "explanation": "A person's new surname is entered in the register and the person asks for a new identity card on day 40. The state law gives 60 days, so the request is in time; under the FBiH law the person is fined 300–1.000 KM and the cantonal ministry annuls the change of name (čl. 17 st. 4). Doubt: a request within 15 days satisfies both duties, so there is a collision only if the state term is read as leaving the holder free until day 60. The identity card is regulated by the state law; whether the entity may shorten its term is the question. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "explanation": "Rejected in MH-1250 (see rejected_reason). The case considered: a person's new surname is entered in the register and the person asks for a new identity card on day 40. The state law gives 60 days, so the request is in time; under the FBiH law the person is fined 300 to 1.000 KM and the cantonal ministry annuls the change of name (čl. 17 st. 4). The person could have honoured both by asking within 15 days. Both periods are counted from the entry, by which the name is acquired (names law čl. 3 st. 1); the result does not depend on that. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
   "found_in": "MH-951",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1700",
+    "theorem": "BihLaw.Findings.Bih1700.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1250): BihLaw.Findings.Bih1700.not_genuine (no_collision). Both articles oblige the same person to request the replacement of the card by a last day; a request within 15 days honours both in every situation. The state article is worded as a duty ('dužan je da podnese zahtjev … u roku od 60 dana'), and a period for performing a duty is no permission to use all of it against a shorter one (BIH-0133, BIH-0845). Nothing in the state law says that the holder may wait until day 60 or that no other law may ask for the request sooner; čl. 15 st. 5 settles only until when the old card is valid. The fine and the annulment of čl. 17 st. 4 and 22 tač. 2 are consequences of missing the names law's own time limit, which the state law does not forbid. Were the 60 days read as a freedom, the two would collide (conflict_if_permission). Whether the Federation may shorten a time limit of a state law that regulates the replacement of the card is a question of competence, which this proof does not decide."
 }

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1250 · Certify batch, FBiH law on personal names: BIH-1701 (register extracts enclosed vs obtained ex officio) and BIH-1702 (fine on persons who do not owe the delivery, dead_rule) proved, await the cross-check; BIH-1700 (15 vs 60 days to replace the identity card) rejected with a theorem
 - 2026-12-24 · MH-1249 · Certify batch, state identity card law: BIH-1695 (third appeal), BIH-1697, 1698 and 1699 (copy of the card for a diplomatic passport, excise registration, bank licence) proved once; BIH-1694 and BIH-1696 rejected with theorems
 - 2026-12-24 · MH-1244 · FBiH pharmacy rulebook 44/12: BIH-1672 (public health institute's opinion only for public pharmacies) and BIH-1673 (positive opinion, now a permission_conflict) proved, awaiting cross-check; BIH-1671 and BIH-1675 left candidates with the reasons
 - 2026-12-24 · MH-1252 · Cross-check: BIH-1200, BIH-1201 and BIH-1202 (Kanton Sarajevo preschool law against the state framework law: director's degree, who appoints a private institution's director, parity of the governing board) certified; no error found in the first modules

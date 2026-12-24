@@ -34,12 +34,16 @@
       "quote": "O zahtjevu za promjenu ličnog imena rješava kantonalno ministarstvo unutrašnjih poslova prema mjestu prebivališta podnosioca zahtjeva."
     }
   ],
-  "explanation": "The duty to deliver the decision when it becomes final falls on the body that made it, the cantonal ministry; the fine of tač. 5 reaches only the registrar, who receives the decision, and the official of the guardianship body, who has no part in it. So the fined failure is one that the fined persons cannot commit. Doubt: čl. 17 st. 1 is written without a subject, and a registrar who receives the decision might be taken to owe its delivery to the 'drugim organima'. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "explanation": "Formalized and proved in MH-1250 (BihLaw.Findings.Bih1702.defect : DeadRule); awaits the cross-check. The decision on a change of name is made by the cantonal ministry of the interior (čl. 15 st. 1), which has it when it becomes final; the fine of tač. 5 reaches only the registrar, who receives the decision, and the official of the guardianship body, who has no part in it (its own decision under čl. 13 st. 3 settles the parents' dispute and is enclosed with the request). So the fined failure is one that the fined persons cannot commit. Decision on the doubt: čl. 17 st. 1 names no subject and is read as obliging the body that made the decision. The registers law obliges the competent body to deliver the act to the registrar (čl. 48), and the registers instruction (51/13) speaks of acts that the bodies 'koji su donijeli te akte' deliver (tač. 61) and lists čl. 48 among the matters of the cantonal ministry (tač. 8). Read as also obliging a registrar who receives the decision to pass it on to the other bodies, the item has cases (live_if_registrar_passes_on); not taken, because čl. 17 st. 1 lists all recipients side by side and asks for delivery to each at once when the decision becomes final. The finding also rests on reading a fined omission as the breach of a duty of the person fined, as in BIH-1632 (Zakon o prekršajima 63/14, 19/25 čl. 2 st. 2, čl. 13); on the words alone the item has cases (live_on_words_alone). An item fining the responsible person in the ministry would be live (repaired_live); as it stands no item of čl. 20 fines the ministry's omission. Severity low. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
   "found_in": "MH-951",
   "found_at": "2026-12-24",
   "defect": {
     "rule_norm": 1,
     "condition": "odmah po pravomoćnosti rješenje o promjeni ličnog imena ne dostavi matičaru",
-    "why_unsatisfiable": "only the cantonal ministry makes and delivers the decision (čl. 15 st. 1, 17 st. 1); the registrar and the guardianship official owe no delivery to the registrar that they could omit"
+    "why_unsatisfiable": "read with the provision it cites, the item fines a breach of the duty to deliver the decision of čl. 17 st. 1; the cantonal ministry makes the decision (čl. 15 st. 1) and owes its delivery, the registrar is a recipient and the guardianship body has no part in it, so neither person čl. 20 names owes a delivery that could be omitted; an omission is an offence only where the person had a duty to act (FBiH Zakon o prekršajima čl. 2 st. 2, čl. 13)"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih1702",
+    "theorem": "BihLaw.Findings.Bih1702.defect"
   }
 }
