@@ -32,9 +32,22 @@
       "article": "čl. 10 st. 3",
       "url": "https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf",
       "quote": "Nosioc pripreme plana zauzima stav u pogledu dostavljenih primjedbi i sugestija, kao i mišljenja Savjeta plana, daje obrazloženje i razloge za neprihvatanje pojedinih primjedbi i sugestija i dostavlja ga nosiocu izrade plana."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+      "article": "čl. 45 st. 3",
+      "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+      "quote": "Na prednacrt plana nosilac pripreme plana i članovi savjeta plana daju eventualne primjedbe, prijedloge i sugestije na predloženi dokument, zauzima se stav i formuliraju zaključci sa preporukama koji se dostavljaju nosiocu izrade"
     }
   ],
-  "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: on the pre-draft of a municipal spatial plan the holder of preparation accepts a remark about the course of a road and sends its position to the maker, who does not consider the change justified. By the decree the maker must enter all accepted remarks; by the cantonal act the maker enters those it considers justified, so it may leave this one out. Doubts: (1) the cantonal rule may govern only remarks on the pre-draft and the decree the position taken on the draft and the proposal, though čl. 10 st. 4 names the draft; (2) čl. 28 st. 2 and čl. 40 st. 2 of the cantonal act refer to the decree for the making of plans; (3) the maker can honour both by entering the remark. Limited to spatial plans, which is all čl. 10 covers. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').",
+  "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a member of the council of a municipal spatial plan hands the holder of preparation a remark on the course of a road in the pre-draft; the holder accepts it and sends its position to the maker, who does not consider the change justified. By decree čl. 10 st. 4 the maker must enter all accepted remarks in the draft; by the cantonal čl. 45 st. 4 the maker enters those it considers justified, so it may leave this one out with an explanation. Proved in MH-1173 (theorem conflict: GenuineConflict, unsettled_of_order_ne), as BIH-1609 to BIH-1612 in MH-1172. Same remarks: čl. 10 st. 4 names the draft beside the proposal, and by čl. 11 the draft follows the pre-draft, so accepted remarks on the pre-draft go into the draft; the general rule of čl. 8 st. 7 is limited to remarks 'na nacrt' and to the proposal, čl. 10 st. 4 is not. The step is also the same: in both texts a position is taken on the remarks and sent to the maker (decree čl. 10 st. 3; cantonal čl. 45 st. 3), but the cantonal act calls it recommendations. Doubts: (1) whose remarks: neither rule names authors, but čl. 45 st. 3 speaks of remarks of the holder and council members, and decree čl. 10 st. 2 (the council's tasks) of remarks from communication with the public. The conflict stays if either rule alone is narrowed so (conflict_canton_narrow, conflict_decree_narrow) and disappears only if both are (no_collision_both_narrow). (2) That the maker may leave a change out is read from the choice the cantonal act gives it; the act does not say it in express words. (3) The cantonal act refers to the federal decree in čl. 28 st. 2 (documents are made 'na temelju Uredbe o jedinstvenoj metodologiji'), čl. 34 and čl. 46 st. 10 (consent to a plan) and čl. 40 st. 2 (the procedure of preparation 'utvrđen je Uredbom', beside st. 1, by which preparation, making and adoption follow the cantonal act). This is not read as making čl. 45 st. 4 yield, since that is the act's own rule on this step (as in BIH-0722, BIH-0768, BIH-0899); on the other reading the decree's rule would prevail by an express clause and there would be no conflict (settled_if_reference_yields). FBiH law čl. 116a tells the cantons to harmonise their acts with it and does not say which norm applies until then. The maker can honour both by entering the remark, so this is a permission conflict only; severity low. Limited to spatial plans, which is all čl. 10 covers. Controls: no collision for a remark the holder did not accept, a remark on the draft, or another kind of plan. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').",
   "found_in": "MH-849",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1613",
+    "theorem": "BihLaw.Findings.Bih1613.conflict"
+  }
 }

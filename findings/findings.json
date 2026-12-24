@@ -84774,11 +84774,24 @@
         "article": "čl. 10 st. 3",
         "url": "https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf",
         "quote": "Nosioc pripreme plana zauzima stav u pogledu dostavljenih primjedbi i sugestija, kao i mišljenja Savjeta plana, daje obrazloženje i razloge za neprihvatanje pojedinih primjedbi i sugestija i dostavlja ga nosiocu izrade plana."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 45 st. 3",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Na prednacrt plana nosilac pripreme plana i članovi savjeta plana daju eventualne primjedbe, prijedloge i sugestije na predloženi dokument, zauzima se stav i formuliraju zaključci sa preporukama koji se dostavljaju nosiocu izrade"
       }
     ],
-    "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: on the pre-draft of a municipal spatial plan the holder of preparation accepts a remark about the course of a road and sends its position to the maker, who does not consider the change justified. By the decree the maker must enter all accepted remarks; by the cantonal act the maker enters those it considers justified, so it may leave this one out. Doubts: (1) the cantonal rule may govern only remarks on the pre-draft and the decree the position taken on the draft and the proposal, though čl. 10 st. 4 names the draft; (2) čl. 28 st. 2 and čl. 40 st. 2 of the cantonal act refer to the decree for the making of plans; (3) the maker can honour both by entering the remark. Limited to spatial plans, which is all čl. 10 covers. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').",
+    "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a member of the council of a municipal spatial plan hands the holder of preparation a remark on the course of a road in the pre-draft; the holder accepts it and sends its position to the maker, who does not consider the change justified. By decree čl. 10 st. 4 the maker must enter all accepted remarks in the draft; by the cantonal čl. 45 st. 4 the maker enters those it considers justified, so it may leave this one out with an explanation. Proved in MH-1173 (theorem conflict: GenuineConflict, unsettled_of_order_ne), as BIH-1609 to BIH-1612 in MH-1172. Same remarks: čl. 10 st. 4 names the draft beside the proposal, and by čl. 11 the draft follows the pre-draft, so accepted remarks on the pre-draft go into the draft; the general rule of čl. 8 st. 7 is limited to remarks 'na nacrt' and to the proposal, čl. 10 st. 4 is not. The step is also the same: in both texts a position is taken on the remarks and sent to the maker (decree čl. 10 st. 3; cantonal čl. 45 st. 3), but the cantonal act calls it recommendations. Doubts: (1) whose remarks: neither rule names authors, but čl. 45 st. 3 speaks of remarks of the holder and council members, and decree čl. 10 st. 2 (the council's tasks) of remarks from communication with the public. The conflict stays if either rule alone is narrowed so (conflict_canton_narrow, conflict_decree_narrow) and disappears only if both are (no_collision_both_narrow). (2) That the maker may leave a change out is read from the choice the cantonal act gives it; the act does not say it in express words. (3) The cantonal act refers to the federal decree in čl. 28 st. 2 (documents are made 'na temelju Uredbe o jedinstvenoj metodologiji'), čl. 34 and čl. 46 st. 10 (consent to a plan) and čl. 40 st. 2 (the procedure of preparation 'utvrđen je Uredbom', beside st. 1, by which preparation, making and adoption follow the cantonal act). This is not read as making čl. 45 st. 4 yield, since that is the act's own rule on this step (as in BIH-0722, BIH-0768, BIH-0899); on the other reading the decree's rule would prevail by an express clause and there would be no conflict (settled_if_reference_yields). FBiH law čl. 116a tells the cantons to harmonise their acts with it and does not say which norm applies until then. The maker can honour both by entering the remark, so this is a permission conflict only; severity low. Limited to spatial plans, which is all čl. 10 covers. Controls: no collision for a remark the holder did not accept, a remark on the draft, or another kind of plan. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').",
     "found_in": "MH-849",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1613",
+      "theorem": "BihLaw.Findings.Bih1613.conflict"
+    }
   },
   {
     "id": "BIH-1614",
@@ -84814,11 +84827,24 @@
         "article": "čl. 10 st. 3",
         "url": "https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf",
         "quote": "Nosioc pripreme plana zauzima stav u pogledu dostavljenih primjedbi i sugestija, kao i mišljenja Savjeta plana, daje obrazloženje i razloge za neprihvatanje pojedinih primjedbi i sugestija i dostavlja ga nosiocu izrade plana."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "article": "čl. 46 st. 3",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "quote": "Na prednacrt plana nosilac pripreme plana i članovi Savjeta plana daju eventualne primjedbe, prijedloge i sugestije na predloženi dokument, zauzima se stav i formulišu zaključci sa preporukama koji se dostavljaju nosiocu izrade"
       }
     ],
-    "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: on the pre-draft of a municipal spatial plan the holder of preparation accepts a remark about the course of a road and sends its position to the maker, who does not consider the change justified. By the decree the maker must enter all accepted remarks; by the cantonal act the maker enters those it considers justified, so it may leave this one out. Doubts: (1) the cantonal rule may govern only remarks on the pre-draft and the decree the position taken on the draft and the proposal, though čl. 10 st. 4 names the draft; (2) čl. 27 st. 2 and čl. 41 st. 2 of the cantonal act refer to the federal decree for the making of plans; (3) the maker can honour both by entering the remark. Limited to spatial plans, which is all čl. 10 covers. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').",
+    "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a member of the council of a municipal spatial plan hands the holder of preparation a remark on the course of a road in the pre-draft; the holder accepts it and sends its position to the maker, who does not consider the change justified. By decree čl. 10 st. 4 the maker must enter all accepted remarks in the draft; by the cantonal čl. 46 st. 4 the maker enters those it considers justified, so it may leave this one out with an explanation. Proved in MH-1173 (theorem conflict: GenuineConflict, unsettled_of_order_ne), as BIH-1609 to BIH-1612 in MH-1172. Same remarks: čl. 10 st. 4 names the draft beside the proposal, and by čl. 11 the draft follows the pre-draft, so accepted remarks on the pre-draft go into the draft; the general rule of čl. 8 st. 7 is limited to remarks 'na nacrt' and to the proposal, čl. 10 st. 4 is not. The step is also the same: in both texts a position is taken on the remarks and sent to the maker (decree čl. 10 st. 3; cantonal čl. 46 st. 3), but the cantonal act calls it recommendations. Doubts: (1) whose remarks: neither rule names authors, but čl. 46 st. 3 speaks of remarks of the holder and council members, and decree čl. 10 st. 2 (the council's tasks) of remarks from communication with the public. The conflict stays if either rule alone is narrowed so (conflict_canton_narrow, conflict_decree_narrow) and disappears only if both are (no_collision_both_narrow). (2) That the maker may leave a change out is read from the choice the cantonal act gives it; the act does not say it in express words. (3) The cantonal act refers to the federal decree in čl. 27 st. 2 (documents are made on the basis of the federal decree), čl. 41 st. 2 (the procedure of preparation 'utvrđen je federalnom Uredbom', beside st. 1, by which preparation, making and adoption follow the cantonal act) and čl. 45 st. 7 (the maker 'mora naročito osigurati usklađenost planskog dokumenta' with it). This is not read as making čl. 46 st. 4 yield, since that is the act's own rule on this step (as in BIH-0722, BIH-0768, BIH-0899); on the other reading the decree's rule would prevail by an express clause and there would be no conflict (settled_if_reference_yields). FBiH law čl. 116a tells the cantons to harmonise their acts with it and does not say which norm applies until then. The maker can honour both by entering the remark, so this is a permission conflict only; severity low. Limited to spatial plans, which is all čl. 10 covers. Controls: no collision for a remark the holder did not accept, a remark on the draft, or another kind of plan. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').",
     "found_in": "MH-849",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1614",
+      "theorem": "BihLaw.Findings.Bih1614.conflict"
+    }
   },
   {
     "id": "BIH-1615",
@@ -84854,18 +84880,31 @@
         "article": "čl. 10 st. 3",
         "url": "https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf",
         "quote": "Nosioc pripreme plana zauzima stav u pogledu dostavljenih primjedbi i sugestija, kao i mišljenja Savjeta plana, daje obrazloženje i razloge za neprihvatanje pojedinih primjedbi i sugestija i dostavlja ga nosiocu izrade plana."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+        "article": "čl. 40 st. 3",
+        "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+        "quote": "Na prednacrt plana nositelj pripreme u suradnji sa Savjetom plana daje eventualne primjedbe, prijedloge i sugestije, zauzima stav i formulira zaključke s preporukama koji se dostavljaju nositelju izrade"
       }
     ],
-    "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: on the pre-draft of a municipal spatial plan the holder of preparation accepts a remark about the course of a road and sends its position to the maker, who does not consider the change justified. By the decree the maker must enter all accepted remarks; by the cantonal act the maker enters those it considers justified, so it may leave this one out. Doubts: (1) the cantonal rule may govern only remarks on the pre-draft and the decree the position taken on the draft and the proposal, though čl. 10 st. 4 names the draft; (2) čl. 31 of the cantonal act refers to a methodology decree of the cantonal Government, not to the federal one; (3) the maker can honour both by entering the remark. Limited to spatial plans, which is all čl. 10 covers. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').",
+    "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a member of the council of a municipal spatial plan hands the holder of preparation a remark on the course of a road in the pre-draft; the holder accepts it and sends its position to the maker, who does not consider the change justified. By decree čl. 10 st. 4 the maker must enter all accepted remarks in the draft; by the cantonal čl. 40 st. 4 the maker enters those it considers justified, so it may leave this one out with an explanation. Proved in MH-1173 (theorem conflict: GenuineConflict, unsettled_of_order_ne), as BIH-1609 to BIH-1612 in MH-1172. Same remarks: čl. 10 st. 4 names the draft beside the proposal, and by čl. 11 the draft follows the pre-draft, so accepted remarks on the pre-draft go into the draft; the general rule of čl. 8 st. 7 is limited to remarks 'na nacrt' and to the proposal, čl. 10 st. 4 is not. The step is also the same: in both texts a position is taken on the remarks and sent to the maker (decree čl. 10 st. 3; cantonal čl. 40 st. 3), but the cantonal act calls it recommendations. Doubts: (1) whose remarks: neither rule names authors, but čl. 40 st. 3 speaks of remarks of the holder 'u suradnji sa Savjetom plana', and decree čl. 10 st. 2 (the council's tasks) of remarks from communication with the public. The conflict stays if either rule alone is narrowed so (conflict_canton_narrow, conflict_decree_narrow) and disappears only if both are (no_collision_both_narrow). (2) That the maker may leave a change out is read from the choice the cantonal act gives it; the act does not say it in express words. (3) The cantonal act has its own methodology decree in view (čl. 31, čl. 87 st. 1 tač. a, of the cantonal Government; competence: BIH-1618) and until then applies the bylaws made under the federal law 'shodno … ukoliko nisu u suprotnosti sa ovim Zakonom' (čl. 87 st. 4). By that clause the maker in the canton would follow čl. 40 st. 4. It cannot settle the pair: the federal decree applies by its own force to planning documents in the whole Federation (FBiH law čl. 8 st. 2, čl. 27; decree čl. 1), and an act orders norms only of its own legal order (conflict_with_clause). FBiH law čl. 116a tells the cantons to harmonise their acts with it and does not say which norm applies until then. The maker can honour both by entering the remark, so this is a permission conflict only; severity low. Limited to spatial plans, which is all čl. 10 covers. Controls: no collision for a remark the holder did not accept, a remark on the draft, or another kind of plan. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').",
     "found_in": "MH-849",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1615",
+      "theorem": "BihLaw.Findings.Bih1615.conflict"
+    }
   },
   {
     "id": "BIH-1616",
     "title": "Programme of measures for improving the state of space, adopted on the report, in Hercegovačko-neretvanski kanton: for four years (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 23 st. 5) vs for two years (HNK Zakon o prostornom uređenju čl. 11 st. 1)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -84898,14 +84937,19 @@
     ],
     "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Both programmes have the same name, the same basis (the report on the state of space) and the same content (the need for new or amended planning documents). Situation: the cantonal Assembly has the report before it and must fix the period of the programme: four years by the decree, two years by the cantonal act. Doubts: (1) čl. 23 st. 5 implements čl. 11 of the FBiH law, and čl. 12 of that law speaks only of the Federation's programme adopted by the Parliament, so the decree may not reach a cantonal programme, although its čl. 1 covers planning at all levels; (2) a four-year programme and a shorter one could both be adopted.",
     "found_in": "MH-849",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "rejected_reason": "The two provisions are about different programmes, proved in Lean (MH-1173): BihLaw.Findings.Bih1616.not_genuine (and no_common_case). Decree čl. 23 st. 5 is written 'u skladu sa članom 11.' of the FBiH law and uses its defined terms: the 'Izvještaj' of čl. 11 st. 2 is the report made after the adoption of the Spatial Plan of the Federation, and the four-year programme adopted on it is that of čl. 12 st. 1, which the Parliament adopts for the Federation, with the same content (čl. 12 st. 2); both are paid from the Federation's budget and published in its gazette (čl. 13 st. 3–4). The cantonal programme rests on the canton's own two-yearly report counted from the adoption of the canton's plan (čl. 10 st. 2) and is adopted by the canton's Assembly. Decree čl. 1 covers planning documents at all levels, but the law does not list the programme among them (čl. 6 st. 2); it mentions a 'Program mjera kantona' (čl. 15 st. 1) without setting its period or tying it to the report of čl. 11. The decree names no adopting body, so a wider reach can be argued; even then both can be honoured, since each rule orders a programme of a given period and neither forbids another (not_genuine_if_reaches_cantons). They would collide only if the decree both reached the cantons and made the four-year programme the only one (conflict_if_reaches_and_only); the second is not in the text.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1616",
+      "theorem": "BihLaw.Findings.Bih1616.not_genuine"
+    }
   },
   {
     "id": "BIH-1617",
     "title": "Programme of measures for improving the state of space, adopted on the report, in Bosansko-podrinjski kanton: for four years (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 23 st. 5) vs for one year (BPK Zakon o prostornom uređenju i građenju čl. 54 st. 1)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -84938,7 +84982,12 @@
     ],
     "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Both programmes have the same name, the same basis (the report on the state of space) and the same content (the need for new or amended planning documents). Situation: the cantonal Assembly has the report before it and must fix the period of the programme: four years by the decree, one year by the cantonal act. Doubts: (1) čl. 23 st. 5 implements čl. 11 of the FBiH law, and čl. 12 of that law speaks only of the Federation's programme adopted by the Parliament, so the decree may not reach a cantonal programme, although its čl. 1 covers planning at all levels; (2) a four-year programme and a shorter one could both be adopted.",
     "found_in": "MH-849",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "rejected_reason": "The two provisions are about different programmes, proved in Lean (MH-1173): BihLaw.Findings.Bih1617.not_genuine (and no_common_case). Decree čl. 23 st. 5 is written 'u skladu sa članom 11.' of the FBiH law and uses its defined terms: the 'Izvještaj' of čl. 11 st. 2 is the report made after the adoption of the Spatial Plan of the Federation, and the four-year programme adopted on it is that of čl. 12 st. 1, which the Parliament adopts for the Federation, with the same content (čl. 12 st. 2); both are paid from the Federation's budget and published in its gazette (čl. 13 st. 3–4). The cantonal programme rests on the yearly report of the canton's Ministry or the municipal service (čl. 53) and is adopted by the canton's Assembly or the municipal council. Decree čl. 1 covers planning documents at all levels, but the law does not list the programme among them (čl. 6 st. 2); it mentions a 'Program mjera kantona' (čl. 15 st. 1) without setting its period or tying it to the report of čl. 11. The decree names no adopting body, so a wider reach can be argued; even then both can be honoured, since each rule orders a programme of a given period and neither forbids another (not_genuine_if_reaches_cantons). They would collide only if the decree both reached the cantons and made the four-year programme the only one (conflict_if_reaches_and_only); the second is not in the text.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1617",
+      "theorem": "BihLaw.Findings.Bih1617.not_genuine"
+    }
   },
   {
     "id": "BIH-1618",

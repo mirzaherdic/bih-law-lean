@@ -3,7 +3,7 @@
   "title": "Programme of measures for improving the state of space, adopted on the report, in Bosansko-podrinjski kanton: for four years (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 23 st. 5) vs for one year (BPK Zakon o prostornom uređenju i građenju čl. 54 st. 1)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Both programmes have the same name, the same basis (the report on the state of space) and the same content (the need for new or amended planning documents). Situation: the cantonal Assembly has the report before it and must fix the period of the programme: four years by the decree, one year by the cantonal act. Doubts: (1) čl. 23 st. 5 implements čl. 11 of the FBiH law, and čl. 12 of that law speaks only of the Federation's programme adopted by the Parliament, so the decree may not reach a cantonal programme, although its čl. 1 covers planning at all levels; (2) a four-year programme and a shorter one could both be adopted.",
   "found_in": "MH-849",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "rejected_reason": "The two provisions are about different programmes, proved in Lean (MH-1173): BihLaw.Findings.Bih1617.not_genuine (and no_common_case). Decree čl. 23 st. 5 is written 'u skladu sa članom 11.' of the FBiH law and uses its defined terms: the 'Izvještaj' of čl. 11 st. 2 is the report made after the adoption of the Spatial Plan of the Federation, and the four-year programme adopted on it is that of čl. 12 st. 1, which the Parliament adopts for the Federation, with the same content (čl. 12 st. 2); both are paid from the Federation's budget and published in its gazette (čl. 13 st. 3–4). The cantonal programme rests on the yearly report of the canton's Ministry or the municipal service (čl. 53) and is adopted by the canton's Assembly or the municipal council. Decree čl. 1 covers planning documents at all levels, but the law does not list the programme among them (čl. 6 st. 2); it mentions a 'Program mjera kantona' (čl. 15 st. 1) without setting its period or tying it to the report of čl. 11. The decree names no adopting body, so a wider reach can be argued; even then both can be honoured, since each rule orders a programme of a given period and neither forbids another (not_genuine_if_reaches_cantons). They would collide only if the decree both reached the cantons and made the four-year programme the only one (conflict_if_reaches_and_only); the second is not in the text.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1617",
+    "theorem": "BihLaw.Findings.Bih1617.not_genuine"
+  }
 }

@@ -73,3 +73,12 @@ Against the cantonal laws:
 - **Mandatory Savjet plana** (ZP, SBK) vs 'može formirati' (čl. 10 st. 1): forming it honours both.
 - **Cantonal institutes as makers**: weighed in MH-191, 200, 218, 227, 236, 789; ZDK is BIH-0725.
 - **Map scales**: no cantonal law sets one for planning documents.
+
+## Decided in MH-1173 (BIH-1613 to 1617)
+
+- **BIH-1613 to 1615 (TK, ZDK, ŽZH), proved once**, as BIH-1609 to 1612. TK and ZDK refer to the federal decree for the making of plans; if those
+  references were read as making the maker's choice yield, the pair would be settled (`settled_if_reference_yields`). ŽZH čl. 87 st. 4 applies
+  the federal bylaws only where they do not contradict the cantonal act; that clause orders nothing across legal orders (`conflict_with_clause`).
+- **BIH-1616, 1617 (HNK, BPK), rejected.** Decree čl. 23 st. 5 does not reach cantonal programmes: its report and its programme are those of the FBiH law
+  čl. 11 st. 2 and čl. 12 st. 1, made after the Federation's plan and adopted by the Parliament. Even if it did, a programme for each period could be adopted.
+  The law mentions a "Program mjera kantona" (čl. 15 st. 1) but sets no period for it.
