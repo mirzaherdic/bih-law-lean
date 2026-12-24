@@ -43,7 +43,11 @@
       "quote": "u tunelima, na mostovima, u podvožnjacima i na nadvožnjacima, kao i na dijelovima puta ispod mostova i nadvožnjaka i na udaljenosti manjoj od 15 m od tih objekata;"
     }
   ],
-  "explanation": "A driver parks in a tunnel. čl. 123 and čl. 73 tač. 5 both forbid it; the fixed fines differ, 50 KM and 40 KM, so no fine follows both. The conditions cross (čl. 123: other manoeuvres in tunnels; čl. 73: other places). Doubt: čl. 123 with čl. 237 may be taken as the special rule for tunnels. Severity low: 10 KM. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "explanation": "A driver parks in a tunnel by choice and causes no accident. čl. 123 and čl. 73 tač. 5 both forbid it; čl. 237 st. 1 tač. 21 sets 50 KM, čl. 238 st. 1 tač. 14 sets 40 KM, so no fine follows both. The conditions cross: čl. 237 also covers turning round and reversing in a tunnel, čl. 238 also stopping at the other places of čl. 73 and 74. With each point divided into its items the two rules on stopping in a tunnel have the same conditions, so lex specialis does not decide on that view either (conflict_if_divided). Doubt: the prohibition stands in two articles; for stopping in a tunnel they forbid the same act of the same person at the same place, so they are read as one prohibition stated twice and one misdemeanour. If a court held them to be two misdemeanours, state Zakon o prekršajima čl. 21 would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). Severity low: 10 KM. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1248.",
   "found_in": "MH-951",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1686",
+    "theorem": "BihLaw.Findings.Bih1686.conflict"
+  }
 }

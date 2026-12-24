@@ -42,6 +42,9 @@ state law on misdemeanours, and the ministerial rulebooks under the traffic law.
 Certify batches: MH-1247 (BIH-1679 to 1683), MH-1248 (1684 to 1690), MH-1249 (1694 to 1699), MH-1250 (1700 to 1702). The three gaps stay
 candidates. MH-1161 examines whether FBiH Zakon o prekršajima čl. 24 (one fine for several offences) settles pairs of two fine ranges.
 
+Result of MH-1248: BIH-1685 to 1690 proved once; BIH-1684 rejected (the point on trailers is the special rule). Read and dropped: towing a broken-down vehicle along
+a reserved road (čl. 81 st. 3, 30 KM by čl. 239 tač. 17) next to joining one while towing (čl. 118): different acts, no pair.
+
 ## 1. Traffic law: dropped pairs
 
 | Pair | Result |

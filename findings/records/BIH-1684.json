@@ -3,7 +3,7 @@
   "title": "Towing a trailer contrary to čl. 81: fine of 50–250 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 236 st. 1 tač. 12) vs fine of 30 KM (čl. 239 st. 1 tač. 17)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "A lorry tows two trailers on a motorway, contrary to čl. 81 st. 1. čl. 236 st. 1 tač. 12 gives 50–250 KM; čl. 239 st. 1 tač. 17, which names a breach of čl. 81 when towing 'drugo vozilo', gives 30 KM. A trailer is a vehicle. Doubts: (1) čl. 239 may mean only another motor vehicle (čl. 81 st. 3 and 4, čl. 82), and then the two do not meet; (2) 'člana 81. i člana 82.' may be read as requiring a breach of both articles. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
   "found_in": "MH-951",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1684",
+    "theorem": "BihLaw.Findings.Bih1684.not_genuine"
+  },
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1248): BihLaw.Findings.Bih1684.not_genuine (settled, more_specific). Both points punish the breach of čl. 81, so one misdemeanour. A trailer is a vehicle (čl. 9 tač. 52), and the act says 'drugo motorno vozilo' where it means a motor vehicle, so the points collide (collide); but čl. 236 st. 1 tač. 12 covers trailers only, while čl. 239 st. 1 tač. 17 covers any towed vehicle and čl. 82 too. The narrower rule prevails: 50–250 KM. If 'drugo vozilo' means a vehicle that is no trailer, the points never meet (no_collision_if_not_trailer). 'Člana 81. i člana 82.' lists two articles: 48/10 added čl. 82 to a point that until then named čl. 81 alone, and also to čl. 233 st. 1 tač. 2, which is about trailers. No genuine conflict on either reading."
 }

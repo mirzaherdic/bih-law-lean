@@ -43,7 +43,11 @@
       "quote": "Odredbe čl. od 116. do 121. ovog Zakona primjenjuju se i na saobraćaj na putu rezerviranom za saobraćaj motornih vozila i brzom putu."
     }
   ],
-  "explanation": "A driver tows a broken-down car onto a road reserved for motor vehicles, which čl. 118 with čl. 122 forbids. Both points name exactly this breach on this road: one gives 50–250 KM, the other 40 KM. Doubt: the lists 'i … i' may be read as separate breaches (the reading here) or as a joint condition; čl. 238 may be the narrower rule by the kind of road and čl. 236 by the towing, so specialis does not clearly decide. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "explanation": "A driver whose car tows a broken-down car joins a road reserved for motor vehicles, which čl. 118 with čl. 122 forbids. čl. 236 st. 1 tač. 17 gives 50–250 KM, čl. 238 st. 1 tač. 32 exactly 40 KM; no fine meets both. Both points cite the same two provisions, so there is one misdemeanour. If a court held them to be two misdemeanours, state Zakon o prekršajima čl. 21 would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). The conditions cross: čl. 236 also covers motorways and expressways, čl. 238 also stopping, turning round, reversing and the use of lanes on a reserved road. With both points divided into their items the two rules on joining a reserved road while towing have the same conditions, because čl. 236 names that road itself by citing čl. 122 (conflict_if_divided). Doubt: if only čl. 238 st. 1 tač. 32 were divided, its rule on čl. 118 would be narrower by the kind of road and would prevail with 40 KM (settled_if_one_divided); nothing in the text supports dividing one point and not the other. Both points stand so since 6/06. The towing itself on such a road (čl. 81 st. 3) is another breach, fined 30 KM by čl. 239 st. 1 tač. 17; it is not part of this finding. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1248.",
   "found_in": "MH-951",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1685",
+    "theorem": "BihLaw.Findings.Bih1685.conflict"
+  }
 }

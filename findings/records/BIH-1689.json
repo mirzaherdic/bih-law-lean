@@ -25,7 +25,11 @@
       "quote": "Izuzetno od odredbe stava (3), vozačka dozvola može se izdati ili se njeno važenje može ograničiti i na rokove kraće od utvrđenih na osnovu nalaza i mišljenja zdravstvene ustanove datim u uvjerenju o zdravstvenoj sposobnosti lica, ali ne na rok kraći od dvije godine."
     }
   ],
-  "explanation": "A driver aged 58 renews the licence with a health certificate that supports driving for two years only. St. 7 lets the authority issue the licence for two years; st. 6 says that the term of a person over 55 cannot be shorter than three. St. 7 is an exception 'od odredbe stava (3)' and does not name st. 6. Doubt: st. 6 can be read as a detail of st. 3, or the health limit as the more special rule for every age, and then two years stand. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "explanation": "A driver aged 58 renews the licence with a health certificate that supports driving for two years only. St. 7 lets the authority issue the licence for two years; st. 6 says that the term of a person over 55 cannot be shorter than three. The finding rests on a reading: the exception of st. 7 is taken as written, 'Izuzetno od odredbe stava (3)', without st. 6. The reference is no leftover: 6/06 already had the two paragraphs one after the other with this wording, and 44/07 only renumbered them. Two other readings leave no collision, and the text excludes neither: (1) st. 7 as an exception to st. 6 too, so two years stand (no_collision_if_exception); for it speaks that the minimum of st. 6 completes the count to the age of 65, and that a holder over 65 may be limited to two years; (2) st. 7 as confined to licences whose term st. 3 sets, so three years stand (no_collision_if_only_st3). A cross-check should weigh these first. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1248.",
   "found_in": "MH-951",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1689",
+    "theorem": "BihLaw.Findings.Bih1689.conflict"
+  }
 }

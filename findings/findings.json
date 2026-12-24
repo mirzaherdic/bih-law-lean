@@ -89146,7 +89146,7 @@
     "title": "Towing a trailer contrary to čl. 81: fine of 50–250 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 236 st. 1 tač. 12) vs fine of 30 KM (čl. 239 st. 1 tač. 17)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -89179,7 +89179,12 @@
     ],
     "explanation": "A lorry tows two trailers on a motorway, contrary to čl. 81 st. 1. čl. 236 st. 1 tač. 12 gives 50–250 KM; čl. 239 st. 1 tač. 17, which names a breach of čl. 81 when towing 'drugo vozilo', gives 30 KM. A trailer is a vehicle. Doubts: (1) čl. 239 may mean only another motor vehicle (čl. 81 st. 3 and 4, čl. 82), and then the two do not meet; (2) 'člana 81. i člana 82.' may be read as requiring a breach of both articles. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
     "found_in": "MH-951",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1684",
+      "theorem": "BihLaw.Findings.Bih1684.not_genuine"
+    },
+    "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1248): BihLaw.Findings.Bih1684.not_genuine (settled, more_specific). Both points punish the breach of čl. 81, so one misdemeanour. A trailer is a vehicle (čl. 9 tač. 52), and the act says 'drugo motorno vozilo' where it means a motor vehicle, so the points collide (collide); but čl. 236 st. 1 tač. 12 covers trailers only, while čl. 239 st. 1 tač. 17 covers any towed vehicle and čl. 82 too. The narrower rule prevails: 50–250 KM. If 'drugo vozilo' means a vehicle that is no trailer, the points never meet (no_collision_if_not_trailer). 'Člana 81. i člana 82.' lists two articles: 48/10 added čl. 82 to a point that until then named čl. 81 alone, and also to čl. 233 st. 1 tač. 2, which is about trailers. No genuine conflict on either reading."
   },
   {
     "id": "BIH-1685",
@@ -89226,9 +89231,13 @@
         "quote": "Odredbe čl. od 116. do 121. ovog Zakona primjenjuju se i na saobraćaj na putu rezerviranom za saobraćaj motornih vozila i brzom putu."
       }
     ],
-    "explanation": "A driver tows a broken-down car onto a road reserved for motor vehicles, which čl. 118 with čl. 122 forbids. Both points name exactly this breach on this road: one gives 50–250 KM, the other 40 KM. Doubt: the lists 'i … i' may be read as separate breaches (the reading here) or as a joint condition; čl. 238 may be the narrower rule by the kind of road and čl. 236 by the towing, so specialis does not clearly decide. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+    "explanation": "A driver whose car tows a broken-down car joins a road reserved for motor vehicles, which čl. 118 with čl. 122 forbids. čl. 236 st. 1 tač. 17 gives 50–250 KM, čl. 238 st. 1 tač. 32 exactly 40 KM; no fine meets both. Both points cite the same two provisions, so there is one misdemeanour. If a court held them to be two misdemeanours, state Zakon o prekršajima čl. 21 would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). The conditions cross: čl. 236 also covers motorways and expressways, čl. 238 also stopping, turning round, reversing and the use of lanes on a reserved road. With both points divided into their items the two rules on joining a reserved road while towing have the same conditions, because čl. 236 names that road itself by citing čl. 122 (conflict_if_divided). Doubt: if only čl. 238 st. 1 tač. 32 were divided, its rule on čl. 118 would be narrower by the kind of road and would prevail with 40 KM (settled_if_one_divided); nothing in the text supports dividing one point and not the other. Both points stand so since 6/06. The towing itself on such a road (čl. 81 st. 3) is another breach, fined 30 KM by čl. 239 st. 1 tač. 17; it is not part of this finding. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1248.",
     "found_in": "MH-951",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1685",
+      "theorem": "BihLaw.Findings.Bih1685.conflict"
+    }
   },
   {
     "id": "BIH-1686",
@@ -89275,9 +89284,13 @@
         "quote": "u tunelima, na mostovima, u podvožnjacima i na nadvožnjacima, kao i na dijelovima puta ispod mostova i nadvožnjaka i na udaljenosti manjoj od 15 m od tih objekata;"
       }
     ],
-    "explanation": "A driver parks in a tunnel. čl. 123 and čl. 73 tač. 5 both forbid it; the fixed fines differ, 50 KM and 40 KM, so no fine follows both. The conditions cross (čl. 123: other manoeuvres in tunnels; čl. 73: other places). Doubt: čl. 123 with čl. 237 may be taken as the special rule for tunnels. Severity low: 10 KM. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+    "explanation": "A driver parks in a tunnel by choice and causes no accident. čl. 123 and čl. 73 tač. 5 both forbid it; čl. 237 st. 1 tač. 21 sets 50 KM, čl. 238 st. 1 tač. 14 sets 40 KM, so no fine follows both. The conditions cross: čl. 237 also covers turning round and reversing in a tunnel, čl. 238 also stopping at the other places of čl. 73 and 74. With each point divided into its items the two rules on stopping in a tunnel have the same conditions, so lex specialis does not decide on that view either (conflict_if_divided). Doubt: the prohibition stands in two articles; for stopping in a tunnel they forbid the same act of the same person at the same place, so they are read as one prohibition stated twice and one misdemeanour. If a court held them to be two misdemeanours, state Zakon o prekršajima čl. 21 would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). Severity low: 10 KM. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1248.",
     "found_in": "MH-951",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1686",
+      "theorem": "BihLaw.Findings.Bih1686.conflict"
+    }
   },
   {
     "id": "BIH-1687",
@@ -89324,9 +89337,13 @@
         "quote": "Za prekršaj iz stava (1) kaznit će se novčanom kaznom u iznosu od 100,00 KM do 300,00 KM i odgovorno lice u preduzeću, drugom pravnom licu ili drugom organu."
       }
     ],
-    "explanation": "The company that maintains a public road leaves deep potholes, so the road is not safe. Its responsible person is to be fined 500–1.000 KM under čl. 232 st. 2 and 100–300 KM under čl. 233 st. 2; no amount satisfies both. For the company itself the ranges overlap (2.000–10.000 KM and 1.000–8.000 KM), so 1.500 KM and 9.000 KM are each allowed by one only. The same pair stands for road signs that are not maintained (čl. 232 st. 1 tač. 1 'saobraćajne signalizacije'; čl. 233 st. 1 tač. 7). Doubts: (1) the 'ne … i ne …' list of čl. 233 may be read as four failures together, though each is a separate duty in čl. 11; (2) čl. 4 may address those who organise maintenance and čl. 11 those who carry it out, but both name maintenance. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+    "explanation": "The company that maintains a public road leaves deep potholes, so the road is not safe. Its responsible person is to be fined 500–1.000 KM under čl. 232 st. 2 and 100–300 KM under čl. 233 st. 2; no amount satisfies both. (For the company itself the ranges overlap: 2.000–10.000 KM and 1.000–8.000 KM.) The conditions cross: čl. 232 covers public roads, also when traffic is only obstructed or upkeep is not organised and checked; čl. 233 covers all roads, uncategorised ones too, and their design, building and equipment. Doubts: (1) the duties stand in two articles, čl. 4 and čl. 11 st. 1. For the upkeep of a public road they order the same thing of the same company, so they are read as one duty stated twice and one misdemeanour. If a court held them to be two misdemeanours, state Zakon o prekršajima čl. 21 would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). (2) If only the rules on maintenance are compared, the conditions still cross as long as a road with obstructed but safe traffic can answer its purpose (conflict_maintenance_only). If 'namjena' takes in the free flow of traffic, čl. 232 is then narrower by the kind of road and prevails with 500–1.000 KM (settled_if_purpose_includes_flow); this is the main doubt. (3) 'ne projektuje, ne izgrađuje, ne oprema i ne održava' is read as four breaches, each enough, because čl. 11 imposes four duties; read as all four together the point would hardly ever apply. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1248.",
     "found_in": "MH-951",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1687",
+      "theorem": "BihLaw.Findings.Bih1687.conflict"
+    }
   },
   {
     "id": "BIH-1688",
@@ -89355,9 +89372,13 @@
         "quote": "Novčanom kaznom u iznosu od 500,00 KM do 5.000,00 KM kaznit će se za prekršaj preduzeće ili drugo pravno lice ako: … upravlja vozilom, ili dozvoli, ili naredi da njegovim vozilom upravlja lice koje nema pravo upravljati motornim vozilom, ili nema pravo upravljati vozilom one kategorije u koju se ubraja vozilo (član 172. stav (3));"
       }
     ],
-    "explanation": "A company orders a worker without a driving licence to drive its van. The two points describe the offence in the same words; 700 KM is allowed by čl. 234 and forbidden by čl. 233, 7.000 KM the reverse. The ranges overlap at 1.000–5.000 KM, as in BIH-0096: read only as duties, a fine in the overlap satisfies both. The responsible person is fined alike (100–300 KM). Doubt: čl. 234 st. 1 tač. 16 cites čl. 172 st. 3 (the learner driver); its words do not limit it to learners. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+    "explanation": "A company orders a worker without a driving licence to drive its van. čl. 233 st. 1 tač. 15 and čl. 234 st. 1 tač. 16 describe this offence in the same words, one with 1.000–8.000 KM, the other with 500–5.000 KM. 7.000 KM is allowed by the first and above the ceiling of the second. The ranges overlap at 1.000–5.000 KM: read only as duties, a fine in the overlap satisfies both; a range is read as leaving every amount in it to the court or officer, as in BIH-0096. Both points punish the breach of one paragraph (today čl. 172 st. 5), so there is one misdemeanour. If a court held them to be two misdemeanours, state Zakon o prekršajima čl. 21 would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). čl. 234 cites 'član 172. stav (3)', now the learner driver: in 6/06 the owner's duty was st. 3 and both points cited it; 48/10 moved it to st. 5 and struck the paragraph number in čl. 233 only. Doubts: (1) if that citation limited čl. 234 to learners, it would be the narrower rule (settled_if_learners_only). (2) čl. 234 also says 'upravlja vozilom'. A legal person does not drive, so for it the words have no case and the conditions of the points are the same, as they are if the alternatives are compared one by one; if a company 'drove' through its director and the points were compared whole, čl. 233 would be the narrower rule and prevail (settled_if_company_drives). The responsible person is fined alike (100–300 KM). Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1248.",
     "found_in": "MH-951",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1688",
+      "theorem": "BihLaw.Findings.Bih1688.conflict"
+    }
   },
   {
     "id": "BIH-1689",
@@ -89386,9 +89407,13 @@
         "quote": "Izuzetno od odredbe stava (3), vozačka dozvola može se izdati ili se njeno važenje može ograničiti i na rokove kraće od utvrđenih na osnovu nalaza i mišljenja zdravstvene ustanove datim u uvjerenju o zdravstvenoj sposobnosti lica, ali ne na rok kraći od dvije godine."
       }
     ],
-    "explanation": "A driver aged 58 renews the licence with a health certificate that supports driving for two years only. St. 7 lets the authority issue the licence for two years; st. 6 says that the term of a person over 55 cannot be shorter than three. St. 7 is an exception 'od odredbe stava (3)' and does not name st. 6. Doubt: st. 6 can be read as a detail of st. 3, or the health limit as the more special rule for every age, and then two years stand. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+    "explanation": "A driver aged 58 renews the licence with a health certificate that supports driving for two years only. St. 7 lets the authority issue the licence for two years; st. 6 says that the term of a person over 55 cannot be shorter than three. The finding rests on a reading: the exception of st. 7 is taken as written, 'Izuzetno od odredbe stava (3)', without st. 6. The reference is no leftover: 6/06 already had the two paragraphs one after the other with this wording, and 44/07 only renumbered them. Two other readings leave no collision, and the text excludes neither: (1) st. 7 as an exception to st. 6 too, so two years stand (no_collision_if_exception); for it speaks that the minimum of st. 6 completes the count to the age of 65, and that a holder over 65 may be limited to two years; (2) st. 7 as confined to licences whose term st. 3 sets, so three years stand (no_collision_if_only_st3). A cross-check should weigh these first. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1248.",
     "found_in": "MH-951",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1689",
+      "theorem": "BihLaw.Findings.Bih1689.conflict"
+    }
   },
   {
     "id": "BIH-1690",
@@ -89426,9 +89451,13 @@
         "quote": "Vozačku dozvolu za kategoriju D mogu dobiti samo oni vozači koji već imaju vozačku dozvolu za kategorije B ili C ili D1 najmanje dvije godine."
       }
     ],
-    "explanation": "A driver went from category B to D and then to DE (čl. 184a st. 5 and 7 do not ask for C). St. 19 gives this driver the right to drive an articulated lorry of category CE; st. 20 says that the right to CE is acquired only by a person who first acquired C. St. 18 gives a holder of D the categories B, B1 and D1, not C, so the driver may not even drive the lorry without its trailer. Doubt: st. 19 may be read as the special rule on what a DE licence carries, with st. 20 limited to the direct issue of a licence for CE (čl. 184a st. 3). Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+    "explanation": "A bus driver went from category B to D and then to DE, never having C (čl. 184a st. 5 and 7 do not ask for it, and by čl. 185 st. 18 a licence for D carries B, B1 and D1, not C). St. 19 gives a holder of DE the right to drive an articulated lorry of category CE; st. 20 says that the right to CE is acquired only by a driver who first acquired C. In 6/06 a licence for D carried C too, so the paragraphs agreed; 8/17 čl. 43 took C out of st. 18 and put 'odgovarajućih' into st. 20, and left st. 19 as it was. The conditions cross: a DE holder who has C is under st. 19 only, a driver with B alone under st. 20 only. Doubts, with opposite results: (1) st. 20 read as a rule for every driver would be the general rule and st. 19 the special one, so the right exists (settled_if_general); (2) st. 19 read as limited by st. 20 gives no right to CE, and nothing collides (no_collision_if_limited). The text does not choose between them. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1248.",
     "found_in": "MH-951",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1690",
+      "theorem": "BihLaw.Findings.Bih1690.conflict"
+    }
   },
   {
     "id": "BIH-1691",

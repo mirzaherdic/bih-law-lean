@@ -34,7 +34,11 @@
       "quote": "Vozačku dozvolu za kategoriju D mogu dobiti samo oni vozači koji već imaju vozačku dozvolu za kategorije B ili C ili D1 najmanje dvije godine."
     }
   ],
-  "explanation": "A driver went from category B to D and then to DE (čl. 184a st. 5 and 7 do not ask for C). St. 19 gives this driver the right to drive an articulated lorry of category CE; st. 20 says that the right to CE is acquired only by a person who first acquired C. St. 18 gives a holder of D the categories B, B1 and D1, not C, so the driver may not even drive the lorry without its trailer. Doubt: st. 19 may be read as the special rule on what a DE licence carries, with st. 20 limited to the direct issue of a licence for CE (čl. 184a st. 3). Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "explanation": "A bus driver went from category B to D and then to DE, never having C (čl. 184a st. 5 and 7 do not ask for it, and by čl. 185 st. 18 a licence for D carries B, B1 and D1, not C). St. 19 gives a holder of DE the right to drive an articulated lorry of category CE; st. 20 says that the right to CE is acquired only by a driver who first acquired C. In 6/06 a licence for D carried C too, so the paragraphs agreed; 8/17 čl. 43 took C out of st. 18 and put 'odgovarajućih' into st. 20, and left st. 19 as it was. The conditions cross: a DE holder who has C is under st. 19 only, a driver with B alone under st. 20 only. Doubts, with opposite results: (1) st. 20 read as a rule for every driver would be the general rule and st. 19 the special one, so the right exists (settled_if_general); (2) st. 19 read as limited by st. 20 gives no right to CE, and nothing collides (no_collision_if_limited). The text does not choose between them. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1248.",
   "found_in": "MH-951",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1690",
+    "theorem": "BihLaw.Findings.Bih1690.conflict"
+  }
 }
