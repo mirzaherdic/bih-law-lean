@@ -38,6 +38,8 @@ Same numbers to čl. 68, mostly the same words. Differences of substance:
 
 ## 4. Leads noticed, not judged
 
+Judged by MH-1200: `mh-1200-institutions-laws.md`, section 3.
+
 - **Silence of the ministry within one legal order.** ZP and K10 preschool laws (čl. 19 st. 2; čl. 13 st. 2) send the assessment of the founding act to these laws; compare with the FBiH ZUP on silence.
 - **Fines** of čl. 68 (ZP, K10) against the ranges of the FBiH Zakon o prekršajima.
 - **Founder's liability** (čl. 54: joint and unlimited) against the health and insurance institute laws of the two cantons.

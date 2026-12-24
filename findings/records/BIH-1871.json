@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1871",
+  "title": "Name of an institution in Kanton 10 in Cyrillic: must be in the Latin script (Zakon o ustanovama čl. 22 st. 1) vs Cyrillic is an official script (Ustav Federacije BiH čl. I.6)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o ustanovama",
+      "gazette": "Narodne novine Hercegbosanske županije 10/98",
+      "article": "čl. 22 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1998/broj%2010-98.pdf",
+      "quote": "Naziv ustanove mora biti na službenom jeziku i latiničnom pismu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. I.6 st. 1",
+      "quote": "Službeni jezici Federacije Bosne i Hercegovine su: bosanski jezik, hrvatski jezik i srpski jezik. Službena pisma su latinica i ćirilica."
+    }
+  ],
+  "explanation": "Same constitutional provision as in BIH-1140, BIH-1538 and BIH-1557. Who: the founder and the institution, which must use its name as entered in the register (čl. 23). Witness: a founder gives a cultural institution a name in Serbian written in Cyrillic, an official language and script of the Federation. The Constitution makes that script official; čl. 22 st. 1 requires the name to be in Latin script. The exceptions do not help: the second sentence of čl. 22 st. 1 is about foreign words and st. 2 about a second name for institutions of national and ethnic communities or minorities, whose name in Croatian stays in Latin script. Origin: the law of 1998 is older than the constitutional amendment that made Serbian and Cyrillic official. Doubts: (1) čl. I.6 can be read as fixing the languages and scripts of public bodies only, giving the founder of an institution no permission; on that reading there is no collision (the same doubt is open in BIH-1140; the rejection of BIH-1185 left it open too); (2) the law does not say which language is 'službeni', so only the script collides; the canton's constitution is not in corpus/ and was not read; (3) a name in Latin script with a Cyrillic version beside it may satisfy čl. 22; the witness is a name in Cyrillic alone; (4) the Constitution is of higher rank: lex superior names the norm to apply but the collision stays. Text: the cantonal act as published (no amending act found). Record: documentation/leads/mh-1200-institutions-laws.md.",
+  "found_in": "MH-1200",
+  "found_at": "2026-12-24"
+}

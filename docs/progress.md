@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1200 · Searched the laws on institutions of Posavina (5/98) and Kanton 10 (10/98): 7 candidates (BIH-1865 to 1871) on private founders, the court that keeps the register, disputes against the Government and the Latin script; the FBiH law on courts is missing (MH-1368).
 - 2026-12-24 · MH-1354 · FBiH Zakon o principima lokalne samouprave (49/06, 51/09): 210 norms, all 62 articles covered; candidate search and ingest of the cantonal laws on local self-government filed
 - 2026-12-24 · MH-1331 · Hercegovačko-neretvanski kanton: laws and decrees searched against the canton's Constitution, and its čl. 34, 51 e), 53 against the FBiH criminal procedure law; 4 candidates (BIH-1861 to 1864)
 - 2026-12-24 · MH-1047 · SBK interior law vs its civil service law, dismissal and suspension: BIH-1482, 1483, 1485, 1487 proved; BIH-1484 rejected ('prigovor' is not the appeal); priority settled for all the MH-1007 candidates (crossing clauses čl. 55 / ZDS čl. 47)

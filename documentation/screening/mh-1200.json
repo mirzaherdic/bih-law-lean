@@ -1,0 +1,191 @@
+{
+ "issue": "MH-1200",
+ "kind": "sweep",
+ "title": "Find candidates: the laws on institutions of Posavina (5/98) and Kanton 10 (10/98) within themselves, against each other, against the cantons' education and health laws and against FBiH law",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "canton-posavski/zakon-o-ustanovama",
+   "fingerprint": "887524f898aadfe8a68a73436304df86747b0cd9fb87195c74b60b0d0701319c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-ustanovama",
+   "fingerprint": "73cb34a027d4e12276b31f3469ce2e1b6ca7071b8921bb48a7aa8bb4c03d438f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZP čl. 1–71 (all)",
+     "K10 čl. 1–74 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1200-institutions-laws.md"
+    ],
+    "note": "Every article of both laws read within the act and one law against the other. The cantons' education, health, labour and research laws and the FBiH health law were compared by search on founders, founding, register, boards and directors, not read whole; the FBiH articles read are named in the leads file. No law on culture, sport or social care of the two cantons, no law on courts and neither cantonal constitution is in the corpus.",
+    "findings": [
+     "BIH-1865",
+     "BIH-1866",
+     "BIH-1867",
+     "BIH-1868",
+     "BIH-1869",
+     "BIH-1870",
+     "BIH-1871"
+    ],
+    "related": [
+     "BIH-1140",
+     "BIH-1538",
+     "BIH-1854",
+     "BIH-1857"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZP čl. 5, 7",
+     "K10 čl. 5, 7"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1200-institutions-laws.md"
+    ],
+    "note": "The categories of founders sort the cases, but each rule turns on whether another law provides otherwise or expressly allows it, a reference no schedule takes. Read by hand: BIH-1865 (ZP); in K10 čl. 7 covers public institutions only."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZP čl. 1–4, 6, 8–71",
+     "K10 čl. 1–4, 6, 8–74"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1200-institutions-laws.md"
+    ],
+    "note": "The other categories (kind of founder in čl. 12, body that appoints) each lead to one outcome in one provision; no second provision of the act sorts the same case."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZP čl. 8, 34, 38, 41–43, 57, 68",
+     "K10 čl. 8, 34, 38, 41–43, 57, 68, 71"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1200-institutions-laws.md"
+    ],
+    "note": "The numbers are outcomes (time limits, terms, size of the board, ranges of fines); no two provisions of an act sort cases by one measure. The fines were compared with the FBiH Zakon o prekršajima čl. 22 by reading: within the limits."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZP čl. 1–71 (all)",
+     "K10 čl. 1–74 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1200-institutions-laws.md"
+    ],
+    "note": "Every joined condition and in-text reference read. The wrong reference of ZP čl. 43 st. 1 is mechanical; čl. 36 st. 5 (no board) has cases through čl. 34 st. 1.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZP čl. 1–71 (all)",
+     "K10 čl. 1–74 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1200-institutions-laws.md"
+    ],
+    "note": "Every time limit and document read with what starts or issues it (čl. 8, 15, 29, 30, 42, 57, 68; K10 čl. 69–71): each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZP čl. 1–71 (all)",
+     "K10 čl. 1–74 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1200-institutions-laws.md"
+    ],
+    "note": "definitions.py: 0 definitions, 6 and 4 abbreviations, no circle, no term defined twice in one scope. By hand: ZP čl. 1 st. 2 and čl. 9 describe the institution and the branch and are not contradicted.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-posavski/zakon-o-ustanovama",
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-ustanovama"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZP čl. 38, 41, 42, 49",
+     "K10 čl. 38, 41, 42, 49"
+    ],
+    "note": "Acting directors, a school's statute and terms of office.",
+    "issue": "MH-1192"
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZP čl. 1–37, 39, 40, 43–48, 50–71",
+     "K10 čl. 1–37, 39, 40, 43–48, 50–74"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1200-institutions-laws.md"
+    ],
+    "note": "Express domain: founding and organisation (ZP čl. 1 st. 1; K10 čl. 1 st. 1). The ministry's silence has an outcome in both laws (čl. 8). K10 čl. 8 st. 1 leaves mixed founders without the duty to ask for the assessment: no duty is an outcome."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZP čl. 1–71 (all)",
+     "K10 čl. 1–74 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1200-institutions-laws.md"
+    ],
+    "note": "One version each: ZP in force 1. 9. 1998, K10 11. 7. 1998, no amending act found. The other norms of each candidate are in force today, so both govern now. The transitional terms (ZP čl. 69–70, K10 čl. 69–73) are spent.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZP čl. 1–71 (all)",
+     "K10 čl. 1–74 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1200-institutions-laws.md"
+    ],
+    "note": "No quotas or shares on parts of one whole; the one composition rule (K10 čl. 71, one of three members from the staff) stands alone."
+   }
+  ]
+ }
+}

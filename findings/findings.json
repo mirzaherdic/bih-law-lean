@@ -94951,5 +94951,312 @@
     "explanation": "Found in MH-1331 (documentation/leads/mh-1331-hnk-laws-constitution.md). Addressee: a civil servant or employee of the Ministry who handles the Ministry's answer to an ombudsman. The law has the official keep official documents and actions secret and names no exception; the Constitution has the bodies of the canton let the ombudsmen, at their request, examine all official documents, secret ones included, and secure the cooperation of any official in obtaining them. Witness: an ombudsman examining a complaint of ill-treatment asks the Ministry for the file, and the official in charge must either hand it over or keep it secret. The canton's police officials law shows the missing exception: its čl. 37 st. 1 binds police officers to secrecy 'osim kada vršenje dužnosti ili zakonske odredbe zahtijevaju drugačije', so police officers are outside this pair. Priority: the Constitution is of higher rank in the same legal order; whether the rule on ombudsmen is also the special one (this recipient) or the law is (these officials) is not clear, and certification must decide whether the pair is settled. Doubts: (1) 'drži u tajnosti' may mean secrecy towards those with no right to know, which an ombudsman is not; on that reading there is no conflict; (2) čl. 60 st. 3 leaves the details to a rulebook of the minister, which is not in the corpus and may hold the exception; (3) the Constitution binds the 'organi Kantona', and the employee through them; (4) the Constitution means the ombudsmen of the Federation (Ustav Federacije čl. II.B.1 to II.B.7, with the same power in čl. II.B.7 st. 1); whether the provision reaches the ombudsmen working today was not checked, as no act on them was read. The law was read from the Ministry's unofficial consolidation to 6/08 with the later amendments applied. The cantonal Constitution was read in the Assembly's retyped copy, not in the gazette.",
     "found_in": "MH-1331",
     "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1865",
+    "title": "Founding of an institution in Županija Posavska by a private person where no other law speaks: allowed unless a law provides otherwise (Zakon o ustanovama čl. 5) vs only if a law expressly allows it (čl. 7 st. 1 tač. 3)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o ustanovama",
+        "gazette": "Narodne novine Županije Posavske 5/98",
+        "article": "čl. 5",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "Ustanovu može osnovati domaća i strana fizička i pravna osoba, ako za obavljanje određene djelatnosti ili za određene ustanove nije zakonom drugačije određeno."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o ustanovama",
+        "gazette": "Narodne novine Županije Posavske 5/98",
+        "article": "čl. 7 st. 1 tač. 3",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "druga fizička i pravna osoba, ako je to zakonom izrijekom dopušteno"
+      }
+    ],
+    "explanation": "Who: a natural or legal person who wants to found an institution, and the ministry that assesses the founding act (čl. 8) or the registering court. Witness: a private person founds a cultural institution, and no law either allows or excludes private founders for that activity. Čl. 5 allows it: silence of the laws is enough. Čl. 7 st. 1 lists who may found an institution and admits other natural and legal persons only 'ako je to zakonom izrijekom dopušteno': silence is not enough. Origin: the Kanton 10 law of the same year, otherwise nearly the same text, has 'Javnu ustanovu može osnovati' in čl. 7 st. 1, so there čl. 5 governs institutions in general and čl. 7 public ones; the Posavina text dropped 'javnu' and gave both articles the same subject. This comparison only explains the slip; it is another legal order and proves nothing about the Posavina text. Priority: same act, same day, same rank. Neither article is the more special one: both speak of every institution, and čl. 7 st. 1 tač. 3 covers the same persons as čl. 5. Doubts: (1) čl. 7 can be called the 'zakon' that provides otherwise, but čl. 5 reserves rules for 'određene djelatnosti' or 'određene ustanove', and čl. 7 is general; read so, čl. 5 would never apply to anyone; (2) čl. 7 can be read, against its words, as meaning public institutions only, as in Kanton 10; (3) the restriction in čl. 7 is read a contrario from the condition 'ako je to zakonom izrijekom dopušteno'; the list of founders without that reading would only repeat a permission. Where a special law expressly allows private founders (preschool, primary, secondary, higher education, adult education and health laws of the canton) the two articles agree. Text: corpus/canton-posavski/zakon-o-ustanovama (as published; no amending act found). Record: documentation/leads/mh-1200-institutions-laws.md.",
+    "found_in": "MH-1200",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1866",
+    "title": "Court register of a pharmacy that is an institution in Županija Posavska: kept by the cantonal court (Zakon o ustanovama čl. 66 st. 2) vs the pharmacy must prove entry in the register of the competent municipal court (FBiH pharmacy rulebook 44/12 čl. 42a st. 2, with FBiH Zakon o registraciji poslovnih subjekata čl. 8 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o ustanovama",
+        "gazette": "Narodne novine Županije Posavske 5/98",
+        "article": "čl. 66 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "Sudski registar ustanova vodi županijski sud, na čijem je području sjedište ustanove."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o bližim uvjetima u pogledu prostora, opreme i kadra, kriterijima za osnivanje i obavljanje apotekarske djelatnosti u svim organizacionim oblicima, kao i načinu i postupku njihove verifikacije",
+        "gazette": "Službene novine Federacije BiH 44/12, 23/13, 27/14, 36/19",
+        "article": "čl. 42a st. 2",
+        "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/internacionalna_apoteka.pdf",
+        "quote": "rješenje o upisu apoteke zdravstvene ustanove u sudski registar nadležnog općinskog suda u Federaciji"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
+        "article": "čl. 8 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Registar vode sudovi određeni zakonom kojim se uređuje organizacija i nadležnost sudova u Federaciji"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
+        "article": "čl. 6 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Odredbe ovog Zakona primjenjuju se i na upis u sudski registar pravnih lica za koje je zakonom kantona predviđeno da se upisuju u sudski registar."
+      }
+    ],
+    "explanation": "Who: a pharmacy founded as a health care institution, the cantonal ministry of health, and the courts. Witness: such a pharmacy with its seat in Orašje asks the cantonal ministry to verify a branch. The federal rulebook has it enclose the ruling on its entry 'u sudski registar nadležnog općinskog suda' (čl. 42a st. 2; the same for a depot, čl. 42b st. 2, and for the status of an international pharmacy, čl. 41a st. 2). Under the cantonal law the register of institutions is kept by the cantonal court, so an institution entered where that law says holds a ruling of the cantonal court and cannot enclose one of a municipal court. The federal registration law, which also covers legal persons whose entry a cantonal law provides for (čl. 6 st. 2), leaves the choice of the registering courts to the federal law on courts (čl. 8 st. 1) and lets a subject be entered only at the competent registering court (čl. 8 st. 2), so the cantonal law cannot choose the court itself. Priority: two legal orders; the federal registration law is later (2005), and the cantonal law was never aligned. Lex superior names the norm to apply but does not remove the collision. Doubts: (1) the federal law on courts is not in corpus/ and was not read, so that municipal courts keep the register is taken from the words of the rulebook alone; that law must be read before the finding is certified; (2) the rulebook states a document to enclose, not a rule on competence, and its 'nadležnog općinskog suda' can be read as a mere description; (3) rank: a federal bylaw against a cantonal law, which is why čl. 8 st. 1 of the federal law is cited with it. Text: the cantonal act as published (no amending act found), corpus/fbih/zakon-o-registraciji-poslovnih-subjekata-u-federaciji-bosne-i-hercegovine and the pharmacy rulebook in corpus/fbih (amendments applied, no official consolidated text). Record: documentation/leads/mh-1200-institutions-laws.md.",
+    "found_in": "MH-1200",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1867",
+    "title": "Court register of a pharmacy that is an institution in Kanton 10: kept by the cantonal court (Zakon o ustanovama čl. 66 st. 2) vs the pharmacy must prove entry in the register of the competent municipal court (FBiH pharmacy rulebook 44/12 čl. 42a st. 2, with FBiH Zakon o registraciji poslovnih subjekata čl. 8 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o ustanovama",
+        "gazette": "Narodne novine Hercegbosanske županije 10/98",
+        "article": "čl. 66 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1998/broj%2010-98.pdf",
+        "quote": "Sudski registar ustanova vodi županijski sud, na čijem je području sjedište ustanove."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o bližim uvjetima u pogledu prostora, opreme i kadra, kriterijima za osnivanje i obavljanje apotekarske djelatnosti u svim organizacionim oblicima, kao i načinu i postupku njihove verifikacije",
+        "gazette": "Službene novine Federacije BiH 44/12, 23/13, 27/14, 36/19",
+        "article": "čl. 42a st. 2",
+        "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/internacionalna_apoteka.pdf",
+        "quote": "rješenje o upisu apoteke zdravstvene ustanove u sudski registar nadležnog općinskog suda u Federaciji"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
+        "article": "čl. 8 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Registar vode sudovi određeni zakonom kojim se uređuje organizacija i nadležnost sudova u Federaciji"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
+        "article": "čl. 6 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Odredbe ovog Zakona primjenjuju se i na upis u sudski registar pravnih lica za koje je zakonom kantona predviđeno da se upisuju u sudski registar."
+      }
+    ],
+    "explanation": "Who: a pharmacy founded as a health care institution, the cantonal ministry of health, and the courts. Witness: such a pharmacy with its seat in Livno asks the cantonal ministry to verify a branch. The federal rulebook has it enclose the ruling on its entry 'u sudski registar nadležnog općinskog suda' (čl. 42a st. 2; the same for a depot, čl. 42b st. 2, and for the status of an international pharmacy, čl. 41a st. 2). Under the cantonal law the register of institutions is kept by the cantonal court, so an institution entered where that law says holds a ruling of the cantonal court and cannot enclose one of a municipal court. The federal registration law, which also covers legal persons whose entry a cantonal law provides for (čl. 6 st. 2), leaves the choice of the registering courts to the federal law on courts (čl. 8 st. 1) and lets a subject be entered only at the competent registering court (čl. 8 st. 2), so the cantonal law cannot choose the court itself. Priority: two legal orders; the federal registration law is later (2005), and the cantonal law was never aligned. Lex superior names the norm to apply but does not remove the collision. Doubts: (1) the federal law on courts is not in corpus/ and was not read, so that municipal courts keep the register is taken from the words of the rulebook alone; that law must be read before the finding is certified; (2) the rulebook states a document to enclose, not a rule on competence, and its 'nadležnog općinskog suda' can be read as a mere description; (3) rank: a federal bylaw against a cantonal law, which is why čl. 8 st. 1 of the federal law is cited with it. Text: the cantonal act as published (no amending act found), corpus/fbih/zakon-o-registraciji-poslovnih-subjekata-u-federaciji-bosne-i-hercegovine and the pharmacy rulebook in corpus/fbih (amendments applied, no official consolidated text). Record: documentation/leads/mh-1200-institutions-laws.md.",
+    "found_in": "MH-1200",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1868",
+    "title": "Administrative dispute against the Government's ruling annulling an institution's statute or general act in Županija Posavska: allowed (Zakon o ustanovama čl. 57 st. 3) vs only against acts of the bodies of čl. 4, which does not name governments (FBiH Zakon o upravnim sporovima čl. 4, 8)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o ustanovama",
+        "gazette": "Narodne novine Županije Posavske 5/98",
+        "article": "čl. 57 st. 3",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "Protiv rješenja Vlade Županije kojim se poništava ili ukida statut ili opći akt, ustanova ima pravo pokrenuti upravni spor pred nadležnim sudom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnim sporovima",
+        "gazette": "Službene novine Federacije BiH 9/05",
+        "article": "čl. 8 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+        "quote": "Upravni spor može se voditi samo protiv upravnog akta."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnim sporovima",
+        "gazette": "Službene novine Federacije BiH 9/05",
+        "article": "čl. 8 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+        "quote": "Upravni akt, u smislu ovog Zakona, jeste akt kojim nadležni organ iz člana 4. ovog Zakona rješava"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnim sporovima",
+        "gazette": "Službene novine Federacije BiH 9/05",
+        "article": "čl. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+        "quote": "Pod pojmom organ, u smislu ovog Zakona, podrazumijevaju se organi uprave i upravne ustanove Federacije i kantona, gradonačelnik i općinski načelnik i gradske i općinske službe za upravu, kao i institucije koje imaju javna ovlaštenja kad u vršenju javnih ovlaštenja rješavaju u upravnim stvarima (u daljnjem tekstu: nadležni organ)."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnim sporovima",
+        "gazette": "Službene novine Federacije BiH 9/05",
+        "article": "čl. 25 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+        "quote": "Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je akt koji se tužbom osporava nije upravni akt (član 8.);"
+      }
+    ],
+    "explanation": "Who: an institution whose statute or general act the cantonal Government annuls or repeals on the ministry's proposal (čl. 57 st. 2), and the cantonal court. Witness: the Government annuls the statute and the institution brings an administrative dispute within 30 days. The cantonal law gives it that right. The federal law allows a dispute only against an 'upravni akt' (čl. 8 st. 1), an act by which a body of čl. 4 rules on a right or duty in an administrative matter (čl. 8 st. 2); čl. 4 lists administrative bodies and institutions, the mayors, the city and municipal services and institutions with public powers, not the government of a canton; the court must reject a claim against another act (čl. 25 st. 1). Same defect as BIH-1855 to BIH-1858 on decisions of cantonal governments on founding institutions. Priority: a cantonal law of 1998 against a later federal law; court procedure is federal (Constitution čl. IV.C.3). Doubts: (1) čl. 11 st. 1 (third item) and st. 2 of the federal law presuppose that acts of parliaments can be the object of a dispute, which speaks for a wider reading of čl. 4; (2) FBiH Zakon o upravnom postupku čl. 222 st. 5-6 itself opens the dispute against a cantonal government's first-instance ruling, so a federal norm supports the cantonal one: BIH-1854 decides this one too; (3) whether annulling a general act is an administrative matter at all: the cantonal law calls the act a 'rješenje' and opens the dispute; if it is none, the federal law excludes the dispute for a second reason. Text: the cantonal act as published (no amending act found) and corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1200-institutions-laws.md.",
+    "found_in": "MH-1200",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1869",
+    "title": "Administrative dispute against the Government's ruling annulling an institution's statute or general act in Kanton 10: allowed (Zakon o ustanovama čl. 57 st. 3) vs only against acts of the bodies of čl. 4, which does not name governments (FBiH Zakon o upravnim sporovima čl. 4, 8)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o ustanovama",
+        "gazette": "Narodne novine Hercegbosanske županije 10/98",
+        "article": "čl. 57 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1998/broj%2010-98.pdf",
+        "quote": "Protiv rješenja županijske Vlade kojim se poništava ili ukida statut ili opći akt, ustanova ima pravo pokrenuti upravni spor pred nadležnim sudom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnim sporovima",
+        "gazette": "Službene novine Federacije BiH 9/05",
+        "article": "čl. 8 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+        "quote": "Upravni spor može se voditi samo protiv upravnog akta."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnim sporovima",
+        "gazette": "Službene novine Federacije BiH 9/05",
+        "article": "čl. 8 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+        "quote": "Upravni akt, u smislu ovog Zakona, jeste akt kojim nadležni organ iz člana 4. ovog Zakona rješava"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnim sporovima",
+        "gazette": "Službene novine Federacije BiH 9/05",
+        "article": "čl. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+        "quote": "Pod pojmom organ, u smislu ovog Zakona, podrazumijevaju se organi uprave i upravne ustanove Federacije i kantona, gradonačelnik i općinski načelnik i gradske i općinske službe za upravu, kao i institucije koje imaju javna ovlaštenja kad u vršenju javnih ovlaštenja rješavaju u upravnim stvarima (u daljnjem tekstu: nadležni organ)."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnim sporovima",
+        "gazette": "Službene novine Federacije BiH 9/05",
+        "article": "čl. 25 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+        "quote": "Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je akt koji se tužbom osporava nije upravni akt (član 8.);"
+      }
+    ],
+    "explanation": "Who: an institution whose statute or general act the cantonal Government annuls or repeals on the ministry's proposal (čl. 57 st. 2), and the cantonal court. Witness: the Government annuls the statute and the institution brings an administrative dispute within 30 days. The cantonal law gives it that right. The federal law allows a dispute only against an 'upravni akt' (čl. 8 st. 1), an act by which a body of čl. 4 rules on a right or duty in an administrative matter (čl. 8 st. 2); čl. 4 lists administrative bodies and institutions, the mayors, the city and municipal services and institutions with public powers, not the government of a canton; the court must reject a claim against another act (čl. 25 st. 1). Same defect as BIH-1855 to BIH-1858 on decisions of cantonal governments on founding institutions. Priority: a cantonal law of 1998 against a later federal law; court procedure is federal (Constitution čl. IV.C.3). Doubts: (1) čl. 11 st. 1 (third item) and st. 2 of the federal law presuppose that acts of parliaments can be the object of a dispute, which speaks for a wider reading of čl. 4; (2) FBiH Zakon o upravnom postupku čl. 222 st. 5-6 itself opens the dispute against a cantonal government's first-instance ruling, so a federal norm supports the cantonal one: BIH-1854 decides this one too; (3) whether annulling a general act is an administrative matter at all: the cantonal law calls the act a 'rješenje' and opens the dispute; if it is none, the federal law excludes the dispute for a second reason. Text: the cantonal act as published (no amending act found) and corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1200-institutions-laws.md.",
+    "found_in": "MH-1200",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1870",
+    "title": "Name of an institution in Županija Posavska in Cyrillic: must be in the Latin script (Zakon o ustanovama čl. 22 st. 1) vs Cyrillic is an official script (Ustav Federacije BiH čl. I.6)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o ustanovama",
+        "gazette": "Narodne novine Županije Posavske 5/98",
+        "article": "čl. 22 st. 1",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "Naziv ustanove mora biti na službenom jeziku i latiničnom pismu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. I.6 st. 1",
+        "quote": "Službeni jezici Federacije Bosne i Hercegovine su: bosanski jezik, hrvatski jezik i srpski jezik. Službena pisma su latinica i ćirilica."
+      }
+    ],
+    "explanation": "Same constitutional provision as in BIH-1140, BIH-1538 and BIH-1557. Who: the founder and the institution, which must use its name as entered in the register (čl. 23). Witness: a founder gives a cultural institution a name in Serbian written in Cyrillic, an official language and script of the Federation. The Constitution makes that script official; čl. 22 st. 1 requires the name to be in Latin script. The exceptions do not help: čl. 22 st. 2 is about foreign words and st. 3 about a second name for institutions of national and ethnic communities or minorities, whose name in Croatian stays in Latin script. Origin: the law of 1998 is older than the constitutional amendment that made Serbian and Cyrillic official. Doubts: (1) čl. I.6 can be read as fixing the languages and scripts of public bodies only, giving the founder of an institution no permission; on that reading there is no collision (the same doubt is open in BIH-1140; the rejection of BIH-1185 left it open too); (2) the law does not say which language is 'službeni', so only the script collides; the canton's constitution is not in corpus/ and was not read; (3) a name in Latin script with a Cyrillic version beside it may satisfy čl. 22; the witness is a name in Cyrillic alone; (4) the Constitution is of higher rank: lex superior names the norm to apply but the collision stays. Text: the cantonal act as published (no amending act found). Record: documentation/leads/mh-1200-institutions-laws.md.",
+    "found_in": "MH-1200",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1871",
+    "title": "Name of an institution in Kanton 10 in Cyrillic: must be in the Latin script (Zakon o ustanovama čl. 22 st. 1) vs Cyrillic is an official script (Ustav Federacije BiH čl. I.6)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o ustanovama",
+        "gazette": "Narodne novine Hercegbosanske županije 10/98",
+        "article": "čl. 22 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1998/broj%2010-98.pdf",
+        "quote": "Naziv ustanove mora biti na službenom jeziku i latiničnom pismu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. I.6 st. 1",
+        "quote": "Službeni jezici Federacije Bosne i Hercegovine su: bosanski jezik, hrvatski jezik i srpski jezik. Službena pisma su latinica i ćirilica."
+      }
+    ],
+    "explanation": "Same constitutional provision as in BIH-1140, BIH-1538 and BIH-1557. Who: the founder and the institution, which must use its name as entered in the register (čl. 23). Witness: a founder gives a cultural institution a name in Serbian written in Cyrillic, an official language and script of the Federation. The Constitution makes that script official; čl. 22 st. 1 requires the name to be in Latin script. The exceptions do not help: the second sentence of čl. 22 st. 1 is about foreign words and st. 2 about a second name for institutions of national and ethnic communities or minorities, whose name in Croatian stays in Latin script. Origin: the law of 1998 is older than the constitutional amendment that made Serbian and Cyrillic official. Doubts: (1) čl. I.6 can be read as fixing the languages and scripts of public bodies only, giving the founder of an institution no permission; on that reading there is no collision (the same doubt is open in BIH-1140; the rejection of BIH-1185 left it open too); (2) the law does not say which language is 'službeni', so only the script collides; the canton's constitution is not in corpus/ and was not read; (3) a name in Latin script with a Cyrillic version beside it may satisfy čl. 22; the witness is a name in Cyrillic alone; (4) the Constitution is of higher rank: lex superior names the norm to apply but the collision stays. Text: the cantonal act as published (no amending act found). Record: documentation/leads/mh-1200-institutions-laws.md.",
+    "found_in": "MH-1200",
+    "found_at": "2026-12-24"
   }
 ]
