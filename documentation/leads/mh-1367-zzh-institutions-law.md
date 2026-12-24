@@ -65,6 +65,6 @@ No candidate rests on a word that `meta.json` lists as doubtful.
 
 ## 5. Left
 
-- What follows when six months pass without a director (čl. 41) belongs to MH-1192, with the same question in the other laws.
+- What follows when six months pass without a director (čl. 41) is decided in MH-1192, with the same question in the other laws: no gap (`mh-1192-institutions-gap-leads.md`).
 - The sector laws against ZIM (who advertises, who sits on the commission) were not compared: ZU čl. 40 only refers to ZIM.
 - The transitional rules (čl. 69–73) are spent.

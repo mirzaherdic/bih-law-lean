@@ -12,13 +12,13 @@ Acts: 580 (553 with extracted norms). Techniques: 10. Pairs: 5800.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 10 | 27 | 99 | 189 | 0 | 0 | 0 | 255 | 325 |
+| semantic | 10 | 27 | 98 | 190 | 0 | 0 | 0 | 255 | 325 |
 | finite_case | 8 | 27 | 147 | 129 | 2 | 20 | 220 | 27 | 311 |
 | threshold_grid | 11 | 27 | 153 | 112 | 38 | 77 | 154 | 8 | 303 |
 | dead_rule | 12 | 27 | 23 | 259 | 0 | 0 | 12 | 247 | 321 |
 | impossible_duty | 12 | 27 | 24 | 261 | 0 | 0 | 12 | 244 | 324 |
 | definition_defect | 10 | 0 | 46 | 48 | 0 | 0 | 54 | 422 | 104 |
-| gap | 12 | 27 | 24 | 329 | 1 | 0 | 12 | 175 | 392 |
+| gap | 12 | 27 | 23 | 330 | 1 | 0 | 12 | 175 | 392 |
 | temporal_scope | 11 | 27 | 24 | 324 | 0 | 0 | 37 | 157 | 386 |
 | joint_compliance | 10 | 27 | 166 | 137 | 0 | 35 | 204 | 1 | 340 |
 | amendment_regression | 3 | 0 | 190 | 2 | 0 | 109 | 246 | 30 | 195 |
@@ -36,7 +36,7 @@ Acts: 580 (553 with extracted norms). Techniques: 10. Pairs: 5800.
 | health | 17 | 8 | 66 | 161 | 4 | 20 | 73 | 151 | 252 |
 | internal-affairs | 12 | 0 | 20 | 129 | 15 | 9 | 75 | 40 | 161 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 30 | 16 | 310 | 447 | 9 | 80 | 454 | 694 | 803 |
+| other | 30 | 16 | 308 | 449 | 9 | 80 | 454 | 694 | 803 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 61 | 138 | 0 | 7 | 25 | 49 | 199 |
 | property | 7 | 0 | 96 | 154 | 0 | 20 | 30 | 53 | 257 |
@@ -58,7 +58,7 @@ Acts: 580 (553 with extracted norms). Techniques: 10. Pairs: 5800.
 | canton-unsko-sanski | 0 | 0 | 9 | 107 | 1 | 10 | 28 | 25 | 116 |
 | canton-zapadnohercegovacki | 21 | 0 | 30 | 56 | 2 | 24 | 75 | 132 | 107 |
 | canton-zenicko-dobojski | 0 | 0 | 11 | 36 | 3 | 8 | 34 | 68 | 47 |
-| fbih | 31 | 88 | 206 | 427 | 8 | 55 | 216 | 359 | 752 |
+| fbih | 31 | 88 | 204 | 429 | 8 | 55 | 216 | 359 | 752 |
 | rs | 0 | 32 | 305 | 473 | 0 | 42 | 83 | 125 | 810 |
 | state | 29 | 48 | 211 | 358 | 0 | 32 | 209 | 333 | 646 |
 
@@ -342,6 +342,7 @@ Acts: 580 (553 with extracted norms). Techniques: 10. Pairs: 5800.
 | `fbih/uredba-o-sumama` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina` | searched | not_applicable | not_applicable | searched | searched | partial | searched | searched | not_applicable | pending |
 | `fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju` | searched | partial | partial | searched | searched | partial | searched | searched | not_applicable | pending |
+| `fbih/uredba-sa-zakonskom-snagom-o-ustanovama` | partial | pending | pending | pending | pending | pending | partial | pending | pending | unsupported |
 | `fbih/ustav-federacije-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `fbih/zakon-o-apotekarskoj-djelatnosti` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -650,6 +651,7 @@ Acts: 580 (553 with extracted norms). Techniques: 10. Pairs: 5800.
 - `documentation/screening/mh-1178.json (MH-1178)`
 - `documentation/screening/mh-1179.json (MH-1179)`
 - `documentation/screening/mh-1180.json (MH-1180)`
+- `documentation/screening/mh-1192.json (MH-1192)`
 - `documentation/screening/mh-1200.json (MH-1200)`
 - `documentation/screening/mh-1211.json (MH-1211)`
 - `documentation/screening/mh-1216.json (MH-1216)`

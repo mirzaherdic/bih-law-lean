@@ -1,7 +1,9 @@
 # MH-1185: what the decree on institutions changes in older leads
 
 The Uredba sa zakonskom snagom o ustanovama (Službeni list RBiH 6/92, 8/93; "UU") is now in `corpus/`. This file sorts the leads that
-waited for a 'Zakon o ustanovama'. It searches nothing again and claims no gap: that is the follow-up issue's work.
+waited for a 'Zakon o ustanovama'. It searches nothing again and claims no gap.
+
+**Decided in MH-1192**, every row of section 2: `mh-1192-institutions-gap-leads.md` (no candidate).
 
 ## 1. Which law a canton means
 

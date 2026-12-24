@@ -1,0 +1,130 @@
+{
+ "issue": "MH-1192",
+ "kind": "sweep",
+ "title": "Gap leads that waited for the laws on institutions decided (directors, acting directors, boards, statutes, terms of office): only the provisions of the RBiH decree named were read against the sector laws; no candidate",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/uredba-sa-zakonskom-snagom-o-ustanovama",
+   "fingerprint": "4f233cf741dc17f46bffe0c03edb738b11dba295e16876a56e6e478d9a3feac1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "UU čl. 25, 27, 29, 31, 33, 34 (with čl. 24, 26, 41 st. 2) against the sector laws of the leads file, sections 2–4, on the director, the acting director, the board's composition and term, and the statute only"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1192-institutions-gap-leads.md"
+    ],
+    "note": "By reading. The sector laws are later and special, and UU stays in force only until the competent body decides otherwise (FBiH Constitution čl. IX.5 st. 1). Closest miss: the two-year board term of the Bosansko-podrinjski insurance institute (čl. 14 st. 1) against four years (UU čl. 25 st. 5)."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "UU čl. 1–66, the rest"
+    ],
+    "issue": "MH-1489",
+    "note": "Not searched here: MH-1192 only decided older leads."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "UU čl. 1–66"
+    ],
+    "issue": "MH-1489",
+    "note": "Not searched here: MH-1192 only decided older leads."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "UU čl. 1–66"
+    ],
+    "issue": "MH-1489",
+    "note": "Not searched here: MH-1192 only decided older leads."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "UU čl. 1–66"
+    ],
+    "issue": "MH-1489",
+    "note": "Not searched here: MH-1192 only decided older leads."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "UU čl. 1–66"
+    ],
+    "issue": "MH-1489",
+    "note": "Not searched here: MH-1192 only decided older leads."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "UU čl. 1–66"
+    ],
+    "issue": "MH-1489",
+    "note": "Not searched here: MH-1192 only decided older leads."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "UU čl. 25, 27, 29, 31, 33, 34 (with čl. 24, 26, 41 st. 2), and the cantonal laws on institutions of Posavina čl. 1, 38, 41, 42, Kanton 10 čl. 34, 35, 41, 42, 48, 49 and Zapadnohercegovački kanton čl. 5, 41, 42, as the subsidiary rules for the leads of MH-158, 167, 176, 178, 185, 212, 221, 230, 232, 422, 827, 844, 852, 853, 858, 859, 866, 875, 882"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1192-institutions-gap-leads.md"
+    ],
+    "note": "By reading: each situation the older searches left open because the law on institutions was missing has an outcome in the sector law or in the law on institutions. The end of an acting director's longest term is no gap: the limit is on one appointment, and the duty to hold the competition goes on."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "UU čl. 1–66, the rest"
+    ],
+    "issue": "MH-1489",
+    "note": "Not searched here: MH-1192 only decided older leads."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "UU čl. 1–66"
+    ],
+    "issue": "MH-1489",
+    "note": "Not searched here: MH-1192 only decided older leads."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "UU čl. 1–66"
+    ],
+    "issue": "MH-1489",
+    "note": "Not searched here: MH-1192 only decided older leads."
+   }
+  ]
+ }
+}

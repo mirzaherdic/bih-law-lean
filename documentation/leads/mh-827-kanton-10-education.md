@@ -22,7 +22,8 @@ conflicts**: each needs the reading of scope, definitions and transitional artic
     who adopts an institution's statute, so no gap can be claimed. The gap also exists only on the literal reading.
   - *Dead rule, impossible duty, definition defect.* None: a statute can still be adopted, and čl. 45 has no condition that cannot hold.
   - *Mechanical error.* The linter has no category for it: čl. 46 to 49 exist, so the citation resolves.
-  To take up again if the Zakon o ustanovama is ingested, or if a correction of 1/17 is found (none in the issues to 2025).
+  **Decided in MH-1192: no gap.** The canton's Zakon o ustanovama (10/98) čl. 35 and 49 name the governing board (`mh-1192-institutions-gap-leads.md`).
+  To take up again if a correction of 1/17 is found (none in the issues to 2025).
 
 ## Preschool law (2009)
 

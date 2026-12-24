@@ -1,7 +1,7 @@
 # MH-1190: the cantonal laws on institutions, and what they say on the waiting leads
 
 `corpus/canton-posavski/zakon-o-ustanovama` (5/98, "ZP") and `corpus/canton-10/zakon-o-ustanovama` (10/98, "K10"). Read at ingest; **nothing here is a
-finding or a search**. The leads of `mh-1185-institutions.md` that waited for these laws are for MH-1192 to decide.
+finding or a search**. The leads of `mh-1185-institutions.md` that waited for these laws are decided in MH-1192: `mh-1192-institutions-gap-leads.md`.
 
 ## 1. Which cantons have a law of their own
 
