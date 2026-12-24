@@ -53,6 +53,8 @@ Acts: `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-her
     neither judgment names čl. 61.
   - Čl. 32 st. 2 (the difference up to full pay after 42 days of illness) names the cantons' bodies, but the words on 'naknada' reach it: do not
     report a cantonal sick pay that differs from it (BIH-1525 rejected). Compare it with the health insurance law instead (BIH-1520, 1526, 1527).
+  - Čl. 60 st. 1 itself stands: U-25/17 quotes it as the reason why the federal numbers do not bind. A cantonal law that fixes the coefficient of a
+    municipal post still meets the council's power (BIH-1549, MH-1074). Čl. 58 (each level's budget) is recited there, not limited.
   - The base (čl. 59 st. 2) is not in the list of U-25/17, and U-30/11 names it as fixed: that ceiling is not removed by these judgments.
   - The ceiling of čl. 60 st. 2 concerns coefficients, so U-25/17 reaches it by its words (BIH-1522 rejected, MH-1057). The floor of 70 % (čl. 6
     st. 2, 3 through čl. 61) is named by no judgment, and U-34/19 leaves čl. 61 out of the obligations it lists; a lower cantonal floor applies the

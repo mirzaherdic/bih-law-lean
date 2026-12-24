@@ -25,7 +25,8 @@ the money to the canton. The reading is open, so the lead is recorded with that 
 | BIH-1549 | ZOP čl. 33 st. 2, pay law čl. 11 vs 45/10 čl. 60 st. 1 (who sets the coefficient); also names the base (čl. 59 st. 1) and the allowances (čl. 62 st. 2) | duty_conflict |
 
 Not recorded: pay law čl. 9 st. 8 (the cantonal minister decides on the salary by a single decision): 45/10 čl. 57-63 name no body for single decisions.
-Certify: MH-1074, after MH-982 (U-25/17).
+Certify: MH-1074, after MH-982 (U-25/17). **Decided there:** the offices are read as municipal bodies; BIH-1549 is proved, as a permission conflict
+(the council's power to choose the coefficient); BIH-1548 is rejected (a transfer from the canton's budget to the municipality's honours both).
 
 ## Leads left to MH-1073 (seen in the extraction, not decided)
 
