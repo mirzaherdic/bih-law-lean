@@ -11,7 +11,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/fbih--property-and-planning.md`: land, spatial planning, building, forests, veterinary charges, crafts.
 `corpus/notes/fbih--labour-and-civil-service.md`: labour, safety at work, civil service and pay.
 `corpus/notes/fbih--health.md`: health institutions, pharmacies, specialisations of health workers..
-`corpus/notes/fbih--social-protection.md`: support of persons with disabilities (the law on the basics of social protection is below).
+`corpus/notes/fbih--social-protection.md`: support of persons with disabilities, foster care (the law on the basics of social protection is below).
 
 ## Zakon o organizaciji organa uprave u FBiH (MH-513)
 

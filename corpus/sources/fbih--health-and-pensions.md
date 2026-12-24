@@ -217,7 +217,7 @@ intermittently and sends no intermediate certificate: add the Sectigo one, do no
 
 | Law | File |
 |---|---|
-| Zakon o hraniteljstvu u FBiH 19/17 (15. 3. 2017), čl. 59, 61 | `ddef10da-49e2-4b5a-ba1a-2abae77f4e53` (scan, no text layer) |
+| Zakon o hraniteljstvu u FBiH 19/17 (15. 3. 2017), čl. 59, 61 | `ddef10da-49e2-4b5a-ba1a-2abae77f4e53` (scan, no text layer); ingested from other copies (MH-1548, `fbih--social-protection.md`) |
 | Zakon o zaštiti civilnih žrtava rata u FBiH 60/23 (9. 8. 2023), čl. 57, 58 | `79b85d55-7aca-4617-8278-d57aac8a6ebc` |
 | Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u FBiH 13/25 (21. 2. 2025), čl. 53; amended by 36/26 (15. 5. 2026) | `15cd5886-d1e0-4075-a283-74f6f0d93d00`; the amendments as adopted: `https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2026/Prijedlog%20zakona%20jedinstvena%20nacela_invalidi-%20bos.pdf` |
 | Zakon o ustanovama socijalne zaštite FBiH 64/22 (12. 8. 2022): federal institutions, this law applied subsidiarily | `98090831-b9be-4e14-80d3-872682bea259` |

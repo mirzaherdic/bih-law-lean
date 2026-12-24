@@ -191,6 +191,7 @@ Every section of the source records in this directory and the files that hold it
 | FBiH law on the unified system of registration, control and collection of contributions (MH-1542) | `fbih--finance` |
 | The law on the protection of civilian victims of war (MH-1546) | `fbih--health-and-pensions` |
 | Material support of persons with disabilities (MH-1547) | `fbih--social-protection` |
+| Foster care (MH-1548) | `fbih--social-protection` |
 | The law on federal institutions of social protection (MH-1549) | `fbih--social-protection` |
 | FBiH rulebook on applications for entry in the unified system of contributions (MH-1554) | `fbih--finance` |
 | Bylaws on civilian victims of war (MH-1561) | `fbih--social-protection` |

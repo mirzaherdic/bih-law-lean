@@ -3232,6 +3232,21 @@
   "found_in": "MH-1549"
  },
  {
+  "id": "LINT-00203",
+  "category": "ref_to_deleted",
+  "act": "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+  "article": "čl. 54",
+  "quote": "člana 53. ovog zakona",
+  "target": "čl. 53",
+  "target_act": "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+  "target_article": "čl. 53",
+  "target_paragraph": null,
+  "evidence": "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine čl. 53 was repealed by 52/22 čl. 49, which reads 'Danom početka primjene ovoga zakona prestaje primjena odredbi iz čl. 87-96. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodica sa djecom (\"Službene novine Federacije BiH\", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18) i člana 53. Zakona o hraniteljstvu u Federaciji Bosne i Hercegovine (\"Službene novine Federacije BiH\", broj 19/17).'; it is kept without text (meta.json 'repealed'). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOHraniteljstvuUFederacijiBosneIHercegovine.lint_00203",
+  "found_in": "MH-1548"
+ },
+ {
   "id": "LINT-00205",
   "category": "repeated_word",
   "act": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo-4-24",

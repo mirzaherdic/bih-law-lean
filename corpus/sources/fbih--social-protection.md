@@ -1,4 +1,4 @@
-# Sources: Federation of BiH: social protection, persons with disabilities
+# Sources: Federation of BiH: social protection, persons with disabilities, foster care
 
 Part of `corpus/sources/fbih.md`, which names the other parts. The law on the basics of social protection (MH-1536), with the list of the laws that ended parts of it, is in `corpus/sources/fbih--health-and-pensions.md`.
 
@@ -10,6 +10,22 @@ Part of `corpus/sources/fbih.md`, which names the other parts. The law on the ba
   Čl. 13 and 20–28 only; čl. 1–12 and 14–19 are applied in the law of 1999.
 - **39/06 čl. 31–34 and 36** are in the same PDF, read and not ingested: civilian victims of war, now under 60/23 (`documentation/leads/mh-1569-own-provisions-14-09.md`).
 - **Amendments**: the later amending laws 45/16, 40/18 and 16/23 name no own provision of 14/09. Act lists: as MH-1536.
+
+## Foster care (MH-1548)
+
+`corpus/fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine`, Službene novine FBiH 19/17 (15. 3. 2017), built by `scripts/corpus/fbih_foster_care.py`. Read on 2026-12-24.
+
+| Text | Where | Use |
+|---|---|---|
+| Bosnian | the Government's old register, `http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html`, Wayback snapshot 20180626063449 | base text |
+| Croatian ('udomiteljstvo') | the same, `4h.html`, snapshot 20171007151450 | compared on every run: same articles, paragraphs, items and numbers |
+| Gazette pp. 23–34: end of the Serbian text, the whole Bosnian one | Kantonalna uprava za inspekcijske poslove KS, `https://kuip.ks.gov.ba/sites/kuip.ks.gov.ba/files/2024-06/19_17.pdf` (SHA-256 `3c4b7c3cb9b281e3bfbcb8b2d73bbeb5418226f81828316793cce7fdf7f65144`) | read whole from renderings (vector outlines, `render_outlines.py`, 3 s a page); three slips of the register corrected |
+
+- **Not used**: the Federal Ministry's file `https://api.fmrsp.gov.ba/files/ddef10da-49e2-4b5a-ba1a-2abae77f4e53` (three attempts on 2026-12-24, no connection).
+- **Old register, 2017**: most pages are in the Wayback Machine only as redirects (2022); `4`, `4h`, `16h` and `26` have a real capture. `fbihvlada.gov.ba` itself asks for a browser.
+- **Act lists** 2017–2026 (`gazette_toc.py --gazette fbih --match HRANITELJ --match UDOMITELJ`): no amendment; not conclusive 2018/090, 2019/059, 061, 2022/004, 005.
+- **Bylaws seen there, not ingested** (MH-1568): Pravilnik o stambenim i materijalnim uslovima za obavljanje hraniteljstva 31/18 (25. 4. 2018), Pravilnik o centralnom registru u oblasti hraniteljstva 35/18 (9. 5. 2018).
+- **A new law in preparation**: the Government posts a draft Zakon o hraniteljstvu, `https://fbihvlada.gov.ba/uploads/documents/nacrt-zakona-o-hraniteljstvu-b_1764846412.pdf` (a search result; the site did not serve the file). Look for a new law at each maintenance round.
 
 ## Material support of persons with disabilities (MH-1547)
 

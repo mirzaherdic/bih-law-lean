@@ -56,6 +56,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | The Annex (Prilog) of such an act, which numbers its own articles 1 to 6 (MH-1458) | `conventions/energy-and-communal-services.md` |
 | Communal services laws (MH-1455, Srednjobosanski kanton 13/13) | `conventions/energy-and-communal-services.md` |
 | Family law (MH-1251, the FBiH Porodični zakon) | `conventions/family.md` |
+| Foster care law (MH-1548, the FBiH Zakon o hraniteljstvu) | `conventions/family.md` |
 | Health insurance and health care laws (MH-125) | `conventions/health.md` |
 | Health insurance bylaws (MH-126) | `conventions/health.md` |
 | The cantonal health care law of Kanton 10 / Hercegbosanska županija (MH-231 …) | `conventions/health.md` |
@@ -232,6 +233,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o premjeru i katastru nekretnina (MH-1469) | `notes/fbih--property-and-planning.md` |
 | Zakon o premjeru i katastru zemljišta (MH-1473) | `notes/fbih--property-and-planning.md` |
 | Own provisions of 14/09 on social protection (MH-1569) | `notes/fbih--social-protection.md` |
+| Zakon o hraniteljstvu (MH-1548) | `notes/fbih--social-protection.md` |
 | Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom (MH-1547) | `notes/fbih--social-protection.md` |
 | Zakon o ustanovama socijalne zaštite Federacije BiH (MH-1549) | `notes/fbih--social-protection.md` |
 | Правилник о условима за избор у научно-наставна … звања (MH-484) | `notes/rs.md` |

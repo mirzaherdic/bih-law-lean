@@ -1,4 +1,4 @@
-# Notes on single acts: Federation of BiH: social protection, persons with disabilities
+# Notes on single acts: Federation of BiH: social protection, persons with disabilities, foster care
 
 Part of `corpus/notes/fbih.md`, which names the other parts and holds the note on the law on the basics of social protection (36/99, MH-1536).
 
@@ -12,6 +12,18 @@ Acts: `fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zas
 - **Which rights.** Those left in 36/99 (social protection). Persons with disabilities: 13/25 čl. 35, 42, 44. Civilian victims of war: 60/23 čl. 45, 48.
 - **The fine** for a change not reported is čl. 98a of 36/99, whose 'člana 24. ovog Zakona' fits čl. 24 here.
 - **Citing.** Paragraphs by position; the cases of čl. 25 ('1.' to '3.') have no `tač.` form: cite `čl. 25`.
+
+## Zakon o hraniteljstvu (MH-1548)
+
+Acts: `fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine`
+
+- **Text.** 19/17 as published, read against the gazette pages; the misprints it keeps are in `meta.json`. In force 23. 3. 2017, applied 12 months later, except čl. 48 and 49.
+- **What it replaced.** Čl. 59 ended 36/99 čl. 19 st. 1 item 3 and čl. 31–40 (placement in another family). 36/99 čl. 98 and 100 still fine breaches of the ended čl. 35 and 37: do not read them as fines for this law.
+- **Čl. 53 is ended** (52/22 čl. 49) and empty here; čl. 54 still names its working body (LINT-00203).
+- **Terms.** 'Hranitelj' has a contract, 'potencijalni hranitelj' only the decision that the conditions are met (čl. 2 a, h); 'mlađe punoljetno lice' stays in care at most to 26 (čl. 2 e). 'Ministarstvo' is the federal one (čl. 17 st. 4),
+  'kantonalno ministarstvo' the cantonal one for social protection (čl. 25 st. 6). The Croatian text says 'udomitelj', 'udomljenik'.
+- **References that miss as printed** (the norms say so where it matters): čl. 25 st. 1 (training 'iz člana 49.', which is for educators; carers: čl. 48, 50), 25 st. 6 ('ovog zakona' for 'ovog člana'), 26 st. 6 (st. 4 for st. 5).
+- Norm conventions: `corpus/conventions/family.md` (MH-1548). **Leads, not findings**: `documentation/leads/mh-1548-fbih-foster-care.md`.
 
 ## Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom (MH-1547)
 

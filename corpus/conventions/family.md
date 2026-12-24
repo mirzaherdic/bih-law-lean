@@ -15,3 +15,9 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
 - Other value keys: `age_years_min`, `age_under`, `age_over`, `age_max`, `age_difference_min`, `age_difference_max`, `kinship_degree_max`,
   `period_days`, `period_months`, `period_months_min`, `period_months_max`, `period_years`, `period_years_max`, `waiting_months`, `waiting_days`,
   `fine_min_km`, `fine_max_km`.
+- Foster care law (MH-1548, the FBiH Zakon o hraniteljstvu) uses `centre for social work (centar)`, `foster carer (hranitelj)`, `potential foster carer (…)`,
+  `person who wants to be a foster carer`, `applicant for foster care`, `foster family (…)`, `kinship foster carer (…)`, `single foster carer (hranitelj samac)`, `person in foster care (hranjenik)`,
+  `individual plan manager (…)`, `cantonal ministry competent for social protection (…)`. A limit on the number of persons placed is a `prohibition` with `count_max`, its exception a
+  `permission`; a right is one `permission` per item; a list that only names contents (a contract, training fields) is one norm with a `covered` record. Fined acts are `prohibition` with the fine.
+  Other value keys: `percent_min` (of the average net pay of the previous year), `percent_increase` (per further person), `child_age_max`, `child_age_under`, `visits_per_week_min_first_month`, `interval_months_max`,
+  `trainings_per_year_min`, `reports_per_year_min`, `notice_days_min`, `applies_after_months`.

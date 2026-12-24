@@ -24673,7 +24673,7 @@ Who: a beneficiary whose right depends on facts about other people. The duty cov
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **123** · reference to a deleted provision: **32** · repeated word: **45**
+Total: broken reference to another act: **3** · broken internal reference: **123** · reference to a deleted provision: **33** · repeated word: **45**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -25176,6 +25176,12 @@ broken internal reference: 1 · reference to a deleted provision: 1
 
 - LINT-00184 (probable, broken internal reference) čl. 76: “član 3. tačka 2. ovog zakona” → čl. 3 st. 1 tač. 2. fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine čl. 3 st. 1 (čl. 3 has a single paragraph) prints no numbered points at any level, as lines or in its text, so it has no point 2. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.FbihZakonOGradjevinskomZemljistuFederacijeBosneIHercegovine.lint_00184`
 - LINT-00185 (probable, reference to a deleted provision) čl. 83: “člana 73. stav 4. ovog zakona” → čl. 73. fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine čl. 73 is printed with its heading and no text; the source's footnote on it reads 'Utvrđuje se da odredbe člana 63. stav 1. u dijelu koji glasi: "i naknada za korištenje gradskog građevinskog zemljišta", člana 63. stav 2. u dijelu koji glasi: "i naknade za korištenje gradskog građevinskog zemljišta", člana 63. stav 3. u dijelu koji glasi: "i naknade za korištenje gradskog građevinskog zemljišta (rente)", čl. 73., 74. i 75. Zakona o građevinskom zemljištu Federacije Bosne i Hercegovine ("Službene novine Federacije BiH", broj 67/05) nisu u skladu sa Ustavom Federacije Bosne i Hercegovine.' (repealed by 94/18 (Ustavni sud FBiH U-64/17); meta.json 'repealed', read in https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOGradjevinskomZemljistuFederacijeBosneIHercegovine.lint_00185`
+
+### corpus/fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine
+
+reference to a deleted provision: 1
+
+- LINT-00203 (probable, reference to a deleted provision) čl. 54: “člana 53. ovog zakona” → čl. 53. fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine čl. 53 was repealed by 52/22 čl. 49, which reads 'Danom početka primjene ovoga zakona prestaje primjena odredbi iz čl. 87-96. Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodica sa djecom ("Službene novine Federacije BiH", br. 36/99, 54/04, 39/06, 14/09, 45/16 i 40/18) i člana 53. Zakona o hraniteljstvu u Federaciji Bosne i Hercegovine ("Službene novine Federacije BiH", broj 19/17).'; it is kept without text (meta.json 'repealed'). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOHraniteljstvuUFederacijiBosneIHercegovine.lint_00203`
 
 ### corpus/fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa-invaliditetom-u-federaciji-bosne-i-hercegovine
 
