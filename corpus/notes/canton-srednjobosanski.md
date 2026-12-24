@@ -196,7 +196,7 @@ Act: `canton-srednjobosanski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-fede
   a finding on one of these must state the doubt; the other articles read the same either way.
 - It does not mention employees (namještenici).
 - **Against the interior law** (MH-1007): same rank; the later general law against the earlier special one, with crossing clauses (interior law čl. 55, federal
-  law čl. 47), so nothing settles a pair. Read `documentation/leads/mh-1007-sbk-interior-civil-service.md` first.
+  law čl. 47), so nothing settles a pair (settled in MH-1047). Read `documentation/leads/mh-1007-sbk-interior-civil-service.md` first.
 
 ## Zakon o plaćama i naknadama policijskih službenika (MH-977)
 

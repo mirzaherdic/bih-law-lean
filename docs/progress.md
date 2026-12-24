@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1047 · SBK interior law vs its civil service law, dismissal and suspension: BIH-1482, 1483, 1485, 1487 proved; BIH-1484 rejected ('prigovor' is not the appeal); priority settled for all the MH-1007 candidates (crossing clauses čl. 55 / ZDS čl. 47)
 - 2026-12-24 · MH-1050 · Tuzlanski kanton pay law of the authorities: proved BIH-1491 (sick pay of a person suspended during the leave, half vs at least 80 %) and BIH-1492 (salary base without an agreement, floor above ceiling once the federal base falls); rejected BIH-1501 (special powers and special conditions of work are two grounds)
 - 2026-12-24 · MH-1048 · Srednjobosanski kanton interior law vs the civil service law it took over: BIH-1481 (elected managing civil servant) proved; BIH-1480 (take-over founds no new employment) and BIH-1486 (both disciplinary regulations can be followed) rejected with theorems. The priority clauses (interior law čl. 55, ZDS čl. 47) point opposite ways.
 - 2026-12-24 · MH-1051 · Tuzlanski kanton pay law against the FBiH pay law: BIH-1493 to 1500 rejected, because 45/10 čl. 60 st. 3 and 61 do not bind a canton to the federal coefficients or to the years counted for seniority (reading of U-25/17 and U-30/11 settled in MH-982)

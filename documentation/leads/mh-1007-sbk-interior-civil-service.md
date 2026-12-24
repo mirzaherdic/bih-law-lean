@@ -54,6 +54,14 @@ the takeover law 7/11 (all three articles); ZDS all articles.
 | čl. 71 vs ZDS čl. 21, 65 (decisions other than dismissals) | not added | the ZDS does not say whether that appeal delays; the FBiH Zakon o upravnom postupku čl. 228 st. 1 does, and its st. 2 lets a law provide otherwise |
 | čl. 16 st. 1 (1991 census) vs ZDS čl. 2 | no collision | the same census |
 
+## Certify, batch 1 (MH-1047)
+
+- **Priority, for all eight**: the clauses SBK čl. 55 and ZDS čl. 47 each put their own law first and are encoded as `overrides` both ways; ZDS čl. 76 st. 2
+  is no such clause (it orders alignment, it does not repeal). Where the interior norm is strictly narrower, specialis against posterior keeps the pair open
+  without the clauses too; where the conditions only cross (BIH-1483), the result rests on the clauses.
+- BIH-1482, 1483, 1485, 1487 proved. BIH-1484 rejected: the objection of čl. 71 is not the appeal of the ZDS (as BIH-1167).
+- BIH-1487 rests on the Police Administration being a unit of the Ministry (čl. 3 st. 1); the canton's law on the organisation of administration was not read.
+
 ## Other techniques
 
 - Joined conditions (dead rule), duties (impossible duty) and express domains (gap) were read in čl. 55–71 and the ZDS articles compared: nothing found. ZDS čl. 52 st. 2
