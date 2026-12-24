@@ -218527,5 +218527,458 @@
         }
       ]
     }
+  },
+  "sbk-org-5": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [],
+              "čl. 5",
+              "čl. 16"
+            ],
+            [
+              [],
+              "čl. 16",
+              "čl. 5"
+            ]
+          ]
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c5": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c16": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c6": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c12": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c17": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c5 c16": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c5 c6": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c5 c12": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c5 c17": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c16 c5": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c16 c6": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c16 c12": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c16 c17": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c6 c5": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c6 c16": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c6 c12": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c6 c17": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c12 c5": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c12 c16": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c12 c6": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c12 c17": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c17 c5": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          }
+        ],
+        "c17 c16": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          }
+        ],
+        "c17 c6": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          }
+        ],
+        "c17 c12": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          }
+        ]
+      }
+    }
   }
 }

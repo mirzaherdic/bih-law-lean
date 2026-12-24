@@ -1,0 +1,170 @@
+{
+  "act_dir": "canton-srednjobosanski/zakon-o-organizovanju-i-djelokrugu-kantonalnih-ministarstava-i-drugih-tijela-kantonalne-uprave-srednjobosanskog-kantona",
+  "act": "Zakon o organizovanju i djelokrugu kantonalnih ministarstava i drugih tijela kantonalne uprave Srednjobosanskog kantona",
+  "jurisdiction": "canton-srednjobosanski",
+  "canton_name": "Srednjobosanski",
+  "rank": "law",
+  "gazette": "Službene novine Srednjobosanskog kantona 15/12, 11/19",
+  "version": "15/12 with 11/19 applied; the correction 17/12 is missing",
+  "id": "sbk-org-5",
+  "module": "SbkOrg5",
+  "title": "SBK law on the organisation of the cantonal administration čl. 5, 6, 12, 16, 17: which body carries out an inspection that stays outside the inspection administration",
+  "situation": {
+    "name": "CantonalInspection",
+    "doc": "One inspection within the competence of Srednjobosanski kanton that čl. 5, 6, 12, 16 or 17 names, by its field."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "inspectionField",
+      "kind": "enum",
+      "type": "InspectionField",
+      "name": "oblast inspekcijskog nadzora",
+      "values": [
+        {
+          "ctor": "fire",
+          "label": "zaštiti od požara",
+          "evidence": {
+            "article": "čl. 5",
+            "quote": "inspekcijski nadzor u zaštiti od požara i eksplozija"
+          }
+        },
+        {
+          "ctor": "administrative",
+          "label": "upravne inspekcije",
+          "evidence": {
+            "article": "čl. 6",
+            "quote": "upravne inspekcije"
+          }
+        },
+        {
+          "ctor": "education",
+          "label": "inspekcijski i stručno-pedagoški nadzor",
+          "evidence": {
+            "article": "čl. 12",
+            "quote": "inspekcijski i stručno-pedagoški nadzor"
+          }
+        },
+        {
+          "ctor": "geodetic",
+          "label": "inspekcijskoga nadzora geodetskih poslova i u geodetskim obrtima",
+          "evidence": {
+            "article": "čl. 17",
+            "quote": "inspekcijskoga nadzora geodetskih poslova i u geodetskim obrtima"
+          }
+        }
+      ],
+      "evidence": {
+        "article": "čl. 5",
+        "quote": "inspekcijski nadzor u zaštiti od požara i eksplozija"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "InspectingBody",
+    "doc": "the body whose tasks the inspection is",
+    "values": [
+      {
+        "ctor": "mup",
+        "label": "Ministarstvo unutrašnjih poslova"
+      },
+      {
+        "ctor": "civilProtection",
+        "label": "Kantonalna uprava za civilnu zaštitu"
+      },
+      {
+        "ctor": "justice",
+        "label": "Ministarstvo pravosuđa i uprave"
+      },
+      {
+        "ctor": "education",
+        "label": "Ministarstvo obrazovanja, nauke, mladih, kulture i sporta"
+      },
+      {
+        "ctor": "geodetic",
+        "label": "Kantonalna uprava za geodetske i imovinskopravne poslove"
+      }
+    ]
+  },
+  "no_domain_why": "the act nowhere lists all inspections of the canton: čl. 14 st. 2 and 25 list those of the inspection administration, the other articles name single ones among tasks \"utvrđene zakonom\", so a domain would assume what is in question",
+  "rules": [
+    {
+      "cite": "čl. 5",
+      "norm": "canton-srednjobosanski/zakon-o-organizovanju-i-djelokrugu-kantonalnih-ministarstava-i-drugih-tijela-kantonalne-uprave-srednjobosanskog-kantona#cl-5.27",
+      "given": [
+        [
+          "inspectionField",
+          "fire",
+          "inspekcijski nadzor u zaštiti od požara i eksplozija"
+        ]
+      ],
+      "when": [],
+      "out": "mup",
+      "evidence": "Ministarstvo unutrašnjih poslova obavlja upravne, stručne i druge poslove utvrđene zakonom koji se odnose na ostvarivanje nadležnosti Kantona u oblasti unutrašnjih poslova, i to: zaštitu ustavnoga poretka i sprečavanje ugrožavanja toga poretka te sigurnosti Federacije Bosne i Hercegovine i Kantona; zaštitu života i imovine te drugih prava i sloboda građana; sprečavanje i otkrivanje krivičnih djela organizovanoga kriminala i terorizma; stavljanje u promet opojnih droga i druga krivična djela; pronalaženje i hvatanje počinilaca krivičnih djela i njihovo privođenje nadležnim organima; kriminalističko-tehničko vještačenje; osiguranje određenih lica i zgrada Kantona; poslove u oblasti proizvodnje, prometa i skladištenja eksplozivnih, zapaljivih i ostalih opasnih materija; sigurnost, kontrolu i regulisanje saobraćaja na putevima; nabavljanje, držanje i nošenje oružja i municije; održavanje javnoga reda i mira; održavanje javnih skupova; poslove u vezi s agencijama za zaštitu ljudi i imovine te unutrašnje službe zaštite; poslove kontrole kretanja naoružanja i vojne opreme u Kantonu; promjenu ličnog imena te naknadne upise i ispravke podataka u matičnim knjigama; nadzor nad vođenjem matičnih knjiga; prebivalište i boravište građana; lične karte i JMB; registrovanje motornih vozila; vozačke dozvole; putne isprave; poslove u vezi s državljanstvom; organizovanje, naoružavanje, opremanje, osposobljavanje i usavršavanje policije; poslove sistema veze i kriptozaštite Ministarstva unutrašnjih poslova; školovanje, stručno osposobljavanje i usavršavanje kadrova za potrebe organa unutrašnjih poslova; pružanje pomoći radi otklanjanja posljedica u slučaju opće opasnosti prouzrokovane elementarnim nepogodama i epidemijama; inspekcijski nadzor u zaštiti od požara i eksplozija"
+    },
+    {
+      "cite": "čl. 16",
+      "norm": "canton-srednjobosanski/zakon-o-organizovanju-i-djelokrugu-kantonalnih-ministarstava-i-drugih-tijela-kantonalne-uprave-srednjobosanskog-kantona#cl-16.13",
+      "given": [
+        [
+          "inspectionField",
+          "fire",
+          "obavljanje inspekcijskoga nadzora iz oblasti zaštite i spašavanja, zaštite od požara te vatrogastva"
+        ]
+      ],
+      "when": [],
+      "out": "civilProtection",
+      "evidence": "Kantonalna uprava za civilnu zaštitu obavlja određene upravne i stručne poslove utvrđene zakonom koji se odnose na ostvarivanje nadležnosti Kantona u oblasti zaštite i spašavanja te inspekcije civilne zaštite, i to: organizovanje, pripremu i praćenje funkcionisanja zaštite i spašavanja na području Kantona; izradu procjene ugroženosti za područje Kantona; pripremanje programa razvoja zaštite i spašavanja od prirodnih i drugih nesreća u Kantonu; predlaganje plana zaštite od prirodnih i drugih nesreća u Kantonu; praćenje stanja priprema zaštite i spašavanja te predlaganja mjera za unapređenje organizovanja i osposobljavanja civilne zaštite Kantona i općina; organizovanje i praćenje realizovanja obuke nosilaca civilne zaštite; organizovanje i koordiniranje provođenja mjera zaštite i spašavanja te organizovanje i provođenje poslova zaštite od požara i vatrogastva; organizovanje Kantonalnog operativnog centra civilne zaštite te osiguravanje njegova rada; predlaganje programa zajedničkih i samostalnih vježbi i izradu elaborata za izvođenje vježbi pripadnika civilne zaštite, organa uprave, privrednih društava i drugih pravnih lica iz oblasti zaštite i spašavanja; predlaganje i preduzimanje mjera za popunu ljudstvom Kantonalnog štaba civilne zaštite, jedinica civilne zaštite i službi za zaštitu i spašavanje, te njihovo opremanje materijalno-tehničkim sredstvima; pripremanje propisa u oblasti zaštite i spašavanja iz nadležnosti Kantona; organizovanje i provođenje obuke stanovništva te pružanje pomoći općinskim službama za civilnu zaštitu u obavljanju poslova iz njihove nadležnosti; obavljanje inspekcijskoga nadzora iz oblasti zaštite i spašavanja, zaštite od požara te vatrogastva"
+    },
+    {
+      "cite": "čl. 6",
+      "norm": "canton-srednjobosanski/zakon-o-organizovanju-i-djelokrugu-kantonalnih-ministarstava-i-drugih-tijela-kantonalne-uprave-srednjobosanskog-kantona#cl-6.3",
+      "given": [
+        [
+          "inspectionField",
+          "administrative",
+          "upravne inspekcije"
+        ]
+      ],
+      "when": [],
+      "out": "justice",
+      "evidence": "Ministarstvo pravosuđa i uprave obavlja upravne, stručne i druge poslove utvrđene zakonom koji se odnose na ostvarivanje nadležnosti Kantona u oblasti: pravosuđa, pravobranilaštva, uprave i lokalne samouprave; notarske službe; upravne inspekcije"
+    },
+    {
+      "cite": "čl. 12",
+      "norm": "canton-srednjobosanski/zakon-o-organizovanju-i-djelokrugu-kantonalnih-ministarstava-i-drugih-tijela-kantonalne-uprave-srednjobosanskog-kantona#cl-12.8",
+      "given": [
+        [
+          "inspectionField",
+          "education",
+          "inspekcijski i stručno-pedagoški nadzor"
+        ]
+      ],
+      "when": [],
+      "out": "education",
+      "evidence": "Ministarstvo obrazovanja, nauke, mladih, kulture i sporta obavlja upravne, stručne i druge poslove utvrđene zakonom koji se odnose na ostvarivanje nadležnosti Kantona u oblasti obrazovanja, nauke, pitanja mladih, kulture i sporta, i to: sistem predškolskog odgoja, osnovnoškolskog i srednjoškolskog odgoja i obrazovanja te visokog obrazovanja; naučnoistraživačke djelatnosti i naučnotehničke informacije i komunikacije; razvoj i unapređenje sporta i tjelesne kulture te bavljenje sportom i tjelesnom kulturom; pitanja mladih u vezi s poboljšanjem statusa mladih te objedinjavanje mjera i aktivnosti na poboljšanju statusa mladih u saradnji s drugim ministarstvima i organima uprave, kao i praćenje provođenja mjera iz strategije za mlade Kantona; razvoj i unapređenje kulture, kulturnog i umjetničkog stvaralaštva, kulturnoga života i kulturnih djelatnosti te javnog informisanja; provođenje i organizovanje polaganja vozačkog ispita; kontrolu nad provođenjem propisa o osposobljavanju kandidata za vozača motornih vozila; inspekcijski i stručno-pedagoški nadzor"
+    },
+    {
+      "cite": "čl. 17",
+      "norm": "canton-srednjobosanski/zakon-o-organizovanju-i-djelokrugu-kantonalnih-ministarstava-i-drugih-tijela-kantonalne-uprave-srednjobosanskog-kantona#cl-17.7",
+      "given": [
+        [
+          "inspectionField",
+          "geodetic",
+          "inspekcijskoga nadzora geodetskih poslova i u geodetskim obrtima"
+        ]
+      ],
+      "when": [],
+      "out": "geodetic",
+      "evidence": "Kantonalna uprava za geodetske i imovinskopravne poslove obavlja određene upravne i stručne poslove utvrđene zakonom koji se odnose na ostvarivanje nadležnosti Kantona u oblasti: premjera te uspostave i obnove katastra nekretnina; premjera te uspostave i obnove katastra komunalnih uređaja; registra prostornih jedinica; kartografisanja područja Kantona; baze podataka katastra nekretnina; komasacije zemljišta; inspekcijskoga nadzora geodetskih poslova i u geodetskim obrtima"
+    }
+  ],
+  "readings": [
+    "Each inspection is read as given to the one body named, so two bodies exclude each other (Outcomes.exact). That is a reading: the act does not say 'only', and FBiH 35/05 čl. 35 st. 1 tač. 1 b) is what asks for one body.",
+    "'zaštiti od požara i eksplozija' (čl. 5) and 'zaštite od požara te vatrogastva' (čl. 16) share the fire protection; explosions (čl. 5 only) and the fire service (čl. 16 only) are left out of the field 'fire'; so is the inspection of protection and rescue, which only čl. 16 names."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

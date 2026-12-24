@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1886",
+  "title": "Fire protection inspection in Srednjobosanski kanton: given both to the Ministry of Internal Affairs and to the Cantonal Administration for Civil Protection (SBK Zakon o organizovanju i djelokrugu kantonalnih ministarstava čl. 5, čl. 16) vs the same tasks to be grouped in one administrative body when bodies are founded (FBiH Zakon o organizaciji organa uprave čl. 35 st. 1 tač. 1 b)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o organizovanju i djelokrugu kantonalnih ministarstava i drugih tijela kantonalne uprave Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12, 11/19",
+      "article": "čl. 5",
+      "url": "https://web.archive.org/web/20191015160754id_/http://sbk-ksb.gov.ba/images/Propisi_Min.Obnove/Zakon_o_organizovanju_i_djelokrugu_kantonalnih_min.i_drugih_tijela_kantonalne_uprave_SBK_-_SBK_SN_15_2012.pdf",
+      "quote": "Ministarstvo unutrašnjih poslova obavlja upravne, stručne i druge poslove utvrđene zakonom koji se odnose na ostvarivanje nadležnosti Kantona u oblasti unutrašnjih poslova, i to: … inspekcijski nadzor u zaštiti od požara i eksplozija"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o organizovanju i djelokrugu kantonalnih ministarstava i drugih tijela kantonalne uprave Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12, 11/19",
+      "article": "čl. 16",
+      "url": "https://web.archive.org/web/20191015160754id_/http://sbk-ksb.gov.ba/images/Propisi_Min.Obnove/Zakon_o_organizovanju_i_djelokrugu_kantonalnih_min.i_drugih_tijela_kantonalne_uprave_SBK_-_SBK_SN_15_2012.pdf",
+      "quote": "Kantonalna uprava za civilnu zaštitu obavlja određene upravne i stručne poslove utvrđene zakonom … obavljanje inspekcijskoga nadzora iz oblasti zaštite i spašavanja, zaštite od požara te vatrogastva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "article": "čl. 35 st. 1 tač. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "quote": "da se isti i slični upravni i stručni poslovi obavljaju u okviru jednog organa uprave, odnosno jedne upravne organizacije i tako osigura da se takvi poslovi grupišu u okviru istog organa uprave, odnosno iste upravne organizacije"
+    }
+  ],
+  "explanation": "Found in MH-1381 (documentation/leads/mh-1381-sbk-organisation-of-administration.md); lead of MH-1371; schedule sbk-org-5 finds the overlap of čl. 5 and čl. 16. Text: 15/12 as published with 11/19 applied in this project (no official consolidated text); the correction 17/12 was found on no site and may touch any provision taken from 15/12, čl. 5 and čl. 16 among them. One cantonal law, on one day, gives inspection of fire protection to a ministry (čl. 5) and to an independent administration (čl. 16). The FBiH law, which governs the organisation of administration at every level (čl. 1) and under which cantonal bodies are founded (čl. 46), says that in founding them 'mora se polaziti od' the criterion that the same and similar tasks are done within one body and grouped there. Witness: the fire protection inspection of a hotel in Travnik. The cantonal law puts it in the scope of two bodies, the federal law wants it in one: the inspection cannot be both the task of two bodies and the task of one. Priority: a federal and a cantonal law, so neither specialis nor posterior settles the pair; the federal law prevails as the higher one. The canton's own two articles, of one act and one date, have no order between them. Doubts for the certify session: (1) 'mora se polaziti od sljedećih kriterija' may be a guideline for the legislator, not a rule each single task is measured by; (2) both articles speak of tasks 'utvrđene zakonom', so a special law on fire protection may decide which body inspects what; the FBiH Zakon o zaštiti od požara i vatrogastvu is not in the corpus and was not read. The FBiH Zakon o zaštiti i spašavanju (čl. 28 st. 2 tač. 7) has the cantonal civil protection administration organise and carry out fire protection, but its tač. 13 names only the inspection of protection and rescue; (3) the two inspections may be divided by subject (explosions in čl. 5 only, the fire service in čl. 16 only), but fire protection itself stands in both; (4) read without 35/05, two inspections over one place can both be carried out, so čl. 5 and čl. 16 alone are not recorded as a conflict. The interior law (čl. 2 tač. 6) also names the supervision of the fire protection rules. Which body inspects in practice was not checked.",
+  "severity": "medium",
+  "status": "candidate",
+  "found_in": "MH-1381",
+  "found_at": "2026-12-24"
+}

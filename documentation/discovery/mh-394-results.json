@@ -16860,6 +16860,69 @@
       "known": []
     },
     {
+      "id": "sbk-org-5",
+      "title": "SBK law on the organisation of the cantonal administration čl. 5, 6, 12, 16, 17: which body carries out an inspection that stays outside the inspection administration",
+      "module": "BihLaw.Discovery.SbkOrg5",
+      "rules": 5,
+      "features": [
+        {
+          "field": "inspectionField",
+          "kind": "enum",
+          "values": [
+            "fire",
+            "administrative",
+            "education",
+            "geodetic"
+          ],
+          "article": "čl. 5"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 5",
+                "čl. 16"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "inspectionField": "fire"
+                },
+                "point": []
+              },
+              "verdict": "same_conditions",
+              "more_specific": null,
+              "x_not_y": null,
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": [
+                {
+                  "id": "BIH-1886",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "cross_jurisdiction"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "sbk-os-46",
       "title": "SBK Zakon o osnovnoj školi čl. 46 st. 3, 4: the make-up exam or repeating, by the grade band and the number of failing grades at the end of the year",
       "module": "BihLaw.Discovery.SbkOs46",

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1888",
+  "title": "Subsequent entries and corrections of data in the registers of births, marriages and deaths in Srednjobosanski kanton: a task of the Ministry of Internal Affairs (SBK Zakon o organizovanju i djelokrugu kantonalnih ministarstava čl. 5) vs decided by the municipal or city register service (FBiH Zakon o matičnim knjigama čl. 42 st. 2, čl. 47 st. 2 tač. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o organizovanju i djelokrugu kantonalnih ministarstava i drugih tijela kantonalne uprave Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12, 11/19",
+      "article": "čl. 5",
+      "url": "https://web.archive.org/web/20191015160754id_/http://sbk-ksb.gov.ba/images/Propisi_Min.Obnove/Zakon_o_organizovanju_i_djelokrugu_kantonalnih_min.i_drugih_tijela_kantonalne_uprave_SBK_-_SBK_SN_15_2012.pdf",
+      "quote": "Ministarstvo unutrašnjih poslova obavlja upravne, stručne i druge poslove utvrđene zakonom koji se odnose na ostvarivanje nadležnosti Kantona u oblasti unutrašnjih poslova, i to: … promjenu ličnog imena te naknadne upise i ispravke podataka u matičnim knjigama"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 42 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "obavlja se samo na osnovu rješenja o naknadnom upisu, koje donosi općinska i gradska služba za matične knjige za pitanja iz svoje nadležnosti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 47 st. 2 tač. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "ispravka se obavlja na osnovu rješenja koje donosi nadležna općinska, odnosno gradska služba za matične knjige"
+    }
+  ],
+  "explanation": "Found in MH-1381 (documentation/leads/mh-1381-sbk-organisation-of-administration.md); counterpart of BIH-1808 (Tuzlanski kanton, nearly the same words). Text: 15/12 as published with 11/19 applied in this project (no official consolidated text); the correction 17/12 was found on no site and may touch any provision taken from 15/12, čl. 5 among them. The FBiH law is 37/12 with 80/14 applied in this project (no official consolidated text). The cantonal law has the Ministry of Internal Affairs carry out 'naknadne upise i ispravke podataka u matičnim knjigama'. The FBiH law has the municipalities and cities keep the registers (čl. 7), their register service decide on subsequent entry (čl. 42 st. 2) and on the correction of data entered differently or copied wrongly from another register (čl. 47 st. 2 tač. 1). Witness: a person living in Travnik asks for the correction of a date of birth copied wrongly from one register into another. One request has one decision at first instance: the FBiH law has the municipal service make it, the cantonal law makes the correction a task of the Ministry. Priority: a cantonal and a federal law, so neither specialis nor posterior settles the pair; the federal law prevails as the higher one. Doubts for the certify session: (1) čl. 42 st. 2 leaves to the cantonal ministry the entries on questions within its competence (the change of a name; the change of sex, čl. 44; identity and name, čl. 50a), and čl. 5, which begins with the change of name, may mean only those; for corrections the FBiH law leaves the ministry only the determination of a name (čl. 47 st. 4); (2) čl. 5 speaks of tasks 'utvrđene zakonom', so it may give the Ministry only what the register law gives it; (3) the Ministry keeps the second copy of the registers (čl. 58 st. 1). The interior law of the canton (čl. 2 tač. 6) says only 'poslovi i zadaci u vezi sa … matičnim knjigama', which BIH-1430 read as connected tasks; čl. 5 names the entries and corrections themselves. The supervision of the register offices, which čl. 5 also gives the Ministry, agrees with the FBiH law (čl. 72 st. 4). What the Ministry does in practice was not checked.",
+  "severity": "medium",
+  "status": "candidate",
+  "found_in": "MH-1381",
+  "found_at": "2026-12-24"
+}
