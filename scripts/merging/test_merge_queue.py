@@ -441,8 +441,14 @@ class ProgressLog(unittest.TestCase):
             return LOG.replace("- 2026", line + "- 2026", 1)
         self.assertEqual(integrate.combined_log(LOG, put(self.B), put(self.A)), put(self.B + self.A))
         for other in (put(self.A).replace("First", "Changed"), LOG.replace("- 2026-12-01 · MH-1 · First.\n", ""),
-                      put("free text\n"), put(self.A) + self.B, put(self.A).replace("Newest", "Oldest")):
+                      put("free text\n"), put(self.A).replace("Newest", "Oldest")):
             self.assertIsNone(integrate.combined_log(LOG, put(self.B), other), other)
+
+
+    def test_a_line_main_has_further_down_stays_there(self):
+        """The first trains put lines below the top of the list; branches from before them still merge."""
+        self.assertEqual(integrate.combined_log(LOG, LOG.replace("- 2026", self.B + "- 2026", 1), LOG + self.A),
+                         LOG.replace("- 2026", self.B + "- 2026", 1) + self.A)
 
 
 class Workflow(unittest.TestCase):

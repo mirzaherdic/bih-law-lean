@@ -276,21 +276,27 @@ def regenerate(repo: Repo, base: str | None = None) -> tuple[int, list[str]]:
     return 0, changed
 
 
-def combined_log(base: str, ours: str, theirs: str) -> str | None:
-    """docs/progress.md with the session lines both sides added on top of the list; None when a side did anything else."""
-    first = re.search(r"(?m)^- ", base)
-    if not first:
+def added_lines(base: str, side: str) -> list[str] | None:
+    """The session lines `side` added to the progress log, wherever they are; None when it changed anything else."""
+    left, added = base.splitlines(keepends=True), []
+    for line in side.splitlines(keepends=True):
+        if left and line == left[0]:
+            left.pop(0)
+        elif re.fullmatch(r"- \d{4}-\d\d-\d\d · [A-Z]+-\d+ · [^\n]+\n", line):
+            added.append(line)
+        else:
+            return None
+    return None if left else added
+
+
+def combined_log(base: str, branch: str, main: str) -> str | None:
+    """main's docs/progress.md with the session lines the branch added on top of the list; None when a side did anything
+    but add session lines."""
+    new, landed = added_lines(base, branch), added_lines(base, main)
+    first = re.search(r"(?m)^- ", main)
+    if new is None or landed is None or not first:
         return None
-    top, rest = base[:first.start()], base[first.start():]
-    added = []
-    for side in (ours, theirs):
-        if not (side.startswith(top) and side.endswith(rest)) or len(side) < len(base):
-            return None
-        new = side[len(top):len(side) - len(rest)]
-        if not re.fullmatch(r"(?:- \d{4}-\d\d-\d\d · [A-Z]+-\d+ · [^\n]+\n)*", new):
-            return None
-        added.append(new.splitlines(keepends=True))
-    return top + "".join(dict.fromkeys(added[0] + added[1])) + rest
+    return main[:first.start()] + "".join(line for line in new if line not in landed) + main[first.start():]
 
 
 def settle_log(repo: Repo) -> bool:
@@ -299,8 +305,8 @@ def settle_log(repo: Repo) -> bool:
         return False
     base, ours, theirs = (s.stdout for s in sides)
     main = repo.rev("origin/main")
-    if main and repo.git("merge-base", "--is-ancestor", "HEAD", main, ok=(0, 1)).returncode == 0:
-        ours, theirs = theirs, ours       # main's lines go below the branch's, which are newer
+    if not main or repo.git("merge-base", "--is-ancestor", "MERGE_HEAD", main, ok=(0, 1)).returncode:
+        ours, theirs = theirs, ours       # the merge queue: HEAD is main or a candidate ahead, the PR is merged into it
     text = combined_log(base, ours, theirs)
     if text is None:
         return False

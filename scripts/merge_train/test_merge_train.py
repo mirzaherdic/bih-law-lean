@@ -55,6 +55,21 @@ class Train(simulated.Simulated):
         self.assertEqual(set(self.origin_git("rev-list", "main~6..main").split()), set(self.hub.asked))
         self.assertNotIn("merge-queue", self.origin_git("branch"))
 
+    def test_the_log_stays_newest_first_and_a_later_pr_still_merges(self):
+        self.outside_merge("moved.txt")
+        self.three(self.note(9201), self.note(9202), self.note(9203))
+        self.push(4, self.note(9204))                         # from the same old main, queued once the train has landed
+        real, self.hub.verdict = self.hub.verdict, lambda sha: None
+        self.worker.prepare()
+        self.steps_until(lambda: len(self.worker.train) == 3 and self.store.get(3)["candidate"])
+        self.hub.verdict = real
+        self.worker.drain()
+        self.enqueue(4)
+        self.worker.drain()
+        self.assertEqual([self.state(n) for n in (1, 2, 3, 4)], ["merged"] * 4)
+        self.assertEqual(simulated.re.findall(r"MH-(\d+)", self.main_file(simulated.integrate.PROGRESS)),
+                         ["9204", "9203", "9202", "9201", "1"])
+
     def test_a_pr_behind_passes_first_and_waits(self):
         self.outside_merge("moved.txt")
         self.three(self.note(9201), self.note(9202))
