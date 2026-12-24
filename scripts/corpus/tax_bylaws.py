@@ -1316,6 +1316,89 @@ RS_TAX_BOOKKEEPING_ACT = rs_act(
                  ("одређе- не категорије", "одређене категорије", "a word hyphenated at the foot of a column")],
 )
 
+# MH-1554: the amending rulebooks of the rulebook on applications for entry in the unified system, from the same API entry ('dopune')
+UNIFIED_SYSTEM_AMENDMENTS = [
+    {"act": act, "file": act.replace("/", "-") + ".pdf", "url": url} for act, url in [
+        ("38/10", PUFBIH + "b3c72-pravilnik-38-10-bos.pdf"),
+        ("77/10", PUFBIH + "d7866-pravilnik-77-10-bos.pdf"),
+        ("9/11", PUFBIH + "59d75-pravilnik_js_9-11-bos.pdf"),
+        ("1/13", PUFBIH + "bee30-pravilnik-1_13-bs.pdf"),
+        ("83/14", PUFBIH + "9ce81-pravilnik-83_14.pdf"),
+        ("1/15", PUFBIH + "67d9b-pravilnikao_jsrknd_01_15_bos.pdf"),
+        ("48/16", PUFBIH + "ef7bb-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-podnosenju-prijava-za-upis-i"
+                 "-promjene-upisa-u-js.pdf"),
+        ("25/17", PUFBIH + "751b6-pravilnik_o_izmjeni_i_dopuni_pravilnika_o_podnosenju_prijava_za_upis_i_pro"
+                 "mjene_upisa_u_js.pdf"),
+        ("53/19", PUFBIH + "41de9-pravilnik-o-dopuni-pravilnika-o-podnosenju-prijava-u-js-53-19.pdf"),
+        ("93/19", PUFBIH + "6f566-pravilnik-o-izmjeni-pravilnika-o-podnosenju-prijava-za-upis-i-promjene-upi"
+                 "sa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa-93-19.pdf"),
+        ("105/21", PUFBIH + "e38cd-pravilnik-o-izm-i-dop-prav-o-podnosenju-prijava-za-upis-u-js-105-21.pdf"),
+        ("20/22", PUFBIH + "53cf4-pravilnik-o-izm-i-dop-pravilnika-o-podnosenju-prijava-za-upis-u-js-20-22.p"
+                 "df"),
+        ("77/23", PUFBIH + "aebd1-pravilnik-o-izmjeni-i-dopuni-prav-o-podnosenju-prijava-za-upis-u-js-77-23."
+                 "pdf"),
+        ("86/26", "https://pufbih.ba/v1/public/upload/zakoni/09112026_Pravilnik_o_izmjeni_i_dopuni_"
+                 "pravo_podnosenju_prijava_za_upis_u_JS_86-26.pdf"),
+    ]
+]
+UNIFIED_SYSTEM_CONSOLIDATION = ("https://pufbih.ba/v1/public/upload/zakoni/09112026_pravilnik-o-podnosenju-prijav"
+                 "a-u-js-precisceni-tekst-novi_86-26_FINAL.pdf")
+UNIFIED_SYSTEM_ACT = fbih_act(
+    "pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa",
+    "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+    "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+    "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa (FBiH) čl. 16",
+    PUFBIH + "7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+    "I - Opšte odredbe", "Broj :03-02-7218/09",
+    [
+        "Bylaw of the Federal Minister of Finance under čl. 16 of the Zakon o Jedinstvenom sistemu registracije, kontrole i "
+        "naplate doprinosa (42/09), November 2009 (Broj 03-02-7218/09); in force on the day after publication (čl. 37). It says who "
+        "files applications for entry, change and deregistration of insured persons, where, on which form and within which time.",
+        "Not an official consolidated text: 73/09 with the fourteen amending rulebooks applied by scripts/corpus/tax_bylaws.py "
+        "(amend.py; MH-1554), each from the Tax Administration's copy (PDF with a text layer, same API entry, field 'dopune'; "
+        "source_urls). 83/14, 1/15 and 93/19 only replace or add forms and change no words of the text. No gazette page was read.",
+        "The Tax Administration's unofficial consolidation to 86/26 ('Neslužbena prečišćena verzija', "
+        + UNIFIED_SYSTEM_CONSOLIDATION + ") is not used. Compared with it article by article, it is wrong here: čl. 7 st. 3 still prints "
+        "'druga cifra je 2' (77/10 čl. 1: '1'); čl. 9 st. 5 is the Croatian edition's text; čl. 9 st. 7 reads 'najkasnije dan prije "
+        "od dana otpočinjanja rada' (48/16 čl. 3 replaces 'od dana' too); čl. 12 st. 2 and 3 are the text of 73/09, without 38/10 čl. 1; "
+        "čl. 20 prints the paragraph 9/11 čl. 3 adds after st. 2 before it; čl. 36 st. 1 reads 'člana 34. i 35.' (38/10 čl. 3: 'čl. 34. "
+        "i 35.') and its st. 3 and 4 are run together; čl. 36a has no paragraph numbers; the chapter title before čl. 18 lacks 'V'; "
+        "čl. 28 reads 'risan'. Otherwise it differs in capitals, spaces, hyphens and line breaks.",
+        "Readings (MH-1554): edits of a paragraph that a later rulebook replaced whole are not carried out: 9/11 čl. 1 (čl. 9 st. 3), "
+        "1/13 čl. 1 and 48/16 čl. 1 (čl. 2 st. 1), 1/13 čl. 2 (čl. 6 st. 1), 1/13 čl. 8 and 48/16 čl. 8 (čl. 32 st. 1). 48/16 čl. 2 "
+        "replaces st. 1 of čl. 6 by two paragraphs, and 20/22 čl. 2 still finds the second one 'u stavu 1.'; here they are st. 1 and 2, by "
+        "position. 1/13 čl. 4 deletes item 2) of čl. 20 st. 1; the 'i' at the end of item 1) stays, as no act deletes it. 86/26 čl. 1 "
+        "prints the new st. 1 of čl. 32 with the number '(1)', left out here, since the article's other paragraphs have none.",
+        "Kept as amended: 1/13 čl. 4 changes 'Obrasce' to 'Obrazac' in čl. 20 st. 3. The references of čl. 6 st. 1, čl. 9 st. 6 and "
+        "čl. 19 st. 1 to 'st. 1., 2., 3. i 4.' of čl. 9 were written when st. 4 was the paragraph on contribution payers seated in the "
+        "Brčko District whose workers chose the federal pension institute; 25/17 čl. 1 inserted a new st. 4 and made that paragraph "
+        "st. 5, and no act changed the references. Čl. 5 and 9 st. 1 cite the 'Pravilnik o poreznoj registraciji', the short name 73/09 "
+        "gave in čl. 2 st. 1, which 20/22 čl. 1 replaced by a citation without a short name. Slips of the sources kept: 'is stava 1.' "
+        "(čl. 31 st. 2), 'iz stav 1.' (čl. 30 st. 2), '22., i 24.' (čl. 36 st. 3), 'iz stava 1. Ovog člana' (čl. 32 st. 3).",
+        "Not ingested: the forms (JS3100, JS3100E, JS3110, JS3120, JS3300, JS3300E, JS3310, JS3320, JS3510, JS3540, JS3600, JS3610, "
+        "JS3610E, JS3650, JS3650E, JS3660, JS3660E, the statement on internet access), and the amending acts' own articles on forms "
+        "and entry into force. Čl. 27 to 29, deleted by 1/13 čl. 7, are entries '(brisano)'.",
+        "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'), except in čl. 36a, which 86/26 numbers.",
+        "Amendments: the act lists of Službene novine FBiH 2009–2026 (gazette_toc.py, MH-1554, 2026-12-24; issues 2012/072, 2018/090, "
+        "2019/059, 2019/061, 2022/004, 2022/005 not conclusive) show thirteen of the fourteen amending rulebooks and no other or "
+        "replacing act; the lists of issues 73/09 (23. 11. 2009) and 77/10 (24. 11. 2010) name neither the rulebook nor its amendment, "
+        "whose numbers are those the later amending acts cite.",
+    ],
+    [],
+    source="Base text: the Tax Administration of FBiH's Bosnian copy of 73/09 (PDF with a text layer, listed by its API, " + PUFBIH_API
+           + ", entry 'Z5 - Jedinstveni sistem registracije, kontrole i naplate doprinosa', 'pravilnici', field 'prociscena', which "
+           "despite the name holds the original rulebook). Not the gazette page: gazette pages of Službene novine FBiH need a "
+           "subscription.",
+    consolidated=False,
+    layout={"line_paragraphs": True},
+    paragraphs_by_position=True,
+    published={"issue": "73/09", "date": "2009-11-23",
+               "source": "sluzbenilist.ba, act list of Službene novine FBiH 73/09 (the issue's date; the list does not name the act)"},
+    amendments=UNIFIED_SYSTEM_AMENDMENTS,
+    joins=["Ovim pravilnikom propisuje se postupak", "Registracija pravnih lica, drugih organizacija",
+           "Porezna uprava izdaje uvjerenje o registraciji svakom", "Obveznik uplate doprinosa podnosi ovjerenu godišnju",
+           "Obveznici uplate doprinosa su dužni prijave, koje su u upotrebi", "1) Podaci sadržani u prijavama zaključno"],
+)
 
 ACTS = [
     {
@@ -1398,6 +1481,7 @@ ACTS = [
     OPINIONS_ACT,
     REFUND_ACT,
     CERTIFICATES_ACT,
+    UNIFIED_SYSTEM_ACT,
     TRAVEL_ACT,
     fbih_act(
         "pravilnik-o-transfernim-cijenama",
@@ -1734,6 +1818,8 @@ def build(act: dict, offline: bool) -> None:
         "articles": count_articles(articles),
         "notes": notes,
     }
+    if act.get("paragraphs_by_position"):   # corpus/README.md (MH-1554)
+        meta["paragraphs_by_position"] = True
     if act.get("published"):   # first publication, read by scripts/lint for deadlines (MH-259)
         meta["published"] = act["published"]
     base = lb.folder(act)

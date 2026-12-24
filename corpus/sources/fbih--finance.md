@@ -217,3 +217,19 @@ Built by `scripts/corpus/fbih_debt_bylaws.py`; files of the Federal Ministry of 
   amending law, none replacing it. Issues 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
 - **Seen**: the new Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, 45/25 (18. 6. 2025; ingested in MH-1081),
   `https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih`; the earlier budget law 19/06 … 25/12, repealed.
+
+## FBiH rulebook on applications for entry in the unified system of contributions (MH-1554)
+
+- **Act**: `fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa`, 73/09 (23. 11. 2009) with the fourteen amending rulebooks to 86/26 (4. 11. 2026). Recipe: `scripts/corpus/tax_bylaws.py --only <slug>`
+  (`UNIFIED_SYSTEM_ACT`); edits in `scripts/corpus/amendments/fbih-<slug>.json`.
+- **Text**: the Tax Administration's copies, listed by its API (`https://pufbih.ba/api/regulations/public/all`, entry 'Z5', `pravilnici[0]`:
+  `prociscena` is the original, `dopune` the amending acts, `main` the consolidation), all with a text layer; URLs in `meta.json`. For 48/16, 25/17,
+  83/14, 93/19, 105/21 and 20/22 the 'Croatian' link opens the same text. No gazette page read (subscription).
+- **Not used**: the consolidation `09112026_…_86-26_FINAL.pdf`. Compared word by word with the rebuilt text: it misses 77/10 čl. 1 (čl. 7 st. 3)
+  and 38/10 čl. 1 (čl. 12 st. 2, 3), and errs in čl. 9 st. 5 and 7, 20, 28, 36 and 36a (`meta.json` notes).
+- **Amendment check**: act lists of Službene novine FBiH 2009–2026 (`gazette_toc.py --match "PODNO\w+ PRIJAVA" --match "NAPLATE DOPRINOSA"`): thirteen of
+  the fourteen amending rulebooks, none other, none replacing it. The lists of 73/09 and 77/10 do not name the act; both numbers are cited by
+  the later amending acts. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Seen, not ingested**: two more bylaws of the same law, by title in the act lists only: Pravilnik o čuvanju i sigurnosti podataka Jedinstvenog
+  sistema (8/10) and Pravilnik o uspostavi baze podataka Jedinstvenog sistema, razmjeni podataka sa korisnicima, izvještavanju i planu kontrole
+  (22/10). The API lists neither.

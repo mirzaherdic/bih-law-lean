@@ -136,6 +136,11 @@ PERIOD_ENDS = {
         "that ends before the decision by design, not a deadline (the Bosnian version reads the same). Read as a deadline it "
         "would contradict the 120 days that govern the whole list; the Zastupnički dom adopted the text on 18 November "
         "2008, before that date, so a slip cannot be excluded, but the text does not read so; MH-400",
+    ("fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa", "čl. 35",
+     "zaključno sa 31. oktobrom 2009"):
+        "'Podaci sadržani u prijavama zaključno sa 31. oktobrom 2009. godine se moraju prenijeti …, najkasnije do 30. novembra "
+        "2009. godine': the last day of the applications whose data are to be transferred; the deadline is 30 November 2009, a "
+        "week after publication (23 November 2009); MH-1554",
 }
 
 

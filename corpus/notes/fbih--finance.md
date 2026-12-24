@@ -297,3 +297,19 @@ Acts: `fbih/zakon-o-budzetima-u-federaciji-bosne-i-hercegovine`
   čl. 60 st. 1 lets the Government use the reserve whenever it so decides (6/26), beside the closed purposes before it. čl. 67 st. 2 and čl. 68
   (6/26) refer to the debt law 45/25 (MH-1081, its own section above); so does čl. 43 st. 3.
 - **Searched (MH-1082).** BIH-1985 to BIH-1990; every lead above has its result in `documentation/leads/mh-1082-fbih-budget.md`.
+
+## Pravilnik o podnošenju prijava za upis u Jedinstveni sistem doprinosa (MH-1554)
+
+Acts: `fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa`
+
+- 73/09 with fourteen amending rulebooks applied by hand; `meta.json` notes give the readings. Paragraphs are unnumbered and cited by position
+  (čl. 36a is numbered). Čl. 6 st. 2 is the second paragraph 48/16 wrote in place of st. 1; 20/22 still calls it st. 1. Čl. 27–29 are '(brisano)'.
+- Norms (130): the tax addressees of `corpus/conventions/tax.md`, with `taxpayer (obveznik uplate doprinosa)` for the contribution payer,
+  `pension institute`, `employment institute`, `extra-budgetary funds (vanbudžetski fondovi)`, `insured person (osiguranik)` and `applicant (podnosilac
+  prijave)`. 'Sa danom' (on the day) is `deadline_days` 0, 'najkasnije dan prije' `deadline_days_before` 1, 'istog, a najkasnije narednog dana' `deadline_days` 1.
+- Leads from reading, none checked: (a) čl. 6 st. 1, 9 st. 6 and 19 st. 1 cite čl. 9 'st. 1., 2., 3. i 4.', written when st. 4 was the Brčko District
+  employer whose workers chose the federal pension institute; 25/17 made it st. 5, so the time limit for its deregistration (čl. 19) is no longer
+  stated. (b) Čl. 6 st. 2 lists čl. 13a but not 9a, whose time limit is its own (čl. 9a st. 3). (c) Čl. 11 st. 2, 12 st. 2 and 3, 13a st. 2 and 14 count the
+  seven days from other events than čl. 6 st. 2 ('od dana koji je određen rješenjem'); likewise čl. 22 st. 3 and 24 against čl. 19 st. 1.
+  (d) Čl. 20 st. 1 and 3 set two different days for the same form. (e) Čl. 36a st. 2 makes electronic filing a duty from 1. 1. 2027 where čl. 9 st. 6,
+  9a, 13a, 17 and 18 only allow it. (f) Čl. 4, 5 and 9 cite the 'Pravilnik o poreznoj registraciji', a short name 20/22 removed from čl. 2.
