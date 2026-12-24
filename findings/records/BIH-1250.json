@@ -3,7 +3,7 @@
   "title": "Sixteen-year-old in Kanton 10 who finished primary school and is no longer a pupil: an adult who enrols acquires the status of participant (Zakon o obrazovanju odraslih čl. 19 st. 1 with čl. 2 st. 2 tač. a) vs a participant may only be a person over 15 without primary school or a person over 18 (čl. 19 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). Twin of BIH-0986 (Zeničko-dobojski) and BIH-1038 (Bosansko-podrinjski), whose text is nearly the same. Addressees: the provider of adult education and the person who enrols. Čl. 2 st. 2 tač. a counts as adults, beside the two age groups, 'druge osobe koje se obrazuju, a da pri tom nemaju status učenika'; čl. 19 st. 1 gives every adult who enrols the status of participant; st. 2 admits only the two age groups, and čl. 39 st. 1 tač. a fines the provider that acts against čl. 19. Witness: a person of 16 with finished primary school, not enrolled in a secondary school, signs up for a computer course. Doubts: (1) čl. 19 st. 2 can be read as the special rule that narrows the definition for the status, so that the third group covers only persons in other forms of learning; (2) 'druge osobe' may mean persons like the first two groups, but then it adds nobody. Text: corpus/canton-10/zakon-o-obrazovanju-odraslih (1/17, as published).",
   "found_in": "MH-883",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1250",
+    "theorem": "BihLaw.Findings.Bih1250.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-965): BihLaw.Findings.Bih1250.not_genuine (no_collision), decided and encoded as its twins BIH-0986 (Zeničko-dobojski kanton) and BIH-1038 (Bosansko-podrinjski kanton), with 'druge osobe' of čl. 2 st. 2 tač. a read at its widest. Čl. 19 st. 1 states what enrolment does: the status comes with it (so also čl. 20 st. 1, 'Status polaznika obrazovanja stječe se upisom u odgovarajući program obrazovanja'). St. 2 states who may be a participant. St. 1 gives nobody a right to be enrolled and obliges no organiser to enrol; čl. 20 st. 3 leaves the conditions to the programme, and čl. 8 st. 2 lets adults learn under a programme only 'u skladu s ovim Zakonom'. The organiser that does not enrol the sixteen-year-old honours both paragraphs, and that is what čl. 39 st. 1 tač. a asks of it. The candidate's witness took the enrolment as made (collide_if_enrolled shows the collision that follows), but that enrolment is the breach of st. 2. Reading st. 1 as a permission to enrol every adult would also collide (collide_if_permission); its words do not say so."
 }
