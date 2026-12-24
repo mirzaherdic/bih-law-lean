@@ -377,6 +377,7 @@ file is in exactly one place.
 | Classified information (MH-899, the state Zakon o zaštiti tajnih podataka) uses… | `conventions/internal-affairs.md` |
 | Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) uses these… | `conventions/misdemeanours.md` |
 | Criminal codes (MH-1292, the FBiH Krivični zakon) use these addressees… | `conventions/criminal-law.md` |
+| Execution of criminal sanctions (MH-1315) | `conventions/criminal-law.md` |
 | The FBiH Krivični zakon (MH-1292)…, criminal sanctions (MH-1310) | `notes/fbih.md` |
 | Criminal procedure (MH-1293) | `conventions/criminal-procedure.md` |
 | Family law (MH-1251) | `conventions/family.md` |

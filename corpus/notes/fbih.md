@@ -1170,7 +1170,7 @@ Act: `fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-rad
 
 Acts: `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine` (ZIKS below), `fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku` (7/14 below, MH-1297), `fbih/krivicni-zakon-federacije-bosne-i-hercegovine` (KZ)
 
-- **Text.** 44/98 with 42/99, 12/09, 42/11, 39/24. Norms are not extracted yet. Paragraphs are cited by position; the few printed numbers come from 12/09 and 39/24. Read
+- **Text.** 44/98 with 42/99, 12/09, 42/11, 39/24. Norms: čl. 1–118 (MH-1315); čl. 119–239 are left (MH-1316). Conventions: `conventions/criminal-law.md`. Paragraphs are cited by position; the few printed numbers come from 12/09 and 39/24. Read
   `meta.json` notes first: 42/99 is known only in translation. 'Sud' is the court named by cantonal law (čl. 4 st. 1), 'kazna zatvora' includes long-term and juvenile imprisonment
   (čl. 10), 'ustanova' is the prison, 'federalni ministar' the minister of justice (čl. 8), 'Komisija' the conditional release commission since 42/11 (čl. 109 st. 3). 42/11 writes
   'direktor', 'zatvorenik' and 'osuđenik' where 44/98 has 'rukovodilac ustanove' and 'osuđena osoba'.
@@ -1219,6 +1219,11 @@ Acts: `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovin
   - čl. 114 st. 2: electronic monitoring during release 'može' be decided by the Commission, and release may be conditioned on the prisoner's written consent; čl. 108 st. 1 has no consent.
   - čl. 95 punishes an offence committed in prison (fine or up to a year) as a disciplinary breach, while KZ čl. 56 has the court sentence for an offence committed while serving.
   - čl. 112 st. 1 obliges the director to propose release 30 days before two thirds; KZ čl. 45 allows it after a half, exceptionally a third. A duty to propose, not a condition: read with čl. 109 st. 1 there is no conflict.
+  - Interruption (MH-1315): čl. 57 st. 2 applies čl. 28 and 29 'shodno' (decision in 5 days; appeal in 3 days to the president of the cantonal court), while čl. 58 and 59 give the interruption periods
+    of its own (request forwarded in 15 days, no starting day; appeal in 8 days to the second-instance court). The special rule may settle it.
+  - čl. 77 st. 3 allows an administrative dispute against 'rješenje iz stava 2', yet st. 2 names the director's decision and the appeal to the Federal Ministry (MH-1315).
+  - čl. 44 st. 2 gives food in 'džula' (12.500 and 14.500 a day): joules as printed, kilojoules seem meant. Value keys `energy_dzula_per_day…` (MH-1315).
+  - čl. 79 st. 1 fixes the annual rest (18 to 30 working days) and st. 3 leaves its 'visina' to the house rules (MH-1315).
   - Stale: čl. 30 (military service); čl. 231–238 (deadlines of 1998). čl. 91b sets the minister 30 days from 42/11 for the bylaw on electronic monitoring; not looked for.
 
 ## Zakon o građevinskom zemljištu FBiH (MH-1195)

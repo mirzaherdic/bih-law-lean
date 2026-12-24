@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1315 · Norms of the FBiH Zakon o izvršenju krivičnih sankcija, part 1 (čl. 1–118): 407 norms, every paragraph and item linked; čl. 119–239 left to MH-1316
 - 2026-12-24 · MH-1013 · Proved BIH-1377, 1382, 1383, 1386, 1390 (Županija Posavska employees rules vs the FBiH employees law; 1390 also against the Constitution of the Federation), after reading U-27/09; BIH-1392 (competence) stays a candidate
 - 2026-12-24 · MH-1294 · Extract norms of the FBiH criminal procedure law, part 2 of 4: 632 norms of čl. 65–161 (searches, evidence, special investigative actions, detention), no unread paragraph; conventions for evidence and detention; leads in the notes (immunity list čl. 98 cites offences deleted by 58/25)
 - 2026-12-24 · MH-1008 · Certify Tuzlanski kanton employees rules against the FBiH Zakon o namještenicima: BIH-1340 (which law governs), 1342 (take-over without an internal advertisement), 1348 (fixed term without a public advertisement), 1359 (appeal and end of employment) and 1361 (who decides the appeal, medium: the Council is not known to be appointed) proved once; U-27/09 read: it struck only the Zakon o državnoj službi, so the employees law binds the cantons; cross-check filed

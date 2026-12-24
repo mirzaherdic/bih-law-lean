@@ -32,3 +32,12 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
   carry: agreeing on, preparing, not reporting it, helping its perpetrator; never the penalty of the norm itself), `threshold_m3` (felled wood), `persons_min`, `ban_years` (a legal
   consequence of a fixed length). A milder punishment for revealing or revoking (čl. 340 st. 4, 348 st. 5) is an `obligation` for the court with its values, the release beside it a
   `permission` (`.2`). A legal consequence of a conviction laid down with an offence (čl. 382b st. 10) is a `definition`, one per item: it comes by force of law.
+- Execution of criminal sanctions (MH-1315, the FBiH Zakon o izvršenju krivičnih sankcija) uses, besides `court (sud)`, `convicted person (osuđeni)` and `convicted minor (osuđeni
+  maloljetnik)`: `prison administration (ustanova za izdržavanje kazne)` for 'ustanova', also where a duty in the passive ('osigurat će se') names nobody; `prison director (rukovodilac /
+  direktor ustanove)`; `prison official (službena osoba ustanove)`; `prison doctor (ljekar ustanove)`; `disciplinary commission (disciplinska komisija ustanove)`; `Conditional Release Commission
+  (Komisija za uvjetni otpust)`; `Federal Minister of Justice (federalni ministar pravde)`; `Federal Ministry of Justice (Federalno ministarstvo pravde)`. 'Zatvorenik' and 'osuđenik' are the convicted person.
+  - 'Treba' is an `obligation` with "(treba)" in the action: weaker than 'mora' or 'dužna je'; read the article before comparing. An upper limit ('najduže', 'do 15 dana') is a `prohibition` to go beyond it.
+  - A postponement ground (čl. 27) is a `permission` for the court, one per item, with the longest period of st. 2 in its values; st. 2 has its own `prohibition` per period. A privilege is a `permission` for the prison;
+    a grave disciplinary breach a `prohibition` for the convicted person, one per item.
+  - Value keys: `share_min`, `share_max`, `share_served` (part of the sentence or wage, "1/3"), `period_days_max`, `period_months_max`, `duration_hours_max`, `duration_hours_over`, `leave_days_max`, `count_per_month_max`,
+    `prison_over_months`, `energy_dzula_per_day_min`. `prison_…` here is the sentence being served or the penalty of another offence, always a condition.
