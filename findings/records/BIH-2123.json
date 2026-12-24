@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2123",
+  "title": "Kindergarten subsidy for a child of employed parents, Kanton Sarajevo: the child allowance must have been obtained, so its own lower income limit applies too (Uredba čl. 6 st. 2) vs income up to 35 % of the average pay and only the other criteria of the allowance (Zakon o socijalnoj zaštiti čl. 163)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o subvencioniranju boravka djece u predškolskim ustanovama na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 9/20, 16/21, 22/22, 46/22, 46/23",
+      "article": "čl. 6 st. 2",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/46_22.pdf",
+      "quote": "prihod po članu domaćinstva ne prelazi 35% prosječne plaće … te da je ostvareno pravo na dodatak na djecu ili pravo na dječiji dodatak"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 163",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+      "quote": "Pravo na subvencioniranje dijela troškova smještaja boravka djece u predškolskim ustanovama ostvaruju djeca zaposlenih roditelja … čiji prihod po članu domaćinstva ne prelazi 35% prosječne plaće, pod uvjetom da ispunjavaju ostale kriterije za ostvarivanje prava na dječiji dodataka"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 164",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+      "quote": "kao i druge kriterije utvrdit će Vlada Kantona svojim propisom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 13 st. 1 tač. a",
+      "url": "https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "ukupni mjesečni prihodi po članu porodice iz člana 5. ovoga zakona ne prelaze 40% (četrdeset posto) najniže plate u Federaciji"
+    }
+  ],
+  "explanation": "Both parents of an only child are employed. Their income per member is under 35 % of the canton's average pay but over 40 % of the lowest pay in the Federation, and the child has none of the grounds of the canton's own allowance ('dodatak na djecu', čl. 136: disability, a listed illness, one parent, three children). The canton's law gives such a child the right to a subsidy: čl. 163 sets its own income limit and asks beyond it only for the 'ostale kriterije', the other criteria, of the 'dječiji dodatak'. The Decree asks for the same 35 % and for the allowance itself to have been obtained ('ostvareno'). The allowance is a federal right since 2022 (čl. 132 st. 1 of the law) with an income limit of 40 % of the lowest pay (čl. 13 st. 1 tač. a of the federal law), so this child cannot have it and the municipality must refuse what the law orders it to grant. There are such incomes whenever the lowest pay is under 87,5 % of the average pay of čl. 13 of the canton's law; the two amounts are not in the corpus. A second case needs no amounts: a child who meets every criterion, but for whom the allowance was never applied for. The higher rank of the law names the norm to apply but does not settle the pair. Doubts: (1) čl. 164 lets the Government set 'druge kriterije'; but the law itself settles which income and which criteria of the allowance count, and 'other' criteria are those it has not settled; (2) 'ostale kriterije' might mean all criteria of the allowance, its income limit included; then čl. 163's own 35 % would have no effect wherever the federal limit is the lower, and only the second case is left; (3) in the second case the parent can apply for the allowance, and the Decree might be read as a rule of proof; (4) the federal law counts income per family member over three months, the canton's law per household member over six (čl. 12): the witness must be over the one limit and under the other by each law's own count. Text: the Decree 9/20 with 16/21, 22/22, 46/22 and 46/23 applied; the law is the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. The federal law is 52/22 with 58/24 applied, not an official consolidated text. Found in MH-1531 (documentation/leads/mh-1531-ks-social-protection-kindergartens.md).",
+  "status": "candidate",
+  "found_in": "MH-1531",
+  "found_at": "2026-12-24"
+}

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1531 · Kanton Sarajevo social protection law searched against the kindergarten subsidy decree (9/20) and čl. 58 of the preschool law: 2 candidates (BIH-2123, 2124), no gap in March 2020, the doubt of BIH-2106 not settled by the text; certification filed as MH-1562, the search of the law within itself as MH-1563
 - 2026-12-24 · MH-1563 · Kanton Sarajevo social protection law searched within itself and against the preschool and misdemeanour laws: 6 candidates (BIH-2133 to 2138), schedule ks-szz-149 (no overlap, no gap); čl. 179 against čl. 13a dropped (settled by the later rule)
 - 2026-12-24 · MH-1281 · Cross-check: BIH-1311 (ZDK police basic salary, 70% floor vs 90% cap) certified; BIH-1310 (seniority 0,6% vs 0,5%) stays a candidate: the two modules differ on what 'usklađen' in FBiH čl. 31 st. 1 asks of the rate, which the text leaves open
 - 2026-12-24 · MH-1558 · Norms of the FBiH law on material support of persons with disabilities (13/25 with 36/26) extracted: 192 norms on all 54 articles, 126 paragraphs and 63 items linked, none unread; the notes list the norms 36/26 changed.

@@ -1,0 +1,155 @@
+{
+ "issue": "MH-1531",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton Sarajevo kindergarten subsidy decree (9/20) against the canton's social protection law (38/14 to 13/25) and čl. 58 of the preschool law",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo",
+   "fingerprint": "95d2f397411d048f7e83c2a9561f4644ad4cb80dee4de8815fd5fe5af5db8ea8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+   "fingerprint": "3882fbea2ba2deed5c2fe1e9dce53efe97e32031c8c0bca9cf78f6fb6a7eac67",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Decree čl. 2 st. 5, 5–9 against the social protection law"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1531-ks-social-protection-kindergartens.md"
+    ],
+    "note": "'The Law': the canton's social protection law. Decree čl. 1–17 read against čl. 1–48, 120–147 and 156–191 of the Law, čl. 58 of the preschool law, čl. 44 of the state framework law and the FBiH laws 36/99 and 52/22. The Law within itself was not searched (MH-1563). Pairs dropped are in the leads file.",
+    "findings": [
+     "BIH-2123",
+     "BIH-2124"
+    ],
+    "related": [
+     "BIH-2106"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Decree čl. 5–8 with Law čl. 162–164"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1531-ks-social-protection-kindergartens.md"
+    ],
+    "note": "The groups are a finite list, but a schedule takes one act and the pair is of two. Not searched by the tool; read by hand: BIH-2124."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Decree čl. 6 st. 2 with Law čl. 163 and FBiH law 52/22 čl. 13 st. 1 tač. a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1531-ks-social-protection-kindergartens.md"
+    ],
+    "note": "Two limits as shares of two different pays (35 % of the average, 40 % of the lowest), in several acts. Not searched by the tool; read by hand: BIH-2123."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Decree čl. 5–8 with the conditions taken from the Law"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1531-ks-social-protection-kindergartens.md"
+    ],
+    "note": "Read. The two income limits of BIH-2123 can be met together, so čl. 6 has cases; čl. 5 tač. d with čl. 8 has none where the permanent assistance is refused already (Law čl. 22), but that is an exception, not the rule's own condition."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Decree čl. 9, 12, 14 with Law čl. 4, 5, 13a, 131"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1531-ks-social-protection-kindergartens.md"
+    ],
+    "note": "Read. Deciding, appeal, reporting a change within 15 days and the monthly reports can all be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Decree čl. 2 with the definitions of the Law and the FBiH law 36/99"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1531-ks-social-protection-kindergartens.md"
+    ],
+    "note": "definitions.py: 13 definitions, no circle, no pair of one term in one legal order. Decree čl. 2 st. 5 sends to both laws; no term it uses is defined in both.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo corpus/canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom corpus/fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Decree čl. 16, 17 (12 to 31 March 2020)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1531-ks-social-protection-kindergartens.md"
+    ],
+    "note": "Applications of those days give a right from 1 April (čl. 11), open cases end under the Decree (čl. 15), final decisions stand and the right rests on Law čl. 162 and 163. The decree of 23/02 was not read. The groups of preschool law čl. 58 the Decree does not name: a failure to implement at most, in the leads file.",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Decree čl. 16, 17 against the decree of 23/02"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1531-ks-social-protection-kindergartens.md"
+    ],
+    "note": "The end of the old decree (12. 3. 2020) and the first day of application of the new one (1. 4. 2020), read with čl. 11 and 15 and the Law. The pairs recorded govern together: Law čl. 162 to 164 stand as of 28/18, the federal law applies since 2022, Decree čl. 6 st. 2 as of 46/22 and čl. 8 as of 22/22.",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-1531-ks-social-protection-kindergartens.md"
+    ],
+    "note": "No quotas or shares that several duties set for parts of one whole; the subsidies of 100, 50 and 30 % are separate rights.",
+    "acts": [
+     "canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo"
+    ]
+   }
+  ]
+ }
+}
