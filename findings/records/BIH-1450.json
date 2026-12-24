@@ -3,7 +3,7 @@
   "title": "Competence of city and municipal administration bodies in Zapadnohercegovački kanton: set by decisions of the city or municipal council (Zakon o organizaciji tijela uprave čl. 5 st. 1) vs their scope of work set by the mayor's decision (čl. 45 st. 3, 46 st. 4, as amended by 6/20)",
   "kind": "duty_conflict",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-995. Addressee: the council and the mayor who set what a municipal service is competent for. Witness: a municipality gives its service for urban planning a new task; under čl. 5 st. 1 the council's decision settles the competence, under čl. 46 st. 4 the mayor's decision settles the scope of work, and the two may name different services. The law 6/20 moved the founding and the scope of these bodies to the mayor and left čl. 5 st. 1 as it was in 2006. Main doubt: 'nadležnost' in čl. 5 may mean the substantive tasks of local self-government and 'djelokrug' in čl. 45 and 46 only their division among the services; then both decisions can stand side by side. Priority, if they clash: čl. 45 st. 3 and 46 st. 4 are later (2020) and speak of the organising decision, so posterior points to the mayor.",
   "found_in": "MH-995",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1450",
+    "theorem": "BihLaw.Findings.Bih1450.not_genuine"
+  },
+  "rejected_reason": "No conflict, proved in Lean (MH-1043): BihLaw.Findings.Bih1450.not_genuine (and not_genuine_city; compatible: no collision in any unit). 'Nadležnost' in čl. 5 st. 1 and 'djelokrug' in čl. 45 st. 3 and 46 st. 4 are two matters, set by two different acts. The act keeps them apart for the canton's own bodies as well: their 'nadležnost' is set by the law regulating an administrative field (čl. 5 st. 1), their 'djelokrug' by the law on organisation and scope (čl. 35); were the words one, those two provisions of 2006 would clash too. Čl. 5 st. 1 names the council's decisions by their subject, the affairs of local self-government ('kojima se uređuju poslovi lokalne samouprave'), and čl. 45 and 46 name the decision 'o organizaciji i djelokrugu'. So the council decides what the administration is competent for and the mayor which body does it; the FBiH law on local self-government (49/06, 51/09) čl. 13 and 15 divides the two organs in the same way. What the rejection rests on: if čl. 5 were read as fixing the scope of work too, the provisions would collide (collide_if_same), and the later 6/20 would not order them, as amendments form one act with the law they amend."
 }

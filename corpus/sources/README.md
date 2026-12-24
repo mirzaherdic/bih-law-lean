@@ -119,6 +119,7 @@ Every section of the source records in this directory and the files that hold it
 | Bylaws on the personal number, subsequent entry and special travel documents (MH-1024) | `state` |
 | ŽZH: budget law (MH-1038) | `canton-zapadnohercegovacki` |
 | ŽZH: protection and rescue law 23/20, second search (MH-1041) | `canton-zapadnohercegovacki` |
+| Local self-government law (MH-1043) | `fbih` |
 | Županija Posavska: law on the attorney's office (MH-1059) | `canton-posavski` |
 | FBiH law on the Federal Attorney's Office (MH-1066) | `fbih` |
 | ŽZH: constitution, appointments law and two rulebooks (MH-1066) | `canton-zapadnohercegovacki` |

@@ -1339,3 +1339,21 @@ Krivični zakon Federacije Bosne i Hercegovine, built by `scripts/corpus/fbih_cr
 - **Bills, not adopted as far as found**: a draft new law (2014), a draft amending law (2016), a proposal (2022), all on parlamentfbih.gov.ba.
 - `propisi.ks.gov.ba` offers a '12-09' file that is Službeni glasnik **BiH** 12/09, another gazette. Law-firm copies were used to check the result, not as a source.
 - **Not searched**: the FBiH Constitutional Court's judgments on this law; bylaws made under it.
+
+## Local self-government law (MH-1043)
+
+`corpus/fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/fbih_local_self_government.py` (edit list
+`scripts/corpus/amendments/fbih-zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine.json`). Read on 2026-12-24.
+
+| Gazette | Source | Read |
+|---|---|---|
+| 49/06 (30. 8. 2006) | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm` (Croatian `34hrv.htm`, not used) | The text. Općina Ilijaš's copy, `https://www.ilijas.ba/SlDoc/sluzba07/ZakonoprinloksamoupFBiH.pdf`: the same words; čl. 44 in two paragraphs |
+| 51/09 (5. 8. 2009), decision of the High Representative of 29. 7. 2009 | `https://www.ohr.int/odluka-kojom-se-donosi-zakon-o-dopuni-zakona-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine-2/` | Applied: čl. 60a, financing of Mostar in 2009, spent |
+
+- **ohr.int** answers 406 to a request without a full browser User-Agent; the Internet Archive has the page (14. 5. 2026).
+- **Amendment check**: act lists of Službene novine FBiH 2006–2026 (`gazette_toc.py --match "PRINCIPIMA LOKALNE"`): only 49/06; the list of 51/09 prints two decisions of the
+  High Representative without their subject. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Bill, not adopted as far as found**: a draft amending law of 2020 (čl. 20a–20c, local communities), parlamentfbih.gov.ba.
+- **Not read**: the gazette pages; the judgments of the Constitutional Court of FBiH on the law. **Norms**: not extracted yet.
+- **Office work rulebooks, not found on an official site** (for BIH-1455): the Federal Minister of Justice's Pravilnik o kancelarijskom poslovanju u FBiH (73/19, listed again in 96/19, amended
+  91/23), and the ŽZH rulebook under ZOTU čl. 131 st. 4, which was to replace the Uredba o uredskom poslovanju (Narodne novine ŽZH 11/09, 1/20).

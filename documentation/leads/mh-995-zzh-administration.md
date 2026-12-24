@@ -69,3 +69,18 @@ full by MH-1036.
   feature's words only from the cited clause or a list's lead-in. Compared by hand: cantonal inspector × federal / cantonal law, municipal
   inspector × federal / cantonal / municipal regulation, administrative inspection × any. One overlap (čl. 128, special), no other.
 - **Dead rules, impossible duties, definitions, gaps, time.** Read over the whole act; see `documentation/screening/mh-995.json`.
+
+## Decided in MH-1043 (BIH-1450, 1451, 1452, 1455, 1459)
+
+The FBiH law on local self-government is now in the corpus (49/06, 51/09).
+
+| Id | Outcome | Ground |
+|---|---|---|
+| BIH-1450 | rejected | 'nadležnost' (čl. 5) and 'djelokrug' (čl. 35, 45, 46) are set by two different acts, for the canton's own bodies too |
+| BIH-1451 | proved, narrowed to administrative organisations | for the services 49/06 čl. 15 gives the organisation to the mayor (later and special): no conflict |
+| BIH-1452 | proved | the threshold binds municipalities on every reading; cities left out |
+| BIH-1455 | candidate | the collision depends on the content of two rulebooks, neither read |
+| BIH-1459 | candidate | when the authorisation of čl. 55 st. 3 begins is open; 6/20 čl. 7 replaced the sentence that kept the minister in office |
+
+6/20 moved the canton away from the federal text on purpose: 9/06 čl. 55 st. 3 read as 35/05 čl. 59 st. 3 does, and 9/06 čl. 131 sent office work to
+'županijskim i federalnim propisima'.

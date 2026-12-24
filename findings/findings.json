@@ -74928,7 +74928,7 @@
     "title": "Competence of city and municipal administration bodies in Zapadnohercegovački kanton: set by decisions of the city or municipal council (Zakon o organizaciji tijela uprave čl. 5 st. 1) vs their scope of work set by the mayor's decision (čl. 45 st. 3, 46 st. 4, as amended by 6/20)",
     "kind": "duty_conflict",
     "scope": "amendment",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -74961,15 +74961,20 @@
     ],
     "explanation": "Found in MH-995. Addressee: the council and the mayor who set what a municipal service is competent for. Witness: a municipality gives its service for urban planning a new task; under čl. 5 st. 1 the council's decision settles the competence, under čl. 46 st. 4 the mayor's decision settles the scope of work, and the two may name different services. The law 6/20 moved the founding and the scope of these bodies to the mayor and left čl. 5 st. 1 as it was in 2006. Main doubt: 'nadležnost' in čl. 5 may mean the substantive tasks of local self-government and 'djelokrug' in čl. 45 and 46 only their division among the services; then both decisions can stand side by side. Priority, if they clash: čl. 45 st. 3 and 46 st. 4 are later (2020) and speak of the organising decision, so posterior points to the mayor.",
     "found_in": "MH-995",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1450",
+      "theorem": "BihLaw.Findings.Bih1450.not_genuine"
+    },
+    "rejected_reason": "No conflict, proved in Lean (MH-1043): BihLaw.Findings.Bih1450.not_genuine (and not_genuine_city; compatible: no collision in any unit). 'Nadležnost' in čl. 5 st. 1 and 'djelokrug' in čl. 45 st. 3 and 46 st. 4 are two matters, set by two different acts. The act keeps them apart for the canton's own bodies as well: their 'nadležnost' is set by the law regulating an administrative field (čl. 5 st. 1), their 'djelokrug' by the law on organisation and scope (čl. 35); were the words one, those two provisions of 2006 would clash too. Čl. 5 st. 1 names the council's decisions by their subject, the affairs of local self-government ('kojima se uređuju poslovi lokalne samouprave'), and čl. 45 and 46 name the decision 'o organizaciji i djelokrugu'. So the council decides what the administration is competent for and the mayor which body does it; the FBiH law on local self-government (49/06, 51/09) čl. 13 and 15 divides the two organs in the same way. What the rejection rests on: if čl. 5 were read as fixing the scope of work too, the provisions would collide (collide_if_same), and the later 6/20 would not order them, as amendments form one act with the law they amend."
   },
   {
     "id": "BIH-1451",
-    "title": "Founding and scope of city and municipal administration bodies: by a decision of the council (FBiH Zakon o organizaciji organa uprave čl. 49 st. 4, 50 st. 3) vs by a decision of the mayor (Zapadnohercegovački kanton Zakon o organizaciji tijela uprave čl. 45 st. 3, 46 st. 4)",
+    "title": "Founding and scope of city and municipal administrative organisations (zavodi, directorates, agencies): by a decision of the council (FBiH Zakon o organizaciji organa uprave čl. 49 st. 4, 50 st. 3) vs by a decision of the mayor (Zapadnohercegovački kanton Zakon o organizaciji tijela uprave čl. 45 st. 3, 46 st. 4)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
-    "severity": "medium",
+    "severity": "low",
     "norms": [
       {
         "jurisdiction": "fbih",
@@ -75010,6 +75015,33 @@
       {
         "jurisdiction": "fbih",
         "rank": "law",
+        "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+        "article": "čl. 15 st. 1 alineja 7",
+        "quote": "utvrđuje organizaciju službi za upravu i drugih službi jedinice lokalne samouprave"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+        "article": "čl. 13 st. 2 alineja 18",
+        "quote": "obavlja i druge poslove utvrđene zakonom i statutom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/05",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+        "article": "čl. 34 st. 2",
+        "quote": "izuzetno, mogu se osnivati i u općini i gradu - općinama sa najmanje 50.000 stanovnika, ako za njihovim osnivanjem ima stvarne potrebe i ako postoje poslovi koji spadaju u nadležnost upravnih organizacija"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
         "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
         "gazette": "Službene novine Federacije BiH 35/05",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
@@ -75017,9 +75049,13 @@
         "quote": "Kanton, općina i grad dužni su svoje propise o upravi uskladiti sa odredbama ovog Zakona"
       }
     ],
-    "explanation": "Found in MH-995. Addressee: the council and the mayor of a municipality or city in the canton. Witness: a municipality in the canton founds a new service for administration; the federal law needs the council's decision, the cantonal law the mayor's. Applicability: 35/05 governs the organs of administration at every level in the Federation (čl. 1) and told the cantons to bring their own administration regulations into line with it within three months (čl. 154). Its čl. 49 st. 4 lets the canton's law add to the matter ('i odgovarajućim zakonom kantona') but itself names the council. Main doubt: another federal law on local self-government may give the organisation of the services to the mayor (6/20 may follow it); that law is not in the corpus and was not read. If it is later and covers the matter, čl. 49 st. 4 and 50 st. 3 would yield to it and the cantonal text would agree with federal law. The split of competence over local self-government (Constitution of the Federation) is a second doubt. Priority: two legal orders, so specialis and posterior do not order the norms.",
+    "explanation": "Found in MH-995; narrowed and proved in MH-1043. Addressee: the council and the mayor of a municipality or city in the canton. Witness: a municipality of 50,000 inhabitants founds a municipal agency for which there is a real need and whose tasks its services cannot do; the federal law needs the council's decision, the cantonal law the mayor's (conflict; conflict_city for a city). Services for administration are left out: the FBiH Zakon o principima lokalne samouprave (49/06, 51/09), read in MH-1043, gives the organisation of the 'službe za upravu' and other 'službe' to the mayor (čl. 15 st. 1). It is later than 35/05 and narrower, so within federal law it prevails (services_settled), and the cantonal law says the same (services_agree). Why the conflict remains for administrative organisations: čl. 15 speaks of 'službe' only; 'druge službe' are those of 35/05 čl. 54, which the mayor founds for expert and technical work, while zavodi, directorates and agencies are 'upravne organizacije' (35/05 čl. 49 st. 3); and the council keeps the tasks other laws give it (49/06 čl. 13 st. 2). Doubts: if 'druge službe' were read to include administrative organisations, the federal law would point to the mayor for them too and nothing would be left (organisations_settled_if_services). In practice the case is rare: 35/05 čl. 34 st. 2 allows such an organisation in a municipality only from 50,000 inhabitants, and no population figure for the canton was read; whether that threshold also binds cities is open (BIH-1452). Applicability: 35/05 governs the organs of administration at every level in the Federation (čl. 1) and told the cantons to align their own regulations with it (čl. 154). Its čl. 49 st. 4 lets the canton's law add to the matter ('i odgovarajućim zakonom kantona') but itself names the council. The split of competence over local self-government in the Constitution of the Federation is a further doubt; no judgment on it was read. Priority: two legal orders, so specialis and posterior do not order the norms.",
     "found_in": "MH-995",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1451",
+      "theorem": "BihLaw.Findings.Bih1451.conflict"
+    }
   },
   {
     "id": "BIH-1452",
@@ -75066,9 +75102,13 @@
         "quote": "Kanton, općina i grad dužni su svoje propise o upravi uskladiti sa odredbama ovog Zakona"
       }
     ],
-    "explanation": "Found in MH-995. Addressee: the municipality that founds an administrative organisation. Witness: a municipality of 20,000 inhabitants with a real need and suitable tasks founds a municipal agency: the cantonal law allows it, the federal law allows it only from 50,000 inhabitants. The cantonal provision copies the federal one and replaces the threshold by 'prvenstveno' (first of all) in the larger municipalities, so smaller ones are not shut out. Applicability: 35/05 governs the organs of administration at every level in the Federation (čl. 1) and told the cantons to bring their own administration regulations into line with it within three months (čl. 154). Doubts: the words 'općini i gradu - općinama sa najmanje 50.000 stanovnika' may bind the threshold to municipalities only and leave cities out, which does not touch the witness; the federal čl. 49 st. 3 allows municipal organisations without repeating the threshold, but refers to the criteria of čl. 35 and does not lift it. No population figure for the canton's municipalities was read. Priority: two legal orders, so specialis and posterior do not order the norms.",
+    "explanation": "Found in MH-995, proved in MH-1043. Addressee: the municipality that founds an administrative organisation. Witness: a municipality of 20,000 inhabitants with a real need, and suitable tasks its services cannot do, founds a municipal agency: the cantonal law allows it, the federal law allows it only from 50,000 inhabitants. The federal exception is exhaustive: by rule administrative organisations exist at the federal and cantonal level, and municipalities come in only 'izuzetno', named with their least size. The cantonal provision copies the federal one and replaces the threshold by 'prvenstveno' (first of all) in the larger municipalities, which gives them precedence and does not shut smaller ones out. Whom the threshold binds: in 'općini i gradu - općinama sa najmanje 50.000 stanovnika' it is tied to 'općinama', so it binds municipalities on every reading; whether cities are bound too is left open, and the proof claims nothing for them. Doubts: the federal čl. 49 st. 3 allows municipal organisations 'samo izuzetno' without repeating the threshold, but refers to the criteria of čl. 35 and does not lift it. The later FBiH Zakon o principima lokalne samouprave (49/06, 51/09) counts organising an efficient local administration among a municipality's own competences (čl. 8 st. 3), which federal law may limit (čl. 8 st. 2); it says nothing on administrative organisations. No population figure for the canton's municipalities was read. Applicability: 35/05 governs the organs of administration at every level in the Federation (čl. 1) and told the cantons to bring their own administration regulations into line with it within three months (čl. 154). Priority: two legal orders, so specialis and posterior do not order the norms.",
     "found_in": "MH-995",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1452",
+      "theorem": "BihLaw.Findings.Bih1452.conflict"
+    }
   },
   {
     "id": "BIH-1453",
@@ -75257,7 +75297,7 @@
         "quote": "Kanton, općina i grad dužni su svoje propise o upravi uskladiti sa odredbama ovog Zakona"
       }
     ],
-    "explanation": "Found in MH-995. Addressee: a cantonal or municipal body that keeps its files, fined under both laws if it does not keep them as prescribed (35/05 čl. 150 st. 1 tač. 15; cantonal čl. 136 st. 1 tač. 14). Witness: a municipal service registers a case; the federal law makes it follow the federal minister's regulation, the cantonal law the cantonal regulation. Applicability: the federal čl. 153 st. 1 names cantonal, municipal and city bodies itself, and čl. 145 has no reservation for a canton's law; 35/05 told the cantons to align their administration regulations with it (čl. 154). Main doubt: the canton may regulate the organisation of its own bodies under the Constitution of the Federation, and on that ground the federal minister's power over them could fall; no judgment saying so was read. The two regulations themselves were not read, so a clash of content is not claimed; where they agree, both can be followed. Priority: two legal orders, so specialis and posterior do not order the norms.",
+    "explanation": "Found in MH-995; examined in MH-1043 and left a candidate. Addressee: a cantonal or municipal body that keeps its files, fined under both laws if it does not keep them as prescribed (35/05 čl. 150 st. 1 tač. 15; cantonal čl. 136 st. 1 tač. 14). Witness: a municipal service registers a case; the federal law makes it follow the federal minister's regulation, the cantonal law the cantonal regulation. May the canton regulate this for its own bodies? The federal čl. 153 st. 1 names cantonal, municipal and city bodies itself, čl. 145 has no reservation for a canton's law, and čl. 154 told the cantons to align their regulations. The Constitution of the Federation does not list administration among the exclusive federal competences (čl. III.1) and leaves the rest to the cantons (čl. III.4), so the federal minister's power over cantonal bodies could be challenged; until the Constitutional Court finds so, the federal law applies. This doubt does not by itself remove the pair. The departure is deliberate: until 6/20 the cantonal čl. 131 sent office work to 'županijskim i federalnim propisima'; 6/20 čl. 23 left only the cantonal ones. Why it is not proved: both ministers can issue their regulation, and a body can follow both as long as the two agree. A collision needs a point on which they differ, and neither was read: the federal Pravilnik o kancelarijskom poslovanju (73/19, 96/19, amended 91/23) and the canton's rulebook under čl. 131 st. 4 were not found on an official site. With both texts the pair can be proved on such a point, or rejected if there is none. Priority: two legal orders, so specialis and posterior do not order the norms.",
     "found_in": "MH-995",
     "found_at": "2026-12-23"
   },
@@ -75476,7 +75516,7 @@
         "quote": "Do imenovanja novog ministra, kao i u slučaju smrti ministra ili duže spriječenosti ministra u obavljanju dužnosti, rukovođenje ministarstvom, s pravima i obvezama utvrđenim u odredbama članka 52. i 53. ovoga Zakona, vrši rukovodeći državni službenik tog ministarstva kojeg rješenjem zato ovlasti Vlada Županije."
       }
     ],
-    "explanation": "Found in MH-995. Addressee: the minister who has resigned and the civil servant the Government authorises. Witness: a cantonal minister hands in a resignation on 1 March and the prime minister accepts it on 20 March. In between the federal law keeps the minister in office; the cantonal law, which says nothing of acceptance, gives the leadership to an authorised civil servant 'do imenovanja novog ministra'. A regulation signed on 10 March has two possible signatories. Applicability: the federal čl. 59 st. 2 names the cantonal minister itself. Main doubt: čl. 55 st. 3 does not say when the authorisation begins; read to begin only when the office is vacant, that is from the acceptance, the two provisions follow each other and nothing clashes. Priority: two legal orders, so specialis and posterior do not order the norms.",
+    "explanation": "Found in MH-995; examined in MH-1043 and left a candidate, because the text allows two readings. Addressee: the minister who has resigned and the civil servant the Government authorises. Witness: a cantonal minister hands in a resignation on 1 March and the prime minister accepts it on 20 March. In between the federal law keeps the minister in office; a regulation signed on 10 March may have two possible signatories. Applicability: the federal čl. 59 st. 2 names the cantonal minister itself. The question is when the authorisation of čl. 55 st. 3 begins; it says only when it ends ('Do imenovanja novog ministra'). Reading 1, from the resignation (a clash): st. 3 follows the paragraphs on handing in the resignation, and the cantonal law nowhere mentions acceptance. Until 2020 its čl. 55 st. 3 read as the federal one ('Ministar koji je podnio ostavku ostaje na dužnosti do dana kada tijelo … prihvati ostavku'); 6/20 čl. 7 replaced that sentence with the present one. Reading 2, from the vacancy (no clash): 'novog ministra' supposes that the former one has left, and the cases put beside it, death and long incapacity, are those in which no minister can act; while there is a minister, the minister leads the ministry (čl. 52). The federal rule then fills the silence on when the office ends, and the two follow each other. The Government, which must first give the authorisation and has no time limit for it, can also avoid the clash by waiting for the acceptance. Neither the canton's constitution nor its appointments law regulates a minister's resignation. The explanatory memorandum of 6/20, or the practice of the Government, could decide between the readings; neither was read. Priority: two legal orders, so specialis and posterior do not order the norms.",
     "found_in": "MH-995",
     "found_at": "2026-12-23"
   },
