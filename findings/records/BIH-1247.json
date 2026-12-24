@@ -59,9 +59,40 @@
       "article": "čl. 2",
       "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
       "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 2 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "predstavljaju osnovne službene evidencije o ličnim stanjima građana"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 3 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Matične knjige, matični registar, izvodi iz matičnih knjiga i uvjerenja koja se izdaju na osnovu matičnih knjiga i matičnog registra su javne isprave."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 6 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "dužni su dokaz o tim činjenicama i podacima pribaviti po službenoj dužnosti od organa uprave općine i grada nadležnog za matične knjige"
     }
   ],
-  "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The family of BIH-1191 (Zapadnohercegovački kanton) and BIH-0901. Addressees: the Ministry and the applicant. Birth and citizenship are facts in registers that municipal bodies keep; the cantonal law allows the Ministry to ask the applicant for the certificates, ZUP forbids it and has the body obtain the data. Witness: a citizen born in Livno who finished secondary school in Split asks for recognition, and the Ministry asks for a birth certificate. The Ministry honours both by not using its permission. Čl. 158 st. 4 and the second sentence of čl. 14 were written by 61/22. Doubts: (1) for a person born abroad there may be no domestic register, and then nothing collides; (2) čl. 19 keeps the cantonal rule where it differs, but ZUP čl. 2 admits a departure only by a special federal law; (3) čl. 19 cites the ZUP of 2/98 and 48/99, before 61/22; read as a dynamic reference; (4) 'tražiti' could be read as asking for a certificate the applicant already holds. Paragraphs are counted by position (meta.json). Text: corpus/canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava (11/06 with 5/09 applied; not an official consolidated text).",
+  "explanation": "Formalized and proved in MH-964 (BihLaw.Findings.Bih1247.conflict : GenuineConflict); awaits the cross-check. Family of BIH-1191 and BIH-0901, with a permission in place of their duty. Addressees: the Ministry and the applicant. The cantonal law lets the Ministry, if it finds it needed, ask the applicant for a birth certificate or a certificate of citizenship; ZUP čl. 158 st. 4 forbids requiring a party to obtain public documents on facts in official records and has the body obtain the data itself (also čl. 14). Witness: a citizen born in Livno and entered in its register of births finished secondary school in Split and asks for recognition; the Ministry finds a birth certificate needed, and the applicant has none. The Ministry honours both by not using its permission (both_can_be_met). Official records: the registers of births and of citizens are 'osnovne službene evidencije' kept by the municipality or city (Zakon o matičnim knjigama čl. 2 st. 1, 7 st. 1), extracts from them are public documents (čl. 3 st. 1), and čl. 6 st. 3 itself obliges bodies deciding on a citizen's request to obtain the proof ex officio. Limits and doubts: (1) a person born abroad and not entered in a register here is outside the federal norm (apart_without_record), as are the foreign school documents čl. 8 also names; (2) a certificate the applicant already holds is left outside it too (apart_if_held); on the reading that 'tražiti' covers only such certificates nothing collides (apart_if_only_held), but the text draws no such line; (3) čl. 19 applies the ZUP where the cantonal law does not say otherwise, so the cantonal law does not give way, and the ZUP gives way only to a special federal law (čl. 2); (4) čl. 19 cites the ZUP of 2/98 and 48/99, before 61/22 wrote čl. 158 st. 4 and the second sentence of čl. 14; the ZUP binds cantonal bodies of its own force (čl. 1 st. 1), so nothing turns on whether that citation is dynamic. Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). Paragraphs are counted by position (meta.json). Text: corpus/canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava (11/06 with 5/09 applied; not an official consolidated text).",
   "found_in": "MH-883",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1247",
+    "theorem": "BihLaw.Findings.Bih1247.conflict"
+  }
 }

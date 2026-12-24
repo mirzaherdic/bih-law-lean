@@ -3,7 +3,7 @@
   "title": "Candidate in a Kanton 10 school's competition that the education inspector annuls: no right of appeal (Zakon o prosvjetnoj inspekciji čl. 28 st. 2, from 10/26) vs a party has the right to appeal a first-instance decision, excluded only by law and only if protection is otherwise ensured (FBiH Zakon o upravnom postupku čl. 11 st. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -59,9 +59,50 @@
       "article": "čl. 2",
       "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
       "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 6",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Ako protiv prvostepenih rješenja iz ovog člana žalba nije dopuštena, neposredno se može pokrenuti upravni spor kod nadležnog suda."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 2 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Pravo pokretanja upravnog spora ima pojedinac ili pravno lice ako smatra da mu je upravnim aktom povrijeđeno neko pravo ili neposredni lični interes zasnovan na zakonu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 9 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Upravni spor može se pokrenuti i protiv prvostepenog upravnog akta, ako zakonom nije dopuštena žalba na taj akt u upravnom postupku."
     }
   ],
-  "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). Addressees: a person who took part in the competition and the Ministry, which receives the appeal. By 10/26, in force on 26 August 2026, the inspector may annul a school's competition (čl. 15 st. 1 tač. c), and those who took part have no appeal. Witness: a teacher selected in a competition in Livno, whose rival lodged the submission that started the inspection, wants to appeal the decision that annuls it. ZUP gives the party an appeal and lets a law exclude it only where rights are protected otherwise; the cantonal law names no other protection. Doubts, which are weighty: (1) ZUP čl. 222 st. 2 leaves the right of appeal against decisions under cantonal law to the cantonal law, so the exclusion is by law, and st. 6 then opens the administrative dispute, which may be the other protection čl. 11 asks for; (2) čl. 28 st. 2 declares that the annulment does not decide on the participants' rights, so they may be no parties at all; whether a law may say so of a selected candidate is the core question; (3) čl. 28 st. 2 lets the head of the school appeal, who may defend the selection. The constitutional right to an effective remedy was not compared. Text: corpus/canton-10/zakon-o-prosvjetnoj-inspekciji (9/14 with 10/26 applied; not an official consolidated text).",
+  "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). Addressees: a person who took part in the competition and the Ministry, which receives the appeal. By 10/26, in force on 26 August 2026, the inspector may annul a school's competition (čl. 15 st. 1 tač. c), and those who took part have no appeal. Witness: a teacher selected in a competition in Livno, whose rival lodged the submission that started the inspection, wants to appeal the decision that annuls it. ZUP gives the party an appeal and lets a law exclude it only where rights are protected otherwise; the cantonal law names no other protection. Doubts, which are weighty: (1) ZUP čl. 222 st. 2 leaves the right of appeal against decisions under cantonal law to the cantonal law, so the exclusion is by law, and st. 6 then opens the administrative dispute, which may be the other protection čl. 11 asks for; (2) čl. 28 st. 2 declares that the annulment does not decide on the participants' rights, so they may be no parties at all; whether a law may say so of a selected candidate is the core question; (3) čl. 28 st. 2 lets the head of the school appeal, who may defend the selection. The constitutional right to an effective remedy was not compared. Text: corpus/canton-10/zakon-o-prosvjetnoj-inspekciji (9/14 with 10/26 applied; not an official consolidated text). Decided in MH-964: doubt (1) holds; see rejected_reason. What remains: if a court refused a selected candidate standing because of čl. 28 st. 2, the finding should be reopened (collide_if_court_closed). ZUP čl. 222 st. 3 (an appeal excluded only for especially justified reasons) speaks to the legislator and was not made part of the pair.",
   "found_in": "MH-883",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1246",
+    "theorem": "BihLaw.Findings.Bih1246.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-964): BihLaw.Findings.Bih1246.not_genuine (compatible). ZUP čl. 11 st. 1 itself lets a law exclude the appeal if rights are protected otherwise, and both conditions hold. The right of appeal against decisions under cantonal laws is regulated by the cantonal law (ZUP čl. 222 st. 2), so čl. 2, which reserves departures from the ZUP to federal laws, is not in play. The other protection is given by federal law directly: where no appeal is allowed the administrative dispute is open at once (ZUP čl. 222 st. 6, Zakon o upravnim sporovima čl. 9 st. 2) to whoever considers a right or direct interest violated, those who took part in the procedure included (čl. 2 st. 1). A participant who is no party (ZUP čl. 48) has no appeal under the ZUP to begin with (apart_if_no_party). The pair collides only if the cantonal sentence that the annulment decides on nobody's rights also closes the court (collide_if_court_closed); who may sue is settled by the federal law on administrative disputes, and the sentence stands in the article on appeals."
 }

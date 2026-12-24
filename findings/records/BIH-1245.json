@@ -59,9 +59,31 @@
       "article": "čl. 2",
       "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
       "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o prosvjetnoj inspekciji",
+      "gazette": "Narodne novine Hercegbosanske županije 9/14, 10/26",
+      "article": "čl. 25 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/08/Zakon-o-izmjenama-i-dopunama-Zakona-o-prosvjetnoj-inspekciji.pdf",
+      "quote": "osim u slučajevima iz članka 28. stavka (4) i članka 29. ovog Zakona"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o prosvjetnoj inspekciji",
+      "gazette": "Narodne novine Hercegbosanske županije 9/14, 10/26",
+      "article": "čl. 28 st. 4",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20prosvjetnoj%20inspekciji.pdf",
+      "quote": "Takvo se rješenje dostavlja u roku od tri (3) dana od dana zaključenja zapisnika."
     }
   ],
-  "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). Twin of BIH-1189 (Zapadnohercegovački kanton, eight days instead of fifteen). Addressee: the inspector who decides orally. Both rules cover the same urgent cases (public peace and safety, immediate danger to life, health or property). The cantonal law asks for a written decision only at a party's request, and lets it come up to 75 days after the oral one; ZUP requires it within eight days, with or without a request. Witness: on 1 March an inspector orally forbids work in a dangerous classroom and enters it in the record; nobody asks for a written decision, and on 10 March there is none. Writing the decision within eight days unasked meets both, so the clash is a permission against a duty. Doubts: (1) the permission is an a contrario reading of 'na zahtjev stranke'; (2) čl. 4 st. 7 keeps the cantonal rule where the two differ, but ZUP čl. 2 admits a departure only by a special federal law and čl. 1 st. 2 only cantonal rules that conform to it; (3) the entry in the record is written, but is no decision with reasons and instruction on appeal. The three days of Zakon o inspekcijama čl. 124 are not part of the pair (that law yields to special laws, čl. 6 st. 1). Text: corpus/canton-10/zakon-o-prosvjetnoj-inspekciji (9/14 with 10/26 applied; not an official consolidated text).",
+  "explanation": "Formalized and proved in MH-964 on a stated reading (BihLaw.Findings.Bih1245.conflict, on Reading.writtenOnlyOnRequest; genuine: cantonal against federal law, unsettled_of_order_ne); awaits the cross-check. Twin of BIH-1189 (fifteen days instead of eight). Addressee: the education inspector who decides orally. Both rules cover the same urgent cases (public peace and safety, immediate danger to life, health or property). The cantonal law asks for a written decision only at a party's request, and lets it come up to 75 days after the oral one; ZUP čl. 212 requires it within eight days of the oral one, with or without a request. Witness: an inspector orally forbids work in a dangerous classroom and enters it in the record; nobody asks for a written decision, and after the eighth day there is none: allowed by čl. 29 st. 4, late under ZUP čl. 212 (collide_unrequested). With a request on any day the fifteen days from it also run past the federal eight (collide_requested). Writing the decision within eight days unasked meets both (both_can_be_met), so the clash is a permission against a duty. The reading: that nothing need be written without a request is drawn a contrario from 'na zahtjev stranke'. For it: st. 3 names what is owed at once, the entry in the record; the 60 days for a request would have no use if a written decision were due on the eighth day anyway; čl. 25 st. 2 takes the decisions of čl. 29 out of the general duty to serve a decision; and the ZUP itself has both models, written if the party asks (čl. 211 st. 2) and always written (čl. 212). Two other readings: (a) st. 4 only gives a right to be handed the decision and ZUP čl. 212 applies beside it through čl. 4 st. 7: nothing collides (no_collision_besidesZup); (b) čl. 28 st. 4 (service within three days of closing the record) covers oral decisions too: nothing collides unless the record is closed after the fifth day (no_collision_threeDays, collide_threeDays); not taken, because čl. 25 st. 2 names čl. 28 st. 4 and čl. 29 as two cases. A cross-check that takes (a) or (b) should not certify on this witness. Priority: čl. 4 st. 7 keeps the cantonal rule where the two differ, so it does not give way; the ZUP gives way only to a special federal law (čl. 2) and asks cantonal rules to conform to it (čl. 1 st. 2). The entry in the record is written, but it is not the written decision čl. 212 asks for. The three days of Zakon o inspekcijama čl. 124 are not part of the pair (whether that law reaches the education inspection is the open reading of BIH-1244). Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). Text: corpus/canton-10/zakon-o-prosvjetnoj-inspekciji (9/14 with 10/26 applied; not an official consolidated text).",
   "found_in": "MH-883",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1245",
+    "theorem": "BihLaw.Findings.Bih1245.conflict"
+  }
 }

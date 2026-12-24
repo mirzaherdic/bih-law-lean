@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-964 · Certify Kanton 10 education inspection and recognition (MH-883 batch 2): BIH-1244, 1245, 1247 proved; BIH-1246, 1248 rejected with theorems
 - 2026-12-24 · MH-961 · Proved BIH-1208 and 1209 (Kanton Sarajevo preschool law: EMIS rulebook and online-work methodology, periods counted from 'ovog zakona' that ended before the duties were written) and BIH-1210 (adult education law čl. 64: two fine ranges for one offence) once; cross-check filed
 - 2026-12-24 · MH-962 · Kanton Sarajevo adult education law: BIH-1211 proved (cross-check filed); BIH-1212, 1213 (no collision) and 1214 (the canton's law gives way to special laws, unlike its twins BIH-1039, 1152) rejected with Lean theorems
 - 2026-12-24 · MH-1251 · Ingested the FBiH Family Law (Porodični zakon 35/05 with 31/14 and the judgment U-22/16; correction 41/05 not found): 388 articles, 962 norms, new legal domain 'Family law'. Its rules on names compared with the laws on personal names and registers: candidate BIH-1703. Follow-ups MH-1254 (whole-law search), MH-1255 (certify), MH-1256 (41/05).

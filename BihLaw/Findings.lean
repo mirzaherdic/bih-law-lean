@@ -1198,6 +1198,11 @@ import BihLaw.Findings.Bih1211
 import BihLaw.Findings.Bih1212
 import BihLaw.Findings.Bih1213
 import BihLaw.Findings.Bih1214
+import BihLaw.Findings.Bih1244
+import BihLaw.Findings.Bih1245
+import BihLaw.Findings.Bih1246
+import BihLaw.Findings.Bih1247
+import BihLaw.Findings.Bih1248
 import BihLaw.Findings.Bih1290
 import BihLaw.Findings.Bih1632
 
