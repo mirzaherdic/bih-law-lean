@@ -3,7 +3,7 @@
   "title": "Admission of a trainee (vježbenik) to a Kanton 10 public employer for up to six months, under an employment programme or in a declared disaster: the mandatory public notice applies to trainees too (K10 Uredba o postupku prijema 4/23 čl. 16) vs admission without a public notice (čl. 5 tač. b–d)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Found in MH-1004 (schedule k10-uredba-4). Addressee: a public employer of Kanton 10 under čl. 1 st. 1. Čl. 16 says that the procedure of the decree includes the mandatory public notice also when a trainee is admitted, and names no exception. Čl. 5 lets the employer admit without a notice for a fixed term of up to six months, once in a calendar year for a post (tač. b), for a fixed term under the programmes of the public employment services (tač. c), and for up to twelve months during a declared disaster, epidemic or state of emergency (tač. d). Trainees are always employed for a fixed term, of a year at most (cantonal Zakon o radu čl. 32 st. 3), so the cases meet. Witness: a public institution of the canton employs a trainee with secondary education for a traineeship of six months, the first admission to that post in the year, without a notice; or a trainee whose employment a public service co-finances under its programme. Čl. 5 allows it, čl. 16 asks for the notice. Priority: one act, one date. Čl. 5 is an exception 'od odredbe članka 4.' only and does not name čl. 16. Neither is the more special: čl. 16 is narrower by the person, čl. 5 by the length or the programme, and each also covers cases the other does not (a year's traineeship outside any programme; a five-month contract with an experienced worker). Doubt, a serious one: čl. 16 may only extend the procedure 'propisan ovom uredbom', with its exceptions, to trainees; then čl. 5 applies to them as well and nothing clashes. Against it, čl. 4 st. 1 already covers every fixed-term admission, trainees included, so on that reading čl. 16 adds nothing beyond clarity. The FBiH decree has no counterpart of čl. 16. Severity medium: short and co-financed traineeships are common, and an admission without a notice outside čl. 5 is fined (čl. 19 st. 1 a). Text: Narodne novine HBŽ 4/23 as published, no amendment found (MH-974; the issues of 2026 were not read).",
   "found_in": "MH-1004",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1473",
+    "theorem": "BihLaw.Findings.Bih1473.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1046): BihLaw.Findings.Bih1473.not_genuine. Čl. 16 sets no notice duty of its own: it says that the 'postupak prijema u radni odnos propisan ovom uredbom' includes the notice for trainees too, and that procedure is the duty of čl. 4 with the exceptions of čl. 5, which cover the 'prijem u radni odnos' of anybody. Čl. 19 st. 1 tač. a confirms it: the fine for an admission without a notice applies 'osim u slučajevima predviđenim odredbom članka 5. ove uredbe', with no word on trainees. That čl. 16 then only makes clear what čl. 4 st. 1 covers does not count against this, since the cantonal labour law has a separate rule for a trainee's contract (čl. 32). Čl. 16 keeps its effect outside čl. 5, as for a traineeship of a year (notice_for_year). The reading not taken, čl. 16 as a rule of its own without exceptions, would be a genuine conflict (genuine_if_no_exceptions)."
 }
