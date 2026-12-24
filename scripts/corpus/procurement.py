@@ -573,7 +573,7 @@ def prepare(act: dict, lines: list[str]) -> tuple[list[str], list[str]]:
     if act.get("end_line"):   # the signature line, matched exactly ("Predsjedavajući" also starts a paragraph)
         lines = lines[:lines.index(act["end_line"])]
     if act.get("reader") == "fbih_register":
-        lines, joins = fbih_register.unwrap(lines, numbers=False)
+        lines, joins = fbih_register.unwrap(lines, numbers=False, keep=act.get("keep", ()))
         if joins:
             notes.append(f"Lines the register's page breaks inside a sentence joined ({len(joins)}×): "
                          + "; ".join(joins) + ".")

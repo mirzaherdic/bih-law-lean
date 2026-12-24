@@ -799,7 +799,7 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
     panel (čl. 25 st. 3: three judges) and on appeals against decisions other than judgments (čl. 337) are not among those applied.
 - **Leads, not findings.** čl. 389 cites čl. 298 tač. d) to f), which 9/09 čl. 108 made c) to e) (LINT-00187). čl. 149 st. 4 cites čl. 240 st. 2 (59/14) for a panel's statement ('izjavu kolegija
   tužilaštva'), but since 74/20 čl. 240 st. 2 gives that step to the chief prosecutor. čl. 450 st. 1 speaks of 'the panel
-  provided in čl. 25 st. 5' (st. 6 before 9/09 čl. 141), but st. 5 names single judges; the panel is in st. 6. Glava XXVII (juveniles, čl. 361–395) was never repealed in words, though 7/14 regulates the same matter.
+  provided in čl. 25 st. 5' (st. 6 before 9/09 čl. 141), but st. 5 names single judges; the panel is in st. 6. Glava XXVII (juveniles, čl. 361–395) was never repealed in words, though 7/14 regulates the same matter: next section.
 - **Leads of čl. 1–64 and 162–227 (MH-1293), not findings.**
   - čl. 212 st. 1 (second and third sentence, 9/09 čl. 67) and st. 2 (35/03) regulate the same proposal of mediation twice, almost word for word.
   - čl. 221 interrupts the proceedings for any mental illness after the offence; čl. 409 st. 1, which it cites, only where the accused cannot take part because of it.
@@ -812,6 +812,60 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
 - **Misdemeanour cases, chapters left out.** Of čl. 1–64 and 162–227, Zakon o prekršajima čl. 18 st. 2 does not list Glava II (čl. 21), IV Odjeljak 1, 4 and 5
   (čl. 24–25, 34–38), VI (čl. 45–52), XIII (čl. 177–181), XV (čl. 192–198) and XVIII (čl. 219–227): a norm of theirs is not a norm of misdemeanour
   proceedings by that reference. Restoration to the previous state (čl. 174–176) is in Glava XII, which it lists, beside its own čl. 93–95 (three months, no eight days).
+
+## Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku FBiH (MH-1297)
+
+Acts: `fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku`,
+`fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine` (ZKP below)
+
+- **Text.** 7/14 with 74/20 (čl. 130 st. 1). In force February 2014, applied a year later (čl. 202). Norms are not extracted yet. 'Sudija' and 'tužitelj' are
+  the judge and the prosecutor for juveniles (čl. 8); 'vijeće iz člana 17. stav (3)' is the panel of three outside the trial; 'organ socijalnog staranja' is used
+  beside 'organ starateljstva' (čl. 12 i), j)). The act covers substantive law (čl. 23–71), procedure (72–123), enforcement (124–184) and adults tried for
+  offences against children (185–191).
+- **Relation to ZKP Glava XXVII (čl. 361–395).** No act read here repeals Glava XXVII. 7/14 čl. 201, titled 'Prestanak važenja', only says that ZKP and
+  others 'uskladit će se' before 7/14 applies; 59/14 and 74/20 amended ZKP later and left Glava XXVII alone (last changed by 9/09). 7/14 has its own rule of precedence:
+  ZKP applies where 7/14 does not provide otherwise (čl. 11) and as far as not contrary to it (čl. 72 st. 1). It is also later and special. So where both regulate a
+  matter differently, 7/14 governs proceedings within its scope, and such a pair is as a rule **not a conflict** but a stale chapter left standing. ZKP čl. 361 st. 1 claims
+  for Glava XXVII the same precedence over the rest of ZKP only, not over another law. Open: whether a rule of Glava XXVII on which 7/14 is silent still applies through čl. 11.
+- **The two texts side by side** (read in full, both as in `corpus/`):
+
+| Matter | ZKP Glava XXVII | 7/14 |
+|---|---|---|
+| Persons | under 21 when proceedings start or at trial (361 st. 1) | under 23 (72 st. 1); some protective rules not from 21 (72 st. 2); court's jurisdiction ends at 23 (14) |
+| Who starts and leads the preparatory stage | prosecutor's request to the judge, who leads it (372 st. 1, 375–377) | prosecutor, by order (75, 91 st. 1); the judge has the powers of the preliminary proceedings judge (91 st. 2) |
+| Its length | no limit | 90 days, then ZKP čl. 239 and 240 (91 st. 3); čl. 240 since 74/20: six months, extended by the chief prosecutor |
+| Panels | judge alone; panel of three on appeals (372) | judge alone (17 st. 1); three judges on appeals and outside the trial (17 st. 3), in second instance (17 st. 2), in third (17 st. 4, 118) |
+| Offences both as a juvenile and as an adult | panel that tries adults (367) | juvenile judge, or a panel of three with at least one (80) |
+| Joined with an adult's case | under ZKP's general rules (366 st. 2) | under ZKP and 7/14, judge or panel presided by the juvenile judge (79 st. 2, 3) |
+| Observation up to 30 days before proceedings | ordered by the prosecutor with the guardianship body (373 st. 2) | by the court on the prosecutor's proposal (89 st. 2) |
+| Temporary placement | judge may order it (378) | on the prosecutor's proposal; appeal in 24 hours, decided in 24 hours, not suspensive (94) |
+| Custody: grounds | ZKP čl. 146 st. 1 a) to c) (379 st. 1) | the same (99 st. 1); only after the measures of prohibition and placement (98) |
+| Custody: judge's order | one month, review every 15 days (379 st. 2) | 30 days, review every 10 days (100 st. 1); appeal in 24 hours (99 st. 4) |
+| Custody: panel's extension | two more months (379 st. 3) | 30 more days; appeal to the second-instance panel, decided in 24 hours (100 st. 2) |
+| Custody: after the preparatory stage | six more months, review monthly (379 st. 4) | two more months, review monthly (101) |
+| Custody: after an institutional measure or juvenile prison is imposed | no rule | two more months; 30 days more if the decision is quashed (102 st. 2) |
+| Prosecutor's reasoned proposal | 8 days from receiving the file; silence for two months counts as withdrawal (381) | 8 days after the preparatory stage (104 st. 1); no such presumption |
+| Setting the session or trial | 8 days from the proposal; extension with the court president's leave (388 st. 1) | the same, also from the panel's decision (108 st. 1, 114 st. 1) |
+| Withdrawal by the prosecutor | an educational measure may still be imposed (389 st. 1) | not in 113 st. 1; perhaps a ground to stop (next point) |
+| Written decision | 8 days, 15 in complex cases (388 st. 3) | the same (114 st. 3) |
+| Costs and civil claim | only with juvenile prison (390) | also with a measure or none, if the juvenile has income or property (115 st. 3) |
+| Appeal | 8 days (391 st. 1); relatives and counsel even **against** the juvenile's will ('protiv', 391 st. 2) | 8 days (116 st. 1); **without** it ('bez', 116 st. 2), withdrawn only with consent (116 st. 3) |
+| Worse outcome on appeal | only if the prosecutor's appeal proposes it (392) | the same (117); then an appeal to a third instance (118) |
+| Social worker as a witness | exempt (365) | not exempt, but not on facts of the offence learnt from the juvenile (78 st. 2, 3) |
+
+- **The stale reference to ZKP čl. 298.** 7/14 čl. 102 st. 1 and čl. 113 st. 2 stop proceedings on 'člana 298. tač. c), e) i f)'. 9/09 čl. 108 deleted b) of čl. 298
+  and moved c)–f) to b)–e), although 7/14 čl. 11 cites ZKP with 9/09. Read by the letters before 9/09 they are the prosecutor's withdrawal, a final decision on the same act, and amnesty,
+  limitation or another bar (today b), d), e)). Read by today's letters they are the missing approval and amnesty or limitation, and f) names nothing: withdrawal and
+  a final decision drop out. ZKP čl. 389 st. 2 cites 'd) do f)', which before 9/09 left withdrawal out, in line with its st. 1. So on withdrawal the two laws differ on the older
+  letters. An open term for any formalization: do not pick a reading silently.
+- **Leads, not findings.** čl. 2 st. 3 defines the juvenile as 16 to 18 at the time of the offence and only such a person can be sanctioned; čl. 3 st. 1 calls a child of 14 to 16 a younger
+  juvenile, and čl. 30 st. 2 has measures imposed on them (all three copies print 16; likely a slip for 14). čl. 163 st. 4 excludes 'člana 164. stav (4)', on equal treatment, where the
+  age limit of 23 is in st. (6), parallel to čl. 169 st. (4). čl. 178 st. 1 and 3 speak of 'uvjetima otpusta' for 'uvjetnom otpustu'. čl. 107 st. 3 has the judge deliver the file to 'sudiji'; st. 2 has the panel
+  decide preliminary objections, in ZKP čl. 248 st. 3 a judge does. ZKP čl. 391 st. 1 allows an appeal against the decision stopping proceedings '(član 283. stav 2.)', which is on
+  imprisoning a witness; the decision is in čl. 389 st. 2.
+- **Krivični zakon** (MH-1292). Its chapter on juveniles (čl. 79–109) stood beside 7/14 until 58/25 čl. 19 deleted it. čl. 113 on the enforcement of juvenile prison remains, reworded by 58/25 čl. 22: conditional
+  release after a third of the sentence but not before **one year** (st. 5), where 7/14 čl. 53 st. 1 says not before **six months**; also places of enforcement by age (čl. 113 st. 1, 2; 7/14 čl. 176, 177). A lead: the code
+  is later here, 7/14 is special and applies the code only where it does not provide otherwise (čl. 11).
 
 ## Zakon o dugu, zaduživanju i garancijama u Federaciji BiH (MH-1081)
 

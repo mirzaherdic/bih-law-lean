@@ -1274,8 +1274,26 @@ this court as 'PRESUDU' without the law's name; the judgments not matched yet: M
   Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
 - **Bill, not adopted**: Government proposal of 18. 11. 2025, `https://fbihvlada.gov.ba/uploads/documents/prijedlog-zakona-krivicni-postupak-b_1763980635.pdf`.
 - **Not searched**: the FBiH Constitutional Court's judgments on this law.
-- **Not ingested**: Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku, 7/14 with 74/20 (register, `2014/zakoni/4.html`). Its čl. 201
-  is titled 'Prestanak važenja' but only says that this law and others 'uskladit će se' before it applies; no act repealing Glava XXVII was found.
+- **Juveniles**: Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku, 7/14 with 74/20: next section. No act repealing Glava XXVII
+  was found.
+
+## FBiH law on children and juveniles in criminal proceedings (MH-1297)
+
+`corpus/fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku`, built by `scripts/corpus/fbih_juveniles.py`. Read on 2026-12-24.
+
+| Text | Where | Use |
+|---|---|---|
+| 7/14 (29. 1. 2014), Bosnian | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html` | The text; a copy, not a gazette page. Lines broken inside sentences; two lines printed twice |
+| 7/14, Croatian | register, `2014/zakoni/4h.html` | Read where the Bosnian page is odd (čl. 2, 25, 58, 102), not used |
+| 7/14 as adopted | Parliament of FBiH, `https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20maloljetnicima.pdf` (text layer) | Compared word by word: only spellings differ, and the paragraph numbers of čl. 116 |
+| 74/20 (16. 10. 2020) | register, `2020/Zakoni/13.htm` | Applied (čl. 130 st. 1). The list page `zakoni registar 2020.htm` answers 404; the act pages answer by number |
+
+- **Amendment check**: act lists of Službene novine FBiH 2010–2026 (`gazette_toc.py --gazette fbih`, match MALOLJET): 74/20 only.
+  Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Bylaws, titles seen in the act lists, not ingested**: education programme 26/14; Pravilnik o disciplinskoj odgovornosti maloljetnika … and Pravilnik o primjeni
+  odgojnih mjera posebnih obaveza …, both 10/15; Uredba o primjeni odgojnih preporuka prema maloljetnicima 11/15 (čl. 26 st. 6 and čl. 200 still name 6/09);
+  Uredba o uspostavi maloljetničkog zatvora u Orašju 11/18; Pravilnik o utvrđivanju općih kriterija … (odgojna preporuka) 17/18.
+- **Not searched**: the FBiH Constitutional Court's judgments on this law.
 
 ## Criminal code (MH-1292)
 
