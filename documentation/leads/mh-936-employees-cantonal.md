@@ -125,3 +125,15 @@ Read in the compared articles: no joined condition that cannot hold, no duty tha
 Posavina 2013, Kanton 10 2014, ŽZH 2008, all after ZN). The laws' search within themselves is MH-979 (TK), MH-984 (USK), MH-987 (BPK, Posavina), MH-832 (Kanton 10), MH-947 (ŽZH).
 
 Certify batches: MH-1008, 1009 (TK), MH-1010, 1011 (USK), MH-1012, 1013 (Posavina, HNK decree), MH-1014, 1015 (Kanton 10), MH-1016, 1017 (ŽZH).
+
+## Clauses met while certifying (MH-1011, Unsko-sanski kanton)
+
+- **'u drugim slučajevima propisanim posebnim zakonom'** closes the list of grounds on which employment ends in USK čl. 52 (tač. o) and Kanton 10
+  čl. 66 st. 1 (tač. n). If ZN is such a special law, a case that ends employment under ZN alone ends it under the cantonal law too, and the
+  pair falls. BIH-1385 stays a candidate for that reason; the same question meets BIH-1387 (prison between three and six months), but not
+  BIH-1384 (there the cantonal law ends the employment and ZN does not). Posavina čl. 48 and ŽZH čl. 53 have no such clause; TK čl. 56 tač. p has a
+  like one ('утврђеним законом').
+- **'ako posebnim zakonom nije drugačije propisano'** (USK čl. 93, Kanton 10 čl. 112): in cities, municipalities and the other services the
+  cantonal law may give way to ZN. The USK modules are therefore limited to the canton's own administration bodies; take the witness there.
+- **Census**: Ustav FBiH čl. V.1 tač. c and IX.11a set the 1991 base for cantonal ministries themselves, so BIH-1389 does not fall there if ZN
+  does not bind the canton (`conflict_constitution`); the same can be done for BIH-1390 and BIH-1391.

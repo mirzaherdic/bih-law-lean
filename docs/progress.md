@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1011 · Unsko-sanski kanton employees rules vs the FBiH employees law: proved BIH-1366, 1371, 1376, 1381, 1389 (cross-check filed); BIH-1385 stays a candidate (the cantonal list of grounds is open to 'poseban zakon', čl. 52 tač. o).
 - 2026-12-24 · MH-1006 · Interior laws of six cantons (SBK, TK, USK, ZDK, BPK, ŽP) compared with the laws on identity documents, traffic, residence, aliens, registers and names: 3 candidates (BIH-1806 driving exams SBK, BIH-1807 control of driver training TK, competence, BIH-1808 register entries and corrections TK)
 - 2026-12-24 · MH-1310 · Ingest the FBiH law on the execution of criminal sanctions (44/98 with 42/99, 12/09, 42/11, 39/24; 244 articles, norms filed as MH-1315, MH-1316); compared with the juvenile law 7/14 čl. 124–184 in the notes
 - 2026-12-24 · MH-1009 · Certify Tuzlanski kanton employees rules against the FBiH Zakon o namještenicima, batch 2: BIH-1365 (two days' unexcused absence), 1370 (pay cut for a light breach), 1375 (who prescribes and holds the professional exam) and 1380 (pay during suspension; doubt on 45/10 čl. 69 recorded) proved once; cross-check filed
