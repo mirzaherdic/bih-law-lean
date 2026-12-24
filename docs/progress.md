@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1033 · Civil service laws of BPK and Posavina against federal law: BIH-1442 and BIH-1449 proved (cross-check filed); BIH-1447 and BIH-1448 stay candidates with BIH-0381, 0396 and 1401
 - 2026-12-23 · MH-1190 · Ingested the laws on institutions of Posavina (5/98; 186 norms) and Kanton 10 (10/98, not known before; 196 norms), and recorded for each canton whether it has one: Zapadnohercegovački kanton has (7/98, 21/12, 2/21; text not found), four cantons apply the RBiH decree, three are not settled.
 - 2026-12-24 · MH-1295 · Extract norms of the FBiH Zakon o krivičnom postupku, part 3: čl. 228–349 (investigation, indictment, trial, judgment, appeals, reopening), 599 norms, every paragraph and list item linked; leads in corpus/notes/fbih.md (order of investigation, wrong references in čl. 306 and 347, ex officio review in čl. 321 and 329); part 4 is MH-1296
 - 2026-12-24 · MH-1035 · Lint entries storage: one canonical file per act (findings/lint/, 104 acts, 186 entries), findings/lint.json generated from them byte for byte as before; ids reserved under a lock over all branches; scripts/lint_store.py takes over branches from before the split
