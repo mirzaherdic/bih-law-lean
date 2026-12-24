@@ -133,4 +133,4 @@ Recipe: `scripts/corpus/cantonal_local_self_government.py`. All ten cantons: `se
 
 Amendment check (2026-12-24): the text of the archive's 697 readable files (to 28/26) was searched for the law; nothing after 8/11 amends, corrects or ends it, and it is
 cited as '8/11' alone (to 28/23). The Assembly's work programmes of 2013 to 2022 plan an amendment 'po donošenju federalnog zakona': not found published. Not searched: about 60
-files without a text layer (mostly ids 311 to 374).
+files without a text layer (mostly ids 311 to 374). **Norms**: extracted in MH-1375 (`corpus/notes/canton-unsko-sanski.md`).

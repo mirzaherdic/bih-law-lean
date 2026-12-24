@@ -78,3 +78,25 @@ Acts: `canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu`
   kazna' in čl. 59. Time limits for appeals differ by matter: 8 days in general (čl. 28 st. 4), 15 for the end of employment, serious
   breaches and damage (čl. 53, 60, 65), 5 and 3 in the competition (čl. 39, 37), 3 for suspension (čl. 62).
 - Candidate search MH-984: BIH-1420 to 1426; every lead above has a disposition in `documentation/leads/mh-984-usk-civil-service.md`.
+
+## Zakon o lokalnoj samoupravi Unsko-sanskog kantona (MH-1375)
+
+Acts: `canton-unsko-sanski/zakon-o-lokalnoj-samoupravi-unsko-sanskog-kantona`
+
+- **Model.** Addressees, value keys and wording follow the framework law 49/06 (`corpus/notes/fbih.md`, "Zakon o principima lokalne samouprave (MH-1354)"), so
+  that the norms of the two laws compare one by one. Added keys: `one_people_share_over_percent` (čl. 20 st. 2), `local_communities_share_min` (čl. 52 st. 3),
+  `temporary_financing_months_max` (čl. 58 st. 3). The voter is `voter (birač)`.
+- **Citing.** Lists lettered with č), ć), dž), đ), lj), nj), š) (čl. 12 st. 3, 21 st. 1, 27 st. 1, 43, 46 st. 1, 89 st. 2) and čl. 64, whose letters start again under
+  'Drugi prihodi', have no `tač.` form: one norm per item on the paragraph, `(item č)` in `action`. Čl. 85 and 86 are cited by `tač.`
+- **Suspended provisions.** Čl. 99 st. 2 suspends čl. 12 st. 3 items i) and j) (preschool and primary education) until the laws amending three named laws enter into
+  force (public revenue; primary and general secondary education; preschool education); both norms carry this as a condition. The education laws in the corpus
+  are later new laws (19/23 and 5/26), not such amendments; whether the condition was ever met was not established.
+- **No addressee or legislature named**: said in the norm's `conditions`, as in MH-1354. Periods without a starting event: čl. 33 st. 1 and 2, 34 st. 2 and 3.
+  Appeals without a time limit: čl. 41 st. 2 and 77.
+- **Text.** Čl. 52 st. 3 prints no comma or 'ili' between 'nositelja izvršne vlasti' and 'na prijedlog jedne petine mjesnih zajednica': read as separate proposers.
+  Čl. 34 st. 1 joins 'neustavnim, nezakonitim i štetnim'.
+- **Leads, not findings** (for MH-1380): čl. 34 against 49/06 čl. 20 and 21 (there unlawful and harmful decisions are two separate reviews, the second after 15 days; here one,
+  with all the grounds joined); čl. 58 st. 2 and 3 (budget before the year starts, temporary financing for at most three months, only due obligations paid) against čl. 32 st.
+  2 and 3 (90 days, financing up to the previous year's execution, then the mayor proclaims the budget) and 49/06 čl. 18; čl. 56 st. 2 without the 5% ceiling of 49/06
+  čl. 45 st. 3; čl. 41 st. 1 (legal person by entry in the Register) against 49/06 čl. 27; čl. 50 st. 3 and 27 st. 1 item đ) (the mayor alone adopts the rulebook) against
+  35/05 as in MH-1354; čl. 27 st. 1 item e) and 76 against the cantonal civil service law (14/17); čl. 12 st. 3 item j) against the primary education law.

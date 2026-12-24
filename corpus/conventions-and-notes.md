@@ -249,6 +249,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Pedagoški standardi i normativi za osnovno obrazovanje (MH-444) | `notes/canton-unsko-sanski.md` |
 | Pedagoški standardi i normativi za srednje obrazovanje (MH-452) | `notes/canton-unsko-sanski.md` |
 | Zakon o državnoj službi u Unsko-sanskom kantonu (MH-933) | `notes/canton-unsko-sanski.md` |
+| Zakon o lokalnoj samoupravi Unsko-sanskog kantona (MH-1375) | `notes/canton-unsko-sanski.md` |
 | Health care laws (MH-213) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o unutarnjim poslovima and Zakon o policijskim službenicima (MH-215) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-797) | `notes/canton-zapadnohercegovacki.md` |
