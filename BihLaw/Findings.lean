@@ -1337,6 +1337,9 @@ import BihLaw.Findings.Bih1480
 import BihLaw.Findings.Bih1481
 import BihLaw.Findings.Bih1486
 import BihLaw.Findings.Bih1490
+import BihLaw.Findings.Bih1491
+import BihLaw.Findings.Bih1492
+import BihLaw.Findings.Bih1501
 import BihLaw.Findings.Bih1632
 
 /-!

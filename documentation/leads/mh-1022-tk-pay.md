@@ -32,6 +32,10 @@ MH-1051 rejected BIH-1493 to 1500 with that reason; the weaker rows below (grade
 | BIH-1500 | the same (head of an office or service: 6,40 vs 6,20) | duty_conflict |
 | BIH-1501 | interior law čl. 63 st. 1 vs pay law čl. 25 st. 1 tač. b (supplement: up to 30 % vs 10 to 20 %) | permission_conflict |
 
+**Outcome (MH-1050).** BIH-1491 proved: čl. 42 st. 2 of the health insurance law speaks of the days for which compensation is due, not of its
+amount. BIH-1492 proved: a cantonal base lawful when set stands above the federal one once the federal base falls by agreement. BIH-1501
+rejected: 'posebna ovlaštenja i odgovornosti' and 'posebni uvjeti rada' are two grounds, and the pay law does not close the list of supplements.
+
 ## Leads of MH-980
 
 | Lead | Disposition | Reason |
