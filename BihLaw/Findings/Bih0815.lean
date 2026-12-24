@@ -21,6 +21,8 @@ Modelling choices.
 * St. 3 and 4 (proof of the right to build) are conditions of the location permit's issue, held in 'pravomoćna lokacijska
   dozvola'. St. 5 (rules of the profession) and st. 7 (use permit) govern how the works are done and used, not whether a building
   permit is needed; they are left out.
+* Čl. 45 st. 1 (buildings against disasters) and čl. 54 (temporary buildings of a building site) have their own rules for the
+  permit; they are exceptions to čl. 55 (added in the cross-check, MH-1142). The kiosk is neither.
 * Priority: one act; the conditions cross (`incomparable`). Čl. 43 st. 1 makes čl. 44 an exception to its own general permit
   duty ('i slučajevima iz članka 44.'), not to čl. 55; čl. 44 and čl. 55 do not name each other.
 -/
@@ -41,6 +43,10 @@ structure Object where
   areaDm2 : Nat
   /-- 'pravomoćna lokacijska dozvola' -/
   finalLocationPermit : Bool
+  /-- 'za potrebe gradilišta' (čl. 54 st. 1) -/
+  forBuildingSite : Bool
+  /-- it serves to prevent or protect against a disaster or remove its consequences (čl. 45 st. 1) -/
+  againstDisaster : Bool
 
 /-- What the investor does. -/
 structure Course where
@@ -63,6 +69,16 @@ def noPermitNeeded : Norm Object Course :=
     scope := fun o => o.montage = true ∧ o.areaDm2 ≤ 2000 ∧ o.finalLocationPermit = true
     deontic := .permission fun _ c => c.setUp = true ∧ c.temporaryBuildingPermit = false }
 
+/-- Čl. 45 st. 1: in a disaster or war destruction "bez građevne dozvole mogu se graditi one građevine koje služe sprječavanju
+ili zaštiti od djelovanja tih događaja, odnosno uklanjanju štetnih posljedica". -/
+def disaster : Exception Object :=
+  { source := src "čl. 45 st. 1", holds := fun o => o.againstDisaster = true }
+
+/-- Čl. 54 st. 1: "Privremene građevine i pripremni radovi za potrebe gradilišta izvode se na temelju građevne ili načelne
+građevne dozvole složene građevine" (st. 2: a permit of their own for dangerous ones). -/
+def buildingSite : Exception Object :=
+  { source := src "čl. 54 st. 1, 2", holds := fun o => o.forBuildingSite = true }
+
 /-- Čl. 55 st. 1: "Objekti za koje se izdaje privremena građevna dozvola su građevine za potrebe sajmova i javnih manifestacija
 i privremeni montažni objekti." St. 2: "Objekti iz stavka (1) ovog članka mogu se postavljati samo na temelju građevne dozvole
 za privremene građevine."
@@ -72,15 +88,22 @@ the permit. -/
 def onlyWithPermit : Norm Object Course :=
   { source := src "čl. 55 st. 2"
     scope := fun o => o.forFairOrEvent = true ∨ (o.temporary = true ∧ o.montage = true)
+    exceptions := [disaster, buildingSite]
     deontic := .duty fun _ c => c.setUp = true → c.temporaryBuildingPermit = true }
 
 /-- A temporary kiosk of 15 m² with a final location permit. -/
 def kiosk : Object :=
-  { montage := true, temporary := true, forFairOrEvent := false, areaDm2 := 1500, finalLocationPermit := true }
+  { montage := true, temporary := true, forFairOrEvent := false, areaDm2 := 1500, finalLocationPermit := true
+    forBuildingSite := false, againstDisaster := false }
+
+theorem kiosk_not_excepted : ∀ e ∈ onlyWithPermit.exceptions, ¬ e.holds kiosk := by
+  intro e he
+  simp [onlyWithPermit] at he
+  rcases he with he | he <;> subst he <;> simp [disaster, buildingSite, kiosk]
 
 theorem collide : Collide noPermitNeeded onlyWithPermit kiosk :=
   ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, by decide, rfl⟩,
-    Norm.applies_of_no_exceptions rfl (Or.inr ⟨rfl, rfl⟩),
+    ⟨Or.inr ⟨rfl, rfl⟩, kiosk_not_excepted⟩,
     { setUp := true, temporaryBuildingPermit := false }, ⟨rfl, rfl⟩, fun h => Bool.noConfusion (h rfl)⟩
 
 /-- The conditions cross: a permanent montage object of 15 m² is under čl. 44 only, a temporary one of 50 m² under čl. 55

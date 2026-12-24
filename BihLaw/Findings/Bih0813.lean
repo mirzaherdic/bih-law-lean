@@ -31,6 +31,8 @@ Modelling choices.
   witness, an office building, is not one (a family's own home might be argued to be).
 * The federal norm is read narrowly, so as not to invent overlap: only the documents FBiH čl. 6 st. 2 names too, and only the
   bodies čl. 23 st. 1 names ('općinsko vijeće'; whether a 'gradsko vijeće' is meant as well is left open).
+* 'kada je to neophodno za …' (čl. 12 st. 1) is for the assembly or council to judge: the open term `necessary` (made one in the
+  cross-check, MH-1142; it was a plain fact before), a hypothesis of the conflict theorems.
 * Whether a council may adopt a second ban after the first has ended is not modelled.
 -/
 
@@ -75,8 +77,6 @@ structure Request where
   /-- The ban was adopted with the decision to make, amend or supplement the document ('prilikom donošenja odluka o
   pristupanju izradi, izmjeni ili dopuni'). -/
   banWithDecision : Bool
-  /-- 'neophodno za budući razvoj naselja, izgradnju prometnica, uređenje voda, zaštitu … nasljeđa i slično'. -/
-  necessaryForDevelopment : Bool
   /-- The document has been adopted by now. -/
   documentAdopted : Bool
   /-- The month since the ban's adoption in which the moment falls (the first is 1). -/
@@ -97,11 +97,18 @@ def zpu : Source :=
   { jurisdiction := .canton "Zapadnohercegovački", rank := .law, act := "Zakon o prostornom uređenju",
     gazette := "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25", article := "čl. 12 st. 3" }
 
+/-- The condition of ZPU čl. 12 st. 1 that the body adopting the ban determines. -/
+def necessary : OpenTerm Request :=
+  { term := "kada je to neophodno za budući razvoj naselja, izgradnju prometnica, uređenje voda, zaštitu prirodnog i graditeljskog nasljeđa i slično"
+    source := { zpu with article := "čl. 12 st. 1" }
+    decidedBy := "Skupština Županije, odnosno vijeće jedinice lokalne samouprave"
+    why := "whether a ban is necessary for the area's future development is the judgement of the body that adopts it" }
+
 /-- The conditions of ZPU čl. 12 st. 1–3: a ban adopted with the decision to make, amend or supplement a planning document,
 where necessary for a purpose of st. 1; the document not yet adopted; the ban's own shorter term, if any, not ended; works that
 st. 2 does not except. -/
 def BanLasts (s : Request) : Prop :=
-  s.banWithDecision = true ∧ s.necessaryForDevelopment = true ∧ s.documentAdopted = false ∧ s.ownTermEnded = false ∧
+  s.banWithDecision = true ∧ necessary.Holds s ∧ s.documentAdopted = false ∧ s.ownTermEnded = false ∧
     s.safetyOrBasicNeeds = false
 
 /-- ZPU čl. 12 st. 1: "Skupština Županije, odnosno vijeće jedinice lokalne samouprave mogu zabraniti građenje na određenim
@@ -146,7 +153,7 @@ theorem collide_of (s : Request) (h : BanLasts s) (hf : banTwoYears.scope s) (hb
 
 /-- Witness: a new office building in the 26th month after the municipal council's decision and ban, the regulation plan not adopted. -/
 def witness : Request :=
-  { adopter := .municipalCouncil, document := .regulationPlan, banWithDecision := true, necessaryForDevelopment := true,
+  { adopter := .municipalCouncil, document := .regulationPlan, banWithDecision := true,
     documentAdopted := false, monthSinceBan := 26, ownTermEnded := false, safetyOrBasicNeeds := false }
 
 /-- The witness in words: a municipal council in the Županija decided to make a regulation plan and, with that decision, banned
@@ -154,15 +161,15 @@ building in its area because the settlement's future development needs it, witho
 not adopted, and an owner asks to build an office building. Under ZPU čl. 12 st. 3 and čl. 37 st. 4 the ban lasts until the plan is
 adopted, so the authority may refuse. FBiH čl. 23 st. 4 lets the ban be applied for two years at most, so it may no longer stop
 the owner. The norms are of two legal orders and neither yields, so no reconciling rule decides. -/
-theorem conflict : GenuineConflict banUntilAdoption banTwoYears :=
-  ⟨witness, collide_of witness ⟨rfl, rfl, rfl, rfl, rfl⟩ ⟨rfl, trivial, by decide⟩ (by decide),
+theorem conflict (h : necessary.Holds witness) : GenuineConflict banUntilAdoption banTwoYears :=
+  ⟨witness, collide_of witness ⟨rfl, h, rfl, rfl, rfl⟩ ⟨rfl, trivial, by decide⟩ (by decide),
     unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- Read as a duty to apply the ban, the cantonal provision conflicts with the federal one in the same situation: no handling
 honours both. -/
-theorem conflict_as_duty : GenuineConflict banUntilAdoptionDuty banTwoYears :=
+theorem conflict_as_duty (h : necessary.Holds witness) : GenuineConflict banUntilAdoptionDuty banTwoYears :=
   ⟨witness,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl, rfl⟩,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, h, rfl, rfl, rfl⟩,
       Norm.applies_of_no_exceptions rfl ⟨rfl, trivial, by decide⟩,
       fun _ ⟨ha, hb⟩ => absurd (hb ha).2 (by decide)⟩,
     unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
