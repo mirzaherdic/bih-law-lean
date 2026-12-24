@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **957** · Rejected: **371**
+Certified: **352** (cross-checked: **352**) · Candidates: **983** · Rejected: **371**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -6893,6 +6893,43 @@ The instruction governs the later entry of a birth and of citizenship for person
   > utvrđuje se način i postupak naknadnog upisa činjenice rođenja i činjenice državljanstva u matične knjige lica koja nisu upisana u matične knjige u Bosni i Hercegovini
 - **Federation of BiH**, Zakon o matičnim knjigama, čl. 65 st. 1 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
   > Izvodi iz matičnih knjiga i uvjerenja o činjenicama i podacima iz matičnih knjiga izdaju se na osnovu podataka sadržanih u pisanom izvorniku odgovarajuće matične knjige.
+
+### BIH-1915 · Submission handed in without the administrative fee: may be refused (FBiH Pravilnik o kancelarijskom poslovanju čl. 11 st. 7) vs the competent body must receive a submission handed to it (Zakon o upravnom postupku čl. 65 st. 1)
+
+Severity: high · Kind: permission conflict · Scope: law vs bylaw
+
+Who: a party who hands a submission in an administrative matter to a registry clerk. The rulebook forbids refusal except where the fee is unpaid or too low, and so allows it there; the law has the competent body receive the submission, without an exception for the fee, and has defects put right afterwards. Witness: on the last day for an appeal a party hands it in without the fee and the clerk refuses it; under the law it had to be received and the time limit was kept. Priority: law above rulebook, which names the norm to apply but does not settle the pair. Doubts: (1) the permission is read from 'osim ako'; the next sentence has the clerk explain how to put the defect right and make a note, which can be read as not refusing for good; (2) the laws on administrative fees are not in the corpus: if one of them has unpaid submissions refused, that special law and not the rulebook would be the source, and čl. 20 st. 2 refers to it. The certify session should look for them first. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 11 st. 7 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > ne smije odbiti njen prijem, osim ako je podnesak netaksiran ili nedovoljno taksiran, a utvrđeno je da podliježe plaćanju takse
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 65 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Organ koji je nadležan za prijem podneska, odnosno usmenog priopćenja, dužan je primiti podnesak koji mu se predaje
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 67 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Ako podnesak sadrži neki formalni nedostatak koji sprečava postupanje po podnesku, ili je podnesak nerazumljiv ili nepotpun, ne može se samo zbog toga odbaciti.
+
+### BIH-1916 · Submission handed in without the administrative fee in Zapadnohercegovački kanton: may be refused (Pravilnik o uredskom poslovanju čl. 29 st. 1) vs the competent body must receive a submission handed to it (FBiH Zakon o upravnom postupku čl. 65 st. 1)
+
+Severity: high · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: a party who hands a submission in an administrative matter to a body of the canton, a city or a municipality, which decides under the federal Zakon o upravnom postupku. The cantonal rulebook allows refusal where the fee is not paid; the law has the competent body receive the submission, without an exception for the fee. Witness: on the last day for an appeal a party hands it in without the fee and the clerk refuses it. Priority: a cantonal rulebook against a federal law. Doubts: (1) the permission is read from 'osim ako', and st. 2 has the clerk act under čl. 36 st. 2, which speaks of explaining the defect; (2) the cantonal and federal laws on administrative fees are not in the corpus: a law that has unpaid submissions refused would be the real source. The same pair for the federal rulebook is a separate candidate of this issue. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 29 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > ne smije odbiti prijam ako je podnesak upućen obvezniku vođenja uredskog poslovanja, osim ako podnesak podliježe plaćanju upravne pristojbe, a nije uplaćena propisana pristojba
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 65 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Organ koji je nadležan za prijem podneska, odnosno usmenog priopćenja, dužan je primiti podnesak koji mu se predaje
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 67 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Ako podnesak sadrži neki formalni nedostatak koji sprečava postupanje po podnesku, ili je podnesak nerazumljiv ili nepotpun, ne može se samo zbog toga odbaciti.
+
+### BIH-1917 · When a submission sent electronically counts as handed in, in Zapadnohercegovački kanton: when it is recorded on the receiving server (Pravilnik o uredskom poslovanju čl. 34 st. 3) vs when the body sent the confirmation of receipt (FBiH Zakon o upravnom postupku čl. 64 st. 2)
+
+Severity: high · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: a body of the canton that receives an electronic submission in an administrative matter. The rulebook takes the moment of the record on the server, the law (61/22) the moment the body sent the confirmation. Witness: a submission signed and sent under the special rules is recorded at 22:00 on 31 March and confirmed on 1 April: handed in on 31 March under the rulebook, on 1 April under the law, and the time for deciding (čl. 216) runs from a different day. The rulebook (1/21) is older than 61/22 and was not adapted. Priority: a cantonal rulebook against a federal law; the law is the later one, but of another order. The federal rulebook čl. 14 st. 1 has both moments, and its last sentence keeps the law's for submissions sent under special rules. Doubts: (1) the rulebook says 'podnijetim' and the law 'dostavljenim', which can be read as two facts, handing in and delivery; (2) for keeping a time limit čl. 64 st. 6 of the law itself takes the moment of receipt in the system, so the difference is in the times that bind the body; (3) an e-mail sent outside the special rules falls only under the rulebook. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 34 st. 3 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Elektroničkim putem dostavljeno pismeno smatra se podnijetim obvezniku vođenja uredskog poslovanja u trenutku kad je zabilježeno na poslužitelju za primanje takvih poruka.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 64 st. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Podnesak koji je dostavljen elektronskim putem u skladu sa posebnim propisima smatra se dostavljenim u trenutku kad je organ stranci poslao potvrdu o prijemu podneska.
 
 ### BIH-1936 · Child born in the Federation of one FBiH and one RS parent: consent of both parents or entry by the FBiH parent required (FBiH citizenship rulebook 85/16 čl. 15 st. 1 tač. f) vs citizenship acquired by birth in the Federation alone (FBiH Zakon o državljanstvu čl. 5 st. 1 tač. f)
 
@@ -16110,6 +16147,78 @@ A person born in Germany in 1994 to citizens whose last common residence was Zen
 - **BiH (state)**, Uputstvo o naknadnom upisu činjenice rođenja i činjenice državljanstva u matične knjige lica koja su državljanstvo Bosne i Hercegovine stekla po propisima Republike Bosne i Hercegovine, čl. 4 st. 1 (Službeni glasnik BiH 30/16) [source](https://www.sluzbenilist.ba/page/akt/0JcAJwxgDbc=)
   > O zahtjevima za naknadni upis odlučuje nadležni organ iz člana 3. i u skladu sa rješenjem kojim je odobren naknadni upis isti vrši u matičnu knjigu.
 
+### BIH-1910 · Head of a body who uses the facsimile of the signature personally: records the use at once (FBiH Pravilnik o kancelarijskom poslovanju čl. 54 st. 2) vs that use is not separately recorded (čl. 56 st. 7)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the head of a body who owns a facsimile and uses it in person. Čl. 54 st. 2 has the head record the use at once; čl. 56 st. 7 says that this use is not separately recorded and asks only for initials on the archive copy. Witness: a minister stamps one letter with the facsimile. An entry in the Book of the facsimile meets čl. 54 and is what čl. 56 st. 7 rules out; no entry does the reverse. Both speak of the same user and the same act, so neither is the more special, and both are of 96/19. Čl. 56 st. 8 (several acts in one file: an official note) is a separate case. Doubts: (1) čl. 54 st. 2 refers to čl. 55, which regulates the use, while the recording is in čl. 56; (2) 'posebno ne evidentira' can be read as only saying that no entry is required, and then čl. 54 st. 2 still requires one; (3) the initials could be taken for the 'evidencija' of čl. 54 st. 2. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 54 st. 2 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > on će odmah izvršiti i evidenciju upotrebe faksimila u skladu sa članom 55. ovog pravilnika
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 56 st. 7 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > upotreba faksimila se posebno ne evidentira u skladu s odredbama ovog pravilnika, ali je rukovodilac dužan staviti svoj paraf-potpis na arhivski primjerak akta koji ostaje u organu
+
+### BIH-1911 · Record books of office work: 'vode se i u elektronskom obliku' (FBiH Pravilnik o kancelarijskom poslovanju čl. 7 st. 6) vs may be kept electronically if the technical conditions are secured (čl. 39 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: amendment
+
+Who: every body that applies the rulebook. Čl. 7 st. 6, inserted by 91/23, says that the books and forms are kept also in electronic form; čl. 39 st. 1, whose present text is also from 91/23, leaves electronic keeping to the body ('mogu') and ties it to technical conditions. Witness: a municipality without a document management system keeps the registers on paper only: čl. 39 allows it, čl. 7 st. 6 does not. Priority: both texts come from the same amendment, so later law does not decide, and both concern the same books. Doubts: (1) 'vode se i' can be read as 'may also be kept', an equal status of the two forms, and čl. 2 st. 1 ('uključujući elektronsko') and čl. 76 st. 2 ('ukoliko … vrše elektronsko kancelarijsko poslovanje') support that; (2) the permission not to keep them electronically is read from 'mogu'. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 7 st. 6 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2025/03/PRAVILNIK-O-IZMJENAMA-I-DOPUNAMA-PRAVILNIKA-O-KANCELARIJSKOM-POSLOVANJU-U-FEDERACIJI-BOSNE-I-HERCEGOVINE-BOS.pdf)
+  > Knjige evidencija i obrasci utvrđeni ovim pravilnikom vode se i u elektronskom obliku
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 39 st. 1 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2025/03/PRAVILNIK-O-IZMJENAMA-I-DOPUNAMA-PRAVILNIKA-O-KANCELARIJSKOM-POSLOVANJU-U-FEDERACIJI-BOSNE-I-HERCEGOVINE-BOS.pdf)
+  > Podaci iz knjiga evidencije mogu se voditi elektronski, pod uslovom da su osigurani odgovarajući tehnički uslovi i pretpostavke
+
+### BIH-1918 · Submission that reached the wrong body by post in Zapadnohercegovački kanton: returned to the sender (Pravilnik o uredskom poslovanju čl. 43 st. 1) vs sent on to the competent body without delay (FBiH Zakon o upravnom postupku čl. 65 st. 4)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: a body that opens a letter and finds a submission addressed to another body. The rulebook has it returned to the sender, or sent to the addressee if that costs little; the law has it sent to the competent body at once and the party told. Witness: a municipality receives by post a voluminous appeal addressed to a cantonal ministry, and sending it on would cost considerably: the rulebook then leaves only the return to the sender, the law the sending on. Where the cost is small, sending on meets both. Priority: a cantonal rulebook against a federal law. Doubts: (1) the case needs 'značajni troškovi', an open term, which will seldom be met by one letter; read as a free choice between return and sending on, the rulebook would allow the return in every case, and the pair would be a permission conflict; (2) the law speaks of a submission the body is not competent to receive, the rulebook of one addressed to another person: they meet where both are true. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 43 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > vratiti će se pošiljatelju ili ako to ne iziskuje značajne troškove, uz naznaku kome se pismeno dostavlja, na prikladan način, dostavit će se onome kome je upućeno
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 65 st. 4 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Kad organ poštom dobije podnesak za čiji prijem nije nadležan, a poznato mu je koji je organ nadležan za prijem, poslat će podnesak bez odgađanja nadležnom organu, odnosno sudu i o tome će obavijestiti stranku.
+
+### BIH-1919 · Seal on an official act in Zapadnohercegovački kanton: must not touch the text of the signatory's function (FBiH Pravilnik o kancelarijskom poslovanju čl. 51 st. 7) vs must partly cover the name of the function (Pravilnik o uredskom poslovanju čl. 65 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: every body of the canton, its cities and municipalities that sends out an act. One seal either touches the name of the function or does not. Witness: a cantonal ministry seals a letter to a citizen. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) the cantonal rule yields to 'posebnim propisima'; read so widely that the federal rulebook is one of them, the pair is settled, but a general rulebook on the same matter is hardly a special regulation; (2) the federal rule covers acts that are sent out ('koji se otprema'), the cantonal one every act: they meet in the acts sent out. First noted in BIH-1455, whose proof does not use it. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 51 st. 7 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > otisak pečata ne zahvati tekst naziva funkcije potpisnika akta
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 65 st. 2 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Otisak pečata se stavlja tako da manjim dijelom zahvati naziv službene dužnosti i potpis osobe ovlaštene za potpisivanje, ako posebnim propisima nije drukčije određeno.
+
+### BIH-1925 · Post addressed to a body in Zapadnohercegovački kanton: passed on unopened to the head or an authorised officer (FBiH Pravilnik o kancelarijskom poslovanju čl. 21 st. 1) vs opened by the employee responsible for office work (Pravilnik o uredskom poslovanju čl. 38 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the registry of a body in the canton. The federal rulebook has all post go unopened to the head, or to a civil servant whom the head authorised by a special decision; the cantonal one has the employee responsible for office work open what is addressed to the body, and the head gets it already opened. Witness: a closed letter addressed to a municipality whose mayor has given no authorisation under čl. 21 st. 3. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) where the head authorises that same employee, and the employee is a civil servant, both are met; the conflict is in the other cases; (2) the decision that appoints the employee under the cantonal čl. 6 st. 1 and sets the employee's powers could be taken for the authorisation. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 21 st. 1 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > dužan je cjelokupnu primljenu poštu neotvorenu dostaviti rukovodiocu organa iz člana 1. ovog pravilnika, odnosno službeniku ovlaštenom za otvaranje i pregledanje pošte
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 21 st. 3 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > može ovlastiti određenog državnog službenika u tom organu za vršenje tih poslova o čemu donosi posebno rješenje
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 38 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Pošiljke primljene u zatvorenim kovertama naslovljene na obveznika vođenja uredskog poslovanja otvara uposlenik odgovoran za vođenje uredskog poslovanja.
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 39 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Svu poštu, otvorenu i neotvorenu, ovlašteni uposlenik pisarnice dostavlja rukovoditelju
+
+### BIH-1926 · One registry for several bodies in Zapadnohercegovački kanton: formed by the government of the canton, the mayor of the city or of the municipality (FBiH Pravilnik o kancelarijskom poslovanju čl. 10 st. 2) vs by written agreement of the heads of the bodies (Pravilnik o uredskom poslovanju čl. 7 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the heads of two cantonal bodies that want one registry. The federal rulebook leaves the decision on a joint registry to the government of the canton; the cantonal one lets the heads agree on it in writing. Witness: a ministry and a cantonal administration agree that the ministry's registry does the office work of both, without a decision of the government. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) a registry of one body that also works for another can be held not to be a 'zajednička pisarnica' in the federal sense, though it does office work for several bodies, which is how čl. 10 st. 1 and 3 describe it; (2) čl. 7 st. 4 does not say that the government's decision is not needed. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 10 st. 2 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > O formiranju zajedničke pisarnice iz stava (1) ovog člana odlučuje:
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 10 st. 2 tač. b (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > za kantonalne organe uprave i upravne organizacije - vlada kantona
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 7 st. 4 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Pisarnica jednog obveznika vođenja uredskog poslovanja može obavljati uredske poslove i za jednog ili više drugih obveznika vođenja uredskog poslovanja, ako se rukovoditelji u pisanom obliku o tome dogovore.
+
 ### BIH-1937 · Deceased person: citizenship established only for one born in the Federation who died there after 5. 5. 2016 with a last residence there (FBiH citizenship rulebook 85/16 čl. 54 st. 2) vs any deceased person whose citizenship was not entered (FBiH Zakon o državljanstvu čl. 31 st. 1)
 
 Severity: medium · Kind: permission conflict · Scope: law vs bylaw
@@ -22159,6 +22268,209 @@ An official loses an official passport at home and reports it. The law has the c
   > Nadležni organ će rješenjem proglasiti putnu ispravu nevažećom.
 - **BiH (state)**, Pravilnik o izdavanju službenih pasoša i viza, čl. 11 st. 3 (Službeni glasnik BiH 79/21) [source](https://www.sluzbenilist.ba/page/akt/ohz4nh78h77B4y6YSzgztz5k76kjn45hYQ=)
   > Oglašavanje nevažećim vrši osoba na koju je pasoš izdat.
+
+### BIH-1912 · Files on citizenship: classification code 10 (FBiH Pravilnik o kancelarijskom poslovanju čl. 9 st. 3) vs the subgroup '03-1 Državljanstvo' of code 03 that čl. 9 st. 7 gives as an example
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Who: a body that files requests on citizenship. Čl. 9 st. 3 puts all files on citizenship in group 10 (civil status and records) and st. 1 makes the codes compulsory; st. 7 offers 'Državljanstvo' as the first subgroup of group 03 (internal affairs). Witness: a ministry of internal affairs that sets up subgroups after the example files a request for release from citizenship under 03-1; st. 3 wants 10. A file has one code (čl. 4 tač. k). Doubts: (1) st. 7 is an example ('bi mogle biti') and not a rule on contents, so it may simply be a slip, and then st. 3 governs; (2) st. 3, the list itself, can be held to be the special rule. The cantonal rulebook repeats the slip in its own numbers. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 9 st. 3 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > U ovu grupu spadaju sve vrste predmeta i akata koji se odnose na rođenje, osobna imena, sklapanje braka, smrt, matične knjige o tim podacima, državljanstvo
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 9 st. 7 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > za klasifikacionu oznaku grupe 03-Unutrašnji poslovi - podgrupe bi mogle biti: 03-1- Državljanstvo
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 9 st. 1 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > obavezno se razvrstavaju po klasifikacijskim oznakama utvrđenim ovim pravilnikom
+
+### BIH-1913 · Files on citizenship in Zapadnohercegovački kanton: classification code 13 (Pravilnik o uredskom poslovanju čl. 24 st. 1) vs the subgroup '04-1 Državljanstvo' of code 04 that čl. 25 st. 2 gives as an example
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Who: an office-work keeper that files requests on citizenship. Čl. 24 st. 1 puts all files on citizenship in group 13 (civil status and records) and čl. 23 st. 1 makes the codes compulsory; čl. 25 st. 2 offers 'Državljanstvo' as the subgroup 04-1 of internal affairs, its only example. Witness: the cantonal ministry of internal affairs follows the example and files a request on citizenship under 04-1; čl. 24 wants 13. A file has one code (čl. 5 tač. l). Doubts: čl. 25 st. 2 is an example ('bi mogle biti') taken over from the federal rulebook čl. 9 st. 7 and may be a slip, in which case čl. 24 governs. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 24 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > U ovu skupinu spadaju sve vrste predmeta i akata koji se odnose na rođenje, osobna imena, sklapanje braka, smrt, matične knjige o tim podacima, državljanstvo
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 25 st. 2 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > za klasifikacijsku oznaku skupine 04- Unutarnji poslovi – podskupine bi mogle biti: 04-1 – Državljanstvo
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 23 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > obavezno se razvrstavaju po klasifikacijskim oznakama utvrđenim ovim Pravilnikom
+
+### BIH-1914 · Form 15 (Book of the use of the facsimile) in Zapadnohercegovački kanton: vertical A-4 (Pravilnik o uredskom poslovanju čl. 98 st. 1 tač. d) vs horizontal A-5 (čl. 98 st. 1 tač. e)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: whoever prints the form on which the Book of the use of the facsimile is kept (čl. 70 st. 7). Items d) and e) of one paragraph give form 15 two formats, and čl. 99 st. 1 allows no departure from the prescribed form and size. Found by the discovery schedule zzh-pup-98 (genuine: same rank, same date, neither special). Doubts: item e) is probably meant for form 16, the receipt for files taken out of the archive (čl. 94 st. 3), which no item names and whose federal counterpart, form 18, is horizontal A-5; the annex with the printed forms is not in the corpus and may show which format was meant. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 98 st. 1 tač. d (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 98 st. 1 tač. e (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > obrasci broj 11 i 15 u vodoravnom formatu A-5
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 99 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > ne može se odstupiti od oblika, veličine, sadržaja i kvalitete papira, koji su propisani ovim pravilnikom
+
+### BIH-1920 · Item addressed to another body found in the post in Zapadnohercegovački kanton: delivered to its addressee (FBiH Pravilnik o kancelarijskom poslovanju čl. 26 st. 3) vs returned to the sender where sending it on would cost considerably (Pravilnik o uredskom poslovanju čl. 43 st. 1)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: a registry that opens an envelope and finds an act meant for someone else. The federal rulebook has it sent to the addressee in every case; the cantonal one returns it to the sender, or sends it on if that costs little. Witness: a heavy parcel of files for a body in another town, costly to send: the federal rule wants it sent on, the cantonal one returned. Where the cost is small, sending on meets both. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: 'značajni troškovi' is an open term, and the choice in čl. 43 st. 1 can be read as free, which would make the pair a permission conflict. For submissions in administrative matters the law on administrative procedure decides (separate candidate of this issue). Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 26 st. 3 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > na tom aktu se upisuje zabilješka "pogrešno dostavljen" i na najpogodniji način, kurirom ili putem pošte, dostavlja onom kome je upućen
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 43 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > vratiti će se pošiljatelju ili ako to ne iziskuje značajne troškove, uz naznaku kome se pismeno dostavlja, na prikladan način, dostavit će se onome kome je upućeno
+
+### BIH-1921 · Item delivered to the wrong body in Zapadnohercegovački kanton: not entered in the record books (FBiH Pravilnik o kancelarijskom poslovanju čl. 26 st. 3) vs entered in the books for dispatching post (Pravilnik o uredskom poslovanju čl. 43 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: a registry that sends on an act addressed to another body. The federal rulebook keeps such acts out of the 'knjige evidencije', and čl. 6 st. 3 counts the books for dispatching post among them; the cantonal rulebook has them entered in exactly those books. Witness: a municipality opens a letter meant for a court and posts it to the court. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) 'ne zavode se u knjige evidencije' can be read as the registers in which files are opened (čl. 29), not the dispatch books; the federal rulebook itself sends post through its dispatch books (čl. 74, 75), which supports that reading and would remove the conflict. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 26 st. 3 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > Ovakvi akti se ne zavode u knjige evidencije.
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 6 st. 3 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > Pomoćne knjige evidencija iz stava (1) ovog člana su:
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 6 st. 3 tač. h (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > Knjiga za otpremu pošte putem poštanske službe
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 43 st. 2 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Pismena iz stavka (1) upisuju se u knjige za otpremu pošte.
+
+### BIH-1922 · Cover of a secret file in Zapadnohercegovački kanton: red for every level of secrecy (FBiH Pravilnik o kancelarijskom poslovanju čl. 40 st. 3 tač. e) vs red, yellow, blue or grey by level (Pravilnik o uredskom poslovanju čl. 53 st. 6)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: a registry that opens a file marked secret. Under the federal rulebook all files entered in the register of secret acts go into the cover marked red; under the cantonal one only 'vrlo tajno' is red, 'tajno' is yellow, 'povjerljivo' blue and 'interno' grey. Witness: a file marked 'tajno' in a cantonal ministry. A yellow mark means a second-instance file in the federal scheme (čl. 40 st. 3 tač. d), so the difference can mislead. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) the marks are in different places (a 2 cm strip on the left edge, čl. 40 st. 4; 3 cm from the outer edges of the front), so a cover with both can be imagined, though each rule means one colour as the mark of the file; (2) the cantonal paragraph speaks of a register 'za povjerljivu i strogo povjerljivu poštu', which čl. 10 and 14 name differently. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 40 st. 3 tač. e (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > u omot označen crvenom bojom ulažu se predmeti i akti koji su zavedeni u djelovodnik za akte sa oznakom tajnosti
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 53 st. 6 tač. b (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > stupanj tajnosti “tajno” - žuta
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 53 st. 6 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Prednja strana omota za predmete koji su upisani u djelovodnik za povjerljivu i strogo povjerljivu poštu ima odgovarajuću boju širine tri cm
+
+### BIH-1923 · Register of facsimiles kept by the ministry of justice of Zapadnohercegovački kanton: horizontal A-3 book (FBiH Pravilnik o kancelarijskom poslovanju čl. 61 st. 4) vs form 14 in vertical A-4 (Pravilnik o uredskom poslovanju čl. 98 st. 1 tač. d)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the cantonal Ministry of Justice and Administration, the one body that keeps the register of facsimiles made in the canton (federal čl. 61 st. 3; cantonal čl. 68 st. 2). The federal rulebook prescribes a horizontal A-3 book, the cantonal one a vertical A-4 form, and both forbid any departure from the format (čl. 92 st. 3; čl. 99 st. 1). Witness: the register the ministry opens when the first facsimile is reported. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubt: two registers kept side by side would meet both on paper, but each rulebook means one register of the same facsimiles. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 61 st. 4 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > Evidencije iz st. (2) i (3) ovog člana vode se u obliku vodoravne knjige A-3 formata, uvezane u tvrde korice
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 61 st. 3 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > kantonalnom ministarstvu nadležnom za poslove uprave koje vodi Knjigu evidencije o izrađenim faksimilima za kantonalne, gradske i općinske organe
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 68 st. 4 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Knjiga evidencije o izrađenim faksimilima vodi se na obrascu broj 14.
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 98 st. 1 tač. d (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4
+
+### BIH-1924 · Heading of the acts of cities and municipalities in Zapadnohercegovački kanton: fixed content (FBiH Pravilnik o kancelarijskom poslovanju čl. 51 st. 1) vs the head of the body decides what it contains (Pravilnik o uredskom poslovanju čl. 60 st. 2)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the head of a municipal or city body in the canton. The federal rulebook lists what the heading contains; the cantonal one leaves the content to the head's decision. Witness: a head decides on a heading without the name of the canton, which the cantonal rulebook allows and the federal one does not. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) the power can be used so that both are met, by choosing the federal list; the conflict is in the freedom to choose otherwise; (2) čl. 60 st. 2 does not say that the head may leave out the names of the State and the Federation, only that the head decides which data the heading should contain. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 51 st. 1 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > za općinske organe iz člana 1. ovog pravilnika - Bosna i Hercegovina, Federacija Bosne i Hercegovine, naziv kantona, naziv općine, puni naziv općinskog organa iz člana 1. ovog pravilnika, broj akta, datum donošenja akta i njegovo sjedište
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 60 st. 2 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > odlukom određuje koje podatke treba sadržavati zaglavlje akta tih obveznika vođenja uredskog poslovanja
+
+### BIH-1927 · Internal delivery book in Zapadnohercegovački kanton: one for each organisational unit (FBiH Pravilnik o kancelarijskom poslovanju čl. 45 st. 3) vs may be one for all units (Pravilnik o uredskom poslovanju čl. 16 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: a registry that hands files to the units of its body. Witness: a cantonal ministry with four sectors keeps one internal delivery book for all of them: the cantonal rulebook allows it, the federal one asks for a book for each. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: the federal čl. 45 st. 4 has the head decide for which units the books are kept, which can be read as softening st. 3, but it speaks of units that get a book and not of one book for several. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 45 st. 3 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > Dostavljanje predmeta i akata u rad vrši se putem interne dostavne knjige, koja se vodi za svaku organizacionu jedinicu odnosno radno tijelo ili radno mjesto kojima se pošta dostavlja u rad.
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 16 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > koja može biti jedna za sve ustrojbene jedinice ili radna mjesta kojima se pošta dostavlja u rad
+
+### BIH-1928 · Number of the organisational unit in the code of acts in Zapadnohercegovački kanton: 02 is the deputy head (FBiH Pravilnik o kancelarijskom poslovanju čl. 27 st. 5) vs the first unit after the head (Pravilnik o uredskom poslovanju čl. 46 st. 7)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the head of a body who numbers its units for the distribution of post; the number goes into every act (federal čl. 51 st. 2, cantonal čl. 60 st. 3). In a body with a deputy head the federal rulebook gives 02 to the deputy and 03 to the first unit, the cantonal one 02 to the first unit. Witness: a body of the canton whose head has a deputy. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) only a body with a deputy head is affected, and whether the canton's bodies have one was not checked; (2) the cantonal rulebook does not name the deputy, and 'a nakon toga slijede' can be read as leaving room for that post first. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 27 st. 5 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > označava brojem 01, nakon toga upisuje se radno mjesto zamjenika rukovodioca (ako isto postoji) i označava se brojem 02, a nakon toga slijede brojčane oznake za organizacione jedinice
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 46 st. 7 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > koji se označava brojem 01, a nakon toga slijede brojčane oznake za ustrojbene jedinice redoslijedom kojim su utvrđene pravilnikom o unutarnjem ustroju
+
+### BIH-1929 · Book of the use of the facsimile at the end of a head's term in Zapadnohercegovački kanton: closed after the term by a commission (FBiH Pravilnik o kancelarijskom poslovanju čl. 60 st. 2) vs closed by the head immediately before it ends (Pravilnik o uredskom poslovanju čl. 73 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the head of a body whose term ends. The federal rulebook has a commission close the Book after the term, the cantonal one has the head close it just before. Witness: a minister of the canton whose term ends on a known day. The Book is closed once; a book the head has closed leaves the commission nothing to close. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) a commission could confirm the closing afterwards and so arguably meet both; (2) where the duty ends without notice (death, removal), the cantonal duty of the head cannot be met: noted here and not filed apart, since the text does not show whether it means those cases. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 60 st. 2 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > Nakon prestanka mandata rukovodioca organa iz člana 1. ovog pravilnika, obavezno se vrši zaključivanje Knjige upotrebe faksimila putem za to posebno osnovane komisije.
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 73 st. 2 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Neposredno prije prestanka obavljanja dužnosti rukovoditelj zaključuje Knjigu uporabe faksimila, faksimil se uništava o čemu se sačinjava zapisnik
+
+### BIH-1930 · Late documents for an archived file in Zapadnohercegovački kanton: the file is taken out without a receipt (FBiH Pravilnik o kancelarijskom poslovanju čl. 85 st. 4) vs only against a receipt (Pravilnik o uredskom poslovanju čl. 94 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the registry employee who handles archived files. When documents arrive after a file was archived, the federal rulebook has the file taken out without a receipt, joined and put back; the cantonal one lets no file out of the archive without one and has no such exception. Witness: a return slip arrives a week after the file was archived in a municipality. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Inside the federal rulebook st. 4 is the special rule to st. 2. Doubts: (1) 'izdaje se bez reversa' can be read as 'no receipt is needed', and then a receipt meets both; (2) if the registry itself joins the document, the file may not be 'issued' at all in the cantonal sense. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 85 st. 4 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > taj predmet izdaje se bez reversa i nakon združivanja ponovo vraća u arhivu
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 94 st. 2 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Predmeti odloženi u pismohrani izdaju se iz pismohrane samo uz izdavanje priznanice
+
+### BIH-1931 · Receipt for a file taken out of the archive in Zapadnohercegovački kanton: kept in a separate folder (FBiH Pravilnik o kancelarijskom poslovanju čl. 85 st. 3) vs put in the place of the file (Pravilnik o uredskom poslovanju čl. 94 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the registry employee who issues an archived file against a signed receipt (federal 'revers', cantonal 'priznanica'). The one signed receipt goes into a separate folder under the federal rulebook and into the gap left by the file under the cantonal one. Witness: a file issued to a case officer of a cantonal ministry. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubt: a receipt made out in two copies could meet both; neither rulebook provides for a second copy while the file is out (the cantonal one only for a copy left in the file after its return). Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 85 st. 3 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > Reversi se čuvaju u posebnom fasciklu
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 94 st. 2 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > koja se nakon izdavanja ulaže na mjesto gdje bi se trebao nalaziti izdani predmet
+
+### BIH-1932 · Head's own use of the facsimile in Zapadnohercegovački kanton: not separately recorded (FBiH Pravilnik o kancelarijskom poslovanju čl. 56 st. 7) vs recorded in the Book of the use of the facsimile (Pravilnik o uredskom poslovanju čl. 67 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the head of a body in the canton who uses the facsimile in person. The cantonal rulebook has every such use recorded, and treats the record as the head's consent; the federal čl. 56 st. 7 says it is not separately recorded. Witness: a mayor stamps a letter with the facsimile. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) the federal rulebook contradicts itself on the point (čl. 54 st. 2 asks for the record: separate candidate of this issue); if čl. 54 st. 2 prevails there, nothing is left here; (2) 'posebno ne evidentira' can be read as only saying that no record is required. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 56 st. 7 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > upotreba faksimila se posebno ne evidentira u skladu s odredbama ovog pravilnika
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 67 st. 3 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Ako rukovoditelj osobno koristi faksimil kao zamjenu za svojeručni potpis, rukovoditelj će evidentirati upotrebu faksimila sukladno članku 70. ovog pravilnika
+
+### BIH-1933 · Basic record books of office work in Zapadnohercegovački kanton: kept also in electronic form (FBiH Pravilnik o kancelarijskom poslovanju čl. 7 st. 6) vs may be kept electronically (Pravilnik o uredskom poslovanju čl. 22 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: bodies of the canton, its cities and municipalities. Since 91/23 (in force 2. 12. 2023) the federal rulebook has the books kept also in electronic form; the cantonal one of 2021 leaves it to the body. Witness: a municipality that keeps its registers on paper only. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) 'vode se i' can be read as 'may also be kept', which the federal čl. 39 st. 1 itself supports (separate candidate of this issue); on that reading nothing collides; (2) the permission to keep paper books only is read from 'mogu'. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 7 st. 6 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2025/03/PRAVILNIK-O-IZMJENAMA-I-DOPUNAMA-PRAVILNIKA-O-KANCELARIJSKOM-POSLOVANJU-U-FEDERACIJI-BOSNE-I-HERCEGOVINE-BOS.pdf)
+  > Knjige evidencija i obrasci utvrđeni ovim pravilnikom vode se i u elektronskom obliku
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 22 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Podaci iz osnovnih knjiga evidencije mogu se voditi i elektronički, pod uvjetom da su osigurani odgovarajući tehnički uvjeti
+
+### BIH-1934 · Files sent to one address on the same day in Zapadnohercegovački kanton: put in one envelope (FBiH Pravilnik o kancelarijskom poslovanju čl. 71 st. 1) vs may be put in one envelope (Pravilnik o uredskom poslovanju čl. 84 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: a registry that dispatches post. The two sentences are the same but for the verb: a duty in the federal rulebook, a choice in the cantonal one. Witness: a cantonal ministry sends two decisions to one company on one day in two envelopes. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: one envelope meets both, so the conflict is only in the freedom to send separately, which is read from 'mogu'; the practical weight is the cost of postage. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 71 st. 1 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > Predmeti ili akti koji se istog dana upućuju na istu adresu, stavljaju se u jedan koverat.
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 84 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Predmeti ili akti koji se istog dana upućuju na istu adresu mogu se staviti u jednu kovertu.
+
+### BIH-1935 · Return of a finished file to the registry in Zapadnohercegovački kanton: through the internal delivery book or the document management system (FBiH Pravilnik o kancelarijskom poslovanju čl. 62 st. 1) vs through the internal delivery book (Pravilnik o uredskom poslovanju čl. 74 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: a case officer in a body of the canton. Since 91/23 the federal rulebook lets finished files go back through the electronic system; the cantonal one knows only the internal delivery book. Witness: a cantonal body with a document management system, whose officer returns an electronic file through the system and makes no entry in the book. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) 'odnosno' can be read as assigning the system to electronic files and the book to paper ones, and then the pair meets only for electronic files; (2) an internal delivery book kept electronically could be part of the system and meet both, though the cantonal čl. 22 allows electronic keeping only for the basic books. Record: documentation/leads/mh-1385-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 62 st. 1 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2025/03/PRAVILNIK-O-IZMJENAMA-I-DOPUNAMA-PRAVILNIKA-O-KANCELARIJSKOM-POSLOVANJU-U-FEDERACIJI-BOSNE-I-HERCEGOVINE-BOS.pdf)
+  > vratiti pisarnici putem interne dostavne knjige, odnosno putem elektronskog sistema za upravljanje dokumentima
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 74 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Uposlenik obrađivač predmeta dužan je predmet nakon obrade vratiti pisarnici putem interne dostavne knjige.
 
 ### BIH-1939 · Birth in the Federation of a child of parents without citizenship: citizenship reported to the service of the place of birth (FBiH citizenship rulebook 85/16 čl. 9 st. 4) vs birth entered at the parents' residence or stay (FBiH Zakon o matičnim knjigama čl. 13 st. 3)
 

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1385 · Candidate search of the office work rulebooks (FBiH 96/19, 91/23; Zapadnohercegovački kanton 1/21) within each, against each other and against the laws on administration and administrative procedure: 26 candidates (BIH-1910 to 1935); two schedules (zzh-pup-98, fbih-pkp-92); certify MH-1396 to MH-1400, laws on administrative fees MH-1395.
 - 2026-12-24 · MH-1404 · FBiH Zakon o državljanstvu Federacije BiH (34/16): 205 norms extracted, every paragraph and item read; searched within itself and against the Zakon o matičnim knjigama; 8 candidates (BIH-1950 to 1957), the state citizenship law still missing (MH-1405).
 - 2026-12-24 · MH-1388 · Zeničko-dobojski kanton Zakon o lokalnoj samoupravi (13/98, 8/00, 2/05): 168 norms, all 57 articles in force covered; leads for the candidate search (MH-1389) in the act's notes
 - 2026-12-24 · MH-1056 · FBiH rulebooks on register inspection, the electronic base and entry of citizenship searched; 14 candidates (BIH-1936 to 1949); three certify batches, the citizenship law's norms and the missing state citizenship acts filed

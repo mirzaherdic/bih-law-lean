@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1922",
+  "title": "Cover of a secret file in Zapadnohercegovački kanton: red for every level of secrecy (FBiH Pravilnik o kancelarijskom poslovanju čl. 40 st. 3 tač. e) vs red, yellow, blue or grey by level (Pravilnik o uredskom poslovanju čl. 53 st. 6)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 40 st. 3 tač. e",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "u omot označen crvenom bojom ulažu se predmeti i akti koji su zavedeni u djelovodnik za akte sa oznakom tajnosti"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 53 st. 6 tač. b",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "stupanj tajnosti “tajno” - žuta"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 53 st. 6",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "Prednja strana omota za predmete koji su upisani u djelovodnik za povjerljivu i strogo povjerljivu poštu ima odgovarajuću boju širine tri cm"
+    }
+  ],
+  "explanation": "Who: a registry that opens a file marked secret. Under the federal rulebook all files entered in the register of secret acts go into the cover marked red; under the cantonal one only 'vrlo tajno' is red, 'tajno' is yellow, 'povjerljivo' blue and 'interno' grey. Witness: a file marked 'tajno' in a cantonal ministry. A yellow mark means a second-instance file in the federal scheme (čl. 40 st. 3 tač. d), so the difference can mislead. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) the marks are in different places (a 2 cm strip on the left edge, čl. 40 st. 4; 3 cm from the outer edges of the front), so a cover with both can be imagined, though each rule means one colour as the mark of the file; (2) the cantonal paragraph speaks of a register 'za povjerljivu i strogo povjerljivu poštu', which čl. 10 and 14 name differently. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1925",
+  "title": "Post addressed to a body in Zapadnohercegovački kanton: passed on unopened to the head or an authorised officer (FBiH Pravilnik o kancelarijskom poslovanju čl. 21 st. 1) vs opened by the employee responsible for office work (Pravilnik o uredskom poslovanju čl. 38 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 21 st. 1",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "dužan je cjelokupnu primljenu poštu neotvorenu dostaviti rukovodiocu organa iz člana 1. ovog pravilnika, odnosno službeniku ovlaštenom za otvaranje i pregledanje pošte"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 21 st. 3",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "može ovlastiti određenog državnog službenika u tom organu za vršenje tih poslova o čemu donosi posebno rješenje"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 38 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "Pošiljke primljene u zatvorenim kovertama naslovljene na obveznika vođenja uredskog poslovanja otvara uposlenik odgovoran za vođenje uredskog poslovanja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 39 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "Svu poštu, otvorenu i neotvorenu, ovlašteni uposlenik pisarnice dostavlja rukovoditelju"
+    }
+  ],
+  "explanation": "Who: the registry of a body in the canton. The federal rulebook has all post go unopened to the head, or to a civil servant whom the head authorised by a special decision; the cantonal one has the employee responsible for office work open what is addressed to the body, and the head gets it already opened. Witness: a closed letter addressed to a municipality whose mayor has given no authorisation under čl. 21 st. 3. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) where the head authorises that same employee, and the employee is a civil servant, both are met; the conflict is in the other cases; (2) the decision that appoints the employee under the cantonal čl. 6 st. 1 and sets the employee's powers could be taken for the authorisation. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}

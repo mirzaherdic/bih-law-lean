@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1913",
+  "title": "Files on citizenship in Zapadnohercegovački kanton: classification code 13 (Pravilnik o uredskom poslovanju čl. 24 st. 1) vs the subgroup '04-1 Državljanstvo' of code 04 that čl. 25 st. 2 gives as an example",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 24 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "U ovu skupinu spadaju sve vrste predmeta i akata koji se odnose na rođenje, osobna imena, sklapanje braka, smrt, matične knjige o tim podacima, državljanstvo"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 25 st. 2",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "za klasifikacijsku oznaku skupine 04- Unutarnji poslovi – podskupine bi mogle biti: 04-1 – Državljanstvo"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 23 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "obavezno se razvrstavaju po klasifikacijskim oznakama utvrđenim ovim Pravilnikom"
+    }
+  ],
+  "explanation": "Who: an office-work keeper that files requests on citizenship. Čl. 24 st. 1 puts all files on citizenship in group 13 (civil status and records) and čl. 23 st. 1 makes the codes compulsory; čl. 25 st. 2 offers 'Državljanstvo' as the subgroup 04-1 of internal affairs, its only example. Witness: the cantonal ministry of internal affairs follows the example and files a request on citizenship under 04-1; čl. 24 wants 13. A file has one code (čl. 5 tač. l). Doubts: čl. 25 st. 2 is an example ('bi mogle biti') taken over from the federal rulebook čl. 9 st. 7 and may be a slip, in which case čl. 24 governs. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}

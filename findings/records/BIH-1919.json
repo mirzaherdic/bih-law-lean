@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1919",
+  "title": "Seal on an official act in Zapadnohercegovački kanton: must not touch the text of the signatory's function (FBiH Pravilnik o kancelarijskom poslovanju čl. 51 st. 7) vs must partly cover the name of the function (Pravilnik o uredskom poslovanju čl. 65 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 51 st. 7",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "otisak pečata ne zahvati tekst naziva funkcije potpisnika akta"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 65 st. 2",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "Otisak pečata se stavlja tako da manjim dijelom zahvati naziv službene dužnosti i potpis osobe ovlaštene za potpisivanje, ako posebnim propisima nije drukčije određeno."
+    }
+  ],
+  "explanation": "Who: every body of the canton, its cities and municipalities that sends out an act. One seal either touches the name of the function or does not. Witness: a cantonal ministry seals a letter to a citizen. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) the cantonal rule yields to 'posebnim propisima'; read so widely that the federal rulebook is one of them, the pair is settled, but a general rulebook on the same matter is hardly a special regulation; (2) the federal rule covers acts that are sent out ('koji se otprema'), the cantonal one every act: they meet in the acts sent out. First noted in BIH-1455, whose proof does not use it. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}

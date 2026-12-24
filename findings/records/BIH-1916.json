@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1916",
+  "title": "Submission handed in without the administrative fee in Zapadnohercegovački kanton: may be refused (Pravilnik o uredskom poslovanju čl. 29 st. 1) vs the competent body must receive a submission handed to it (FBiH Zakon o upravnom postupku čl. 65 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 29 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "ne smije odbiti prijam ako je podnesak upućen obvezniku vođenja uredskog poslovanja, osim ako podnesak podliježe plaćanju upravne pristojbe, a nije uplaćena propisana pristojba"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 65 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Organ koji je nadležan za prijem podneska, odnosno usmenog priopćenja, dužan je primiti podnesak koji mu se predaje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 67 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Ako podnesak sadrži neki formalni nedostatak koji sprečava postupanje po podnesku, ili je podnesak nerazumljiv ili nepotpun, ne može se samo zbog toga odbaciti."
+    }
+  ],
+  "explanation": "Who: a party who hands a submission in an administrative matter to a body of the canton, a city or a municipality, which decides under the federal Zakon o upravnom postupku. The cantonal rulebook allows refusal where the fee is not paid; the law has the competent body receive the submission, without an exception for the fee. Witness: on the last day for an appeal a party hands it in without the fee and the clerk refuses it. Priority: a cantonal rulebook against a federal law. Doubts: (1) the permission is read from 'osim ako', and st. 2 has the clerk act under čl. 36 st. 2, which speaks of explaining the defect; (2) the cantonal and federal laws on administrative fees are not in the corpus: a law that has unpaid submissions refused would be the real source. The same pair for the federal rulebook is a separate candidate of this issue. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}

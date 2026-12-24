@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1928",
+  "title": "Number of the organisational unit in the code of acts in Zapadnohercegovački kanton: 02 is the deputy head (FBiH Pravilnik o kancelarijskom poslovanju čl. 27 st. 5) vs the first unit after the head (Pravilnik o uredskom poslovanju čl. 46 st. 7)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 27 st. 5",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "označava brojem 01, nakon toga upisuje se radno mjesto zamjenika rukovodioca (ako isto postoji) i označava se brojem 02, a nakon toga slijede brojčane oznake za organizacione jedinice"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 46 st. 7",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "koji se označava brojem 01, a nakon toga slijede brojčane oznake za ustrojbene jedinice redoslijedom kojim su utvrđene pravilnikom o unutarnjem ustroju"
+    }
+  ],
+  "explanation": "Who: the head of a body who numbers its units for the distribution of post; the number goes into every act (federal čl. 51 st. 2, cantonal čl. 60 st. 3). In a body with a deputy head the federal rulebook gives 02 to the deputy and 03 to the first unit, the cantonal one 02 to the first unit. Witness: a body of the canton whose head has a deputy. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) only a body with a deputy head is affected, and whether the canton's bodies have one was not checked; (2) the cantonal rulebook does not name the deputy, and 'a nakon toga slijede' can be read as leaving room for that post first. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}

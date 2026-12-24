@@ -275,7 +275,7 @@ Acts: `fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovi
   carry 'as amended / inserted / replaced by 91/23 čl. N (in force 2. 12. 2023)', not where it only renumbered (čl. 11 st. 6, 7; 29 st. 4 to 6; 76 st. 3).
 - **References that miss as printed** (the norms say so): čl. 54 st. 2 sends the recording of the facsimile to čl. 55, but čl. 56 regulates it; čl. 81 st. 3 speaks
   of the folders 'iz stava (1)', which st. 2 names; čl. 20 st. 4 speaks of a note 'propisan u stavu (1)', which st. 3 describes.
-- **Leads, not findings**: čl. 7 st. 6 ('vode se i u elektronskom obliku', 91/23) against čl. 39 st. 1 ('mogu se voditi elektronski'); čl. 54 st. 2 (the head who uses
+- **Leads**, searched in MH-1385 (`documentation/leads/mh-1385-office-work-rulebooks.md`; BIH-1910 to 1935): čl. 7 st. 6 ('vode se i u elektronskom obliku', 91/23) against čl. 39 st. 1 ('mogu se voditi elektronski'); čl. 54 st. 2 (the head who uses
   the facsimile records it at once) against čl. 56 st. 7 (that use is not separately recorded); čl. 9 st. 7 gives '03-1 Državljanstvo' as an example, while
   čl. 9 st. 3 lists citizenship under 10. The pairs with the ŽZH rulebook are in that canton's notes.
 

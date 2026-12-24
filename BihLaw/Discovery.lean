@@ -28,6 +28,7 @@ import BihLaw.Discovery.BpkZvo75
 import BihLaw.Discovery.FbihIgreOdobrenje
 import BihLaw.Discovery.FbihNaputakSume47
 import BihLaw.Discovery.FbihPbu145
+import BihLaw.Discovery.FbihPkp92
 import BihLaw.Discovery.FbihPrekrsaji50
 import BihLaw.Discovery.FbihPrekrsaji88
 import BihLaw.Discovery.FbihPripadnostDobit
@@ -192,6 +193,7 @@ import BihLaw.Discovery.ZpZpug134
 import BihLaw.Discovery.ZpZpug175
 import BihLaw.Discovery.ZpZup21
 import BihLaw.Discovery.ZzhInsp152
+import BihLaw.Discovery.ZzhPup98
 import BihLaw.Discovery.ZzhZds65
 import BihLaw.Discovery.ZzhZds78
 import BihLaw.Discovery.ZzhZg44

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1926",
+  "title": "One registry for several bodies in Zapadnohercegovački kanton: formed by the government of the canton, the mayor of the city or of the municipality (FBiH Pravilnik o kancelarijskom poslovanju čl. 10 st. 2) vs by written agreement of the heads of the bodies (Pravilnik o uredskom poslovanju čl. 7 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 10 st. 2",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "O formiranju zajedničke pisarnice iz stava (1) ovog člana odlučuje:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 10 st. 2 tač. b",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "za kantonalne organe uprave i upravne organizacije - vlada kantona"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 7 st. 4",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "Pisarnica jednog obveznika vođenja uredskog poslovanja može obavljati uredske poslove i za jednog ili više drugih obveznika vođenja uredskog poslovanja, ako se rukovoditelji u pisanom obliku o tome dogovore."
+    }
+  ],
+  "explanation": "Who: the heads of two cantonal bodies that want one registry. The federal rulebook leaves the decision on a joint registry to the government of the canton; the cantonal one lets the heads agree on it in writing. Witness: a ministry and a cantonal administration agree that the ministry's registry does the office work of both, without a decision of the government. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) a registry of one body that also works for another can be held not to be a 'zajednička pisarnica' in the federal sense, though it does office work for several bodies, which is how čl. 10 st. 1 and 3 describe it; (2) čl. 7 st. 4 does not say that the government's decision is not needed. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}

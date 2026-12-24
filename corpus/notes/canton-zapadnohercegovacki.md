@@ -265,7 +265,7 @@ Acts: `canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-ureds
 - **Leads, not findings**, inside the act: čl. 38 st. 1 (the responsible employee opens items addressed to the body) against čl. 39 st. 1 (the head opens the unopened
   mail); čl. 98 st. 1 d) and e) give form 15 two formats, and form 16 none; čl. 25 st. 2 gives '04-1 Državljanstvo' as an example, while čl. 24 st. 1 lists
   citizenship under 13; čl. 53 st. 3 has no cover colour for secret cases, st. 6 one per level.
-- **Leads against the FBiH rulebook 96/19** (both cover the canton's bodies; not searched): the codes (BIH-1455); the seal must not touch the signatory's function
+- **Leads against the FBiH rulebook 96/19** (both cover the canton's bodies; searched in MH-1385: BIH-1910 to 1935, `documentation/leads/mh-1385-office-work-rulebooks.md`): the codes (BIH-1455); the seal must not touch the signatory's function
   (FBiH čl. 51 st. 7) or must partly cover it unless special regulations say otherwise (čl. 65 st. 2); wrongly delivered mail goes to its addressee (FBiH čl. 26
   st. 3) or back to the sender (čl. 43); the envelope is attached when it matters (FBiH čl. 25 st. 4) or always (čl. 41 st. 2); a submission for which the body is not
   competent must be received on a repeated request (FBiH čl. 12 st. 2), on which čl. 30 st. 3 is silent; the red cover (FBiH čl. 40 st. 3 e) or a colour per level

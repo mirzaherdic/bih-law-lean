@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1914",
+  "title": "Form 15 (Book of the use of the facsimile) in Zapadnohercegovački kanton: vertical A-4 (Pravilnik o uredskom poslovanju čl. 98 st. 1 tač. d) vs horizontal A-5 (čl. 98 st. 1 tač. e)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 98 st. 1 tač. d",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 98 st. 1 tač. e",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "obrasci broj 11 i 15 u vodoravnom formatu A-5"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 99 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "ne može se odstupiti od oblika, veličine, sadržaja i kvalitete papira, koji su propisani ovim pravilnikom"
+    }
+  ],
+  "explanation": "Who: whoever prints the form on which the Book of the use of the facsimile is kept (čl. 70 st. 7). Items d) and e) of one paragraph give form 15 two formats, and čl. 99 st. 1 allows no departure from the prescribed form and size. Found by the discovery schedule zzh-pup-98 (genuine: same rank, same date, neither special). Doubts: item e) is probably meant for form 16, the receipt for files taken out of the archive (čl. 94 st. 3), which no item names and whose federal counterpart, form 18, is horizontal A-5; the annex with the printed forms is not in the corpus and may show which format was meant. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}

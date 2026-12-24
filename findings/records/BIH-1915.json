@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1915",
+  "title": "Submission handed in without the administrative fee: may be refused (FBiH Pravilnik o kancelarijskom poslovanju čl. 11 st. 7) vs the competent body must receive a submission handed to it (Zakon o upravnom postupku čl. 65 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 11 st. 7",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "ne smije odbiti njen prijem, osim ako je podnesak netaksiran ili nedovoljno taksiran, a utvrđeno je da podliježe plaćanju takse"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 65 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Organ koji je nadležan za prijem podneska, odnosno usmenog priopćenja, dužan je primiti podnesak koji mu se predaje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 67 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Ako podnesak sadrži neki formalni nedostatak koji sprečava postupanje po podnesku, ili je podnesak nerazumljiv ili nepotpun, ne može se samo zbog toga odbaciti."
+    }
+  ],
+  "explanation": "Who: a party who hands a submission in an administrative matter to a registry clerk. The rulebook forbids refusal except where the fee is unpaid or too low, and so allows it there; the law has the competent body receive the submission, without an exception for the fee, and has defects put right afterwards. Witness: on the last day for an appeal a party hands it in without the fee and the clerk refuses it; under the law it had to be received and the time limit was kept. Priority: law above rulebook, which names the norm to apply but does not settle the pair. Doubts: (1) the permission is read from 'osim ako'; the next sentence has the clerk explain how to put the defect right and make a note, which can be read as not refusing for good; (2) the laws on administrative fees are not in the corpus: if one of them has unpaid submissions refused, that special law and not the rulebook would be the source, and čl. 20 st. 2 refers to it. The certify session should look for them first. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}

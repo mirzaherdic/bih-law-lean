@@ -1,0 +1,409 @@
+{
+ "act_dir": "canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-u-zupaniji-zapadnohercegovackoj",
+ "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+ "jurisdiction": "canton-zapadnohercegovacki",
+ "canton_name": "Zapadnohercegovački",
+ "rank": "bylaw",
+ "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+ "version": "1/21 as published",
+ "id": "zzh-pup-98",
+ "module": "ZzhPup98",
+ "title": "ŽZH Pravilnik o uredskom poslovanju čl. 98 st. 1: the format of each form, by its number",
+ "situation": {
+  "name": "Form",
+  "doc": "A form (obrazac) printed for the rulebook, by its number."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "form",
+   "kind": "enum",
+   "type": "FormNo",
+   "name": "broj obrasca",
+   "evidence": {
+    "article": "čl. 98 st. 1",
+    "quote": "Obrasci predviđeni ovim pravilnikom izrađuju se u sljedećim formatima"
+   },
+   "values": [
+    {
+     "ctor": "f1",
+     "label": "1",
+     "evidence": {
+      "article": "čl. 98 st. 1 tač. a",
+      "quote": "obrasci broj 1 i 2 u vodoravnom formatu 50x40 cm"
+     }
+    },
+    {
+     "ctor": "f2",
+     "label": "2",
+     "evidence": {
+      "article": "čl. 98 st. 1 tač. a",
+      "quote": "obrasci broj 1 i 2 u vodoravnom formatu 50x40 cm"
+     }
+    },
+    {
+     "ctor": "f3",
+     "label": "3",
+     "evidence": {
+      "article": "čl. 98 st. 1 tač. b",
+      "quote": "obrazac broj 3 u vodoravnom formatu A-3"
+     }
+    },
+    {
+     "ctor": "f4",
+     "label": "4",
+     "evidence": {
+      "article": "čl. 98 st. 1 tač. c",
+      "quote": "obrasci broj 4,7,8 i 10 u vodoravnom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f5",
+     "label": "5",
+     "evidence": {
+      "article": "čl. 98 st. 1 tač. d",
+      "quote": "obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f6",
+     "label": "6",
+     "evidence": {
+      "article": "čl. 98 st. 1 tač. d",
+      "quote": "obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f7",
+     "label": "7",
+     "evidence": {
+      "article": "čl. 98 st. 1 tač. c",
+      "quote": "obrasci broj 4,7,8 i 10 u vodoravnom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f8",
+     "label": "8",
+     "evidence": {
+      "article": "čl. 98 st. 1 tač. c",
+      "quote": "obrasci broj 4,7,8 i 10 u vodoravnom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f9",
+     "label": "9",
+     "evidence": {
+      "article": "čl. 98 st. 1 tač. d",
+      "quote": "obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f10",
+     "label": "10",
+     "evidence": {
+      "article": "čl. 98 st. 1 tač. c",
+      "quote": "obrasci broj 4,7,8 i 10 u vodoravnom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f11",
+     "label": "11",
+     "evidence": {
+      "article": "čl. 98 st. 1 tač. e",
+      "quote": "obrasci broj 11 i 15 u vodoravnom formatu A-5"
+     }
+    },
+    {
+     "ctor": "f12",
+     "label": "12",
+     "evidence": {
+      "article": "čl. 98 st. 1 tač. f",
+      "quote": "obrazac broj 12 u vodoravnom formatu 7x3 cm"
+     }
+    },
+    {
+     "ctor": "f13",
+     "label": "13",
+     "evidence": {
+      "article": "čl. 98 st. 1 tač. d",
+      "quote": "obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f14",
+     "label": "14",
+     "evidence": {
+      "article": "čl. 98 st. 1 tač. d",
+      "quote": "obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f15",
+     "label": "15",
+     "evidence": {
+      "article": "čl. 98 st. 1 tač. d",
+      "quote": "obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f16",
+     "label": "16",
+     "evidence": {
+      "article": "čl. 94 st. 3",
+      "quote": "izdaje se na obrascu broj 16"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Format",
+  "doc": "the format in which the form is made",
+  "values": [
+   {
+    "ctor": "big",
+    "label": "vodoravnom formatu 50x40 cm"
+   },
+   {
+    "ctor": "a3",
+    "label": "vodoravnom formatu A-3"
+   },
+   {
+    "ctor": "a4h",
+    "label": "vodoravnom formatu A-4"
+   },
+   {
+    "ctor": "a4v",
+    "label": "okomitom formatu A-4"
+   },
+   {
+    "ctor": "a5h",
+    "label": "vodoravnom formatu A-5"
+   },
+   {
+    "ctor": "stamp",
+    "label": "vodoravnom formatu 7x3 cm"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every numbered form of the rulebook",
+  "evidence": {
+   "article": "čl. 98 st. 1",
+   "quote": "Obrasci predviđeni ovim pravilnikom izrađuju se u sljedećim formatima"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 98 st. 1 tač. a",
+   "norm": "canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-u-zupaniji-zapadnohercegovackoj#cl-98-1-ta",
+   "given": [
+    [
+     "form",
+     "f1",
+     "obrasci broj 1 i 2"
+    ]
+   ],
+   "when": [],
+   "out": "big",
+   "evidence": "obrasci broj 1 i 2 u vodoravnom formatu 50x40 cm",
+   "or": [
+    {
+     "given": [
+      [
+       "form",
+       "f2",
+       "obrasci broj 1 i 2"
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci broj 1 i 2 u vodoravnom formatu 50x40 cm"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 98 st. 1 tač. b",
+   "norm": "canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-u-zupaniji-zapadnohercegovackoj#cl-98-1-tb",
+   "given": [
+    [
+     "form",
+     "f3",
+     "obrazac broj 3"
+    ]
+   ],
+   "when": [],
+   "out": "a3",
+   "evidence": "obrazac broj 3 u vodoravnom formatu A-3"
+  },
+  {
+   "cite": "čl. 98 st. 1 tač. c",
+   "norm": "canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-u-zupaniji-zapadnohercegovackoj#cl-98-1-tc",
+   "given": [
+    [
+     "form",
+     "f4",
+     "obrasci broj 4,7,8 i 10"
+    ]
+   ],
+   "when": [],
+   "out": "a4h",
+   "evidence": "obrasci broj 4,7,8 i 10 u vodoravnom formatu A-4",
+   "or": [
+    {
+     "given": [
+      [
+       "form",
+       "f7",
+       "obrasci broj 4,7,8 i 10"
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci broj 4,7,8 i 10 u vodoravnom formatu A-4"
+    },
+    {
+     "given": [
+      [
+       "form",
+       "f8",
+       "obrasci broj 4,7,8 i 10"
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci broj 4,7,8 i 10 u vodoravnom formatu A-4"
+    },
+    {
+     "given": [
+      [
+       "form",
+       "f10",
+       "obrasci broj 4,7,8 i 10"
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci broj 4,7,8 i 10 u vodoravnom formatu A-4"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 98 st. 1 tač. d",
+   "norm": "canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-u-zupaniji-zapadnohercegovackoj#cl-98-1-td",
+   "given": [
+    [
+     "form",
+     "f5",
+     "obrasci broj 5, 6, 9, 13, 14 i 15"
+    ]
+   ],
+   "when": [],
+   "out": "a4v",
+   "evidence": "obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4",
+   "or": [
+    {
+     "given": [
+      [
+       "form",
+       "f6",
+       "obrasci broj 5, 6, 9, 13, 14 i 15"
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4"
+    },
+    {
+     "given": [
+      [
+       "form",
+       "f9",
+       "obrasci broj 5, 6, 9, 13, 14 i 15"
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4"
+    },
+    {
+     "given": [
+      [
+       "form",
+       "f13",
+       "obrasci broj 5, 6, 9, 13, 14 i 15"
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4"
+    },
+    {
+     "given": [
+      [
+       "form",
+       "f14",
+       "obrasci broj 5, 6, 9, 13, 14 i 15"
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4"
+    },
+    {
+     "given": [
+      [
+       "form",
+       "f15",
+       "obrasci broj 5, 6, 9, 13, 14 i 15"
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 98 st. 1 tač. e",
+   "norm": "canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-u-zupaniji-zapadnohercegovackoj#cl-98-1-te",
+   "given": [
+    [
+     "form",
+     "f11",
+     "obrasci broj 11 i 15"
+    ]
+   ],
+   "when": [],
+   "out": "a5h",
+   "evidence": "obrasci broj 11 i 15 u vodoravnom formatu A-5",
+   "or": [
+    {
+     "given": [
+      [
+       "form",
+       "f15",
+       "obrasci broj 11 i 15"
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci broj 11 i 15 u vodoravnom formatu A-5"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 98 st. 1 tač. f",
+   "norm": "canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-u-zupaniji-zapadnohercegovackoj#cl-98-1-tf",
+   "given": [
+    [
+     "form",
+     "f12",
+     "obrazac broj 12"
+    ]
+   ],
+   "when": [],
+   "out": "stamp",
+   "evidence": "obrazac broj 12 u vodoravnom formatu 7x3 cm"
+  }
+ ],
+ "readings": [
+  "A form is made in one format: two different formats for one number clash (Outcomes.exact).",
+  "Form 16 (the receipt of čl. 94 st. 3) is in the domain because the lead-in speaks of all forms the rulebook provides for; no item names it. The printed annex, which may show its size, is not in the corpus, so the uncovered form is reported and not recorded as a gap."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

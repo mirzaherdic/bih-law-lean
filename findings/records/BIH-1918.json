@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1918",
+  "title": "Submission that reached the wrong body by post in Zapadnohercegovački kanton: returned to the sender (Pravilnik o uredskom poslovanju čl. 43 st. 1) vs sent on to the competent body without delay (FBiH Zakon o upravnom postupku čl. 65 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 43 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "vratiti će se pošiljatelju ili ako to ne iziskuje značajne troškove, uz naznaku kome se pismeno dostavlja, na prikladan način, dostavit će se onome kome je upućeno"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 65 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Kad organ poštom dobije podnesak za čiji prijem nije nadležan, a poznato mu je koji je organ nadležan za prijem, poslat će podnesak bez odgađanja nadležnom organu, odnosno sudu i o tome će obavijestiti stranku."
+    }
+  ],
+  "explanation": "Who: a body that opens a letter and finds a submission addressed to another body. The rulebook has it returned to the sender, or sent to the addressee if that costs little; the law has it sent to the competent body at once and the party told. Witness: a municipality receives by post a voluminous appeal addressed to a cantonal ministry, and sending it on would cost considerably: the rulebook then leaves only the return to the sender, the law the sending on. Where the cost is small, sending on meets both. Priority: a cantonal rulebook against a federal law. Doubts: (1) the case needs 'značajni troškovi', an open term, which will seldom be met by one letter; read as a free choice between return and sending on, the rulebook would allow the return in every case, and the pair would be a permission conflict; (2) the law speaks of a submission the body is not competent to receive, the rulebook of one addressed to another person: they meet where both are true. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}

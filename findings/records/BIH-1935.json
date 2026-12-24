@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1935",
+  "title": "Return of a finished file to the registry in Zapadnohercegovački kanton: through the internal delivery book or the document management system (FBiH Pravilnik o kancelarijskom poslovanju čl. 62 st. 1) vs through the internal delivery book (Pravilnik o uredskom poslovanju čl. 74 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 62 st. 1",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2025/03/PRAVILNIK-O-IZMJENAMA-I-DOPUNAMA-PRAVILNIKA-O-KANCELARIJSKOM-POSLOVANJU-U-FEDERACIJI-BOSNE-I-HERCEGOVINE-BOS.pdf",
+      "quote": "vratiti pisarnici putem interne dostavne knjige, odnosno putem elektronskog sistema za upravljanje dokumentima"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 74 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "Uposlenik obrađivač predmeta dužan je predmet nakon obrade vratiti pisarnici putem interne dostavne knjige."
+    }
+  ],
+  "explanation": "Who: a case officer in a body of the canton. Since 91/23 the federal rulebook lets finished files go back through the electronic system; the cantonal one knows only the internal delivery book. Witness: a cantonal body with a document management system, whose officer returns an electronic file through the system and makes no entry in the book. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) 'odnosno' can be read as assigning the system to electronic files and the book to paper ones, and then the pair meets only for electronic files; (2) an internal delivery book kept electronically could be part of the system and meet both, though the cantonal čl. 22 allows electronic keeping only for the basic books. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}

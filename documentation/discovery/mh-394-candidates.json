@@ -14085,6 +14085,65 @@
       }
     },
     {
+      "schedule": "zzh-pup-98",
+      "pair": [
+        "čl. 98 st. 1 tač. d",
+        "čl. 98 st. 1 tač. e"
+      ],
+      "witness": {
+        "assignment": 14,
+        "features": {
+          "form": "f15"
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhPup98",
+        "theorem": "BihLaw.Discovery.ZzhPup98.genuine_c98_1_d_c98_1_e"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-1914",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ŽZH Pravilnik o uredskom poslovanju čl. 98 st. 1: čl. 98 st. 1 tač. d and čl. 98 st. 1 tač. e both apply at  (form = f15)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "bylaw",
+            "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+            "article": "čl. 98 st. 1 tač. d",
+            "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+            "quote": "obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4"
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "bylaw",
+            "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+            "article": "čl. 98 st. 1 tač. e",
+            "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+            "quote": "obrasci broj 11 i 15 u vodoravnom formatu A-5"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-pup-98: at  (form = f15) both čl. 98 st. 1 tač. d and čl. 98 st. 1 tač. e apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: A form is made in one format: two different formats for one number clash (Outcomes.exact). Form 16 (the receipt of čl. 94 st. 3) is in the domain because the lead-in speaks of all forms the rulebook provides for; no item names it. The printed annex, which may show its size, is not in the corpus, so the uncovered form is reported and not recorded as a gap. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "zzh-zds-65",
       "pair": [
         "čl. 65 st. 3 tač. a",

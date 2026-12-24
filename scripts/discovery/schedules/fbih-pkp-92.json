@@ -1,0 +1,430 @@
+{
+ "act_dir": "fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovine",
+ "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "bylaw",
+ "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+ "version": "96/19 with 91/23 applied (not an official consolidated text; 91/23 left this article as it was)",
+ "id": "fbih-pkp-92",
+ "module": "FbihPkp92",
+ "title": "FBiH Pravilnik o kancelarijskom poslovanju čl. 92 st. 1: the format of each form, by its number",
+ "situation": {
+  "name": "Form",
+  "doc": "A form (obrazac) printed for the rulebook, by its number."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "form",
+   "kind": "enum",
+   "type": "FormNo",
+   "name": "broj obrasca",
+   "evidence": {
+    "article": "čl. 92 st. 1",
+    "quote": "izrađuju se u sljedećim formatima"
+   },
+   "values": [
+    {
+     "ctor": "f1",
+     "label": "1",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. e",
+      "quote": "obrasci br. 1., 15. i 18. u vodoravnom formatu A-5"
+     }
+    },
+    {
+     "ctor": "f2",
+     "label": "2",
+     "evidence": {
+      "article": "čl. 32 st. 7",
+      "quote": "Prijemni štambilj izrađuje se prema Obrascu broj 2"
+     }
+    },
+    {
+     "ctor": "f3",
+     "label": "3",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. a",
+      "quote": "obrasci br. 3. i 4. u vodoravnom formatu 50 x 40 cm"
+     }
+    },
+    {
+     "ctor": "f4",
+     "label": "4",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. a",
+      "quote": "obrasci br. 3. i 4. u vodoravnom formatu 50 x 40 cm"
+     }
+    },
+    {
+     "ctor": "f5",
+     "label": "5",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. b",
+      "quote": "obrasci br. 5. i 14. u vodoravnom formatu A-3"
+     }
+    },
+    {
+     "ctor": "f6",
+     "label": "6",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. c",
+      "quote": "obrasci br. 6., 11., 12. i 17. u vodoravnom formatu A- 4"
+     }
+    },
+    {
+     "ctor": "f7",
+     "label": "7",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. d",
+      "quote": "obrasci br. 7., 8., 9., 10., 13. i 16. u uspravnom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f8",
+     "label": "8",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. d",
+      "quote": "obrasci br. 7., 8., 9., 10., 13. i 16. u uspravnom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f9",
+     "label": "9",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. d",
+      "quote": "obrasci br. 7., 8., 9., 10., 13. i 16. u uspravnom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f10",
+     "label": "10",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. d",
+      "quote": "obrasci br. 7., 8., 9., 10., 13. i 16. u uspravnom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f11",
+     "label": "11",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. c",
+      "quote": "obrasci br. 6., 11., 12. i 17. u vodoravnom formatu A- 4"
+     }
+    },
+    {
+     "ctor": "f12",
+     "label": "12",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. c",
+      "quote": "obrasci br. 6., 11., 12. i 17. u vodoravnom formatu A- 4"
+     }
+    },
+    {
+     "ctor": "f13",
+     "label": "13",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. d",
+      "quote": "obrasci br. 7., 8., 9., 10., 13. i 16. u uspravnom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f14",
+     "label": "14",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. b",
+      "quote": "obrasci br. 5. i 14. u vodoravnom formatu A-3"
+     }
+    },
+    {
+     "ctor": "f15",
+     "label": "15",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. e",
+      "quote": "obrasci br. 1., 15. i 18. u vodoravnom formatu A-5"
+     }
+    },
+    {
+     "ctor": "f16",
+     "label": "16",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. d",
+      "quote": "obrasci br. 7., 8., 9., 10., 13. i 16. u uspravnom formatu A-4"
+     }
+    },
+    {
+     "ctor": "f17",
+     "label": "17",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. c",
+      "quote": "obrasci br. 6., 11., 12. i 17. u vodoravnom formatu A- 4"
+     }
+    },
+    {
+     "ctor": "f18",
+     "label": "18",
+     "evidence": {
+      "article": "čl. 92 st. 1 tač. e",
+      "quote": "obrasci br. 1., 15. i 18. u vodoravnom formatu A-5"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Format",
+  "doc": "the format in which the form is made",
+  "values": [
+   {
+    "ctor": "big",
+    "label": "vodoravnom formatu 50 x 40 cm"
+   },
+   {
+    "ctor": "a3",
+    "label": "vodoravnom formatu A-3"
+   },
+   {
+    "ctor": "a4h",
+    "label": "vodoravnom formatu A- 4"
+   },
+   {
+    "ctor": "a4v",
+    "label": "uspravnom formatu A-4"
+   },
+   {
+    "ctor": "a5h",
+    "label": "vodoravnom formatu A-5"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every numbered form of the rulebook",
+  "evidence": {
+   "article": "čl. 92 st. 1",
+   "quote": "izrađuju se u sljedećim formatima"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 92 st. 1 tač. a",
+   "norm": "fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovine#cl-92-1-ta",
+   "given": [
+    [
+     "form",
+     "f3",
+     "obrasci br. 3. i 4."
+    ]
+   ],
+   "when": [],
+   "out": "big",
+   "evidence": "obrasci br. 3. i 4. u vodoravnom formatu 50 x 40 cm",
+   "or": [
+    {
+     "given": [
+      [
+       "form",
+       "f4",
+       "obrasci br. 3. i 4."
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci br. 3. i 4. u vodoravnom formatu 50 x 40 cm"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 92 st. 1 tač. b",
+   "norm": "fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovine#cl-92-1-tb",
+   "given": [
+    [
+     "form",
+     "f5",
+     "obrasci br. 5. i 14."
+    ]
+   ],
+   "when": [],
+   "out": "a3",
+   "evidence": "obrasci br. 5. i 14. u vodoravnom formatu A-3",
+   "or": [
+    {
+     "given": [
+      [
+       "form",
+       "f14",
+       "obrasci br. 5. i 14."
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci br. 5. i 14. u vodoravnom formatu A-3"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 92 st. 1 tač. c",
+   "norm": "fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovine#cl-92-1-tc",
+   "given": [
+    [
+     "form",
+     "f6",
+     "obrasci br. 6., 11., 12. i 17."
+    ]
+   ],
+   "when": [],
+   "out": "a4h",
+   "evidence": "obrasci br. 6., 11., 12. i 17. u vodoravnom formatu A- 4",
+   "or": [
+    {
+     "given": [
+      [
+       "form",
+       "f11",
+       "obrasci br. 6., 11., 12. i 17."
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci br. 6., 11., 12. i 17. u vodoravnom formatu A- 4"
+    },
+    {
+     "given": [
+      [
+       "form",
+       "f12",
+       "obrasci br. 6., 11., 12. i 17."
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci br. 6., 11., 12. i 17. u vodoravnom formatu A- 4"
+    },
+    {
+     "given": [
+      [
+       "form",
+       "f17",
+       "obrasci br. 6., 11., 12. i 17."
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci br. 6., 11., 12. i 17. u vodoravnom formatu A- 4"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 92 st. 1 tač. d",
+   "norm": "fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovine#cl-92-1-td",
+   "given": [
+    [
+     "form",
+     "f7",
+     "obrasci br. 7., 8., 9., 10., 13. i 16."
+    ]
+   ],
+   "when": [],
+   "out": "a4v",
+   "evidence": "obrasci br. 7., 8., 9., 10., 13. i 16. u uspravnom formatu A-4",
+   "or": [
+    {
+     "given": [
+      [
+       "form",
+       "f8",
+       "obrasci br. 7., 8., 9., 10., 13. i 16."
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci br. 7., 8., 9., 10., 13. i 16. u uspravnom formatu A-4"
+    },
+    {
+     "given": [
+      [
+       "form",
+       "f9",
+       "obrasci br. 7., 8., 9., 10., 13. i 16."
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci br. 7., 8., 9., 10., 13. i 16. u uspravnom formatu A-4"
+    },
+    {
+     "given": [
+      [
+       "form",
+       "f10",
+       "obrasci br. 7., 8., 9., 10., 13. i 16."
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci br. 7., 8., 9., 10., 13. i 16. u uspravnom formatu A-4"
+    },
+    {
+     "given": [
+      [
+       "form",
+       "f13",
+       "obrasci br. 7., 8., 9., 10., 13. i 16."
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci br. 7., 8., 9., 10., 13. i 16. u uspravnom formatu A-4"
+    },
+    {
+     "given": [
+      [
+       "form",
+       "f16",
+       "obrasci br. 7., 8., 9., 10., 13. i 16."
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci br. 7., 8., 9., 10., 13. i 16. u uspravnom formatu A-4"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 92 st. 1 tač. e",
+   "norm": "fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovine#cl-92-1-te",
+   "given": [
+    [
+     "form",
+     "f1",
+     "obrasci br. 1., 15. i 18."
+    ]
+   ],
+   "when": [],
+   "out": "a5h",
+   "evidence": "obrasci br. 1., 15. i 18. u vodoravnom formatu A-5",
+   "or": [
+    {
+     "given": [
+      [
+       "form",
+       "f15",
+       "obrasci br. 1., 15. i 18."
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci br. 1., 15. i 18. u vodoravnom formatu A-5"
+    },
+    {
+     "given": [
+      [
+       "form",
+       "f18",
+       "obrasci br. 1., 15. i 18."
+      ]
+     ],
+     "when": [],
+     "evidence": "obrasci br. 1., 15. i 18. u vodoravnom formatu A-5"
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "A form is made in one format: two different formats for one number clash (Outcomes.exact).",
+  "Form 2 is the receipt stamp (čl. 32 st. 7), a pattern for a stamp and not a printed form; no item names it. The annex is not in the corpus, so the uncovered form is reported and not recorded as a gap."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

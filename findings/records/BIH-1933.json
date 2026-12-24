@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1933",
+  "title": "Basic record books of office work in Zapadnohercegovački kanton: kept also in electronic form (FBiH Pravilnik o kancelarijskom poslovanju čl. 7 st. 6) vs may be kept electronically (Pravilnik o uredskom poslovanju čl. 22 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 7 st. 6",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2025/03/PRAVILNIK-O-IZMJENAMA-I-DOPUNAMA-PRAVILNIKA-O-KANCELARIJSKOM-POSLOVANJU-U-FEDERACIJI-BOSNE-I-HERCEGOVINE-BOS.pdf",
+      "quote": "Knjige evidencija i obrasci utvrđeni ovim pravilnikom vode se i u elektronskom obliku"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 22 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "Podaci iz osnovnih knjiga evidencije mogu se voditi i elektronički, pod uvjetom da su osigurani odgovarajući tehnički uvjeti"
+    }
+  ],
+  "explanation": "Who: bodies of the canton, its cities and municipalities. Since 91/23 (in force 2. 12. 2023) the federal rulebook has the books kept also in electronic form; the cantonal one of 2021 leaves it to the body. Witness: a municipality that keeps its registers on paper only. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) 'vode se i' can be read as 'may also be kept', which the federal čl. 39 st. 1 itself supports (separate candidate of this issue); on that reading nothing collides; (2) the permission to keep paper books only is read from 'mogu'. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1921",
+  "title": "Item delivered to the wrong body in Zapadnohercegovački kanton: not entered in the record books (FBiH Pravilnik o kancelarijskom poslovanju čl. 26 st. 3) vs entered in the books for dispatching post (Pravilnik o uredskom poslovanju čl. 43 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 26 st. 3",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "Ovakvi akti se ne zavode u knjige evidencije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 6 st. 3",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "Pomoćne knjige evidencija iz stava (1) ovog člana su:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 6 st. 3 tač. h",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "Knjiga za otpremu pošte putem poštanske službe"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 43 st. 2",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "Pismena iz stavka (1) upisuju se u knjige za otpremu pošte."
+    }
+  ],
+  "explanation": "Who: a registry that sends on an act addressed to another body. The federal rulebook keeps such acts out of the 'knjige evidencije', and čl. 6 st. 3 counts the books for dispatching post among them; the cantonal rulebook has them entered in exactly those books. Witness: a municipality opens a letter meant for a court and posts it to the court. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) 'ne zavode se u knjige evidencije' can be read as the registers in which files are opened (čl. 29), not the dispatch books; the federal rulebook itself sends post through its dispatch books (čl. 74, 75), which supports that reading and would remove the conflict. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}

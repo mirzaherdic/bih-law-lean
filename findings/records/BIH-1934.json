@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1934",
+  "title": "Files sent to one address on the same day in Zapadnohercegovački kanton: put in one envelope (FBiH Pravilnik o kancelarijskom poslovanju čl. 71 st. 1) vs may be put in one envelope (Pravilnik o uredskom poslovanju čl. 84 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 71 st. 1",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "Predmeti ili akti koji se istog dana upućuju na istu adresu, stavljaju se u jedan koverat."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 84 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "Predmeti ili akti koji se istog dana upućuju na istu adresu mogu se staviti u jednu kovertu."
+    }
+  ],
+  "explanation": "Who: a registry that dispatches post. The two sentences are the same but for the verb: a duty in the federal rulebook, a choice in the cantonal one. Witness: a cantonal ministry sends two decisions to one company on one day in two envelopes. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: one envelope meets both, so the conflict is only in the freedom to send separately, which is read from 'mogu'; the practical weight is the cost of postage. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}

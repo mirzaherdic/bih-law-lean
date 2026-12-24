@@ -2720,6 +2720,63 @@
       "known": []
     },
     {
+      "id": "fbih-pkp-92",
+      "title": "FBiH Pravilnik o kancelarijskom poslovanju čl. 92 st. 1: the format of each form, by its number",
+      "module": "BihLaw.Discovery.FbihPkp92",
+      "rules": 5,
+      "features": [
+        {
+          "field": "form",
+          "kind": "enum",
+          "values": [
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9",
+            "f10",
+            "f11",
+            "f12",
+            "f13",
+            "f14",
+            "f15",
+            "f16",
+            "f17",
+            "f18"
+          ],
+          "article": "čl. 92 st. 1"
+        }
+      ],
+      "assignments": 18,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 1,
+              "features": {
+                "form": "f2"
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-prekrsaji-50",
       "title": "FBiH Zakon o prekršajima čl. 50: limitation period for starting and conducting misdemeanour proceedings",
       "module": "BihLaw.Discovery.FbihPrekrsaji50",
@@ -23546,6 +23603,101 @@
           "verdict_without": "settled"
         }
       ],
+      "known": []
+    },
+    {
+      "id": "zzh-pup-98",
+      "title": "ŽZH Pravilnik o uredskom poslovanju čl. 98 st. 1: the format of each form, by its number",
+      "module": "BihLaw.Discovery.ZzhPup98",
+      "rules": 6,
+      "features": [
+        {
+          "field": "form",
+          "kind": "enum",
+          "values": [
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9",
+            "f10",
+            "f11",
+            "f12",
+            "f13",
+            "f14",
+            "f15",
+            "f16"
+          ],
+          "article": "čl. 98 st. 1"
+        }
+      ],
+      "assignments": 16,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 15,
+              "features": {
+                "form": "f16"
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 98 st. 1 tač. d",
+                "čl. 98 st. 1 tač. e"
+              ],
+              "witness": {
+                "assignment": 14,
+                "features": {
+                  "form": "f15"
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "form": "f5"
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 10,
+                "features": {
+                  "form": "f11"
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-1914",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
       "known": []
     },
     {

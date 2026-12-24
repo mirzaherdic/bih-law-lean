@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1931",
+  "title": "Receipt for a file taken out of the archive in Zapadnohercegovački kanton: kept in a separate folder (FBiH Pravilnik o kancelarijskom poslovanju čl. 85 st. 3) vs put in the place of the file (Pravilnik o uredskom poslovanju čl. 94 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 85 st. 3",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "Reversi se čuvaju u posebnom fasciklu"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 94 st. 2",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "koja se nakon izdavanja ulaže na mjesto gdje bi se trebao nalaziti izdani predmet"
+    }
+  ],
+  "explanation": "Who: the registry employee who issues an archived file against a signed receipt (federal 'revers', cantonal 'priznanica'). The one signed receipt goes into a separate folder under the federal rulebook and into the gap left by the file under the cantonal one. Witness: a file issued to a case officer of a cantonal ministry. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubt: a receipt made out in two copies could meet both; neither rulebook provides for a second copy while the file is out (the cantonal one only for a copy left in the file after its return). Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}

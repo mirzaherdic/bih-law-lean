@@ -1,0 +1,232 @@
+{
+ "issue": "MH-1385",
+ "kind": "sweep",
+ "title": "Find candidates: the office work rulebooks of the FBiH (96/19, 91/23) and of Zapadnohercegovački kanton (1/21), within each, against each other and against the laws on administration and administrative procedure",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "49caa5b3356be3ed9c54b54726968ff20c567b6bd95a27075a7625d506ac5e35",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "ee9f198ef117f62175e9a131d6f7c3e5ea09a8a37981b66433099219cabb8ce4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH rulebook čl. 1–100 (all)",
+     "ŽZH rulebook čl. 1–109 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "Both rulebooks read whole, within themselves and against each other; the FBiH Zakon o upravnom postupku on submissions, delivery, files and time limits, and the two laws on the organisation of administration on office work, bylaws and inspection, read in the articles the leads file names, not whole. The laws on administrative fees are not in the corpus (MH-1395).",
+    "findings": [
+     "BIH-1910",
+     "BIH-1911",
+     "BIH-1912",
+     "BIH-1913",
+     "BIH-1915",
+     "BIH-1916",
+     "BIH-1917",
+     "BIH-1918",
+     "BIH-1919",
+     "BIH-1920",
+     "BIH-1921",
+     "BIH-1922",
+     "BIH-1923",
+     "BIH-1924",
+     "BIH-1925",
+     "BIH-1926",
+     "BIH-1927",
+     "BIH-1928",
+     "BIH-1929",
+     "BIH-1930",
+     "BIH-1931",
+     "BIH-1932",
+     "BIH-1933",
+     "BIH-1934",
+     "BIH-1935"
+    ],
+    "related": [
+     "BIH-1455"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "ŽZH rulebook čl. 98 st. 1"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zzh-pup-98.json"
+    ],
+    "note": "The format of each form by its number: form 15 has two formats. Form 16 has none; see gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zzh-pup-98 fbih-pkp-92"
+    ],
+    "findings": [
+     "BIH-1914"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-u-zupaniji-zapadnohercegovackoj"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook čl. 92 st. 1"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-pkp-92.json"
+    ],
+    "note": "The format of each form by its number: no form has two formats. Form 2, the stamp, has none; see gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zzh-pup-98 fbih-pkp-92"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "FBiH rulebook čl. 9, 40, 45, 85",
+     "ŽZH rulebook čl. 16, 24, 53, 94"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "Codes, covers, delivery books and receipts differ between the two rulebooks, and a schedule takes one act. Compared by reading: BIH-1912, 1913, 1922, 1927, 1930, 1931, and BIH-1455."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH rulebook čl. 1–100 (all)",
+     "ŽZH rulebook čl. 1–109 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "The numbers are outcomes (24 hours, 15 days, once a month, five copies, sizes in centimetres); no two provisions sort cases by one measure."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook čl. 1–100 (all)",
+     "ŽZH rulebook čl. 1–109 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "Every joined condition and in-text reference read; no rule whose conditions exclude each other. The references that miss are in the notes (MH-1373).",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook čl. 1–100 (all)",
+     "ŽZH rulebook čl. 1–109 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "Every time limit and document read with what starts it. The head's duty to close the Book of the facsimile immediately before the duty ends (ŽZH čl. 73 st. 2) cannot be met when it ends without notice; whether the text means those cases is open, so it is noted in BIH-1929 and not filed.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook čl. 1–100 (all)",
+     "ŽZH rulebook čl. 1–109 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "33 definitions, no term defined twice in one act. The circle of 'pismeno', 'podnesak' and 'akt' (ŽZH čl. 5) is harmless on the ordinary meaning of 'pismeno'; the others name each other in passing. Reasons in the leads file.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovine",
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "FBiH rulebook čl. 92 st. 1 (form 2)",
+     "ŽZH rulebook čl. 98 st. 1 (form 16)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "No item gives these two forms a format, but the annexes with the printed forms, part of the rulebooks, are not in the corpus and may show it. Not claimed as a gap."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook čl. 1–91, 93–100",
+     "ŽZH rulebook čl. 1–97, 99–109"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "Express domains (čl. 1 of each) read against the articles: the codes have a residual group (45, 49), and where the cantonal rulebook is silent (a submission for which the body is not competent) the law on administrative procedure gives the outcome."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook čl. 1–100 (all)",
+     "ŽZH rulebook čl. 1–109 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "The federal rulebook applies from 1. 1. 2020, its changes of 91/23 from 2. 12. 2023, the cantonal one from February 2021, 61/22 of the law since 2022: all in force together today. BIH-1911 sets two texts of the same amendment against each other. Transitional rules (FBiH čl. 98, 99; ŽZH čl. 107, 108) concern files opened earlier and repealed acts.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH rulebook čl. 1–100 (all)",
+     "ŽZH rulebook čl. 1–109 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "No quotas or shares of one whole."
+   }
+  ]
+ }
+}

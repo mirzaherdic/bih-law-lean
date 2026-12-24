@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1912",
+  "title": "Files on citizenship: classification code 10 (FBiH Pravilnik o kancelarijskom poslovanju čl. 9 st. 3) vs the subgroup '03-1 Državljanstvo' of code 03 that čl. 9 st. 7 gives as an example",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 9 st. 3",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "U ovu grupu spadaju sve vrste predmeta i akata koji se odnose na rođenje, osobna imena, sklapanje braka, smrt, matične knjige o tim podacima, državljanstvo"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 9 st. 7",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "za klasifikacionu oznaku grupe 03-Unutrašnji poslovi - podgrupe bi mogle biti: 03-1- Državljanstvo"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/19, 91/23",
+      "article": "čl. 9 st. 1",
+      "url": "http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf",
+      "quote": "obavezno se razvrstavaju po klasifikacijskim oznakama utvrđenim ovim pravilnikom"
+    }
+  ],
+  "explanation": "Who: a body that files requests on citizenship. Čl. 9 st. 3 puts all files on citizenship in group 10 (civil status and records) and st. 1 makes the codes compulsory; st. 7 offers 'Državljanstvo' as the first subgroup of group 03 (internal affairs). Witness: a ministry of internal affairs that sets up subgroups after the example files a request for release from citizenship under 03-1; st. 3 wants 10. A file has one code (čl. 4 tač. k). Doubts: (1) st. 7 is an example ('bi mogle biti') and not a rule on contents, so it may simply be a slip, and then st. 3 governs; (2) st. 3, the list itself, can be held to be the special rule. The cantonal rulebook repeats the slip in its own numbers. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1385",
+  "found_at": "2026-12-24"
+}
