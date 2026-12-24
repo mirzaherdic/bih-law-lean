@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-959 · Kanton Sarajevo preschool law, director and board: BIH-1200 (director's degree), 1201 (who appoints a private institution's director) and 1202 (board of the canton's own kindergarten) proved once; BIH-1203 (the Ministry's member in a municipal kindergarten's board) rejected: a board can honour both articles; cross-check filed.
 - 2026-12-24 · MH-956 · CI report from the Actions API (`scripts/telemetry/ci_report.py`, `documentation/telemetry/ci.md`): failures by category and signature, first pass, reruns, durations, lost minutes, baseline comparison. PR runs failed: 5.1% of 1,311 before MH-954, 1.2% of 329 in the 23 hours after MH-957
 - 2026-12-24 · MH-951 · Searched the state traffic safety law, the state identity card law and the FBiH law on personal names: 24 candidates (BIH-1679 to 1702), one new schedule; certify batches MH-1247 to 1250, Family Law ingest MH-1251
 - 2026-12-24 · MH-952 · Checked the seven state acts taken from parlament.ba consolidations for struck-through text: none in the election and VAT laws; the ministries law's was already deleted; deleted text taken out of the labour law of the BiH institutions (čl. 72-78, 101), the administrative procedure law (čl. 19, 251, čl. 15 st. 2, čl. 132 st. 2, words in čl. 9, 14, 38, 43, 72, 214), the excise law (old čl. 23 st. 5) and the enforced collection law (čl. 20 st. 2), each read in the amending law; 30 norms removed, 6 corrected; no finding quotes deleted text
