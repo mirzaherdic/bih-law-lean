@@ -1,7 +1,7 @@
 {
   "id": "BIH-1697",
   "title": "Copy of the identity card with a request for a diplomatic passport: may be asked for only in citizenship revision or where a law prescribes it (state Zakon o ličnoj karti čl. 3 st. 7) vs required by a rulebook (Pravilnik o izdavanju diplomatskih pasoša čl. 6 tač. a)",
-  "kind": "permission_conflict",
+  "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
   "severity": "medium",
@@ -25,7 +25,11 @@
       "quote": "Za izdavanje diplomatskog pasoša prilaže se sljedeće: … fotokopija lične karte;"
     }
   ],
-  "explanation": "A diplomat, a citizen of BiH, asks for a diplomatic passport and is told to enclose a copy of the identity card. The last words can be read as 'and also where a law prescribes it' (as in the parallel čl. 2 st. 3 of the travel documents law) or as a further condition; a rulebook is not a law on either reading. The parent law on travel documents (čl. 19) asks only that the identity card be shown ('daje na uvid'), so it prescribes no copy. Lex superior would let the law prevail; the finding is that the rulebook orders what the law forbids. Doubt: the applicant may be said to 'enclose' a copy without a body 'asking' for it. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "explanation": "A diplomatic passport is requested for a diplomat, a citizen of BiH, by the head of their unit (rulebook čl. 5 st. 2). The rulebook makes a photocopy of the identity card a condition of the passport; the identity card law lets a citizen be asked for a copy only in proceedings on revision or cessation of citizenship and where a law prescribes it. The words 'i kada je to zakonom propisano' can add a second case (as in the parallel čl. 2 st. 3 of the travel documents law) or a further condition; the proof holds on both. No law prescribes the copy: the travel documents law asks only that the identity card be shown ('daje na uvid', čl. 19 st. 1) and for the diplomatic passport regulates only who files the request (čl. 18 st. 1, čl. 20) and who prescribes the form (čl. 16 st. 2). The law prevails, so the rulebook is unlawful here (law_prevails). Reading the proof rests on: a rule that makes the copy a condition 'asks for' it from the holder, although the body files the request; where the body already has a copy on file, nothing is asked of the citizen and the case is left out. The kind was changed from permission_conflict: both norms bind the authority (require the copy; do not ask for it). Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md); formalized in MH-1249.",
   "found_in": "MH-951",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1697",
+    "theorem": "BihLaw.Findings.Bih1697.conflict"
+  }
 }

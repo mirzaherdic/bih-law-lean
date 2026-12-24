@@ -3,7 +3,7 @@
   "title": "Records of replaced identity cards: to be kept (state Zakon o ličnoj karti čl. 22 st. 1 and 3) vs data deleted when the new card is issued (čl. 25 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -32,9 +32,23 @@
       "article": "čl. 25 st. 2",
       "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf",
       "quote": "Podaci iz člana 23. ovog zakona brišu se pri izdavanju nove lične karte ili pet godina nakon isteka roka važenja lične karte."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ličnoj karti državljana Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf",
+      "article": "čl. 23 st. 1",
+      "quote": "Centralna, entitetske i mjesne evidencije sadrže sljedeće lične podatke:"
     }
   ],
   "explanation": "A citizen replaces a card after a change of surname. A replaced card exists only once a new one is issued, and at that moment čl. 25 st. 2 orders the data of čl. 23 (the data on the card, the notes on its loss) to be deleted; čl. 22 orders a record of replaced cards. Doubts: (1) a bare entry that a card was replaced, without the data of čl. 23, may satisfy both, though čl. 23 st. 1 says that the records contain exactly those data; (2) 'ili' may let the body choose the second moment, five years after expiry, which would satisfy both. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
   "found_in": "MH-951",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1696",
+    "theorem": "BihLaw.Findings.Bih1696.not_conflict"
+  },
+  "rejected_reason": "The two duties can be met together, proved in Lean (MH-1249): BihLaw.Findings.Bih1696.not_conflict (¬ GenuineConflict). Čl. 22 orders records of issued, replaced and cancelled cards; it does not say that the personal data of a replaced card are kept. Which personal data the records hold is said by čl. 23, and until when by čl. 25 st. 2, which names 'podaci iz člana 23'. An entry that the card was issued and replaced, without those data, honours both, even if čl. 25 st. 2 orders deletion at the issue of the new card in every case ('ili' is not needed for the result). Čl. 23 itself does pull apart from čl. 25 st. 2 for a replaced card, but the act orders the two: čl. 25 st. 2 is the narrower rule and refers to čl. 23 (deletion_settled_over_content, Settled by lex specialis)."
 }

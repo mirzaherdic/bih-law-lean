@@ -1,7 +1,7 @@
 {
   "id": "BIH-1698",
-  "title": "Copy of the identity card for registration as an excise payer: may be asked for only in citizenship revision or where a law prescribes it (state Zakon o ličnoj karti čl. 3 st. 7) vs required by a rulebook (Pravilnik o registraciji i upisu u Jedinstveni registar obveznika indirektnih poreza čl. 15 st. 1 tač. f)",
-  "kind": "permission_conflict",
+  "title": "Copy of the identity card of an entrepreneur who registers as an excise payer: may be asked for only in citizenship revision or where a law prescribes it (state Zakon o ličnoj karti čl. 3 st. 7) vs required by a rulebook (Pravilnik o registraciji i upisu u Jedinstveni registar obveznika indirektnih poreza čl. 15 st. 1 tač. b)",
+  "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
   "severity": "medium",
@@ -20,12 +20,25 @@
       "rank": "bylaw",
       "act": "Pravilnik o registraciji i upisu u Jedinstveni registar obveznika indirektnih poreza",
       "gazette": "Službeni glasnik BiH 51/12, 68/16",
-      "article": "čl. 15 st. 1",
       "url": "https://www.sluzbenilist.ba/page/akt/2aEb0HD87is=",
-      "quote": "ako je firma preuzeta od fizičkog lica, uz zahtjev je neophodno priložiti ovjerenu fotokopiju lične karte prethodnog vlasnika;"
+      "article": "čl. 15 st. 1",
+      "quote": "Obveznik akcize uz zahtjev podnosi u fotokopiji uz predočenje originala ili ovjerenoj fotokopiji, sljedeću dokumentaciju: … ličnu kartu fizičkog lica-preduzetnika"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o registraciji i upisu u Jedinstveni registar obveznika indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 51/12, 68/16",
+      "url": "https://www.sluzbenilist.ba/page/akt/2aEb0HD87is=",
+      "article": "čl. 16 st. 1",
+      "quote": "Podnosilac zahtjeva dužan je priložiti propisanu dokumentaciju iz ovog Pravilnika u fotokopiji uz predočenje originala ili ovjerenoj fotokopiji."
     }
   ],
-  "explanation": "A company taken over from a natural person, a citizen of BiH, registers for excise and must enclose a certified copy of the previous owner's identity card. The same article asks for copies of the identity cards of owners and responsible persons (st. 1 tač. a, b, c and d: 'podnosi u fotokopiji uz predočenje originala ili ovjerenoj fotokopiji'). The last words can be read as 'and also where a law prescribes it' (as in the parallel čl. 2 st. 3 of the travel documents law) or as a further condition; a rulebook is not a law on either reading. A search of the indirect tax procedure law in the corpus found no provision that prescribes a copy; the certify stage should read it for that. Doubt: the copy is asked of the taxpayer, who may be another person than the holder. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "explanation": "An entrepreneur, a citizen of BiH, registers for excise and must file a copy of their own identity card, certified or with the original shown; the identity card law lets a citizen be asked for a copy only in proceedings on revision or cessation of citizenship and where a law prescribes it. The candidate rested on tač. f (the previous owner's card, asked of another person than its holder); the proof takes tač. b, where the applicant is the holder, which removes that doubt. The same demand is in čl. 15 st. 1 tač. a, c, d and f, čl. 12 (VAT) and čl. 13 (foreign trade). The words 'i kada je to zakonom propisano' can add a second case (as in the parallel čl. 2 st. 3 of the travel documents law) or a further condition; the proof holds on both. No law read prescribes the copy: the excise, VAT, taxation procedure and indirect taxation system laws name no identity card at all; the excise law leaves registration to the regulations and its conditions to the Governing Board (čl. 13 st. 2 and 3). The law on the Indirect Taxation Authority, also named as a basis of the rulebook, is not in corpus/ and was not read: a provision there that prescribes the copy would remove the finding. The law prevails (law_prevails). The kind was changed from permission_conflict: both norms bind the authority. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md); formalized in MH-1249.",
   "found_in": "MH-951",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1698",
+    "theorem": "BihLaw.Findings.Bih1698.conflict"
+  }
 }

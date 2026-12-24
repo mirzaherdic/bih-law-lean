@@ -3,7 +3,7 @@
   "title": "Replacement of an identity card because its term has run out: request due at the latest 15 days before the date of expiry (state Zakon o ličnoj karti čl. 15 st. 1), a date that has passed when the ground arises (čl. 13 tač. 1)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -23,6 +23,15 @@
       "article": "čl. 13 tač. 1",
       "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf",
       "quote": "Lična karta se mora zamijeniti: … ako je istekao rok njenog važenja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ličnoj karti državljana Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf",
+      "article": "čl. 15 st. 5",
+      "quote": "Ako imalac lične karte ne podnese zahtjev za zamjenu lične karte u skladu sa članom 15. stav 1., lična karta prestaje da važi od datuma isteka."
     }
   ],
   "explanation": "The duty of čl. 15 st. 1 applies 'u okolnostima predviđenim u članu 13. tačka 1', that is when the term 'je istekao', but asks for the request 15 days before the expiry. On the words, a holder is under the duty only once it can no longer be met. Doubt: read by its purpose, čl. 15 st. 1 binds the holder of a card about to expire, and čl. 15 st. 5 gives the effect of missing the date (the card ends on its expiry); that reading removes the defect. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
@@ -32,5 +41,10 @@
     "duty_norm": 1,
     "situation": "the term of a citizen's identity card ran out yesterday, so the ground of čl. 13 tač. 1 exists for the first time",
     "why_impossible": "the request had to be made at least 15 days before the expiry, and the expiry is already past when the ground arises"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih1694",
+    "theorem": "BihLaw.Findings.Bih1694.not_defect"
+  },
+  "rejected_reason": "The duty can be met, proved in Lean (MH-1249): BihLaw.Findings.Bih1694.not_defect (¬ ImpossibleDuty). The candidate read the reference to čl. 13 tač. 1 as binding the holder only once the term has run out. Čl. 15 st. 5 excludes that reading: whoever does not apply 'u skladu sa članom 15. stav 1.' has a card that stops being valid from the date of expiry, so the omission, and with it the duty, comes before the expiry; st. 1 itself speaks of the 'sadašnja' card. The reference only names which of the six grounds for replacement the time limit belongs to. The holder of a card with a limited term (at least two years, čl. 17 and čl. 29 st. 3) can apply on any day from its issue to the fifteenth day before the expiry; one who lets that day pass has missed a deadline. Only on the literal reading would the duty be impossible (impossible_if_already_expired)."
 }

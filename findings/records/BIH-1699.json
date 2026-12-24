@@ -1,7 +1,7 @@
 {
   "id": "BIH-1699",
   "title": "Copy of the founder's identity card with a request for a banking licence: may be asked for only in citizenship revision or where a law prescribes it (state Zakon o ličnoj karti čl. 3 st. 7) vs required by a decision of the FBiH Banking Agency (Odluka o uslovima i postupku za izdavanje dozvole za rad banke čl. 13 st. 3 tač. a)",
-  "kind": "permission_conflict",
+  "kind": "duty_conflict",
   "scope": "entity_vs_state",
   "status": "candidate",
   "severity": "low",
@@ -23,9 +23,22 @@
       "article": "čl. 13 st. 3 tač. a",
       "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izdavanje_i_ukidanje_bankarske_dozvole_bos.pdf",
       "quote": "za fizička lica - ovjerenu fotokopiju lične karte, odnosno pasoša;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o putnim ispravama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf",
+      "article": "čl. 2 st. 3",
+      "quote": "Kopija putne isprave može se tražiti samo u postupku revizije državljanstva, prestanka državljanstva i u drugim slučajevima kada je to izričito zakonom propisano."
     }
   ],
-  "explanation": "A citizen of BiH founds a bank and must enclose a certified copy of the identity card 'odnosno pasoša'. The last words can be read as 'and also where a law prescribes it' (as in the parallel čl. 2 st. 3 of the travel documents law) or as a further condition; a rulebook is not a law on either reading. A search of the FBiH law on banks found no provision that prescribes a copy. Doubts: (1) the founder may enclose a copy of the passport instead, but the state law on travel documents čl. 2 st. 3 limits that copy in the same way; (2) for a foreign founder the state law does not apply. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "explanation": "A citizen of BiH founds a bank and must enclose a certified copy of the identity card 'odnosno pasoša'; without the prescribed documents the Agency refuses the licence (decision čl. 14 st. 1 tač. a). The state law lets a citizen be asked for a copy of the identity card only in proceedings on revision or cessation of citizenship and where a law prescribes it. The proof takes a founder without a passport, for whom only the copy of the identity card will do. For a founder with a passport the state law on travel documents (čl. 2 st. 3) limits its copy in the same way, so no demand is lawful under all three (no_way_out_with_passport). The words 'i kada je to zakonom propisano' can add a second case (as in the parallel čl. 2 st. 3 of the travel documents law) or a further condition; the proof holds on both. No law prescribes the copy: the FBiH law on banks lets the Agency prescribe the documents (čl. 10 st. 3) but, like the law on the Agency, names no identity card; the copy prescribed by the state law on money laundering (čl. 15 st. 14) is taken by obliged entities from their clients. For a foreign founder the identity card law does not apply. The decision is read in the Agency's own PDF, not the gazette page. The kind was changed from permission_conflict: both norms bind the Agency. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md); formalized in MH-1249.",
   "found_in": "MH-951",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1699",
+    "theorem": "BihLaw.Findings.Bih1699.conflict"
+  }
 }

@@ -32,9 +32,31 @@
       "article": "čl. 2",
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
       "quote": "s tim da ne mogu biti protivna načelima ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "article": "čl. 1 st. 1",
+      "quote": "Ovim zakonom utvrđuju se pravila upravnog postupka po kojima postupaju organi uprave Bosne i Hercegovine kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima fizičkih lica, pravnih osoba ili drugih stranaka u upravnim stvarima koje su u nadležnosti institucija Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "article": "čl. 3",
+      "quote": "U upravnim oblastima za koje je zakonom propisan poseban postupak, postupa se po odredbama tog zakona"
     }
   ],
-  "explanation": "A cantonal ministry refuses an identity card and refuses the appeal as the second-instance body (čl. 7 st. 3). čl. 7 st. 4 lets the party appeal once more, to the state ministry; the state procedure law, among its basic principles, allows no appeal against a second-instance decision. Lex specialis would normally give way to the identity card law, but čl. 2 of the procedure law lets a special law depart only exceptionally and not against its principles, and čl. 15 is one of them; both are ordinary laws. The appeal stands since 32/01, before the procedure law (29/02), but 56/08 rewrote čl. 7 st. 3 and kept st. 4, so posterior is not clean. Doubts: (1) the first two decisions are made by cantonal or entity bodies, which may apply the entity procedure law; FBiH Zakon o upravnom postupku čl. 11 has the same rule; (2) čl. 214 st. 3 of the state law lets a sectoral law name the appeal body, but for first-instance decisions; (3) whether one law can bind another by its principles is open. The residence law (čl. 5) and the unique number law (čl. 3) have the same three-step appeal. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "explanation": "A person is refused an identity card and loses the appeal before the same authority as the second instance (čl. 7 st. 3). Čl. 7 st. 4 lets them appeal once more, to the state Ministry of Civil Affairs; the state procedure law allows no appeal against a second-instance decision. The state procedure law governs the third step: the appeal is decided by a state ministry in a matter the state law gives it (čl. 1 st. 1), whichever procedure law the first two instances applied; in Brčko these are made by a body that acts as a state institution (identity card law čl. 7 st. 1). Priority: lex specialis points to the identity card law; lex posterior to the procedure law (32/01, in force 27 January 2002; 29/02, in force 20 October 2002). Čl. 3 of the procedure law gives way to special procedures, and čl. 2 forbids special laws to depart from its principles, among which čl. 15 stands. The proof holds whichever effect čl. 2 and 3 are given. It rests on čl. 7 st. 4 being a provision of 32/01: 56/08 changed only the name of the ministry in it. Were it taken as enacted anew in 2008, the conflict would remain only if čl. 2 protects the principles against other ordinary laws, which is open; otherwise the identity card law would prevail (settled_if_reenacted_and_unprotected). The residence law (čl. 5 st. 3, BIH-1711) and the unique number law (čl. 3 st. 4, BIH-1733) have the same three-step appeal. The procedure law is read in the Parliamentary Assembly's unofficial consolidation of August 2016. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md); formalized in MH-1249.",
   "found_in": "MH-951",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1695",
+    "theorem": "BihLaw.Findings.Bih1695.conflict"
+  }
 }
