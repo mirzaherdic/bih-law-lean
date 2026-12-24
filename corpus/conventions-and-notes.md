@@ -277,3 +277,4 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Health insurance institute's founding law (MH-746) | `notes/canton-zenicko-dobojski.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-750) | `notes/canton-zenicko-dobojski.md` |
 | Civil service: the law taking over the FBiH law (MH-935) | `notes/canton-zenicko-dobojski.md` |
+| Zakon o lokalnoj samoupravi (MH-1388) | `notes/canton-zenicko-dobojski.md` |

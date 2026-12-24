@@ -367,4 +367,4 @@ Files (`https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=<id
 7029 (Croatian). Each page is one JBIG2 image without a text layer, rendered by `scripts/corpus/jbig2.py`; all the pages of the law are readable.
 
 Amendment check (2026-12-24): the lists of the Assembly's laws in the registers of 1999 to 2005 (scans: fileId 6919, 6937, 6951, 6966, 6993, 7024, 7052) hold 8/00 and 2/05 and nothing else on this law. The text of the issues of 2006 to 2026 was searched in
-MH-1360: no repeal or new law; 4/16 still cites 'kantonalni Zakon iz 1998'. Not checked: the register of 1998 (its file is cut short) and the issues of 2006 (scans, no register for that year). All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
+MH-1360: no repeal or new law; 4/16 still cites 'kantonalni Zakon iz 1998'. Not checked: the register of 1998 (its file is cut short) and the issues of 2006 (scans, no register for that year). All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)". **Norms**: extracted in MH-1388 (`corpus/notes/canton-zenicko-dobojski.md`).

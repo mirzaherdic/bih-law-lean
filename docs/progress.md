@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1388 · Zeničko-dobojski kanton Zakon o lokalnoj samoupravi (13/98, 8/00, 2/05): 168 norms, all 57 articles in force covered; leads for the candidate search (MH-1389) in the act's notes
 - 2026-12-24 · MH-1056 · FBiH rulebooks on register inspection, the electronic base and entry of citizenship searched; 14 candidates (BIH-1936 to 1949); three certify batches, the citizenship law's norms and the missing state citizenship acts filed
 - 2026-12-24 · MH-1386 · FBiH law on the election, end of term, recall and replacement of municipal mayors (19/08) ingested: 13 articles, 34 norms, every paragraph covered; no amending act found; leads against the Election Law, the pay law and the Kanton Sarajevo law noted, candidate search filed
 - 2026-12-24 · MH-1376 · Županija Posavska Zakon o lokalnoj samoupravi (15/19): 223 norms, all 65 articles covered; differences from the FBiH law 49/06 and the ŽZH law noted for MH-1380

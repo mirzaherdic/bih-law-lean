@@ -228,3 +228,22 @@ Act: `canton-zenicko-dobojski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-fed
   `fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine` through čl. 1, and name both acts in a finding.
 - It covers the municipalities' bodies too (čl. 2 st. (4)). It does not mention employees (namještenici).
 - Pay is under the canton's own regulations until a cantonal law (čl. 2 st. (3)). It is silent on later amendments of the federal law.
+
+## Zakon o lokalnoj samoupravi (MH-1388)
+
+Acts: `canton-zenicko-dobojski/zakon-o-lokalnoj-samoupravi`
+
+- **Model.** Addressees and value keys of the FBiH law 49/06 (`corpus/notes/fbih.md`, MH-1354), but the text speaks of the municipality only, so the norms name the municipal council
+  and mayor. Added keys: `local_communities_share_min` (čl. 30 st. 2), `temporary_financing_months_max` (čl. 43 st. 4). 168 norms.
+- **Citing.** `st. P` is the P-th paragraph. The lists '1.' (čl. 9, 22, 23, 39, 55) and the dashes of čl. 42 st. 2 have one norm per item, `(item N)` or `(indent N)` in `action`.
+  Čl. 5 st. 2 ('pravo i obavezu') is a permission and an obligation.
+- **Older than 49/06.** Its čl. 58 st. 4 ended the contrary provisions of cantonal laws on local self-government; the text still prints them. Not settled, and said in `conditions`: čl. 22
+  item 11 and 24 st. 1 (the council founds the services and regulates their organisation; čl. 15 st. 1 indents 7 and 8) and čl. 43 st. 4 (temporary financing for three months; čl. 18
+  st. 2 and 3). An ended provision governs nothing, so a pair of it with 49/06 is not a conflict of two norms in force.
+- **Gaps in the text.** Čl. 18 st. 1 does not say whether the majority is of all elected councillors or of those present. Čl. 26 leaves open whether 'u slučaju privremene spriječenosti'
+  limits only the replacement of the mayor. Čl. 51 st. 2 and 3 set the prime minister no time limit. Čl. 57 is spent. No addressee or legislature named: said in the norm.
+- **Leads, not findings** (for MH-1389): čl. 37 st. 2 (citizens decide on founding a local community by referendum) beside čl. 37 st. 1 (the council founds it) and 49/06 čl. 24 st. 1 and 26 st. 3;
+  čl. 18 st. 1 against 49/06 čl. 18 st. 1 (budget by a majority of all councillors); čl. 34 st. 1 without the 5% ceiling of 49/06 čl. 45 st. 3; čl. 35 without the 30 days of čl. 46 st. 2;
+  čl. 43 st. 2 (budget by the end of the year) with st. 4; čl. 22 item 13 (the council decides on 'initiatives' for street names) against 49/06 čl. 13 st. 2 indent 9;
+  čl. 23 st. 1 (the mayor answers to the council) beside direct election (čl. 26; FBiH Constitution čl. VI.3 st. 3); čl. 23 st. 2 item 2 against the civil service law taken over by 3/12;
+  item 5 (judges of a municipal misdemeanour court): whether such courts still exist was not checked; čl. 26 names the law 20/04, whose present status was not checked.
