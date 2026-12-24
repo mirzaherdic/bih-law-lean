@@ -2,6 +2,162 @@
   "issue": "MH-394",
   "candidates": [
     {
+      "schedule": "bih-pnpi-2",
+      "pair": [
+        "čl. 2 st. 1",
+        "čl. 2 st. 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BihPnpi2",
+        "theorem": "BihLaw.Discovery.BihPnpi2.settled_c2_1_c2_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "State Pravilnik o načinu preuzimanja putnih isprava čl. 2: čl. 2 st. 1 and čl. 2 st. 3 both apply at navršene godine života = 0 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o načinu preuzimanja putnih isprava",
+            "gazette": "Službeni glasnik BiH 55/09",
+            "article": "čl. 2 st. 1",
+            "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Putne%20isprave/9/Pravilnik_o_nacinu_preuzimanja_putnih_isprava_55-09_bos.pdf",
+            "quote": "Putnu ispravu podnosilac zahtjeva za izdavanje putne isprave, preuzima lično kod organa nadležnog za izdavanje putne isprave"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o načinu preuzimanja putnih isprava",
+            "gazette": "Službeni glasnik BiH 55/09",
+            "article": "čl. 2 st. 3",
+            "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Putne%20isprave/9/Pravilnik_o_nacinu_preuzimanja_putnih_isprava_55-09_bos.pdf",
+            "quote": "Za maloljetne osobe do navršenih 14 (četrnaest) godina starosti putnu ispravu preuzima jedan od roditelja, staratelj ili drugi zakonski zastupnik."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-pnpi-2: at navršene godine života = 0 godina both čl. 2 st. 1 and čl. 2 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 2 st. 3 is strictly narrower): not a candidate. Readings taken as input: Ages are completed years. 'Do navršenih 14 godina' ends when the fourteenth year is completed, and the next paragraph starts there ('od navršenih 14'); written with the endpoint of the word 'do', the two paragraphs meet at 14, an artefact of the endpoint and not claimed as a defect. The same holds at 18. The first paragraph is the general rule; the two age groups are narrower, so their collisions with it are settled by lex specialis. Collection by the applicant alone, by a parent, and by the applicant accompanied by a parent are taken as three different ways that exclude each other. Not modelled: čl. 3 st. 1 (a permission for an exceptional case, compared by reading with the law čl. 18 st. 7 and the instruction of 79/13, which are other acts); čl. 2 st. 2 (a power of the consular office ('izuzetno') without a condition the grid could test).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-pnpi-2",
+      "pair": [
+        "čl. 2 st. 1",
+        "čl. 2 st. 4"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          15
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BihPnpi2",
+        "theorem": "BihLaw.Discovery.BihPnpi2.settled_c2_1_c2_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "State Pravilnik o načinu preuzimanja putnih isprava čl. 2: čl. 2 st. 1 and čl. 2 st. 4 both apply at navršene godine života = 15 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o načinu preuzimanja putnih isprava",
+            "gazette": "Službeni glasnik BiH 55/09",
+            "article": "čl. 2 st. 1",
+            "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Putne%20isprave/9/Pravilnik_o_nacinu_preuzimanja_putnih_isprava_55-09_bos.pdf",
+            "quote": "Putnu ispravu podnosilac zahtjeva za izdavanje putne isprave, preuzima lično kod organa nadležnog za izdavanje putne isprave"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o načinu preuzimanja putnih isprava",
+            "gazette": "Službeni glasnik BiH 55/09",
+            "article": "čl. 2 st. 4",
+            "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Putne%20isprave/9/Pravilnik_o_nacinu_preuzimanja_putnih_isprava_55-09_bos.pdf",
+            "quote": "Maloljetna osoba od navršenih 14 (četrnaest) godina do navršenih 18 (osamnaest) godina starosti, prilikom preuzimanja putne isprave mora biti u pratnji jednog od roditelja, staratelja ili drugog zakonskog zastupnika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-pnpi-2: at navršene godine života = 15 godina both čl. 2 st. 1 and čl. 2 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 2 st. 4 is strictly narrower): not a candidate. Readings taken as input: Ages are completed years. 'Do navršenih 14 godina' ends when the fourteenth year is completed, and the next paragraph starts there ('od navršenih 14'); written with the endpoint of the word 'do', the two paragraphs meet at 14, an artefact of the endpoint and not claimed as a defect. The same holds at 18. The first paragraph is the general rule; the two age groups are narrower, so their collisions with it are settled by lex specialis. Collection by the applicant alone, by a parent, and by the applicant accompanied by a parent are taken as three different ways that exclude each other. Not modelled: čl. 3 st. 1 (a permission for an exceptional case, compared by reading with the law čl. 18 st. 7 and the instruction of 79/13, which are other acts); čl. 2 st. 2 (a power of the consular office ('izuzetno') without a condition the grid could test).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-pnpi-2",
+      "pair": [
+        "čl. 2 st. 3",
+        "čl. 2 st. 4"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          14
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BihPnpi2",
+        "theorem": "BihLaw.Discovery.BihPnpi2.genuine_c2_3_c2_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "State Pravilnik o načinu preuzimanja putnih isprava čl. 2: čl. 2 st. 3 and čl. 2 st. 4 both apply at navršene godine života = 14 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o načinu preuzimanja putnih isprava",
+            "gazette": "Službeni glasnik BiH 55/09",
+            "article": "čl. 2 st. 3",
+            "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Putne%20isprave/9/Pravilnik_o_nacinu_preuzimanja_putnih_isprava_55-09_bos.pdf",
+            "quote": "Za maloljetne osobe do navršenih 14 (četrnaest) godina starosti putnu ispravu preuzima jedan od roditelja, staratelj ili drugi zakonski zastupnik."
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o načinu preuzimanja putnih isprava",
+            "gazette": "Službeni glasnik BiH 55/09",
+            "article": "čl. 2 st. 4",
+            "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Putne%20isprave/9/Pravilnik_o_nacinu_preuzimanja_putnih_isprava_55-09_bos.pdf",
+            "quote": "Maloljetna osoba od navršenih 14 (četrnaest) godina do navršenih 18 (osamnaest) godina starosti, prilikom preuzimanja putne isprave mora biti u pratnji jednog od roditelja, staratelja ili drugog zakonskog zastupnika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-pnpi-2: at navršene godine života = 14 godina both čl. 2 st. 3 and čl. 2 st. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Ages are completed years. 'Do navršenih 14 godina' ends when the fourteenth year is completed, and the next paragraph starts there ('od navršenih 14'); written with the endpoint of the word 'do', the two paragraphs meet at 14, an artefact of the endpoint and not claimed as a defect. The same holds at 18. The first paragraph is the general rule; the two age groups are narrower, so their collisions with it are settled by lex specialis. Collection by the applicant alone, by a parent, and by the applicant accompanied by a parent are taken as three different ways that exclude each other. Not modelled: čl. 3 st. 1 (a permission for an exceptional case, compared by reading with the law čl. 18 st. 7 and the instruction of 79/13, which are other acts); čl. 2 st. 2 (a power of the consular office ('izuzetno') without a condition the grid could test).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "bih-zpi-29",
       "pair": [
         "čl. 29 st. 1 sentence 1",

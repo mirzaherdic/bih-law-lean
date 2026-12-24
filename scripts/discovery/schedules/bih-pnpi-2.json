@@ -1,0 +1,92 @@
+{
+  "act_dir": "state/pravilnik-o-nacinu-preuzimanja-putnih-isprava",
+  "act": "Pravilnik o načinu preuzimanja putnih isprava",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 55/09",
+  "version": "55/09, IDDEEA's copy, not a gazette page; no amendment found",
+  "id": "bih-pnpi-2",
+  "module": "BihPnpi2",
+  "title": "State Pravilnik o načinu preuzimanja putnih isprava čl. 2: who collects a travel document, by the applicant's age",
+  "situation": {
+    "name": "CollectionCase",
+    "doc": "A travel document ready for collection at the authority where it was applied for, by the completed years of age of the person it was issued to."
+  },
+  "measures": [
+    {
+      "field": "age",
+      "name": "navršene godine života",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 2 st. 3",
+        "quote": "Za maloljetne osobe do navršenih 14 (četrnaest) godina starosti putnu ispravu preuzima jedan od roditelja, staratelj ili drugi zakonski zastupnik."
+      }
+    }
+  ],
+  "features": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Collector",
+    "doc": "who collects the travel document",
+    "values": [
+      { "ctor": "applicant", "label": "preuzima lično" },
+      { "ctor": "parent", "label": "preuzima jedan od roditelja" },
+      { "ctor": "accompanied", "label": "mora biti u pratnji jednog od roditelja" }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every applicant who collects at the authority",
+    "evidence": {
+      "article": "čl. 2 st. 1",
+      "quote": "Putnu ispravu podnosilac zahtjeva za izdavanje putne isprave, preuzima lično kod organa nadležnog za izdavanje putne isprave"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 2 st. 1",
+      "norm": "state/pravilnik-o-nacinu-preuzimanja-putnih-isprava#cl-2-1",
+      "given": [],
+      "when": [],
+      "out": "applicant",
+      "evidence": "Putnu ispravu podnosilac zahtjeva za izdavanje putne isprave, preuzima lično kod organa nadležnog za izdavanje putne isprave"
+    },
+    {
+      "cite": "čl. 2 st. 3",
+      "norm": "state/pravilnik-o-nacinu-preuzimanja-putnih-isprava#cl-2-3",
+      "given": [],
+      "when": [["le", "age", 14]],
+      "out": "parent",
+      "evidence": "Za maloljetne osobe do navršenih 14 (četrnaest) godina starosti putnu ispravu preuzima jedan od roditelja, staratelj ili drugi zakonski zastupnik."
+    },
+    {
+      "cite": "čl. 2 st. 4",
+      "norm": "state/pravilnik-o-nacinu-preuzimanja-putnih-isprava#cl-2-4",
+      "given": [],
+      "when": [["ge", "age", 14], ["le", "age", 18]],
+      "out": "accompanied",
+      "evidence": "Maloljetna osoba od navršenih 14 (četrnaest) godina do navršenih 18 (osamnaest) godina starosti, prilikom preuzimanja putne isprave mora biti u pratnji jednog od roditelja, staratelja ili drugog zakonskog zastupnika."
+    }
+  ],
+  "readings": [
+    "Ages are completed years. 'Do navršenih 14 godina' ends when the fourteenth year is completed, and the next paragraph starts there ('od navršenih 14'); written with the endpoint of the word 'do', the two paragraphs meet at 14, an artefact of the endpoint and not claimed as a defect. The same holds at 18.",
+    "The first paragraph is the general rule; the two age groups are narrower, so their collisions with it are settled by lex specialis.",
+    "Collection by the applicant alone, by a parent, and by the applicant accompanied by a parent are taken as three different ways that exclude each other."
+  ],
+  "outside": [
+    {
+      "article": "čl. 3 st. 1",
+      "quote": "Izuzetno, putna isprava može se preuzeti putem punomoćnika, u slučaju kada je zahtjev za izdavanje putne isprave organ nadležan za izdavanje putne isprave zaprimio putem mobilne radne stanice.",
+      "status": "unsupported",
+      "why": "a permission for an exceptional case, compared by reading with the law čl. 18 st. 7 and the instruction of 79/13, which are other acts"
+    },
+    {
+      "article": "čl. 2 st. 2",
+      "quote": "Diplomatsko-konzularno predstavništvo Bosne i Hercegovine, izuzetno, može izvršiti uručivanje putne isprave putem sigurne pošte.",
+      "status": "unsupported",
+      "why": "a power of the consular office ('izuzetno') without a condition the grid could test"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

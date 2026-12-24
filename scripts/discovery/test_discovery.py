@@ -722,7 +722,8 @@ class CountedUnits(unittest.TestCase):
         cases = {"najmanje": "ge", "ne manje od": "ge", "najviše": "le", "ne više od": "le", "najviše do": "le",
                  "više od": "gt", "duže od": "gt", "dulje od": "gt", "ne dulje od": "le", "stariji od": "gt", "starije od": "gt", "preko": "gt",
                  "manje od": "lt", "kraće od": "lt", "mlađi od": "lt", "mlađe od": "lt", "nije stariji od": "le",
-                 "nije mlađi od": "ge", "do": "le", "od": "ge", "jednak ili veći od": "ge", "za": None}
+                 "nije mlađi od": "ge", "do": "le", "od": "ge", "jednak ili veći od": "ge", "za": None,
+                 "do navršenih": "le", "od navršenih": "ge", "navršenih": None}
         for words, op in cases.items():
             self.assertEqual(run.counted_endpoint(words + " "), op, words)
         q = "za 15 godina staža i više a manje od 20 godina"
@@ -946,6 +947,7 @@ class Answers(unittest.TestCase):
         ("fbih-vet-naknade-16", "čl. 16 tač. 3", "čl. 16 tač. 4"): "MH-714: the end-point question of BIH-0640 at 100 t; recorded in its explanation, not one by one",
         ("fbih-vet-naknade-18", "čl. 18 tač. 2", "čl. 18 tač. 3"): "MH-714: the end-point question of BIH-0641 at 25 t; recorded in its explanation, not one by one",
         ("fbih-zmk-27", "čl. 27 st. 3", "čl. 27 st. 5"): "MH-971: st. 5 enters the death in the register of the place where it happened and so presupposes a known place; st. 3 is written for an unknown one",
+        ("bih-pnpi-2", "čl. 2 st. 3", "čl. 2 st. 4"): "MH-1052: 'do navršenih 14' ends where 'od navršenih 14' starts; the shared point is an artefact of the endpoint of 'do', not a clash",
         ("fbih-uvmk-113a", "čl. 113a st. 2 tač. b", "čl. 113a st. 2 tač. c"): "MH-1026: repeats čl. 27 st. 3 and 4 of the law it is issued under; the clash is recorded there as BIH-1737, not again for the instruction",
         ("fbih-uvmk-113a", "čl. 113a st. 2 tač. b", "čl. 113a st. 2 tač. d"): "MH-1026: repeats čl. 27 st. 3 and 5 of the law (fbih-zmk-27); tač. d presupposes a known place of death",
         ("fbih-uvmk-113a", "čl. 113a st. 2 tač. c", "čl. 113a st. 2 tač. d"): "MH-1026: repeats čl. 27 st. 4 and 5 of the law it is issued under; the clash is recorded there as BIH-1736, not again for the instruction",

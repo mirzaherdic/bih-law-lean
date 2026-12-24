@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **877** · Rejected: **371**
+Certified: **352** (cross-checked: **352**) · Candidates: **887** · Rejected: **371**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -6703,6 +6703,21 @@ Who: a taxpayer whose appeal the Federal Ministry of Finance (second instance, �
   > Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu.
 - **Federation of BiH**, Zakon o upravnim sporovima, čl. 25 st. 1 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
   > Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je tužba neblagovremena (član 18.), prijevremena (član 10.) ili podnesena od neovlaštenog lica (član 2.);
+
+### BIH-1878 · New travel document after a seizure: a right under the law's own conditions, a ban being a protective measure of at most two years (state Zakon o putnim ispravama čl. 3 st. 1, 25a st. 2) vs any seizure bans a new document (instruction 55/09 čl. 4 st. 5)
+
+Severity: high · Kind: permission conflict · Scope: law vs bylaw
+
+A citizen's passport was seized because they let another person use it (law čl. 23 st. 1 tač. b); none of the grounds of refusal of čl. 21 applies, and they apply for a new one. The law gives a citizen a travel document on the conditions it sets, lists the grounds of refusal in čl. 21 without an earlier seizure, and treats a ban on issue as a separate measure of limited length (čl. 25a st. 2; the expired čl. 24a st. 2 also ordered it expressly). The instruction makes every seizure a ban, without a ground or an end. The law empowers the ministry to prescribe only how documents are seized and annulled (čl. 25 st. 1 tač. a). Doubts: (1) čl. 22 speaks of refusals 'iz drugih razloga', which may admit grounds outside čl. 21; (2) the ban may be read as lasting only while the reasons for the seizure last, as čl. 5 st. 2 of the instruction provides for a temporary seizure; (3) for a seizure under čl. 23 st. 1 tač. d the grounds of čl. 21 bar a new document anyway, and after loss of citizenship nobody has the right. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. The bylaw of 55/09 was read in IDDEEA's copy, which could not be compared with the gazette's page. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 3 st. 1 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Državljanin Bosne i Hercegovine (u daljem tekstu: državljanin) ima pravo na putnu ispravu pod uslovima propisanim ovim zakonom.
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 23 st. 1 tač. b (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > ako drugom licu dozvoli korišćenje svoje putne isprave,
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 25a st. 2 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > može se izreći zaštitna mjera oduzimanja putne isprave, odnosno zaštitna mjera zabrane izdavanja putne isprave do dvije godine.
+- **BiH (state)**, Uputstvo o načinu oduzimanja i poništavanja putnih isprava, čl. 4 st. 5 (Službeni glasnik BiH 55/09, 103/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Putne%20isprave/25/Uputstvo_o_nacinu_oduzimanja_i_ponistavanja_putnih_isprava_55-09_bos.pdf)
+  > Oduzimanje putne isprave predstavlja zabranu za izdavanje nove putne isprave istoj osobi.
 
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
@@ -15487,6 +15502,69 @@ Who: an institution whose statute or general act the cantonal Government annuls 
 - **Federation of BiH**, Zakon o upravnim sporovima, čl. 25 st. 1 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
   > Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je akt koji se tužbom osporava nije upravni akt (član 8.);
 
+### BIH-1876 · Collecting a travel document by proxy: open to every holder (state Zakon o putnim ispravama čl. 18 st. 7) vs in person, by proxy only where the application was taken by the mobile station (rulebook 55/09 čl. 2 st. 1, 3 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+An applicant applied at the counter, not at a mobile station, and sends an authorised person to collect the passport. The law (paragraph added by 60/13) lets any travel document be collected in person, by proxy or by post; the rulebook makes collection in person the rule and a proxy an exception for applications taken by the mobile station. The rulebook is older than 60/13 and the corpus notes found no act repealing it. The ministry's later instruction (79/13 čl. 2 and 3) repeats the law's choice for every applicant and does not name the rulebook. Doubts: (1) the law leaves the manner to an instruction, which 79/13 is, so the rulebook may be regarded as tacitly replaced; (2) 'izuzetno' could be read as not exhaustive, but the exception would then have no effect. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. The bylaw of 55/09 was read in IDDEEA's copy, which could not be compared with the gazette's page. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 18 st. 7 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon%20o%20izmjenama%20i%20dopunama%20zakona%20o%20putnim%20ispravama%20bih_60-13_bos.pdf)
+  > Putna isprava može se preuzeti lično, posredstvom opunomoćenika i poštom
+- **BiH (state)**, Pravilnik o načinu preuzimanja putnih isprava, čl. 2 st. 1 (Službeni glasnik BiH 55/09) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Putne%20isprave/9/Pravilnik_o_nacinu_preuzimanja_putnih_isprava_55-09_bos.pdf)
+  > Putnu ispravu podnosilac zahtjeva za izdavanje putne isprave, preuzima lično kod organa nadležnog za izdavanje putne isprave
+- **BiH (state)**, Pravilnik o načinu preuzimanja putnih isprava, čl. 3 st. 1 (Službeni glasnik BiH 55/09) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Putne%20isprave/9/Pravilnik_o_nacinu_preuzimanja_putnih_isprava_55-09_bos.pdf)
+  > Izuzetno, putna isprava može se preuzeti putem punomoćnika, u slučaju kada je zahtjev za izdavanje putne isprave organ nadležan za izdavanje putne isprave zaprimio putem mobilne radne stanice.
+
+### BIH-1877 · Passport for a child born out of wedlock when one parent refuses consent: consent required, exceptions listed (state Zakon o putnim ispravama čl. 18 st. 2 and 3) vs decided on the social service's opinion on issuing it without consent (instruction 55/09 čl. 5 and 6)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+The parents of a child were never married; the father, whose address is known and who can be reached, refuses consent, and no court has awarded custody. The law asks for the other parent's consent and lists the exceptions: a missing parent, a parent of unknown residence, a parent the authority cannot reach, custody awarded by a court. A refusal is not among them. The instruction, issued to say how those conditions are established (čl. 18 st. 4), lets the authority decide on such an application after an opinion on whether issuing without consent is justified, and so allows issuing it. Doubts: (1) the instruction says only that the authority 'decides', and a refusal would respect both, so the clash rests on reading čl. 5 and 6 as a power to grant; (2) family law may give the decision to a guardianship body or a court when parents disagree; not compared here. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. The bylaw of 55/09 was read in IDDEEA's copy, which could not be compared with the gazette's page; the amendment 12/14 changed only čl. 4. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 18 st. 2 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Za maloljetna odnosno poslovno nesposobna lica zahtjev za izdavanje putnih isprava podnosi jedan od roditelja uz saglasnost drugog roditelja, odnosno drugi zakonski zastupnik.
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 18 st. 3 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Izuzetno od odredbi iz prethodnog stava putna isprava će se izdati u slijedećim slučajevima:
+- **BiH (state)**, Uputstvo o načinu utvrđivanja ispunjavanja uvjeta za izdavanje putne isprave iz člana 18. stav (3) Zakona o putnim ispravama BiH, čl. 5 (Službeni glasnik BiH 55/09, 12/14) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Putne%20isprave/26/Uputstvo_o_nacinu_utvrdjivanja_ispunjavanja_uvjeta_za_izdavanje_putne_isprave_clana_18_stava_3_55-09_bos.pdf)
+  > a drugi roditelj odbija dati saglasnost za izdavanje putne isprave, nadležni organ će od nadležne Službe socijalne zaštite po mjestu prebivališta maloljetne osobe, zatražiti pismeno mišljenje o opravdanosti izdavanja putne isprave bez saglasnosti drugog roditelja.
+- **BiH (state)**, Uputstvo o načinu utvrđivanja ispunjavanja uvjeta za izdavanje putne isprave iz člana 18. stav (3) Zakona o putnim ispravama BiH, čl. 6 (Službeni glasnik BiH 55/09, 12/14) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Putne%20isprave/26/Uputstvo_o_nacinu_utvrdjivanja_ispunjavanja_uvjeta_za_izdavanje_putne_isprave_clana_18_stava_3_55-09_bos.pdf)
+  > Nadležni organ će poslije dobijanja pismenog mišljenja nadležne Službe socijalne zaštite, u slučajevima predviđenim u članu 4. i 5. ovog uputstva, rješenjem odlučiti o zahtjevu za izdavanje putne isprave maloljetnoj osobi.
+
+### BIH-1879 · Seizure of the passport of a person who renounces citizenship: decided by the authority that issues it (state Zakon o putnim ispravama čl. 23 st. 2) vs carried out by the official who hands over the citizenship decision (instruction 55/09, 103/13 čl. 2 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A person renounces citizenship and still holds a valid passport issued by an entity's or canton's authority. The end of citizenship is a ground of seizure, and the law gives the decision on every seizure under čl. 23 to the authority that issues the document, with an appeal against it (čl. 24). The instruction has the official who serves the decision on citizenship seize the passport on the spot against a receipt, and send it to the issuing authority only to be annulled, so no decision on the seizure precedes it. Doubts: (1) the hand-over can be read as a physical taking after which the issuing authority still decides, though the instruction asks it only to annul; (2) where the same body serves the decision and issues the document there is no clash. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. The instruction of 55/09 was read in IDDEEA's copy, which could not be compared with the gazette's page; čl. 2 st. 3 was added by 103/13, compared with the gazette. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 23 st. 2 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > O oduzimanju putne isprave u smislu prethodnog stava odlučuje nadležni organ koji izdaje putnu ispravu.
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 23 st. 1 tač. c (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > ako je prestao biti državljanin Bosne i Hercegovine,
+- **BiH (state)**, Uputstvo o načinu oduzimanja i poništavanja putnih isprava, čl. 2 st. 3 (Službeni glasnik BiH 55/09, 103/13) [source](https://www.sluzbenilist.ba/page/akt/D7sG1AbmKG0=)
+  > nadležni službenik prilikom uručenja rješenja o odricanju od državljanstva oduzima važeću putnu ispravu.
+
+### BIH-1881 · Appeal against the Ministry of Civil Affairs' refusal of a passport: decided by the Council of Ministers (state Zakon o putnim ispravama čl. 22 tač. a) vs by the Appeals Council at the Council of Ministers (rulebook 55/09 čl. 4)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A citizen refused in an entity applies to the Ministry of Civil Affairs, which refuses too. The law sends the appeal to the Council of Ministers, the rulebook to the Appeals Council attached to it, a different body. One appeal has one deciding body. Doubts: (1) the state Zakon o upravnom postupku čl. 215 st. 1 names the Appeals Council for appeals against first-instance decisions of the state's administrative bodies, and may be held to have replaced the older law's rule; but its čl. 214 st. 3 leaves the appeal body to the law of the field; (2) the Appeals Council may be seen as the form in which the Council of Ministers decides appeals. The same question arises for čl. 24 st. 2 tač. a of the law (seizure). Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. The bylaw of 55/09 was read in IDDEEA's copy, which could not be compared with the gazette's page. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 22 st. 1 tač. a (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > se žali Vijeću ministara Bosne i Hercegovine ako je o odbijanju zahtjeva odlučio nadležni organ Bosne i Hercegovine;
+- **BiH (state)**, Pravilnik o postupku izdavanja pasoša državljaninu kojemu pasoš nije izdao entitet, čl. 4 (Službeni glasnik BiH 55/09) [source](https://www.iddeea.gov.ba/wp-content/uploads/2024/03/Pravilnik_o_postupku_izdavanja_pasosa_drzavljaninu_kojemu_pasos_nije_izdao_entitet_55-09_bos_0.pdf)
+  > Na Odluku Ministarstva civilnih poslova Bosne i Hercegovine može se izjaviti žalba, Žalbenom vijeću pri Vijeću ministara Bosne i Hercegovine.
+
+### BIH-1885 · Biometric data given for an identity card: used only to carry out the identity card law unless a law says otherwise (state Zakon o ličnoj karti čl. 25 st. 1) vs used for a travel document (Agency instruction 83/13 čl. 2 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A person applied for an identity card a year ago and now applies for a first passport. The photograph, signature and fingerprints given then are data of the identity card registers (čl. 6 st. 1 and 23 st. 1 tač. a of that law), which the bodies keeping them may use only to carry out that law unless a law provides otherwise. The instruction, a bylaw, has the same bodies use them for the passport. Doubts: (1) the exception: the Agency's own law (Službeni glasnik BiH 56/08) is not in the corpus and may allow data to be shared between the registers; if so there is no clash; the travel documents law, read whole, has no such rule; (2) the person may consent, but the identity card law does not name consent. The personal data law was not compared. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 25 st. 1 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > mogu prikupljati, obrađivati, pohranjivati i koristiti lične podatke iz evidencije jedino u svrhu provođenja ovog zakona, ako zakonom nije drugačije propisano.
+- **BiH (state)**, Uputstvo o načinu uzimanja biometrijskih podataka u postupku izdavanja putnih isprava, čl. 2 st. 2 (Službeni glasnik BiH 83/13) [source](https://www.sluzbenilist.ba/page/akt/oUReveBweac=)
+  > Ukoliko je podnosilac zahtjeva za putnu ispravu u proteklih 36 mjeseci od dana podnošenja istog podnio zahtjev za putnu ispravu ili ličnu kartu Bosne i Hercegovine ne treba ponovo akvizirati biometrijske podatke, već se koriste postojeći.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -21139,6 +21217,52 @@ Same constitutional provision as in BIH-1140, BIH-1538 and BIH-1557. Who: the fo
   > Naziv ustanove mora biti na službenom jeziku i latiničnom pismu.
 - **Federation of BiH**, Ustav Federacije Bosne i Hercegovine, čl. I.6 st. 1 (Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)) [source](https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf)
   > Službeni jezici Federacije Bosne i Hercegovine su: bosanski jezik, hrvatski jezik i srpski jezik. Službena pisma su latinica i ćirilica.
+
+### BIH-1880 · Travel document returned by the post and collected late: may be collected afterwards at the issuing authority (state instruction 79/13 čl. 4 st. 6) vs annulled when not collected within 90 days of the end of the time limit for issue (state instruction 55/09, 103/13 čl. 6 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: law vs law
+
+A passport sent by post could not be served and went back to the authority. The applicant comes for it on the 100th day after the time limit for issue ran out. The instruction on collection lets them collect it afterwards and sets no limit; the instruction on annulment has the authority annul, by destroying and stamping it, every document not collected within 90 days. Both are instructions of the Ministry of Civil Affairs. The general one is the later (the 90 days were added by 103/13, in force 7. 1. 2014; 79/13 in force 22. 10. 2013), so the special and the later rule point apart. Doubt: the two can be read together, 'naknadno' meaning within the 90 days, and then there is no clash. The instruction of 55/09 was read in IDDEEA's copy, which could not be compared with the gazette's page; the words on 90 days come from 103/13, compared with the gazette. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).
+
+- **BiH (state)**, Uputstvo o preuzimanju putne isprave putem punomoćnika i putem pošte, čl. 4 st. 6 (Službeni glasnik BiH 79/13) [source](https://www.sluzbenilist.ba/page/akt/hUdmTEY1BM8=)
+  > Ako se putna isprava podnositelju zahtjeva ne uruči putem pošte, ona se vraća nadležnom organu, gubi aktivan status i može se naknadno preuzeti kod organa koji je izdao putnu ispravu.
+- **BiH (state)**, Uputstvo o načinu oduzimanja i poništavanja putnih isprava, čl. 6 st. 1 (Službeni glasnik BiH 55/09, 103/13) [source](https://www.sluzbenilist.ba/page/akt/D7sG1AbmKG0=)
+  > Nadležni organ vrši poništavanje putne isprave za koju je utvrđeno da sadrži lažne podatke, koja nije preuzeta u roku od 90 dana od dana isteka zakonom utvrđenog roka za izdavanje putne isprave
+
+### BIH-1882 · Fingerprints of an applicant whose index finger is sound but gives a poor print: the index fingers are taken (state Zakon o putnim ispravama čl. 19c st. 2) vs another finger of the same hand (Agency instruction 83/13 čl. 5 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+An applicant has both index fingers, uninjured, but the print of one scores 20. The law orders the prints of the left and right index fingers and turns to another finger only if the index finger is missing or its tip injured. The instruction adds a third case, a low quality score, and has the middle finger, ring finger or thumb taken. Two prints are taken in all (law čl. 19c st. 1), one of each hand, so the other finger replaces the index finger. Doubts: (1) čl. 19c st. 5 lets the Agency prescribe the manner of taking biometric data in more detail, which may cover quality; (2) worn ridges may count as an injured fingertip. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 19c st. 2 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon%20o%20izmjenama%20i%20dopunama%20zakona%20o%20putnim%20ispravama%20bih_60-13_bos.pdf)
+  > Od lica iz stava 1. ovog člana uzimaju se otisci lijevog i desnog kažiprsta, ako podnosilac zahtjeva nema kažiprst ili je vrh kažiprsta povrijeđen, uzima se otisak srednjeg ili nekog drugog prsta
+- **BiH (state)**, Uputstvo o načinu uzimanja biometrijskih podataka u postupku izdavanja putnih isprava, čl. 5 st. 3 (Službeni glasnik BiH 83/13) [source](https://www.sluzbenilist.ba/page/akt/oUReveBweac=)
+  > Za svaku ruku, ukoliko je kažiprst povrijeđen ili nedostaje, ili ima ISO/IEC 1979-4 rezultat od 0 do 25, uzima se otisak srednjeg prsta, prstenjaka ili palca iste ruke
+
+### BIH-1883 · Fingerprints and signature of a child under twelve: not taken (state Zakon o putnim ispravama čl. 19c st. 4) vs the exemption applies only once technical conditions are met or a new booklet is introduced (Agency instruction 83/13 čl. 7 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+A passport is applied for in November 2013 for a child of ten. The law, since 60/13, forbids taking fingerprints and a signature from a child under twelve, without a condition. The instruction repeats the exemption in čl. 7 st. 1 but postpones it, so until then its general rule (čl. 2 st. 1) has them taken. A bylaw cannot postpone a prohibition of the law. Doubts: (1) time: the clash lasts only until the new booklet is introduced; the rulebook 73/13 was amended for a new form by 59/14 and the clause is probably spent, but no act stating when the condition was met was read, so the window has to be dated before a proof; (2) the general rule of čl. 2 st. 1 is applied to children by inference from the postponement. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 19c st. 4 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon%20o%20izmjenama%20i%20dopunama%20zakona%20o%20putnim%20ispravama%20bih_60-13_bos.pdf)
+  > Otisci prstiju i potpis ne uzimaju se od djeteta do navršene 12. godine života.
+- **BiH (state)**, Uputstvo o načinu uzimanja biometrijskih podataka u postupku izdavanja putnih isprava, čl. 2 st. 1 (Službeni glasnik BiH 83/13) [source](https://www.sluzbenilist.ba/page/akt/oUReveBweac=)
+  > Prilikom podnošenja zahtjeva za izdavanje putne isprave, uzimaju se sljedeći biometrijski podaci podnosioca zahtjeva: … otisci prstiju, … potpis.
+- **BiH (state)**, Uputstvo o načinu uzimanja biometrijskih podataka u postupku izdavanja putnih isprava, čl. 7 st. 2 (Službeni glasnik BiH 83/13) [source](https://www.sluzbenilist.ba/page/akt/oUReveBweac=)
+  > Odredba iz stava (1) primjenjuje se po sticanju tehničkih uslova, odnosno po uvođenju novog obrasca knjižice putne isprave.
+
+### BIH-1884 · Biometric data with an application for a travel document: given with the application (state Zakon o putnim ispravama čl. 19c st. 1) vs not taken again if the person applied for a passport or identity card in the last 36 months (Agency instruction 83/13 čl. 2 st. 2)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+A person who applied for an identity card two years ago applies for a passport. The law obliges every applicant to give a photograph, two fingerprints and a signature with the application; the instruction frees those who applied for either document in the last 36 months and has the stored data used. Doubts: (1) 'dati' may be met by data given earlier and drawn on again; (2) čl. 19c st. 5 lets the Agency prescribe the manner of taking biometric data in more detail. The use of the identity card's data is a separate candidate of this search. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 19c st. 1 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon%20o%20izmjenama%20i%20dopunama%20zakona%20o%20putnim%20ispravama%20bih_60-13_bos.pdf)
+  > Uz zahtjev za izdavanje elektronske putne isprave podnosilac zahtjeva, odnosno lice za koje se po zahtjevu nadležnog organa izdaje putna isprava dužno je dati lične biometrijske podatke (slika, otisak dva prsta i potpis)
+- **BiH (state)**, Uputstvo o načinu uzimanja biometrijskih podataka u postupku izdavanja putnih isprava, čl. 2 st. 2 (Službeni glasnik BiH 83/13) [source](https://www.sluzbenilist.ba/page/akt/oUReveBweac=)
+  > ne treba ponovo akvizirati biometrijske podatke, već se koriste postojeći.
 
 ## Rejected candidates
 

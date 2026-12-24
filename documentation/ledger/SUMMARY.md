@@ -12,15 +12,15 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 10 | 30 | 163 | 129 | 0 | 0 | 0 | 226 | 332 |
-| finite_case | 8 | 30 | 204 | 124 | 1 | 20 | 151 | 20 | 366 |
-| threshold_grid | 11 | 30 | 222 | 90 | 35 | 59 | 104 | 7 | 353 |
-| dead_rule | 12 | 30 | 76 | 256 | 0 | 0 | 13 | 171 | 374 |
-| impossible_duty | 12 | 30 | 77 | 257 | 0 | 0 | 13 | 169 | 376 |
-| definition_defect | 10 | 0 | 102 | 41 | 0 | 0 | 37 | 368 | 153 |
-| gap | 12 | 30 | 77 | 296 | 1 | 0 | 13 | 129 | 415 |
-| temporal_scope | 11 | 30 | 77 | 311 | 0 | 0 | 20 | 109 | 429 |
-| joint_compliance | 10 | 30 | 220 | 129 | 0 | 39 | 130 | 0 | 389 |
+| semantic | 10 | 30 | 142 | 150 | 0 | 0 | 0 | 226 | 332 |
+| finite_case | 8 | 30 | 183 | 124 | 1 | 20 | 172 | 20 | 345 |
+| threshold_grid | 11 | 30 | 201 | 93 | 35 | 59 | 122 | 7 | 335 |
+| dead_rule | 12 | 30 | 55 | 256 | 0 | 0 | 13 | 192 | 353 |
+| impossible_duty | 12 | 30 | 56 | 257 | 0 | 0 | 13 | 190 | 355 |
+| definition_defect | 10 | 0 | 81 | 41 | 0 | 0 | 37 | 389 | 132 |
+| gap | 12 | 30 | 56 | 296 | 1 | 0 | 13 | 150 | 394 |
+| temporal_scope | 11 | 30 | 56 | 311 | 0 | 0 | 20 | 130 | 408 |
+| joint_compliance | 10 | 30 | 199 | 129 | 0 | 39 | 151 | 0 | 368 |
 | amendment_regression | 2 | 0 | 185 | 2 | 0 | 106 | 236 | 27 | 189 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,9 +36,9 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 | health | 17 | 8 | 85 | 154 | 3 | 20 | 61 | 152 | 264 |
 | internal-affairs | 12 | 0 | 20 | 130 | 15 | 18 | 64 | 41 | 162 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 30 | 40 | 768 | 307 | 8 | 55 | 262 | 370 | 1145 |
+| other | 30 | 40 | 588 | 330 | 8 | 55 | 319 | 470 | 988 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
-| procurement | 0 | 0 | 72 | 136 | 0 | 7 | 20 | 45 | 208 |
+| procurement | 0 | 0 | 63 | 137 | 0 | 7 | 23 | 50 | 200 |
 | property | 7 | 0 | 96 | 147 | 0 | 19 | 20 | 51 | 250 |
 | spatial-planning | 0 | 0 | 10 | 29 | 0 | 8 | 93 | 20 | 39 |
 | taxes | 2 | 96 | 63 | 154 | 0 | 14 | 12 | 59 | 315 |
@@ -60,7 +60,7 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 | canton-zenicko-dobojski | 0 | 0 | 10 | 34 | 3 | 10 | 30 | 63 | 44 |
 | fbih | 31 | 104 | 446 | 328 | 7 | 39 | 137 | 228 | 909 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
-| state | 29 | 48 | 444 | 320 | 0 | 29 | 107 | 163 | 841 |
+| state | 29 | 48 | 255 | 344 | 0 | 29 | 167 | 268 | 676 |
 
 ## Acts with recorded analysis
 
@@ -468,12 +468,21 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 | `state/pravilnik-o-formi-garancije-za-ozbiljnost-ponude-i-izvrsenje-ugovora` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-internom-premjestaju-i-rasporedjivanju-zaposlenika-u-institucijama-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/pravilnik-o-izdavanju-diplomatskih-pasosa` | partial | pending | pending | pending | pending | pending | pending | pending | pending | pending |
+| `state/pravilnik-o-izgledu-i-sadrzaju-obrasca-zahtjeva-za-izdavanje-putne-isprave` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/pravilnik-o-izgledu-i-sadrzaju-putnog-lista` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
+| `state/pravilnik-o-izgledu-zajednickog-pasosa-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/pravilnik-o-medicinskim-sredstvima` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
+| `state/pravilnik-o-nacinu-dostavljanja-podataka-i-razmjene-podataka-o-izdatim-putnim-ispravama-izmedju-centralnog-registra-i-nadleznih-organa` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-nacinu-ostvarivanja-zdravstvenog-osiguranja-osoba-kojima-je-priznata-medjunarodna-zastita-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
+| `state/pravilnik-o-nacinu-preuzimanja-putnih-isprava` | partial | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/pravilnik-o-nacinu-zastite-podataka-o-izdatim-putnim-ispravama-u-centralnoj-evidenciji` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/pravilnik-o-nadleznosti-i-nacinu-nabavke-obrazaca-putnih-isprava` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/pravilnik-o-obliku-sadrzaju-i-minimalnim-zastitnim-elementima-pasosa-diplomatskog-i-sluzbenog-pasosa` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `state/pravilnik-o-obuci-sluzbenika-za-javne-nabavke` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/pravilnik-o-postupku-direktnog-sporazuma` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama` | searched | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
+| `state/pravilnik-o-postupku-izdavanja-pasosa-drzavljaninu-kojemu-pasos-nije-izdao-entitet` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva` | searched | partial | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `state/pravilnik-o-pracenju-postupaka-javnih-nabavki` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -487,6 +496,7 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 | `state/pravilnik-o-uslovima-i-nacinu-koristenja-e-aukcije` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-uspostavljanju-i-radu-komisije-za-nabavke` | searched | partial | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini` | searched | pending | pending | partial | partial | searched | partial | partial | pending | searched |
+| `state/pravilnik-o-vrsenju-nadzora-nad-provodjenjem-zakona-o-putnim-ispravama-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-sa-popisom-ugovornih-organa-po-kategorijama-koji-su-obavezni-primjenjivati-zakon-o-javnim-nabavkama` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/protokol-13-evropske-konvencije-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne-u-svim-okolnostima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/protokol-broj-6-uz-konvenciju-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -494,11 +504,22 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 | `state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom` | searched | not_applicable | not_applicable | searched | searched | searched | searched | not_applicable | not_applicable | not_applicable |
 | `state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/uputstvo-o-nacinu-dostavljanja-podataka-u-centralnu-evidenciju-o-oduzetim-izgubljenim-unistenim-ili-ukradenim-putnim-ispravama-bih` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/uputstvo-o-nacinu-elektronske-provjere-podataka` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `state/uputstvo-o-nacinu-iskazivanja-podataka-u-godisnjim-izvjestajima-u-organima-uprave-bosne-i-hercegovine-o-rjesavanju-upravnih-stvari-u-upravnom-postupku` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `state/uputstvo-o-nacinu-obavjestavanja-organa-nadleznih-za-kontrolu-putnih-isprava` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/uputstvo-o-nacinu-oduzimanja-i-ponistavanja-putnih-isprava` | partial | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | pending |
+| `state/uputstvo-o-nacinu-podnosenja-zahtjeva-za-izdavanje-uvjerenja-o-cinjenicama-iz-sluzbene-evidencije-o-putnim-ispravama-elektronskim-putem` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/uputstvo-o-nacinu-utvrdjivanja-ispunjavanja-uvjeta-za-izdavanje-putne-isprave-iz-clana-18-stav-3-zakona-o-putnim-ispravama-bih` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
+| `state/uputstvo-o-nacinu-uzimanja-biometrijskih-podataka-u-postupku-izdavanja-putnih-isprava` | partial | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-o-nacinu-vodjenja-zapisnika-o-otvaranju-ponuda` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/uputstvo-o-postupanju-u-slucajevima-kada-se-privremeno-ne-mogu-uzeti-otisci-prstiju-u-postupku-izdavanja-putnih-isprava` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-o-postupku-cijeni-i-nadleznosti-organa-za-izdavanje-putnih-isprava-u-roku-kracem-od-propisanog` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
+| `state/uputstvo-o-preuzimanju-putne-isprave-putem-punomocnika-i-putem-poste` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-o-primjeni-ciljanih-i-proporcionalnih-mjera-prema-rizicnim-neprofitnim-organizacijama-s-ciljem-sprecavanja-zloupotrebe-neprofitnih-organizacija-za-finansiranje-teroristickih-aktivnosti` | searched | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `state/uputstvo-o-tehnickim-uslovima-i-procedurama-za-upotrebu-mobilne-stanice-na-udaljenim-lokacijama` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/uputstvo-o-tehnickim-uslovima-za-zastitu-podataka-kod-nadleznih-organa-za-izdavanje-putnih-isprava` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-o-uslovima-i-nacinu-na-koji-sektorski-ugovorni-organ-dodjeljuje-ugovore-povezanom-preduzecu` | searched | pending | partial | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/uputstvo-o-uslovima-i-nacinu-objavljivanja-obavjestenja-i-dostavljanja-izvjestaja-o-postupcima-javnih-nabavki-na-portalu-javnih-nabavki` | pending | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/uputstvo-za-pripremu-modela-tenderske-dokumentacije-i-ponuda` | pending | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
@@ -547,6 +568,7 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 - `documentation/screening/mh-1040.json (MH-1040)`
 - `documentation/screening/mh-1042.json (MH-1042)`
 - `documentation/screening/mh-1045.json (MH-1045)`
+- `documentation/screening/mh-1052.json (MH-1052)`
 - `documentation/screening/mh-1053.json (MH-1053)`
 - `documentation/screening/mh-1059.json (MH-1059)`
 - `documentation/screening/mh-1069.json (MH-1069)`
@@ -705,4 +727,4 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1212.
+Findings named by `searched` entries (new or related): 1222.

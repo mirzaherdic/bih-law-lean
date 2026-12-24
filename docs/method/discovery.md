@@ -74,7 +74,7 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   in `run.py` ('dan', 'radni dan', 'sedmica', 'mjesec', 'godina', 'sat' for sat/čas, 'radnik' for radnik/zaposleni,
   'član', 'lice' for lice/osoba, 'učenik', 'student' (also 'studenata', MH-221), 'glas', …) or a date as days from an epoch written in the unit ('dan od
   1.1.2000'); a threshold is a count in digits ('180', '1.000') or number words ('deset', 'dvadeset i pet') just
-  before a word naming the unit ('navršenih'/'punih' may stand between; in a range 'od 400 do 600 učenika' the first
+  before a word naming the unit ('navršenih'/'punih' may stand between, 'navršenih' also after 'od'/'do', 'do navršenih 14 godina', MH-1052; in a range 'od 400 do 600 učenika' the first
   number shares the unit word; digits restated in words in brackets, 'najmanje 3 (tri) godine', are the count, MH-209), or a date of the quote ('31.07.1998.', '1. januara 2011.'). Endpoint words for counts
   add 'najmanje', 'ne manje od' (ge), 'najviše', 'ne više od' (le), 'duže od', 'stariji od' (gt), 'kraće od', 'mlađi
   od', 'nema'/'nemaju' (lt: 'koja … nemaju 30 godina', MH-538), with the accusative 'stariju od'/'mlađu od' (MH-548) and the genitive 'starijeg od'/'mlađeg od' (MH-862) read like 'stariji od'/'mlađi od' and the dative 'dužem od'/'kraćem od' ('u trajanju dužem od tri mjeseca') like 'duže od'/'kraće od' (MH-167), and the Croatian 'dulje od' (dative 'duljem od', MH-987) like 'duže od' (MH-832), 'najduže' (le) and 'najkraće' (ge), 'prije isteka roka od' (lt) and 'poslije isteka roka od' (gt, MH-732), 'ne'/'nije' (before 'duže od'/'dulje od' also 'ne može biti'/'ne smije biti', MH-1004) just before inverting them ('nije stariji od 50 godina' is le), and an 'i više'/'i manje'

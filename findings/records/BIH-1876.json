@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1876",
+  "title": "Collecting a travel document by proxy: open to every holder (state Zakon o putnim ispravama čl. 18 st. 7) vs in person, by proxy only where the application was taken by the mobile station (rulebook 55/09 čl. 2 st. 1, 3 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o putnim ispravama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13",
+      "article": "čl. 18 st. 7",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon%20o%20izmjenama%20i%20dopunama%20zakona%20o%20putnim%20ispravama%20bih_60-13_bos.pdf",
+      "quote": "Putna isprava može se preuzeti lično, posredstvom opunomoćenika i poštom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu preuzimanja putnih isprava",
+      "gazette": "Službeni glasnik BiH 55/09",
+      "article": "čl. 2 st. 1",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Putne%20isprave/9/Pravilnik_o_nacinu_preuzimanja_putnih_isprava_55-09_bos.pdf",
+      "quote": "Putnu ispravu podnosilac zahtjeva za izdavanje putne isprave, preuzima lično kod organa nadležnog za izdavanje putne isprave"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu preuzimanja putnih isprava",
+      "gazette": "Službeni glasnik BiH 55/09",
+      "article": "čl. 3 st. 1",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Putne%20isprave/9/Pravilnik_o_nacinu_preuzimanja_putnih_isprava_55-09_bos.pdf",
+      "quote": "Izuzetno, putna isprava može se preuzeti putem punomoćnika, u slučaju kada je zahtjev za izdavanje putne isprave organ nadležan za izdavanje putne isprave zaprimio putem mobilne radne stanice."
+    }
+  ],
+  "explanation": "An applicant applied at the counter, not at a mobile station, and sends an authorised person to collect the passport. The law (paragraph added by 60/13) lets any travel document be collected in person, by proxy or by post; the rulebook makes collection in person the rule and a proxy an exception for applications taken by the mobile station. The rulebook is older than 60/13 and the corpus notes found no act repealing it. The ministry's later instruction (79/13 čl. 2 and 3) repeats the law's choice for every applicant and does not name the rulebook. Doubts: (1) the law leaves the manner to an instruction, which 79/13 is, so the rulebook may be regarded as tacitly replaced; (2) 'izuzetno' could be read as not exhaustive, but the exception would then have no effect. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. The bylaw of 55/09 was read in IDDEEA's copy, which could not be compared with the gazette's page. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).",
+  "found_in": "MH-1052",
+  "found_at": "2026-12-24"
+}

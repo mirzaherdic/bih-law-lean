@@ -51,6 +51,125 @@
       "known": []
     },
     {
+      "id": "bih-pnpi-2",
+      "title": "State Pravilnik o načinu preuzimanja putnih isprava čl. 2: who collects a travel document, by the applicant's age",
+      "module": "BihLaw.Discovery.BihPnpi2",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 3 st. 1",
+          "status": "unsupported",
+          "why": "a permission for an exceptional case, compared by reading with the law čl. 18 st. 7 and the instruction of 79/13, which are other acts"
+        },
+        {
+          "article": "čl. 2 st. 2",
+          "status": "unsupported",
+          "why": "a power of the consular office ('izuzetno') without a condition the grid could test"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 2 st. 1",
+                "čl. 2 st. 3"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 2 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 2 st. 1",
+                "čl. 2 st. 4"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 2 st. 4",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 2 st. 3",
+                "čl. 2 st. 4"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  14
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bih-zosbs-185",
       "title": "State Zakon o osnovama sigurnosti saobraćaja na putevima čl. 185 st. 4, 6, 13: the driving licence category of a goods vehicle by its highest permitted mass",
       "module": "BihLaw.Discovery.BihZosbs185",

@@ -510,6 +510,7 @@ def counted_endpoint(before: str) -> str | None:
     mjeseca', MH-167) like 'duže od'/'kraće od'; the Croatian 'dulje od' (MH-832) like 'duže od', with its dative 'duljem od' (MH-987). 'ne' or 'nije' just before the word inverts it ('nije stariji od' is le), and
     so does 'ne može biti'/'ne smije biti' before 'duže od'/'dulje od' ('ne može biti duže od' is le, MH-1004)."""
     w = norm_ws(before.lower())
+    w = re.sub(r"(?<=\b[od][od]) navršenih$", "", w)  # MH-1052: 'do navršenih 14 godina', 'od navršenih 14 godina'
     if re.search(r"jednak\w* ili (već|manj)\w* od$", w):
         return endpoint(before)
     pats = [("ge", r"(^|\s)(najmanje|najkraće)$"),

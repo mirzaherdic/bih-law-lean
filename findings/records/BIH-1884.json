@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1884",
+  "title": "Biometric data with an application for a travel document: given with the application (state Zakon o putnim ispravama čl. 19c st. 1) vs not taken again if the person applied for a passport or identity card in the last 36 months (Agency instruction 83/13 čl. 2 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o putnim ispravama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13",
+      "article": "čl. 19c st. 1",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon%20o%20izmjenama%20i%20dopunama%20zakona%20o%20putnim%20ispravama%20bih_60-13_bos.pdf",
+      "quote": "Uz zahtjev za izdavanje elektronske putne isprave podnosilac zahtjeva, odnosno lice za koje se po zahtjevu nadležnog organa izdaje putna isprava dužno je dati lične biometrijske podatke (slika, otisak dva prsta i potpis)"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o načinu uzimanja biometrijskih podataka u postupku izdavanja putnih isprava",
+      "gazette": "Službeni glasnik BiH 83/13",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/oUReveBweac=",
+      "quote": "ne treba ponovo akvizirati biometrijske podatke, već se koriste postojeći."
+    }
+  ],
+  "explanation": "A person who applied for an identity card two years ago applies for a passport. The law obliges every applicant to give a photograph, two fingerprints and a signature with the application; the instruction frees those who applied for either document in the last 36 months and has the stored data used. Doubts: (1) 'dati' may be met by data given earlier and drawn on again; (2) čl. 19c st. 5 lets the Agency prescribe the manner of taking biometric data in more detail. The use of the identity card's data is a separate candidate of this search. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).",
+  "found_in": "MH-1052",
+  "found_at": "2026-12-24"
+}

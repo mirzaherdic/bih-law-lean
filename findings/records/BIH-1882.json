@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1882",
+  "title": "Fingerprints of an applicant whose index finger is sound but gives a poor print: the index fingers are taken (state Zakon o putnim ispravama čl. 19c st. 2) vs another finger of the same hand (Agency instruction 83/13 čl. 5 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o putnim ispravama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13",
+      "article": "čl. 19c st. 2",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon%20o%20izmjenama%20i%20dopunama%20zakona%20o%20putnim%20ispravama%20bih_60-13_bos.pdf",
+      "quote": "Od lica iz stava 1. ovog člana uzimaju se otisci lijevog i desnog kažiprsta, ako podnosilac zahtjeva nema kažiprst ili je vrh kažiprsta povrijeđen, uzima se otisak srednjeg ili nekog drugog prsta"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o načinu uzimanja biometrijskih podataka u postupku izdavanja putnih isprava",
+      "gazette": "Službeni glasnik BiH 83/13",
+      "article": "čl. 5 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/oUReveBweac=",
+      "quote": "Za svaku ruku, ukoliko je kažiprst povrijeđen ili nedostaje, ili ima ISO/IEC 1979-4 rezultat od 0 do 25, uzima se otisak srednjeg prsta, prstenjaka ili palca iste ruke"
+    }
+  ],
+  "explanation": "An applicant has both index fingers, uninjured, but the print of one scores 20. The law orders the prints of the left and right index fingers and turns to another finger only if the index finger is missing or its tip injured. The instruction adds a third case, a low quality score, and has the middle finger, ring finger or thumb taken. Two prints are taken in all (law čl. 19c st. 1), one of each hand, so the other finger replaces the index finger. Doubts: (1) čl. 19c st. 5 lets the Agency prescribe the manner of taking biometric data in more detail, which may cover quality; (2) worn ridges may count as an injured fingertip. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).",
+  "found_in": "MH-1052",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1880",
+  "title": "Travel document returned by the post and collected late: may be collected afterwards at the issuing authority (state instruction 79/13 čl. 4 st. 6) vs annulled when not collected within 90 days of the end of the time limit for issue (state instruction 55/09, 103/13 čl. 6 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o preuzimanju putne isprave putem punomoćnika i putem pošte",
+      "gazette": "Službeni glasnik BiH 79/13",
+      "article": "čl. 4 st. 6",
+      "url": "https://www.sluzbenilist.ba/page/akt/hUdmTEY1BM8=",
+      "quote": "Ako se putna isprava podnositelju zahtjeva ne uruči putem pošte, ona se vraća nadležnom organu, gubi aktivan status i može se naknadno preuzeti kod organa koji je izdao putnu ispravu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o načinu oduzimanja i poništavanja putnih isprava",
+      "gazette": "Službeni glasnik BiH 55/09, 103/13",
+      "article": "čl. 6 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/D7sG1AbmKG0=",
+      "quote": "Nadležni organ vrši poništavanje putne isprave za koju je utvrđeno da sadrži lažne podatke, koja nije preuzeta u roku od 90 dana od dana isteka zakonom utvrđenog roka za izdavanje putne isprave"
+    }
+  ],
+  "explanation": "A passport sent by post could not be served and went back to the authority. The applicant comes for it on the 100th day after the time limit for issue ran out. The instruction on collection lets them collect it afterwards and sets no limit; the instruction on annulment has the authority annul, by destroying and stamping it, every document not collected within 90 days. Both are instructions of the Ministry of Civil Affairs. The general one is the later (the 90 days were added by 103/13, in force 7. 1. 2014; 79/13 in force 22. 10. 2013), so the special and the later rule point apart. Doubt: the two can be read together, 'naknadno' meaning within the 90 days, and then there is no clash. The instruction of 55/09 was read in IDDEEA's copy, which could not be compared with the gazette's page; the words on 90 days come from 103/13, compared with the gazette. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).",
+  "found_in": "MH-1052",
+  "found_at": "2026-12-24"
+}
