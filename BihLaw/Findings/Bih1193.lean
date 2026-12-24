@@ -57,7 +57,9 @@ inductive Body where
   deriving DecidableEq, Repr
 
 /-- An exam an approved institution of the Županija organises, and the amounts (in fening) the two bodies have fixed for it,
-if they have. -/
+if they have. A master's exam here is one of federal čl. 42 and 43: for a craft for which it is provided, before a
+commission of a school or an institution for adult education, and begun after the federal law entered into force
+(procedures begun before end under the earlier rules, čl. 83; MH-1242). -/
 structure Case where
   exam : Exam
   institutionAmount : Option Nat

@@ -63,7 +63,8 @@ inductive Reading where
   deriving DecidableEq, Repr
 
 /-- An exam passed before the commission of an institution of the Županija, and the forms (numbered) the two ministers have
-prescribed. -/
+prescribed. A master's exam here is one of federal čl. 42 and 43, for a craft for which it is provided, begun after the
+federal law entered into force (procedures begun before end under the earlier rules, čl. 83; MH-1242). -/
 structure Case where
   exam : Exam
   cantonalForm : Nat
