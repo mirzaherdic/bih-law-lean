@@ -1194,10 +1194,15 @@ import BihLaw.Findings.Bih0901CrossCheck
 import BihLaw.Findings.Bih0902
 import BihLaw.Findings.Bih0902CrossCheck
 import BihLaw.Findings.Bih0903
+import BihLaw.Findings.Bih0903CrossCheck
 import BihLaw.Findings.Bih0904
+import BihLaw.Findings.Bih0904CrossCheck
 import BihLaw.Findings.Bih0905
+import BihLaw.Findings.Bih0905CrossCheck
 import BihLaw.Findings.Bih0906
+import BihLaw.Findings.Bih0906CrossCheck
 import BihLaw.Findings.Bih0907
+import BihLaw.Findings.Bih0907CrossCheck
 import BihLaw.Findings.Bih0908
 import BihLaw.Findings.Bih0912
 import BihLaw.Findings.Bih0913
