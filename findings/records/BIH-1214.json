@@ -3,7 +3,7 @@
   "title": "Programme of a non-formal adult training course run by a secondary vocational school in Kanton Sarajevo: adopted by the organiser, the school (Zakon o obrazovanju odraslih čl. 31 st. 1) vs adopted by the competent minister (state Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 21 st. 1)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Found in MH-875. The twin of BIH-1039 (Bosansko-podrinjski kanton) and BIH-1152 (Hercegovačko-neretvanski kanton). Addressees: the secondary vocational school as organiser of adult education (čl. 13 st. 2 tač. a) and the minister. The framework law has the minister adopt the curriculum for the adult training schools organise, without separating formal from non-formal; the canton leaves non-formal programmes, training among them (čl. 37 tač. b), to the organiser. Witness: a secondary vocational school in Sarajevo runs a non-formal welding course for adults and its programme is adopted. Doubts: (1) the framework sentence can be read as covering only programmes that lead to a vocational qualification (framework čl. 4 st. 3 leaves the conditions of adult vocational education to cantonal law); (2) the clash is limited to schools; (3) 'program obrazovanja' and 'nastavni plan i program' may not be the same document; (4) for formal programmes 40/20 čl. 11 replaced the Ministry's adoption by its consent ('daje saglasnost') to a programme the organiser proposes, a second step away from the framework, but čl. 9 st. 1 still speaks of curricula the minister adopts, so the formal programmes are not relied on; (5) framework čl. 24 orders the cantons to align their laws; whether the State could bind them is the question MH-149 left open. Text: corpus/canton-sarajevo/zakon-o-obrazovanju-odraslih (40/15 with 40/20 applied in MH-808; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini (63/08).",
   "found_in": "MH-875",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1214",
+    "theorem": "BihLaw.Findings.Bih1214.not_genuine"
+  },
+  "rejected_reason": "Settled by an express clause, proved in Lean (MH-962): BihLaw.Findings.Bih1214.settled and not_genuine. The two rules name different bodies for the programme of a vocational school's non-formal course, but čl. 2 st. 2 of the cantonal law has adult education carried out under that law 'ukoliko drugačije nije regulisano posebnim zakonima'. Framework čl. 21 ('Organiziranje obuke odraslih') is a special rule for adult training by vocational schools, so the cantonal law itself gives way to it. Decided together with the twins BIH-1039 and BIH-1152, which stay proved candidates: the laws of Bosansko-podrinjski and Hercegovačko-neretvanski kanton have no such clause (the latter's čl. 3 st. 3 sends to other education laws only for matters it does not regulate). Without the clause this pair would be a genuine conflict too (conflict_without_clause). The rejection rests on reading 'posebni zakoni' as not limited to laws of the canton; the act names no legal order. If it were so limited, the finding would have to be reopened."
 }

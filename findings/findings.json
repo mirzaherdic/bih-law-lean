@@ -64972,16 +64972,20 @@
         "quote": "a stiču se formalnim i neformalnim obrazovanjem te informalnim učenjem"
       }
     ],
-    "explanation": "Found in MH-875. Addressees: the adult who seeks a qualification and the organiser that recognises prior learning. Until 2020 čl. 45 st. 5 said that competences and qualifications may be acquired by formal and non-formal education and informal learning; 40/20 čl. 16 deleted it and added to st. 4 the words 'i stiču se kroz sistem formalnog obrazovanja', leaving čl. 47 st. 2 and čl. 56 st. 6 as they were. Witness: a self-taught cook with ten years of work passes the recognition procedure at a registered organiser, which is to recognise a qualification: čl. 47 st. 2 allows it, čl. 45 st. 4 ties qualifications to the formal system. Priority: čl. 45 st. 4 is later (40/20) and general, čl. 47 st. 2 earlier (40/15) and narrower, the pair of maxims that conflicts.md leaves unsettled. Doubts: (1) the recognition procedure itself may be counted as part of the 'sistem formalnog obrazovanja', since it is run by a recognised organiser under set standards; čl. 4 defines formal education as learning directed by a teacher under approved curricula, which recognition is not; (2) the added words are plural ('stiču se') beside the singular 'kvalifikacija' and may speak of the competences, but the deletion of st. 5 shows the aim; (3) the same 40/20 (čl. 17) wrote into čl. 46 st. 1 that what the standards cover is acquired by non-formal education and informal learning too, which speaks against a strict reading of čl. 45 st. 4 or shows a second trace of the same contradiction. Text: corpus/canton-sarajevo/zakon-o-obrazovanju-odraslih (40/15 with 40/20 applied in MH-808; not an official consolidated text, meta.json).",
+    "explanation": "Proved in MH-962 (one formalization, BihLaw.Findings.Bih1211.conflict; one act, neither paragraph narrower, unsettled_within_act). Čl. 45 st. 4 is read as closing the other ways: 40/20 čl. 16 added its last words and in the same article deleted st. 5 on how competences and qualifications are acquired. On doubt (1): čl. 4 defines formal education as teaching in institutions under approved curricula, and čl. 41 st. 1 sets prior learning beside it, so recognition of informal learning is not the formal system; recognition of learning that was itself formal is treated as compatible. On doubt (2): if the plural 'stiču se' speaks of the competences instead, the conflict is the same, since čl. 47 st. 2 allows both to be acquired by recognition (conflict_of). On doubt (3): čl. 46 st. 1 is about what the standards cover, the competences; it does not open another way to a qualification. The main doubt left is priority. The way is modelled as the adult's conduct, so both paragraphs have the same conditions; if the way is made a condition, čl. 47 st. 2 is the narrower rule of one act and lex specialis settles the pair (settled_if_way_is_condition). That reading is not taken: one paragraph opens a way for a person and the other, narrowed later, closes it for the same person. Candidate notes follow. Found in MH-875. Addressees: the adult who seeks a qualification and the organiser that recognises prior learning. Until 2020 čl. 45 st. 5 said that competences and qualifications may be acquired by formal and non-formal education and informal learning; 40/20 čl. 16 deleted it and added to st. 4 the words 'i stiču se kroz sistem formalnog obrazovanja', leaving čl. 47 st. 2 and čl. 56 st. 6 as they were. Witness: a self-taught cook with ten years of work passes the recognition procedure at a registered organiser, which is to recognise a qualification: čl. 47 st. 2 allows it, čl. 45 st. 4 ties qualifications to the formal system. Priority: čl. 45 st. 4 is later (40/20) and general, čl. 47 st. 2 earlier (40/15) and narrower, the pair of maxims that conflicts.md leaves unsettled. Doubts: (1) the recognition procedure itself may be counted as part of the 'sistem formalnog obrazovanja', since it is run by a recognised organiser under set standards; čl. 4 defines formal education as learning directed by a teacher under approved curricula, which recognition is not; (2) the added words are plural ('stiču se') beside the singular 'kvalifikacija' and may speak of the competences, but the deletion of st. 5 shows the aim; (3) the same 40/20 (čl. 17) wrote into čl. 46 st. 1 that what the standards cover is acquired by non-formal education and informal learning too, which speaks against a strict reading of čl. 45 st. 4 or shows a second trace of the same contradiction. Text: corpus/canton-sarajevo/zakon-o-obrazovanju-odraslih (40/15 with 40/20 applied in MH-808; not an official consolidated text, meta.json).",
     "found_in": "MH-875",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1211",
+      "theorem": "BihLaw.Findings.Bih1211.conflict"
+    }
   },
   {
     "id": "BIH-1212",
     "title": "Certificate for completing a publicly valid non-formal programme for adults in Kanton Sarajevo, with an examination: evidenced by a public document (Zakon o obrazovanju odraslih čl. 12 st. 3, čl. 55 st. 2, čl. 56 st. 2) vs a certificate that has no status of a public document (čl. 56 st. 4)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -65050,14 +65054,19 @@
     ],
     "explanation": "Found in MH-875. Addressees: the organiser that issues the document and the participant. The act lets non-formal education be publicly valid (čl. 10 st. 6 and 7, čl. 50 st. 4), and what is so acquired is proved by a public document (čl. 12 st. 3); čl. 56 st. 4 gives every participant of a non-formal programme who passed the check a document without that status. Čl. 56 st. 2 adds to the confusion: it counts training and further training ('osposobljavanje', 'usavršavanje') among the formal programmes that end with public documents, while čl. 10 st. 3 and čl. 37 list both as non-formal. Witness: a training centre that meets the conditions runs an approved, publicly valid welding course; a participant passes the examination and asks for the document. Priority: one act. The conditions cross: čl. 12 st. 2–3 covers approved programmes, formal ones too; čl. 56 st. 4 covers non-formal programmes, approved or not. Doubts: (1) čl. 56 st. 4 can be read as meant only for non-formal education without publicly valid status (čl. 10 st. 8), as the Tuzlanski kanton law says expressly (čl. 30 st. 7: 'koji nije javno važeći'); this act does not say so; (2) čl. 56 st. 2 speaks at its end of 'javno važeća uvjerenja', which could be a third kind of document; čl. 12 st. 3 does not allow for one; (3) čl. 12 st. 3 asks for a check by an authorised institution, čl. 56 st. 4 for one by anybody; in the witness the organiser is authorised. Text: corpus/canton-sarajevo/zakon-o-obrazovanju-odraslih (40/15 with 40/20 applied in MH-808; not an official consolidated text, meta.json).",
     "found_in": "MH-875",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1212",
+      "theorem": "BihLaw.Findings.Bih1212.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-962): BihLaw.Findings.Bih1212.not_genuine (no_collision). The paragraphs speak of two documents. Čl. 56 st. 4 is the organiser's certificate of the completed course and its check, without public status. Čl. 12 st. 3 is the proof of education that an authorised institution has checked; čl. 56 st. 6 says how non-formal learning gets there (validation, then a public document), and čl. 40 st. 2 has the same second step for training at an employer. Čl. 12 st. 3 does not say that the organiser issues the document or that it is the course certificate, so a participant can hold both. Čl. 55 st. 2 covers every completed programme 'u skladu sa ovim zakonom', and for non-formal ones čl. 56 st. 4 is the narrower rule of the same act (settled, lex specialis). Čl. 56 st. 2 names only formal programmes (apart_from_formal). If čl. 12 st. 3 meant the course certificate itself, the paragraphs would collide (collide_if_one_document); its words do not say so."
   },
   {
     "id": "BIH-1213",
     "title": "External evaluation of adult education organisers in Kanton Sarajevo every five years: carried out by the Ministry (Zakon o obrazovanju odraslih čl. 26 st. 1) vs by the independent accreditation body (čl. 26 st. 12, st. 3)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -65099,14 +65108,19 @@
     ],
     "explanation": "Found in MH-875. Addressees: the Ministry and the accreditation body. St. 1 gives the external assessment of an organiser's quality every five years to the Ministry; st. 12 and 15 describe the external evaluation, also once in five years, and give the check of the criteria and standards to the accreditation body, which st. 3 calls independent. Witness: the fifth year of a registered organiser ends and its external evaluation is due once (st. 15): the Ministry's own assessment meets st. 1 and not st. 12, the body's the reverse. Priority: one article, all paragraphs of 40/15, none special. Doubts: (1) the Ministry may be said to carry out the assessment through the body it sets up; 'nezavisno' speaks against treating the body as the Ministry; (2) 'ocjena kvaliteta rada' (st. 1) and 'vrednovanje kvaliteta' (st. 12) could be two procedures, both due every five years, and both could then be held; the article gives no sign of two and prices only one (st. 13, 14); (3) an organisational rule with little effect on others, except the cost the organiser bears (st. 14). Text: corpus/canton-sarajevo/zakon-o-obrazovanju-odraslih (40/15 with 40/20 applied in MH-808; not an official consolidated text, meta.json).",
     "found_in": "MH-875",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1213",
+      "theorem": "BihLaw.Findings.Bih1213.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-962): BihLaw.Findings.Bih1213.not_genuine (no_collision). Čl. 26 st. 12 gives the accreditation body the check of the criteria and standards and a recommendation; of the assessment it says only what it covers, in the passive, and names nobody. St. 1 names the Ministry for the assessment, and čl. 34 st. 4 has the minister decide on the accreditation of a programme. In the one evaluation of the five years (st. 15) the body, which the Ministry sets up (st. 3), checks and recommends, and the Ministry gives the assessment on that basis: both paragraphs are honoured and the body stays independent. They collide only if the check is taken to be the whole assessment (collide_if_check_is_assessment)."
   },
   {
     "id": "BIH-1214",
     "title": "Programme of a non-formal adult training course run by a secondary vocational school in Kanton Sarajevo: adopted by the organiser, the school (Zakon o obrazovanju odraslih čl. 31 st. 1) vs adopted by the competent minister (state Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 21 st. 1)",
     "kind": "duty_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -65157,7 +65171,12 @@
     ],
     "explanation": "Found in MH-875. The twin of BIH-1039 (Bosansko-podrinjski kanton) and BIH-1152 (Hercegovačko-neretvanski kanton). Addressees: the secondary vocational school as organiser of adult education (čl. 13 st. 2 tač. a) and the minister. The framework law has the minister adopt the curriculum for the adult training schools organise, without separating formal from non-formal; the canton leaves non-formal programmes, training among them (čl. 37 tač. b), to the organiser. Witness: a secondary vocational school in Sarajevo runs a non-formal welding course for adults and its programme is adopted. Doubts: (1) the framework sentence can be read as covering only programmes that lead to a vocational qualification (framework čl. 4 st. 3 leaves the conditions of adult vocational education to cantonal law); (2) the clash is limited to schools; (3) 'program obrazovanja' and 'nastavni plan i program' may not be the same document; (4) for formal programmes 40/20 čl. 11 replaced the Ministry's adoption by its consent ('daje saglasnost') to a programme the organiser proposes, a second step away from the framework, but čl. 9 st. 1 still speaks of curricula the minister adopts, so the formal programmes are not relied on; (5) framework čl. 24 orders the cantons to align their laws; whether the State could bind them is the question MH-149 left open. Text: corpus/canton-sarajevo/zakon-o-obrazovanju-odraslih (40/15 with 40/20 applied in MH-808; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini (63/08).",
     "found_in": "MH-875",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1214",
+      "theorem": "BihLaw.Findings.Bih1214.not_genuine"
+    },
+    "rejected_reason": "Settled by an express clause, proved in Lean (MH-962): BihLaw.Findings.Bih1214.settled and not_genuine. The two rules name different bodies for the programme of a vocational school's non-formal course, but čl. 2 st. 2 of the cantonal law has adult education carried out under that law 'ukoliko drugačije nije regulisano posebnim zakonima'. Framework čl. 21 ('Organiziranje obuke odraslih') is a special rule for adult training by vocational schools, so the cantonal law itself gives way to it. Decided together with the twins BIH-1039 and BIH-1152, which stay proved candidates: the laws of Bosansko-podrinjski and Hercegovačko-neretvanski kanton have no such clause (the latter's čl. 3 st. 3 sends to other education laws only for matters it does not regulate). Without the clause this pair would be a genuine conflict too (conflict_without_clause). The rejection rests on reading 'posebni zakoni' as not limited to laws of the canton; the act names no legal order. If it were so limited, the finding would have to be reopened."
   },
   {
     "id": "BIH-1240",
