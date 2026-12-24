@@ -137,3 +137,4 @@ Acts: `canton-posavski/zakon-o-lokalnoj-samoupravi-zupanije-posavske`
 - **Differences from the ŽZH law** (3/09, 18/11, 11/17; its articles in brackets): arbitration body with federal members, an expert and the association (čl. 27 st. 3: three members); the 90-day
   limit of 49/06 čl. 18 (čl. 26a: temporary financing by the council's decision); no majority named in čl. 18 st. (2) b) for the budget and the report (čl. 19: majority of all councillors), but
   čl. 25 st. (1) names it for the budget; no prior consent of the unit to delegated tasks (čl. 16 st. 2); the organs of the local community and their election left to statutes (čl. 35, 38 to 43).
+- **Candidate search** done in MH-1380: `documentation/leads/mh-1380-local-self-government.md` says what became of each lead.

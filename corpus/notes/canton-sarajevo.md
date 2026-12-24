@@ -70,3 +70,4 @@ Acts: `canton-sarajevo/zakon-o-lokalnoj-samoupravi`
 - **Leads, not findings** (for MH-1380): čl. 28 st. 1, 29 item 5 and 33 st. 1 (the council elects the mayor) against the FBiH Constitution čl. VI.3 st. 3 (voters elect the mayor directly); 49/06
   itself does not say who elects the mayor. Čl. 28 st. 2 and 29 item 5 (the council dismisses the mayor) belong to the same question. The law on electing and recalling mayors (19/08, named by the USK law
   čl. 26) is not in the corpus. Čl. 27 st. 2 has an authentic interpretation (22/97), not read.
+- **Candidate search** done in MH-1380: `documentation/leads/mh-1380-local-self-government.md` says what became of each lead.

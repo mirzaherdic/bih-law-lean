@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1972",
+  "title": "Transfer of cantonal powers to a municipality of Unsko-sanski kanton whose majority differs from the canton's: only with the municipality's consent (USK Zakon o lokalnoj samoupravi čl. 14 st. 2) vs a duty of the canton without that condition (FBiH Constitution čl. V.2 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/11",
+      "article": "čl. 14 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2011/sl_gl_br_8.pdf",
+      "quote": "Prije donošenja zakona kojim se ti poslovi povjeravaju nužno je pribaviti saglasnost jedinice lokalne samouprave za prihvaćanje obavljanja tih poslova."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. V.2 st. 2",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Svaki kanton može na općinu i grad na svojoj teritoriji prenijeti ovlaštenja u vezi sa obrazovanjem, kulturom, turizmom, lokalnim poslovanjem i humanitarnom djelatnošću te radiom i televizijom, a dužan je to učiniti ako u pogledu nacionalnog sastava većinsko stanovništvo te općine, odnosno grada nije većinsko stanovništvo u kantonu kao cjelini."
+    }
+  ],
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a municipality of the canton whose majority population is not the majority in the canton refuses its consent, for instance because it holds the funds to be too small. The Constitution still obliges the canton to transfer the powers in education, culture and the other fields named; the cantonal law allows no law on the transfer without the consent.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) 'poslovi kantonalnih vlasti' entrusted under čl. 14 may be narrower than the 'ovlaštenja' transferred under čl. V.2; (2) the duty serves the municipality, which may be able to waive it; (3) no population figures were read, so whether the canton has such a municipality was not checked. 49/06 čl. 10 asks only for consultation, which the consent includes, so that pair does not clash. The Zapadnohercegovački law (čl. 16 st. 2) has the same condition.",
+  "found_in": "MH-1380",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1962",
+  "title": "Decision on a municipality's temporary financing in Unsko-sanski kanton: taken by the municipal council (USK Zakon o lokalnoj samoupravi čl. 58 st. 3) vs by the executive (FBiH Zakon o budžetima čl. 35 st. 2 with čl. 38)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/11",
+      "article": "čl. 58 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2011/sl_gl_br_8.pdf",
+      "quote": "Ako budžet ne bude donesen prije početka godine na koju se odnosi, vijeće će donijeti odluku o privremenom finansiranju najduže za vrijeme od tri mjeseca."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 35 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Odluku o privremenom finansiranju donosi Vlada."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 38",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Odredbe člana 32. i čl. od 34. do 37. ovog zakona shodno primjenjuju kantoni, gradovi, općine i vanbudžetski fondovi."
+    }
+  ],
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a municipality in the canton begins the year without a budget and needs the decision on temporary financing. The cantonal law has the council take it, the federal law the executive. The reading this rests on: applied 'shodno' to a municipality, 'Vlada' is the mayor, the executive organ (49/06 čl. 14), as 'Parlament' is the council; čl. 2 item 38 of the budget law pairs the minister of finance with the mayor in the same way.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. The budget law is of 2013, the cantonal law of 2011. Doubt: 'shodno' may leave the organ to the law on local self-government; then there is no conflict.",
+  "found_in": "MH-1380",
+  "found_at": "2026-12-24"
+}

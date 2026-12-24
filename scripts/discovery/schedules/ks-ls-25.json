@@ -1,0 +1,214 @@
+{
+  "act_dir": "canton-sarajevo/zakon-o-lokalnoj-samoupravi",
+  "act": "Zakon o lokalnoj samoupravi",
+  "jurisdiction": "canton-sarajevo",
+  "canton_name": "Sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 22/00 – prečišćeni tekst (19/97, 14/00)",
+  "version": "official consolidated text 22/00 (19/97, 14/00)",
+  "id": "ks-ls-25",
+  "module": "KsLs25",
+  "title": "KS law on local self-government čl. 23, 25, 28: the majority of the elected councillors a decision of the municipal council needs",
+  "situation": {
+    "name": "CouncilDecision",
+    "doc": "One decision of a municipal council in Kanton Sarajevo, by its subject."
+  },
+  "features": [
+    {
+      "field": "decision",
+      "kind": "enum",
+      "type": "DecisionKind",
+      "name": "the subject of the decision",
+      "evidence": {
+        "article": "čl. 25 st. 2",
+        "quote": "Statut, budžet i završni račun budžeta se donose dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+      },
+      "values": [
+        {
+          "ctor": "statute",
+          "label": "Statut",
+          "evidence": {
+            "article": "čl. 25 st. 2",
+            "quote": "Statut, budžet i završni račun budžeta se donose dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+          }
+        },
+        {
+          "ctor": "budget",
+          "label": "budžet",
+          "evidence": {
+            "article": "čl. 25 st. 2",
+            "quote": "Statut, budžet i završni račun budžeta se donose dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+          }
+        },
+        {
+          "ctor": "closingAccount",
+          "label": "završni račun budžeta",
+          "evidence": {
+            "article": "čl. 25 st. 2",
+            "quote": "Statut, budžet i završni račun budžeta se donose dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+          }
+        },
+        {
+          "ctor": "rules",
+          "label": "Poslovnik",
+          "evidence": {
+            "article": "čl. 23 st. 2",
+            "quote": "Poslovnik se donosi većinom glasova izabranih općinskih vijećnika."
+          }
+        },
+        {
+          "ctor": "electMayor",
+          "label": "Općinskog načelnika bira Općinsko vijeće",
+          "evidence": {
+            "article": "čl. 28 st. 1",
+            "quote": "Općinskog načelnika bira Općinsko vijeće većinom glasova izabranih općinskih vijećnika, na način i po postupku utvrđenom poslovnikom vijeća, u skladu sa statutom općine."
+          }
+        },
+        {
+          "ctor": "dismissMayor",
+          "label": "biće smijenjen",
+          "evidence": {
+            "article": "čl. 28 st. 2",
+            "quote": "Općinski načelnik biće smijenjen ako se za njegovu smjenu izjasni dvotrećinska većina izabranih općinskih vijećnika."
+          }
+        },
+        {
+          "ctor": "other",
+          "label": "odluke",
+          "evidence": {
+            "article": "čl. 25 st. 1",
+            "quote": "Općinsko vijeće donosi odluke većinom glasova izabranih općinskih vijećnika."
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Majority",
+    "doc": "the majority of the elected councillors",
+    "values": [
+      {
+        "ctor": "simple",
+        "label": "većinom glasova izabranih općinskih vijećnika"
+      },
+      {
+        "ctor": "twoThirds",
+        "label": "dvotrećinsk"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every decision of the municipal council: čl. 25 st. 1 gives the rule for its decisions",
+    "evidence": {
+      "article": "čl. 25 st. 1",
+      "quote": "Općinsko vijeće donosi odluke većinom glasova izabranih općinskih vijećnika."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 25 st. 1",
+      "norm": "canton-sarajevo/zakon-o-lokalnoj-samoupravi#cl-25-1",
+      "when": [],
+      "out": "simple",
+      "evidence": "Općinsko vijeće donosi odluke većinom glasova izabranih općinskih vijećnika."
+    },
+    {
+      "cite": "čl. 25 st. 2",
+      "norm": "canton-sarajevo/zakon-o-lokalnoj-samoupravi#cl-25-2",
+      "given": [
+        [
+          "decision",
+          "statute",
+          "Statut"
+        ]
+      ],
+      "when": [],
+      "out": "twoThirds",
+      "evidence": "Statut, budžet i završni račun budžeta se donose dvotrećinskom većinom glasova izabranih općinskih vijećnika.",
+      "or": [
+        {
+          "given": [
+            [
+              "decision",
+              "budget",
+              "budžet"
+            ]
+          ],
+          "when": [],
+          "evidence": "Statut, budžet i završni račun budžeta se donose dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+        },
+        {
+          "given": [
+            [
+              "decision",
+              "closingAccount",
+              "završni račun budžeta"
+            ]
+          ],
+          "when": [],
+          "evidence": "Statut, budžet i završni račun budžeta se donose dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 23 st. 2",
+      "norm": "canton-sarajevo/zakon-o-lokalnoj-samoupravi#cl-23-2",
+      "given": [
+        [
+          "decision",
+          "rules",
+          "Poslovnik"
+        ]
+      ],
+      "when": [],
+      "out": "simple",
+      "evidence": "Poslovnik se donosi većinom glasova izabranih općinskih vijećnika."
+    },
+    {
+      "cite": "čl. 28 st. 1",
+      "norm": "canton-sarajevo/zakon-o-lokalnoj-samoupravi#cl-28-1",
+      "given": [
+        [
+          "decision",
+          "electMayor",
+          "Općinskog načelnika bira Općinsko vijeće"
+        ]
+      ],
+      "when": [],
+      "out": "simple",
+      "evidence": "Općinskog načelnika bira Općinsko vijeće većinom glasova izabranih općinskih vijećnika, na način i po postupku utvrđenom poslovnikom vijeća, u skladu sa statutom općine."
+    },
+    {
+      "cite": "čl. 28 st. 2",
+      "norm": "canton-sarajevo/zakon-o-lokalnoj-samoupravi#cl-28-2",
+      "given": [
+        [
+          "decision",
+          "dismissMayor",
+          "biće smijenjen"
+        ]
+      ],
+      "when": [],
+      "out": "twoThirds",
+      "evidence": "Općinski načelnik biće smijenjen ako se za njegovu smjenu izjasni dvotrećinska većina izabranih općinskih vijećnika."
+    }
+  ],
+  "readings": [
+    "čl. 25 st. 1 is written without a condition, so it collides with every two-thirds rule; čl. 25 st. 2 and čl. 28 st. 2 are narrower and lex specialis decides.",
+    "A decision adopted by two thirds also has a simple majority; the two majorities are read as the least majority the decision needs, of which there is one.",
+    "The text is read as printed. Čl. 58 st. 4 of the FBiH law 49/06 ended čl. 25 st. 2 for the budget on 7. 9. 2006 (49/06 čl. 18 st. 1: a majority of all councillors)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 25 st. 3",
+      "quote": "Statutom općine odredit će se način odlučivanja Općinskog vijeća o drugim pitanjima, ukoliko to ovim zakonom nije određeno.",
+      "status": "unsupported",
+      "why": "leaves the majority for other matters to the municipal statute"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

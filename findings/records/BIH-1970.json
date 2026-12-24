@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1970",
+  "title": "Organs of a local community (mjesna zajednica) in Zapadnohercegovački kanton: its council and the president of the council, fixed by law (ŽZH Zakon o lokalnoj samoupravi čl. 38) vs set by the local community's own statute (FBiH Zakon o principima lokalne samouprave čl. 28)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/09, 18/11, 11/17",
+      "article": "čl. 38",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-011.pdf",
+      "quote": "Tijela mjesne zajednice su:\n1) vijeće mjesne zajednice;\n2) predsjednik vijeća mjesne zajednice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "article": "čl. 28",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "quote": "Statutom mjesne zajednice, u skladu sa statutom jedinice lokalne samouprave i aktom o osnivanju, utvrđuju se poslovi koje obavlja mjesna zajednica, organi, kao i postupak izbora, organizacija i rad organa"
+    }
+  ],
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a local community, in accordance with the municipality's statute, provides in its own statute for a supervisory board as a third organ. The federal law leaves the organs to the statute; the cantonal law lists two and no others. The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) the cantonal list may be read as the organs every local community must have, with room for more, but it has no such words (the Sarajevo law čl. 38 st. 2 adds 'i drugi organi'); (2) čl. 28 is a duty to regulate the organs in the statute and is read as leaving the choice to it. The same question in Unsko-sanski kanton is a separate candidate; the Posavina law leaves the organs to the statute (čl. 35 st. 2).",
+  "found_in": "MH-1380",
+  "found_at": "2026-12-24"
+}

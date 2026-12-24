@@ -100,3 +100,4 @@ Acts: `canton-unsko-sanski/zakon-o-lokalnoj-samoupravi-unsko-sanskog-kantona`
   2 and 3 (90 days, financing up to the previous year's execution, then the mayor proclaims the budget) and 49/06 čl. 18; čl. 56 st. 2 without the 5% ceiling of 49/06
   čl. 45 st. 3; čl. 41 st. 1 (legal person by entry in the Register) against 49/06 čl. 27; čl. 50 st. 3 and 27 st. 1 item đ) (the mayor alone adopts the rulebook) against
   35/05 as in MH-1354; čl. 27 st. 1 item e) and 76 against the cantonal civil service law (14/17); čl. 12 st. 3 item j) against the primary education law.
+- **Candidate search** done in MH-1380: `documentation/leads/mh-1380-local-self-government.md` says what became of each lead.

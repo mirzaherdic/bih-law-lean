@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1966",
+  "title": "Representative of the association of municipalities and cities in the body that arbitrates over a municipal budget in Unsko-sanski kanton: only if the municipality is a member (USK Zakon o lokalnoj samoupravi čl. 33 st. 3) vs always (FBiH Zakon o principima lokalne samouprave čl. 19 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/11",
+      "article": "čl. 33 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2011/sl_gl_br_8.pdf",
+      "quote": "Arbitražno tijelo čine predstavnici Federalnog ministarstva finansija, kantonalnog Ministarstva finansija, vijeća i načelnika te nezavisni ekspert iz oblasti finansija i predstavnik Saveza općina i gradova Federacije Bosne i Hercegovine, ukoliko je dotična jedinica lokalne samouprave član tog Saveza."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "article": "čl. 19 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "quote": "Arbitražno tijelo činit će predstavnici Federalnog ministarstva finansija, kantonalnog ministarstva finansija, općinskog vijeća i općinskog načelnika/ce, nezavisni ekspert iz oblasti finansija i predstavnik Saveza općina i gradova Federacije Bosne i Hercegovine."
+    }
+  ],
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a municipality in the canton that is not a member of the association; arbitration over its budget is asked for. The Federal Ministry, which forms the body under both laws, must appoint the association's representative under the federal law and, under the cantonal law, form the body without one. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) the cantonal condition may only say when the member is required, not forbid the appointment; 'čine' says of whom the body consists; (2) whether any municipality of the canton is outside the association was not read.",
+  "found_in": "MH-1380",
+  "found_at": "2026-12-24"
+}

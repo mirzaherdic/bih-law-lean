@@ -1,0 +1,238 @@
+{
+ "issue": "MH-1380",
+ "kind": "sweep",
+ "title": "Find candidates: the cantonal laws on local self-government (Unsko-sanski, Posavina, Zapadnohercegovački, Sarajevo) within themselves and against the FBiH framework law 49/06",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-lokalnoj-samoupravi-unsko-sanskog-kantona",
+   "fingerprint": "82d5c663561b892fdeee633b14ea10597c23f9583f6f205966f4d23285b41bbc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-lokalnoj-samoupravi-zupanije-posavske",
+   "fingerprint": "06fa35dbc66c089991415b7a54089adc6577ce32c3060ef65a1b52ead5e1c21b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-lokalnoj-samoupravi-zupanije-zapadnohercegovacke",
+   "fingerprint": "0291a7ef0507c02f4996917de126f429f0fe7b78ce0b7cef24c0d3a0813a3af9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-lokalnoj-samoupravi",
+   "fingerprint": "710eb469d867f71e2cb6464bb719d6a2bf59d21a289638f9108f88a2a19eb4d2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK čl. 1–101",
+     "ŽP čl. 1–65",
+     "ŽZH čl. 1–74, 17a, 26a",
+     "KS čl. 1–57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1380-local-self-government.md"
+    ],
+    "note": "Every article of the four laws read, within each law and against 49/06, read whole; the FBiH and ŽZH budget laws, 35/05 and the FBiH Constitution where a lead went there (the leads file lists the articles). KS provisions contrary to 49/06 ended by its čl. 58 st. 4 are listed as settled. The pairs dropped are in the leads file.",
+    "findings": [
+     "BIH-1958",
+     "BIH-1959",
+     "BIH-1960",
+     "BIH-1961",
+     "BIH-1962",
+     "BIH-1963",
+     "BIH-1964",
+     "BIH-1965",
+     "BIH-1966",
+     "BIH-1967",
+     "BIH-1968",
+     "BIH-1969",
+     "BIH-1970",
+     "BIH-1971",
+     "BIH-1972",
+     "BIH-1973"
+    ],
+    "related": [
+     "BIH-1451",
+     "BIH-1557"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS čl. 23, 25, 28 (majorities of the council)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1380-local-self-government.md",
+     "scripts/discovery/schedules/ks-ls-25.json"
+    ],
+    "note": "The subject of a decision against the majority it needs. The overlaps found are the general rule of čl. 25 st. 1 with čl. 25 st. 2 and čl. 28 st. 2, settled by lex specialis; no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only ks-ls-25"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-lokalnoj-samoupravi"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK, ŽP, ŽZH (all)",
+     "KS, the other articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1380-local-self-government.md"
+    ],
+    "note": "The other categories (organs, competences, revenues, kinds of review) are each sorted by one provision of their act; no second provision sorts the same case. The tool takes one act, so the comparison with 49/06 was made by reading (semantic)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK čl. 32, 58",
+     "ŽP čl. 25",
+     "ŽZH čl. 26, 26a",
+     "KS čl. 43"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1380-local-self-government.md"
+    ],
+    "note": "The ceilings of temporary financing are computed from the execution of the previous year's budget, a value the grid does not take. Read by hand: BIH-1960."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK, ŽP, ŽZH, KS: the other numbers"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1380-local-self-government.md"
+    ],
+    "note": "The other numbers (inhabitants of a city, signatures, days, members of a local community's council) stand once in each act; no two provisions of an act sort cases by one measure."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 1–101",
+     "ŽP čl. 1–65",
+     "ŽZH čl. 1–74, 17a, 26a",
+     "KS čl. 1–57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1380-local-self-government.md"
+    ],
+    "note": "Every condition and in-text reference read. USK čl. 34 st. 1 joins 'neustavnim, nezakonitim i štetnim' with 'i': narrow, but such a decision exists.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 1–101",
+     "ŽP čl. 1–65",
+     "ŽZH čl. 1–74, 17a, 26a",
+     "KS čl. 1–57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1380-local-self-government.md"
+    ],
+    "note": "Every time limit read with what starts it; each can be met. ŽZH čl. 26 and 26a (90 days, 31 March) follow each other. USK čl. 34 st. 4 cannot be met by a request for harm alone; it is recorded against 49/06 (BIH-1964), since the cantonal law may simply not allow such a request.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the definitions of the four acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1380-local-self-government.md"
+    ],
+    "note": "definitions.py: 9 definitions, 3 circles, no pair of one term in one scope. C1 (USK čl. 65) is a heading read as a term. C2 and C3 (ŽP and ŽZH čl. 2): 'lokalna samouprava' is described by the units of local self-government, which čl. 3 names as municipalities and cities, so the meaning is fixed.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-lokalnoj-samoupravi-unsko-sanskog-kantona corpus/canton-posavski/zakon-o-lokalnoj-samoupravi-zupanije-posavske corpus/canton-zapadnohercegovacki/zakon-o-lokalnoj-samoupravi-zupanije-zapadnohercegovacke corpus/canton-sarajevo/zakon-o-lokalnoj-samoupravi"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 1",
+     "ŽP čl. 1",
+     "ŽZH čl. 1",
+     "KS čl. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1380-local-self-government.md"
+    ],
+    "note": "The express domain of each čl. 1 read against its chapters: each matter named has its provisions. What the KS law leaves out (arbitration, review between council and mayor, the time to answer complaints) is not in its čl. 1 and is given by 49/06 čl. 19 to 21, 46. Periods without a starting event are in the notes on the acts."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 98–101",
+     "ŽP čl. 62–65",
+     "ŽZH čl. 70–74, 18/11, 11/17",
+     "KS čl. 55–57",
+     "49/06 čl. 58–61"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1380-local-self-government.md"
+    ],
+    "note": "49/06 čl. 58 st. 4 ended the contrary KS provisions on 7. 9. 2006 (list in the leads file); USK (2011), ŽP (2019) and ŽZH (2009) are later. The norms of every candidate are in force together today, as far as the amendment checks of MH-1360 go. USK čl. 99 st. 2 suspends two items for an open time: BIH-1965."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK čl. 1–101",
+     "ŽP čl. 1–65",
+     "ŽZH čl. 1–74, 17a, 26a",
+     "KS čl. 1–57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1380-local-self-government.md"
+    ],
+    "note": "No quotas or shares on parts of one whole; the composition of the arbitration body names members without shares.",
+    "whole_act": true
+   }
+  ]
+ }
+}

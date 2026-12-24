@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1964",
+  "title": "Asking for the review of a harmful but lawful decision of the council or the mayor in Unsko-sanski kanton: only with the provisions of a higher act it breaks (USK Zakon o lokalnoj samoupravi čl. 34 st. 1, 4) vs allowed for harm alone (FBiH Zakon o principima lokalne samouprave čl. 21 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/11",
+      "article": "čl. 34 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2011/sl_gl_br_8.pdf",
+      "quote": "Vijeće, odnosno načelnik može u roku od tri dana nakon donošenja odluke zatražiti da vijeće, odnosno načelnik preispita odluku ili akt koji smatra neustavnim, nezakonitim i štetnim po jedinicu lokalne samouprave, čije izvršenje može proizvesti nepopravljivu štetu po interese ili imovinu jedinice lokalne samouprave."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/11",
+      "article": "čl. 34 st. 4",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2011/sl_gl_br_8.pdf",
+      "quote": "Osporavatelj odluke mora navesti razlog osporavanja, te precizirati sporne odredbe odluke ili akta, kao i odredbe višeg pravnog akta kojem su suprotne odredbe osporene odluke ili akta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "article": "čl. 21 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "quote": "Vijeće, odnosno načelnik/ca može u roku od tri dana nakon donošenja odluke zatražiti da vijeće, odnosno načelnik/ca preispita odluku, ili akt koji smatra štetnim po jednicu lokalne samouprave, a čije izvršenje može proizvesti nepopravljivu štetu po interese ili imovinu jedinice lokalne samouprave."
+    }
+  ],
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: the council decides, within the law, to sell municipal land on terms the mayor holds to be ruinous. Within three days the mayor asks for a review and gives the harm as the reason. The federal law allows the request for harm alone. The cantonal law requires the challenger to name the provisions of a higher act the decision breaks, and there are none, so the request the federal law allows does not meet the cantonal duty. The federal law has two reviews, one for unconstitutional or unlawful acts (čl. 20, 30 days) and one for harmful ones (čl. 21, after 15 days, the decision not applied until then); the cantonal law joins them and their grounds with 'i'. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) čl. 34 st. 4 may be read as asking for the higher provisions only where unlawfulness is alleged; (2) the counterpart, an unlawful act that does no irreparable harm (49/06 čl. 20 st. 1 against čl. 34 st. 1), rests on the same 'i' and on an argument a contrario, and is not claimed here; (3) the periods (within 30 days against after 15 days) can both be kept.",
+  "found_in": "MH-1380",
+  "found_at": "2026-12-24"
+}

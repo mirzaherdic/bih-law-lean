@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1968",
+  "title": "Entrusting municipal tasks to a local community (mjesna zajednica) in Unsko-sanski kanton: only on the mayor's proposal (USK Zakon o lokalnoj samoupravi čl. 45 st. 1) vs by a decision of the council (FBiH Zakon o principima lokalne samouprave čl. 30)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/11",
+      "article": "čl. 45 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2011/sl_gl_br_8.pdf",
+      "quote": "Posebnom odlukom vijeća, a na prijedlog načelnika, mogu se na mjesnu zajednicu prenijeti određeni stručni poslovi iz samoupravnog djelokruga jedinice lokalne samouprave"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "article": "čl. 30",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "quote": "Odlukom vijeća jedinice lokalne samouprave može se svim ili pojedinim mjesnim zajednicama povjeriti obavljanje određenih poslova iz izvornog djelokruga lokalne samouprave, uz osiguranje za to potrebnih sredstava."
+    }
+  ],
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: the council, on a councillor's proposal and with the funds secured, wants to entrust the upkeep of a playground to a local community; the mayor does not propose it. The federal law lets the council decide; the cantonal law lets it do so only on the mayor's proposal. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) 'a na prijedlog načelnika' is read as a condition, not as a description of the usual course; (2) čl. 30 names the council and not who proposes, so the canton may be read as regulating the procedure only. The cantonal article also speaks of 'stručni poslovi', a narrower set than the federal 'poslovi'.",
+  "found_in": "MH-1380",
+  "found_at": "2026-12-24"
+}

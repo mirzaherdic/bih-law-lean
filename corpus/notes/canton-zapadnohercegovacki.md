@@ -255,6 +255,7 @@ Act: `canton-zapadnohercegovacki/zakon-o-lokalnoj-samoupravi-zupanije-zapadnoher
 - **Leads, not findings** (for MH-1380): čl. 26 st. 3 (90 days, the mayor proclaims) beside 26a st. 1, 7 (three months, 31 March); 90 days end on 31 March, in a leap year on 30 March.
   26a st. 3 (three-month average) against 49/06 čl. 18 st. 2 (last year's execution less capital investments); čl. 27 st. 2, 3 (cantonal ministry, three members) against
   49/06 čl. 19 st. 2, 3; čl. 26a st. 2 against čl. 35 st. 2 of the canton's budget law (the Government decides, for the canton's own budget).
+- **Candidate search** done in MH-1380: `documentation/leads/mh-1380-local-self-government.md` says what became of each lead.
 
 ## Pravilnik o uredskom poslovanju (MH-1373)
 

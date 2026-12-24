@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1971",
+  "title": "Organs of a local community (mjesna zajednica) in Unsko-sanski kanton: its council (savjet) and the president of the council, fixed by law (USK Zakon o lokalnoj samoupravi čl. 48) vs set by the local community's own statute (USK čl. 47 st. 2; FBiH Zakon o principima lokalne samouprave čl. 28)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/11",
+      "article": "čl. 48",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2011/sl_gl_br_8.pdf",
+      "quote": "Organi mjesne zajednice su: savjet mjesne zajednice i predsjednik savjeta mjesne zajednice."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/11",
+      "article": "čl. 47 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2011/sl_gl_br_8.pdf",
+      "quote": "Statutom mjesne zajednice, u skladu sa statutom jedinice lokalne samouprave i aktom o osnivanju, utvrđuju se poslovi koje obavlja mjesna zajednica, organi, kao i postupak izbora, organizacija i rad organa"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "article": "čl. 28",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "quote": "Statutom mjesne zajednice, u skladu sa statutom jedinice lokalne samouprave i aktom o osnivanju, utvrđuju se poslovi koje obavlja mjesna zajednica, organi, kao i postupak izbora, organizacija i rad organa"
+    }
+  ],
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a local community, in accordance with the municipality's statute, provides in its own statute for a supervisory board as a third organ. The federal law, and čl. 47 st. 2 of the cantonal law in the same words, leave the organs to the statute; čl. 48 lists two and no others. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Within the cantonal law the two articles stand side by side and neither refers to the other. Doubts: (1) čl. 48 may be read as the organs every local community must have, with room for more; then nothing clashes; (2) čl. 39 st. 1 leaves the 'tijela upravljanja i način njihovog izbora' to the municipality's statute or a decision of the council, a third source, with which the local community's statute must accord; (3) čl. 28 is a duty to regulate the organs in the statute and is read as leaving the choice to it.",
+  "found_in": "MH-1380",
+  "found_at": "2026-12-24"
+}

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1380 · Cantonal laws on local self-government (USK, ŽP, ŽZH, KS) searched against the FBiH framework law 49/06 and within themselves: 16 candidates (BIH-1958 to 1973), none in ŽP; KS provisions ended by 49/06 čl. 58 st. 4 listed; schedule ks-ls-25; certify issues MH-1407, MH-1408
 - 2026-12-24 · MH-1389 · Zeničko-dobojski kanton law on local self-government searched within itself and against 49/06; 2 candidates (BIH-1974, 1975), provisions ended by 49/06 čl. 58 st. 4 listed; schedule zdk-ls-18
 - 2026-12-24 · MH-1061 · Kanton 10 labour law against the FBiH laws 103/21 and 49/21, procedure: BIH-1532 (review after a year or 30 days) and BIH-1533 (which ministry decides) proved, conditional on K10 čl. 1; BIH-1534 (arbitral decision without reasons) rejected, settled by 49/21 čl. 18 st. 10; cross-check filed
 - 2026-12-24 · MH-1057 · Bosansko-podrinjski kanton and Županija Posavska pay laws against the FBiH pay law: BIH-1514 to 1519, 1522 and 1523 rejected, because 45/10 čl. 60 st. 2, 60 st. 3 and 61 do not bind a canton to the federal numbers (U-25/17; the reading of MH-982 extended to the floor of the basic salary and the ceiling for officials' coefficients)

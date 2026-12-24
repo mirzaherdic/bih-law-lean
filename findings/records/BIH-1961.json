@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1961",
+  "title": "Decision on a municipality's temporary financing in Zapadnohercegovački kanton: taken by the municipal council (ŽZH Zakon o lokalnoj samoupravi čl. 26a) vs by the executive (FBiH Zakon o budžetima čl. 35 st. 2 with čl. 38; ŽZH Zakon o proračunima čl. 35 st. 2 with čl. 38)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/09, 18/11, 11/17",
+      "article": "čl. 26a",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-011.pdf",
+      "quote": "Odluku o privremenom financiranju donosi vijeće, a ukoliko vijeće do 31. 12 tekuće godine ne donese odluku o privremenom financiranju, načelnik istu proglašava."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 35 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Odluku o privremenom finansiranju donosi Vlada."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 38",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Odredbe člana 32. i čl. od 34. do 37. ovog zakona shodno primjenjuju kantoni, gradovi, općine i vanbudžetski fondovi."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+      "article": "čl. 35 st. 2",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+      "quote": "Odluku o privremenom financiranju donosi Vlada."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+      "article": "čl. 38",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+      "quote": "Odredbe članka 32. i odredbe od članka 35. do članka 37. ovoga Zakona shodno se primjenjuju na gradove, općine i izvanproračunske fondove."
+    }
+  ],
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). The cantonal rule is the second, unnumbered paragraph of čl. 26a. Witness: on 15 December the budget of a municipality for the next year is not adopted and the decision on temporary financing is due. The law on local self-government has the council take it, the mayor only if the council has not by 31 December; the two budget laws have the executive take it. The reading this rests on: applied 'shodno' to a municipality, 'Vlada' is the mayor, the executive organ (49/06 čl. 14), as 'Parlament' is the council; čl. 2 item 38 of the federal law pairs the minister of finance with the mayor in the same way. The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Within the canton the budget law (30/20) is later and the law on local self-government narrower, so those two point opposite ways. Doubt: 'shodno' may leave the organ to the law on local self-government; then there is no conflict.",
+  "found_in": "MH-1380",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1967",
+  "title": "When a local community (mjesna zajednica) in Unsko-sanski kanton becomes a legal person: on entry in the municipal register by the mayor's ruling (USK Zakon o lokalnoj samoupravi čl. 41 st. 1) vs as founded by the council's decision (FBiH Zakon o principima lokalne samouprave čl. 27)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/11",
+      "article": "čl. 41 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2011/sl_gl_br_8.pdf",
+      "quote": "Općinski načelnik donosi rješenje o upisu mjesne zajednice u Registar mjesnih zajednica (u daljnjem tekstu: Registar) jedinice lokalne samouprave, čime ista stiče svojstvo pravnog lica u okviru prava i dužnosti utvrđenih statutom i odlukom o osnivanju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "article": "čl. 27",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "quote": "Mjesna zajednica ima svojstvo pravnog lica u okviru prava i dužnosti utvrđenih statutom i odlukom o osnivanju."
+    }
+  ],
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: the council founded a local community, its decision is in force, and the mayor has not issued the ruling on entry. A bank asked to open its account must treat it as a legal person under the federal law and may not yet do so under the cantonal law. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) the federal article says that a local community is a legal person, not from when; the canton may be read as filling that in; (2) čl. 26 st. 3 of 49/06 leaves the manner and procedure of founding to the municipal statute, which may also provide for a register. The Posavina (čl. 33) and Zapadnohercegovački (čl. 34) laws have the register without making legal personality depend on it.",
+  "found_in": "MH-1380",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1959",
+  "title": "Members of the body that arbitrates over a municipal budget in Zapadnohercegovački kanton: three, one each from the canton's Ministry of Finance, the council and the mayor (ŽZH Zakon o lokalnoj samoupravi čl. 27 st. 3) vs also the Federal Ministry of Finance, an independent expert and the association of municipalities and cities (FBiH Zakon o principima lokalne samouprave čl. 19 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/09, 18/11, 11/17",
+      "article": "čl. 27 st. 3",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-011.pdf",
+      "quote": "Arbitražno tijelo činit će jedan predstavnik Ministarstva financija Županije, jedan predstavnik općinskog vijeća, jedan predstavnik općinskog načelnika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "article": "čl. 19 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "quote": "Arbitražno tijelo činit će predstavnici Federalnog ministarstva finansija, kantonalnog ministarstva finansija, općinskog vijeća i općinskog načelnika/ce, nezavisni ekspert iz oblasti finansija i predstavnik Saveza općina i gradova Federacije Bosne i Hercegovine."
+    }
+  ],
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: arbitration is asked for over the budget of a municipality in the canton. Whoever forms the body must appoint, under the federal law, members from the Federal Ministry, the association and an independent expert too; under the cantonal law the body consists of three named members. No one body has both compositions: both articles say of whom the body consists ('činit će'). The amending law 11/17 took the independent experts out of čl. 27. The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubt: a reading of the cantonal list as a minimum, against 'jedan … jedan … jedan'. Who forms the body is a separate candidate.",
+  "found_in": "MH-1380",
+  "found_at": "2026-12-24"
+}
