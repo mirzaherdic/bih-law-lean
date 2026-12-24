@@ -1019,10 +1019,15 @@ import BihLaw.Findings.Bih0779
 import BihLaw.Findings.Bih0780
 import BihLaw.Findings.Bih0780CrossCheck
 import BihLaw.Findings.Bih0781
+import BihLaw.Findings.Bih0781CrossCheck
 import BihLaw.Findings.Bih0782
+import BihLaw.Findings.Bih0782CrossCheck
 import BihLaw.Findings.Bih0783
+import BihLaw.Findings.Bih0783CrossCheck
 import BihLaw.Findings.Bih0784
+import BihLaw.Findings.Bih0784CrossCheck
 import BihLaw.Findings.Bih0785
+import BihLaw.Findings.Bih0785CrossCheck
 import BihLaw.Findings.Bih0786
 import BihLaw.Findings.Bih0787
 import BihLaw.Findings.Bih0788
