@@ -25,6 +25,8 @@ osnovno obrazovanje i odgoj je besplatno za svu djecu …', st. 4 that a child i
   `conflict` is proved on this reading.
 * `freeForEveryChild`: st. 3–4 make the programme free for anyone under 18; then nothing collides (`no_collision_primaryLaw`).
 The text points to the first reading more clearly than in the twins, but does not say so in words.
+The cross-check (MH-1261) showed that the second reading does not remove the conflict: the primary school law is the earlier act of the
+same order and rank, so čl. 33 st. 1 prevails over it (`Bih1249CrossCheck.kasniji_zakon_prevladava`) and still lets the child be charged.
 
 Other choices.
 * Situation: a person in a programme of adult education. Conduct: what the participant pays for it, in fening.
@@ -33,8 +35,10 @@ Other choices.
   binds the cantonal law to the framework's principles; neither takes a child out of čl. 16.
 * Čl. 33 st. 1 lists alternative payers, so it is a permission that the participant bears the costs, not a duty. Nobody owes the
   payment in the participant's place: `otherPayer`; with one, nothing collides.
-* Čl. 34 tač. b with čl. 39 st. 1 tač. c is an exception for the canton's own organisers, read at its widest (all costs of the
-  place, not only the running costs), the reading least favourable to the finding.
+* Čl. 39 st. 1 tač. c, with the budget funds of čl. 34 tač. b (canton) and čl. 35 tač. b (municipality), is an exception where public
+  funds finance the cost. Until the cross-check (MH-1261) it was an exception for every organiser the canton founded, and čl. 35 was
+  left out. The text turns on what public funds finance, not on who founded the organiser: the budgets hold 'tekuće troškove poslovanja',
+  and čl. 33 lets every organiser, a public one too, set and charge the costs those funds do not cover.
 * ADU has no rule that funds the programme for residents, unlike the twins' cantons, so residence plays no part.
 * Binding force: framework čl. 1 st. 16 and čl. 59 st. 3. Whether the State could bind the cantons in education is a
   constitutional question not decided here.
@@ -57,8 +61,8 @@ structure Participant where
   finishedPrimary : Bool
   /-- 'status učenika'. -/
   pupil : Bool
-  /-- The canton founded the organiser (ADU čl. 34 tač. b). -/
-  cantonFounded : Bool
+  /-- Public funds finance the costs of the person's place (ADU čl. 34 tač. b, čl. 35 tač. b, čl. 39 st. 1 tač. c). -/
+  publicFunds : Bool
   /-- An employer, the employment service or another body in fact bears the costs. -/
   otherPayer : Bool
   /-- The costs of the person's place, in fening. -/
@@ -84,10 +88,10 @@ def frameworkFree : Norm Participant Nat :=
     scope := fun p => p.primaryProgramme = true ∧ p.ageMonths < 216
     deontic := .duty fun _ paid => paid = 0 }
 
-/-- ADU čl. 34 tač. b with čl. 39 st. 1 tač. c (quoted above): the canton's own organisers are paid from its budget. -/
+/-- ADU čl. 39 st. 1 tač. c (quoted above): what public funds finance may not be collected from the participant. -/
 def budgetPays : Exception Participant :=
-  { source := aduSource "čl. 34"
-    holds := fun p => p.cantonFounded = true }
+  { source := aduSource "čl. 39 st. 1 tač. c"
+    holds := fun p => p.publicFunds = true }
 
 /-- Primary school law čl. 5 st. 3–4, on the reading that it reaches the adult programme. -/
 def primaryLawFree (r : Reading) : Exception Participant :=
@@ -103,9 +107,10 @@ def participantPays (r : Reading) : Norm Participant Nat :=
     exceptions := [budgetPays, primaryLawFree r]
     deontic := .permission fun p paid => paid ≤ p.cost }
 
-/-- Every such participant under 18 in a primary programme of an organiser the canton did not found, whose place costs anything. -/
+/-- Every such participant under 18 in a primary programme, whose place costs anything that public funds do not
+finance. -/
 theorem collide_of (p : Participant) (hp : p.primaryProgramme = true) (hs : (participantPays .leftToAdultLaw).scope p)
-    (ha : p.ageMonths < 216) (hf : p.cantonFounded = false) (hc : 0 < p.cost) :
+    (ha : p.ageMonths < 216) (hf : p.publicFunds = false) (hc : 0 < p.cost) :
     Collide frameworkFree (participantPays .leftToAdultLaw) p := by
   refine ⟨Norm.applies_of_no_exceptions rfl ⟨hp, ha⟩, ⟨hs, ?_⟩, p.cost, Nat.le_refl _, ?_⟩
   · intro e he
@@ -117,10 +122,10 @@ theorem collide_of (p : Participant) (hp : p.primaryProgramme = true) (hs : (par
     have h' : p.cost = 0 := h
     omega
 
-/-- Witness: a person of 16 who left school in the eighth class enrols in Livno in primary education for adults with an organiser
-the canton did not found (ADU čl. 9 st. 1). No one else pays; the place costs 500 KM (an assumed figure; any does). -/
+/-- Witness: a person of 16 who left school in the eighth class enrols in Livno in primary education for adults with a
+registered organiser. No public funds finance the place and no one else pays; the place costs 500 KM (an assumed figure; any does). -/
 def witness : Participant :=
-  { primaryProgramme := true, ageMonths := 195, finishedPrimary := false, pupil := false, cantonFounded := false,
+  { primaryProgramme := true, ageMonths := 195, finishedPrimary := false, pupil := false, publicFunds := false,
     otherPayer := false, cost := 50000 }
 
 /-- The cantonal law lets the child be charged; the framework law makes the child's primary education free. Different legal orders
@@ -134,8 +139,8 @@ theorem no_collision_primaryLaw (p : Participant) : ¬ Collide frameworkFree (pa
   not_collide_of_defeated_right
     ⟨primaryLawFree .freeForEveryChild, List.mem_cons_of_mem _ (List.mem_singleton.mpr rfl), rfl, h.1.1⟩ h
 
-/-- Control: an organiser the canton founded, whose costs its budget carries. -/
-theorem no_collision_canton_organiser (r : Reading) (p : Participant) (h : p.cantonFounded = true) :
+/-- Control: public funds finance the costs of the place. -/
+theorem no_collision_public_funds (r : Reading) (p : Participant) (h : p.publicFunds = true) :
     ¬ Collide frameworkFree (participantPays r) p :=
   not_collide_of_defeated_right ⟨budgetPays, List.mem_cons_self _ _, h⟩
 

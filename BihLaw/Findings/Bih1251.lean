@@ -25,7 +25,7 @@ decisive word, does not make the minister the author. If consent did count as ad
 teaching content, duration by subject, forms and conditions of teaching, what framework čl. 8 st. 4 asks of the curriculum. ADU čl. 6
 st. 2 speaks of 'nastavnim planovima i programima' of formal adult education too.
 
-**The reach of framework čl. 21 st. 1 is a parameter** (`Reach`), as in the twins: all training a vocational school runs for adults,
+**The reach of framework čl. 21 st. 1 is a parameter** (`Reach`), as in the twins: all vocational training a vocational school runs for adults,
 or only programmes that lead to a qualification. Here the result does not depend on it: ADU has the organiser adopt the formal
 programmes too, and retraining leads to a certificate or diploma (ADU čl. 22 st. 5). `conflict` holds on either reach; on the narrow
 one a course without a qualification is left to the canton (`apart_on_narrow_reach`).
@@ -56,6 +56,9 @@ structure Programme where
   /-- The organiser is a secondary vocational school (framework čl. 2 tač. b), acting within its registered activity and with the
   authorities' consent (framework čl. 21 st. 1). -/
   byVocationalSchool : Bool
+  /-- Vocational education or training, the framework law's subject (its čl. 1, čl. 2 tač. a), not primary or higher education and not a
+  language or hobby course (added after the cross-check, MH-1261, as in BIH-1152). -/
+  vocational : Bool
   kind : ProgrammeKind
   /-- It leads to a qualification. -/
   givesQualification : Bool
@@ -92,45 +95,51 @@ def organiserAdopts : Norm Programme Adoption :=
     scope := fun p => p.kind = .formal ∨ p.kind = .nonFormal
     deontic := .duty fun _ a => a.adopter = .organiser ∧ a.priorConsent = true }
 
-/-- Framework čl. 21 st. 1, second sentence (quoted above). Conditions: training a vocational school organises for adults, within the
-reach `r`. Compliant: the minister adopts the programme. -/
+/-- Framework čl. 21 st. 1, second sentence (quoted above). Conditions: vocational training a vocational school organises for
+adults, within the reach `r`. Compliant: the minister adopts the programme. -/
 def ministerAdopts (r : Reach) : Norm Programme Adoption :=
   { source :=
       { jurisdiction := .state, rank := .law,
         act := "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
         gazette := "Službeni glasnik BiH 63/08", article := "čl. 21 st. 1" }
-    scope := fun p => p.byVocationalSchool = true ∧ r.covers p
+    scope := fun p => p.byVocationalSchool = true ∧ p.vocational = true ∧ r.covers p
     deontic := .duty fun _ a => a.adopter = .minister }
 
 theorem genuine_of (r : Reach) (p : Programme) (hv : p.byVocationalSchool = true)
-    (hk : p.kind = .formal ∨ p.kind = .nonFormal) (hr : r.covers p) :
+    (hs : p.vocational = true) (hk : p.kind = .formal ∨ p.kind = .nonFormal) (hr : r.covers p) :
     GenuineConflictAt organiserAdopts (ministerAdopts r) p :=
-  ⟨⟨Norm.applies_of_no_exceptions rfl hk, Norm.applies_of_no_exceptions rfl ⟨hv, hr⟩,
+  ⟨⟨Norm.applies_of_no_exceptions rfl hk, Norm.applies_of_no_exceptions rfl ⟨hv, hs, hr⟩,
     fun _ ⟨h1, h2⟩ => Adopter.noConfusion (h1.1.symm.trans h2)⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
 
 /-- A secondary vocational school in Livno runs a retraining programme for adults (ADU čl. 10 st. 2 tač. e). -/
-def retraining : Programme := { byVocationalSchool := true, kind := .formal, givesQualification := true }
+def retraining : Programme := { byVocationalSchool := true, vocational := true, kind := .formal, givesQualification := true }
 
 /-- The witness is a formal programme (ADU čl. 10 st. 5: the school adopts it) that a vocational school runs for adults and that leads to
 a qualification (framework čl. 21 st. 1 on either reach: the minister adopts it). No adoption honours both. -/
 theorem conflict (r : Reach) : GenuineConflict organiserAdopts (ministerAdopts r) :=
-  ⟨retraining, genuine_of r retraining rfl (Or.inl rfl) (by cases r <;> first | trivial | rfl)⟩
+  ⟨retraining, genuine_of r retraining rfl rfl (Or.inl rfl) (by cases r <;> first | trivial | rfl)⟩
 
-/-- On the wide reach the conflict holds for every non-formal course of a vocational school too (st. 6), the case of the twins. -/
-theorem conflict_non_formal (p : Programme) (hv : p.byVocationalSchool = true) (hk : p.kind = .nonFormal) :
+/-- On the wide reach the conflict holds for every non-formal vocational course of a vocational school too (st. 6), the case of the twins. -/
+theorem conflict_non_formal (p : Programme) (hv : p.byVocationalSchool = true) (hs : p.vocational = true)
+    (hk : p.kind = .nonFormal) :
     GenuineConflictAt organiserAdopts (ministerAdopts .allTraining) p :=
-  genuine_of .allTraining p hv (Or.inr hk) trivial
+  genuine_of .allTraining p hv hs (Or.inr hk) trivial
 
 /-- On the narrow reach a course without a qualification is under the cantonal rule alone. -/
 theorem apart_on_narrow_reach (p : Programme) (h : p.givesQualification = false) :
     ¬ Collide organiserAdopts (ministerAdopts .qualificationsOnly) p :=
-  fun ⟨_, hb, _⟩ => Bool.noConfusion (h.symm.trans hb.1.2)
+  fun ⟨_, hb, _⟩ => Bool.noConfusion (h.symm.trans hb.1.2.2)
 
 /-- Control: other organisers are not addressees of the framework law. -/
 theorem apart_for_other_organisers (r : Reach) (p : Programme) (h : p.byVocationalSchool = false) :
     ¬ Collide organiserAdopts (ministerAdopts r) p :=
   fun ⟨_, hb, _⟩ => Bool.noConfusion (h.symm.trans hb.1.1)
+
+/-- Control: a programme that is not vocational is outside the framework law. -/
+theorem apart_for_other_programmes (r : Reach) (p : Programme) (h : p.vocational = false) :
+    ¬ Collide organiserAdopts (ministerAdopts r) p :=
+  fun ⟨_, hb, _⟩ => Bool.noConfusion (h.symm.trans hb.1.2.1)
 
 /-- The reading not taken: the Ministry's prior consent is itself the minister's adoption. -/
 def ministerConsents (r : Reach) : Norm Programme Adoption :=
