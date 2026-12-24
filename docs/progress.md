@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1458 · Norms of the FBiH general conditions for supplying electricity (FERK, 59/24 with 43/25): 642 norms of 86 articles and the Prilog, every paragraph and list item read; FERK's decision of 22. 12. 2026 not yet published; 12 leads for MH-1457
 - 2026-12-24 · MH-1153 · Amendment I to the Brčko Statute (Službeni glasnik BD 40/26) applied from the Assembly's text: čl. 41 st. 2, the period for considering the budget is one month instead of two; validity recorded (day of 40/26 unknown), delta and ledger run, no finding affected; follow-up MH-1462 (extract the rest of the Statute's norms and search it)
 - 2026-12-24 · MH-1157 · Cross-check: BIH-0860 (Kanton Sarajevo police officers law čl. 129 st. 2, police board due by 21. 12. 2018 under conditions of 2019) certified on the literal reading after an independent second formalization
 - 2026-12-24 · MH-1155 · Cross-checked BIH-0853 (annual leave at exactly five years) and BIH-0854 (firearm against a fleeing vessel), Kanton Sarajevo police officers law: both certified

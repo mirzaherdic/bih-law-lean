@@ -52,6 +52,8 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Value keys of electricity laws (MH-1454) | `conventions/energy-and-communal-services.md` |
 | Lists in electricity laws (MH-1454) | `conventions/energy-and-communal-services.md` |
 | Penal provisions of electricity laws (MH-1454) | `conventions/energy-and-communal-services.md` |
+| General conditions for supplying electricity (MH-1458, FERK's Opšti uslovi 59/24, 43/25) | `conventions/energy-and-communal-services.md` |
+| The Annex (Prilog) of such an act, which numbers its own articles 1 to 6 (MH-1458) | `conventions/energy-and-communal-services.md` |
 | Family law (MH-1251, the FBiH Porodični zakon) | `conventions/family.md` |
 | Health insurance and health care laws (MH-125) | `conventions/health.md` |
 | Health insurance bylaws (MH-126) | `conventions/health.md` |
@@ -201,6 +203,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o električnoj energiji: buildings without a building permit (MH-1453) | `notes/fbih--property-and-planning.md` |
 | Opšti uslovi za isporuku i snabdijevanje električnom energijom: buildings without a building permit (MH-1456) | `notes/fbih--property-and-planning.md` |
 | Zakon o električnoj energiji: norms (MH-1454) | `notes/fbih--property-and-planning.md` |
+| Opšti uslovi za isporuku i snabdijevanje električnom energijom: norms (MH-1458) | `notes/fbih--property-and-planning.md` |
 | Правилник о условима за избор у научно-наставна … звања (MH-484) | `notes/rs.md` |
 | Zakon o poljoprivrednom zemljištu (MH-483) | `notes/rs.md` |
 | Zakon o uređenju prostora i građenju (MH-502, MH-503) | `notes/rs.md` |

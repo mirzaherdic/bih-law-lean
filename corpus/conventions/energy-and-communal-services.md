@@ -26,3 +26,12 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   further norm on the article or paragraph with "(tač. aa) …" at the start of `action`; `refs` cite them as `čl. 52 tač. aa`.
 - Penal provisions of electricity laws (MH-1454): one `prohibition` per item with the fine of the lead-in and the provision breached in `refs`; one for the
   responsible person and one for craftsmen and natural persons on their own paragraphs, citing the paragraph of the offences.
+- General conditions for supplying electricity (MH-1458, FERK's Opšti uslovi 59/24, 43/25): the addressees, value keys and list rules of the electricity laws
+  above, with `these General Conditions` for definitions. Further addressees: `earlier owner of the facility`, `new owner of the facility`, `heir`; `legal
+  successor`, `lessor`, `lessee`, `authorised contractor`, `meter reader`, `persons authorised by the distribution system operator`. A contract both sides must
+  conclude, or whose content is prescribed, names both sides ("distribution system operator (…); system user (…)"). Further value keys:
+  `deadline_days_max` (a time the operator sets, at most), `deadline_days_min` (a notice at least so long before), `disconnection_years_max_exclusive`,
+  `hour_from` / `hour_to`, `use_hours_per_month`, `power_factor_min`, `interval_minutes`, `count_per_year`, `priority`. A time set "in the time for payment" is
+  `deadline`, a string. A right the final customer has against the operator is a `permission` of the customer; the matching duty is a norm only where the act states it.
+- The Annex (Prilog) of such an act, which numbers its own articles 1 to 6 (MH-1458): norms on `Prilog` (`#prilog`, `.2`, …) with "(čl. 2 st. 1) …", the Annex's
+  own article, at the start of `action`. `coverage.py` leaves annexes out, so every paragraph is read by hand.
