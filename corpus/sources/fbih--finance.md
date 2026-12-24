@@ -233,3 +233,23 @@ Built by `scripts/corpus/fbih_debt_bylaws.py`; files of the Federal Ministry of 
 - **Seen, not ingested**: two more bylaws of the same law, by title in the act lists only: Pravilnik o čuvanju i sigurnosti podataka Jedinstvenog
   sistema (8/10) and Pravilnik o uspostavi baze podataka Jedinstvenog sistema, razmjeni podataka sa korisnicima, izvještavanju i planu kontrole
   (22/10). The API lists neither.
+
+## FBiH law on the unified system of registration, control and collection of contributions (MH-1542)
+
+- **Act**: `fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa`, 42/09 (6. 7. 2009) with 109/12, 86/15, 30/16 and 96/21. Recipe: `scripts/corpus/tax.py --only
+  fbih-registration`; edits in `scripts/corpus/amendments/fbih-zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa.json`.
+- **Text**: the Tax Administration's Bosnian copies, listed by its API (`https://pufbih.ba/api/regulations/public/all`, entry 'Z5 - Jedinstveni
+  sistem registracije, kontrole i naplate doprinosa'): `a6d4e-…_bosanski_jezik.pdf` (42/09), `7140f-…__bs.pdf` (109/12), `0293a-zakon-js-bs.pdf`
+  (86/15), `b353b-16-30-…` (30/16), `c1518-zakon-o-izmjeni-js-96-21.pdf` (96/21), all with a text layer. No gazette page read (subscription).
+- **Compared**: 42/09, 109/12, 86/15 and 30/16 word for word with the Government's old register (`2009/zakoni/28bos.htm`, `2012/zakoni/32.html`,
+  `2015/zakoni/18.html`, `2016/zakoni/9.html`): they agree. 96/21 has no second copy read.
+- **Government's register**: on 2026-12-24 `fbihvlada.gov.ba` answered requests with a browser-check page ('One moment, please...', status 200), so
+  `fbih_register.py list` printed no law and no error. The pages were read in the Internet Archive's copies
+  (`web.archive.org/web/2020id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/…`).
+- **Not used**: the Tax Administration's consolidation `490ad-…-preciscen-96-21.pdf`, which misplaces an item of čl. 13 and misprints a fine of
+  čl. 30 (`meta.json` notes).
+- **Rulebook** under čl. 16 on filing applications for entry in the system (73/09 … 86/26, same API entry): ingested in MH-1554.
+- **Amendment check**: act lists of Službene novine FBiH 2009–2026 (`gazette_toc.py --gazette fbih --match 'SISTEMU REGISTRACIJE' --match
+  'NAPLATE DOPRINOSA'`): the law and exactly the four amending acts (19. 12. 2012, 6. 11. 2015, 20. 4. 2016, 1. 12. 2021); otherwise only the
+  rulebook above, appointments of the board supervising the law's implementation, and decisions on the agreement with the Brčko District on
+  controlling pension contributions (36/14). Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.

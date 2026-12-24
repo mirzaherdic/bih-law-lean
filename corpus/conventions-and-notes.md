@@ -191,6 +191,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Bylaws of the debt law 45/25 (MH-1091) | `notes/fbih--finance.md` |
 | Zakon o budžetima u Federaciji Bosne i Hercegovine (MH-1068) | `notes/fbih--finance.md` |
 | Pravilnik o podnošenju prijava za upis u Jedinstveni sistem doprinosa (MH-1554) | `notes/fbih--finance.md` |
+| Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa (MH-1542) | `notes/fbih--finance.md` |
 | Pravilnik o bližim uvjetima prostora, opreme i kadra … u zdravstvenim ustanovama (MH-514, MH-515) | `notes/fbih--health.md` |
 | Zakon o apotekarskoj djelatnosti (MH-802) | `notes/fbih--health.md` |
 | Pharmacy rulebooks (MH-873) | `notes/fbih--health.md` |

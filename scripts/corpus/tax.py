@@ -32,6 +32,8 @@
                   43/08, applied only until 31. 12. 2008 (its čl. 3), is not applied (MH-695).
   fbih-gambling   Zakon o igrama na sreću: 48/15 from the Government of FBiH's register of laws with the correction 60/15
                   (the Tax Administration's copy) applied by amend.py (MH-703).
+  fbih-registration Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa: the Tax Administration's Bosnian
+                  copy of 42/09 with 109/12, 86/15, 30/16 and 96/21 applied by amend.py (MH-1542).
 
 The Government of FBiH's old register of laws (fbihvlada.gov.ba/bosanski/zakoni/YYYY/, scripts/corpus/fbih_register.py)
 has the Bosnian text of each law as published, 2002–2018; fbih-admin is built from it and fbih-income checked against it.
@@ -563,6 +565,37 @@ FBIH_REVENUES_NOTES = [   # MH-695
     "stavu 4.', 'u članu 13. u stavu 2.'), so 'st. P' is the P-th paragraph. Lists 'a)' to 'h)', '1.' to '17.', "
     "'a.' to 'd.' and dashes stay in their paragraph.",
 ]
+FBIH_REGISTRATION_CHECKED = (
+    "The act lists of Službene novine FBiH 2009–2026 (gazette_toc.py, --match 'SISTEMU REGISTRACIJE' --match 'SUSTAVU "
+    "REGISTRACIJE' --match 'NAPLATE DOPRINOSA', checked 2026-12-24) show the law, 42/09 of 6. 7. 2009, and exactly the four "
+    "amending acts named here: 109/12 of 19. 12. 2012, 86/15 of 6. 11. 2015, 30/16 of 20. 4. 2016 and 96/21 of 1. 12. 2021. "
+    "Issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and stay unchecked. The lists give "
+    "titles only, so an amendment inside another act would not show.")
+FBIH_REGISTRATION_NOTES = [   # MH-1542
+    "Text (MH-1542): the law as published, 42/09, from the Tax Administration's Bosnian copy (pufbih.ba, PDF with a text "
+    "layer, listed by the site's API under 'Z5 - Jedinstveni sistem registracije, kontrole i naplate doprinosa'), with "
+    "109/12, 86/15, 30/16 and 96/21 (the Tax Administration's Bosnian copies) applied by amend.py (edits in "
+    "scripts/corpus/amendments/fbih-zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa.json). These are "
+    "the Tax Administration's copies of the texts as published, not gazette pages. 42/09, 109/12, 86/15 and 30/16 were "
+    "compared word for word with the Government of FBiH's old register of laws (bosanski/zakoni/2009/zakoni/28bos.htm, "
+    "2012/zakoni/32.html, 2015/zakoni/18.html, 2016/zakoni/9.html, read in the Internet Archive's copies, as the site "
+    "answered with a browser check on 2026-12-24): the texts agree (one typing slip in the citation of the law in 109/12 "
+    "čl. 1, 'inaplate'). 96/21 was read in the Tax Administration's copy only.",
+    "The Tax Administration's unofficial consolidation ('neslužbena prečišćena verzija', 490ad-…-preciscen-96-21.pdf, the "
+    "same file text under the Croatian link) is not used: it puts the item '2) mjesečnu prijavu podataka o doprinosima' that "
+    "109/12 čl. 3 adds to čl. 13 st. 5 (the pension institute) into st. 6 (the statistics institute), and prints the upper "
+    "fine of čl. 30 st. 3 as '20.00,00 KM'; otherwise it differs in punctuation, line breaks and hyphens.",
+    "Readings: 109/12 čl. 1 adds 'uključujući pravno i fizičko lice … osiguranje,' after 'lice' in čl. 3 tač. 7: a comma is put "
+    "before it, as the sentence needs and the consolidation prints; 109/12 čl. 5 deletes 'godišnje prijave podataka o "
+    "doprinosima' in čl. 16, and one of the two commas around it goes too; 109/12 čl. 6 (čl. 18) is not applied, as 30/16 čl. 3 "
+    "replaces the whole article. Items left last in a list after 109/12's deletions keep their ';' (čl. 13 st. 2, čl. 30 st. 1).",
+    "Kept as published: čl. 30 st. 1 'od 5000,00 KM' (86/15 čl. 1, no thousands separator); čl. 13 st. 6 'fizička lica "
+    "-poduzetnike'; čl. 31 st. 1 tač. 3 '(čl.12., 14. i 15.)'. Čl. 15, deleted by 109/12 čl. 4, is an entry '(brisano)'; "
+    "čl. 31 st. 1 tač. 1 to 3 still cite it (findings/lint.json).",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'); the items '1.' to '17.' of čl. 3 and the "
+    "lists '1)' stay in their paragraph.",
+    FBIH_REGISTRATION_CHECKED,
+]
 FBIH_GAMBLING_NOTES = [   # MH-703
     "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 48/15 (24. 6. 2015), in force on the "
     "eighth day after publication (čl. 137); it repealed the Zakon o igrama na sreću 01/02, 40/10 (čl. 136). It governs "
@@ -1033,6 +1066,34 @@ FBIH_ACTS = {
         "edits": "fbih-zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine.json",
         "notes": FBIH_REVENUES_NOTES,
     },
+    "fbih-registration": {
+        "url": PUFBIH + "a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+        "page": PUFBIH_API,
+        "amendment_urls": [PUFBIH + "7140f-zakon_o_izmjenama_i_dopunama_zakona_o_jedinstvenom_sistemu_registracije_kontrole_"
+                           "i_naplate_doprinosa__bs.pdf", PUFBIH + "0293a-zakon-js-bs.pdf",
+                           PUFBIH + "b353b-16-30-zakon-o-izmjeni-zakona-o-js.pdf",
+                           PUFBIH + "c1518-zakon-o-izmjeni-js-96-21.pdf", FBIH_REGISTER + "2009/zakoni/28bos.htm",
+                           FBIH_REGISTER + "2012/zakoni/32.html", FBIH_REGISTER + "2015/zakoni/18.html",
+                           FBIH_REGISTER + "2016/zakoni/9.html",
+                           PUFBIH + "490ad-zakon-o-js-registracije-kontrole-i-naplate-doprinosa-preciscen-96-21.pdf"],
+        "jurisdiction": "fbih",
+        "slug": "zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa",
+        "title": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "consolidated": False,
+        # čl. 3: items '1. Jedinstveni sistem …' (capital) stay in their paragraph
+        "layout": {"line_paragraphs": True, "list_item": re.compile(r"^\d{1,2}\.\s+\S")},
+        "paragraphs_by_position": True,
+        "translate": None,
+        # lines broken before a capital or a number
+        "join": ["1. Jedinstveni sistem registracije, kontrole i naplate doprinosa (u daljnjem tekstu:",
+                 "7. Obveznik uplate doprinosa je svaki poslodavac",
+                 "2) ne podnese prijavu o prestanku osiguranja ili je podnese"],
+        "replace": [(line, "") for line in ["PREDSJEDAVAJUĆI", "DOMA NARODA", "PARLAMENTA FEDERACIJE BiH Stjepan Krešić",
+                                            "PREDSTAVNIČKOG DOMA", "PARLAMENTA FEDERACIJE BiH", "Safet Softić"]],
+        "edits": "fbih-zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa.json",
+        "notes": FBIH_REGISTRATION_NOTES,
+    },
     "fbih-gambling": {
         "url": FBIH_REGISTER + "2015/zakoni/5.html",
         "page": FBIH_REGISTER + "2015/zakoni%20registar%202015.htm",
@@ -1196,6 +1257,8 @@ def build(key: str, offline: bool) -> None:
         "articles": count_articles(articles),
         "notes": notes,
     }
+    if act.get("paragraphs_by_position"):   # corpus/README.md
+        meta["paragraphs_by_position"] = True
     if (folder / "meta.json").exists():   # keep what later stages added (MH-63, MH-259)
         old = json.loads((folder / "meta.json").read_text(encoding="utf8"))
         for k in ("norms_partial", "published", "validity", "consolidation"):   # consolidation: MH-673

@@ -24413,7 +24413,7 @@ Found in MH-1278. Addressee: the state institution that receives the request. Si
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **122** · reference to a deleted provision: **30** · repeated word: **42**
+Total: broken reference to another act: **3** · broken internal reference: **122** · reference to a deleted provision: **32** · repeated word: **42**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -24904,6 +24904,13 @@ broken internal reference: 1 · reference to a deleted provision: 1
 repeated word: 1
 
 - LINT-00201 (probable, repeated word) čl. 18: “propisima propisima”. 'propisima propisima' in čl. 18 st. 3, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonOJedinstvenimNacelimaIOkviruMaterijalnePodrskeLicim.lint_00201`
+
+### corpus/fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa
+
+reference to a deleted provision: 2
+
+- LINT-00198 (probable, reference to a deleted provision) čl. 31: “(čl. 12., 14. i 15.)” → čl. 15. fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa čl. 15 reads only '(brisano)'. Deleted by 109/12 čl. 4 (Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOJedinstvenomSistemuRegistracijeKontroleINaplateDop.lint_00198`
+- LINT-00199 (probable, reference to a deleted provision) čl. 31: “(čl.12., 14. i 15.)” → čl. 15. fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa čl. 15 reads only '(brisano)'. Deleted by 109/12 čl. 4 (Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOJedinstvenomSistemuRegistracijeKontroleINaplateDop.lint_00199`
 
 ### corpus/fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine
 

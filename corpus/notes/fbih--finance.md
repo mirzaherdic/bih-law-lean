@@ -313,3 +313,19 @@ Acts: `fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstven
   seven days from other events than čl. 6 st. 2 ('od dana koji je određen rješenjem'); likewise čl. 22 st. 3 and 24 against čl. 19 st. 1.
   (d) Čl. 20 st. 1 and 3 set two different days for the same form. (e) Čl. 36a st. 2 makes electronic filing a duty from 1. 1. 2027 where čl. 9 st. 6,
   9a, 13a, 17 and 18 only allow it. (f) Čl. 4, 5 and 9 cite the 'Pravilnik o poreznoj registraciji', a short name 20/22 removed from čl. 2.
+
+## Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa (MH-1542)
+
+Acts: `fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa`
+
+- 42/09 with 109/12, 86/15, 30/16 and 96/21 applied by hand; `meta.json` notes give the readings. Paragraphs are unnumbered and cited by
+  position. Čl. 15 is '(brisano)' (109/12), still cited by čl. 31 st. 1 tač. 1 to 3 (LINT-00198, LINT-00199).
+- Norms (135): the tax addressees of `corpus/conventions/tax.md`, `taxpayer (obveznik uplate doprinosa)` for the contribution payer, and
+  `extra-budgetary funds (vanbudžetski fondovi …)`, `pension institute`, `health insurance institute`, `employment institute`, `Federal
+  Statistics Institute`, `person entered in the system (subjekt upisa …)`, `applicant (podnosilac prijave)`. The 17 definitions of čl. 3
+  ('1.' to '17.') are norms on `čl. 3`, the action naming the item; cite them so. Value keys besides the usual: `distance_km_min`.
+- Who keeps the record: the Database is the single record of contribution payers and insured persons (čl. 3 item 3), set up and kept in the Tax
+  Administration (čl. 2, 6 st. 1). The three federal institutes and the statistics institute have constant access (čl. 4 st. 2) and update their
+  own and the cantonal institutes' databases from it (čl. 5 st. 1). Every person entered gets a certificate with their data on personal request
+  (čl. 19 st. 1); entry in the system replaces registration with the institutes (čl. 10 st. 5). The law names no lists for others; čl. 8
+  limits the use of the data.

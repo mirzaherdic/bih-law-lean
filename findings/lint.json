@@ -3172,6 +3172,36 @@
   "found_in": "MH-1536"
  },
  {
+  "id": "LINT-00198",
+  "category": "ref_to_deleted",
+  "act": "fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa",
+  "article": "čl. 31",
+  "quote": "(čl. 12., 14. i 15.)",
+  "target": "čl. 15",
+  "target_act": "fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa",
+  "target_article": "čl. 15",
+  "target_paragraph": null,
+  "evidence": "fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa čl. 15 reads only '(brisano)'. Deleted by 109/12 čl. 4 (Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOJedinstvenomSistemuRegistracijeKontroleINaplateDop.lint_00198",
+  "found_in": "MH-1542"
+ },
+ {
+  "id": "LINT-00199",
+  "category": "ref_to_deleted",
+  "act": "fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa",
+  "article": "čl. 31",
+  "quote": "(čl.12., 14. i 15.)",
+  "target": "čl. 15",
+  "target_act": "fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa",
+  "target_article": "čl. 15",
+  "target_paragraph": null,
+  "evidence": "fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa čl. 15 reads only '(brisano)'. Deleted by 109/12 čl. 4 (Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOJedinstvenomSistemuRegistracijeKontroleINaplateDop.lint_00199",
+  "found_in": "MH-1542"
+ },
+ {
   "id": "LINT-00201",
   "category": "repeated_word",
   "act": "fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa-invaliditetom-u-federaciji-bosne-i-hercegovine",

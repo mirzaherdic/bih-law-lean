@@ -1,0 +1,46 @@
+{
+  "title": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+  "source_urls": [
+    "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+    "https://pufbih.ba/api/regulations/public/all",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/7140f-zakon_o_izmjenama_i_dopunama_zakona_o_jedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa__bs.pdf",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/0293a-zakon-js-bs.pdf",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/b353b-16-30-zakon-o-izmjeni-zakona-o-js.pdf",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/c1518-zakon-o-izmjeni-js-96-21.pdf",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2009/zakoni/28bos.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/32.html",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/18.html",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/9.html",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/490ad-zakon-o-js-registracije-kontrole-i-naplate-doprinosa-preciscen-96-21.pdf"
+  ],
+  "fetched_at": "2026-12-24T21:12:14Z",
+  "consolidated": false,
+  "articles": 37,
+  "notes": [
+    "Text (MH-1542): the law as published, 42/09, from the Tax Administration's Bosnian copy (pufbih.ba, PDF with a text layer, listed by the site's API under 'Z5 - Jedinstveni sistem registracije, kontrole i naplate doprinosa'), with 109/12, 86/15, 30/16 and 96/21 (the Tax Administration's Bosnian copies) applied by amend.py (edits in scripts/corpus/amendments/fbih-zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa.json). These are the Tax Administration's copies of the texts as published, not gazette pages. 42/09, 109/12, 86/15 and 30/16 were compared word for word with the Government of FBiH's old register of laws (bosanski/zakoni/2009/zakoni/28bos.htm, 2012/zakoni/32.html, 2015/zakoni/18.html, 2016/zakoni/9.html, read in the Internet Archive's copies, as the site answered with a browser check on 2026-12-24): the texts agree (one typing slip in the citation of the law in 109/12 čl. 1, 'inaplate'). 96/21 was read in the Tax Administration's copy only.",
+    "The Tax Administration's unofficial consolidation ('neslužbena prečišćena verzija', 490ad-…-preciscen-96-21.pdf, the same file text under the Croatian link) is not used: it puts the item '2) mjesečnu prijavu podataka o doprinosima' that 109/12 čl. 3 adds to čl. 13 st. 5 (the pension institute) into st. 6 (the statistics institute), and prints the upper fine of čl. 30 st. 3 as '20.00,00 KM'; otherwise it differs in punctuation, line breaks and hyphens.",
+    "Readings: 109/12 čl. 1 adds 'uključujući pravno i fizičko lice … osiguranje,' after 'lice' in čl. 3 tač. 7: a comma is put before it, as the sentence needs and the consolidation prints; 109/12 čl. 5 deletes 'godišnje prijave podataka o doprinosima' in čl. 16, and one of the two commas around it goes too; 109/12 čl. 6 (čl. 18) is not applied, as 30/16 čl. 3 replaces the whole article. Items left last in a list after 109/12's deletions keep their ';' (čl. 13 st. 2, čl. 30 st. 1).",
+    "Kept as published: čl. 30 st. 1 'od 5000,00 KM' (86/15 čl. 1, no thousands separator); čl. 13 st. 6 'fizička lica -poduzetnike'; čl. 31 st. 1 tač. 3 '(čl.12., 14. i 15.)'. Čl. 15, deleted by 109/12 čl. 4, is an entry '(brisano)'; čl. 31 st. 1 tač. 1 to 3 still cite it (findings/lint.json).",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'); the items '1.' to '17.' of čl. 3 and the lists '1)' stay in their paragraph.",
+    "The act lists of Službene novine FBiH 2009–2026 (gazette_toc.py, --match 'SISTEMU REGISTRACIJE' --match 'SUSTAVU REGISTRACIJE' --match 'NAPLATE DOPRINOSA', checked 2026-12-24) show the law, 42/09 of 6. 7. 2009, and exactly the four amending acts named here: 109/12 of 19. 12. 2012, 86/15 of 6. 11. 2015, 30/16 of 20. 4. 2016 and 96/21 of 1. 12. 2021. Issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and stay unchecked. The lists give titles only, so an amendment inside another act would not show.",
+    "Line break inside a sentence removed: ' doprinosa (u daljnjem tekstu:' / 'Jedinstveni sistem) je adminis'.",
+    "Line break inside a sentence removed: 'ne novine Federacije BiH\", br.' / '35/98, 54/00, 16/01, 37/01, 1/'.",
+    "Line break inside a sentence removed: 'po isteku propisanog roka (čl.' / '12., 14. i 15.);'.",
+    "Extracted line 'PREDSJEDAVAJUĆI' removed (2×).",
+    "Extracted line 'DOMA NARODA' removed (1×).",
+    "Extracted line 'PARLAMENTA FEDERACIJE BiH Stjepan Krešić' removed (1×).",
+    "Extracted line 'PREDSTAVNIČKOG DOMA' removed (1×).",
+    "Extracted line 'PARLAMENTA FEDERACIJE BiH' removed (1×).",
+    "Extracted line 'Safet Softić' removed (1×).",
+    "Amendments applied (edits in scripts/corpus/amendments/fbih-zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa.json): 109/12 čl. 1: replace čl. 3; 109/12 čl. 1: replace čl. 3; 109/12 čl. 1: replace čl. 3; 109/12 čl. 1: replace čl. 3; 109/12 čl. 2: replace čl. 12; 109/12 čl. 2: replace čl. 12; 109/12 čl. 2: replace čl. 12; 109/12 čl. 2: replace čl. 12; 109/12 čl. 3: replace čl. 13; 109/12 čl. 3: replace čl. 13; 109/12 čl. 3: replace čl. 13; 109/12 čl. 3: replace čl. 13; 109/12 čl. 3: replace čl. 13; 109/12 čl. 3: replace čl. 13; 109/12 čl. 3: replace čl. 13; 109/12 čl. 3: replace čl. 13; 109/12 čl. 3: replace čl. 13; 109/12 čl. 4: replace_article čl. 15; 109/12 čl. 5: replace čl. 16; 109/12 čl. 5: replace čl. 16; 109/12 čl. 7: replace čl. 30; 109/12 čl. 7: replace čl. 30; 109/12 čl. 7: replace čl. 30; 109/12 čl. 7: replace čl. 30; 109/12 čl. 7: replace čl. 30; 109/12 čl. 8: replace čl. 31; 109/12 čl. 8: replace čl. 31; 86/15 čl. 1: replace čl. 30; 86/15 čl. 1: replace čl. 30; 86/15 čl. 1: replace čl. 30; 86/15 čl. 2: replace čl. 31; 30/16 čl. 1: replace čl. 3; 30/16 čl. 2: replace_article čl. 14; 30/16 čl. 3: replace_article čl. 18; 96/21 čl. 1: replace čl. 3; 96/21 čl. 1: replace čl. 3; 96/21 čl. 1: replace čl. 3; 96/21 čl. 1: replace čl. 3."
+  ],
+  "paragraphs_by_position": true,
+  "published": {
+    "issue": "42/09",
+    "date": "2009-07-06",
+    "source": "act list of Službene novine FBiH 42/09 on sluzbenilist.ba (gazette_toc.py, MH-1542)"
+  }
+}

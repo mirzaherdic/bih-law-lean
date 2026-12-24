@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1542 · FBiH Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa (42/09 with 109/12, 86/15, 30/16, 96/21 applied) ingested: 37 articles, 135 norms, coverage complete; LINT-00198, 00199. BIH-1750 left as it is until its cross-check (MH-1541).
 - 2026-12-24 · MH-1278 · State law on freedom of access to information (61/23): 284 norms, whole act searched within itself and against other state acts; 16 candidates (BIH-2107 to BIH-2122), one new schedule.
 - 2026-12-24 · MH-1547 · Ingested the FBiH law on material support of persons with disabilities (13/25 with 36/26 applied, 54 articles); 1 probable lint entry; leads against 36/99 and the Kanton Sarajevo law noted; extraction and candidate search filed (MH-1558, MH-1559)
 - 2026-12-24 · MH-1528 · Candidate search of the Kanton Sarajevo kindergarten subsidy decree (9/20) and co-financing programme (16/26): 4 candidates (BIH-2103 to 2106); comparison with the social protection law left to MH-1531, certification to MH-1530
