@@ -1414,13 +1414,17 @@ import BihLaw.Findings.Bih1166
 import BihLaw.Findings.Bih1167
 import BihLaw.Findings.Bih1168
 import BihLaw.Findings.Bih1180
+import BihLaw.Findings.Bih1180CrossCheck
 import BihLaw.Findings.Bih1181
+import BihLaw.Findings.Bih1181CrossCheck
 import BihLaw.Findings.Bih1182
 import BihLaw.Findings.Bih1183
 import BihLaw.Findings.Bih1184
+import BihLaw.Findings.Bih1184CrossCheck
 import BihLaw.Findings.Bih1185
 import BihLaw.Findings.Bih1186
 import BihLaw.Findings.Bih1187
+import BihLaw.Findings.Bih1187CrossCheck
 import BihLaw.Findings.Bih1188
 import BihLaw.Findings.Bih1189
 import BihLaw.Findings.Bih1190

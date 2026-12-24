@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1237 · Cross-check: BIH-1180, 1181, 1184, 1187 certified (Zapadnohercegovački kanton's preschool law against the state framework law: appointing the director, the director's education, foreign founders, the governing board)
 - 2026-12-24 · MH-1229 · Cross-check: BIH-1102 and BIH-1103 proved a second time, both left candidates: the cantonal text is unofficial, no gazette page found
 - 2026-12-24 · MH-1234 · Cross-check: BIH-1150 and BIH-1152 certified; BIH-1149 and BIH-1151 stay candidate (both proved twice, but on readings the text leaves open)
 - 2026-12-24 · MH-1235 · Cross-check: BIH-1160 and BIH-1161 certified (HNK Ministry of Internal Affairs vs the FBiH employees law: employment without a public advertisement; leaving the workplace as a severe or a light breach)
