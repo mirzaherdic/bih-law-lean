@@ -1061,10 +1061,10 @@ Acts: `fbih/zakon-o-upravnim-sporovima`
   the court (vijeće)`, `single judge (sudija pojedinac)`, `claimant (tužilac)`, `defendant authority (tužena strana)`, `competent authority (nadležni
   organ)`, `authority competent for enforcement`, `institution with public powers (…)`, `ombudsman (ombudsmen)`.
 - **Value keys**: `count_judges`; the time limits are `deadline_*` with `deadline_from`.
-- **Leads, not findings.** čl. 10 and čl. 20 make an action for silence depend on a prior written request to the administrative inspection; čl. 20 st.
-  3 does not repeat it for the first-instance authority. čl. 36 st. 3 lets the court decide the matter in the cases of čl. 33 st. 1, which is
-  only the rule on facts. čl. 40 excludes the appeal but čl. 76 speaks of regular remedies under the earlier law. čl. 70 gives eight days for
-  the extraordinary review, čl. 42 thirty. Compare the time limits of čl. 20 with the Zakon o upravnom postupku.
+- **Candidate search (MH-1045).** The leads noted here (čl. 10/20, 33/36, 40/76, 42/70) are compatible; reasons in
+  `documentation/leads/mh-1045-administrative-disputes.md`.
+- **Wrong references with one evident reading, not findings.** čl. 46 st. 3 names the panel of čl. 42 st. 3 (meant: čl. 6); čl. 74 cites čl. 73 st. 2
+  for the bodies that stand in st. 3; čl. 62 st. 2 cites čl. 63–71 and leaves out čl. 72.
 
 ## Laws on representativeness (103/21) and on the peaceful settlement of labour disputes (49/21) (MH-1000)
 

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1859",
+  "title": "Refusal or revocation of conditional release by the Federal Commission: neither appeal nor administrative dispute (Zakon o izvršenju krivičnih sankcija čl. 115 st. 1) vs an appeal must be allowed against every first-instance ruling for which the law excludes the dispute (Zakon o upravnom postupku čl. 222 st. 7, čl. 11 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 115 st. 1",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "Protiv odluka Komisije iz čl. 113. i 114. ovog zakona ne može se izjaviti žalba, niti pokrenuti upravni spor."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 113 st. 1",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "Uvjetni otpust odobrava se, odbija ili odbacuje rješenjem. Rješenje mora biti obrazloženo."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 7",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Žalba mora biti dozvoljena protiv svih prvostepenih rješenja u kojima je zakonom isključen upravni spor."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 11 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Samo zakonom može se propisati da u pojedinim upravnim stvarima žalba nije dopuštena, i to ako se na drugi način osigura zaštita prava i zakonitosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+    }
+  ],
+  "explanation": "Who: a prisoner whose request for conditional release the Commission appointed by the federal minister (čl. 110) refuses by a ruling (čl. 113 st. 1), or whose release it revokes (čl. 114). Čl. 115 st. 1 bars both the appeal and the administrative dispute. The procedure law gives a party an appeal against a first-instance ruling, lets a law exclude it only if rights are protected in another way (čl. 11 st. 1), and says an appeal must be allowed against all first-instance rulings for which a law excludes the dispute (čl. 222 st. 7). Witness: the Commission refuses the request and the prisoner appeals within 15 days. The right to ask again after three months (čl. 115 st. 2) is no review of the ruling. Priority: the sanctions law is special and later (čl. 115 as replaced by 42/11 čl. 22), which alone would settle for it; but čl. 2 of the procedure law binds special federal laws to its principles, and čl. 11 stands among them (part I, 'Osnovna načela'). Whether such a clause can bind a later law of equal rank is the point to decide: if not, reject as settled. This is the clash BIH-0017's rejection described (čl. 222 and a law excluding court review). Doubts: (1) čl. 222 st. 7 may speak only to the legislature (BIH-0017); čl. 11 st. 1 speaks to procedures; (2) whether conditional release is an 'upravna stvar' and the Commission a body of čl. 1 of the procedure law: the sanctions law does not mention that law; it speaks of a 'rješenje' and found it necessary to exclude the dispute, while a sentence's execution may be seen as criminal justice; (3) Zakon o upravnim sporovima čl. 60 leaves the prisoner a request for protection of constitutional rights 'ako nije osigurana druga sudska zaštita', perhaps the 'other way' of čl. 11. Text: corpus/fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine, corpus/fbih/zakon-o-upravnom-postupku. Record: documentation/leads/mh-1045-administrative-disputes.md.",
+  "found_in": "MH-1045",
+  "found_at": "2026-12-24"
+}

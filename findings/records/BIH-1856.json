@@ -1,0 +1,76 @@
+{
+  "id": "BIH-1856",
+  "title": "Administrative dispute against the Unsko-sanski kanton Government's decision on founding a primary or secondary school or a research institution: allowed by the cantonal law (three laws on education and research) vs only against acts of the bodies of čl. 4, which does not name governments (FBiH Zakon o upravnim sporovima čl. 4, 8)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 19/23, 20/24, 5/26",
+      "article": "čl. 44 st. 8",
+      "url": "https://www.sluzbeniglasnikusk.com/files/650a05e042994_19.pdf",
+      "quote": "Protiv odluke Vlade iz stava (7) ovog člana nije dopuštena žalba, ali se može pokrenuti upravni spor"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+      "article": "čl. 27 st. 8",
+      "url": "https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf",
+      "quote": "Protiv odluka Vlade iz stava (6) i (7) ovog člana nije dopuštena žalba, ali se može pokrenuti upravni spor"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o naučnoistraživačkoj djelatnosti",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 4/21",
+      "article": "čl. 17 st. 8",
+      "url": "https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf",
+      "quote": "Protiv odluke Vlade nije dozvoljena žalba, ali se može pokrenuti upravni spor"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 8 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Upravni spor može se voditi samo protiv upravnog akta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 8 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Upravni akt, u smislu ovog Zakona, jeste akt kojim nadležni organ iz člana 4. ovog Zakona rješava"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Pod pojmom organ, u smislu ovog Zakona, podrazumijevaju se organi uprave i upravne ustanove Federacije i kantona, gradonačelnik i općinski načelnik i gradske i općinske službe za upravu, kao i institucije koje imaju javna ovlaštenja kad u vršenju javnih ovlaštenja rješavaju u upravnim stvarima (u daljnjem tekstu: nadležni organ)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 25 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je akt koji se tužbom osporava nije upravni akt (član 8.);"
+    }
+  ],
+  "explanation": "Who: the founder whose request the cantonal Government refuses, and the cantonal court. Witness: the Government refuses the feasibility study and request for a primary school and the founder brings an administrative dispute within 30 days. The cantonal law allows it. The federal law allows a dispute only against an 'upravni akt' (čl. 8 st. 1), an act of a body of čl. 4 (čl. 8 st. 2); čl. 4 lists administrative bodies and institutions, the mayors, the city and municipal services and institutions with public powers, not the government of a canton; the court must reject a claim against another act (čl. 25 st. 1). Priority: a cantonal against a federal law; court procedure is federal (Constitution čl. IV.C.3). Doubts: (1) čl. 11 st. 1 (third item) and st. 2 of the federal law presuppose that acts of parliaments can be the object of a dispute, which speaks for a wider reading of čl. 4; (2) FBiH Zakon o upravnom postupku čl. 222 st. 5–6 itself opens the dispute against a cantonal government's first-instance ruling, so a federal norm supports the cantonal one: BIH-1854 decides this one too; (3) whether the consent is an administrative matter at all: the cantonal law says so by opening the dispute. The 30 days agree with čl. 18 st. 2. Text: the cantonal acts and corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.",
+  "found_in": "MH-1045",
+  "found_at": "2026-12-24"
+}

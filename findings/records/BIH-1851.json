@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1851",
+  "title": "Court for a dispute over a decision of the Federal Commission for Concessions: the Supreme Court of the Federation (Zakon o koncesijama čl. 20 st. 5) vs the cantonal court at the seat of the first-instance body (Zakon o upravnim sporovima čl. 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o koncesijama",
+      "gazette": "Službene novine Federacije BiH 40/02, 61/06",
+      "article": "čl. 20 st. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/37_bos.htm",
+      "quote": "Protiv odluke Komisije nije dozvoljena žalba, ali se može pokrenuti upravni spor kod Vrhovnog suda Federacije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Upravne sporove rješava kantonalni sud i to prema sjedištu prvostepenog organa odnosno njegove organizacione jedinice."
+    }
+  ],
+  "explanation": "The shape of BIH-1787 in another law. Who: a bidder or concessionaire against whom the Commission decides, and the court that receives the claim. Witness: in 2026 the Commission refuses a request and the party brings an administrative dispute; čl. 20 st. 5 sends the claim to the Supreme Court, čl. 5 of the disputes law to the cantonal court at the seat of the first-instance body, without an exception, and leaves the Supreme Court only conflicts of competence and the extraordinary review (čl. 7, 41). One claim has one competent court. Priority: same order and rank; čl. 20 is special and earlier (40/02; 61/06 did not touch it), čl. 5 general and later (9/05): the two principles point opposite ways and neither law names the other. Doubts: (1) the transitional čl. 75 st. 3 of the disputes law moves to the cantonal courts every claim lodged with the Supreme Court after 31. 12. 2003, which speaks for a general takeover; (2) the FBiH law on courts is not in corpus/; (3) the Constitution lets federal laws give the Supreme Court original jurisdiction (čl. IV.C.15 st. 2), so it does not decide; (4) whether the Commission is an 'organ' of čl. 4 (an institution with public powers): čl. 20 st. 5 itself calls the case an administrative dispute. Čl. 36 of the concessions law also names the Supreme Court for disputes over breaches of that law. Text: corpus/fbih/zakon-o-koncesijama, corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.",
+  "found_in": "MH-1045",
+  "found_at": "2026-12-24"
+}

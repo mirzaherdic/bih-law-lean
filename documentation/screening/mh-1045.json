@@ -1,0 +1,297 @@
+{
+ "issue": "MH-1045",
+ "kind": "sweep",
+ "title": "FBiH law on administrative disputes within itself, against the FBiH procedure, misdemeanour and inspection laws, and FBiH and cantonal laws that name a court or a time limit",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-upravnim-sporovima",
+   "fingerprint": "85c1d1ace81be8d68ab4af2574271970c105100aaa58c12d080831105b658712",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUS čl. 1–78 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "Read whole within itself (ZUS = FBiH Zakon o upravnim sporovima); pairs dropped with reasons in the leads file.",
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZUS čl. 5",
+     "Zakon o koncesijama čl. 20 st. 5",
+     "Zakon o šumama (old) čl. 67 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "Laws that name another court, found by search over corpus/fbih and corpus/canton-*.",
+    "findings": [
+     "BIH-1851",
+     "BIH-1852"
+    ],
+    "related": [
+     "BIH-1787"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZUS čl. 18 st. 2, 25 st. 1",
+     "Zakon o Poreznoj upravi čl. 78 st. 2",
+     "Zakon o upravnom postupku čl. 208 st. 7"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "Time limits for the claim; the cantonal ones all agree with čl. 18.",
+    "findings": [
+     "BIH-1850",
+     "BIH-1853"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZUS čl. 4, 8, 25 st. 1",
+     "Zakon o upravnom postupku čl. 222 st. 5–6",
+     "laws of four cantons on education and research"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "Against whose acts the dispute is open.",
+    "findings": [
+     "BIH-1854",
+     "BIH-1855",
+     "BIH-1856",
+     "BIH-1857",
+     "BIH-1858"
+    ],
+    "related": [
+     "BIH-0017"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o izvršenju krivičnih sankcija čl. 115 st. 1",
+     "Zakon o upravnom postupku čl. 11 st. 1, 222 st. 7"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "A law that excludes the dispute (ZUS čl. 11) and the appeal together.",
+    "findings": [
+     "BIH-1859"
+    ],
+    "related": [
+     "BIH-0017"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUS against the FBiH procedure, misdemeanour, inspection, administration and civil service laws and the Constitution, beyond the pairs above"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "The articles that meet ZUS were read, not those acts whole; the laws on courts and on civil procedure are not in the corpus."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUS čl. 18 st. 2–3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zus-18.json",
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "Time limit by claimant and delivery: no collision, every rule reachable; no gap search.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zus-18"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUS čl. 1–17, 19–78"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "No further list of cases with one outcome each."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUS čl. 1–78 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "triage.py: three single conditions (čl. 27, 33, 75), none with another to compare on a grid.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUS čl. 1–78 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "Every condition read; the wrong references of čl. 46 st. 3, 62 st. 2 and 74 have one evident reading.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUS čl. 1–78 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "Every duty and period read; each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUS čl. 1–78 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "No definition of the law's own form, 12 abbreviations, no circle or duplicate; čl. 4 and 8 st. 2 read by hand.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-upravnim-sporovima"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZUS čl. 77, 78"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "Claims lodged between the end of the former law and the first day of application of the new one.",
+    "findings": [
+     "BIH-1860"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUS čl. 1–76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "Express domain of čl. 1; čl. 55 calls in the civil procedure law for what is not regulated."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUS čl. 1–78 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "One version; čl. 75–76 are transitional, and the days of čl. 77–78 are recorded under gap. The order of enactment is named in each finding.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUS čl. 1–78 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1045-administrative-disputes.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-upravnim-sporovima"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

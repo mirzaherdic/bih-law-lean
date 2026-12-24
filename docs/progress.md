@@ -3,6 +3,7 @@
 One line per finished issue, newest first: date, issue, what changed.
 
 - 2026-12-24 · MH-1046 · Kanton 10 decree on admission to public-sector employment: BIH-1470 and BIH-1471 proved (cross-check filed), BIH-1472 and BIH-1473 rejected with Lean theorems
+- 2026-12-24 · MH-1045 · Searched the FBiH law on administrative disputes (9/05) within itself and against the procedure, misdemeanour and inspection laws and laws that name a court or time limit: candidates BIH-1850 to BIH-1860, certify batches MH-1356 and MH-1357.
 - 2026-12-24 · MH-1044 · Certify batch 2 of MH-995 (Zapadnohercegovački kanton administration law): BIH-1453 (inspector's card), BIH-1454 (inspectors' record) and BIH-1456 (appeal against the administrative inspection) proved on stated readings (cross-check: MH-1351); BIH-1458 (ranges of fines) rejected with a proof, as BIH-0887.
 - 2026-12-24 · MH-1026 · Searched the FBiH instruction on keeping registers (51/13 … 6/15) and the state acts on the price and urgent issue of travel documents (86/14) within themselves and against the laws they implement: 11 candidates (BIH-1835 to 1845, one a gap); certify batches MH-1344 and MH-1345.
 - 2026-12-24 · MH-1033 · Civil service laws of BPK and Posavina against federal law: BIH-1442 and BIH-1449 proved (cross-check filed); BIH-1447 and BIH-1448 stay candidates with BIH-0381, 0396 and 1401

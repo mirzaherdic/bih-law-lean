@@ -1,0 +1,142 @@
+{
+  "act_dir": "fbih/zakon-o-upravnim-sporovima",
+  "act": "Zakon o upravnim sporovima",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 9/05",
+  "version": "9/05 (never amended)",
+  "id": "fbih-zus-18",
+  "module": "FbihZus18",
+  "title": "FBiH Zakon o upravnim sporovima čl. 18 st. 2–3: the time limit for the claim that starts an administrative dispute",
+  "situation": {
+    "name": "Claim",
+    "doc": "A claim against an administrative act, by who lodges it (a party; the competent attorney or the ombudsman) and by whether the act was delivered to the one who lodges it."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "claimant",
+      "kind": "enum",
+      "type": "Claimant",
+      "name": "podnosilac tužbe",
+      "values": [
+        {
+          "ctor": "party",
+          "label": "stranci koja podnosi tužbu",
+          "evidence": {
+            "article": "čl. 18 st. 2",
+            "quote": "Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu."
+          }
+        },
+        {
+          "ctor": "publicDefender",
+          "label": "nadležnog pravobranioca i ombudsmena",
+          "evidence": {
+            "article": "čl. 18 st. 3",
+            "quote": "Rok iz stava 2. ovog člana važi i za nadležnog pravobranioca i ombudsmena kada su ovlašteni za podnošenje tužbe ako im je upravni akt dostavljen"
+          }
+        }
+      ],
+      "evidence": {
+        "article": "čl. 18 st. 3",
+        "quote": "Rok iz stava 2. ovog člana važi i za nadležnog pravobranioca i ombudsmena kada su ovlašteni za podnošenje tužbe ako im je upravni akt dostavljen"
+      }
+    },
+    {
+      "field": "delivered",
+      "kind": "bool",
+      "name": "upravni akt je dostavljen podnosiocu tužbe",
+      "evidence": {
+        "article": "čl. 18 st. 3",
+        "quote": "Rok iz stava 2. ovog člana važi i za nadležnog pravobranioca i ombudsmena kada su ovlašteni za podnošenje tužbe ako im je upravni akt dostavljen"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Limit",
+    "doc": "the time limit for the claim",
+    "values": [
+      {
+        "ctor": "thirtyDays",
+        "label": "30 dana",
+        "spellings": [
+          "30 dana",
+          "Rok iz stava 2. ovog člana"
+        ]
+      },
+      {
+        "ctor": "sixtyDays",
+        "label": "60 dana"
+      }
+    ]
+  },
+  "no_domain_why": "the act does not say what limit runs for a party to whom the act was not delivered (it can ask for delivery under the Zakon o upravnom postupku), so a domain of both claimants and both states of delivery would assume what is in question; read by hand (documentation/leads/mh-1045-administrative-disputes.md)",
+  "rules": [
+    {
+      "cite": "čl. 18 st. 2",
+      "norm": "fbih/zakon-o-upravnim-sporovima#cl-18-2",
+      "given": [
+        [
+          "claimant",
+          "party",
+          "stranci koja podnosi tužbu"
+        ],
+        [
+          "delivered",
+          true,
+          "od dana dostavljanja upravnog akta stranci"
+        ]
+      ],
+      "when": [],
+      "out": "thirtyDays",
+      "evidence": "Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu."
+    },
+    {
+      "cite": "čl. 18 st. 3 clause 1",
+      "norm": "fbih/zakon-o-upravnim-sporovima#cl-18-3",
+      "given": [
+        [
+          "claimant",
+          "publicDefender",
+          "nadležnog pravobranioca i ombudsmena"
+        ],
+        [
+          "delivered",
+          true,
+          "ako im je upravni akt dostavljen"
+        ]
+      ],
+      "when": [],
+      "out": "thirtyDays",
+      "evidence": "Rok iz stava 2. ovog člana važi i za nadležnog pravobranioca i ombudsmena kada su ovlašteni za podnošenje tužbe ako im je upravni akt dostavljen"
+    },
+    {
+      "cite": "čl. 18 st. 3 clause 2",
+      "norm": "fbih/zakon-o-upravnim-sporovima#cl-18-3.2",
+      "given": [
+        [
+          "claimant",
+          "publicDefender",
+          "tužbu mogu podnijeti"
+        ],
+        [
+          "delivered",
+          false,
+          "ako im akt nije dostavljen"
+        ]
+      ],
+      "when": [],
+      "out": "sixtyDays",
+      "evidence": "ako im akt nije dostavljen tužbu mogu podnijeti u roku od 60 dana od dana dostavljanja upravnog akta stranci u čiju je korist upravni akt donesen."
+    }
+  ],
+  "readings": [
+    "The 60 days of the attorney and the ombudsman run from delivery to the party in whose favour the act was made; the two limits are compared as limits, whatever day starts them.",
+    "One claim has one time limit, so the two values exclude each other (Outcomes.exact).",
+    "Claims for silence (čl. 20) have no delivered act and are outside the situation."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

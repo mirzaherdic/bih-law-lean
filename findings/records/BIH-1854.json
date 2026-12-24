@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1854",
+  "title": "Administrative dispute against a first-instance ruling of a government, a cantonal assembly or a municipal council: open at once (Zakon o upravnom postupku čl. 222 st. 5–6) vs only against acts of the bodies of čl. 4, which names none of them (Zakon o upravnim sporovima čl. 4, 8)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 6",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Ako protiv prvostepenih rješenja iz ovog člana žalba nije dopuštena, neposredno se može pokrenuti upravni spor kod nadležnog suda."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 5",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Protiv rješenja domova Parlamenta Federacije i zakonodavnog tijela kantona odnosno gradskog i općinskog vijeća, kao i rješenja Vlade Federacije i vlade kantona donesenog u prvom stupnju ne može se izjaviti žalba."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 8 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Upravni spor može se voditi samo protiv upravnog akta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 8 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Upravni akt, u smislu ovog Zakona, jeste akt kojim nadležni organ iz člana 4. ovog Zakona rješava"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Pod pojmom organ, u smislu ovog Zakona, podrazumijevaju se organi uprave i upravne ustanove Federacije i kantona, gradonačelnik i općinski načelnik i gradske i općinske službe za upravu, kao i institucije koje imaju javna ovlaštenja kad u vršenju javnih ovlaštenja rješavaju u upravnim stvarima (u daljnjem tekstu: nadležni organ)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 25 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je akt koji se tužbom osporava nije upravni akt (član 8.);"
+    }
+  ],
+  "explanation": "Who: a party about whose right a municipal council or a government rules in the first instance, and the court. Witness: a municipal council rules on a party's right in an administrative matter. The procedure law excludes an appeal (čl. 222 st. 5) and opens an administrative dispute at once (st. 6). The disputes law allows a dispute only against an 'upravni akt' (čl. 8 st. 1), which is an act of a body of čl. 4 (čl. 8 st. 2); čl. 4 lists administrative bodies and institutions, the mayors, the city and municipal services and institutions with public powers, not councils, assemblies or governments; the court must reject a claim against an act that is no 'upravni akt' (čl. 25 st. 1). Priority: same order and rank; čl. 222 st. 6 is the earlier rule (2/98) and the special one for these rulings, čl. 4 and 8 the later general ones (9/05). If čl. 222 st. 6 is not special, lex posterior settles for the disputes law. Doubts: (1) čl. 11 st. 1 (third item) excludes only what parliaments decide directly on constitutional powers, and st. 2 opens the dispute where they exceeded them; that would be needless if their acts were never 'upravni akti', and speaks for a wider reading of čl. 4; (2) čl. 60 of the disputes law helps only for constitutional rights and again only against a 'nadležni organ'. Related: BIH-0017. Later federal laws that open the dispute against council rulings themselves (Zakon o građevinskom zemljištu 67/05 čl. 24, 48) are special and later, so for their cases nothing is open. Text: corpus/fbih/zakon-o-upravnom-postupku, corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.",
+  "found_in": "MH-1045",
+  "found_at": "2026-12-24"
+}

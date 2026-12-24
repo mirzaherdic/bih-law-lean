@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1853",
+  "title": "Party wrongly told that it may appeal a ruling that cannot be appealed: the time for the claim runs from the ruling rejecting the appeal (Zakon o upravnom postupku čl. 208 st. 7) vs from delivery of the administrative act (Zakon o upravnim sporovima čl. 18 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 208 st. 7",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "ovaj rok joj teče od dana dostavljanja rješenja kojim joj je žalba odbačena, ako stranka nije već prije toga pokrenula upravni spor"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 18 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 25 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je tužba neblagovremena (član 18.), prijevremena (član 10.) ili podnesena od neovlaštenog lica (član 2.);"
+    }
+  ],
+  "explanation": "Who: a party that relied on a wrong instruction on remedies, and the court that receives its claim. Witness: a ruling with no appeal is delivered on 1 March with the instruction that an appeal lies; the party appeals; the ruling rejecting the appeal is delivered on 20 April; the claim against the first ruling is lodged on 5 May. Under čl. 208 st. 7 the time runs from 20 April and the claim is in time; under čl. 18 st. 2 it ran from 1 March, and čl. 25 st. 1 orders the court to reject a late claim. Čl. 18 has no exception for a wrong instruction and the disputes law none elsewhere (čl. 19 st. 3 covers only a claim handed to the wrong body). Priority: same order and rank; čl. 208 st. 7 is the special rule (one kind of party) and earlier (2/98; not among the changes of 48/99 and 61/22), čl. 18 the general and later one (9/05): the principles point opposite ways. Doubts: (1) čl. 208 st. 7 can be read as only completing čl. 18 (when the period starts for a misled party), as the two laws of 1998 were meant to work together, and čl. 208 st. 4 says a wrong instruction may not harm the party; (2) čl. 55 of the disputes law calls in the civil procedure law, whose restoration of time may help the party; that law was not compared. Čl. 208 st. 5 (incomplete instruction: the time runs from the supplemented ruling) is the milder case: the supplemented ruling is itself the act delivered. Text: corpus/fbih/zakon-o-upravnom-postupku (municipal consolidation), corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.",
+  "found_in": "MH-1045",
+  "found_at": "2026-12-24"
+}

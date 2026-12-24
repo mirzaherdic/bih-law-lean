@@ -8391,6 +8391,48 @@
       "known": []
     },
     {
+      "id": "fbih-zus-18",
+      "title": "FBiH Zakon o upravnim sporovima čl. 18 st. 2–3: the time limit for the claim that starts an administrative dispute",
+      "module": "BihLaw.Discovery.FbihZus18",
+      "rules": 3,
+      "features": [
+        {
+          "field": "claimant",
+          "kind": "enum",
+          "values": [
+            "party",
+            "publicDefender"
+          ],
+          "article": "čl. 18 st. 3"
+        },
+        {
+          "field": "delivered",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 18 st. 3"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fpio-140",
       "title": "FBiH Zakon o penzijskom i invalidskom osiguranju čl. 140 st. 2–3: the increase of the statutory pension of earlier beneficiaries, by the date on which they acquired the right",
       "module": "BihLaw.Discovery.Fpio140",

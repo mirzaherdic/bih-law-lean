@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1852",
+  "title": "Court for a dispute over the federal minister's decision on an appeal against a federal forestry inspector: the Supreme Court of the Federation (old FBiH Zakon o šumama čl. 67 st. 3) vs the cantonal court at the seat of the first-instance body (Zakon o upravnim sporovima čl. 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o šumama",
+      "gazette": "Službene novine Federacije BiH 20/02, 29/03, 37/04",
+      "article": "čl. 67 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/13%20boszakon%20o%20sumama.htm",
+      "quote": "Rješenje o žalbi iz stava 2. ovog člana je konačno i protiv njega nije dopuštena žalba, ali se može pokrenuti upravni spor kod Vrhovnog suda Federacije Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Upravne sporove rješava kantonalni sud i to prema sjedištu prvostepenog organa odnosno njegove organizacione jedinice."
+    }
+  ],
+  "explanation": "The shape of BIH-1787 in a law that has since ceased to apply. Who: a forest user whose appeal the federal minister refused, and the court that receives the claim. Čl. 67 st. 3 sends the claim to the Supreme Court; čl. 5 of the disputes law to the cantonal court at the seat of the first-instance body, without an exception. One claim has one competent court. Time: both governed from the first day of application of the disputes law (čl. 78: 30 days after its entry into force, spring 2005) until the forest law ceased to apply after judgment U-26/08 (36/09; corpus notes), so a witness must be dated in that window, e.g. 2007. Priority: same order and rank; čl. 67 is special and earlier (20/02, not changed by 29/03 or 37/04), čl. 5 general and later: the principles point opposite ways. Doubts: as in BIH-1787, the transitional čl. 75 st. 3 speaks for a general takeover by the cantonal courts, and the FBiH law on courts is not in corpus/. Severity low: closed cases only. Text: corpus/fbih/zakon-o-sumama, corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.",
+  "found_in": "MH-1045",
+  "found_at": "2026-12-24"
+}

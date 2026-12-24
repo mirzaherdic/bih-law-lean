@@ -83,6 +83,7 @@ import BihLaw.Discovery.FbihZpu17
 import BihLaw.Discovery.FbihZrr57
 import BihLaw.Discovery.FbihZrsup20
 import BihLaw.Discovery.FbihZuf26
+import BihLaw.Discovery.FbihZus18
 import BihLaw.Discovery.Fpio140
 import BihLaw.Discovery.Fpio81
 import BihLaw.Discovery.HnkOs62

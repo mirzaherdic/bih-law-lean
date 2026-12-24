@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1850",
+  "title": "Time limit for a claim against the Federal Ministry of Finance's second-instance tax ruling: 30 working days (Zakon o Poreznoj upravi čl. 78 st. 2) vs 30 days (Zakon o upravnim sporovima čl. 18 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 78 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "Tužba nadležnom sudu u Federaciji podnosi se u roku od trideset (30) radnih dana od dana prijema rješenja drugostepenog organa."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 18 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 25 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je tužba neblagovremena (član 18.), prijevremena (član 10.) ili podnesena od neovlaštenog lica (član 2.);"
+    }
+  ],
+  "explanation": "Who: a taxpayer whose appeal the Federal Ministry of Finance (second instance, čl. 76 st. 4) refused, and the cantonal court that receives the claim. Witness: the ruling is delivered on 1 June and the claim is lodged on 6 July, 35 calendar days later and within 30 working days. Under čl. 78 st. 2 the claim is in time and the court must take it; under čl. 18 st. 2 with čl. 25 st. 1 it is late and the court must reject it. Up to the 30th calendar day the two laws agree. Priority: same order and rank; čl. 78 is the special rule, and its period dates from 33/02 (2002), before the general law of 2005: lex specialis and lex posterior point opposite ways and neither law names the other. Doubts: (1) 40/10 čl. 41 (2010) changed st. 2, but only the court's name ('Vrhovnom sudu Federacije' became 'nadležnom sudu u Federaciji'); whoever counts the whole paragraph as law of 2010 has a rule both special and later, which settles the conflict for the 30 working days; (2) čl. 78 speaks of a 'tužba nadležnom sudu', not of an 'upravni spor'; a claim against a second-instance administrative ruling is one under čl. 8 and 9 st. 1 of the disputes law. Text: corpus/fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine (amendments applied) and corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.",
+  "found_in": "MH-1045",
+  "found_at": "2026-12-24"
+}

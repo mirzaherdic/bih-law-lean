@@ -12,22 +12,22 @@ Acts: 554 (525 with extracted norms). Techniques: 10. Pairs: 5540.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 10 | 29 | 166 | 126 | 0 | 0 | 0 | 223 | 331 |
-| finite_case | 8 | 29 | 207 | 125 | 1 | 18 | 146 | 20 | 369 |
-| threshold_grid | 11 | 29 | 225 | 91 | 37 | 64 | 90 | 7 | 356 |
-| dead_rule | 12 | 29 | 79 | 253 | 0 | 0 | 14 | 167 | 373 |
-| impossible_duty | 12 | 29 | 80 | 254 | 0 | 0 | 14 | 165 | 375 |
-| definition_defect | 10 | 0 | 104 | 45 | 0 | 0 | 23 | 372 | 159 |
-| gap | 12 | 29 | 80 | 290 | 1 | 0 | 14 | 128 | 411 |
-| temporal_scope | 11 | 29 | 80 | 308 | 0 | 0 | 21 | 105 | 428 |
-| joint_compliance | 10 | 29 | 223 | 126 | 0 | 33 | 133 | 0 | 388 |
+| semantic | 10 | 29 | 165 | 126 | 0 | 0 | 0 | 224 | 330 |
+| finite_case | 8 | 29 | 206 | 125 | 1 | 18 | 146 | 21 | 368 |
+| threshold_grid | 11 | 29 | 224 | 91 | 37 | 64 | 91 | 7 | 355 |
+| dead_rule | 12 | 29 | 78 | 253 | 0 | 0 | 14 | 168 | 372 |
+| impossible_duty | 12 | 29 | 79 | 254 | 0 | 0 | 14 | 166 | 374 |
+| definition_defect | 10 | 0 | 103 | 45 | 0 | 0 | 23 | 373 | 158 |
+| gap | 12 | 29 | 79 | 291 | 1 | 0 | 14 | 128 | 411 |
+| temporal_scope | 11 | 29 | 79 | 308 | 0 | 0 | 21 | 106 | 427 |
+| joint_compliance | 10 | 29 | 222 | 126 | 0 | 33 | 134 | 0 | 387 |
 | amendment_regression | 2 | 0 | 182 | 2 | 0 | 106 | 235 | 27 | 186 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
 | Domain | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| administrative-procedure | 9 | 8 | 19 | 17 | 0 | 4 | 9 | 4 | 53 |
+| administrative-procedure | 9 | 8 | 10 | 18 | 0 | 4 | 11 | 10 | 45 |
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 9 | 0 | 1 | 1 | 2 | 7 | 49 |
 | constitutions | 0 | 24 | 36 | 35 | 0 | 6 | 7 | 12 | 95 |
@@ -58,7 +58,7 @@ Acts: 554 (525 with extracted norms). Techniques: 10. Pairs: 5540.
 | canton-unsko-sanski | 0 | 0 | 9 | 107 | 1 | 9 | 23 | 21 | 116 |
 | canton-zapadnohercegovacki | 21 | 0 | 19 | 51 | 2 | 23 | 67 | 117 | 91 |
 | canton-zenicko-dobojski | 0 | 0 | 10 | 34 | 3 | 10 | 30 | 63 | 44 |
-| fbih | 31 | 104 | 454 | 321 | 7 | 39 | 132 | 222 | 910 |
+| fbih | 31 | 104 | 445 | 322 | 7 | 39 | 134 | 228 | 902 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 29 | 48 | 444 | 320 | 0 | 29 | 107 | 163 | 841 |
 
@@ -336,6 +336,7 @@ Acts: 554 (525 with extracted norms). Techniques: 10. Pairs: 5540.
 | `fbih/zakon-o-sumama` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `fbih/zakon-o-udruzenjima-i-fondacijama` | searched | searched | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine` | partial | partial | not_applicable | partial | partial | searched | partial | partial | unsupported | not_applicable |
+| `fbih/zakon-o-upravnim-sporovima` | searched | searched | not_applicable | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `fbih/zakon-o-upravnom-postupku` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | unsupported |
 | `fbih/zakon-o-zastiti-na-radu` | partial | pending | pending | pending | pending | pending | pending | pending | pending | not_applicable |
 | `fbih/zakon-o-zdravstvenoj-zastiti` | pending | partial | pending | partial | partial | searched | partial | partial | partial | searched |
@@ -540,6 +541,7 @@ Acts: 554 (525 with extracted norms). Techniques: 10. Pairs: 5540.
 - `documentation/screening/mh-1037.json (MH-1037)`
 - `documentation/screening/mh-1040.json (MH-1040)`
 - `documentation/screening/mh-1042.json (MH-1042)`
+- `documentation/screening/mh-1045.json (MH-1045)`
 - `documentation/screening/mh-1053.json (MH-1053)`
 - `documentation/screening/mh-1059.json (MH-1059)`
 - `documentation/screening/mh-1069.json (MH-1069)`
@@ -696,4 +698,4 @@ Acts: 554 (525 with extracted norms). Techniques: 10. Pairs: 5540.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1189.
+Findings named by `searched` entries (new or related): 1201.

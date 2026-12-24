@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **867** · Rejected: **359**
+Certified: **352** (cross-checked: **352**) · Candidates: **878** · Rejected: **359**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -6705,6 +6705,19 @@ Found in MH-1019 while comparing ZUP čl. 11 with čl. 4 of the police officials
   > Izuzetno od odredbe stava (1) ovog člana, objavljeni rezultati posljednjeg popisa stanovništva u Bosni i Hercegovini koristit će se za izračunavanja koja zahtijevaju demografske podatke a potrebna su za izbor delegata u Dom naroda.
 - **Federation of BiH**, Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine, čl. 2 (Službene novine Federacije BiH 81/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm)
   > Uprava policije je federalna uprava u sastavu Federalnog ministarstva
+
+### BIH-1850 · Time limit for a claim against the Federal Ministry of Finance's second-instance tax ruling: 30 working days (Zakon o Poreznoj upravi čl. 78 st. 2) vs 30 days (Zakon o upravnim sporovima čl. 18 st. 2)
+
+Severity: high · Kind: duty conflict · Scope: law vs law
+
+Who: a taxpayer whose appeal the Federal Ministry of Finance (second instance, čl. 76 st. 4) refused, and the cantonal court that receives the claim. Witness: the ruling is delivered on 1 June and the claim is lodged on 6 July, 35 calendar days later and within 30 working days. Under čl. 78 st. 2 the claim is in time and the court must take it; under čl. 18 st. 2 with čl. 25 st. 1 it is late and the court must reject it. Up to the 30th calendar day the two laws agree. Priority: same order and rank; čl. 78 is the special rule, and its period dates from 33/02 (2002), before the general law of 2005: lex specialis and lex posterior point opposite ways and neither law names the other. Doubts: (1) 40/10 čl. 41 (2010) changed st. 2, but only the court's name ('Vrhovnom sudu Federacije' became 'nadležnom sudu u Federaciji'); whoever counts the whole paragraph as law of 2010 has a rule both special and later, which settles the conflict for the 30 working days; (2) čl. 78 speaks of a 'tužba nadležnom sudu', not of an 'upravni spor'; a claim against a second-instance administrative ruling is one under čl. 8 and 9 st. 1 of the disputes law. Text: corpus/fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine (amendments applied) and corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.
+
+- **Federation of BiH**, Zakon o Poreznoj upravi Federacije Bosne i Hercegovine, čl. 78 st. 2 (Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm)
+  > Tužba nadležnom sudu u Federaciji podnosi se u roku od trideset (30) radnih dana od dana prijema rješenja drugostepenog organa.
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 18 st. 2 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu.
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 25 st. 1 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je tužba neblagovremena (član 18.), prijevremena (član 10.) ili podnesena od neovlaštenog lica (član 2.);
 
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
@@ -15282,6 +15295,127 @@ Who: a trade union or employers' association refused by a cantonal ministry of l
 - **Federation of BiH**, Zakon o reprezentativnosti sindikata i udruženja poslodavaca, čl. 1 (Službene novine Federacije BiH 103/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20repre_%20sindi%20i%20udruz_%20poslod-%20bos.pdf)
   > ako drugim zakonom nije drugačije određeno
 
+### BIH-1851 · Court for a dispute over a decision of the Federal Commission for Concessions: the Supreme Court of the Federation (Zakon o koncesijama čl. 20 st. 5) vs the cantonal court at the seat of the first-instance body (Zakon o upravnim sporovima čl. 5)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+The shape of BIH-1787 in another law. Who: a bidder or concessionaire against whom the Commission decides, and the court that receives the claim. Witness: in 2026 the Commission refuses a request and the party brings an administrative dispute; čl. 20 st. 5 sends the claim to the Supreme Court, čl. 5 of the disputes law to the cantonal court at the seat of the first-instance body, without an exception, and leaves the Supreme Court only conflicts of competence and the extraordinary review (čl. 7, 41). One claim has one competent court. Priority: same order and rank; čl. 20 is special and earlier (40/02; 61/06 did not touch it), čl. 5 general and later (9/05): the two principles point opposite ways and neither law names the other. Doubts: (1) the transitional čl. 75 st. 3 of the disputes law moves to the cantonal courts every claim lodged with the Supreme Court after 31. 12. 2003, which speaks for a general takeover; (2) the FBiH law on courts is not in corpus/; (3) the Constitution lets federal laws give the Supreme Court original jurisdiction (čl. IV.C.15 st. 2), so it does not decide; (4) whether the Commission is an 'organ' of čl. 4 (an institution with public powers): čl. 20 st. 5 itself calls the case an administrative dispute. Čl. 36 of the concessions law also names the Supreme Court for disputes over breaches of that law. Text: corpus/fbih/zakon-o-koncesijama, corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.
+
+- **Federation of BiH**, Zakon o koncesijama, čl. 20 st. 5 (Službene novine Federacije BiH 40/02, 61/06) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/37_bos.htm)
+  > Protiv odluke Komisije nije dozvoljena žalba, ali se može pokrenuti upravni spor kod Vrhovnog suda Federacije.
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 5 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Upravne sporove rješava kantonalni sud i to prema sjedištu prvostepenog organa odnosno njegove organizacione jedinice.
+
+### BIH-1853 · Party wrongly told that it may appeal a ruling that cannot be appealed: the time for the claim runs from the ruling rejecting the appeal (Zakon o upravnom postupku čl. 208 st. 7) vs from delivery of the administrative act (Zakon o upravnim sporovima čl. 18 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Who: a party that relied on a wrong instruction on remedies, and the court that receives its claim. Witness: a ruling with no appeal is delivered on 1 March with the instruction that an appeal lies; the party appeals; the ruling rejecting the appeal is delivered on 20 April; the claim against the first ruling is lodged on 5 May. Under čl. 208 st. 7 the time runs from 20 April and the claim is in time; under čl. 18 st. 2 it ran from 1 March, and čl. 25 st. 1 orders the court to reject a late claim. Čl. 18 has no exception for a wrong instruction and the disputes law none elsewhere (čl. 19 st. 3 covers only a claim handed to the wrong body). Priority: same order and rank; čl. 208 st. 7 is the special rule (one kind of party) and earlier (2/98; not among the changes of 48/99 and 61/22), čl. 18 the general and later one (9/05): the principles point opposite ways. Doubts: (1) čl. 208 st. 7 can be read as only completing čl. 18 (when the period starts for a misled party), as the two laws of 1998 were meant to work together, and čl. 208 st. 4 says a wrong instruction may not harm the party; (2) čl. 55 of the disputes law calls in the civil procedure law, whose restoration of time may help the party; that law was not compared. Čl. 208 st. 5 (incomplete instruction: the time runs from the supplemented ruling) is the milder case: the supplemented ruling is itself the act delivered. Text: corpus/fbih/zakon-o-upravnom-postupku (municipal consolidation), corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.
+
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 208 st. 7 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > ovaj rok joj teče od dana dostavljanja rješenja kojim joj je žalba odbačena, ako stranka nije već prije toga pokrenula upravni spor
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 18 st. 2 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu.
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 25 st. 1 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je tužba neblagovremena (član 18.), prijevremena (član 10.) ili podnesena od neovlaštenog lica (član 2.);
+
+### BIH-1854 · Administrative dispute against a first-instance ruling of a government, a cantonal assembly or a municipal council: open at once (Zakon o upravnom postupku čl. 222 st. 5–6) vs only against acts of the bodies of čl. 4, which names none of them (Zakon o upravnim sporovima čl. 4, 8)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: a party about whose right a municipal council or a government rules in the first instance, and the court. Witness: a municipal council rules on a party's right in an administrative matter. The procedure law excludes an appeal (čl. 222 st. 5) and opens an administrative dispute at once (st. 6). The disputes law allows a dispute only against an 'upravni akt' (čl. 8 st. 1), which is an act of a body of čl. 4 (čl. 8 st. 2); čl. 4 lists administrative bodies and institutions, the mayors, the city and municipal services and institutions with public powers, not councils, assemblies or governments; the court must reject a claim against an act that is no 'upravni akt' (čl. 25 st. 1). Priority: same order and rank; čl. 222 st. 6 is the earlier rule (2/98) and the special one for these rulings, čl. 4 and 8 the later general ones (9/05). If čl. 222 st. 6 is not special, lex posterior settles for the disputes law. Doubts: (1) čl. 11 st. 1 (third item) excludes only what parliaments decide directly on constitutional powers, and st. 2 opens the dispute where they exceeded them; that would be needless if their acts were never 'upravni akti', and speaks for a wider reading of čl. 4; (2) čl. 60 of the disputes law helps only for constitutional rights and again only against a 'nadležni organ'. Related: BIH-0017. Later federal laws that open the dispute against council rulings themselves (Zakon o građevinskom zemljištu 67/05 čl. 24, 48) are special and later, so for their cases nothing is open. Text: corpus/fbih/zakon-o-upravnom-postupku, corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.
+
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 222 st. 6 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Ako protiv prvostepenih rješenja iz ovog člana žalba nije dopuštena, neposredno se može pokrenuti upravni spor kod nadležnog suda.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 222 st. 5 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Protiv rješenja domova Parlamenta Federacije i zakonodavnog tijela kantona odnosno gradskog i općinskog vijeća, kao i rješenja Vlade Federacije i vlade kantona donesenog u prvom stupnju ne može se izjaviti žalba.
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 8 st. 1 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Upravni spor može se voditi samo protiv upravnog akta.
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 8 st. 2 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Upravni akt, u smislu ovog Zakona, jeste akt kojim nadležni organ iz člana 4. ovog Zakona rješava
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 4 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Pod pojmom organ, u smislu ovog Zakona, podrazumijevaju se organi uprave i upravne ustanove Federacije i kantona, gradonačelnik i općinski načelnik i gradske i općinske službe za upravu, kao i institucije koje imaju javna ovlaštenja kad u vršenju javnih ovlaštenja rješavaju u upravnim stvarima (u daljnjem tekstu: nadležni organ).
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 25 st. 1 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je akt koji se tužbom osporava nije upravni akt (član 8.);
+
+### BIH-1855 · Administrative dispute against the Kanton Sarajevo Government's decision on founding a school, higher education, adult education or research institution: allowed by the cantonal law (four laws on education and research) vs only against acts of the bodies of čl. 4, which does not name governments (FBiH Zakon o upravnim sporovima čl. 4, 8)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the founder whose request the cantonal Government refuses, and the cantonal court. Witness: the Government refuses its consent to a new higher education institution and the founder brings an administrative dispute within 30 days. The cantonal law allows it. The federal law allows a dispute only against an 'upravni akt' (čl. 8 st. 1), an act of a body of čl. 4 (čl. 8 st. 2); čl. 4 lists administrative bodies and institutions, the mayors, the city and municipal services and institutions with public powers, not the government of a canton; the court must reject a claim against another act (čl. 25 st. 1). The school law opens the dispute against the Assembly's final consent as well. Priority: a cantonal against a federal law; court procedure is federal (Constitution čl. IV.C.3). Doubts: (1) čl. 11 st. 1 (third item) and st. 2 of the federal law presuppose that acts of parliaments can be the object of a dispute, which speaks for a wider reading of čl. 4; (2) FBiH Zakon o upravnom postupku čl. 222 st. 5–6 itself opens the dispute against a cantonal government's first-instance ruling, so a federal norm supports the cantonal one: BIH-1854 decides this one too; (3) whether the consent is an administrative matter at all: the cantonal law says so by opening the dispute. The 30 days agree with čl. 18 st. 2. Text: the cantonal acts and corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.
+
+- **Canton Sarajevo**, Zakon o visokom obrazovanju, čl. 41 st. 4 (Službene novine Kantona Sarajevo 36/22, 28/25) [source](https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf)
+  > Odluka Vlade iz stava (3) ovog člana je konačna, a protiv odluke se može pokrenuti upravni spor pred nadležnim sudom u roku od 30 dana od dana prijema odluke.
+- **Canton Sarajevo**, Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo, čl. 14 st. 7 (Službene novine Kantona Sarajevo 27/24) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf)
+  > Odluka Vlade odnosno Skupštine o izdavanju prethodne odnosno konačne saglasnosti o osnivanju škole je konačna i protiv iste se može pokrenuti upravni spor
+- **Canton Sarajevo**, Zakon o obrazovanju odraslih, čl. 21 st. 9 (Službene novine Kantona Sarajevo 40/15, 40/20) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf)
+  > Protiv odluka Vlade iz st. (4) i (8) ovog člana nije dopuštena žalba, ali se može pokrenuti upravni spor
+- **Canton Sarajevo**, Zakon o naučnoistraživačkoj djelatnosti, čl. 17 st. 8 (Službene novine Kantona Sarajevo 26/16) [source](https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-04/Zakon-o-naucnoistrazivackoj-djelatnosti-26-16.pdf)
+  > Protiv odluke Vlade nije dozvoljena žalba, ali se može pokrenuti upravni spor
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 8 st. 1 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Upravni spor može se voditi samo protiv upravnog akta.
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 8 st. 2 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Upravni akt, u smislu ovog Zakona, jeste akt kojim nadležni organ iz člana 4. ovog Zakona rješava
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 4 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Pod pojmom organ, u smislu ovog Zakona, podrazumijevaju se organi uprave i upravne ustanove Federacije i kantona, gradonačelnik i općinski načelnik i gradske i općinske službe za upravu, kao i institucije koje imaju javna ovlaštenja kad u vršenju javnih ovlaštenja rješavaju u upravnim stvarima (u daljnjem tekstu: nadležni organ).
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 25 st. 1 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je akt koji se tužbom osporava nije upravni akt (član 8.);
+
+### BIH-1856 · Administrative dispute against the Unsko-sanski kanton Government's decision on founding a primary or secondary school or a research institution: allowed by the cantonal law (three laws on education and research) vs only against acts of the bodies of čl. 4, which does not name governments (FBiH Zakon o upravnim sporovima čl. 4, 8)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the founder whose request the cantonal Government refuses, and the cantonal court. Witness: the Government refuses the feasibility study and request for a primary school and the founder brings an administrative dispute within 30 days. The cantonal law allows it. The federal law allows a dispute only against an 'upravni akt' (čl. 8 st. 1), an act of a body of čl. 4 (čl. 8 st. 2); čl. 4 lists administrative bodies and institutions, the mayors, the city and municipal services and institutions with public powers, not the government of a canton; the court must reject a claim against another act (čl. 25 st. 1). Priority: a cantonal against a federal law; court procedure is federal (Constitution čl. IV.C.3). Doubts: (1) čl. 11 st. 1 (third item) and st. 2 of the federal law presuppose that acts of parliaments can be the object of a dispute, which speaks for a wider reading of čl. 4; (2) FBiH Zakon o upravnom postupku čl. 222 st. 5–6 itself opens the dispute against a cantonal government's first-instance ruling, so a federal norm supports the cantonal one: BIH-1854 decides this one too; (3) whether the consent is an administrative matter at all: the cantonal law says so by opening the dispute. The 30 days agree with čl. 18 st. 2. Text: the cantonal acts and corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.
+
+- **Canton Unsko-sanski**, Zakon o osnovnom odgoju i obrazovanju, čl. 44 st. 8 (Službeni glasnik Unsko-sanskog kantona 19/23, 20/24, 5/26) [source](https://www.sluzbeniglasnikusk.com/files/650a05e042994_19.pdf)
+  > Protiv odluke Vlade iz stava (7) ovog člana nije dopuštena žalba, ali se može pokrenuti upravni spor
+- **Canton Unsko-sanski**, Zakon o srednjem obrazovanju, čl. 27 st. 8 (Službeni glasnik Unsko-sanskog kantona 29/25) [source](https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf)
+  > Protiv odluka Vlade iz stava (6) i (7) ovog člana nije dopuštena žalba, ali se može pokrenuti upravni spor
+- **Canton Unsko-sanski**, Zakon o naučnoistraživačkoj djelatnosti, čl. 17 st. 8 (Službeni glasnik Unsko-sanskog kantona 4/21) [source](https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf)
+  > Protiv odluke Vlade nije dozvoljena žalba, ali se može pokrenuti upravni spor
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 8 st. 1 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Upravni spor može se voditi samo protiv upravnog akta.
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 8 st. 2 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Upravni akt, u smislu ovog Zakona, jeste akt kojim nadležni organ iz člana 4. ovog Zakona rješava
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 4 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Pod pojmom organ, u smislu ovog Zakona, podrazumijevaju se organi uprave i upravne ustanove Federacije i kantona, gradonačelnik i općinski načelnik i gradske i općinske službe za upravu, kao i institucije koje imaju javna ovlaštenja kad u vršenju javnih ovlaštenja rješavaju u upravnim stvarima (u daljnjem tekstu: nadležni organ).
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 25 st. 1 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je akt koji se tužbom osporava nije upravni akt (član 8.);
+
+### BIH-1857 · Administrative dispute against the Kanton 10 Government's decision on founding a higher education institution: allowed by the cantonal law (Zakon o visokom obrazovanju čl. 20 st. 6) vs only against acts of the bodies of čl. 4, which does not name governments (FBiH Zakon o upravnim sporovima čl. 4, 8)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the founder whose request the cantonal Government refuses, and the cantonal court. Witness: the Government refuses the request to found a higher education institution and the founder brings an administrative dispute within 30 days. The cantonal law allows it. The federal law allows a dispute only against an 'upravni akt' (čl. 8 st. 1), an act of a body of čl. 4 (čl. 8 st. 2); čl. 4 lists administrative bodies and institutions, the mayors, the city and municipal services and institutions with public powers, not the government of a canton; the court must reject a claim against another act (čl. 25 st. 1). The cantonal law sends the claim to the court at the institution's seat, čl. 5 of the federal law to the cantonal court by the seat of the first-instance body; Kanton 10 has one cantonal court, so for an institution in the canton both name it. Priority: a cantonal against a federal law; court procedure is federal (Constitution čl. IV.C.3). Doubts: (1) čl. 11 st. 1 (third item) and st. 2 of the federal law presuppose that acts of parliaments can be the object of a dispute, which speaks for a wider reading of čl. 4; (2) FBiH Zakon o upravnom postupku čl. 222 st. 5–6 itself opens the dispute against a cantonal government's first-instance ruling, so a federal norm supports the cantonal one: BIH-1854 decides this one too; (3) whether the consent is an administrative matter at all: the cantonal law says so by opening the dispute. The 30 days agree with čl. 18 st. 2. Text: the cantonal acts and corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.
+
+- **Canton 10**, Zakon o visokom obrazovanju, čl. 20 st. 6 (Narodne novine Hercegbosanske županije 9/09) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf)
+  > Protiv odluka Vlade iz stavaka (4) i (5) ovog članka nije dozvoljena žalba, ali se može pokrenuti upravni spor
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 8 st. 1 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Upravni spor može se voditi samo protiv upravnog akta.
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 8 st. 2 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Upravni akt, u smislu ovog Zakona, jeste akt kojim nadležni organ iz člana 4. ovog Zakona rješava
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 4 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Pod pojmom organ, u smislu ovog Zakona, podrazumijevaju se organi uprave i upravne ustanove Federacije i kantona, gradonačelnik i općinski načelnik i gradske i općinske službe za upravu, kao i institucije koje imaju javna ovlaštenja kad u vršenju javnih ovlaštenja rješavaju u upravnim stvarima (u daljnjem tekstu: nadležni organ).
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 25 st. 1 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je akt koji se tužbom osporava nije upravni akt (član 8.);
+
+### BIH-1859 · Refusal or revocation of conditional release by the Federal Commission: neither appeal nor administrative dispute (Zakon o izvršenju krivičnih sankcija čl. 115 st. 1) vs an appeal must be allowed against every first-instance ruling for which the law excludes the dispute (Zakon o upravnom postupku čl. 222 st. 7, čl. 11 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: a prisoner whose request for conditional release the Commission appointed by the federal minister (čl. 110) refuses by a ruling (čl. 113 st. 1), or whose release it revokes (čl. 114). Čl. 115 st. 1 bars both the appeal and the administrative dispute. The procedure law gives a party an appeal against a first-instance ruling, lets a law exclude it only if rights are protected in another way (čl. 11 st. 1), and says an appeal must be allowed against all first-instance rulings for which a law excludes the dispute (čl. 222 st. 7). Witness: the Commission refuses the request and the prisoner appeals within 15 days. The right to ask again after three months (čl. 115 st. 2) is no review of the ruling. Priority: the sanctions law is special and later (čl. 115 as replaced by 42/11 čl. 22), which alone would settle for it; but čl. 2 of the procedure law binds special federal laws to its principles, and čl. 11 stands among them (part I, 'Osnovna načela'). Whether such a clause can bind a later law of equal rank is the point to decide: if not, reject as settled. This is the clash BIH-0017's rejection described (čl. 222 and a law excluding court review). Doubts: (1) čl. 222 st. 7 may speak only to the legislature (BIH-0017); čl. 11 st. 1 speaks to procedures; (2) whether conditional release is an 'upravna stvar' and the Commission a body of čl. 1 of the procedure law: the sanctions law does not mention that law; it speaks of a 'rješenje' and found it necessary to exclude the dispute, while a sentence's execution may be seen as criminal justice; (3) Zakon o upravnim sporovima čl. 60 leaves the prisoner a request for protection of constitutional rights 'ako nije osigurana druga sudska zaštita', perhaps the 'other way' of čl. 11. Text: corpus/fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine, corpus/fbih/zakon-o-upravnom-postupku. Record: documentation/leads/mh-1045-administrative-disputes.md.
+
+- **Federation of BiH**, Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine, čl. 115 st. 1 (Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24) [source](https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf)
+  > Protiv odluka Komisije iz čl. 113. i 114. ovog zakona ne može se izjaviti žalba, niti pokrenuti upravni spor.
+- **Federation of BiH**, Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine, čl. 113 st. 1 (Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24) [source](https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf)
+  > Uvjetni otpust odobrava se, odbija ili odbacuje rješenjem. Rješenje mora biti obrazloženo.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 222 st. 7 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Žalba mora biti dozvoljena protiv svih prvostepenih rješenja u kojima je zakonom isključen upravni spor.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 11 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Samo zakonom može se propisati da u pojedinim upravnim stvarima žalba nije dopuštena, i to ako se na drugi način osigura zaštita prava i zakonitosti.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -20953,6 +21087,53 @@ The BIH-1776 shape. Who: the misdemeanour court or the labour inspectorate and a
   > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
 - **Federation of BiH**, Zakon o radu, čl. 5 (Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24) [source](https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf)
   > Poslodavac, u smislu ovog zakona, je fizičko ili pravno lice koje radniku daje posao na osnovu ugovora o radu.
+
+### BIH-1852 · Court for a dispute over the federal minister's decision on an appeal against a federal forestry inspector: the Supreme Court of the Federation (old FBiH Zakon o šumama čl. 67 st. 3) vs the cantonal court at the seat of the first-instance body (Zakon o upravnim sporovima čl. 5)
+
+Severity: low · Kind: duty conflict · Scope: law vs law
+
+The shape of BIH-1787 in a law that has since ceased to apply. Who: a forest user whose appeal the federal minister refused, and the court that receives the claim. Čl. 67 st. 3 sends the claim to the Supreme Court; čl. 5 of the disputes law to the cantonal court at the seat of the first-instance body, without an exception. One claim has one competent court. Time: both governed from the first day of application of the disputes law (čl. 78: 30 days after its entry into force, spring 2005) until the forest law ceased to apply after judgment U-26/08 (36/09; corpus notes), so a witness must be dated in that window, e.g. 2007. Priority: same order and rank; čl. 67 is special and earlier (20/02, not changed by 29/03 or 37/04), čl. 5 general and later: the principles point opposite ways. Doubts: as in BIH-1787, the transitional čl. 75 st. 3 speaks for a general takeover by the cantonal courts, and the FBiH law on courts is not in corpus/. Severity low: closed cases only. Text: corpus/fbih/zakon-o-sumama, corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.
+
+- **Federation of BiH**, Zakon o šumama, čl. 67 st. 3 (Službene novine Federacije BiH 20/02, 29/03, 37/04) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/13%20boszakon%20o%20sumama.htm)
+  > Rješenje o žalbi iz stava 2. ovog člana je konačno i protiv njega nije dopuštena žalba, ali se može pokrenuti upravni spor kod Vrhovnog suda Federacije Bosne i Hercegovine.
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 5 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Upravne sporove rješava kantonalni sud i to prema sjedištu prvostepenog organa odnosno njegove organizacione jedinice.
+
+### BIH-1858 · Administrative dispute against the Srednjobosanski kanton Government's decision on founding a higher education institution: allowed by the cantonal law (Zakon o visokom obrazovanju čl. 20 st. 7) vs only against acts of the bodies of čl. 4, which does not name governments (FBiH Zakon o upravnim sporovima čl. 4, 8)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the founder whose request the cantonal Government refuses, and the cantonal court. Witness: the Government refuses the study on a public higher education institution (st. 5, čl. 19) and the founder brings an administrative dispute within 30 days. The cantonal law allows it. The federal law allows a dispute only against an 'upravni akt' (čl. 8 st. 1), an act of a body of čl. 4 (čl. 8 st. 2); čl. 4 lists administrative bodies and institutions, the mayors, the city and municipal services and institutions with public powers, not the government of a canton; the court must reject a claim against another act (čl. 25 st. 1). St. 7 names the decisions of st. 4 and 5; the refusal after two negative opinions stands in st. 6, so for it the cantonal law is silent (a slip of numbering, as the sister law of Kanton 10 shows). Priority: a cantonal against a federal law; court procedure is federal (Constitution čl. IV.C.3). Doubts: (1) čl. 11 st. 1 (third item) and st. 2 of the federal law presuppose that acts of parliaments can be the object of a dispute, which speaks for a wider reading of čl. 4; (2) FBiH Zakon o upravnom postupku čl. 222 st. 5–6 itself opens the dispute against a cantonal government's first-instance ruling, so a federal norm supports the cantonal one: BIH-1854 decides this one too; (3) whether the consent is an administrative matter at all: the cantonal law says so by opening the dispute. The 30 days agree with čl. 18 st. 2. Text: the cantonal acts and corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.
+
+- **Canton Srednjobosanski**, Zakon o visokom obrazovanju, čl. 20 st. 7 (Službene novine Srednjobosanskog kantona 4/13) [source](https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2013/Slubene%20novine%20SBK%20br.4%20-%202013.pdf)
+  > Na odluku Vlade Kantona iz stavova (4) i (5) ovoga člana nije dopuštena žalba, ali se može pokrenuti upravni spor
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 8 st. 1 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Upravni spor može se voditi samo protiv upravnog akta.
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 8 st. 2 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Upravni akt, u smislu ovog Zakona, jeste akt kojim nadležni organ iz člana 4. ovog Zakona rješava
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 4 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Pod pojmom organ, u smislu ovog Zakona, podrazumijevaju se organi uprave i upravne ustanove Federacije i kantona, gradonačelnik i općinski načelnik i gradske i općinske službe za upravu, kao i institucije koje imaju javna ovlaštenja kad u vršenju javnih ovlaštenja rješavaju u upravnim stvarima (u daljnjem tekstu: nadležni organ).
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 25 st. 1 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je akt koji se tužbom osporava nije upravni akt (član 8.);
+
+### BIH-1860 · Claims lodged in the 30 days after the Zakon o upravnim sporovima entered into force in 2005: the old law ended on the day of entry into force (čl. 77), the new one applied only 30 days later (čl. 78)
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+The law was published on 16. 2. 2005 (9/05), entered into force on the eighth day after and began to apply 30 days later (čl. 78). The former law (2/98, 8/00) ceased on the day of entry into force (čl. 77). A claim lodged between the two days, e.g. on 7. 3. 2005, met no law in application: which court, which time limit, what procedure. Doubts: (1) čl. 75 st. 3 and 4 have cases before the Supreme Court continued 'prema odredbama ovog Zakona' from the entry into force, which suggests that parts of it were meant to apply at once; (2) a court would in practice have applied one of the two laws to keep the constitutional protection. Severity low: a closed window of 30 days. Text: corpus/fbih/zakon-o-upravnim-sporovima; publication date from the act list. Record: documentation/leads/mh-1045-administrative-disputes.md.
+
+- Intended domain: the decision of courts on the legality of administrative acts in administrative disputes in the Federation (čl. 1)
+- declared in: Zakon o upravnim sporovima, čl. 1
+- Situation with no applicable outcome: a party lodges a claim against a final administrative act on 7. 3. 2005, after the entry into force of the law (eighth day after 16. 2. 2005) and before the first day of its application (30 days later)
+- Provisions read: Zakon o upravnim sporovima čl. 1–78, every provision; čl. 75 and 76 cover only claims and remedies lodged before the entry into force; čl. 55 calls in the civil procedure law only in proceedings under this law; Zakon o upravnom postupku čl. 208, 222, 303–305: opens the dispute but does not regulate it; Constitution čl. IV.C.3, IX.9: court procedure is set by federal laws; earlier laws apply until the Federation adopts its own, which it did in 1998
+- Why not silence or a discretion: No norm leaves the choice of the applicable law to the court; čl. 77 and 78 fix both days, and no residual rule keeps the former law in application until the new one applies.
+
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 1 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > sudovi u upravnim sporovima odlučuju o zakonitosti akata kojima organi uprave i službe za upravu u općini i gradu
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 77 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Danom stupanja na snagu ovog Zakona prestaje da važi Zakon o upravnim sporovima
+- **Federation of BiH**, Zakon o upravnim sporovima, čl. 78 (Službene novine Federacije BiH 9/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm)
+  > Ovaj Zakon stupa na snagu osmog dana od dana objavljivanja u “Službenim novinama Federacije BiH” a počet će se primjenjivati istekom 30 dana od dana stupanja na snagu ovog Zakona.
 
 ## Rejected candidates
 

@@ -1,0 +1,51 @@
+{
+  "id": "BIH-1860",
+  "title": "Claims lodged in the 30 days after the Zakon o upravnim sporovima entered into force in 2005: the old law ended on the day of entry into force (čl. 77), the new one applied only 30 days later (čl. 78)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "sudovi u upravnim sporovima odlučuju o zakonitosti akata kojima organi uprave i službe za upravu u općini i gradu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 77",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Danom stupanja na snagu ovog Zakona prestaje da važi Zakon o upravnim sporovima"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 78",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Ovaj Zakon stupa na snagu osmog dana od dana objavljivanja u “Službenim novinama Federacije BiH” a počet će se primjenjivati istekom 30 dana od dana stupanja na snagu ovog Zakona."
+    }
+  ],
+  "defect": {
+    "domain": "the decision of courts on the legality of administrative acts in administrative disputes in the Federation (čl. 1)",
+    "domain_norm": 1,
+    "situation": "a party lodges a claim against a final administrative act on 7. 3. 2005, after the entry into force of the law (eighth day after 16. 2. 2005) and before the first day of its application (30 days later)",
+    "searched": [
+      "Zakon o upravnim sporovima čl. 1–78, every provision; čl. 75 and 76 cover only claims and remedies lodged before the entry into force; čl. 55 calls in the civil procedure law only in proceedings under this law",
+      "Zakon o upravnom postupku čl. 208, 222, 303–305: opens the dispute but does not regulate it",
+      "Constitution čl. IV.C.3, IX.9: court procedure is set by federal laws; earlier laws apply until the Federation adopts its own, which it did in 1998"
+    ],
+    "not_discretion": "No norm leaves the choice of the applicable law to the court; čl. 77 and 78 fix both days, and no residual rule keeps the former law in application until the new one applies."
+  },
+  "explanation": "The law was published on 16. 2. 2005 (9/05), entered into force on the eighth day after and began to apply 30 days later (čl. 78). The former law (2/98, 8/00) ceased on the day of entry into force (čl. 77). A claim lodged between the two days, e.g. on 7. 3. 2005, met no law in application: which court, which time limit, what procedure. Doubts: (1) čl. 75 st. 3 and 4 have cases before the Supreme Court continued 'prema odredbama ovog Zakona' from the entry into force, which suggests that parts of it were meant to apply at once; (2) a court would in practice have applied one of the two laws to keep the constitutional protection. Severity low: a closed window of 30 days. Text: corpus/fbih/zakon-o-upravnim-sporovima; publication date from the act list. Record: documentation/leads/mh-1045-administrative-disputes.md.",
+  "found_in": "MH-1045",
+  "found_at": "2026-12-24"
+}
