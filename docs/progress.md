@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1255 · BIH-1703 rejected: the FBiH names law (7/12) čl. 13 and čl. 6 settle the pair with Porodični zakon čl. 142 st. 1 as the later rule (`settled_change`, `settled_first`); no finding proved, so no cross-check
 - 2026-12-24 · MH-1253 · Cross-check certifies BIH-1204, BIH-1205 and BIH-1206 (preschool law of Kanton Sarajevo against the state framework law: professional examination, chair of the expert group, parents' participation in the compulsory year)
 - 2026-12-24 · MH-1247 · State traffic law fines: BIH-1680 (narrowed to marked psychoactive medicines), BIH-1681 and BIH-1683 proved once; BIH-1679 rejected (specialis) and BIH-1682 rejected (no collision); two rules added to 'Two fine ranges for one act'
 - 2026-12-24 · MH-1248 · State traffic law: BIH-1685 to 1688 (one breach, two fines), BIH-1689 (licence term over 55 with a health limit) and BIH-1690 (DE holder without C) proved once; BIH-1684 rejected, lex specialis

@@ -90146,7 +90146,7 @@
     "title": "Change of a minor's name where the parents live apart and the other parent does not pay maintenance or cannot be reached: the parent the child lives with decides alone, without the other's consent (FBiH Porodični zakon čl. 142 st. 1) vs only with the other parent's consent or a decision of the guardianship authority (FBiH Zakon o ličnom imenu čl. 13 st. 2–4)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -90179,7 +90179,12 @@
     ],
     "explanation": "Divorced parents; the child, aged 6, lives with one of them. The other parent's address is known, but that parent pays no maintenance and does not consent to a new surname for the child. Under the Family Law the parent the child lives with decides alone on the child's personal interests and the other's consent is not needed. Under the names law the consent is needed: st. 4 lifts it only for an unknown residence and for a parent without legal capacity or parental care, and st. 3 sends a refusal to the guardianship authority. Doubts: (1) the names law is the later one (7/12 after 35/05) and is special for names, which would settle the pair for čl. 13; the Family Law is the narrower one for the case, a parent who lives apart and defaults, and neither law names the other here (the names law čl. 7 cites the Family Law only for adoption); (2) 'zaštiti osobnih … interesa djeteta' may not reach a change of name. Correction 41/05 of the Family Law was not read. Text: the corpus text of the laws; paragraphs of the names law are counted by position. Found in MH-1251 (documentation/leads/mh-1251-fbih-family-law-names.md).",
     "found_in": "MH-1251",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "rejected_reason": "Proved in Lean (MH-1255): BihLaw.Findings.Bih1703.settled_change (Settled, lex posterior), with settled_first for the name given at birth and not_genuine for both pairs. The two laws have one legal order and rank and neither names the other on this point. The names law is later (7/12, in force 2 February 2012; the Family Law 28 June 2005, čl. 142 not amended since), and čl. 142 st. 1 is not the narrower rule: it covers every personal, property and other interest of the child. The names law regulates the change of names (čl. 1), and its čl. 13 st. 4 itself lists when the other parent's consent is not needed; unpaid maintenance is not on the list. If 'osobnih … interesa djeteta' does not reach a change of name, because Family Law čl. 133 has its own rule on the child's name, nothing collides (no_collision_if_names_outside); the text leaves that open and the result does not depend on it. Weighed against it: the Family Law is narrower on the person, a parent who lives apart and defaults. Cut down to names it is still not strictly narrower, because it reaches married parents who live apart (settled_change_names_only); only cut down to unmarried parents as well would the rules point opposite ways (unsettled_if_cut_down), and the article has neither limit. Correction 41/05 of the Family Law was not read.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1703",
+      "theorem": "BihLaw.Findings.Bih1703.settled_change"
+    }
   },
   {
     "id": "BIH-1704",

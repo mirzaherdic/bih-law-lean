@@ -10,6 +10,9 @@ not searched for candidates: MH-1254. Paragraphs of the names law are counted by
 |---|---|---|---|
 | BIH-1703 | Family Law čl. 142 st. 1 vs names law čl. 13 st. 2–4 | permission_conflict | MH-1255 |
 
+**Rejected in MH-1255**: the names law is later and the Family Law's rule is not narrower, so *lex posterior* settles it, also for the name
+given at birth (`BihLaw.Findings.Bih1703.settled_change`, `settled_first`).
+
 The parent the child lives with decides alone when the other parent does not pay maintenance or cannot be reached; the names law then still
 asks for the other's consent or a decision of the guardianship authority. The same pair arises for the name given at birth when the parents
 do not live together (names law čl. 6 st. 1, 4 and 5: alone only if the other is dead, prevented, unknown or of unknown residence). It is not a
