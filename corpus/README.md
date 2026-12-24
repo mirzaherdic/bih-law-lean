@@ -378,7 +378,8 @@ file is in exactly one place.
 | Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) uses these… | `conventions/misdemeanours.md` |
 | Criminal codes (MH-1292, the FBiH Krivični zakon) use these addressees… | `conventions/criminal-law.md` |
 | The FBiH Krivični zakon (MH-1292)… | `notes/fbih.md` |
-| Family law (MH-1251, the FBiH Porodični zakon)… | `conventions/family.md` |
+| Criminal procedure (MH-1293) | `conventions/criminal-procedure.md` |
+| Family law (MH-1251) | `conventions/family.md` |
 | The Izborni zakon BiH numbers its articles per chapter and is cited so… | `notes/state.md` |
 | The state Zakon o ministarstvima i drugim organima uprave BiH (MH-479,… | `notes/state.md` |
 | The state Zakon o osnovama sigurnosti saobraćaja na putevima u BiH (MH-870) | `notes/state.md` |

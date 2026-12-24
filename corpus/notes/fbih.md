@@ -787,7 +787,8 @@ Acts: `fbih/zakon-o-prekrsajima`
 Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
 
 - **Text.** 35/03 with ten amending laws and two corrections applied here, to 74/20; the amendments' literal results that read badly are listed in
-  `meta.json` notes. čl. 144a–144e (house arrest) apply six months after 74/20 entered into force. Norms are not extracted yet.
+  `meta.json` notes. čl. 144a–144e (house arrest) apply six months after 74/20 entered into force. Norms: čl. 1–64 and 162–227 (MH-1293),
+  the rest by MH-1294 to MH-1296; words for the persons in `corpus/conventions/criminal-procedure.md`.
 - **Terms.** The amending laws change the words, not the persons: 'tužilac' = 'tužitelj', 'branilac' = 'branitelj', 'glavna rasprava' = 'glavni pretres',
   'pravosnažan' = 'pravomoćan'. 'Vijeće apelacionog odjeljenja', 'vijeće žalbenog odjeljenja' and 'drugostepeni sud' are the same court.
 - **Use in misdemeanour cases.** Zakon o prekršajima čl. 18 st. 2 applies the chapters it lists, mutatis mutandis and unless it says otherwise itself; st. 3 gives it
@@ -799,6 +800,18 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
 - **Leads, not findings.** čl. 389 cites čl. 298 tač. d) to f), which 9/09 čl. 108 made c) to e) (LINT-00187). čl. 149 st. 4 cites čl. 240 st. 2 (59/14) for a panel's statement ('izjavu kolegija
   tužilaštva'), but since 74/20 čl. 240 st. 2 gives that step to the chief prosecutor. čl. 450 st. 1 speaks of 'the panel
   provided in čl. 25 st. 5' (st. 6 before 9/09 čl. 141), but st. 5 names single judges; the panel is in st. 6. Glava XXVII (juveniles, čl. 361–395) was never repealed in words, though 7/14 regulates the same matter.
+- **Leads of čl. 1–64 and 162–227 (MH-1293), not findings.**
+  - čl. 212 st. 1 (second and third sentence, 9/09 čl. 67) and st. 2 (35/03) regulate the same proposal of mediation twice, almost word for word.
+  - čl. 221 interrupts the proceedings for any mental illness after the offence; čl. 409 st. 1, which it cites, only where the accused cannot take part because of it.
+  - čl. 164 has the fining of a prosecutor reported to the High Judicial and Prosecutorial Council of BiH and that of counsel to the competent bar association;
+    čl. 226 st. 2 names, for the same fine, the Council 'of the Federation' and the Federal Bar Association.
+  - čl. 45 st. 2 c) lets every prosecutor grant immunity 'in accordance with čl. 98', which (as replaced by 74/20) gives that step to the chief prosecutor.
+  - čl. 14 st. 1 has the trial at the latest within one year from the confirmation of the indictment; čl. 151 st. 2 lets detention before the
+    first judgment last up to three years from it (a limit on detention, not a time limit for the trial: may be compatible).
+  - čl. 38 st. 3 lets the court transfer territorial jurisdiction ex officio on the conditions of čl. 35, whose st. 3 speaks of a proposal.
+- **Misdemeanour cases, chapters left out.** Of čl. 1–64 and 162–227, Zakon o prekršajima čl. 18 st. 2 does not list Glava II (čl. 21), IV Odjeljak 1, 4 and 5
+  (čl. 24–25, 34–38), VI (čl. 45–52), XIII (čl. 177–181), XV (čl. 192–198) and XVIII (čl. 219–227): a norm of theirs is not a norm of misdemeanour
+  proceedings by that reference. Restoration to the previous state (čl. 174–176) is in Glava XII, which it lists, beside its own čl. 93–95 (three months, no eight days).
 
 ## Zakon o dugu, zaduživanju i garancijama u Federaciji BiH (MH-1081)
 
