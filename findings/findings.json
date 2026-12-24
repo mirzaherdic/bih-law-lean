@@ -112454,5 +112454,451 @@
     "explanation": "Who: the police. Witness: a person whom the court ordered to be detained, or who is being pursued after a finished offence, goes into a faculty building; the rector does not approve the entry. The federal law lets the officer go in; the state law gives no access, and its exception covers only preventing an offence or stopping one that is under way. The state law has no exception for a court order either, so a search ordered under čl. 67 meets the same bar. Seven other cantonal laws repeat the state rule and those of Kanton Sarajevo (čl. 11) and Unsko-sanski kanton (čl. 9) add an exception for a court order; they are not separate pairs. Doubts: (1) the state law sets principles of higher education and may not have been meant to limit criminal procedure, a field of the entity here; (2) the exception for 'zaustavljanje izvršenja' may be read to include the pursuit that follows at once. Found in MH-1298 (documentation/screening/mh-1298.json).",
     "found_in": "MH-1298",
     "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2166",
+    "title": "Single prison sentence for joined offences: heavier than each sentence determined, below their sum and at most 20 years, in full years and months (FBiH Krivični zakon čl. 54 st. 2 tač. b, čl. 43 st. 1 and 2): no such sentence for 20 years and two years, nor for one year and one month",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 54 st. 2 tač. b",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+        "quote": "ako je za krivična djela u stjecaju sud utvrdio kazne zatvora, jedinstvena kazna zatvora mora biti veća od svake pojedine utvrđene kazne, ali ne smije dostignuti zbir utvrđenih kazni niti prijeći dvadeset godina;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 43 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+        "quote": "Kazna zatvora ne može biti kraća od 30 dana ni duža od 20 godina."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 43 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+        "quote": "Kazna zatvora izriče se na pune godine i mjesece, a do šest mjeseci i na pune dane."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 54 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+        "quote": "sud će najprije utvrditi kazne za svako od tih krivičnih djela, pa će za sva krivična djela izreći jedinstvenu kaznu dugotrajnog zatvora, jedinstvenu kaznu zatvora ili jedinstvenu novčanu kaznu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 54 st. 2 tač. c",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+        "quote": "ako je za dva ili više krivičnih djela počinjenih u sticaju utvrdio kazne zatvora u trajanju dužem od deset godina, sud može izreći jedinstvenu kaznu dugotrajnog zatvora koja ne smije dosegnuti zbir pojedinačnih kazni zatvora;"
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "One person is tried for two offences; the court determines 20 years of prison for the first and two years for the second.",
+      "why_impossible": "the single sentence must be longer than 20 years to exceed the first and may not be longer than 20 years; long-term imprisonment under item c) needs two sentences of more than ten years"
+    },
+    "explanation": "Who: a court that sentences one person for several offences at once (čl. 54 st. 1), or that adds a new sentence to an earlier one (čl. 56 st. 1, čl. 64 st. 3). Item b) binds it to three bounds: more than each sentence determined, less than their sum, at most 20 years. Witness 1: 20 years (the longest prison sentence, čl. 43 st. 1) for one offence and two years for another. More than 20 years is needed and more than 20 is forbidden. Item c) (long-term imprisonment, since 42/10) is open only where two or more sentences exceed ten years, so it does not help. Witness 2, more common: one year and one month. The single sentence must lie between 12 and 13 months, but over six months prison is imposed only in full months (čl. 43 st. 2). Doubts: (1) a court will probably impose 20 years, or absorb the smaller sentence, but the text says 'mora biti veća'; (2) in witness 2 the court could determine the second sentence in days or at another length, but item b) applies to the sentences once determined; (3) witness 1 needs no reading of čl. 43 st. 2 and is the safer one to formalize. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+    "found_in": "MH-1305",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2167",
+    "title": "Single long-term imprisonment for joined offences: heavier than each sentence determined but at most 45 years (FBiH Krivični zakon čl. 54 st. 2 tač. a): impossible where 45 years, the longest sentence, is determined for one of them (čl. 43b st. 1)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 54 st. 2 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+        "quote": "ako je za krivična djela u sticaju sud utvrdio kazne dugotrajnog zatvora ili dugotrajnog zatvora i zatvora, jedinstvena kazna dugotrajnog zatvora mora biti veća od svake pojedine utvrđene kazne, ali ne smije prijeći 45 godina;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 43b st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+        "quote": "može se propisati kazna dugotrajnog zatvora u trajanju od 21 do 45 godina."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "One person is tried for two offences; the court determines 45 years of long-term imprisonment for the first and five years of prison for the second.",
+      "why_impossible": "the single sentence must be more than 45 years to exceed the first and may not be more than 45 years"
+    },
+    "explanation": "Who: a court that sentences one person for several offences, at least one with long-term imprisonment. Since 42/10 the single sentence must exceed each sentence determined and may not exceed 45 years; before, the long-term sentence alone was imposed. Where 45 years is determined for one offence and any sentence for another, nothing is both above 45 and at most 45. The case is rare: it needs the longest sentence of all. Same shape as the finding on item b). Doubts: (1) a court will impose 45 years; (2) long-term imprisonment may be laid down only beside another punishment (čl. 43b st. 2), but nothing stops a court from determining 45 years. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+    "found_in": "MH-1305",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2168",
+    "title": "Fine of a legal person for an offence that caused damage or brought a gain: up to ten or twenty times that amount (FBiH Krivični zakon čl. 148 st. 1 and 2) vs at most 5,000,000 KM or twice the amount (čl. 136 st. 1 and 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 148 st. 1",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+        "quote": "Za krivična djela s propisanom novčanom kaznom ili kaznom zatvora do tri godine, pravna će se osoba kazniti novčanom kaznom do 850.000 KM ili do deseterostrukog iznosa štete prouzrokovane ili imovinske koristi pribavljene krivičnim djelom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 136 st. 2",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+        "quote": "Ako je krivičnim djelom pravne osobe drugom prouzrokovana imovinska šteta ili je pribavljena protupravna imovinska korist, najveća mjera izrečene novčane kazne može iznositi dvostruki iznos te štete odnosno koristi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 136 st. 1",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+        "quote": "Novčana kazna koja se izriče pravnoj osobi ne može biti manja od 5.000 KM niti veća od 5.000.000 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 148 st. 2",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+        "quote": "Za krivična djela s propisanom kaznom zatvora preko tri godine, pravna će se osoba kazniti novčanom kaznom najmanje 2.500.000 KM ili do dvadeseterostrukog iznosa štete prouzrokovane ili imovinske koristi pribavljene krivičnim djelom."
+      }
+    ],
+    "explanation": "Who: a company convicted of an offence, and the court that fines it. Witness: an offence punishable by up to three years that brought the company 1,000,000 KM. Čl. 148 st. 1 allows a fine up to ten times the gain, 10,000,000 KM. Čl. 136 forbids it on either of its paragraphs: more than 5,000,000 KM (st. 1) and more than twice the gain, 2,000,000 KM (st. 2). A fine of 8,000,000 KM is allowed by the one and barred by the other. For offences with more than three years čl. 148 st. 2 goes up to twenty times. Both articles are in the wording of 36/03. Doubts, for the certifying session: (1) each paragraph of čl. 148 names a kind of offence and čl. 136 none, so either paragraph alone looks like the special rule; but st. 1 and 2 together cover every offence, and if they prevailed the multiple of čl. 136 st. 2 would never apply; (2) čl. 136 could be read as the general bounds within which čl. 148 sets the penalties, which also makes the ten- and twentyfold limits idle above twice the amount; (3) whether st. 2 raises the ceiling of st. 1 or lowers it: the witness exceeds both. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+    "found_in": "MH-1305",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2169",
+    "title": "Ban on a court admonition for military persons 'za krivična djela protiv oružanih snaga Federacije' (FBiH Krivični zakon čl. 61 st. 5): the chapter with those offences was deleted by 42/10",
+    "kind": "dead_rule",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 61 st. 5",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+        "quote": "Sudska se opomena ne može izreći vojnim osobama za krivična djela protiv oružanih snaga Federacije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 2 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+        "quote": "Vojna osoba, u smislu ovog Zakona, je profesionalna vojna osoba i osoba u rezervnom sastavu dok je na službi u Oružanim snagama Bosne i Hercegovine, u skladu sa Zakonom o službi u Oružanim snagama Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 21",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+        "quote": "Krivično djelo jeste protupravno djelo koje je zakonom propisano kao krivično djelo, čija su obilježja propisana zakonom i za koje je zakonom propisana krivičnopravna sankcija."
+      }
+    ],
+    "defect": {
+      "rule_norm": 1,
+      "condition": "za krivična djela protiv oružanih snaga Federacije",
+      "why_unsatisfiable": "no law read here lays down an offence against the armed forces of the Federation since 42/10 čl. 69 deleted chapter XXXIII (čl. 399 to 418), and only an act laid down by law is an offence (čl. 21)"
+    },
+    "explanation": "Čl. 61 st. 5 excludes the court admonition for one group of offences: those against the armed forces of the Federation, chapter XXXIII of this law (čl. 399 to 418). 42/10 čl. 69 deleted that chapter, and čl. 1 of the same law made a 'vojna osoba' a member of the Armed Forces of BiH. An offence must be laid down by law (čl. 21), and no provision of the Krivični zakon now lays down one against the armed forces of the Federation; the word search over the act finds only offences of the chapters on the constitutional order and on public order. So the ban has no case left. Doubts: (1) an offence committed before 42/10 is judged by the law of that time unless the later one is milder (čl. 5), so the ban may still matter as part of the old law, not of this one; (2) čl. 14 st. 1 extends the general part to offences in other laws of the Federation: none against its armed forces is in corpus/, but not every law is; (3) the practical effect is nil. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+    "found_in": "MH-1305",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2170",
+    "title": "Criminal proceedings against a company before the courts of the Federation: under the criminal procedure law of BiH (FBiH Krivični zakon čl. 126 st. 4) vs under the criminal procedure law of the Federation, which has a chapter on legal persons (Zakon o krivičnom postupku FBiH čl. 2 st. 3, čl. 1, čl. 408)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 126 st. 4",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+        "quote": "Krivični postupak protiv privrednih društava vodi se po odredbama Zakona o krivičnom postupku Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 2 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Krivičnopravnu sankciju može učinitelju krivičnog djela izreći samo nadležan sud, odnosno sud kome je Sud Bosne i Hercegovine prenio vođenje postupka, u postupku koji je pokrenut i proveden po ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ovim zakonom utvrđuju se pravila krivičnog postupka po kojima su dužni postupati općinski sudovi, kantonalni sudovi i Vrhovni sud Federacije Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 21 tač. i",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "“pravne osobe” su osobe koje su kao takve definirane u KZFBiH, uključujući: korporacije, preduzeća, udruženja i ortakluka i druge pravne osobe,"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 408",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako drugačije nije određeno, u krivičnom postupku protiv pravne osobe shodno se primjenjuju odgovarajuće odredbe ovog zakona, čak i u slučaju ako se postupak vodi samo protiv pravne osobe."
+      }
+    ],
+    "explanation": "Who: a company charged with an offence before a municipal or cantonal court. The Krivični zakon sends the proceedings to the procedure law of the state. The Federation's own procedure law says its rules bind the municipal, cantonal and Supreme Court in criminal matters (čl. 1), allows a sanction only in proceedings brought and conducted under it (čl. 2 st. 3), and has a chapter for legal persons (čl. 396 to 408), whom it defines to include corporations and enterprises (čl. 21 item i). Proceedings cannot be conducted under both. Where a person and a company are tried together (čl. 396, the rule), one trial would follow two laws. Both laws entered into force on 1 August 2003, so neither is later; the printed text of 36/03 at the Prosecutor's Office of BiH has the same st. 4. Doubts, for the certifying session: (1) companies are only some legal persons, so čl. 126 st. 4 is narrower and may prevail as the special rule; against it, the procedure law names corporations and enterprises itself, and little would be left of its chapter; (2) čl. 408 begins 'ako drugačije nije određeno', which may yield to čl. 126 st. 4 (or may mean only the chapter itself); čl. 1 and čl. 2 st. 3 have no such words; (3) st. 4 looks like a slip taken over from the state code. The state procedure law was not compared. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine, corpus/fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+    "found_in": "MH-1305",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2171",
+    "title": "Taking objects from a person not found guilty: 'oduzet će se' where public safety and morals require it (Zakon o krivičnom postupku FBiH čl. 412 st. 1) vs no criminal sanction, which forfeiture is, against a person not guilty (FBiH Krivični zakon čl. 4a, čl. 6, čl. 71)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 412 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2009/zakoni/6bos.htm",
+        "quote": "Predmeti koji se po KZFBiH moraju oduzeti oduzet će se i kad se krivični postupak ne završi presudom kojom se optuženi proglašava krivim, ako to zahtijevaju interesi opće sigurnosti i interesi morala o čemu se donosi posebno rješenje."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 4a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+        "quote": "Niko ne može biti kažnjen niti se prema njemu mogu izreći druge krivičnopravne sankcije, ako nije kriv za počinjeno krivično djelo."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 6",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+        "quote": "Krivičnopravne sankcije jesu: kazne, mjere upozorenja, sigurnosne mjere i odgojne mjere."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 71",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+        "quote": "Učiniteljima krivičnih djela mogu se izreći ove sigurnosne mjere:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 78 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/19.html",
+        "quote": "Predmeti iz stava 1. ovog člana bit će oduzeti i kad nisu vlasništvo učinitelja, ali time se ne dira u prava trećih osoba na naknadu štete od učinitelja."
+      }
+    ],
+    "explanation": "Who: an accused who is acquitted because they were not guilty, for example acting in an unavoidable mistake of fact (čl. 39 st. 1), and whose objects were used in the act. The procedure law has the court take objects that the Krivični zakon says must be taken even though nobody is found guilty. In the Krivični zakon taking objects is a security measure (čl. 71 item e, čl. 78) and security measures are criminal sanctions (čl. 6), and since 42/10 no criminal sanction may be imposed on a person who is not guilty (čl. 4a). Priority: neither rule's cases contain the other's. Čl. 412 also covers proceedings that end without a decision on guilt (death, limitation), čl. 4a every sanction. Both laws entered into force on 1 August 2003; čl. 4a itself came in 2010. Doubts: (1) the taking under čl. 412 may be a preventive measure on the object and not a sanction 'against' the person; čl. 194 st. 3 and 4 of the procedure law keep the 'mjera sigurnosti oduzimanja predmeta' of a judgment apart from the decision under čl. 412; (2) an acquitted person may not be an 'učinitelj', so nothing 'must be taken' under čl. 78 and čl. 412 would not apply to them. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine, corpus/fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+    "found_in": "MH-1305",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2172",
+    "title": "Suspended sentence not revoked a year after the probation time: the court 'će donijeti rješenje' establishing its deletion (Zakon o krivičnom postupku FBiH čl. 424) vs no deletion while a security measure lasts, new proceedings run, or at all for offences of sexual abuse of a child (FBiH Krivični zakon čl. 125 st. 4, 5 and 6)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 424",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako uvjetna osuda ne bude opozvana ni poslije jedne godine od dana proteka vremena provjeravanja, sud će donijeti rješenje kojim se utvrđuje brisanje uvjetne osude."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 125 st. 6",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+        "quote": "Osuda se ne može brisati iz kaznene evidencije dok traje primjena mjera sigurnosti niti dok oduzimanje imovinske koristi pribavljene krivičnim djelom nije potpuno izvršeno."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 125 st. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+        "quote": "Osuda se ne može brisati iz kaznene evidencije dok traje krivični postupak za novo krivično djelo."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 125 st. 4",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_FBiH_izmjene_i_dopune_58_25_bos.pdf",
+        "quote": "Osuda na kaznu dugotrajnog zatvora i osuda zbog krivičnih djela spolnog zlostavljanja i iskorištavanje djeteta te krivičnih djela trgovina ljudima i organizirana trgovina ljudima učinjenih na štetu djeteta se ne briše."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 62 st. 6",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+        "quote": "Sigurnosne mjere, izrečene uz uvjetnu osudu, izvršavaju se."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 76 st. 2",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+        "quote": "u trajanju koje ne može biti kraće od jedne niti duže od deset godina"
+      }
+    ],
+    "explanation": "Who: a person with a suspended sentence, the court that imposed it, and the body that keeps the criminal record. Witness: a suspended sentence with two years of probation and, beside it, a ban on an occupation for eight years (čl. 76 st. 2 allows up to ten, čl. 62 st. 6 has it carried out). Three years after the judgment the sentence was not revoked: čl. 424 has the court establish its deletion. Čl. 125 st. 6 forbids deletion while the security measure lasts, five more years. The same happens where proceedings for a new offence are running (st. 5), and for good where the suspended sentence was for sexual abuse of a child (st. 4, 58/25). Deletion makes the person count as not convicted (čl. 125 st. 7) and ends the legal consequences, so it matters who prevails. Priority: čl. 424 covers only suspended sentences and čl. 125 st. 4 to 6 only some cases of all convictions, so neither is the special rule; both laws entered into force on 1 August 2003 (čl. 125 in its present wording is of 42/10 and 58/25). Doubts: (1) čl. 424 speaks of a ruling that 'establishes' deletion, so a court may read it as declaring only what čl. 125 has brought about, and refuse it where st. 4 to 6 stand in the way; its own words name one condition, that the sentence was not revoked; (2) if the present čl. 125 counts as the later rule, it prevails and the pair is settled. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine, corpus/fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+    "found_in": "MH-1305",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2173",
+    "title": "Limitation of execution of the ban on approaching the victim and of removal from the household (FBiH Krivični zakon čl. 78a, 78b, added by 58/25): čl. 18 sets the period for each other security measure and none for these two",
+    "kind": "gap",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 19 st. 6",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+        "quote": "Odredbe st. od 2. do 5. ovog člana primjenjuju se i na zastarjelost izvršenja sigurnosnih mjera."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 18 st. 2",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+        "quote": "Zastarjelost izvršenja sigurnosne mjere obaveznog psihijatrijskog liječenja, sigurnosne mjere obaveznog liječenja od ovisnosti i sigurnosne mjere oduzimanja predmeta nastupa kad protekne pet godina od dana pravosnažnosti odluke kojom su te mjere izrečene."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 18 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+        "quote": "Zastarjelost izvršenja sigurnosne mjere zabrane vršenja poziva, aktivnosti ili funkcija i sigurnosne mjere zabrane upravljanja prijevoznim sredstvom nastupa kad protekne onoliko vremena koliko je sud odredio za trajanje te mjere."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 78a st. 3",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_FBiH_izmjene_i_dopune_58_25_bos.pdf",
+        "quote": "Sigurnosna mjera zabrane približavanja i komunikacije sa žrtvom može se izreći u trajanju koje ne može biti kraće od šest mjeseci ni duže od pet godina"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 78b st. 2",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_FBiH_izmjene_i_dopune_58_25_bos.pdf",
+        "quote": "Sigurnosna mjera udaljenja iz domaćinstva može se izreći u trajanju koje ne može biti kraće od šest mjeseci ni duže od pet godina"
+      }
+    ],
+    "defect": {
+      "domain": "limitation of the execution of security measures (čl. 18 and 19)",
+      "domain_norm": 1,
+      "situation": "A ban on approaching the victim for two years, imposed by a final judgment, was never carried out; three years later the question is whether it still may be.",
+      "searched": [
+        "Krivični zakon čl. 15–20, 71–78b, 146",
+        "Krivični zakon čl. 110–112, 120",
+        "58/25 čl. 17–19 (as applied in the corpus) and čl. 419–421",
+        "Zakon o krivičnom postupku čl. 192–195, 409–427"
+      ],
+      "not_discretion": "No provision leaves the period to the court. Čl. 18 lists measures one by one and has no residual clause; čl. 17, which begins 'ako nije drukčije propisano', speaks of punishments only; čl. 19 st. 5 depends on a period laid down by law."
+    },
+    "explanation": "Who: a person on whom one of the two new measures was imposed but not carried out, and the bodies that carry it out. The law governs the limitation of execution of security measures: čl. 18 (its heading names them) gives a period for each of the five measures it had, and čl. 19 st. 5 with st. 6 ends every limitation at twice 'the time the law lays down'. 58/25 added two measures to čl. 71 and did not touch čl. 18, so for them no time is laid down, and čl. 19 st. 5 has nothing to double. Doubts: (1) silence may mean that execution never becomes time-barred, which would itself be an outcome; (2) both measures have a fixed length like the bans of čl. 18 st. 3, and a court could apply that rule by analogy; in favour of the convicted person this is not barred. A gap can not be certified. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+    "found_in": "MH-1305",
+    "found_at": "2026-12-24"
   }
 ]

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2171",
+  "title": "Taking objects from a person not found guilty: 'oduzet će se' where public safety and morals require it (Zakon o krivičnom postupku FBiH čl. 412 st. 1) vs no criminal sanction, which forfeiture is, against a person not guilty (FBiH Krivični zakon čl. 4a, čl. 6, čl. 71)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 412 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2009/zakoni/6bos.htm",
+      "quote": "Predmeti koji se po KZFBiH moraju oduzeti oduzet će se i kad se krivični postupak ne završi presudom kojom se optuženi proglašava krivim, ako to zahtijevaju interesi opće sigurnosti i interesi morala o čemu se donosi posebno rješenje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 4a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+      "quote": "Niko ne može biti kažnjen niti se prema njemu mogu izreći druge krivičnopravne sankcije, ako nije kriv za počinjeno krivično djelo."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 6",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+      "quote": "Krivičnopravne sankcije jesu: kazne, mjere upozorenja, sigurnosne mjere i odgojne mjere."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 71",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+      "quote": "Učiniteljima krivičnih djela mogu se izreći ove sigurnosne mjere:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 78 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/19.html",
+      "quote": "Predmeti iz stava 1. ovog člana bit će oduzeti i kad nisu vlasništvo učinitelja, ali time se ne dira u prava trećih osoba na naknadu štete od učinitelja."
+    }
+  ],
+  "explanation": "Who: an accused who is acquitted because they were not guilty, for example acting in an unavoidable mistake of fact (čl. 39 st. 1), and whose objects were used in the act. The procedure law has the court take objects that the Krivični zakon says must be taken even though nobody is found guilty. In the Krivični zakon taking objects is a security measure (čl. 71 item e, čl. 78) and security measures are criminal sanctions (čl. 6), and since 42/10 no criminal sanction may be imposed on a person who is not guilty (čl. 4a). Priority: neither rule's cases contain the other's. Čl. 412 also covers proceedings that end without a decision on guilt (death, limitation), čl. 4a every sanction. Both laws entered into force on 1 August 2003; čl. 4a itself came in 2010. Doubts: (1) the taking under čl. 412 may be a preventive measure on the object and not a sanction 'against' the person; čl. 194 st. 3 and 4 of the procedure law keep the 'mjera sigurnosti oduzimanja predmeta' of a judgment apart from the decision under čl. 412; (2) an acquitted person may not be an 'učinitelj', so nothing 'must be taken' under čl. 78 and čl. 412 would not apply to them. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine, corpus/fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+  "found_in": "MH-1305",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "BIH-2169",
+  "title": "Ban on a court admonition for military persons 'za krivična djela protiv oružanih snaga Federacije' (FBiH Krivični zakon čl. 61 st. 5): the chapter with those offences was deleted by 42/10",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 61 st. 5",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+      "quote": "Sudska se opomena ne može izreći vojnim osobama za krivična djela protiv oružanih snaga Federacije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 2 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+      "quote": "Vojna osoba, u smislu ovog Zakona, je profesionalna vojna osoba i osoba u rezervnom sastavu dok je na službi u Oružanim snagama Bosne i Hercegovine, u skladu sa Zakonom o službi u Oružanim snagama Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 21",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+      "quote": "Krivično djelo jeste protupravno djelo koje je zakonom propisano kao krivično djelo, čija su obilježja propisana zakonom i za koje je zakonom propisana krivičnopravna sankcija."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "za krivična djela protiv oružanih snaga Federacije",
+    "why_unsatisfiable": "no law read here lays down an offence against the armed forces of the Federation since 42/10 čl. 69 deleted chapter XXXIII (čl. 399 to 418), and only an act laid down by law is an offence (čl. 21)"
+  },
+  "explanation": "Čl. 61 st. 5 excludes the court admonition for one group of offences: those against the armed forces of the Federation, chapter XXXIII of this law (čl. 399 to 418). 42/10 čl. 69 deleted that chapter, and čl. 1 of the same law made a 'vojna osoba' a member of the Armed Forces of BiH. An offence must be laid down by law (čl. 21), and no provision of the Krivični zakon now lays down one against the armed forces of the Federation; the word search over the act finds only offences of the chapters on the constitutional order and on public order. So the ban has no case left. Doubts: (1) an offence committed before 42/10 is judged by the law of that time unless the later one is milder (čl. 5), so the ban may still matter as part of the old law, not of this one; (2) čl. 14 st. 1 extends the general part to offences in other laws of the Federation: none against its armed forces is in corpus/, but not every law is; (3) the practical effect is nil. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+  "found_in": "MH-1305",
+  "found_at": "2026-12-24"
+}

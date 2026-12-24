@@ -30,6 +30,10 @@ import BihLaw.Discovery.BpkZvo108
 import BihLaw.Discovery.BpkZvo75
 import BihLaw.Discovery.BrckoStatut33
 import BihLaw.Discovery.FbihIgreOdobrenje
+import BihLaw.Discovery.FbihKz125
+import BihLaw.Discovery.FbihKz148
+import BihLaw.Discovery.FbihKz18
+import BihLaw.Discovery.FbihKz46
 import BihLaw.Discovery.FbihNaputakSume47
 import BihLaw.Discovery.FbihPbu145
 import BihLaw.Discovery.FbihPkp92

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2170",
+  "title": "Criminal proceedings against a company before the courts of the Federation: under the criminal procedure law of BiH (FBiH Krivični zakon čl. 126 st. 4) vs under the criminal procedure law of the Federation, which has a chapter on legal persons (Zakon o krivičnom postupku FBiH čl. 2 st. 3, čl. 1, čl. 408)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 126 st. 4",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+      "quote": "Krivični postupak protiv privrednih društava vodi se po odredbama Zakona o krivičnom postupku Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 2 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Krivičnopravnu sankciju može učinitelju krivičnog djela izreći samo nadležan sud, odnosno sud kome je Sud Bosne i Hercegovine prenio vođenje postupka, u postupku koji je pokrenut i proveden po ovom zakonu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ovim zakonom utvrđuju se pravila krivičnog postupka po kojima su dužni postupati općinski sudovi, kantonalni sudovi i Vrhovni sud Federacije Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 21 tač. i",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "“pravne osobe” su osobe koje su kao takve definirane u KZFBiH, uključujući: korporacije, preduzeća, udruženja i ortakluka i druge pravne osobe,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 408",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako drugačije nije određeno, u krivičnom postupku protiv pravne osobe shodno se primjenjuju odgovarajuće odredbe ovog zakona, čak i u slučaju ako se postupak vodi samo protiv pravne osobe."
+    }
+  ],
+  "explanation": "Who: a company charged with an offence before a municipal or cantonal court. The Krivični zakon sends the proceedings to the procedure law of the state. The Federation's own procedure law says its rules bind the municipal, cantonal and Supreme Court in criminal matters (čl. 1), allows a sanction only in proceedings brought and conducted under it (čl. 2 st. 3), and has a chapter for legal persons (čl. 396 to 408), whom it defines to include corporations and enterprises (čl. 21 item i). Proceedings cannot be conducted under both. Where a person and a company are tried together (čl. 396, the rule), one trial would follow two laws. Both laws entered into force on 1 August 2003, so neither is later; the printed text of 36/03 at the Prosecutor's Office of BiH has the same st. 4. Doubts, for the certifying session: (1) companies are only some legal persons, so čl. 126 st. 4 is narrower and may prevail as the special rule; against it, the procedure law names corporations and enterprises itself, and little would be left of its chapter; (2) čl. 408 begins 'ako drugačije nije određeno', which may yield to čl. 126 st. 4 (or may mean only the chapter itself); čl. 1 and čl. 2 st. 3 have no such words; (3) st. 4 looks like a slip taken over from the state code. The state procedure law was not compared. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine, corpus/fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+  "found_in": "MH-1305",
+  "found_at": "2026-12-24"
+}

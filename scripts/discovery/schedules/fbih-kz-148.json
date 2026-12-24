@@ -1,0 +1,97 @@
+{
+ "act_dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+ "act": "Krivični zakon Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+ "version": "36/03 with every amending act to 58/25 applied here (no official consolidated text)",
+ "id": "fbih-kz-148",
+ "module": "FbihKz148",
+ "title": "FBiH Krivični zakon čl. 148 st. 1 and 2: fixed amounts of the fine for a legal person, by the prison laid down for the offence",
+ "situation": {
+  "name": "Offence",
+  "doc": "An offence of a legal person, by the highest prison laid down for it (0: a fine only)."
+ },
+ "measures": [
+  {
+   "field": "years",
+   "name": "propisana kazna zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 148 st. 1",
+    "quote": "kaznom zatvora do tri godine"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Fine",
+  "doc": "the fixed-amount alternative of the fine",
+  "values": [
+   {
+    "ctor": "to850",
+    "label": "novčanom kaznom do 850.000 KM"
+   },
+   {
+    "ctor": "from2500",
+    "label": "novčanom kaznom najmanje 2.500.000 KM"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every offence of a legal person",
+  "evidence": {
+   "article": "čl. 148 st. 1",
+   "quote": "pravna će se osoba kazniti novčanom kaznom"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 148 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-148-1",
+   "when": [
+    [
+     "le",
+     "years",
+     3
+    ]
+   ],
+   "out": "to850",
+   "evidence": "kaznom zatvora do tri godine, pravna će se osoba kazniti novčanom kaznom do 850.000 KM"
+  },
+  {
+   "cite": "čl. 148 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-148-2",
+   "when": [
+    [
+     "gt",
+     "years",
+     3
+    ]
+   ],
+   "out": "from2500",
+   "evidence": "kaznom zatvora preko tri godine, pravna će se osoba kazniti novčanom kaznom najmanje 2.500.000 KM"
+  }
+ ],
+ "readings": [
+  "Whole years, by the highest punishment laid down (čl. 15 st. 2 uses the same rule for limitation).",
+  "Only the fixed amounts are entered. The alternatives by the damage or gain and the bounds of čl. 136 were compared by hand."
+ ],
+ "outside": [
+  {
+   "article": "čl. 148 st. 1",
+   "quote": "do deseterostrukog iznosa štete",
+   "status": "unsupported",
+   "why": "a multiple of a measure (the damage or gain); read by hand against čl. 136 st. 2"
+  },
+  {
+   "article": "čl. 148 st. 2",
+   "quote": "do dvadeseterostrukog iznosa štete",
+   "status": "unsupported",
+   "why": "a multiple of a measure; read by hand against čl. 136 st. 2"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

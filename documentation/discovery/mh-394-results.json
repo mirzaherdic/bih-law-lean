@@ -3255,6 +3255,139 @@
       "known": []
     },
     {
+      "id": "fbih-kz-125",
+      "title": "FBiH Krivični zakon čl. 125 st. 1 and 2: time to the deletion of a prison sentence, by its length",
+      "module": "BihLaw.Discovery.FbihKz125",
+      "rules": 5,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-kz-148",
+      "title": "FBiH Krivični zakon čl. 148 st. 1 and 2: fixed amounts of the fine for a legal person, by the prison laid down for the offence",
+      "module": "BihLaw.Discovery.FbihKz148",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 148 st. 1",
+          "status": "unsupported",
+          "why": "a multiple of a measure (the damage or gain); read by hand against čl. 136 st. 2"
+        },
+        {
+          "article": "čl. 148 st. 2",
+          "status": "unsupported",
+          "why": "a multiple of a measure; read by hand against čl. 136 st. 2"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-kz-18",
+      "title": "FBiH Krivični zakon čl. 18 st. 2 and 3: limitation of the execution of a security measure, by its kind (čl. 71)",
+      "module": "BihLaw.Discovery.FbihKz18",
+      "rules": 2,
+      "features": [
+        {
+          "field": "measure",
+          "kind": "enum",
+          "values": [
+            "psychiatric",
+            "addiction",
+            "occupation",
+            "driving",
+            "objects",
+            "approach",
+            "household"
+          ],
+          "article": "čl. 71"
+        }
+      ],
+      "assignments": 7,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 5,
+              "features": {
+                "measure": "approach"
+              },
+              "point": []
+            },
+            {
+              "assignment": 6,
+              "features": {
+                "measure": "household"
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-kz-46",
+      "title": "FBiH Krivični zakon čl. 46 st. 1 and 2: revoking conditional release for a new offence, by the prison imposed for it",
+      "module": "BihLaw.Discovery.FbihKz46",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-naputak-sume-47",
       "title": "FBiH Naputak 44/10 points 42 and 47: the payment period of the charge for the generally beneficial functions of forests, by whether the payer is a resident natural person carrying on an independent activity as main occupation",
       "module": "BihLaw.Discovery.FbihNaputakSume47",

@@ -1,0 +1,36 @@
+{
+  "id": "BIH-2167",
+  "title": "Single long-term imprisonment for joined offences: heavier than each sentence determined but at most 45 years (FBiH Krivični zakon čl. 54 st. 2 tač. a): impossible where 45 years, the longest sentence, is determined for one of them (čl. 43b st. 1)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 54 st. 2 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+      "quote": "ako je za krivična djela u sticaju sud utvrdio kazne dugotrajnog zatvora ili dugotrajnog zatvora i zatvora, jedinstvena kazna dugotrajnog zatvora mora biti veća od svake pojedine utvrđene kazne, ali ne smije prijeći 45 godina;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 43b st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+      "quote": "može se propisati kazna dugotrajnog zatvora u trajanju od 21 do 45 godina."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "One person is tried for two offences; the court determines 45 years of long-term imprisonment for the first and five years of prison for the second.",
+    "why_impossible": "the single sentence must be more than 45 years to exceed the first and may not be more than 45 years"
+  },
+  "explanation": "Who: a court that sentences one person for several offences, at least one with long-term imprisonment. Since 42/10 the single sentence must exceed each sentence determined and may not exceed 45 years; before, the long-term sentence alone was imposed. Where 45 years is determined for one offence and any sentence for another, nothing is both above 45 and at most 45. The case is rare: it needs the longest sentence of all. Same shape as the finding on item b). Doubts: (1) a court will impose 45 years; (2) long-term imprisonment may be laid down only beside another punishment (čl. 43b st. 2), but nothing stops a court from determining 45 years. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+  "found_in": "MH-1305",
+  "found_at": "2026-12-24"
+}

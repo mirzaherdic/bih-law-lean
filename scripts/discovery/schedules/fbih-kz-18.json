@@ -1,0 +1,182 @@
+{
+ "act_dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+ "act": "Krivični zakon Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+ "version": "36/03 with every amending act to 58/25 applied here (no official consolidated text)",
+ "id": "fbih-kz-18",
+ "module": "FbihKz18",
+ "title": "FBiH Krivični zakon čl. 18 st. 2 and 3: limitation of the execution of a security measure, by its kind (čl. 71)",
+ "situation": {
+  "name": "SecurityMeasure",
+  "doc": "A security measure imposed by a final decision, by its kind in the list of čl. 71."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "measure",
+   "kind": "enum",
+   "type": "MeasureKind",
+   "name": "vrsta sigurnosne mjere",
+   "evidence": {
+    "article": "čl. 71",
+    "quote": "Učiniteljima krivičnih djela mogu se izreći ove sigurnosne mjere"
+   },
+   "values": [
+    {
+     "ctor": "psychiatric",
+     "label": "obavezno psihijatrijsko liječenje",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "obavezno psihijatrijsko liječenje"
+     }
+    },
+    {
+     "ctor": "addiction",
+     "label": "obavezno liječenje od ovisnosti",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "obavezno liječenje od ovisnosti"
+     }
+    },
+    {
+     "ctor": "occupation",
+     "label": "zabrana vršenja poziva, aktivnosti ili funkcija",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "zabrana vršenja poziva, aktivnosti ili funkcija"
+     }
+    },
+    {
+     "ctor": "driving",
+     "label": "zabrana upravljanja prijevoznim sredstvom",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "zabrana upravljanja prijevoznim sredstvom"
+     }
+    },
+    {
+     "ctor": "objects",
+     "label": "lišenje predmeta",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "lišenje predmeta"
+     }
+    },
+    {
+     "ctor": "approach",
+     "label": "zabrana približavanja i komunikacije sa žrtvom",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "zabrana približavanja i komunikacije sa žrtvom"
+     }
+    },
+    {
+     "ctor": "household",
+     "label": "udaljenje iz domaćinstva",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "udaljenje iz domaćinstva"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Limitation",
+  "doc": "when execution is time-barred",
+  "values": [
+   {
+    "ctor": "fiveYears",
+    "label": "pet godina od dana pravosnažnosti odluke"
+   },
+   {
+    "ctor": "asLong",
+    "label": "onoliko vremena koliko je sud odredio za trajanje te mjere"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every security measure of čl. 71",
+  "evidence": {
+   "article": "čl. 71",
+   "quote": "Učiniteljima krivičnih djela mogu se izreći ove sigurnosne mjere"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 18 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-18-2",
+   "given": [
+    [
+     "measure",
+     "psychiatric",
+     "sigurnosne mjere obaveznog psihijatrijskog liječenja"
+    ]
+   ],
+   "when": [],
+   "out": "fiveYears",
+   "evidence": "Zastarjelost izvršenja sigurnosne mjere obaveznog psihijatrijskog liječenja, sigurnosne mjere obaveznog liječenja od ovisnosti i sigurnosne mjere oduzimanja predmeta nastupa kad protekne pet godina od dana pravosnažnosti odluke kojom su te mjere izrečene.",
+   "or": [
+    {
+     "given": [
+      [
+       "measure",
+       "addiction",
+       "sigurnosne mjere obaveznog liječenja od ovisnosti"
+      ]
+     ],
+     "when": [],
+     "evidence": "Zastarjelost izvršenja sigurnosne mjere obaveznog psihijatrijskog liječenja, sigurnosne mjere obaveznog liječenja od ovisnosti i sigurnosne mjere oduzimanja predmeta nastupa kad protekne pet godina od dana pravosnažnosti odluke kojom su te mjere izrečene."
+    },
+    {
+     "given": [
+      [
+       "measure",
+       "objects",
+       "sigurnosne mjere oduzimanja predmeta"
+      ]
+     ],
+     "when": [],
+     "evidence": "Zastarjelost izvršenja sigurnosne mjere obaveznog psihijatrijskog liječenja, sigurnosne mjere obaveznog liječenja od ovisnosti i sigurnosne mjere oduzimanja predmeta nastupa kad protekne pet godina od dana pravosnažnosti odluke kojom su te mjere izrečene."
+    }
+   ]
+  },
+  {
+   "cite": "čl. 18 st. 3",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-18-3",
+   "given": [
+    [
+     "measure",
+     "occupation",
+     "sigurnosne mjere zabrane vršenja poziva, aktivnosti ili funkcija"
+    ]
+   ],
+   "when": [],
+   "out": "asLong",
+   "evidence": "Zastarjelost izvršenja sigurnosne mjere zabrane vršenja poziva, aktivnosti ili funkcija i sigurnosne mjere zabrane upravljanja prijevoznim sredstvom nastupa kad protekne onoliko vremena koliko je sud odredio za trajanje te mjere.",
+   "or": [
+    {
+     "given": [
+      [
+       "measure",
+       "driving",
+       "sigurnosne mjere zabrane upravljanja prijevoznim sredstvom"
+      ]
+     ],
+     "when": [],
+     "evidence": "Zastarjelost izvršenja sigurnosne mjere zabrane vršenja poziva, aktivnosti ili funkcija i sigurnosne mjere zabrane upravljanja prijevoznim sredstvom nastupa kad protekne onoliko vremena koliko je sud odredio za trajanje te mjere."
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "'lišenje predmeta' (čl. 71 tač. e) and 'oduzimanje predmeta' (čl. 18 st. 2, čl. 78) are one measure."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

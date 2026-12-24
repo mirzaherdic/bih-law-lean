@@ -1,0 +1,151 @@
+{
+ "act_dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+ "act": "Krivični zakon Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+ "version": "36/03 with every amending act to 58/25 applied here (no official consolidated text)",
+ "id": "fbih-kz-125",
+ "module": "FbihKz125",
+ "title": "FBiH Krivični zakon čl. 125 st. 1 and 2: time to the deletion of a prison sentence, by its length",
+ "situation": {
+  "name": "Sentence",
+  "doc": "A conviction to prison (not long-term), by the length of the sentence in years."
+ },
+ "measures": [
+  {
+   "field": "years",
+   "name": "izrečena kazna zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 125 st. 1 tač. d",
+    "quote": "osuda na kaznu zatvora u trajanju preko jedne do tri godine"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Period",
+  "doc": "the time after which the conviction is deleted",
+  "values": [
+   {
+    "ctor": "y3",
+    "label": "roka od tri godine"
+   },
+   {
+    "ctor": "y5",
+    "label": "roka od pet godina"
+   },
+   {
+    "ctor": "y10",
+    "label": "roka od deset godina"
+   },
+   {
+    "ctor": "y15",
+    "label": "roka od 15 godina"
+   },
+   {
+    "ctor": "y20",
+    "label": "rok od 20 godina"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every conviction to prison",
+  "evidence": {
+   "article": "čl. 125 st. 1",
+   "quote": "osuda se briše po sili zakona kada proteknu sljedeći rokovi"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 125 st. 1 tač. c",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-125-1-tc",
+   "when": [
+    [
+     "le",
+     "years",
+     1
+    ]
+   ],
+   "out": "y3",
+   "evidence": "na kaznu zatvora u trajanju do jedne godine briše se iz kaznene evidencije po proteku roka od tri godine"
+  },
+  {
+   "cite": "čl. 125 st. 1 tač. d",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-125-1-td",
+   "when": [
+    [
+     "gt",
+     "years",
+     1
+    ],
+    [
+     "le",
+     "years",
+     3
+    ]
+   ],
+   "out": "y5",
+   "evidence": "osuda na kaznu zatvora u trajanju preko jedne do tri godine briše se iz kaznene evidencije po proteku roka od pet godina"
+  },
+  {
+   "cite": "čl. 125 st. 1 tač. e",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-125-1-te",
+   "when": [
+    [
+     "gt",
+     "years",
+     3
+    ],
+    [
+     "le",
+     "years",
+     5
+    ]
+   ],
+   "out": "y10",
+   "evidence": "osuda na kaznu zatvora u trajanju preko tri do pet godina briše se iz kaznene evidencije po proteku roka od deset godina"
+  },
+  {
+   "cite": "čl. 125 st. 1 tač. f",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-125-1-tf",
+   "when": [
+    [
+     "gt",
+     "years",
+     5
+    ],
+    [
+     "le",
+     "years",
+     10
+    ]
+   ],
+   "out": "y15",
+   "evidence": "osuda na kaznu zatvora u trajanju preko pet do deset godina briše se iz kaznene evidencije po proteku roka od 15 godina"
+  },
+  {
+   "cite": "čl. 125 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-125-2",
+   "when": [
+    [
+     "gt",
+     "years",
+     10
+    ]
+   ],
+   "out": "y20",
+   "evidence": "osuda na kaznu zatvora u trajanju preko deset godina ako je protekao rok od 20 godina"
+  }
+ ],
+ "readings": [
+  "Whole years; the bands are stated by one threshold each ('preko' strict, 'do' inclusive), so months between two whole years fall in the same band as the text puts them.",
+  "St. 2 is a power of the court on request, st. 1 deletion by force of law; both are entered by their period only.",
+  "Long-term imprisonment and the offences of st. 4 are never deleted and are outside."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

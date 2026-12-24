@@ -12,15 +12,15 @@ Acts: 611 (578 with extracted norms). Techniques: 10. Pairs: 6110.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 12 | 33 | 113 | 207 | 0 | 0 | 0 | 246 | 365 |
-| finite_case | 9 | 33 | 161 | 127 | 3 | 28 | 225 | 25 | 330 |
-| threshold_grid | 10 | 33 | 167 | 116 | 40 | 76 | 161 | 8 | 326 |
-| dead_rule | 14 | 33 | 39 | 256 | 0 | 0 | 12 | 257 | 342 |
-| impossible_duty | 14 | 33 | 39 | 260 | 0 | 0 | 12 | 253 | 346 |
+| semantic | 11 | 33 | 113 | 208 | 0 | 0 | 0 | 246 | 365 |
+| finite_case | 8 | 33 | 161 | 128 | 4 | 27 | 225 | 25 | 330 |
+| threshold_grid | 9 | 33 | 167 | 117 | 40 | 76 | 161 | 8 | 326 |
+| dead_rule | 13 | 33 | 39 | 257 | 0 | 0 | 12 | 257 | 342 |
+| impossible_duty | 13 | 33 | 39 | 261 | 0 | 0 | 12 | 253 | 346 |
 | definition_defect | 12 | 0 | 67 | 48 | 0 | 0 | 63 | 421 | 127 |
-| gap | 14 | 33 | 38 | 326 | 0 | 0 | 12 | 188 | 411 |
-| temporal_scope | 13 | 33 | 39 | 321 | 0 | 0 | 37 | 168 | 406 |
-| joint_compliance | 9 | 33 | 181 | 130 | 0 | 35 | 222 | 1 | 353 |
+| gap | 13 | 33 | 38 | 327 | 0 | 0 | 12 | 188 | 411 |
+| temporal_scope | 12 | 33 | 39 | 322 | 0 | 0 | 37 | 168 | 406 |
+| joint_compliance | 8 | 33 | 181 | 130 | 0 | 35 | 223 | 1 | 352 |
 | amendment_regression | 3 | 0 | 200 | 2 | 0 | 110 | 266 | 30 | 205 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 611 (578 with extracted norms). Techniques: 10. Pairs: 6110.
 | health | 17 | 8 | 75 | 161 | 4 | 22 | 76 | 157 | 261 |
 | internal-affairs | 12 | 0 | 20 | 130 | 15 | 12 | 72 | 39 | 162 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 30 | 64 | 451 | 460 | 11 | 86 | 491 | 707 | 1005 |
+| other | 22 | 64 | 451 | 467 | 12 | 85 | 492 | 707 | 1004 |
 | pensions | 0 | 0 | 16 | 40 | 0 | 4 | 11 | 9 | 56 |
 | procurement | 0 | 0 | 61 | 138 | 0 | 7 | 25 | 49 | 199 |
 | property | 18 | 0 | 87 | 134 | 0 | 20 | 48 | 53 | 239 |
@@ -58,7 +58,7 @@ Acts: 611 (578 with extracted norms). Techniques: 10. Pairs: 6110.
 | canton-unsko-sanski | 0 | 0 | 9 | 106 | 1 | 11 | 25 | 28 | 115 |
 | canton-zapadnohercegovacki | 21 | 0 | 30 | 56 | 2 | 23 | 77 | 131 | 107 |
 | canton-zenicko-dobojski | 0 | 0 | 11 | 37 | 3 | 8 | 30 | 71 | 48 |
-| fbih | 42 | 112 | 342 | 402 | 10 | 63 | 274 | 365 | 898 |
+| fbih | 34 | 112 | 342 | 409 | 11 | 62 | 275 | 365 | 897 |
 | rs | 0 | 32 | 305 | 473 | 0 | 42 | 83 | 125 | 810 |
 | state | 29 | 40 | 217 | 369 | 0 | 32 | 214 | 339 | 655 |
 
@@ -274,7 +274,7 @@ Acts: 611 (578 with extracted norms). Techniques: 10. Pairs: 6110.
 | `canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-uvjetima-koje-treba-ispunjavati-kantonalna-bolnica` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
-| `fbih/krivicni-zakon-federacije-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
+| `fbih/krivicni-zakon-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | stale | partial | partial | not_applicable | pending |
 | `fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma` | partial | searched | unsupported | partial | partial | partial | partial | partial | partial | not_applicable |
 | `fbih/naredba-o-standardima-i-normativima-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `fbih/odluka-o-cijeni-maticnih-knjiga-i-izvoda` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
@@ -378,7 +378,7 @@ Acts: 611 (578 with extracted norms). Techniques: 10. Pairs: 6110.
 | `fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine` | partial | unsupported | limited | searched | searched | partial | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-porezu-na-dohodak` | searched | partial | partial | searched | partial | searched | searched | partial | not_applicable | pending |
-| `fbih/zakon-o-prekrsajima` | partial | unsupported | limited | searched | searched | searched | searched | searched | not_applicable | pending |
+| `fbih/zakon-o-prekrsajima` | partial | limited | limited | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-premjeru-i-katastru-nekretnina` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `fbih/zakon-o-premjeru-i-katastru-zemljista` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | not_applicable | searched | partial | not_applicable | pending |
@@ -673,6 +673,7 @@ Acts: 611 (578 with extracted norms). Techniques: 10. Pairs: 6110.
 - `documentation/screening/mh-1288.json (MH-1288)`
 - `documentation/screening/mh-1292.json (MH-1292)`
 - `documentation/screening/mh-1298.json (MH-1298)`
+- `documentation/screening/mh-1305.json (MH-1305)`
 - `documentation/screening/mh-1329.json (MH-1329)`
 - `documentation/screening/mh-1331.json (MH-1331)`
 - `documentation/screening/mh-1367.json (MH-1367)`
@@ -830,4 +831,4 @@ Acts: 611 (578 with extracted norms). Techniques: 10. Pairs: 6110.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1510.
+Findings named by `searched` entries (new or related): 1504.

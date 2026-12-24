@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1305 · FBiH Krivični zakon, general part searched within itself and against the criminal procedure and misdemeanour laws: 8 candidates (BIH-2166 to 2173), 4 schedules
 - 2026-12-24 · MH-1307 · BIH-1792 to 1796 proved (cantonal bars on convicted persons with no limit of time vs the FBiH Krivični zakon čl. 117, 119, 121); the group's common questions decided in Bih1792.lean; BIH-1794 narrowed to fines and suspended sentences
 - 2026-12-24 · MH-1568 · FBiH rulebooks on foster care ingested from gazette pages: housing and material conditions 31/18 (11 articles, 40 norms), central register 35/18 (8 articles, 16 norms); no contradiction with the law on income, the three-day deletion or the eight days; leads recorded; the yearly training programme (MH-1573) and a candidate search (MH-1574) filed
 - 2026-12-24 · MH-1298 · FBiH Zakon o krivičnom postupku searched whole against itself and the misdemeanour, police, citizenship and higher education acts: 13 candidates (BIH-2141 to 2153), one schedule (čl. 151 st. 2, no gap); the issue's leads settled (čl. 450 st. 1 is BIH-2145; čl. 149 st. 4 and 389 dropped); certify MH-1590, 1591, follow-up search MH-1592

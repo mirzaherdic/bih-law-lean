@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2168",
+  "title": "Fine of a legal person for an offence that caused damage or brought a gain: up to ten or twenty times that amount (FBiH Krivični zakon čl. 148 st. 1 and 2) vs at most 5,000,000 KM or twice the amount (čl. 136 st. 1 and 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 148 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+      "quote": "Za krivična djela s propisanom novčanom kaznom ili kaznom zatvora do tri godine, pravna će se osoba kazniti novčanom kaznom do 850.000 KM ili do deseterostrukog iznosa štete prouzrokovane ili imovinske koristi pribavljene krivičnim djelom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 136 st. 2",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+      "quote": "Ako je krivičnim djelom pravne osobe drugom prouzrokovana imovinska šteta ili je pribavljena protupravna imovinska korist, najveća mjera izrečene novčane kazne može iznositi dvostruki iznos te štete odnosno koristi."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 136 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+      "quote": "Novčana kazna koja se izriče pravnoj osobi ne može biti manja od 5.000 KM niti veća od 5.000.000 KM."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 148 st. 2",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf",
+      "quote": "Za krivična djela s propisanom kaznom zatvora preko tri godine, pravna će se osoba kazniti novčanom kaznom najmanje 2.500.000 KM ili do dvadeseterostrukog iznosa štete prouzrokovane ili imovinske koristi pribavljene krivičnim djelom."
+    }
+  ],
+  "explanation": "Who: a company convicted of an offence, and the court that fines it. Witness: an offence punishable by up to three years that brought the company 1,000,000 KM. Čl. 148 st. 1 allows a fine up to ten times the gain, 10,000,000 KM. Čl. 136 forbids it on either of its paragraphs: more than 5,000,000 KM (st. 1) and more than twice the gain, 2,000,000 KM (st. 2). A fine of 8,000,000 KM is allowed by the one and barred by the other. For offences with more than three years čl. 148 st. 2 goes up to twenty times. Both articles are in the wording of 36/03. Doubts, for the certifying session: (1) each paragraph of čl. 148 names a kind of offence and čl. 136 none, so either paragraph alone looks like the special rule; but st. 1 and 2 together cover every offence, and if they prevailed the multiple of čl. 136 st. 2 would never apply; (2) čl. 136 could be read as the general bounds within which čl. 148 sets the penalties, which also makes the ten- and twentyfold limits idle above twice the amount; (3) whether st. 2 raises the ceiling of st. 1 or lowers it: the witness exceeds both. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+  "found_in": "MH-1305",
+  "found_at": "2026-12-24"
+}

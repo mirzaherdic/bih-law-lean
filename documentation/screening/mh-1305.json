@@ -1,0 +1,256 @@
+{
+ "issue": "MH-1305",
+ "kind": "sweep",
+ "title": "FBiH Krivični zakon (36/03 to 58/25), general part within itself and against the criminal procedure and misdemeanour laws",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+   "fingerprint": "a8e6bbf688d7b8b3fc2c55cd82adb61c2b94e84311e88d0d8d4a8b29a96d507b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine",
+   "fingerprint": "f31bbd10884237551d04df4e8a00254879f31a26569d60914406ddeb5893253a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-prekrsajima",
+   "fingerprint": "f74a87f3b53a727c244b137208e28d7d61372cbd73c25f7489efd3f6e3ef50f7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 1–148 except čl. 117–121, 125, 125a",
+     "Krivični zakon čl. 125 against ZKP čl. 422–424",
+     "ZKP čl. 1–21, 187–195, 216, 227, 246, 300, 303, 350–360, 396–427, 446–459",
+     "Zakon o prekršajima čl. 10, 18, 24, 50–52, 76, 100"
+    ],
+    "note": "Read pair by pair. Dropped pairs with the priority rule or reading that settles each are in the leads file. The rest of the ZKP was met only through a word search (fines, security measures, suspended sentences, deletion, companies).",
+    "evidence": [
+     "documentation/leads/mh-1305-criminal-law-general-part.md"
+    ],
+    "findings": [
+     "BIH-2168",
+     "BIH-2170",
+     "BIH-2171",
+     "BIH-2172"
+    ],
+    "replaces": [
+     "MH-1292"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZKP within itself and against other laws"
+    ],
+    "note": "Not searched here.",
+    "issue": "MH-1298"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 110–116 against the law on juveniles 7/14"
+    ],
+    "note": "Not searched here.",
+    "issue": "MH-1301"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 149–224"
+    ],
+    "note": "Special part; not searched here.",
+    "issue": "MH-1311"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 225–302"
+    ],
+    "note": "Special part; not searched here.",
+    "issue": "MH-1312"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 303–398"
+    ],
+    "note": "Special part; not searched here.",
+    "issue": "MH-1313"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 18 st. 2–3, 71"
+    ],
+    "note": "The seven security measures against the two limitation rules: no overlap, a gap for the measures of items f) and g). Lean theorems in BihLaw/Discovery/FbihKz18.lean.",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-kz-18.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-kz-18"
+    ],
+    "findings": [
+     "BIH-2173"
+    ],
+    "replaces": [
+     "MH-1292"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Krivični zakon čl. 24–40, 57–60, 62–70, 73–78b, 128–135"
+    ],
+    "note": "Cases sorted by open terms (intent, guilt, danger, mitigating circumstances): read by hand under `semantic`, not put on a finite type."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 46 st. 1–2",
+     "čl. 125 st. 1 tač. c–f, st. 2",
+     "čl. 148 st. 1–2 (fixed amounts)"
+    ],
+    "note": "No overlap and no gap on the text.",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-kz-46.json",
+     "scripts/discovery/schedules/fbih-kz-125.json",
+     "scripts/discovery/schedules/fbih-kz-148.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-kz-125 fbih-kz-46 fbih-kz-148"
+    ],
+    "replaces": [
+     "MH-1292"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Krivični zakon čl. 148 st. 1–2 (multiples of the damage or gain), 136 st. 2",
+     "čl. 15, 17 (nested limitation bands)",
+     "čl. 43–44, 47–48, 51, 54, 62, 64"
+    ],
+    "note": "Computed limits (a multiple, a sum of sentences, the prescribed penalty) or minima named exactly; read by hand, which gave BIH-2166 to BIH-2168."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 1–148 except čl. 117–121, 125, 125a"
+    ],
+    "note": "Read for conditions that never hold and for references to deleted chapters.",
+    "evidence": [
+     "documentation/leads/mh-1305-criminal-law-general-part.md"
+    ],
+    "findings": [
+     "BIH-2169"
+    ],
+    "replaces": [
+     "MH-1292"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 1–148 except čl. 117–121, 125, 125a"
+    ],
+    "note": "Read; the bounds of the single sentence for joined offences cannot always be met.",
+    "evidence": [
+     "documentation/leads/mh-1305-criminal-law-general-part.md"
+    ],
+    "findings": [
+     "BIH-2166",
+     "BIH-2167"
+    ],
+    "replaces": [
+     "MH-1292"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 2, 7, 21, 42, 72 and the definitions of the special part the tool finds"
+    ],
+    "note": "13 definitions, none defined twice; the circles are terms used beside other words, as MH-1292 found. The unquoted definitions of čl. 2 were read by hand.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1305-criminal-law-general-part.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 1–148 except čl. 117–121, 125, 125a"
+    ],
+    "note": "Read, with the schedules above for čl. 18, 46, 125 and 148.",
+    "evidence": [
+     "documentation/leads/mh-1305-criminal-law-general-part.md"
+    ],
+    "findings": [
+     "BIH-2173"
+    ],
+    "replaces": [
+     "MH-1292"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 4, 5, 419–421",
+     "ZKP čl. 446–459"
+    ],
+    "note": "Read: both laws have applied since 1 August 2003, so neither is the later one as a whole; the candidates rest on wordings in force together. No rule of the amending acts keeps an older wording for the provisions compared.",
+    "evidence": [
+     "documentation/leads/mh-1305-criminal-law-general-part.md"
+    ],
+    "replaces": [
+     "MH-1292"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No duties on parts of one whole (quotas, shares, composition)."
+   }
+  ]
+ }
+}
