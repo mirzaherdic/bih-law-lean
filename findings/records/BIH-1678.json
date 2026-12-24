@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1678",
+  "title": "Retail trade in a medical device that is not in the Register: allowed in specialised shops when the device is for a given patient or group and the Agency consented to its import (FBiH rulebook on specialised shops 41/12 čl. 4 st. 2) vs a retailer may trade in a device only if it is entered in the Agency's register (state Zakon o lijekovima i medicinskim sredstvima čl. 111 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 111 st. 1",
+      "quote": "Pravno i fizičko lice koje obavlja promet medicinskih sredstava na malo u specijaliziranim trgovinama može nabavljati medicinska sredstva samo od veletrgovaca medicinskih sredstava, odnosno proizvođača koji je upisan u registar kod Agencije, odnosno može obavljati promet medicinskog sredstva samo ako je ono upisano u registar medicinskih sredstava kod Agencije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za specijalizirane trgovine za promet medicinskim sredstvima na malo",
+      "gazette": "Službene novine Federacije BiH 41/12",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik_spec_trgovine_med_sredstvima_na_malo_41_12.pdf",
+      "article": "čl. 4 st. 2",
+      "quote": "u specijaliziranoj trgovini može se vršiti i promet na malo medicinskih sredstava koja nemaju potvrdu o upisu u Registar medicinskih sredstava"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za specijalizirane trgovine za promet medicinskim sredstvima na malo",
+      "gazette": "Službene novine Federacije BiH 41/12",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik_spec_trgovine_med_sredstvima_na_malo_41_12.pdf",
+      "article": "čl. 4 st. 2",
+      "quote": "namijenjena su za liječenje određenog pacijenta ili grupe pacijenata i za koje je Agencija izdala saglasnost za uvoz medicinskih sredstava"
+    }
+  ],
+  "explanation": "Found in MH-950 (documentation/leads/mh-950-fbih-pharmacy-rulebooks.md). Who is affected: specialised shops for medical devices in the Federation, patients who need a device not registered in BiH, inspectors. Situation: a shop sells to a patient an orthopaedic device that is not in the Agency's register; it was imported for that patient with the Agency's consent. Why it collides: the state law lets the shop trade in a device 'samo ako je ono upisano u registar'; the rulebook, 'izuzetno', lets it trade in one that is not. Reading: 'samo ako' forbids the trade in every other device. The state law leaves to the entities only the conditions of premises, equipment and staff (čl. 111 st. 2), not which devices may be sold, and the rulebook itself applies the state law to this trade (čl. 2 st. 2). The state law knows such an exception for medicines (čl. 31 st. 3, čl. 66 st. 3: urgent import for one patient); for devices its only exceptions are about marking (čl. 103) and humanitarian aid (čl. 87 st. 2). Priority: a state law and an entity bylaw, two legal orders; neither specialis nor posterior orders them, and no express clause gives way. Doubts: (1) the state Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava (71/12, 64/13) lets the Agency consent to the import of unregistered devices (čl. 13 st. 2, čl. 14 st. 1, for one patient's treatment on the proposal of a health care institution), so the state's own bylaw presupposes that such devices reach the patient; it regulates import, not retail sale, and a bylaw cannot widen the law, but a certifier may see in it the state's reading of čl. 111; (2) handing over a device imported for a named patient may be read as not being 'promet'. The rule extends to pharmacies trading in devices (rulebook čl. 21), but state čl. 111 st. 1 speaks only of specialised shops, so pharmacies are not claimed. Dates: the state law is of 2008 (58/08), the rulebook in force from 24. 5. 2012.",
+  "found_in": "MH-950",
+  "found_at": "2026-12-24"
+}

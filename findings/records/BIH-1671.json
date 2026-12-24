@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1671",
+  "title": "Ruling that a pharmacy (health care institution) stops working because it no longer meets the conditions: appeal to the Federal Ministry of Health within 15 days (FBiH pharmacy rulebook 44/12 čl. 47 st. 4 with st. 2) vs an administrative dispute against the minister's ruling (FBiH Zakon o zdravstvenoj zaštiti čl. 60 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 60 st. 4",
+      "quote": "Protiv rješenja o prestanku rada zdravstvene ustanove iz stava 2. ovog člana može se pokrenuti upravni spor u skladu sa propisom o upravnim sporovima."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 60 st. 2",
+      "quote": "rješenje donosi nadležni ministar zdravstva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima u pogledu prostora, opreme i kadra, kriterijima za osnivanje i obavljanje apotekarske djelatnosti u svim organizacionim oblicima, kao i načinu i postupku njihove verifikacije",
+      "gazette": "Službene novine Federacije BiH 44/12, 23/13, 27/14, 36/19",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf",
+      "article": "čl. 47 st. 4",
+      "quote": "Protiv rješenja iz st. 1. 2. ovog člana može se podnijeti žalba Federalnom ministarstvu zdravstva u roku od 15 dana od dana prijema rješenja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima u pogledu prostora, opreme i kadra, kriterijima za osnivanje i obavljanje apotekarske djelatnosti u svim organizacionim oblicima, kao i načinu i postupku njihove verifikacije",
+      "gazette": "Službene novine Federacije BiH 44/12, 23/13, 27/14, 36/19",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf",
+      "article": "čl. 47 st. 2",
+      "quote": "kantonalni ministar donosi rješenje kojim se utvrđuje prestanak rada apoteke zdravstvene ustanove"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o apotekarskoj djelatnosti",
+      "gazette": "Službene novine Federacije BiH 40/10",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_apotekarskoj_djelatnosti_40-10.pdf",
+      "article": "čl. 13",
+      "quote": "Na osnivanje apoteke zdravstvene ustanove, postupak njene verifikacije, privremene zabrane rada, prestanka rada shodno se primjenjuju propisi o zdravstvenoj zaštiti i propisi o ustanovama, ako drugačije nije uređeno ovim zakonom."
+    }
+  ],
+  "explanation": "Found in MH-950 (documentation/leads/mh-950-fbih-pharmacy-rulebooks.md). Who is affected: a pharmacy that is a health care institution, the cantonal minister, the Federal Ministry and the cantonal court. Situation: a pharmacy loses its premises, no longer meets the conditions, and the cantonal minister rules that it stops working. Why it collides: a pharmacy is a health care institution (Zakon o zdravstvenoj zaštiti čl. 92), it stops working when it does not meet the conditions (čl. 60 st. 1 alineja 2), the competent minister rules on it (st. 2), and against that ruling an administrative dispute may be started (st. 4). Under the FBiH Zakon o upravnim sporovima čl. 9 a dispute against a first-instance act is open only if a law allows no appeal ('ako zakonom nije dopuštena žalba na taj akt'), and an action is rejected where an appeal could have been lodged and was not (čl. 25 st. 1). So a direct dispute and an appeal exclude each other. The rulebook says of the same ruling that an appeal to the Federal Ministry may be lodged. The pharmacy law sends the termination of a pharmacy's work to the health care regulations unless 'ovim zakonom' (not a bylaw) provides otherwise (čl. 13), and it provides nothing on remedies. The shape is that of the certified BIH-0465. Reading (it decides the claim): čl. 60 st. 4 excludes the appeal. For: the next-door čl. 59 gives an appeal expressly against the cantonal minister's ruling (st. 3) and a dispute against the federal minister's (st. 4), while čl. 60 st. 4 names only the dispute, for any competent minister; under the Zakon o upravnom postupku čl. 11 st. 1 only a law may exclude the appeal, and this is a law. Doubts: čl. 60 st. 4 does not say 'konačno' or 'žalba nije dopuštena'; it can be read as allowing the dispute after the ordinary appeal, and then nothing collides (st. 4 also covers the owner's decision of st. 1 alineja 1). Not claimed: pharmacies in private practice, where the law itself gives the appeal (čl. 177) and the pharmacy law lets its bylaws depart (čl. 22 st. 1). 'iz st. 1. 2.' is printed so; st. 1 provides for no ruling, st. 2 does. The general rulebook 5/20 as amended by 1/26 gives the same appeal (čl. 218 st. 3, applied from 1. 1. 2027): the certify session should read it too. Priority: a law and a federal minister's rulebook of one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, no express clause gives way. Dates: the rulebook is in force from 31. 5. 2012 (44/12), the pharmacy law from 22. 7. 2010; no amendment of the provisions cited was found.",
+  "found_in": "MH-950",
+  "found_at": "2026-12-24"
+}

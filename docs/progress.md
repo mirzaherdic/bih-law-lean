@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-950 · Candidate search in the FBiH pharmacy rulebooks (44/12 with 23/13, 27/14, 36/19; 41/12) within themselves and against the pharmacy, health care and state medicines laws: 8 candidates (BIH-1671 to 1678), none within a rulebook; two certify batches filed
 - 2026-12-23 · MH-944 · Certify Zapadnohercegovački kanton education inspection and recognition (batch 3): BIH-1188, 1189, 1191 proved; BIH-1190 rejected (an objection is not the appeal of ZUP čl. 227)
 - 2026-12-24 · MH-945 · Zapadnohercegovački kanton adult education law (batch 4): BIH-1192 (free primary education under 18), BIH-1193 (price of the master's exam) and BIH-1194 (form of its document, on the reading of one document) proved once; cross-check filed
 - 2026-12-23 · MH-942 · Zapadnohercegovački kanton preschool law (batch 1): BIH-1180, 1181, 1184, 1187 proved once against the state framework law 88/07; cross-check filed

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1675",
+  "title": "Change of the master of pharmacy who holds the approval for a private pharmacy: the ministry runs no new procedure and only records the change by amending the ruling (FBiH pharmacy rulebook 44/12 čl. 47 st. 3) vs a master of pharmacy may practise privately only under conditions personal to the holder, a positive opinion of the chamber among them (FBiH Zakon o apotekarskoj djelatnosti čl. 20 st. 1, čl. 21), found by the minister's ruling (Zakon o zdravstvenoj zaštiti čl. 166)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima u pogledu prostora, opreme i kadra, kriterijima za osnivanje i obavljanje apotekarske djelatnosti u svim organizacionim oblicima, kao i načinu i postupku njihove verifikacije",
+      "gazette": "Službene novine Federacije BiH 44/12, 23/13, 27/14, 36/19",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf",
+      "article": "čl. 47 st. 3",
+      "quote": "U slučaju promjene magistra farmacije koji je nositelj odobrenja za privatnu praksu, kantonalno ministarstvo ne provodi novi upravni postupak, već promjenu kadra evidentira kroz izmjenu važećeg rješenja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o apotekarskoj djelatnosti",
+      "gazette": "Službene novine Federacije BiH 40/10",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_apotekarskoj_djelatnosti_40-10.pdf",
+      "article": "čl. 20 st. 1",
+      "quote": "Privatnu praksu u apotekarskoj djelatnosti može samostalno obavljati magistar farmacije pod slijedećim uslovima:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o apotekarskoj djelatnosti",
+      "gazette": "Službene novine Federacije BiH 40/10",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_apotekarskoj_djelatnosti_40-10.pdf",
+      "article": "čl. 20 st. 1 tač. 9",
+      "quote": "da pribavi pozitivno mišljenje nadležne komore o opravdanosti osnivanja privatne prakse"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o apotekarskoj djelatnosti",
+      "gazette": "Službene novine Federacije BiH 40/10",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_apotekarskoj_djelatnosti_40-10.pdf",
+      "article": "čl. 21",
+      "quote": "Magistri farmacije obavljaju privatnu praksu lično, u privatnim apotekama i mogu imati samo jednu apoteku u privatnoj praksi."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 166",
+      "quote": "Zdravstveni radnik ne može početi da radi u privatnoj praksi, dok nadležni kantonalni ministar rješenjem ne utvrdi da su ispunjeni uslovi za početak rada."
+    }
+  ],
+  "explanation": "Found in MH-950 (documentation/leads/mh-950-fbih-pharmacy-rulebooks.md). Who is affected: the cantonal ministry, pharmacists who take over a private pharmacy, the chamber. Situation: the pharmacist who holds the approval retires and hands the pharmacy to a colleague who has no opinion of the chamber (or already holds another private pharmacy, čl. 21). Why it collides: private practice is personal (law čl. 21), and the first six conditions of čl. 20 st. 1 and the chamber's opinion of tač. 9 are about the person, so a new holder has to meet them anew, and the minister must find it by ruling before the work begins (health care law čl. 166). The rulebook tells the ministry not to run a new procedure and to treat the new holder as a 'promjena kadra' entered in the ruling in force. The ministry either examines the new holder's conditions, or enters the change without examining them. Priority clause read: čl. 22 st. 1 of the pharmacy law applies the health care regulations to the procedure of verifying private practice 'ako drugačije nije uređeno ovim zakonom i propisima donijetim na osnovu ovog zakona', so the rulebook may depart from čl. 166 as to procedure. It does not let a bylaw drop the conditions of čl. 20 of the law itself; the claim rests on čl. 20 and 21, and čl. 166 shows how they are established. Doubts: (1) the ministry may check the conditions while amending the ruling ('u smislu odredbi Zakona o upravnom postupku'), in which case only the name of the procedure differs and nothing collides; (2) tač. 9 speaks of the opinion on whether 'osnivanje' of the practice is justified, which may be read as spent once the practice exists. Rulebook čl. 42 st. 2 asks a first applicant for each of these proofs. Priority: a law and a federal minister's rulebook of one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, no express clause gives way. Dates: the rulebook is in force from 31. 5. 2012 (44/12), the pharmacy law from 22. 7. 2010; no amendment of the provisions cited was found.",
+  "found_in": "MH-950",
+  "found_at": "2026-12-24"
+}

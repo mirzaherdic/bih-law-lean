@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1677",
+  "title": "Doctor as founder and owner of a pharmacy that sells medical devices: any natural person may found a pharmacy (FBiH Zakon o apotekarskoj djelatnosti čl. 11 st. 1) vs a person entitled to prescribe medical devices may not be owner or co-owner, a ban on specialised shops extended to pharmacies (FBiH rulebook on specialised shops 41/12 čl. 3 with čl. 21)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o apotekarskoj djelatnosti",
+      "gazette": "Službene novine Federacije BiH 40/10",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_apotekarskoj_djelatnosti_40-10.pdf",
+      "article": "čl. 11 st. 1",
+      "quote": "Apoteku zdravstvenu ustanovu može osnovati općina, kanton, domaće i strano fizičko, odnosno pravno lice u svim oblicima svojine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za specijalizirane trgovine za promet medicinskim sredstvima na malo",
+      "gazette": "Službene novine Federacije BiH 41/12",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik_spec_trgovine_med_sredstvima_na_malo_41_12.pdf",
+      "article": "čl. 3",
+      "quote": "Stručno lice koje ima pravo propisivanja medicinskih sredstava ne može biti vlasnik ili suvlasnik specijalizirane trgovine za promet na malo medicinskim sredstvima"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za specijalizirane trgovine za promet medicinskim sredstvima na malo",
+      "gazette": "Službene novine Federacije BiH 41/12",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik_spec_trgovine_med_sredstvima_na_malo_41_12.pdf",
+      "article": "čl. 21",
+      "quote": "Odredbe ovog pravilnika u dijelu općih odredbi, kao i odredbe koje uređuju uvjete prostora, opreme, kadra i vođenje evidencija shodno se primjenjuju i na apoteke koje se bave prometom medicinskih sredstava na malo."
+    }
+  ],
+  "explanation": "Found in MH-950 (documentation/leads/mh-950-fbih-pharmacy-rulebooks.md). Who is affected: doctors who own or want to found a pharmacy, and the cantonal ministry that verifies it. Situation: a doctor of medicine entitled to prescribe medical devices founds a pharmacy as a health care institution; the pharmacy also sells medical devices at retail, as pharmacies do (law čl. 9 st. 1). Why it collides: the law lets any domestic or foreign natural person found (and so own) a pharmacy, 'u svim oblicima svojine', and the health care law says the same (čl. 53 st. 6). The rulebook bans prescribers from owning a specialised shop in its general provisions (heading 'I - OPĆE ODREDBE', čl. 1 to 6) and applies exactly those general provisions to pharmacies trading in medical devices (čl. 21). So the doctor may own the pharmacy under the law and may not under the rulebook. The rulebook rests on law čl. 24 st. 5, which lets the minister detail the premises, equipment and staff of specialised shops, neither ownership nor pharmacies. The law meets the conflict of interest in another way: it forbids offering a benefit to whoever prescribes or dispenses a medicine (čl. 45 st. 2). Readings: (1) founding includes owning; (2) 'shodno' carries čl. 3 to pharmacies with 'apoteka' for 'specijalizirana trgovina'. Doubt: 'shodno' applies a rule only as far as it fits, and a certifier may hold that a rule on who may own a shop does not fit a pharmacy whose founders the law itself names. Not claimed: the ban for the specialised shops themselves, on whose owners the law is silent. Dates: the rulebook is in force from 24. 5. 2012, the law from 22. 7. 2010. Priority: a law and a federal minister's rulebook of one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, no express clause gives way.",
+  "found_in": "MH-950",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1672",
+  "title": "Public health institute's opinion on founding a private pharmacy (health care institution): asked for only when the pharmacy is founded as a public institution (FBiH pharmacy rulebook 44/12 čl. 41 st. 2 alineja 17) vs the founder of every health care institution must enclose the opinion, given by the public health institute and the chamber (FBiH Zakon o zdravstvenoj zaštiti čl. 56 st. 1–2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 56 st. 1",
+      "quote": "Prilikom osnivanja zdravstvene ustanove obaveza je osnivača zdravstvene ustanove da priloži mišljenje o opravdanosti osnivanja zdravstvene ustanove."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 56 st. 2",
+      "quote": "Mišljenje o opravdanosti osnivanja zdravstvene ustanove u djelatnosti primarne zdravstvene djelatnosti, specijalističko-konsultativne zdravstvene djelatnosti, odnosno u djelatnosti bolničke zdravstvene djelatnosti, daje zavod za javno zdravstvo kantona, odnosno Federacije i nadležna komora."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima u pogledu prostora, opreme i kadra, kriterijima za osnivanje i obavljanje apotekarske djelatnosti u svim organizacionim oblicima, kao i načinu i postupku njihove verifikacije",
+      "gazette": "Službene novine Federacije BiH 44/12, 23/13, 27/14, 36/19",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf",
+      "article": "čl. 41 st. 2",
+      "quote": "pozitivno mišljenje zavoda za javno zdravstvo kantona izdato u smislu člana 56. Zakona o zdravstvenoj zaštiti, samo u slučaju osnivanja apoteke kao javno-zdravstvene ustanove"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o apotekarskoj djelatnosti",
+      "gazette": "Službene novine Federacije BiH 40/10",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_apotekarskoj_djelatnosti_40-10.pdf",
+      "article": "čl. 13",
+      "quote": "Na osnivanje apoteke zdravstvene ustanove, postupak njene verifikacije, privremene zabrane rada, prestanka rada shodno se primjenjuju propisi o zdravstvenoj zaštiti i propisi o ustanovama, ako drugačije nije uređeno ovim zakonom."
+    }
+  ],
+  "explanation": "Found in MH-950 (documentation/leads/mh-950-fbih-pharmacy-rulebooks.md). Who is affected: private founders of pharmacies, the cantonal ministry, the public health institutes. Situation: a company founds a pharmacy as a health care institution in private ownership and files the request with the chamber's opinion but without one of the cantonal public health institute. Why it collides: the health care law obliges the founder of a health care institution to enclose the opinion on whether founding it is justified (čl. 56 st. 1) and, for primary-level activity (pharmacy activity is listed there, čl. 33), names two givers joined by 'i': the public health institute and the chamber (st. 2), each on its own ground (st. 3: organisation and economics of health care; protection of the profession). It makes no difference by ownership. The rulebook, citing the same čl. 56, asks for the institute's opinion 'samo' for a public institution, so it lets the private founder leave it out. The pharmacy law applies the health care regulations to founding and verification unless that law itself provides otherwise (čl. 13). Readings: (1) 'i' in st. 2 asks for both opinions; (2) 'samo' is a permission for other founders to leave the opinion out. Doubts: st. 1 speaks of one 'mišljenje', and a certifier may read st. 2 as naming who is authorised to give it; the rulebook lists what goes with the request for verification, and the founder's duty of čl. 56 may be met at another moment ('prilikom osnivanja'), in which case the rulebook's silence forbids nothing. The same 'samo' stands in čl. 41a and 42b of this rulebook and in 5/20 čl. 215 st. 2 tač. g for all health care institutions (cited in BIH-0415 for another point). Severity medium: it concerns every privately owned pharmacy institution. Priority: a law and a federal minister's rulebook of one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, no express clause gives way. Dates: the rulebook is in force from 31. 5. 2012 (44/12), the pharmacy law from 22. 7. 2010; no amendment of the provisions cited was found.",
+  "found_in": "MH-950",
+  "found_at": "2026-12-24"
+}

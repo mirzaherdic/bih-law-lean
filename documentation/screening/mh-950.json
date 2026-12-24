@@ -1,0 +1,214 @@
+{
+ "issue": "MH-950",
+ "kind": "sweep",
+ "title": "FBiH pharmacy rulebooks (44/12 with 23/13, 27/14, 36/19; 41/12) within themselves and against the FBiH pharmacy and health care laws, the state medicines law, the ZUP and the ŽZH pharmacy law",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti",
+   "fingerprint": "5549338adaa61e0d6e0dc3c3d690f974c0116a50a59971b0eeb190146dacd8e5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo",
+   "fingerprint": "de0c6517922c664f0c4a9add9606ff2a4ec85bdada9b0e98b35465dfa01267ff",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pravilnik 44/12, 23/13, 27/14, 36/19 čl. 1–54 (all, with 39a, 39b, 41a, 42a, 42b, 47a–47c)",
+     "Pravilnik 41/12 čl. 1–23 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-950-fbih-pharmacy-rulebooks.md"
+    ],
+    "note": "Both rulebooks read in full, definitions, scope and transitional articles first, within themselves and against the articles of the FBiH pharmacy, health care, administrative procedure and administrative disputes laws, the state medicines law and two of its bylaws, and the ŽZH pharmacy law listed in the leads file. No conflict within a rulebook. Eight candidates against the laws; the dropped pairs and their reasons are in the leads file. Not compared, not in corpus: the narcotics law and the waste rulebook 23/11 the rulebooks cite, and any cantonal rulebook under ŽZH čl. 12 st. 4.",
+    "findings": [
+     "BIH-1671",
+     "BIH-1672",
+     "BIH-1673",
+     "BIH-1674",
+     "BIH-1675",
+     "BIH-1676",
+     "BIH-1677",
+     "BIH-1678"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Pravilnik 41/12 čl. 10 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-950-fbih-pharmacy-rulebooks.md"
+    ],
+    "note": "The device classes (I, IIa / IIb, III, active implantable) sort the education of the responsible person. A schedule was written and refused by run.py ('two rules with one citation'): the two rules are dash items, which have no citation of their own. Not searched by the tool; read by hand, the classes named are disjoint.",
+    "acts": [
+     "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pravilnik 44/12 čl. 1–54 (all)",
+     "Pravilnik 41/12 čl. 1–9, 11–23"
+    ],
+    "evidence": [
+     "documentation/leads/mh-950-fbih-pharmacy-rulebooks.md"
+    ],
+    "note": "Triage leads čl. 33 and 34 of 44/12 and čl. 11 of 41/12 are lists of duties that all apply. The organisational forms each have their own list of rooms, equipment and documents, not one value among several. Read by hand.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti corpus/fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Pravilnik 44/12 čl. 3 st. 2–3, čl. 47c st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-950-fbih-pharmacy-rulebooks.md"
+    ],
+    "note": "The number of pharmacies allowed is computed from the population (each further one per 5.000 above 8.000), and čl. 47c compares one distance with another: the grid takes neither. Read by hand in the leads file.",
+    "acts": [
+     "fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pravilnik 44/12 čl. 1, 2, 4–54 except čl. 47c st. 1",
+     "Pravilnik 41/12 čl. 1–23 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-950-fbih-pharmacy-rulebooks.md"
+    ],
+    "note": "Triage: one group (čl. 39b, period), not eligible. Areas, lux, temperatures, distances and day limits are each a single rule on its measure. Read by hand.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti corpus/fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 44/12, 23/13, 27/14, 36/19 čl. 1–54 (all, with 39a, 39b, 41a, 42a, 42b, 47a–47c)",
+     "Pravilnik 41/12 čl. 1–23 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-950-fbih-pharmacy-rulebooks.md"
+    ],
+    "note": "Every joined condition and every reference that is part of a condition read. Closest misses: the time limits for the ruling 'utvrđeni članom 46' (čl. 47b st. 3, 47c st. 3), which čl. 46 does not set, while the rest of the paragraph works; čl. 47 st. 4 'st. 1.'. Reference slips are mechanical.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti corpus/fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 44/12, 23/13, 27/14, 36/19 čl. 1–54 (all, with 39a, 39b, 41a, 42a, 42b, 47a–47c)",
+     "Pravilnik 41/12 čl. 1–23 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-950-fbih-pharmacy-rulebooks.md"
+    ],
+    "note": "Time limits and required documents read: 44/12 čl. 6 st. 1, 15, 41 st. 2–4, 41a st. 2, 42 st. 2, 47, 49–51; 41/12 čl. 12 st. 3, 15 st. 2, 19. All can be met.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti corpus/fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 44/12, 23/13, 27/14, 36/19 čl. 1–54 (all, with 39a, 39b, 41a, 42a, 42b, 47a–47c)",
+     "Pravilnik 41/12 čl. 1–23 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-950-fbih-pharmacy-rulebooks.md"
+    ],
+    "note": "The tool finds no definition in either rulebook and no same-term pair with the pharmacy law; its two circles are in the law and were answered in MH-803. By hand: 'apoteka' (44/12 čl. 2 st. 2) and 'galenski laboratorij' (čl. 2 st. 3, 20) have one meaning each.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti corpus/fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 44/12, 23/13, 27/14, 36/19 čl. 1–54 (all, with 39a, 39b, 41a, 42a, 42b, 47a–47c)",
+     "Pravilnik 41/12 čl. 1–23 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-950-fbih-pharmacy-rulebooks.md"
+    ],
+    "note": "Express domains: čl. 1 of each. Closest miss: 41/12 čl. 10 st. 2 names no level of education for in vitro devices that are not implantable, but its wording is garbled and the pharmacy law čl. 24 st. 1 alineja 3 gives a rule for all staff. Procedure left open is covered by the ZUP and the health care law (pharmacy law čl. 1 st. 2, 13, 22).",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti corpus/fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 44/12, 23/13, 27/14, 36/19 čl. 1–54 (all, with 39a, 39b, 41a, 42a, 42b, 47a–47c)",
+     "Pravilnik 41/12 čl. 1–23 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-950-fbih-pharmacy-rulebooks.md"
+    ],
+    "note": "The inserted articles (30. 3. 2013, 17. 4. 2014, 6. 6. 2019) and the rest of 44/12 (31. 5. 2012) and 41/12 (24. 5. 2012) govern together; transitional rules (44/12 čl. 49–52, 23/13 čl. 2, 41/12 čl. 19–20) are spent. The laws in the candidates were in force before the rulebooks and still are.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti corpus/fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pravilnik 44/12, 23/13, 27/14, 36/19 čl. 1–54 (all, with 39a, 39b, 41a, 42a, 42b, 47a–47c)",
+     "Pravilnik 41/12 čl. 1–23 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-950-fbih-pharmacy-rulebooks.md"
+    ],
+    "note": "No quota, share or composition rule (triage: no lead). The minimum room areas were added up against the totals of 44/12 čl. 39b and 41/12 čl. 7: compatible.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti corpus/fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}

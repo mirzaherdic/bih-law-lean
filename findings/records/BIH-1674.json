@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1674",
+  "title": "Records in a depot of a pharmacy: every pharmacy, depots included, must keep the turnover books and the record of medicines dispensed on a repeat prescription (FBiH pharmacy rulebook 44/12 čl. 38 st. 1 with čl. 2 st. 2) vs 'u depou apoteke se vodi samo evidencija o potrošnji lijekova' (FBiH Zakon o apotekarskoj djelatnosti čl. 50 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o apotekarskoj djelatnosti",
+      "gazette": "Službene novine Federacije BiH 40/10",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_apotekarskoj_djelatnosti_40-10.pdf",
+      "article": "čl. 50 st. 2",
+      "quote": "Izuzetno od stava 1. ovog člana, u depou apoteke se vodi samo evidencija o potrošnji lijekova."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima u pogledu prostora, opreme i kadra, kriterijima za osnivanje i obavljanje apotekarske djelatnosti u svim organizacionim oblicima, kao i načinu i postupku njihove verifikacije",
+      "gazette": "Službene novine Federacije BiH 44/12, 23/13, 27/14, 36/19",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf",
+      "article": "čl. 38 st. 1",
+      "quote": "Apoteka je dužna voditi knjige evidencije: prometa opojnih droga, prometa otrova, laboratorijski dnevnik, knjige evidencije prometa, evidenciju izdavanih lijekova na ponovljiv recept"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima u pogledu prostora, opreme i kadra, kriterijima za osnivanje i obavljanje apotekarske djelatnosti u svim organizacionim oblicima, kao i načinu i postupku njihove verifikacije",
+      "gazette": "Službene novine Federacije BiH 44/12, 23/13, 27/14, 36/19",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf",
+      "article": "čl. 2 st. 2",
+      "quote": "Izraz apoteka u smislu ovog pravilnika se upotrebljava za sve vrste organizacionih oblika iz stava 1. ovog člana, ukoliko ovim pravilnikom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima u pogledu prostora, opreme i kadra, kriterijima za osnivanje i obavljanje apotekarske djelatnosti u svim organizacionim oblicima, kao i načinu i postupku njihove verifikacije",
+      "gazette": "Službene novine Federacije BiH 44/12, 23/13, 27/14, 36/19",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf",
+      "article": "čl. 2 st. 1",
+      "quote": "apotekama zdravstvenim ustanovama, u svim oblicima svojine i njihovim ograncima i depoima"
+    }
+  ],
+  "explanation": "Found in MH-950 (documentation/leads/mh-950-fbih-pharmacy-rulebooks.md). Who is affected: pharmacies with a depot in a demographically endangered area, their pharmacists, and the pharmaceutical inspector. Situation: a depot dispenses finished medicines, one of them on a repeat prescription. Why it collides: the law lists the obligatory records of a pharmacy (čl. 50 st. 1) and then excepts the depot, where 'samo' the record of the consumption of medicines is kept (st. 2). The rulebook puts the duty to keep the books on 'apoteka', which in the rulebook means every organisational form, depots expressly included (čl. 2 st. 1 and 2), and čl. 38 does not provide otherwise. The narcotics, poisons and laboratory books do not matter in a depot, which neither dispenses narcotics nor makes medicines (law čl. 15 st. 2, 47 st. 2), but the turnover books and the record of repeat prescriptions do: a depot may dispense prescription medicines through a master of pharmacy (law čl. 38 st. 2, 47 st. 3). The law frees the depot of a record the rulebook demands. Readings: 'samo' limits what must be kept in the depot (a permission to keep nothing else). Doubts: (1) 'u skladu sa obimom svog rada' at the end of čl. 38 st. 1 may be read as fitting the list of books to what each form does, and so as leaving a depot with the consumption record; (2) 'i druge knjige u skladu sa posebnim propisima o apotekarskoj djelatnosti' may be read as tying the whole list to the law; (3) the file for a depot (čl. 42b st. 2, inserted by 27/14) asks for no proof of the books of čl. 38, unlike čl. 41 and 42, but neither does the one for a branch (čl. 42a). The ŽZH Zakon o ljekarničkoj djelatnosti čl. 49 st. 2 has the same exception as the federal law. Severity low: few depots, small burden. Priority: a law and a federal minister's rulebook of one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, no express clause gives way. Dates: the rulebook is in force from 31. 5. 2012 (44/12), the pharmacy law from 22. 7. 2010; no amendment of the provisions cited was found.",
+  "found_in": "MH-950",
+  "found_at": "2026-12-24"
+}
