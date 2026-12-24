@@ -46,7 +46,7 @@ BIH-1792 to BIH-1805, one per cantonal act, all of the same shape (the bar names
 | BIH-1796 | ŽP internal affairs law | independent board, police director, complaints office |
 | BIH-1797 | KS police officers law | police board |
 | BIH-1798 | KS internal affairs law | independent board, police commissioner, complaints board |
-| BIH-1799 | TK internal affairs law | police director |
+| BIH-1799 | TK internal affairs law | police director (after a fine or suspended sentence) |
 | BIH-1800 | USK police officers law | entry into service, police board |
 | BIH-1801 | USK internal affairs law | independent board, police director |
 | BIH-1802 | USK secondary education law | founder of a school |
@@ -66,6 +66,8 @@ are named in the explanation only.
 - **Does the general part speak to cantonal laws? Yes** (čl. 121 st. 1, 117 st. 3, 119 st. 2, 14 st. 1). Whether it may is competence, not settled.
 - **Serving police officers** (promotion, commissioner, director): use the fined officer as witness. A long sentence ends the service (K10 čl. 124 st. 1
   tač. i: six months), so the ten years never matter there; check the canton's own law.
+- BIH-1797 to 1801 are proved too (MH-1308). BIH-1799 is narrowed to the fine, like BIH-1794: a candidate for director in Tuzla is a serving officer and
+  loses the service at more than three months of prison. In BIH-1800 entry into service is claimed after a fine only, the police board in both cases.
 - BIH-1792 to 1796 are proved; the module's `bar`, `genuine_after_prison` and `genuine_after_fine` serve batches 2 and 3 (MH-1308, MH-1309).
 
 ## Left to MH-1306 (done: `mh-1306-listed-convictions.md`)
