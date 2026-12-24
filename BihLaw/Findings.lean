@@ -1356,13 +1356,16 @@ import BihLaw.Findings.Bih1081CrossCheck
 import BihLaw.Findings.Bih1082
 import BihLaw.Findings.Bih1082CrossCheck
 import BihLaw.Findings.Bih1083
+import BihLaw.Findings.Bih1083CrossCheck
 import BihLaw.Findings.Bih1084
+import BihLaw.Findings.Bih1084CrossCheck
 import BihLaw.Findings.Bih1085
 import BihLaw.Findings.Bih1086
 import BihLaw.Findings.Bih1087
 import BihLaw.Findings.Bih1088
 import BihLaw.Findings.Bih1089
 import BihLaw.Findings.Bih1090
+import BihLaw.Findings.Bih1090CrossCheck
 import BihLaw.Findings.Bih1100
 import BihLaw.Findings.Bih1101
 import BihLaw.Findings.Bih1102
