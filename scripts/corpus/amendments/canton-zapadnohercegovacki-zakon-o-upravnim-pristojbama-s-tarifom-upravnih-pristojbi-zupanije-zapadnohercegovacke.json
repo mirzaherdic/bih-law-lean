@@ -1,0 +1,88 @@
+[
+ {
+  "op": "replace",
+  "by": "25/19 čl. 1",
+  "article": "čl. 9",
+  "paragraph": 1,
+  "old": "zdravstva, socijalne zaštite, humanitarne i dobrotvorne organizacije, u obavljanju svoje temeljne djelatnosti;",
+  "new": "zdravstva i socijalne zaštite čiji je osnivač Županija, grad ili općina",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "25/19 čl. 1",
+  "article": "čl. 9",
+  "paragraph": 1,
+  "old": "\ni) korisnici socijalne zaštite.",
+  "new": "\ni) korisnici socijalne zaštite.\nj) humanitarne i dobrotvorne organizacije u obavljanju svoje temeljne djelatnosti",
+  "count": 1
+ },
+ {
+  "op": "replace_article",
+  "by": "25/19 čl. 2",
+  "article": "čl. 19",
+  "expect": "(1) Primjenu propisa",
+  "paragraphs": [
+   "(1) Nadzor nad izvršenjem odredbi ovog Zakona obavlja Ministarstvo financija Županije Zapadnohercegovačke.",
+   "(2) Nadzor nad izvršenjem odredbi ovog Zakona u dijelu koji se odnosi na naplatu pristojbe, oslobađanje plaćanja pristojbe i poništavanje biljega vrši Ministarstvo pravosuđa i uprave Županije Zapadnohercegovačke."
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "23/25 čl. 1",
+  "article": "čl. 3",
+  "after": 3,
+  "text": "(4) Ako pristojbeni obveznik podnosi jedan zahtjev kojim traži izdavanje više različitih akata, smatrat će se da je pristojbeni obveznik predao onoliko zahtjeva koliko akata se izdaje."
+ },
+ {
+  "op": "replace_article",
+  "by": "23/25 čl. 2",
+  "article": "čl. 5",
+  "expect": "(1) Pristojbena obveza nastaje:",
+  "paragraphs": [
+   "(1) Pristojbena obveza nastaje u trenutku zaprimanja zahtjeva za izdavanje akta ili druge isprave, odnosno u trenutku zaprimanja svakog drugog podneska, neovisno o tome je li on zaprimljen u pisanom obliku, poštom, elektroničkim putem ili usmeno na zapisnik.",
+   "(2) U pogledu trenutka zaprimanja podneska primjenjuju se odredbe komuniciranja između tijela i stranaka sukladno odredbama Poglavlja IV. Zakona o upravnom postupku („Službene novine Federacije BiH“, broj: 2/98, 48/99 i 61/22), ako ovim Zakonom ili podzakonskim aktom nije drugačije propisano."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 2",
+  "article": "čl. 5",
+  "field": "heading",
+  "old": "(Nastanak pristojbene obveze)",
+  "new": "(Pristojbena obveza)"
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 3",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "old": "(1) Pristojbe se ne plaćaju",
+  "new": "Pristojbe se ne plaćaju",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 3",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "old": "\nn) spise i radnje koje se vode po službenoj dužnosti.",
+  "new": "\nn) spise i radnje koje se vode po službenoj dužnosti.\no) zahtjeve na pristup informacijama u postupcima pred tijelima, sukladno propisima kojima se uređuje pravo na pristup informacijama.",
+  "count": 1
+ },
+ {
+  "op": "replace_article",
+  "by": "23/25 čl. 4",
+  "article": "čl. 12",
+  "expect": "(1) Naplatu pristojbe",
+  "paragraphs": [
+   "(1) Naplatu pristojbe obavlja tijelo koje rješava zahtjeve ili poduzima radnje.",
+   "(2) Pristojba se plaća gotovinskom ili bezgotovinskom uplatom na odgovarajuću vrstu prihoda depozitnog računa Proračuna Županije.",
+   "(3) Ako je iznos pristojbe manji od 50,00 KM pristojba se može platiti i u županijskim upravnim biljezima (u daljnjem tekstu: biljeg).",
+   "(4) Ako za pojedine slučajeve ovim Zakonom nije propisano drugačije, pristojbe se mogu plaćati i putem središnjeg informacijsko-tehnološkog sustava elektroničke naplate, koji se uređuje posebnim propisom.",
+   "(5) U rješenju ili drugoj ispravi za koju je plaćena pristojba naznačuje se da je pristojba plaćena, u kojem iznosu, na koji način i prema kojem tarifnom broju.",
+   "(6) Ako se pristojba uplaćuje izravno na depozitni račun Proračuna Županije, u spisu tijela pred kojim je plaćena pristojba mora biti dokaz o obavljenoj uplati pristojbe. Dokaz može biti preslika naloga za plaćanje (uplatnica) ako je pristojba plaćena gotovinskim nalogom, preslika obavijesti/potvrde o provedbi plaćanja bezgotovinskog naloga od ovlaštenog pružatelja platnih usluga, odnosno potvrda iz sustava za elektroničku naplatu upravnih pristojbi kojim tijelo omogućava plaćanje upravnih pristojbi elektroničkim putem.",
+   "(7) Dokaz o uplati pristojbe prilaže se uz podnesak za koji je pristojba plaćena."
+  ]
+ }
+]

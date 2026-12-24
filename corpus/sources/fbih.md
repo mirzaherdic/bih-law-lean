@@ -225,3 +225,20 @@ Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine (Federal 
 - **Amendment asked for, not found**: with the law the House of Peoples obliged the Government to propose amendments within 60 days (minutes of its 12th session, 23. 4. 2008,
   `https://parlamentfbih.gov.ba/v2/userfiles/Zapisnik_12_sjednice_bos.pdf`).
 - **Not read**: the gazette page; the repealed Zakon o direktnom izboru općinskog načelnika 20/04 (15. 4. 2004); the Constitutional Court of FBiH's judgments, for which only a web search was made.
+
+## Administrative fees law (MH-1395)
+
+Recipe: `scripts/corpus/administrative_fees.py --act fbih`; URLs and text fixes in `administrative_fees_notes.py`.
+
+| Text | Source | SHA-256 |
+|---|---|---|
+| 6/98 (9. 3. 1998), base | Tax Administration of FBiH, `pufbih.ba` ("Z10 - Takse"), retyped PDF | `f456c13c961a1cc6a529292441c11c96497b806a31d95b8beeeccb735bd26965` |
+| 6/98 and 8/00 (15. 3. 2000) | The Government's register of laws, `fbihvlada.gov.ba`, pages without diacritics | `8134dd230198e727d85511902125d723bc097fae161ca656ddea2e053a863996`, `8d787fbeebc46fa33e3cd92565e174096523fb80075d0b09b00c79078b982111` |
+| 43/13 (5. 6. 2013) | The same register, Bosnian page | `24ec4137bd637387e417d0d71b19c673059b04ee2cd88e144c14e8f0e9dd3e07` |
+| Unofficial consolidation to 98/17, compared only | Tax Administration of FBiH | `fdee8dab5586524841911d01547c44bd514cc56600dbfd11c8347a703c842b7f` |
+
+- **Not ingested**: the tariff (Tar. br. 1 to 57), which is part of the law. 45/10 (29. 7. 2010) and 98/17 (20. 12. 2017), read on the Tax Administration's site, change only the tariff.
+- **Not read as published**: the gazette pages. Open because of that: the range in čl. 7, "tar. br. 1-6" in the PDF of 6/98 but "16" in the register and the consolidation (`meta.json`).
+- **Amendment check**: act lists of Službene novine FBiH 1996–2026 (`gazette_toc.py --match "UPRAVNI[MH].(TAKS|PRISTOJB)"` and the like, 24. 12. 2026): these five laws only. Issues 2012/072, 2018/090,
+  2019/059, 061, 2022/004, 005 not conclusive.
+- **Bylaws seen in the lists, not ingested**: the rulebooks on federal fee stamps, 34/99 with 1/08 and 7/13, and the new one, 77/26 (30. 9. 2026) with 86/26 (4. 11. 2026).

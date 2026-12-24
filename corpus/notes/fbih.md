@@ -303,3 +303,15 @@ Acts: `fbih/zakon-o-izboru-prestanku-mandata-opozivu-i-zamjeni-nacelnika-opcina-
   - Unsko-sanski 8/11 čl. 24 and 26 use 'načelnik' for the city mayor too and so apply 19/08 to them; Posavina 15/19 čl. 22 and Zapadnohercegovački čl. 23 refer to 19/08 only for the
     municipal mayor and name no rule for a city mayor.
   - Against 49/06: its čl. 12 to 15 name the mayor as executive organ and say nothing on election or recall; no lead.
+
+## Administrative fees law (MH-1395)
+
+Acts: `fbih/zakon-o-federalnim-upravnim-pristojbama-i-tarifi-federalnih-upravnih-pristojbi`
+
+- **A submission handed in without the fee**: no provision has it refused. The fee falls due when the submission is handed in (čl. 3 st. 1, čl. 4 st. 1 and 3); if the act was
+  performed without the fee, it is collected by force as a tax (čl. 11); not paying is a tax misdemeanour (čl. 17a). Čl. 15 st. 2 only has the receiving body cancel the stamps.
+  So the refusal in the office work rulebook 96/19 čl. 11 st. 7 has no basis here, nor does its čl. 20 st. 2 ("po važećim propisima o taksama") lead to one (BIH-1915).
+- **Reach**: federal bodies and legal persons with public powers (čl. 1). The cantons have fee laws of their own; the ŽZH law does refuse (that canton's notes), the others were not read.
+- Items 1 to 11 of čl. 7 and 1 to 25 of čl. 8 are one norm each, all items in its action. Penalties: čl. 17a refers to čl. 80–94 of the Zakon o Poreznoj upravi and sets no fine.
+- **Leads, not findings**: čl. 12 st. 1 (since 43/13: five years after the end of the year) against st. 4 (in any case five years from the day the obligation arose), so that st. 4 as a rule ends first;
+  čl. 13 st. 1 and čl. 14 st. 2 say the same; čl. 7 "tar. br. 1-6" or "16" is a question of the source (`meta.json`).

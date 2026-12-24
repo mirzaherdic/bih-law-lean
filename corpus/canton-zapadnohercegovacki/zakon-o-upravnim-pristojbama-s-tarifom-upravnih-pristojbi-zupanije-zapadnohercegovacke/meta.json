@@ -1,0 +1,28 @@
+{
+  "title": "Zakon o upravnim pristojbama s Tarifom upravnih pristojbi Županije Zapadnohercegovačke",
+  "jurisdiction": "canton-zapadnohercegovacki",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Zapadnohercegovačke 8/14, 25/19, 29/21, 23/25",
+  "source_urls": [
+    "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-upr.prist.-8-14_25-19_29-21_23-25.pdf"
+  ],
+  "fetched_at": "2026-12-24T11:29:30Z",
+  "consolidated": false,
+  "published": {
+    "issue": "8/14",
+    "date": "2014-04-16",
+    "source": "the masthead of the gazette page ('STRANICA 606 - BROJ 8 … SRIJEDA 16. TRAVNJA 2014.')"
+  },
+  "articles": 24,
+  "notes": [
+    "Law of the Assembly of Županija Zapadnohercegovačka (41st session, 16. 4. 2014, Broj: 01-02-1-XLI-443/14), Narodne novine Županije Zapadnohercegovačke 8/14 of 16. 4. 2014, item 85, pp. 606-620; in force on the eighth day after publication (čl. 24: 24. 4. 2014). Amended by 25/19 of 25. 10. 2019 (item 442, pp. 758-760; in force 2. 11. 2019), 29/21 of 13. 12. 2021 (item 525, pp. 1581-1583; in force 21. 12. 2021) and 23/25 of 21. 10. 2025 (item 665, pp. 1972-1973; in force 29. 10. 2025).",
+    "Not an official consolidated text: 25/19 čl. 1 and 2 and 23/25 čl. 1 to 4 are applied here (amend.py). 29/21 and the rest of 25/19 and 23/25 change the tariff only.",
+    "The tariff (Tarifni broj 1 to 52), a part of the law by čl. 2 st. (2), is not ingested. Of use for the articles: Tarifni broj 1 sets 3,00 KM on requests and other submissions with no fee of their own, 3 5,00 KM on an appeal against a decision, 6 5,00 KM on a reminder to pay (8/14, p. 609; no later law changes these three).",
+    "Text: one file of the Ministry of Justice and Administration with the gazette pages of all four laws, a scan with recognised text. The pages with articles of the law and with the edits to them (606 to 609, 758, 1972, 1973) were rendered and read; the misread words are set to the page (scripts/corpus/administrative_fees_notes.py).",
+    "How the amendments were read: 25/19 čl. 2 prints the new čl. 19 without a title; the title '(Nadzor)' is kept. 23/25 čl. 3 deletes the number '(1)' of the only paragraph of čl. 10. The new item c) of čl. 9 st. (1) has no semicolon at its end, as printed.",
+    "References 23/25 left behind, as printed: čl. 20 st. (1) b) punishes a missing statement of the paid fee and cites 'članak 12. stavak (4)', which since 23/25 is on electronic payment (the duty is now st. (5)). Its item c) cites st. (6) for the proof of payment in the file, which was st. (5) in 8/14 and is st. (6) since 23/25.",
+    "Provisions of the amending laws that change no text, kept out of the articles: 25/19 čl. 17, 29/21 čl. 8 and 23/25 čl. 10 (a fee whose obligation arose before the amending law is charged as set at that time); 29/21 čl. 7 (ends two decisions on driving schools, 14/07).",
+    "Amendment check (2026-12-24): the Ministry's list of laws (mpiuzzh.gov.ba/Zakoni.aspx) gives 8/14, 25/19, 29/21 and 23/25. The gazette's own lists need a login and were not read.",
+    "Edits applied: 9."
+  ]
+}

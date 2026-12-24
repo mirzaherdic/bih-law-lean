@@ -148,6 +148,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o principima lokalne samouprave (MH-1354) | `notes/fbih.md` |
 | Pravilnik o kancelarijskom poslovanju (MH-1373) | `notes/fbih.md` |
 | Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina (MH-1386) | `notes/fbih.md` |
+| Administrative fees law (MH-1395) | `notes/fbih.md` |
 | Zakon o prekršajima (MH-939) | `notes/fbih--criminal-law.md` |
 | Zakon o izvršenju krivičnih sankcija FBiH (MH-1310) | `notes/fbih--criminal-law.md` |
 | Krivični zakon FBiH (MH-1292) | `notes/fbih--criminal-law.md` |
@@ -270,6 +271,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o ustanovama (MH-1199) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o lokalnoj samoupravi (MH-1377) | `notes/canton-zapadnohercegovacki.md` |
 | Pravilnik o uredskom poslovanju (MH-1373) | `notes/canton-zapadnohercegovacki.md` |
+| Zakon o upravnim pristojbama (MH-1395) | `notes/canton-zapadnohercegovacki.md` |
 | Spatial planning and construction laws (MH-217) | `notes/canton-zapadnohercegovacki--spatial-planning.md` |
 | Health care laws (MH-177) | `notes/canton-zenicko-dobojski.md` |
 | Zakon o prostornom uređenju i građenju (MH-181) | `notes/canton-zenicko-dobojski.md` |

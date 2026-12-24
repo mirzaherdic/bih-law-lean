@@ -280,3 +280,16 @@ Recipe: `scripts/corpus/zzh_institutions.py`. Found on 2026-12-24 by a web searc
 - **The file is recognised text** (ABBYY FineReader 11) with no picture of the page: misread words cannot be checked in it. `meta.json` lists the corrections.
 - P. 309 of 7/98 also starts the preschool law, p. 79 of 2/21 ends the weapons law's amendment.
 - `uip-zzh.com` was not asked again and the gazette's archive (guest entry) was not used: not needed.
+
+## ŽZH: administrative fees law (MH-1395)
+
+Recipe: `scripts/corpus/administrative_fees.py --act zzh`.
+
+| Act | Gazette | Source |
+|---|---|---|
+| Zakon o upravnim pristojbama s Tarifom upravnih pristojbi | Narodne novine ŽZH 8/14 (item 85, pp. 606–620), 25/19 (item 442, pp. 758–760), 29/21 (item 525, pp. 1581–1583), 23/25 (item 665, pp. 1972–1973) | `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-upr.prist.-8-14_25-19_29-21_23-25.pdf` (SHA-256 `1b4f241c727167a4938a2baeb829dacd4e89b58c792e30533306b3cb381e5b2c`), linked from `https://www.mpiuzzh.gov.ba/Zakoni.aspx` |
+
+- A scan of the gazette pages with recognised text; the pages with articles were read against the picture, and the misread words corrected.
+- **Not ingested**: the tariff (Tarifni broj 1 to 52). 29/21 changes only the tariff.
+- **Amendment check** (24. 12. 2026): the Ministry's list names these four gazettes. The gazette's own lists need a login and were not read; `uip-zzh.com` answered 503.
+- Repealed by čl. 23, not looked for: the law of 3/98, 16/99, 13/08 and its tariff.

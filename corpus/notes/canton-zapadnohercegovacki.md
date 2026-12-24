@@ -272,3 +272,16 @@ Acts: `canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-ureds
   competent must be received on a repeated request (FBiH čl. 12 st. 2), on which čl. 30 st. 3 is silent; the red cover (FBiH čl. 40 st. 3 e) or a colour per level
   (čl. 53 st. 6); the basic number of a case changes 'po pravilu' not (FBiH čl. 36 st. 4) or not at all (čl. 13 st. 4); a commission closes the Book of the facsimile
   after the mandate (FBiH čl. 60 st. 2) or the head before it ends (čl. 73 st. 2); form numbers and formats.
+
+## Zakon o upravnim pristojbama (MH-1395)
+
+Acts: `canton-zapadnohercegovacki/zakon-o-upravnim-pristojbama-s-tarifom-upravnih-pristojbi-zupanije-zapadnohercegovacke`
+
+- **A submission handed in without the fee**: čl. 15. **St. (1): it is not received directly from the party** until the party files one with a sufficient fee. St. (2): one that comes by post is
+  received, with a written reminder to pay in five days. St. (3): what is then paid counts as paid from the start. St. (4): the proceeding may start, but the decision is not served before payment (fine
+  for the responsible person, čl. 20 st. 2). So the refusal in the office work rulebook 1/21 čl. 29 st. 1 rests on the cantonal law (BIH-1916).
+- **Against the FBiH Zakon o upravnom postupku**: čl. 65 st. 1 has the body receive the submission, čl. 67 has defects put right. Its čl. 2 lets only a special *federal* law depart from it. Čl. 5 st. (2) of the fee
+  law (23/25) applies chapter IV of that law to the moment of receipt, unless the fee law or a bylaw says otherwise.
+- **Reach**: cantonal bodies and legal persons with powers under a cantonal law (čl. 1). Cities and municipalities charge under their own rules (čl. 8), so čl. 15 does not reach them, though the rulebook does.
+- **Leads, not findings**: čl. 20 st. (1) b) cites čl. 12 st. (4), which since 23/25 is on electronic payment (the duty is in st. (5)); čl. 17 st. (4) has refunds of fees from local units decided by the body
+  that transferred the powers, though čl. 8 leaves those fees to the units.
