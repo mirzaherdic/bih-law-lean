@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1749",
+  "title": "Request of a natural person for an authorisation to design or lead works: a residence certificate of the ministry of the interior, not older than 30 days, is enclosed (Uredba o uređenju gradilišta čl. 49 st. 2 tač. e) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "explanation": "Found in MH-978; the shape of BIH-1627, here a decree against the law. Situation: an architect living in the Federation asks the Federal Ministry of Spatial Planning for an authorisation for natural persons. Čl. 49 st. (2) tač. e) has them enclose a certificate of residence, not older than 30 days, issued by the competent ministry of the interior. Residence is a fact of which that ministry, an administrative body, keeps the official record. Čl. 158 st. 4 of the Zakon o upravnom postupku forbids requiring a party to obtain such a certificate; the body obtains the data itself (also čl. 14). The decree itself says the procedure runs under that law (čl. 56 st. (3), 68 st. (4)), and by čl. 2 only a special federal law, not a decree, may depart from it. The law is the higher act and prevails. Doubts: 'prilaže se' may be read as a list of what the file must hold, whoever obtains it; for a resident of another entity or of the Brčko District the record is kept by a body to which the FBiH law does not apply; the rule for foreign applicants is not touched.",
+  "found_in": "MH-978",
+  "found_at": "2026-12-24",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2025/08/Uredba-uredjenje-gradilista-59-25.pdf",
+      "article": "čl. 49 st. 2 tač. e",
+      "quote": "uvjerenje o prebivalištu ne starije od 30 dana, izdato od strane nadležnog ministarstva unutrašnjih poslova"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "article": "čl. 158 st. 4",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "article": "čl. 14",
+      "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Uredba_o_uredjenju_gradilista-25-22.pdf",
+      "article": "čl. 49 st. 2",
+      "quote": "Uz zahtjev za izdavanje ovlaštenja prilaže se:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2024/05/Uredba_o_uredjenju_gradilista_izmjena-33-24.pdf",
+      "article": "čl. 56 st. 3",
+      "quote": "Postupak donošenja ovlaštenja, produženje rokova važenja ovlaštenja i/ili izmjenu, dopunu i oduzimanje ovlaštenja vodi se po odredbama Zakona o upravnom postupku"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "article": "čl. 2",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1751",
+  "title": "Conditions for the authorisation to carry out geotechnical investigations and tests: laid down by the Government's decree (Uredba o uređenju gradilišta čl. 61 tač. e, f, čl. 63) vs prescribed by the Minister in a rulebook (FBiH Zakon o prostornom planiranju čl. 81b st. 3)",
+  "kind": "competence",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "explanation": "Found in MH-978. Situation: a laboratory asks for an authorisation for geotechnical investigations in the field or in the laboratory. Čl. 81b st. 1–3 of the FBiH Zakon o prostornom planiranju i korištenju zemljišta leaves tests of parts of a building and preliminary investigations essential to design, construction or maintenance to authorised persons, whose authorisation the Minister gives and whose conditions (persons, equipment, independence, proof, extension, withdrawal) the Minister prescribes by a rulebook. The decree, a regulation of the Government, sets the conditions for these authorisations itself in čl. 63 and counts them among the contractor's authorisations (čl. 61). The Government's own power in čl. 81 st. 2 covers the arrangement of the site, its documents and who the participants in construction are. Kind 'competence': one body regulates what the law leaves to another; it has no proof shape here and stays a candidate. Doubts: geotechnical works of a contractor may be construction works, not the 'prethodna istraživanja' of čl. 81b; whether the Minister's rulebook exists was not checked, it is not in the corpus. The certifying issue cannot certify this kind.",
+  "found_in": "MH-978",
+  "found_at": "2026-12-24",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Uredba_o_uredjenju_gradilista-25-22.pdf",
+      "article": "čl. 63 st. 1",
+      "quote": "Uslove za izdavanje ovlaštenja za izvođenje geotehničkih istraživanja i ispitivanja na terenu i uslove za izdavanje ovlaštenja za izvođenje laboratorijskih geotehničkih ispitivanja ispunjava pravna osoba koja zapošljava:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 81b st. 3",
+      "quote": "Uslove za obavljanje poslova ispitivanja i istraživanja iz stava 1. ovog člana u odnosu na lica, tehničku opremljenost, način i složenost obavljanja tih poslova … te uslove za produženje i oduzimanje tog ovlaštenja propisuje Ministar pravilnikom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 81b st. 1",
+      "quote": "prethodna istraživanja bitna za projektovanje, građenje ili održavanje građevina, obavljaju ovlaštena lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 81b st. 2",
+      "quote": "Ovlaštenje za obavljanje poslova iz stava 1. ovoga člana daje i oduzima Ministar."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 81 st. 2",
+      "quote": "Pitanja koja se odnose na uređenje gradilišta, obaveznu dokumentaciju na gradilištu i ko su sudionici u građenju provedbenim propisom uređuje Vlada."
+    }
+  ]
+}

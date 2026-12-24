@@ -1,0 +1,614 @@
+{
+ "issue": "MH-978",
+ "kind": "sweep",
+ "title": "FBiH decrees on the building site (25a/22 … 59/25) and on technical properties of buildings (29/07, 51/08, 99/14): within themselves, against the FBiH spatial planning law, the accessibility decree, the laws on inspections, procedure and offences, and the ten cantonal building laws",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju",
+   "fingerprint": "55be8319e64b1e1fe82368a065392279da7c61ab07d529fdfcc426f22ed0d756",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina",
+   "fingerprint": "e4b4b21c0a788617e50f4ea43037f06d4bd38d9625ecd228c1b51f1c425579b6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+   "fingerprint": "8d9ef59bd920cf1218c0f8f989dec7fdbc13b38f71142b92b10f3cfbbfbda071",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+   "fingerprint": "fa982000d6d7e44c41a3741a9ba4f19fd09decc51c3450e06a6dff5f5aecb420",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine",
+   "fingerprint": "edee6478241192b266cc84147116e0c2a34c8fd41a25eb9027fa292fd5e4e499",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-upravnom-postupku",
+   "fingerprint": "817df384865d2adf3ce6bb5fb06e9cf7c607582bdbbff46aaabb137792d22118",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-prekrsajima",
+   "fingerprint": "f74a87f3b53a727c244b137208e28d7d61372cbd73c25f7489efd3f6e3ef50f7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-gradjenju",
+   "fingerprint": "cdb04db4065643b318107b15c55eabe5e3455ba9cb135364ded936b46e802ab4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-gradjenju",
+   "fingerprint": "03028e96ea4d089f34128ecc9b28a89ddbb0b6b618b981d338416e852fb26148",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-gradjenju",
+   "fingerprint": "6c6da9d2c0f30373992c53f6d397872775031cb278a803e8e0b5604b78e69492",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-gradnji",
+   "fingerprint": "88349b0f8f352e241df2c70c0d747ffd04350040edfdf9f3ab3f3e6600c66f99",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "a23c1330739f592f0c4a577cb09d038c7a8e3c010b80f6cf50531a3731dd619b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "65e34ebd4e67667479cbee3cb56cab71422887480053a84c19d090a3d538e5cc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "481904246d4cb6b167c451a4d6f65d43fe2a8519427b27f5e11254aae7751159",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "2c0fdc4729fe82491c228df88e75fd53edfa584f79f7a237ce64f6b66cbf5456",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+   "fingerprint": "4230e204577f7c77e39d37d0de23918948fcad0e023d8014ac71b3fe38af71fb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+   "fingerprint": "3c9875bb7b0ee6a7019c61b7cb887cc534bb7057ea66a006020ccb7cbcdedaf6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju"
+    ],
+    "provisions": [
+     "site decree čl. 1–83, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "Every article read and compared with the others. Obrazac 1–4 are page images outside the corpus and were not read.",
+    "whole_act": true,
+    "findings": [
+     "BIH-1746",
+     "BIH-1747"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina"
+    ],
+    "provisions": [
+     "technical decree čl. 1–21, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "Every article read and compared with the others; the pairs weighed are in the lead file.",
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "acts": [
+     "fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju",
+     "fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-upravnom-postupku",
+     "fbih/zakon-o-prekrsajima"
+    ],
+    "provisions": [
+     "site decree čl. 1–83, every article",
+     "technical decree čl. 1–21, every article",
+     "planning law čl. 1–5, 27–33, 40, 46a–113, 115–117",
+     "accessibility decree čl. 1–3, 5, 6, 52–63; inspections law čl. 1–3, 6, 17, 18, 24; procedure law čl. 1–3, 14, 158, 164, 169, 222; offences law čl. 12, 22, 24, 28, 113"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "The two decrees against each other and against the higher acts and the accessibility decree. Of the other acts only the provisions named were read.",
+    "findings": [
+     "BIH-1748",
+     "BIH-1749",
+     "BIH-1750",
+     "BIH-1751"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju",
+     "fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina",
+     "canton-10/zakon-o-gradjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-gradnji",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+    ],
+    "provisions": [
+     "site decree čl. 1–83, every article",
+     "technical decree čl. 1–21, every article",
+     "the provisions on scope, investor, contractor, supervision, notices, site, site documents, maintenance and owner's fines: K10 čl. 1, 20, 22, 23, 57–60, 73, 74, 90; SBK čl. 1, 3, 18, 20, 21, 46, 48, 49, 61, 77; ŽZH čl. 1, 22, 24, 25, 59, 61, 62, 74, 90; HNK čl. 1, 17, 19, 20, 46–48, 63, 84; BPK čl. 1, 94, 96, 98, 125, 127, 128, 142, 181, 191; TK čl. 1, 91, 94, 95, 124, 126, 127, 140; USK čl. 1, 91, 94, 95, 97–99, 121, 123, 124, 141, 178; ZDK čl. 1, 96, 99, 100, 129, 131, 132, 145, 186; ŽP čl. 1, 99, 101, 102, 136, 138, 139, 152; KS čl. 1, 107, 109, 110, 112, 114, 115, 126, 174"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "The site decree covers only buildings the federal Ministry permits (čl. 1, 2), the cantonal rules those the canton permits; the technical decree and the cantonal maintenance duties can all be met. Of the cantonal laws only the provisions named were read."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju"
+    ],
+    "provisions": [
+     "site decree čl. 6 st. 4, 17 st. 2, 20 st. 2, 22 st. 1, 40 st. 2, 60 st. 3, 65 st. 1 tač. f–g, 74 st. 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "Triage names these provisions (kind of building, monument, phase, foreign applicant). The cases sort documents and staff to add, not opposed outcomes, and their conditions are open terms; no Lean search was run. Read by hand for the semantic entry."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "triage.py finds no category or yes/no conditions that sort cases."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-upravnom-postupku",
+     "fbih/zakon-o-prekrsajima",
+     "canton-10/zakon-o-gradjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-gradnji",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "Not searched within these acts here: only the provisions that touch the two decrees were read, and none of those sorts cases with opposed outcomes. Each act belongs to its own screening."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju"
+    ],
+    "provisions": [
+     "site decree čl. 49 st. 2–3, 62 st. 2–4, 64 st. 1, 65 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "The four eligible groups of triage.py (čl. 49/date, 62/count, 64/count, 65/count) hold minimum numbers of staff of different kinds and the date that ends the recognition of SFRY documents. They are minimum requirements, not bands of one measure with different outcomes, so no schedule was written and no tool searched them. Read by hand: the minimums of čl. 62 st. 3–4 and čl. 65 st. 1 tač. f–g agree."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "triage.py finds no threshold group; the only numbers are fines, one period and one deadline."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-upravnom-postupku",
+     "fbih/zakon-o-prekrsajima",
+     "canton-10/zakon-o-gradjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-gradnji",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "Not searched within these acts here: only the provisions that touch the two decrees were read, and none of those sorts cases on one measure against the decrees; the fines are outcomes. Each act belongs to its own screening."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju",
+     "fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina"
+    ],
+    "provisions": [
+     "site decree čl. 1–83, every article",
+     "technical decree čl. 1–21, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "Read for conditions that cannot hold together and references to paragraphs that cannot apply. The wrong references found (čl. 57 st. 4, 67 st. 5) have a clear target.",
+    "whole_act": true
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-upravnom-postupku",
+     "fbih/zakon-o-prekrsajima",
+     "canton-10/zakon-o-gradjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-gradnji",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "Not searched within these acts here: only the provisions that touch the two decrees were read, and none of those was searched for it. Each act belongs to its own screening."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju",
+     "fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina"
+    ],
+    "provisions": [
+     "site decree čl. 1–83, every article",
+     "technical decree čl. 1–21, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "Read for duties no addressee can meet. The three years of the technical decree čl. 8 st. 2 are past, but could be met when they were set.",
+    "whole_act": true
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-upravnom-postupku",
+     "fbih/zakon-o-prekrsajima",
+     "canton-10/zakon-o-gradjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-gradnji",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "Not searched within these acts here: only the provisions that touch the two decrees were read, and none of those was searched for it. Each act belongs to its own screening."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju",
+     "fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the definitions listed by definitions.py: site decree čl. 5, 19, 29, 44, 45, 62 st. 8"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "The run asks about one circle and four repeated terms, all in the site decree. The circle is čl. 19 naming its own term, not a definition by itself. Građevinski dnevnik and građevinska knjiga: čl. 19 and 29 add how the book is kept to what čl. 5 says. Izvođač: čl. 45 repeats čl. 5. Nadzorno tijelo: čl. 44 adds to čl. 5 conditions the same firm can meet. No term has two meanings that exclude each other.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju corpus/fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-upravnom-postupku",
+     "fbih/zakon-o-prekrsajima",
+     "canton-10/zakon-o-gradjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-gradnji",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "No definition of these acts was compared; they belong to their own screenings."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju",
+     "fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina"
+    ],
+    "provisions": [
+     "site decree čl. 1–83, every article",
+     "technical decree čl. 1–21, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "Read for situations of an express domain without an outcome. The staff table for whole buildings missing in čl. 65 and the technical equipment of čl. 50 st. 1 tač. b are drafting omissions: čl. 62 st. 2 still governs, and no express domain is left open.",
+    "whole_act": true
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-upravnom-postupku",
+     "fbih/zakon-o-prekrsajima",
+     "canton-10/zakon-o-gradjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-gradnji",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "Not searched within these acts here: only the provisions that touch the two decrees were read, and none of those was searched for it. Each act belongs to its own screening."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju",
+     "fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina"
+    ],
+    "provisions": [
+     "site decree čl. 1–83, every article",
+     "technical decree čl. 1–21, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "The amendments were checked for the provisions of each candidate: BIH-1746 and 1747 set original provisions against each other, the residence certificate comes from 33/24 and 59/25. Čl. 80 and 82 of the site decree end the decree 48/09; čl. 11 st. 2 of the technical decree cites the replaced decree 10/04. No two rules of different periods collide.",
+    "whole_act": true
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-upravnom-postupku",
+     "fbih/zakon-o-prekrsajima",
+     "canton-10/zakon-o-gradjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-gradnji",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "Not searched within these acts here: only the provisions that touch the two decrees were read, and none of those raised a question of time. Each act belongs to its own screening."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju",
+     "fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "No quotas or shares of one whole. The staff minimums of čl. 62–65 add up and set no maximum; čl. 73 only names the members of the committee."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-upravnom-postupku",
+     "fbih/zakon-o-prekrsajima",
+     "canton-10/zakon-o-gradjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-gradnji",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-978-building-decrees.md"
+    ],
+    "note": "Not searched within these acts here: only the provisions that touch the two decrees were read, and none of those sets shares of one whole with the decrees. Each act belongs to its own screening."
+   }
+  ]
+ }
+}

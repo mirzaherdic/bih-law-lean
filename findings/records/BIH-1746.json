@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1746",
+  "title": "Works leader ('voditelj radova') without a personal authorisation: an engineer of level VI or bachelor with 180 ECTS, eight years' experience and the professional exam may be one (Uredba o uređenju gradilišta čl. 62 st. 5 tač. b, 65 st. 3) vs the works leader is an authorised natural person, and a contractor that entrusts works to one without an authorisation is fined (čl. 5 st. 1 tač. m, 11 tač. c, 79 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "explanation": "Found in MH-978. Situation: a contractor with an authorisation under the decree employs an engineer with 180 ECTS points, nine years of work experience and the professional exam, but no authorisation for natural persons, counts them among its works leaders and appoints them to lead works on a building for which the Federal Ministry issues the permit. Čl. 62 st. (5) says who the works leader must be: an expert with an authorisation for natural persons, or (tač. b)) an engineer of this kind; čl. 65 st. (3) confirms that the second kind has no authorisation to enclose, only proof of experience, the exam and a CV. By čl. 5 st. (1) tač. m) the works leader is 'ovlašteno fizičko lice'; čl. 11 tač. c) requires on the site the act appointing the responsible person 's ovlaštenjem za fizičke osobe (voditelja građenja i/ili voditelja faze građenja)'; čl. 79 st. (1) fines the contractor 5.000 to 10.000 KM for entrusting the works to a natural person without that authorisation. The engineer cannot get one: čl. 49 st. (2) tač. a) asks for level VII or at least 240 ECTS points. What čl. 62 lets the contractor do, čl. 79 punishes. Same act, no later or higher norm among them. Doubts: čl. 62 sets the staff needed for the contractor's authorisation, not who is appointed on a given site, so the engineer could count for the authorisation and an authorised person lead the works; čl. 79 punishes entrusting 'poslove izvođenja' in general. Against that reading: čl. 62 st. (1) tač. a) speaks of the competence of these persons 'u rukovođenju radovima', and a contractor whose works leaders are all of the second kind would hold an authorisation it can never use.",
+  "found_in": "MH-978",
+  "found_at": "2026-12-24",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Uredba_o_uredjenju_gradilista-25-22.pdf",
+      "article": "čl. 62 st. 5",
+      "quote": "Voditelj radova iz stava (2) tačka a), stava (3) tačka a) i stava (4) tačka a) ovog člana mora biti: … inženjer VI. stepen/bachelor 180 ECTS bodova s minimalno 8 (osam) godina radnog iskustva i položenim stručnim ispitom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Uredba_o_uredjenju_gradilista-25-22.pdf",
+      "article": "čl. 79 st. 1",
+      "quote": "Novčanom kaznom u iznosu od 5.000,00 KM do 10.000,00 KM kaznit će se za prekršaj pravno lice u svojstvu izvođača … ako povjeri poslove izvođenja fizičkom licu u pravnoj licu koje ne posjeduje ovlaštenje za fizička lica iz čl. 45. i 48. stava (2) ove uredbe."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Uredba_o_uredjenju_gradilista-25-22.pdf",
+      "article": "čl. 5 st. 1 tač. m",
+      "quote": "Voditelj radova građenja ili faze građenja ili uklanjanja građevine i zahvata u prostoru je ovlašteno fizičko lice u ovlaštenom pravnom licu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Uredba_o_uredjenju_gradilista-25-22.pdf",
+      "article": "čl. 11 tač. c",
+      "quote": "akt o imenovanju odgovorne osobe s ovlaštenjem za fizičke osobe (voditelja građenja i/ili voditelja faze građenja)"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Uredba_o_uredjenju_gradilista-25-22.pdf",
+      "article": "čl. 65 st. 3",
+      "quote": "a za osobe sa 180 ECTS bodova ili osobe koje imaju VI. stepen stručne spreme, potvrdu o radnom odnosu i iskustvu u struci (na memorandumu pravne osobe), ovjerenu kopiju uvjerenja o položenom stručnom ispitu i potpisanu radnu biografiju (CV) od strane zaposlenika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2022/11/Uredba_o_uredjenju_gradilista_izmjena_93-22.pdf",
+      "article": "čl. 49 st. 2 tač. a",
+      "quote": "ovjerena kopija diplome visoke stručne spreme (VSS- VII. stepen) ili minimalno 240 ECTS bodova I. ciklusa visokog obrazovanja"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "BIH-1750",
+  "title": "Request of a legal person for an authorisation as designer or contractor: a certified list of its insured persons issued by the competent body, not older than 30 days, is enclosed (Uredba o uređenju gradilišta čl. 51 st. 2 tač. b, 65 st. 1 tač. e) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "explanation": "Found in MH-978; the shape of BIH-1627, here a decree against the law. Situation: a construction company from the Federation asks the Federal Ministry of Spatial Planning for an authorisation. Čl. 65 st. (1) tač. e) (for a designer čl. 51 st. (2) tač. b)) has it enclose a certified copy of the list of insured persons issued by the competent body, not older than 30 days. The decree does not name that body; it issues the list from its own record of insured persons. Čl. 158 st. 4 of the Zakon o upravnom postupku forbids requiring a party to obtain such documents; the body obtains the data itself (also čl. 14). The decree says the procedure runs under that law (čl. 56 st. (3), 68 st. (4)), and by čl. 2 only a special federal law may depart from it. The law is the higher act and prevails. Doubts: that the record is kept by an administrative body or an institution with public powers is to be confirmed from the law that sets it up, which was not read here; 'prilaže' may be read as what the file must hold, whoever obtains it. The extract from the court register (čl. 51 st. (2) tač. a), 65 st. (1) tač. a)) is not included: a court keeps that register.",
+  "found_in": "MH-978",
+  "found_at": "2026-12-24",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2025/08/Uredba-uredjenje-gradilista-59-25.pdf",
+      "article": "čl. 65 st. 1 tač. e",
+      "quote": "ovjerena kopija liste osiguranih lica za obveznika izdata od strane nadležnog tijela ne starija od 30 dana"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "article": "čl. 158 st. 4",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "article": "čl. 14",
+      "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2024/05/Uredba_o_uredjenju_gradilista_izmjena-33-24.pdf",
+      "article": "čl. 65 st. 1",
+      "quote": "Zahtjev za izdavanje ovlaštenja izvođač podnosi Ministarstvu i prilaže sljedeću dokumentaciju:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2025/08/Uredba-uredjenje-gradilista-59-25.pdf",
+      "article": "čl. 51 st. 2 tač. b",
+      "quote": "ovjerena kopija liste osiguranih lica za obveznika izdana od strane nadležnog tijela ne starija od 30 dana"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2024/05/Uredba_o_uredjenju_gradilista_izmjena-33-24.pdf",
+      "article": "čl. 68 st. 4",
+      "quote": "Postupak izdavanja ovlaštenja, produženje i/ili izmjena, dopuna i oduzimanje ovlaštenja vodi se po odredbama Zakona o upravnom postupku."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "article": "čl. 2",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    }
+  ]
+}

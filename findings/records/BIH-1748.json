@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1748",
+  "title": "Supervision of the use and maintenance of buildings under the Government's decree: by the 'urbanističko-ekološka inspekcija' (Uredba o tehničkim svojstvima čl. 18) vs by the federal building inspector (FBiH Zakon o prostornom planiranju čl. 89 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "explanation": "Found in MH-978. Situation: an owner does not maintain a building as the decree on technical properties (29/07, 51/08, 99/14) requires, and an inspection has to act. Čl. 18 of the decree gives supervision over all its provisions to the 'nadležna urbanističko-ekološka inspekcija'. The decree is the Government's regulation on use, maintenance and technical properties that čl. 81 st. 4 of the FBiH Zakon o prostornom planiranju i korištenju zemljišta orders, and čl. 89 st. 2 of that law gives inspection of maintenance under the regulation made on čl. 81 st. 2 and 4 to the federal building inspector. Čl. 83 names a 'Federalna urbanističko-građevinska inspekcija', and čl. 24 of the FBiH Zakon o inspekcijama lists a town-planning, a building and an environmental inspector as separate inspectors; none of the acts names an 'urbanističko-ekološka' inspection. The law is the higher act and prevails. Doubts: 'nadležna' may refer to whichever inspection the law makes competent, with an outdated name; the decree also covers buildings outside the federal Ministry's permits, where a cantonal inspection may be meant; two inspections could both supervise.",
+  "found_in": "MH-978",
+  "found_at": "2026-12-24",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o tehničkim svojstvima koje građevine moraju zadovoljavati u pogledu sigurnosti te načinu korištenja i održavanja građevina",
+      "gazette": "Službene novine Federacije BiH 29/07, 51/08, 99/14",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/07/Uredba-o-tehnic%CC%8Ckim-svojstvima-koje-gra%C4%91evine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nac%CC%8Cina-koris%CC%8Ctenja-i-odrz%CC%8Cavanja-gra%C4%91evina-SNFBiH-br-29-07-51-08-i-99-14.pdf",
+      "article": "čl. 18",
+      "quote": "Nadzor nad provođenjem odredaba ove Uredbe vrši nadležna urbanističko-ekološka inspekcija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 89 st. 2",
+      "quote": "Federalni građevinski inspektor vrši inspekcijski nadzor nad radom sudionika u građenju i održavanju građevine u skladu sa propisom Vlade donesenim na osnovu člana 81. st. 2. i 4. ovog Zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 81 st. 4",
+      "quote": "Način korištenja i održavanja građevine, tehnička svojstva koja građevine moraju zadovoljiti u pogledu sigurnosti provedbenim propisom utvrdit će Vlada."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 83 st. 1",
+      "quote": "Poslove inspekcionog nadzora vrši Federalna urbanističko-građevinska inspekcija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 24",
+      "quote": "urbanistički inspektor, … građevinski inspektor, … inspektor zaštite okoliša"
+    }
+  ]
+}

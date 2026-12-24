@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1747",
+  "title": "Withdrawn authorisations in the registers of designers and contractors: the register covers those whose authorisation was withdrawn (Uredba o uređenju gradilišta čl. 58 st. 1, 70 st. 1) vs the Ministry must delete withdrawn authorisations from the register (čl. 74 st. 8)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "explanation": "Found in MH-978. Situation: the Federal Ministry of Spatial Planning withdraws a designer's or contractor's authorisation. By čl. 58 st. (1) and 70 st. (1) the Ministry keeps a register of the designers, contractors and natural persons to whom an authorisation was issued, extended, changed 'i oduzeto', so the person stays in it as one whose authorisation was withdrawn. By čl. 74 st. (8) the Ministry must delete withdrawn authorisations from the register of authorisations, and by čl. 5 st. (1) tač. f) the registers list authorised persons who have an authorisation. Same body, same register, same event; no later or higher norm among them. Doubts: the entry of a person could stay while the authorisation itself is deleted; čl. 58 st. (2)–(3) and 70 st. (2)–(3) list no field for a withdrawal, so a register without the authorisation (its date and kind of work) would show nothing about it; the internal register and the published table of čl. 5 could also be told apart.",
+  "found_in": "MH-978",
+  "found_at": "2026-12-24",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Uredba_o_uredjenju_gradilista-25-22.pdf",
+      "article": "čl. 58 st. 1",
+      "quote": "Ministarstvo vodi registar projektanata i fizičkih lica kojima je izdato, produženo, izmijenjeno ili dopunjeno i oduzeto ovlaštenje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Uredba_o_uredjenju_gradilista-25-22.pdf",
+      "article": "čl. 74 st. 8",
+      "quote": "Ministarstvo je dužno oduzeta ovlaštenja brisati iz registra ovlaštenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Uredba_o_uredjenju_gradilista-25-22.pdf",
+      "article": "čl. 70 st. 1",
+      "quote": "Ministarstvo vodi registar izvođača i fizičkih lica za poslove građenja kojima je izdato, produženo, izmijenjeno i oduzeto ovlaštenje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+      "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Uredba_o_uredjenju_gradilista-25-22.pdf",
+      "article": "čl. 5 st. 1 tač. f",
+      "quote": "Registri su popisi ovlaštenih fizičkih i pravnih lica koje imaju rješenje o izdatim ovlaštenjima"
+    }
+  ]
+}
