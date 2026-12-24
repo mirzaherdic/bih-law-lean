@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1160 · Cross-check of four Kanton 10 health-law findings (second formalizations written blind): BIH-0881 (dead rule, on the dynamic reading of 'federalni Zakon'), BIH-0884, BIH-0885 and BIH-0886 certified
 - 2026-12-24 · MH-1156 · Cross-check: BIH-0851 (KS appeal period from the posting vs ZUP delivery after 15 days) and BIH-0852 (KS removal permit, copy of the cadastral plan asked of the owner vs ZUP ex officio) certified; the blind modules prove both conflicts under the same conditions
 - 2026-12-24 · MH-1158 · Cross-check of BIH-0875, 0876, 0882, 0883 (Kanton 10 health law vs the FBiH health law): all four certified. Two grounds of dismissal merged in the cross-check of BIH-0876 are noted in its module; the first module of BIH-0883 now names the rulebook 75/20 that ended the transitional clause
 - 2026-12-24 · MH-1458 · Norms of the FBiH general conditions for supplying electricity (FERK, 59/24 with 43/25): 642 norms of 86 articles and the Prilog, every paragraph and list item read; FERK's decision of 22. 12. 2026 not yet published; 12 leads for MH-1457
