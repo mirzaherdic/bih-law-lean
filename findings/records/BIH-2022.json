@@ -1,0 +1,63 @@
+{
+  "id": "BIH-2022",
+  "status": "candidate",
+  "found_in": "MH-1098",
+  "found_at": "2026-12-24",
+  "title": "Severe, collective or fatal injury at work on which the labour inspector gives an opinion only after the seventh day: the employer must deliver the report within seven days of the injury (FBiH Zakon o zaštiti na radu čl. 62 st. 1), and the report contains that opinion (rulebook 9/23 čl. 4 st. 1 tač. g, 6 st. 5, 7)",
+  "kind": "impossible_duty",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službene novine Federacije BiH 79/20",
+      "article": "čl. 62 st. 1",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+      "quote": "Izvještaj o povredi na radu koja se dogodi i profesionalnom oboljenju koje nastane na radnom mjestu, poslodavac je dužan dostaviti … u roku od sedam dana od dana pretrpljene povrede odnosno nastanka oboljenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službene novine Federacije BiH 79/20",
+      "article": "čl. 62 st. 2",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+      "quote": "Izvještaj iz stava (1) ovog člana podnosi se na obrascu čiji sadržaj i način podnošenja propisuje federalni ministar u saradnji sa federalnim ministrom zdravstva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu podnošenja izvještaja o povredi na radu i profesionalnom oboljenju",
+      "gazette": "Službene novine Federacije BiH 9/23",
+      "article": "čl. 4 st. 1 tač. g",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20sadrC5BEaju20i20naC48Dinu20podnoC5A1enja20izvjeC5A1taja20o20povredi20na20radu20i20profesionalnom20oboljenju.pdf",
+      "quote": "mišljenje inspektora rada, odnosno zaštite na radu iz člana 6. stav (5) ovog pravilnika"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu podnošenja izvještaja o povredi na radu i profesionalnom oboljenju",
+      "gazette": "Službene novine Federacije BiH 9/23",
+      "article": "čl. 6 st. 5",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20sadrC5BEaju20i20naC48Dinu20podnoC5A1enja20izvjeC5A1taja20o20povredi20na20radu20i20profesionalnom20oboljenju.pdf",
+      "quote": "poslodavac je dužan da izvještaj dostavi nadležnoj inspekciji rada, odnosno zaštite na radu radi unošenja mišljenja inspektora rada, odnosno zaštite na radu o pitanjima povrede na radu u slučajevima teške povrede na radu, kolektivne povrede i smrtnih slučajeva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu podnošenja izvještaja o povredi na radu i profesionalnom oboljenju",
+      "gazette": "Službene novine Federacije BiH 9/23",
+      "article": "čl. 7",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20sadrC5BEaju20i20naC48Dinu20podnoC5A1enja20izvjeC5A1taja20o20povredi20na20radu20i20profesionalnom20oboljenju.pdf",
+      "quote": "Izvještaj u koji su upisani svi podaci propisani ovim pravilnikom poslodavac je dužan odmah, bez odlaganja, dostaviti"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A worker breaks a leg at work on 1 March; the employer fills in the form on the 2nd, the doctor enters the finding by the 4th, the employer passes the form to the labour inspection on the 5th, and the inspector enters the opinion on the 12th.",
+    "why_impossible": "The seven days end on 8 March. The report of čl. 62 is the one on the prescribed form (st. 2), whose content in a severe case includes the inspector's opinion (rulebook čl. 4 st. 1 tač. g, 6 st. 5), and it is the report with all data entered that goes to the recipients (čl. 7). Until the 12th that report does not exist, and the employer cannot make the inspector write sooner: neither act gives the inspector a time limit."
+  },
+  "explanation": "Who: the employer of a worker with a severe injury, or after a collective or fatal one. The law counts seven days from the injury and leaves content and manner to the rulebook. The rulebook builds a chain: up to three days to fill in the form from learning of the injury (čl. 6 st. 2), the health institution (st. 3), two days from receipt for the doctor (st. 4), then the inspector with no time limit (st. 5), and only then delivery of the complete report (čl. 7). Failure to deliver the report of čl. 62 is fined (čl. 86 st. 1 tač. 9 of the law). For minor injuries the chain can be finished in seven days. A second witness for the same duty is an injury the employer learns of more than seven days later: the rulebook counts from learning, the law does not. Doubts for the certify session: (1) an employer may send the incomplete report within seven days and the complete one later; that is delivery of 'a report', but not of the report whose content st. 2 has prescribed; (2) the impossibility comes only when the inspector takes long, so the formal version needs the day of the opinion as a fact of the situation; (3) it may instead be written as a duty_conflict between čl. 62 st. 1 and čl. 7 of the rulebook. BIH-1993 (MH-1088) is the same duty for occupational diseases, on another ground: the day the disease arose. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's; its printed forms are not in the corpus. Found in MH-1098 (documentation/leads/mh-1098-risk-and-injury-rulebooks.md)."
+}

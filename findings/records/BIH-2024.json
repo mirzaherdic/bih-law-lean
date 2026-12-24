@@ -1,0 +1,71 @@
+{
+  "id": "BIH-2024",
+  "status": "candidate",
+  "found_in": "MH-1098",
+  "found_at": "2026-12-24",
+  "title": "Worker exposed only to high-frequency radiation: no time limit for the periodic medical examination (FBiH rulebook 9/23 čl. 12, Prilog III risk 9)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku raspoređivanja radnika na poslove sa povećanim rizikom i o postupku prethodnih i periodičnih ljekarskih pregleda radnika koji obavljaju poslove sa povećanim rizikom",
+      "gazette": "Službene novine Federacije BiH 9/23, 29/25",
+      "article": "čl. 12",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20postupku20rasporeC491ivanja20radnika20na20poslove20sa20poveC487anim20rizikom2092023.pdf",
+      "quote": "Periodični ljekarski pregledi radnika raspoređenih na radna mjesta sa povećanim rizikom obavljaju se u rokovima utvrđenim u prilogu III iz člana 11. stav (2) ovog pravilnika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku raspoređivanja radnika na poslove sa povećanim rizikom i o postupku prethodnih i periodičnih ljekarskih pregleda radnika koji obavljaju poslove sa povećanim rizikom",
+      "gazette": "Službene novine Federacije BiH 9/23, 29/25",
+      "article": "Prilog III",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20postupku20rasporeC491ivanja20radnika20na20poslove20sa20poveC487anim20rizikom2092023.pdf",
+      "quote": "9. Rizik: Poslovi pri kojima je radnik izložen nejonizirajućim zračenjima (mikrovalna, visokofrekventna, ultraljubičasta, infracrvena, laserska i dr.);"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku raspoređivanja radnika na poslove sa povećanim rizikom i o postupku prethodnih i periodičnih ljekarskih pregleda radnika koji obavljaju poslove sa povećanim rizikom",
+      "gazette": "Službene novine Federacije BiH 9/23, 29/25",
+      "article": "Prilog III",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20postupku20rasporeC491ivanja20radnika20na20poslove20sa20poveC487anim20rizikom2092023.pdf",
+      "quote": "24 mjeseca za radnike izložene IC i UV zračenju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku raspoređivanja radnika na poslove sa povećanim rizikom i o postupku prethodnih i periodičnih ljekarskih pregleda radnika koji obavljaju poslove sa povećanim rizikom",
+      "gazette": "Službene novine Federacije BiH 9/23, 29/25",
+      "article": "Prilog III",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20postupku20rasporeC491ivanja20radnika20na20poslove20sa20poveC487anim20rizikom2092023.pdf",
+      "quote": "12 mjeseci za radnike izložene mikrovalnom i laserskom zračenju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službene novine Federacije BiH 79/20",
+      "article": "čl. 60 st. 1",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+      "quote": "vrše se na način, po postupku i u rokovima koje utvrđuje federalni ministar u saradnji sa federalnim ministrom zdravstva"
+    }
+  ],
+  "defect": {
+    "domain": "the time limits of periodic medical examinations of workers on jobs with increased risk",
+    "domain_norm": 1,
+    "situation": "A 40-year-old worker works by day at a high-frequency welding machine, on a job listed as one with increased risk 9, and is exposed to no other listed radiation or risk.",
+    "searched": [
+      "Rulebook 9/23 with 29/25, čl. 1–17 (čl. 8 st. 9: workers of 18 to 21; čl. 9: extraordinary examinations; čl. 10: night work)",
+      "Prilog I and Prilog III, all 57 risks",
+      "Zakon o zaštiti na radu čl. 22, 24, 54–60",
+      "Zakon o radu čl. 41, 56, 58",
+      "Zakon o zdravstvenoj zaštiti čl. 15, 35–37"
+    ],
+    "not_discretion": "Čl. 12 says that the time limits are those set in Prilog III and gives neither the doctor nor the employer a power to set one; čl. 60 st. 1 of the law has the minister set them. There is no residual time limit in the rulebook."
+  },
+  "explanation": "Prilog III describes risk 9 as non-ionising radiation 'mikrovalna, visokofrekventna, ultraljubičasta, infracrvena, laserska i dr.' It then gives a time limit for IC and UV (24 months) and for microwave and laser (12 months), and none for high-frequency and other kinds. The examination itself is ordered, with its content, but not when; čl. 14 suspends a worker who does not have it 'u rokovima utvrđenim ovim pravilnikom', which is then empty. For every other risk with examinations of its own, the time limits printed cover all its workers; risks 8, 47, 48 and 54 are left to special regulations. Doubts: (1) high-frequency radiation may be read with microwave (12 months) as neighbouring bands; the annex names them apart; (2) the internal act of the employer sets how workers' health is established (Zakon o zaštiti na radu čl. 23 st. 1) and may fill the hole in practice; (3) read from a facsimile, a printing omission cannot be ruled out. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's; its printed forms are not in the corpus. Found in MH-1098 (documentation/leads/mh-1098-risk-and-injury-rulebooks.md)."
+}

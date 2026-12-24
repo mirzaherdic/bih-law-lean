@@ -1,0 +1,328 @@
+{
+ "issue": "MH-1098",
+ "kind": "sweep",
+ "title": "Find candidates: FBiH rulebooks on jobs with increased risk, medical examinations and injury reports (24/21, 9/23 with 29/25) within themselves and against the FBiH safety, labour, pension and health laws",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom",
+   "fingerprint": "542c9a3202c704016d58c6a7454d69130711bef3999e5702663dc7f46b462e24",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika",
+   "fingerprint": "146ac713137f9181262be35284552055f1e1b56f8011ded5fb7ac9ca94ede852",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju",
+   "fingerprint": "bb3a5f8a954c5ad20e3c10ea895efa2c64a963bece41bc2a852a0e204d551ff5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-zastiti-na-radu",
+   "fingerprint": "83775102ec4025210729562c1af3bdeb40153ee2b95a87b176b7e65607dfa3fb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "9/23 (examinations) čl. 7 st. 6",
+     "Zakon o zaštiti na radu čl. 58 st. 2"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika",
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "Who gets the report on the preliminary examination.",
+    "findings": [
+     "BIH-2021"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "24/21 čl. 1–5, 7, 8, 10–25",
+     "9/23 (examinations) čl. 1–17, Prilozi I–III",
+     "9/23 (injury reports) čl. 1–8"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom",
+     "fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika",
+     "fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "Read within themselves, against the Zakon o zaštiti na radu, the rulebooks of MH-1087 and the articles of the labour, pension, health care, health insurance and administrative procedure laws that meet them, beyond the pair above. The lists of tests of Prilog III were not compared risk by risk. Every pair dropped has its reason in the leads file."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o zaštiti na radu čl. 3, 22–24, 28, 54–73, 88–90 as the counterpart of the rulebooks"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "Read only as the counterpart; the law within itself and against other laws is MH-1088."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "24/21 čl. 6, 9"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "Seat in the Federation, pension conditions and insurance in Republika Srpska against the constitutions and the discrimination rules; the same conditions stand in 23/21.",
+    "issue": "MH-1445"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "9/23 (examinations) čl. 8 st. 9, 10 st. 1, 12, Prilog III"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "The kind of risk decides the examination interval, but the intervals are upper bounds in months and the runner takes bounds only in KM; written as fixed values, compatible bounds would collide falsely. No tool searched them; read by hand."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "24/21 čl. 1–25",
+     "9/23 (injury reports) čl. 1–8"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom",
+     "fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "No list of cases with one outcome each."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "9/23 (examinations) čl. 8 st. 9, 10 st. 1, 12, Prilog III"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "Ages (18 to 21, over 50) against intervals in months: bounds outside KM, not taken by the runner. No tool searched them; read by hand."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "24/21 čl. 1–25",
+     "9/23 (examinations) čl. 1–7, 8 st. 1–8, 9, 11, 13–17",
+     "9/23 (injury reports) čl. 1–8"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom",
+     "fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika",
+     "fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "triage.py: single conditions with nothing to compare on a grid, and time limits of successive steps."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "24/21 čl. 1–25",
+     "9/23 (examinations) čl. 1–17, Prilozi I–III",
+     "9/23 (injury reports) čl. 1–8"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom",
+     "fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika",
+     "fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "Every condition and reference read; none can never hold. 24/21 čl. 8 st. 5 is read as the profession only; the wrong reference in 9/23 (examinations) čl. 10 st. 2 is mechanical."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o zaštiti na radu čl. 62 st. 1",
+     "9/23 (injury reports) čl. 4 st. 1, 6, 7"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju",
+     "fbih/zakon-o-zastiti-na-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "The report waits for the inspector; the report to a worker who died.",
+    "findings": [
+     "BIH-2022",
+     "BIH-2023"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "24/21 čl. 1–25",
+     "9/23 (examinations) čl. 1–17, Prilozi I–III",
+     "9/23 (injury reports) čl. 1–5, 8"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom",
+     "fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika",
+     "fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "Every other duty and time limit read, 24/21 čl. 12 st. 5 and 23 included; each can be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "24/21 čl. 1–25",
+     "9/23 (examinations) čl. 1–17, Prilozi I–III",
+     "9/23 (injury reports) čl. 1–8"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom",
+     "fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika",
+     "fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "The rulebooks define no term of their own (čl. 2 of each refers to the law). The two circles the tool lists are in the law and only repeat the term in its explanation (MH-1080).",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom corpus/fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika corpus/fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju corpus/fbih/zakon-o-zastiti-na-radu"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "9/23 (examinations) čl. 12, Prilog III (risk 9)"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "No interval for high-frequency radiation.",
+    "findings": [
+     "BIH-2024"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "24/21 čl. 1–25",
+     "9/23 (examinations) čl. 1–11, 13–17, Prilozi I–III (other risks)",
+     "9/23 (injury reports) čl. 1–8"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom",
+     "fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika",
+     "fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "Subject matter of čl. 1 of each. Risks 8, 47, 48 and 54 are left to special regulations, which were not looked for: whether these exist was not checked."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "24/21 čl. 1–25",
+     "9/23 (examinations) čl. 1–17, Prilozi I–III",
+     "9/23 (injury reports) čl. 1–8"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom",
+     "fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika",
+     "fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "In force since 27. 3. 2021 (24/21) and 9. 2. 2023 (both 9/23), with 29/25 applied; all govern together with the law of 2020. The transitional rules (24/21 čl. 23; 9/23 examinations čl. 15) read; the order of enactment is named for each pair where it matters."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "24/21 čl. 1–25",
+     "9/23 (examinations) čl. 1–17, Prilozi I–III",
+     "9/23 (injury reports) čl. 1–8"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom",
+     "fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika",
+     "fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1098-risk-and-injury-rulebooks.md"
+    ],
+    "note": "24/21 čl. 8 st. 1 lists five workers of a staff of at least five; no several duties on parts of one whole."
+   }
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2023",
+  "status": "candidate",
+  "found_in": "MH-1098",
+  "found_at": "2026-12-24",
+  "title": "Fatal injury at work: the employer must deliver the injury report to the worker who suffered the injury (FBiH rulebook 9/23 čl. 7; Zakon o zaštiti na radu čl. 62 st. 1)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu podnošenja izvještaja o povredi na radu i profesionalnom oboljenju",
+      "gazette": "Službene novine Federacije BiH 9/23",
+      "article": "čl. 7",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20sadrC5BEaju20i20naC48Dinu20podnoC5A1enja20izvjeC5A1taja20o20povredi20na20radu20i20profesionalnom20oboljenju.pdf",
+      "quote": "Izvještaj u koji su upisani svi podaci propisani ovim pravilnikom poslodavac je dužan odmah, bez odlaganja, dostaviti radniku koji je pretrpio povredu na radu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu podnošenja izvještaja o povredi na radu i profesionalnom oboljenju",
+      "gazette": "Službene novine Federacije BiH 9/23",
+      "article": "čl. 6 st. 5",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20sadrC5BEaju20i20naC48Dinu20podnoC5A1enja20izvjeC5A1taja20o20povredi20na20radu20i20profesionalnom20oboljenju.pdf",
+      "quote": "u slučajevima teške povrede na radu, kolektivne povrede i smrtnih slučajeva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službene novine Federacije BiH 79/20",
+      "article": "čl. 62 st. 1",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+      "quote": "poslodavac je dužan dostaviti radniku koji je pretrpio povredu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 94 st. 1 tač. a",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "smrću radnika"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A worker falls from a scaffold and dies the same day; the report is completed with the doctor's finding and the inspector's opinion.",
+    "why_impossible": "The report must go to four recipients, the first being the worker who suffered the injury. The worker is dead, and neither act names anyone, such as the family, who receives it instead."
+  },
+  "explanation": "Who: the employer after a fatal injury at work. The rulebook expressly takes fatal cases into the procedure of the report (čl. 6 st. 5), and čl. 7 then sends the completed report to the injured worker, the health insurance institute, the health institution and the inspection, with no separate rule for a death. The law's list (čl. 62 st. 1) is the same. The delivery to the other three recipients is possible; the duty as written, with the worker, is not. Neither act says that the family gets the report, which is the practical loss. Doubts for the certify session: (1) a reader will take the delivery to the worker to fall away when the worker has died, so that the duty is met by the other three; the text does not say so, and whether that reading is open decides the finding; (2) that a dead person cannot receive a document is a fact, not a provision; čl. 94 of the Zakon o radu (the contract ends 'smrću radnika') is cited only to show that the legal order no longer has that worker. Drafting slip with little effect: low. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's; its printed forms are not in the corpus. Found in MH-1098 (documentation/leads/mh-1098-risk-and-injury-rulebooks.md)."
+}

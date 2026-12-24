@@ -207,7 +207,7 @@ Acts: `fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-pove
 - **Text.** 29/25 replaces čl. 11 st. 3 of the examinations rulebook (its text is from a news portal and has the same words as the gazette page, MH-1097). The forms are left out.
 - **Prilog III in the norms.** The time limits and contraindications are extracted; the lists of tests of the preliminary and periodic
   examination of each risk are only in `articles.jsonl` ('with the content printed for the risk'). Risks 8, 47, 48 and 54 refer to special regulations.
-- **Leads, not findings.** Night work: a periodic examination at least once in two years (čl. 10 st. 1), but every 12 months under Prilog III,
+- **Leads (decided in MH-1098, `documentation/leads/mh-1098-risk-and-injury-rulebooks.md`: none became a finding).** Night work: a periodic examination at least once in two years (čl. 10 st. 1), but every 12 months under Prilog III,
   risk 56 (čl. 12). Čl. 10 st. 2 cites 'člana 10. stav (1)' for what čl. 11 st. 1 sets. Workers of 18 to 21 yearly (čl. 8 st. 9) against
   longer limits in Prilog III. 24/21 čl. 23: 24 months for the professional examination, 48 months in 83/21 after 78/23 (MH-1087). 24/21 čl. 8
   st. 5: a doctor or psychologist engaged by contract must meet st. 1, which asks for permanent full-time employment. 24/21 čl. 12 st. 5: 'na kraju
