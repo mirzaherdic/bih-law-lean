@@ -3,7 +3,7 @@
   "title": "Day the employment of a civil servant of Županija Posavska ends for false documents or for serving a prison sentence, when the civil servant appeals: the day the falsity is established or the sentence begins (Posavina Zakon o državnim službenicima i namještenicima čl. 48 tač. h, j) vs not before the appeal is decided, because it delays execution of the decision (čl. 49 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -43,7 +43,12 @@
       "quote": "Državnom službeniku prestaje radni odnos, po prethodno pribavljenom mišljenju Povjerenstva za državnu službu, o čemu rukovoditelj tijela državne službe donosi rješenje."
     }
   ],
-  "explanation": "Found in MH-987. The counterpart of BIH-1307 (Zapadnohercegovački kanton employees). Addressee: the head of the civil service body. Čl. 48 fixes the day for each ground. For redundancy, probation, two negative grades and a disciplinary penalty it waits for the final decision (tač. e, f, g, i); for false documents it is the day the falsity is established (tač. j), for a prison sentence the day it begins (tač. h). Čl. 49 st. 1 asks for a decision on every ground, and st. 2 lets an appeal delay its execution in all of them but tač. b. Witness: on day 0 it is established that a diploma was false; the decision is delivered on day 5 and appealed on day 10. On day 20, with the appeal undecided, the employment has ended under tač. j and still runs under čl. 49 st. 2. Priority: one act and one date; čl. 49 st. 2 covers every ground and tač. h, j one each, but čl. 49 st. 2 names its only exception, tač. b, and so takes these grounds in; no other clause orders them. Doubts: the decision may only declare an end that came by law, so that the delay is one of enforcement and the day of čl. 48 applies backwards once the appeal fails; then both hold. The same words apply to employees through čl. 72. Severity low: rare cases.",
+  "explanation": "Rejected in MH-1032 (see rejected_reason); the candidate as recorded: Found in MH-987. The counterpart of BIH-1307 (Zapadnohercegovački kanton employees). Addressee: the head of the civil service body. Čl. 48 fixes the day for each ground. For redundancy, probation, two negative grades and a disciplinary penalty it waits for the final decision (tač. e, f, g, i); for false documents it is the day the falsity is established (tač. j), for a prison sentence the day it begins (tač. h). Čl. 49 st. 1 asks for a decision on every ground, and st. 2 lets an appeal delay its execution in all of them but tač. b. Witness: on day 0 it is established that a diploma was false; the decision is delivered on day 5 and appealed on day 10. On day 20, with the appeal undecided, the employment has ended under tač. j and still runs under čl. 49 st. 2. Priority: one act and one date; čl. 49 st. 2 covers every ground and tač. h, j one each, but čl. 49 st. 2 names its only exception, tač. b, and so takes these grounds in; no other clause orders them. Doubts: the decision may only declare an end that came by law, so that the delay is one of enforcement and the day of čl. 48 applies backwards once the appeal fails; then both hold. The same words apply to employees through čl. 72. Severity low: rare cases.",
   "found_in": "MH-987",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1444",
+    "theorem": "BihLaw.Findings.Bih1444.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1032): BihLaw.Findings.Bih1444.not_genuine (compatible: in every case one handling keeps both). Decided as BIH-1307 (Zapadnohercegovački kanton). Čl. 48 tač. h and j say as of which day the employment ends; čl. 49 st. 2 says when the decision establishing it may be carried out. The decision names the day of čl. 48 and is carried out once the appeal is decided; if the appeal fails, the end counts from that day. The act itself needs a decision that reaches back: čl. 49 st. 1 requires one, after an opinion of the Commission, on every ground, and for these two it can only follow the event that fixes the day. If one day had to serve for both, čl. 48 tač. j could not be followed even where nobody appeals (one_day_fails_without_appeal); only on that reading do the provisions collide (one_day_collides). Where the act wants the end to wait for finality it says so (tač. c to g, i, k). That čl. 49 st. 2 names tač. b as its only exception shows that it covers tač. h and j, but not that the delay of execution moves the day of the end. BIH-1443 differs: there čl. 48 tač. f itself ties the end to finality, and čl. 34 says that an appeal does not delay execution."
 }

@@ -3,7 +3,7 @@
   "title": "Transferring a civil servant of Bosansko-podrinjski kanton to a vacant similar post of the same rank without consent because the service needs it: at most six months, in exceptional cases (BPK Zakon o državnoj službi čl. 30 st. 2) vs allowed without a time limit (čl. 30 st. 4)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,20 @@
       "quote": "Под сличним радним мјестом подразумијева се радно мјесто исте стручне спреме у оквиру органа државне службе, за које државни службеник испуњава опште и посебне услове прописане правилником о унутрашњој организацији."
     }
   ],
-  "explanation": "Found in MH-987. Addressee: the head of a civil service body and the civil servant to be moved. Situation: a post of the same rank and the same level of education is vacant in the body, the civil servant meets its conditions but refuses, and the head judges that the service needs it filled for good. Čl. 30 st. 1 allows the move to a similar post (st. 3: same level of education, conditions met) with consent; st. 2 allows it without consent only in exceptional cases, for a need of the service 'а најдуже до 6 мјесеци'. St. 4 allows a transfer 'са или без сагласности' to a vacant post of the same or the immediately higher rank for the same need of the service, and names no time limit. Conduct on which they differ: leaving the unwilling civil servant on the new post after the sixth month: excluded by st. 2, allowed by st. 4. Priority: one article, one date (3/18; 5/24 changed only a letter in st. 4); no clause orders the two. The conditions cross: st. 2 also covers a post that is not vacant (an exchange), st. 4 also a higher post. The other cantonal laws read (Kanton Sarajevo čl. 30, Tuzlanski kanton čl. 33) have no counterpart of the six months, so this clash is of this law alone. Doubts: (1) st. 4 may be the rule for filling a vacancy for good and st. 2 for temporary help, but st. 1 and 2 do not say that they leave vacancies out, and čl. 29 sends the filling of a vacancy to the whole of čl. 30; (2) st. 4 may be read as only naming the posts, with the limit of st. 2 still applying to every transfer without consent: then both can be honoured, but 'са или без сагласности' in st. 4 would add nothing. Severity medium: whether an unwilling move lasts six months or for good.",
+  "explanation": "Rejected in MH-1032 (see rejected_reason); the candidate as recorded: Found in MH-987. Addressee: the head of a civil service body and the civil servant to be moved. Situation: a post of the same rank and the same level of education is vacant in the body, the civil servant meets its conditions but refuses, and the head judges that the service needs it filled for good. Čl. 30 st. 1 allows the move to a similar post (st. 3: same level of education, conditions met) with consent; st. 2 allows it without consent only in exceptional cases, for a need of the service 'а најдуже до 6 мјесеци'. St. 4 allows a transfer 'са или без сагласности' to a vacant post of the same or the immediately higher rank for the same need of the service, and names no time limit. Conduct on which they differ: leaving the unwilling civil servant on the new post after the sixth month: excluded by st. 2, allowed by st. 4. Priority: one article, one date (3/18; 5/24 changed only a letter in st. 4); no clause orders the two. The conditions cross: st. 2 also covers a post that is not vacant (an exchange), st. 4 also a higher post. The other cantonal laws read (Kanton Sarajevo čl. 30, Tuzlanski kanton čl. 33) have no counterpart of the six months, so this clash is of this law alone. Doubts: (1) st. 4 may be the rule for filling a vacancy for good and st. 2 for temporary help, but st. 1 and 2 do not say that they leave vacancies out, and čl. 29 sends the filling of a vacancy to the whole of čl. 30; (2) st. 4 may be read as only naming the posts, with the limit of st. 2 still applying to every transfer without consent: then both can be honoured, but 'са или без сагласности' in st. 4 would add nothing. Severity medium: whether an unwilling move lasts six months or for good.",
   "found_in": "MH-987",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1441",
+    "theorem": "BihLaw.Findings.Bih1441.not_genuine"
+  },
+  "rejected_reason": "No conflict, proved in Lean (MH-1032): BihLaw.Findings.Bih1441.not_genuine. Čl. 30 has two transfers and cites them by number. St. 2 limits 'премјештај … из става (1)', made on an agreement to a similar post, vacant or not, to exceptional cases and six months when the consent is missing. St. 4 is a transfer of its own: to a vacant post, on the head's assessment of a service need, by the head's decision, which st. 5 calls the 'рјешење о премјештају из става (4)'. The six months stand only with the first, so a longer transfer under st. 4 honours st. 2. St. 2 keeps its use for posts that are not vacant (a holder who is away, an exchange), where the need passes; filling a vacancy (čl. 29) does not. If the limit were carried over into st. 4, which is silent on duration, nothing would collide either (not_genuine_if_limit_carried_over). Only if the limit governed every move without consent to a similar post while st. 4 allowed such a move for good would the two collide (collide_if_limit_general); then the limb of st. 4 on similar posts, limited to vacant ones within the range and to a service need, is strictly narrower and prevails as lex specialis (settled_if_limit_general). This last step reads 'у изузетним случајевима' as what st. 2 asks of a move without consent, not as a condition for st. 2 to govern. That the head can avoid the six months where the post is vacant is a choice of the act.",
+  "open_terms": [
+    {
+      "term": "ако постоји потреба службе",
+      "article": "čl. 30 st. 4",
+      "decided_by": "the head of the civil service body",
+      "why": "the article leaves it to the head's assessment and gives no criteria"
+    }
+  ]
 }

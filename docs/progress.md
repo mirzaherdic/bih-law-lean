@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1032 · Bosansko-podrinjski kanton and Županija Posavska civil service laws, within the laws: BIH-1443 (end of employment after a failed probation) and BIH-1446 (reserve list) proved, cross-check filed; BIH-1440, 1441, 1444, 1445 rejected with Lean theorems
 - 2026-12-24 · MH-1030 · USK civil service law against federal and state acts: BIH-1421 (last census vs 1991) and BIH-1425 (failed security check: dismissal vs surplus and placement) proved; BIH-1420 stays a candidate with the ZUP appeal-period group; cross-check filed
 - 2026-12-24 · MH-1029 · Unsko-sanski kanton civil service law, batch 1: BIH-1422 (head of an administration by promotion or by competition) and BIH-1426 (impossible duty: lapsed reserve list) proved; BIH-1423 (careless work light or severe) and BIH-1424 (day of the end and the appeal) rejected with Lean proofs.
 - 2026-12-24 · MH-1027 · Kanton Sarajevo police pay against the FBiH police pay law: BIH-1410 (0,6% vs 0,5% a year) proved on the open term 'usklađen' (FBiH čl. 31 st. 1), as its twin BIH-1310; BIH-1411 rejected, the KS law is only silent on the 70% floor (no collision proved); cross-check filed
