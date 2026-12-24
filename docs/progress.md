@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1076 · Županija Posavska attorney's office law: BIH-1550 rejected (settled by lex posterior, the pay law names the attorneys), BIH-1551 rejected (čl. 9 lists the offices the councils found, no collision), both with theorems; no cross-check issue, as nothing was proven
 - 2026-12-24 · MH-1079 · Kanton Sarajevo police collective agreement (13/26), parts other than pay: BIH-1555 (officers who may not be declared surplus) proved once; BIH-1554 (overtime on an oral order) and BIH-1556 (costs of arbitration) rejected with theorems
 - 2026-12-24 · MH-1405 · Ingested and extracted the state Zakon o državljanstvu BiH (official consolidated text 22/16, 50 articles, 160 norms) and the rulebook on the guarantee of citizenship (7/14, 7 articles, 27 norms); search filed as MH-1414, two further rulebooks of 7/14 as MH-1415
 - 2026-12-24 · MH-1070 · Kanton Sarajevo police collective agreement (13/26) against the police pay provisions: BIH-1542 to 1546 proved once (1542 on two open terms, 1545 on one); BIH-1547 stays a candidate with its open question; how an agreement stands against a law written into docs/method/conflicts.md

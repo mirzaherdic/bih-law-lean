@@ -102,6 +102,7 @@ Acts: `canton-posavski/zakon-o-pravobraniteljstvu`
   MH-1073).
 - **Searched in MH-1073** (`documentation/leads/mh-1073-zp-attorney.md`): BIH-1550 (čl. 32 st. (2) against the pay law), BIH-1551 (čl. 7 st. (3) against
   čl. 9), and two gaps left by 11/25 for the city attorney of Orašje, BIH-1552 (coefficient) and BIH-1553 (čl. 25 st. (2)).
+  Decided in MH-1076: BIH-1550 rejected (the later pay law names the attorneys) and BIH-1551 rejected (čl. 9 describes the offices the councils found).
 - **Items.** Čl. 6 and 9 number their items '1.', čl. 24 and 25 use dashes: norms sit on the article or paragraph (`.2`, `.3`).
 
 ## Zakon o ustanovama (MH-1190)

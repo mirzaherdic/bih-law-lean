@@ -21,6 +21,9 @@ rulebook on incompatible work (čl. 30 st. 6), the criminal and civil procedure 
 | BIH-1552 | ZOP čl. 33 st. 2, pay law čl. 11 | gap | no coefficient for the city attorney of Orašje |
 | BIH-1553 | ZOP čl. 25 st. 2 | gap | nobody named for the commission on a city attorney |
 
+MH-1076 rejected BIH-1550 (settled: the later pay law names the attorneys) and BIH-1551 (no collision: čl. 9 describes the offices the councils found).
+BIH-1552 and BIH-1553 stay candidates.
+
 ## The leads of MH-1059
 
 | Lead | Disposition | Reason |
