@@ -53,6 +53,8 @@ structure Request where
   authorised : Bool
   /-- It is the public school the Government designated (čl. 38). -/
   designatedSchool : Bool
+  /-- It is an assistant's, master's or craft examination, which čl. 52 st. 1 leaves to the crafts law. -/
+  craftExam : Bool
   deriving Repr
 
 /-- What the institution does. -/
@@ -66,11 +68,24 @@ def aduSource (article : String) : Source :=
     act := "Закон о образовању одраслих Босанско-подрињског кантона Горажде",
     gazette := "Službene novine Bosansko-podrinjskog kantona Goražde 5/15, 12/19, 7/26", article := article }
 
+/-- Čl. 52 st. 1: 'Полагање помоћничких испита, мајсторских испита и испита о стручној оспособљености за обављање везаних
+обрта, … проводи се у складу са одредбама Закона о обрту и сродним дјелатностима'. Added in the cross-check (MH-1214). -/
+def craftExams : Exception Request :=
+  { source := aduSource "čl. 52 st. 1", holds := fun r => r.craftExam = true }
+
+theorem applies_of_scope {n : Norm Request Response} {r : Request} (hn : n.exceptions = [craftExams]) (hs : n.scope r)
+    (hc : r.craftExam = false) : n.applies r :=
+  ⟨hs, fun e he h => by
+    rw [hn] at he
+    cases List.mem_singleton.1 he
+    exact Bool.noConfusion (hc.symm.trans h)⟩
+
 /-- Čl. 51 st. 4 with st. 3 (quoted above). Conditions encoded: an adult education institution that runs the programme for the same
 knowledge and has the Ministry's authorisation; any way of learning (st. 3). Allowed: holding the examination. -/
 def authorisedMayExamine : Norm Request Response :=
   { source := aduSource "čl. 51 st. 4"
     scope := fun r => r.runsProgramme = true ∧ r.authorised = true
+    exceptions := [craftExams]
     deontic := .permission fun _ c => c = .holdsExamination }
 
 /-- Čl. 38 (quoted above). Conditions encoded: knowledge from informal or self-directed learning. Compliant: the examination is
@@ -78,12 +93,13 @@ held only in the public school the Government designated. -/
 def onlyDesignatedSchool : Norm Request Response :=
   { source := aduSource "čl. 38"
     scope := fun r => r.learning = .informal ∨ r.learning = .selfDirected
+    exceptions := [craftExams]
     deontic := .duty fun r c => c = .holdsExamination → r.designatedSchool = true }
 
 /-- A self-taught welder asks a private adult education centre in Goražde, which runs a welding programme and has the Ministry's
 authorisation. -/
 def welder : Request :=
-  { learning := .informal, runsProgramme := true, authorised := true, designatedSchool := false }
+  { learning := .informal, runsProgramme := true, authorised := true, designatedSchool := false, craftExam := false }
 
 theorem not_narrower : ¬ MoreSpecific authorisedMayExamine onlyDesignatedSchool :=
   not_moreSpecific_of (t := { welder with learning := .nonFormal }) ⟨rfl, rfl⟩
@@ -94,16 +110,16 @@ theorem not_narrower' : ¬ MoreSpecific onlyDesignatedSchool authorisedMayExamin
 
 /-- The collision, for every authorised institution that is not the designated school. -/
 theorem collide_of (r : Request) (hl : r.learning = .informal) (hp : r.runsProgramme = true)
-    (ha : r.authorised = true) (hd : r.designatedSchool = false) :
+    (ha : r.authorised = true) (hd : r.designatedSchool = false) (hc : r.craftExam = false) :
     Collide authorisedMayExamine onlyDesignatedSchool r :=
-  ⟨Norm.applies_of_no_exceptions rfl ⟨hp, ha⟩, Norm.applies_of_no_exceptions rfl (Or.inl hl),
+  ⟨applies_of_scope rfl ⟨hp, ha⟩ hc, applies_of_scope rfl (Or.inl hl) hc,
     .holdsExamination, rfl, fun h => Bool.noConfusion (hd.symm.trans (h rfl))⟩
 
 /-- The witness: the authorised private centre examines the self-taught welder. It falls under čl. 51 st. 4 because it runs the
 programme and has the authorisation, and under čl. 38 because the welder learnt informally. The first lets it hold the
 examination; the second leaves it to the designated public school. -/
 theorem conflict : GenuineConflict authorisedMayExamine onlyDesignatedSchool :=
-  ⟨welder, collide_of welder rfl rfl rfl rfl,
+  ⟨welder, collide_of welder rfl rfl rfl rfl rfl,
     unsettled_within_act_of_incomparable rfl not_narrower not_narrower'
       (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
 

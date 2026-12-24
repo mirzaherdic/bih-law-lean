@@ -1307,8 +1307,10 @@ import BihLaw.Findings.Bih1034CrossCheck
 import BihLaw.Findings.Bih1035
 import BihLaw.Findings.Bih1036
 import BihLaw.Findings.Bih1037
+import BihLaw.Findings.Bih1037CrossCheck
 import BihLaw.Findings.Bih1038
 import BihLaw.Findings.Bih1039
+import BihLaw.Findings.Bih1039CrossCheck
 import BihLaw.Findings.Bih1040
 import BihLaw.Findings.Bih1050
 import BihLaw.Findings.Bih1051
