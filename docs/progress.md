@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1203 · Cross-checked and certified BIH-0980, BIH-0981, BIH-0982 (Zeničko-dobojski kanton preschool staff qualifications against the state framework law); BIH-0982 conditional on two open terms, BIH-0981 shown for final-year students and class teachers only.
 - 2026-12-24 · MH-1204 · Cross-check of the Zeničko-dobojski preschool law (12/26) against the state framework law: BIH-0983, 0984, 0985 certified (0984 on the carer's case, open term on additional training); two conditions added to first modules
 - 2026-12-24 · MH-1194 · BIH-1625 to 1630 proved (cadastral documents demanded from the applicant in six cantons' planning laws vs FBiH ZUP čl. 158 st. 4); BIH-1631 (ŽZH) rejected as settled for the ZUP
 - 2026-12-24 · MH-1471 · FBiH law on the survey and cadastre of real property: gazette pages of SRBiH 22/84, 12/87, 26/90 and 36/90 found (sistory.si) and applied one by one, 112 edits; about 47 errors of the reprint corrected, 46 norms requoted; RBiH 4/93 and 13/94 not found, places searched recorded

@@ -1261,8 +1261,11 @@ import BihLaw.Findings.Bih0975CrossCheck
 import BihLaw.Findings.Bih0977
 import BihLaw.Findings.Bih0977CrossCheck
 import BihLaw.Findings.Bih0980
+import BihLaw.Findings.Bih0980CrossCheck
 import BihLaw.Findings.Bih0981
+import BihLaw.Findings.Bih0981CrossCheck
 import BihLaw.Findings.Bih0982
+import BihLaw.Findings.Bih0982CrossCheck
 import BihLaw.Findings.Bih0983
 import BihLaw.Findings.Bih0983CrossCheck
 import BihLaw.Findings.Bih0984
