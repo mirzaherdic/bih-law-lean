@@ -62,7 +62,7 @@ Acts: `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovin
   ZIKS could be read as bringing them in. (2) 7/14 čl. 160 st. 1 lets the juvenile ask for postponement and st. 3 gives the appeal to parents, adoptive parent or guardian only; čl. 161 st. 3 gives it to all persons named in its st. 1.
   (3) čl. 179 st. 1 applies čl. 150–157 and 159–161 to juvenile imprisonment and leaves out čl. 158 and 162; čl. 179 st. 2 fills the gap with ZIKS. (4) ZIKS čl. 106, 105 and 209 are better for the juvenile than 7/14; whether they survive
   beside čl. 152 and 153 depends on whether those lists are complete. (5) ZIKS čl. 118 lets the director release a convicted person up to three months early after four fifths: whether it reaches juvenile prisoners through 7/14
-  čl. 179 st. 2, beside the judge of čl. 178, is not said. (6) KZ čl. 113 st. 5 asks for one year in the institution before conditional release, 7/14 čl. 53 st. 1 for six months.
+  čl. 179 st. 2, beside the judge of čl. 178, is not said. (6) KZ čl. 113 st. 5 asks for one year in the institution before conditional release, 7/14 čl. 53 st. 1 for six months (settled for 7/14: BIH-2165).
 - **Leads inside ZIKS, not findings.**
   - čl. 229 fines a released person who does not report 'u roku od sedam dana' and cites čl. 114. Since 42/11 the duty is in čl. 116 st. 1 with 24 hours, and čl. 114 is about setting release aside.
   - 42/11 replaced čl. 113 and 115–118 on travel costs, clothing, a certificate and aftercare of adults. čl. 20 still promises help on release and the title over čl. 116–118 still names it, but only the house rules mention it (čl. 100 st. 1); no article says who gives it.

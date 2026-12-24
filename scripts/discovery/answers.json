@@ -254930,6 +254930,214 @@
       ]
     }
   },
+  "fbih-zdm-56": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                6
+              ],
+              "čl. 56 tač. 1",
+              "čl. 56 tač. 2"
+            ],
+            [
+              [
+                6
+              ],
+              "čl. 56 tač. 2",
+              "čl. 56 tač. 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c56_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c56_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c56_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c56_1 c56_2": [
+          {
+            "result": "none"
+          }
+        ],
+        "c56_1 c56_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c56_2 c56_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c56_2 c56_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c56_3 c56_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c56_3 c56_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "fbih-zdm-72": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                21
+              ],
+              "čl. 72 st. 2",
+              "čl. 79 st. 6"
+            ],
+            [
+              [
+                21
+              ],
+              "čl. 79 st. 6",
+              "čl. 72 st. 2"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c72_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                21
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                21
+              ]
+            ]
+          }
+        ],
+        "c79_6": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c72_2 c79_6": [
+          {
+            "result": "found",
+            "points": [
+              [
+                21
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c79_6 c72_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
   "fbih-zkp-151": {
     "text": {
       "overlaps": [

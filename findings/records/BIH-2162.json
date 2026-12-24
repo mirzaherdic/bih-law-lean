@@ -1,0 +1,38 @@
+{
+  "id": "BIH-2162",
+  "title": "Place of a juvenile who comes of age while serving juvenile imprisonment: stays in the juvenile institution 'osim ako' reintegration will not have a better effect among adults (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 176 st. 3), which moves exactly those whom the move does not help, against the purpose of reintegration (čl. 31 st. 1)",
+  "kind": "inverted_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+      "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+      "article": "čl. 176 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+      "quote": "Maloljetnici koji za vrijeme izvršenja kazne maloljetničkog zatvora postanu punoljetni i dalje nastavljaju boraviti u zavodu za maloljetnike ili u odjeljenju za mlađe punoljetne osobe, osim ako njihova društvena reintegracija neće imati veći efekat ako se smjeste u zavod za odrasle."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+      "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+      "article": "čl. 31 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+      "quote": "svrha krivičnih sankcija prema maloljetnicima je da se pružanjem zaštite, brige, pomoći i nadzora, kao i osiguranjem općeg i stručnog osposobljavanja, utiče na razvoj i jačanje lične odgovornosti maloljetnika, osigura odgoj i njegov pravilan razvoj, kako bi se osiguralo ponovno uključivanje maloljetnika u društvenu zajednicu."
+    }
+  ],
+  "explanation": "Who is affected: persons who turn 18 in a prison for juveniles, and the prison administration. The exception is worded with one negation too many: 'osim ako njihova društvena reintegracija NEĆE imati veći efekat ako se smjeste u zavod za odrasle'. Read as written, the person leaves the juvenile institution when placement among adults would not serve reintegration better, and stays when it would. The purpose of all sanctions against juveniles is to secure their return to society (čl. 31 st. 1). Without the negation the rule fits it. Doubts: a court or administration will read the meant sense ('osim ako će imati veći efekat'); the finding is about the text as written. The kind has no proof predicate, so this stays a candidate. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+  "found_in": "MH-1301",
+  "found_at": "2026-12-24",
+  "defect": {
+    "purpose_norm": 2,
+    "purpose": "kako bi se osiguralo ponovno uključivanje maloljetnika u društvenu zajednicu",
+    "rule_norm": 1,
+    "situation": "a person who turned 18 while serving juvenile imprisonment and whose reintegration would be no better served, or would be harmed, by placement in a prison for adults",
+    "why_inverted": "the exception of čl. 176 st. 3 is met exactly when placement among adults will not have a better effect on reintegration, so the rule ends the stay in the juvenile institution in the very cases in which staying serves the purpose, and keeps the person there where the move would serve it"
+  }
+}

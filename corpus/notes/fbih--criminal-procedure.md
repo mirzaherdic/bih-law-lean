@@ -144,9 +144,10 @@ Acts: `fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-
   age limit of 23 is in st. (6), parallel to čl. 169 st. (4). čl. 178 st. 1 and 3 speak of 'uvjetima otpusta' for 'uvjetnom otpustu'. čl. 107 st. 3 has the judge deliver the file to 'sudiji'; st. 2 has the panel
   decide preliminary objections, in ZKP čl. 248 st. 3 a judge does. ZKP čl. 391 st. 1 allows an appeal against the decision stopping proceedings '(član 283. stav 2.)', which is on
   imprisoning a witness; the decision is in čl. 389 st. 2.
-- **Krivični zakon** (MH-1292). Its chapter on juveniles (čl. 79–109) stood beside 7/14 until 58/25 čl. 19 deleted it. čl. 113 on the enforcement of juvenile prison remains, reworded by 58/25 čl. 22: conditional
-  release after a third of the sentence but not before **one year** (st. 5), where 7/14 čl. 53 st. 1 says not before **six months**; also places of enforcement by age (čl. 113 st. 1, 2; 7/14 čl. 176, 177). A lead: the code
-  is later here, 7/14 is special and applies the code only where it does not provide otherwise (čl. 11).
+- **Krivični zakon** (MH-1292, MH-1301). Its chapter on juveniles (čl. 79–109) stood beside 7/14 until 58/25 čl. 19 deleted it. čl. 113 on the enforcement of juvenile prison remains. 58/25 čl. 22 replaced
+  only its **st. 1** (from 23 the rest is served among adults; 7/14 čl. 177 st. 2 allows staying to 25: BIH-2164); st. 5 (conditional release not before **one year**, 7/14 čl. 53 st. 1: **six months**) is still that of 36/03.
+  KZ čl. 10 and 14 st. 2, both in the wording of 58/25, give way to a special law, so six months apply (BIH-2165, rejected with a proof).
+- **Candidate search done** (MH-1301): BIH-2154 to 2165, dropped pairs in `documentation/leads/mh-1301-juvenile-law.md`. The leads on čl. 2 st. 3 and čl. 163 st. 4 above are BIH-2154 and BIH-2160.
 - **Norm words of čl. 1–123 (MH-1299)**, with those of `corpus/conventions/criminal-procedure.md`: 'sudija' is `juvenile judge (sudija za maloljetnike)`, 'sud' `court (sud)`: the same
   person where the juvenile judge sits alone (čl. 17 st. 1), so compare both. `panel for juveniles (vijeće za maloljetnike)` and `panel of Article 17 paragraph 3` are the panel outside the trial;
   `panel for juveniles of the second-instance court`. 'Organ starateljstva' is `guardianship authority`, 'organ socijalnog staranja' `social care authority`. Values: `age_years_min` (has turned),

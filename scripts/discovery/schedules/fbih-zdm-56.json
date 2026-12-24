@@ -1,0 +1,100 @@
+{
+ "act_dir": "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+ "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+ "version": "7/14 with 74/20 applied here (no official consolidated text)",
+ "id": "fbih-zdm-56",
+ "module": "FbihZdm56",
+ "title": "FBiH law on children in criminal proceedings čl. 56: limitation period for carrying out juvenile imprisonment, by its length",
+ "situation": {
+  "name": "JuvenileSentence",
+  "doc": "A final sentence of juvenile imprisonment, by its length in whole years."
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "trajanje kazne maloljetničkog zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 56 tač. 1",
+    "quote": "pet godina ako je izrečena kazna maloljetničkog zatvora u trajanju dužem od pet godina"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Limitation",
+  "doc": "the years from finality after which the penalty is no longer carried out",
+  "values": [
+   {
+    "ctor": "y5",
+    "label": "pet godina"
+   },
+   {
+    "ctor": "y3",
+    "label": "tri godine"
+   },
+   {
+    "ctor": "y2",
+    "label": "dvije godine"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every sentence of juvenile imprisonment",
+  "evidence": {
+   "article": "čl. 56",
+   "quote": "Kazna maloljetničkog zatvora neće se izvršiti kad od dana pravomoćnosti presude kojom je kazna izrečena istekne:"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 56 tač. 1",
+   "norm": "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku#cl-56-t1",
+   "when": [
+    [
+     "gt",
+     "length",
+     5
+    ]
+   ],
+   "out": "y5",
+   "evidence": "pet godina ako je izrečena kazna maloljetničkog zatvora u trajanju dužem od pet godina"
+  },
+  {
+   "cite": "čl. 56 tač. 2",
+   "norm": "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku#cl-56-t2",
+   "when": [
+    [
+     "gt",
+     "length",
+     3
+    ]
+   ],
+   "out": "y3",
+   "evidence": "tri godine ako je izrečena kazna maloljetničkog zatvora u trajanju dužem od tri godine"
+  },
+  {
+   "cite": "čl. 56 tač. 3",
+   "norm": "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku#cl-56-t3",
+   "when": [
+    [
+     "le",
+     "length",
+     3
+    ]
+   ],
+   "out": "y2",
+   "evidence": "dvije godine ako je izrečena kazna maloljetničkog zatvora u trajanju do tri godine"
+  }
+ ],
+ "readings": [
+  "Tač. 2 says 'dužem od tri godine' and names no upper end; read as written it covers a sentence of more than five years too, which tač. 1 covers by itself.",
+  "Lengths are counted in whole years; čl. 51 st. 1 also allows months. The thresholds are whole years, so a length with months behaves like the next whole year above the threshold."
+ ],
+ "outside": [],
+ "known": []
+}

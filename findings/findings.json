@@ -112456,6 +112456,531 @@
     "found_at": "2026-12-24"
   },
   {
+    "id": "BIH-2154",
+    "title": "Younger juvenile (14 to 16 at the time of the offence): only educational measures may be imposed (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 30 st. 2, čl. 3 st. 1), but a 'maloljetnik' is a child of 16 to 18 (čl. 2 st. 3), so as written no one is a younger juvenile",
+    "kind": "dead_rule",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 30 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Prema mlađem maloljetniku mogu se izreći samo odgojne mjere"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 3 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Mlađi maloljetnik je maloljetnik koji je u vrijeme izvršenja krivičnog djela navršio 14 a nije navršio 16 godina života."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 2 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Maloljetnik je dijete koje je u vrijeme izvršenja krivičnog djela navršilo 16 godina a nije navršilo 18 godina života (u daljnjem tekstu: maloljetnik) i prema kome se mogu izreći krivične sankcije i druge mjere predviđene ovim zakonom."
+      }
+    ],
+    "explanation": "Who is affected: children who committed an offence at 14 or 15, and the prosecutors and judges for juveniles. Čl. 2 st. 3 fixes the term for the rest of the law ('u daljnjem tekstu: maloljetnik'): a child who had turned 16 at the time of the offence. Čl. 3 st. 1 then calls a younger juvenile a 'maloljetnik' who had turned 14 but not 16 at that same time. No person had both turned 16 and not turned 16, so the rule of čl. 30 st. 2 (only educational measures) has no one to apply to; nor have the other rules on the younger juvenile (čl. 24 st. 2 e, čl. 68). The effect is not only formal: čl. 2 st. 2 excludes sanctions and other measures for children under 14, and st. 3 allows them for those of 16 to 18, so for a child of 14 or 15 the law's own definitions neither allow nor exclude them. What is meant is plain: 14 instead of 16 in čl. 2 st. 3 (čl. 73 st. 1 to 3 stop proceedings only for a person under 14; Krivični zakon čl. 14 st. 2 speaks of children older than 14). Doubts: (1) a court will read čl. 3 as the more precise rule or correct the slip; the finding is about the text as written, and all three copies read (the register's Bosnian and Croatian texts and the Parliament's PDF) print 16; (2) if 'maloljetnik' in čl. 3 st. 1 is taken in the wide sense of čl. 12 b) (a child or young person who may be treated differently from an adult), the category is not empty; but čl. 12 gives its meanings only 'osim ako ovim zakonom nije drugačije određeno', and čl. 2 st. 3 determines otherwise. The missing outcome for those of 14 and 15 is the same defect and is not recorded apart as a gap. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+    "found_in": "MH-1301",
+    "found_at": "2026-12-24",
+    "defect": {
+      "rule_norm": 1,
+      "condition": "Prema mlađem maloljetniku",
+      "why_unsatisfiable": "a younger juvenile is by čl. 3 st. 1 a 'maloljetnik' who had not turned 16 at the time of the offence, and a 'maloljetnik' is by čl. 2 st. 3 a child who had turned 16 at that time; no person meets both"
+    }
+  },
+  {
+    "id": "BIH-2155",
+    "title": "'Dijete' fixed twice in the FBiH law on children and juveniles in criminal proceedings: every person under 18 (čl. 2 st. 1) and, 'u daljnjem tekstu', a person who had not turned 14 at the time of the offence (čl. 2 st. 2)",
+    "kind": "definition_defect",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 2 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Dijete je u skladu sa ovim zakonom svaka osoba koja nije navršila 18 godina života."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 2 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Prema djetetu koje u vrijeme izvršenja krivičnog djela nije navršilo 14 godina (u daljnjem tekstu: dijete) ne mogu se izreći krivične sankcije niti primijeniti druge mjere predviđene ovim zakonom."
+      }
+    ],
+    "explanation": "Who is affected: whoever applies a later rule on the 'dijete', most of all in proceedings on offences against children. St. 1 gives the term for the law ('u skladu sa ovim zakonom'), st. 2 introduces the same word for the text that follows ('u daljnjem tekstu: dijete') with another content. A person of 15 is a child by st. 1 and not by st. 2. The law uses both senses without saying which: čl. 1 and čl. 12 d) speak of 'djeca u sukobu sa zakonom', who can be sanctioned (the wide sense), while čl. 187 st. 2 sets 'dijete ili mlađi maloljetnik' side by side and čl. 188 'dijete ili maloljetnik' (the narrow one). The shape of the certified BIH-0621. Doubts: (1) st. 2 may be read as a short name for a subclass whose sense the context shows, st. 1 as the general definition; then each use has one meaning and there is no defect, but the law never says so; (2) for a victim there is no 'time of the offence committed by the child', so the narrow sense fits čl. 185 to 189 only by analogy. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+    "found_in": "MH-1301",
+    "found_at": "2026-12-24",
+    "defect": {
+      "term": "Dijete",
+      "definition_norms": [
+        1,
+        2
+      ],
+      "failure": "unsatisfiable",
+      "why": "A person aged 15 who committed an offence at 15 is a 'dijete' by st. 1 (under 18) and not by st. 2, which keeps the word in the rest of the law for a person who had not turned 14 at the time of the offence. No meaning of the term agrees with both on that person.",
+      "reading": "St. 2's 'u daljnjem tekstu: dijete' is read as fixing the term for the rest of the law, of equal rank with st. 1's 'dijete je u skladu sa ovim zakonom'. Read the other way, st. 2 as an abbreviation used only where the context is criminal responsibility, st. 1 alone defines the term and nothing fails; the law does not say which it takes."
+    }
+  },
+  {
+    "id": "BIH-2156",
+    "title": "Protective provisions for juveniles (exclusion of the public čl. 111, placement čl. 94 and 112, summons čl. 82) where the person has turned 21 and is tried together with an adult: not applied (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 72 st. 2) vs always applied (čl. 79 st. 6)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 72 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Odredbe člana 76., člana 81. stav (3) i čl. 82., 94., 111. i 112. ovog zakona ne primjenjuju se u postupku prema učinitelju koji je u vrijeme pokretanja postupka, odnosno suđenja napunio 21 godinu života."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 79 st. 6",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Kad se provodi jedinstven postupak za maloljetnika i punoljetne učinitelje u pogledu maloljetnika uvijek će se primijenjivati odredbe čl. od 76. do 78., čl. od 81. do 86., čl. 89., 90. i 92., čl. od 94. do 103., član 110. stav (3) i čl. 111., 112., 115. i 119. ovog zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 111 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Kada se sudi maloljetniku, javnost je uvijek isključena."
+      }
+    ],
+    "explanation": "Addressee: the court (and the prosecutor). Witness: a person who committed an offence at 17 is 21 when the proceedings start and is tried together with an adult accomplice under čl. 79 st. 2. Čl. 79 st. 6 has the court 'always' apply čl. 76, 82, 94, 111 and 112 as regards the juvenile, so the public is excluded; čl. 72 st. 2 says that those very articles are not applied in proceedings against a perpetrator who has turned 21, so the trial is public under the general rules (Zakon o krivičnom postupku čl. 250 excludes the public only for its own reasons). Both paragraphs name the same articles one by one. Priority: one act; čl. 72 st. 2 is special by age (any proceedings), čl. 79 st. 6 by joinder (any age), so neither is the narrower one and no clause orders them. The grid search (schedule fbih-zdm-72) reports the pair as genuine. Doubts: (1) 'maloljetnik' in čl. 79 st. 6 is read as the person who was a juvenile at the time of the offence (čl. 2 st. 3 defines the term by that time, and čl. 72 st. 1 extends the law to such persons up to 23); if it means only a person still under age or under 21 at the trial, nothing collides; (2) čl. 79 st. 6 may be read as choosing between this law and the general procedure for joined cases, leaving čl. 72 st. 2 untouched; 'uvijek' speaks against it. The court could exclude the public on a ground of čl. 250 in a given case, which does not remove the clash of the two rules. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+    "found_in": "MH-1301",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2157",
+    "title": "Work for a humanitarian or community purpose imposed on a juvenile beside intensified supervision: at most six months (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 35 st. 5) vs as long as the supervision, up to two years (čl. 40 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 35 st. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "U okviru obaveze iz stava (2) tačka d) ovog člana maloljetnik može raditi najviše 120 sati u periodu šest mjeseci koliko može trajati ova posebna obaveza"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 40 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Posebne obaveze iz člana 35. stav (2) tač. od c) do j) ovog zakona traju koliko i izrečena mjera pojačanog nadzora"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 39 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Ova mjera može trajati najkraće šest mjeseci a najduže dvije godine"
+      }
+    ],
+    "explanation": "Addressee: the court that imposes the obligation. Witness: supervision by the social-care authority lasts one year, with the obligation of čl. 35 st. 2 d) (work in humanitarian organisations or on social, local or ecological tasks). Čl. 40 st. 2 names items c) to j), so also d), and has them last as long as the supervision, one year; čl. 35 st. 5 says that this obligation can last six months. Priority: one act; čl. 35 st. 5 is special by the kind of obligation (d alone, with or without supervision), čl. 40 st. 2 by the combination with supervision (items c to j), so neither is the narrower one. (The general limit of one year, čl. 35 st. 4, is different: čl. 40 st. 2 is strictly narrower than it and settles that pair.) Doubts: (1) čl. 40 st. 2 lets the court change or stop the obligations meanwhile, so it can end the work after six months and so meet both in the result; the decision imposing it still has to state one length or the other; (2) čl. 35 st. 5 may be read as a limit inherent in the obligation, which čl. 40 st. 2 takes over with it: 'iz člana 35.'. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+    "found_in": "MH-1301",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2158",
+    "title": "Juvenile who committed several offences in concurrence and is sent to an educational centre: a measure of intensified supervision may be added (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 36 st. 6) vs only one educational measure is imposed, except in the case of čl. 40 st. 1 (čl. 48 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 36 st. 6",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Uz odluku o upućivanju u odgojni centar sud može izreći i neku od mjera pojačanog nadzora."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 48 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Ako je maloljetnik učinio više krivičnih djela u sticaju, a sud odluči da izrekne odgojnu mjeru, cijenit će jedinstveno sva djela i izreći samo jednu odgojnu mjeru, osim u slučaju predviđenom u članu 40. stav (1) ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 32 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "upućivanje u odgojni centar"
+      }
+    ],
+    "explanation": "Addressee: the court. Witness: a juvenile is tried for two thefts in concurrence, and the court finds the educational centre with supervision by the parents right. Čl. 36 st. 6 allows both; čl. 48 st. 1 allows one measure only. The centre and the supervision are two educational measures of two groups (čl. 32 st. 1 a and b). Čl. 48 st. 1 has an exception for combinations and names one, supervision with special obligations (čl. 40 st. 1), not čl. 36 st. 6. Priority: one act; čl. 48 is special by the concurrence of offences (any measure), čl. 36 st. 6 by the measure (one offence or several), so neither is the narrower one. Doubts: (1) the exception may be a drafting oversight, and čl. 48 may only mean that there is no separate measure for each offence, one 'measure' including what the law allows to be added to it; against that, čl. 48 found it necessary to except čl. 40 st. 1, a combination of the same kind; (2) the court can choose the supervision alone, which honours both, but the permission of čl. 36 st. 6 is then denied where čl. 48 applies. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+    "found_in": "MH-1301",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2159",
+    "title": "Person who turns 23 before six months in a correctional home or educational institution: the measure lasts at least six months (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 42 st. 3, čl. 41 st. 2) vs the person may stay only until 23 (čl. 169 st. 4, čl. 164 st. 6)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 42 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "U odgojno-popravnom domu maloljetnik ostaje najkraće šest mjeseci a najduže četiri godine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 169 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Osoba kojoj je izrečena zavodska mjera upućivanje u odgojno-popravni dom u njemu može ostati do navršene 23. godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 41 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "U odgojnoj ustanovi maloljetnik ostaje najkraće šest mjeseci a najduže dvije godine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 164 st. 6",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Osoba kojoj je izrečena zavodska mjera upućivanje u odgojnu ustanovu može u njoj ostati do navršene 23. godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 45 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "mjera upućivanja u odgojno-popravni dom ne može se obustaviti od izvršenja prije isteka roka od šest mjeseci"
+      }
+    ],
+    "explanation": "Addressee: the court that supervises the measure and the head of the home. Witness: čl. 69 st. 1 allows the correctional home for an adult under 23 at the trial who offended as a juvenile. The person is sentenced at 22 and a half and enters the home four months before turning 23. On the 23rd birthday the person has been there four months: čl. 169 st. 4 no longer lets the person stay, čl. 42 st. 3 wants at least six months, and čl. 45 st. 2 c) forbids stopping the measure before six months. The same holds for the educational institution (čl. 41 st. 2, 45 st. 2 b, 164 st. 6), for a person sent there under čl. 71 st. 1. Priority: one act; čl. 169 st. 4 is about the age of the person whatever the time spent, čl. 42 st. 3 about the time spent whatever the age, so neither is the narrower one. Čl. 163 st. 3 and 4 lift the age limit only for finishing school or training. Doubts: (1) čl. 45 st. 1 lets the court stop a measure for 'druge okolnosti predviđene zakonom'; if the age limit is such a circumstance, the court has a way out of čl. 45 st. 2, though čl. 42 st. 3 is then still not met; (2) 'može ostati do' is read as an upper limit, as čl. 163 st. 4 (which has to disapply it) and čl. 71 st. 3 read it; (3) the court can avoid the case by not imposing the measure so late, but the start of its execution is not in its hands alone (postponement, čl. 160; flight, čl. 171). Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+    "found_in": "MH-1301",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2160",
+    "title": "Finishing school in an educational institution past the age of 23: may be allowed (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 163 st. 3) vs stay only until 23 (čl. 164 st. 6), since čl. 163 st. 4 lifts 'člana 164. stav (4)', the rule on equal treatment, and not the age limit",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 163 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "ustanova može, na molbu maloljetnika, omogućiti završetak školovanja ili stručnog osposobljavanja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 164 st. 6",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Osoba kojoj je izrečena zavodska mjera upućivanje u odgojnu ustanovu može u njoj ostati do navršene 23. godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 163 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "U slučaju iz stava (3) ovog člana na maloljetnika se ne primjenjuju odredbe člana 164. stav (4) i člana 169. stav (4) ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 164 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Maloljetnik kojem je izrečena ova odgojna mjera ima ista prava i obaveze kao i ostali maloljetnici u odgojnoj ustanovi"
+      }
+    ],
+    "explanation": "Addressee: the institution. Witness: a person in an educational institution is in the last year of school when turning 23 and asks to stay and finish. Čl. 163 st. 3 allows it; čl. 164 st. 6 ends the stay at 23. For the correctional home čl. 163 st. 4 lifts the parallel limit (čl. 169 st. 4); for the educational institution it names čl. 164 st. 4, on equal rights and duties, so as written the person loses equal treatment and keeps the age limit. Priority: one act; čl. 163 st. 3 is special by the reason (end of schooling, in any of the institutions), čl. 164 st. 6 by the institution (any reason), so neither is strictly narrower, and the express clause that was to order them names another paragraph. Doubts: (1) the number is plainly a slip for (6), and a court will read it so; the finding is about the text as written; (2) čl. 163 st. 3 without st. 4 may be read as an exception of its own for the end of schooling, which would leave st. 4 without need. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+    "found_in": "MH-1301",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2161",
+    "title": "Disciplinary withdrawal of a juvenile's extended family visits and weekend visits home: allowed (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 156 st. 1, čl. 153 st. 1 a, d) vs disciplinary measures that restrict communication with family members are forbidden (čl. 155)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 156 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "maloljetniku se mogu izreći disciplinske mjere opomene i oduzimanja dodijeljenih pogodnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 153 st. 1 tač. d",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "posjete porodici, srodnicima ili drugim bliskim osobama za vrijeme vikenda i praznika"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 155",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Zabranjene su disciplinske mjere koje uključuju uskraćivanje rada, smanjenje hrane, ograničenje komunikacije maloljetnika sa članovima porodice"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 156 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Pogodnosti predviđene članom 153. stav (1) tačka d) ovog zakona mogu se ograničiti samo ako bi posjeta porodici, srodnicima ili drugim bliskim osobama ugrozila fizičko i mentalno zdravlje maloljetnika ili na drugi način ometala izvršenje odgojne mjere"
+      }
+    ],
+    "explanation": "Addressee: the correctional home (and, through čl. 179 st. 1, the prison for juveniles). Witness: a juvenile who was granted the extended right to visits (čl. 153 st. 1 a) breaks the house rules, and the home withdraws the benefit as a disciplinary measure, so the family can visit less often. Čl. 156 st. 1 allows the withdrawal of any granted benefit; čl. 155 forbids every disciplinary measure that includes a restriction of the juvenile's communication with members of the family. The same goes for the visits home of čl. 153 st. 1 d), for which čl. 156 st. 2 adds a condition of its own (the visit would endanger health or disturb the measure). Priority: one act; čl. 155 is special by the effect (contact with the family, any disciplinary measure), čl. 156 st. 1 by the measure (any benefit, most without contact with the family), so neither is strictly narrower. Doubts: (1) the ban may protect only the ordinary rights of čl. 152 st. 1 i) and k) (post, telephone, a weekly visit), a benefit being something beyond them, and čl. 156 st. 2 shows that the legislator expected the withdrawal of visits home; (2) 'komunikacija' may mean letters and calls, not visits. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+    "found_in": "MH-1301",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2162",
+    "title": "Place of a juvenile who comes of age while serving juvenile imprisonment: stays in the juvenile institution 'osim ako' reintegration will not have a better effect among adults (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 176 st. 3), which moves exactly those whom the move does not help, against the purpose of reintegration (čl. 31 st. 1)",
+    "kind": "inverted_rule",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 176 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Maloljetnici koji za vrijeme izvršenja kazne maloljetničkog zatvora postanu punoljetni i dalje nastavljaju boraviti u zavodu za maloljetnike ili u odjeljenju za mlađe punoljetne osobe, osim ako njihova društvena reintegracija neće imati veći efekat ako se smjeste u zavod za odrasle."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 31 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "svrha krivičnih sankcija prema maloljetnicima je da se pružanjem zaštite, brige, pomoći i nadzora, kao i osiguranjem općeg i stručnog osposobljavanja, utiče na razvoj i jačanje lične odgovornosti maloljetnika, osigura odgoj i njegov pravilan razvoj, kako bi se osiguralo ponovno uključivanje maloljetnika u društvenu zajednicu."
+      }
+    ],
+    "explanation": "Who is affected: persons who turn 18 in a prison for juveniles, and the prison administration. The exception is worded with one negation too many: 'osim ako njihova društvena reintegracija NEĆE imati veći efekat ako se smjeste u zavod za odrasle'. Read as written, the person leaves the juvenile institution when placement among adults would not serve reintegration better, and stays when it would. The purpose of all sanctions against juveniles is to secure their return to society (čl. 31 st. 1). Without the negation the rule fits it. Doubts: a court or administration will read the meant sense ('osim ako će imati veći efekat'); the finding is about the text as written. The kind has no proof predicate, so this stays a candidate. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+    "found_in": "MH-1301",
+    "found_at": "2026-12-24",
+    "defect": {
+      "purpose_norm": 2,
+      "purpose": "kako bi se osiguralo ponovno uključivanje maloljetnika u društvenu zajednicu",
+      "rule_norm": 1,
+      "situation": "a person who turned 18 while serving juvenile imprisonment and whose reintegration would be no better served, or would be harmed, by placement in a prison for adults",
+      "why_inverted": "the exception of čl. 176 st. 3 is met exactly when placement among adults will not have a better effect on reintegration, so the rule ends the stay in the juvenile institution in the very cases in which staying serves the purpose, and keeps the person there where the move would serve it"
+    }
+  },
+  {
+    "id": "BIH-2163",
+    "title": "Questioning of a juvenile deprived of liberty: the authorised officer ensures the presence of a parent, guardian or adoptive parent (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 96 st. 4) vs the prosecutor may deny them presence at actions of the preparatory proceedings in the juvenile's interest (čl. 93 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 93 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Tužitelj može uskratiti prisustvo roditeljima, odnosno staratelju ili usvojitelju maloljetnika ako je takva odluka u interesu maloljetnika"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 96 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Ispitivanje maloljetnika vrši tužitelj ili uz odobrenje tužitelja ovlaštena službena osoba koja osigurava prisustvo roditelja, odnosno staratelja ili usvojitelja."
+      }
+    ],
+    "explanation": "Addressee: the prosecutor and the authorised officer who questions with the prosecutor's leave. Witness: preparatory proceedings are open, the juvenile has been deprived of liberty, and the prosecutor finds that the father's presence would harm the juvenile. Čl. 93 st. 4 lets the prosecutor deny it and act with a representative of the guardianship authority; čl. 96 st. 4 has the officer ensure the presence of a parent, guardian or adoptive parent and names no exception. The parallel čl. 88 st. 3 (questioning before a police warning) writes the exception for the juvenile's interest into its own text; čl. 96 does not. Priority: one act; čl. 96 is special by the deprivation of liberty (also before the preparatory proceedings), čl. 93 st. 4 by the juvenile's interest (any action), so neither is strictly narrower. Doubts: (1) čl. 93 st. 4 may be read as an exception to every rule on the parents' presence, and čl. 96 st. 5 speaks of the presence of counsel, parents 'ili predstavnika organa starateljstva'; (2) where one parent is denied and the other, or a guardian, can come, both are met; the witness has one parent; (3) čl. 5 lists the presence of a parent among the minimum rights in all phases, a general principle that čl. 93 st. 4 narrows. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+    "found_in": "MH-1301",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2164",
+    "title": "Juvenile imprisonment after the prisoner turns 23: the rest is served in a prison for adults (FBiH Krivični zakon čl. 113 st. 1, as replaced by 58/25) vs the prisoner may stay in the juvenile prison until 25 to finish school or when at most six months remain (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 177 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 113 st. 1",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_FBiH_izmjene_i_dopune_58_25_bos.pdf",
+        "quote": "Prema osobi koja je navršila 23 godine života prije kraja izdržavanja kazne ostatak kazne se izvršava u kazneno-popravnoj ustanovi za odrasle."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 177 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Izuzetno, u kazneno-popravnom zavodu za maloljetnike osuđeni može ostati i nakon što je navršio 23. godinu, ako je to potrebno radi završavanja školovanja ili stručnog osposobljavanja, ili ako ostatak neizdržane kazne nije veći od šest mjeseci, ali najduže do navršene 25. godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 14 st. 2",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_FBiH_izmjene_i_dopune_58_25_bos.pdf",
+        "quote": "Odredbe općeg dijela ovog zakona primjenjuju se prema djeci starijoj od 14 godina i mlađim punoljetnim osobama, osim ako posebnim zakonom nije drukčije propisano."
+      }
+    ],
+    "explanation": "Addressee: the prison administration. Witness: a prisoner turns 23 in the juvenile prison with four months of the sentence left. The special law of 2014 allows staying to the end; the code's sentence, written by 58/25 čl. 22 in 2025, sends the rest to a prison for adults and names no exception. Whether the pair is settled is unclear. For the special law: it is narrower (only the end of schooling or up to six months), it applies the code only where it does not provide otherwise (čl. 11), and the code's own čl. 14 st. 2 (and čl. 10), also written by 58/25, give way to a special law. For the code: its sentence is later, and it is about juvenile imprisonment alone, so if it always yields to the law of 2014, which regulates the same places of execution (čl. 176, 177), the legislator of 2025 wrote a rule for no one; and čl. 14 st. 2 speaks of children and young adults, which a person of 23 is only by the age at the offence (čl. 10 says so expressly, čl. 14 does not). If the clause is an exception of čl. 113, the special law governs and the candidate is to be rejected. The parallel pair on conditional release (čl. 113 st. 5 against 7/14 čl. 53 st. 1) is settled: st. 5 is of 2003 and so also earlier. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+    "found_in": "MH-1301",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2165",
+    "title": "Conditional release from juvenile imprisonment: not before one year in the institution (FBiH Krivični zakon čl. 113 st. 5) vs not before six months (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 53 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "rejected",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 113 st. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Osuđeni maloljetnik može biti uvjetno otpušten s izdržavanja kazne ako je izdržao trećinu kazne, ali ne prije nego što je proveo jednu godinu u krivično-popravnoj ustanovi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 53 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "ali ne prije nego što je isteklo šest mjeseci u kazneno-popravnoj ustanovi"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 14 st. 2",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_FBiH_izmjene_i_dopune_58_25_bos.pdf",
+        "quote": "Odredbe općeg dijela ovog zakona primjenjuju se prema djeci starijoj od 14 godina i mlađim punoljetnim osobama, osim ako posebnim zakonom nije drukčije propisano."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 11",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "primjenjuju se ako ovim zakonom nije drugačije propisano."
+      }
+    ],
+    "explanation": "Addressee: the court. A juvenile sentenced to two years who has served eight months may be released under the law of 2014 and not under the code. The collision is real, but the legal order says which rule applies: see the reason of the rejection. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+    "found_in": "MH-1301",
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2165",
+      "theorem": "BihLaw.Findings.Bih2165.not_genuine"
+    },
+    "rejected_reason": "Settled for the special law, proved in Lean (MH-1301): BihLaw.Findings.Bih2165.settled (Settled) and not_genuine. Three clauses name the norm to apply: 7/14 čl. 11 applies the code only 'ako ovim zakonom nije drugačije propisano', and the code's čl. 14 st. 2 (and čl. 10), written by 58/25, apply its general part, in which čl. 113 stands, to children over 14 and young adults 'osim ako posebnim zakonom nije drukčije propisano'. 7/14 is also later on this point: 58/25 čl. 22 replaced only st. 1 of čl. 113, so the year of st. 5 is that of 36/03 (in force 1 August 2003), and 7/14 entered into force on 6 February 2014. No rule points the other way (the two norms have the same conditions, so neither is more special). Six months apply; čl. 113 st. 5 is a rule left standing without effect."
+  },
+  {
     "id": "BIH-2166",
     "title": "Single prison sentence for joined offences: heavier than each sentence determined, below their sum and at most 20 years, in full years and months (FBiH Krivični zakon čl. 54 st. 2 tač. b, čl. 43 st. 1 and 2): no such sentence for 20 years and two years, nor for one year and one month",
     "kind": "impossible_duty",

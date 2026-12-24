@@ -84,6 +84,8 @@ import BihLaw.Discovery.FbihVetNaknade18
 import BihLaw.Discovery.FbihVetNaknade20
 import BihLaw.Discovery.FbihVetNaknade8
 import BihLaw.Discovery.FbihVetNaknade9
+import BihLaw.Discovery.FbihZdm56
+import BihLaw.Discovery.FbihZdm72
 import BihLaw.Discovery.FbihZkp151
 import BihLaw.Discovery.FbihZmk27
 import BihLaw.Discovery.FbihZmrrs8

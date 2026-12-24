@@ -4677,6 +4677,119 @@
       }
     },
     {
+      "schedule": "fbih-zdm-56",
+      "pair": [
+        "čl. 56 tač. 1",
+        "čl. 56 tač. 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          6
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZdm56",
+        "theorem": "BihLaw.Discovery.FbihZdm56.settled_c56_1_c56_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH law on children in criminal proceedings čl. 56: čl. 56 tač. 1 and čl. 56 tač. 2 both apply at trajanje kazne maloljetničkog zatvora = 6 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+            "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+            "article": "čl. 56 tač. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+            "quote": "pet godina ako je izrečena kazna maloljetničkog zatvora u trajanju dužem od pet godina"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+            "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+            "article": "čl. 56 tač. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+            "quote": "tri godine ako je izrečena kazna maloljetničkog zatvora u trajanju dužem od tri godine"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zdm-56: at trajanje kazne maloljetničkog zatvora = 6 godina both čl. 56 tač. 1 and čl. 56 tač. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 56 tač. 1 is strictly narrower): not a candidate. Readings taken as input: Tač. 2 says 'dužem od tri godine' and names no upper end; read as written it covers a sentence of more than five years too, which tač. 1 covers by itself. Lengths are counted in whole years; čl. 51 st. 1 also allows months. The thresholds are whole years, so a length with months behaves like the next whole year above the threshold. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zdm-72",
+      "pair": [
+        "čl. 72 st. 2",
+        "čl. 79 st. 6"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "joined": true
+        },
+        "point": [
+          21
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZdm72",
+        "theorem": "BihLaw.Discovery.FbihZdm72.genuine_c72_2_c79_6"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2156",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH law on children in criminal proceedings čl. 72 st. 2 and čl. 79 st. 6: čl. 72 st. 2 and čl. 79 st. 6 both apply at navršene godine života u vrijeme pokretanja postupka, odnosno suđenja = 21 godina (joined = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+            "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+            "article": "čl. 72 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+            "quote": "Odredbe člana 76., člana 81. stav (3) i čl. 82., 94., 111. i 112. ovog zakona ne primjenjuju se u postupku prema učinitelju koji je u vrijeme pokretanja postupka, odnosno suđenja napunio 21 godinu života."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+            "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+            "article": "čl. 79 st. 6",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+            "quote": "Kad se provodi jedinstven postupak za maloljetnika i punoljetne učinitelje u pogledu maloljetnika uvijek će se primijenjivati odredbe čl. od 76. do 78., čl. od 81. do 86., čl. 89., 90. i 92., čl. od 94. do 103., član 110. stav (3) i čl. 111., 112., 115. i 119. ovog zakona"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zdm-72: at navršene godine života u vrijeme pokretanja postupka, odnosno suđenja = 21 godina (joined = true) both čl. 72 st. 2 and čl. 79 st. 6 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Maloljetnik' in čl. 79 st. 6 is the person who was a juvenile at the time of the offence (čl. 2 st. 3), whatever the age at the trial, as in čl. 72 st. 1. The outcome concerns the provisions named in both paragraphs: čl. 76, 82, 94, 111 and 112, and čl. 81 st. 3. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-zkp-151",
       "pair": [
         "čl. 151 st. 2 tač. a",

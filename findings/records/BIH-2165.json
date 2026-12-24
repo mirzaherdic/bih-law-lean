@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2165",
+  "title": "Conditional release from juvenile imprisonment: not before one year in the institution (FBiH Krivični zakon čl. 113 st. 5) vs not before six months (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 53 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 113 st. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Osuđeni maloljetnik može biti uvjetno otpušten s izdržavanja kazne ako je izdržao trećinu kazne, ali ne prije nego što je proveo jednu godinu u krivično-popravnoj ustanovi."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+      "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+      "article": "čl. 53 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+      "quote": "ali ne prije nego što je isteklo šest mjeseci u kazneno-popravnoj ustanovi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 14 st. 2",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_FBiH_izmjene_i_dopune_58_25_bos.pdf",
+      "quote": "Odredbe općeg dijela ovog zakona primjenjuju se prema djeci starijoj od 14 godina i mlađim punoljetnim osobama, osim ako posebnim zakonom nije drukčije propisano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+      "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+      "article": "čl. 11",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+      "quote": "primjenjuju se ako ovim zakonom nije drugačije propisano."
+    }
+  ],
+  "explanation": "Addressee: the court. A juvenile sentenced to two years who has served eight months may be released under the law of 2014 and not under the code. The collision is real, but the legal order says which rule applies: see the reason of the rejection. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+  "found_in": "MH-1301",
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2165",
+    "theorem": "BihLaw.Findings.Bih2165.not_genuine"
+  },
+  "rejected_reason": "Settled for the special law, proved in Lean (MH-1301): BihLaw.Findings.Bih2165.settled (Settled) and not_genuine. Three clauses name the norm to apply: 7/14 čl. 11 applies the code only 'ako ovim zakonom nije drugačije propisano', and the code's čl. 14 st. 2 (and čl. 10), written by 58/25, apply its general part, in which čl. 113 stands, to children over 14 and young adults 'osim ako posebnim zakonom nije drukčije propisano'. 7/14 is also later on this point: 58/25 čl. 22 replaced only st. 1 of čl. 113, so the year of st. 5 is that of 36/03 (in force 1 August 2003), and 7/14 entered into force on 6 February 2014. No rule points the other way (the two norms have the same conditions, so neither is more special). Six months apply; čl. 113 st. 5 is a rule left standing without effect."
+}

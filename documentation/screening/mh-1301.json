@@ -1,0 +1,236 @@
+{
+ "issue": "MH-1301",
+ "kind": "sweep",
+ "title": "FBiH law on children and juveniles in criminal proceedings (7/14) within itself and against the criminal procedure law čl. 361–395 and the Krivični zakon čl. 14, 110–140",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+   "fingerprint": "2387499b65212e495e95bbb756edd69197c2cbfd50df0b37c4d79874961cb491",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+   "fingerprint": "a8e6bbf688d7b8b3fc2c55cd82adb61c2b94e84311e88d0d8d4a8b29a96d507b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine",
+   "fingerprint": "f31bbd10884237551d04df4e8a00254879f31a26569d60914406ddeb5893253a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "7/14 čl. 1–202",
+     "ZKP čl. 361–395",
+     "Krivični zakon čl. 14, 110–140"
+    ],
+    "note": "All articles read against each other; ZKP Glava XXVII and the Krivični zakon compared matter by matter. What 7/14 čl. 11 and 72 st. 1 settle is dropped with its reason; BIH-2165 is rejected with a proof of Settled.",
+    "evidence": [
+     "documentation/leads/mh-1301-juvenile-law.md"
+    ],
+    "findings": [
+     "BIH-2156",
+     "BIH-2157",
+     "BIH-2158",
+     "BIH-2159",
+     "BIH-2160",
+     "BIH-2161",
+     "BIH-2162",
+     "BIH-2163",
+     "BIH-2164",
+     "BIH-2165"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "7/14 čl. 124–184 against the law on enforcement of criminal sanctions"
+    ],
+    "note": "Not compared here.",
+    "issue": "MH-1317"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 1–148 beyond čl. 1, 2, 6, 7, 10, 14, 43–47, 71–78b, 110–140"
+    ],
+    "note": "Not part of this comparison.",
+    "issue": "MH-1305"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZKP beyond čl. 361–395, 100, 145, 146, 250, 298, 299, 308"
+    ],
+    "note": "Not part of this comparison.",
+    "issue": "MH-1298"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "7/14 čl. 72 st. 2, 79 st. 6"
+    ],
+    "note": "Joined with an adult or not, as a yes/no feature beside the age: genuine at 21, joined.",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zdm-72.json",
+     "documentation/leads/mh-1301-juvenile-law.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zdm-56 fbih-zdm-72"
+    ],
+    "findings": [
+     "BIH-2156"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "7/14 čl. 32, 36, 40, 48 (which measures go together)"
+    ],
+    "note": "Sets of measures imposed together; read by hand (BIH-2158)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "7/14 čl. 72 st. 2, 79 st. 6"
+    ],
+    "note": "Age 21 at the start or trial. Gaps not searched: the articles set no outcome for every age.",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zdm-72.json",
+     "documentation/leads/mh-1301-juvenile-law.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zdm-56 fbih-zdm-72"
+    ],
+    "findings": [
+     "BIH-2156"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "7/14 čl. 56"
+    ],
+    "note": "Limitation by length of the sentence: tač. 1 and 2 overlap over five years and are settled by lex specialis; no length without a period.",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zdm-56.json",
+     "documentation/leads/mh-1301-juvenile-law.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zdm-56 fbih-zdm-72"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "7/14 čl. 2, 3 (ages)",
+     "7/14 čl. 35, 39–42, 45, 164, 169, 177 (length of a measure against the age of the person)"
+    ],
+    "note": "The tool does not take an age range whose quote prints the unit once, nor one measure against another; read by hand (BIH-2154, 2155, 2157, 2159, 2164)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "7/14 čl. 1–202"
+    ],
+    "note": "Read for conditions that never hold together: the younger juvenile. Rules whose reference names the wrong paragraph are mechanical.",
+    "evidence": [
+     "documentation/leads/mh-1301-juvenile-law.md"
+    ],
+    "findings": [
+     "BIH-2154"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZKP čl. 361–395"
+    ],
+    "note": "Read: the chapter stands without effect beside 7/14, by the order of the laws and not by conditions of its own."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "7/14 čl. 1–202",
+     "ZKP čl. 361–395"
+    ],
+    "note": "Read: periods run from events that have happened; čl. 107 st. 2 and 108 st. 1 can both be kept, čl. 114 st. 1 extends. The minimum stay against the age limit is a pair (BIH-2159)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "7/14 čl. 2, 3, 12 (24 definitions)"
+    ],
+    "note": "The tool finds no term defined twice and two circles, both harmless (organ starateljstva / centar za socijalni rad name one body; odgojni centar uses its own name in the description). 'Dijete' was found by reading.",
+    "evidence": [
+     "documentation/leads/mh-1301-juvenile-law.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "findings": [
+     "BIH-2155"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "7/14 čl. 1–202"
+    ],
+    "note": "Read. The missing outcome for ages 14 and 15 is the defect of BIH-2154 and not recorded twice; čl. 118 is silent on one change of sanction, outside an express domain; čl. 56 has a period for every length (schedule).",
+    "evidence": [
+     "documentation/leads/mh-1301-juvenile-law.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "7/14 čl. 1–202",
+     "Krivični zakon čl. 10, 14, 113"
+    ],
+    "note": "7/14 in force 6 February 2014, applied a year later (čl. 202); čl. 192–197 have run. Krivični zakon čl. 10, 14 and 113 st. 1 are in the wording of 58/25, čl. 113 st. 5 in that of 36/03: this decides BIH-2165 and leaves BIH-2164 open."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No quotas or shares; panels (čl. 17, 79, 80) have one composition rule each."
+   }
+  ]
+ }
+}

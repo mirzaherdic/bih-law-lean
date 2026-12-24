@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1301 · FBiH law on children and juveniles in criminal proceedings (7/14) searched within itself and against ZKP čl. 361–395 and the Krivični zakon: 11 candidates (BIH-2154 to 2164), BIH-2165 rejected with a proof (Krivični zakon čl. 113 st. 5 yields to 7/14 čl. 53); two schedules; certify batches MH-1606, MH-1607
 - 2026-12-24 · MH-1306 · Bars on persons convicted of listed offences and bars in federal laws vs the FBiH Krivični zakon čl. 117–121, 125: 45 candidates (BIH-2174 to 2218, 42 cantonal acts, the concessions law, a Banking Agency decision); later special federal laws and bars that except rehabilitated persons dropped; loss of a post or licence left to MH-1594
 - 2026-12-24 · MH-1305 · FBiH Krivični zakon, general part searched within itself and against the criminal procedure and misdemeanour laws: 8 candidates (BIH-2166 to 2173), 4 schedules
 - 2026-12-24 · MH-1307 · BIH-1792 to 1796 proved (cantonal bars on convicted persons with no limit of time vs the FBiH Krivični zakon čl. 117, 119, 121); the group's common questions decided in Bih1792.lean; BIH-1794 narrowed to fines and suspended sentences
