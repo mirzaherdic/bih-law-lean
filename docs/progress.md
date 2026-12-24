@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1260 · Cross-check certifies BIH-1245 (oral inspection decision left unwritten vs eight days) and BIH-1247 (birth and citizenship certificates asked of the applicant); BIH-1244 stays a candidate on open readings of Zakon o inspekcijama čl. 137 st. 2 (inspections organised by cantonal law; 'propisi BiH')
 - 2026-12-24 · MH-1261 · Cross-check: BIH-1249 and BIH-1251 certified; BIH-1252 stays a candidate on the reading of framework čl. 12 beside čl. 4. First modules of BIH-1249 (public funds) and BIH-1251 (vocational training only) corrected.
 - 2026-12-24 · MH-1259 · Cross-check: BIH-1240, BIH-1241 (on the open term 'posebno educirani') and BIH-1243 (on two stated readings) certified; Kanton 10 preschool law against the state framework law and within itself
 - 2026-12-24 · MH-1258 · Cross-check of BIH-1211 (Kanton Sarajevo adult education, qualification by recognition of prior learning): proved blind a second time, certified
