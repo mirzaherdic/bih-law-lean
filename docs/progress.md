@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1151 · Cross-check: BIH-0848 and BIH-0849 certified; BIH-0847 stays a candidate (on the infrastructure limb of KS čl. 48 st. 4 tač. a alone, lex specialis settles it for the Ministry)
 - 2026-12-24 · MH-1149 · Cross-check: BIH-0838, BIH-0839, BIH-0840, BIH-0841 certified after independent second formalizations; BIH-0839 also proved with the cantonal 'najmanje 360' as a bare floor, which separates it from BIH-0667 and BIH-0738
 - 2026-12-24 · MH-1148 · Cross-check: BIH-0834, 0835, 0836, 0837 (Kanton Sarajevo higher education law vs the state framework law: re-election, early election, substitutes for minimum conditions, second-cycle ECTS) all certified
 - 2026-12-24 · MH-1147 · BIH-0830, BIH-0831, BIH-0832 and BIH-0833 (framework higher education law against the Kanton Sarajevo law) certified after an independent cross-check
