@@ -1,0 +1,74 @@
+{
+  "act_dir": "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+  "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+  "jurisdiction": "canton-sarajevo",
+  "canton_name": "Sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+  "version": "the corpus text of 38/14 with the amendments to 13/25 applied (čl. 149 as 13/25 čl. 3 replaced it)",
+  "id": "ks-szz-149",
+  "module": "KsSzz149",
+  "title": "Kanton Sarajevo Zakon o socijalnoj zaštiti čl. 149 st. 1–2: pay compensation of an employed mother, by the months of employment before maternity leave",
+  "situation": {
+    "name": "EmployedMother",
+    "doc": "An employed mother on maternity leave whose employer pays her no compensation (čl. 149 st. 3), by the whole months of employment and insurance before the leave."
+  },
+  "measures": [
+    {
+      "field": "months",
+      "name": "mjeseci zaposlenja prije porodiljskog odsustva",
+      "unit": "mjesec",
+      "evidence": {
+        "article": "čl. 149 st. 1",
+        "quote": "najmanje 12 mjeseci prije odlaska na porodiljsko odsustvo ima zaključen ugovor o radu"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Compensation",
+    "doc": "the pay compensation as a share of the lowest federal pay",
+    "values": [
+      { "ctor": "p60", "label": "60% najniže federalne plaće" },
+      { "ctor": "p30", "label": "30% najniže federalne plaće" }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every employed mother absent from work because of pregnancy, birth and care of the child (čl. 148 st. 1)",
+    "evidence": {
+      "article": "čl. 148 st. 1",
+      "quote": "može ostvariti pravo na naknadu umjesto plaće"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 149 st. 1",
+      "norm": "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom#cl-149-1",
+      "when": [["ge", "months", 12]],
+      "out": "p60",
+      "evidence": "Žena - majka u radnom odnosu koja najmanje 12 mjeseci prije odlaska na porodiljsko odsustvo ima zaključen ugovor o radu ili rješenje o zasnivanju radnog odnosa i prijavu na obavezno osiguranje po osnovu radnog odnosa, u skladu sa uslovima propisanim ovim zakonom, ostvaruje naknadu plaće u iznosu 60% najniže federalne plaće."
+    },
+    {
+      "cite": "čl. 149 st. 2",
+      "norm": "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom#cl-149-2",
+      "when": [["lt", "months", 12]],
+      "out": "p30",
+      "evidence": "Žena - majka u radnom odnosu koja manje od 12 mjeseci prije odlaska na porodiljsko odsustvo ima zaključen ugovor o radu ili rješenje o zasnivanju radnog odnosa i prijavu na obavezno osiguranje po osnovu radnog odnosa, u skladu sa uslovima propisanim ovim zakonom, ostvaruje naknadu plaće u iznosu 30% najniže federalne plaće."
+    }
+  ],
+  "readings": [
+    "The grid counts whole months of employment before the leave; 'najmanje 12 mjeseci' is 12 or more (ge), 'manje od 12 mjeseci' is below 12 (lt).",
+    "The two rules give a right to a fixed amount, which the authority must grant: read as fixing the share, not as a choice.",
+    "Mothers whose employer pays the compensation (st. 3) are left out of the situation type, for both rules alike."
+  ],
+  "outside": [
+    {
+      "article": "čl. 153 st. 1",
+      "quote": "utvrđuje se u iznosu od 30% prosječne plaće",
+      "status": "unsupported",
+      "why": "a share of another pay (the canton's average), for half-time work after the leave: another case and a computed amount"
+    }
+  ],
+  "known": []
+}

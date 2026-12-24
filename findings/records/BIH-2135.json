@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2135",
+  "title": "Request for the maternity and child-care rights of čl. 148 to 161 due within 60 days of the birth (Kanton Sarajevo Zakon o socijalnoj zaštiti čl. 167 st. 1): impossible for a father whose right arises only later, when the mother dies, leaves the child or takes up work (čl. 159 st. 2)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 167 st. 1",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+      "quote": "Za ostvarivanje prava iz čl. 148. do 161. ovog zakona, zahtjev se podnosi u roku od 60 dana od dana poroda."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 159 st. 2",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/40-22.pdf",
+      "quote": "Izuzetno, otac djeteta koji je nezaposlen može ostvariti pravo na dodatnu pomoć na ime brige i njege djeteta u slučaju: - smrti nezaposlene porodilje; - napuštanja djeteta od strane nezaposlene porodilje;"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 167 st. 2",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+      "quote": "Ukoliko je zahtjev podnesen po isteku ovog roka, pravo teče od prvog dana u mjesecu u kojem je zahtjev podnesen."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 156 st. 3",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/40-22.pdf",
+      "quote": "Dodatna pomoć na ime brige i njege djeteta nezaposlenoj porodilji isplaćuje se dok postoje uslovi za ostvarivanje ovog prava, a najduže godinu dana od dana porođaja."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "an unemployed mother receives the additional aid; she dies in the fifth month after the birth, and the unemployed father wants to take over the aid",
+    "why_impossible": "the father's right arises on the mother's death (čl. 159 st. 2), some 150 days after the birth, while čl. 167 st. 1 has the request for it filed within 60 days of the birth; no request made after the right arises is in time"
+  },
+  "explanation": "Čl. 167 st. 1 covers all the rights of čl. 148 to 161 and counts the time limit from the birth. Several of them arise, or can arise, after the 60 days: the father's right under čl. 159 st. 2 (death of the mother, her leaving the child, her taking up work, 'i u drugim opravdanim slučajevima'), the mother's 45 days of aid after the child's death (čl. 159 st. 1), and the pay for half-time work until the child is three (čl. 153), which follows the year of leave (čl. 151). The witness is the father, since he needs a request of his own. The aid runs for up to a year after the birth (čl. 156 st. 3), so the case lies within it. The shape of the certified BIH-0143. Consequence and main doubt: st. 2 lets the late request count from the first day of the month in which it is filed, so the right is not lost, and st. 1 may be read not as a duty but only as the condition for payment from the birth; then the finding falls. Other doubts: (2) whether the father takes over the mother's request instead of making his own: the law says nothing of it, and where it wants a right without a request it says so (čl. 153 st. 2, 'bez podnošenja zahtjeva'); (3) a request filed in advance, for a right that does not yet exist, is not counted as compliance. Text: the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. Found in MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).",
+  "status": "candidate",
+  "found_in": "MH-1563",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "BIH-2134",
+  "title": "Recovery by action of cash benefits 'iz stava 2. ovog člana' (Kanton Sarajevo Zakon o socijalnoj zaštiti čl. 13a st. 4): since 52/21 st. 2 names no payments, only the duty to inform the beneficiary, so st. 4 covers no debt",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 13a st. 4",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf",
+      "quote": "Ukoliko se novčana primanja iz stava 2. ovog člana ne vrate u roku koji odredi prvostepeni organ, povrat tog iznosa ostvariće se tužbom kod nadležnog suda, a putem Pravobranilaštva Kantona Sarajevo."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 13a st. 2",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf",
+      "quote": "O obavezi iz stava 1. ovog člana, korisnika prava upoznaje nadležni prvostepeni organ u dispozitivu prvostepenog rješenja."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 13a st. 3",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf",
+      "quote": "dužne su vratiti primljeni iznos, o čemu prvostepeni organ odlučuje rješenjem u kojem određuje način i rok povrata sredstava"
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "novčana primanja iz stava 2. ovog člana",
+    "why_unsatisfiable": "st. 2, inserted by 52/21, orders the first-instance body to inform the beneficiary of the duty to report and speaks of no cash benefits; the benefits to be returned are in st. 3, which st. 4 does not name"
+  },
+  "explanation": "St. 4 sends to court the cash benefits 'iz stava 2.' that are not returned in time. 52/21 čl. 5 inserted a new st. 2 (the first-instance body tells the beneficiary of the duty to report changes) and made the old st. 2 and 3 into st. 3 and 4, without changing the number inside. No cash benefit can now be one 'iz stava 2.'. Read as written, the Pravobranilaštvo has no debt to sue for under st. 4; čl. 179 still orders an action, but only for payments made through the person's own fault and without naming the Pravobranilaštvo. The shape of the certified BIH-0407 and BIH-0145. Doubts: (1) what is meant (st. 3) is clear, and a court will probably read it so; (2) a decision of the first-instance body (st. 3) may be enforceable without an action. The insertion was read in the gazette file of 52/21. Text: the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. Found in MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).",
+  "status": "candidate",
+  "found_in": "MH-1563",
+  "found_at": "2026-12-24"
+}

@@ -254871,5 +254871,63 @@
         ]
       }
     }
+  },
+  "ks-szz-149": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c149_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                12
+              ]
+            ]
+          }
+        ],
+        "c149_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c149_1 c149_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                12
+              ]
+            ]
+          }
+        ],
+        "c149_2 c149_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

@@ -12758,6 +12758,35 @@
       "known": []
     },
     {
+      "id": "ks-szz-149",
+      "title": "Kanton Sarajevo Zakon o socijalnoj zaštiti čl. 149 st. 1–2: pay compensation of an employed mother, by the months of employment before maternity leave",
+      "module": "BihLaw.Discovery.KsSzz149",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 153 st. 1",
+          "status": "unsupported",
+          "why": "a share of another pay (the canton's average), for half-time work after the leave: another case and a computed amount"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "ks-vo-97",
       "title": "KS Zakon o visokom obrazovanju čl. 97 st. 8: the period for publishing the results of a final written exam, by the number of students who sit it",
       "module": "BihLaw.Discovery.KsVo97",

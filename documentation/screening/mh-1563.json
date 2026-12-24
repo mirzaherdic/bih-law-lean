@@ -1,0 +1,193 @@
+{
+ "issue": "MH-1563",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton Sarajevo social protection law (38/14 to 13/25) within itself and against the canton's preschool law and the FBiH misdemeanour law",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+   "fingerprint": "3882fbea2ba2deed5c2fe1e9dce53efe97e32031c8c0bca9cf78f6fb6a7eac67",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–191"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1563-ks-social-protection.md"
+    ],
+    "whole_act": true,
+    "note": "The Law read whole, each article against the others, against the canton's preschool law (whole), the co-financing Programme 16/26, the state framework law čl. 1–7 and 44, and the FBiH misdemeanour law čl. 1–57 and 113 (fines of čl. 173 and 175). Pairs dropped, čl. 179 against čl. 13a among them, are in the leads file with reasons. Not here: 36/99 (MH-1551), the kindergarten Decree (MH-1531).",
+    "findings": [
+     "BIH-2136",
+     "BIH-2137",
+     "BIH-2138"
+    ],
+    "related": [
+     "BIH-2104",
+     "BIH-2106"
+    ]
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-1569",
+    "provisions": [
+     "čl. 13a, 175, 179 against 14/09 čl. 24, 25 and 36/99 čl. 98a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1563-ks-social-protection.md"
+    ],
+    "note": "As MH-1551 left it: the own provisions of the federal amending law 14/09 are in force but not in the corpus."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 6 with 132 st. 3, 148a, 156 st. 2",
+     "čl. 136 st. 1–2",
+     "čl. 162 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1563-ks-social-protection.md"
+    ],
+    "note": "Lists of groups that have a right, and the exceptions for non-citizens. The rules are rights, which never clash with each other on the grid; the clash found (čl. 6) is with another act, and a schedule takes one act. Not searched by the tool; read by hand: BIH-2136. The conditions compared with the federal law 36/99 stay as MH-1551 found them (unsupported, read by hand there).",
+    "replaces": [
+     "MH-1551"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 149 st. 1–2"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/ks-szz-149.json",
+     "BihLaw/Discovery/KsSzz149.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only ks-szz-149"
+    ],
+    "note": "Pay compensation by months of employment before the leave: no overlap and no gap for any number of months."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 18–20, 27, 30, 31, 34, 60, 126, 136, 153, 160, 161, 163"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1563-ks-social-protection.md"
+    ],
+    "note": "Shares of the average pay, of the total income or of another amount: computed values. Not searched by the tool; read by hand."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 35–37, 58b, 58c, 94, 97, 98, 113, 117, 137, 141, 146, 159, 167, 173, 175"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1563-ks-social-protection.md"
+    ],
+    "note": "Ages, periods, shares of capacity and fines, one rule or one right each (triage.py: no eligible group), or a limit in another act (čl. 173, 175), which a schedule of one act cannot take. Not searched by the tool; read by hand: BIH-2135, BIH-2137. The comparison of these limits with the federal law 36/99 stays as MH-1551 found it (unsupported, read by hand there).",
+    "replaces": [
+     "MH-1551"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–191"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1563-ks-social-protection.md"
+    ],
+    "whole_act": true,
+    "note": "Every condition and in-text reference read, with the amending laws for čl. 13a and 27. Čl. 16 st. 3, 46 st. 3 and 146 st. 4 also name a wrong paragraph but keep their cases.",
+    "findings": [
+     "BIH-2133",
+     "BIH-2134"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–191"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1563-ks-social-protection.md"
+    ],
+    "whole_act": true,
+    "note": "Every duty read with its time limit and what it needs. Time limits in the transitional provisions belong to amending laws and have passed.",
+    "findings": [
+     "BIH-2135"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–191"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1563-ks-social-protection.md"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom"
+    ],
+    "note": "One definition (čl. 117), 24 short names, no circle, no term defined twice. The income rules of čl. 9 to 12, which the tool does not list, were read by hand: čl. 10 and 19 are special to čl. 12."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–191"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1563-ks-social-protection.md"
+    ],
+    "whole_act": true,
+    "note": "Read against the domain of čl. 1. Čl. 2 applies the federal law to what the Law leaves out and čl. 3 the ZUP, so silence is covered. Čl. 27 without an amount for the persons of st. 1 is the other side of BIH-2133 and is filled by the minister's instruction (čl. 13 st. 3); health care of school-age children by čl. 147."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–191"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1563-ks-social-protection.md"
+    ],
+    "whole_act": true,
+    "note": "The transitional clauses (čl. 176–191, and those of the amending laws summed up in meta.json) each govern proceedings and rights of their own amendment; none overlaps another for one case. Čl. 13a (38/16) and čl. 179 (38/14) both govern today."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "evidence": [
+     "documentation/leads/mh-1563-ks-social-protection.md"
+    ],
+    "note": "No duties on parts of one whole: čl. 58b (3 %) and 58c (30 %) are ceilings, met together by admitting nobody; čl. 30, 31 and 34 are ceilings too."
+   }
+  ]
+ }
+}

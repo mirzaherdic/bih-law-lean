@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **629** (cross-checked: **629**) · Candidates: **791** · Rejected: **459**
+Certified: **629** (cross-checked: **629**) · Candidates: **797** · Rejected: **459**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -19504,6 +19504,61 @@ Who: a child of 16 with a developmental disability who finished primary school a
 - **Federation of BiH**, Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom, čl. 19 st. 2 (Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23) [source](https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm)
   > Propisom kantona utvrđuju se iznosi novčanih i drugih davanja, iz stava 1. ovog člana, uvjeti i postupak za sticanje tih prava i njihovo korištenje, ukoliko to nije uređeno ovim zakonom.
 
+### BIH-2134 · Recovery by action of cash benefits 'iz stava 2. ovog člana' (Kanton Sarajevo Zakon o socijalnoj zaštiti čl. 13a st. 4): since 52/21 st. 2 names no payments, only the duty to inform the beneficiary, so st. 4 covers no debt
+
+Severity: medium · Kind: dead rule · Scope: amendment
+
+St. 4 sends to court the cash benefits 'iz stava 2.' that are not returned in time. 52/21 čl. 5 inserted a new st. 2 (the first-instance body tells the beneficiary of the duty to report changes) and made the old st. 2 and 3 into st. 3 and 4, without changing the number inside. No cash benefit can now be one 'iz stava 2.'. Read as written, the Pravobranilaštvo has no debt to sue for under st. 4; čl. 179 still orders an action, but only for payments made through the person's own fault and without naming the Pravobranilaštvo. The shape of the certified BIH-0407 and BIH-0145. Doubts: (1) what is meant (st. 3) is clear, and a court will probably read it so; (2) a decision of the first-instance body (st. 3) may be enforceable without an action. The insertion was read in the gazette file of 52/21. Text: the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. Found in MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).
+
+- Condition no situation meets: novčana primanja iz stava 2. ovog člana
+- in: Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 13a st. 4
+- Why: st. 2, inserted by 52/21, orders the first-instance body to inform the beneficiary of the duty to report and speaks of no cash benefits; the benefits to be returned are in st. 3, which st. 4 does not name
+
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 13a st. 4 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf)
+  > Ukoliko se novčana primanja iz stava 2. ovog člana ne vrate u roku koji odredi prvostepeni organ, povrat tog iznosa ostvariće se tužbom kod nadležnog suda, a putem Pravobranilaštva Kantona Sarajevo.
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 13a st. 2 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf)
+  > O obavezi iz stava 1. ovog člana, korisnika prava upoznaje nadležni prvostepeni organ u dispozitivu prvostepenog rješenja.
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 13a st. 3 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf)
+  > dužne su vratiti primljeni iznos, o čemu prvostepeni organ odlučuje rješenjem u kojem određuje način i rok povrata sredstava
+
+### BIH-2136 · Release from kindergarten costs for a foreign child in Kanton Sarajevo: no rights under the social protection law for non-citizens (Zakon o socijalnoj zaštiti čl. 6, with čl. 162 st. 2) vs education under equal conditions for all children, without discrimination on any ground (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 3, 6; Zakon o predškolskom odgoju i obrazovanju čl. 3, 7)
+
+Severity: medium · Kind: duty conflict · Scope: entity vs state
+
+Two children with the same disability live in Sarajevo and attend a public kindergarten. The family of the one who is a citizen can be freed of the cost (čl. 162 st. 2). The other child and its parents are foreign nationals with permanent residence, registered in the canton for more than a year; čl. 6 bars them from every right under the law, and no article makes an exception for čl. 162 (the exceptions are čl. 132 st. 3, 148a st. 1 and 156 st. 2). The canton must refuse them. The state framework law binds the cantons to secure education under equal conditions for all children (čl. 3) and defines equal access as equal conditions and opportunities for all, without discrimination on any ground (čl. 6); the canton's preschool law repeats it (čl. 3, 7). The twin of BIH-2104, where the same exclusion stands in the co-financing Programme: decide the two together. Doubts: (1) equal conditions may be read as covering enrolment and the programme, not the price; (2) the release is a right of social protection decided by social authorities, while čl. 3 of both preschool laws speaks to the education authorities and institutions; against this, čl. 6 gives the right to the child, and framework čl. 44 makes the body for social protection pay part of the costs, among others for children with disabilities, though 'u skladu s odgovarajućim zakonima' of the cantons; (3) a difference with a reasonable and objective ground need not be discrimination; the framework law has no such reservation. Priority: two legal orders for the framework law. Within the canton neither law is wholly special to the other, and by date they are unclear (the bar is older than the preschool law of 2008, 28/18 only added 'ukoliko ovim zakonom nije drugačije propisano'), so the pair with the state law carries the finding. The year of residence of čl. 7 is not part of it: it applies to citizens too. The text of the preschool law is 26/08 with 21/09, 33/21 and 31/22 applied in the corpus. Text: the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. Found in MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).
+
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 6 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf)
+  > Prava po ovom zakonu ne mogu ostvariti osobe koje nisu državljani Bosne i Hercegovine, ukoliko ovim zakonom nije drugačije propisano.
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 162 st. 2 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf)
+  > Pravo na oslobađanje troškova boravka djece u predškolskoj ustanovi mogu ostvariti porodice: … djece sa invaliditetom
+- **BiH (state)**, Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini, čl. 3 (Službeni glasnik BiH 88/07) [source](https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf)
+  > osigurati odgoj i obrazovanje pod jednakim uvjetima za svu djecu
+- **BiH (state)**, Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini, čl. 6 st. 1 (Službeni glasnik BiH 88/07) [source](https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf)
+  > Svako dijete ima jednako pravo pristupa i jednake mogućnosti učešća u odgovarajućem odgoju i obrazovanju bez diskriminacije na bilo kojoj osnovi.
+- **BiH (state)**, Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini, čl. 6 st. 2 (Službeni glasnik BiH 88/07) [source](https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf)
+  > Jednak pristup i jednake mogućnosti podrazumijevaju osiguranje jednakih uvjeta i prilika za sve
+- **Canton Sarajevo**, Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo, čl. 3 (Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf)
+  > osigurati odgoj i obrazovanje pod jednakim uvjetima za svu djecu
+- **Canton Sarajevo**, Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo, čl. 7 st. 1 (Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf)
+  > Svako dijete ima jednako pravo pristupa i jednake mogućnosti učešća u odgovarajućem odgoju i obrazovanju bez diskriminacije po bilo kojem osnovu.
+
+### BIH-2137 · Natural person who runs a social care activity without approval in Kanton Sarajevo: the 'subjekt' is fined 2.000–15.000 KM (Zakon o socijalnoj zaštiti čl. 173 st. 1 tač. 9) vs at most 10.000 KM for a natural person (FBiH Zakon o prekršajima čl. 22 st. 5)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the court fining a person who takes in and looks after old people at home for pay, with no institution founded and no finding that the conditions are met, and who is not a craftsman. Čl. 173 st. 1 tač. 9 fines the 'ustanova odnosno subjekt' for starting work before that finding; whoever starts without founding an institution is no 'ustanova', so 'subjekt' must take in others, and the federal law on the basics of social protection (36/99, čl. 4) counts the 'građanin pojedinac' among those who may carry out the activity. The range goes to 15.000 KM, but čl. 22 st. 5 of the federal law allows at most 10.000 KM for a natural person. Witness: a fine of 12.000 KM. A fine of 2.000 to 10.000 KM honours both; the clash is above. 28/18 čl. 27 raised the range from 1.000–2.000 KM, which was within the limits. Priority: by čl. 113 st. 2 the federal law applies; across legal orders that shows the cantonal range to be unlawful for natural persons and does not settle the pair (docs/method/conflicts.md, 'Čl. 113'; BIH-1778). Main doubt: the law nowhere defines 'subjekt'; if it means only legal persons, or if a natural person can be fined only as the responsible person of st. 2, nothing collides. A craftsman is outside the finding (čl. 22 st. 6: up to 20.000 KM); for legal and responsible persons čl. 173 and, for natural persons, čl. 175 stay within the limits. Text: the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. Found in MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).
+
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 173 st. 1 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf)
+  > Novčanom kaznom u iznosu od 2.000,00 do 15.000,00 KM kaznit će se za prekršaj ustanova odnosno subjekt
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 173 st. 1 tač. 9 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf)
+  > protivno zakonu otpočne sa radom i obavlja djelatnost, prije nego što kantonalni organ uprave nadležan za poslove socijalne i dječije zaštite utvrdi da su ispunjeni uslovi za početak rada i obavljanje djelatnosti
+- **Federation of BiH**, Zakon o prekršajima, čl. 22 st. 5 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Za prekršaj propisan zakonom novčana kazna može se propisati za fizičko lice do 10.000,00 KM
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -24052,6 +24107,61 @@ Who: anyone claiming the permanent allowance in Kanton Sarajevo. The federal law
   > rješava u prvom stepenu zahtjeve za ostvarivanje prava u okviru nadležnosti
 - **Federation of BiH**, Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom, čl. 22 st. 2 (Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23) [source](https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm)
   > Pravo na pomoć iz stava 1. ovog člana ostvaruje se kod nadležnog organa općine na čijem području lice i porodica imaju prebivalište.
+
+### BIH-2133 · Amount of the care allowance in Kanton Sarajevo: 15 % of the average pay 'za osobe iz prethodnog stava' (Zakon o socijalnoj zaštiti čl. 27 st. 3), but since 38/16 the preceding paragraph names only those who cannot have the allowance (čl. 27 st. 2)
+
+Severity: low · Kind: dead rule · Scope: amendment
+
+St. 3 sets the amount of the allowance for the persons 'iz prethodnog stava'. Until 38/16 the preceding paragraph spoke of the old and infirm persons of st. 1, whose need for care the expert institution establishes, and st. 3 gave them 15 % of the average pay. 38/16 čl. 8 replaced st. 2 by a bar for persons placed in institutions of social protection and left st. 3 as it was. As written, the amount is now set only for people who cannot have the allowance, and for the persons of st. 1, who can, the article sets none. What is meant is clear (st. 1), and the minister's yearly instruction (čl. 13 st. 3) states the amounts, so little turns on it in practice. The shape of the certified BIH-0145 and BIH-0407. Doubts: (1) the paragraph may be read as pointing to st. 1 by its sense; the finding is about the text as written; (2) with no right to the allowance the pair st. 2 and 3 could also be put as a conflict (no allowance against 15 %); recorded once, as a dead rule. Text read in the gazette files of 38/14 and 38/16; the act is the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. Found in MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).
+
+- Condition no situation meets: Za osobe iz prethodnog stava visina novčane naknade
+- in: Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 27 st. 3
+- Why: the rule fixes the amount of an allowance for a person of st. 2, that is one placed in an institution of social protection, and st. 2 says that such a person cannot have the allowance; no person is in st. 2 and has an allowance whose amount could be fixed
+
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 27 st. 3 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf)
+  > Za osobe iz prethodnog stava visina novčane naknade utvrđuje se u iznosu 15% prosječne plaće.
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 27 st. 2 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/sl_novine_kantona_sarajevo_broj_38-16.pdf)
+  > Pravo na novčanu naknadu za pomoć i njegu od strane druge osobe ne mogu ostvariti osobe koje su smještene u ustanove socijalne zaštite.
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 27 st. 1 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf)
+  > Osobe iz člana 26. stav 1. Federalnog zakona ostvaruju pravo na novčanu naknadu za pomoć i njegu od strane druge osobe
+
+### BIH-2135 · Request for the maternity and child-care rights of čl. 148 to 161 due within 60 days of the birth (Kanton Sarajevo Zakon o socijalnoj zaštiti čl. 167 st. 1): impossible for a father whose right arises only later, when the mother dies, leaves the child or takes up work (čl. 159 st. 2)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Čl. 167 st. 1 covers all the rights of čl. 148 to 161 and counts the time limit from the birth. Several of them arise, or can arise, after the 60 days: the father's right under čl. 159 st. 2 (death of the mother, her leaving the child, her taking up work, 'i u drugim opravdanim slučajevima'), the mother's 45 days of aid after the child's death (čl. 159 st. 1), and the pay for half-time work until the child is three (čl. 153), which follows the year of leave (čl. 151). The witness is the father, since he needs a request of his own. The aid runs for up to a year after the birth (čl. 156 st. 3), so the case lies within it. The shape of the certified BIH-0143. Consequence and main doubt: st. 2 lets the late request count from the first day of the month in which it is filed, so the right is not lost, and st. 1 may be read not as a duty but only as the condition for payment from the birth; then the finding falls. Other doubts: (2) whether the father takes over the mother's request instead of making his own: the law says nothing of it, and where it wants a right without a request it says so (čl. 153 st. 2, 'bez podnošenja zahtjeva'); (3) a request filed in advance, for a right that does not yet exist, is not counted as compliance. Text: the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. Found in MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).
+
+- Duty: Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 167 st. 1
+- Situation in its scope: an unemployed mother receives the additional aid; she dies in the fifth month after the birth, and the unemployed father wants to take over the aid
+- Why it cannot be met: the father's right arises on the mother's death (čl. 159 st. 2), some 150 days after the birth, while čl. 167 st. 1 has the request for it filed within 60 days of the birth; no request made after the right arises is in time
+
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 167 st. 1 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf)
+  > Za ostvarivanje prava iz čl. 148. do 161. ovog zakona, zahtjev se podnosi u roku od 60 dana od dana poroda.
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 159 st. 2 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/40-22.pdf)
+  > Izuzetno, otac djeteta koji je nezaposlen može ostvariti pravo na dodatnu pomoć na ime brige i njege djeteta u slučaju: - smrti nezaposlene porodilje; - napuštanja djeteta od strane nezaposlene porodilje;
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 167 st. 2 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf)
+  > Ukoliko je zahtjev podnesen po isteku ovog roka, pravo teče od prvog dana u mjesecu u kojem je zahtjev podnesen.
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 156 st. 3 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/40-22.pdf)
+  > Dodatna pomoć na ime brige i njege djeteta nezaposlenoj porodilji isplaćuje se dok postoje uslovi za ostvarivanje ovog prava, a najduže godinu dana od dana porođaja.
+
+### BIH-2138 · Municipality that denies a family the child allowance contrary to the law, Kanton Sarajevo: the 'subjekt' is fined 2.000–15.000 KM (Zakon o socijalnoj zaštiti čl. 173 st. 1 tač. 1, with st. 2) vs a municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Municipalities decide at first instance on the rights of families with children (čl. 4 st. 2, čl. 131). Čl. 173 st. 1 fines the 'ustanova odnosno subjekt' that denies a beneficiary's rights contrary to the law, and since 28/18 st. 2 fines for that misdemeanour 'i' (also) the responsible person in the municipal administrative service. The misdemeanour of st. 1 can then be one of the municipality: it is the 'subjekt' in whose service that person works. Read so, the municipality shall be fined; the federal law says it cannot be liable. Witness: a municipal service refuses the 'dodatak na djecu' to a family of čl. 136. The twin of BIH-1512 (Zapadnohercegovački kanton). Priority: by čl. 113 st. 2 the federal law applies; across legal orders that does not settle the pair (docs/method/conflicts.md, 'Čl. 113'). Main doubt: 'subjekt' is not defined; it may mean only providers of social protection other than institutions, with st. 2 fining the municipal official alone (the federal law allows that: čl. 6 st. 2, where the legal person cannot be prosecuted). Then nothing collides. The fine for the official is not affected. Text: the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. Found in MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).
+
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 173 st. 1 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf)
+  > Novčanom kaznom u iznosu od 2.000,00 do 15.000,00 KM kaznit će se za prekršaj ustanova odnosno subjekt
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 173 st. 1 tač. 1 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf)
+  > korisniku, protivno odredbama ovog zakona, uskrati ili ograniči prava koja mu pripadaju
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 173 st. 2 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf)
+  > Za prekršaj iz stava 1. ovog člana kaznit će se i odgovorna osoba u ustanovi i odgovorna osoba u općinskoj službi za upravu
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 131 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf)
+  > O pravima u oblasti zaštite porodice sa djecom u prvom stepenu rješava općinski načelnik.
+- **Federation of BiH**, Zakon o prekršajima, čl. 10 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
 
 ## Rejected candidates
 

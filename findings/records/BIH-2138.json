@@ -1,0 +1,67 @@
+{
+  "id": "BIH-2138",
+  "title": "Municipality that denies a family the child allowance contrary to the law, Kanton Sarajevo: the 'subjekt' is fined 2.000–15.000 KM (Zakon o socijalnoj zaštiti čl. 173 st. 1 tač. 1, with st. 2) vs a municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 173 st. 1",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf",
+      "quote": "Novčanom kaznom u iznosu od 2.000,00 do 15.000,00 KM kaznit će se za prekršaj ustanova odnosno subjekt"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 173 st. 1 tač. 1",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+      "quote": "korisniku, protivno odredbama ovog zakona, uskrati ili ograniči prava koja mu pripadaju"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 173 st. 2",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf",
+      "quote": "Za prekršaj iz stava 1. ovog člana kaznit će se i odgovorna osoba u ustanovi i odgovorna osoba u općinskoj službi za upravu"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 131",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+      "quote": "O pravima u oblasti zaštite porodice sa djecom u prvom stepenu rješava općinski načelnik."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Municipalities decide at first instance on the rights of families with children (čl. 4 st. 2, čl. 131). Čl. 173 st. 1 fines the 'ustanova odnosno subjekt' that denies a beneficiary's rights contrary to the law, and since 28/18 st. 2 fines for that misdemeanour 'i' (also) the responsible person in the municipal administrative service. The misdemeanour of st. 1 can then be one of the municipality: it is the 'subjekt' in whose service that person works. Read so, the municipality shall be fined; the federal law says it cannot be liable. Witness: a municipal service refuses the 'dodatak na djecu' to a family of čl. 136. The twin of BIH-1512 (Zapadnohercegovački kanton). Priority: by čl. 113 st. 2 the federal law applies; across legal orders that does not settle the pair (docs/method/conflicts.md, 'Čl. 113'). Main doubt: 'subjekt' is not defined; it may mean only providers of social protection other than institutions, with st. 2 fining the municipal official alone (the federal law allows that: čl. 6 st. 2, where the legal person cannot be prosecuted). Then nothing collides. The fine for the official is not affected. Text: the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. Found in MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).",
+  "status": "candidate",
+  "found_in": "MH-1563",
+  "found_at": "2026-12-24"
+}

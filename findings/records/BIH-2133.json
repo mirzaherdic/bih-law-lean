@@ -1,0 +1,45 @@
+{
+  "id": "BIH-2133",
+  "title": "Amount of the care allowance in Kanton Sarajevo: 15 % of the average pay 'za osobe iz prethodnog stava' (Zakon o socijalnoj zaštiti čl. 27 st. 3), but since 38/16 the preceding paragraph names only those who cannot have the allowance (čl. 27 st. 2)",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 27 st. 3",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+      "quote": "Za osobe iz prethodnog stava visina novčane naknade utvrđuje se u iznosu 15% prosječne plaće."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 27 st. 2",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/sl_novine_kantona_sarajevo_broj_38-16.pdf",
+      "quote": "Pravo na novčanu naknadu za pomoć i njegu od strane druge osobe ne mogu ostvariti osobe koje su smještene u ustanove socijalne zaštite."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 27 st. 1",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+      "quote": "Osobe iz člana 26. stav 1. Federalnog zakona ostvaruju pravo na novčanu naknadu za pomoć i njegu od strane druge osobe"
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "Za osobe iz prethodnog stava visina novčane naknade",
+    "why_unsatisfiable": "the rule fixes the amount of an allowance for a person of st. 2, that is one placed in an institution of social protection, and st. 2 says that such a person cannot have the allowance; no person is in st. 2 and has an allowance whose amount could be fixed"
+  },
+  "explanation": "St. 3 sets the amount of the allowance for the persons 'iz prethodnog stava'. Until 38/16 the preceding paragraph spoke of the old and infirm persons of st. 1, whose need for care the expert institution establishes, and st. 3 gave them 15 % of the average pay. 38/16 čl. 8 replaced st. 2 by a bar for persons placed in institutions of social protection and left st. 3 as it was. As written, the amount is now set only for people who cannot have the allowance, and for the persons of st. 1, who can, the article sets none. What is meant is clear (st. 1), and the minister's yearly instruction (čl. 13 st. 3) states the amounts, so little turns on it in practice. The shape of the certified BIH-0145 and BIH-0407. Doubts: (1) the paragraph may be read as pointing to st. 1 by its sense; the finding is about the text as written; (2) with no right to the allowance the pair st. 2 and 3 could also be put as a conflict (no allowance against 15 %); recorded once, as a dead rule. Text read in the gazette files of 38/14 and 38/16; the act is the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. Found in MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).",
+  "status": "candidate",
+  "found_in": "MH-1563",
+  "found_at": "2026-12-24"
+}

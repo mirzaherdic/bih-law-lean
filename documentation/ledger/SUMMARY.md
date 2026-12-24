@@ -15,11 +15,11 @@ Acts: 595 (569 with extracted norms). Techniques: 10. Pairs: 5950.
 | semantic | 12 | 26 | 107 | 202 | 0 | 0 | 0 | 248 | 347 |
 | finite_case | 9 | 26 | 155 | 124 | 3 | 20 | 233 | 25 | 314 |
 | threshold_grid | 10 | 26 | 161 | 113 | 38 | 76 | 163 | 8 | 310 |
-| dead_rule | 14 | 26 | 33 | 255 | 0 | 0 | 13 | 254 | 328 |
-| impossible_duty | 14 | 26 | 33 | 259 | 0 | 0 | 13 | 250 | 332 |
-| definition_defect | 12 | 0 | 53 | 48 | 0 | 0 | 64 | 418 | 113 |
-| gap | 14 | 26 | 31 | 326 | 0 | 0 | 13 | 185 | 397 |
-| temporal_scope | 13 | 26 | 32 | 320 | 0 | 0 | 38 | 166 | 391 |
+| dead_rule | 14 | 26 | 32 | 255 | 0 | 0 | 13 | 255 | 327 |
+| impossible_duty | 14 | 26 | 32 | 259 | 0 | 0 | 13 | 251 | 331 |
+| definition_defect | 12 | 0 | 53 | 47 | 0 | 0 | 64 | 419 | 112 |
+| gap | 14 | 26 | 31 | 325 | 0 | 0 | 13 | 186 | 396 |
+| temporal_scope | 13 | 26 | 32 | 319 | 0 | 0 | 38 | 167 | 390 |
 | joint_compliance | 9 | 26 | 174 | 135 | 0 | 35 | 215 | 1 | 344 |
 | amendment_regression | 3 | 0 | 199 | 2 | 0 | 109 | 252 | 30 | 204 |
 
@@ -36,7 +36,7 @@ Acts: 595 (569 with extracted norms). Techniques: 10. Pairs: 5950.
 | health | 17 | 8 | 66 | 161 | 4 | 22 | 75 | 157 | 252 |
 | internal-affairs | 12 | 0 | 20 | 129 | 15 | 9 | 75 | 40 | 161 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 30 | 8 | 391 | 452 | 9 | 82 | 485 | 693 | 881 |
+| other | 30 | 8 | 389 | 449 | 9 | 82 | 485 | 698 | 876 |
 | pensions | 0 | 0 | 16 | 40 | 0 | 4 | 11 | 9 | 56 |
 | procurement | 0 | 0 | 61 | 138 | 0 | 7 | 25 | 49 | 199 |
 | property | 18 | 0 | 87 | 134 | 0 | 20 | 48 | 53 | 239 |
@@ -52,7 +52,7 @@ Acts: 595 (569 with extracted norms). Techniques: 10. Pairs: 5950.
 | canton-bosansko-podrinjski | 0 | 0 | 9 | 32 | 5 | 5 | 28 | 41 | 41 |
 | canton-hercegovacko-neretvanski | 0 | 0 | 9 | 33 | 0 | 13 | 49 | 46 | 42 |
 | canton-posavski | 0 | 0 | 12 | 22 | 2 | 5 | 49 | 110 | 34 |
-| canton-sarajevo | 0 | 0 | 13 | 65 | 5 | 11 | 40 | 66 | 78 |
+| canton-sarajevo | 0 | 0 | 11 | 62 | 5 | 11 | 40 | 71 | 73 |
 | canton-srednjobosanski | 0 | 0 | 20 | 32 | 3 | 6 | 35 | 54 | 52 |
 | canton-tuzlanski | 0 | 0 | 17 | 30 | 7 | 10 | 44 | 112 | 47 |
 | canton-unsko-sanski | 0 | 0 | 9 | 108 | 1 | 10 | 24 | 28 | 117 |
@@ -166,7 +166,7 @@ Acts: 595 (569 with extracted norms). Techniques: 10. Pairs: 5950.
 | `canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-sarajevo/zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo` | searched | not_applicable | limited | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo` | partial | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
-| `canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` | partial | partial | partial | pending | pending | partial | partial | partial | not_applicable | pending |
+| `canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` | partial | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo` | partial | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo` | partial | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
@@ -685,6 +685,7 @@ Acts: 595 (569 with extracted norms). Techniques: 10. Pairs: 5950.
 - `documentation/screening/mh-1528.json (MH-1528)`
 - `documentation/screening/mh-155.json (MH-155)`
 - `documentation/screening/mh-1551.json (MH-1551)`
+- `documentation/screening/mh-1563.json (MH-1563)`
 - `documentation/screening/mh-158.json (MH-158)`
 - `documentation/screening/mh-160.json (MH-160)`
 - `documentation/screening/mh-162.json (MH-162)`
@@ -824,4 +825,4 @@ Acts: 595 (569 with extracted norms). Techniques: 10. Pairs: 5950.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1487.
+Findings named by `searched` entries (new or related): 1493.
