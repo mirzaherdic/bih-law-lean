@@ -3,7 +3,7 @@
   "title": "Accessible parking place in Kanton 10: 370 × 500 cm for one car, 590 × 500 cm with 150 cm between for two (K10 Uredba 2/17 čl. 38 st. 1 tač. 1, 2) vs 375 × 500 cm and 625 × 500 cm with 125 cm between (FBiH Uredba o prostornim standardima čl. 38 st. 1 tač. 1, 2)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -61,7 +61,12 @@
       "quote": "Stupanjem na snagu ove Uredbe prestaje primjena Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja svih barijera za osobe sa smanjenim tjelesnim mogućnostima (\"Službene novine Federacije BiH\", broj 48/09 i 99/14) na građevine iz članka 1. stavak (2) ove Uredbe."
     }
   ],
-  "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: whoever lays out parking places for wheelchair users in Kanton 10. Each decree fixes one size, without 'at least': for one car 370 × 500 cm against 375 × 500 cm, for two cars side by side 590 × 500 cm with a strip of 150 cm between them against 625 × 500 cm with a strip of 125 cm. Read as written, no single marking is both 370 and 375 cm wide, nor has a strip both 150 and 125 cm wide. Doubts: (1) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (2) Read as minimums, a place of 375 cm meets both, and for two cars 625 cm with a strip of 150 cm does; other items of the same articles say 'najmanje' or 'najviše', these do not. (3) Under čl. 1 st. 2 of the federal decree a wider strip may be a condition of greater accessibility; the narrower places of the cantonal decree are not. The difference in practice is small.",
+  "explanation": "Rejected in MH-1217 (see rejected_reason); the candidate as recorded: Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: whoever lays out parking places for wheelchair users in Kanton 10. Each decree fixes one size, without 'at least': for one car 370 × 500 cm against 375 × 500 cm, for two cars side by side 590 × 500 cm with a strip of 150 cm between them against 625 × 500 cm with a strip of 125 cm. Read as written, no single marking is both 370 and 375 cm wide, nor has a strip both 150 and 125 cm wide. Doubts: (1) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (2) Read as minimums, a place of 375 cm meets both, and for two cars 625 cm with a strip of 150 cm does; other items of the same articles say 'najmanje' or 'najviše', these do not. (3) Under čl. 1 st. 2 of the federal decree a wider strip may be a condition of greater accessibility; the narrower places of the cantonal decree are not. The difference in practice is small.",
   "found_in": "MH-1211",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-1217): BihLaw.Findings.Bih1648.not_genuine. The sizes are the room that must be there, not a room that may not be larger: the place 'mora omogućavati ispunjavanje' the conditions, and one of 375 cm holds one of 370 cm. Where the federal decree fixes a measure exactly it says 'tačno' (čl. 10 st. 2 tač. 2); these items do not, and its čl. 1 st. 2 does not limit conditions of a greater degree of accessibility. A single place of 375 × 500 cm and a double one of 625 × 500 cm with 150 cm between meet both decrees (both_met). Were the sizes exact, the pair would be a genuine conflict (conflict_if_exact) and the finding should be reopened.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1648",
+    "theorem": "BihLaw.Findings.Bih1648.not_genuine"
+  }
 }

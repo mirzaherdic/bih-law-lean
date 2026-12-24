@@ -43,7 +43,19 @@
       "quote": "Stupanjem na snagu ove Uredbe prestaje primjena Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja svih barijera za osobe sa smanjenim tjelesnim mogućnostima (\"Službene novine Federacije BiH\", broj 48/09 i 99/14) na građevine iz članka 1. stavak (2) ove Uredbe."
     }
   ],
-  "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds an outdoor access ramp to a public building in Kanton 10. Both decrees measure the clear width ('svijetla širina'). The cantonal one asks for at least 120 cm outdoors, the federal one for exactly 90 cm ('tačno'), indoors and outdoors. No width meets both. Doubts: (1) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (2) Čl. 1 st. 2 of the federal decree does not let its provisions limit conditions of a greater degree of accessibility; if a wider ramp is one, the federal measure gives way. Against that, the exact width may serve a user who holds both handrails, so wider is not plainly more accessible; the text does not say. The same federal width against another cantonal act is the candidate of MH-911 on the school ramp in Unsko-sanski kanton.",
+  "explanation": "Proved in MH-1217 (BihLaw.Findings.Bih1647.conflict : GenuineConflict), on a condition: that the cantonal width (at least 120 cm) has not been determined to be a condition 'većeg stepena pristupačnosti' under čl. 1 st. 2 of the federal decree (open_terms); awaits the cross-check. Determined the other way, the federal width gives way and nothing collides (no_collision_if_greater). For that: the other widths of the decree are minimums. Against it: this one is 'tačno', beside items that say 'max.' and 'najmanje', and the word would lose its effect if every wider ramp were let through. Čl. 67 of the cantonal decree does not settle the pair (BIH-1645); were it effective against the federal decree, nothing would collide (no_collision_if_ended). Indoors 90 cm meets both. The departures of čl. 49 st. 4, 52 and 53 are written as exceptions. Earlier note: Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds an outdoor access ramp to a public building in Kanton 10. Both decrees measure the clear width ('svijetla širina'). The cantonal one asks for at least 120 cm outdoors, the federal one for exactly 90 cm ('tačno'), indoors and outdoors. No width meets both. Doubts: (1) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (2) Čl. 1 st. 2 of the federal decree does not let its provisions limit conditions of a greater degree of accessibility; if a wider ramp is one, the federal measure gives way. Against that, the exact width may serve a user who holds both handrails, so wider is not plainly more accessible; the text does not say. The same federal width against another cantonal act is the candidate of MH-911 on the school ramp in Unsko-sanski kanton.",
   "found_in": "MH-1211",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1647",
+    "theorem": "BihLaw.Findings.Bih1647.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "uvjeta većeg stepena pristupačnosti",
+      "article": "FBiH Uredba čl. 1 st. 2",
+      "decided_by": "the body that issues the building permit and the reviewer of the design, under court review",
+      "why": "the decree gives no measure of the degree; a wider ramp gives more room, a ramp of the exact width keeps both handrails within reach. The conflict holds if the wider ramp is not determined to be such a condition"
+    }
+  ]
 }

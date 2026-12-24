@@ -3,7 +3,7 @@
   "title": "Existing public or business building in Kanton 10: barriers to be removed within two years of the law, by 17 May 2018 (K10 Zakon o građenju čl. 10 st. 3) vs conditions to be met within two years of the decree, by 8 March 2019 (K10 Uredba 2/17 čl. 65 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,12 @@
       "quote": "Građevine javne i poslovne namjene moraju ispuniti uvjete pristupačnosti primjerene ovom Uredbom u roku od dvije godine od dana njenog stupanja na snagu."
     }
   ],
-  "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: the owner of a public or business building in Kanton 10 built before the law of 2016. The law (published 9. 5. 2016, in force 17. 5. 2016) has the barriers removed within two years, by 17. 5. 2018. The decree made under čl. 10 st. 6 of that law gives the same buildings two years from its own entry into force, by 8. 3. 2019, and its čl. 60 fines only those who miss the decree's period. Situation: a barrier still stands on 1. 10. 2018. The law's period has ended, the decree's has not. Čl. 10 st. 6 lets the Government prescribe the conditions and manner of access; it does not mention the period. Reading: a period for doing something is leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read as an outer limit only, the decree's period is a second ceiling and an owner who acted by 17. 5. 2018 honours both; (2) the law speaks of barriers that prevent access and movement, the decree of all its conditions, which is wider; the witness is a barrier under both; (3) the higher act prevails if they clash, so the practical effect is on the fine. Both periods have ended.",
+  "explanation": "Rejected in MH-1217 (see rejected_reason); the candidate as recorded: Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: the owner of a public or business building in Kanton 10 built before the law of 2016. The law (published 9. 5. 2016, in force 17. 5. 2016) has the barriers removed within two years, by 17. 5. 2018. The decree made under čl. 10 st. 6 of that law gives the same buildings two years from its own entry into force, by 8. 3. 2019, and its čl. 60 fines only those who miss the decree's period. Situation: a barrier still stands on 1. 10. 2018. The law's period has ended, the decree's has not. Čl. 10 st. 6 lets the Government prescribe the conditions and manner of access; it does not mention the period. Reading: a period for doing something is leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read as an outer limit only, the decree's period is a second ceiling and an owner who acted by 17. 5. 2018 honours both; (2) the law speaks of barriers that prevent access and movement, the decree of all its conditions, which is wider; the witness is a barrier under both; (3) the higher act prevails if they clash, so the practical effect is on the fine. Both periods have ended.",
   "found_in": "MH-1211",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-1217): BihLaw.Findings.Bih1650.not_genuine. Both periods are outer limits for performing a duty, not leave to wait (as BIH-0133, BIH-0179, BIH-0845 and BIH-1649): an owner who removed a barrier by 17. 5. 2018 has met the decree's date too. The decree could not put the law's date off, since čl. 10 st. 6 leaves the Government the conditions and the manner of access, not the period. As an outer limit the later period has work of its own: the law speaks of barriers that prevent access and movement, the decree of all its conditions (own_work). That čl. 60 of the decree fines only those who miss the decree's period does not allow what the law forbids. If the decree's period were read as leave to wait, the pair would be a genuine conflict (conflict_if_leave) and the finding should be reopened.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1650",
+    "theorem": "BihLaw.Findings.Bih1650.not_genuine"
+  }
 }

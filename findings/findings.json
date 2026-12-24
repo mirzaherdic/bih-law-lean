@@ -86903,11 +86903,24 @@
         "article": "čl. 59",
         "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
         "quote": "Nadzor nad provođenjem odredaba ove Uredbe vrši nadležna federalna i kantonalna uprava za inspekcijske poslove."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 12 st. 3 tač. 5",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "vertikalnu preciznost zaustavljanja u odnosu na završnu površinu ploče etaže od max. ± 0,5 cm"
       }
     ],
-    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor or owner of a public, business or larger residential building in Kanton 10, and the persons with reduced mobility who use it. The federal decree puts its duties on every such building, without an exception for buildings under cantonal permits, and gives supervision to the cantonal inspection too. The cantonal decree says that from its entry into force (8. 3. 2017) the federal decree stops applying to the buildings for which the cantonal ministry or a municipal office issues the location or building permit. Situation: a school in Livno with a municipal building permit has a lift that stops 3 cm off the floor level. The federal decree (čl. 12 st. 3 tač. 5) allows 0,5 cm; the cantonal decree has no such item and declares the federal one inapplicable. By the cantonal text the investor may leave the federal condition aside, by the federal text they may not. Doubts: (1) competence: if regulating access to buildings under cantonal permits belongs to the canton, the federal decree is the one that goes too far and čl. 67 only says so; the federal decree rests on a law on planning at the level of the Federation. This finding does not decide it; (2) čl. 67 can be read as a statement about the canton's own rules (the canton no longer uses the federal decree as its conditions), leaving the federal decree to its own field; the words 'prestaje primjena' name the federal act itself; (3) for most conditions the two decrees say the same, so the clash is felt only where they differ.",
+    "explanation": "Proved in MH-1217 (BihLaw.Findings.Bih1645.conflict : GenuineConflict); awaits the cross-check. Witness: a school in Livno on a municipal permit whose lift meets the cantonal decree and stops 1 cm off the floor: allowed if the federal decree no longer applies, forbidden by its čl. 12 st. 3 tač. 5 (at most 0,5 cm), a condition the cantonal list (čl. 12 st. 2) lacks. The federal decree means such buildings: čl. 5 has no exception for cantonal permits and names the buildings of cantonal and local authorities, čl. 59 gives supervision to the cantonal inspection too, and the cantonal decree itself (čl. 64, 67) takes it that the federal one applied until 2017. Čl. 67 names the federal act, but a clause in the act of one legal order does not settle a pair with the act of another (docs/method/conflicts.md, čl. 113; BIH-0771 has the same shape). Doubt (1), competence, stays open: the theorem says that the two texts order opposite things for one building, not which of them is unlawful. If the canton can end the application, nothing collides (no_collision_if_ended). Doubt (2) is answered by the words 'prestaje primjena' of the federal act 'na građevine'. The departures of čl. 49 st. 4, 52 and 53 of the federal decree are written as exceptions. Earlier note: Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor or owner of a public, business or larger residential building in Kanton 10, and the persons with reduced mobility who use it. The federal decree puts its duties on every such building, without an exception for buildings under cantonal permits, and gives supervision to the cantonal inspection too. The cantonal decree says that from its entry into force (8. 3. 2017) the federal decree stops applying to the buildings for which the cantonal ministry or a municipal office issues the location or building permit. Situation: a school in Livno with a municipal building permit has a lift that stops 3 cm off the floor level. The federal decree (čl. 12 st. 3 tač. 5) allows 0,5 cm; the cantonal decree has no such item and declares the federal one inapplicable. By the cantonal text the investor may leave the federal condition aside, by the federal text they may not. Doubts: (1) competence: if regulating access to buildings under cantonal permits belongs to the canton, the federal decree is the one that goes too far and čl. 67 only says so; the federal decree rests on a law on planning at the level of the Federation. This finding does not decide it; (2) čl. 67 can be read as a statement about the canton's own rules (the canton no longer uses the federal decree as its conditions), leaving the federal decree to its own field; the words 'prestaje primjena' name the federal act itself; (3) for most conditions the two decrees say the same, so the clash is felt only where they differ.",
     "found_in": "MH-1211",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1645",
+      "theorem": "BihLaw.Findings.Bih1645.conflict"
+    }
   },
   {
     "id": "BIH-1646",
@@ -86945,9 +86958,13 @@
         "quote": "Stupanjem na snagu ove Uredbe prestaje primjena Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja svih barijera za osobe sa smanjenim tjelesnim mogućnostima (\"Službene novine Federacije BiH\", broj 48/09 i 99/14) na građevine iz članka 1. stavak (2) ove Uredbe."
       }
     ],
-    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds an access ramp over a small height difference in Kanton 10, and the wheelchair user who climbs it. The cantonal decree expressly allows a slope up to 8,3 % when the height difference is at most 76 cm. The federal decree allows at most 6 % and has no exception for small differences. A ramp of 8 % over 60 cm is allowed by one and forbidden by the other. The federal clause on a greater degree of accessibility (čl. 1 st. 2) does not help: a steeper ramp is less accessible. Doubts: (1) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (2) An investor who builds at 6 % honours both; the clash is between a permission and a prohibition. (3) The drawings in the federal annex show ramps with '5–8,3 %' (seen as images in MH-911); the drawings are examples and the text is the rule.",
+    "explanation": "Proved in MH-1217 (BihLaw.Findings.Bih1646.conflict : GenuineConflict); awaits the cross-check. Witness: a ramp of 8 % over 60 cm at a school in Livno on a municipal permit. Two legal orders and no clause that orders them. Čl. 67 of the cantonal decree does not settle the pair (BIH-1645); were it effective against the federal decree, nothing would collide (no_collision_if_ended). A ramp of 5 % meets both (both_met_at_five): the clash is between a leave and a ceiling. The departures of čl. 49 st. 4, 52 and 53 of the federal decree are written as exceptions. Earlier note: Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds an access ramp over a small height difference in Kanton 10, and the wheelchair user who climbs it. The cantonal decree expressly allows a slope up to 8,3 % when the height difference is at most 76 cm. The federal decree allows at most 6 % and has no exception for small differences. A ramp of 8 % over 60 cm is allowed by one and forbidden by the other. The federal clause on a greater degree of accessibility (čl. 1 st. 2) does not help: a steeper ramp is less accessible. Doubts: (1) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (2) An investor who builds at 6 % honours both; the clash is between a permission and a prohibition. (3) The drawings in the federal annex show ramps with '5–8,3 %' (seen as images in MH-911); the drawings are examples and the text is the rule.",
     "found_in": "MH-1211",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1646",
+      "theorem": "BihLaw.Findings.Bih1646.conflict"
+    }
   },
   {
     "id": "BIH-1647",
@@ -86994,16 +87011,28 @@
         "quote": "Stupanjem na snagu ove Uredbe prestaje primjena Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja svih barijera za osobe sa smanjenim tjelesnim mogućnostima (\"Službene novine Federacije BiH\", broj 48/09 i 99/14) na građevine iz članka 1. stavak (2) ove Uredbe."
       }
     ],
-    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds an outdoor access ramp to a public building in Kanton 10. Both decrees measure the clear width ('svijetla širina'). The cantonal one asks for at least 120 cm outdoors, the federal one for exactly 90 cm ('tačno'), indoors and outdoors. No width meets both. Doubts: (1) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (2) Čl. 1 st. 2 of the federal decree does not let its provisions limit conditions of a greater degree of accessibility; if a wider ramp is one, the federal measure gives way. Against that, the exact width may serve a user who holds both handrails, so wider is not plainly more accessible; the text does not say. The same federal width against another cantonal act is the candidate of MH-911 on the school ramp in Unsko-sanski kanton.",
+    "explanation": "Proved in MH-1217 (BihLaw.Findings.Bih1647.conflict : GenuineConflict), on a condition: that the cantonal width (at least 120 cm) has not been determined to be a condition 'većeg stepena pristupačnosti' under čl. 1 st. 2 of the federal decree (open_terms); awaits the cross-check. Determined the other way, the federal width gives way and nothing collides (no_collision_if_greater). For that: the other widths of the decree are minimums. Against it: this one is 'tačno', beside items that say 'max.' and 'najmanje', and the word would lose its effect if every wider ramp were let through. Čl. 67 of the cantonal decree does not settle the pair (BIH-1645); were it effective against the federal decree, nothing would collide (no_collision_if_ended). Indoors 90 cm meets both. The departures of čl. 49 st. 4, 52 and 53 are written as exceptions. Earlier note: Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds an outdoor access ramp to a public building in Kanton 10. Both decrees measure the clear width ('svijetla širina'). The cantonal one asks for at least 120 cm outdoors, the federal one for exactly 90 cm ('tačno'), indoors and outdoors. No width meets both. Doubts: (1) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (2) Čl. 1 st. 2 of the federal decree does not let its provisions limit conditions of a greater degree of accessibility; if a wider ramp is one, the federal measure gives way. Against that, the exact width may serve a user who holds both handrails, so wider is not plainly more accessible; the text does not say. The same federal width against another cantonal act is the candidate of MH-911 on the school ramp in Unsko-sanski kanton.",
     "found_in": "MH-1211",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1647",
+      "theorem": "BihLaw.Findings.Bih1647.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "uvjeta većeg stepena pristupačnosti",
+        "article": "FBiH Uredba čl. 1 st. 2",
+        "decided_by": "the body that issues the building permit and the reviewer of the design, under court review",
+        "why": "the decree gives no measure of the degree; a wider ramp gives more room, a ramp of the exact width keeps both handrails within reach. The conflict holds if the wider ramp is not determined to be such a condition"
+      }
+    ]
   },
   {
     "id": "BIH-1648",
     "title": "Accessible parking place in Kanton 10: 370 × 500 cm for one car, 590 × 500 cm with 150 cm between for two (K10 Uredba 2/17 čl. 38 st. 1 tač. 1, 2) vs 375 × 500 cm and 625 × 500 cm with 125 cm between (FBiH Uredba o prostornim standardima čl. 38 st. 1 tač. 1, 2)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -87061,16 +87090,21 @@
         "quote": "Stupanjem na snagu ove Uredbe prestaje primjena Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja svih barijera za osobe sa smanjenim tjelesnim mogućnostima (\"Službene novine Federacije BiH\", broj 48/09 i 99/14) na građevine iz članka 1. stavak (2) ove Uredbe."
       }
     ],
-    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: whoever lays out parking places for wheelchair users in Kanton 10. Each decree fixes one size, without 'at least': for one car 370 × 500 cm against 375 × 500 cm, for two cars side by side 590 × 500 cm with a strip of 150 cm between them against 625 × 500 cm with a strip of 125 cm. Read as written, no single marking is both 370 and 375 cm wide, nor has a strip both 150 and 125 cm wide. Doubts: (1) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (2) Read as minimums, a place of 375 cm meets both, and for two cars 625 cm with a strip of 150 cm does; other items of the same articles say 'najmanje' or 'najviše', these do not. (3) Under čl. 1 st. 2 of the federal decree a wider strip may be a condition of greater accessibility; the narrower places of the cantonal decree are not. The difference in practice is small.",
+    "explanation": "Rejected in MH-1217 (see rejected_reason); the candidate as recorded: Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: whoever lays out parking places for wheelchair users in Kanton 10. Each decree fixes one size, without 'at least': for one car 370 × 500 cm against 375 × 500 cm, for two cars side by side 590 × 500 cm with a strip of 150 cm between them against 625 × 500 cm with a strip of 125 cm. Read as written, no single marking is both 370 and 375 cm wide, nor has a strip both 150 and 125 cm wide. Doubts: (1) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (2) Read as minimums, a place of 375 cm meets both, and for two cars 625 cm with a strip of 150 cm does; other items of the same articles say 'najmanje' or 'najviše', these do not. (3) Under čl. 1 st. 2 of the federal decree a wider strip may be a condition of greater accessibility; the narrower places of the cantonal decree are not. The difference in practice is small.",
     "found_in": "MH-1211",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-1217): BihLaw.Findings.Bih1648.not_genuine. The sizes are the room that must be there, not a room that may not be larger: the place 'mora omogućavati ispunjavanje' the conditions, and one of 375 cm holds one of 370 cm. Where the federal decree fixes a measure exactly it says 'tačno' (čl. 10 st. 2 tač. 2); these items do not, and its čl. 1 st. 2 does not limit conditions of a greater degree of accessibility. A single place of 375 × 500 cm and a double one of 625 × 500 cm with 150 cm between meet both decrees (both_met). Were the sizes exact, the pair would be a genuine conflict (conflict_if_exact) and the finding should be reopened.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1648",
+      "theorem": "BihLaw.Findings.Bih1648.not_genuine"
+    }
   },
   {
     "id": "BIH-1649",
     "title": "Existing public or business building in Kanton 10: accessibility conditions to be met within two years of the cantonal decree, by 8 March 2019 (K10 Uredba 2/17 čl. 65 st. 1) vs within two years of the federal decree, by 4 August 2011 (FBiH Uredba o prostornim standardima čl. 65 st. 1)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -87101,16 +87135,21 @@
         "quote": "Stupanjem na snagu ove Uredbe prestaje primjena Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja svih barijera za osobe sa smanjenim tjelesnim mogućnostima (\"Službene novine Federacije BiH\", broj 48/09 i 99/14) na građevine iz članka 1. stavak (2) ove Uredbe."
       }
     ],
-    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: the owner of a public or business building in Kanton 10 that a wheelchair user cannot enter. The federal decree (in force 4. 8. 2009) required such buildings to meet its conditions by 4. 8. 2011. The cantonal decree (in force 8. 3. 2017) starts a new period of two years, to 8. 3. 2019. Situation: the entrance has only steps on 1. 6. 2018. By the cantonal decree the owner still has time; by the federal decree the building should have met the conditions seven years before and the owner is liable to the fine of čl. 60. For outdoor stairs in public use the federal decree gave one year, the cantonal two (čl. 65 st. 2 of each). Reading: a period for doing something is leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read only as an outer limit, the cantonal period is a second ceiling and the earlier date honours both; (2) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (3) Each decree speaks of its own conditions; where these are the same the witness fails both. Both periods have ended, so the finding matters for past conduct and for reading the cantonal fine. MH-911 records the same federal period against the cantonal law čl. 10 st. 3.",
+    "explanation": "Rejected in MH-1217 (see rejected_reason); the candidate as recorded: Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: the owner of a public or business building in Kanton 10 that a wheelchair user cannot enter. The federal decree (in force 4. 8. 2009) required such buildings to meet its conditions by 4. 8. 2011. The cantonal decree (in force 8. 3. 2017) starts a new period of two years, to 8. 3. 2019. Situation: the entrance has only steps on 1. 6. 2018. By the cantonal decree the owner still has time; by the federal decree the building should have met the conditions seven years before and the owner is liable to the fine of čl. 60. For outdoor stairs in public use the federal decree gave one year, the cantonal two (čl. 65 st. 2 of each). Reading: a period for doing something is leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read only as an outer limit, the cantonal period is a second ceiling and the earlier date honours both; (2) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (3) Each decree speaks of its own conditions; where these are the same the witness fails both. Both periods have ended, so the finding matters for past conduct and for reading the cantonal fine. MH-911 records the same federal period against the cantonal law čl. 10 st. 3.",
     "found_in": "MH-1211",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-1217): BihLaw.Findings.Bih1649.not_genuine. A period for performing a duty is an outer limit, not leave to wait, as BIH-0133, BIH-0179 and BIH-0845 were decided. Both articles command ('moraju ispuniti') and neither says that the owner may keep a barrier until the last day; a building that met a condition by 4. 8. 2011 has met it by 8. 3. 2019 too. Unlike BIH-0632, the later period has work of its own as an outer limit: each decree speaks of its own conditions, and the cantonal one has some the federal one lacks, such as the marking of glass in the railing of a ramp (čl. 10 st. 2 tač. 8; own_work). St. 2 of each article (outdoor stairs) is decided the same way. Conditions that cannot both be met are BIH-1646 and BIH-1647, and čl. 67 is BIH-1645. If the period were read as leave to wait, the pair would be a genuine conflict (conflict_if_leave) and the finding should be reopened.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1649",
+      "theorem": "BihLaw.Findings.Bih1649.not_genuine"
+    }
   },
   {
     "id": "BIH-1650",
     "title": "Existing public or business building in Kanton 10: barriers to be removed within two years of the law, by 17 May 2018 (K10 Zakon o građenju čl. 10 st. 3) vs conditions to be met within two years of the decree, by 8 March 2019 (K10 Uredba 2/17 čl. 65 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -87132,16 +87171,21 @@
         "quote": "Građevine javne i poslovne namjene moraju ispuniti uvjete pristupačnosti primjerene ovom Uredbom u roku od dvije godine od dana njenog stupanja na snagu."
       }
     ],
-    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: the owner of a public or business building in Kanton 10 built before the law of 2016. The law (published 9. 5. 2016, in force 17. 5. 2016) has the barriers removed within two years, by 17. 5. 2018. The decree made under čl. 10 st. 6 of that law gives the same buildings two years from its own entry into force, by 8. 3. 2019, and its čl. 60 fines only those who miss the decree's period. Situation: a barrier still stands on 1. 10. 2018. The law's period has ended, the decree's has not. Čl. 10 st. 6 lets the Government prescribe the conditions and manner of access; it does not mention the period. Reading: a period for doing something is leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read as an outer limit only, the decree's period is a second ceiling and an owner who acted by 17. 5. 2018 honours both; (2) the law speaks of barriers that prevent access and movement, the decree of all its conditions, which is wider; the witness is a barrier under both; (3) the higher act prevails if they clash, so the practical effect is on the fine. Both periods have ended.",
+    "explanation": "Rejected in MH-1217 (see rejected_reason); the candidate as recorded: Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: the owner of a public or business building in Kanton 10 built before the law of 2016. The law (published 9. 5. 2016, in force 17. 5. 2016) has the barriers removed within two years, by 17. 5. 2018. The decree made under čl. 10 st. 6 of that law gives the same buildings two years from its own entry into force, by 8. 3. 2019, and its čl. 60 fines only those who miss the decree's period. Situation: a barrier still stands on 1. 10. 2018. The law's period has ended, the decree's has not. Čl. 10 st. 6 lets the Government prescribe the conditions and manner of access; it does not mention the period. Reading: a period for doing something is leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read as an outer limit only, the decree's period is a second ceiling and an owner who acted by 17. 5. 2018 honours both; (2) the law speaks of barriers that prevent access and movement, the decree of all its conditions, which is wider; the witness is a barrier under both; (3) the higher act prevails if they clash, so the practical effect is on the fine. Both periods have ended.",
     "found_in": "MH-1211",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-1217): BihLaw.Findings.Bih1650.not_genuine. Both periods are outer limits for performing a duty, not leave to wait (as BIH-0133, BIH-0179, BIH-0845 and BIH-1649): an owner who removed a barrier by 17. 5. 2018 has met the decree's date too. The decree could not put the law's date off, since čl. 10 st. 6 leaves the Government the conditions and the manner of access, not the period. As an outer limit the later period has work of its own: the law speaks of barriers that prevent access and movement, the decree of all its conditions (own_work). That čl. 60 of the decree fines only those who miss the decree's period does not allow what the law forbids. If the decree's period were read as leave to wait, the pair would be a genuine conflict (conflict_if_leave) and the finding should be reopened.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1650",
+      "theorem": "BihLaw.Findings.Bih1650.not_genuine"
+    }
   },
   {
     "id": "BIH-1651",
     "title": "Height difference over 120 cm in Kanton 10, outdoors: lift compulsory (K10 Uredba 2/17 čl. 12 st. 1) vs ramp may be used (čl. 10 st. 5)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -87172,9 +87216,22 @@
         "quote": "Vertikalno podizna platforma se koristi kao element pristupačnosti za potrebe svladavanja visinske razlike veće od 120 cm u unutarnjem ili vanjskom prostoru, kada se isto ne rješava pristupačnim dizalom ili drugim elementom pristupačnosti propisanim ovom Uredbom."
       }
     ],
-    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor in Kanton 10 whose public building stands more than 120 cm above the street. Čl. 12 st. 1 makes a lift compulsory ('obvezno se primjenjuje') for every height difference over 120 cm, indoors or outdoors. Čl. 10 st. 5 allows a ramp outdoors for the same difference where conditions permit, and čl. 13 st. 1 and 14 st. 1 provide platforms when the difference is 'not solved by a lift'. Situation: an outdoor difference of 150 cm with room for a ramp. One article demands the lift, the other allows the ramp instead. The federal decree avoids the outdoor case: there the lift is compulsory only for a storey indoors (čl. 12 st. 2). Doubts: (1) čl. 10 st. 5 is the narrower rule and may be read as an exception to čl. 12 too; its words except only st. 1 of its own article; (2) 'obvezno' may mean that the lift is the ordinary means and the platforms and the ramp its substitutes, otherwise čl. 13 and 14 would have no use; (3) a building with both a ramp and a lift honours all three.",
+    "explanation": "Rejected in MH-1217 (see rejected_reason); the candidate as recorded: Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor in Kanton 10 whose public building stands more than 120 cm above the street. Čl. 12 st. 1 makes a lift compulsory ('obvezno se primjenjuje') for every height difference over 120 cm, indoors or outdoors. Čl. 10 st. 5 allows a ramp outdoors for the same difference where conditions permit, and čl. 13 st. 1 and 14 st. 1 provide platforms when the difference is 'not solved by a lift'. Situation: an outdoor difference of 150 cm with room for a ramp. One article demands the lift, the other allows the ramp instead. The federal decree avoids the outdoor case: there the lift is compulsory only for a storey indoors (čl. 12 st. 2). Doubts: (1) čl. 10 st. 5 is the narrower rule and may be read as an exception to čl. 12 too; its words except only st. 1 of its own article; (2) 'obvezno' may mean that the lift is the ordinary means and the platforms and the ramp its substitutes, otherwise čl. 13 and 14 would have no use; (3) a building with both a ramp and a lift honours all three.",
     "found_in": "MH-1211",
-    "found_at": "2026-12-23"
+    "found_at": "2026-12-23",
+    "rejected_reason": "Settled by lex specialis, proved in Lean (MH-1217): BihLaw.Findings.Bih1651.settled (Settled) and not_genuine. Čl. 10 st. 5 governs a difference over 120 cm only outdoors and where the conditions for a ramp exist, čl. 12 st. 1 every difference over 120 cm; the first is strictly narrower, in the same act. That st. 5 names only st. 1 of its own article does not change this: an exception to the limit of 120 cm that still needed a lift for the same difference would have no use. Čl. 7 st. 2 and čl. 9 leave the choice of the element. The platforms of čl. 13 and 14, for a difference not solved by a lift or another element, are settled the same way (settled_platform); without that they would never apply, since they start where čl. 12 does. This does not decide BIH-1643, where the federal platform keeps a field of its own beside the lift.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1651",
+      "theorem": "BihLaw.Findings.Bih1651.settled"
+    },
+    "open_terms": [
+      {
+        "term": "kada za to postoje uvjeti",
+        "article": "čl. 10 st. 5",
+        "decided_by": "the designer and the reviewer of the design, and the body that issues the building permit",
+        "why": "the decree does not name the conditions. The rejection does not rest on it; only the theorem that the texts collide (collide) does"
+      }
+    ]
   },
   {
     "id": "BIH-1652",

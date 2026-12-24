@@ -47,6 +47,20 @@ act's `meta.json`.
 **Judge BIH-1645 first.** If K10 čl. 67 validly ends the federal decree's application, BIH-1646 to 1649 fall with it. The canton's power to do so
 was not settled here: the federal decree rests on a law on planning at the level of the Federation, the cantonal one on the cantonal building law.
 
+## Decided (MH-1217, the Kanton 10 batch)
+
+- **BIH-1645 proved.** The federal decree means buildings under cantonal permits (čl. 5, 59), and the cantonal čl. 67 is a clause in the act of another legal
+  order: it names the federal act but does not settle a pair with it. Who is competent stays open. The Kanton 10 pairs are therefore judged as if both
+  decrees applied, and each module proves that nothing collides if čl. 67 is effective.
+- **BIH-1646 proved** (slope): a steeper ramp is no condition of a greater degree of accessibility.
+- **BIH-1647 proved on an open term** (width): whether a wider ramp is one, FBiH čl. 1 st. 2, is left to the body that decides. For it: the other widths are
+  minimums. Against it: 'tačno'. BIH-1642 (MH-1210) and BIH-1652 (MH-1218) meet the same federal width and the same doubt.
+- **BIH-1648 rejected**: a size printed without 'tačno' is the room that must be there; 375 cm, and 625 cm with 150 between, meet both decrees.
+- **BIH-1649, 1650 rejected**: a period for performing a duty is an outer limit (as MH-1209 for the cantonal laws). The later period has work of its own:
+  conditions only the later act sets.
+- **BIH-1651 rejected**: čl. 10 st. 5 is the special rule beside čl. 12 st. 1. This does not decide BIH-1643: the federal lift is compulsory from one storey
+  indoors, the platform is for any difference over 120 cm, so their conditions cross.
+
 ## Weighed, not candidates
 
 - **Minimums, the higher meets both.** K10: washbasin ≥ 50 (FBiH ≥ 60), room to move in a room 90 (120), corridor of a flat 120 (150), adaptable
