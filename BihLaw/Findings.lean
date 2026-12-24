@@ -991,8 +991,10 @@ import BihLaw.Findings.Bih0757CrossCheck
 import BihLaw.Findings.Bih0758
 import BihLaw.Findings.Bih0758CrossCheck
 import BihLaw.Findings.Bih0759
+import BihLaw.Findings.Bih0759CrossCheck
 import BihLaw.Findings.Bih0760
 import BihLaw.Findings.Bih0761
+import BihLaw.Findings.Bih0761CrossCheck
 import BihLaw.Findings.Bih0762
 import BihLaw.Findings.Bih0763
 import BihLaw.Findings.Bih0765

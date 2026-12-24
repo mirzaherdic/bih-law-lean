@@ -28,8 +28,11 @@ Readings the proof rests on.
 * The bands for service are alternatives: the longer the service, the larger the one increase for it. They are not
   added to each other: no officer is in two bands except at a shared end.
   Increases on other grounds (tač. a, c) are added and are the same whichever band applies, so they are not modelled.
-* The ceiling of 30 days (st. 1) does not hide the difference: the base of 18, at most 4 days for education and 2 or 4
-  for service stay below it, unless many increases of tač. c are added.
+* The ceiling of 30 days (st. 1) does not hide the difference at five years: the base of 18, at most 4 days for
+  education and 2 or 4 for service stay below it, unless many increases of tač. c are added. The same holds at 7, 10, 12
+  and 15 years. At 20 years it always hides it (corrected in MH-1130): 18, at least 3 days for education and 9 for
+  service are already 30, so the two increases differ and the leave does not
+  (`BihLaw.Findings.Bih0759CrossCheck.no_collision_20`).
 
 What does not decide it.
 * One act and one paragraph: no *lex posterior*. The bands cross (four years: the first only; six: the second only).
@@ -116,7 +119,8 @@ theorem overlap_only_at_five (s : Officer) (ha : threeToFive.toNorm.scope s) (hb
   show s.service.val = 12 * 5
   omega
 
-/-- The same at every other shared end of the list: 7, 10, 12, 15 and 20 years. -/
+/-- The increases differ in the same way at every other shared end of the list: 7, 10, 12, 15 and 20 years (at 20 the
+ceiling of st. 1 makes the leave the same, see the module's introduction). -/
 theorem other_shared_ends :
     Collide (band "2" (years 5) (years 7) 4).toNorm (band "3" (years 7) (years 10) 5).toNorm ⟨years 7⟩ ∧
     Collide (band "3" (years 7) (years 10) 5).toNorm (band "4" (years 10) (years 12) 6).toNorm ⟨years 10⟩ ∧
