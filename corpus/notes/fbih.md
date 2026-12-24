@@ -842,7 +842,7 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
 Acts: `fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku`,
 `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine` (ZKP below)
 
-- **Text.** 7/14 with 74/20 (čl. 130 st. 1). In force February 2014, applied a year later (čl. 202). Norms: čl. 1–123 (MH-1299), čl. 124–202 by MH-1300. 'Sudija' and 'tužitelj' are
+- **Text.** 7/14 with 74/20 (čl. 130 st. 1). In force February 2014, applied a year later (čl. 202). Norms: čl. 1–123 (MH-1299), čl. 124–202 (MH-1300). 'Sudija' and 'tužitelj' are
   the judge and the prosecutor for juveniles (čl. 8); 'vijeće iz člana 17. stav (3)' is the panel of three outside the trial; 'organ socijalnog staranja' is used
   beside 'organ starateljstva' (čl. 12 i), j)). The act covers substantive law (čl. 23–71), procedure (72–123), enforcement (124–184) and adults tried for
   offences against children (185–191).
@@ -908,6 +908,21 @@ Acts: `fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-
   - čl. 106 st. 5 sends the partly fulfilled recommendation to st. (3), the imposing of it; the parallel čl. 90 st. 5 to st. (4), the closing of the case. Likely a slip for (4).
   - čl. 71 st. 1 allows educational measures for anyone who offended 'kao punoljetna' and is under 23 at the trial; its title and čl. 3 st. 3 speak of young adults (18 to 21).
   - čl. 77 st. 2 requires counsel for a police warning, čl. 88 st. 3 the presence of counsel and a parent; čl. 23, which lists its conditions, has neither (compatible: the duties add up).
+- **Norm words of čl. 124–202 (MH-1300)**, added to those of čl. 1–123: `institution (ustanova)`, `institution or facility (ustanova ili zavod)` where juvenile prison is meant too, `head of the institution`
+  (for the benefits of čl. 153, the head of the educational-correctional home), `juvenile judge who imposed the educational measure`, `employees of the institution`, `expert entrusted with the measure`. The juvenile's rights of
+  čl. 152 are `permission` for the `juvenile (maloljetnik)`, one norm per right. The 27 offences of čl. 185 st. 1 are one norm: the list is introduced by 'kao što su'. čl. 179 st. 1 applies čl. 150–157 and
+  159–161 to juvenile prison, so read norms of `institution (ustanova)` there for the penal-correctional facility too. Values: `count_per_year_min`, `count_per_week_min`, `count_per_month`, `hours_per_day_min` / `_max`, `leave_days_min` / `_max`, `notice_days_min`.
+- **Leads of čl. 124–202 (MH-1300), not findings.**
+  - čl. 163 st. 2 has the judge decide on conditional release from an institutional measure 'na molbu maloljetnika'; čl. 121 st. 3 with st. 1 also of the judge's own motion or on the proposal of the prosecutor, the parents, the institution or the guardianship authority.
+  - čl. 154 st. 1 leaves the kinds of disciplinary sanctions and the body that imposes them to a rulebook of the minister; čl. 156 st. 1 names two itself (reprimand, withdrawal of benefits). Is its list closed?
+  - čl. 155 forbids disciplinary measures that restrict communication with the family; čl. 156 st. 1 and 2 allow the withdrawal or restriction of visits to the family (čl. 153 st. 1 d)). May be compatible: a benefit beyond the rights of čl. 152.
+  - čl. 160 st. 1 lets the juvenile plead for postponement, st. 3 gives the appeal only to the parents, adoptive parent or guardian; in the parallel čl. 161 st. 3 the juvenile has it too.
+  - čl. 187 st. 4 lets 'maloljetnik i branitelj' put questions to the injured child, in proceedings against adults (čl. 185): the accused adult is not named.
+  - čl. 192–197 turn on the entry into force (February 2014), though the law applies only a year later (čl. 202): čl. 196 st. 1 continues earlier proceedings 'prema ovom zakonu' and čl. 193 reduces earlier penalties; from which day? Only čl. 196 st. 2 speaks of the start of application.
+  - čl. 192 st. 3 replaces every institutional measure of an adult under 23 at the trial by supervision; čl. 69 st. 1 allows the educational-correctional home for the same persons in new cases.
+  - čl. 176 st. 3 keeps those who come of age in the juvenile facility 'osim ako njihova društvena reintegracija neće imati veći efekat' among adults: read literally the exception is the reverse of what is meant.
+  - Likely slips, kept as printed: 16.000 'džula' a day (čl. 152 st. 1 c); that is about 4 kcal, surely kilojoules; the law on the execution of criminal sanctions, čl. 44 st. 2, has 14.500 'džula' for juveniles); '76 sati' (čl. 139 st. 5; 72?); čl. 200 st. 1 c) has a 'pravilnik', čl. 124 only a 'podzakonski akt'.
+  - čl. 160–162 and 179 st. 2 refer to the Zakon o izvršenju krivičnih sankcija u FBiH, ingested meanwhile: the reasons for postponement are in its čl. 27 st. 1, which its čl. 57 st. 2 applies to interruption too; the comparison is in its own section below (MH-1310).
 
 ## Zakon o dugu, zaduživanju i garancijama u Federaciji BiH (MH-1081)
 
