@@ -94498,9 +94498,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the misdemeanour court and an adult education institution of the canton, a legal person ('ustanove, organizacije i drugi pravni subjekti', čl. 8). Witness: the institution spends public money on other purposes (st. 1 tač. g) and the court considers a ban of nine months. The cantonal law allows it; the federal law gives the court at most six months. Up to six months both laws agree. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubt: čl. 28 st. 3 lets laws set 'dodatne vrste zaštitnih mjera'; the ban on running programmes is read here as the ban on an activity that čl. 28 st. 2 tač. 2 and čl. 32 st. 4 already regulate, not as an additional kind. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+    "explanation": "Who: the misdemeanour court and an adult education institution of the canton, a legal person ('ustanove, organizacije i drugi pravni subjekti', čl. 8). Witness: the institution spends public money on other purposes (st. 1 tač. g) and the court considers a ban of nine months. The cantonal law allows it; the federal law gives the court at most six months. Up to six months both laws agree. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Decided in MH-1283 and applied here: the ban on running programmes is no additional kind of measure (čl. 28 st. 3). It is the ban on performing an activity, which čl. 28 st. 2 tač. 2 lists, or, where only some programmes are banned, one of the 'druga ograničenja u vršenju djelatnosti' of čl. 32 st. 4; a longer duration makes no new kind, since čl. 30 ties the longest duration to the kind and čl. 12 st. 2 binds the cantons to the limits. Readings not taken, on each of which nothing would collide (proved in the module of BIH-1765): the ban as an additional kind; and 'u periodu do šest mjeseci' read with the 'druga ograničenja' only, which would leave the total ban with no longest duration. The article sets no shortest duration, so the laws collide only on bans over six months and up to a year. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
     "found_in": "MH-988",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1767",
+      "theorem": "BihLaw.Findings.Bih1767.conflict"
+    }
   },
   {
     "id": "BIH-1768",
@@ -94516,7 +94520,7 @@
         "act": "Закон о образовању одраслих",
         "gazette": "Službene novine Tuzlanskog kantona 9/15, 5/22",
         "article": "čl. 58 st. 3",
-        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2015/SluzbeneNovineTK%20BR%209%202015.pdf",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzbennovineTKBR5-2022.pdf",
         "quote": "Za prekršaje iz stavka (1) ovog članka organizatoru naobrazbe odraslih izriče se zaštitna mjera trajne zabrane izvođenja programa naobrazbe odraslih i briše se iz Registra organizatora naobrazbe odraslih."
       },
       {
@@ -94547,9 +94551,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the misdemeanour court and an organiser of adult education in Tuzlanski kanton that is a legal person. Witness: an association runs a programme shorter than prescribed (st. 1 tač. e). The cantonal law orders the court to impose a permanent ban ('izriče se'); under the federal law a ban on a legal person's activity ends within six months, and the court 'može' impose it. No ban honours both. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). The deletion from the Register, an administrative consequence, is not part of the finding. Doubt: čl. 28 st. 3 lets laws set 'dodatne vrste zaštitnih mjera'; the ban on running programmes is read here as the ban on an activity that čl. 28 st. 2 tač. 2 and čl. 32 st. 4 already regulate, not as an additional kind. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+    "explanation": "Who: the misdemeanour court and an organiser of adult education in Tuzlanski kanton that is a legal person. Witness: an association runs a programme shorter than prescribed (st. 1 tač. e). The cantonal law orders the court to impose a permanent ban ('izriče se'); under the federal law a ban on a legal person's activity ends within six months, and the court 'može' impose it. No ban honours both. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). The deletion from the Register, an administrative consequence, is not part of the finding. Decided in MH-1283 and applied here: the ban on running programmes is no additional kind of measure (čl. 28 st. 3). It is the ban on performing an activity, which čl. 28 st. 2 tač. 2 lists, or, where only some programmes are banned, one of the 'druga ograničenja u vršenju djelatnosti' of čl. 32 st. 4; a longer duration makes no new kind, since čl. 30 ties the longest duration to the kind and čl. 12 st. 2 binds the cantons to the limits. Readings not taken, on each of which nothing would collide (proved in the module of BIH-1768): the ban as an additional kind; and 'u periodu do šest mjeseci' read with the 'druga ograničenja' only, which would leave the total ban with no longest duration. 'Izriče se' leaves the court no choice; if the article only allowed the ban, the conflict would remain, and also if the ban were taken to end after the five years after which a deleted organiser may apply for accreditation again (čl. 13 st. 6), both proved. Čl. 58 is read as 5/22 replaced it (its čl. 24); the day 5/22 entered into force is not recorded in the corpus and does not matter between two legal orders. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
     "found_in": "MH-988",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1768",
+      "theorem": "BihLaw.Findings.Bih1768.conflict"
+    }
   },
   {
     "id": "BIH-1769",
@@ -94565,7 +94573,7 @@
         "act": "Закон о образовању одраслих",
         "gazette": "Službene novine Tuzlanskog kantona 9/15, 5/22",
         "article": "čl. 58a st. 3",
-        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2015/SluzbeneNovineTK%20BR%209%202015.pdf",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzbennovineTKBR5-2022.pdf",
         "quote": "Za prekršaje iz stavka (1) ovog članka organizatoru naobrazbe odraslih izriče se zaštitna mjera zabrane izvođenja programa naobrazbe odraslih u trajanju od jedne do tri godine."
       },
       {
@@ -94596,9 +94604,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the misdemeanour court and an organiser of adult education in Tuzlanski kanton that is a legal person. Witness: an association keeps no records (st. 1 tač. f). The cantonal law orders the court to impose a ban of at least one year ('izriče se'); under the federal law a ban on a legal person's activity lasts at most six months. No ban honours both. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubt: čl. 28 st. 3 lets laws set 'dodatne vrste zaštitnih mjera'; the ban on running programmes is read here as the ban on an activity that čl. 28 st. 2 tač. 2 and čl. 32 st. 4 already regulate, not as an additional kind. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+    "explanation": "Who: the misdemeanour court and an organiser of adult education in Tuzlanski kanton that is a legal person. Witness: an association keeps no records (st. 1 tač. f). The cantonal law orders the court to impose a ban of at least one year ('izriče se'); under the federal law a ban on a legal person's activity lasts at most six months. No ban honours both. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Decided in MH-1283 and applied here: the ban on running programmes is no additional kind of measure (čl. 28 st. 3). It is the ban on performing an activity, which čl. 28 st. 2 tač. 2 lists, or, where only some programmes are banned, one of the 'druga ograničenja u vršenju djelatnosti' of čl. 32 st. 4; a longer duration makes no new kind, since čl. 30 ties the longest duration to the kind and čl. 12 st. 2 binds the cantons to the limits. Readings not taken, on each of which nothing would collide (proved in the module of BIH-1768): the ban as an additional kind; and 'u periodu do šest mjeseci' read with the 'druga ograničenja' only, which would leave the total ban with no longest duration. 'Izriče se' leaves the court only the length; if the article only allowed the ban, the conflict would remain (proved). Čl. 58a was inserted by 5/22 (its čl. 25); the day 5/22 entered into force is not recorded in the corpus and does not matter between two legal orders. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
     "found_in": "MH-988",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1769",
+      "theorem": "BihLaw.Findings.Bih1769.conflict"
+    }
   },
   {
     "id": "BIH-1770",
@@ -94645,9 +94657,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the misdemeanour court and an organiser of adult education in Unsko-sanski kanton; organisers are 'ustanove, organizacije i drugi pravni subjekti' (čl. 16 st. 1). Witness: an institution starts new programmes before the decision that the conditions are met (st. 1 tač. c). The cantonal law orders the court to impose a permanent ban ('izriče se'); under the federal law a ban on a legal person's activity ends within six months, and the court 'može' impose it. No ban honours both. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). BIH-0274 (certified) is the clash of čl. 65 and 66 within the cantonal law; this finding is about the federal limit. Doubt: čl. 28 st. 3 lets laws set 'dodatne vrste zaštitnih mjera'; the ban on running programmes is read here as the ban on an activity that čl. 28 st. 2 tač. 2 and čl. 32 st. 4 already regulate, not as an additional kind. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+    "explanation": "Who: the misdemeanour court and an organiser of adult education in Unsko-sanski kanton; organisers are 'ustanove, organizacije i drugi pravni subjekti' (čl. 16 st. 1). Witness: an institution starts new programmes before the decision that the conditions are met (st. 1 tač. c). The cantonal law orders the court to impose a permanent ban ('izriče se'); under the federal law a ban on a legal person's activity ends within six months, and the court 'može' impose it. No ban honours both. Priority: the cantonal law and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law says which one is applied, and čl. 12 st. 2 binds the canton as a legislator, but a rule of the higher order does not make the cantonal text disappear (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). BIH-0274 (certified) is the clash of čl. 65 and 66 within the cantonal law; this finding is about the federal limit. Decided in MH-1283 and applied here: the ban on running programmes is no additional kind of measure (čl. 28 st. 3). It is the ban on performing an activity, which čl. 28 st. 2 tač. 2 lists, or, where only some programmes are banned, one of the 'druga ograničenja u vršenju djelatnosti' of čl. 32 st. 4; a longer duration makes no new kind, since čl. 30 ties the longest duration to the kind and čl. 12 st. 2 binds the cantons to the limits. Readings not taken, on each of which nothing would collide (proved in the module of BIH-1768): the ban as an additional kind; and 'u periodu do šest mjeseci' read with the 'druga ograničenja' only, which would leave the total ban with no longest duration. 'Izriče se' leaves the court no choice (čl. 66 st. 3 writes 'mogu se izreći'); if the article only allowed the ban, the conflict would remain (proved). The deletion from the Register, an administrative consequence, is not part of the finding. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
     "found_in": "MH-988",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1770",
+      "theorem": "BihLaw.Findings.Bih1770.conflict"
+    }
   },
   {
     "id": "BIH-1771",

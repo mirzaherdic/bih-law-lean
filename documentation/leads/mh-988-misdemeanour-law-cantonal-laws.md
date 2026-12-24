@@ -36,6 +36,8 @@ Whether the limits of čl. 22 st. 4 and 5 reach the court's power to fine was de
 **Is a ban on running programmes an additional kind of measure (ZP čl. 28 st. 3)?** Decided in MH-1283 for BIH-1765, 1766, 1771, 1772 and 1773: no. It is the
 listed ban on an activity (čl. 28 st. 2 tač. 2) or a restriction on it (čl. 32 st. 4), and a longer duration makes no new kind. The reasons, the readings not taken
 and the shared Lean model are in `BihLaw/Findings/Bih1765.lean`.
+MH-1284 applied it to BIH-1767, 1768, 1769 and 1770: a permanent ban is the same measure without end. All four proved; the model with a permanent and a
+mandatory ban is in `BihLaw/Findings/Bih1768.lean`.
 
 ## Read and dropped: other acts
 
