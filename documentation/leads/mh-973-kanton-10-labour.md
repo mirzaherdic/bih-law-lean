@@ -18,6 +18,9 @@ compared paragraph by paragraph with a word diff that evens out the Croatian and
 | BIH-1328 | K10 čl. 78 st. 1 vs FBiH the same | duty_conflict | which Government sets the minimum wage |
 | BIH-1329 | K10 čl. 60 st. 1 vs 97 st. 1 | permission_conflict | within the act; twin of BIH-0054, same open question |
 
+BIH-1322, 1326, 1327, 1328 and 1329 were decided in MH-1002: 1322, 1326 and 1327 proved, 1328 rejected (two floors set by two bodies), 1329 proved as written and
+kept a candidate on the doubt of BIH-0054.
+
 ## Powers
 
 - Labour law is not named in Ustav FBiH čl. III.1, III.2 or III.4. 'Socijalna politika' is shared (III.2 e); in shared matters the Federation may make laws

@@ -34,7 +34,19 @@
       "quote": "osim ako je počinio teži prijestup ili težu povredu radne obveze iz ugovora o radu."
     }
   ],
-  "explanation": "Found in MH-973 (documentation/leads/mh-973-kanton-10-labour.md). The twin of BIH-0054 (FBiH Zakon o radu, the same articles); the canton copied both provisions. Addressee: the employer. Witness: a pregnant worker is responsible for theft of the employer's property, a serious breach of duties. Čl. 97 st. 1 allows the dismissal, čl. 60 st. 1 forbids it. The scopes cross (one is limited by the person, the other by the ground), so neither is the more special; one act, one date; neither refers to the other. Čl. 71 st. 1 shows that the law writes the exception for a serious breach where it wants it. The doubt that keeps BIH-0054 a candidate after two formalizations applies here too: if the protection of čl. 60 is read as absolute, it prevails over čl. 97 and the pair is settled. This finding should be decided together with BIH-0054.",
+  "explanation": "Found in MH-973 (documentation/leads/mh-973-kanton-10-labour.md). The twin of BIH-0054 (FBiH Zakon o radu, the same articles); the canton copied both provisions. Addressee: the employer. Witness: a pregnant worker is responsible for theft of the employer's property, a serious breach of duties. Čl. 97 st. 1 allows the dismissal, čl. 60 st. 1 forbids it. The scopes cross (one is limited by the person, the other by the ground), so neither is the more special; one act, one date; neither refers to the other. Čl. 71 st. 1 shows that the law writes the exception for a serious breach where it wants it. The doubt that keeps BIH-0054 a candidate after two formalizations applies here too: if the protection of čl. 60 is read as absolute, it prevails over čl. 97 and the pair is settled. This finding should be decided together with BIH-0054. Formalized in MH-1002 (BihLaw.Findings.Bih1329, conflict) with the conditions of BIH-0054: proved genuine as written, on the open term of čl. 97 st. 1, determined in the witness and for the same breach by a worker with no protected status (which shows čl. 97 is not narrower than čl. 60). The permission also encodes čl. 100 (60 days from learning, a year from the breach) and čl. 101 (the worker heard). Decided alike with BIH-0054: the finding stays a candidate on the same doubt. On the absolute reading the collision is settled for čl. 60 (settled_if_absolute, encoded as an express override the act does not write) and the finding would be rejected. Čl. 71 st. 1 argues both ways: it shows that čl. 60 reaches a serious breach, and that the legislature may have meant it to prevail. Nothing read in MH-1002 decides this; it is a question for the method as a whole (BIH-0054, BIH-0066, BIH-1329).",
   "found_in": "MH-973",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1329",
+    "theorem": "BihLaw.Findings.Bih1329.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "a koji su takve prirode da ne bi bilo utemeljeno očekivati od poslodavca da nastavi radni odnos",
+      "article": "čl. 97 st. 1",
+      "decided_by": "the employer, under review by the court in a dismissal dispute",
+      "why": "a judgement of the weight of the breach in the circumstances; the act gives no criteria"
+    }
+  ]
 }
