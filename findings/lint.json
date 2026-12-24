@@ -3080,5 +3080,35 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.FbihZakonOMaticnimKnjigama.lint_00191",
   "found_in": "MH-1152"
+ },
+ {
+  "id": "LINT-00192",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine",
+  "article": "čl. 19",
+  "quote": "člana 32. stav 4. ovog zakona",
+  "target": "čl. 32 st. 4",
+  "target_act": "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine",
+  "target_article": "čl. 32",
+  "target_paragraph": 4,
+  "evidence": "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine čl. 32 has 3 paragraph(s) (numbered 1 to 3).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonODrzavnojSluzbiUInstitucijamaBosneIHercegovine.lint_00192",
+  "found_in": "MH-1516"
+ },
+ {
+  "id": "LINT-00193",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine",
+  "article": "čl. 19",
+  "quote": "članom 32. stav 4. ili članom 33. ovog zakona",
+  "target": "čl. 32 st. 4",
+  "target_act": "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine",
+  "target_article": "čl. 32",
+  "target_paragraph": 4,
+  "evidence": "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine čl. 32 has 3 paragraph(s) (numbered 1 to 3).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonODrzavnojSluzbiUInstitucijamaBosneIHercegovine.lint_00193",
+  "found_in": "MH-1516"
  }
 ]

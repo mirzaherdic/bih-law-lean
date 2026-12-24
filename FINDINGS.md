@@ -24279,7 +24279,7 @@ This finding rests on čl. 387, and the correction 41/05 of this law was NOT rea
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **120** · reference to a deleted provision: **26** · repeated word: **41**
+Total: broken reference to another act: **3** · broken internal reference: **122** · reference to a deleted provision: **26** · repeated word: **41**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -24967,6 +24967,13 @@ broken internal reference: 4
 broken internal reference: 1
 
 - LINT-00069 (certain, broken internal reference) čl. 55: “člana 41. (1) b), c) i d) i 41. (6) ovog zakona” → čl. 41 st. 6. state/zakon-o-azilu čl. 41 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.StateZakonOAzilu.lint_00069`
+
+### corpus/state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine
+
+broken internal reference: 2
+
+- LINT-00192 (certain, broken internal reference) čl. 19: “člana 32. stav 4. ovog zakona” → čl. 32 st. 4. state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine čl. 32 has 3 paragraph(s) (numbered 1 to 3). Lean: `BihLaw.Lint.Generated.StateZakonODrzavnojSluzbiUInstitucijamaBosneIHercegovine.lint_00192`
+- LINT-00193 (certain, broken internal reference) čl. 19: “članom 32. stav 4. ili članom 33. ovog zakona” → čl. 32 st. 4. state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine čl. 32 has 3 paragraph(s) (numbered 1 to 3). Lean: `BihLaw.Lint.Generated.StateZakonODrzavnojSluzbiUInstitucijamaBosneIHercegovine.lint_00193`
 
 ### corpus/state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini
 

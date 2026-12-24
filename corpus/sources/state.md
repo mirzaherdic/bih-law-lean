@@ -268,3 +268,22 @@ every thin horizontal rectangle, line and strike-out annotation gave no stroke t
 - **Seen, not ingested**: the earlier law 20/04 (ended by čl. 48); the customs misdemeanours laws 88/05 and 28/22; the rulebook on the misdemeanour
   records 43/18 (before it 25/09) and on the form of the request to open proceedings 5/10.
 - **Not searched**: decisions of the Constitutional Court on this law. No misdemeanour law of RS or of Brčko is in `corpus/`.
+
+## Civil service law (MH-1516)
+
+`corpus/state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine`, built by `scripts/corpus/state_civil_service.py`. Read on 2026-12-24.
+
+| Text | Where | Use |
+|---|---|---|
+| Consolidated text of September 2023 (to 93/17) | parlament.ba, `lawId=1207` (`DownloadDocument` URL in `meta.json`), unofficial | The text |
+| 18/24 (15. 3. 2024) | act page of sluzbenilist.ba, free | Applied by the project |
+| 12/02, 19/02, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 8/10, 40/12, 93/17 | gazette pages the Agency for Civil Service had posted, ads.gov.ba in the Wayback Machine (12/02 to 8/10 in the Latin YU font, `yu_font.py`) | Compared line by line |
+| The Agency's integral text | the same | Compared, for 43/09 above all |
+| 43/09 (Croatian edition), 32/07 | the same | Read by hand |
+
+- **Result**: three slips of the consolidation corrected (`meta.json` notes). The copy of 19/02 lacks its last page, so čl. 63 st. 4 d) 2) to
+  čl. 70 were compared with 12/02 and the integral text. The text of 8/03 (High Representative) was not read; 35/03 adopted its changes.
+- **Struck-through words** of the consolidation were left out with `struck_text.py`: exactly the provisions 43/09 čl. 33 deletes.
+- **Amendment check**: act lists 2002–2026 (`gazette_toc.py --gazette bih`); issues not conclusive are in `meta.json`.
+- **Wayback Machine**: it refuses connections after about ten quick downloads; wait some minutes, or build with `--offline`.
+- **Not searched**: decisions of the Constitutional Court on this law; the bylaws of the Agency and of the Council of Ministers.

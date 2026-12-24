@@ -92,7 +92,7 @@ consolidation), the state Pravilnik o internom premještaju i raspoređivanju (1
 (95/10 with 10/13, 44/15 and 61/18 applied). The other delegated bylaws are still not freely available as text (FBiH rulebooks
 are scanned; the minimum-wage methodology uredba is in Službene novine FBiH 106/21 and has no free text; the state trainees'
 decision has no free base text; the RS contract-form rulebook's host does not answer; Brčko's gazette does not answer). Related acts not ingested: the state Zakon o plaćama i
-naknadama u institucijama BiH and Zakon o državnoj službi u institucijama BiH; the FBiH Zakon o mirnom rješavanju radnih sporova
+naknadama u institucijama BiH (Zakon o državnoj službi u institucijama BiH: MH-1516); the FBiH Zakon o mirnom rješavanju radnih sporova
 (49/21) and Zakon o reprezentativnosti sindikata i udruženja poslodavaca (103/21), which replaced FBiH čl. 150–155 and 122–136.
 
 Taxes (MH-73; recipe `scripts/corpus/tax.py`, details in `sources/`, "Tax laws (MH-73)"): the state laws on VAT, excise, the

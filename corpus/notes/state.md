@@ -264,6 +264,18 @@ Acts: `state/zakon-o-prekrsajima`
   72 hours (čl. 6 st. 4; FBiH 24); limitation one and two years, by law up to three in some fields (čl. 22; FBiH two, three and five);
   order left on a parked vehicle still allowed (čl. 29 st. 2).
 
+## Zakon o državnoj službi u institucijama BiH (MH-1516)
+
+Acts: `state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine`
+
+- **Unofficial, and 18/24 applied by the project**: name that in a finding; check the words in the amending law it rests on.
+- **Two ways to cite.** The law cites "člana 4. stav 1." and also "člana 4.1.", "7.1.b)", "čl. 20.3" for article, paragraph, item.
+- **Left behind by renumbering, not conflicts by themselves**: čl. 19 cites čl. 32 st. 4 (now st. 3); čl. 29 st. 5 cites čl. 28 st. 3 for the
+  reserve list (now st. 5); čl. 63a st. 9 a) cites čl. 28 st. 8 (now čl. 21a). See the notes in `meta.json`.
+- **Pay** (čl. 36–44) was deleted by 43/09; the state pay law of the institutions governs it and is not in `corpus/`.
+- **Not civil servants**: the persons of čl. 4; only the articles čl. 4a and 5 list apply to the secretaries of the houses and to advisers.
+  Employees without the status of a civil servant fall under Zakon o radu u institucijama BiH.
+
 ## Zakon o Upravi za indirektno oporezivanje (MH-1514)
 
 Acts: `state/zakon-o-upravi-za-indirektno-oporezivanje`

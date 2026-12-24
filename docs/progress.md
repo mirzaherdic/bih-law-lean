@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1516 · Ingested the state Zakon o državnoj službi u institucijama BiH (19/02 to 18/24, 80 articles, 12 of them deleted): the Assembly's consolidated text to 93/17 compared with the gazette pages, 18/24 applied by the project; two stale references (čl. 19 to čl. 32 st. 4) found by the linter; norm extraction filed
 - 2026-12-24 · MH-1508 · FBiH rulebook on leasing the capacities of health care institutions (28/12): 37 norms from 13 articles; searched within itself and against the health care and pharmacy laws; candidates BIH-2091 (non-health space leased alone) and BIH-2092 (gap: no minister named for an independent polyclinic)
 - 2026-12-24 · MH-1262 · Aliens, border control and asylum (MH-967 batch 1): BIH-1704, 1705, 1709 proved (cross-check filed); BIH-1706, 1707, 1708, 1710 rejected with theorems
 - 2026-12-24 · MH-1515 · Government criteria on financing the compulsory preschool year in Kanton Sarajevo: searched, not found (record in corpus/sources/canton-sarajevo.md); BIH-1206 stays certified under its condition, explanation updated

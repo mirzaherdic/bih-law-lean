@@ -149,6 +149,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | State rulebooks on evidence, records and persons of special benefit (MH-1415) | `notes/state.md` |
 | Uputstvo on the central record of naturalised citizens (MH-1428) | `notes/state.md` |
 | Zakon o prekršajima BiH (MH-1466) | `notes/state.md` |
+| Zakon o državnoj službi u institucijama BiH (MH-1516) | `notes/state.md` |
 | Zakon o Upravi za indirektno oporezivanje (MH-1514) | `notes/state.md` |
 | Zakon o organizaciji organa uprave u FBiH (MH-513) | `notes/fbih.md` |
 | Zakon o inspekcijama FBiH (MH-530) | `notes/fbih.md` |
