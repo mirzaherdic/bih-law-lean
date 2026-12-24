@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-968 · Zapadnohercegovački kanton internal affairs, part 3: BIH-1260 (driving exams) and BIH-1263 (1991 census or the last one) proved, BIH-1262 (commissioner or minister) rejected as compatible
 - 2026-12-24 · MH-1256 · Searched for the correction 41/05 of the FBiH Family Law: its text is not openly available, so it is not applied; the places searched are in corpus/sources/fbih.md. The register's text predates it (PDF of 12. 7. 2005). Copies differ on čl. 387, the Croatian text agrees with the register; act and norms unchanged.
 - 2026-12-24 · MH-967 · Candidates: state laws on aliens, border control, the Border Police and residence read whole, against each other and the asylum, ministries, identity card, procedure and names laws; 13 candidates (BIH-1704 to 1716); certify batches MH-1262, MH-1263; one schedule (bih-zs-105), no clash.
 - 2026-12-24 · MH-963 · Kanton 10 preschool law: BIH-1240, 1241 and 1243 proved (1241 with the open term 'posebno educirani', 1243 on the reading of the range as a choice); BIH-1242 rejected (čl. 63 st. 4 is the special rule, or the two provisions speak of different documents)

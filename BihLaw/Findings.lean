@@ -1207,6 +1207,9 @@ import BihLaw.Findings.Bih1245
 import BihLaw.Findings.Bih1246
 import BihLaw.Findings.Bih1247
 import BihLaw.Findings.Bih1248
+import BihLaw.Findings.Bih1260
+import BihLaw.Findings.Bih1262
+import BihLaw.Findings.Bih1263
 import BihLaw.Findings.Bih1290
 import BihLaw.Findings.Bih1632
 

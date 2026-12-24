@@ -18,6 +18,13 @@ Read whole: the interior law, ZDS, ZN, the pay law, the identity card law and th
 
 BIH-0812 has a note: one of its two duties (the decision under čl. 31) lost its legal basis on 1. 6. 2026.
 
+**Outcome (MH-968).** BIH-1260 proved: 'polaganje vozačkih ispita' is read as holding the exam, as the same words do for identity cards and
+licences. BIH-1262 rejected as compatible: the canton's Zakon o organizaciji tijela uprave (9/06) counts an administration within a ministry
+among the bodies of administration (čl. 36) and gives its head the minister's powers over staff (čl. 52 st. 2, 56 st. 3–4), so the
+commissioner is the 'rukovoditelj tijela državne službe' there. BIH-1263 proved under two open terms; its priority rests on one week between
+the laws. For the twins: BIH-1430 (HNK, MH-1005) has the wider 'poslovi u vezi sa'; for BIH-1487 (SBK, MH-1047) read first
+the FBiH Zakon o organizaciji organa uprave (35/05) čl. 56 st. 2 and 60 st. 4, which say the same of cantonal administrations by name.
+
 ## The pay supplement of čl. 31
 
 - **From 1. 6. 2026 it is gone.** Pay law čl. 57 st. 1 a) ends čl. 31 by name. The express repeal decides, so there is no conflict with
