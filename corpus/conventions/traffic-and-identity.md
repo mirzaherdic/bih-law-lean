@@ -74,3 +74,9 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `deadline_days_min` (at least N days before), `return_hours`, `age_from`, `age_under`, `max_validity_days`, `in_force_days`. The data a
   form holds are one `definition` per part of the form, its action naming each datum and its quote the whole paragraph. An annex the act calls a list is the
   entry `Lista A` after the articles, cited as a whole (`#lista-A`; diplomatic passports).
+
+- State citizenship law and guarantee rulebook (MH-1405) add: `competent authority of the entity (kompetentna vlast entiteta)`, `authority deciding on
+  citizenship (nadležni organ)` where a passive clause names no one, `foreigner (stranac)`, `child (dijete)`, `former citizen of BiH`, `stateless person or
+  refugee`, `Council of Ministers (Vijeće ministara BiH)`, and `Bosnia and Herzegovina citizenship` for how it is acquired or ends. Each condition of naturalisation is an
+  `obligation` on the applicant, the kind of acquisition in `conditions`. Value keys: `age_from`, `age_until`, `age_under`, `age_over`, `min_residence_years`,
+  `min_marriage_years`, `deadline_weeks`, `effect_after_months`, `validity_years`.

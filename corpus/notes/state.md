@@ -162,3 +162,24 @@ Acts: `state/zakon-o-zastiti-tajnih-podataka`
 - **Overlap**: for persons employed in international organisations or foreign firms čl. 30a gives the clearance to the State Security
   Authority, čl. 37 to the Ministry of Security. Which body is the Authority is set by a decision of the Council of Ministers (38/06, not read).
 - **Later law**: čl. 87 st. 2 lets this law prevail over rules not yet brought into line with it.
+
+## Zakon o državljanstvu BiH and the guarantee rulebook (MH-1405)
+
+Acts: `state/zakon-o-drzavljanstvu-bosne-i-hercegovine`, `state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine`
+
+- **Article numbers.** The law is the official consolidated text of 22/16, which renumbers it. Earlier acts (the guarantee rulebook 7/14, 87/13) cite
+  the old numbers: 11a = 12, 12 = 13, 12a = 14, 13 = 15, 14 = 16, 30 = 31, 31 = 32, 33 = 34, 33a–33c = 35–37, 35 = 39, 38 = 42, 43a = 48, 43b = 49 (old =
+  new); points '1.', '2.' became 'a)', 'b)'. čl. 1–11 and 19–24 keep their numbers. The rulebook's `refs` name the new ones.
+- **A number the consolidation left behind.** čl. 9 st. 1 tač. f and čl. 10 tač. b name the bilateral agreement 'iz člana 14.'; it is in čl. 16.
+- **Lists.** čl. 28 st. 2 tač. b has items '1)', '2)' and dashes: three norms on tač. b, the item named in `conditions`. čl. 35 st. 1 tač. a and b
+  name their items in the action.
+- **Two doubts of MH-1056** (for MH-1414). BIH-1936: čl. 28 st. 2 tač. a gives a child of parents with different entity citizenships that of the
+  entity of birth; agreement counts only for a birth abroad (tač. b). BIH-1942: the rulebook's čl. 5 st. 1 frees stateless persons, refugees and
+  returned emigrants from the guarantee; the law's čl. 12 and 13 st. 1 do not list čl. 9 st. 1 tač. l among the conditions they are freed from.
+- **Leads, not findings** (read at extraction, not searched):
+  - law: čl. 27 (loss of the entity citizenship ends that of BiH) with čl. 17 (nobody may become stateless); čl. 19 st. 3 (renunciation takes effect
+    when the ruling is sent by post) with čl. 24 st. 1 (when it is served); čl. 22 st. 2 (no consent of a child over 14 on the adopter's request) with
+    čl. 19 st. 2 (consent in every case); čl. 23 tač. c (withdrawal where čl. 9 and 10 were not met) for persons čl. 12, 13 and 15 free from them;
+  - rulebook: čl. 5 st. 2 (the 'competent authority' may exempt from the guarantee) with st. 3 (the Ministry takes the ruling); čl. 5 st. 1 with čl. 9
+    st. 1 tač. l of the law (no exemption there for a state with an agreement); čl. 3 st. 1 (guarantee for čl. 10 and 11, which do not ask for one);
+    čl. 2 st. 3 refers to the foreigner 'iz člana 2. stav 1.', named only in čl. 3 st. 1.

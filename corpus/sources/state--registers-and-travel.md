@@ -138,3 +138,24 @@ full URLs in each `meta.json`). Every act the issue asked for was found.
   936,037 bytes). granpol.gov.ba (Border Police) did not answer from the runner on 2026-12-22.
 - **Not ingested**: the Zakon o Službi za poslove sa strancima 54/05, 36/08; bylaws under the aliens law (e.g. 57/24), under the
   border control law (21/26 temporary crossing points, 35/26 standards of crossing points) and on residence (39/02, 2/09, 10/26).
+
+## Citizenship of BiH and the guarantee (MH-1405)
+
+`scripts/corpus/state_citizenship.py`. Act pages of sluzbenilist.ba (`https://www.sluzbenilist.ba/page/akt/<id>`, id in brackets), Bosnian edition;
+every line was found in the free PDF of the whole issue.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o državljanstvu Bosne i Hercegovine (službeni prečišćeni tekst) | 22/16 (`OqRXmg3Johz4nh78h77M8=`) | **Ingested** (50 articles, 160 norms): the Parliamentary Assembly's official consolidated text of 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13 |
+| Zakon o izmjenama i dopunama Zakona o državljanstvu BiH | 87/13 (`Eff8kNOnD6g=`) | Read to match the old and the new article numbers; not ingested, in the consolidated text |
+| Pravilnik o izdavanju garancije u postupku sticanja državljanstva BiH | 7/14 (`OWxnIBCX1CU=`) | **Ingested** (7 articles, 27 norms); the form in the annex is not on the act page |
+| Pravilnik o preciziranju dokaza o ispunjavanju uvjeta za sticanje državljanstva BiH naturalizacijom i olakšanom naturalizacijom | 7/14 (`KZPVK4yUqBE=`) | Not ingested: MH-1415 |
+| Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva BiH | 7/14 (`6EqXm2zVpMA=`) | Not ingested: MH-1415 |
+| Pravilnik o postupku prijema u državljanstvo BiH lica koja se smatraju od naročite koristi za BiH | 67/09 (earlier 38/06) | Not ingested: MH-1415; 2009 act lists carry no text |
+
+- **Not usable**: the Parliamentary Assembly's list of consolidated texts (`/law/Read?categoryId=3`, 14 pages) has no citizenship law. The copies of both acts on
+  mup.ks.gov.ba and of the law on sps.gov.ba, which search engines list, answer with a web page, not a PDF (2026-12-24).
+- **Amendments**: act lists 1997–2026 (`gazette_toc.py --gazette bih --match DRZAVLJANST`, 2026-12-24). After 87/13 they list only the consolidated text 22/16
+  for the law, and no act on the guarantee after 7/14. Issues that could not be checked (no act listed, PDF not conclusive): 2000: 25; 2007: 17, 25; 2013: 16;
+  2014: 91; 2015: 15, 47, 49, 64, 66; 2016: 27, 50, 73; 2017: 31, 61, 63, 65; 2018: 73; 2019: 18, 31, 47, 49, 51, 57, 58, 67, 71; 2020: 3, 5, 9, 11, 19, 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61,
+  63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.

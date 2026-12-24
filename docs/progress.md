@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1405 · Ingested and extracted the state Zakon o državljanstvu BiH (official consolidated text 22/16, 50 articles, 160 norms) and the rulebook on the guarantee of citizenship (7/14, 7 articles, 27 norms); search filed as MH-1414, two further rulebooks of 7/14 as MH-1415
 - 2026-12-24 · MH-1070 · Kanton Sarajevo police collective agreement (13/26) against the police pay provisions: BIH-1542 to 1546 proved once (1542 on two open terms, 1545 on one); BIH-1547 stays a candidate with its open question; how an agreement stands against a law written into docs/method/conflicts.md
 - 2026-12-24 · MH-1065 · Certify the Zapadnohercegovački kanton attorney's office batch: BIH-1538 (language and script, now a permission conflict), 1539 (election commission; open term), 1540 (sick pay, 90 % against 100 %) and 1541 (who sets the position supplement) each proved once
 - 2026-12-24 · MH-1063 · Proved BIH-1507, 1508, 1509, 1510, 1512 (Zapadnohercegovački kanton inspections law: inspection without an order, the labour inspector's introduction, undercover checks, inspection outside working hours, fining a municipality), to be cross-checked; rejected BIH-1511 (each law's fines bound its own misdemeanour). Part VII of the FBiH Zakon o inspekcijama read as binding cantonal inspectors, as in MH-1062
