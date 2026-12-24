@@ -95,9 +95,28 @@ Built by `scripts/corpus/fbih_medical_assessment.py` (the List's table by `fbih_
 - **Site.** `fmbi.gov.ba` answers scripts with a browser check, which was not worked around; the Wayback Machine has its files (it is offline at times: run again).
 - **Act lists** 2004–2026 (`gazette_toc.py --gazette fbih`; VJEŠTAČENJ, INVALID, ORTOPEDSK, NJEGU; the issues 72/12, 90/18, 59/19, 61/19, 4/22 and 5/22 list no act and stay unchecked): no amendment of 63/21 or of the care allowance rulebook;
   17/13 (4. 3. 2013) and 34/18 (4. 5. 2018) amend the rulebook on the percentage of military disability.
-- **Seen, not ingested** (Wayback Machine): `FMBI/2004/05/Pravilnik-o-utvrdjivanju-procenta-invaliditeta-i-Lista-procenta.pdf` (41/04; the list whose points čl. 2 of the care allowance rulebook names) and `Pravilnik-o-radu-ljekarskih-komisija.pdf`,
+- **Seen, not ingested** (Wayback Machine): `FMBI/2004/05/Pravilnik-o-utvrdjivanju-procenta-invaliditeta-i-Lista-procenta.pdf` (41/04; the list whose points čl. 2 of the care allowance rulebook names; ingested in MH-1586, next section) and `Pravilnik-o-radu-ljekarskih-komisija.pdf`,
   `FMBI/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf` (33/04). By title only: rulebooks on assessing damage to the organism of persons with disabilities 78/21 (1. 10. 2021) and 41/25 (4. 6. 2025); the law on the Institute 70/07, 26/14, 40/18, 25/22.
 - **Check of the table.** Every word of the parsed List was compared with the plain text layer of the PDF: the same words, none missing.
+
+## The percentage of military disability and its List (41/04) (MH-1586)
+
+`corpus/fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta`, built by `scripts/corpus/fbih_military_disability.py`. Read on 2026-12-24. `FMBI` as in the section MH-1571; its files are read from the Wayback Machine.
+
+| Text | File | Use |
+|---|---|---|
+| 41/04 (31. 7. 2004), rulebook and Lista procenta vojnog invaliditeta, the Ministry's copy | `FMBI/2004/05/Pravilnik-o-utvrdjivanju-procenta-invaliditeta-i-Lista-procenta.pdf`, snapshot 20220106210037, SHA-256 `acc1c57525ab788bf83318613251e4bd9f61c4f813980d8394636ba771e9f336` | ingested; no gazette page seen |
+| the same, Word file of 2020 | `FMBI/2020/05/Pravilnik-o-utvrdjivanju-procenta-invaliditeta-i-Lista-procenta.docx`, snapshot 20210521162025 | compared: the same words but for one hyphen |
+| 17/13 (4. 3. 2013), 'Pravilnik o dopunama Pravilnika o utvrđivanju procenta vojnog invaliditeta' | title only, act list | **not found** |
+| 34/18 (4. 5. 2018), 'Pravilnik o izmjeni Pravilnika o utvrđivanju procenta vojnog invaliditeta' | title only, act list | **not found** |
+| 15/13 (22. 2. 2013), 'Pravilnik o izmjeni Pravilnika o ortopedskom dodatku vojnih invalida' | title only, act list | **not found**, searched again; the Ministry's Word file of 2020 (`FMBI/2020/05/Pravilnik-o-ortopedskom-dodatku.docx`, 20210521161954) has the text of 2004, no. 01-02-1134/04 |
+
+- **Where the amendments were looked for**: every PDF and Word file of `FMBI` the Wayback Machine lists; the Ministry of Veterans of Kanton Sarajevo (`mbp.ks.gov.ba/propisi`; its list of external documents names both rulebooks with 41/04 only); the Institute (`imvzs.ba`, files in the Wayback
+  Machine; the site itself asks for a browser); `propisi.ks.gov.ba` (an archived page with the title only); web searches. The gazette's issue page shows titles and asks for a login for the text. A notice of the Ministry on 34/18 seems to be on `gradzivinice.ba` (a search result says it concerns
+  invalids who were minors or prisoners of war, the subject of čl. 9); the site asks for a browser, which was not worked around, and the Wayback Machine has no copy.
+- **Check of the table.** The letters, digits and signs of the parsed List were compared with the plain text layer: the same, but for point 234 b), whose percentage the copy prints twice.
+- **The law 33/04 is worth an issue of its own (MH-1589).** The rulebooks rest on its čl. 3, 11, 15, 49, 55 and 69, and the amounts of the allowances are in it. `FMBI/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf` (snapshot 20220104162945, 12 pages, a text layer with 'ĉ', 'Ċ', 'ţ' for č, đ, ž) reads well. The Ministry's page of laws names
+  33/04, 56/05, 70/07, 9/10, 90/17, 29/22 and 60/24; the Wayback Machine lists the gazette files of 33/04, 56/05 and 29/22 under `FMBI/2024/02/` and copies of the changes of 2007, 2010 and 2017 under `2007/07`, `2010/02` and `2017/11`.
 
 ## The law on federal institutions of social protection (MH-1549)
 

@@ -46,3 +46,5 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   drugostepenom postupku)`, `internal medical controller (interni medicinski kontrolor)`, `internal review commission (Komisija za internu reviziju)`, `person assessed (lice čije se medicinsko vještačenje vrši)`; a rule with no named body
   ('utvrđuje se', 'cijeni se') binds the Institute. A percentage of a list is a `definition` with the addressee `percentage of disability (procenat invaliditeta)` and `damage_percent` or `damage_percent_min` and `damage_percent_max`
   (`damage_percent_one_eye`, `_both_eyes`; `damage_percent_worse_eye_0_05` for a cell of the acuity table). A degree of an allowance is `degree`, its military disability `disability_percent` (`_min`, `_max`, `_under`).
+- Military disability (MH-1586, 41/04): a percentage of the List is a `definition` with the addressee `percentage of military disability (procenat vojnog invaliditeta)`, `disability_percent` (`_min`, `_max`, `_under`) and `group` (1 or 2, where printed). A rule that raises it has `increase_percent` (`_min`, `_max`);
+  a temporary percentage `temporary_years` (`_max`).

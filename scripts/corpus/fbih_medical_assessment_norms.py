@@ -32,7 +32,7 @@ PERCENT = "percentage of disability (procenat invaliditeta)"
 CARE = "degree of the allowance for care and help of another person (stepen dodatka za njegu i pomoć od strane drugog lica)"
 ORTHO = "war invalid (vojni invalid)"
 FO = "finding, assessment and opinion (Nalaz, ocjena i mišljenje)"
-OLD_LIST = "Lista procenta vojnog invaliditeta (41/04, not in corpus/)"
+OLD_LIST = "Lista procenta vojnog invaliditeta (41/04, fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta Prilog)"
 VET_LAW = "Zakon o pravima branilaca i članova njihovih porodica (33/04, not in corpus/)"
 
 

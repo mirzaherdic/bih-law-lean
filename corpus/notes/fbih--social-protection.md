@@ -52,7 +52,7 @@ Acts: `fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa
 Acts: `fbih/pravilnik-o-jedinstvenim-kriterijima-i-pravilima-postupka-medicinskog-vjestacenja-zdravstvenog-stanja`, `fbih/lista-invaliditeta`,
 `fbih/pravilnik-o-dodatku-za-njegu-i-pomoc-od-strane-drugog-lica-vojnih-invalida`, `fbih/pravilnik-o-ortopedskom-dodatku-vojnih-invalida`
 
-- **Two lists of percentages.** The Lista invaliditeta (63/21) is not the Lista procenta vojnog invaliditeta (41/04, 17/13, 34/18; not in `corpus/`). The points čl. 2 of the care allowance rulebook names (56, 60, 157, …) are points of the military list: point 56 of
+- **Two lists of percentages.** The Lista invaliditeta (63/21) is not the Lista procenta vojnog invaliditeta (41/04, 17/13, 34/18; next section). The points čl. 2 of the care allowance rulebook names (56, 60, 157, …) are points of the military list: point 56 of
   63/21 is another damage. Never look them up in `fbih/lista-invaliditeta`.
 - **15/13 is missing** from the orthopaedic allowance rulebook. Every norm of it carries the condition; do not certify a finding on it before 15/13 is read. Both 41/04 texts are the Ministry's copies: compare the gazette page before a finding quotes them.
 - **Citing the List.** Its table is the entry `Prilog`: a point is `Prilog tač. 41`, an explanation under a point `Prilog napomena`, the next `Prilog napomena@2`. One norm per printed percentage, in the order of the page (`#prilog-t41`, `#prilog-t41.2`);
@@ -60,6 +60,19 @@ Acts: `fbih/pravilnik-o-jedinstvenim-kriterijima-i-pravilima-postupka-medicinsko
 - **Whose rules still apply.** List čl. 1 keeps the older rulebooks for those who acquired rights before it (st. 1) and applies the List to first applicants (st. 3); the rulebook's čl. 41 goes by the date of the request. It entered into force thirty days after 11. 8. 2021.
 - **Numbers.** 63/21 has no čl. 44. 'Institut' is the Institute for medical assessment of health; 'konačan' in čl. 29 st. 7 and čl. 36 st. 4 is said of its finding, not of a decision on a right.
 - **Leads, not findings**: `documentation/leads/mh-1571-medical-assessment.md`.
+
+## Pravilnik o utvrđivanju procenta vojnog invaliditeta with its Lista, 41/04 (MH-1586)
+
+Act: `fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta`
+
+- **17/13 (additions) and 34/18 (a change) are missing.** Every norm carries the condition; do not certify a finding on the act before both are read. The text is the Ministry's undated copy: compare the gazette page before a finding quotes it.
+- **Citing the List.** It is the entry `Prilog`: `Prilog tač. 150` is a point, the item letter (Bosnian order: a, b, c, č, ć) is in `action`; "150-č" of the care allowance rulebook is item č) of point 150. `Prilog napomena` to `napomena@6` are the rules
+  printed under no single point: after points 133 and 209, three on tuberculosis (after 244), one on heart diseases (after 251).
+- **Points named elsewhere.** The fourteen points čl. 2 of the care allowance rulebook names (56, 60, 67, 78, 121-b, 124, 150-č, 157, 192, 200-č, 206, 207-č, 208-č, 209-č) are the same damages here, and each reaches 100 %, group I.
+- **Groups.** 100 % comes as group I or group II; only the List's "I grupa" and čl. 4 and čl. 6 st. 1 give group I (čl. 12). `group` in `values` holds it. "ispod 20%" is `disability_percent_under` 20.
+- **Paragraphs** are not numbered; `st. N` is the N-th by position, as the rulebook cites itself. Increases are percentages in the articles ("za 10%") and mostly bare numbers in the List ("za 10 ili 20").
+- **Who assesses** is not said in the rulebook: the addressee is `body assessing military disability (not named in the rulebook)`.
+- **Leads, not findings**: `documentation/leads/mh-1586-military-disability.md`.
 
 ## Zakon o ustanovama socijalne zaštite Federacije BiH (MH-1549)
 

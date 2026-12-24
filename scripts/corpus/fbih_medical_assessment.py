@@ -157,8 +157,8 @@ ACTS = [
             "it, since fmbi.gov.ba answers scripts with a browser check. The gazette's act list and later acts name it '… od drugog lica …' or '… od druge osobe …', "
             "the copy '… od strane drugog lica …'. Compare with the gazette page before a finding quotes it.",
             LISTS + "no act amending it.",
-            "Čl. 2 names points of the Lista procenta vojnog invaliditeta (41/04, 17/13, 34/18), which is not in corpus/; they are not points of the Lista "
-            "invaliditeta 63/21.",
+            "Čl. 2 names points of the Lista procenta vojnog invaliditeta (41/04, 17/13, 34/18), the entry 'Prilog' of "
+            "fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta (MH-1586, without 17/13 and 34/18); they are not points of the Lista invaliditeta 63/21.",
             "Kept as in the copy: 'motoliteta', 'atakcije' (čl. 2), 'u trećem stepenu' beside 'u drugi stepen' (čl. 4).",
         ],
     },
@@ -179,7 +179,7 @@ ACTS = [
             "publication (čl. 4), applied from the start of application of that law (čl. 2).",
             "**Not the text in force since 2013**: 'Pravilnik o izmjeni Pravilnika o ortopedskom dodatku vojnih invalida', Službene novine Federacije BiH "
             "15/13 (22. 2. 2013), was found by title only (not among the files of fmbi.gov.ba the Wayback Machine lists nor by web search, "
-            "2026-12-24, MH-1571). Which article it changes is not known. Check it before citing any article.",
+            "2026-12-24, MH-1571). Searched again in MH-1586, not found; the Ministry's Word file of 2020 still has the text of 2004. Which article it changes is not known. Check it before citing any article.",
             "**Not a gazette page**: the text is the Ministry's own copy (a PDF made from Word), as the Wayback Machine keeps it, since fmbi.gov.ba answers "
             "scripts with a browser check. Compare with the gazette page before a finding quotes it.",
             LISTS + "15/13 (22. 2. 2013), no other act amending it.",
