@@ -116,6 +116,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Bylaws on travel documents and registers (MH-972, the FBiH Uputstvo o načinu vođenja matičnih knjiga and the state Pravilnik o cijeni putnih isprava and Uputstvo on the shorter time limit) | `conventions/traffic-and-identity.md` |
 | The FBiH rulebooks on inspection of registers, the electronic register base and entry of citizenship (MH-1025) | `conventions/traffic-and-identity.md` |
 | The FBiH rulebooks on the registrars' exam, training, technical protection and forms and the price decision (MH-1055) | `conventions/traffic-and-identity.md` |
+| Citizenship (MH-1404, the FBiH Zakon o državljanstvu 34/16) | `conventions/traffic-and-identity.md` |
 | State bylaws on travel documents of 2009–2014 (MH-1023) | `conventions/traffic-and-identity.md` |
 | Bylaws on the personal number, subsequent entry and special travel documents (MH-1024, thirteen state acts) | `conventions/traffic-and-identity.md` |
 | Izborni zakon BiH (MH-243) | `notes/state.md` |
@@ -136,6 +137,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o matičnim knjigama (MH-890) | `notes/fbih.md` |
 | Uputstvo o načinu vođenja matičnih knjiga (MH-972) | `notes/fbih.md` |
 | Rulebooks on inspection of registers, the electronic base and entry of citizenship (MH-1025) | `notes/fbih.md` |
+| Zakon o državljanstvu Federacije BiH (MH-1404) | `notes/fbih.md` |
 | Rulebooks on the registrars' exam and training, technical protection, forms and birth and death reports; prices (MH-1055) | `notes/fbih.md` |
 | Zakon o udruženjima i fondacijama (MH-996) | `notes/fbih.md` |
 | Zakon o upravnim sporovima (MH-996) | `notes/fbih.md` |

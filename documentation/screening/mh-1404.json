@@ -1,0 +1,209 @@
+{
+ "issue": "MH-1404",
+ "kind": "sweep",
+ "title": "FBiH law on citizenship of the Federation (34/16): within itself and against the registers law",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine",
+   "fingerprint": "72f2cc55ccd3365081502ea5701fd6c0b151e44c08aa05293e807b365597a279",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-maticnim-knjigama",
+   "fingerprint": "5e0a9a9323e0a12a0ee062f685f5a8662de6e8744dbcbaa2315f90f4af42b379",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Citizenship law čl. 1–51 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1404-citizenship-law.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Read whole within itself. The state citizenship law is not in the corpus (MH-1405).",
+    "findings": [
+     "BIH-1952",
+     "BIH-1953"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Citizenship law čl. 1–51 (all)",
+     "Registers law čl. 1–85 (all), against the citizenship law"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1404-citizenship-law.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "The two laws against each other; dropped pairs in the leads file.",
+    "findings": [
+     "BIH-1954"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Citizenship law čl. 1–51 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1404-citizenship-law.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Its lists sort persons by the ground each rests on, with one outcome each; triage.py names no finite-case group in it. Cases no item covers are read under gap.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Citizenship law čl. 1–51 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1404-citizenship-law.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine"
+    ],
+    "note": "No two rules with different outcomes on one measure: ages, years of residence and dates are conditions within one ground each. triage.py names čl. 11 with čl. 8; read by hand.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "Citizenship law čl. 1–51 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1404-citizenship-law.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Every condition read; two cannot hold as printed ('i da je ova odluka još na snazi', 'osim ako nemaju').",
+    "findings": [
+     "BIH-1950",
+     "BIH-1951"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Citizenship law čl. 1–51 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1404-citizenship-law.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Every duty and time limit read. The certificate of residence in Brčko (čl. 34 st. 1) is a candidate of MH-1056 and is not repeated.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Citizenship law čl. 1–51 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1404-citizenship-law.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine"
+    ],
+    "note": "definitions.py: no circle, no term defined twice; the one definition (čl. 12 st. 3, emigrant) read by hand.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-maticnim-knjigama"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "Citizenship law čl. 1–51 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1404-citizenship-law.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Express domain čl. 1, conditions for acquiring and losing citizenship. The state citizenship law, which may fill them, is not in the corpus (MH-1405).",
+    "findings": [
+     "BIH-1955",
+     "BIH-1956",
+     "BIH-1957"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Citizenship law čl. 1–51 (all)",
+     "Registers law čl. 82–85"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1404-citizenship-law.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "One version, in force from 5. 5. 2016 beside the registers law; transitional čl. 47 to 51 read."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Citizenship law čl. 1–51 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1404-citizenship-law.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

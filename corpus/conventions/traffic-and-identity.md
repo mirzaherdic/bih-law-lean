@@ -51,6 +51,14 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `sheet_count`, `copy_count`, `waiting_days`/`waiting_months` (not before), `min_experience_years`, `term_years`. Points of the decision: `čl. II st. 1
   tač. 3`, id `#cl-II-1-t3`.
 
+- Citizenship (MH-1404, the FBiH Zakon o državljanstvu 34/16) adds: `child (dijete)`, `foreigner (stranac)`, `citizen of the Federation (državljanin
+  Federacije)`, `stateless person or refugee (lice bez državljanstva i lice koje ima status izbjeglice)`, `applicant (podnosilac zahtjeva)`, `inspector
+  (inspektor)`, `responsible person in the registry service or cantonal ministry (odgovorno lice)`. Acquisition or loss by force of law is a `definition` on `this
+  Law`, a citizenship that 'može' be acquired a `permission`, each condition of naturalisation or release a `definition` ('condition of …'). `prebivalište` is
+  'residence', `boravište` / `boravak` 'stay', `stalni boravak` 'permanent residence', `otpust` 'release', `odricanje` 'renunciation', `oduzimanje`
+  'revocation'. Value keys: `age_from`, `age_over`, `age_under`, `age_max`, `min_stay_years`, `min_marriage_years`, `imprisonment_years_max`, `reference_period_years`,
+  `residence_date`, `settled_from`, `settled_to`, `residence_years`, `waiting_days`.
+
 - State bylaws on travel documents of 2009–2014 (MH-1023) add: `director of the Agency`, `minister (ministar civilnih poslova BiH)`, `official`,
   `proxy (punomoćnik)`, `police authority (policijski organ)`, `municipal registry authority (općinski organ)`, `authority issuing the travel
   certificate`, `court or prosecutor that imposed the ban (organ koji je izrekao mjeru)`, `person authorized for supervision (lice ovlašteno za

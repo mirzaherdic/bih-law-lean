@@ -124,6 +124,17 @@ Acts: `fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga`, `fbih/
   st. 2 cites 'stava 2. ovog člana' for the training in st. 1; čl. 6 st. 2 cites čl. 5 st. 2, which since 1/21 is another paragraph (the old one
   is st. 4); čl. 9 and 17 cite laws replaced or amended since.
 
+## Zakon o državljanstvu Federacije BiH (MH-1404)
+
+Acts: `fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine`
+
+- **Text.** 34/16, no amending act found. čl. 47 st. 1 reads 'osim ako nemaju prebivalište u Republici Srpskoj' and čl. 8 st. 1 tač. d 'i da je ova
+  odluka još na snazi': the norms keep both as printed (BIH-1950, BIH-1951).
+- **Read with it.** The rulebook 85/16 (issued under čl. 48), the registers law (čl. 20 to 22, 54, 63) and the state instruction 30/16, whose čl. 3 st. 4
+  settles čl. 30 st. 6 tač. a against tač. c (čl. 30 st. 7). The state citizenship law it cites throughout is not in the corpus (MH-1405).
+- **Leads, not findings.** čl. 39 st. 4 cites 'člana 16. stav (1)', which has no numbered paragraphs; čl. 33 tač. c 'ovog stava' likewise; čl. 30 st. 5 cites
+  the instruction 27/00 and 57/09, replaced by 30/16.
+
 ## Rulebooks on the registrars' exam and training, technical protection, forms and birth and death reports; prices (MH-1055)
 
 Acts: `fbih/pravilnik-o-posebnom-strucnom-ispitu-za-maticara`, `fbih/pravilnik-o-strucnoj-obuci-maticara`,

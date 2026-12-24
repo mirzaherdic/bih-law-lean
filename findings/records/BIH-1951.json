@@ -1,0 +1,45 @@
+{
+  "id": "BIH-1951",
+  "title": "Cantonal ministry decides for persons of čl. 47 st. 1 with residence in the Federation when applying (FBiH Zakon o državljanstvu čl. 32 st. 1 tač. b), although čl. 47 st. 1 excepts everyone who does not have residence in Republika Srpska ('osim ako nemaju')",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 32 st. 1 tač. b",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "za lica iz člana 47. stav (1) ovog zakona, što se odnosi na lica rođena i upisana u matičnu knjigu rođenih na teritoriji Republike Srpske koja su na dan 6.4.1992. godine i u momentu podnošenja zahtjeva za sticanje državljanstva Federacije imala prebivalište na teritoriji Federacije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 47 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "smatraju se državljanima Federacije, osim ako nemaju prebivalište u Republici Srpskoj"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/01, 56/08, 58/15",
+      "article": "čl. 4 st. 4",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf",
+      "quote": "Državljani mogu prijaviti samo jedno prebivalište na teritoriji Bosne i Hercegovine."
+    }
+  ],
+  "explanation": "A man born in Banja Luka lived in Zenica on 6 April 1992 and still lives there. The law means him to be a citizen of the Federation, and čl. 32 st. 1 tač. b sends his application to the cantonal ministry. But čl. 47 st. 1 deems persons resident in the Federation on 6 April 1992 its citizens 'unless they do not have residence in Republika Srpska': printed so, the exception takes out everyone who stayed in the Federation and leaves only those who moved to Republika Srpska. Tač. b asks for a person of čl. 47 st. 1 whose residence when applying is in the Federation. A citizen can have one residence, so no such person exists. 'Osim ako imaju' was surely meant: čl. 47 st. 2 excludes those who settled in Republika Srpska. Doubts: (1) the slip is plain and would be read away; (2) čl. 47 st. 1 does not say on which day the residence in Republika Srpska counts; if it is the day the state law entered into force, someone resident in Republika Srpska then and in the Federation now meets both; (3) čl. 47 st. 1 says it follows čl. 38 of the state citizenship law, which is not in the corpus (MH-1405). Text: the citizenship law is 34/16 (no amending act found). Found in MH-1404 (documentation/leads/mh-1404-citizenship-law.md).",
+  "found_in": "MH-1404",
+  "found_at": "2026-12-24",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "u momentu podnošenja zahtjeva za sticanje državljanstva Federacije imala prebivalište na teritoriji Federacije",
+    "why_unsatisfiable": "a person of čl. 47 st. 1 is, as printed, one who has residence in Republika Srpska (the exception covers all who do not), and a citizen can have only one residence, so none has residence in the Federation at the same time"
+  }
+}

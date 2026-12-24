@@ -1,0 +1,27 @@
+{
+  "id": "BIH-1950",
+  "title": "Naturalisation: no expulsion or removal imposed 'and that this decision is still in force' (FBiH Zakon o državljanstvu čl. 8 st. 1 tač. d)",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 8 st. 1 tač. d",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "da mu nije izrečena mjera sigurnosti protjerivanja stranca iz Bosne i Hercegovine, odnosno Federacije ili zaštitna mjera udaljavanja stranca sa teritorije Bosne i Hercegovine, odnosno Federacije od nadležnog organa uspostavljenog Ustavom Bosne i Hercegovine ili Ustavom Federacije Bosne i Hercegovine i da je ova odluka još na snazi"
+    }
+  ],
+  "explanation": "An Austrian who has lived in Sarajevo for ten years and was never expelled applies for citizenship. Tač. d asks that no measure of expulsion or removal was imposed on the applicant 'and that this decision is still in force'. Both parts are conditions the applicant must meet ('ako ispunjava sljedeće uvjete', all of tač. a to l), joined by 'i'. If no measure was imposed there is no decision that could be in force; if one is in force, a measure was imposed. As printed nobody can meet tač. d, so nobody could be naturalised under čl. 8. What was meant is that no such measure is in force. Doubts: (1) a court or the Ministry would read the clause so, since the literal text empties čl. 8; (2) 'ova odluka' has no other decision in the item to refer to; (3) the state citizenship law, which may settle the case, is not in the corpus (MH-1405). Text: the citizenship law is 34/16 (no amending act found). Found in MH-1404 (documentation/leads/mh-1404-citizenship-law.md).",
+  "found_in": "MH-1404",
+  "found_at": "2026-12-24",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "i da je ova odluka još na snazi",
+    "why_unsatisfiable": "the item asks at once that no measure was imposed and that the decision imposing it is still in force; a decision that was never made cannot be in force"
+  }
+}

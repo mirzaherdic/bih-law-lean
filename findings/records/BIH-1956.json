@@ -1,0 +1,70 @@
+{
+  "id": "BIH-1956",
+  "title": "Child whose other parent is a living citizen of Republika Srpska with parental care: no rule for the end of citizenship together with the parent (FBiH Zakon o državljanstvu čl. 18 st. 2, 21 st. 1)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "Ovim zakonom uređuju se uvjeti za sticanje i prestanak državljanstva Federacije Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 18 st. 2 tač. b",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "na zahtjev jednog roditelja kojem je državljanstvo Federacije prestalo odricanjem, uz saglasnost drugog roditelja koji je državljanin Federacije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 18 st. 2 tač. c",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "ako je drugi roditelj umro ili mu je oduzeto roditeljsko staranje ili je stranac ili lice bez državljanstva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 21 st. 1 tač. b",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "ako drugi roditelj nije živ ili mu je oduzeto roditeljsko staranje ili je stranac ili lice bez državljanstva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 21 st. 1 tač. c",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "a drugi roditelj koji je državljanin Federacije se s tim složi"
+    }
+  ],
+  "explanation": "A family lives in Vienna: the father was a citizen of the Federation and renounced it, the mother is a citizen of Republika Srpska, the child has citizenship of the Federation and Austria. Both parents want the child's citizenship of the Federation to end. Tač. a needs two parents who renounced citizenship of the Federation, tač. b the consent of a parent who is its citizen, tač. c a parent who is dead, without parental care, a foreigner or stateless, tač. d an adopter. A citizen of Republika Srpska is a citizen of BiH and so no foreigner, and fits none. čl. 21 st. 1 has the same four cases for release. Doubts: (1) the list may be meant to refuse all other cases; (2) consent of the parent from Republika Srpska could be accepted by analogy with tač. b; (3) the state citizenship law, which may settle the case, is not in the corpus (MH-1405). Text: the citizenship law is 34/16 (no amending act found). Found in MH-1404 (documentation/leads/mh-1404-citizenship-law.md).",
+  "found_in": "MH-1404",
+  "found_at": "2026-12-24",
+  "defect": {
+    "domain": "the conditions for acquiring and losing citizenship of the Federation",
+    "domain_norm": 1,
+    "situation": "a child with citizenship of the Federation and of another state, one parent of whom lost citizenship of the Federation by renunciation or release while the other is a living citizen of Republika Srpska who has parental care and agrees",
+    "searched": [
+      "FBiH Zakon o državljanstvu čl. 1 to 51 (all); on children čl. 5 to 7, 10, 11, 18, 21, 26, 47 st. 5",
+      "FBiH citizenship rulebook 85/16 čl. 36, which repeats the four cases of čl. 21",
+      "FBiH Zakon o upravnom postupku: applies only to procedure (citizenship law čl. 35)",
+      "not read: the state citizenship law is not in the corpus (MH-1405)"
+    ],
+    "not_discretion": "the four cases are fixed conditions; no body may add another and no residual rule covers a parent who is a citizen of the other entity"
+  }
+}

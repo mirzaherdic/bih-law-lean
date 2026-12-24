@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1954",
+  "title": "Certificate of citizenship for a naturalised person: issued by the Federal Ministry (FBiH Zakon o matičnim knjigama čl. 63 st. 6) vs by the municipal or city registry service, the Ministry only after an unfounded refusal (FBiH Zakon o državljanstvu čl. 43 st. 1 tač. a, st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 63 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "uvjerenje o državljanstvu Federacije za lica o kojima evidencije, prema Zakonu o državljanstvu Federacije, vodi Federalno ministarstvo izdaje to ministarstvo"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 43 st. 1 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "licima kojima je državljanstvo Bosne i Hercegovine i Federacije upisano u matičnu knjigu rođenih"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 43 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "U slučaju da nadležni organ iz stava (1) ovog člana bez osnova odbije izdati uvjerenje o državljanstvu, Federalno ministarstvo ili Ministarstvo civilnih poslova izdaje uvjerenje o državljanstvu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 41",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "Evidenciju o licima koja su stekla državljanstvo Federacije u skladu sa članom 33. i članom 47. st. (3) i (4) ovog zakona"
+    }
+  ],
+  "explanation": "A naturalised woman needs a certificate of citizenship. Her citizenship is entered in the register of births (citizenship law čl. 39 st. 4), so čl. 43 st. 1 tač. a has the registry service issue it, and čl. 43 st. 2 lets the Federal Ministry act only when the service refuses without grounds. But the Ministry also keeps the records of naturalised persons (čl. 41), and for persons on whom it keeps records the registers law gives the certificate to the Ministry. Each body can send her to the other. Doubts: (1) the citizenship law is the later one (2016 against 37/12 and 80/14), and čl. 63 st. 6 may be held replaced; but it is the rule for a narrower group, refers expressly to the records of the citizenship law, and was not repealed; (2) čl. 44 st. 3 has certificates issued in the manner of the rules on registers, which could bring čl. 63 st. 6 back in. The registers law is 37/12 with 80/14. Text: the citizenship law is 34/16 (no amending act found). Found in MH-1404 (documentation/leads/mh-1404-citizenship-law.md).",
+  "found_in": "MH-1404",
+  "found_at": "2026-12-24"
+}

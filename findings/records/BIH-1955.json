@@ -1,0 +1,53 @@
+{
+  "id": "BIH-1955",
+  "title": "Citizen of the Federation living in Republika Srpska or the Brčko Distrikt who has acquired a foreign citizenship: neither renunciation nor release is open (FBiH Zakon o državljanstvu čl. 18, 20)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "Ovim zakonom uređuju se uvjeti za sticanje i prestanak državljanstva Federacije Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 18 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "Državljanin Federacije koji je napunio 18 godina, živi u inozemstvu i ima državljanstvo druge države"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 20",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "Državljaninu Federacije koji živi na teritoriji Federacije može biti odobren otpust iz državljanstva Federacije"
+    }
+  ],
+  "explanation": "A citizen of the Federation who lives in Brčko has been granted Croatian citizenship and wants to give up the one she has. Renunciation is for those who live abroad, release for those who live in the territory of the Federation; no article covers a citizen who lives elsewhere in BiH. A change to citizenship of Republika Srpska (čl. 27 st. 2, 28 st. 3) does not help, as she would stay a citizen of BiH. The same holds for children (čl. 18 st. 2, 21 st. 1). Doubts: (1) the silence may be read as a refusal, not a missing rule; (2) such a person can move her residence; (3) whether Brčko counts as territory of the Federation here is not said; (4) the state citizenship law, which may settle the case, is not in the corpus (MH-1405). Text: the citizenship law is 34/16 (no amending act found). Found in MH-1404 (documentation/leads/mh-1404-citizenship-law.md).",
+  "found_in": "MH-1404",
+  "found_at": "2026-12-24",
+  "defect": {
+    "domain": "the conditions for acquiring and losing citizenship of the Federation",
+    "domain_norm": 1,
+    "situation": "an adult citizen of the Federation who lives in the Brčko Distrikt or Republika Srpska has acquired the citizenship of a foreign state and asks to give up that of the Federation",
+    "searched": [
+      "FBiH Zakon o državljanstvu čl. 1 to 51 (all); on loss čl. 2, 16 to 25, 27 st. 2, 28 st. 3, 33, 34",
+      "FBiH citizenship rulebook 85/16 čl. 11, 35, 36, 57, 58, 68 to 70",
+      "FBiH Zakon o matičnim knjigama (all)",
+      "FBiH Zakon o upravnom postupku: applies only to procedure (citizenship law čl. 35)",
+      "not read: the state citizenship law is not in the corpus (MH-1405)"
+    ],
+    "not_discretion": "the law fixes who may renounce and who may be released by where the person lives; no body has a power to admit others and no residual rule is given"
+  }
+}
