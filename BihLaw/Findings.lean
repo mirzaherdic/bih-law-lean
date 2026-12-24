@@ -977,7 +977,9 @@ import BihLaw.Findings.Bih0748CrossCheck
 import BihLaw.Findings.Bih0750
 import BihLaw.Findings.Bih0751
 import BihLaw.Findings.Bih0753
+import BihLaw.Findings.Bih0753CrossCheck
 import BihLaw.Findings.Bih0754
+import BihLaw.Findings.Bih0754CrossCheck
 import BihLaw.Findings.Bih0755
 import BihLaw.Findings.Bih0756
 import BihLaw.Findings.Bih0756CrossCheck

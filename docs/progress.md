@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1126 · Cross-check of BIH-0753 (BPK municipality without its own spatial plan against the federal duty to adopt one; conditional on the open term 'obzirom na veličinu teritorije') and BIH-0754 (audit of the main design of a house up to 400 m² permitted by the cantonal Ministry): both proved again blind and certified; differences recorded in the explanations
 - 2026-12-24 · MH-1127 · Cross-check of BIH-0748 (BPK internal affairs staff by the last census vs the 1991 census of the FBiH Constitution): certified; the second module's Annex 7 condition made an open term after the comparison
 - 2026-12-24 · MH-1129 · Cross-check of BIH-0756, 0757, 0758 (Srednjobosanski kanton higher education law): all three certified; BIH-0757 on the reading that a unit has no legal personality of its own
 - 2026-12-24 · MH-1121 · Cross-check of four Bosansko-podrinjski kanton education findings: BIH-0726, BIH-0727, BIH-0728 and BIH-0729 certified (second blind formalizations prove each conflict; BIH-0728 stands on the attendance reading of framework čl. 12 st. 2, BIH-0729 on the limiting reading of 63/08 čl. 8 st. 5)
