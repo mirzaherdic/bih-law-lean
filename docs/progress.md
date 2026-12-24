@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1252 · Cross-check: BIH-1200, BIH-1201 and BIH-1202 (Kanton Sarajevo preschool law against the state framework law: director's degree, who appoints a private institution's director, parity of the governing board) certified; no error found in the first modules
 - 2026-12-24 · MH-1245 · FBiH pharmacy rulebooks 44/12 and 41/12: BIH-1674 (records in a depot), BIH-1677 (prescriber as owner of a pharmacy) and BIH-1678 (unregistered medical device in retail trade) proved once; BIH-1676 (lease of part of the premises) stays a candidate, since the text does not say whether a leased room is still part of the pharmacy's premises
 - 2026-12-24 · MH-1246 · Not started: the runner took it on 24. 12. 2026, but it may not be searched before January 2027. No search made, corpus unchanged; handed back to wait in Backlog, to be moved to Todo in January 2027
 - 2026-12-24 · MH-1241 · Cross-check BIH-1188, BIH-1189, BIH-1191: BIH-1189 and BIH-1191 certified; BIH-1188 stays a candidate (open reading of 'propisi BiH' in FBiH Zakon o inspekcijama čl. 137 st. 2)
