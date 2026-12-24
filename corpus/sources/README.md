@@ -137,6 +137,7 @@ Every section of the source records in this directory and the files that hold it
 | Decree with the force of law on institutions, the 'Zakon o ustanovama' (MH-1185) | `fbih` |
 | Zakon o ustanovama: whether the canton has a law of its own (MH-1190) | `canton-bosansko-podrinjski`, `canton-hercegovacko-neretvanski`, `canton-posavski`, `canton-sarajevo`, `canton-srednjobosanski`, `canton-tuzlanski`, `canton-unsko-sanski`, `canton-zenicko-dobojski` |
 | FBiH building land law (MH-1195) | `fbih--property-and-planning` |
+| ŽZH: law on institutions (MH-1199) | `canton-zapadnohercegovacki` |
 | HNK: accessibility regulation, not found (MH-1211) | `canton-hercegovacko-neretvanski` |
 | ŽZH: accessibility regulation, not found (MH-1211) | `canton-zapadnohercegovacki` |
 | BPK Goražde: decree on architectural barriers (MH-1216) | `canton-bosansko-podrinjski` |

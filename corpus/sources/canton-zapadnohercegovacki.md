@@ -13,7 +13,7 @@ One section for the canton's sweeps, as `corpus/SOURCES.md`, which held the inde
 
 ### ŽZH: Zakon o ustanovama: whether the canton has a law of its own (MH-1190)
 
-It has, and **its text was not found**. Searched on 2026-12-23.
+It has. **Its text was not found** in this search of 2026-12-23; MH-1199 found it (last section of this file).
 
 - **Citation:** 'Zakona o ustanovama („Narodne novine Županije Zapadnohercegovačke", broj: 7/98, 21/12 i 2/21)', in an act of the J.U. Zavod za odgoj i obrazovanje printed in Narodne novine
   HBŽ of 2022 (issue 3, PDF p. 61; `canton-10.md`, MH-1190). '7/98 i 21/12' stands in HBŽ 4/18 and 6/19. The Assembly adopted the second amendment on 12. 2. 2021; the Government's report for 2022
@@ -237,3 +237,16 @@ SHA-256 `eae4a180e920d0bb3e11fd69d9e9b4198f0ce2bd75a40af3f2e58b5c8a1bf711`, unch
 - Government (`vladazzh.gov.ba`, 'Dokumenti'): budgets to 2022. Ministry of Justice and Administration (`mpiuzzh.gov.ba/Zakoni.aspx`): not listed.
 - paragraf.ba's free contents page (a lead): the newest issue it lists is 25/2026 of 4. 12. 2026, before the adoption.
 - Wayback Machine: offline (503). Two web searches: press reports of the session and the bill, no gazette text.
+
+## ŽZH: law on institutions (MH-1199)
+
+Recipe: `scripts/corpus/zzh_institutions.py`. Found on 2026-12-24 by a web search for the title with the gazette's name.
+
+| Act | Gazette | Source |
+|---|---|---|
+| Zakon o ustanovama | Narodne novine ŽZH 7/98 (item 58, pp. 302–309), 21/12 (item 406, p. 508), 2/21 (item 27, pp. 79–80) | `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-015-1.pdf` (11 pages, SHA-256 `e7451fb643aade83e55abd528821c8f4a8e5fdff914beb2852ca2c5d8310ff1c`), linked from `https://www.mpiuzzh.gov.ba/Zakoni.aspx` |
+
+- **The Ministry of Justice's list of laws** gives each law's gazette numbers and one PDF with the base law and its amendments. The record of MH-1190 does not name it. Look there first for any ŽZH law.
+- **The file is recognised text** (ABBYY FineReader 11) with no picture of the page: misread words cannot be checked in it. `meta.json` lists the corrections.
+- P. 309 of 7/98 also starts the preschool law, p. 79 of 2/21 ends the weapons law's amendment.
+- `uip-zzh.com` was not asked again and the gazette's archive (guest entry) was not used: not needed.

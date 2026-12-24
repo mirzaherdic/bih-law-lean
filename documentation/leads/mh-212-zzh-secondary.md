@@ -201,7 +201,8 @@ it: A and D strong (twins of certified findings), B strong on the MH-489 reading
   as non-exhaustive, the act is silent on foreign founders and no collision arises. (2) 18/03 permits 'u skladu s …
   ostalim uslovima i kriterijima utvrđenim u propisima u oblasti obrazovanja': whether a canton may make domestic
   status such a 'condition' — a condition that excludes a whole class of founders reads as a denial of the
-  permission, not a condition on it, but the point is open. (3) The ŽZH Zakon o ustanovama is not in corpus (only
+  permission, not a condition on it, but the point is open. (3) The ŽZH Zakon o ustanovama (in corpus since MH-1199) čl. 5 admits foreign
+  founders unless a law provides otherwise: `mh-1199-zzh-institutions.md` (only
   relevant if (1) is read the other way). (4) The State-competence doubt. (5) The workaround through a domestic company
   is practical, not a reconciliation of the two norms on the foreign person's own founding.
 - **Twin (primary reader)**: primary čl. 15 st. 1 admits only the Assembly and the councils (no private founder at

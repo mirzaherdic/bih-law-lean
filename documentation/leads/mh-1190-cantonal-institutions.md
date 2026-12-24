@@ -9,7 +9,7 @@ finding or a search**. The leads of `mh-1185-institutions.md` that waited for th
 |---|---|
 | Posavina | yes: 5/98, ingested |
 | Kanton 10 | yes: 10/98, ingested. **The RBiH decree does not decide the Kanton 10 leads**, as section 2 of `mh-1185-institutions.md` supposed it might |
-| Zapadnohercegovački | yes: 7/98, 21/12, 2/21; text not found |
+| Zapadnohercegovački | yes: 7/98, 21/12, 2/21; ingested in MH-1199, `mh-1199-zzh-institutions.md` |
 | Bosansko-podrinjski, Unsko-sanski, Zeničko-dobojski, Sarajevo | none found; their laws cite the RBiH decree by its gazette |
 | Tuzlanski, Srednjobosanski, Hercegovačko-neretvanski | none found in the lists read; their laws name no gazette, so which law they mean is not shown |
 
@@ -23,7 +23,7 @@ What was read for each: `corpus/sources/<canton>.md`, MH-1190.
 | MH-230: acting director of a Kanton 10 primary school beyond a year | K10 čl. 41: also at most one year ('najduže do godinu dana'); čl. 42 st. 3: competition within 30 days after a dismissal. What follows the year is not said here either |
 | MH-158: director's term (Posavina primary law čl. 82) | ZP čl. 38 st. 2: four years, unless the law, the founding act or the statute provides otherwise; the same person may be appointed again |
 | MH-158: competition failed twice (Posavina preschool law čl. 68, two months) | ZP čl. 41: an acting director for at most one year when the competition elects none. Whether it applies after the two months of the special rule is a reading |
-| MH-212: foreign founders (ŽZH) | open: needs the ŽZH law. ZP and K10 čl. 5 admit foreign persons unless a law provides otherwise |
+| MH-212: foreign founders (ŽZH) | the ŽZH law čl. 5 admits them too, unless a law provides otherwise (`mh-1199-zzh-institutions.md`). ZP and K10 čl. 5 admit foreign persons unless a law provides otherwise |
 
 ## 3. Where the two laws part
 

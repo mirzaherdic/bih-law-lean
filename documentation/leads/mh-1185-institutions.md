@@ -25,6 +25,6 @@ for each canton, and what the cantonal laws say on section 2, is in `mh-1190-can
 | MH-167 preschool (TK): competition failed twice | čl. 29 st. 4, čl. 31 st. 1, 3 | the TK law has the same six months (čl. 69 st. 4) and forbids the same person again (st. 5); UU allows an acting director each time none is appointed |
 | MH-859 secondary (HNK): dismissal of the director; second six months | čl. 33; čl. 29 st. 4, čl. 31 | to read |
 | MH-158: director's term (primary čl. 82), competition failed twice (preschool čl. 68) | UU sets no length for the director's term | wait for the Posavina law 5/98 |
-| MH-212 secondary: foreign founders | čl. 2 st. 1 admits them; st. 2 lets a law exclude them | wait for the ŽZH law 7/98; relevant only on the reading (1) of that lead |
+| MH-212 secondary: foreign founders | čl. 2 st. 1 admits them; st. 2 lets a law exclude them | the ŽZH law is in `corpus/` since MH-1199 (`mh-1199-zzh-institutions.md`); relevant only on the reading (1) of that lead |
 | MH-178, 844, 853 (health, insurance institutes) | čl. 25, 29, 33, 34 | not compared there; compare |
 | MH-176, 185, 221, 232, 422, 852, 858, 875 | subsidiary law | named as not compared, with no single question waiting |

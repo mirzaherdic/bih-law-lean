@@ -1,0 +1,366 @@
+[
+ {
+  "op": "replace",
+  "by": "21/12 čl. 1 st. 1",
+  "article": "*",
+  "old": "uprave i lokalne samouprave",
+  "new": "lokalne samouprave",
+  "count": 14,
+  "reading": "21/12 quotes 'jedinica lokalne uprave i samouprave', words the law does not print; read as its 'jedinica uprave i lokalne samouprave', in every case form"
+ },
+ {
+  "op": "replace",
+  "by": "21/12 čl. 1 st. 2",
+  "article": "čl. 1",
+  "paragraph": 3,
+  "old": "poduzećima",
+  "new": "gospodarskim društvima",
+  "count": 1,
+  "reading": "case form"
+ },
+ {
+  "op": "replace",
+  "by": "21/12 čl. 1 st. 2",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "old": "poduzeća",
+  "new": "gospodarskog društva",
+  "count": 1,
+  "reading": "case form"
+ },
+ {
+  "op": "replace",
+  "by": "21/12 čl. 1 st. 2",
+  "article": "čl. 31",
+  "paragraph": 1,
+  "old": "poduzeća",
+  "new": "gospodarskog društva",
+  "count": 1,
+  "reading": "case form"
+ },
+ {
+  "op": "replace",
+  "by": "21/12 čl. 2",
+  "article": "čl. 4",
+  "paragraph": 1,
+  "old": "županijskim",
+  "new": "državnim",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "21/12 čl. 3",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "2. Županija i općina (u daljnjem tekstu: jedinica lokalne samouprave) u okviru svog samoupravnog djelokruga, sukladno zakonu",
+  "new": "2. Općina i grad (u daljnjem tekstu: jedinica lokalne samouprave) u okviru svog samoupravnog djelokruga, sukladno zakonu",
+  "count": 1
+ },
+ {
+  "op": "replace_article",
+  "by": "21/12 čl. 4",
+  "article": "čl. 40",
+  "expect": "Natječaj za imenovanje",
+  "reading": "the file misreads 'zakonom' as 'zakonflm'",
+  "paragraphs": [
+   "(1) Natječaj za imenovanje ravnatelja ustanove objavljuje se u najmanje jednom domaćem dnevnom listu, dostupnom na području Županije.",
+   "(2) Natječaj za imenovanje ravnatelja javne ustanove koju osniva Županija, odnosno jedinica lokalne samouprave, pored objave iz stavka (1) ovog članka, objavljuje se i u odgovarajućem javnom glasilu.",
+   "(3) Na postupak imenovanja ravnatelja ustanove primjenjuju se opći propisi o zasnivanju radnog odnosa, ako posebnim zakonom nije drukčije određeno."
+  ]
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "21/12 čl. 5",
+  "article": "čl. 25",
+  "paragraph": 3,
+  "expect": "Sjedište ustanove ne može biti izvan"
+ },
+ {
+  "op": "replace",
+  "by": "21/12 čl. 6",
+  "article": "čl. 66",
+  "paragraph": 2,
+  "old": "Županijski",
+  "new": "nadležni",
+  "count": 1
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "21/12 čl. 7 st. 1",
+  "article": "čl. 68",
+  "paragraph": 2,
+  "expect": "Za prekršaj iz stavka 1. ovog članka može se",
+  "text": "Za prekršaj iz stavka (1) ovog članka može se izreći novčana kazna od 1.500,00 do 5.000,00 KM"
+ },
+ {
+  "op": "replace",
+  "by": "21/12 čl. 7 st. 2",
+  "article": "čl. 68",
+  "paragraph": 3,
+  "old": "200",
+  "new": "300,00",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "21/12 čl. 7 st. 2",
+  "article": "čl. 68",
+  "paragraph": 3,
+  "old": "500",
+  "new": "1.000,00",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "21/12 čl. 7 st. 2",
+  "article": "čl. 68",
+  "paragraph": 3,
+  "old": "DEM",
+  "new": "KM",
+  "count": 1,
+  "reading": "21/12 quotes 'DM' where the law prints 'DEM'"
+ },
+ {
+  "op": "replace",
+  "by": "21/12 čl. 7 st. 2",
+  "article": "čl. 68",
+  "paragraph": 3,
+  "old": " plativo u protuvrijednosti važeće valute",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace_article",
+  "by": "2/21 čl. 1",
+  "article": "čl. 11",
+  "expect": "Pravni status zaposlenih",
+  "paragraphs": [
+   "Na radno-pravni status uposlenih u ustanovama primjenjuju se opći propisi o radu ako zakonom nije drukčije određeno."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "2/21 čl. 2",
+  "article": "čl. 30",
+  "expect": "Ustanova može početi",
+  "paragraphs": [
+   "Ustanova može početi obavljati određenu djelatnost tek nakon što je upisana u sudski registar i nakon što ispuni sve uvjete za obavljanje odnosne djelatnosti propisane posebnim zakonom i drugim propisom."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "2/21 čl. 3",
+  "article": "čl. 39",
+  "expect": "Ravnatelj ustanove imenuje se",
+  "paragraphs": [
+   "(1) Ravnatelj ustanove čiji je osnivač Županija ili jedinica lokalne samouprave, imenuje se na temelju javnog natječaja uz naknadnu suglasnost osnivača, ako zakonom nije drugačije određeno.",
+   "(2) Ravnatelj ustanove čiji je osnivač druga pravna ili fizička osoba, imenuje se sukladno aktu o osnivanju, ako zakonom nije drugačije određeno."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "2/21 čl. 4",
+  "article": "čl. 40",
+  "expect": "(1) Natječaj",
+  "paragraphs": [
+   "Postupak imenovanja ravnatelja ustanove čiji je osnivač Županija ili jedinica lokalne samouprave vrši se sukladno odredbama Zakona o ministarskim, vladinim i drugim imenovanjima u Županiji Zapadnohercegovačkoj, ako zakonom nije drugačije određeno."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 5",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "old": "godinu dana",
+  "new": "šest mjeseci",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 6",
+  "article": "čl. 50",
+  "paragraph": 1,
+  "old": "može stupiti na snagu najranije danom objave",
+  "new": "stupa na snagu najranije idućeg dana od dana objave",
+  "count": 1
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "2/21 čl. 7",
+  "article": "čl. 54",
+  "paragraph": 2,
+  "expect": "Osnivač ustanove solidarno",
+  "text": "Zakonom, uredbom Vlade, odnosno odlukom zastupničkog tijela propisuje se visina novčanog iznosa do kojeg Županija ili jedinica lokalne samouprave kao osnivač ustanove solidarno odgovara za njezine obveze."
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 1",
+  "article": "*",
+  "old": "XIII. REGISTAR USTANOVA",
+  "new": "XIII. UPIS U SUDSKI REGISTAR",
+  "count": 2,
+  "field": "part"
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 2",
+  "paragraph": 2,
+  "old": "registra ustanova",
+  "new": "registra",
+  "count": 1,
+  "reading": "case form"
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 9",
+  "paragraph": 5,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 15",
+  "paragraph": 2,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 21",
+  "paragraph": 3,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 23",
+  "paragraph": 1,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 26",
+  "paragraph": 2,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 29",
+  "paragraph": 1,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 29",
+  "paragraph": 2,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 29",
+  "paragraph": 3,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 32",
+  "paragraph": 1,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 61",
+  "paragraph": 2,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 66",
+  "paragraph": 1,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 66",
+  "paragraph": 2,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 66",
+  "paragraph": 3,
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "2/21 čl. 8 st. 2",
+  "article": "čl. 68",
+  "old": "registar ustanova",
+  "new": "registar",
+  "count": 4
+ }
+]

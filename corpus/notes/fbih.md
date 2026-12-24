@@ -298,10 +298,10 @@ Act: `fbih/uredba-sa-zakonskom-snagom-o-ustanovama`
 ## Zakon o ustanovama: which canton has a law of its own (MH-1190)
 
 - The RBiH Uredba sa zakonskom snagom o ustanovama (6/92, 8/93; MH-1185) is the subsidiary law only where the canton has none. State on 2026-12-23, evidence in `sources/<canton>.md`, MH-1190:
-  - **A law of its own:** Posavina (5/98) and Kanton 10 (10/98), both in `corpus/` (conventions: `corpus/notes/canton-posavski.md` and `corpus/notes/canton-10.md`, MH-1190); Zapadnohercegovački kanton (7/98, 21/12, 2/21), text not found: rest nothing on the decree there.
+  - **A law of its own:** Posavina (5/98) and Kanton 10 (10/98), both in `corpus/` (conventions: `corpus/notes/canton-posavski.md` and `corpus/notes/canton-10.md`, MH-1190); and Zapadnohercegovački kanton (7/98, 21/12, 2/21), in `corpus/` since MH-1199 (`corpus/notes/canton-zapadnohercegovacki.md`).
   - **The decree, cited by gazette in the canton's own laws:** Bosansko-podrinjski, Unsko-sanski, Zeničko-dobojski, Sarajevo.
   - **None found, not settled:** Tuzlanski, Srednjobosanski, Hercegovačko-neretvanski. Their laws name no gazette; a finding that needs the decree there says that it assumes this.
-- The cantonal laws and the decree differ on the acting director, the director's term and the board's name: `documentation/leads/mh-1190-cantonal-institutions.md`.
+- The cantonal laws and the decree differ on the acting director, the director's term and the board's name: `documentation/leads/mh-1190-cantonal-institutions.md`, `documentation/leads/mh-1199-zzh-institutions.md`.
 
 ## Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066)
 

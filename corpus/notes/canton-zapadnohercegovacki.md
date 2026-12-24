@@ -326,3 +326,13 @@ Act: `canton-zapadnohercegovacki/zakon-o-proracunima-u-zupaniji-zapadnohercegova
 - **Priority over other laws.** Čl. 102 gives this law priority where another law differs.
 - **Not in the articles**: 41/23 čl. 34, 35 (rulebook of čl. 24, the decree that applies until it is made), in `meta.json`.
 - **Searched in MH-1069**: BIH-1580 to BIH-1588, `documentation/leads/mh-1069-zzh-budget.md`.
+
+## Zakon o ustanovama (MH-1199)
+
+Acts: `canton-zapadnohercegovacki/zakon-o-ustanovama`
+
+- The ŽZH Zakon o ustanovama (MH-1199; 7/98 with 21/12 and 2/21 applied) is the subsidiary law of the canton's education and health laws; the RBiH decree (`notes/fbih.md`, MH-1185) is not.
+  Conventions, words and numbers to čl. 68 as in the Posavina and Kanton 10 laws (`notes/canton-posavski.md`, MH-1190), so the three compare norm by norm; where they part:
+  `documentation/leads/mh-1199-zzh-institutions.md`. The register is only the `court register (sudski registar)` since 2/21.
+- **Recognised text.** The source has no picture of the page; `meta.json` lists every corrected word. Compare the gazette page before a finding rests on a single word (čl. 38 st. 1 above all).
+- **Paragraphs** count by position; čl. 39 prints its numbers.

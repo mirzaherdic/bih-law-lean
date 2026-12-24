@@ -258,6 +258,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o inspekcijama (MH-992) | `notes/canton-zapadnohercegovacki.md` |
 | Elected officials' rights law and the 2026 budget execution law (MH-993) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o proračunima (MH-1038) | `notes/canton-zapadnohercegovacki.md` |
+| Zakon o ustanovama (MH-1199) | `notes/canton-zapadnohercegovacki.md` |
 | Health care laws (MH-177) | `notes/canton-zenicko-dobojski.md` |
 | Zakon o prostornom uređenju i građenju (MH-181) | `notes/canton-zenicko-dobojski.md` |
 | Internal affairs laws (MH-179) | `notes/canton-zenicko-dobojski.md` |
