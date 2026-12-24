@@ -95,4 +95,6 @@ Act: `canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-
 - **Average pay.** Čl. 13 st. 1: the average net pay in the canton in the previous calendar year times a coefficient the Government sets each year, defined as 'prosječna plaća'. The amounts are in the Minister's yearly
   instruction (st. 3). This is the pay of čl. 6 st. (2) of the kindergarten Decree. Maternity benefits use another base, the 'najniža federalna plaća' (čl. 148 st. 2).
 - **Two child benefits.** 'Dodatak na djecu' (čl. 136, no income test) is the canton's own; 'dječiji dodatak' is the federal one (52/22, not in the corpus), and 'dječiji dodatak za vrijeme redovnog studiranja' (čl. 141) the canton's again.
-- **Kindergartens**: čl. 162 to 164. **No norms yet**; leads: `documentation/leads/mh-1529-ks-social-protection.md`.
+- **Norms** (MH-1535): 376, every article in force, the transitional provisions included; conventions in `corpus/conventions/social-protection.md`. Slips of the text stay in the
+  norms as printed (čl. 27 st. 3 'iz prethodnog stava', čl. 13a st. 4 'stava 2.', čl. 46 st. 3 'stava 3.'): the `refs` name the paragraph printed, not the one meant.
+- **Kindergartens**: čl. 162 to 164. Leads: `documentation/leads/mh-1529-ks-social-protection.md`.

@@ -47,6 +47,25 @@ only Decree čl. 5 i) and j) reach some of a) and g). Whether 'saglasno' makes t
 - čl. 173 fines 'ustanova odnosno subjekt' KM 2.000 to 15.000 and the responsible person KM 1.000 to 3.000: compare with the ranges of the FBiH misdemeanour law. The same for čl. 175 (a natural person, KM 1.200 to 4.000).
 - čl. 58 to 58c: homes admit up to 30 % on private contracts and up to 3 % from the rest of the Federation; compare with the federal law on social protection.
 
+## Added in MH-1535 (while extracting the norms)
+
+Not checked as conflicts either. The search of the law within itself is MH-1563, against the federal law MH-1551.
+
+- **Late request (čl. 167).** St. 1 sets 60 days from the birth for the rights of čl. 148 to 161; by st. 2 a late request only moves the start of the right to the first day of the month of filing. So the limit does not end the
+  right, although st. 1 reads as a duty. The start also differs from čl. 65 st. 1 and čl. 144 st. 1 (first day of the *next* month), which cover other rights.
+- **čl. 5 and 70.** The Ministry decides at second instance under the Law; against the Commission's decision on founding an institution the appeal goes to the Minister in person (čl. 70 st. 2), who also appoints the Commission.
+  Probably a special rule; the question of impartiality is separate.
+- **čl. 13a, 175 and 179.** Čl. 175 fines the persons of čl. 13a KM 1.200 to 4.000 for not acting 'u skladu sa obavezom iz navedenog člana', which holds two duties (report in 15 days; repay). Whether not repaying is
+  fined too bears on the lead on čl. 179.
+- **čl. 173 st. 1 and 2.** St. 2 fines the responsible person in the *municipal* service 'za prekršaj iz stava 1.', but st. 1 names only an 'ustanova odnosno subjekt' as the offender. Whether 'subjekt' takes in the municipal service decides.
+- **čl. 136 st. 4 and 5.** The allowance grows by 50 % for the families of st. 1 and by 10 % for those of st. 2. A family with three children, one of them with a disability, is in both; the text does not say whether the increases add up.
+- **čl. 145 and 146.** Health care is secured to children up to 15 if they have an allowance (čl. 145), and to all children from birth to school (čl. 146 st. 1); st. 2 pays the personal share up to 15, and to 18 for 'starije maloljetnike'.
+  Scopes overlap without contradiction; the ages may leave a gap from school age for a child without an allowance (but čl. 147).
+- **čl. 153 st. 2.** The additional aid is the difference between the 'ukupan iznos' (federal base) and 30 % of the cantonal average pay. With two bases the difference can be zero or negative; the text has no rule for that.
+- **čl. 26, 28, 38, 60.** One body, the 'Stručna institucija', gives the finding at first and at second instance (čl. 26 st. 1).
+- **čl. 98 st. 4 and 5** repeat rules of the federal law on children in criminal proceedings (three years, review every three months, age 23): compare with 7/14.
+- **čl. 178 and 180** refer to the numbering of 16/02 ('iz člana 168. tog zakona'), not of the consolidated text.
+
 ## Not ingested
 
 The federal laws the Law rests on (Zakon o osnovama socijalne zaštite … 36/99 with amendments; Zakon o materijalnoj podršci porodicama s djecom 52/22; filed as MH-1536 and MH-1537) and the Minister's yearly instructions with the amounts (to 20/26).

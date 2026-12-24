@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1535 · Norms of the Kanton Sarajevo social protection law (38/14 with amendments to 13/25) extracted in full: 376 norms, 337 paragraphs read, conventions for social protection laws, further leads for MH-1551 and MH-1563
 - 2026-12-24 · MH-1542 · FBiH Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa (42/09 with 109/12, 86/15, 30/16, 96/21 applied) ingested: 37 articles, 135 norms, coverage complete; LINT-00198, 00199. BIH-1750 left as it is until its cross-check (MH-1541).
 - 2026-12-24 · MH-1278 · State law on freedom of access to information (61/23): 284 norms, whole act searched within itself and against other state acts; 16 candidates (BIH-2107 to BIH-2122), one new schedule.
 - 2026-12-24 · MH-1547 · Ingested the FBiH law on material support of persons with disabilities (13/25 with 36/26 applied, 54 articles); 1 probable lint entry; leads against 36/99 and the Kanton Sarajevo law noted; extraction and candidate search filed (MH-1558, MH-1559)

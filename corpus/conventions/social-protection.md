@@ -16,3 +16,15 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   must not read it as current law without checking that.
 - Other value keys: `age_max` ('do 18 godina'), `age_over` ('starije od', 'iznad'), `age_under` ('manje od'), `child_age_max`, `period_years_min`,
   `notice_months_max`, `days_after_publication`, `fine_min_km`, `fine_max_km`.
+- Cantonal social protection laws (MH-1535, the Kanton Sarajevo law) use the words above for the centre, institutions and beneficiaries, and further `social protection
+  service (Služba)`, `Ministry (Kantonalno ministarstvo)`, `Minister (ministar)`, `Government of the Canton (Vlada Kantona)`, `municipal mayor (općinski načelnik)`,
+  `employed mother (žena-majka u radnom odnosu)`, `unemployed mother after childbirth (nezaposlena porodilja)`, `civilian victim of war (civilna žrtva rata)`.
+  The amount, start or end of a benefit is a `definition` with the benefit as addressee; who cannot have a right ('ne može ostvariti') is a `prohibition`,
+  and so is a floor that binds the body setting an amount.
+- **Two child benefits, two names** (MH-1535): `child allowance (dodatak na djecu)` is the canton's, `child benefit (dječiji dodatak)` the federal one, `child benefit
+  during regular studies` the canton's again. Keep the word the provision prints.
+- An amount is a share of a named base, and the key says which (MH-1535): `percent_of_average_pay` (`_min`, `_max`, `_over`) for the canton's 'prosječna plaća',
+  `percent_of_lowest_federal_pay` for the 'najniža federalna plaća'. Never compare them as if the base were one.
+- Value keys of the cantonal laws besides those above (MH-1535): `increase_percent`, `percent_of_capacity_max`, `residence_years_min`, `stay_years_min`, `disability_percent_min`,
+  `disability_percent_over`, `count_max_per_year`, `count_children_min`, `child_age_months_max`, `interval_months`, `period_days`, `period_months`, `period_years`, `mandate_years`.
+- A dashed list of benefits, tasks, sources or grounds in these laws is one norm whose `action` or `conditions` hold every item, with a `covered` record (MH-1535).
