@@ -12,15 +12,15 @@ Acts: 540 (512 with extracted norms). Techniques: 10. Pairs: 5400.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 9 | 28 | 173 | 125 | 0 | 0 | 0 | 205 | 335 |
-| finite_case | 9 | 28 | 217 | 134 | 1 | 18 | 119 | 14 | 388 |
-| threshold_grid | 11 | 28 | 234 | 95 | 34 | 68 | 64 | 6 | 368 |
-| dead_rule | 12 | 28 | 88 | 265 | 0 | 0 | 0 | 147 | 393 |
-| impossible_duty | 12 | 28 | 89 | 268 | 0 | 0 | 0 | 143 | 397 |
-| definition_defect | 11 | 0 | 110 | 39 | 0 | 0 | 22 | 358 | 160 |
-| gap | 12 | 28 | 90 | 290 | 0 | 0 | 0 | 120 | 420 |
-| temporal_scope | 11 | 28 | 88 | 310 | 0 | 0 | 4 | 99 | 437 |
-| joint_compliance | 11 | 28 | 233 | 128 | 0 | 40 | 100 | 0 | 400 |
+| semantic | 9 | 28 | 168 | 126 | 0 | 0 | 0 | 209 | 331 |
+| finite_case | 9 | 28 | 213 | 136 | 1 | 18 | 121 | 14 | 386 |
+| threshold_grid | 11 | 28 | 230 | 96 | 34 | 68 | 67 | 6 | 365 |
+| dead_rule | 12 | 28 | 84 | 265 | 0 | 0 | 0 | 151 | 389 |
+| impossible_duty | 12 | 28 | 85 | 268 | 0 | 0 | 0 | 147 | 393 |
+| definition_defect | 11 | 0 | 106 | 43 | 0 | 0 | 22 | 358 | 160 |
+| gap | 12 | 28 | 86 | 294 | 0 | 0 | 0 | 120 | 420 |
+| temporal_scope | 11 | 28 | 84 | 314 | 0 | 0 | 4 | 99 | 437 |
+| joint_compliance | 11 | 28 | 229 | 128 | 0 | 40 | 104 | 0 | 396 |
 | amendment_regression | 2 | 0 | 172 | 2 | 0 | 106 | 231 | 27 | 176 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 540 (512 with extracted norms). Techniques: 10. Pairs: 5400.
 | health | 17 | 8 | 85 | 154 | 3 | 20 | 61 | 152 | 264 |
 | internal-affairs | 15 | 0 | 29 | 140 | 14 | 15 | 58 | 29 | 184 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 29 | 24 | 834 | 271 | 6 | 52 | 202 | 282 | 1158 |
+| other | 29 | 24 | 797 | 287 | 6 | 52 | 211 | 294 | 1137 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 72 | 136 | 0 | 7 | 20 | 45 | 208 |
 | property | 7 | 0 | 96 | 153 | 0 | 19 | 14 | 51 | 256 |
@@ -60,7 +60,7 @@ Acts: 540 (512 with extracted norms). Techniques: 10. Pairs: 5400.
 | canton-zenicko-dobojski | 0 | 0 | 10 | 39 | 3 | 10 | 25 | 63 | 49 |
 | fbih | 30 | 96 | 485 | 339 | 3 | 40 | 92 | 175 | 950 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
-| state | 29 | 48 | 522 | 294 | 0 | 25 | 87 | 135 | 893 |
+| state | 29 | 48 | 485 | 310 | 0 | 25 | 96 | 147 | 872 |
 
 ## Acts with recorded analysis
 
@@ -487,18 +487,22 @@ Acts: 540 (512 with extracted norms). Techniques: 10. Pairs: 5400.
 | `state/zakon-o-akcizama-u-bosni-i-hercegovini` | blocked | blocked | blocked | blocked | blocked | stale | blocked | blocked | blocked | pending |
 | `state/zakon-o-azilu` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
 | `state/zakon-o-centralnoj-banci-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `state/zakon-o-granicnoj-kontroli` | searched | partial | not_applicable | searched | searched | partial | partial | partial | not_applicable | not_applicable |
+| `state/zakon-o-granicnoj-policiji-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | partial | partial | partial | not_applicable | unsupported |
 | `state/zakon-o-javnim-nabavkama` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/zakon-o-koncesijama-bosne-i-hercegovine` | searched | pending | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine` | partial | not_applicable | partial | searched | searched | partial | partial | partial | not_applicable | pending |
 | `state/zakon-o-lijekovima-i-medicinskim-sredstvima` | searched | partial | unsupported | searched | searched | searched | searched | partial | partial | not_applicable |
-| `state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine` | partial | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini` | partial | unsupported | partial | searched | searched | partial | partial | partial | not_applicable | pending |
 | `state/zakon-o-porezu-na-dodatu-vrijednost` | blocked | blocked | blocked | blocked | blocked | searched | blocked | blocked | blocked | pending |
 | `state/zakon-o-postupku-indirektnog-oporezivanja` | blocked | blocked | blocked | blocked | blocked | searched | blocked | blocked | blocked | pending |
 | `state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza` | blocked | blocked | blocked | blocked | blocked | stale | blocked | blocked | blocked | pending |
+| `state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | partial | partial | partial | not_applicable | pending |
 | `state/zakon-o-radu-u-institucijama-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini` | blocked | blocked | blocked | blocked | blocked | searched | blocked | blocked | blocked | pending |
 | `state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
+| `state/zakon-o-strancima` | searched | partial | partial | searched | searched | partial | partial | partial | not_applicable | unsupported |
 | `state/zakon-o-upravnom-postupku` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `state/zakon-o-zastiti-tajnih-podataka` | partial | pending | pending | partial | partial | partial | pending | pending | pending | unsupported |
 
@@ -657,6 +661,7 @@ Acts: 540 (512 with extracted norms). Techniques: 10. Pairs: 5400.
 - `documentation/screening/mh-949.json (MH-949)`
 - `documentation/screening/mh-950.json (MH-950)`
 - `documentation/screening/mh-951.json (MH-951)`
+- `documentation/screening/mh-967.json (MH-967)`
 - `documentation/screening/mh-973.json (MH-973)`
 - `documentation/screening/mh-979.json (MH-979)`
 - `documentation/screening/mh-983.json (MH-983)`
@@ -664,4 +669,4 @@ Acts: 540 (512 with extracted norms). Techniques: 10. Pairs: 5400.
 - `documentation/screening/mh-987.json (MH-987)`
 - `documentation/screening/mh-995.json (MH-995)`
 
-Findings named by `searched` entries (new or related): 1080.
+Findings named by `searched` entries (new or related): 1094.

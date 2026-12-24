@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1708",
+  "title": "Alien with residence for family reunification: priority in work permits (state Zakon o strancima čl. 64 st. 5) vs work allowed only on the work permit on which the residence was approved (čl. 67 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 64 st. 5",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "Prednost pri izdavanju radnih dozvola imaju stranci koji već imaju odobren privremeni boravak u BiH po osnovu spajanja porodice sa strancem s odobrenim privremenim boravkom u BiH."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 67 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "Stranac može raditi u BiH samo na osnovu one radne dozvole na osnovu koje mu je odobren privremeni boravak."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 48 st. 5",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "Produženje privremenog boravka može se odobriti na zahtjev stranca, ali samo po istom osnovu po kojem mu je odobren privremeni boravak čije produženje traži ako ovim zakonom nije drugačije propisano."
+    }
+  ],
+  "explanation": "The spouse of an alien with temporary residence lives in BiH on family reunification and gets a work permit with the priority of čl. 64 st. 5. The spouse's residence was not approved on that permit, so čl. 67 st. 2 forbids work on it. Changing the ground of residence is limited: čl. 48 st. 5 extends residence only on the same ground, čl. 50 st. 7 allows a separate application after three years, and čl. 67 st. 6 refuses residence on a work permit to an alien who entered without one, while in BiH. Doubts: (1) čl. 67 may be read as governing only aliens who reside on a work permit, although st. 2 says 'Stranac'; (2) čl. 64 st. 5 speaks of issuing the permit, not of work, and its purpose would then settle the matter for this group; (3) family members of blue card holders have their own rule (čl. 50 st. 8, 9). Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+  "found_in": "MH-967",
+  "found_at": "2026-12-24"
+}

@@ -213105,5 +213105,150 @@
         }
       ]
     }
+  },
+  "bih-zs-105": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c105_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c105_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c105_1 c105_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c105_2 c105_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ]
+      }
+    },
+    "noexc": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                6
+              ],
+              "čl. 105 st. 1",
+              "čl. 105 st. 2"
+            ],
+            [
+              [
+                6
+              ],
+              "čl. 105 st. 2",
+              "čl. 105 st. 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c105_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c105_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c105_1 c105_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c105_2 c105_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ]
+      }
+    }
   }
 }

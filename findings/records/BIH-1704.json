@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1704",
+  "title": "Vessel landed outside a border crossing by force majeure: report to the nearest Border Police unit or to the local police (state Zakon o graničnoj kontroli čl. 24 st. 3) vs a fine for not reporting to the nearest Border Police unit (čl. 80 st. 2 tač. p; čl. 81 st. 1 tač. l)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o graničnoj kontroli",
+      "gazette": "Službeni glasnik BiH 7/25",
+      "article": "čl. 24 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=",
+      "quote": "dužan je bez odgađanja prijaviti pristajanje najbližoj jedinici Granične policije ili lokalnoj policiji."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o graničnoj kontroli",
+      "gazette": "Službeni glasnik BiH 7/25",
+      "article": "čl. 80 st. 2 tač. p",
+      "url": "https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=",
+      "quote": "kao kapetan ili vođa plovila u međunarodnom saobraćaju, u slučaju više sile, pristane plovilom izvan pomorskog ili riječnog graničnog prijelaza, a da se nakon pristajanja bez odgađanja nije prijavio najbližoj jedinici Granične policije (član 24. stav (3))"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o graničnoj kontroli",
+      "gazette": "Službeni glasnik BiH 7/25",
+      "article": "čl. 81 st. 1 tač. l",
+      "url": "https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=",
+      "quote": "čiji kapetan ili vođa plovila u međunarodnom saobraćaju, u slučaju više sile, pristane plovilom izvan pomorskog ili riječnog graničnog prijelaza, a da se nakon pristajanja bez odgađanja nije prijavio najbližoj jedinici Granične policije (član 24. stav (3))"
+    }
+  ],
+  "explanation": "A captain driven ashore by force majeure reports at once to the local police only. čl. 24 st. 3 gives the choice of either body, so the duty is met; čl. 80 st. 2 tač. p fines the captain (200 to 1.500 KM) and čl. 81 st. 1 tač. l the legal person (1.000 to 15.000 KM) for not reporting to the nearest Border Police unit. Doubt: both fines cite 'član 24. stav (3)', and read by that reference the offence is only a breach of that duty, which would remove the conflict; the words of the offence leave the local police out. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+  "found_in": "MH-967",
+  "found_at": "2026-12-24"
+}

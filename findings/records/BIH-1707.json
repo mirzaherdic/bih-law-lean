@@ -1,0 +1,45 @@
+{
+  "id": "BIH-1707",
+  "title": "Extension of an alien's detention: decision taken 15 days before the current detention expires (state Zakon o strancima čl. 119 st. 8), also where detention was ordered for less than 15 days (st. 3)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 119 st. 8",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "Rješenje o produženju nadzora i rješenje o izuzetnom produženju nadzora donose se 15 dana prije isteka prethodno određenog nadzora."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 119 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "Strancu se rješenjem određuje nadzor smještanjem u imigracioni centar na period najduže do 90 dana."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 119 st. 4",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "strancu se može produžiti nadzor svaki put najviše do 90 dana"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "an alien placed in the immigration centre by a decision for ten days (čl. 119 st. 3), whose grounds for detention still exist when the ten days end",
+    "why_impossible": "the extension must be decided 15 days before the current detention expires, and that day lies five days before the detention was ordered"
+  },
+  "explanation": "st. 3 and 4 set only a maximum of 90 days, so detention may be ordered or extended for ten days. If its grounds still exist at the end, the extension has to be decided 15 days before the expiry, a day before the detention began. Doubts: the Service can avoid the situation by ordering a longer first period; the 15 days may be meant to protect the time for court review and to apply only to longer detention, which the text does not say. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+  "found_in": "MH-967",
+  "found_at": "2026-12-24"
+}

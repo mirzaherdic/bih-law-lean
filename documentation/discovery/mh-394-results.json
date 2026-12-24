@@ -44,6 +44,116 @@
       "known": []
     },
     {
+      "id": "bih-zs-105",
+      "title": "State Zakon o strancima čl. 105 st. 1, 2: the longest ban on entry and stay, by years and by reasons of security",
+      "module": "BihLaw.Discovery.BihZs105",
+      "rules": 2,
+      "features": [
+        {
+          "field": "security",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 105 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 105 st. 1",
+          "exception": "čl. 105 st. 2",
+          "when": {
+            "security": true
+          },
+          "reading": "st. 2 says 'Izuzetno od stava (1) ovog člana', so the ceiling of st. 1 covers the other cases"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 105 st. 1",
+          "status": "unsupported",
+          "why": "the floor meets only st. 3, which lets a ban be shortened and names no length; read by hand: st. 3 is a special rule for a ban already set"
+        },
+        {
+          "article": "čl. 105 st. 3 tač. c",
+          "status": "unsupported",
+          "why": "the time spent outside BiH, another measure"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 105 st. 1",
+                "čl. 105 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "security": true
+                },
+                "point": [
+                  6
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 105 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "security": false
+                },
+                "point": [
+                  6
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 105 st. 1",
+            "čl. 105 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "security": true
+            },
+            "point": [
+              6
+            ]
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "bpk-zoo-28",
       "title": "BPK Goražde Zakon o osnovnom odgoju i obrazovanju čl. 28 st. 3–4: how many working days teaching lasts, by grade",
       "module": "BihLaw.Discovery.BpkZoo28",

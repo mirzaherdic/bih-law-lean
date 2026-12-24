@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1705",
+  "title": "Foreign child under 14 crossing the border with an escort: certified power of attorney of a parent, legal representative or guardian (state Zakon o strancima čl. 17 st. 3) vs certified consent of both parents who exercise parental rights jointly (state Zakon o graničnoj kontroli čl. 45 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 17 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "Stranac koji je mlađi od 14 godina i ima ličnu putnu ispravu može prelaziti granicu BiH u pratnji roditelja, zakonskog zastupnika ili staratelja, odnosno lica koje je opunomoćeno da ga prati uz potpisanu i ovjerenu punomoć roditelja, zakonskog zastupnika ili staratelja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o graničnoj kontroli",
+      "gazette": "Službeni glasnik BiH 7/25",
+      "article": "čl. 45 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=",
+      "quote": "Za prelazak državne granice maloljetno lice mlađe od 14 godina odnosno poslovno nesposobno lice, kada putuje u pratnji drugog lica koje mu nije roditelj ili zakonski zastupnik, mora imati ovjerenu saglasnost oba roditelja, ako zajednički ostvaruju roditeljsko pravo, ili zakonskog zastupnika."
+    }
+  ],
+  "explanation": "A foreign child of 12 with its own passport travels with an aunt who carries a power of attorney certified for one parent; the parents exercise parental rights jointly. The aliens law lets the child cross; the border control law requires the certified consent of both parents. The aliens law (88/15) is the special one, for foreigners; the border control law (7/25) is later and covers every child, so posterior generalis meets prior specialis. Doubts: (1) 'punomoć roditelja' is the same form in the singular and the plural; čl. 42 st. 4 of the aliens law writes 'oba roditelja' where it means both, for holders of travel documents for foreigners; (2) a certified power of attorney and a certified consent may be one document, which meets both laws only if both parents sign; (3) lex specialis may settle it for the aliens law. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+  "found_in": "MH-967",
+  "found_at": "2026-12-24"
+}

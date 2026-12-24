@@ -1,0 +1,36 @@
+{
+  "id": "BIH-1714",
+  "title": "Check of every registered residence within five years of the entry into force 'ovog zakona' (state Zakon o prebivalištu i boravištu čl. 8a st. 1, written by 58/15): read in the act, the five years ended in January 2007, before the duty existed",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/01, 56/08, 58/15",
+      "article": "čl. 8a st. 1",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf",
+      "quote": "Nadležni organi dužni su, u roku od pet godina od dana stupanja na snagu ovog zakona, za svakog državljanina s evidentiranim prebivalištem izvršiti provjeru ispunjenosti uslova iz člana 8. st. 2., 3. i 4."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/01, 56/08, 58/15",
+      "article": "čl. 38",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf",
+      "quote": "Ovaj zakon stupa na snagu 30 dana od dana objavljivanja u “ Službenom glasniku BiH“ , a objaviće se u službenim glasilima entiteta i Brčko Distrikta Bosne i Hercegovine."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the competent authority after 58/15 entered into force in 2015, with registered residences not yet checked",
+    "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the entry into force of 32/01 in January 2002; the five years ended in January 2007, eight years before 58/15 created the duty"
+  },
+  "explanation": "The BIH-0534 shape: an amending law writes an article into the act with a period counted from the entry into force of 'ovog zakona'. The act is 32/01, published on 28 December 2001 and in force 30 days later (čl. 38). čl. 8a in this wording was written by 58/15 čl. 3 (published 21 July 2015). Doubt: the legislature evidently meant five years from the entry into force of 58/15, as meta.json reads it; the finding rests on the literal reading, on which BIH-0534 was certified. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+  "found_in": "MH-967",
+  "found_at": "2026-12-24"
+}

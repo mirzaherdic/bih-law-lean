@@ -1,0 +1,513 @@
+{
+ "issue": "MH-967",
+ "kind": "sweep",
+ "title": "State laws on aliens, border control, the Border Police and residence: within themselves, with each other, and against the state laws on asylum, ministries, identity cards and administrative procedure and the FBiH law on personal names",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "state/zakon-o-strancima",
+   "fingerprint": "e404205a2b427d0bf325178f09f2796028efd362f1301a3b90958eeaae4becf6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-granicnoj-kontroli",
+   "fingerprint": "d52843c4e447757775f3baacecb85126cd1818145d4e87da58c8c9bfe825e879",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-granicnoj-policiji-bosne-i-hercegovine",
+   "fingerprint": "e6d09310344d700c20161bea45b323dac74bd85d182373541171416b218a64e9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine",
+   "fingerprint": "c3ff81a591ae7d22071780f7b77943161b5dd13a9a797fe95bcdeb42f8421975",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-azilu",
+   "fingerprint": "2bd65321bd33518cda759fb8683c86d35332d503e52f2cfbc5aeaf37ee93aaa3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine",
+   "fingerprint": "ef2eae806733db37a49f5897430faa9c5dac9ba93fd3399cf6af334c94a196db",
+   "coverage": {
+    "paragraphs_unread": 64,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "All articles were read for the comparison with the four laws; the 64 paragraphs without an extracted norm are lists of the ministries' tasks. The act was not searched within itself."
+  },
+  {
+   "dir": "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+   "fingerprint": "8c8368c3183b7040926f9540cdaaaa0855db5936a12d1fd906a64c16cac08b14",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-licnom-imenu",
+   "fingerprint": "4798b8b2ee0fb6499da0eecb6e881f0dfe75552ba470f864190208c255112bef",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-upravnom-postupku",
+   "fingerprint": "0ede23b57d039b3bb3cd7e6f8838a061adb7f61aaf90148bc098bd076bb44fc6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Aliens law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-strancima"
+    ],
+    "note": "Read whole within itself. Dropped pairs are in the leads file.",
+    "findings": [
+     "BIH-1706",
+     "BIH-1708",
+     "BIH-1709"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Border control law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-granicnoj-kontroli"
+    ],
+    "note": "Read whole within itself; every fine compared with the duty it cites.",
+    "findings": [
+     "BIH-1704"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Border Police law (all)",
+     "Residence law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-granicnoj-policiji-bosne-i-hercegovine",
+     "state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine"
+    ],
+    "note": "Read whole within themselves; the residence law's impossible time limits are under impossible_duty.",
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Aliens law čl. 17, 42, 135",
+     "Border control law čl. 10, 28, 43, 45, 80"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-strancima",
+     "state/zakon-o-granicnoj-kontroli"
+    ],
+    "note": "Crossing the border: documents, children, crews, fines.",
+    "findings": [
+     "BIH-1705"
+    ],
+    "related": [
+     "BIH-1431"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Aliens law čl. 100–103, 118, 119, 127–129",
+     "Asylum law čl. 31–38, 67, 76, 80"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-strancima",
+     "state/zakon-o-azilu"
+    ],
+    "note": "Reporting of residence, detention and records of persons who seek asylum.",
+    "findings": [
+     "BIH-1710"
+    ],
+    "related": [
+     "BIH-0164"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Residence law čl. 5",
+     "Administrative procedure law čl. 2, 15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine",
+     "state/zakon-o-upravnom-postupku"
+    ],
+    "note": "The third-instance appeal, as in the identity card law.",
+    "findings": [
+     "BIH-1711"
+    ],
+    "related": [
+     "BIH-1695"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Border control law čl. 6–8, 31, 54–65 against Border Police law čl. 1–11",
+     "Border Police law čl. 1–9 against the ministries law",
+     "Residence law against the identity card law čl. 5–32 and the names law",
+     "Aliens law against the residence law"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-strancima",
+     "state/zakon-o-granicnoj-kontroli",
+     "state/zakon-o-granicnoj-policiji-bosne-i-hercegovine",
+     "state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine",
+     "state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "Read against each other; each lead was settled by a special, later or express rule (leads file). The residence law covers citizens, the aliens law foreigners."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Border Police law (all)",
+     "Residence law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-granicnoj-policiji-bosne-i-hercegovine",
+     "state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine"
+    ],
+    "note": "No conduct or category is given two outcomes sorted by features."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Aliens law čl. 48–84, 96, 105–110, 118, 122",
+     "Border control law čl. 9, 24, 45, 80–82"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-strancima",
+     "state/zakon-o-granicnoj-kontroli"
+    ],
+    "note": "Grounds of residence, detention and expulsion and the fines turn on open conditions and on duties cited by reference; no closed list of features sorts them. Read by hand; results are under semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Aliens law čl. 105 st. 1, 2"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bih-zs-105.json",
+     "BihLaw/Discovery/BihZs105.lean",
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-strancima"
+    ],
+    "note": "Longest ban on entry in years, with the exception for reasons of security: no clash with the exception; without it the pair is settled. No gap domain: the provisions only bound the ban.",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build BihLaw.Discovery.Core",
+     "python3 scripts/discovery/run.py --search --only bih-zs-105"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Aliens law čl. 8, 14, 29–34, 37, 39, 42, 49, 50, 55, 57, 69, 72–79, 96, 97, 103, 107, 119, 122, 134"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-strancima"
+    ],
+    "note": "The other groups triage.py marks. Periods in days, months and years meet in one rule (čl. 69, 79, 119), count from different events, or are compared with another period (the passport, čl. 49 and 72); 'od sedam ni duži od 30 dana' (čl. 107) is not read as a count of days. Read by hand: BIH-1706 and BIH-1707 are the results."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Border control law (all)",
+     "Border Police law (all)",
+     "Residence law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-granicnoj-kontroli",
+     "state/zakon-o-granicnoj-policiji-bosne-i-hercegovine",
+     "state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine"
+    ],
+    "note": "triage.py finds no group of two thresholds on one measure but the dates of residence law čl. 3, which define the time of the conflict; fines are outcomes."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Aliens law (all)",
+     "Border control law (all)",
+     "Border Police law (all)",
+     "Residence law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-strancima",
+     "state/zakon-o-granicnoj-kontroli",
+     "state/zakon-o-granicnoj-policiji-bosne-i-hercegovine",
+     "state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine"
+    ],
+    "note": "Every condition read. Aliens law čl. 43 st. 1 tač. b beside čl. 127 keeps cases (leads file).",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Aliens law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-strancima"
+    ],
+    "note": "Every period and duty read.",
+    "findings": [
+     "BIH-1707"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Residence law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine"
+    ],
+    "note": "Every period and duty read, also with the identity card law.",
+    "findings": [
+     "BIH-1712",
+     "BIH-1713",
+     "BIH-1714",
+     "BIH-1715"
+    ],
+    "related": [
+     "BIH-0534"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Identity card law čl. 40 st. 3, 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine"
+    ],
+    "note": "Read beside residence law čl. 32 st. 3.",
+    "findings": [
+     "BIH-1716"
+    ],
+    "related": [
+     "BIH-1694"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Border control law (all)",
+     "Border Police law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-granicnoj-kontroli",
+     "state/zakon-o-granicnoj-policiji-bosne-i-hercegovine"
+    ],
+    "note": "Every period and duty read; each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Aliens law čl. 6",
+     "Border control law čl. 5",
+     "Border Police law (no list of definitions)",
+     "Residence law čl. 3",
+     "Asylum law čl. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-strancima",
+     "state/zakon-o-granicnoj-kontroli",
+     "state/zakon-o-granicnoj-policiji-bosne-i-hercegovine",
+     "state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine",
+     "state/zakon-o-azilu"
+    ],
+    "note": "definitions.py: 79 definitions, 8 circles, 10 terms defined in two acts. The circles use a word in its ordinary sense inside its own definition and leave it a meaning; the terms defined twice have the scope of their own act (leads file).",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-strancima corpus/state/zakon-o-granicnoj-kontroli corpus/state/zakon-o-granicnoj-policiji-bosne-i-hercegovine corpus/state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine corpus/state/zakon-o-azilu"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Aliens law (all)",
+     "Border control law (all)",
+     "Border Police law (all)",
+     "Residence law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-strancima",
+     "state/zakon-o-granicnoj-kontroli",
+     "state/zakon-o-granicnoj-policiji-bosne-i-hercegovine",
+     "state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine"
+    ],
+    "note": "No provision states an express domain it leaves partly without an outcome. Absence of exactly one year (aliens law čl. 97 st. 1 tač. a, b) and hunting by a natural person without notice (border control law čl. 60 st. 3) carry no consequence, but the laws do not say that every case has one."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Aliens law (all)",
+     "Border control law (all)",
+     "Border Police law (all)",
+     "Residence law (all)",
+     "Asylum law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-strancima",
+     "state/zakon-o-granicnoj-kontroli",
+     "state/zakon-o-granicnoj-policiji-bosne-i-hercegovine",
+     "state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine",
+     "state/zakon-o-azilu"
+    ],
+    "note": "All are in force together. Border control law čl. 83 repeals the law of 2009, čl. 84 governs pending cases; aliens law čl. 145 kept the old asylum chapter until the asylum law. The amending acts 34/21 and 63/23 were read for the provisions of BIH-1708 and BIH-1710; the order of enactment is named in the candidates where it may matter. Time limits written into an act by a later one are under impossible_duty."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Aliens law (all)",
+     "Border control law (all)",
+     "Border Police law (all)",
+     "Residence law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-967-aliens-border-residence.md"
+    ],
+    "acts": [
+     "state/zakon-o-strancima",
+     "state/zakon-o-granicnoj-kontroli",
+     "state/zakon-o-granicnoj-policiji-bosne-i-hercegovine",
+     "state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine"
+    ],
+    "note": "No several duties on parts of one whole; the yearly quota of work permits (aliens law čl. 64) is one number divided by the Council of Ministers."
+   }
+  ]
+ }
+}

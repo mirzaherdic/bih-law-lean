@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **774** · Rejected: **326**
+Certified: **352** (cross-checked: **352**) · Candidates: **787** · Rejected: **326**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -14104,6 +14104,56 @@ Divorced parents; the child, aged 6, lives with one of them. The other parent's 
 - **Federation of BiH**, Zakon o ličnom imenu, čl. 13 st. 4 (Službene novine Federacije BiH 7/12) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html)
   > Saglasnost iz stava 2. ovoga člana nije potrebna kada prebivalište drugog roditelja nije poznato ili kada mu je oduzeta poslovna sposobnost ili roditeljsko staranje.
 
+### BIH-1704 · Vessel landed outside a border crossing by force majeure: report to the nearest Border Police unit or to the local police (state Zakon o graničnoj kontroli čl. 24 st. 3) vs a fine for not reporting to the nearest Border Police unit (čl. 80 st. 2 tač. p; čl. 81 st. 1 tač. l)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+A captain driven ashore by force majeure reports at once to the local police only. čl. 24 st. 3 gives the choice of either body, so the duty is met; čl. 80 st. 2 tač. p fines the captain (200 to 1.500 KM) and čl. 81 st. 1 tač. l the legal person (1.000 to 15.000 KM) for not reporting to the nearest Border Police unit. Doubt: both fines cite 'član 24. stav (3)', and read by that reference the offence is only a breach of that duty, which would remove the conflict; the words of the offence leave the local police out. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).
+
+- **BiH (state)**, Zakon o graničnoj kontroli, čl. 24 st. 3 (Službeni glasnik BiH 7/25) [source](https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=)
+  > dužan je bez odgađanja prijaviti pristajanje najbližoj jedinici Granične policije ili lokalnoj policiji.
+- **BiH (state)**, Zakon o graničnoj kontroli, čl. 80 st. 2 tač. p (Službeni glasnik BiH 7/25) [source](https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=)
+  > kao kapetan ili vođa plovila u međunarodnom saobraćaju, u slučaju više sile, pristane plovilom izvan pomorskog ili riječnog graničnog prijelaza, a da se nakon pristajanja bez odgađanja nije prijavio najbližoj jedinici Granične policije (član 24. stav (3))
+- **BiH (state)**, Zakon o graničnoj kontroli, čl. 81 st. 1 tač. l (Službeni glasnik BiH 7/25) [source](https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=)
+  > čiji kapetan ili vođa plovila u međunarodnom saobraćaju, u slučaju više sile, pristane plovilom izvan pomorskog ili riječnog graničnog prijelaza, a da se nakon pristajanja bez odgađanja nije prijavio najbližoj jedinici Granične policije (član 24. stav (3))
+
+### BIH-1705 · Foreign child under 14 crossing the border with an escort: certified power of attorney of a parent, legal representative or guardian (state Zakon o strancima čl. 17 st. 3) vs certified consent of both parents who exercise parental rights jointly (state Zakon o graničnoj kontroli čl. 45 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+A foreign child of 12 with its own passport travels with an aunt who carries a power of attorney certified for one parent; the parents exercise parental rights jointly. The aliens law lets the child cross; the border control law requires the certified consent of both parents. The aliens law (88/15) is the special one, for foreigners; the border control law (7/25) is later and covers every child, so posterior generalis meets prior specialis. Doubts: (1) 'punomoć roditelja' is the same form in the singular and the plural; čl. 42 st. 4 of the aliens law writes 'oba roditelja' where it means both, for holders of travel documents for foreigners; (2) a certified power of attorney and a certified consent may be one document, which meets both laws only if both parents sign; (3) lex specialis may settle it for the aliens law. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).
+
+- **BiH (state)**, Zakon o strancima, čl. 17 st. 3 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Stranac koji je mlađi od 14 godina i ima ličnu putnu ispravu može prelaziti granicu BiH u pratnji roditelja, zakonskog zastupnika ili staratelja, odnosno lica koje je opunomoćeno da ga prati uz potpisanu i ovjerenu punomoć roditelja, zakonskog zastupnika ili staratelja
+- **BiH (state)**, Zakon o graničnoj kontroli, čl. 45 st. 2 (Službeni glasnik BiH 7/25) [source](https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=)
+  > Za prelazak državne granice maloljetno lice mlađe od 14 godina odnosno poslovno nesposobno lice, kada putuje u pratnji drugog lica koje mu nije roditelj ili zakonski zastupnik, mora imati ovjerenu saglasnost oba roditelja, ako zajednički ostvaruju roditeljsko pravo, ili zakonskog zastupnika.
+
+### BIH-1708 · Alien with residence for family reunification: priority in work permits (state Zakon o strancima čl. 64 st. 5) vs work allowed only on the work permit on which the residence was approved (čl. 67 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+The spouse of an alien with temporary residence lives in BiH on family reunification and gets a work permit with the priority of čl. 64 st. 5. The spouse's residence was not approved on that permit, so čl. 67 st. 2 forbids work on it. Changing the ground of residence is limited: čl. 48 st. 5 extends residence only on the same ground, čl. 50 st. 7 allows a separate application after three years, and čl. 67 st. 6 refuses residence on a work permit to an alien who entered without one, while in BiH. Doubts: (1) čl. 67 may be read as governing only aliens who reside on a work permit, although st. 2 says 'Stranac'; (2) čl. 64 st. 5 speaks of issuing the permit, not of work, and its purpose would then settle the matter for this group; (3) family members of blue card holders have their own rule (čl. 50 st. 8, 9). Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).
+
+- **BiH (state)**, Zakon o strancima, čl. 64 st. 5 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Prednost pri izdavanju radnih dozvola imaju stranci koji već imaju odobren privremeni boravak u BiH po osnovu spajanja porodice sa strancem s odobrenim privremenim boravkom u BiH.
+- **BiH (state)**, Zakon o strancima, čl. 67 st. 2 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Stranac može raditi u BiH samo na osnovu one radne dozvole na osnovu koje mu je odobren privremeni boravak.
+- **BiH (state)**, Zakon o strancima, čl. 48 st. 5 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Produženje privremenog boravka može se odobriti na zahtjev stranca, ali samo po istom osnovu po kojem mu je odobren privremeni boravak čije produženje traži ako ovim zakonom nije drugačije propisano.
+
+### BIH-1711 · Appeal against a second-instance decision on registration of residence: allowed, to the Ministry of Civil Affairs (state Zakon o prebivalištu i boravištu čl. 5 st. 3) vs not allowed (state Zakon o upravnom postupku čl. 15 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+A cantonal ministry refuses to register a residence and refuses the appeal as the second-instance body (čl. 5 st. 2). čl. 5 st. 3 lets the party appeal once more, to the state ministry; the state procedure law allows no appeal against a second-instance decision. The same shape as BIH-1695 (identity card law). Lex specialis would normally give way to the residence law, but čl. 2 of the procedure law lets a special law depart only exceptionally and not against its principles, and čl. 15 is among them. st. 3 stands since 32/01, before the procedure law (29/02); 56/08 changed only the name of the ministry in it. Doubts: (1) the first two decisions are made by cantonal or entity bodies, which may apply the entity procedure law; (2) whether one law can bind another by its principles is open. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).
+
+- **BiH (state)**, Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine, čl. 5 st. 3 (Službeni glasnik BiH 32/01, 56/08, 58/15) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf)
+  > Stranka nezadovoljna odlukom drugostepenog organa može uložiti žalbu Ministarstvu civilnih poslova BiH
+- **BiH (state)**, Zakon o upravnom postupku, čl. 15 st. 3 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > Protiv rješenja donesenog u drugom stepenu, žalba nije dopuštena.
+- **BiH (state)**, Zakon o upravnom postupku, čl. 2 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > s tim da ne mogu biti protivna načelima ovog zakona.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -19280,6 +19330,147 @@ The duty to deliver the decision when it becomes final falls on the body that ma
   > Rješenje o promjeni ličnog imena dostavlja se odmah po pravomoćnosti matičaru koji vodi matične knjige za lice koje je izvršilo promjenu ličnog imena
 - **Federation of BiH**, Zakon o ličnom imenu, čl. 15 st. 1 (Službene novine Federacije BiH 7/12) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html)
   > O zahtjevu za promjenu ličnog imena rješava kantonalno ministarstvo unutrašnjih poslova prema mjestu prebivališta podnosioca zahtjeva.
+
+### BIH-1706 · Blue card where the passport runs out before the card: issued for at least the validity of the passport (state Zakon o strancima čl. 72 st. 3) vs residence only with a passport valid three months longer than the period requested, otherwise refused (čl. 49 st. 1 tač. b, 73 st. 1, 84 st. 1 tač. a)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+A highly qualified worker with a 24-month contract and a passport valid 20 months applies for a blue card of 24 months. čl. 72 st. 3 issues the card for at least 20 months. čl. 73 st. 1 keeps the general conditions of čl. 49, whose tač. b needs a passport valid three months beyond the period requested, and čl. 84 st. 1 tač. a has the application refused. Doubts: (1) čl. 72 st. 3 may be the special rule for exactly this case; against that, čl. 73 st. 1 expressly adds čl. 49 for the blue card; (2) the applicant could ask for 17 months, and then the card would be shorter than čl. 72 st. 3 gives. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).
+
+- **BiH (state)**, Zakon o strancima, čl. 72 st. 3 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Ako bi period važenja pasoša nosioca plave karte bio kraći od perioda važenja plave karte, plava karta se izdaje najmanje na period važenja pasoša.
+- **BiH (state)**, Zakon o strancima, čl. 49 st. 1 tač. b (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > pasoš s rokom važenja najmanje tri mjeseca dužim od perioda na koji traži odobrenje privremenog boravka
+- **BiH (state)**, Zakon o strancima, čl. 73 st. 1 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Privremeni boravak u svrhu zapošljavanja visokokvalificiranih radnika može se odobriti strancu koji, uz uslove iz člana 49. (Opći uslovi za odobrenje privremenog boravka) ovog zakona, ispunjava i sljedeće uslove
+- **BiH (state)**, Zakon o strancima, čl. 84 st. 1 tač. a (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > ne ispunjava opće uslove za odobrenje privremenog boravka iz člana 49. (Opći uslovi za odobrenje boravka) ovog zakona
+
+### BIH-1707 · Extension of an alien's detention: decision taken 15 days before the current detention expires (state Zakon o strancima čl. 119 st. 8), also where detention was ordered for less than 15 days (st. 3)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+st. 3 and 4 set only a maximum of 90 days, so detention may be ordered or extended for ten days. If its grounds still exist at the end, the extension has to be decided 15 days before the expiry, a day before the detention began. Doubts: the Service can avoid the situation by ordering a longer first period; the 15 days may be meant to protect the time for court review and to apply only to longer detention, which the text does not say. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).
+
+- Duty: Zakon o strancima, čl. 119 st. 8
+- Situation in its scope: an alien placed in the immigration centre by a decision for ten days (čl. 119 st. 3), whose grounds for detention still exist when the ten days end
+- Why it cannot be met: the extension must be decided 15 days before the current detention expires, and that day lies five days before the detention was ordered
+
+- **BiH (state)**, Zakon o strancima, čl. 119 st. 8 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Rješenje o produženju nadzora i rješenje o izuzetnom produženju nadzora donose se 15 dana prije isteka prethodno određenog nadzora.
+- **BiH (state)**, Zakon o strancima, čl. 119 st. 3 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Strancu se rješenjem određuje nadzor smještanjem u imigracioni centar na period najduže do 90 dana.
+- **BiH (state)**, Zakon o strancima, čl. 119 st. 4 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > strancu se može produžiti nadzor svaki put najviše do 90 dana
+
+### BIH-1709 · Bylaw on the long-stay visa (Visa D): after the consent of the Ministry of Security and the Service (state Zakon o strancima čl. 40 st. 4) vs after their opinion (čl. 143 st. 2)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+The Service gives a negative opinion on the draft. Under čl. 143 st. 2 the Ministry of Foreign Affairs has obtained the opinion and may adopt the bylaw; under čl. 40 st. 4 it may not without consent. Doubt: čl. 143 st. 2 is a transitional article that refers to čl. 40 st. 4, and a bylaw adopted with consent meets both; the material rule may be held to prevail. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).
+
+- **BiH (state)**, Zakon o strancima, čl. 40 st. 4 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Nakon pribavljene saglasnosti Ministarstva i Službe, MVP donosi podzakonski propis kojim se uređuje postupak izdavanja vize za dugoročni boravak (Viza D)
+- **BiH (state)**, Zakon o strancima, čl. 143 st. 2 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > MVP, nakon pribavljenog mišljenja Ministarstva i Službe, donosi podzakonski propis po članu 40. (Podzakonski propisi o tehničkim pitanjima u vezi s ulaskom stranaca) stav (4) ovog zakona
+
+### BIH-1710 · Foreigner who has expressed the intention to seek asylum and is placed in the asylum centre: the centre reports the residence within 12 hours (state Zakon o strancima čl. 103 st. 6) vs within three days (state Zakon o azilu čl. 38 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: law vs law
+
+The centre reports the residence on the second day: in time under the asylum law, late under the aliens law. The 12 hours were inserted by 63/23 čl. 51 (2023), after the asylum law (11/16). čl. 127 of the aliens law takes čl. 103 away only for a person who has filed the application, not for one who has only expressed the intention, which is the case čl. 38 st. 1 governs. Doubts: (1) lex posterior may settle it for the 12 hours, both rules naming the asylum centre; against that, čl. 38 st. 1 names the narrower group; (2) a report within 12 hours meets both. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).
+
+- **BiH (state)**, Zakon o strancima, čl. 103 st. 6 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Adresu boravišta stranaca koji su smješteni u centru za prihvat i smještaj tražilaca azila … nadležna institucija ili pravno lice prijavljuje Službi u roku od 12 sati od trenutka smještaja.
+- **BiH (state)**, Zakon o azilu, čl. 38 st. 1 (Službeni glasnik BiH 11/16, 16/16) [source](https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=)
+  > Za stranca koji je iskazao namjeru podnošenja zahtjeva za azil, a smješten je u centar za prihvat i smještaj tražitelja azila, službeno lice centra prijavljuje boravak nadležnoj organizacionoj jedinici Službe ili policijskoj upravi/stanici u roku od tri dana od dana prihvata i smještaja lica.
+- **BiH (state)**, Zakon o strancima, čl. 127 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > ne primjenjuju se na podnosioca zahtjeva za međunarodnu zaštitu dok se ne odluči o njegovom zahtjevu
+
+### BIH-1712 · Returnee's former residence: deregistration completed within 15 days of the facilitated registration (state Zakon o prebivalištu i boravištu čl. 22 st. 4) although it starts only once the identity card is issued (st. 1), for which the returnee has 60 days to apply (state Zakon o ličnoj karti čl. 32 st. 1)
+
+Severity: low · Kind: impossible duty · Scope: law vs law
+
+The procedure of čl. 22 begins with the notice sent after the card is issued and has to end 15 days after the returnee applied for the facilitated registration. The card depends on the returnee's own application, for which the identity card law leaves 60 days from the return, and on up to 15 more days for the authority. Doubt: the residence law may assume that both applications are made together, which neither law requires. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).
+
+- Duty: Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine, čl. 22 st. 4
+- Situation in its scope: a returnee applies for the facilitated registration on the first day after the return and, lawfully, for the identity card on the fiftieth
+- Why it cannot be met: the notice that opens the procedure may be sent only after the card is issued, and the card cannot be issued before it is applied for, 34 days after the 15 days ended
+
+- **BiH (state)**, Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine, čl. 22 st. 4 (Službeni glasnik BiH 32/01, 56/08, 58/15) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf)
+  > Ovaj postupak će se završiti u roku od 15 dana nakon što se povratnik prijavio za olakšanu ponovnu prijavu.
+- **BiH (state)**, Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine, čl. 22 st. 1 (Službeni glasnik BiH 32/01, 56/08, 58/15) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf)
+  > Odmah nakon izdavanja lične karte povratniku u njegovom prebivalištu prije sukoba, nadležni organ u prebivalištu prije sukoba obavještava nadležni organ u mjestu u kojem je povratnik boravio kao raseljeno lice
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 32 st. 1 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > podnosi zahtjev za zamjenu lične karte u roku od 60 dana od dana povratka u svoje mjesto prebivališta prije sukoba.
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 16 st. 3 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > Nadležni organ je dužan da zamijeni ličnu kartu odmah ili najkasnije u roku od 15 dana nakon podnošenja zahtjeva za zamjenu lične karte
+
+### BIH-1713 · Displaced person's earlier residence: deregistration completed within 15 days of the facilitated registration (state Zakon o prebivalištu i boravištu čl. 27 st. 4) although it starts only once the identity card is issued (st. 1), for which the person has 60 days to apply (state Zakon o ličnoj karti čl. 29 st. 2)
+
+Severity: low · Kind: impossible duty · Scope: law vs law
+
+The same defect as for returnees (čl. 22), for displaced persons who set up a new residence: the notice follows the issue of the identity card, the procedure has to end 15 days after the registration was applied for, and the identity card law leaves the person 60 days to apply for the card. Doubt: the residence law may assume that both applications are made together, which neither law requires. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).
+
+- Duty: Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine, čl. 27 st. 4
+- Situation in its scope: a displaced person applies for the facilitated registration on the first day in the new residence and, lawfully, for the identity card on the fiftieth
+- Why it cannot be met: the notice that opens the procedure may be sent only after the card is issued, and the card cannot be issued before it is applied for, 34 days after the 15 days ended
+
+- **BiH (state)**, Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine, čl. 27 st. 4 (Službeni glasnik BiH 32/01, 56/08, 58/15) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf)
+  > Ovaj postupak se završava u roku od 15 dana nakon što se raseljeno lice prijavilo za olakšanu prijavu.
+- **BiH (state)**, Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine, čl. 27 st. 1 (Službeni glasnik BiH 32/01, 56/08, 58/15) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf)
+  > Odmah nakon izdavanja lične karte raseljenom licu u njegovom novom boravištu, nadležni organ u novom boravištu obavještava nadležni organ u ranijem boravištu o novom boravištu raseljenog lica.
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 29 st. 2 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > Raseljeno lice podnosi zahtjev za izdavanje lične karte u roku od 60 dana od dana privremenog nastanjenja.
+
+### BIH-1714 · Check of every registered residence within five years of the entry into force 'ovog zakona' (state Zakon o prebivalištu i boravištu čl. 8a st. 1, written by 58/15): read in the act, the five years ended in January 2007, before the duty existed
+
+Severity: low · Kind: impossible duty · Scope: amendment
+
+The BIH-0534 shape: an amending law writes an article into the act with a period counted from the entry into force of 'ovog zakona'. The act is 32/01, published on 28 December 2001 and in force 30 days later (čl. 38). čl. 8a in this wording was written by 58/15 čl. 3 (published 21 July 2015). Doubt: the legislature evidently meant five years from the entry into force of 58/15, as meta.json reads it; the finding rests on the literal reading, on which BIH-0534 was certified. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).
+
+- Duty: Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine, čl. 8a st. 1
+- Situation in its scope: the competent authority after 58/15 entered into force in 2015, with registered residences not yet checked
+- Why it cannot be met: read as a provision of the act, 'stupanja na snagu ovog zakona' is the entry into force of 32/01 in January 2002; the five years ended in January 2007, eight years before 58/15 created the duty
+
+- **BiH (state)**, Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine, čl. 8a st. 1 (Službeni glasnik BiH 32/01, 56/08, 58/15) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf)
+  > Nadležni organi dužni su, u roku od pet godina od dana stupanja na snagu ovog zakona, za svakog državljanina s evidentiranim prebivalištem izvršiti provjeru ispunjenosti uslova iz člana 8. st. 2., 3. i 4.
+- **BiH (state)**, Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine, čl. 38 (Službeni glasnik BiH 32/01, 56/08, 58/15) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf)
+  > Ovaj zakon stupa na snagu 30 dana od dana objavljivanja u “ Službenom glasniku BiH“ , a objaviće se u službenim glasilima entiteta i Brčko Distrikta Bosne i Hercegovine.
+
+### BIH-1715 · Bylaws of the authority that keeps the central register within 90 days of the entry into force 'ovog zakona' (state Zakon o prebivalištu i boravištu čl. 32 st. 3, inserted by 56/08, tač. d by 58/15): read in the act, the 90 days ended in April 2002, before the duty existed
+
+Severity: low · Kind: impossible duty · Scope: amendment
+
+The BIH-0534 shape. The act is 32/01, published on 28 December 2001 and in force 30 days later (čl. 38). 56/08 čl. 9 (published 14 July 2008) inserted st. 3 and 58/15 čl. 9 (published 21 July 2015) added tač. d, on articles that did not exist in 2002. Doubt: the legislature evidently meant 90 days from the entry into force of the amending laws; the finding rests on the literal reading, on which BIH-0534 was certified. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).
+
+- Duty: Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine, čl. 32 st. 3
+- Situation in its scope: the authority that keeps the central register after 58/15 entered into force in 2015, with no regulation yet on carrying out čl. 7a st. 1
+- Why it cannot be met: read as a provision of the act, 'stupanja na snagu ovog zakona' is the entry into force of 32/01 in January 2002; the 90 days ended in April 2002, before 56/08 and 58/15 created the duty
+
+- **BiH (state)**, Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine, čl. 32 st. 3 (Službeni glasnik BiH 32/01, 56/08, 58/15) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf)
+  > U roku od 90 dana od dana stupanja na snagu ovog zakona organ koji vodi centralnu evidenciju, u skladu sa Zakonom kojim se regulira oblast centralne evidencije i razmjene podataka u BiH, donosi propise o
+- **BiH (state)**, Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine, čl. 32 st. 3 tač. d (Službeni glasnik BiH 32/01, 56/08, 58/15) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf)
+  > provođenju člana 7a. stav 1. i člana 8. st. 2.,3. i 4. ovog zakona.
+- **BiH (state)**, Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine, čl. 38 (Službeni glasnik BiH 32/01, 56/08, 58/15) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf)
+  > Ovaj zakon stupa na snagu 30 dana od dana objavljivanja u “ Službenom glasniku BiH“ , a objaviće se u službenim glasilima entiteta i Brčko Distrikta Bosne i Hercegovine.
+
+### BIH-1716 · Regulation on the price of the identity card within 90 days of the entry into force 'ovog zakona' (state Zakon o ličnoj karti čl. 40 st. 4, inserted by 18/12; likewise st. 3): read in the act, the 90 days ended in April 2002, before the duty existed
+
+Severity: low · Kind: impossible duty · Scope: amendment
+
+The BIH-0534 shape. The act is 32/01, published on 28 December 2001 and in force 30 days later (čl. 42). st. 4 was inserted by 18/12 čl. 12; st. 3 by 56/08 čl. 11, and 18/12 gave it a new addressee and tač. e, with the same words on time. The residence law has the same provision (čl. 32 st. 3, BIH-1715). Doubt: the legislature evidently meant 90 days from the entry into force of the amending laws; the finding rests on the literal reading, on which BIH-0534 was certified. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).
+
+- Duty: Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 40 st. 4
+- Situation in its scope: the Council of Ministers after 18/12 entered into force in 2012, with no regulation yet on the price of the identity card
+- Why it cannot be met: read as a provision of the act, 'stupanja na snagu ovog zakona' is the entry into force of 32/01 in January 2002; the 90 days ended in April 2002, ten years before 18/12 created the duty
+
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 40 st. 4 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > U roku od 90 dana od dana stupanja na snagu ovog zakona, Vijeće ministara Bosne i Hercegovine, na prijedlog Agencije, donosi propis o cijeni lične karte.
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 40 st. 3 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > U roku od 90 dana od dana stupanja na snagu ovog zakona, Agencija u skladu sa zakonom koji reguliše oblast centralne evidencije i razmjene podataka u BiH donosi propise o
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 42 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > Ovaj zakon stupa na snagu 30 dana od dana objavljivanja u “ Službenom glasniku BiH“
 
 ## Rejected candidates
 

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1706",
+  "title": "Blue card where the passport runs out before the card: issued for at least the validity of the passport (state Zakon o strancima čl. 72 st. 3) vs residence only with a passport valid three months longer than the period requested, otherwise refused (čl. 49 st. 1 tač. b, 73 st. 1, 84 st. 1 tač. a)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 72 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "Ako bi period važenja pasoša nosioca plave karte bio kraći od perioda važenja plave karte, plava karta se izdaje najmanje na period važenja pasoša."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 49 st. 1 tač. b",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "pasoš s rokom važenja najmanje tri mjeseca dužim od perioda na koji traži odobrenje privremenog boravka"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 73 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "Privremeni boravak u svrhu zapošljavanja visokokvalificiranih radnika može se odobriti strancu koji, uz uslove iz člana 49. (Opći uslovi za odobrenje privremenog boravka) ovog zakona, ispunjava i sljedeće uslove"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 84 st. 1 tač. a",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "ne ispunjava opće uslove za odobrenje privremenog boravka iz člana 49. (Opći uslovi za odobrenje boravka) ovog zakona"
+    }
+  ],
+  "explanation": "A highly qualified worker with a 24-month contract and a passport valid 20 months applies for a blue card of 24 months. čl. 72 st. 3 issues the card for at least 20 months. čl. 73 st. 1 keeps the general conditions of čl. 49, whose tač. b needs a passport valid three months beyond the period requested, and čl. 84 st. 1 tač. a has the application refused. Doubts: (1) čl. 72 st. 3 may be the special rule for exactly this case; against that, čl. 73 st. 1 expressly adds čl. 49 for the blue card; (2) the applicant could ask for 17 months, and then the card would be shorter than čl. 72 st. 3 gives. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+  "found_in": "MH-967",
+  "found_at": "2026-12-24"
+}

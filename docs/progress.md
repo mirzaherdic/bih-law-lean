@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-967 · Candidates: state laws on aliens, border control, the Border Police and residence read whole, against each other and the asylum, ministries, identity card, procedure and names laws; 13 candidates (BIH-1704 to 1716); certify batches MH-1262, MH-1263; one schedule (bih-zs-105), no clash.
 - 2026-12-24 · MH-963 · Kanton 10 preschool law: BIH-1240, 1241 and 1243 proved (1241 with the open term 'posebno educirani', 1243 on the reading of the range as a choice); BIH-1242 rejected (čl. 63 st. 4 is the special rule, or the two provisions speak of different documents)
 - 2026-12-24 · MH-964 · Certify Kanton 10 education inspection and recognition (MH-883 batch 2): BIH-1244, 1245, 1247 proved; BIH-1246, 1248 rejected with theorems
 - 2026-12-24 · MH-961 · Proved BIH-1208 and 1209 (Kanton Sarajevo preschool law: EMIS rulebook and online-work methodology, periods counted from 'ovog zakona' that ended before the duties were written) and BIH-1210 (adult education law čl. 64: two fine ranges for one offence) once; cross-check filed

@@ -1,0 +1,117 @@
+{
+  "act_dir": "state/zakon-o-strancima",
+  "act": "Zakon o strancima",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+  "version": "the Parliamentary Assembly's unofficial consolidation of November 2023 (corpus text)",
+  "id": "bih-zs-105",
+  "module": "BihZs105",
+  "title": "State Zakon o strancima čl. 105 st. 1, 2: the longest ban on entry and stay, by years and by reasons of security",
+  "situation": {
+    "name": "EntryBan",
+    "doc": "The period of the ban on entry and stay set with an expulsion, in years, and whether reasons of security or public order require a longer one (čl. 105 st. 2)."
+  },
+  "measures": [
+    {
+      "field": "years",
+      "name": "period zabrane ulaska i boravka (godine)",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 105 st. 1",
+        "quote": "koji ne može biti kraći od jedne ni duži od pet godina"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "security",
+      "kind": "bool",
+      "name": "reasons of security, public order or peace require a longer ban",
+      "evidence": {
+        "article": "čl. 105 st. 2",
+        "quote": "kada to zahtijevaju razlozi zaštite sigurnosti BiH, javnog poretka, javnog reda i mira"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Lawful",
+    "doc": "whether a ban of that length may be set",
+    "values": [
+      {
+        "ctor": "barred",
+        "label": "ne može biti"
+      },
+      {
+        "ctor": "allowed",
+        "label": "može biti"
+      }
+    ]
+  },
+  "no_domain_why": "the provisions bound the ban and do not say that every length is judged by them; bans of one to five years are what st. 1 leaves free",
+  "readings": [
+    "'ne može biti … ni duži od pet godina' bars every ban above 5 years (gt); 'može biti duži od pet godina' of st. 2 permits it (gt).",
+    "St. 2 opens with 'Izuzetno od stava (1) ovog člana': an express exception."
+  ],
+  "rules": [
+    {
+      "cite": "čl. 105 st. 1",
+      "norm": "state/zakon-o-strancima#cl-105-1",
+      "given": [],
+      "when": [
+        [
+          "gt",
+          "years",
+          5
+        ]
+      ],
+      "out": "barred",
+      "evidence": "koji ne može biti kraći od jedne ni duži od pet godina",
+      "unless": [
+        {
+          "field": "security",
+          "is": true,
+          "cite": "čl. 105 st. 2",
+          "words": "kada to zahtijevaju razlozi zaštite sigurnosti BiH, javnog poretka, javnog reda i mira",
+          "reading": "st. 2 says 'Izuzetno od stava (1) ovog člana', so the ceiling of st. 1 covers the other cases"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 105 st. 2",
+      "norm": "state/zakon-o-strancima#cl-105-2",
+      "given": [
+        [
+          "security",
+          true,
+          "kada to zahtijevaju razlozi zaštite sigurnosti BiH, javnog poretka, javnog reda i mira"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "years",
+          5
+        ]
+      ],
+      "out": "allowed",
+      "evidence": "period zabrane ulaska i boravka u BiH može biti duži od pet godina kada to zahtijevaju razlozi zaštite sigurnosti BiH, javnog poretka, javnog reda i mira"
+    }
+  ],
+  "outside": [
+    {
+      "article": "čl. 105 st. 1",
+      "quote": "ne može biti kraći od jedne",
+      "status": "unsupported",
+      "why": "the floor meets only st. 3, which lets a ban be shortened and names no length; read by hand: st. 3 is a special rule for a ban already set"
+    },
+    {
+      "article": "čl. 105 st. 3 tač. c",
+      "quote": "najmanje 180 dana",
+      "status": "unsupported",
+      "why": "the time spent outside BiH, another measure"
+    }
+  ],
+  "known": []
+}
