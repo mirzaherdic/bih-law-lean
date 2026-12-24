@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-946 · Third search for the ŽZH police pay law's gazette pages (14/26 pp. 847–851) and for 27/23: not found, search recorded; the texts stay the bills', BIH-0909 to 0911 stay candidates
 - 2026-12-24 · MH-1243 · Searched for the December 2026 amendment of the Zapadnohercegovački kanton 2026 budget execution law (adopted 23. 12. 2026, bill deletes čl. 50): gazette text not published yet; search and pending amendment recorded, corpus unchanged
 - 2026-12-24 · MH-960 · Certify Kanton Sarajevo preschool law, staff and financing: BIH-1204 (professional examination), 1205 (chair of the expert group) and 1206 (parents' contribution to the compulsory year in a private kindergarten) proved once; BIH-1207 (sanitary examinations of staff) rejected like BIH-1035; cross-check filed
 - 2026-12-24 · MH-959 · Kanton Sarajevo preschool law, director and board: BIH-1200 (director's degree), 1201 (who appoints a private institution's director) and 1202 (board of the canton's own kindergarten) proved once; BIH-1203 (the Ministry's member in a municipal kindergarten's board) rejected: a board can honour both articles; cross-check filed.

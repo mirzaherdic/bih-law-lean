@@ -85,7 +85,8 @@ Not checked, for the next round:
 - Issues whose page lists no act and whose PDF is not free. BiH: 33, 67, 69, 73, 89/23; 1, 30, 45, 76/24; 19, 27, 55, 61,
   80/25; 1, 5/26, and those of the earlier rounds. RS: 74, 104/24. Treaties: 9/02, 6/03, 1, 3, 4/13, 9/22.
 - Amending acts known and still without a free text: RS 103/25 (two price lists) and the correction 55/09 of the
-  inheritance law; FBiH 103/24 and 33/10; state 32/07; Srednjobosanski kanton 15/12; Zapadnohercegovački kanton 27/23.
+  inheritance law; FBiH 103/24 and 33/10; state 32/07; Srednjobosanski kanton 15/12; Zapadnohercegovački kanton 27/23
+  and pp. 847–851 of 14/26 (police pay law, held as the bill; look first at `https://uip-zzh.com/zakoni-detaljno?id=1` to `10`, down on 2026-12-24, MH-946).
 - Cantonal gazettes, newest issue seen: Tuzla 14/26, Zenica-Doboj 29/26, Central Bosnia 14/26, Una-Sana 28/26, Posavina
   15/26, Kanton 10 10/25, Goražde 15/26. Zapadnohercegovački and Hercegovačko-neretvanski kanton could not be checked in
   full, nor the Brčko rulebooks and instructions, which the Assembly's register of laws does not hold.

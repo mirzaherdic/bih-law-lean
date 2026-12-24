@@ -453,6 +453,35 @@ posted scan is that version. The text in `corpus/` stays the bill's.
 - paragraf.ba's free contents list (a lead) names the acts of 27/2023: apart from this law only decisions, conclusions and appointments of the Assembly,
   local councils and a judgment (U-17/22), none found posted with its gazette pages.
 
+### ŽZH: police salaries law and 27/23, third search (MH-946)
+
+Searched on 2026-12-24. **Not found: pp. 847–851 of 14/26, the words of the three amendments, and 27/23.** The texts in `corpus/` stay as they were, and
+so does the bar on certifying BIH-0909, 0910 and 0911. Read or listed:
+
+- Assembly: the minutes list (`Default.aspx?id=4`; the latest is still the 21st session: none of the 26th), the recordings list (`?id=5`; the latest is the 20th
+  session), the reports list (`?id=35`; the latest is for 2025, posted 28. 3. 2026), the posts with ids 7060–7140 and 8050–8180. The papers of the 3rd session of the new term
+  (`Documents/2026/8089/`) have the minutes of its 1st and 2nd sessions (`Zapisnik1.pdf`, `Zapisnik2.pdf`), which do not mention the 26th session's minutes or
+  the police laws; the press release of 23. 12. 2026 (`Opsirnije.aspx?id=8092`) says only those two sets of minutes were adopted. So the
+  26th session's minutes may never be posted: it was the last regular session of the old term.
+- Press release of the 26th session (`Opsirnije.aspx?id=7077`) again: it calls the four amendments of the same club to the companion law (item 519) 'tehničke prirode'; of the
+  three to the police pay law it says only that the Government accepted them and the Assembly adopted them unanimously.
+- Ministry of Internal Affairs: 'Zakoni i propisi' (the police law's issues to 2/25 without 27/23; no pay law); the media library through its
+  WordPress API, the 400 newest files and the searches 'policij', 'zakon', 'narodne', 'novine', 'sluzben', 'place', '14-26', '27-23' (this time all answered). `IMG_20260611_0004.pdf`,
+  scanned the day after the session, is a procurement decision.
+- Ministry of Finance: the 100 newest files and the same searches: the drafts and bills only.
+- Inspection administration: **every list page answered 503 (server maintenance)**, so 'Legislativa' could not be compared with MH-867's reading; files
+  open by their direct address. This is the one place to look at again.
+- Government (`vladazzh.gov.ba/Zakon.aspx`): the law on the Government only.
+- Wayback Machine (CDX, captures since June 2026): the Assembly, the Ministry of Internal Affairs and the Government, no gazette page; `uip-zzh.com` gave no answer (503).
+- Web search (three searches): press reports only (jabuka.tv and radioljubuski.ba of 10. 6. 2026 name no amendment). paragraf.ba's free contents list names both acts; no text.
+
+The gazette's archive needs a login; none was tried. **What is left**: a copy requested from the Assembly's expert service (it edits the gazette) or bought by
+subscription, the owner's decision; or the inspection administration's list when it is back. A further search of the same places is
+not worth an issue of its own: maintenance rounds take it up (`corpus/MAINTENANCE.md`).
+
+**Met on the way**: on 23. 12. 2026 the Assembly adopted an amendment of the 2026 budget execution law; its bill (`Documents/2026/8089/`) deletes
+čl. 50, on borrowing. Not in `corpus/`: MH-1243, which also looks at the inspection administration's list again.
+
 ### ŽZH: civil service laws and budget users' pay law (MH-869)
 
 Recipe: `scripts/corpus/zzh_civil_service.py` (three acts: `zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj`, `zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj`, `zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke`). Searched on 2026-12-22. All three acts of
