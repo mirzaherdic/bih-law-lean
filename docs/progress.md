@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1194 · BIH-1625 to 1630 proved (cadastral documents demanded from the applicant in six cantons' planning laws vs FBiH ZUP čl. 158 st. 4); BIH-1631 (ŽZH) rejected as settled for the ZUP
 - 2026-12-24 · MH-1471 · FBiH law on the survey and cadastre of real property: gazette pages of SRBiH 22/84, 12/87, 26/90 and 36/90 found (sistory.si) and applied one by one, 112 edits; about 47 errors of the reprint corrected, 46 norms requoted; RBiH 4/93 and 13/94 not found, places searched recorded
 - 2026-12-24 · MH-1197 · FBiH building land law (67/05, 94/18) searched within itself, against ten cantonal planning laws and the FBiH laws on real rights, planning and public revenue: 28 candidates (BIH-2063 to 2090); pairs with the real rights law settled by its čl. 370, 371; certify MH-1492 to 1494, rest MH-1495
 - 2026-12-24 · MH-1198 · Cross-check: BIH-0961 (Kanton 10 police supplement, 30 % for all vs by post; open term added) and BIH-0964 (Kanton 10 civil servants, end of employment at 65 vs appeal) certified

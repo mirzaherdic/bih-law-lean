@@ -22,6 +22,13 @@ prostornom planiranju čl. 1, 2, 39–43, 45, 46a, 53–56.
 | Zeničko-dobojski | **Yes**, removal permit | čl. 146 st. 3 tač. a | call čl. 147 st. 3, dismissal st. 4 | **BIH-1630** |
 | Zapadnohercegovački | **Yes**, location permit (weakest) | Zakon o prostornom uređenju čl. 51 st. 2 tač. a | call čl. 52 st. 1, deemed withdrawn st. 2 | **BIH-1631** |
 
+## Outcome (MH-1194)
+
+BIH-1625 to BIH-1630 are proved (`BihLaw/Findings/Bih1625.lean` to `Bih1630.lean`) and await the cross-check. BIH-1631 is rejected: ŽZH
+ZPU čl. 52 st. 1 asks for a completion only 'kada je to potrebno', and čl. 54 st. 4 binds the same bodies to the ZUP without a reservation, so the
+pair is settled for the ZUP (`BihLaw.Findings.Bih1631.settled`). The common doubt below is out of date: both FBiH cadastre laws are in
+`corpus/` since MH-1464 and MH-1470 and make the cadastre an official record.
+
 ## Per permit
 
 "Listed only": the document is in the list, but the act has no call for it and no dismissal of its own (ZUP čl. 67 covers an
