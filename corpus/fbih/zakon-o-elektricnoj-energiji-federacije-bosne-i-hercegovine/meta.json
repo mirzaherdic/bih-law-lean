@@ -1,0 +1,25 @@
+{
+  "title": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 60/23",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+    "https://www.epbih.ba/upload/documents/Zakon%20o%20elektricnoj%20energiji%20FBiH_%20br.%2060_2023%20od%2009.08.2023.pdf"
+  ],
+  "fetched_at": "2026-12-24T14:07:09Z",
+  "consolidated": false,
+  "articles": 174,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH (House of Representatives 6. 7. 2023, House of Peoples 31. 7. 2023; Ukaz 01-02-1-360-01/23 of 4. 8. 2023), Službene novine Federacije BiH 60/23 of 9. 8. 2023, in force on the eighth day after publication (čl. 174). It repealed the Zakon o električnoj energiji u Federaciji BiH 66/13, 94/15, 54/19, 1/22 and 61/22 except its čl. 42 (čl. 173, not ingested).",
+    "Text: the law's page in the Government of FBiH's register for 2023 (fbihvlada.gov.ba), not a gazette page; split by scripts/corpus/fbih_electricity.py. Compared word by word (--compare) with the gazette pages 60/23 (text-layer PDF posted by the public company Elektroprivreda BiH): only the hyphens of 'odgojno-obrazovnih' and 'stambeno-poslovne', which the page breaks at a line end, differ. The State Electricity Regulatory Commission's copy of the same pages (derk.ba, to čl. 170 st. (1)) agrees too.",
+    "Kept as published: čl. 166 'v) ovog zakonai'; no title on čl. 163 to 165; no comma after two items of čl. 171.",
+    "Amendment check (2026-12-24, MH-1453): the act lists of Službene novine FBiH 2002 to 2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match ELEKTRIČN) show no act amending 60/23.",
+    "Connections: čl. 78 forbids connecting a building without a building permit to the distribution network (st. (1)) and allows a temporary connection where no planning documents were adopted or the building is being legalised (st. (2)). The Opšti uslovi za isporuku i snabdijevanje električnom energijom (59/24, 43/25; čl. 112) are not ingested (corpus/sources/fbih.md)."
+  ],
+  "published": {
+    "issue": "60/23",
+    "date": "2023-08-09",
+    "source": "sluzbenilist.ba act list ('60/23 [9.8.2023.]') and the gazette pages (MH-1453)"
+  }
+}

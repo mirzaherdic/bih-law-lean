@@ -250,3 +250,18 @@ Recipe: `scripts/corpus/sbk_administration.py`; edit list `scripts/corpus/amendm
   search found none. To request with 15/12 (MH-854) from the Government's gazette office.
 - **Amendment check**: the text of the 225 issue files of 2013 to 13/26 (MH-199) and of 14/26, searched for the title in both editions: 11/19 only.
   Later acts cite '15/12, 17/12 i 11/19'. Amending laws planned in the work programmes to 4/26 were not adopted: look in each maintenance round.
+
+## SBK: communal services law (MH-1453)
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o komunalnim djelatnostima | Službene novine SBK 13/13 (item 455; Assembly, XXIX session, 22. 10. 2013; Broj: 01-02-437/13 of 31. 10. 2013) | **Ingested** (Bosnian edition, as published): 61 articles; recipe `scripts/corpus/sbk_communal.py`; norms not extracted yet |
+
+- **Source**: the Ministry's extract with the Ukaz and the law, text-layer PDF, 19 pages, in the Wayback Machine (capture 20191015170851 of
+  `sbk-ksb.gov.ba/images/Propisi_Min.Obnove/Zakon_o_komunalnim_djelatnostima_SBK_SN_13_2013.pdf`, SHA-256 `2850d4ce…f743`; the original answers no
+  more). It prints no issue number or date: '13/13' is in the file name. The Government posts only 1, 2, 4 and 5 of 2013. The same archived folder holds the
+  laws on common parts of buildings 5/14, temporary use of public areas 14/16 and lease of flats 12/13 (not read).
+- **Amendment check**: the text of the issues posted from 2013 to 14/26 (extracted in MH-199 and MH-1365) names no amending or repealing law. The Assembly's lists
+  of laws of 2023 to 2026 show none either.
+- **Not ingested, leads**: the municipal decisions on water supply (čl. 14, 32, 59), which set the conditions of a connection; the cantonal Zakon o vodama (11/09
+  with later amendments, one of 2025).

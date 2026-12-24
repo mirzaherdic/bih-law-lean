@@ -171,3 +171,5 @@ Every section of the source records in this directory and the files that hold it
 | Evidence for naturalisation, citizenship records and persons of special benefit (MH-1415) | `state--registers-and-travel` |
 | Central record of naturalised citizens (MH-1428) | `state--registers-and-travel` |
 | High Judicial and Prosecutorial Council law (MH-1431) | `state` |
+| Electricity law (MH-1453) | `fbih` |
+| SBK: communal services law (MH-1453) | `canton-srednjobosanski` |

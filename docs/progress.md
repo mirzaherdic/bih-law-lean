@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1453 · FBiH electricity law (60/23, 174 articles) and SBK communal services law (13/13, 61 articles) ingested; the open term of BIH-0770 can be met (water: no ban; electricity: two exceptions in čl. 78 st. 2), so it stays certified; BIH-0946 noted; MH-1454 to MH-1457 filed
 - 2026-12-24 · MH-1141 · Cross-check: BIH-0817 (ŽZH location permit, čl. 50 st. 2 vs st. 3) and BIH-0818 (ŽZH appeal period from posting vs ZUP) certified
 - 2026-12-24 · MH-1140 · Cross-check: BIH-0803 (ŽZH vs FBiH, interim decision in an urgent conflict of competence) and BIH-0812 (ŽZH bylaws due four years before their legal bases) proved a second time independently and certified
 - 2026-12-24 · MH-1132 · Cross-check: BIH-0773, 0774, 0775 (HNK higher education law) certified; BIH-0776 stays a candidate (both modules prove it, but only on one of two open readings of 'od dana donošenja odluke')

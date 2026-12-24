@@ -22,9 +22,10 @@ building 'na području Srednjobosanskog kantona' (čl. 1), its čl. 30 st. 1 req
 organ'). čl. 45 st. 2 makes no exception for such a building.
 
 **The cantonal proviso** 'u skladu sa zakonskim propisima iz navedenih oblasti' points to the laws on water supply and
-electricity. They are not in `corpus/` and were not read. Whether a connection accords with them is therefore an `OpenTerm`, and
-the theorems take it as a hypothesis. If those laws forbid connecting every building without a permit, the hypothesis is never
-met and the permission is empty. The proviso does not import the federal planning law, which is not a law of those fields.
+electricity. When the finding was proved they were not in `corpus/`; whether a connection accords with them is an `OpenTerm`, and
+the theorems take it as a hypothesis. If those laws forbade connecting every building without a permit, the hypothesis would never
+be met and the permission would be empty. They do not (read in MH-1453): the canton's Zakon o komunalnim djelatnostima (13/13)
+čl. 32 has no such ban, and the FBiH Zakon o električnoj energiji (60/23) čl. 78 bans it with two exceptions. The proviso does not import the federal planning law, which is not a law of those fields.
 
 **The printed text.** čl. 45 st. 2 stands under the heading 'Bespravna gradnja', and a negation may have been meant ('ne može se
 dati'). It is read as printed.
@@ -77,8 +78,8 @@ def zgSource (article : String) : Source :=
 def sectorLaws : OpenTerm Request :=
   { term := "u skladu sa zakonskim propisima iz navedenih oblasti"
     source := zgSource "čl. 45 st. 2"
-    decidedBy := "the legal person that runs the network, on the laws on water supply and electricity (not in corpus/)"
-    why := "the conditions are those of other laws the provision does not name and that were not read" }
+    decidedBy := "the legal person that runs the network, on the laws on water supply and electricity"
+    why := "the conditions are those of other laws the provision does not name" }
 
 /-- ZG čl. 45 st. 2: "Za zgrade i druge građevine izgrađene bez odobrenja za građenje iz stava (1) ovoga člana može se dati
 priključak za javni vodovod i električnu mrežu, u skladu sa zakonskim propisima iz navedenih oblasti." st. 1 speaks of the

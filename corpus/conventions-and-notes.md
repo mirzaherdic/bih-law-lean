@@ -194,6 +194,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o obrtu i srodnim djelatnostima (MH-754) | `notes/fbih--property-and-planning.md` |
 | Uredba o uređenju gradilišta … and Uredba o tehničkim svojstvima … građevina (MH-912) | `notes/fbih--property-and-planning.md` |
 | Zakon o građevinskom zemljištu FBiH (MH-1195) | `notes/fbih--property-and-planning.md` |
+| Zakon o električnoj energiji: buildings without a building permit (MH-1453) | `notes/fbih--property-and-planning.md` |
 | Правилник о условима за избор у научно-наставна … звања (MH-484) | `notes/rs.md` |
 | Zakon o poljoprivrednom zemljištu (MH-483) | `notes/rs.md` |
 | Zakon o uređenju prostora i građenju (MH-502, MH-503) | `notes/rs.md` |
@@ -249,6 +250,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Civil service: the law taking over the FBiH law (MH-935, MH-985) | `notes/canton-srednjobosanski.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-977) | `notes/canton-srednjobosanski.md` |
 | Law on the organisation of the cantonal administration (MH-1365) | `notes/canton-srednjobosanski.md` |
+| Zakon o komunalnim djelatnostima (MH-1453) | `notes/canton-srednjobosanski.md` |
 | Zakon o zdravstvenoj zaštiti Tuzlanskog kantona (MH-168) | `notes/canton-tuzlanski.md` |
 | Zakon o prostornom uređenju i građenju (MH-172) | `notes/canton-tuzlanski.md` |
 | Health institutions and the health insurance institute (MH-731) | `notes/canton-tuzlanski.md` |

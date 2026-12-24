@@ -240,3 +240,12 @@ Act: `canton-srednjobosanski/zakon-o-organizovanju-i-djelokrugu-kantonalnih-mini
   - *Against 35/05*: čl. 47 st. 2 knows cantonal institutes, directorates and agencies, and čl. 48 does not extend to the cantons the leave of čl. 40 st. 2 to use other names: the
     Kantonalni arhiv (čl. 18 st. (1) a)). The rulebook of čl. 24 st. (3) needs the government's consent under čl. 52 st. 1 tač. 2, which the 60 days do not mention. No conflict seen
     in čl. 18 st. (2) (čl. 34 st. 4), čl. 22 and čl. 23.
+
+## Zakon o komunalnim djelatnostima (MH-1453)
+
+Act: `canton-srednjobosanski/zakon-o-komunalnim-djelatnostima` (13/13, as published)
+
+- **Buildings without a building permit.** No provision forbids connecting them. čl. 32 st. (1) obliges the owner to connect the building under the conditions of the regulations on
+  spatial planning and building, other regulations and the municipal decisions; st. (2) names the building permit as one example of the enclosures ('kao što su … i slično').
+  So the Zakon o građenju čl. 45 st. (2) can be met for the water supply (BIH-0770). A municipal decision (čl. 14, 59) may ask for more; none was read.
+- **Numbering**: every article numbers its paragraphs or has one; čl. 8 st. (2) has sub-items '1)' under 'a)' and 'b)'.

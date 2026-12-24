@@ -225,3 +225,12 @@ Acts: `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine`
   another thing: part of the fee for allotted land, not challenged. A finding on facts before the judgment needs the wording of 67/05 (the
   Government's register, `corpus/sources/fbih.md`).
 - **The Law has no rule on whose revenue the fees are**: čl. 63 st. 3 fixes their use only. Leads: `documentation/leads/mh-1195-building-land.md`.
+
+## Zakon o električnoj energiji: buildings without a building permit (MH-1453)
+
+Act: `fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine` (60/23)
+
+- čl. 78 st. (1) forbids connecting them to the distribution network; st. (2) allows a temporary connection, on a certificate of the body competent for building permits, where no
+  planning documents were adopted or the building is being legalised. st. (4) ends it with the conditions for a permanent connection or the removal of the building.
+- The planning law's čl. 100 st. 2 punishes approving such a connection and has no such exception. 60/23 is the later law of the same legal order: whether it takes these two cases out of
+  the offence is open (BIH-0770, BIH-0946; the candidate search of 60/23).

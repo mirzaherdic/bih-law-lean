@@ -242,3 +242,15 @@ Recipe: `scripts/corpus/administrative_fees.py --act fbih`; URLs and text fixes 
 - **Amendment check**: act lists of Službene novine FBiH 1996–2026 (`gazette_toc.py --match "UPRAVNI[MH].(TAKS|PRISTOJB)"` and the like, 24. 12. 2026): these five laws only. Issues 2012/072, 2018/090,
   2019/059, 061, 2022/004, 005 not conclusive.
 - **Bylaws seen in the lists, not ingested**: the rulebooks on federal fee stamps, 34/99 with 1/08 and 7/13, and the new one, 77/26 (30. 9. 2026) with 86/26 (4. 11. 2026).
+
+## Electricity law (MH-1453)
+
+| Act | Gazette | Source | Status |
+|---|---|---|---|
+| Zakon o električnoj energiji Federacije BiH | Službene novine FBiH 60/23 (9. 8. 2023) | Text: the Government's 2023 register (`fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine`). Compared with the gazette pages, text-layer PDFs posted by Elektroprivreda BiH (`epbih.ba/upload/documents/Zakon%20o%20elektricnoj%20energiji%20FBiH_%20br.%2060_2023%20od%2009.08.2023.pdf`, whole law) and the State Electricity Regulatory Commission (`derk.ba/DocumentsPDFs/Zakon-o-elektricnoj-energiji-FBiH-b.pdf`, to čl. 170 st. (1)): only two line-end hyphens differ | **Ingested**, 174 articles; recipe `scripts/corpus/fbih_electricity.py`; norms not extracted yet |
+| Opšti uslovi za isporuku i snabdijevanje električnom energijom (FERK, the energy regulator; bylaw under čl. 112) | 59/24 (31. 7. 2024), 43/25 (11. 6. 2025); a further amending decision adopted on 22. 12. 2026, not in the act lists yet | FERK, `https://www.ferk.ba/_ba/images/stories/`: `2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf`, `2025/odluka_izmjena_opstih_uslova_bs.pdf`, `2026/odluka_o_izmjenama_i_dopuna_opstih_uslova_bs.pdf` (text layers; list: `/_ba/index.php/akti-ferk-a/pravilnici/18555-opsti-uslovi-za-isporuku-elektricne-energije`). Elektroprivreda BiH's copy of 59/24 is a scan | **To ingest** (follow-up issue): they repeat the law's rule on buildings without a building permit and add an approval of limited duration for them |
+| Zakon o energiji i regulaciji energetskih djelatnosti u FBiH | 60/23 | `epbih.ba`, `derk.ba/DocumentsPDFs/Zakon-o-energiji-i-regulaciji-energetskih-djelatnosti-u-FBiH-h.pdf` (Croatian) | Not ingested: a lead |
+
+- **Amendment check** (2026-12-24): the act lists of Službene novine FBiH 2002 to 2026 (`gazette_toc.py --match ELEKTRIČN`) list no act amending 60/23.
+- **Repealed** by 60/23 čl. 173: 66/13, 94/15, 54/19, 1/22, 61/22, except čl. 42 of that law. Not ingested.
+- `www.ferk.ba` itself answers with a script that redirects; use `/_ba/`.
