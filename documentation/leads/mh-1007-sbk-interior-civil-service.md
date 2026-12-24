@@ -62,3 +62,6 @@ the takeover law 7/11 (all three articles); ZDS all articles.
 - `definitions.py` on the three acts: four definitions, all in the ZDS, no circle, no pair.
 
 Certify batches: MH-1047 (BIH-1482 to 1485, 1487), MH-1048 (BIH-1480, 1481, 1486).
+
+Results of MH-1048: BIH-1481 proved; BIH-1480 rejected (a take-over founds no new employment); BIH-1486 rejected (both regulations can be followed).
+Priority as decided there: SBK čl. 55 and ZDS čl. 47 each put their own law first, so the pair is not settled.

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1048 · Srednjobosanski kanton interior law vs the civil service law it took over: BIH-1481 (elected managing civil servant) proved; BIH-1480 (take-over founds no new employment) and BIH-1486 (both disciplinary regulations can be followed) rejected with theorems. The priority clauses (interior law čl. 55, ZDS čl. 47) point opposite ways.
 - 2026-12-24 · MH-1051 · Tuzlanski kanton pay law against the FBiH pay law: BIH-1493 to 1500 rejected, because 45/10 čl. 60 st. 3 and 61 do not bind a canton to the federal coefficients or to the years counted for seniority (reading of U-25/17 and U-30/11 settled in MH-982)
 - 2026-12-24 · MH-1049 · Srednjobosanski kanton police pay law against the FBiH police pay law: BIH-1490 proved as its twins BIH-1270 and BIH-1311 (floor of 70% of the average net salary vs cap of 90% of the federal salary), with the point ('bod') as a third factor; cross-check filed
 - 2026-12-24 · MH-1046 · Kanton 10 decree on admission to public-sector employment: BIH-1470 and BIH-1471 proved (cross-check filed), BIH-1472 and BIH-1473 rejected with Lean theorems
