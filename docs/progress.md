@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1095 · Cross-check of BIH-0651, BIH-0652, BIH-0653, BIH-0657 (Županija Posavska planning and building act): all four certified; second modules agree with the first on conditions, witness and priority
 - 2026-12-24 · MH-1089 · Searched the FBiH Zakon o štrajku (14/00) within itself and against the labour, labour dispute, health care, civil service and Kanton 10 labour laws: 1 candidate (BIH-1992, agreement on necessary jobs the union must publish but only the employer can propose); all leads of the ingest settled; certify issue filed
 - 2026-12-24 · MH-1088 · Searched the FBiH Zakon o zaštiti na radu (79/20) within itself and against the FBiH and Kanton 10 labour laws and the FBiH inspection, health, misdemeanour and building site acts: 4 candidates (BIH-1993 report on an occupational disease, BIH-1994 who does the safety work, BIH-1995 and 1996 fines for natural persons)
 - 2026-12-24 · MH-1086 · Certify batch 4 of MH-1075: BIH-1575 (proofs for free legal aid in Zapadnohercegovački kanton against ZUP čl. 158 st. 4) and BIH-1578 (federal attorney in a municipal election commission, on an open term) proved once; BIH-1576 (help before proceedings), BIH-1577 (appointment without a competition) and BIH-1579 (pay coefficients, lex posterior) rejected with theorems.
