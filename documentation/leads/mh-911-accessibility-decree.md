@@ -39,6 +39,21 @@ HNK has none: Zakon o gradnji čl. 8 st. 3 sets no period. The main doubt for al
 that the earlier date honours both. Some of the laws also have an authority order the removal (K10
 čl. 10 st. 4, SBK čl. 9 st. 3), which may support that reading. Only in ŽZH and ZDK is the cantonal period still running.
 
+### The time limits, decided (MH-1209)
+
+A period for performing a duty is an outer limit, not leave to wait. BIH-1633 to 1637 are rejected on it, each with a theorem
+(`BihLaw/Findings/Bih1633.lean` holds the federal norms and `not_genuine_of_period`, which serves for any cantonal period of this kind).
+
+- **Why.** The cantonal clauses command ('uklonit će se'); none says that the owner may keep the barrier until the last day, or puts the decree's
+  date off. The earlier day honours both. So BIH-0133, 0179 and 0845 were decided.
+- **Against BIH-0632.** There the outer limit would have added nothing for anyone who builds, which spoke for a permission. Here it has work of
+  its own: the cantonal clauses also cover blocks of flats, which čl. 65 st. 1 leaves out.
+- **The reading not taken.** As leave to wait the pairs would be genuine conflicts (`conflict_if_leave` in each module).
+- **For the second batch (BIH-1638 to 1641, MH-1210)**: follow this reading, after checking in each law that the clause is worded as a duty,
+  covers more than čl. 65 st. 1, and that no other provision lets the owner wait.
+- **BIH-1649 and 1650 (MH-1217)** rest on the same doubt, but not on the same argument: čl. 65 of the K10 decree is worded as the federal one, so
+  check there what the later period adds as an outer limit.
+
 ## The leads of MH-847, one by one
 
 - **Text against its figures** (slope 6 % and '5–8,3 %' in figures 15, 27; parking 375 and 625 cm in čl. 38 and 370, 590 in figures 33,
