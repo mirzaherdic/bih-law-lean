@@ -1393,9 +1393,13 @@ import BihLaw.Findings.Bih1146
 import BihLaw.Findings.Bih1147
 import BihLaw.Findings.Bih1148
 import BihLaw.Findings.Bih1149
+import BihLaw.Findings.Bih1149CrossCheck
 import BihLaw.Findings.Bih1150
+import BihLaw.Findings.Bih1150CrossCheck
 import BihLaw.Findings.Bih1151
+import BihLaw.Findings.Bih1151CrossCheck
 import BihLaw.Findings.Bih1152
+import BihLaw.Findings.Bih1152CrossCheck
 import BihLaw.Findings.Bih1160
 import BihLaw.Findings.Bih1160CrossCheck
 import BihLaw.Findings.Bih1161
