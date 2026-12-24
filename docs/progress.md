@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1101 · Cross-check of BIH-0668 and BIH-0669: BIH-0668 certified (second module Bih0668CrossCheck); BIH-0669 proved twice but left a candidate, since the framework law does not say whether an ended full-time status may be regained
 - 2026-12-24 · MH-1094 · FBiH rulebooks on safety at work (23/21, 34/21, 83/21, 42/25) searched within themselves and against the Zakon o zaštiti na radu: 12 candidates (BIH-2009 to BIH-2020)
 - 2026-12-24 · MH-1090 · FBiH debt law 45/25 and its eight bylaws searched; 12 candidates (BIH-1997 to 2008)
 - 2026-12-24 · MH-1096 · Cross-check: BIH-0655 certified (investor or holder of preparation chooses the maker of an investor-financed implementing plan, Županija Posavska vs FBiH); both modules agree
