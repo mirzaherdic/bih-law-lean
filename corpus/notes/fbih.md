@@ -535,6 +535,7 @@ Acts: `fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine`,
   namještenicima still names the cantons, cities and municipalities (čl. 1) and told the cantons to repeal their own laws (čl. 79).
   The reported ground of U-27/09 (joint competence, no consent of the cantons) would fit that law too, but no judgment on it was found: compare,
   state the doubt, and read `documentation/leads/mh-936-employees-cantonal.md` (MH-936) first.
+  Settled in MH-937: until the Constitutional Court finds that law itself unconstitutional it applies (Ustav FBiH čl. IV.C.11, IV.C.12 tač. b).
 - **99/15 is not in the text** of the Zakon o državnoj službi: the Constitutional Court of FBiH held that law unconstitutional as a
   whole (U-13/16, 9/17). That the wording before it applies again is this project's reading, supported by U-31/18, which cites the law to 4/12.
 - **Pay.** 45/10 čl. 69 ended the application of the 'odredbi … koje se odnose na plaće i naknade' of both laws, naming no articles. In the

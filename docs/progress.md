@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-937 · Certify batch, Hercegovačko-neretvanski kanton interior law, staff provisions: BIH-1160 (employment without a public advertisement) and BIH-1161 (leaving the workplace) proved; BIH-1162 (secrecy after employment) rejected as settled by čl. 79 st. 4, BIH-1163 (objection and appeal) rejected as compatible; the FBiH Zakon o namještenicima applies to the cantons until the Constitutional Court finds otherwise
 - 2026-12-23 · MH-927 · Proved BIH-1110 (excellent pupils exempt from the final exam) and BIH-1112 (dead reference in čl. 114) of the Hercegovačko-neretvanski kanton secondary school law; rejected BIH-1111 (school board: čl. 61 st. 6 defers to the framework law, Settled)
 - 2026-12-23 · MH-931 · Proved BIH-1149, 1150, 1151 and 1152 (Hercegovačko-neretvanski kanton education inspection, recognition and adult education), three of them on a stated reading; the witness of BIH-1149 changed to a decision under the state vocational education law
 - 2026-12-23 · MH-929 · Hercegovačko-neretvanski kanton preschool law (5/00): BIH-1140, 1141, 1144, 1145 proved once. BIH-1140 restated as a permission conflict with Ustav FBiH čl. I.6 (framework čl. 10 can be met jointly). No new preschool law found on 23 December 2026.

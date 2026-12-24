@@ -8,6 +8,14 @@ no finding rests on it; its čl. 17, 19, 25–27, 47, 53–59, 74, 74a were read
 **Does ZN bind the cantons?** Čl. 1 names them, čl. 79 told them to repeal their own laws, and 103/21 left čl. 1 as it was after U-27/09,
 which concerned only the other law. The judgment's reasoning on cantonal competence could reach ZN; each candidate says so.
 
+**Settled in MH-937: ZN applies.** Ustav FBiH čl. IV.C.12 tač. b takes a law out of application when the Constitutional Court finds that
+law unconstitutional; a court that doubts a law refers it there (čl. IV.C.11). U-27/09 decided on the ZDS only and no decision on ZN was
+found, so ZN čl. 1 stands. The pairs fall only if the Court extends the reasoning to ZN.
+
+**Outcome of the HNK batch (MH-937).** BIH-1160 and BIH-1161 proved. BIH-1162 rejected: the HNK law names no period and sends unregulated
+questions to the federal law (čl. 79 st. 4), so the one-year maximum applies. BIH-1163 rejected: the 'prigovor' of čl. 70 is not the
+'žalba' of ZN. For the SBK twins (BIH-1166, BIH-1167, MH-938) and BIH-1484 check first whether the SBK law has a clause like čl. 79 st. 4.
+
 ## Which civil service law each canton has (web search, texts not read)
 
 | Canton | Act | Issue |
