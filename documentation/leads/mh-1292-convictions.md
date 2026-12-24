@@ -57,6 +57,17 @@ BIH-1792 to BIH-1805, one per cantonal act, all of the same shape (the bar names
 K10 čl. 37 and 59 of the internal affairs law hold the same bar, but the gazette's text layer prints their items as 'c)' and '1)' (for e, f), so they
 are named in the explanation only.
 
+## The common questions, decided in MH-1307 (`BihLaw/Findings/Bih1792.lean`)
+
+- **Legal consequence of the conviction? Yes** (KZ čl. 118 st. 2 defines it by content). After prison the conflict stands on the other reading too, since
+  čl. 121 st. 1 leaves no third kind of limit; after a fine or a suspended sentence it rests on this answer.
+- **Does 'osuđivan' end with deletion? Yes**, so only the time before it is claimed. After prison that leaves sentences of more than five years
+  (deleted after 15 years or later, the consequence ends after ten); after a fine, the three years to deletion.
+- **Does the general part speak to cantonal laws? Yes** (čl. 121 st. 1, 117 st. 3, 119 st. 2, 14 st. 1). Whether it may is competence, not settled.
+- **Serving police officers** (promotion, commissioner, director): use the fined officer as witness. A long sentence ends the service (K10 čl. 124 st. 1
+  tač. i: six months), so the ten years never matter there; check the canton's own law.
+- BIH-1792 to 1796 are proved; the module's `bar`, `genuine_after_prison` and `genuine_after_fine` serve batches 2 and 3 (MH-1308, MH-1309).
+
 ## Left to MH-1306
 
 - Bars after **listed offences** or offences that make a person 'unworthy' (teachers, founders, university and police posts) in the laws of nearly
