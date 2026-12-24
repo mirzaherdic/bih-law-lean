@@ -89,3 +89,11 @@ Left to MH-936, as the issue says: the FBiH Zakon o namještenicima and the inte
 - BIH-0933 (eight days against a competition result): the USK period is five days (čl. 39 st. 4) and the notice is not called a conclusion; covered by BIH-1420.
 - BIH-0934 (period from the making of the decision): no counterpart, every USK period runs from receipt or is silent.
 - BIH-0935 (transfer upwards without an advertisement): no counterpart (čl. 31 st. 1); the promotion of čl. 44 needs no advertisement at all. BIH-1422 is new.
+
+## Certification (MH-1030)
+
+- BIH-1420: still a candidate; it waits with BIH-0381 and BIH-0396 for a lawyer's reading.
+- BIH-1421: proved. 'Okvirno' is a margin around the last census, not a choice of another census.
+- BIH-1425: proved. Čl. 87 st. 2 of the state law on classified data does not reach a law passed after 2005, and would not settle a pair of two
+  legal orders if it did. The clash needs a vacant post in the same body: a move to another institution ends the employment 'u organu' and
+  honours both. The same questions stand in BIH-1759 and BIH-1760 (MH-1276).
