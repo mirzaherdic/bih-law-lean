@@ -3,7 +3,7 @@
   "title": "Extension of an alien's detention: decision taken 15 days before the current detention expires (state Zakon o strancima čl. 119 st. 8), also where detention was ordered for less than 15 days (st. 3)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -41,5 +41,10 @@
   },
   "explanation": "st. 3 and 4 set only a maximum of 90 days, so detention may be ordered or extended for ten days. If its grounds still exist at the end, the extension has to be decided 15 days before the expiry, a day before the detention began. Doubts: the Service can avoid the situation by ordering a longer first period; the 15 days may be meant to protect the time for court review and to apply only to longer detention, which the text does not say. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
   "found_in": "MH-967",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "The duty can be met, proved in Lean (MH-1262): BihLaw.Findings.Bih1707.not_defect (¬ ImpossibleDuty). Čl. 119 st. 8 sets the day of a decision the Service may make, not must: 'može se produžiti' (st. 4 and 5). Where detention was ordered for fewer than 15 days, the day for extending it never comes; the Service then cannot extend, and the detention ends with the term set (st. 1). Not extending breaches nothing. The rule limits a power. From 15 days on an extension is possible (can_extend), and the Service itself chooses the first term, up to 90 days. Only if the Service were bound to extend would the duty be impossible (impossible_if_compulsory), and no provision says so.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1707",
+    "theorem": "BihLaw.Findings.Bih1707.not_defect"
+  }
 }

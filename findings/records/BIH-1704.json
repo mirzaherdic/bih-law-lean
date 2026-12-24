@@ -34,7 +34,11 @@
       "quote": "čiji kapetan ili vođa plovila u međunarodnom saobraćaju, u slučaju više sile, pristane plovilom izvan pomorskog ili riječnog graničnog prijelaza, a da se nakon pristajanja bez odgađanja nije prijavio najbližoj jedinici Granične policije (član 24. stav (3))"
     }
   ],
-  "explanation": "A captain driven ashore by force majeure reports at once to the local police only. čl. 24 st. 3 gives the choice of either body, so the duty is met; čl. 80 st. 2 tač. p fines the captain (200 to 1.500 KM) and čl. 81 st. 1 tač. l the legal person (1.000 to 15.000 KM) for not reporting to the nearest Border Police unit. Doubt: both fines cite 'član 24. stav (3)', and read by that reference the offence is only a breach of that duty, which would remove the conflict; the words of the offence leave the local police out. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+  "explanation": "A captain driven ashore by force majeure reports at once to the local police only. čl. 24 st. 3 gives the choice of either body, so the duty is met; čl. 80 st. 2 tač. p fines the captain (200 to 1.500 KM) and čl. 81 st. 1 tač. l the legal person (1.000 to 15.000 KM) for not reporting to the nearest Border Police unit. Proved in MH-1262 (BihLaw.Findings.Bih1704.conflict, GenuineConflict; conflict_legal_person for čl. 81). The offence is read by its own words, as in the certified BIH-0124 and BIH-0627; the reference 'član 24. stav (3)' fixes whom it binds, so both rules have the same conditions. Doubts: (1) read by the reference alone, the offence is only a breach of čl. 24 st. 3 and nothing collides (no_collision_by_reference); a court may take that reading, which corrects the words of the offence; (2) čl. 9 st. 5 sends whoever crossed the border by force majeure to the Border Police only; čl. 24 st. 3 is read as the special rule for a vessel that landed, since its 'ili lokalnoj policiji' would otherwise say nothing. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
   "found_in": "MH-967",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1704",
+    "theorem": "BihLaw.Findings.Bih1704.conflict"
+  }
 }

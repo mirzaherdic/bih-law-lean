@@ -3,7 +3,7 @@
   "title": "Alien with residence for family reunification: priority in work permits (state Zakon o strancima čl. 64 st. 5) vs work allowed only on the work permit on which the residence was approved (čl. 67 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "The spouse of an alien with temporary residence lives in BiH on family reunification and gets a work permit with the priority of čl. 64 st. 5. The spouse's residence was not approved on that permit, so čl. 67 st. 2 forbids work on it. Changing the ground of residence is limited: čl. 48 st. 5 extends residence only on the same ground, čl. 50 st. 7 allows a separate application after three years, and čl. 67 st. 6 refuses residence on a work permit to an alien who entered without one, while in BiH. Doubts: (1) čl. 67 may be read as governing only aliens who reside on a work permit, although st. 2 says 'Stranac'; (2) čl. 64 st. 5 speaks of issuing the permit, not of work, and its purpose would then settle the matter for this group; (3) family members of blue card holders have their own rule (čl. 50 st. 8, 9). Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
   "found_in": "MH-967",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "No genuine conflict on any reading, proved in Lean (MH-1262): BihLaw.Findings.Bih1708.not_genuine. Čl. 64 st. 5 orders the applicants for the permits of the quota; it speaks of issuing, not of work, and collides with nothing (no_collision_issuing). The alien who gets the permit still needs residence on it (čl. 67 st. 1 and 2), for which čl. 50 st. 7 opens a separate application after three years; where the act lets family members work on their residence, it says so (čl. 50 st. 8 and 9, čl. 78 st. 1 tač. c). If the permit itself were read as allowing the work (čl. 6 tač. f), the rules would collide (collide_working), but čl. 64 st. 5 covers only aliens on family reunification among all permit holders and is the special rule (settled_working). If čl. 67 binds only aliens who reside on a permit, it does not reach these aliens. That the priority helps few before the three years pass is a weakness of the rule, no contradiction.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1708",
+    "theorem": "BihLaw.Findings.Bih1708.not_genuine"
+  }
 }

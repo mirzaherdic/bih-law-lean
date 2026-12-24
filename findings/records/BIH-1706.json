@@ -3,7 +3,7 @@
   "title": "Blue card where the passport runs out before the card: issued for at least the validity of the passport (state Zakon o strancima čl. 72 st. 3) vs residence only with a passport valid three months longer than the period requested, otherwise refused (čl. 49 st. 1 tač. b, 73 st. 1, 84 st. 1 tač. a)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "A highly qualified worker with a 24-month contract and a passport valid 20 months applies for a blue card of 24 months. čl. 72 st. 3 issues the card for at least 20 months. čl. 73 st. 1 keeps the general conditions of čl. 49, whose tač. b needs a passport valid three months beyond the period requested, and čl. 84 st. 1 tač. a has the application refused. Doubts: (1) čl. 72 st. 3 may be the special rule for exactly this case; against that, čl. 73 st. 1 expressly adds čl. 49 for the blue card; (2) the applicant could ask for 17 months, and then the card would be shorter than čl. 72 st. 3 gives. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
   "found_in": "MH-967",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1262): BihLaw.Findings.Bih1706.not_genuine (settled, more_specific). The rules collide (collide), but čl. 72 st. 3 is written for exactly the blue card whose holder's passport is valid for less than the card, and says the card is issued. The law itself fixes the term of the card, so it is the period requested, and every such passport also fails čl. 49 st. 1 tač. b: if that condition prevailed, the sentence would never apply. The passport condition covers every ground of temporary residence, and also a passport that outlasts the card by less than three months, so čl. 72 st. 3 is strictly narrower. Čl. 73 st. 1 adds čl. 49 as a whole; it does not set čl. 72 st. 3 aside. Whether an applicant could ask for a shorter card need not be decided: with a passport three months longer than the period requested, čl. 49 is met.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1706",
+    "theorem": "BihLaw.Findings.Bih1706.not_genuine"
+  }
 }

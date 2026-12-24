@@ -3,7 +3,7 @@
   "title": "Foreigner who has expressed the intention to seek asylum and is placed in the asylum centre: the centre reports the residence within 12 hours (state Zakon o strancima čl. 103 st. 6) vs within three days (state Zakon o azilu čl. 38 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "The centre reports the residence on the second day: in time under the asylum law, late under the aliens law. The 12 hours were inserted by 63/23 čl. 51 (2023), after the asylum law (11/16). čl. 127 of the aliens law takes čl. 103 away only for a person who has filed the application, not for one who has only expressed the intention, which is the case čl. 38 st. 1 governs. Doubts: (1) lex posterior may settle it for the 12 hours, both rules naming the asylum centre; against that, čl. 38 st. 1 names the narrower group; (2) a report within 12 hours meets both. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
   "found_in": "MH-967",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-1262): BihLaw.Findings.Bih1710.not_genuine (settled). The rules collide for a report on the second day (collide). Čl. 103 st. 6 was added by 63/23 čl. 51, in force since 23. 9. 2023, and names the asylum centre; the asylum law is of 2016 (11/16, in force since 27. 2. 2016). The centre places aliens who have expressed the intention to seek asylum (asylum law čl. 34 st. 1 and 2), and čl. 127 of the aliens law takes out those who have applied, so for the asylum centre both rules have the same case, and the later one prevails: 12 hours, to the Service. St. 6 is read as a list of separate places, each a case of its own. Taken as one rule on all of them, it would be the later general rule against an earlier special one and nothing would settle the pair (unsettled_if_one_rule); that reading is not taken, because the legislature named this very centre.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1710",
+    "theorem": "BihLaw.Findings.Bih1710.not_genuine"
+  }
 }

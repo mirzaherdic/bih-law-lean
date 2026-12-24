@@ -25,7 +25,11 @@
       "quote": "MVP, nakon pribavljenog mišljenja Ministarstva i Službe, donosi podzakonski propis po članu 40. (Podzakonski propisi o tehničkim pitanjima u vezi s ulaskom stranaca) stav (4) ovog zakona"
     }
   ],
-  "explanation": "The Service gives a negative opinion on the draft. Under čl. 143 st. 2 the Ministry of Foreign Affairs has obtained the opinion and may adopt the bylaw; under čl. 40 st. 4 it may not without consent. Doubt: čl. 143 st. 2 is a transitional article that refers to čl. 40 st. 4, and a bylaw adopted with consent meets both; the material rule may be held to prevail. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+  "explanation": "The Service gives a negative opinion on the draft and refuses consent. Under čl. 143 st. 2 the Ministry of Foreign Affairs has obtained the opinions and may adopt the bylaw; under čl. 40 st. 4 it may not without consent. Proved in MH-1262 (BihLaw.Findings.Bih1709.conflict, GenuineConflict): one act, the same bylaw, no clause on priority. Both sentences stand so since 88/15; 63/23 changed neither. Doubts: (1) čl. 143 st. 2 is a transitional article that names the bylaw by 'po članu 40. stav (4)'; read as taking over the consent too, nothing collides (no_collision_if_consent_kept), and its own words then name the wrong step; (2) čl. 143 st. 2 is read as saying what suffices for the adoption; a bylaw adopted with both consents meets both rules (no_collision_with_consents). Text: the corpus text; both sentences also read in 88/15 on sluzbenilist.ba. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
   "found_in": "MH-967",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1709",
+    "theorem": "BihLaw.Findings.Bih1709.conflict"
+  }
 }

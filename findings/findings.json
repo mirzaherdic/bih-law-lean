@@ -90286,9 +90286,13 @@
         "quote": "čiji kapetan ili vođa plovila u međunarodnom saobraćaju, u slučaju više sile, pristane plovilom izvan pomorskog ili riječnog graničnog prijelaza, a da se nakon pristajanja bez odgađanja nije prijavio najbližoj jedinici Granične policije (član 24. stav (3))"
       }
     ],
-    "explanation": "A captain driven ashore by force majeure reports at once to the local police only. čl. 24 st. 3 gives the choice of either body, so the duty is met; čl. 80 st. 2 tač. p fines the captain (200 to 1.500 KM) and čl. 81 st. 1 tač. l the legal person (1.000 to 15.000 KM) for not reporting to the nearest Border Police unit. Doubt: both fines cite 'član 24. stav (3)', and read by that reference the offence is only a breach of that duty, which would remove the conflict; the words of the offence leave the local police out. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+    "explanation": "A captain driven ashore by force majeure reports at once to the local police only. čl. 24 st. 3 gives the choice of either body, so the duty is met; čl. 80 st. 2 tač. p fines the captain (200 to 1.500 KM) and čl. 81 st. 1 tač. l the legal person (1.000 to 15.000 KM) for not reporting to the nearest Border Police unit. Proved in MH-1262 (BihLaw.Findings.Bih1704.conflict, GenuineConflict; conflict_legal_person for čl. 81). The offence is read by its own words, as in the certified BIH-0124 and BIH-0627; the reference 'član 24. stav (3)' fixes whom it binds, so both rules have the same conditions. Doubts: (1) read by the reference alone, the offence is only a breach of čl. 24 st. 3 and nothing collides (no_collision_by_reference); a court may take that reading, which corrects the words of the offence; (2) čl. 9 st. 5 sends whoever crossed the border by force majeure to the Border Police only; čl. 24 st. 3 is read as the special rule for a vessel that landed, since its 'ili lokalnoj policiji' would otherwise say nothing. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
     "found_in": "MH-967",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1704",
+      "theorem": "BihLaw.Findings.Bih1704.conflict"
+    }
   },
   {
     "id": "BIH-1705",
@@ -90317,16 +90321,20 @@
         "quote": "Za prelazak državne granice maloljetno lice mlađe od 14 godina odnosno poslovno nesposobno lice, kada putuje u pratnji drugog lica koje mu nije roditelj ili zakonski zastupnik, mora imati ovjerenu saglasnost oba roditelja, ako zajednički ostvaruju roditeljsko pravo, ili zakonskog zastupnika."
       }
     ],
-    "explanation": "A foreign child of 12 with its own passport travels with an aunt who carries a power of attorney certified for one parent; the parents exercise parental rights jointly. The aliens law lets the child cross; the border control law requires the certified consent of both parents. The aliens law (88/15) is the special one, for foreigners; the border control law (7/25) is later and covers every child, so posterior generalis meets prior specialis. Doubts: (1) 'punomoć roditelja' is the same form in the singular and the plural; čl. 42 st. 4 of the aliens law writes 'oba roditelja' where it means both, for holders of travel documents for foreigners; (2) a certified power of attorney and a certified consent may be one document, which meets both laws only if both parents sign; (3) lex specialis may settle it for the aliens law. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+    "explanation": "A foreign child of 12 with its own passport travels with an aunt who carries a power of attorney certified for one parent; the parents exercise parental rights jointly. The aliens law lets the child cross; the border control law requires the certified consent of both parents. Proved in MH-1262 (BihLaw.Findings.Bih1705.conflict, GenuineConflict). The aliens law (88/15; čl. 17 st. 3 not amended since) is the special one, for foreign children with their own travel document; the border control law (7/25) is later and covers every child and persons without legal capacity, and neither has a clause on the other. An earlier special law against a later general one is not settled (unsettled_specialis_posterior). A certified power of attorney is taken to be that parent's certified consent too, so the collision rests only on the second parent; where one parent exercises parental rights alone nothing collides (no_collision_single_parent). Doubts: (1) 'punomoć roditelja' is the same form in the singular and the plural; it is read in the singular, like 'zakonskog zastupnika ili staratelja' beside it, and čl. 42 st. 4 of the same law writes 'oba roditelja' where it means both; read as both parents, nothing collides (no_collision_if_both); (2) a court may let lex specialis decide for the aliens law, or lex posterior for the border control law. Text: the corpus text; čl. 17 st. 3 also read in 88/15, and 63/23 and 34/21 checked for changes, on sluzbenilist.ba. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
     "found_in": "MH-967",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1705",
+      "theorem": "BihLaw.Findings.Bih1705.conflict"
+    }
   },
   {
     "id": "BIH-1706",
     "title": "Blue card where the passport runs out before the card: issued for at least the validity of the passport (state Zakon o strancima čl. 72 st. 3) vs residence only with a passport valid three months longer than the period requested, otherwise refused (čl. 49 st. 1 tač. b, 73 st. 1, 84 st. 1 tač. a)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -90368,14 +90376,19 @@
     ],
     "explanation": "A highly qualified worker with a 24-month contract and a passport valid 20 months applies for a blue card of 24 months. čl. 72 st. 3 issues the card for at least 20 months. čl. 73 st. 1 keeps the general conditions of čl. 49, whose tač. b needs a passport valid three months beyond the period requested, and čl. 84 st. 1 tač. a has the application refused. Doubts: (1) čl. 72 st. 3 may be the special rule for exactly this case; against that, čl. 73 st. 1 expressly adds čl. 49 for the blue card; (2) the applicant could ask for 17 months, and then the card would be shorter than čl. 72 st. 3 gives. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
     "found_in": "MH-967",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1262): BihLaw.Findings.Bih1706.not_genuine (settled, more_specific). The rules collide (collide), but čl. 72 st. 3 is written for exactly the blue card whose holder's passport is valid for less than the card, and says the card is issued. The law itself fixes the term of the card, so it is the period requested, and every such passport also fails čl. 49 st. 1 tač. b: if that condition prevailed, the sentence would never apply. The passport condition covers every ground of temporary residence, and also a passport that outlasts the card by less than three months, so čl. 72 st. 3 is strictly narrower. Čl. 73 st. 1 adds čl. 49 as a whole; it does not set čl. 72 st. 3 aside. Whether an applicant could ask for a shorter card need not be decided: with a passport three months longer than the period requested, čl. 49 is met.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1706",
+      "theorem": "BihLaw.Findings.Bih1706.not_genuine"
+    }
   },
   {
     "id": "BIH-1707",
     "title": "Extension of an alien's detention: decision taken 15 days before the current detention expires (state Zakon o strancima čl. 119 st. 8), also where detention was ordered for less than 15 days (st. 3)",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -90413,14 +90426,19 @@
     },
     "explanation": "st. 3 and 4 set only a maximum of 90 days, so detention may be ordered or extended for ten days. If its grounds still exist at the end, the extension has to be decided 15 days before the expiry, a day before the detention began. Doubts: the Service can avoid the situation by ordering a longer first period; the 15 days may be meant to protect the time for court review and to apply only to longer detention, which the text does not say. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
     "found_in": "MH-967",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "rejected_reason": "The duty can be met, proved in Lean (MH-1262): BihLaw.Findings.Bih1707.not_defect (¬ ImpossibleDuty). Čl. 119 st. 8 sets the day of a decision the Service may make, not must: 'može se produžiti' (st. 4 and 5). Where detention was ordered for fewer than 15 days, the day for extending it never comes; the Service then cannot extend, and the detention ends with the term set (st. 1). Not extending breaches nothing. The rule limits a power. From 15 days on an extension is possible (can_extend), and the Service itself chooses the first term, up to 90 days. Only if the Service were bound to extend would the duty be impossible (impossible_if_compulsory), and no provision says so.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1707",
+      "theorem": "BihLaw.Findings.Bih1707.not_defect"
+    }
   },
   {
     "id": "BIH-1708",
     "title": "Alien with residence for family reunification: priority in work permits (state Zakon o strancima čl. 64 st. 5) vs work allowed only on the work permit on which the residence was approved (čl. 67 st. 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -90453,7 +90471,12 @@
     ],
     "explanation": "The spouse of an alien with temporary residence lives in BiH on family reunification and gets a work permit with the priority of čl. 64 st. 5. The spouse's residence was not approved on that permit, so čl. 67 st. 2 forbids work on it. Changing the ground of residence is limited: čl. 48 st. 5 extends residence only on the same ground, čl. 50 st. 7 allows a separate application after three years, and čl. 67 st. 6 refuses residence on a work permit to an alien who entered without one, while in BiH. Doubts: (1) čl. 67 may be read as governing only aliens who reside on a work permit, although st. 2 says 'Stranac'; (2) čl. 64 st. 5 speaks of issuing the permit, not of work, and its purpose would then settle the matter for this group; (3) family members of blue card holders have their own rule (čl. 50 st. 8, 9). Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
     "found_in": "MH-967",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "rejected_reason": "No genuine conflict on any reading, proved in Lean (MH-1262): BihLaw.Findings.Bih1708.not_genuine. Čl. 64 st. 5 orders the applicants for the permits of the quota; it speaks of issuing, not of work, and collides with nothing (no_collision_issuing). The alien who gets the permit still needs residence on it (čl. 67 st. 1 and 2), for which čl. 50 st. 7 opens a separate application after three years; where the act lets family members work on their residence, it says so (čl. 50 st. 8 and 9, čl. 78 st. 1 tač. c). If the permit itself were read as allowing the work (čl. 6 tač. f), the rules would collide (collide_working), but čl. 64 st. 5 covers only aliens on family reunification among all permit holders and is the special rule (settled_working). If čl. 67 binds only aliens who reside on a permit, it does not reach these aliens. That the priority helps few before the three years pass is a weakness of the rule, no contradiction.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1708",
+      "theorem": "BihLaw.Findings.Bih1708.not_genuine"
+    }
   },
   {
     "id": "BIH-1709",
@@ -90482,16 +90505,20 @@
         "quote": "MVP, nakon pribavljenog mišljenja Ministarstva i Službe, donosi podzakonski propis po članu 40. (Podzakonski propisi o tehničkim pitanjima u vezi s ulaskom stranaca) stav (4) ovog zakona"
       }
     ],
-    "explanation": "The Service gives a negative opinion on the draft. Under čl. 143 st. 2 the Ministry of Foreign Affairs has obtained the opinion and may adopt the bylaw; under čl. 40 st. 4 it may not without consent. Doubt: čl. 143 st. 2 is a transitional article that refers to čl. 40 st. 4, and a bylaw adopted with consent meets both; the material rule may be held to prevail. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+    "explanation": "The Service gives a negative opinion on the draft and refuses consent. Under čl. 143 st. 2 the Ministry of Foreign Affairs has obtained the opinions and may adopt the bylaw; under čl. 40 st. 4 it may not without consent. Proved in MH-1262 (BihLaw.Findings.Bih1709.conflict, GenuineConflict): one act, the same bylaw, no clause on priority. Both sentences stand so since 88/15; 63/23 changed neither. Doubts: (1) čl. 143 st. 2 is a transitional article that names the bylaw by 'po članu 40. stav (4)'; read as taking over the consent too, nothing collides (no_collision_if_consent_kept), and its own words then name the wrong step; (2) čl. 143 st. 2 is read as saying what suffices for the adoption; a bylaw adopted with both consents meets both rules (no_collision_with_consents). Text: the corpus text; both sentences also read in 88/15 on sluzbenilist.ba. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
     "found_in": "MH-967",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1709",
+      "theorem": "BihLaw.Findings.Bih1709.conflict"
+    }
   },
   {
     "id": "BIH-1710",
     "title": "Foreigner who has expressed the intention to seek asylum and is placed in the asylum centre: the centre reports the residence within 12 hours (state Zakon o strancima čl. 103 st. 6) vs within three days (state Zakon o azilu čl. 38 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -90524,7 +90551,12 @@
     ],
     "explanation": "The centre reports the residence on the second day: in time under the asylum law, late under the aliens law. The 12 hours were inserted by 63/23 čl. 51 (2023), after the asylum law (11/16). čl. 127 of the aliens law takes čl. 103 away only for a person who has filed the application, not for one who has only expressed the intention, which is the case čl. 38 st. 1 governs. Doubts: (1) lex posterior may settle it for the 12 hours, both rules naming the asylum centre; against that, čl. 38 st. 1 names the narrower group; (2) a report within 12 hours meets both. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
     "found_in": "MH-967",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "rejected_reason": "Settled by lex posterior, proved in Lean (MH-1262): BihLaw.Findings.Bih1710.not_genuine (settled). The rules collide for a report on the second day (collide). Čl. 103 st. 6 was added by 63/23 čl. 51, in force since 23. 9. 2023, and names the asylum centre; the asylum law is of 2016 (11/16, in force since 27. 2. 2016). The centre places aliens who have expressed the intention to seek asylum (asylum law čl. 34 st. 1 and 2), and čl. 127 of the aliens law takes out those who have applied, so for the asylum centre both rules have the same case, and the later one prevails: 12 hours, to the Service. St. 6 is read as a list of separate places, each a case of its own. Taken as one rule on all of them, it would be the later general rule against an earlier special one and nothing would settle the pair (unsettled_if_one_rule); that reading is not taken, because the legislature named this very centre.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1710",
+      "theorem": "BihLaw.Findings.Bih1710.not_genuine"
+    }
   },
   {
     "id": "BIH-1711",
