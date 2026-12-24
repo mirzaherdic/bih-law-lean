@@ -3,11 +3,25 @@ import unittest
 
 import fetch_act
 import yu_font
-from pdf_text import Line
+from pdf_text import Line, Piece
 
 
 def line(x0: float, x1: float, text: str, y: float = 0.0) -> Line:
     return Line(x0, x1, y, 9.0, "F", "F", text)
+
+
+class Overprint(unittest.TestCase):
+    def test_bold_drawn_four_times_is_read_once(self):
+        # čl. 1 of the UIO copy of the Zakon o Upravi za indirektno oporezivanje (MH-1512): passes a quarter point apart.
+        def word(dx: float, dy: float) -> list[Piece]:
+            return [Piece(100 + 5 * i + dx, 105 + 5 * i + dx, 500 + dy, 10.0, "F", c) for i, c in enumerate("ZAKOON")]
+        pieces = word(0, 0) + word(-0.25, -0.25) + word(0, -0.25) + word(-0.25, 0)
+        self.assertEqual("".join(p.text for p in yu_font.drop_overprint(pieces)), "ZAKOON")
+
+    def test_same_letter_elsewhere_stays(self):
+        pieces = [Piece(100, 103, 500, 10.0, "F", "l"), Piece(102.8, 105.8, 500, 10.0, "F", "l"),
+                  Piece(100, 103, 488.9, 10.0, "F", "l")]
+        self.assertEqual(len(yu_font.drop_overprint(pieces)), 3)
 
 
 class Decode(unittest.TestCase):

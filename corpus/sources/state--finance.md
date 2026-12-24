@@ -22,6 +22,21 @@ YU font (49/09, `~` č, `` ` `` ž, `{` š, `}` ć, `|` đ) and some scans with 
 finds them. Other tax laws other acts cite and not ingested: Zakon o uplatama na jedinstveni račun i raspodjeli prihoda
 (55/04 … 91/17, on the UIO page 'Uplata indirektnih poreza'), Zakon o carinskoj politici.
 
+## The law on the Indirect Taxation Authority (MH-1512)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| state | Zakon o Upravi za indirektno oporezivanje (89/05) | UIO (uino.gov.ba), `PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf`, a typeset copy, not the gazette page; no free gazette text before about 2009 | **Ingested** (70 articles), `tax.py --only state-authority`. Act lists 2005–2026: no amending or repealing act (issues with an empty act list not opened) |
+
+- The text layer is in the Latin YU font, and bold titles are drawn four times a quarter of a point apart (a printer driver's
+  false bold), which the ordinary reader gives as repeated and split lines: `yu_font.overprinted_lines` keeps each glyph once.
+- The Croatian edition (folder `H/`, plain Unicode) was compared article by article: the same articles, paragraphs and points.
+- The folder's `2_Pravilnici` and `3_Odluke` hold the Authority's bylaws on this law (discipline, internal organisation, appraisal,
+  transfer, authorised officials 98/06 and 19/24, professional exam); none is ingested.
+- **Identity card copies.** The law names no identity card. Registration (čl. 18) is done 'na način i u roku koji je utvrđen zakonom i
+  podzakonskim aktom'; čl. 11 st. 3, čl. 12 st. 1 and čl. 29 st. 1 tač. b and d ask for data, evidence and copies of documentation on
+  indirect taxes in general terms. None prescribes a copy of an identity card (read for BIH-1698).
+
 ## Tax bylaws (MH-74)
 
 | Legal order | Bylaw (law it implements) | Source | Status |

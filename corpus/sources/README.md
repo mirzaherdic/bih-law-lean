@@ -180,3 +180,4 @@ Every section of the source records in this directory and the files that hold it
 | Misdemeanour law (MH-1466) | `state` |
 | FBiH law on the survey and cadastre of land (MH-1470, MH-1477) | `fbih--property-and-planning` |
 | Službeni list SRBiH 1984–1990: scanned issues on sistory.si (MH-1471) | `fbih` |
+| The law on the Indirect Taxation Authority (MH-1512) | `state--finance` |

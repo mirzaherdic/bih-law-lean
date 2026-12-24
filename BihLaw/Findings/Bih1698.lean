@@ -27,7 +27,8 @@ excise and is asked for a copy of their own card. The same demand stands in čl.
 excise and the taxation procedure. Zakon o akcizama čl. 13 st. 2 and 3 leaves registration to the regulations and its
 conditions to the Governing Board; Zakon o PDV-u čl. 57 st. 13 leaves the form and content of the request to the
 Authority. No provision of the excise, VAT, procedure or system laws in `corpus/` names an identity card. The law on the
-Authority is not in `corpus/`. A power to prescribe conditions by a bylaw does not make the copy 'zakonom propisano'.
+Authority (89/05, read in MH-1512) names none either: its čl. 18 st. 2 leaves the manner of registration to the law and to
+bylaws, and čl. 11 st. 3, čl. 12 st. 1 and čl. 29 st. 1 ask for data and documentation in general terms. A power to prescribe conditions by a bylaw does not make the copy 'zakonom propisano'.
 
 **"i kada je to zakonom propisano"** can add a second case or a second condition (`Reading`); the theorem holds on both.
 

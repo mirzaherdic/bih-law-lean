@@ -11,6 +11,8 @@
                   (uino.gov.ba) with 100/13 applied by amend.py.
   state-system    Zakon o sistemu indirektnog oporezivanja u Bosni i Hercegovini: the 44/03 Bosnian text posted
                   by the same, with 52/04, 34/07, 4/08, 49/09, 32/13 and 91/17 applied by amend.py.
+  state-authority Zakon o Upravi za indirektno oporezivanje: the 89/05 Bosnian text posted by the same, a typeset copy in
+                  the YU font with overprinted bold titles (yu_font.overprinted_lines, MH-1512).
   brcko-admin     Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine 11/20, PDF from the Assembly's register.
   brcko-profit    Zakon o porezu na dobit: the official consolidated text 17/22 with 38/22 applied by amend.py.
   brcko-income    Zakon o porezu na dohodak: the Assembly's unofficial consolidated version (60/10, 14/17, 24/20)
@@ -62,6 +64,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import amend  # noqa: E402
 import fbih_register  # noqa: E402
+import yu_font  # noqa: E402
 from fetch_act import (ROOT, check_sequence, count_articles, download, lines_of, prepare, raw_name,  # noqa: E402
                        split_articles)
 
@@ -268,6 +271,42 @@ ACTS = {
             "(checked 2026-12-14); the UIO lists 89/05 and 100/13 only.",
             "Kept as published: čl. 2 st. 1 cites the Zakon o upravnom postupku as '(\"Službeni glasnik BiH\", br. / "
             "29/02)'.",
+        ],
+    },
+    "state-authority": {
+        "url": UIO + "1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/"
+               "B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+        "page": "https://www.uino.gov.ba/portal/wp-json/wp/v2/media?search=Upravi%20za%20indirektno",
+        "reader": "yu_overprint",
+        "jurisdiction": "state",
+        "slug": "zakon-o-upravi-za-indirektno-oporezivanje",
+        "title": "Zakon o Upravi za indirektno oporezivanje",
+        "gazette": "Službeni glasnik BiH 89/05",
+        "consolidated": False,
+        "layout": {},
+        "join": ["(2) Organizaciona struktura UIO određuje se tako da osigura efikasno izvršavanje poslova iz nadležnosti",
+                 "(1) Probni rad je period uvođenja u posao zaposlenog tokom kojeg se vrši ocjena radnih sposobnosti."],
+        "replace": [],
+        "notes": [
+            "Text: the Indirect Taxation Authority of BiH (uino.gov.ba, folder "
+            "'1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO', Bosnian edition, found through the site's "
+            "WordPress media search), the law as adopted on 21. and 22. 12. 2005 (PSBiH broj 254/05) and published in "
+            "Službeni glasnik BiH 89/05 (23. 12. 2005): a typeset copy with a text layer, not the gazette page; not "
+            "compared with the gazette, whose act pages on sluzbenilist.ba start about 2009. The enacting clause above "
+            "the title and the signature are left out. Not a consolidated text: no amending act was found.",
+            "The text layer is in the Latin YU font (yu_font.decode) and draws bold titles four times, a quarter of a point "
+            "apart; yu_font.overprinted_lines reads each glyph once. The paragraphs were checked against the copy's line "
+            "spacing: čl. 52 st. 1 is one paragraph of two sentences, the second on a line of its own but with no space above.",
+            "The act lists of Službeni glasnik BiH 2005–2026 (gazette_toc.py, --match 'UPRAVI ZA INDIREKTNO' --match "
+            "'UPRAVI ZA NEIZRAVNO', read 2026-12-24) show the law in 89/05 and no act amending or repealing it. Issues whose "
+            "act list is empty and whose PDF was not conclusive were not opened (the command lists them); the other acts "
+            "it lists are bylaws and decisions that name the Authority.",
+            "The Croatian edition of the same folder (Zakon o Upravi za neizravno oporezivanje, 89/05) has the same 70 articles, "
+            "paragraphs and points; it prints čl. 40 without the '(1)' of the Bosnian text.",
+            "Kept as published: čl. 33 st. 6 labels its first point '(a)' and the others 'b)' to 'f)'; 'infomaciju' (čl. 36), "
+            "'indirektih' (čl. 22), 'ovlašetnim slušbenim' (čl. 29), 'zasposleni' and 'predalaže' (čl. 52), 'sručni' (čl. 53), "
+            "'diciplinskoj' (čl. 57), 'krvičnom' (čl. 63), 'nezadovaljavajućih' (čl. 50); the points skip q, w, x and y, and "
+            "čl. 58 st. 3 cites 'stava (1)' for the serious breaches that st. 2 lists.",
         ],
     },
     "state-system": {
@@ -1109,6 +1148,8 @@ def build(key: str, offline: bool) -> None:
         (folder / "raw" / raw_name(name, content_type, raw)).write_bytes(raw)
     if act.get("reader") == "fbih_register":   # the Government of FBiH's old register pages (windows-1250 HTML)
         lines = fbih_register.text_lines(raw)
+    elif act.get("reader") == "yu_overprint":   # a typeset copy in the YU font with overprinted bold (MH-1512)
+        lines = yu_font.overprinted_lines(raw)
     else:
         lines = lines_of(raw, name, content_type)
     lines, notes = prepare(lines, translate=act.get("translate"), replace=act["replace"], join=act["join"])

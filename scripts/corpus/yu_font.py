@@ -182,6 +182,39 @@ def gazette_lines(raw: bytes) -> list[str]:
     return [text for text, _ in gazette_paragraphs(raw)]
 
 
+def drop_overprint(pieces: list, tolerance: float = 0.5) -> list:
+    """Glyphs drawn again at (almost) the same place, as Windows printer drivers fake bold type (four passes, a
+    quarter of a point apart), kept once: without this a bold title is read four times."""
+    seen: dict[tuple[str, int, int], list] = {}
+    out = []
+    for piece in pieces:
+        cx, cy = round(piece.x0), round(piece.y)
+        near = (p for dx in (-1, 0, 1) for dy in (-1, 0, 1) for p in seen.get((piece.text, cx + dx, cy + dy), ()))
+        if any(abs(p.x0 - piece.x0) <= tolerance and abs(p.y - piece.y) <= tolerance for p in near):
+            continue
+        seen.setdefault((piece.text, cx, cy), []).append(piece)
+        out.append(piece)
+    return out
+
+
+def overprinted_lines(raw: bytes) -> list[str]:
+    """The paragraphs of a typeset copy in the Latin YU font whose bold type is overprinted (UIO copy of the Zakon o
+    Upravi za indirektno oporezivanje, MH-1512): one column, paragraphs told apart by pdf_text's layout step."""
+    import io  # noqa: PLC0415
+    from fetch_act import ARTICLE  # noqa: PLC0415
+    from pdf_text import PageReader, drop_footnotes, drop_running, pypdf, to_lines  # noqa: PLC0415
+    from pdf_text import paragraphs as layout_paragraphs  # noqa: PLC0415
+    reader = pypdf.PdfReader(io.BytesIO(raw))
+    interpreter = PageReader(reader)
+    pages = []
+    for page in reader.pages:
+        lines = to_lines(drop_overprint(interpreter.page(page)))
+        for line in lines:
+            line.text = decode(line.text)
+        pages.append((float(page.mediabox.bottom), float(page.mediabox.top), lines))
+    return layout_paragraphs(drop_footnotes(drop_running(pages, ARTICLE)), ARTICLE)
+
+
 def main() -> int:
     import argparse
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
