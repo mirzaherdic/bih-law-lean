@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1147 · BIH-0830, BIH-0831, BIH-0832 and BIH-0833 (framework higher education law against the Kanton Sarajevo law) certified after an independent cross-check
 - 2026-12-24 · MH-1146 · Cross-check: BIH-0828 and BIH-0829 (Kanton Sarajevo school law) certified after an independent second formalization
 - 2026-12-24 · MH-1145 · Cross-check: BIH-0823, 0824, 0825, 0826 (Kanton Sarajevo school law 27/24 against the framework law 18/03) certified; second formalizations written blind and committed first, then completed after the comparison
 - 2026-12-24 · MH-1454 · Extracted the norms of the FBiH electricity law (60/23): 924 norms on all 174 articles, every paragraph and item read; first energy conventions (corpus/conventions/energy-and-communal-services.md); leads for MH-1457
