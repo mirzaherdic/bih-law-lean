@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1703",
+  "title": "Change of a minor's name where the parents live apart and the other parent does not pay maintenance or cannot be reached: the parent the child lives with decides alone, without the other's consent (FBiH Porodični zakon čl. 142 st. 1) vs only with the other parent's consent or a decision of the guardianship authority (FBiH Zakon o ličnom imenu čl. 13 st. 2–4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Porodični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05, 41/05, 31/14, 32/19",
+      "article": "čl. 142 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+      "quote": "U slučaju kada je drugi roditelj spriječen da se stara o djetetu, ili je nepoznatog boravišta, ili ne izvršava obavezu izdržavanja, ili je nedostupan, roditelj sa kojim dijete živi samostalno odlučuje o zaštiti osobnih, imovinskih i drugih interesa djeteta i nije potrebna saglasnost drugog roditelja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ličnom imenu",
+      "gazette": "Službene novine Federacije BiH 7/12",
+      "article": "čl. 13 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html",
+      "quote": "Lično ime maloljetnog djeteta čiji roditelji ne žive u braku promijenit će se na zahtjev jednog od roditelja, uz saglasnost drugog roditelja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ličnom imenu",
+      "gazette": "Službene novine Federacije BiH 7/12",
+      "article": "čl. 13 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html",
+      "quote": "Saglasnost iz stava 2. ovoga člana nije potrebna kada prebivalište drugog roditelja nije poznato ili kada mu je oduzeta poslovna sposobnost ili roditeljsko staranje."
+    }
+  ],
+  "explanation": "Divorced parents; the child, aged 6, lives with one of them. The other parent's address is known, but that parent pays no maintenance and does not consent to a new surname for the child. Under the Family Law the parent the child lives with decides alone on the child's personal interests and the other's consent is not needed. Under the names law the consent is needed: st. 4 lifts it only for an unknown residence and for a parent without legal capacity or parental care, and st. 3 sends a refusal to the guardianship authority. Doubts: (1) the names law is the later one (7/12 after 35/05) and is special for names, which would settle the pair for čl. 13; the Family Law is the narrower one for the case, a parent who lives apart and defaults, and neither law names the other here (the names law čl. 7 cites the Family Law only for adoption); (2) 'zaštiti osobnih … interesa djeteta' may not reach a change of name. Correction 41/05 of the Family Law was not read. Text: the corpus text of the laws; paragraphs of the names law are counted by position. Found in MH-1251 (documentation/leads/mh-1251-fbih-family-law-names.md).",
+  "found_in": "MH-1251",
+  "found_at": "2026-12-24"
+}

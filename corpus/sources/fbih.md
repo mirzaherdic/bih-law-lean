@@ -1193,7 +1193,7 @@ Second search, after MH-1092; on 2026-12-23. It updates the row of the Pravilnik
 
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
-| fbih | Presuda Ustavnog suda FBiH U-22/16 (6. 3. 2019): notarial-form provisions of the Zakon o stvarnim pravima, Zakon o nasljeđivanju, Zakon o zemljišnim knjigama and Zakon o registraciji poslovnih subjekata (and čl. 258 st. 2 of the Obiteljski zakon, not in the corpus) not in conformity with the FBiH Constitution; applicable for at most six months more | 32/19 (15. 5. 2019) | ustavnisudfbih.ba, `hr/open_page_nw.php?l=hr&pid=592`; the site often does not answer, read in the Internet Archive's copy | **Applied**: the provisions are removed; operative part in each act's `amending_acts.jsonl` |
+| fbih | Presuda Ustavnog suda FBiH U-22/16 (6. 3. 2019): notarial-form provisions of the Zakon o stvarnim pravima, Zakon o nasljeđivanju, Zakon o zemljišnim knjigama and Zakon o registraciji poslovnih subjekata (and čl. 258 st. 2 of the Porodični / Obiteljski zakon, ingested in MH-1251) not in conformity with the FBiH Constitution; applicable for at most six months more | 32/19 (15. 5. 2019) | ustavnisudfbih.ba, `hr/open_page_nw.php?l=hr&pid=592`; the site often does not answer, read in the Internet Archive's copy | **Applied**: the provisions are removed; operative part in each act's `amending_acts.jsonl` |
 | fbih | Government bills to carry out U-22/16 (2019; January 2026) | — | parlamentfbih.gov.ba, `Materijali u proceduri_2019/`; fbihvlada.gov.ba, `uploads/documents/` (addresses in the acts' `meta.json`) | Not a source of text: bills, not adopted; they quote the judgment's provisions |
 
 The older rows of these four laws, above, list the gazette numbers before the judgment. The act lists print a judgment of
@@ -1220,3 +1220,20 @@ this court as 'PRESUDU' without the law's name; the judgments not matched yet: M
 - **Bills, not adopted**: a draft of 2019 (`https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2019/zakon%20o%20gradjevinskom%20zemljistu%20-%20nacrt%20-%20bos.pdf`; its
   explanation says U-64/17 found the fee for use, the 'trajna renta', contrary to the Constitution) and a proposal of 2021
   (`…/Materijali%20u%20proceduri_2021/Prijedlog-zakona-grad-zemljiste-Federacije-BiH-bos.pdf`).
+
+## FBiH family law (MH-1251)
+
+`corpus/fbih/porodicni-zakon-federacije-bosne-i-hercegovine`, built by `scripts/corpus/fbih_family.py`. Read on 2026-12-24.
+
+| Text | Where | Use |
+|---|---|---|
+| 35/05 (20. 6. 2005), Bosnian | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf` (PDF with a text layer; Croatian `25hrv.pdf`) | The text; a copy, not a gazette page |
+| 31/14 (23. 4. 2014) | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/10.html` (Croatian `10h.html`) | Applied: čl. 43 deleted, čl. 45 st. 1 rewritten |
+| 32/19 (15. 5. 2019), judgment U-22/16 | `https://www.ustavnisudfbih.ba/hr/open_page_nw.php?l=hr&pid=592`; the site did not answer, the Internet Archive's copy was read | Applied: čl. 258 st. 2 removed |
+| 41/05 (13. 7. 2005), 'Ispravka' of the Bosnian text | the act list only; its text is behind the gazette's subscription | **Not read, not applied**; it may be 'početka primjene' in čl. 387 (`meta.json`) |
+| Unofficial consolidated texts | Federal Administration for Inspection Affairs, `https://fuzip.gov.ba/wp-content/uploads/2022/10/Porodicni_zakon_fbih_sl_novine_fbih_br_35_05_32_19-2.pdf`; the judiciary's portal, `portalfo2.pravosudje.ba/vstvfo-api/vijest/download/162209` | Compared (`fbih_family.py --compare`), not used |
+
+- **Amendments**: no other in the act lists 2005–2026 (`gazette_toc.py --gazette fbih`; issues 2012/072, 2018/090, 2019/059, 061, 2022/004,
+  005 not conclusive). Bills of 2019, 2020, 2024 and March 2026 exist; no list shows an act adopting one.
+- **Not ingested**: the bylaws the law calls for (rulebooks on mediation, the adoption register, guardianship records), the separate FBiH law
+  on protection from violence in the family (čl. 382), and the Family Laws of Republika Srpska and Brčko District.

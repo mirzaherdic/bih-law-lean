@@ -1,0 +1,41 @@
+{
+  "title": "Porodični zakon Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/10.html",
+    "https://fuzip.gov.ba/wp-content/uploads/2022/10/Porodicni_zakon_fbih_sl_novine_fbih_br_35_05_32_19-2.pdf",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25hrv.pdf",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/10h.html",
+    "https://www.ustavnisudfbih.ba/hr/open_page_nw.php?l=hr&pid=592"
+  ],
+  "fetched_at": "2026-12-24T00:52:51Z",
+  "consolidated": false,
+  "articles": 388,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 35/05 (20. 6. 2005), in force on the eighth day after publication and applied from the end of six months after that (čl. 388).",
+    "Text: the Bosnian PDF of the Government of FBiH's old register of laws, its copy of the law as published, not a gazette page. Consolidated here (amend.py, scripts/corpus/amendments/fbih-porodicni-zakon-federacije-bosne-i-hercegovine.json): the amending law 31/14 and the judgment U-22/16 (32/19). No official consolidated text was found.",
+    "Correction 41/05 (13. 7. 2005, 'Ispravka Porodičnog zakona … (objavljenog na bosanskom jeziku)'): NOT applied, because its text was not read (the gazette needs a subscription) and copies differ. The Federal Administration for Inspection Affairs' consolidated text, which lists '41/2005 – ispr.', prints čl. 387 'Danom početka primjene ovog Zakona prestaje primjena …' where the register (Bosnian and Croatian) prints 'Danom stupanja na snagu'; it is the only difference of substance from the register that 31/14 and the judgment do not explain, so it may be the correction. The unofficial consolidated text on the judiciary's portal (portalfo2.pravosudje.ba, vijest/download/162209), which cites 41/05 too, keeps 'Danom stupanja na snagu'. The register's words are kept. The two readings differ only for the six months of 2005 before the law applied.",
+    "Amending law 31/14 (23. 4. 2014), in force on the day after publication: deletes čl. 43 (the husband's bar on suing for divorce; meta.json 'repealed') and rewrites čl. 45 st. 1.",
+    "Judgment of the Constitutional Court of FBiH U-22/16 of 6. 3. 2019 (32/19, 15. 5. 2019), operative part 5: čl. 258 st. 2 (the marriage contract must be notarially processed) is not in conformity with the FBiH Constitution, čl. 238 is; st. 2 could be applied for at most six months from publication (part 7). It is removed here; čl. 258 keeps the number (1). Bills to replace it are known (2019, 2020, 2024, 18. 3. 2026); the act lists show no act adopting one.",
+    "Compared (--compare) word by word with the inspectorate's consolidated text: besides čl. 387 and the changes above only spelling differs ('dejstvo'/'djejstvo', 'srodnika'/'sronika', 'ovlašćenom'/'ovlaštenom' in čl. 45 st. 1).",
+    "Act lists of Službene novine FBiH 2005-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-24, MH-1251): 35/05, 41/05 and 31/14 and no other amending or new family law. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004 and 005 were not conclusive. Judgments are listed without the law's name (MH-1152).",
+    "Kept as published: 'parnter' (čl. 230), 'predlagalač' (čl. 339), 'obavijesti' for 'obavijestiti' (čl. 270), 'materinstva' in čl. 74, which is on the man who considers himself the father (čl. 76 st. 2 has his action for paternity with another time limit), 'na način iz st. 1., 2. i 3. ovog člana' in čl. 90 st. 3, '4)' in čl. 330, čl. 342 'roditeljsko pravo', čl. 383 st. 1 item 'lj)' printed in the line of l), and čl. 293, which cites čl. 47 for the conditions of a consensual divorce that čl. 44 sets.",
+    "Lines the PDF breaks inside a paragraph joined: 'odmah dostaviti primjerak zapi'; '10. godine života djeteta.'; 'utvrđuje da li su ispunjeni uv'; '3. ovog člana.'; 'pokreće se i vodi po službenoj'; 'rukovodit će se prvenstveno'; 'kako će postupiti i određuje r'; 'Ukoliko staratelj ne naknadi u'. The item lj) of čl. 383 st. 1, printed in the line of l), is a line of its own.",
+    "Letter-spaced division titles ('B R A K') are written without the spaces, and '4)' of čl. 330 as '(4)'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-porodicni-zakon-federacije-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 31/14 čl. 1: repeal čl. 43; 31/14 čl. 2: replace_paragraph čl. 45; 32/19 (Ustavni sud FBiH U-22/16): delete_paragraph čl. 258."
+  ],
+  "published": {
+    "issue": "35/05",
+    "date": "2005-06-20",
+    "source": "act list of Službene novine FBiH 35/05 on sluzbenilist.ba (gazette_toc.py, MH-1251)"
+  },
+  "repealed": {
+    "čl. 43": {
+      "by": "31/14 čl. 1",
+      "footnote": "U Porodičnom zakonu Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 35/05 i 41/05), član 43. briše se."
+    }
+  }
+}

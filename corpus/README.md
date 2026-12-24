@@ -374,6 +374,7 @@ file is in exactly one place.
 | Residence (MH-878, the state Zakon o prebivalištu i boravištu) uses… | `conventions/border-and-residence.md` |
 | Classified information (MH-899, the state Zakon o zaštiti tajnih podataka) uses… | `conventions/internal-affairs.md` |
 | Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) uses these… | `conventions/misdemeanours.md` |
+| Family law (MH-1251, the FBiH Porodični zakon)… | `conventions/family.md` |
 | The Izborni zakon BiH numbers its articles per chapter and is cited so… | `notes/state.md` |
 | The state Zakon o ministarstvima i drugim organima uprave BiH (MH-479,… | `notes/state.md` |
 | The state Zakon o osnovama sigurnosti saobraćaja na putevima u BiH (MH-870) | `notes/state.md` |
@@ -400,6 +401,7 @@ file is in exactly one place.
 | FBiH Zakon o policijskim službenicima (MH-977) | `notes/fbih.md` |
 | The FBiH Zakon o porezu na dohodak čl. 27 st. 7 cites st. (5) as 7/13… | `notes/fbih.md` |
 | The replaced decisions named in the final articles (e.g. FBiH 44/19, 3… | `notes/fbih.md` |
+| The FBiH Porodični zakon (MH-1251) | `notes/fbih.md` |
 | The FBiH Zakon o ličnom imenu (MH-870) | `notes/fbih.md` |
 | The FBiH decrees on the building site and on technical properties of buildings (MH-912)… | `notes/fbih.md` |
 | The FBiH Zakon o matičnim knjigama (MH-890) | `notes/fbih.md` |

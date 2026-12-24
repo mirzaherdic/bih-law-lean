@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **779** · Rejected: **320**
+Certified: **352** (cross-checked: **352**) · Candidates: **780** · Rejected: **320**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -14116,6 +14116,19 @@ A person asks the cantonal ministry for a new surname and encloses no birth cert
   > Uz zahtjev za promjenu ličnog imena prilaže se: … Izvod iz matične knjige rođenih i Uvjerenje o državljanstvu za podnosioca zahtjeva; … izvodi iz matičnih knjiga u kojima je upisana činjenica čija je promjena predmet postupka;
 - **Federation of BiH**, Zakon o matičnim knjigama, čl. 6 st. 3 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
   > Kada organi uprave i drugi organi ili pravna lica rješavaju po zahtjevu građana ili po službenoj dužnosti o određenim pravima i dužnostima građana, a za rješavanje tih zahtjeva potrebne su činjenice ili podaci iz matičnih knjiga, dužni su dokaz o tim činjenicama i podacima pribaviti po službenoj dužnosti od organa uprave općine i grada nadležnog za matične knjige
+
+### BIH-1703 · Change of a minor's name where the parents live apart and the other parent does not pay maintenance or cannot be reached: the parent the child lives with decides alone, without the other's consent (FBiH Porodični zakon čl. 142 st. 1) vs only with the other parent's consent or a decision of the guardianship authority (FBiH Zakon o ličnom imenu čl. 13 st. 2–4)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Divorced parents; the child, aged 6, lives with one of them. The other parent's address is known, but that parent pays no maintenance and does not consent to a new surname for the child. Under the Family Law the parent the child lives with decides alone on the child's personal interests and the other's consent is not needed. Under the names law the consent is needed: st. 4 lifts it only for an unknown residence and for a parent without legal capacity or parental care, and st. 3 sends a refusal to the guardianship authority. Doubts: (1) the names law is the later one (7/12 after 35/05) and is special for names, which would settle the pair for čl. 13; the Family Law is the narrower one for the case, a parent who lives apart and defaults, and neither law names the other here (the names law čl. 7 cites the Family Law only for adoption); (2) 'zaštiti osobnih … interesa djeteta' may not reach a change of name. Correction 41/05 of the Family Law was not read. Text: the corpus text of the laws; paragraphs of the names law are counted by position. Found in MH-1251 (documentation/leads/mh-1251-fbih-family-law-names.md).
+
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 142 st. 1 (Službene novine Federacije BiH 35/05, 41/05, 31/14, 32/19) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > U slučaju kada je drugi roditelj spriječen da se stara o djetetu, ili je nepoznatog boravišta, ili ne izvršava obavezu izdržavanja, ili je nedostupan, roditelj sa kojim dijete živi samostalno odlučuje o zaštiti osobnih, imovinskih i drugih interesa djeteta i nije potrebna saglasnost drugog roditelja.
+- **Federation of BiH**, Zakon o ličnom imenu, čl. 13 st. 2 (Službene novine Federacije BiH 7/12) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html)
+  > Lično ime maloljetnog djeteta čiji roditelji ne žive u braku promijenit će se na zahtjev jednog od roditelja, uz saglasnost drugog roditelja.
+- **Federation of BiH**, Zakon o ličnom imenu, čl. 13 st. 4 (Službene novine Federacije BiH 7/12) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html)
+  > Saglasnost iz stava 2. ovoga člana nije potrebna kada prebivalište drugog roditelja nije poznato ili kada mu je oduzeta poslovna sposobnost ili roditeljsko staranje.
 
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 

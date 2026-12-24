@@ -1,0 +1,205 @@
+{
+ "issue": "MH-1251",
+ "kind": "sweep",
+ "title": "FBiH Family Law: its rules on names of children, spouses and adopted children against the law on personal names and the registers law",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+   "fingerprint": "db66b43227a8fd88927d7ecbba9bf7c470c862b5341d48e8c2bd7c750c1ca11c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-licnom-imenu",
+   "fingerprint": "4798b8b2ee0fb6499da0eecb6e881f0dfe75552ba470f864190208c255112bef",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-maticnim-knjigama",
+   "fingerprint": "5e0a9a9323e0a12a0ee062f685f5a8662de6e8744dbcbaa2315f90f4af42b379",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Family Law čl. 20, 28, 31, 33, 98–123, 133, 141, 142",
+     "names law čl. 6–13"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1251-fbih-family-law-names.md"
+    ],
+    "findings": [
+     "BIH-1703"
+    ],
+    "note": "Every provision on names of the two laws read and compared pair by pair; the dropped pairs and the reason for each are in the leads file."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Family Law čl. 20, 28, 31, 33, 98–123, 133, 141, 142",
+     "registers law čl. 12, 16, 18, 23, 25"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1251-fbih-family-law-names.md"
+    ],
+    "note": "Statements on the surname, the surname after the end of a marriage and the time to report a child's name read against each other."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Family Law čl. 1–388"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1254",
+    "note": "The rest of the Family Law, within itself and against other acts, was not searched."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Family Law čl. 1–388"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1254",
+    "note": "No schedule was written."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Family Law čl. 1–388"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1254",
+    "note": "Age limits and time limits not yet in a schedule."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "names law čl. 7",
+     "Family Law čl. 115, 118"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1251-fbih-family-law-names.md"
+    ],
+    "note": "Read: both references of the names law reach an article that regulates the matter."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Family Law čl. 1–388"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1254",
+    "note": "Only the two references were read."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Family Law čl. 1–388"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1254",
+    "note": "Not searched."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Family Law čl. 1–388"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1254",
+    "note": "definitions.py was not run on the act."
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Family Law čl. 1–388"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1254",
+    "note": "Not searched; three open questions on names are listed as leads."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Family Law čl. 1–388"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1254",
+    "note": "Transitional provisions čl. 384–388 not screened."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Family Law čl. 1–388"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1254",
+    "note": "Not screened."
+   }
+  ]
+ }
+}

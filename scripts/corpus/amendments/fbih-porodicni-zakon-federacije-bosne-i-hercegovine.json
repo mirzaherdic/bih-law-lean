@@ -1,0 +1,5 @@
+[
+  {"op": "repeal", "by": "31/14 čl. 1", "article": "čl. 43", "expect": ["Muž nema pravo na tužbu"]},
+  {"op": "replace_paragraph", "by": "31/14 čl. 2", "article": "čl. 45", "paragraph": 1, "expect": "(1) Prije pokretanja postupka", "text": "(1) Prije pokretanja postupka za razvod braka bračni partner ili oba bračna partnera koji imaju djecu nad kojom ostvaruju roditeljsko staranje, kao i za vrijeme trudnoće žene, dužni su podnijeti zahtjev za posredovanje fizičkom i pravnom licu ovlaštenom za posredovanje."},
+  {"op": "delete_paragraph", "by": "32/19 (Ustavni sud FBiH U-22/16)", "article": "čl. 258", "paragraph": 2, "expect": "(2) Za punovažnost ugovora"}
+]
