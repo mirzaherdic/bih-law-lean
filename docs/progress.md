@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-976 · Tuzlanski kanton police pay law against the FBiH police pay law: proved BIH-1270 (floor of 70% of the average net salary vs cap of 90% of the federal salary, on the widest reading of the federal 'plaća') and BIH-1271 (coefficient of the higher rank on temporary assignment vs that of the rank held); cross-check filed
 - 2026-12-24 · MH-965 · Kanton 10 adult education and research: proved BIH-1249 (on a stated reading), BIH-1251, BIH-1252 (on two stated readings and an open term); BIH-1250 rejected (no collision, as its twins)
 - 2026-12-24 · MH-969 · Tuzlanski kanton research law against the state instructions: BIH-1264 rejected (Lean: čl. 75 adds the criteria to the law's conditions, so they are cumulative); BIH-1265 stays a candidate with its open question named, waiting for the cantonal register rulebook (15/18, 18/22; MH-1265, then MH-1266)
 - 2026-12-24 · MH-872 · BIH-0909, 0910, 0911 (ŽZH police pay law 14/26) left as candidates: the gazette pages with the cited articles (pp. 847–851) are still not found, and nothing is certified on the bill's text
