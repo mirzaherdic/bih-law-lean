@@ -14,6 +14,21 @@ itself and against:
 and writes 'inspektor' without a level, but defines 'inspekcijski organ' as the federal one (čl. 2). If part VII binds only federal inspectors,
 BIH-1503, 1504, 1506–1511 fall. BIH-1502 does not depend on it: čl. 137 st. 2 names the cantonal inspector.
 
+**Settled in MH-1062, for both certify batches (MH-1062, MH-1063): part VII binds the cantonal inspector where an article says 'inspektor' without a level.**
+
+- For: čl. 1 lists the 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' beside the supervision 'iz nadležnosti federalnih organa uprave';
+  čl. 2 tač. 2 defines 'inspektor' without a level; čl. 107 st. 2, inside part VII, pays the money from a sale to the budget of the 'nivoa vlasti
+  (Federacija, kanton) zavisno od nivoa postupajućeg inspektora'; where one level is meant the text says so ('federalni inspektor' in čl. 88, 115,
+  136 st. 1, 137 st. 1; 'kantonalni inspektor' in čl. 137 st. 2).
+- Against: čl. 2 tač. 1 ('inspekcijski organ' is the federal one); čl. 178 st. 3 ended only federal laws' rules; some articles suit only the Federal
+  Administration (čl. 83, 129 st. 6). Čl. 6 st. 1 and 3 say who inspects and who has expert supervision, not which procedure applies.
+- Limits: an article written for federal bodies or offices is not covered by the word 'inspektor' alone. For BIH-1507 check whether a cantonal body has
+  the 'glavni inspektor' of čl. 90 st. 2.
+- In Lean: a `Reading` (both levels; cantonal inspectors only when they apply federal or BiH regulations; federal inspectors only). Choose a witness who
+  applies a federal regulation, so that the conflict holds on the first two, and prove that nothing collides on the third (`Bih1503.lean`).
+
+Outcome of batch 1 (MH-1062): BIH-1502 to 1506 proved, awaiting the cross-check; BIH-1513 rejected (čl. 152 st. 3 yields to its own act).
+
 ## Candidates added (12)
 
 | Id | Provisions (canton vs other) | Kind | Subject |

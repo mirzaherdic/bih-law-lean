@@ -3,7 +3,7 @@
   "title": "What a cantonal inspector's decision in Zapadnohercegovački kanton must say about an appeal: always that it does not suspend execution (Zakon o inspekcijama čl. 142 st. 2 tač. e) vs an appeal suspends execution unless a law provides otherwise (čl. 152 st. 3)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the inspector who writes the decision, and the subject who must know whether to comply at once. Witness: an inspector orders a shop to remedy a minor defect within 20 days; no provision excludes the suspensive effect. Under čl. 152 st. 3 a timely appeal suspends execution; under čl. 142 st. 2 tač. e the operative part must say that it does not. The inspector must write something untrue or leave out a mandatory element. Doubts: (1) tač. e may be meant only for the cases where an appeal does not suspend, as tač. i ('kad žalba ne odlaže') suggests; its text has no such condition; (2) tač. e could itself be the 'drugačije određeno' of čl. 152 st. 3, but then st. 3 would never apply and čl. 141 st. 7 and 141a st. 4, which name the cases without suspension, would be needless. Čl. 142 sets the content and čl. 152 the effect, so neither is special. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke.",
   "found_in": "MH-1036",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "rejected_reason": "Rejected in MH-1062, proved in BihLaw.Findings.Bih1513 (not_genuine). Čl. 142 st. 2 tač. e says what the decision contains, čl. 152 st. 3 what the appeal does; they can clash only if the sentence in the operative part has effect. Read without a condition, tač. e takes the suspensive effect from every decision on measures; then this law itself provides otherwise, and čl. 152 st. 3 yields in its own words, 'ako ovim ili posebnim zakonom nije drugačije određeno' (theorem settled; the same clause as in BIH-0455). Read together with tač. i ('kad žalba ne odlaže izvršenje rješenja'), the sentence belongs only in decisions whose suspensive effect another provision excludes (čl. 141 st. 7, 141a st. 4 and others), and the two rules never govern one appeal (no_collision_whereExcluded). The second reading is the better one, since on the first čl. 152 st. 3 would never apply. If tač. e governs the text alone, writing the sentence where the appeal does suspend would be untrue, a drafting defect, but čl. 152 st. 3 does not say what a decision contains, so the inspector can meet both.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1513",
+    "theorem": "BihLaw.Findings.Bih1513.not_genuine"
+  }
 }

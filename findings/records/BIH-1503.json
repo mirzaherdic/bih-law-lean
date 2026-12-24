@@ -1,7 +1,7 @@
 {
   "id": "BIH-1503",
-  "title": "Inspected person's remarks on the inspection record in Zapadnohercegovački kanton: three days, after which there are deemed to be none (Zakon o inspekcijama čl. 129 st. 2, 5; čl. 116 st. 2) vs five days (FBiH Zakon o inspekcijama čl. 112 st. 2; čl. 103 st. 2)",
-  "kind": "permission_conflict",
+  "title": "Inspected person's remarks on the inspection record lodged on the fourth or fifth day in Zapadnohercegovački kanton: deemed not made, the period being three days (Zakon o inspekcijama čl. 129 st. 2, 5; čl. 116 st. 2) vs in time and to be considered, the period being five days (FBiH Zakon o inspekcijama čl. 112 st. 2; čl. 114 st. 2; čl. 103 st. 2)",
+  "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
   "severity": "medium",
@@ -57,11 +57,24 @@
       "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
       "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 114 st. 2",
+      "quote": "Inspektor će razmotriti primjedbe na zapisnik o izvršenom inspekcijskom nadzoru i, prema potrebi, upotpuniti inspekcijske radnje na koje se primjedbe odnose."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
       "article": "čl. 1",
       "quote": "Ovim zakonom uređuje se vršenje inspekcijskog nadzora iz nadležnosti federalnih organa uprave, inspekcijski poslovi federalnih inspekcija i njihov djelokrug, jedinstveni postupak inspekcijskog nadzora u Federaciji BiH"
     }
   ],
-  "explanation": "Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the inspected person, and the inspector who must take or disregard the remarks. Witness: a shop's responsible person is absent, the record reaches them on Monday and they send remarks on Friday, the fourth day. Under the federal law the remarks are in time; under the cantonal law there are deemed to be none. Main doubt, scope: the federal law regulates 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' (čl. 1) and its part VII speaks of 'inspektor' without a level, but čl. 2 tač. 1 defines 'inspekcijski organ' as the federal one, and čl. 178 st. 3 ended only the federal laws' rules on this procedure. If part VII binds only federal inspectors, there is no clash. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 of the cantonal law gives it precedence only over other cantonal rules. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.",
+  "explanation": "Formalized and proved in MH-1062 (genuine: cantonal against federal law, unsettled_of_order_ne); awaits the cross-check. Addressee: the inspector who receives the remarks, and the inspected person. Witness: two cantonal inspectors of different fields inspect a company together, one of them under a federal law, and finish their separate records in the office; the company receives that record on Monday and sends remarks on Friday, the fourth day. Under cantonal čl. 129 st. 5 there are deemed to be no remarks, and the inspector must write that in the record; under federal čl. 112 st. 2 they are in time, and čl. 114 st. 2 has the inspector consider them. Recorded as a permission conflict; formalized as two duties on what the inspector does with the remarks, so the kind was changed. Reference: federal čl. 112 st. 2 cites čl. 110 st. 2 and 3, while the matching case (record finished in the office, copy handed over) stands in čl. 111 st. 2 and 3; the witness meets both, so the result does not rest on correcting it. The same periods stand in the twin rules on an absent responsible person (cantonal čl. 116 st. 2, federal čl. 103 st. 2). Remarks within three days meet both (no_collision_three_days). Reading (settled in MH-1062 for all MH-1036 pairs, documentation/leads/mh-1036-zzh-inspections.md): part VII of the federal law binds the cantonal inspector where it says 'inspektor' without a level. Čl. 1 sets 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' beside the supervision of the federal bodies; čl. 2 tač. 2 defines 'inspektor' without a level; čl. 107 st. 2, inside part VII, pays money to the budget of the 'nivoa vlasti (Federacija, kanton) zavisno od nivoa postupajućeg inspektora'; where one level is meant the law says 'federalni' or 'kantonalni' inspektor (čl. 136 st. 1, 137). Against it: čl. 2 tač. 1 defines 'inspekcijski organ' as the federal one, and čl. 178 st. 3 ended only federal laws' rules on the procedure. The witness applies a federal regulation, so the result also holds if part VII binds cantonal inspectors only then (conflict_narrow). If it binds federal inspectors only, nothing collides (no_collision_federal_only), and a cross-check that takes that reading should not certify. Priority: two legal orders and neither provision yields (unsettled_of_order_ne); čl. 188 gives the cantonal law precedence only over other cantonal rules. Found in MH-1036. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke (4/09 with 12/25 applied); corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.",
   "found_in": "MH-1036",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1503",
+    "theorem": "BihLaw.Findings.Bih1503.conflict"
+  }
 }
