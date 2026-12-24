@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1106 · Cross-check: BIH-0685 (TK police leave at exactly five years, 24 vs 26 days) and BIH-0687 (firearm against a fleeing vessel vs the ban on firearms only to prevent escape) certified; both blind formalizations agree on the conditions.
 - 2026-12-24 · MH-1105 · Cross-check: BIH-0697, BIH-0698, BIH-0699, BIH-0700 certified (second formalizations prove all four; differences recorded in the explanations).
 - 2026-12-24 · MH-1100 · 46 threshold groups of 18 Republika Srpska acts printed in Cyrillic: 12 schedules searched, the other groups recorded with their reason; no new candidate (BIH-0302 and BIH-0535 found again); the rest filed as MH-1446
 - 2026-12-24 · MH-1103 · Cross-check: BIH-0658, 0659, 0661, 0671, 0673 (Tuzlanski kanton school laws against the framework laws) certified; five blind second formalizations, differences in the explanations
