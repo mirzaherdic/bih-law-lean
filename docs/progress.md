@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1027 · Kanton Sarajevo police pay against the FBiH police pay law: BIH-1410 (0,6% vs 0,5% a year) proved on the open term 'usklađen' (FBiH čl. 31 st. 1), as its twin BIH-1310; BIH-1411 rejected, the KS law is only silent on the 70% floor (no collision proved); cross-check filed
 - 2026-12-24 · MH-1018 · Tuzlanski kanton civil service law: BIH-1404 proved (awaits its cross-check), BIH-1400 and BIH-1403 rejected in Lean, BIH-1401 and BIH-1402 left candidates with BIH-0381 and BIH-0396
 - 2026-12-24 · MH-1019 · FBiH police officials law (27/05 … 13/18) searched within itself and against the police pay, interior, labour and civil service laws: BIH-1829 to 1834 added.
 - 2026-12-24 · MH-1326 · HNK Constitution (2/98 with Amendments I-XVIII, 251 norms) and Government law (3/07, 5/09, 62 norms) ingested; BIH-1392 stays a candidate: neither act authorises the decree; candidate search filed (MH-1329).

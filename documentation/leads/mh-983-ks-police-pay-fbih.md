@@ -60,7 +60,8 @@ read 23 December 2026; most issues of May to December 2014 and a few others list
 39/08, and a new one of the same title, 10/09. They also name agreements on the base for 2018 (7/18), 2019 (48/18) and 2022 (4/22). None is in `corpus/`; only the
 titles were read. The comparison of its numbers with federal čl. 9 and 33 is MH-1028.
 
-Certify batch: MH-1027.
+Certify batch: MH-1027. BIH-1410 is proved on the open term 'usklađen', as BIH-1310. BIH-1411 is rejected: čl. 86 a is silent on a floor, and ZPS čl. 92–93 let the federal
+one in.
 
 ## MH-1028: the decree was not found; a collective agreement had the numbers
 
