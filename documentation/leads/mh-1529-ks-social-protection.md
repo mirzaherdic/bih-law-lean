@@ -14,8 +14,7 @@ dječiji dodataka'; čl. 164 leaves to the Government the amount of the subsidy,
   right without such a bar; it has one only for the permanent allowance (čl. 22), in the same words. Counter-reading: 'druge kriterije' in čl. 164 covers it, and čl. 162 says 'mogu ostvariti'.
 - **Child allowance as a condition.** Law čl. 163 asks that the *criteria* for the 'dječiji dodatak' be met; Decree čl. 6 st. (2) (46/22) asks that the right to 'dodatak na djecu' or 'dječiji dodatak' has been
   *obtained* ('ostvareno'). A child that meets the criteria but never applied falls between them. The Decree also accepts the canton's 'dodatak na djecu' (čl. 136, no income test), which čl. 163 does not name.
-- **What criteria čl. 163 now means.** 40/22 repealed čl. 133 to 135; the 'dječiji dodatak' is now the federal right of 52/22 (čl. 132 st. 1), so čl. 160 st. 2 and čl. 163 refer to its conditions. That law
-  is not in the corpus; its own income limit may be lower than 35 % and make the limit of čl. 163 empty.
+- **What criteria čl. 163 now means: settled in MH-1537**, "The federal law 52/22 against the Law" below. The 35 % is not made empty; the federal law adds other criteria.
 - **Average pay: no divergence.** Decree čl. 6 st. (2) refers to the Law, čl. 13 st. 1 (average net pay in the canton in the previous year times the Government's coefficient). Same 35 %.
 - **Amounts: within čl. 164.** 100 % for čl. 162 st. 2, 50 % for čl. 163, 30 % for families with two or more children there (Decree čl. 7, no income limit). The added groups of Decree čl. 5 i), j), k) are
   wider than čl. 162. Decree čl. 5 a) to h) repeats the Law's list; b) names 'osoba sa invaliditetom iz Zakona o osnovama', as the Law does.
@@ -66,6 +65,31 @@ Not checked as conflicts either. The search of the law within itself is MH-1563,
 - **čl. 98 st. 4 and 5** repeat rules of the federal law on children in criminal proceedings (three years, review every three months, age 23): compare with 7/14.
 - **čl. 178 and 180** refer to the numbering of 16/02 ('iz člana 168. tog zakona'), not of the consolidated text.
 
+## The federal law 52/22 against the Law (settled in MH-1537)
+
+Read with 58/24 (`corpus/fbih/zakon-o-materijalnoj-podrsci-porodicama-s-djecom`). Still leads, not findings.
+
+- **Income limit.** Federal čl. 13 st. 1 a): at most 40 % of the lowest pay ('najniža plata') per *family* member; 'ukupni mjesečni prihodi' by čl. 5. Cantonal čl. 163 and Decree čl. 6 st. (2): at most 35 %
+  of the average pay per *household* member. The bases differ: the federal limit is the lower one whenever the lowest pay is under 87,5 % of the average pay of čl. 13 (35 / 40). Neither
+  amount is in the corpus, so which limit is lower is not stated here. Čl. 163 has its own limit and asks only for the 'ostale kriterije' (the *other* criteria) of the
+  allowance, so in the plain reading the federal income limit does not come in and the 35 % keeps its meaning.
+- **The Decree is stricter (strong lead for MH-1531).** Čl. 6 st. (2) wants the allowance itself obtained, so by the federal route the child must be under *both* limits. Where the federal limit is the lower, a child of employed
+  parents between the two meets čl. 163 and not the Decree, unless it has the canton's 'dodatak na djecu' (čl. 136, no income test: e.g. three or more children, a parent or child with 90 % disability).
+- **The 'other criteria' of čl. 163.** No family member with a registered independent activity that earned income in the last year (čl. 13 st. 1 b); child not in a foster family or institution for more than 30 days at budget
+  cost (c); over 16, no marriage or child (irrelevant here); citizenship or approved stay (čl. 9). So the bar on a craft has a basis in the Law for the 50 % subsidy, narrower than Decree čl. 8 (income in the last
+  year; not company owners), and none for the 100 % groups of čl. 162. Čl. 163 with b) also seems to exclude a parent who is employed in the family's own craft.
+- **Definition of family: no conflict, two units.** Čl. 132 st. 5 takes the federal definition, for the 'dodatak na djecu' only. Since 58/24 it is children with parents or adoptive parents, or with relatives
+  bound to maintain them; before it, relatives in one common household. Čl. 163 and the Decree still count 'član domaćinstva', which the federal law no longer defines (58/24 čl. 1), nor
+  does the Law say what it means here. The same child can have a different income per member under each.
+- **Time limits: no conflict.** The 60 days from birth and the later start 'od prvog dana u mjesecu' (čl. 167) are the same as federal čl. 20 st. 2 and 3; twelve months (federal čl. 20 st. 4) and a year (čl. 156 st. 3)
+  too, and 15 days for reporting a change (čl. 13a; federal čl. 25, 26). Čl. 144 st. 1 starts the canton's own rights on the first day of the *next* month, the federal allowance runs from the day of the application (čl. 15 st. 1): different rights. The yearly proof
+  of students (čl. 141 st. 4) concerns the canton's right, while for the federal one the authority itself checks (čl. 15 st. 3, since 58/24).
+- **Čl. 141 rests on conditions it cannot meet literally.** It asks for the federal conditions, which are for a child under 18 (federal čl. 4 a, 12 st. 1), for students to 27. Read: the other conditions.
+- **Residence.** The canton's year of residence (čl. 7, 132) limits only its additional rights; federal čl. 9 asks for residence in the Federation and has no minimum time. Consistent under federal čl. 10 st. 3.
+- **Stillborn or dead child.** Federal čl. 21 b) ends the aid with the child's death; čl. 159 gives the canton's 'dodatna pomoć' for 45 days more: an additional right, no conflict.
+- **First instance.** Federal čl. 22 gives both federal rights to the centre for social work or the municipal service; čl. 131 gives 'prava u oblasti zaštite porodice sa djecom' to the municipal mayor. Read for the canton's own rights it is
+  consistent; whether čl. 131 also covers the federal rights is a question for the candidate stage.
+
 ## Not ingested
 
-The federal laws the Law rests on (Zakon o osnovama socijalne zaštite … 36/99 with amendments; Zakon o materijalnoj podršci porodicama s djecom 52/22; filed as MH-1536 and MH-1537) and the Minister's yearly instructions with the amounts (to 20/26).
+The Minister's yearly instructions with the amounts (to 20/26).

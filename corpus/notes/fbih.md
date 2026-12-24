@@ -354,3 +354,17 @@ Acts: `fbih/zakon-o-federalnim-upravnim-pristojbama-i-tarifi-federalnih-upravnih
 - Items 1 to 11 of čl. 7 and 1 to 25 of čl. 8 are one norm each, all items in its action. Penalties: čl. 17a refers to čl. 80–94 of the Zakon o Poreznoj upravi and sets no fine.
 - **Leads, not findings**: čl. 12 st. 1 (since 43/13: five years after the end of the year) against st. 4 (in any case five years from the day the obligation arose), so that st. 4 as a rule ends first;
   čl. 13 st. 1 and čl. 14 st. 2 say the same; čl. 7 "tar. br. 1-6" or "16" is a question of the source (`meta.json`).
+
+## Zakon o materijalnoj podršci porodicama s djecom (MH-1537)
+
+Acts: `fbih/zakon-o-materijalnoj-podrsci-porodicama-s-djecom`
+
+- **Text.** 52/22 with 58/24. The amending law changed the unit that counts: 'porodica' (children and their parents or adoptive parents, or relatives bound to
+  maintain them) in place of 'zajedničko domaćinstvo', which the Law no longer defines. 58/24 čl. 9 (pending requests, earlier decisions) is only in `meta.json`.
+- **Addressees.** `first-instance authority`, `centre for social work or municipal social protection service` where the Law names it, `Federal Ministry of Labour and
+  Social Policy (Ministarstvo)`, `cantonal ministry competent for social and child protection`, `legal representative of the child (zakonski zastupnik djeteta)`,
+  `beneficiary of the aid for an unemployed new mother (…)`, `federal and cantonal inspectors of social and child protection`, `Coordination body (…)`.
+- **Conditions of the child allowance** (čl. 13 st. 1): one `permission` listing them all and a `definition` per item. Grounds on which a right ends (čl. 16, 21) are one
+  `definition` per item. Fined acts (čl. 43, 44) are `prohibition` with the fine.
+- **Value keys**: `percent` / `percent_max` (of the lowest pay in the Federation, 'najniža plata'), `divisor`, `count_items`, `applies_after_months`.
+- **Leads, not findings**: `documentation/leads/mh-1537-family-support.md`.

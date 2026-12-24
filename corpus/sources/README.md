@@ -187,6 +187,7 @@ Every section of the source records in this directory and the files that hold it
 | Kanton Sarajevo: paying for places in kindergartens (MH-1520) | `canton-sarajevo` |
 | Kanton Sarajevo: social protection law (MH-1529) | `canton-sarajevo` |
 | The law on the basics of social protection, civilian victims of war and families with children (MH-1536) | `fbih--health-and-pensions` |
+| Material support to families with children (MH-1537) | `fbih` |
 | FBiH law on the unified system of registration, control and collection of contributions (MH-1542) | `fbih--finance` |
 | The law on the protection of civilian victims of war (MH-1546) | `fbih--health-and-pensions` |
 | Material support of persons with disabilities (MH-1547) | `fbih--social-protection` |

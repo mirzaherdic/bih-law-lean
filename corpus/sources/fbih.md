@@ -283,3 +283,14 @@ Recipe: `scripts/corpus/administrative_fees.py --act fbih`; URLs and text fixes 
 | U-27/18 Zenica (40/19), Zakon o matičnim knjigama čl. 72a | the same | **Applied** (`scripts/corpus/fbih_registers.py`) |
 | U-48/17 (56/18), constitutions of the Hercegovačko-neretvanski and Zapadnohercegovački kanton (and of the Posavski, not ingested) | the same, pid=545 | **Applied** (`scripts/corpus/hnk_government_constitution.py`, `attorney_appointments.py`) |
 | Judgments published in Službene novine FBiH, most of 2011–2016 | text for subscribers only (sluzbenilist.ba); act lists print 'PRESUDU' without number or law | **Not read**: `corpus/MAINTENANCE.md`, `documentation/maintenance/mh-1152-not-read.tsv` |
+
+## Material support to families with children (MH-1537)
+
+| Text | Where | Use |
+|---|---|---|
+| Zakon o materijalnoj podršci porodicama s djecom u Federaciji BiH, 52/22 (1. 7. 2022) | the Government's register, `https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-…`, read as `https://web.archive.org/web/20230128225156id_/…`; Croatian text `https://web.archive.org/web/20230401162959id_/https://fbihvlada.gov.ba/hr/29-…` | text of the act; the Croatian one compared by numbers |
+| Zakon o izmjenama i dopunama, 58/24 (26. 7. 2024) | the same, `/bs/13-zakon-o-izmjenama-i-dopunama-…`, read as `https://web.archive.org/web/20250123011350id_/…`; the law as adopted: `https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2024/Zakon_mat_podr%C5%A1ka_bos.pdf` | applied; the two agree word for word |
+| Pravilnik o potrebnoj dokumentaciji za ostvarivanje prava na dječji dodatak, 69/22 (31. 8. 2022) | act list only (sluzbenilist.ba) | **Not ingested**; text not searched for |
+
+`fbihvlada.gov.ba` answered the runner on 2026-12-24 with a page that asks for a browser ('One moment, please...'), for the new and the old register alike. It was not
+worked around: use the Wayback Machine's copies (list them with its CDX API) or the Parliament's folders.

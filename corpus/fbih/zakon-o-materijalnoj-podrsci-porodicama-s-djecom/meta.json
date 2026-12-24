@@ -1,0 +1,33 @@
+{
+  "title": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+  "source_urls": [
+    "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+    "https://web.archive.org/web/20250123011350id_/http://fbihvlada.gov.ba/bs/13-zakon-o-izmjenama-i-dopunama-zakona-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+    "https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+    "https://fbihvlada.gov.ba/bs/13-zakon-o-izmjenama-i-dopunama-zakona-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+    "https://web.archive.org/web/20230401162959id_/https://fbihvlada.gov.ba/hr/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2024/Zakon_mat_podr%C5%A1ka_bos.pdf"
+  ],
+  "fetched_at": "2026-12-24T20:39:36Z",
+  "consolidated": false,
+  "articles": 50,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 52/22 (1. 7. 2022); in force on the eighth day after publication and applied from three months after that (čl. 50).",
+    "Text: the Bosnian page of the Government of FBiH's register of laws, its copy of the law as published, not a gazette page. The site answers the runner only with a page that asks for a browser (2026-12-24), so the page was read from the Wayback Machine (snapshots of 28. 1. 2023 and, for 58/24, 23. 1. 2025). Consolidated here; no official consolidated text was found.",
+    "Compared (MH-1537): the register's Bosnian and Croatian texts of 52/22 have the same 50 articles with the same numbers (paragraphs, cited articles, time limits, percentages, fines) in each; words were not compared. The register's text of 58/24 agrees word for word with the Parliament's PDF of the law as adopted.",
+    "Amending law 58/24 (26. 7. 2024), in force on the eighth day after publication and applied from a month after that (čl. 10): čl. 4, 5, 13 and 15 replaced, čl. 9 st. 3, 12 st. 2, 16 and 24 changed. Its čl. 9 is not in the text: requests filed before it entered into force and not yet decided are decided under it; first-instance decisions made before are aligned with it 'od datuma do kojega je istima priznato pravo'.",
+    "Act lists of Službene novine FBiH 2022-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-24): 52/22 and 58/24, and the Pravilnik o potrebnoj dokumentaciji za ostvarivanje prava na dječji dodatak 69/22 (not ingested); no other amending act. Issues 2022/004 and 005 were not conclusive.",
+    "Kept as published: 'vanbracne' (čl. 4 as first published), 'odrebama' (čl. 39), 'krivičnoa' (čl. 41), and both 'dječji' and 'dječiji dodatak' (the second in čl. 36, 48 and in the articles 58/24 replaced). 58/24 prints the number of čl. 12 st. 2 as '(2 Bez obzira'; it is written '(2)'. Čl. 16 item d) (no proof in the prescribed time) stayed after 58/24 replaced the renewal duty of čl. 15 st. 3 and 4 by a yearly check by the authority; čl. 44 st. 1 speaks of an amount set by a decision of the Government of the Federation 'u skladu s članom 33', which itself sets the amounts.",
+    "Lines the page breaks inside a sentence joined: ' i propisa donesenih na osnovu' + 'njega vrši Federalna uprava za'; 'ečje zaštite u pogledu vođenja' + 'propisanih evidencija i unošen'.",
+    "The register's page runs the paragraphs and list items of čl. 10 to 41 together ('… su:a) Dječji dodatak;b) …'); each is on a line of its own here.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-materijalnoj-podrsci-porodicama-s-djecom.json; every inserted text was found in the amending act's page): 58/24 čl. 1: replace_article čl. 4; 58/24 čl. 2: replace_article čl. 5; 58/24 čl. 3: replace čl. 9; 58/24 čl. 4: replace_paragraph čl. 12; 58/24 čl. 5: replace_article čl. 13; 58/24 čl. 5: set_title čl. 13; 58/24 čl. 6: replace_article čl. 15; 58/24 čl. 6: set_title čl. 15; 58/24 čl. 7: replace čl. 16; 58/24 čl. 8: replace čl. 24."
+  ],
+  "published": {
+    "issue": "52/22",
+    "date": "2022-07-01",
+    "source": "act list of Službene novine FBiH 52/22 on sluzbenilist.ba (gazette_toc.py, MH-1537)"
+  }
+}

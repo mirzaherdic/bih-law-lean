@@ -291,7 +291,7 @@ Gap found in MH-1520. Recipe: `scripts/corpus/ks_social_protection.py` (notes in
 | Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, prečišćeni tekst | 38/14 (25. 9. 2014) | **Ingested**, base text; takes in 16/02, 8/03, 2/06, 21/06, 17/10, 26/12, 15/13, 18/14, 25/14 (not read by themselves) |
 | Amending laws | 38/16 (22. 9. 2016), 44/17 (9. 11. 2017), 28/18 (5. 7. 2018), 52/21 (30. 12. 2021), 40/22 (6. 10. 2022), 13/25 (3. 4. 2025) | **Ingested**, applied (213 edits) |
 | The Minister's yearly instructions with the amounts (čl. 13 st. 3) | to 20/26 | Not ingested; on the same list, page 7 |
-| Federal laws it rests on: Zakon o osnovama socijalne zaštite … (36/99 with amendments); Zakon o materijalnoj podršci porodicama s djecom (52/22) | Službene novine FBiH | **Gap**: filed as MH-1536 and MH-1537 |
+| Federal laws it rests on: Zakon o osnovama socijalne zaštite … (36/99 with amendments); Zakon o materijalnoj podršci porodicama s djecom (52/22) | Službene novine FBiH | **Ingested** in MH-1536 (36/99) and MH-1537 (52/22) |
 
 - **Where.** All seven files on `https://mrsri.ks.gov.ba/propisi` (page 0); URLs and SHA-256 in `meta.json`.
 - **Kinds of file.** 38/14, 44/17, 28/18: YU fonts. 38/16: the same with every code mirrored (0x120 − b). 52/21, 40/22: Type 3 fonts (two bold drawings added to the MH-808 table). 13/25: Unicode.
