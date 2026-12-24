@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1273 · FBiH police pay law (45/10): BIH-1742 (floor of 70% of the average net salary vs cap of 90% of the federal salary for the cantons) proved once, on the open term 'usklađen'; BIH-1744 and 1745 stay candidates, since pp. 847–851 of Narodne novine ŽZH 14/26 are still missing
 - 2026-12-24 · MH-1270 · BIH-1730 (two fines for crossing on an invalid document) and BIH-1733 (third-instance appeal on the personal number) proved once; BIH-1731 rejected (two misdemeanours; if one, the later law prevails), BIH-1734 rejected (čl. 24 st. 2 carries out st. 1), BIH-1735 rejected (transitional čl. 46 is lex specialis)
 - 2026-12-24 · MH-1271 · Certify batch, FBiH law on registers and family law: BIH-1737 (death on a journey at an unknown place) and BIH-1740 (extracts for a marriage) proved, await the cross-check; BIH-1736, 1738, 1739, 1741 rejected with theorems
 - 2026-12-24 · MH-1272 · Cross-check: BIH-1270 (70% floor against the 90% cap on a Tuzlanski police officer's basic salary) and BIH-1271 (coefficient on a temporary higher post) certified; both blind modules prove the same conflicts on the same conditions

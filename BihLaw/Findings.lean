@@ -1843,6 +1843,7 @@ import BihLaw.Findings.Bih1738
 import BihLaw.Findings.Bih1739
 import BihLaw.Findings.Bih1740
 import BihLaw.Findings.Bih1741
+import BihLaw.Findings.Bih1742
 import BihLaw.Findings.Bih2046
 
 /-!
