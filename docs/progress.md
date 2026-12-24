@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1144 · Cross-check: BIH-0819, 0820, 0821 and 0822 certified (Kanton Sarajevo school start, early enrolment, deferral, catchment area vs the framework law on education); for BIH-0821 the collision is proved on both readings of 'osloboditi upisa'
 - 2026-12-24 · MH-1143 · Unknown-investor clause of six cantons' spatial planning laws (appeal period from the posting) vs FBiH ZUP čl. 92, 227 st. 2: BIH-1591 to 1596 proved as GenuineConflict, as in BIH-0818, 0851, 0928; cross-checks filed
 - 2026-12-24 · MH-1142 · Cross-check: BIH-0813 (Zapadnohercegovački kanton building ban without time limit vs two years) and BIH-0815 (temporary montage object up to 20 m² with and without a building permit) certified; first modules corrected ('neophodno' made an open term; čl. 45 and 54 added as exceptions)
 - 2026-12-24 · MH-1139 · Cross-check: BIH-0794 (ŽZH points split), BIH-0796 (public documents of an understaffed institution) and BIH-0797 (who adopts teaching plans, framework vs ŽZH) certified; čl. 65 of the framework and ŽZH čl. 154 st. 6 added as exceptions to the first module of BIH-0797
