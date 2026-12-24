@@ -646,6 +646,26 @@ class Mh234(unittest.TestCase):
         self.assertTrue(any("lines of cells" in p for p in run.validate(z)))
 
 
+class Mh1099(unittest.TestCase):
+    """MH-1099: a table printed one row a line with no mark between the cells (the Tuzlanski police officers' leave table,
+    čl. 107 st. 2) is cited through `table_rows` too; a row changed, left out or run together with the next is refused."""
+
+    def test_rows_on_lines(self):
+        s = schedule("tk-zps-107")
+        self.assertEqual(run.validate(s), [])
+        arts = run.articles(s["act_dir"])
+        self.assertEqual(run.declare_table_rows(s, arts), [])
+        self.assertEqual(run.locate(arts, "čl. 107 st. 2 row 2"), "од 2 до 5 година 24")
+        self.assertEqual(run.locate(arts, "čl. 107 st. 2 row 10"), "преко 26 година 36")
+
+    def test_declaration_checked(self):
+        rows = schedule("tk-zps-107")["table_rows"][0]["rows"]
+        for bad in (["од 6 мјесеци до 3 године 22"] + rows[1:], rows[:-1], rows[1:], [rows[0] + " " + rows[1]] + rows[2:]):
+            t = copy.deepcopy(schedule("tk-zps-107"))
+            t["table_rows"][0]["rows"] = bad
+            self.assertTrue(any("do not make up" in p for p in run.validate(t)))
+
+
 class Mh647(unittest.TestCase):
     """MH-647: an item's text runs to the next item, `given` words and an item's outcome may come from the lead-in of
     its list, outcome spellings are matched as whole words, and 'st. N' of an article without numbered paragraphs is

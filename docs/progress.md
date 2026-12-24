@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1099 · Tuzlanski kanton (secondary, primary, civil service, police, research, internal affairs) and Goražde (civil service, police): the 25 triage groups left open for Cyrillic text searched with ten new schedules or recorded with their reason; no new candidate (the only collisions are BIH-0685); run.py cites tables printed one row a line
 - 2026-12-24 · MH-1112 · FBiH debt law's eight bylaws read a second time after MH-1090; 5 candidates (BIH-2025 to 2029)
 - 2026-12-24 · MH-1110 · Zapadnohercegovački kanton budget law against the 2026 budget execution law: BIH-1582, 1584, 1587, 1588 proved (one formalization each); the two priority clauses (čl. 102, čl. 63 st. 1) cancel out in all three findings they touch; cross-check issue filed
 - 2026-12-24 · MH-1109 · Certify, Zapadnohercegovački kanton budget law batch 1: BIH-1580, 1581 (impossible duties), 1583, 1586 (genuine conflicts with the FBiH debt law) proved; BIH-1585 rejected (the Assembly's and the Government's decisions on a loan can both be taken)

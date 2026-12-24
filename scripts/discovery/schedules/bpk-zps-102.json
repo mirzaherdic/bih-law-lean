@@ -1,0 +1,84 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+  "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+  "version": "13/19 with the correction 7/20 and the amending law 11/21 applied",
+  "id": "bpk-zps-102",
+  "module": "BpkZps102",
+  "title": "BPK Zakon o policijskim službenicima čl. 102: which rules give a police officer's pay during sick leave, by its length",
+  "situation": {
+    "name": "SickLeave",
+    "doc": "A sick leave of a police officer, by its length in days."
+  },
+  "measures": [
+    {
+      "field": "days",
+      "name": "trajanje bolovanja (dana)",
+      "unit": "dan",
+      "evidence": {
+        "article": "čl. 102 st. 1",
+        "quote": "bolovanja do 42 dana"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Basis",
+    "doc": "the rule that sets the compensation",
+    "values": [
+      {
+        "ctor": "lastPay",
+        "label": "u visini neto plaće ostvarene u prethodnom mjesecu"
+      },
+      {
+        "ctor": "cantonRules",
+        "label": "prema propisima Kantona"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every sick leave: the two paragraphs share it out by its length",
+    "evidence": {
+      "article": "čl. 102 st. 2",
+      "quote": "Naknadu plaće za bolovanje preko 42 dana"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 102 st. 1",
+      "norm": "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde#cl-102-1",
+      "when": [
+        [
+          "le",
+          "days",
+          42
+        ]
+      ],
+      "out": "lastPay",
+      "evidence": "Policijski službenik ima pravo na naknadu plaće, zajedno sa posebnim dodatkom iz člana 99. ovog Zakona i za vrijeme godišnjeg odmora, plaćenog odsustva i bolovanja do 42 dana u visini neto plaće ostvarene u prethodnom mjesecu."
+    },
+    {
+      "cite": "čl. 102 st. 2",
+      "norm": "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde#cl-102-2",
+      "when": [
+        [
+          "gt",
+          "days",
+          42
+        ]
+      ],
+      "out": "cantonRules",
+      "evidence": "Naknadu plaće za bolovanje preko 42 dana policijski službenik ostvaruje prema propisima Kantona kojim se uređuje naknada za ovo bolovanje i drugim propisima kojima se reguliše naknada plaća policijskog službenika."
+    }
+  ],
+  "readings": [
+    "Calendar days: 'do 42 dana' is up to and including 42, 'preko 42 dana' above 42.",
+    "St. 1 also covers annual and paid leave; only sick leave is compared, because st. 2 speaks of nothing else."
+  ],
+  "outside": [],
+  "known": []
+}

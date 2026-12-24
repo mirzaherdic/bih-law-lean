@@ -1,0 +1,118 @@
+{
+  "act_dir": "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "act": "Закон о основном одгоју и образовању",
+  "jurisdiction": "canton-tuzlanski",
+  "canton_name": "Tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 8/21, 11/21, 22/21, 5/22, 6/22 – presuda Ustavnog suda FBiH U-31/21, 10/22, 11/22, 9/23 – presuda Ustavnog suda FBiH U-25/22, 12/23, 5/25",
+  "version": "10/20 (consolidated text) with the amendments to 5/25 applied (not an official consolidated text as a whole)",
+  "id": "tk-zoo-87",
+  "module": "TkZoo87",
+  "title": "TK Zakon o osnovnom odgoju i obrazovanju čl. 87 st. 2–3: a school employee finally sentenced to serve a prison term, by the length of the term and the kind of offence",
+  "situation": {
+    "name": "Sentenced",
+    "doc": "A school employee finally sentenced to serve a prison term, by its length in whole months and by whether the offence is one of those st. 1 lists."
+  },
+  "measures": [
+    {
+      "field": "months",
+      "name": "trajanje kazne zatvora na čije je izdržavanje zaposlenik pravomoćno osuđen",
+      "unit": "mjesec",
+      "evidence": {
+        "article": "čl. 87 st. 2",
+        "quote": "осуђено на издржавање казне затвора у трајању дужем од три мјесеца"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "listed",
+      "kind": "bool",
+      "name": "the conviction is for an offence st. 1 lists (and the person is not rehabilitated)",
+      "evidence": {
+        "article": "čl. 87 st. 1",
+        "quote": "правоснажном пресудом осуђен на казну затвора за кривично дјело против уставног поретка"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Fate",
+    "doc": "what the paragraph orders for the sentenced employee",
+    "values": [
+      {
+        "ctor": "otkaz",
+        "label": "отказаће се уговор о раду"
+      },
+      {
+        "ctor": "suspenzija",
+        "label": "донијеће одлуку о суспензији"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every school employee finally sentenced to serve a prison term: st. 3 names them all, and st. 2–3 sort them by the length of the term",
+    "evidence": {
+      "article": "čl. 87 st. 3",
+      "quote": "запосленик школе правоснажном пресудом осуђен на издржавање казне затвора"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 87 st. 2",
+      "norm": "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-87-2",
+      "given": [
+        [
+          "listed",
+          true,
+          "Лицу из става (1) овог члана"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "months",
+          3
+        ]
+      ],
+      "out": "otkaz",
+      "evidence": "Лицу из става (1) овог члана, које је правоснажном пресудом осуђено на издржавање казне затвора у трајању дужем од три мјесеца даном правоснажности пресуде, отказаће се уговор о раду"
+    },
+    {
+      "cite": "čl. 87 st. 3",
+      "norm": "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-87-3",
+      "when": [
+        [
+          "lt",
+          "months",
+          3
+        ]
+      ],
+      "out": "suspenzija",
+      "evidence": "Ако је запосленик школе правоснажном пресудом осуђен на издржавање казне затвора у трајању краћем од три мјесеца, у том случају, за период издржавања казне затвора и период од најдуже 15 дана након издржане казне затвора, у складу са чланом 88. овог закона, директор школе донијеће одлуку о суспензији запосленика",
+      "given": []
+    }
+  ],
+  "readings": [
+    "One measure, the length of the term in whole months; 'дужем од три мјесеца' is more than three, 'краћем од три мјесеца' fewer than three. A term in months and days (three months and ten days) is above three.",
+    "St. 2 speaks of 'лицу из става (1) овог члана', an employee convicted of a listed offence and not rehabilitated; st. 3 of any employee of the school. The preschool law's čl. 57a st. 2 (tk-pou-57a) has no such limit, so this schedule has a feature that one does not need.",
+    "Dismissal and suspension for the time served answer the same question for one employee, so two of them would clash (Outcomes.exact)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 87 st. 1",
+      "quote": "неподобан је",
+      "status": "unsupported",
+      "why": "a status (unfit for work with children) that orders nothing by itself; st. 4 (concealed conviction) and st. 5 (the director) build on it"
+    },
+    {
+      "article": "čl. 87 st. 3",
+      "quote": "у року од 15 дана од дана издржане казне јавити се на посао",
+      "status": "unsupported",
+      "why": "a time limit counted from the end of the term: another measure"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

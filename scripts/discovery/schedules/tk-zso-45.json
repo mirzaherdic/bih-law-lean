@@ -1,0 +1,140 @@
+{
+  "act_dir": "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju",
+  "act": "Закон о средњем образовању и одгоју",
+  "jurisdiction": "canton-tuzlanski",
+  "canton_name": "Tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25",
+  "version": "10/20 (consolidated text) with the amendments to 18/25 applied (not an official consolidated text as a whole)",
+  "id": "tk-zso-45",
+  "module": "TkZso45",
+  "title": "TK Zakon o srednjem obrazovanju i odgoju čl. 45 st. 1–2 and čl. 165 st. 1 tač. a: whether a pupil may have a number of lessons a week",
+  "situation": {
+    "name": "WeeklyLoad",
+    "doc": "A pupil's lessons and other direct educational work in one week, and whether they make up lost lessons on the Ministry's special decision."
+  },
+  "measures": [
+    {
+      "field": "hours",
+      "name": "sedmični časovi nastave i ostalih vidova neposrednog rada",
+      "unit": "sat",
+      "evidence": {
+        "article": "čl. 45 st. 1",
+        "quote": "не може износити више од 35 часова седмично"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "decision",
+      "kind": "bool",
+      "name": "lost lessons made up on the Ministry's special decision (čl. 45 st. 2)",
+      "evidence": {
+        "article": "čl. 45 st. 2",
+        "quote": "у случају надокнаде часова интензивном наставом, а на основу посебне одлуке Министарства"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Load",
+    "doc": "whether the week is allowed",
+    "values": [
+      {
+        "ctor": "allowed",
+        "label": "може оптеретити"
+      },
+      {
+        "ctor": "barred",
+        "label": "suprotno odredbi",
+        "spellings": [
+          "suprotno odredbi",
+          "не може износити више од"
+        ]
+      }
+    ]
+  },
+  "no_domain_why": "up to 35 hours a week no provision forbids anything, which is the meaning of st. 1 ('не може износити више од 35 часова'), not a gap",
+  "rules": [
+    {
+      "cite": "čl. 45 st. 1",
+      "norm": "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-45-1",
+      "when": [
+        [
+          "gt",
+          "hours",
+          35
+        ]
+      ],
+      "out": "barred",
+      "evidence": "Школа је дужна обезбиједити да укупно оптерећење ученика наставом и осталим видовима непосредног образовно-одгојног рада не може износити више од 35 часова седмично",
+      "unless": [
+        {
+          "field": "decision",
+          "is": true,
+          "cite": "čl. 45 st. 2",
+          "words": "Изузетно, школа може оптеретити ученика",
+          "reading": "st. 2 opens with 'Изузетно' and allows the longer week for lessons made up on the Ministry's special decision"
+        }
+      ],
+      "given": []
+    },
+    {
+      "cite": "čl. 45 st. 2",
+      "norm": "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-45-2",
+      "given": [
+        [
+          "decision",
+          true,
+          "на основу посебне одлуке Министарства"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "hours",
+          35
+        ]
+      ],
+      "out": "allowed",
+      "evidence": "Изузетно, школа може оптеретити ученика наставом и осталим видовима непосредног одгојно- образовног рада са више од 35 часова седмично у случају надокнаде часова интензивном наставом, а на основу посебне одлуке Министарства"
+    },
+    {
+      "cite": "čl. 165 st. 1 tač. a",
+      "norm": "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-165-1-ta",
+      "when": [
+        [
+          "gt",
+          "hours",
+          35
+        ]
+      ],
+      "out": "barred",
+      "evidence": "a) učenici u toku dana imaju više od sedam, odnosno u toku tjedna imaju više od 35 časova nastave i ostalih vidova neposrednog obrazovno-odgojnog rada suprotno odredbi članka 45. stavak (1)",
+      "unless": [
+        {
+          "field": "decision",
+          "is": true,
+          "cite": "čl. 45 st. 2",
+          "words": "Изузетно, школа може оптеретити ученика",
+          "reading": "st. 2 opens with 'Изузетно' and allows the longer week for lessons made up on the Ministry's special decision"
+        }
+      ],
+      "given": []
+    }
+  ],
+  "readings": [
+    "Hours are whole lessons a week, teaching and other direct work together, as all three provisions count them. St. 1 'не може износити више од 35 часова' forbids every load above 35.",
+    "The offence of čl. 165 st. 1 tač. a is a load 'suprotno odredbi članka 45. stavak (1)'; a week allowed by the exception of st. 2 is not contrary to st. 1. The variant without the exception shows what this reading removes."
+  ],
+  "outside": [
+    {
+      "article": "čl. 45 st. 1",
+      "quote": "у току дана ученик не може имати више од седам наставних часова",
+      "status": "unsupported",
+      "why": "lessons in a day: another measure with one bound; st. 2 lifts only the weekly limit"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

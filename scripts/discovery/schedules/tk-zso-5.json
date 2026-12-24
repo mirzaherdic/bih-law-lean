@@ -1,0 +1,233 @@
+{
+  "act_dir": "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju",
+  "act": "Закон о средњем образовању и одгоју",
+  "jurisdiction": "canton-tuzlanski",
+  "canton_name": "Tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25",
+  "version": "10/20 (consolidated text) with the amendments to 18/25 applied (not an official consolidated text as a whole)",
+  "id": "tk-zso-5",
+  "module": "TkZso5",
+  "title": "TK Zakon o srednjem obrazovanju i odgoju čl. 5 st. 6, 8 and čl. 69 st. 1–2: regular pupil or adult learner, by age at enrolment and kind of institution",
+  "situation": {
+    "name": "Enrolment",
+    "doc": "A person who has finished primary school and enrols, by age in completed years and by the institution enrolled in."
+  },
+  "measures": [
+    {
+      "field": "age",
+      "name": "starost u momentu upisa",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 5 st. 6",
+        "quote": "у моменту уписа у први разред школе није старије од 17 година"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "place",
+      "kind": "enum",
+      "type": "Place",
+      "name": "the institution enrolled in",
+      "evidence": {
+        "article": "čl. 5 st. 8",
+        "quote": "у установи за образовање одраслих"
+      },
+      "values": [
+        {
+          "ctor": "ordinary",
+          "label": "први разред школе",
+          "evidence": {
+            "article": "čl. 69 st. 1",
+            "quote": "У први разред школе уписује се лице"
+          }
+        },
+        {
+          "ctor": "special",
+          "label": "школу за ученике са посебним образовним потребама",
+          "evidence": {
+            "article": "čl. 69 st. 2",
+            "quote": "школу за ученике са посебним образовним потребама"
+          }
+        },
+        {
+          "ctor": "adult",
+          "label": "установи за образовање одраслих",
+          "evidence": {
+            "article": "čl. 5 st. 8",
+            "quote": "у установи за образовање одраслих"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Status",
+    "doc": "the status the person gets",
+    "values": [
+      {
+        "ctor": "regular",
+        "label": "редован ученик",
+        "spellings": [
+          "редован ученик",
+          "Редован ученик"
+        ]
+      },
+      {
+        "ctor": "notRegular",
+        "label": "Полазник",
+        "spellings": [
+          "Полазник",
+          "није старије од 17 година"
+        ]
+      }
+    ]
+  },
+  "no_domain_why": "the paragraphs define two statuses and set a condition of enrolment; they do not say that everyone has one of them. A person past 17 and not past 18 is not enrolled as a regular pupil (čl. 69 st. 1), and the adult education law governs the rest",
+  "rules": [
+    {
+      "cite": "čl. 5 st. 6",
+      "norm": "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-5-6",
+      "given": [
+        [
+          "place",
+          "ordinary",
+          "у први разред школе"
+        ]
+      ],
+      "when": [
+        [
+          "le",
+          "age",
+          17
+        ]
+      ],
+      "out": "regular",
+      "evidence": "Редован ученик је лице које је завршило основну школу и које у моменту уписа у први разред школе није старије од 17 година",
+      "or": [
+        {
+          "given": [
+            [
+              "place",
+              "special",
+              "у први разред школе"
+            ]
+          ],
+          "when": [
+            [
+              "le",
+              "age",
+              17
+            ]
+          ],
+          "evidence": "Редован ученик је лице које је завршило основну школу и које у моменту уписа у први разред школе није старије од 17 година"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 5 st. 6 (a contrario)",
+      "norm": "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-5-6",
+      "when": [
+        [
+          "gt",
+          "age",
+          17
+        ]
+      ],
+      "out": "notRegular",
+      "evidence": "Редован ученик је лице које је завршило основну школу и које у моменту уписа у први разред школе није старије од 17 година",
+      "contrario": {
+        "of": "regular",
+        "words": "је лице које",
+        "reading": "a definition: who is older than 17 at enrolment is not a 'редован ученик'"
+      },
+      "unless": [
+        {
+          "field": "place",
+          "is": "special",
+          "cite": "čl. 69 st. 2",
+          "words": "може се уписати без конкурса као редован ученик",
+          "reading": "čl. 69 st. 2 raises the age for schools for pupils with special educational needs; it is the narrower rule"
+        }
+      ],
+      "given": []
+    },
+    {
+      "cite": "čl. 5 st. 8",
+      "norm": "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-5-8",
+      "given": [
+        [
+          "place",
+          "adult",
+          "у установи за образовање одраслих"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "age",
+          18
+        ]
+      ],
+      "out": "notRegular",
+      "evidence": "Полазник је лице које је у моменту уписа старије од 18 година које се, похађањем наставе за одрасле или полагањем испита, оспособљава у установи за образовање одраслих"
+    },
+    {
+      "cite": "čl. 69 st. 1",
+      "norm": "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-69-1",
+      "given": [
+        [
+          "place",
+          "ordinary",
+          "У први разред школе"
+        ]
+      ],
+      "when": [
+        [
+          "le",
+          "age",
+          17
+        ]
+      ],
+      "out": "regular",
+      "evidence": "У први разред школе уписује се лице као редован ученик које је завршило основну школу и које није старије од 17 година"
+    },
+    {
+      "cite": "čl. 69 st. 2",
+      "norm": "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-69-2",
+      "given": [
+        [
+          "place",
+          "special",
+          "школу за ученике са посебним образовним потребама"
+        ]
+      ],
+      "when": [
+        [
+          "le",
+          "age",
+          19
+        ]
+      ],
+      "out": "regular",
+      "evidence": "Лице које се уписује у школу за ученике са посебним образовним потребама може се уписати без конкурса као редован ученик који је завршио основну школу и који није старији од 19 година"
+    }
+  ],
+  "readings": [
+    "Age in completed years: 'није старије од 17 година' is at most 17, 'старије од 18 година' above 18. If a person who has turned 17 already counts as older than 17, every bound moves by the same step and the comparison does not change.",
+    "A 'полазник' learns in an institution for adult education and is not a regular pupil, so the second value is 'not a regular pupil', whether the text says 'полазник' or it follows a contrario from st. 6.",
+    "All rules concern persons who finished primary school, as st. 6 and čl. 69 st. 1–2 say; the condition is left out of every rule alike."
+  ],
+  "outside": [
+    {
+      "article": "čl. 5 st. 1",
+      "quote": "школа за образовање ученика са посебним образовним потребама",
+      "status": "not a case",
+      "why": "the list of kinds of school: why st. 6 also covers a school for pupils with special needs"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

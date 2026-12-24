@@ -307,7 +307,9 @@ def table_row(text: str, n: int, declared: list[str] | None = None) -> str | Non
 def declare_table_rows(sch: dict, arts: dict) -> list[str]:
     """MH-234: `table_rows` names a paragraph whose table is one run of cells, its header and its rows in order. The
     header and the rows, joined by spaces, must be exactly the paragraph's last line (whitespace aside), and the
-    paragraph may have no row printed as cells joined by ' | '; then 'row N' cites the N-th declared row."""
+    paragraph may have no row printed as cells joined by ' | '; then 'row N' cites the N-th declared row. MH-1099: or the
+    header and each row are the paragraph's last lines, one line each with no mark between the cells (the Tuzlanski police
+    officers' law čl. 107 st. 2, 'од 2 до 5 година 24')."""
     problems, declared = [], {}
     for t in sch.get("table_rows", []):
         label = f"{sch['id']}: table_rows {t.get('article')}"
@@ -319,8 +321,11 @@ def declare_table_rows(sch: dict, arts: dict) -> list[str]:
         lines = [ln.strip() for ln in text.split("\n") if ln.strip()]
         if any(" | " in ln for ln in lines):
             problems.append(f"{label}: the table is printed as lines of cells; cite its rows without table_rows")
-        elif not t.get("rows") or norm_ws(" ".join([t.get("header", "")] + t["rows"])) != norm_ws(lines[-1]):
-            problems.append(f"{label}: header and rows do not make up the paragraph's last line")
+        elif not t.get("rows") or (
+                norm_ws(" ".join([t.get("header", "")] + t["rows"])) != norm_ws(lines[-1])
+                and [norm_ws(x) for x in [t.get("header", "")] + t["rows"]]
+                != [norm_ws(ln) for ln in lines[-len(t["rows"]) - 1:]]):
+            problems.append(f"{label}: header and rows do not make up the paragraph's last line, nor its last lines one by one")
         else:
             declared[t["article"]] = [t["header"]] + t["rows"]
     if declared:

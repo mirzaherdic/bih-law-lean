@@ -1,0 +1,541 @@
+{
+ "issue": "MH-1099",
+ "kind": "discovery",
+ "title": "Tuzlanski kanton (secondary, primary, civil service, police, research, internal affairs) and Bosansko-podrinjski kanton Goražde (civil service, police): the triage groups left open for their Cyrillic text, searched with threshold and finite-case schedules",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+   "fingerprint": "a139613a6a154e133bdb69d0713ccc73fa23e87eecddf4bc7e0458854a92cce8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu",
+   "fingerprint": "fee02c8544dd7d7acfb4a791c7676fe258b4c9b27bedff2fe553dcc9204786ea",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju",
+   "fingerprint": "ddfe8b88cf57e82afa2ebeaea335e3c9c4d0726225c496dff2004b78a51252bc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde",
+   "fingerprint": "e79df1c8645731741341c486b7a80af3d905813c18f3a10761c80ab6046222a3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+   "fingerprint": "fbfdb943244fb86374cd45c62932951a754d0dbebb5ea6b3b6b9219aa9b2ea49",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+   "fingerprint": "549aecc8dc9d2f61387a51e587f145d3c13f0766578da5341fa2cf82fcdb3e43",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+   "fingerprint": "8040015b45721ddd86a3449703804246e4b4122dd7f095839b6430d00ed84dde",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona",
+   "fingerprint": "e728086c5ab539ee37a40acc022d00b68fd47fa04217c01906c9dcd580c2d0b8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "BPK Zakon o policijskim službenicima čl. 16, 17, 98, 99, 102, 104, 124",
+     "TK Zakon o državnoj službi čl. 49, 50, 52, 53, 59, 60, 77",
+     "TK Zakon o srednjem obrazovanju i odgoju čl. 5, 40, 45, 69, 71, 105, 106, 130, 165",
+     "BPK Zakon o državnoj službi čl. 49, 50, 55, 56",
+     "TK Zakon o policijskim službenicima čl. 15, 16, 52, 107",
+     "TK Zakon o osnovnom odgoju i obrazovanju čl. 87, 109, 141",
+     "TK Zakon o naučnoistraživačkom radu čl. 78",
+     "TK Zakon o unutarnjim poslovima čl. 32, 50"
+    ],
+    "related": [
+     "BIH-0685"
+    ],
+    "evidence": [
+     "documentation/leads/mh-167-tk-secondary.md",
+     "documentation/leads/mh-167-tk-primary.md",
+     "documentation/leads/mh-171-tk-internal-affairs.md",
+     "documentation/leads/mh-189-bpk-internal-affairs.md",
+     "documentation/leads/mh-979-tk-civil-service.md",
+     "documentation/leads/mh-987-bpk-zp-civil-service.md"
+    ],
+    "note": "Only the articles named were reread here; the whole acts were read in the earlier searches (MH-167, MH-171, MH-189, MH-979, MH-987). The only collision is the shared ends of the leave table (BIH-0685). No new candidate."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK Zakon o srednjem obrazovanju i odgoju čl. 40 st. 1, 4; čl. 5 st. 6, 8 with čl. 69 st. 1–2 (kind of institution); čl. 105 st. 2–3 (listed offence)"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/tk-zso-40.json",
+     "BihLaw/Discovery/TkZso40.lean",
+     "scripts/discovery/schedules/tk-zso-5.json",
+     "BihLaw/Discovery/TkZso5.lean",
+     "scripts/discovery/schedules/tk-zso-105.json",
+     "BihLaw/Discovery/TkZso105.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-odb-32 rs-oik-60 rs-okr-19 rs-okr-26-1 rs-okr-26-2 rs-ovi-6 rs-pkng-13 rs-pkng-3 rs-pnss-11 rs-posn-16 rs-pous-26 rs-ppsr-7"
+    ],
+    "note": "Fresh Lean search. Čl. 40 st. 4 (35 % in religious schools) overlaps st. 1 (30 %) as its express exception ('Изузетно'): settled. The other two schedules are described under threshold_grid; no category gets two outcomes there."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK Zakon o osnovnom odgoju i obrazovanju čl. 87 st. 2–3 (listed offence)"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/tk-zoo-87.json",
+     "BihLaw/Discovery/TkZoo87.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-odb-32 rs-oik-60 rs-okr-19 rs-okr-26-1 rs-okr-26-2 rs-ovi-6 rs-pkng-13 rs-pkng-3 rs-pnss-11 rs-posn-16 rs-pous-26 rs-ppsr-7"
+    ],
+    "note": "Fresh Lean search, described under threshold_grid: no overlap for either kind of offence. The other listed groups sort no categories: each names one group of persons, one body or one kind of breach with its own rule."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "TK Zakon o policijskim službenicima čl. 107 st. 2 rows 2–10"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona"
+    ],
+    "related": [
+     "BIH-0685"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/tk-zps-107.json",
+     "BihLaw/Discovery/TkZps107.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-odb-32 rs-oik-60 rs-okr-19 rs-okr-26-1 rs-okr-26-2 rs-ovi-6 rs-pkng-13 rs-pkng-3 rs-pnss-11 rs-posn-16 rs-pous-26 rs-ppsr-7"
+    ],
+    "note": "Fresh Lean search over the years of working experience, both ends of 'од … до' inclusive: neighbouring rows share 5, 8, 11, 14, 17, 20 and 23 years, no gap from 2 years up. All seven collisions are BIH-0685, found by reading in MH-171. This closes only čl. 107 st. 2 of MH-171's 'unsupported' entry; its other provisions stay as recorded there, so it is not listed in `replaces`."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK Zakon o državnoj službi čl. 53 st. 1, 4"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu"
+    ],
+    "replaces": [
+     "MH-979"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/tk-zds-53.json",
+     "BihLaw/Discovery/TkZds53.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-odb-32 rs-oik-60 rs-okr-19 rs-okr-26-1 rs-okr-26-2 rs-ovi-6 rs-pkng-13 rs-pkng-3 rs-pnss-11 rs-posn-16 rs-pous-26 rs-ppsr-7"
+    ],
+    "note": "Fresh Lean search over the length of an unpaid leave: up to 30 days and more than 30 days, no overlap, no gap."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK Zakon o državnoj službi čl. 50 st. 1, 5"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde"
+    ],
+    "replaces": [
+     "MH-987"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bpk-zds-50.json",
+     "BihLaw/Discovery/BpkZds50.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-odb-32 rs-oik-60 rs-okr-19 rs-okr-26-1 rs-okr-26-2 rs-ovi-6 rs-pkng-13 rs-pkng-3 rs-pnss-11 rs-posn-16 rs-pous-26 rs-ppsr-7"
+    ],
+    "note": "Fresh Lean search over the length of an unpaid leave: up to 30 days and more than 30 days, no overlap, no gap."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK Zakon o osnovnom odgoju i obrazovanju čl. 87 st. 2–3; čl. 141 st. 3–4"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju"
+    ],
+    "replaces": [
+     "MH-167"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/tk-zoo-87.json",
+     "BihLaw/Discovery/TkZoo87.lean",
+     "scripts/discovery/schedules/tk-zoo-141.json",
+     "BihLaw/Discovery/TkZoo141.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-odb-32 rs-oik-60 rs-okr-19 rs-okr-26-1 rs-okr-26-2 rs-ovi-6 rs-pkng-13 rs-pkng-3 rs-pnss-11 rs-posn-16 rs-pous-26 rs-ppsr-7"
+    ],
+    "note": "Fresh Lean search. Čl. 87: no overlap; a raw gap at exactly three months, dropped as in MH-167: FBiH Zakon o radu čl. 96 st. 1 tač. b gives the employer a power to dismiss, and a power to decide is an outcome. St. 2 covers only the offences st. 1 lists; a longer term for another offence ends the contract by Zakon o radu čl. 94 tač. h. Čl. 141: 20 or more years and fewer than 20 split every case."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK Zakon o srednjem obrazovanju i odgoju čl. 5 st. 6, 8 with čl. 69 st. 1–2; čl. 45 st. 1–2 with čl. 165 st. 1 tač. a; čl. 105 st. 2–3"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju"
+    ],
+    "replaces": [
+     "MH-167"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/tk-zso-5.json",
+     "BihLaw/Discovery/TkZso5.lean",
+     "scripts/discovery/schedules/tk-zso-45.json",
+     "BihLaw/Discovery/TkZso45.lean",
+     "scripts/discovery/schedules/tk-zso-105.json",
+     "BihLaw/Discovery/TkZso105.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-odb-32 rs-oik-60 rs-okr-19 rs-okr-26-1 rs-okr-26-2 rs-ovi-6 rs-pkng-13 rs-pkng-3 rs-pnss-11 rs-posn-16 rs-pous-26 rs-ppsr-7"
+    ],
+    "note": "Fresh Lean search. Age: no overlap; čl. 69 st. 2 (19 years in a school for pupils with special needs) meets st. 6 read a contrario only in the variant without the exception, and is the narrower rule. No gap search on age: a person past 17 and not past 18 is not enrolled as a regular pupil (čl. 69 st. 1), read in MH-167. Weekly load: more than 35 hours is allowed only on the Ministry's decision (čl. 45 st. 2, 'Изузетно'); without that reading st. 2 meets st. 1 and the fine from 36 hours, both settled. Čl. 105: the raw gap at exactly three months is dropped as in MH-167 (čl. 117 st. 1; Zakon o radu čl. 96 st. 1 tač. b); st. 2 has the same limit to listed offences as primary čl. 87."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK Zakon o policijskim službenicima čl. 102 st. 1–2"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bpk-zps-102.json",
+     "BihLaw/Discovery/BpkZps102.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-odb-32 rs-oik-60 rs-okr-19 rs-okr-26-1 rs-okr-26-2 rs-ovi-6 rs-pkng-13 rs-pkng-3 rs-pnss-11 rs-posn-16 rs-pous-26 rs-ppsr-7"
+    ],
+    "note": "Fresh Lean search over the days of sick leave: up to 42 and above 42, no overlap, no gap."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "TK Zakon o državnoj službi čl. 53 st. 5; čl. 59 st. 3 items а), д), st. 4 items х), и)"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu corpus/canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde corpus/canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona"
+    ],
+    "note": "The triage group čl. 59 joins two measures and two kinds of conduct: failing to report an absence of one to two days (st. 3 item д) and the unexcused absence itself (st. 4 item и), which counts days in a row and days within 30. Lateness is counted in 'пута', which is no unit of run.py. Čl. 53 st. 5 has one ceiling in years for each ground. Read by hand: lateness up to twice and more than twice a month are complementary, the two absence breaches can stand together, nothing contrary."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "BPK Zakon o državnoj službi čl. 50 st. 6; čl. 55 st. 3 items а), д), st. 4 item х)"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu corpus/canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde corpus/canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona"
+    ],
+    "note": "Group čl. 50 lists st. 1 with st. 6: st. 6 is one ceiling in years for each ground, another measure than the 30 days (st. 1 is searched with st. 5 instead). Group čl. 55 joins failing to report an absence of more than one day (light) and the unexcused absence of two days in a row or up to five in a month (severe): two kinds of conduct, two measures. Lateness is counted in 'пута'. Read by hand: the two breaches can stand together, nothing contrary."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "BPK Zakon o policijskim službenicima čl. 98 st. 3; čl. 99 st. 3–4"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu corpus/canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde corpus/canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona"
+    ],
+    "note": "Percentages of pay as outcomes: an increase of 0,5 % a year up to 20 % is computed, and the supplement 'do 30%' with 10 % more in special circumstances names a sum of two shares. Read by hand: čl. 98 raises the whole pay by service, čl. 99 st. 4 is an addition in special circumstances to st. 3; two different supplements, nothing contrary."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "TK Zakon o srednjem obrazovanju i odgoju čl. 40 st. 1, 4 (the percentages)"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/tk-zso-40.json",
+     "BihLaw/Discovery/TkZso40.lean"
+    ],
+    "note": "Shares of the curriculum on two bases (the common core, the adopted curriculum) are no whole count. The limits by kind of school are searched under finite_case."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "TK Zakon o osnovnom odgoju i obrazovanju čl. 141 st. 6–7"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/tk-zoo-141.json",
+     "BihLaw/Discovery/TkZoo141.lean"
+    ],
+    "note": "Years of service, of which some as school secretary: two measures, one a part of the other. St. 7 takes everyone who does not meet st. 6 by its own words, so the pair can neither overlap nor leave a gap."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "TK Zakon o državnoj službi čl. 49 st. 1–2; čl. 52 st. 1–2; čl. 60 st. 1",
+     "TK Zakon o državnoj službi čl. 24, 25, 30, 31, 36, 37, 41–44, 46–48, 50, 67, 73, 74, 76, 78–82, 84, 95"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu corpus/canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde corpus/canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona"
+    ],
+    "note": "Eligible groups that are no grid. Čl. 49: the same five years open two different posts, both by permission. Čl. 52: at least 20 days and at most 30 are a floor and a ceiling on one leave, met together. Čl. 60: a cut of up to 10 % for light and up to 30 % for severe breaches, two disjoint kinds of breach. The second list was read in MH-979 and is restated, not read again: outcomes, each named by one provision; today's triage finds one provision in each of its groups."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "BPK Zakon o državnoj službi čl. 49 st. 1–2",
+     "BPK Zakon o državnoj službi the other numbers of the act"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu corpus/canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde corpus/canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona"
+    ],
+    "note": "Čl. 49: at least 20 days and at most 30 are a floor and a ceiling on one leave, met together. The other numbers were read in MH-987 and are restated, not read again: outcomes, each named by one provision; today's triage finds one provision in each of the other groups."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "TK Zakon o osnovnom odgoju i obrazovanju čl. 109 st. 1–2; čl. 141 st. 1–2",
+     "TK Zakon o osnovnom odgoju i obrazovanju čl. 9 st. 7; čl. 39 st. 3–4; čl. 40; čl. 58 st. 2; čl. 134"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu corpus/canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde corpus/canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona"
+    ],
+    "note": "Čl. 109: rights rest for at most four years for an appointed employee and for a diplomat's spouse, one ceiling for two groups of persons. Čl. 141 st. 1 and 2: one count each, for other persons than st. 3–4. The second list was read in MH-167 and is restated, not read again; today's triage finds one provision in each of the other groups."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "TK Zakon o srednjem obrazovanju i odgoju čl. 130 st. 1–2",
+     "TK Zakon o srednjem obrazovanju i odgoju čl. 46; čl. 78 st. 2; čl. 165 except st. 1 tač. a"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu corpus/canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde corpus/canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona"
+    ],
+    "note": "Čl. 130: rights rest for at most four years for an appointed employee and for a diplomat's spouse, one ceiling for two groups of persons. The second list was read in MH-167 and is restated, not read again; today's triage finds one provision in each of the other groups."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "BPK Zakon o policijskim službenicima čl. 17 st. 2 with čl. 16; čl. 124 st. 1 tač. b, st. 3"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu corpus/canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde corpus/canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona"
+    ],
+    "note": "No grid takes this group; read by hand, nothing contrary. Čl. 16 and 17: the official conversation and the bringing in may each last at most six hours; one bound each, for two measures. Čl. 124: st. 1 tač. b and st. 3 name the same sanction with the same range (12 months to three years). The points of st. 2–3 are MH-189's and MH-879's."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "TK Zakon o policijskim službenicima čl. 16 st. 3 with čl. 15; čl. 52 tač. b, d"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu corpus/canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde corpus/canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona"
+    ],
+    "note": "No grid takes this group; read by hand, nothing contrary. Čl. 15 and 16: at most six hours each for the conversation and the bringing in. Čl. 52: the candidate's age and the age of the medical certificate, two measures; the two age ranges of tač. b are for two different entry ranks."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "TK Zakon o naučnoistraživačkom radu čl. 78 st. 1, 3"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu corpus/canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde corpus/canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona"
+    ],
+    "note": "No grid takes this group; read by hand, nothing contrary. Two time limits on separate stretches: the commission reports within 30 days, and the report is public at least 30 days before the decision. Both can be met."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "TK Zakon o unutarnjim poslovima čl. 50 st. 2–3"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu corpus/canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde corpus/canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona"
+    ],
+    "note": "No grid takes this group; read by hand, nothing contrary. The first-instance commission has three members with one lawyer, the second-instance commission five with two: one rule for each body. The act's other eligible group, čl. 32, is tk-zup-32 (MH-171)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK Zakon o policijskim službenicima čl. 16, 17, 98, 99, 102, 104, 124",
+     "TK Zakon o državnoj službi čl. 49, 50, 52, 53, 59, 60, 77",
+     "TK Zakon o srednjem obrazovanju i odgoju čl. 5, 40, 45, 69, 71, 105, 106, 130, 165",
+     "BPK Zakon o državnoj službi čl. 49, 50, 55, 56",
+     "TK Zakon o policijskim službenicima čl. 15, 16, 52, 107",
+     "TK Zakon o osnovnom odgoju i obrazovanju čl. 87, 109, 141",
+     "TK Zakon o naučnoistraživačkom radu čl. 78",
+     "TK Zakon o unutarnjim poslovima čl. 32, 50"
+    ],
+    "note": "Only the articles named were reread here; the whole acts were read in the earlier searches (MH-167, MH-171, MH-189, MH-979, MH-987). No condition of these articles excludes another it is joined with."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK Zakon o policijskim službenicima čl. 16, 17, 98, 99, 102, 104, 124",
+     "TK Zakon o državnoj službi čl. 49, 50, 52, 53, 59, 60, 77",
+     "TK Zakon o srednjem obrazovanju i odgoju čl. 5, 40, 45, 69, 71, 105, 106, 130, 165",
+     "BPK Zakon o državnoj službi čl. 49, 50, 55, 56",
+     "TK Zakon o policijskim službenicima čl. 15, 16, 52, 107",
+     "TK Zakon o osnovnom odgoju i obrazovanju čl. 87, 109, 141",
+     "TK Zakon o naučnoistraživačkom radu čl. 78",
+     "TK Zakon o unutarnjim poslovima čl. 32, 50"
+    ],
+    "note": "Only the articles named were reread here; the whole acts were read in the earlier searches (MH-167, MH-171, MH-189, MH-979, MH-987). The return to work within 15 days after the prison term (primary čl. 87 st. 3, secondary čl. 105 st. 3) and the two 30-day limits of the research law's čl. 78 can be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK Zakon o srednjem obrazovanju i odgoju čl. 5 st. 1–18"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu corpus/canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde corpus/canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona"
+    ],
+    "note": "definitions.py run over the eight acts; its two circles (each civil service law's list of bodies naming its own short form, the development agency of the research law) are self-mentions or harmless, and were answered in the earlier searches, as were its three pairs of one term in the research law; none was read again here. Among the articles of this issue only secondary čl. 5 defines terms; read by hand, 'редован ученик' (st. 6) and 'полазник' (st. 8) are two terms, each with one definition."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK Zakon o policijskim službenicima čl. 16, 17, 98, 99, 102, 104, 124",
+     "TK Zakon o državnoj službi čl. 49, 50, 52, 53, 59, 60, 77",
+     "TK Zakon o srednjem obrazovanju i odgoju čl. 5, 40, 45, 69, 71, 105, 106, 130, 165",
+     "BPK Zakon o državnoj službi čl. 49, 50, 55, 56",
+     "TK Zakon o policijskim službenicima čl. 15, 16, 52, 107",
+     "TK Zakon o osnovnom odgoju i obrazovanju čl. 87, 109, 141",
+     "TK Zakon o naučnoistraživačkom radu čl. 78",
+     "TK Zakon o unutarnjim poslovima čl. 32, 50"
+    ],
+    "note": "Only the articles named were reread here; the whole acts were read in the earlier searches (MH-167, MH-171, MH-189, MH-979, MH-987). Raw gaps of the schedules: exactly three months of prison (primary čl. 87, secondary čl. 105), dropped as in MH-167 because FBiH Zakon o radu čl. 96 st. 1 tač. b leaves the case to the employer's decision. No other."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the pairs of the ten schedules"
+    ],
+    "note": "Read: each pair stands in one act and one version, so both provisions govern together. The dates in primary čl. 141 (entry into force of 9/15, the end of the school year 2019/2020) are conditions of a transitional rule, the first the same in both paragraphs compared."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "TK Zakon o unutarnjim poslovima čl. 50 st. 2–3"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona"
+    ],
+    "note": "Composition rules without a Lean module, so no tool searched them. Read: one lawyer among three members and two among five, one floor on each body; each commission can be composed as asked."
+   }
+  ]
+ }
+}

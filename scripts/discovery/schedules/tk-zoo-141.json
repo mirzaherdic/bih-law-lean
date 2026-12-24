@@ -1,0 +1,103 @@
+{
+  "act_dir": "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "act": "Закон о основном одгоју и образовању",
+  "jurisdiction": "canton-tuzlanski",
+  "canton_name": "Tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 8/21, 11/21, 22/21, 5/22, 6/22 – presuda Ustavnog suda FBiH U-31/21, 10/22, 11/22, 9/23 – presuda Ustavnog suda FBiH U-25/22, 12/23, 5/25",
+  "version": "10/20 (consolidated text) with the amendments to 5/25 applied (not an official consolidated text as a whole)",
+  "id": "tk-zoo-141",
+  "module": "TkZoo141",
+  "title": "TK Zakon o osnovnom odgoju i obrazovanju čl. 141 st. 3–4: whether a music-school teacher with secondary schooling found in the post may go on teaching, by years of teaching",
+  "situation": {
+    "name": "MusicTeacher",
+    "doc": "A person with a secondary music school found as a teacher of an instrument in a primary music school for an indefinite term, with the group of subjects and the professional exam that both paragraphs ask, by completed years of teaching on the day the law 9/15 entered into force."
+  },
+  "measures": [
+    {
+      "field": "years",
+      "name": "radno iskustvo neposredno u nastavi",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 141 st. 3",
+        "quote": "најмање 20 година радног искуства непосредно у настави"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Stay",
+    "doc": "on what terms the person may go on teaching",
+    "values": [
+      {
+        "ctor": "free",
+        "label": "може и даље изводити инструменталну наставу"
+      },
+      {
+        "ctor": "conditional",
+        "label": "уз услов да најкасније до краја школске 2019/2020. године"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every such teacher found in the post: st. 3 and 4 name the same persons and split them by years of teaching",
+    "evidence": {
+      "article": "čl. 141 st. 3",
+      "quote": "Лице са завршеном средњом музичком школом инструменталне наставе, затечено на пословима наставника инструменталне наставе"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 141 st. 3",
+      "norm": "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-141-3",
+      "when": [
+        [
+          "ge",
+          "years",
+          20
+        ]
+      ],
+      "out": "free",
+      "evidence": "Лице са завршеном средњом музичком школом инструменталне наставе, затечено на пословима наставника инструменталне наставе у основној музичкој школи на неодређено вријеме, које је положило педагошко-методичко-дидактичку групу предмета и које на дан ступања на снагу Закона о основном одгоју и образовању („Службене новине Тузланског кантона“, број: 9/15) има најмање 20 година радног искуства непосредно у настави и положен стручни испит, може и даље изводити инструменталну наставу у основној музичкој школи."
+    },
+    {
+      "cite": "čl. 141 st. 4",
+      "norm": "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-141-4",
+      "when": [
+        [
+          "lt",
+          "years",
+          20
+        ]
+      ],
+      "out": "conditional",
+      "evidence": "Лице са завршеном средњом музичком школом инструменталне наставе, затечено на пословима наставника инструменталне наставе у основној музичкој школи на неодређено вријеме, које је положило педагошко-методичко-дидактичку групу предмета и које на дан ступања на снагу Закона о основном одгоју и образовању („Службене новине Тузланског кантона“, број: 9/15) има мање од 20 година радног искуства непосредно у настави и положен стручни испит, може и даље изводити инструменталну наставу у основној музичкој школи, уз услов да најкасније до краја школске 2019/2020. године стекне одговарајући профил и стручну спрему."
+    }
+  ],
+  "readings": [
+    "'Најмање 20 година' is 20 or more, 'мање од 20 година' fewer than 20, in completed years on the same day.",
+    "The conditions other than the years are word for word the same in both paragraphs and are left out of both alike."
+  ],
+  "outside": [
+    {
+      "article": "čl. 141 st. 1",
+      "quote": "најмање 30 година радног искуства непосредно у настави",
+      "status": "not a case",
+      "why": "class teachers from a teacher-training secondary school: other persons, one threshold"
+    },
+    {
+      "article": "čl. 141 st. 2",
+      "quote": "имало 20 година радног искуства непосредно у настави",
+      "status": "not a case",
+      "why": "teachers of music or art as a subject: other persons, one count"
+    },
+    {
+      "article": "čl. 141 st. 6",
+      "quote": "30 и више година радног стажа од чега најмање 15 година на пословима секретара школе",
+      "status": "unsupported",
+      "why": "school secretaries: two measures, one a part of the other; st. 7 takes everyone who does not meet st. 6 by its own words, so the two can neither overlap nor leave a gap"
+    }
+  ],
+  "known": []
+}

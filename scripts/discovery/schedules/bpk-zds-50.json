@@ -1,0 +1,91 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde",
+  "act": "Закон о државној служби у Босанско-подрињском кантону Горажде",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/18, 6/20, 5/24",
+  "version": "3/18 with 6/20 and 5/24 applied (Cyrillic text)",
+  "id": "bpk-zds-50",
+  "module": "BpkZds50",
+  "title": "BPK Goražde Zakon o državnoj službi čl. 50 st. 1, 5: on which list of grounds a civil servant's unpaid leave may be granted, by its length",
+  "situation": {
+    "name": "UnpaidLeave",
+    "doc": "An unpaid leave of a civil servant, by its length in days."
+  },
+  "measures": [
+    {
+      "field": "days",
+      "name": "trajanje neplaćenog odsustva (dana)",
+      "unit": "dan",
+      "evidence": {
+        "article": "čl. 50 st. 1",
+        "quote": "неплаћено одсуство до 30 дана у календарској години"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Grounds",
+    "doc": "the list of grounds on which the leave may be granted",
+    "values": [
+      {
+        "ctor": "stav1",
+        "label": "може се одобрити неплаћено одсуство до 30 дана"
+      },
+      {
+        "ctor": "stav5",
+        "label": "може се одобрити неплаћено одсуство у трајању дужем од 30 дана"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every unpaid leave on a ground of st. 1 or 5: the article is titled 'Неплаћено одсуство' and speaks of leave up to 30 days and of leave longer than 30 days",
+    "evidence": {
+      "article": "čl. 50 st. 5",
+      "quote": "може се одобрити неплаћено одсуство у трајању дужем од 30 дана"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 50 st. 1",
+      "norm": "canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde#cl-50-1",
+      "when": [
+        [
+          "le",
+          "days",
+          30
+        ]
+      ],
+      "out": "stav1",
+      "evidence": "Државном службенику може се одобрити неплаћено одсуство до 30 дана у календарској години у случајевима"
+    },
+    {
+      "cite": "čl. 50 st. 5",
+      "norm": "canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde#cl-50-5",
+      "when": [
+        [
+          "gt",
+          "days",
+          30
+        ]
+      ],
+      "out": "stav5",
+      "evidence": "Изузетно, државном службенику у органу државне службе може се одобрити неплаћено одсуство у трајању дужем од 30 дана у сљедећим случајевима"
+    }
+  ],
+  "readings": [
+    "The length in calendar days ('30 дана'). 'до 30 дана' is up to and including 30 (le); 'у трајању дужем од 30 дана' is above 30 (gt). St. 1 counts the days of a calendar year; both are read as the length of the leave.",
+    "The outcome is the list of grounds the leave must rest on; two different lists are two different values (Outcomes.exact)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 50 st. 6",
+      "quote": "не може трајати дуже од четири године",
+      "status": "unsupported",
+      "why": "the ceilings of four and two years by ground: another measure (years), one ceiling for each ground"
+    }
+  ],
+  "known": []
+}

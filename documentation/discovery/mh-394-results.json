@@ -816,6 +816,35 @@
       "known": []
     },
     {
+      "id": "bpk-zds-50",
+      "title": "BPK Goražde Zakon o državnoj službi čl. 50 st. 1, 5: on which list of grounds a civil servant's unpaid leave may be granted, by its length",
+      "module": "BihLaw.Discovery.BpkZds50",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 50 st. 6",
+          "status": "unsupported",
+          "why": "the ceilings of four and two years by ground: another measure (years), one ceiling for each ground"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bpk-zoo-28",
       "title": "BPK Goražde Zakon o osnovnom odgoju i obrazovanju čl. 28 st. 3–4: how many working days teaching lasts, by grade",
       "module": "BihLaw.Discovery.BpkZoo28",
@@ -1157,6 +1186,29 @@
           "verdict_without": "genuine"
         }
       ],
+      "known": []
+    },
+    {
+      "id": "bpk-zps-102",
+      "title": "BPK Zakon o policijskim službenicima čl. 102: which rules give a police officer's pay during sick leave, by its length",
+      "module": "BihLaw.Discovery.BpkZps102",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
       "known": []
     },
     {
@@ -18717,6 +18769,147 @@
       "known": []
     },
     {
+      "id": "tk-zds-53",
+      "title": "Tuzlanski kanton Zakon o državnoj službi čl. 53 st. 1, 4: on which list of grounds a civil servant's unpaid leave may be granted, by its length",
+      "module": "BihLaw.Discovery.TkZds53",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 53 st. 5",
+          "status": "unsupported",
+          "why": "the ceilings of four and two years by ground: another measure (years), one ceiling for each ground"
+        },
+        {
+          "article": "čl. 53 st. 1",
+          "status": "unsupported",
+          "why": "the monthly length of trade-union activity that opens this ground: another measure (days in a month), one lower bound inside the 30 days"
+        },
+        {
+          "article": "čl. 53 st. 6",
+          "status": "unsupported",
+          "why": "a right to two working days for religious needs, another unit; it names its own ground and adds to st. 1"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "tk-zoo-141",
+      "title": "TK Zakon o osnovnom odgoju i obrazovanju čl. 141 st. 3–4: whether a music-school teacher with secondary schooling found in the post may go on teaching, by years of teaching",
+      "module": "BihLaw.Discovery.TkZoo141",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 141 st. 1",
+          "status": "not a case",
+          "why": "class teachers from a teacher-training secondary school: other persons, one threshold"
+        },
+        {
+          "article": "čl. 141 st. 2",
+          "status": "not a case",
+          "why": "teachers of music or art as a subject: other persons, one count"
+        },
+        {
+          "article": "čl. 141 st. 6",
+          "status": "unsupported",
+          "why": "school secretaries: two measures, one a part of the other; st. 7 takes everyone who does not meet st. 6 by its own words, so the two can neither overlap nor leave a gap"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "tk-zoo-87",
+      "title": "TK Zakon o osnovnom odgoju i obrazovanju čl. 87 st. 2–3: a school employee finally sentenced to serve a prison term, by the length of the term and the kind of offence",
+      "module": "BihLaw.Discovery.TkZoo87",
+      "rules": 2,
+      "features": [
+        {
+          "field": "listed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 87 st. 1"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 87 st. 1",
+          "status": "unsupported",
+          "why": "a status (unfit for work with children) that orders nothing by itself; st. 4 (concealed conviction) and st. 5 (the director) build on it"
+        },
+        {
+          "article": "čl. 87 st. 3",
+          "status": "unsupported",
+          "why": "a time limit counted from the end of the term: another measure"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {
+                "listed": false
+              },
+              "point": [
+                3
+              ]
+            },
+            {
+              "assignment": 1,
+              "features": {
+                "listed": true
+              },
+              "point": [
+                3
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "tk-zpnov-36",
       "title": "TK Zakon o plaćama i naknadama u organima vlasti čl. 36: allowance of a civil servant or employee whose employment ends because of surplus, by years of service",
       "module": "BihLaw.Discovery.TkZpnov36",
@@ -18963,6 +19156,314 @@
       "known": []
     },
     {
+      "id": "tk-zps-107",
+      "title": "TK Zakon o policijskim službenicima čl. 107 st. 2 (table): a police officer's annual leave in working days by years of working experience, from 2 years",
+      "module": "BihLaw.Discovery.TkZps107",
+      "rules": 9,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 107 st. 2 row 1",
+          "status": "unsupported",
+          "why": "the row counts its lower end in months and its upper end in years, and the grid never converts units. Read: exactly two years falls in this row (22 days) and in the next (24), the same question as the other shared ends; named in BIH-0685"
+        },
+        {
+          "article": "čl. 107 st. 1",
+          "status": "unsupported",
+          "why": "a floor and a ceiling on the leave; every row lies between them (read)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 107 st. 2 row 2",
+                "čl. 107 st. 2 row 3"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  2
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  6
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0685",
+                  "status": "certified",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 107 st. 2 row 3",
+                "čl. 107 st. 2 row 4"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  8
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  9
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0685",
+                  "status": "certified",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 107 st. 2 row 4",
+                "čl. 107 st. 2 row 5"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  11
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  8
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  12
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0685",
+                  "status": "certified",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 107 st. 2 row 5",
+                "čl. 107 st. 2 row 6"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  14
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  11
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0685",
+                  "status": "certified",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 107 st. 2 row 6",
+                "čl. 107 st. 2 row 7"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  17
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  14
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  18
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0685",
+                  "status": "certified",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 107 st. 2 row 7",
+                "čl. 107 st. 2 row 8"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  20
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  17
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  21
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0685",
+                  "status": "certified",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 107 st. 2 row 8",
+                "čl. 107 st. 2 row 9"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  23
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  20
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  24
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0685",
+                  "status": "certified",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "tk-zpug-106",
       "title": "TK Zakon o prostornom uređenju i građenju čl. 93 st. 7 and čl. 106 st. 4: whether the main design of a building must be audited, by whether the Ministry issues its building permit, whether it is an auxiliary building, a residential building up to 300 m2 or a simple agricultural building up to 400 m2",
       "module": "BihLaw.Discovery.TkZpug106",
@@ -19187,6 +19688,408 @@
         }
       ],
       "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "tk-zso-105",
+      "title": "TK Zakon o srednjem obrazovanju i odgoju čl. 105 st. 2–3: a school employee finally sentenced to serve a prison term, by the length of the term and the kind of offence",
+      "module": "BihLaw.Discovery.TkZso105",
+      "rules": 2,
+      "features": [
+        {
+          "field": "listed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 105 st. 1"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 105 st. 1",
+          "status": "unsupported",
+          "why": "a status (unfit for work with children) that orders nothing by itself; st. 4 (concealed conviction) and st. 5 (the director) build on it"
+        },
+        {
+          "article": "čl. 105 st. 3",
+          "status": "unsupported",
+          "why": "a time limit counted from the end of the term: another measure"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {
+                "listed": false
+              },
+              "point": [
+                3
+              ]
+            },
+            {
+              "assignment": 1,
+              "features": {
+                "listed": true
+              },
+              "point": [
+                3
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "tk-zso-40",
+      "title": "TK Zakon o srednjem obrazovanju i odgoju čl. 40 st. 1, 4: the largest share of specific contents in the curriculum, by whether the school is religious",
+      "module": "BihLaw.Discovery.TkZso40",
+      "rules": 2,
+      "features": [
+        {
+          "field": "religious",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 40 st. 4"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 40 st. 4",
+          "status": "unsupported",
+          "why": "the base of the percentage: st. 1 measures against the common core, st. 4 against the adopted curriculum; two different bases, read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 40 st. 1",
+                "čl. 40 st. 4"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "religious": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 40 st. 4",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "religious": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "tk-zso-45",
+      "title": "TK Zakon o srednjem obrazovanju i odgoju čl. 45 st. 1–2 and čl. 165 st. 1 tač. a: whether a pupil may have a number of lessons a week",
+      "module": "BihLaw.Discovery.TkZso45",
+      "rules": 3,
+      "features": [
+        {
+          "field": "decision",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 45 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 45 st. 1",
+          "exception": "čl. 45 st. 2",
+          "when": {
+            "decision": true
+          },
+          "reading": "st. 2 opens with 'Изузетно' and allows the longer week for lessons made up on the Ministry's special decision"
+        },
+        {
+          "rule": "čl. 165 st. 1 tač. a",
+          "exception": "čl. 45 st. 2",
+          "when": {
+            "decision": true
+          },
+          "reading": "st. 2 opens with 'Изузетно' and allows the longer week for lessons made up on the Ministry's special decision"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 45 st. 1",
+          "status": "unsupported",
+          "why": "lessons in a day: another measure with one bound; st. 2 lifts only the weekly limit"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 45 st. 1",
+                "čl. 45 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "decision": true
+                },
+                "point": [
+                  36
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 45 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "decision": false
+                },
+                "point": [
+                  36
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 45 st. 2",
+                "čl. 165 st. 1 tač. a"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "decision": true
+                },
+                "point": [
+                  36
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 45 st. 2",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "decision": false
+                },
+                "point": [
+                  36
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 45 st. 1",
+            "čl. 45 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "decision": true
+            },
+            "point": [
+              36
+            ]
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 45 st. 2",
+            "čl. 165 st. 1 tač. a"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "decision": true
+            },
+            "point": [
+              36
+            ]
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "tk-zso-5",
+      "title": "TK Zakon o srednjem obrazovanju i odgoju čl. 5 st. 6, 8 and čl. 69 st. 1–2: regular pupil or adult learner, by age at enrolment and kind of institution",
+      "module": "BihLaw.Discovery.TkZso5",
+      "rules": 5,
+      "features": [
+        {
+          "field": "place",
+          "kind": "enum",
+          "values": [
+            "ordinary",
+            "special",
+            "adult"
+          ],
+          "article": "čl. 5 st. 8"
+        }
+      ],
+      "assignments": 3,
+      "exceptions": [
+        {
+          "rule": "čl. 5 st. 6 (a contrario)",
+          "exception": "čl. 69 st. 2",
+          "when": {
+            "place": "special"
+          },
+          "reading": "čl. 69 st. 2 raises the age for schools for pupils with special educational needs; it is the narrower rule"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 5 st. 1",
+          "status": "not a case",
+          "why": "the list of kinds of school: why st. 6 also covers a school for pupils with special needs"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 5 st. 6 (a contrario)",
+                "čl. 69 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "place": "special"
+                },
+                "point": [
+                  18
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "place": "ordinary"
+                },
+                "point": [
+                  18
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "place": "special"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 5 st. 6 (a contrario)",
+            "čl. 69 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "place": "special"
+            },
+            "point": [
+              18
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
       "known": []
     },
     {

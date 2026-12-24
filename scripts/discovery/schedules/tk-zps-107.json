@@ -1,0 +1,280 @@
+{
+  "act_dir": "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+  "act": "Zakon o policijskim službenicima Tuzlanskog kantona",
+  "jurisdiction": "canton-tuzlanski",
+  "canton_name": "Tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 7/22 – prečišćeni tekst, 17/23, 10/26",
+  "version": "7/22 (consolidated text) with 17/23 and 10/26 applied (the table as 10/26 replaced it, Cyrillic)",
+  "id": "tk-zps-107",
+  "module": "TkZps107",
+  "title": "TK Zakon o policijskim službenicima čl. 107 st. 2 (table): a police officer's annual leave in working days by years of working experience, from 2 years",
+  "situation": {
+    "name": "AnnualLeave",
+    "doc": "A police officer's paid annual leave for a year, by the officer's working experience in completed years, for the rows of the table from 'од 2 до 5 година'."
+  },
+  "measures": [
+    {
+      "field": "years",
+      "name": "godine radnog iskustva",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 107 st. 2 row 2",
+        "quote": "од 2 до 5 година 24"
+      }
+    }
+  ],
+  "table_rows": [
+    {
+      "article": "čl. 107 st. 2",
+      "header": "Године радног искуства Радни дани",
+      "rows": [
+        "од 6 мјесеци до 2 године 22",
+        "од 2 до 5 година 24",
+        "од 5 до 8 година 26",
+        "од 8 до 11 година 28",
+        "од 11 до 14 година 30",
+        "од 14 до 17 година 32",
+        "од 17 до 20 година 33",
+        "од 20 до 23 година 34",
+        "од 23 до 26 година 35",
+        "преко 26 година 36"
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "LeaveDays",
+    "doc": "the number of working days of leave the table gives",
+    "values": [
+      {
+        "ctor": "d24",
+        "label": "24"
+      },
+      {
+        "ctor": "d26",
+        "label": "26"
+      },
+      {
+        "ctor": "d28",
+        "label": "28"
+      },
+      {
+        "ctor": "d30",
+        "label": "30"
+      },
+      {
+        "ctor": "d32",
+        "label": "32"
+      },
+      {
+        "ctor": "d33",
+        "label": "33"
+      },
+      {
+        "ctor": "d34",
+        "label": "34"
+      },
+      {
+        "ctor": "d35",
+        "label": "35"
+      },
+      {
+        "ctor": "d36",
+        "label": "36"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "years",
+        2
+      ]
+    ],
+    "doc": "every officer with at least two years of working experience: the table fixes the leave by years, and its first row, which counts months, is outside the grid",
+    "evidence": {
+      "article": "čl. 107 st. 2",
+      "quote": "Годишњи одмор на који полицијски службеници имају право одређује се на сљедећи начин"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 107 st. 2 row 2",
+      "norm": "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona#cl-107-2.2",
+      "when": [
+        [
+          "ge",
+          "years",
+          2
+        ],
+        [
+          "le",
+          "years",
+          5
+        ]
+      ],
+      "out": "d24",
+      "evidence": "од 2 до 5 година 24"
+    },
+    {
+      "cite": "čl. 107 st. 2 row 3",
+      "norm": "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona#cl-107-2.3",
+      "when": [
+        [
+          "ge",
+          "years",
+          5
+        ],
+        [
+          "le",
+          "years",
+          8
+        ]
+      ],
+      "out": "d26",
+      "evidence": "од 5 до 8 година 26"
+    },
+    {
+      "cite": "čl. 107 st. 2 row 4",
+      "norm": "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona#cl-107-2.4",
+      "when": [
+        [
+          "ge",
+          "years",
+          8
+        ],
+        [
+          "le",
+          "years",
+          11
+        ]
+      ],
+      "out": "d28",
+      "evidence": "од 8 до 11 година 28"
+    },
+    {
+      "cite": "čl. 107 st. 2 row 5",
+      "norm": "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona#cl-107-2.5",
+      "when": [
+        [
+          "ge",
+          "years",
+          11
+        ],
+        [
+          "le",
+          "years",
+          14
+        ]
+      ],
+      "out": "d30",
+      "evidence": "од 11 до 14 година 30"
+    },
+    {
+      "cite": "čl. 107 st. 2 row 6",
+      "norm": "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona#cl-107-2.6",
+      "when": [
+        [
+          "ge",
+          "years",
+          14
+        ],
+        [
+          "le",
+          "years",
+          17
+        ]
+      ],
+      "out": "d32",
+      "evidence": "од 14 до 17 година 32"
+    },
+    {
+      "cite": "čl. 107 st. 2 row 7",
+      "norm": "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona#cl-107-2.7",
+      "when": [
+        [
+          "ge",
+          "years",
+          17
+        ],
+        [
+          "le",
+          "years",
+          20
+        ]
+      ],
+      "out": "d33",
+      "evidence": "од 17 до 20 година 33"
+    },
+    {
+      "cite": "čl. 107 st. 2 row 8",
+      "norm": "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona#cl-107-2.8",
+      "when": [
+        [
+          "ge",
+          "years",
+          20
+        ],
+        [
+          "le",
+          "years",
+          23
+        ]
+      ],
+      "out": "d34",
+      "evidence": "од 20 до 23 година 34"
+    },
+    {
+      "cite": "čl. 107 st. 2 row 9",
+      "norm": "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona#cl-107-2.9",
+      "when": [
+        [
+          "ge",
+          "years",
+          23
+        ],
+        [
+          "le",
+          "years",
+          26
+        ]
+      ],
+      "out": "d35",
+      "evidence": "од 23 до 26 година 35"
+    },
+    {
+      "cite": "čl. 107 st. 2 row 10",
+      "norm": "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona#cl-107-2.10",
+      "when": [
+        [
+          "gt",
+          "years",
+          26
+        ]
+      ],
+      "out": "d36",
+      "evidence": "преко 26 година 36"
+    }
+  ],
+  "readings": [
+    "'Од 2 до 5 година' is read with both ends inclusive, as the method reads 'od' and 'do'. On that reading each row shares its upper end with the next row's lower end. If 'до' excluded its end where the next row begins with the same number, no collision would remain; the text does not say which, but its last row 'преко 26 година' leaves exactly 26 years to 'од 23 до 26 година'.",
+    "The rows are alternatives, so two numbers of days for one officer clash (Outcomes.exact)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 107 st. 2 row 1",
+      "quote": "од 6 мјесеци до 2 године 22",
+      "status": "unsupported",
+      "why": "the row counts its lower end in months and its upper end in years, and the grid never converts units. Read: exactly two years falls in this row (22 days) and in the next (24), the same question as the other shared ends; named in BIH-0685"
+    },
+    {
+      "article": "čl. 107 st. 1",
+      "quote": "najmanje 22, a najviše 36 radnih dana",
+      "status": "unsupported",
+      "why": "a floor and a ceiling on the leave; every row lies between them (read)"
+    }
+  ],
+  "known": []
+}

@@ -1,0 +1,88 @@
+{
+  "act_dir": "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju",
+  "act": "Закон о средњем образовању и одгоју",
+  "jurisdiction": "canton-tuzlanski",
+  "canton_name": "Tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25",
+  "version": "10/20 (consolidated text) with the amendments to 18/25 applied (not an official consolidated text as a whole)",
+  "id": "tk-zso-40",
+  "module": "TkZso40",
+  "title": "TK Zakon o srednjem obrazovanju i odgoju čl. 40 st. 1, 4: the largest share of specific contents in the curriculum, by whether the school is religious",
+  "situation": {
+    "name": "Curriculum",
+    "doc": "The curriculum of a secondary school, by whether the school is a religious one."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "religious",
+      "kind": "bool",
+      "name": "a religious school",
+      "evidence": {
+        "article": "čl. 40 st. 4",
+        "quote": "у вјерским школама"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Cap",
+    "doc": "the upper limit of the specific contents",
+    "values": [
+      {
+        "ctor": "c30",
+        "label": "не може бити већи од 30%"
+      },
+      {
+        "ctor": "c35",
+        "label": "не већи од 35%"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every kind of school: st. 1 speaks of the curriculum for each",
+    "evidence": {
+      "article": "čl. 40 st. 1",
+      "quote": "за сваку врсту школе"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 40 st. 1",
+      "norm": "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-40-1",
+      "when": [],
+      "out": "c30",
+      "evidence": "специфични садржаји чији обим не може бити већи од 30% у односу на заједничко језгро наставних планова и програма",
+      "given": []
+    },
+    {
+      "cite": "čl. 40 st. 4",
+      "norm": "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-40-4",
+      "given": [
+        [
+          "religious",
+          true,
+          "у вјерским школама"
+        ]
+      ],
+      "when": [],
+      "out": "c35",
+      "evidence": "Изузетно, у вјерским школама, специфични садржаји из става (1) овог члана могу бити и већи од 30% у односу на утврђени наставни план и програм, али не већи од 35%"
+    }
+  ],
+  "readings": [
+    "The outcome is the limit each paragraph sets for one school. The percentages themselves are shares of the curriculum, not whole counts, and no unit of the grid takes them."
+  ],
+  "outside": [
+    {
+      "article": "čl. 40 st. 4",
+      "quote": "у односу на утврђени наставни план и програм",
+      "status": "unsupported",
+      "why": "the base of the percentage: st. 1 measures against the common core, st. 4 against the adopted curriculum; two different bases, read by hand"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
