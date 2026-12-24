@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1141 · Cross-check: BIH-0817 (ŽZH location permit, čl. 50 st. 2 vs st. 3) and BIH-0818 (ŽZH appeal period from posting vs ZUP) certified
 - 2026-12-24 · MH-1140 · Cross-check: BIH-0803 (ŽZH vs FBiH, interim decision in an urgent conflict of competence) and BIH-0812 (ŽZH bylaws due four years before their legal bases) proved a second time independently and certified
 - 2026-12-24 · MH-1132 · Cross-check: BIH-0773, 0774, 0775 (HNK higher education law) certified; BIH-0776 stays a candidate (both modules prove it, but only on one of two open readings of 'od dana donošenja odluke')
 - 2026-12-24 · MH-1137 · Cross-check: BIH-0790, 0791, 0792 and 0793 (Zapadnohercegovački kanton higher education law vs the framework law) certified; BIH-0793 holds for private institutions only (čl. 82 st. 1)

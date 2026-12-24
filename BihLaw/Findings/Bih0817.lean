@@ -51,7 +51,8 @@ open BihLaw
 structure Request where
   /-- "na području više općina" (čl. 50 st. 2) -/
   severalMunicipalities : Bool
-  /-- a building of the list in ZG čl. 47, "za koje građevnu dozvolu izdaje Ministarstvo" (čl. 50 st. 3 tač. a) -/
+  /-- a building "za koje građevnu dozvolu izdaje Ministarstvo" (čl. 50 st. 3 tač. a): of the list in ZG čl. 47, the
+  Ministry not having transferred its building permit (ZG čl. 46 st. 4; made explicit in the cross-check, MH-1141) -/
   ministryBuilding : Bool
   /-- the Ministry transferred its competence for this intervention (čl. 50 st. 5) -/
   transferred : Bool
