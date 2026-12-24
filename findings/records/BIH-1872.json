@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1872",
+  "title": "Institution in Zapadnohercegovački kanton that is registered and meets every condition but has no final decision saying so: may start its activity (Zakon o ustanovama čl. 30) vs fined for starting before that decision (čl. 68 st. 1 tač. 4)",
+  "kind": "permission_conflict",
+  "scope": "amendment",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ustanovama",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98, 21/12, 2/21",
+      "article": "čl. 30",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-015-1.pdf",
+      "quote": "Ustanova može početi obavljati određenu djelatnost tek nakon što je upisana u sudski registar i nakon što ispuni sve uvjete za obavljanje odnosne djelatnosti propisane posebnim zakonom i drugim propisom."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ustanovama",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98, 21/12, 2/21",
+      "article": "čl. 68 st. 1 tač. 4",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-015-1.pdf",
+      "quote": "ako obavlja djelatnost prije upisa u sudski registar ili prije pribavljanja konačnog rješenja kojim se utvrđuje da su ispunjeni tehnički, zdravstveni, ekološki i drugi uvjeti propisani za obavljanje te djelatnosti (članak 30.)"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ustanovama",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98, 21/12, 2/21",
+      "article": "čl. 68 st. 2",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-015-1.pdf",
+      "quote": "Za prekršaj iz stavka (1) ovog članka može se izreći novčana kazna od 1.500,00 do 5.000,00 KM"
+    }
+  ],
+  "explanation": "Who: an institution about to start work, and its director (čl. 68 st. 3). 2/21 čl. 2 rewrote čl. 30, which now asks for entry in the court register and for the conditions themselves; čl. 68 st. 1 item 4 was not adapted and still punishes working before a final decision ('konačno rješenje') that the conditions are met. The parallel laws of Posavina and Kanton 10 show where item 4 comes from: their čl. 30 asks for that decision. Witness: an institution for an activity for which no special law asks for such a decision is entered in the register, meets every prescribed condition and starts work: čl. 30 lets it, item 4 fines it. Control: where a special law makes the decision a condition (health law čl. 52 st. 6, preschool law čl. 9 and 10, the school laws), čl. 30 takes it in through 'sve uvjete … propisane posebnim zakonom' and the two agree. Priority: one act, both provisions in force; čl. 30 is the later text (2/21), but 2/21 did amend other items of čl. 68 (the word 'ustanova' after 'registar') and left this one, so later law may or may not decide. Doubts: (1) item 4 cites 'članak 30.' and can be read as punishing only a breach of čl. 30, which would leave the words on the decision without effect; (2) it can be read as covering only activities for which such a decision is prescribed; (3) 'može početi … tek nakon' can be read as a prohibition of starting earlier and not as a permission to start once the conditions are met; (4) čl. 68 st. 1 yields to a special law on the activity that provides otherwise. Text: corpus/canton-zapadnohercegovacki/zakon-o-ustanovama, 7/98 with 21/12 and 2/21 applied by hand (no official consolidated text); the source is recognised text with no picture of the page, but the finding rests on no doubtful word. Record: documentation/leads/mh-1367-zzh-institutions-law.md.",
+  "status": "candidate",
+  "found_in": "MH-1367",
+  "found_at": "2026-12-24"
+}

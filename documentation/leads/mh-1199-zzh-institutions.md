@@ -28,6 +28,8 @@ The same numbers to čl. 68, mostly the same words. Of substance:
 
 ## 3. Leads noticed, not judged
 
+All decided in MH-1367: `mh-1367-zzh-institutions-law.md`, section 3.
+
 - **Consent before or after.** Čl. 39 st. 1 (subsequent) beside the school laws (primary čl. 91, secondary čl. 98, 100) and the health law čl. 61 st. 3 and 4 (prior): special rules by 'ako zakonom nije drugačije
   određeno', so probably no conflict; čl. 39 beside the appointments law čl. 12 is open.
 - **Who appoints.** Čl. 37 st. 1 (the governing board) beside the appointments law ('odgovorni javni službenik', the founder; čl. 2, 6, 12), to which čl. 40 now sends.

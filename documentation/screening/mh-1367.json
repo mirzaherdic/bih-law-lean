@@ -1,0 +1,177 @@
+{
+ "issue": "MH-1367",
+ "kind": "sweep",
+ "title": "Find candidates: the law on institutions of Zapadnohercegovački kanton (7/98, 21/12, 2/21) within itself, against the canton's appointments, education and health laws and against FBiH law",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-ustanovama",
+   "fingerprint": "4c4a1dfe29fe510c787ac87c27175ce8dcb4dc1c7588818690b3c0f5741f3b6f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–76 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1367-zzh-institutions-law.md"
+    ],
+    "note": "Every article read within the act; the canton's appointments law read whole; the education, health, administration and FBiH articles named in the leads file read; the rest of those laws searched on founders, register, director, consent, liability and institutions, not read whole. No cantonal law on culture, sport or social care is in the corpus.",
+    "findings": [
+     "BIH-1872",
+     "BIH-1873",
+     "BIH-1874",
+     "BIH-1875"
+    ],
+    "related": [
+     "BIH-0788",
+     "BIH-1184",
+     "BIH-1557",
+     "BIH-1570",
+     "BIH-1854"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 5, 7, 39, 40"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1367-zzh-institutions-law.md"
+    ],
+    "note": "The kinds of founder sort the cases, but each rule turns on whether another law provides otherwise or expressly allows it, a reference no schedule takes. Read by hand: čl. 7 covers public institutions only, čl. 39 st. 1 and 2 split the founders without overlap."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–4, 6, 8–38, 41–76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1367-zzh-institutions-law.md"
+    ],
+    "note": "The other categories each lead to one outcome in one provision; no second provision of the act sorts the same case by them."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 41"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1367-zzh-institutions-law.md"
+    ],
+    "note": "The longest term of an acting director is compared with the preschool law čl. 34 st. 5 (another act; a schedule takes one act). Compared by hand: BIH-1873."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–40, 42–76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1367-zzh-institutions-law.md"
+    ],
+    "note": "The numbers are outcomes (time limits, terms, size of the board, ranges of fines); no two provisions of the act sort cases by one measure. The fines of čl. 68 were compared with the FBiH Zakon o prekršajima čl. 22 by reading: within the limits."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–76 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1367-zzh-institutions-law.md"
+    ],
+    "note": "Every joined condition and in-text reference read. Čl. 68 st. 1 item 4 lost its counterpart in čl. 30 but its conditions can still hold (BIH-1872); čl. 36 st. 5 (no board) has cases through čl. 34 st. 1.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–76 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1367-zzh-institutions-law.md"
+    ],
+    "note": "Every time limit and document read with what starts or issues it (čl. 8, 15, 29, 30, 42, 57, 71): each can be met. Entry in the register with a final permit (čl. 29 st. 3) against the school laws' proof of registration: no circle, see the leads file. Where no law provides for the decision of čl. 68 st. 1 item 4 an institution cannot obtain it; item 4 is a penalty, not a duty, and the case is in BIH-1872.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–76 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1367-zzh-institutions-law.md"
+    ],
+    "note": "definitions.py: 0 definitions, 5 abbreviations, no circle, no term defined twice in one scope. By hand: čl. 1 st. 1 and čl. 9 st. 2 describe the institution and the branch and nothing contradicts them.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-ustanovama"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 41, 42"
+    ],
+    "note": "What follows when no director is elected within the six months of an acting director: the same question as in the other laws on institutions.",
+    "issue": "MH-1192"
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–40, 43–76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1367-zzh-institutions-law.md"
+    ],
+    "note": "Express domain: founding and organisation (čl. 1 st. 1). A private founder's liability is no longer regulated, but the act does not name it as its matter and čl. 54 st. 1 gives an outcome. Čl. 8 st. 1 leaves mixed founders without the duty to ask for the assessment: no duty is an outcome."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–76 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1367-zzh-institutions-law.md"
+    ],
+    "note": "One consolidated version, last changed by 2/21 (in force 20. 2. 2021). The other norm of each candidate is in force today, so both govern now; the preschool law 7/98 has no amendment known. The order of the two laws in BIH-1873 is a question of priority, not of time. The transitional rules (čl. 69–73) are spent.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–76 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1367-zzh-institutions-law.md"
+    ],
+    "note": "No quotas or shares on parts of one whole; the one composition rule (čl. 71, one of three members from the staff) stands alone and is spent."
+   }
+  ]
+ }
+}

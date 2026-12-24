@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1367 · ŽZH law on institutions (7/98, 21/12, 2/21) searched: 4 candidates (BIH-1872 to 1875); the leads of MH-1199 and the foreign-founder lead of MH-212 decided
 - 2026-12-24 · MH-1052 · Searched the 21 state bylaws on travel documents (45/09 to 59/14) against the travel document law, each other and the identity card, residence, border, classified information, registers and procedure laws: 10 candidates (BIH-1876 to 1885), schedule bih-pnpi-2.
 - 2026-12-24 · MH-1371 · Norms of the Srednjobosanski kanton law on the organisation of the cantonal administration (15/12, 11/19) extracted: 234 norms, all 72 paragraphs and list items linked; leads for the search in the canton's notes
 - 2026-12-24 · MH-1355 · Office work rulebooks ingested: FBiH 96/19 with 91/23 (73/19 never applied, recorded) and Zapadnohercegovački kanton 1/21; BIH-1455 proved on their different classification codes (cross-check MH-1372, norms MH-1373).

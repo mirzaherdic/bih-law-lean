@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1873",
+  "title": "Acting director of a municipal kindergarten in Zapadnohercegovački kanton after a failed competition: for up to a year (Zakon o predškolskom odgoju i naobrazbi čl. 34 st. 5) vs for up to six months (Zakon o ustanovama čl. 41, as amended by 2/21)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i naobrazbi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98",
+      "article": "čl. 34 st. 5",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-predskolskom-odgoju-i-naobrazbi.pdf",
+      "quote": "Do imenovanja ravnatelja na temelju ponovljenog natječaja imenovat će se vršitelj dužnosti ravnatelja, ali najdulje na vrijeme do godinu dana."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ustanovama",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98, 21/12, 2/21",
+      "article": "čl. 41",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-015-1.pdf",
+      "quote": "Ako na temelju natječaja ravnatelj ustanove ne bude izabran, upravno vijeće će imenovati vršitelja dužnosti ravnatelja, ali najduže do šest mjeseci."
+    }
+  ],
+  "explanation": "Who: the body that appoints the acting director of a kindergarten founded by a municipality. Both provisions speak of the same case: a competition that elects no director. Witness: the competition for the director of the kindergarten in Grude elects nobody and, until the repeated competition ends, an acting director is appointed for eight months: within the year of the preschool law, beyond the six months of the law on institutions. Kindergartens are institutions under the law on institutions (čl. 1 st. 2; preschool law čl. 7, 8, 32, 33). Origin: both laws are of 7/98 and both allowed a year; 2/21 čl. 5 cut čl. 41 to six months and left the preschool law as it was. Priority: the preschool law is special and older, čl. 41 general and later (lex posterior generalis against lex prior specialis), and neither says which prevails here: čl. 41, unlike čl. 37 to 40, has no 'ako zakonom nije drukčije određeno', and the preschool law has no clause on its relation to the law on institutions for this point. The school laws (čl. 1 st. 4) and the higher education law (čl. 13) have such a clause; the health law čl. 62 st. 2 has the same six months. Doubts: (1) if the special law is held to prevail also over a later general one, the pair is settled; the missing clause in čl. 41 beside those of čl. 37 to 40 speaks against that; (2) an appointment of six months or less meets both, so only longer ones collide; (3) čl. 74 told the sector laws to align with the law on institutions, but within six months of 1998, before 2/21; (4) who appoints is another matter: čl. 41 names the board, the preschool law names nobody in st. 5. Kindergartens of private founders are outside (preschool law čl. 35: its rules on the choice and term of the director do not apply), so čl. 41 alone governs them. Text: corpus/canton-zapadnohercegovacki/zakon-o-ustanovama, 7/98 with 21/12 and 2/21 applied by hand (no official consolidated text); the source is recognised text with no picture of the page, but the finding rests on no doubtful word. Record: documentation/leads/mh-1367-zzh-institutions-law.md.",
+  "status": "candidate",
+  "found_in": "MH-1367",
+  "found_at": "2026-12-24"
+}

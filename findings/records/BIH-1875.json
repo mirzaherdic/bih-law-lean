@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1875",
+  "title": "Name of an institution in Zapadnohercegovački kanton in Cyrillic: must be in the Latin script (Zakon o ustanovama čl. 22 st. 1) vs Cyrillic is an official script (Ustav Federacije BiH čl. I.6)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ustanovama",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98, 21/12, 2/21",
+      "article": "čl. 22 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-015-1.pdf",
+      "quote": "Naziv ustanove mora biti na službenom jeziku i latiničnom pismu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "article": "čl. I.6 st. 1",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Službeni jezici Federacije Bosne i Hercegovine su: bosanski jezik, hrvatski jezik i srpski jezik. Službena pisma su latinica i ćirilica."
+    }
+  ],
+  "explanation": "Same constitutional provision as in BIH-1140, BIH-1538 and BIH-1557, and the same rule as in the laws on institutions of Posavina and Kanton 10 (candidates of MH-1200). Who: the founder and the institution, which must use its name as entered in the register (čl. 23). Witness: a founder gives a cultural institution a name in Serbian written in Cyrillic, an official language and script of the Federation; čl. 22 st. 1 requires the Latin script. Čl. 22 st. 2 is about foreign words and does not help. The root lies in the canton's Constitution, whose čl. 10 st. 1 makes the Latin script the only official one (BIH-1557): decide that finding first. Priority: the federal Constitution is of higher rank; lex superior names the norm to apply, the collision stays. Doubts: (1) čl. I.6 can be read as fixing the languages and scripts of public bodies only, giving a founder no permission; on that reading nothing collides (open also in BIH-1140; the rejection of BIH-1185 left it open); (2) a name in Latin script with a Cyrillic version beside it may satisfy čl. 22; the witness is a name in Cyrillic alone. Text: corpus/canton-zapadnohercegovacki/zakon-o-ustanovama, 7/98 with 21/12 and 2/21 applied by hand (no official consolidated text); the source is recognised text with no picture of the page, but the finding rests on no doubtful word. Record: documentation/leads/mh-1367-zzh-institutions-law.md.",
+  "status": "candidate",
+  "found_in": "MH-1367",
+  "found_at": "2026-12-24"
+}

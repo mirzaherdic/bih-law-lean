@@ -12,15 +12,15 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 10 | 30 | 142 | 150 | 0 | 0 | 0 | 226 | 332 |
-| finite_case | 8 | 30 | 183 | 124 | 1 | 20 | 172 | 20 | 345 |
-| threshold_grid | 11 | 30 | 201 | 93 | 35 | 59 | 122 | 7 | 335 |
-| dead_rule | 12 | 30 | 55 | 256 | 0 | 0 | 13 | 192 | 353 |
-| impossible_duty | 12 | 30 | 56 | 257 | 0 | 0 | 13 | 190 | 355 |
-| definition_defect | 10 | 0 | 81 | 41 | 0 | 0 | 37 | 389 | 132 |
-| gap | 12 | 30 | 56 | 296 | 1 | 0 | 13 | 150 | 394 |
-| temporal_scope | 11 | 30 | 56 | 311 | 0 | 0 | 20 | 130 | 408 |
-| joint_compliance | 10 | 30 | 199 | 129 | 0 | 39 | 151 | 0 | 368 |
+| semantic | 10 | 30 | 141 | 150 | 0 | 0 | 0 | 227 | 331 |
+| finite_case | 8 | 30 | 182 | 124 | 1 | 21 | 172 | 20 | 344 |
+| threshold_grid | 11 | 30 | 200 | 93 | 35 | 60 | 122 | 7 | 334 |
+| dead_rule | 12 | 30 | 54 | 256 | 0 | 0 | 13 | 193 | 352 |
+| impossible_duty | 12 | 30 | 55 | 257 | 0 | 0 | 13 | 191 | 354 |
+| definition_defect | 10 | 0 | 80 | 41 | 0 | 0 | 37 | 390 | 131 |
+| gap | 12 | 30 | 55 | 297 | 1 | 0 | 13 | 150 | 394 |
+| temporal_scope | 11 | 30 | 55 | 311 | 0 | 0 | 20 | 131 | 407 |
+| joint_compliance | 10 | 30 | 198 | 129 | 0 | 39 | 152 | 0 | 367 |
 | amendment_regression | 2 | 0 | 185 | 2 | 0 | 106 | 236 | 27 | 189 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 | health | 17 | 8 | 85 | 154 | 3 | 20 | 61 | 152 | 264 |
 | internal-affairs | 12 | 0 | 20 | 130 | 15 | 18 | 64 | 41 | 162 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 30 | 40 | 588 | 330 | 8 | 55 | 319 | 470 | 988 |
+| other | 30 | 40 | 579 | 331 | 8 | 57 | 320 | 475 | 980 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 137 | 0 | 7 | 23 | 50 | 200 |
 | property | 7 | 0 | 96 | 147 | 0 | 19 | 20 | 51 | 250 |
@@ -56,7 +56,7 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 | canton-srednjobosanski | 0 | 0 | 20 | 30 | 3 | 8 | 29 | 50 | 50 |
 | canton-tuzlanski | 0 | 0 | 17 | 29 | 4 | 13 | 50 | 107 | 46 |
 | canton-unsko-sanski | 0 | 0 | 9 | 107 | 1 | 9 | 23 | 21 | 116 |
-| canton-zapadnohercegovacki | 21 | 8 | 30 | 51 | 2 | 23 | 68 | 117 | 110 |
+| canton-zapadnohercegovacki | 21 | 8 | 21 | 52 | 2 | 25 | 69 | 122 | 102 |
 | canton-zenicko-dobojski | 0 | 0 | 10 | 34 | 3 | 10 | 30 | 63 | 44 |
 | fbih | 31 | 104 | 446 | 328 | 7 | 39 | 137 | 228 | 909 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
@@ -245,6 +245,7 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 | `canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj` | searched | unsupported | limited | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-udzbenicima-i-drugim-nastavnim-sredstvima-za-osnovne-i-srednje-skole-u-zupaniji-zapadnohercegovackoj` | partial | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima` | stale | not_applicable | not_applicable | stale | stale | stale | stale | stale | not_applicable | pending |
+| `canton-zapadnohercegovacki/zakon-o-ustanovama` | searched | unsupported | unsupported | searched | searched | searched | partial | searched | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
@@ -587,6 +588,7 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 - `documentation/screening/mh-1288.json (MH-1288)`
 - `documentation/screening/mh-1292.json (MH-1292)`
 - `documentation/screening/mh-1331.json (MH-1331)`
+- `documentation/screening/mh-1367.json (MH-1367)`
 - `documentation/screening/mh-155.json (MH-155)`
 - `documentation/screening/mh-158.json (MH-158)`
 - `documentation/screening/mh-160.json (MH-160)`
@@ -727,4 +729,4 @@ Acts: 558 (528 with extracted norms). Techniques: 10. Pairs: 5580.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1222.
+Findings named by `searched` entries (new or related): 1226.
