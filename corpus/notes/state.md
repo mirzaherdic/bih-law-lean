@@ -275,6 +275,22 @@ Acts: `state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine`
 - **Pay** (čl. 36–44) was deleted by 43/09; the state pay law of the institutions governs it and is not in `corpus/`.
 - **Not civil servants**: the persons of čl. 4; only the articles čl. 4a and 5 list apply to the secretaries of the houses and to advisers.
   Employees without the status of a civil servant fall under Zakon o radu u institucijama BiH.
+- **Norms** (MH-1521): all 68 articles with text, every paragraph and list item. Conventions: `corpus/conventions/internal-affairs--civil-service.md`. 18/24 is in force from
+  23. 3. 2024 (published 15. 3. 2024; its čl. 19: the eighth day after publication); only its changes are marked in `conditions`.
+- **Leads, not findings** (read at extraction, not searched; MH-1525 takes them):
+  - annulled advertisement: čl. 21a bars advertising the same post for one year from the publication of the advertisement; čl. 63a st. 9 a) fines doing it within one year of the annulment;
+  - court review: čl. 63 st. 3 a) makes all decisions of the Board reviewable by a court; čl. 55 st. 6 excludes the administrative dispute for a warning or reprimand; čl. 63 st. 7
+    names only the public competition;
+  - who appraises: čl. 30 st. 2 (the head of the institution, for managing civil servants), st. 3 (the minister and the deputy, for the secretary and the assistant minister), st. 5 (the direct
+    superior, for all); čl. 29 st. 2 (the minister and the deputies, for the probation);
+  - appointment of managing civil servants: čl. 28 st. 3 allows a time limit shorter than 30 days by a special regulation, st. 4 has the Agency warn 'u roku od pet dana prije isteka roka';
+  - severance pay: čl. 52 (none on losing the status, unless the pay law provides otherwise), čl. 33 st. 3 c) (a surplus civil servant has the right 'u skladu sa zakonom');
+  - stricter measure: čl. 55 st. 3 b) has the institution forward the case 'uz prethodno pribavljeno mišljenje institucije', its own opinion;
+  - absence: čl. 50 st. 1 m) ends the employment after more than five working days in a row, čl. 54 st. 2 i) makes every unjustified absence a breach of duty with the measures of čl. 56;
+  - trainees: čl. 63a st. 10 c) fines employing a trainee contrary to čl. 28a, which does not speak of trainees;
+  - register: čl. 62a st. 8 set the time limit at two years from 23. 3. 2024; whether the register was set up was not checked;
+  - time limits: the appeal of eight days and the action of 15 days (čl. 63 st. 5) against the Zakon o upravnom postupku and the Zakon o upravnim sporovima;
+  - the system law on indirect taxation, čl. 12, keeps čl. 42 of this law applicable to the Authority's staff, but 43/09 deleted čl. 42 (for MH-1517).
 
 ## Zakon o Upravi za indirektno oporezivanje (MH-1514)
 
@@ -282,7 +298,7 @@ Acts: `state/zakon-o-upravi-za-indirektno-oporezivanje`
 
 - **Norms** (MH-1514): all 70 articles, every paragraph and list item. Conventions: `corpus/conventions/tax.md`.
 - **Which law governs the staff.** Čl. 34 st. 3 and 4: the state laws on the civil service and on labour in the institutions of BiH apply unless this law or the Zakon o
-  sistemu indirektnog oporezivanja says otherwise. The Zakon o državnoj službi u institucijama BiH is not in `corpus/` (checked in MH-1514), so nothing here was
+  sistemu indirektnog oporezivanja says otherwise. The Zakon o državnoj službi u institucijama BiH was not in `corpus/` then (ingested in MH-1516, norms in MH-1521), so nothing here was
   compared with it; the labour law is (`state/zakon-o-radu-u-institucijama-bosne-i-hercegovine`). The system law's čl. 12 st. 1 leaves out čl. 19 (2), Chapter V
   (but for čl. 42) and Chapter VIII of the civil service law for the Authority's staff.
 - **References that do not fit**, kept as printed, with the paragraph that fits in `conditions` and `refs`: čl. 58 st. 3 ('težih povreda … iz stava (1)'; the serious breaches are in

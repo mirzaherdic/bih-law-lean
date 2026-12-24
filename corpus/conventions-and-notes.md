@@ -101,6 +101,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Kanton 10 / Hercegbosanska županija budget users' pay law (MH-885, the Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije 8/22 with 9/22, 1/24; Croatian) | `conventions/internal-affairs--civil-service.md` |
 | Hercegovačko-neretvanski kanton Constitution and Zakon o Vladi (MH-1326; Bosnian) | `conventions/internal-affairs--civil-service.md` |
 | Office work rulebooks (MH-1373, FBiH 96/19 with 91/23, Bosnian; Zapadnohercegovački kanton 1/21, Croatian) | `conventions/internal-affairs--civil-service.md` |
+| State civil service law (MH-1521, the Zakon o državnoj službi u institucijama BiH 19/02 to 18/24; Bosnian) | `conventions/internal-affairs--civil-service.md` |
 | Labour laws (MH-69) | `conventions/labour.md` |
 | Labour bylaws (MH-70) | `conventions/labour.md` |
 | Representativeness and peaceful settlement of labour disputes (MH-1000, the FBiH laws 103/21 and 49/21) | `conventions/labour.md` |

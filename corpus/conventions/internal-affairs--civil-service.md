@@ -229,3 +229,17 @@ Part of `corpus/conventions/internal-affairs.md`, which names the other parts; m
   provision names the employee whose task it is and carries 'the text names no actor (passive)'. Each classification code is a `definition` norm with its number in
   `code`, its action opening 'classification code NN (title)', so that codes compare by title. Further value keys: `form_number`, `form_count`, `code_min`,
   `code_max`, `width_cm`, `height_cm`, `copies`, `checks_per_month_min`, `deadline_working_days`, `applies_from`.
+- State civil service law (MH-1521, the Zakon o državnoj službi u institucijama BiH 19/02 to 18/24; Bosnian) uses the MH-822 (KS) categories with the act's
+  terms: `civil servant (državni službenik)` with the post or group (`(managing, rukovodeći državni službenik)`, `(secretary, sekretar)`, `(secretary with a special
+  task, …)`, `(assistant minister, …)`, `(suspended)`, `(declared surplus, …)`, `(dismissed from duty)`), `institution (institucija)`, `head of institution
+  (rukovodilac institucije)`, `appointing body (organ nadležan za postavljenje)`, `Civil Service Agency (Agencija za državnu službu)`, `Civil Service Appeals Board
+  (Odbor državne službe za žalbe)`, `Council of Ministers (Vijeće ministara)`, `selection commission (komisija za izbor)`, `secretary of a house of the Parliamentary
+  Assembly (…); secretary of the Joint Service (…)` and `adviser to an office-holder (savjetnik)`, who are not civil servants, `human resources unit (Jedinica)`,
+  `civil service ombudsman (Ombudsmen)` (čl. 61, not the Ombudsmen of BiH), `responsible person in the institution (odgovorno lice …)`, `worker of an existing
+  institution (radnik …)` (čl. 64 to 67). Several bodies are joined by ';'. Every list has a norm for its lead-in and one per item; numbered sub-items (čl. 7, 50 st. 1 a),
+  62 st. 2 a), 63 st. 4 d)) are in the norm of their letter or further norms on it, '(item 2)' in `action`. The second paragraph 4 of čl. 6 is cited on the article.
+  Breaches of duty (čl. 54) and misdemeanours (čl. 63a) are `prohibition` norms. Passive provisions carry 'the text names no actor (passive)'. Only what 18/24 wrote
+  carries 'as inserted / replaced / amended by 18/24 čl. N (in force 23. 3. 2024)' or 'renumbered from st. N by 18/24'; earlier amending laws are not marked. Further value
+  keys: `media_count`, `members_total`, `education_degree_min`, `lookback_years`, `competition_ban_years`, `count_per_year`, `interval_months_min`,
+  `absence_months_above`, `negative_marks_consecutive`, `period_years_max`, `paid_leave_working_days`, `leave_working_days_min` / `_max`, `insurance_years_alone`,
+  `salary_percent_min` / `_max`, `report_interval_months`, `newspapers_min`, `coefficient`.
