@@ -16,6 +16,15 @@
       "quote": "ovjerena preslika vjenčanog lista ili drugog dokumenta kojim se dokazuje promjena imena i/ ili prezimena, ako je do promjene došlo"
     },
     {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o priznavanju inozemnih obrazovnih kvalifikacija",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 17/18",
+      "article": "čl. 8 st. 2",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija.pdf",
+      "quote": "Administrativna provjera odnosi se na utvrđivanje je li uz podneseni zahtjev dostavljena sva potrebna i valjana dokumentacija"
+    },
+    {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o upravnom postupku",
@@ -50,9 +59,40 @@
       "article": "čl. 2",
       "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
       "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 2 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "predstavljaju osnovne službene evidencije o ličnim stanjima građana"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 3 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Matične knjige, matični registar, izvodi iz matičnih knjiga i uvjerenja koja se izdaju na osnovu matičnih knjiga i matičnog registra su javne isprave."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 6 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "dužni su dokaz o tim činjenicama i podacima pribaviti po službenoj dužnosti od organa uprave općine i grada nadležnog za matične knjige"
     }
   ],
-  "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Same family as BIH-0947. Addressee: the Ministry, which receives the request, and the applicant. A marriage or another change of name is a fact in the registers of births and marriages, which municipal administrative bodies keep; proof of it is a public document. The cantonal law has the applicant enclose it; ZUP forbids the body to require it and has it obtained ex officio. Witness: a person who took a spouse's surname in Široki Brijeg in 2022 asks for recognition of a diploma issued earlier in Zagreb in the birth surname. Doubts: (1) an applicant who already holds the certificate obtains nothing new and is only asked to copy it; (2) for a change made abroad no domestic register may exist, and then there is no clash; (3) 'drugog dokumenta' could be a private paper, though hardly one that proves a change of name; (4) the list can be read as naming what the file must hold, which the Ministry can complete itself. Text: corpus/canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija (17/18, gazette pages; no amending act found); corpus/fbih/zakon-o-upravnom-postupku.",
+  "explanation": "Formalized and proved in MH-944 (BihLaw.Findings.Bih1191.conflict : GenuineConflict); awaits the cross-check. Same shape as BIH-0947. Addressees: the Ministry, which receives the request, and the applicant. The cantonal law has the applicant enclose a certified copy of the document that proves a change of name; ZUP čl. 158 st. 4 forbids the body to require a party to obtain public documents on facts in official records and has it obtain the data itself (also čl. 14). Witness: a person who took a spouse's surname at a marriage in Široki Brijeg in 2022 asks for recognition of a diploma issued in Zagreb in the birth surname, encloses no extract from the register of marriages and has none. The Ministry cannot both require it and refrain from requiring it. Official records (left open in BIH-0947): the registers of births and marriages are 'osnovne službene evidencije' kept by the municipal administration (Zakon o matičnim knjigama čl. 2 st. 1, 7 st. 1), extracts from them are public documents (čl. 3 st. 1), and čl. 6 st. 3 itself obliges bodies deciding on a citizen's request to obtain the proof ex officio. Doubts of the candidate: (1) an applicant who already holds the document obtains nothing new: that case is left outside the federal norm (apart_if_held); (2) a change made abroad and not entered in a register here is outside it too (apart_without_record); (3) 'drugog dokumenta' does not help, since the witness has none and a change of name is proved by a public document; (4) the reading that the list only names what the file must hold in the end, so that the Ministry may complete it itself, would remove the clash (apart_if_anyone_may_supply). It was not taken: the documents are enclosures of the applicant's request (čl. 6, 7 st. 1), the Ministry checks 'je li uz podneseni zahtjev dostavljena sva potrebna i valjana dokumentacija' (čl. 8 st. 2), its responsible person is fined for acting contrary to čl. 8 (čl. 18 st. 3), and no clause has the Ministry obtain them. A cross-check that takes that reading rejects the finding or leaves it a candidate, as for BIH-0947. Unsettled: two legal orders; čl. 14 applies the ZUP only where the cantonal law does not say otherwise, and the ZUP gives way only to a special federal law (čl. 2). Found in MH-866. Text: corpus/canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija (17/18, gazette pages; no amending act found); corpus/fbih/zakon-o-upravnom-postupku; corpus/fbih/zakon-o-maticnim-knjigama.",
   "found_in": "MH-866",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1191",
+    "theorem": "BihLaw.Findings.Bih1191.conflict"
+  }
 }

@@ -3,7 +3,7 @@
   "title": "Remedy against a decision on recognition of a foreign qualification in Zapadnohercegovački kanton: objection within eight days (Zakon o priznavanju inozemnih obrazovnih kvalifikacija čl. 9 st. 7) vs an appeal within 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -68,9 +68,41 @@
       "article": "čl. 2",
       "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
       "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 63 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "prijedlozi, prijave, molbe, žalbe, prigovori i druga priopćenja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 291 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "institucija koja ima javne ovlasti može u roku od osam dana od isteka roka iz stava 3. ovog člana uložiti prigovor Federalnom ministarstvu pravde"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 11 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Ako nema organa uprave drugog stupnja, žalba protiv prvostepenog rješenja može se izjaviti samo kad je to zakonom predviđeno."
     }
   ],
-  "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Same family as BIH-0809 (the canton's police law) and BIH-0933. Addressees: the Ministry's commission that decides the objection and the applicant. The decision on recognition is a 'rješenje' under the Zakon o upravnom postupku (čl. 9 st. 2). Witness: a refusal is delivered on day 0 and the applicant objects on day 10: late under čl. 9 st. 7, in time under ZUP čl. 227 st. 1. Doubts: (1) 'prigovor' to the same Ministry is not called an appeal; it does an appeal's work, since the decision on it is final in the administrative procedure (st. 9), but if it is another remedy, čl. 227 does not set its period and the question is instead whether čl. 11 st. 1 lets a cantonal law shut out the appeal; (2) ZUP čl. 227 yields 'ako zakonom nije drugačije određeno', and whether a cantonal law is such a law is open (against: čl. 2 and čl. 1 st. 2; for: čl. 222 st. 2), as in BIH-0381 and BIH-0396; the session that decides BIH-0381 decides this one too. Text: corpus/canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija (17/18, gazette pages; no amending act found); corpus/fbih/zakon-o-upravnom-postupku.",
+  "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Same family as BIH-0809 (the canton's police law) and BIH-0933. Addressees: the Ministry's commission that decides the objection and the applicant. The decision on recognition is a 'rješenje' under the Zakon o upravnom postupku (čl. 9 st. 2). Witness: a refusal is delivered on day 0 and the applicant objects on day 10: late under čl. 9 st. 7, in time under ZUP čl. 227 st. 1. Doubts: (1) 'prigovor' to the same Ministry is not called an appeal; it does an appeal's work, since the decision on it is final in the administrative procedure (st. 9), but if it is another remedy, čl. 227 does not set its period and the question is instead whether čl. 11 st. 1 lets a cantonal law shut out the appeal; (2) ZUP čl. 227 yields 'ako zakonom nije drugačije određeno', and whether a cantonal law is such a law is open (against: čl. 2 and čl. 1 st. 2; for: čl. 222 st. 2), as in BIH-0381 and BIH-0396; the session that decides BIH-0381 decides this one too. Text: corpus/canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija (17/18, gazette pages; no amending act found); corpus/fbih/zakon-o-upravnom-postupku. Decided in MH-944: doubt (1) holds, the objection is not the appeal of ZUP čl. 227; see rejected_reason. The rejection does not depend on the question of BIH-0381, which stays open. What remains against it: the decision on the objection is final (st. 9), as a decision on an appeal would be; a lawyer who reads čl. 227 as the period of every such remedy should reopen the finding with that group.",
   "found_in": "MH-866",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1190",
+    "theorem": "BihLaw.Findings.Bih1190.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-944): BihLaw.Findings.Bih1190.not_genuine (compatible). ZUP čl. 227 st. 1 sets the period of the 'žalba'; čl. 9 st. 7 gives a 'prigovor' to the Ministry that made the decision. The ZUP keeps the two apart: čl. 63 st. 1 lists 'žalbe, prigovori' side by side, and čl. 291 st. 4 has a 'prigovor' of its own with eight days, not the 15 of čl. 227; the canton's Zakon o prosvjetnoj inspekciji čl. 28 st. 1 writes 'žalba Ministarstvu' where it means an appeal. The period of the objection is therefore set by the cantonal law alone (as BIH-1163 and BIH-1167). That no appeal is given beside it does not clash with ZUP čl. 11 st. 1: without a second-instance body an appeal lies only where the law provides it (čl. 11 st. 2), the cantonal law regulates the appeal against decisions under cantonal laws (čl. 222 st. 2), and where there is none the court is open at once (čl. 222 st. 6). Only if čl. 227 means every remedy that does an appeal's work, and the 'zakon' in it is a federal one only (the open question of BIH-0381 and BIH-0396), would the periods collide (literal_genuine); if any law may set another period, the clause settles the pair for the eight days (literal_settled)."
 }
