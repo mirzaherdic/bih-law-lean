@@ -44,6 +44,9 @@ structure Situation where
   unitDirectorsMen : Nat
   /-- Women among them. -/
   unitDirectorsWomen : Nat
+  /-- The founder's rights are taken over and the UKC is brought into line with TK 12/25 (čl. 221 st. (2), (3)); added
+  after the cross-check (MH-1189). -/
+  takenOverAndAligned : Bool := false
   deriving Repr
 
 /-- The council the director appoints. -/
@@ -73,11 +76,12 @@ def federalSrc : Source :=
 /-- Čl. 19 st. 2 (6/02 čl. 8): "Stručno vijeće imenuje direktor i čine ga direktori organizacionih jedinica."
 
 Conditions encoded: the UKC (the situation type), a day from 21 May 2002 until the end of the alignment period of TK 12/25
-čl. 221 st. (2). Compliant: the members are taken from the existing directors of units, nobody else. -/
+čl. 221 st. (2), and before the takeover and alignment of st. (3) ("До преузимања оснивачких права као и усклађивања"),
+which may come earlier (condition added in MH-1189). Compliant: the members are taken from the existing directors of units, nobody else. -/
 def cantonal : Norm Situation Council :=
   { source := cantonSrc
     enacted := 20020521
-    scope := fun s => 20020521 ≤ s.day ∧ s.day < 20280821
+    scope := fun s => 20020521 ≤ s.day ∧ s.day < 20280821 ∧ s.takenOverAndAligned = false
     deontic := .duty fun s c => c.directorsMen ≤ s.unitDirectorsMen ∧ c.directorsWomen ≤ s.unitDirectorsWomen ∧
       c.othersMen = 0 ∧ c.othersWomen = 0 }
 
@@ -93,15 +97,16 @@ def federal : Norm Situation Council :=
     deontic := .duty fun _ c => c.proposedByHeads = true ∧ 1 ≤ c.directorsMen + c.othersMen ∧
       1 ≤ c.directorsWomen + c.othersWomen }
 
-/-- On every day both govern, the norms collide when the unit directors are all of one sex. -/
+/-- On every day both govern (before the takeover and alignment), the norms collide when the unit directors are all of one sex. -/
 theorem collide_of (s : Situation) (h1 : 20130810 ≤ s.day) (h2 : s.day < 20280821)
+    (h3 : s.takenOverAndAligned = false)
     (hs : s.unitDirectorsMen = 0 ∨ s.unitDirectorsWomen = 0) : Collide cantonal federal s := by
-  refine ⟨Norm.applies_of_no_exceptions rfl ⟨by omega, h2⟩, Norm.applies_of_no_exceptions rfl h1, ?_⟩
+  refine ⟨Norm.applies_of_no_exceptions rfl ⟨by omega, h2, h3⟩, Norm.applies_of_no_exceptions rfl h1, ?_⟩
   intro c ⟨⟨a, b, d, e⟩, ⟨_, f, g⟩⟩
   omega
 
 /-- 1 December 2026, ten units, all directed by men. -/
-def witness : Situation := ⟨20261201, 10, 0⟩
+def witness : Situation := ⟨20261201, 10, 0, false⟩
 
 theorem unsettled : ¬ Settled cantonal federal ∧ ¬ Settled federal cantonal :=
   unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)
@@ -110,11 +115,11 @@ theorem unsettled : ¬ Settled cantonal federal ∧ ¬ Settled federal cantonal 
 all organisational units are men. Under čl. 19 st. 2 the council consists of directors of units, so of men only; under
 federal čl. 73 st. 2, whose alignment period ended in 2013, both sexes must be represented. No council meets both. -/
 theorem conflict : GenuineConflict cantonal federal :=
-  ⟨witness, collide_of witness (by decide) (by decide) (Or.inr rfl), unsettled⟩
+  ⟨witness, collide_of witness (by decide) (by decide) rfl (Or.inr rfl), unsettled⟩
 
 /-- The same on 1 March 2025, before TK 12/25 existed: the collision does not rest on how its čl. 67 and 221 are read. -/
-theorem conflict_before_12_25 : GenuineConflictAt cantonal federal ⟨20250301, 10, 0⟩ :=
-  ⟨collide_of _ (by decide) (by decide) (Or.inr rfl), unsettled⟩
+theorem conflict_before_12_25 : GenuineConflictAt cantonal federal ⟨20250301, 10, 0, false⟩ :=
+  ⟨collide_of _ (by decide) (by decide) rfl (Or.inr rfl), unsettled⟩
 
 /-- Control: with a man and a woman among the unit directors the encoded minimum can be met together with čl. 19 st. 2. -/
 theorem no_collision_mixed (s : Situation) (hm : 1 ≤ s.unitDirectorsMen) (hw : 1 ≤ s.unitDirectorsWomen) :

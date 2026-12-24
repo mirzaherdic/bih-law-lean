@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1189 · Cross-check: BIH-0975 certified (expert council of the UKC Tuzla: unit directors ex officio vs both sexes represented); the first module's cantonal norm now also ends at an earlier takeover and alignment (TK 12/25 čl. 221 st. 3)
 - 2026-12-24 · MH-1473 · Norms of the FBiH law on the survey and cadastre of land (272 norms, all 99 articles); candidate search against the procedure law: 1 candidate (BIH-2062); certify batch and the two definitions of čl. 76 in MH-1488
 - 2026-12-24 · MH-1187 · Cross-check of BIH-0924 (consent of the research organisation to its employee's scientific work for third parties, Tuzlanski kanton): both modules prove the conflict, but it stays a candidate, because the text leaves open whether framework čl. 4 binds an employer
 - 2026-12-24 · MH-1180 · Cantonal police laws against the FBiH police pay law, seniority by insurance service and the minister setting night and weekend compensation: 4 candidates (BIH-2047 to 2050); Kanton 10 and ŽZH already covered (BIH-1432, 1744); certify MH-1484, rest of three pay chapters MH-1485
