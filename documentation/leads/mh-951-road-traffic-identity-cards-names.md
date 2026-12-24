@@ -40,7 +40,8 @@ state law on misdemeanours, and the ministerial rulebooks under the traffic law.
 | BIH-1702 | names law čl. 20 tač. 5 with 15 st. 1, 17 st. 1 | dead_rule | fine for persons who do not owe the duty |
 
 Certify batches: MH-1247 (BIH-1679 to 1683), MH-1248 (1684 to 1690), MH-1249 (1694 to 1699), MH-1250 (1700 to 1702). The three gaps stay
-candidates. MH-1161 examines whether FBiH Zakon o prekršajima čl. 24 (one fine for several offences) settles pairs of two fine ranges.
+candidates. MH-1247: BIH-1680 (narrowed to marked psychoactive medicines), 1681 and 1683
+proved once, BIH-1679 and 1682 rejected. MH-1161 examines whether FBiH Zakon o prekršajima čl. 24 (one fine for several offences) settles pairs of two fine ranges.
 
 Result of MH-1248: BIH-1685 to 1690 proved once; BIH-1684 rejected (the point on trailers is the special rule). Read and dropped: towing a broken-down vehicle along
 a reserved road (čl. 81 st. 3, 30 KM by čl. 239 tač. 17) next to joining one while towing (čl. 118): different acts, no pair.

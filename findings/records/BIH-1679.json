@@ -3,7 +3,7 @@
   "title": "Driving with more than 1,50 g/kg of alcohol: fine of 400–1.000 KM and a driving ban of two to six months (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 234a st. 1 tač. 4, st. 2) vs fine of 2.000–3.000 KM and a ban of six months as reckless driving (čl. 42a st. 2 tač. 4, 234b st. 1–2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "A driver of a car is stopped with 1,8 g/kg of alcohol in the blood and causes no accident. čl. 234a st. 1 tač. 4 fines that conduct with 400–1.000 KM; čl. 42a st. 2 tač. 4 counts the same conduct, with the same threshold, as reckless driving, and čl. 234b st. 1 fines it with 2.000–3.000 KM. The ranges do not meet: every amount one allows, the other forbids. The same holds if an accident follows (čl. 234a st. 3: 1.000–5.000 KM and six months; čl. 234b st. 3: 3.000–5.000 KM and nine months). No clause says which article goes first. čl. 234a st. 1 tač. 4 is wider only for vehicles without a motor and for a driver who has just begun to drive, and for the instructor; for the motor-vehicle driver above 1,50 g/kg the conditions are the same. Doubts: (1) čl. 234b st. 1 also speaks of extreme negligence that seriously endangers others; čl. 42a st. 2 says the listed conduct 'smatra se' reckless driving, so the reading here is that the listed conduct is enough. If a separate proof of such negligence is required, čl. 234b is the narrower rule and specialis settles the pair. (2) the rule on reckless driving was added later than the alcohol brackets, so posterior may be argued, but 35/26 amended both articles in one law and kept both. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
   "found_in": "MH-951",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1679",
+    "theorem": "BihLaw.Findings.Bih1679.not_genuine"
+  },
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1247): BihLaw.Findings.Bih1679.not_genuine (settled, more_specific). Both points punish the breach of one rule, čl. 174, and their ranges collide for a driver of a car with 1,80 g/kg (collide). But the alcohol case of čl. 42a st. 2 tač. 4 with čl. 234b st. 1 reaches only the driver of a motor vehicle who drives, while čl. 234a st. 1 tač. 4 reaches the driver of any vehicle (a cyclist), one who has only begun to drive, and the instructor. So čl. 234b is strictly narrower and prevails: 2.000–3.000 KM and six months. The doubt whether čl. 234b also asks for proof of extreme negligence need not be decided: the theorems hold with any further condition and with none. The forms with an accident (čl. 234a st. 3, 234b st. 3) follow the same points and are settled the same way. If extreme negligence is required and not proved, only čl. 234a applies. Tač. 4 joins alcohol and drugs by 'ili'; they are different facts and are compared as separate cases."
 }

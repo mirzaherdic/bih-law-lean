@@ -3,7 +3,7 @@
   "title": "Child under two carried on the front seat without the child seat of čl. 34a: fine of 400–1.000 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 234a st. 1 tač. 3a, čl. 34 st. 3) vs fine of 40 KM (čl. 238 st. 1 tač. 1b, čl. 34a st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "A driver carries a one-year-old on the front passenger seat with no child seat. The exception of čl. 34a st. 1 is not met, so čl. 34 st. 3 is broken and čl. 234a st. 1 tač. 3a gives 400–1.000 KM; the child is also carried contrary to čl. 34a st. 1, for which čl. 238 st. 1 tač. 1b gives a fixed 40 KM. Doubt: čl. 34a st. 1 is an exception that permits, and carrying a child outside it may be read as breaking čl. 34 st. 3 only, which would leave čl. 238 st. 1 tač. 1b to the back seat (čl. 34a st. 2 and 3). A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
   "found_in": "MH-951",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1682",
+    "theorem": "BihLaw.Findings.Bih1682.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1247): BihLaw.Findings.Bih1682.not_genuine (no_collision). čl. 34a st. 1 is an exception to čl. 34 st. 3 ('Izuzetno od člana 34. stav (3) … može prevoziti … ako'): its first sentence permits, and a driver outside its conditions breaks čl. 34 st. 3 (čl. 234a st. 1 tač. 3a, 400–1.000 KM). What čl. 34a st. 1 itself orders is that the child in the seat be strapped in; a breach of that, with the exception met, is punished by čl. 238 st. 1 tač. 1b (40 KM), as are breaches of st. 2 and 3 on the back seat. The two points never govern one child. On the other reading (čl. 172 st. 8 obliges the driver to protect children 'u skladu s članom 34a', so every child under two outside the conditions is carried contrary to čl. 34a) the points collide (collide_other), but that rule is strictly narrower, under two against under twelve, and lex specialis settles it for 40 KM (settled_other, not_genuine_other). No genuine conflict on either reading. That the second reading would fine the more dangerous case less than carrying a five-year-old there speaks for the first."
 }

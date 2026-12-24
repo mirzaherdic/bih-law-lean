@@ -56,6 +56,10 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
 - **Two points of one act that punish the breach of the same rule by the same act of the same offender**: one misdemeanour, described twice.
   Čl. 24 has nothing to join and both ranges bound the one fine: a finding if specialis does not order them (BIH-0096, BIH-0274). Add the
   control that nothing collides if they are two (`no_collision_if_two`).
+- **One prohibition stated in two articles** (MH-1247): where both forbid the same act of the same person on the same thing, it is one rule stated twice.
+  An article that only classes conduct (traffic law čl. 42a, 'smatra se') is no rule of its own; the rule is the one breached.
+- **Which conditions to compare for specialis** (MH-1247): alternatives that are different facts (alcohol 'ili' drugs) are compared one by one, on both
+  sides (BIH-1679 settled); a list that names one thing with its parts, or a class, is compared whole. Prove what the other division gives.
 - **Two points that punish breaches of different rules**, though by one act: two misdemeanours, no collision.
 - **Two laws of one body**: čl. 12 st. 3 does not separate them. Apply the same-rule test; if they are one, specialis and posterior come next.
 - Čl. 19 lets a fine go below the minimum in mitigating circumstances: use a witness without them, or one above a ceiling.
