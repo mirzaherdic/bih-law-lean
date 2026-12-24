@@ -223,5 +223,28 @@ Acts: `state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-d
     citizenship (ruling served, ruling published), to compare with the law's čl. 24;
   - special benefit: čl. 3 st. 4 (no special reasons) and st. 5 (the applicant is only informed) with the law's čl. 34 st. 1 (a refusal gives reasons in writing;
     its first sentence names the bodies of čl. 31 st. 1 and 2, not the Council of Ministers of st. 3); the law's čl. 15 frees only from čl. 9 st. 1 tač. a, b and f, while čl. 4
-    asks for no evidence of the others (language, income, taxes, no conviction, guarantee); čl. 6 sends the records to the Uputstvo 27/00, the
+    asks for no evidence of the others (language, income, taxes, no conviction, guarantee); čl. 6 sends the records to the Uputstvo 27/00 (section below), the
     records rulebook of 2014 (čl. 2 tač. c, 7) sets their content anew.
+
+## Uputstvo on the central record of naturalised citizens (MH-1428)
+
+Acts: `state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije`
+
+- **Text.** A ministry's copy, not compared with the gazette page. Unnumbered paragraphs cited by position; the list of čl. 3 has dashes, one norm holds its twelve data.
+- **A reference that does not fit.** čl. 4 st. 2 names the data 'iz člana 3. stav 2. Uputstva'; čl. 3 has no second paragraph, its list is meant. The linter leaves it
+  unresolved ('Uputstva' alone is no anchor).
+- **Is it still in force?** No act list shows a repeal. The records rulebook 7/14, issued under other articles of the law (33c and 43b, now 37 and 49), sets the Ministry's
+  records on acquisition without naming the Uputstvo; 67/09 čl. 6 relies on it. A finding has to say how it reads this (a later act on the same subject may have replaced it).
+- **Leads, not findings** (read at extraction, not searched; for MH-1427):
+  - data: čl. 2 st. 3 forbids any datum outside the Uputstvo, and čl. 3 lists one parent and no sex, former name, residence, state of birth, date of acquisition or
+    protocol number, all of which 7/14 čl. 7 has in the record of acquisition. They collide only if the central record and the record of 7/14 čl. 2 are the same;
+    for persons of special benefit both apply by the text (67/09 čl. 6, 7/14 čl. 2 tač. c);
+  - personal number: čl. 3 enters the JMBG without condition, the law's čl. 35 st. 3 and 7/14 čl. 7 only 'ako je određen';
+  - end of citizenship: čl. 6 (data of persons whose citizenship ended are no longer kept) with the law's čl. 35 st. 1 tač. b and 7/14 čl. 3 and 8 (a record of them is
+    kept). The Uputstvo speaks of the central record only, so both can be obeyed with two records;
+  - scope: the title and čl. 1 st. 1 speak of naturalised persons after 6 April 1992, čl. 1 also of 'all citizens of BiH'; the law's čl. 35 st. 1 tač. a item 3 and 7/14
+    čl. 2 tač. b stop at 1 January 2006;
+  - deputies: čl. 5 needs the authorisation of the minister and 'dva zamjenika ministra', while the state law on ministries
+    (`state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine`) čl. 20 st. 3 gives a minister one deputy;
+  - access: čl. 5 (only on the authorisation of the minister and two deputies) with čl. 7 st. 1 of the Uputstvo itself (the citizen's right to the data) and the law's čl. 39
+    st. 3 (the Ministry issues a certificate on data it holds).

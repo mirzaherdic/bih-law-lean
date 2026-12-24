@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1428 · Ingested and extracted the state Uputstvo on the central record of naturalised citizens (27/00, 8 articles, 18 norms, from a ministry's copy not compared with the gazette); act lists 2000–2026 show no amendment or repeal; leads for MH-1427 noted, among them čl. 5 (two deputy ministers) against the ministries law čl. 20 st. 3 (one)
 - 2026-12-24 · MH-1431 · State law on the High Judicial and Prosecutorial Council ingested (25/04 to 50/24; 112 articles, 631 norms); the FBiH law on courts was already in (MH-1368). Explanations of BIH-0029, 1562, 1816, 1817, 1818 say what it settles; BIH-1560 and 1561 left to their open cross-check (note on MH-1430). Candidate search filed
 - 2026-12-24 · MH-1098 · Searched the FBiH rulebooks on shortening working time (24/21), medical examinations (9/23, 29/25) and injury reports (9/23) within themselves and against the safety, labour, pension and health laws: 4 candidates (BIH-2021 report on the preliminary examination, BIH-2022 and 2023 injury reports, BIH-2024 examination interval for high-frequency radiation); follow-ups MH-1444, MH-1445
 - 2026-12-24 · MH-1101 · Cross-check of BIH-0668 and BIH-0669: BIH-0668 certified (second module Bih0668CrossCheck); BIH-0669 proved twice but left a candidate, since the framework law does not say whether an ended full-time status may be regained

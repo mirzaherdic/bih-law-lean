@@ -169,7 +169,7 @@ every line was found in the free PDF of the whole issue.
 | Pravilnik o preciziranju dokaza o ispunjavanju uvjeta za sticanje državljanstva BiH naturalizacijom i olakšanom naturalizacijom | 7/14 (`KZPVK4yUqBE=`) | **Ingested** (8 articles, 13 norms); every line found in the free PDF of the issue |
 | Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva BiH | 7/14 (`6EqXm2zVpMA=`) | **Ingested** (11 articles, 14 norms); every line found in the free PDF of the issue |
 | Pravilnik o postupku prijema u državljanstvo BiH lica koja se smatraju od naročite koristi za BiH | 67/09 | **Ingested** (8 articles, 31 norms) from the copy of the Ministry of Internal Affairs of Kanton Sarajevo (`mup.ks.gov.ba/propisi_svi?page=8`, full URL in `meta.json`); not compared with the gazette |
-| Uputstvo o vođenju centralne evidencije lica koja su stekla državljanstvo BiH putem naturalizacije | 27/00 | Not ingested: a copy is on mup.ks.gov.ba (`/sites/default/files/2023-05/uputstvo_o_vodjenju_centr._ev._lica_koja_su_stekla_drz._bih_naturalizacijom.pdf`); 67/09 čl. 6 cites it |
+| Uputstvo o vođenju centralne evidencije lica koja su stekla državljanstvo BiH putem naturalizacije | 27/00 | Ingested in MH-1428 (below); 67/09 čl. 6 cites it |
 | Pravilnik of the same title on persons of special benefit | 38/06 | Not ingested: repealed by 67/09 čl. 7 |
 
 - **Tried for 67/09**: sluzbenilist.ba (2009 act list: title only; the PDFs of 67/09 and 38/06 answer with a web page); the Wayback Machine for the Ministry of Civil Affairs, the
@@ -180,3 +180,17 @@ every line was found in the free PDF of the whole issue.
   only the Council of Ministers' single decisions on acquiring citizenship. Issues not checked: those the section above lists from 2013 on.
 - **mup.ks.gov.ba** (Ministry of Internal Affairs of Kanton Sarajevo): `/propisi_svi?page=N` lists the acts it applies, state and FBiH bylaws on citizenship, registers and documents
   among them. Take the file address from the list (`/sites/default/files/…`): the `/sites/mup.ks.gov.ba/files/…` addresses that search engines give answer 404.
+
+## Central record of naturalised citizens (MH-1428)
+
+`scripts/corpus/state_citizenship.py --only uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije`.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Uputstvo o vođenju centralne evidencije lica koja su stekla državljanstvo BiH putem naturalizacije | 27/00 | **Ingested** (8 articles, 18 norms) from the copy of the Ministry of Internal Affairs of Kanton Sarajevo (full URL in `meta.json`); not compared with the gazette, whose 2000 act list has the title only |
+
+- **PDF**: text layer, items with dashes on their own lines, so `unjoin` is not used (it would break 'evidencija)' and '13/99)'); `unwrap` joins the line
+  end 'aprila / 1992. godine'. The articles were compared with the PDF's text, whitespace removed: identical.
+- **Amendments**: act lists 2000–2026 (`gazette_toc.py --gazette bih --match DRZAVLJA --match NATURALIZ --match "CENTRALN.*EVIDENC"`, 2026-12-24) show no act that
+  amends or repeals it. The instructions on the central record of travel documents (6/01, 21/03) and the decision on fees for data 'iz centralne evidencije podataka
+  državljana' (82/05) have other subjects by their titles; their texts were not read. Issues not checked: those the section on citizenship (MH-1405) lists.

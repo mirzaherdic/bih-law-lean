@@ -169,4 +169,5 @@ Every section of the source records in this directory and the files that hold it
 | ŽZH: administrative fees law (MH-1395) | `canton-zapadnohercegovacki` |
 | Citizenship of BiH and the guarantee (MH-1405) | `state--registers-and-travel` |
 | Evidence for naturalisation, citizenship records and persons of special benefit (MH-1415) | `state--registers-and-travel` |
+| Central record of naturalised citizens (MH-1428) | `state--registers-and-travel` |
 | High Judicial and Prosecutorial Council law (MH-1431) | `state` |

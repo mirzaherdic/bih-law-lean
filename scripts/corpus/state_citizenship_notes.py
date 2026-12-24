@@ -1,4 +1,4 @@
-"""Notes of the state law on citizenship and the rulebooks issued under it (state_citizenship.py, MH-1405, MH-1415)."""
+"""Notes of the state law on citizenship and the rulebooks issued under it (state_citizenship.py, MH-1405, MH-1415, MH-1428)."""
 
 PAGE = ("Source: the act page of sluzbenilist.ba (free HTML, Bosnian edition). Every line was looked up, whitespace, dashes and quotation "
         "marks removed, in the free PDF of the whole issue and found there. ")
@@ -73,5 +73,21 @@ NOTES = {
         "Compare čl. 4 with the gazette page before a finding relies on that evidence not being asked for.",
         "Kept as published: 'odluka Vijeće ministara' (čl. 3 st. 4). The chapters have numbers but no titles.",
         CHECK_1415.format("2009", "act that amends or repeals this one"),
+    ],
+    "uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije": [
+        "Issued by the Ministry of Civil Affairs and Communications of BiH (now the Ministry of Civil Affairs) under čl. 43 of the Zakon o "
+        "državljanstvu BiH (13/99); 3. 10. 2000 (Broj 01/1-764/00); in force on the day of publication (čl. 8), 27. 10. 2000. (MH-1428)",
+        "Source: the copy posted by the Ministry of Internal Affairs of Kanton Sarajevo among the acts it applies (Bosnian, PDF with a text layer, "
+        "headed 'Godina IV - Broj 27, Petak, 27. oktobra 2000. godine'). It is a retyped copy, NOT compared with the gazette page: "
+        "sluzbenilist.ba lists only the title for 2000.",
+        "The act numbers no paragraph and cites them by position ('člana 3. stav 2.').",
+        "čl. 4 st. 2 names the data 'iz člana 3. stav 2. Uputstva'. čl. 3 is one sentence with a list of twelve dashes and has no second "
+        "paragraph; the list is meant. Kept as printed; check it in the gazette before a finding relies on it.",
+        "Kept as printed: 'koriste su u svrhe' (čl. 2 st. 2).",
+        "Amendments: the act lists of Službeni glasnik BiH 2000–2026 (gazette_toc.py --gazette bih --match DRZAVLJA --match NATURALIZ --match "
+        "'CENTRALN.*EVIDENC', 2026-12-24) list no act that amends or repeals this one by its title; issues whose page lists no act and whose PDF "
+        "was not conclusive are not covered (corpus/sources/state--registers-and-travel.md, MH-1428). The records rulebook of 2014 "
+        "(corpus/state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine) sets the content of the "
+        "Ministry's citizenship records and says nothing of this act.",
     ],
 }

@@ -86,3 +86,4 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   citizenship (evidencija sticanja državljanstva BiH)`, …). Each accepted proof of a condition is a `definition`, a duty to produce or obtain one an
   `obligation`, a waiver a `permission`. The data a record holds are one `definition` that lists each datum. `refs` name the Law's articles by the numbers of
   22/16. Value keys: `min_language_level`, `period_from`, `period_to`, `in_force_days`.
+  The Uputstvo on the central record (MH-1428) uses the same words, `citizen (državljanin)` for the rights to one's data, and `in_force_days` 0 for the day of publication.
