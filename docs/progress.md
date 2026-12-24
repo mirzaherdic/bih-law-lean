@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1058 · Bosansko-podrinjski kanton and Županija Posavska sick pay: BIH-1520, 1526, 1527 proved against the FBiH health insurance law; BIH-1524 (same basic salary vs seniority) rejected with a theorem, BIH-1525 rejected because U-25/17 puts allowances of cantonal bodies outside 45/10
 - 2026-12-24 · MH-1380 · Cantonal laws on local self-government (USK, ŽP, ŽZH, KS) searched against the FBiH framework law 49/06 and within themselves: 16 candidates (BIH-1958 to 1973), none in ŽP; KS provisions ended by 49/06 čl. 58 st. 4 listed; schedule ks-ls-25; certify issues MH-1407, MH-1408
 - 2026-12-24 · MH-1389 · Zeničko-dobojski kanton law on local self-government searched within itself and against 49/06; 2 candidates (BIH-1974, 1975), provisions ended by 49/06 čl. 58 st. 4 listed; schedule zdk-ls-18
 - 2026-12-24 · MH-1061 · Kanton 10 labour law against the FBiH laws 103/21 and 49/21, procedure: BIH-1532 (review after a year or 30 days) and BIH-1533 (which ministry decides) proved, conditional on K10 čl. 1; BIH-1534 (arbitral decision without reasons) rejected, settled by 49/21 čl. 18 st. 10; cross-check filed

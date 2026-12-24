@@ -1346,6 +1346,10 @@ import BihLaw.Findings.Bih1490
 import BihLaw.Findings.Bih1491
 import BihLaw.Findings.Bih1492
 import BihLaw.Findings.Bih1501
+import BihLaw.Findings.Bih1520
+import BihLaw.Findings.Bih1524
+import BihLaw.Findings.Bih1526
+import BihLaw.Findings.Bih1527
 import BihLaw.Findings.Bih1528
 import BihLaw.Findings.Bih1529
 import BihLaw.Findings.Bih1530
