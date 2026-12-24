@@ -1,8 +1,8 @@
 {
   "id": "BIH-1559",
-  "title": "Dismissal of the judges of the cantonal and municipal courts in Zapadnohercegovački kanton: by consensus of the judges of the higher court (Ustav Županije Zapadnohercegovačke čl. 53 st. 1) vs by the High Judicial and Prosecutorial Council (čl. 74; Ustav Federacije BiH čl. V.11 tač. 2, VI.7 tač. 3)",
+  "title": "Dismissal of the judges of the cantonal and municipal courts in Zapadnohercegovački kanton: by consensus of the judges of the higher court (Ustav Županije Zapadnohercegovačke čl. 53 st. 1) vs by the High Judicial and Prosecutorial Council (Ustav Federacije BiH čl. V.11 tač. 2, VI.7 tač. 3; also čl. 74 of the canton's Constitution)",
   "kind": "duty_conflict",
-  "scope": "intra_act",
+  "scope": "cross_jurisdiction",
   "status": "candidate",
   "severity": "medium",
   "norms": [
@@ -14,15 +14,6 @@
       "article": "čl. 53 st. 1",
       "url": "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624",
       "quote": "Suci Županijskog i općinskih sudova bit će u službi do dobi od 70 godina, ukoliko ne daju ostavku ili budu razriješeni, i to: a) suci Županijskog suda konsenzusom sudaca Vrhovnog suda Federacije, b) suci općinskih sudova konsenzusom sudaca Županijskog suda,"
-    },
-    {
-      "jurisdiction": "canton:Zapadnohercegovački",
-      "rank": "constitution",
-      "act": "Ustav Županije Zapadnohercegovačke",
-      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
-      "article": "čl. 74",
-      "url": "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624",
-      "quote": "Suce Županijskog i općinskih sudova, uključujući i predsjednike sudova, odabire, imenuje, provodi stegovni postupak protiv i smjenjuje Visoko sudbeno i tužiteljsko vijeće Federacije, sukladno zakonu."
     },
     {
       "jurisdiction": "fbih",
@@ -41,9 +32,22 @@
       "article": "čl. VI.7 tač. 3",
       "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
       "quote": "Sudije općinskih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "constitution",
+      "act": "Ustav Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
+      "article": "čl. 74",
+      "url": "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624",
+      "quote": "Suce Županijskog i općinskih sudova, uključujući i predsjednike sudova, odabire, imenuje, provodi stegovni postupak protiv i smjenjuje Visoko sudbeno i tužiteljsko vijeće Federacije, sukladno zakonu."
     }
   ],
-  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: whoever is to remove a judge of a court in the canton. Čl. 53 st. 1 has the judges dismissed by the consensus of the judges of the Supreme Court or of the cantonal court; čl. 74, of the same Constitution, gives dismissal to the Council. Witness: a disciplinary case ends with grounds for dismissing a municipal judge: one provision asks for the consensus of the cantonal court's judges, the other for the Council's decision. Priority: čl. 74 has its present words from Amendment XXXVII (1/03) and čl. 53 is of 1996, so lex posterior can settle the pair inside the act; it was kept because the same round of amendments deleted čl. 52 and 75 (the old rules on choosing judges and municipal court presidents) and left čl. 53 standing. The federal Constitution agrees with čl. 74. Which body the 'Vijeće Federacije' is today: see BIH-0029. Doubts: (1) lex posterior; (2) 'budu razriješeni' could be read as only a check beside the Council's decision. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: whoever is to remove a judge of a court in the canton. Čl. 53 st. 1 has the judges dismissed by the consensus of the judges of the Supreme Court or of the cantonal court; čl. 74, of the same Constitution, gives dismissal to the Council. Witness: a disciplinary case ends with grounds for dismissing a municipal judge: one provision asks for the consensus of the cantonal court's judges, the other for the Council's decision. Priority: čl. 74 has its present words from Amendment XXXVII (1/03) and čl. 53 is of 1996, so lex posterior can settle the pair inside the act; it was kept because the same round of amendments deleted čl. 52 and 75 (the old rules on choosing judges and municipal court presidents) and left čl. 53 standing. The federal Constitution agrees with čl. 74. Which body the 'Vijeće Federacije' is today: see BIH-0029. Doubts: (1) lex posterior; (2) 'budu razriješeni' could be read as only a check beside the Council's decision. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text). Proved once in MH-1083 against the federal Constitution (BihLaw.Findings.Bih1559.conflict for a cantonal judge, conflict_municipal for a municipal one); the scope is changed from intra_act to cross_jurisdiction. Whether čl. 74 displaces čl. 53 as the later rule: not in the framework, where provisions of one consolidated act are never ordered by lex posterior (docs/method/formalizing.md), so the pair inside the canton's Constitution is a genuine conflict too (conflict_within_canton); and the round of amendments of 1/03 deleted čl. 52 and 75 in words and left čl. 53. Whether amendments of different years should be ordered is the question open since BIH-0029, so the finding is put on the pair with the federal Constitution, which no order inside the cantonal one settles. If čl. 74 is held to have repealed the dismissal clause of čl. 53 by implication, čl. 53 st. 1 a) and b) are a dead letter and only the printed text is wrong. Doubt (2): the consensus is read as the dismissing decision, not a check beside the Council's; the text names no other body. For a joint decision nothing would collide.",
   "found_in": "MH-1075",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1559",
+    "theorem": "BihLaw.Findings.Bih1559.conflict"
+  }
 }

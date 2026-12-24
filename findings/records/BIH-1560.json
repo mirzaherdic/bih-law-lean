@@ -1,8 +1,8 @@
 {
   "id": "BIH-1560",
-  "title": "President of the cantonal court of Zapadnohercegovački kanton: elected by the court itself (Ustav Županije Zapadnohercegovačke čl. 54) vs selected and appointed by the High Judicial and Prosecutorial Council (čl. 74; Ustav Federacije BiH čl. V.11 tač. 2)",
+  "title": "President of the cantonal court of Zapadnohercegovački kanton: elected by the court itself (Ustav Županije Zapadnohercegovačke čl. 54) vs selected and appointed by the High Judicial and Prosecutorial Council (Ustav Federacije BiH čl. V.11 tač. 2; also čl. 74 of the canton's Constitution)",
   "kind": "duty_conflict",
-  "scope": "intra_act",
+  "scope": "cross_jurisdiction",
   "status": "candidate",
   "severity": "medium",
   "norms": [
@@ -16,15 +16,6 @@
       "quote": "Županijski sud bira svog predsjednika sukladno zakonu."
     },
     {
-      "jurisdiction": "canton:Zapadnohercegovački",
-      "rank": "constitution",
-      "act": "Ustav Županije Zapadnohercegovačke",
-      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
-      "article": "čl. 74",
-      "url": "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624",
-      "quote": "Suce Županijskog i općinskih sudova, uključujući i predsjednike sudova, odabire, imenuje, provodi stegovni postupak protiv i smjenjuje Visoko sudbeno i tužiteljsko vijeće Federacije, sukladno zakonu."
-    },
-    {
       "jurisdiction": "fbih",
       "rank": "constitution",
       "act": "Ustav Federacije Bosne i Hercegovine",
@@ -32,9 +23,22 @@
       "article": "čl. V.11 tač. 2",
       "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
       "quote": "Sudije kantonalnih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "constitution",
+      "act": "Ustav Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
+      "article": "čl. 74",
+      "url": "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624",
+      "quote": "Suce Županijskog i općinskih sudova, uključujući i predsjednike sudova, odabire, imenuje, provodi stegovni postupak protiv i smjenjuje Visoko sudbeno i tužiteljsko vijeće Federacije, sukladno zakonu."
     }
   ],
-  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the cantonal court and the Council when the office of president falls vacant. Čl. 54 has the court elect its president; čl. 74 names the presidents of the courts among those the Council selects and appoints. Witness: the president's term ends and both bodies hold a choice. Priority: inside the act čl. 74 is the later text (Amendment XXXVII, 1/03; čl. 54 is of 1996), so lex posterior can settle the pair, and the federal Constitution is higher. The same round deleted čl. 75, the twin of čl. 54 for the municipal courts, and left čl. 54 standing. Doubts: (1) čl. 54 says 'sukladno zakonu', and the law may give the choice to the Council; then čl. 54 has no content of its own left; (2) lex posterior; (3) the laws on the courts and on the Council are not in the corpus. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the cantonal court and the Council when the office of president falls vacant. Čl. 54 has the court elect its president; čl. 74 names the presidents of the courts among those the Council selects and appoints. Witness: the president's term ends and both bodies hold a choice. Priority: inside the act čl. 74 is the later text (Amendment XXXVII, 1/03; čl. 54 is of 1996), so lex posterior can settle the pair, and the federal Constitution is higher. The same round deleted čl. 75, the twin of čl. 54 for the municipal courts, and left čl. 54 standing. Doubts: (1) čl. 54 says 'sukladno zakonu', and the law may give the choice to the Council; then čl. 54 has no content of its own left; (2) lex posterior; (3) the laws on the courts and on the Council are not in the corpus. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text). Proved once in MH-1083 against the federal Constitution (BihLaw.Findings.Bih1560.conflict); the scope is changed from intra_act to cross_jurisdiction. Whether čl. 74 displaces čl. 54 as the later rule: not in the framework, where provisions of one consolidated act are never ordered by lex posterior (docs/method/formalizing.md; the question open since BIH-0029). Čl. 54 concerns one post and čl. 74 every judge and president, so there the framework settles the pair inside the canton's Constitution by lex specialis, for čl. 54 (settled_within_canton); that result is doubtful, as čl. 74 names the presidents in words and is the later text, and the finding does not use the pair. Between the two constitutions neither rule applies. Doubt (1): 'sukladno zakonu' is read as governing how the court elects, not who elects; if it lets a law name the Council, čl. 54 gives way and nothing collides. If čl. 74 is held to have repealed čl. 54 by implication, čl. 54 is a dead letter and only the printed text is wrong.",
   "found_in": "MH-1075",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1560",
+    "theorem": "BihLaw.Findings.Bih1560.conflict"
+  }
 }

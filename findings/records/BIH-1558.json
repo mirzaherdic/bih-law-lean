@@ -1,7 +1,7 @@
 {
   "id": "BIH-1558",
   "title": "Language of the attorney's offices in Zapadnohercegovački kanton: Croatian (Zakon o pravobraniteljstvu čl. 6) vs Croatian and Bosnian are the canton's official languages (Ustav Županije Zapadnohercegovačke čl. 10 st. 1)",
-  "kind": "duty_conflict",
+  "kind": "permission_conflict",
   "scope": "law_vs_law",
   "status": "candidate",
   "severity": "low",
@@ -25,7 +25,11 @@
       "quote": "Službeni jezici Županije su hrvatski i bošnjački jezik. Službeno pismo je latinica."
     }
   ],
-  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). BIH-1538 compares the same čl. 6 with the federal Constitution; this pair stays inside the canton's own law and concerns Bosnian only (the script agrees). Addressee: the cantonal, city and municipal attorney's offices. Witness: a deputy attorney writes an opinion in Bosnian: in an official language of the canton, but not in the one čl. 6 has in use. Priority: the Constitution is of higher rank within the same legal order, so lex superior can settle which norm applies; certification must decide whether that removes the collision (docs/method/conflicts.md). Doubts: (1) čl. 6 says 'je u uporabi', not 'isključivo', and may only name the working language; (2) the constitutional provision may be met by the canton's authorities as a whole, without each office using both. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). BIH-1538 compares the same čl. 6 with the federal Constitution; this pair stays inside the canton's own law and concerns Bosnian only (the script agrees). Addressee: the cantonal, city and municipal attorney's offices. Witness: a deputy attorney writes an opinion in Bosnian: in an official language of the canton, but not in the one čl. 6 has in use. Priority: the Constitution is of higher rank within the same legal order, so lex superior can settle which norm applies; certification must decide whether that removes the collision (docs/method/conflicts.md). Doubts: (1) čl. 6 says 'je u uporabi', not 'isključivo', and may only name the working language; (2) the constitutional provision may be met by the canton's authorities as a whole, without each office using both. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text). Proved once in MH-1083 (BihLaw.Findings.Bih1558.conflict) and changed to a permission conflict, as BIH-1538: the Constitution does not oblige an office to use both languages, but lets a cantonal authority act in either, and čl. 6 shuts Bosnian out of the office; so doubt (2) falls away. Priority: lex superior names the Constitution as the norm to apply (constitution_prevails) but does not settle the pair; a law against its constitution is a defect, and that čl. 6 is later and special does not reach across ranks. Doubt (1) stays: the finding rests on reading čl. 6 as exclusive; read as naming the usual working language, nothing collides (no_collision_if_not_exclusive).",
   "found_in": "MH-1075",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1558",
+    "theorem": "BihLaw.Findings.Bih1558.conflict"
+  }
 }
