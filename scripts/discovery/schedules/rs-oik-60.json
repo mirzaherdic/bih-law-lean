@@ -1,0 +1,90 @@
+{
+  "act_dir": "rs/odluka-o-izracunavanju-kapitala-banaka",
+  "act": "Одлука о израчунавању капитала банака",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+  "version": "6/24 with 70/26 applied in corpus/",
+  "id": "rs-oik-60",
+  "module": "RsOik60",
+  "title": "RS Odluka o izračunavanju kapitala banaka čl. 60 st. 1–2: the risk weight table for a rated exposure to an institution, by residual maturity",
+  "situation": {
+    "name": "InstitutionExposure",
+    "doc": "An exposure to an institution with a credit assessment of a nominated ECAI, by its residual maturity in months."
+  },
+  "measures": [
+    {
+      "field": "maturity",
+      "name": "преостали рок до доспијећа",
+      "unit": "mjesec",
+      "evidence": {
+        "article": "čl. 60 st. 1",
+        "quote": "чији је преостали рок до доспијећа дужи од три мјесеца"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "WeightTable",
+    "doc": "the table that gives the risk weight",
+    "values": [
+      {
+        "ctor": "table3",
+        "label": "у Табели 3"
+      },
+      {
+        "ctor": "table4",
+        "label": "у Табели 4"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every exposure to an institution with a credit assessment of a nominated ECAI (the article's heading: exposures to rated institutions): st. 1 and 2 give a table by residual maturity",
+    "evidence": {
+      "article": "čl. 60 st. 1",
+      "quote": "Изложеностима према институцијама чији је преостали рок до доспијећа дужи од три мјесеца и за које постоји кредитна процјена одабраног ECAI-ја додјељује се пондер ризика наведен у Табели 3"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 60 st. 1",
+      "norm": "rs/odluka-o-izracunavanju-kapitala-banaka#cl-60-1",
+      "when": [
+        [
+          "gt",
+          "maturity",
+          3
+        ]
+      ],
+      "out": "table3",
+      "evidence": "Изложеностима према институцијама чији је преостали рок до доспијећа дужи од три мјесеца и за које постоји кредитна процјена одабраног ECAI-ја додјељује се пондер ризика наведен у Табели 3"
+    },
+    {
+      "cite": "čl. 60 st. 2",
+      "norm": "rs/odluka-o-izracunavanju-kapitala-banaka#cl-60-2",
+      "when": [
+        [
+          "le",
+          "maturity",
+          3
+        ]
+      ],
+      "out": "table4",
+      "evidence": "Изложеностима према институцијама чији је преостали рок до доспијећа једнак или краћи од три мјесеца и за које постоји кредитна процјена одабраног ECAI-ја додјељује се пондер ризика наведен у Табели 4"
+    }
+  ],
+  "readings": [
+    "'дужи од три мјесеца' is above three and 'једнак или краћи од три мјесеца' at most three: the two meet in any unit."
+  ],
+  "outside": [
+    {
+      "article": "čl. 60 st. 3",
+      "quote": "Однос између третмана краткорочне кредитне процјене из члана 68. ове одлуке и општег повлаштеног третмана за краткорочне изложености",
+      "status": "unsupported",
+      "why": "orders the short-term assessment (čl. 68) and st. 2 expressly, by comparing two risk weights"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

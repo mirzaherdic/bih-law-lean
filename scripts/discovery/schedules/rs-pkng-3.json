@@ -1,0 +1,135 @@
+{
+  "act_dir": "rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije",
+  "act": "Правилник о концесионим накнадама и гаранцијама у области електроенергетике, енергената, рударства и геологије",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 79/18",
+  "version": "as published in 79/18 (no amendment in the corpus)",
+  "id": "rs-pkng-3",
+  "module": "RsPkng3",
+  "title": "RS Pravilnik o koncesionim naknadama i garancijama čl. 3 st. 2: the fee for the right granted in electricity, energy products and mining, by the value of the planned investment",
+  "situation": {
+    "name": "Concession",
+    "doc": "A concession in electricity, energy products or mining, by the value of the planned investment in KM."
+  },
+  "measures": [
+    {
+      "field": "investment",
+      "name": "вриједност планиране инвестиције",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 3 st. 2",
+        "quote": "утврђује се процентуално од вриједности планиране инвестиције"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "GrantFeeRate",
+    "doc": "the percentage of the planned investment paid for the right granted",
+    "values": [
+      {
+        "ctor": "p5",
+        "label": "5%"
+      },
+      {
+        "ctor": "p3",
+        "label": "3%"
+      },
+      {
+        "ctor": "p1",
+        "label": "1%"
+      },
+      {
+        "ctor": "p05",
+        "label": "0,5%"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every concession in electricity, energy products and mining: st. 2 fixes the fee for each by the value of the planned investment",
+    "evidence": {
+      "article": "čl. 3 st. 2",
+      "quote": "Концесиона накнада за уступљено право у области електроенергетике, енергената и рударства утврђује се процентуално од вриједности планиране инвестиције у распону од 0,5% до 5%, како слиједи:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 3 st. 2 tač. 1",
+      "norm": "rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije#cl-3-2-t1",
+      "when": [
+        [
+          "le",
+          "investment",
+          10000000
+        ]
+      ],
+      "out": "p5",
+      "evidence": "за инвестиције до 10.000.000 КМ је 5%"
+    },
+    {
+      "cite": "čl. 3 st. 2 tač. 2",
+      "norm": "rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije#cl-3-2-t2",
+      "when": [
+        [
+          "gt",
+          "investment",
+          10000000
+        ],
+        [
+          "le",
+          "investment",
+          50000000
+        ]
+      ],
+      "out": "p3",
+      "evidence": "за инвестиције вриједности веће од 10.000.000 КМ до 50.000.000 КМ је 3%"
+    },
+    {
+      "cite": "čl. 3 st. 2 tač. 3",
+      "norm": "rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije#cl-3-2-t3",
+      "when": [
+        [
+          "gt",
+          "investment",
+          50000000
+        ],
+        [
+          "le",
+          "investment",
+          100000000
+        ]
+      ],
+      "out": "p1",
+      "evidence": "за инвестиције вриједности веће од 50.000.000 КМ до 100.000.000 КМ је 1%"
+    },
+    {
+      "cite": "čl. 3 st. 2 tač. 4",
+      "norm": "rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije#cl-3-2-t4",
+      "when": [
+        [
+          "gt",
+          "investment",
+          100000000
+        ]
+      ],
+      "out": "p05",
+      "evidence": "за инвестиције веће од 100.000.000 КМ је 0,5%"
+    }
+  ],
+  "readings": [
+    "'до X' is at most X and 'веће од X' above X, as the words say; the bands meet at each limit in any unit.",
+    "The rate is what each band fixes; the fee in KM is a product and is not searched. That a larger investment just above a limit pays less in KM than one just below it follows from rates on the whole amount and is no conflict of norms."
+  ],
+  "outside": [
+    {
+      "article": "čl. 3 st. 3",
+      "quote": "Концесиона накнада за уступљено право у области геологије утврђује се у износу 2% од вриједности планиране инвестиције.",
+      "status": "not a case",
+      "why": "another field (geology), which st. 2 does not name; one rate without a threshold"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

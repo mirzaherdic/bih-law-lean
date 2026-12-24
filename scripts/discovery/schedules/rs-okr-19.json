@@ -1,0 +1,202 @@
+{
+  "act_dir": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka",
+  "act": "Одлука о управљању кредитним ризиком и утврђивању очекиваних кредитних губитака",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 50/26",
+  "version": "50/26 as published (no amendment in the corpus)",
+  "id": "rs-okr-19",
+  "module": "RsOkr19",
+  "title": "RS Odluka o upravljanju kreditnim rizikom čl. 19 st. 1 tač. 1, čl. 20 st. 2, čl. 21 st. 1 tač. 1: the credit risk level by days past due in a material amount, for low-risk and other exposures",
+  "situation": {
+    "name": "ExposurePastDue",
+    "doc": "An exposure of a bank past due in a material amount, by the days past due, whether it is a low-risk exposure (čl. 19 st. 2) and whether the delay comes from a technical error (čl. 20 st. 3)."
+  },
+  "measures": [
+    {
+      "field": "days",
+      "name": "кашњење у материјално значајном износу",
+      "unit": "dan",
+      "evidence": {
+        "article": "čl. 20 st. 2",
+        "quote": "Кашњење у отплати обавеза према банци у материјално значајном износу дуже од 30 дана"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "lowRisk",
+      "kind": "bool",
+      "name": "изложеност са ниским кредитним ризиком",
+      "evidence": {
+        "article": "čl. 19 st. 2",
+        "quote": "Изложеностима са ниским ризиком сматрају се:"
+      }
+    },
+    {
+      "field": "technical",
+      "kind": "bool",
+      "name": "кашњење због техничке грешке",
+      "evidence": {
+        "article": "čl. 20 st. 3",
+        "quote": "Кашњење настало због техничке грешке из става 2. овог члана подразумијева сљедеће ситуације:"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "RiskLevel",
+    "doc": "the credit risk level the exposure is allocated to",
+    "values": [
+      {
+        "ctor": "level1",
+        "label": "ниво кредитног ризика 1"
+      },
+      {
+        "ctor": "level2",
+        "label": "ниво кредитног ризика 2"
+      },
+      {
+        "ctor": "level3",
+        "label": "ниво кредитног ризика 3"
+      }
+    ]
+  },
+  "no_domain_why": "exposures that meet none of the three rules fall under the criteria left outside (čl. 19 st. 1 tač. 2 and 3, čl. 20 st. 1 and 4, čl. 21 st. 1 tač. 2), so a gap search over these rules alone would report cases the decision covers",
+  "rules": [
+    {
+      "cite": "čl. 19 st. 1 tač. 1",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-19-1-t1",
+      "given": [
+        [
+          "lowRisk",
+          true,
+          "изложености са ниским кредитним ризиком"
+        ]
+      ],
+      "when": [],
+      "out": "level1",
+      "evidence": "изложености са ниским кредитним ризиком из става 2. овог члана"
+    },
+    {
+      "cite": "čl. 20 st. 2",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-20-2",
+      "given": [
+        [
+          "lowRisk",
+          false,
+          "осим у случајевима из члана 19. став 3"
+        ],
+        [
+          "technical",
+          false,
+          "осим у случајевима када банка може доказати да кашњење није резултат значајног повећања кредитног ризика (кашњење због техничке грешке)"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "days",
+          30
+        ]
+      ],
+      "out": "level2",
+      "evidence": "Кашњење у отплати обавеза према банци у материјално значајном износу дуже од 30 дана, осим у случајевима када банка може доказати да кашњење није резултат значајног повећања кредитног ризика (кашњење због техничке грешке), обавезан је критеријум за распоређивање изложености у ниво кредитног ризика 2, осим у случајевима из члана 19. став 3. ове одлуке.",
+      "or": [
+        {
+          "given": [
+            [
+              "lowRisk",
+              true,
+              "осим у случајевима из члана 19. став 3"
+            ],
+            [
+              "technical",
+              false,
+              "осим у случајевима када банка може доказати да кашњење није резултат значајног повећања кредитног ризика (кашњење због техничке грешке)"
+            ]
+          ],
+          "when": [
+            [
+              "gt",
+              "days",
+              60,
+              {
+                "ref": "čl. 19 st. 3",
+                "quote": "Уколико не постоји кашњење у материјално значајном износу дужем од 60 дана",
+                "words": "из члана 19. став 3",
+                "inherit": true
+              }
+            ]
+          ],
+          "evidence": "Кашњење у отплати обавеза према банци у материјално значајном износу дуже од 30 дана, осим у случајевима када банка може доказати да кашњење није резултат значајног повећања кредитног ризика (кашњење због техничке грешке), обавезан је критеријум за распоређивање изложености у ниво кредитног ризика 2, осим у случајевима из члана 19. став 3. ове одлуке."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 21 st. 1 tač. 1",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-21-1-t1",
+      "given": [
+        [
+          "technical",
+          false,
+          "осим у случајевима када банка може доказати кашњење због техничке грешке"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "days",
+          90
+        ]
+      ],
+      "out": "level3",
+      "evidence": "дужник касни са отплатом доспјелих обавеза према банци дуже од 90 дана у материјално значајном износу, осим у случајевима када банка може доказати кашњење због техничке грешке на основу ситуација из члана 20. став 3. ове одлуке"
+    }
+  ],
+  "readings": [
+    "The exception 'осим у случајевима из члана 19. став 3' is the low-risk exposure with no delay above 60 days: for it the criterion of čl. 20 st. 2 starts above 60 days, for every other exposure above 30.",
+    "Čl. 19 st. 1 tač. 1 is written without a limit of days and is put on the grid so.",
+    "The decision sets minimum requirements and lets the bank apply stricter ones (čl. 1 st. 2); a higher level is the stricter classification (čl. 18 st. 1 and 7). The grid does not know this; every raw collision has to be reread against it, as BIH-0110 was for the FBiH decision."
+  ],
+  "outside": [
+    {
+      "article": "čl. 19 st. 1 tač. 2",
+      "quote": "изложености код којих кредитни ризик није значајно повећан након почетног признавања",
+      "status": "unsupported",
+      "why": "whether the risk has increased significantly is judged by the bank's own indicators (čl. 20 st. 4)"
+    },
+    {
+      "article": "čl. 19 st. 1 tač. 3",
+      "quote": "модификације изложености из овог нивоа кредитног ризика које нису узроковане финансијским потешкоћама дужника",
+      "status": "unsupported",
+      "why": "the reason of the modification is no measure; its 30 days are those of tač. 2"
+    },
+    {
+      "article": "čl. 20 st. 1",
+      "quote": "изложености код којих се ризик након почетног признавања значајно повећао",
+      "status": "unsupported",
+      "why": "an open term, filled by the bank's indicators"
+    },
+    {
+      "article": "čl. 21 st. 1 tač. 2",
+      "quote": "банка сматра извјесним да дужник неће у потпуности измирити своје обавезе према банци",
+      "status": "unsupported",
+      "why": "the bank's own judgment, no count of days"
+    },
+    {
+      "article": "čl. 21 st. 3 tač. 6",
+      "quote": "најкасније у року од 60 дана од дана када је извршен протест по основу претходно издате гаранције",
+      "status": "unsupported",
+      "why": "days since a protest under a guarantee: another measure"
+    },
+    {
+      "article": "čl. 21 st. 5 tač. 12",
+      "quote": "у периоду дужем од 60 дана",
+      "status": "unsupported",
+      "why": "days of a blocked account: another measure"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

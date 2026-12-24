@@ -1,0 +1,140 @@
+{
+  "act_dir": "rs/odluka-o-velikim-izlozenostima",
+  "act": "Одлука о великим изложеностима",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+  "version": "106/25 with 103/26 applied in corpus/",
+  "id": "rs-ovi-6",
+  "module": "RsOvi6",
+  "title": "RS Odluka o velikim izloženostima čl. 6 st. 1 and 3 (with čl. 11): the largest exposure to one person or group of connected persons as a share of core capital, the trading-book permission to exceed it and the exempt exposures",
+  "situation": {
+    "name": "Exposure",
+    "doc": "The exposure of a bank to one person or group of connected persons after credit risk mitigation, whether an excess arises wholly from the trading book (čl. 6 st. 3 tač. 1), whether čl. 11 exempts the exposure, and the bank's core capital in fening. The conduct is the amount of the exposure, in fening."
+  },
+  "measures": [
+    {
+      "field": "tier1",
+      "name": "основни капитал банке",
+      "unit": "fening",
+      "share_words": "њеног основног капитала",
+      "evidence": {
+        "article": "čl. 6 st. 1",
+        "quote": "не смије прелазити 25% њеног основног капитала"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "trading",
+      "kind": "bool",
+      "name": "прекорачење произилази у потпуности из књиге трговања",
+      "evidence": {
+        "article": "čl. 6 st. 3 tač. 1",
+        "quote": "произилази у потпуности из књиге трговања"
+      }
+    },
+    {
+      "field": "exempt",
+      "kind": "bool",
+      "name": "изложеност изузета од примјене члана 6. став 1",
+      "evidence": {
+        "article": "čl. 11",
+        "quote": "Сљедеће изложености изузете су од примјене члана 6. став 1. ове oдлуке:"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "bound",
+    "doc": "the amount of the bank's exposure to the person or group",
+    "unit": "fening",
+    "rounding": {
+      "reading": "'не смије прелазити' is a ceiling, inclusive. An amount in whole fening is at most p/q of the capital exactly when it is at most that share rounded down to the fening (`Lim.share_exact`).",
+      "evidence": [
+        {
+          "article": "čl. 6 st. 1",
+          "quote": "не смије прелазити 25% њеног основног капитала"
+        }
+      ]
+    }
+  },
+  "no_domain_why": "a ceiling and a permission to exceed it: an exposure of 0 is lawful under both, so there is no gap to search",
+  "readings": [
+    "The readings of odvi-fbih-9 (the FBiH decision with the same structure) apply, each checked against the RS text.",
+    "St. 3 is read as a permission that names no amount; its own ceilings (tač. 3 and 4) bound other amounts and are outside. So it is modelled broader than the text, which can add a collision and never hide one.",
+    "Čl. 11 is an express exception to st. 1; whether it agrees with the law is BIH-0114."
+  ],
+  "rules": [
+    {
+      "cite": "čl. 6 st. 1",
+      "norm": "rs/odluka-o-velikim-izlozenostima#cl-6-1",
+      "stance": "duty",
+      "stance_words": "не смије прелазити",
+      "when": [],
+      "out": {
+        "hi": {
+          "share": "25%",
+          "of": "tier1"
+        },
+        "words": "не смије прелазити 25% њеног основног капитала"
+      },
+      "evidence": "Изложеност банке према једном лицу или групи повезаних лица након примјене техника смањења кредитног ризика у складу са чл. 10–13. ове oдлуке не смије прелазити 25% њеног основног капитала.",
+      "unless": [
+        {
+          "field": "exempt",
+          "is": true,
+          "cite": "čl. 11",
+          "words": "Сљедеће изложености изузете су од примјене члана 6. став 1. ове oдлуке:",
+          "reading": "čl. 11 names the exposures to which čl. 6 st. 1 does not apply: an express exception written in another article, taken as one yes/no fact"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 6 st. 3",
+      "norm": "rs/odluka-o-velikim-izlozenostima#cl-6-3",
+      "stance": "permission",
+      "stance_words": "могу се прекорачити",
+      "given": [
+        [
+          "trading",
+          true,
+          "произилази у потпуности из књиге трговања"
+        ]
+      ],
+      "when": [],
+      "out": {
+        "hi": null,
+        "words": "Ограничења из става 1. овог члана могу се прекорачити"
+      },
+      "evidence": "Ограничења из става 1. овог члана могу се прекорачити само у изузетним случајевима за изложености у књизи трговања банке, ако су испуњени сви сљедећи услови: 1) прекорачење у односу на ограничење из става 1. овог члана произилази у потпуности из књиге трговања,"
+    }
+  ],
+  "outside": [
+    {
+      "article": "čl. 6 st. 2",
+      "quote": "банкa je дужнa у сваком тренутку поштовати релевантно ограничење из става 1. овог члана",
+      "status": "unsupported",
+      "why": "restates the duty of st. 1"
+    },
+    {
+      "article": "čl. 6 st. 3 tač. 3",
+      "quote": "изложеност у књизи трговања према том лицу или тој групи повезаних лица не смије прелазити 500% основног капитала банке",
+      "status": "unsupported",
+      "why": "a ceiling on another amount, the trading-book exposure, in the first ten days"
+    },
+    {
+      "article": "čl. 6 st. 3 tač. 4",
+      "quote": "сва прекорачења која трају дуже од 10 дана заједно не прелазе 600% основног капитала банке",
+      "status": "unsupported",
+      "why": "a ceiling on the sum of all longer excesses: another amount"
+    },
+    {
+      "article": "čl. 6 st. 4",
+      "quote": "не смије прелазити 350% основног капитала банке",
+      "status": "unsupported",
+      "why": "a ceiling on the sum of the exposures to four governments: another amount"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

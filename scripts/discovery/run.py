@@ -515,6 +515,10 @@ def counted_endpoint(before: str) -> str | None:
     w = re.sub(r"(?<=\b[od][od]) navršenih$", "", w)  # MH-1052: 'do navršenih 14 godina', 'od navršenih 14 godina'
     if re.search(r"jednak\w* ili (već|manj)\w* od$", w):
         return endpoint(before)
+    m = re.search(r"jednak\w* ili (krać|duž)\w* od$", w)  # MH-1100: 'jednak ili kraći od tri mjeseca' is at most three
+    if m:
+        got = "le" if m.group(1) == "krać" else "ge"
+        return INVERT[got] if re.search(r"(^|\s)(ne|nije|nisu)$", w[:m.start()].rstrip()) else got
     pats = [("ge", r"(^|\s)(najmanje|najkraće)$"),
             ("le", r"(^|\s)(najviše|najduže|najdulje)$"),  # MH-732: 'najduže 30 dana'
            

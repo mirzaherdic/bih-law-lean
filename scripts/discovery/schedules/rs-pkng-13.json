@@ -1,0 +1,118 @@
+{
+  "act_dir": "rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije",
+  "act": "Правилник о концесионим накнадама и гаранцијама у области електроенергетике, енергената, рударства и геологије",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 79/18",
+  "version": "as published in 79/18 (no amendment in the corpus)",
+  "id": "rs-pkng-13",
+  "module": "RsPkng13",
+  "title": "RS Pravilnik o koncesionim naknadama i garancijama čl. 13 st. 1: the performance guarantee, by the value of the investment",
+  "situation": {
+    "name": "ConcessionContract",
+    "doc": "A concession contract, by the value of the investment in KM."
+  },
+  "measures": [
+    {
+      "field": "investment",
+      "name": "вриједност инвестиције",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 13 st. 1",
+        "quote": "одређује се према вриједности инвестиције"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "GuaranteeRate",
+    "doc": "the performance guarantee as a percentage of the investment",
+    "values": [
+      {
+        "ctor": "p5",
+        "label": "5%"
+      },
+      {
+        "ctor": "p4",
+        "label": "4%"
+      },
+      {
+        "ctor": "p3",
+        "label": "3%"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every concession contract: st. 1 fixes the performance guarantee by the value of the investment",
+    "evidence": {
+      "article": "čl. 13 st. 1",
+      "quote": "Банкарска гаранција за добро извршење посла доставља се у року од 60 дана од дана закључења уговора о концесији и одређује се према вриједности инвестиције:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 13 st. 1 tač. 1",
+      "norm": "rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije#cl-13-1-t1",
+      "when": [
+        [
+          "le",
+          "investment",
+          10000000
+        ]
+      ],
+      "out": "p5",
+      "evidence": "за инвестиције до 10.000.000 КМ је 5%"
+    },
+    {
+      "cite": "čl. 13 st. 1 tač. 2",
+      "norm": "rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije#cl-13-1-t2",
+      "when": [
+        [
+          "gt",
+          "investment",
+          10000000
+        ],
+        [
+          "le",
+          "investment",
+          100000000
+        ]
+      ],
+      "out": "p4",
+      "evidence": "за инвестиције вриједности веће од 10.000.000 КМ до 100.000.000 КМ је 4%"
+    },
+    {
+      "cite": "čl. 13 st. 1 tač. 3",
+      "norm": "rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije#cl-13-1-t3",
+      "when": [
+        [
+          "gt",
+          "investment",
+          100000000
+        ]
+      ],
+      "out": "p3",
+      "evidence": "за инвестиције веће од 100.000.000 КМ је 3%"
+    }
+  ],
+  "readings": [
+    "'до X' is at most X and 'веће од X' above X, as the words say."
+  ],
+  "outside": [
+    {
+      "article": "čl. 13 st. 2",
+      "quote": "Банкарска гаранција за одржавање и пренос",
+      "status": "not a case",
+      "why": "another guarantee (maintenance and transfer), one rate without a threshold"
+    },
+    {
+      "article": "čl. 13 st. 3",
+      "quote": "одређује се у износу од 3% троструког износа просјечног годишњег укупног прихода",
+      "status": "unsupported",
+      "why": "another guarantee (land reclamation): a share of a computed average income; the ten years only choose the years averaged"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

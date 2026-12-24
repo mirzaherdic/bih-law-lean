@@ -1,0 +1,197 @@
+{
+  "act_dir": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka",
+  "act": "Одлука о управљању кредитним ризиком и утврђивању очекиваних кредитних губитака",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 50/26",
+  "version": "50/26 as published (no amendment in the corpus)",
+  "id": "rs-okr-26-1",
+  "module": "RsOkr26T1",
+  "title": "RS Odluka o upravljanju kreditnim rizikom čl. 26 st. 1 Table 1, secured by acceptable collateral: the least expected credit loss of a level 3 exposure, by days past due",
+  "situation": {
+    "name": "Level3Exposure",
+    "doc": "An exposure in credit risk level 3 (Table 1, secured by acceptable collateral), by its days past due."
+  },
+  "measures": [
+    {
+      "field": "days",
+      "name": "дани кашњења",
+      "unit": "dan",
+      "evidence": {
+        "article": "čl. 26 st. 1",
+        "quote": "1. | дo 180 дaнa | 15%"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "LeastLoss",
+    "doc": "the least expected credit loss as a percentage of the exposure",
+    "values": [
+      {
+        "ctor": "p15",
+        "label": "15%"
+      },
+      {
+        "ctor": "p25",
+        "label": "25%"
+      },
+      {
+        "ctor": "p40",
+        "label": "40%"
+      },
+      {
+        "ctor": "p60",
+        "label": "60%"
+      },
+      {
+        "ctor": "p80",
+        "label": "80%"
+      },
+      {
+        "ctor": "p100",
+        "label": "100%"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every level 3 exposure of the table's kind: st. 1 obliges the bank to record at least the loss of Table 1 or Table 2",
+    "evidence": {
+      "article": "čl. 26 st. 1",
+      "quote": "Банка је дужна да за изложености распоређене у ниво кредитног ризика 3 утврди и књиговодствено евидентира очекиване кредитне губитке најмање у износима дефинисаним у Тaбeли 1 или Табели 2 из овог члана."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 26 st. 1 row 1",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-26-1",
+      "when": [
+        [
+          "le",
+          "days",
+          180
+        ]
+      ],
+      "out": "p15",
+      "evidence": "1. | дo 180 дaнa | 15%"
+    },
+    {
+      "cite": "čl. 26 st. 1 row 2",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-26-1",
+      "when": [
+        [
+          "ge",
+          "days",
+          181
+        ],
+        [
+          "le",
+          "days",
+          270
+        ]
+      ],
+      "out": "p25",
+      "evidence": "2. | oд 181 дo 270 дaнa | 25%"
+    },
+    {
+      "cite": "čl. 26 st. 1 row 3",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-26-1",
+      "when": [
+        [
+          "ge",
+          "days",
+          271
+        ],
+        [
+          "le",
+          "days",
+          365
+        ]
+      ],
+      "out": "p40",
+      "evidence": "3. | oд 271 дo 365 дaнa | 40%"
+    },
+    {
+      "cite": "čl. 26 st. 1 row 4",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-26-1",
+      "when": [
+        [
+          "ge",
+          "days",
+          366
+        ],
+        [
+          "le",
+          "days",
+          730
+        ]
+      ],
+      "out": "p60",
+      "evidence": "4. | oд 366 дo 730 дaнa | 60%"
+    },
+    {
+      "cite": "čl. 26 st. 1 row 5",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-26-1",
+      "when": [
+        [
+          "ge",
+          "days",
+          731
+        ],
+        [
+          "le",
+          "days",
+          1460
+        ]
+      ],
+      "out": "p80",
+      "evidence": "5. | oд 731 дo 1460 дaнa | 80%"
+    },
+    {
+      "cite": "čl. 26 st. 1 row 6",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-26-1",
+      "when": [
+        [
+          "gt",
+          "days",
+          1460
+        ]
+      ],
+      "out": "p100",
+      "evidence": "6. | преко 1460 дaнa | 100%"
+    }
+  ],
+  "readings": [
+    "The two tables stand in one paragraph; rows are counted through both, the second table's header being row 7. This schedule takes the rows of one table; st. 2 says which part of an exposure falls under which.",
+    "Whole days: the bands meet ('дo 180', 'oд 181')."
+  ],
+  "outside": [
+    {
+      "article": "čl. 26 st. 3",
+      "quote": "Изузетно од става 1. овог члана",
+      "status": "not a case",
+      "why": "an express exception from st. 1 (80 % while collection within three years is documented)"
+    },
+    {
+      "article": "čl. 26 st. 4",
+      "quote": "не може бити нижи од 15% изложености",
+      "status": "unsupported",
+      "why": "a floor for restructured exposures in the recovery period; compatible with a higher minimum"
+    },
+    {
+      "article": "čl. 26 st. 5",
+      "quote": "за трећу и сваку наредну реструктуру",
+      "status": "unsupported",
+      "why": "100 % by the number of restructurings, another measure; it also meets the minima of st. 1"
+    },
+    {
+      "article": "čl. 26 st. 6",
+      "quote": "Изузетно од става 1. овог члана",
+      "status": "not a case",
+      "why": "an express exception from st. 1 (100 % after an unpaid guarantee protest); it also meets the minima of st. 1"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

@@ -29584,7 +29584,8 @@
       "searched": [
         "RS Zakon o obaveznom zdravstvenom osiguranju (93/22, 132/22, 67/26) čl. 73 as 67/26 čl. 32 replaced it: st. 1 tač. 1–4, st. 2 (the limits do not apply to the cases of čl. 74 st. 6), st. 3–5 (which parent uses the leave)",
         "čl. 74 (who establishes temporary incapacity; st. 6, hospital treatment and accompanying a child, the cases outside the limits)",
-        "the discovery schedule scripts/discovery/schedules/rs-zozo-73.json (MH-548): tač. 1 and 2 on a grid of the child's age in years; checkGaps over every child finds exactly 15 years and nothing else, BihLaw/Discovery/RsZozo73.lean"
+        "the discovery schedule scripts/discovery/schedules/rs-zozo-73.json (MH-548): tač. 1 and 2 on a grid of the child's age in years; checkGaps over every child finds exactly 15 years and nothing else, BihLaw/Discovery/RsZozo73.lean",
+        "RS Pravilnik o postupku utvrđivanja privremene spriječenosti za rad (82/26) čl. 7 st. 1 tač. 1–2, which carries out this article: it repeats the two items word for word ('млађе од 15 година', 'старије од 15 година') and gives no duration at exactly 15 either (schedule scripts/discovery/schedules/rs-ppsr-7.json, MH-1100)"
       ],
       "not_discretion": "Tač. 1 and 2 fix the duration themselves by an age threshold and leave the Fund and the doctor no choice of duration; no residual rule gives a duration for other children, and st. 1 permits the leave only 'u propisanom trajanju'. Both items use the same number with strict words ('mlađe od', 'starije od'), so the hole is the single value of exactly 15 years in any unit (the 15th birthday counted in days, the sixteenth year of life counted in completed years)."
     },

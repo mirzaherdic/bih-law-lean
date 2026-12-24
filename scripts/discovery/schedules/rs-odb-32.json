@@ -1,0 +1,129 @@
+{
+  "act_dir": "rs/odluka-o-uslovima-i-postupku-izdavanja-dozvola-odobrenja-i-saglasnosti-bankama-koje-obavljaju-djelatnost-u-republici-srpskoj",
+  "act": "Одлука о условима и поступку издавања дозвола, одобрења и сагласности банкама које обављају дјелатност у Републици Српској",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 96/25, 18/26",
+  "version": "96/25 with 18/26 applied in corpus/",
+  "id": "rs-odb-32",
+  "module": "RsOdb32",
+  "title": "RS Odluka o izdavanju dozvola, odobrenja i saglasnosti bankama čl. 32 st. 3–4: the largest participation of a bank in one legal person, as shares of its recognised capital",
+  "situation": {
+    "name": "Participation",
+    "doc": "A bank's participation in one legal person, whether that person is in the financial sector, and the bank's recognised capital (признати капитал) in fening. The conduct is the amount of the participation, in fening."
+  },
+  "measures": [
+    {
+      "field": "regcap",
+      "name": "признати капитал банке",
+      "unit": "fening",
+      "share_words": "њеног признатог капитала",
+      "evidence": {
+        "article": "čl. 32 st. 3",
+        "quote": "може бити највише до 15% њеног признатог капитала"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "financial",
+      "kind": "bool",
+      "name": "лице у финансијском сектору",
+      "evidence": {
+        "article": "čl. 32 st. 4",
+        "quote": "лицу које није лице у финансијском сектору"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "bound",
+    "doc": "the amount of the bank's participation in the one legal person",
+    "unit": "fening",
+    "rounding": {
+      "reading": "Both are ceilings, inclusive; rounding down to the fening is exact (`Lim.share_exact`).",
+      "evidence": [
+        {
+          "article": "čl. 32 st. 3",
+          "quote": "може бити највише до 15% њеног признатог капитала"
+        },
+        {
+          "article": "čl. 32 st. 4",
+          "quote": "не смије прећи 10% њеног признатог капитала"
+        }
+      ]
+    }
+  },
+  "no_domain_why": "ceilings only: a participation of 0 is lawful under both",
+  "readings": [
+    "The rules repeat Zakon o bankama Republike Srpske čl. 111 st. 2–3 (schedule zbanke-rs-111), whose readings apply.",
+    "Two ceilings on one amount never clash, and the two rules take opposite values of the feature; the search can only confirm that."
+  ],
+  "rules": [
+    {
+      "cite": "čl. 32 st. 3",
+      "norm": "rs/odluka-o-uslovima-i-postupku-izdavanja-dozvola-odobrenja-i-saglasnosti-bankama-koje-obavljaju-djelatnost-u-republici-srpskoj#cl-32-3",
+      "stance": "duty",
+      "stance_words": "може бити највише до",
+      "given": [
+        [
+          "financial",
+          true,
+          "у једном правном лицу из финансијског сектора"
+        ]
+      ],
+      "when": [],
+      "out": {
+        "hi": {
+          "share": "15%",
+          "of": "regcap"
+        },
+        "words": "може бити највише до 15% њеног признатог капитала"
+      },
+      "evidence": "Учешће банке у једном правном лицу из финансијског сектора, директно или индиректно, може бити највише до 15% њеног признатог капитала."
+    },
+    {
+      "cite": "čl. 32 st. 4",
+      "norm": "rs/odluka-o-uslovima-i-postupku-izdavanja-dozvola-odobrenja-i-saglasnosti-bankama-koje-obavljaju-djelatnost-u-republici-srpskoj#cl-32-4",
+      "stance": "duty",
+      "stance_words": "не смије прећи",
+      "given": [
+        [
+          "financial",
+          false,
+          "у лицу које није лице у финансијском сектору"
+        ]
+      ],
+      "when": [],
+      "out": {
+        "hi": {
+          "share": "10%",
+          "of": "regcap"
+        },
+        "words": "не смије прећи 10% њеног признатог капитала"
+      },
+      "evidence": "Учешће банке у лицу које није лице у финансијском сектору не смије прећи 10% њеног признатог капитала"
+    }
+  ],
+  "outside": [
+    {
+      "article": "čl. 32 st. 2",
+      "quote": "изнад 20% признатог капитала банке",
+      "status": "unsupported",
+      "why": "consent for the total of all participations: another amount"
+    },
+    {
+      "article": "čl. 32 st. 4",
+      "quote": "нити 49% капитала тог лица",
+      "status": "unsupported",
+      "why": "a share of another measure, the capital of the person invested in"
+    },
+    {
+      "article": "čl. 32 st. 5",
+      "quote": "може бити највише до 25% признатог капитала банке",
+      "status": "unsupported",
+      "why": "totals over all persons outside and in the financial sector (25 % and 50 %): other amounts"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

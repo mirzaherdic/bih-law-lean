@@ -11338,6 +11338,330 @@
       }
     },
     {
+      "schedule": "rs-okr-19",
+      "pair": [
+        "čl. 20 st. 2",
+        "čl. 21 st. 1 tač. 1"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "lowRisk": false,
+          "technical": false
+        },
+        "point": [
+          91
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsOkr19",
+        "theorem": "BihLaw.Discovery.RsOkr19.settled_c20_2_c21_1_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Odluka o upravljanju kreditnim rizikom čl. 19 st. 1 tač. 1, čl. 20 st. 2, čl. 21 st. 1 tač. 1: čl. 20 st. 2 and čl. 21 st. 1 tač. 1 both apply at кашњење у материјално значајном износу = 91 dan (lowRisk = false, technical = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Одлука о управљању кредитним ризиком и утврђивању очекиваних кредитних губитака",
+            "gazette": "Službeni glasnik Republike Srpske 50/26",
+            "article": "čl. 20 st. 2",
+            "url": "https://abrs.ba/wp-content/uploads/2026/06/UO274OdlUpravljanjeKreditnimRizikom27052026.pdf",
+            "quote": "Кашњење у отплати обавеза према банци у материјално значајном износу дуже од 30 дана, осим у случајевима када банка може доказати да кашњење није резултат значајног повећања кредитног ризика (кашњење због техничке грешке), обавезан је критеријум за распоређивање изложености у ниво кредитног ризика 2, осим у случајевима из члана 19. став 3. ове одлуке."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Одлука о управљању кредитним ризиком и утврђивању очекиваних кредитних губитака",
+            "gazette": "Službeni glasnik Republike Srpske 50/26",
+            "article": "čl. 21 st. 1 tač. 1",
+            "url": "https://abrs.ba/wp-content/uploads/2026/06/UO274OdlUpravljanjeKreditnimRizikom27052026.pdf",
+            "quote": "дужник касни са отплатом доспјелих обавеза према банци дуже од 90 дана у материјално значајном износу, осим у случајевима када банка може доказати кашњење због техничке грешке на основу ситуација из члана 20. став 3. ове одлуке"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-okr-19: at кашњење у материјално значајном износу = 91 dan (lowRisk = false, technical = false) both čl. 20 st. 2 and čl. 21 st. 1 tač. 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 21 st. 1 tač. 1 is strictly narrower): not a candidate. Readings taken as input: The exception 'осим у случајевима из члана 19. став 3' is the low-risk exposure with no delay above 60 days: for it the criterion of čl. 20 st. 2 starts above 60 days, for every other exposure above 30. Čl. 19 st. 1 tač. 1 is written without a limit of days and is put on the grid so. The decision sets minimum requirements and lets the bank apply stricter ones (čl. 1 st. 2); a higher level is the stricter classification (čl. 18 st. 1 and 7). The grid does not know this; every raw collision has to be reread against it, as BIH-0110 was for the FBiH decision. Not modelled: čl. 19 st. 1 tač. 2 (whether the risk has increased significantly is judged by the bank's own indicators (čl. 20 st. 4)); čl. 19 st. 1 tač. 3 (the reason of the modification is no measure; its 30 days are those of tač. 2); čl. 20 st. 1 (an open term, filled by the bank's indicators); čl. 21 st. 1 tač. 2 (the bank's own judgment, no count of days); čl. 21 st. 3 tač. 6 (days since a protest under a guarantee: another measure); čl. 21 st. 5 tač. 12 (days of a blocked account: another measure).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-okr-19",
+      "pair": [
+        "čl. 19 st. 1 tač. 1",
+        "čl. 20 st. 2"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "lowRisk": true,
+          "technical": false
+        },
+        "point": [
+          61
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.RsOkr19",
+        "theorem": "BihLaw.Discovery.RsOkr19.genuine_c19_1_1_c20_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "RS Odluka o upravljanju kreditnim rizikom čl. 19 st. 1 tač. 1, čl. 20 st. 2, čl. 21 st. 1 tač. 1: čl. 19 st. 1 tač. 1 and čl. 20 st. 2 both apply at кашњење у материјално значајном износу = 61 dan (lowRisk = true, technical = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Одлука о управљању кредитним ризиком и утврђивању очекиваних кредитних губитака",
+            "gazette": "Službeni glasnik Republike Srpske 50/26",
+            "article": "čl. 19 st. 1 tač. 1",
+            "url": "https://abrs.ba/wp-content/uploads/2026/06/UO274OdlUpravljanjeKreditnimRizikom27052026.pdf",
+            "quote": "изложености са ниским кредитним ризиком из става 2. овог члана"
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Одлука о управљању кредитним ризиком и утврђивању очекиваних кредитних губитака",
+            "gazette": "Službeni glasnik Republike Srpske 50/26",
+            "article": "čl. 20 st. 2",
+            "url": "https://abrs.ba/wp-content/uploads/2026/06/UO274OdlUpravljanjeKreditnimRizikom27052026.pdf",
+            "quote": "Кашњење у отплати обавеза према банци у материјално значајном износу дуже од 30 дана, осим у случајевима када банка може доказати да кашњење није резултат значајног повећања кредитног ризика (кашњење због техничке грешке), обавезан је критеријум за распоређивање изложености у ниво кредитног ризика 2, осим у случајевима из члана 19. став 3. ове одлуке."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-okr-19: at кашњење у материјално значајном износу = 61 dan (lowRisk = true, technical = false) both čl. 19 st. 1 tač. 1 and čl. 20 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The exception 'осим у случајевима из члана 19. став 3' is the low-risk exposure with no delay above 60 days: for it the criterion of čl. 20 st. 2 starts above 60 days, for every other exposure above 30. Čl. 19 st. 1 tač. 1 is written without a limit of days and is put on the grid so. The decision sets minimum requirements and lets the bank apply stricter ones (čl. 1 st. 2); a higher level is the stricter classification (čl. 18 st. 1 and 7). The grid does not know this; every raw collision has to be reread against it, as BIH-0110 was for the FBiH decision. Not modelled: čl. 19 st. 1 tač. 2 (whether the risk has increased significantly is judged by the bank's own indicators (čl. 20 st. 4)); čl. 19 st. 1 tač. 3 (the reason of the modification is no measure; its 30 days are those of tač. 2); čl. 20 st. 1 (an open term, filled by the bank's indicators); čl. 21 st. 1 tač. 2 (the bank's own judgment, no count of days); čl. 21 st. 3 tač. 6 (days since a protest under a guarantee: another measure); čl. 21 st. 5 tač. 12 (days of a blocked account: another measure).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-okr-19",
+      "pair": [
+        "čl. 19 st. 1 tač. 1",
+        "čl. 21 st. 1 tač. 1"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "lowRisk": true,
+          "technical": false
+        },
+        "point": [
+          91
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.RsOkr19",
+        "theorem": "BihLaw.Discovery.RsOkr19.genuine_c19_1_1_c21_1_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "RS Odluka o upravljanju kreditnim rizikom čl. 19 st. 1 tač. 1, čl. 20 st. 2, čl. 21 st. 1 tač. 1: čl. 19 st. 1 tač. 1 and čl. 21 st. 1 tač. 1 both apply at кашњење у материјално значајном износу = 91 dan (lowRisk = true, technical = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Одлука о управљању кредитним ризиком и утврђивању очекиваних кредитних губитака",
+            "gazette": "Službeni glasnik Republike Srpske 50/26",
+            "article": "čl. 19 st. 1 tač. 1",
+            "url": "https://abrs.ba/wp-content/uploads/2026/06/UO274OdlUpravljanjeKreditnimRizikom27052026.pdf",
+            "quote": "изложености са ниским кредитним ризиком из става 2. овог члана"
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Одлука о управљању кредитним ризиком и утврђивању очекиваних кредитних губитака",
+            "gazette": "Službeni glasnik Republike Srpske 50/26",
+            "article": "čl. 21 st. 1 tač. 1",
+            "url": "https://abrs.ba/wp-content/uploads/2026/06/UO274OdlUpravljanjeKreditnimRizikom27052026.pdf",
+            "quote": "дужник касни са отплатом доспјелих обавеза према банци дуже од 90 дана у материјално значајном износу, осим у случајевима када банка може доказати кашњење због техничке грешке на основу ситуација из члана 20. став 3. ове одлуке"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-okr-19: at кашњење у материјално значајном износу = 91 dan (lowRisk = true, technical = false) both čl. 19 st. 1 tač. 1 and čl. 21 st. 1 tač. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The exception 'осим у случајевима из члана 19. став 3' is the low-risk exposure with no delay above 60 days: for it the criterion of čl. 20 st. 2 starts above 60 days, for every other exposure above 30. Čl. 19 st. 1 tač. 1 is written without a limit of days and is put on the grid so. The decision sets minimum requirements and lets the bank apply stricter ones (čl. 1 st. 2); a higher level is the stricter classification (čl. 18 st. 1 and 7). The grid does not know this; every raw collision has to be reread against it, as BIH-0110 was for the FBiH decision. Not modelled: čl. 19 st. 1 tač. 2 (whether the risk has increased significantly is judged by the bank's own indicators (čl. 20 st. 4)); čl. 19 st. 1 tač. 3 (the reason of the modification is no measure; its 30 days are those of tač. 2); čl. 20 st. 1 (an open term, filled by the bank's indicators); čl. 21 st. 1 tač. 2 (the bank's own judgment, no count of days); čl. 21 st. 3 tač. 6 (days since a protest under a guarantee: another measure); čl. 21 st. 5 tač. 12 (days of a blocked account: another measure).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-ovi-6",
+      "pair": [
+        "čl. 6 st. 1",
+        "čl. 6 st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "trading": true,
+          "exempt": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsOvi6",
+        "theorem": "BihLaw.Discovery.RsOvi6.settled_c6_1_c6_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Odluka o velikim izloženostima čl. 6 st. 1 and 3 (with čl. 11): čl. 6 st. 1 and čl. 6 st. 3 both apply at основни капитал банке = 0 fening (trading = true, exempt = false)",
+        "kind": "permission_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Одлука о великим изложеностима",
+            "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+            "article": "čl. 6 st. 1",
+            "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+            "quote": "Изложеност банке према једном лицу или групи повезаних лица након примјене техника смањења кредитног ризика у складу са чл. 10–13. ове oдлуке не смије прелазити 25% њеног основног капитала."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Одлука о великим изложеностима",
+            "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+            "article": "čl. 6 st. 3",
+            "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+            "quote": "Ограничења из става 1. овог члана могу се прекорачити само у изузетним случајевима за изложености у књизи трговања банке, ако су испуњени сви сљедећи услови: 1) прекорачење у односу на ограничење из става 1. овог члана произилази у потпуности из књиге трговања,"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-ovi-6: at основни капитал банке = 0 fening (trading = true, exempt = false) both čl. 6 st. 1 and čl. 6 st. 3 apply and one allows a conduct the other does not make lawful. Priority: settled by lex specialis (čl. 6 st. 3 is strictly narrower): not a candidate. Readings taken as input: The readings of odvi-fbih-9 (the FBiH decision with the same structure) apply, each checked against the RS text. St. 3 is read as a permission that names no amount; its own ceilings (tač. 3 and 4) bound other amounts and are outside. So it is modelled broader than the text, which can add a collision and never hide one. Čl. 11 is an express exception to st. 1; whether it agrees with the law is BIH-0114. Exceptions, widenings and limits read: čl. 6 st. 1 unless čl. 11 (čl. 11 names the exposures to which čl. 6 st. 1 does not apply: an express exception written in another article, taken as one yes/no fact). Not modelled: čl. 6 st. 2 (restates the duty of st. 1); čl. 6 st. 3 tač. 3 (a ceiling on another amount, the trading-book exposure, in the first ten days); čl. 6 st. 3 tač. 4 (a ceiling on the sum of all longer excesses: another amount); čl. 6 st. 4 (a ceiling on the sum of the exposures to four governments: another amount).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-posn-16",
+      "pair": [
+        "čl. 16 st. 5",
+        "čl. 16 st. 9"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          18
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.RsPosn16",
+        "theorem": "BihLaw.Discovery.RsPosn16.genuine_c16_5_c16_9"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "RS Pravilnik o osnovama standarda i normativa zdravstvene zaštite čl. 16 st. 1, 5, 9: čl. 16 st. 5 and čl. 16 st. 9 both apply at узраст осигураног лица = 18 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Правилник о основама стандарда и норматива здравствене заштите из обавезног здравственог осигурања",
+            "gazette": "Službeni glasnik Republike Srpske 48/24",
+            "article": "čl. 16 st. 5",
+            "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/11/Pravilnik_o_osnovama_standarda_i_normativa_zdravstvene_zastite_iz_obaveznog_zdravstvenog_osiguranja.pdf",
+            "quote": "Стоматолошку здравствену заштиту дјеце од седам до осамнаест година обезбјеђује један радни тим на 2.500 осигураних лица ове популационе групе."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Правилник о основама стандарда и норматива здравствене заштите из обавезног здравственог осигурања",
+            "gazette": "Službeni glasnik Republike Srpske 48/24",
+            "article": "čl. 16 st. 9",
+            "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/11/Pravilnik_o_osnovama_standarda_i_normativa_zdravstvene_zastite_iz_obaveznog_zdravstvenog_osiguranja.pdf",
+            "quote": "Стоматолошку здравствену заштиту осигураних лица од 18 и више година обезбјеђује један радни тим на 18.000 осигураних лица ове популационе групе."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-posn-16: at узраст осигураног лица = 18 godina both čl. 16 st. 5 and čl. 16 st. 9 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The words are put on the grid as printed, 'од X до Y' inclusive at both ends, so age 18 lies in st. 5 and st. 9. Read as reaching the age ('до осамнаест' until the 18th birthday), the groups meet without an overlap. The outcome is a staffing ratio for a population group, not a treatment of one person: a person counted in two groups does not stop either ratio from being met. A raw collision here has to be reread against that. Not modelled: čl. 16 st. 13 (another service (orthodontics) with its own team).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-pous-26",
+      "pair": [
+        "čl. 26 st. 1 tač. 3",
+        "čl. 26 st. 1 tač. 4"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          21
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.RsPous26",
+        "theorem": "BihLaw.Discovery.RsPous26.genuine_c26_1_3_c26_1_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "RS Pravilnik o ocjenjivanju učenika u srednjoj školi čl. 26 st. 1: čl. 26 st. 1 tač. 3 and čl. 26 st. 1 tač. 4 both apply at неоправдано изостајање са наставе = 21 sat",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Правилник о оцјењивању ученика у настави и полагању испита у средњој школи",
+            "gazette": "Službeni glasnik Republike Srpske 24/19",
+            "article": "čl. 26 st. 1 tač. 3",
+            "url": "https://web.archive.org/web/20260113123713id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpk/Documents/Pravilnik%20o%20ocjenjivanju%20-%20srednje%202019.pdf",
+            "quote": "неоправдано изостајање са наставе од 16 до 21 часа и за теже повреде обавеза, владање се оцјењује описном оцјеном задовољава"
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Правилник о оцјењивању ученика у настави и полагању испита у средњој школи",
+            "gazette": "Službeni glasnik Republike Srpske 24/19",
+            "article": "čl. 26 st. 1 tač. 4",
+            "url": "https://web.archive.org/web/20260113123713id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpk/Documents/Pravilnik%20o%20ocjenjivanju%20-%20srednje%202019.pdf",
+            "quote": "неоправдано изостајање са наставе од 21 до 26 часова и за теже повреде обавеза, владање се оцјењује описном оцјеном лоше"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-pous-26: at неоправдано изостајање са наставе = 21 sat both čl. 26 st. 1 tač. 3 and čl. 26 st. 1 tač. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Only the absence bands are on the grid. The other words of each point (the reprimand, the breach of duties) are taken as met alike in every rule; how they join the absences ('или … и') is discussed in BIH-0302. 'од X до Y' is inclusive at both ends, in whole lessons. Not modelled: čl. 26 st. 1 tač. 3 (the reprimand is no number; tač. 3 and 4 name the same one (BIH-0302)); čl. 26 st. 2 (a measure for a breach, with no count of lessons).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "rs-zor-192",
       "pair": [
         "čl. 192 st. 2",

@@ -1,0 +1,109 @@
+{
+  "act_dir": "rs/pravilnik-o-osnovama-standarda-i-normativa-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja",
+  "act": "Правилник о основама стандарда и норматива здравствене заштите из обавезног здравственог осигурања",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 48/24",
+  "version": "48/24 as published (no amendment in the corpus)",
+  "id": "rs-posn-16",
+  "module": "RsPosn16",
+  "title": "RS Pravilnik o osnovama standarda i normativa zdravstvene zaštite čl. 16 st. 1, 5, 9: insured persons per dental team, by age",
+  "situation": {
+    "name": "InsuredPerson",
+    "doc": "An insured person, by age in years, as counted into the population one dental team serves."
+  },
+  "measures": [
+    {
+      "field": "age",
+      "name": "узраст осигураног лица",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 16 st. 9",
+        "quote": "осигураних лица од 18 и више година"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "TeamSize",
+    "doc": "insured persons of the population group per dental team",
+    "values": [
+      {
+        "ctor": "n2500",
+        "label": "2.500 осигураних лица"
+      },
+      {
+        "ctor": "n18000",
+        "label": "18.000 осигураних лица"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every insured person: st. 1, 5 and 9 divide the insured into age groups, each with its dental team",
+    "evidence": {
+      "article": "čl. 16 st. 9",
+      "quote": "Стоматолошку здравствену заштиту осигураних лица од 18 и више година обезбјеђује један радни тим на 18.000 осигураних лица ове популационе групе."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 16 st. 1",
+      "norm": "rs/pravilnik-o-osnovama-standarda-i-normativa-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja#cl-16-1",
+      "when": [
+        [
+          "le",
+          "age",
+          7
+        ]
+      ],
+      "out": "n2500",
+      "evidence": "Стоматолошку здравствену заштиту дјеце до навршених седам година обезбјеђује један радни тим на 2.500 осигураних лица ове популационе групе."
+    },
+    {
+      "cite": "čl. 16 st. 5",
+      "norm": "rs/pravilnik-o-osnovama-standarda-i-normativa-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja#cl-16-5",
+      "when": [
+        [
+          "ge",
+          "age",
+          7
+        ],
+        [
+          "le",
+          "age",
+          18
+        ]
+      ],
+      "out": "n2500",
+      "evidence": "Стоматолошку здравствену заштиту дјеце од седам до осамнаест година обезбјеђује један радни тим на 2.500 осигураних лица ове популационе групе."
+    },
+    {
+      "cite": "čl. 16 st. 9",
+      "norm": "rs/pravilnik-o-osnovama-standarda-i-normativa-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja#cl-16-9",
+      "when": [
+        [
+          "ge",
+          "age",
+          18
+        ]
+      ],
+      "out": "n18000",
+      "evidence": "Стоматолошку здравствену заштиту осигураних лица од 18 и више година обезбјеђује један радни тим на 18.000 осигураних лица ове популационе групе."
+    }
+  ],
+  "readings": [
+    "The words are put on the grid as printed, 'од X до Y' inclusive at both ends, so age 18 lies in st. 5 and st. 9. Read as reaching the age ('до осамнаест' until the 18th birthday), the groups meet without an overlap.",
+    "The outcome is a staffing ratio for a population group, not a treatment of one person: a person counted in two groups does not stop either ratio from being met. A raw collision here has to be reread against that."
+  ],
+  "outside": [
+    {
+      "article": "čl. 16 st. 13",
+      "quote": "Ортодонцију за дјецу до 18 година обезбјеђује један радни тим за 18.000 осигураних лица ове популационе групе.",
+      "status": "not a case",
+      "why": "another service (orthodontics) with its own team"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

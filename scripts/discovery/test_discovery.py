@@ -723,6 +723,7 @@ class CountedUnits(unittest.TestCase):
                  "više od": "gt", "duže od": "gt", "dulje od": "gt", "ne dulje od": "le", "stariji od": "gt", "starije od": "gt", "preko": "gt",
                  "manje od": "lt", "kraće od": "lt", "mlađi od": "lt", "mlađe od": "lt", "nije stariji od": "le",
                  "nije mlađi od": "ge", "do": "le", "od": "ge", "jednak ili veći od": "ge", "za": None,
+                 "jednak ili kraći od": "le", "jednako ili duže od": "ge", "nije jednak ili kraći od": "gt",  # MH-1100
                  "do navršenih": "le", "od navršenih": "ge", "sa navršenih": "ge", "navršenih": None}
         for words, op in cases.items():
             self.assertEqual(run.counted_endpoint(words + " "), op, words)
@@ -966,6 +967,10 @@ class Answers(unittest.TestCase):
         ("ks-zps-97", "čl. 97 st. 2 tač. e", "čl. 97 st. 2 tač. f"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 12 years; recorded in its explanation, not one by one",
         ("ks-zps-97", "čl. 97 st. 2 tač. f", "čl. 97 st. 2 tač. g"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 15 years; recorded in its explanation, not one by one",
         ("ks-zps-97", "čl. 97 st. 2 tač. g", "čl. 97 st. 2 tač. h"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 20 years; recorded in its explanation, not one by one",
+        ("rs-okr-19", "čl. 19 st. 1 tač. 1", "čl. 20 st. 2"): "MH-1100: the decision sets minimum requirements (čl. 1 st. 2), so level 1 is the floor of a low-risk exposure and a higher level honours both; the FBiH twin is BIH-0110 (rejected)",
+        ("rs-okr-19", "čl. 19 st. 1 tač. 1", "čl. 21 st. 1 tač. 1"): "MH-1100: as the pair above, at level 3; the reasoning of BIH-0110 (rejected) on the RS text",
+        ("rs-posn-16", "čl. 16 st. 5", "čl. 16 st. 9"): "MH-1100: 'do osamnaest' ends where 'od 18 i više' starts, an artefact of the endpoint of 'do'; and both staffing ratios can be met",
+        ("rs-pous-26", "čl. 26 st. 1 tač. 3", "čl. 26 st. 1 tač. 4"): "MH-1100: recorded as BIH-0302, which also cites the law (another act), so it is matched as related, not as a duplicate",
         ("bpk-zvo-75", "čl. 75 st. 1 tač. a", "čl. 75 st. 5"): "MH-764: st. 5 extends 'период на који је изабран' and so presupposes the first period; genuine to the grid only because st. 5 covers assistants at both kinds of institution",
         ("bpk-zvo-75", "čl. 75 st. 3 tač. a", "čl. 75 st. 5"): "MH-764: st. 5 extends 'период на који је изабран' and so presupposes the first period; genuine to the grid only because st. 5 covers assistants at both kinds of institution",
     }

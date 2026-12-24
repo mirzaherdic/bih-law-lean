@@ -1,0 +1,96 @@
+{
+  "act_dir": "rs/pravilnik-o-postupku-utvrdjivanja-privremene-sprijecenosti-za-rad",
+  "act": "Правилник о поступку утврђивања привремене спријечености за рад",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 82/26",
+  "version": "82/26 as published (no amendment in the corpus)",
+  "id": "rs-ppsr-7",
+  "module": "RsPpsr7",
+  "title": "RS Pravilnik o postupku utvrđivanja privremene spriječenosti za rad čl. 7 st. 1 tač. 1–2: the longest leave to nurse a sick child, by the child's age",
+  "situation": {
+    "name": "Child",
+    "doc": "A sick child of an insured person whose need of nursing is established, by age in years; the children of tač. 3 are left out of every rule alike."
+  },
+  "measures": [
+    {
+      "field": "age",
+      "name": "узраст дјетета",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 7 st. 1 tač. 1",
+        "quote": "за свако дијете млађе од 15 година"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Leave",
+    "doc": "the longest leave in a calendar year",
+    "values": [
+      {
+        "ctor": "d30",
+        "label": "најдуже до 30 дана"
+      },
+      {
+        "ctor": "d14",
+        "label": "најдуже до 14 дана"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every child whose need of nursing is established: st. 1 allows the leave only in the prescribed duration, by the child's age",
+    "evidence": {
+      "article": "čl. 7 st. 1",
+      "quote": "У случају утврђене потребе његе обољелог члана уже породице одсуство са рада се осигуранику може одобрити у прописаном трајању у току једне календарске године"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 7 st. 1 tač. 1",
+      "norm": "rs/pravilnik-o-postupku-utvrdjivanja-privremene-sprijecenosti-za-rad#cl-7-1-t1",
+      "when": [
+        [
+          "lt",
+          "age",
+          15
+        ]
+      ],
+      "out": "d30",
+      "evidence": "за свако дијете млађе од 15 година – најдуже до 30 дана"
+    },
+    {
+      "cite": "čl. 7 st. 1 tač. 2",
+      "norm": "rs/pravilnik-o-postupku-utvrdjivanja-privremene-sprijecenosti-za-rad#cl-7-1-t2",
+      "when": [
+        [
+          "gt",
+          "age",
+          15
+        ]
+      ],
+      "out": "d14",
+      "evidence": "за свако дијете старије од 15 година – најдуже до 14 дана"
+    }
+  ],
+  "readings": [
+    "The rulebook repeats Zakon o obaveznom zdravstvenom osiguranju čl. 73 st. 1 tač. 1–2 word for word; the readings of rs-zozo-73 apply: 'млађе од' is below 15, 'старије од' above 15."
+  ],
+  "outside": [
+    {
+      "article": "čl. 7 st. 1 tač. 3",
+      "quote": "за свако дијете до навршених 18 година код којег је здравствена установа терцијарног нивоа здравствене заштите у Републици утврдила потребу његе",
+      "status": "unsupported",
+      "why": "another category of child (a severe condition established by a tertiary institution), left out of the situation"
+    },
+    {
+      "article": "čl. 7 st. 1 tač. 4",
+      "quote": "за брачног или ванбрачног супружника или родитеља",
+      "status": "not a case",
+      "why": "another person nursed"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

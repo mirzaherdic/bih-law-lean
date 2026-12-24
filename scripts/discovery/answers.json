@@ -224338,5 +224338,2253 @@
         }
       ]
     }
+  },
+  "rs-odb-32": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c32_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c32_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ]
+      },
+      "incl": {
+        "c32_3 c32_4": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c32_4 c32_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ]
+      },
+      "pairs": {
+        "c32_3 c32_4": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ]
+      }
+    }
+  },
+  "rs-oik-60": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c60_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c60_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c60_1 c60_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c60_2 c60_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "rs-okr-19": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                91
+              ],
+              "čl. 20 st. 2",
+              "čl. 21 st. 1 tač. 1"
+            ],
+            [
+              [
+                91
+              ],
+              "čl. 21 st. 1 tač. 1",
+              "čl. 20 st. 2"
+            ]
+          ]
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                61
+              ],
+              "čl. 19 st. 1 tač. 1",
+              "čl. 20 st. 2"
+            ],
+            [
+              [
+                61
+              ],
+              "čl. 20 st. 2",
+              "čl. 19 st. 1 tač. 1"
+            ],
+            [
+              [
+                91
+              ],
+              "čl. 19 st. 1 tač. 1",
+              "čl. 20 st. 2"
+            ],
+            [
+              [
+                91
+              ],
+              "čl. 19 st. 1 tač. 1",
+              "čl. 21 st. 1 tač. 1"
+            ],
+            [
+              [
+                91
+              ],
+              "čl. 20 st. 2",
+              "čl. 19 st. 1 tač. 1"
+            ],
+            [
+              [
+                91
+              ],
+              "čl. 20 st. 2",
+              "čl. 21 st. 1 tač. 1"
+            ],
+            [
+              [
+                91
+              ],
+              "čl. 21 st. 1 tač. 1",
+              "čl. 19 st. 1 tač. 1"
+            ],
+            [
+              [
+                91
+              ],
+              "čl. 21 st. 1 tač. 1",
+              "čl. 20 st. 2"
+            ]
+          ]
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c19_1_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c20_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                31
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                61
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c21_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                91
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                91
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ]
+      },
+      "incl": {
+        "c19_1_1 c20_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c19_1_1 c21_1_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c20_2 c19_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                31
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c20_2 c21_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                31
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                61
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c21_1_1 c19_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                91
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c21_1_1 c20_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ]
+      }
+    }
+  },
+  "rs-okr-26-1": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c26_1_r1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c26_1_r2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                181
+              ]
+            ]
+          }
+        ],
+        "c26_1_r3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                271
+              ]
+            ]
+          }
+        ],
+        "c26_1_r4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                366
+              ]
+            ]
+          }
+        ],
+        "c26_1_r5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                731
+              ]
+            ]
+          }
+        ],
+        "c26_1_r6": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1461
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c26_1_r1 c26_1_r2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c26_1_r1 c26_1_r3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c26_1_r1 c26_1_r4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c26_1_r1 c26_1_r5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c26_1_r1 c26_1_r6": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c26_1_r2 c26_1_r1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                181
+              ]
+            ]
+          }
+        ],
+        "c26_1_r2 c26_1_r3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                181
+              ]
+            ]
+          }
+        ],
+        "c26_1_r2 c26_1_r4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                181
+              ]
+            ]
+          }
+        ],
+        "c26_1_r2 c26_1_r5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                181
+              ]
+            ]
+          }
+        ],
+        "c26_1_r2 c26_1_r6": [
+          {
+            "result": "found",
+            "points": [
+              [
+                181
+              ]
+            ]
+          }
+        ],
+        "c26_1_r3 c26_1_r1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                271
+              ]
+            ]
+          }
+        ],
+        "c26_1_r3 c26_1_r2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                271
+              ]
+            ]
+          }
+        ],
+        "c26_1_r3 c26_1_r4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                271
+              ]
+            ]
+          }
+        ],
+        "c26_1_r3 c26_1_r5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                271
+              ]
+            ]
+          }
+        ],
+        "c26_1_r3 c26_1_r6": [
+          {
+            "result": "found",
+            "points": [
+              [
+                271
+              ]
+            ]
+          }
+        ],
+        "c26_1_r4 c26_1_r1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                366
+              ]
+            ]
+          }
+        ],
+        "c26_1_r4 c26_1_r2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                366
+              ]
+            ]
+          }
+        ],
+        "c26_1_r4 c26_1_r3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                366
+              ]
+            ]
+          }
+        ],
+        "c26_1_r4 c26_1_r5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                366
+              ]
+            ]
+          }
+        ],
+        "c26_1_r4 c26_1_r6": [
+          {
+            "result": "found",
+            "points": [
+              [
+                366
+              ]
+            ]
+          }
+        ],
+        "c26_1_r5 c26_1_r1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                731
+              ]
+            ]
+          }
+        ],
+        "c26_1_r5 c26_1_r2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                731
+              ]
+            ]
+          }
+        ],
+        "c26_1_r5 c26_1_r3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                731
+              ]
+            ]
+          }
+        ],
+        "c26_1_r5 c26_1_r4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                731
+              ]
+            ]
+          }
+        ],
+        "c26_1_r5 c26_1_r6": [
+          {
+            "result": "found",
+            "points": [
+              [
+                731
+              ]
+            ]
+          }
+        ],
+        "c26_1_r6 c26_1_r1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1461
+              ]
+            ]
+          }
+        ],
+        "c26_1_r6 c26_1_r2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1461
+              ]
+            ]
+          }
+        ],
+        "c26_1_r6 c26_1_r3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1461
+              ]
+            ]
+          }
+        ],
+        "c26_1_r6 c26_1_r4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1461
+              ]
+            ]
+          }
+        ],
+        "c26_1_r6 c26_1_r5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1461
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "rs-okr-26-2": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c26_1_r8": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c26_1_r9": [
+          {
+            "result": "found",
+            "points": [
+              [
+                181
+              ]
+            ]
+          }
+        ],
+        "c26_1_r10": [
+          {
+            "result": "found",
+            "points": [
+              [
+                271
+              ]
+            ]
+          }
+        ],
+        "c26_1_r11": [
+          {
+            "result": "found",
+            "points": [
+              [
+                366
+              ]
+            ]
+          }
+        ],
+        "c26_1_r12": [
+          {
+            "result": "found",
+            "points": [
+              [
+                457
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c26_1_r8 c26_1_r9": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c26_1_r8 c26_1_r10": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c26_1_r8 c26_1_r11": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c26_1_r8 c26_1_r12": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c26_1_r9 c26_1_r8": [
+          {
+            "result": "found",
+            "points": [
+              [
+                181
+              ]
+            ]
+          }
+        ],
+        "c26_1_r9 c26_1_r10": [
+          {
+            "result": "found",
+            "points": [
+              [
+                181
+              ]
+            ]
+          }
+        ],
+        "c26_1_r9 c26_1_r11": [
+          {
+            "result": "found",
+            "points": [
+              [
+                181
+              ]
+            ]
+          }
+        ],
+        "c26_1_r9 c26_1_r12": [
+          {
+            "result": "found",
+            "points": [
+              [
+                181
+              ]
+            ]
+          }
+        ],
+        "c26_1_r10 c26_1_r8": [
+          {
+            "result": "found",
+            "points": [
+              [
+                271
+              ]
+            ]
+          }
+        ],
+        "c26_1_r10 c26_1_r9": [
+          {
+            "result": "found",
+            "points": [
+              [
+                271
+              ]
+            ]
+          }
+        ],
+        "c26_1_r10 c26_1_r11": [
+          {
+            "result": "found",
+            "points": [
+              [
+                271
+              ]
+            ]
+          }
+        ],
+        "c26_1_r10 c26_1_r12": [
+          {
+            "result": "found",
+            "points": [
+              [
+                271
+              ]
+            ]
+          }
+        ],
+        "c26_1_r11 c26_1_r8": [
+          {
+            "result": "found",
+            "points": [
+              [
+                366
+              ]
+            ]
+          }
+        ],
+        "c26_1_r11 c26_1_r9": [
+          {
+            "result": "found",
+            "points": [
+              [
+                366
+              ]
+            ]
+          }
+        ],
+        "c26_1_r11 c26_1_r10": [
+          {
+            "result": "found",
+            "points": [
+              [
+                366
+              ]
+            ]
+          }
+        ],
+        "c26_1_r11 c26_1_r12": [
+          {
+            "result": "found",
+            "points": [
+              [
+                366
+              ]
+            ]
+          }
+        ],
+        "c26_1_r12 c26_1_r8": [
+          {
+            "result": "found",
+            "points": [
+              [
+                457
+              ]
+            ]
+          }
+        ],
+        "c26_1_r12 c26_1_r9": [
+          {
+            "result": "found",
+            "points": [
+              [
+                457
+              ]
+            ]
+          }
+        ],
+        "c26_1_r12 c26_1_r10": [
+          {
+            "result": "found",
+            "points": [
+              [
+                457
+              ]
+            ]
+          }
+        ],
+        "c26_1_r12 c26_1_r11": [
+          {
+            "result": "found",
+            "points": [
+              [
+                457
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "rs-ovi-6": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                0
+              ],
+              "čl. 6 st. 1",
+              "čl. 6 st. 3"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 6 st. 3",
+              "čl. 6 st. 1"
+            ]
+          ]
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c6_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c6_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c6_1 c6_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c6_3 c6_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ]
+      },
+      "pairs": {
+        "c6_1 c6_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ]
+      }
+    },
+    "noexc": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                0
+              ],
+              "čl. 6 st. 1",
+              "čl. 6 st. 3"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 6 st. 3",
+              "čl. 6 st. 1"
+            ]
+          ]
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                0
+              ],
+              "čl. 6 st. 1",
+              "čl. 6 st. 3"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 6 st. 3",
+              "čl. 6 st. 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c6_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c6_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c6_1 c6_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c6_3 c6_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ]
+      },
+      "pairs": {
+        "c6_1 c6_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rs-pkng-13": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c13_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c13_1_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10000001
+              ]
+            ]
+          }
+        ],
+        "c13_1_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100000001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c13_1_1 c13_1_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c13_1_1 c13_1_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c13_1_2 c13_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10000001
+              ]
+            ]
+          }
+        ],
+        "c13_1_2 c13_1_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10000001
+              ]
+            ]
+          }
+        ],
+        "c13_1_3 c13_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100000001
+              ]
+            ]
+          }
+        ],
+        "c13_1_3 c13_1_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100000001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "rs-pkng-3": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c3_2_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c3_2_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10000001
+              ]
+            ]
+          }
+        ],
+        "c3_2_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                50000001
+              ]
+            ]
+          }
+        ],
+        "c3_2_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100000001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c3_2_1 c3_2_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c3_2_1 c3_2_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c3_2_1 c3_2_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c3_2_2 c3_2_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10000001
+              ]
+            ]
+          }
+        ],
+        "c3_2_2 c3_2_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10000001
+              ]
+            ]
+          }
+        ],
+        "c3_2_2 c3_2_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10000001
+              ]
+            ]
+          }
+        ],
+        "c3_2_3 c3_2_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                50000001
+              ]
+            ]
+          }
+        ],
+        "c3_2_3 c3_2_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                50000001
+              ]
+            ]
+          }
+        ],
+        "c3_2_3 c3_2_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                50000001
+              ]
+            ]
+          }
+        ],
+        "c3_2_4 c3_2_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100000001
+              ]
+            ]
+          }
+        ],
+        "c3_2_4 c3_2_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100000001
+              ]
+            ]
+          }
+        ],
+        "c3_2_4 c3_2_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100000001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "rs-pnss-11": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c11_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                40
+              ]
+            ]
+          }
+        ],
+        "c11_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                81
+              ]
+            ]
+          }
+        ],
+        "c11_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                161
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c11_1 c11_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                40
+              ]
+            ]
+          }
+        ],
+        "c11_1 c11_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                40
+              ]
+            ]
+          }
+        ],
+        "c11_2 c11_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                81
+              ]
+            ]
+          }
+        ],
+        "c11_2 c11_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                81
+              ]
+            ]
+          }
+        ],
+        "c11_3 c11_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                161
+              ]
+            ]
+          }
+        ],
+        "c11_3 c11_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                161
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rs-posn-16": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                18
+              ],
+              "čl. 16 st. 5",
+              "čl. 16 st. 9"
+            ],
+            [
+              [
+                18
+              ],
+              "čl. 16 st. 9",
+              "čl. 16 st. 5"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c16_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c16_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                7
+              ]
+            ]
+          }
+        ],
+        "c16_9": [
+          {
+            "result": "found",
+            "points": [
+              [
+                18
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c16_1 c16_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c16_1 c16_9": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c16_5 c16_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                8
+              ]
+            ]
+          }
+        ],
+        "c16_5 c16_9": [
+          {
+            "result": "found",
+            "points": [
+              [
+                7
+              ]
+            ]
+          }
+        ],
+        "c16_9 c16_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                18
+              ]
+            ]
+          }
+        ],
+        "c16_9 c16_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                19
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "rs-pous-26": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                21
+              ],
+              "čl. 26 st. 1 tač. 3",
+              "čl. 26 st. 1 tač. 4"
+            ],
+            [
+              [
+                21
+              ],
+              "čl. 26 st. 1 tač. 4",
+              "čl. 26 st. 1 tač. 3"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c26_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c26_1_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c26_1_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ],
+        "c26_1_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                21
+              ]
+            ]
+          }
+        ],
+        "c26_1_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                27
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c26_1_1 c26_1_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c26_1_1 c26_1_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c26_1_1 c26_1_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c26_1_1 c26_1_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c26_1_2 c26_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c26_1_2 c26_1_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c26_1_2 c26_1_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c26_1_2 c26_1_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c26_1_3 c26_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ],
+        "c26_1_3 c26_1_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ],
+        "c26_1_3 c26_1_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ],
+        "c26_1_3 c26_1_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ],
+        "c26_1_4 c26_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                21
+              ]
+            ]
+          }
+        ],
+        "c26_1_4 c26_1_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                21
+              ]
+            ]
+          }
+        ],
+        "c26_1_4 c26_1_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                22
+              ]
+            ]
+          }
+        ],
+        "c26_1_4 c26_1_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                21
+              ]
+            ]
+          }
+        ],
+        "c26_1_5 c26_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                27
+              ]
+            ]
+          }
+        ],
+        "c26_1_5 c26_1_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                27
+              ]
+            ]
+          }
+        ],
+        "c26_1_5 c26_1_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                27
+              ]
+            ]
+          }
+        ],
+        "c26_1_5 c26_1_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                27
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rs-ppsr-7": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c7_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c7_1_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c7_1_1 c7_1_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c7_1_2 c7_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              15
+            ]
+          ]
+        }
+      ]
+    }
   }
 }

@@ -1,0 +1,111 @@
+{
+  "act_dir": "rs/pravilnik-o-normativima-i-standardima-za-finansiranje-srednjih-skola",
+  "act": "Правилник о нормативима и стандардима за финансирање средњих школа",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 109/23, 5/24 (Исправка)",
+  "version": "109/23 with the correction 5/24 applied in corpus/",
+  "id": "rs-pnss-11",
+  "module": "RsPnss11",
+  "title": "RS Pravilnik o normativima i standardima za finansiranje srednjih škola čl. 11: the post of coordinator of practical teaching, by the number of pupils in practice with an employer",
+  "situation": {
+    "name": "School",
+    "doc": "A secondary school, by the number of its pupils in practical teaching with an employer."
+  },
+  "measures": [
+    {
+      "field": "pupils",
+      "name": "ученици на практичној настави код послодавца",
+      "unit": "učenik",
+      "evidence": {
+        "article": "čl. 11 st. 1",
+        "quote": "има од 40 до 80 ученика на практичној настави код послодавца"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "CoordinatorPost",
+    "doc": "the post of coordinator the school may systematise",
+    "values": [
+      {
+        "ctor": "half",
+        "label": "са непуним радним временом (50%)"
+      },
+      {
+        "ctor": "full",
+        "label": "са пуним радним временом (100%)"
+      },
+      {
+        "ctor": "extra",
+        "label": "још једно радно мјесто"
+      }
+    ]
+  },
+  "no_domain_why": "čl. 11 allows the post from 40 pupils on and does not say that every school has one",
+  "rules": [
+    {
+      "cite": "čl. 11 st. 1",
+      "norm": "rs/pravilnik-o-normativima-i-standardima-za-finansiranje-srednjih-skola#cl-11-1",
+      "when": [
+        [
+          "ge",
+          "pupils",
+          40
+        ],
+        [
+          "le",
+          "pupils",
+          80
+        ]
+      ],
+      "out": "half",
+      "evidence": "Школа која има од 40 до 80 ученика на практичној настави код послодавца у складу са чланом 9. ст. 2. т. 1. може систематизовати радно мјесто стручног сарадника координатор практичне наставе са непуним радним временом (50%)."
+    },
+    {
+      "cite": "čl. 11 st. 2",
+      "norm": "rs/pravilnik-o-normativima-i-standardima-za-finansiranje-srednjih-skola#cl-11-2",
+      "when": [
+        [
+          "ge",
+          "pupils",
+          81
+        ],
+        [
+          "le",
+          "pupils",
+          160
+        ]
+      ],
+      "out": "full",
+      "evidence": "Школа која има од 81-160 ученика на практичној настави код послодавца у складу са чланом 9. ст. 2. т 1. може систематизовати радно мјесто стручног сарадника координатор практичне наставе са пуним радним временом (100%)."
+    },
+    {
+      "cite": "čl. 11 st. 3",
+      "norm": "rs/pravilnik-o-normativima-i-standardima-za-finansiranje-srednjih-skola#cl-11-3",
+      "when": [
+        [
+          "gt",
+          "pupils",
+          160
+        ]
+      ],
+      "out": "extra",
+      "evidence": "Школа која има више од 160 ученика на практичној настави код послодавца у складу са чланом 9. ст.2. т. 1. за сваких додатних 100 ученика може систематизовати још једно радно мјесто стручног сарадника координатор практичне наставе са непуним радним временом (50%)."
+    }
+  ],
+  "readings": [
+    "Whole pupils: 80 and 81 meet; 'више од 160' starts at 161.",
+    "St. 3 gives 'још једно' post for every further 100 pupils on top of the full post of st. 2; that a school above 160 keeps the full post is read from 'још једно' and 'додатних'."
+  ],
+  "outside": [
+    {
+      "article": "čl. 11 st. 3",
+      "quote": "за сваких додатних 100 ученика",
+      "status": "unsupported",
+      "why": "the number of further posts is computed from the pupils above 160"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

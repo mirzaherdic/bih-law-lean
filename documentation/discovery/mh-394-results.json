@@ -16997,6 +16997,802 @@
       "known": []
     },
     {
+      "id": "rs-odb-32",
+      "title": "RS Odluka o izdavanju dozvola, odobrenja i saglasnosti bankama čl. 32 st. 3–4: the largest participation of a bank in one legal person, as shares of its recognised capital",
+      "module": "BihLaw.Discovery.RsOdb32",
+      "rules": 2,
+      "features": [
+        {
+          "field": "financial",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 32 st. 4"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "stances": {
+        "čl. 32 st. 3": "duty",
+        "čl. 32 st. 4": "duty"
+      },
+      "bounds": {
+        "čl. 32 st. 3": "at most 15% of признати капитал банке (⌊x·3/20⌋ fening)",
+        "čl. 32 st. 4": "at most 10% of признати капитал банке (⌊x·1/10⌋ fening)"
+      },
+      "limits": [],
+      "outside": [
+        {
+          "article": "čl. 32 st. 2",
+          "status": "unsupported",
+          "why": "consent for the total of all participations: another amount"
+        },
+        {
+          "article": "čl. 32 st. 4",
+          "status": "unsupported",
+          "why": "a share of another measure, the capital of the person invested in"
+        },
+        {
+          "article": "čl. 32 st. 5",
+          "status": "unsupported",
+          "why": "totals over all persons outside and in the financial sector (25 % and 50 %): other amounts"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-oik-60",
+      "title": "RS Odluka o izračunavanju kapitala banaka čl. 60 st. 1–2: the risk weight table for a rated exposure to an institution, by residual maturity",
+      "module": "BihLaw.Discovery.RsOik60",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 60 st. 3",
+          "status": "unsupported",
+          "why": "orders the short-term assessment (čl. 68) and st. 2 expressly, by comparing two risk weights"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-okr-19",
+      "title": "RS Odluka o upravljanju kreditnim rizikom čl. 19 st. 1 tač. 1, čl. 20 st. 2, čl. 21 st. 1 tač. 1: the credit risk level by days past due in a material amount, for low-risk and other exposures",
+      "module": "BihLaw.Discovery.RsOkr19",
+      "rules": 3,
+      "features": [
+        {
+          "field": "lowRisk",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 19 st. 2"
+        },
+        {
+          "field": "technical",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 20 st. 3"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 19 st. 1 tač. 2",
+          "status": "unsupported",
+          "why": "whether the risk has increased significantly is judged by the bank's own indicators (čl. 20 st. 4)"
+        },
+        {
+          "article": "čl. 19 st. 1 tač. 3",
+          "status": "unsupported",
+          "why": "the reason of the modification is no measure; its 30 days are those of tač. 2"
+        },
+        {
+          "article": "čl. 20 st. 1",
+          "status": "unsupported",
+          "why": "an open term, filled by the bank's indicators"
+        },
+        {
+          "article": "čl. 21 st. 1 tač. 2",
+          "status": "unsupported",
+          "why": "the bank's own judgment, no count of days"
+        },
+        {
+          "article": "čl. 21 st. 3 tač. 6",
+          "status": "unsupported",
+          "why": "days since a protest under a guarantee: another measure"
+        },
+        {
+          "article": "čl. 21 st. 5 tač. 12",
+          "status": "unsupported",
+          "why": "days of a blocked account: another measure"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 20 st. 2",
+                "čl. 21 st. 1 tač. 1"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "lowRisk": false,
+                  "technical": false
+                },
+                "point": [
+                  91
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 21 st. 1 tač. 1",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "lowRisk": false,
+                  "technical": false
+                },
+                "point": [
+                  31
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 19 st. 1 tač. 1",
+                "čl. 20 st. 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "lowRisk": true,
+                  "technical": false
+                },
+                "point": [
+                  61
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "lowRisk": true,
+                  "technical": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "lowRisk": false,
+                  "technical": false
+                },
+                "point": [
+                  31
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 19 st. 1 tač. 1",
+                "čl. 21 st. 1 tač. 1"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "lowRisk": true,
+                  "technical": false
+                },
+                "point": [
+                  91
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "lowRisk": true,
+                  "technical": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "lowRisk": false,
+                  "technical": false
+                },
+                "point": [
+                  91
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-okr-26-1",
+      "title": "RS Odluka o upravljanju kreditnim rizikom čl. 26 st. 1 Table 1, secured by acceptable collateral: the least expected credit loss of a level 3 exposure, by days past due",
+      "module": "BihLaw.Discovery.RsOkr26T1",
+      "rules": 6,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 26 st. 3",
+          "status": "not a case",
+          "why": "an express exception from st. 1 (80 % while collection within three years is documented)"
+        },
+        {
+          "article": "čl. 26 st. 4",
+          "status": "unsupported",
+          "why": "a floor for restructured exposures in the recovery period; compatible with a higher minimum"
+        },
+        {
+          "article": "čl. 26 st. 5",
+          "status": "unsupported",
+          "why": "100 % by the number of restructurings, another measure; it also meets the minima of st. 1"
+        },
+        {
+          "article": "čl. 26 st. 6",
+          "status": "not a case",
+          "why": "an express exception from st. 1 (100 % after an unpaid guarantee protest); it also meets the minima of st. 1"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-okr-26-2",
+      "title": "RS Odluka o upravljanju kreditnim rizikom čl. 26 st. 1 Table 2, not secured by acceptable collateral: the least expected credit loss of a level 3 exposure, by days past due",
+      "module": "BihLaw.Discovery.RsOkr26T2",
+      "rules": 5,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 26 st. 3",
+          "status": "not a case",
+          "why": "an express exception from st. 1 (80 % while collection within three years is documented)"
+        },
+        {
+          "article": "čl. 26 st. 4",
+          "status": "unsupported",
+          "why": "a floor for restructured exposures in the recovery period; compatible with a higher minimum"
+        },
+        {
+          "article": "čl. 26 st. 5",
+          "status": "unsupported",
+          "why": "100 % by the number of restructurings, another measure; it also meets the minima of st. 1"
+        },
+        {
+          "article": "čl. 26 st. 6",
+          "status": "not a case",
+          "why": "an express exception from st. 1 (100 % after an unpaid guarantee protest); it also meets the minima of st. 1"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-ovi-6",
+      "title": "RS Odluka o velikim izloženostima čl. 6 st. 1 and 3 (with čl. 11): the largest exposure to one person or group of connected persons as a share of core capital, the trading-book permission to exceed it and the exempt exposures",
+      "module": "BihLaw.Discovery.RsOvi6",
+      "rules": 2,
+      "features": [
+        {
+          "field": "trading",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 6 st. 3 tač. 1"
+        },
+        {
+          "field": "exempt",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 11"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [
+        {
+          "rule": "čl. 6 st. 1",
+          "exception": "čl. 11",
+          "when": {
+            "exempt": true
+          },
+          "reading": "čl. 11 names the exposures to which čl. 6 st. 1 does not apply: an express exception written in another article, taken as one yes/no fact"
+        }
+      ],
+      "stances": {
+        "čl. 6 st. 1": "duty",
+        "čl. 6 st. 3": "permission"
+      },
+      "bounds": {
+        "čl. 6 st. 1": "at most 25% of основни капитал банке (⌊x·1/4⌋ fening)",
+        "čl. 6 st. 3": "any amount (no upper end)"
+      },
+      "limits": [],
+      "outside": [
+        {
+          "article": "čl. 6 st. 2",
+          "status": "unsupported",
+          "why": "restates the duty of st. 1"
+        },
+        {
+          "article": "čl. 6 st. 3 tač. 3",
+          "status": "unsupported",
+          "why": "a ceiling on another amount, the trading-book exposure, in the first ten days"
+        },
+        {
+          "article": "čl. 6 st. 3 tač. 4",
+          "status": "unsupported",
+          "why": "a ceiling on the sum of all longer excesses: another amount"
+        },
+        {
+          "article": "čl. 6 st. 4",
+          "status": "unsupported",
+          "why": "a ceiling on the sum of the exposures to four governments: another amount"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 6 st. 1",
+                "čl. 6 st. 3"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "trading": true,
+                  "exempt": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 6 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "trading": false,
+                  "exempt": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 6 st. 1",
+                "čl. 6 st. 3"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "trading": true,
+                  "exempt": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 6 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "trading": false,
+                  "exempt": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-pkng-13",
+      "title": "RS Pravilnik o koncesionim naknadama i garancijama čl. 13 st. 1: the performance guarantee, by the value of the investment",
+      "module": "BihLaw.Discovery.RsPkng13",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 13 st. 2",
+          "status": "not a case",
+          "why": "another guarantee (maintenance and transfer), one rate without a threshold"
+        },
+        {
+          "article": "čl. 13 st. 3",
+          "status": "unsupported",
+          "why": "another guarantee (land reclamation): a share of a computed average income; the ten years only choose the years averaged"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-pkng-3",
+      "title": "RS Pravilnik o koncesionim naknadama i garancijama čl. 3 st. 2: the fee for the right granted in electricity, energy products and mining, by the value of the planned investment",
+      "module": "BihLaw.Discovery.RsPkng3",
+      "rules": 4,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 3 st. 3",
+          "status": "not a case",
+          "why": "another field (geology), which st. 2 does not name; one rate without a threshold"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-pnss-11",
+      "title": "RS Pravilnik o normativima i standardima za finansiranje srednjih škola čl. 11: the post of coordinator of practical teaching, by the number of pupils in practice with an employer",
+      "module": "BihLaw.Discovery.RsPnss11",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 11 st. 3",
+          "status": "unsupported",
+          "why": "the number of further posts is computed from the pupils above 160"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-posn-16",
+      "title": "RS Pravilnik o osnovama standarda i normativa zdravstvene zaštite čl. 16 st. 1, 5, 9: insured persons per dental team, by age",
+      "module": "BihLaw.Discovery.RsPosn16",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 16 st. 13",
+          "status": "not a case",
+          "why": "another service (orthodontics) with its own team"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 16 st. 5",
+                "čl. 16 st. 9"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  18
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  7
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  19
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-pous-26",
+      "title": "RS Pravilnik o ocjenjivanju učenika u srednjoj školi čl. 26 st. 1: the conduct grade by the number of unexcused lessons",
+      "module": "BihLaw.Discovery.RsPous26",
+      "rules": 5,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 26 st. 1 tač. 3",
+          "status": "unsupported",
+          "why": "the reprimand is no number; tač. 3 and 4 name the same one (BIH-0302)"
+        },
+        {
+          "article": "čl. 26 st. 2",
+          "status": "unsupported",
+          "why": "a measure for a breach, with no count of lessons"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 26 st. 1 tač. 3",
+                "čl. 26 st. 1 tač. 4"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  21
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  16
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  22
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": [
+                {
+                  "id": "BIH-0302",
+                  "status": "certified",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": [
+        {
+          "finding": "BIH-0302",
+          "role": "positive control (found by reading, MH-146): its second witness is exactly 21 unexcused lessons",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
+    },
+    {
+      "id": "rs-ppsr-7",
+      "title": "RS Pravilnik o postupku utvrđivanja privremene spriječenosti za rad čl. 7 st. 1 tač. 1–2: the longest leave to nurse a sick child, by the child's age",
+      "module": "BihLaw.Discovery.RsPpsr7",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 7 st. 1 tač. 3",
+          "status": "unsupported",
+          "why": "another category of child (a severe condition established by a tertiary institution), left out of the situation"
+        },
+        {
+          "article": "čl. 7 st. 1 tač. 4",
+          "status": "not a case",
+          "why": "another person nursed"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                15
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "rs-zor-192",
       "title": "RS Zakon o radu čl. 192 st. 2 and čl. 178 st. 3: the shortest notice of a worker who resigns, in calendar days, and whether the resignation is for the employer's breach of its obligations",
       "module": "BihLaw.Discovery.RsZor192",
