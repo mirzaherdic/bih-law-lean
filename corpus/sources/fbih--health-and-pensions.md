@@ -175,6 +175,9 @@ Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-dje
 - **99/21, third search (MH-1184), on 2026-12-23 from 18:38 to 18:46 UTC:** uip-zzh.com answered 503 once more, then 429 (too many requests; again 429 after
   seven minutes, when the requests stopped). The Internet Archive's availability service knows no capture of the file; its index was offline. The Ministry's
   page `/stranica/13/specijalizacija` links 75/20, 53/26 and 84/26, not 99/21. Two web searches found no other copy. Next search: MH-1186.
+- **99/21, fourth search (MH-1186), on 2026-12-24 at 16:56 UTC:** one request to uip-zzh.com, answered 503 ('Radovi u tijeku', `retry-after: 86400`); the
+  Internet Archive was offline (503); the Ministry's page `/stranica/13/specijalizacija` still does not link 99/21. Čl. 1 and čl. 45a stay unread. No further
+  search is filed: the gap is left to the maintenance rounds (`corpus/MAINTENANCE.md`, "Not checked, for the next round").
 - **Amendment check**: act lists of Službene novine FBiH 2009–2026 (`gazette_toc.py --gazette fbih`, matches SPECIJALIZ, SPECIJALIST): no other
   amendment. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
 - **Earlier regulations since the law of 2010, not ingested**: 6/11 with 11/11, 17/11 (plan and programme), 22/11, 26/11, 82/11, 41/12, 79/12, 55/13, 52/14, 54/14 (Prilog 1), 84/14;

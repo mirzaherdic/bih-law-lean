@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1186 · FBiH rulebook on specialisations of health workers: 99/21 čl. 1 and čl. 45a still unavailable on 2026-12-24 (uip-zzh.com 503, Internet Archive offline, not on the Ministry's page); nothing applied, gap left to the maintenance rounds (corpus/MAINTENANCE.md)
 - 2026-12-24 · MH-1202 · BIH-0944, 0945, 0946 and 0947 (Tuzlanski kanton legalisation law) cross-checked and certified; BIH-0946 narrowed to the water supply and the sewer, because the FBiH electricity law (60/23, čl. 78 st. 2) itself allows the temporary connection to electricity.
 - 2026-12-24 · MH-1203 · Cross-checked and certified BIH-0980, BIH-0981, BIH-0982 (Zeničko-dobojski kanton preschool staff qualifications against the state framework law); BIH-0982 conditional on two open terms, BIH-0981 shown for final-year students and class teachers only.
 - 2026-12-24 · MH-1204 · Cross-check of the Zeničko-dobojski preschool law (12/26) against the state framework law: BIH-0983, 0984, 0985 certified (0984 on the carer's case, open term on additional training); two conditions added to first modules
