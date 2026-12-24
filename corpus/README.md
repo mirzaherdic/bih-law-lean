@@ -389,13 +389,13 @@ file is in exactly one place.
 | The state border control, Border Police, residence and aliens laws (MH-878) | `notes/state.md` |
 | The state Zakon o zaštiti tajnih podataka (MH-899) | `notes/state.md` |
 | The FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra za osniv… | `notes/fbih.md` |
-| The FBiH Zakon o organizaciji organa uprave (MH-513, 35/05) uses these… | `notes/fbih.md` |
+| The FBiH Zakon o organizaciji organa uprave (MH-513, 35/05) | `notes/fbih.md` |
 | The FBiH Zakon o inspekcijama (MH-530, 73/14 with the judgment U-1/15,… | `notes/fbih.md` |
 | The FBiH Zakon o prostornom planiranju i korištenju zemljišta na nivou… | `notes/fbih.md` |
-| The FBiH Zakon o računovodstvu i reviziji u FBiH (MH-615, 15/21) uses… | `notes/fbih.md` |
-| The FBiH Zakon o obrtu i srodnim djelatnostima (MH-754, 75/21) uses… | `notes/fbih.md` |
-| The FBiH Zakon o apotekarskoj djelatnosti (MH-802, 40/10) uses… | `notes/fbih.md` |
-| The FBiH pharmacy rulebooks (MH-873, 44/12 and 41/12) use… | `notes/fbih.md` |
+| The FBiH Zakon o računovodstvu i reviziji u FBiH (MH-615, 15/21) | `notes/fbih.md` |
+| The FBiH Zakon o obrtu i srodnim djelatnostima (MH-754, 75/21) | `notes/fbih.md` |
+| The FBiH Zakon o apotekarskoj djelatnosti (MH-802, 40/10) | `notes/fbih.md` |
+| The FBiH pharmacy rulebooks (MH-873, 44/12 and 41/12) | `notes/fbih.md` |
 | The FBiH Zakon o državnoj službi and Zakon o namještenicima (MH-792) | `notes/fbih.md` |
 | The FBiH Zakon o plaćama i naknadama u organima vlasti (MH-864)… | `notes/fbih.md` |
 | The FBiH Zakon o plaćama i naknadama policijskih službenika (MH-896)… | `notes/fbih.md` |
@@ -410,7 +410,7 @@ file is in exactly one place.
 | The FBiH decrees on the building site and on technical properties of buildings (MH-912)… | `notes/fbih.md` |
 | The FBiH Zakon o matičnim knjigama (MH-890) | `notes/fbih.md` |
 | The FBiH Uputstvo o načinu vođenja matičnih knjiga (MH-972, MH-1025, MH-1055, 51/13 … 6/15) | `notes/fbih.md` |
-| The FBiH Zakon o prekršajima (MH-939) | `notes/fbih.md` |
+| The FBiH Zakon o prekršajima (MH-939), Zakon o krivičnom postupku (MH-1289) | `notes/fbih.md` |
 | The FBiH laws on representativeness and on labour disputes (MH-1000) | `notes/fbih.md` |
 | FBiH strike law (MH-1077) | `notes/fbih.md` |
 | RBiH decree on institutions (MH-1185) | `notes/fbih.md` |

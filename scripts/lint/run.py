@@ -627,6 +627,8 @@ class Linter:
         quote = para[ch.start:quote_end]
         if draft_ref(act, citing, quote):
             return self.skip(act, citing, para, ch, "citation of the draft text")
+        if anchor == "paren" and offence_list(lat[:ch.start]):
+            return self.skip(act, citing, para, ch, "article of the criminal code in a list of offences")
         if anchor == "paren":
             quote = para[ch.start - 1:para.index(")", ch.end) + 1]
         hits = []
@@ -918,6 +920,18 @@ ACT_AFTER = re.compile(r"\s*,?\s*(?:Ustava|Zakona|Aneksa|Amandmana|Sporazuma|Kon
 PENAL = re.compile(r"novčan\w* kazn|kazn(?:it|i)[ \t]*će se|kazniće se|kaznom (?:od|u iznosu)", re.I)
 # An act named on the line before a chain ("suprotno Zakonu o …, članu 5;"): the penal rule does not apply.
 ACT_NAME = re.compile(r"\b(?:Zakon|Pravilnik|Uredb|Odluk|Statut|Ustav|Konvencij|Sporazum|Protokol|Uputstv)\w*")
+
+
+# "krivičnih djela: Ubistvo (član 166.), Otmica (član 180.)": a list of offences names each by its title in the criminal
+# code and that code's article, so the parenthesis is not this act's (MH-1289, FBiH Zakon o krivičnom postupku čl. 98, 131).
+OFFENCES = re.compile(r"(?:krivičn|kaznen)\w*[ \t]+dj?el\w*", re.I)
+OFFENCE_TITLE = re.compile(r"(?:[:)]|\n[a-z]\))[ \t]*,?[ \t\n]*[A-ZČĆŽŠĐ][^():;\n]*\([ \t]*$")
+
+
+def offence_list(before: str) -> bool:
+    """Whether a parenthesis opened at the end of `before` follows an offence's title in a list of criminal offences."""
+    title = OFFENCE_TITLE.search(before)
+    return bool(title and OFFENCES.search(before[:title.start() + 1]))
 
 
 def deleting_edit(act: Act, art: str) -> str | None:

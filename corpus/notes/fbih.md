@@ -782,6 +782,24 @@ Acts: `fbih/zakon-o-prekrsajima`
 - čl. 3 st. 3, 18, 33 and 104 cite the criminal codes, the state traffic law and the enforcement law by gazettes to 2013; later amendments of
   those acts were not read here.
 
+## Zakon o krivičnom postupku Federacije BiH (MH-1289)
+
+Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
+
+- **Text.** 35/03 with ten amending laws and two corrections applied here, to 74/20; the amendments' literal results that read badly are listed in
+  `meta.json` notes. čl. 144a–144e (house arrest) apply six months after 74/20 entered into force. Norms are not extracted yet.
+- **Terms.** The amending laws change the words, not the persons: 'tužilac' = 'tužitelj', 'branilac' = 'branitelj', 'glavna rasprava' = 'glavni pretres',
+  'pravosnažan' = 'pravomoćan'. 'Vijeće apelacionog odjeljenja', 'vijeće žalbenog odjeljenja' and 'drugostepeni sud' are the same court.
+- **Use in misdemeanour cases.** Zakon o prekršajima čl. 18 st. 2 applies the chapters it lists, mutatis mutandis and unless it says otherwise itself; st. 3 gives it
+  precedence and reads 'tužitelj' as the authorised body. It lists this law with its amendments only to 12/10: whether 8/13, 59/14 and 74/20 apply too is open.
+  - *Reopening* (Glava XXIV). čl. 344 allows it to the detriment of the accused, only where the charge was rejected because the prosecutor withdrew it and that came
+    from corruption or an offence against official duty; čl. 342 allows it, on the prosecutor's request, where proceedings were stopped before the trial (BIH-1783).
+  - *Appeals.* Glava XXIII Odjeljak 1 applies, and its čl. 318–320 and 325 have the appeal decided in a sitting of a panel. The provisions on the size of the
+    panel (čl. 25 st. 3: three judges) and on appeals against decisions other than judgments (čl. 337) are not among those applied.
+- **Leads, not findings.** čl. 389 cites čl. 298 tač. d) to f), which 9/09 čl. 108 made c) to e) (LINT-00187). čl. 149 st. 4 cites čl. 240 st. 2 (59/14) for a panel's statement ('izjavu kolegija
+  tužilaštva'), but since 74/20 čl. 240 st. 2 gives that step to the chief prosecutor. čl. 450 st. 1 speaks of 'the panel
+  provided in čl. 25 st. 5' (st. 6 before 9/09 čl. 141), but st. 5 names single judges; the panel is in st. 6. Glava XXVII (juveniles, čl. 361–395) was never repealed in words, though 7/14 regulates the same matter.
+
 ## Zakon o dugu, zaduživanju i garancijama u Federaciji BiH (MH-1081)
 
 Acts: `fbih/zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bosne-i-hercegovine`

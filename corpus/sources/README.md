@@ -141,4 +141,5 @@ Every section of the source records in this directory and the files that hold it
 | ŽZH: December 2026 amendment of the 2026 budget execution law, not found yet (MH-1243) | `canton-zapadnohercegovacki` |
 | FBiH family law (MH-1251) | `fbih` |
 | Tuzlanski kanton: research bylaws (MH-1265) | `canton-tuzlanski` |
+| FBiH Zakon o krivičnom postupku (MH-1289) | `fbih` |
 | Criminal code (MH-1292) | `fbih` |

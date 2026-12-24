@@ -64,8 +64,23 @@ How čl. 113 st. 2 and 4 bear on a pair is decided in `docs/method/conflicts.md`
 | čl. 23 vs 63; 81 vs 105 st. 4; 88 st. 3 vs 92 st. 2; 95 st. 2 vs 3 | different cases, or the special rule named |
 | čl. 59 st. 2 vs 66 | the sanctions lapse on a request; čl. 66 is the consequence of not appearing |
 | čl. 50 tač. 1, 2 vs 3 | tač. 3 is the exception (schedule `fbih-prekrsaji-50`) |
-| čl. 88 st. 2: who decides appeals against decisions without a fine | open: čl. 18 st. 2 refers to the FBiH criminal procedure law, which is not in `corpus/` |
+| čl. 88 st. 2: who decides appeals against decisions without a fine | answered in MH-1289: a panel, from the FBiH criminal procedure law (below) |
 | čl. 55 st. 1 tač. 5, 58 st. 3: references to a removed text | mechanical (LINT-00164); BIH-1780 and BIH-1781 are about the rules, not the references |
+
+## The two questions on the criminal procedure law (MH-1289)
+
+čl. 18 st. 2 applies the listed chapters of the FBiH Zakon o krivičnom postupku (ZKP) mutatis mutandis, 'ukoliko nije drugačije propisano'; st. 3 gives
+the misdemeanour law precedence. The ZKP was read as amended to 74/20 (`corpus/fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`). čl. 18 st. 2 cites
+it only to 12/10; the answers are the same for that version (8/13 and 59/14 changed ZKP čl. 319, 320 and 325, but both versions speak of a sitting of a panel).
+
+- **Does Glava XXIV allow reopening to the detriment of the accused (BIH-1783)?** Yes, narrowly. ZKP čl. 344 st. 1: where the charge was rejected because the prosecutor
+  withdrew it, and the withdrawal came from corruption or an offence against official duty. ZKP čl. 342: where proceedings were finally stopped before the trial, on the
+  prosecutor's request. In both, no penalty had been imposed, and čl. 107 gives damages only to a person who had one, so the exception in čl. 107 tač. 1 still finds no
+  case. BIH-1783 stays a candidate, with the remaining doubts in its explanation.
+- **Who decides appeals against decisions that impose no fine?** A panel. čl. 88 st. 2 sets the single judge (to 3.000 KM) and the panel of three (above) by the amount of
+  the fine only. For the rest Glava XXIII Odjeljak 1 applies: ZKP čl. 318 (president of the appeals panel, sitting of the panel), 319, 320 and 325. No applied provision says how
+  many judges: ZKP čl. 25 st. 3 (three) stands in Glava IV Odjeljak 1, and ZKP čl. 337 (appeals against decisions other than judgments) in Glava XXIII Odjeljak 3, and čl. 18 st. 2 lists
+  neither. Three is the natural reading, since čl. 88 st. 2 knows no other panel, but no text says it. A gap at most in the number of judges, so no finding.
 
 ## Techniques
 

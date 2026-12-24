@@ -1254,6 +1254,29 @@ this court as 'PRESUDU' without the law's name; the judgments not matched yet: M
 - **Not ingested**: the bylaws the law calls for (rulebooks on mediation, the adoption register, guardianship records), the separate FBiH law
   on protection from violence in the family (čl. 382), and the Family Laws of Republika Srpska and Brčko District.
 
+## FBiH Zakon o krivičnom postupku (MH-1289)
+
+`corpus/fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`, built by `scripts/corpus/fbih_criminal_procedure.py`. Read on 2026-12-24.
+
+| Text | Where | Use |
+|---|---|---|
+| 35/03 (28. 7. 2003), Bosnian | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm` | The text; a copy, not a gazette page |
+| 37/03, correction | State Prosecutor's Office, `https://tuzilastvobih.gov.ba/files/docs/zakoni/ZKP_FBiH/ZKP_FBiH_ispravka_bos_37_03.pdf` | Only a signatory's name; nothing to apply. The act list of 37/03 does not show it |
+| 56/03 (14. 11. 2003), correction | register, `2003/zakoni/46-ispr-bos.htm` | Applied |
+| 78/04 (31. 12. 2004) and 27/07 (18. 4. 2007) | Decisions of the High Representative of 16. 12. 2004 and 13. 4. 2007, `https://www.ohr.int/odluka-kojom-se-proglasava-zakon-o-izmjenama-i-dopunama-zakona-o-krivicnom-postupku-federacije-bosne-i-hercegovine/` and `…/odluka-kojom-se-donosi-…/` (same ending) | Applied; not in the registers, and the site's search does not find them |
+| 28/05 (11. 5. 2005), two acts | register, `2005/zakoni/19bos.htm`, `20bos.htm` | Applied |
+| 55/06, 53/07, 9/09, 12/10 | register, `2006/zakoni/37bos.htm`, `2007/zakoni/11bos.htm`, `2009/zakoni/6bos.htm`, `2010/zakoni/18bos.htm` | Applied |
+| 8/13, 59/14, 74/20 | register, `2013/zakoni/5.html`, `2014/zakoni/20.html`, `2020/Zakoni/14.htm` | Applied |
+| 9/09, 8/13, 56/03, other copies | State Prosecutor's Office, `https://tuzilastvobih.gov.ba/files/docs/` (`ZKP_FBiH_izmjene_9_09_bos.pdf`, `Zakon_o_krivicnom_postupku_FBiH_izmjene_i_dopune_8_13_bos.pdf`, `zakoni/ZKP_FBiH/ZKP_FBiH_ispravka_56_03_bos.pdf`) | 9/09 read for the letters the register prints as '?' |
+| Unofficial consolidated text to 59/14 | The judiciary's portal, `https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/55715` | Compared word by word with the text built here without 74/20, not used |
+
+- **Amendment check**: act lists of Službene novine FBiH 2003–2026 (`gazette_toc.py --gazette fbih`, matches KRIVIČN, KAZNEN): the acts above, nothing after 74/20.
+  Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Bill, not adopted**: Government proposal of 18. 11. 2025, `https://fbihvlada.gov.ba/uploads/documents/prijedlog-zakona-krivicni-postupak-b_1763980635.pdf`.
+- **Not searched**: the FBiH Constitutional Court's judgments on this law.
+- **Not ingested**: Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku, 7/14 with 74/20 (register, `2014/zakoni/4.html`). Its čl. 201
+  is titled 'Prestanak važenja' but only says that this law and others 'uskladit će se' before it applies; no act repealing Glava XXVII was found.
+
 ## Criminal code (MH-1292)
 
 Krivični zakon Federacije Bosne i Hercegovine, built by `scripts/corpus/fbih_criminal_code.py` (edit list `scripts/corpus/amendments/fbih-krivicni-zakon-federacije-bosne-i-hercegovine.json`).
