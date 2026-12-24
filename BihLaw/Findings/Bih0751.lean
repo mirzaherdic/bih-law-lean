@@ -74,6 +74,8 @@ structure Building where
   certificate : Bool
   /-- 'pribavljeno odobrenje za upotrebu' (čl. 129 st. 1, čl. 162 st. 1) -/
   usePermit : Bool
+  /-- its purpose was changed ('promjena namjene', čl. 139 st. 1) -/
+  purposeChanged : Bool
 
 /-- What happens to the building's use. -/
 structure Use where
@@ -121,10 +123,12 @@ poslovne objekte korisne površine do 100 m², te zahvate u prostoru definisane 
 uvjerenje o završetku objekta nakon izvršenog tehničkog pregleda."
 
 Conditions encoded: a building of one of the four classes, with the certificate issued. Allows: the use continues on
-the certificate (no ban). -/
+the certificate (no ban). Exception, čl. 139 st. 1: "Prije početka korištenja objekta kod promjene namjene potrebno je
+pribaviti odobrenje za upotrebu za novu namjenu" (added after the cross-check, MH-1128). -/
 def usedOnCertificate : Norm Building Use :=
   { source := src "čl. 129 st. 2"
     scope := fun b => b.certificateClass ∧ b.certificate = true
+    exceptions := [{ source := src "čl. 139 st. 1", holds := fun b => b.purposeChanged = true }]
     deontic := .permission fun _ u => u.prohibited = false }
 
 /-- Čl. 162 st. 1, first indent: "Inspektor ima pravo i dužnost rješenjem narediti zabranu upotrebe građevine ili njenog
@@ -143,7 +147,7 @@ inspected and given its completion certificate; no use permit, since none is iss
 def house2022 : Building :=
   { municipality := .gorazde, kind := .residential, ownParcel := true, flats := 1, upperFloors := 1,
     usefulAreaDm2 := 15000, effectsWithinLimits := true, cadastreEntry := some 20220615, buildingPermit := true,
-    certificate := true, usePermit := false }
+    certificate := true, usePermit := false, purposeChanged := false }
 
 /-- The same house entered in the cadastre in 2005: a building of čl. 135 st. 2. -/
 def house2005 : Building := { house2022 with cadastreEntry := some 20050615 }
@@ -159,7 +163,9 @@ theorem house2022_not135 : ¬ house2022.clan135 := by
   rcases h with h | ⟨_, h, _⟩ <;> exact absurd h (by decide)
 
 theorem collide : Collide usedOnCertificate inspectorBans house2022 :=
-  ⟨Norm.applies_of_no_exceptions rfl ⟨house2022_class, rfl⟩,
+  ⟨⟨⟨house2022_class, rfl⟩, fun e he h => by
+      cases List.mem_singleton.1 he
+      exact Bool.noConfusion h⟩,
     Norm.applies_of_no_exceptions rfl ⟨rfl, house2022_not135⟩,
     { prohibited := false }, rfl, fun h => Bool.noConfusion h⟩
 
