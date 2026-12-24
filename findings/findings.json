@@ -93134,11 +93134,41 @@
         "article": "čl. 87 st. 2",
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
         "quote": "Do usaglašavanja zakona iz stava (1) ovog člana trenutno važeći propisi primjenjivat će se uporedo sa Zakonom, a u slučaju različitih rješenja, primjenjivat će se odredbe ovoga zakona."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+        "article": "čl. 37 st. 2",
+        "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+        "quote": "podacima koji su određeni kao tajni"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti tajnih podataka",
+        "gazette": "Službeni glasnik BiH 54/05, 12/09",
+        "article": "čl. 24 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+        "quote": "svaki podatak ili dokument mora se obrađivati kao tajan ako je označen stepenom tajnosti"
       }
     ],
-    "explanation": "Found in MH-981. Addressee: a present or former police officer with lawful access to classified data. Situation: the data were marked by another body, for instance a state agency that shared them with the canton's police; the marking stands; the minister, for a good reason, releases the officer from secrecy. Under čl. 37 st. 3 of the cantonal law the officer is then free of the duty. Under čl. 11 st. 1 of the state law, which binds 'organi uprave na svim drugim nivoima vlasti' and their employees (čl. 2), the officer must keep the data secret 'sve do skidanja oznake tajnosti', and the marking ends only as čl. 22 and 25 say, by an act of the authorised person. The cantonal provision has no 'u skladu sa zakonom', unlike those of Kanton Sarajevo (čl. 43 st. 3), Bosansko-podrinjski (čl. 45 st. 3) and Posavski kanton (čl. 49 st. 3). Priority: different legal orders. The state law's čl. 87 st. 2 prefers its own rules over 'trenutno važeći propisi', that is the regulations in force in 2005; the cantonal law was passed later and is not reached in terms, though the clause shows the claim to precedence. Doubts: (1) the duty released may be only the officer's own under the cantonal law, leaving the state duty as it is; the text releases from 'the duty' of keeping the data without that limit; (2) a minister who marked the data as head of the body (čl. 13 st. 2 tač. o) may lift the marking, and then both laws agree, so the conflict is limited to data marked by others or whose marking was not lifted; (3) a 'valjan razlog' could be read as present only when the marking has been removed, which would leave the power with nothing to do.",
+    "explanation": "Found in MH-981, proved once in MH-1275 (the same question in BIH-1753 to 1758, read alike). Addressee: a present or former police officer with legal authority for access to classified data. Situation: the data were marked by another body, for instance a state agency that shared them with the canton's police; the marking stands; the minister, for a good reason, releases the officer from secrecy. Under čl. 37 st. 3 of the cantonal law the officer is then free of the duty and may tell the data to someone with no right of access. Under čl. 11 st. 1 of the state law, which binds 'organi uprave na svim drugim nivoima vlasti' and their employees (čl. 2), the officer must keep the data secret 'sve do skidanja oznake tajnosti'. The marking ends only as čl. 22 and 25 say; no provision of the state law releases one person while it stands. The laws of Kanton Sarajevo (čl. 43 st. 3), Posavski kanton (čl. 49 st. 3) and Kanton 10 (čl. 47 st. 3) allow the release only 'u skladu sa Zakonom o zaštiti tajnih podataka', that of Bosansko-podrinjski kanton (čl. 45 st. 3) 'u skladu sa zakonom'; this law has no such words, and with them nothing would collide (theorem apart_with_clause). Priority: different legal orders. The state law's čl. 87 st. 2 prefers its own rules over 'trenutno važeći propisi', the regulations in force in 2005; the cantonal law was passed later and is not reached in terms. Doubts of MH-981, as settled: (1) that the release ends only the officer's cantonal duty and leaves the state one: the text releases from the duty of keeping the data without that limit, while st. 4 names 'st. 1' where it means the cantonal duty; on that reading the release would have no effect for marked data. A reader who prefers it, so as to keep the two laws in agreement, will see no conflict: the finding rests on the wording. (2) A minister who is the authorised person for the data (čl. 13 st. 2 tač. o) may lift the marking, and then both laws agree; the conflict is limited to data whose marking stands. (3) 'Valjan razlog' is for the minister to judge (open term). Reading it as present only once the marking is removed would leave nothing to release from. For the other ground of the sentence, a request of an authorised body, the theorem conflict_on_request needs no open term. Telling the data to a person entitled to access, such as a judge or prosecutor (čl. 5), breaks neither law.",
     "found_in": "MH-981",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1753",
+      "theorem": "BihLaw.Findings.Bih1753.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "iz valjanog razloga",
+        "article": "čl. 37 st. 3",
+        "decided_by": "the cantonal minister of internal affairs",
+        "why": "the law gives no criteria for a good reason"
+      }
+    ]
   },
   {
     "id": "BIH-1754",
@@ -93210,11 +93240,41 @@
         "article": "čl. 87 st. 2",
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
         "quote": "Do usaglašavanja zakona iz stava (1) ovog člana trenutno važeći propisi primjenjivat će se uporedo sa Zakonom, a u slučaju različitih rješenja, primjenjivat će se odredbe ovoga zakona."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 7/22 – prečišćeni tekst, 17/23, 10/26",
+        "article": "čl. 43 st. 2",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-policijski-sluzbenici-TK/Zakon%20o%20policijskim%20slu%C5%BEbenicima%20TK%20pre%C4%8Di%C5%A1%C4%87eni%20tekst%207%2022.pdf",
+        "quote": "podacima koji su određeni kao tajni"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti tajnih podataka",
+        "gazette": "Službeni glasnik BiH 54/05, 12/09",
+        "article": "čl. 24 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+        "quote": "svaki podatak ili dokument mora se obrađivati kao tajan ako je označen stepenom tajnosti"
       }
     ],
-    "explanation": "Found in MH-981. Addressee: a present or former police officer with lawful access to classified data. Situation: the data were marked by another body, for instance a state agency that shared them with the canton's police; the marking stands; the minister, for a good reason, releases the officer from secrecy. Under čl. 43 st. 4 of the cantonal law the officer is then free of the duty. Under čl. 11 st. 1 of the state law, which binds 'organi uprave na svim drugim nivoima vlasti' and their employees (čl. 2), the officer must keep the data secret 'sve do skidanja oznake tajnosti', and the marking ends only as čl. 22 and 25 say, by an act of the authorised person. The cantonal provision has no 'u skladu sa zakonom', unlike those of Kanton Sarajevo (čl. 43 st. 3), Bosansko-podrinjski (čl. 45 st. 3) and Posavski kanton (čl. 49 st. 3). Priority: different legal orders. The state law's čl. 87 st. 2 prefers its own rules over 'trenutno važeći propisi', that is the regulations in force in 2005; the cantonal law was passed later and is not reached in terms, though the clause shows the claim to precedence. Doubts: (1) the duty released may be only the officer's own under the cantonal law, leaving the state duty as it is; the text releases from 'the duty' of keeping the data without that limit; (2) a minister who marked the data as head of the body (čl. 13 st. 2 tač. o) may lift the marking, and then both laws agree, so the conflict is limited to data marked by others or whose marking was not lifted; (3) a 'valjan razlog' could be read as present only when the marking has been removed, which would leave the power with nothing to do.",
+    "explanation": "Found in MH-981, proved once in MH-1275 (the same question in BIH-1753 to 1758, read alike). Addressee: a present or former police officer with legal authority for access to classified data. Situation: the data were marked by another body, for instance a state agency that shared them with the canton's police; the marking stands; the minister, for a good reason, releases the officer from secrecy. Under čl. 43 st. 4 of the cantonal law the officer is then free of the duty and may tell the data to someone with no right of access. Under čl. 11 st. 1 of the state law, which binds 'organi uprave na svim drugim nivoima vlasti' and their employees (čl. 2), the officer must keep the data secret 'sve do skidanja oznake tajnosti'. The marking ends only as čl. 22 and 25 say; no provision of the state law releases one person while it stands. The laws of Kanton Sarajevo (čl. 43 st. 3), Posavski kanton (čl. 49 st. 3) and Kanton 10 (čl. 47 st. 3) allow the release only 'u skladu sa Zakonom o zaštiti tajnih podataka', that of Bosansko-podrinjski kanton (čl. 45 st. 3) 'u skladu sa zakonom'; this law has no such words, and with them nothing would collide (theorem apart_with_clause). Priority: different legal orders. The state law's čl. 87 st. 2 prefers its own rules over 'trenutno važeći propisi', the regulations in force in 2005; the cantonal law was passed later and is not reached in terms. Doubts of MH-981, as settled: (1) that the release ends only the officer's cantonal duty and leaves the state one: the text releases from the duty of keeping the data without that limit, while st. 3 names 'st. 1' where it means the cantonal duty; on that reading the release would have no effect for marked data. A reader who prefers it, so as to keep the two laws in agreement, will see no conflict: the finding rests on the wording. (2) A minister who is the authorised person for the data (čl. 13 st. 2 tač. o) may lift the marking, and then both laws agree; the conflict is limited to data whose marking stands. (3) 'Valjan razlog' is for the minister to judge (open term). Reading it as present only once the marking is removed would leave nothing to release from. For the other ground of the sentence, a request of an authorised body, the theorem conflict_on_request needs no open term. Telling the data to a person entitled to access, such as a judge or prosecutor (čl. 5), breaks neither law.",
     "found_in": "MH-981",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1754",
+      "theorem": "BihLaw.Findings.Bih1754.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "iz valjanog razloga",
+        "article": "čl. 43 st. 4",
+        "decided_by": "the cantonal minister of internal affairs",
+        "why": "the law gives no criteria for a good reason"
+      }
+    ]
   },
   {
     "id": "BIH-1755",
@@ -93286,15 +93346,45 @@
         "article": "čl. 87 st. 2",
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
         "quote": "Do usaglašavanja zakona iz stava (1) ovog člana trenutno važeći propisi primjenjivat će se uporedo sa Zakonom, a u slučaju različitih rješenja, primjenjivat će se odredbe ovoga zakona."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Zeničko-dobojskog kantona",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 4/14 – prečišćeni tekst, 2/18, 1/25, 16/25",
+        "article": "čl. 37 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7451",
+        "quote": "podacima koji su određeni kao tajni"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti tajnih podataka",
+        "gazette": "Službeni glasnik BiH 54/05, 12/09",
+        "article": "čl. 24 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+        "quote": "svaki podatak ili dokument mora se obrađivati kao tajan ako je označen stepenom tajnosti"
       }
     ],
-    "explanation": "Found in MH-981. Addressee: a present or former police officer with lawful access to classified data. Situation: the data were marked by another body, for instance a state agency that shared them with the canton's police; the marking stands; the minister, for a good reason, releases the officer from secrecy. Under čl. 37 st. 3 of the cantonal law the officer is then free of the duty. Under čl. 11 st. 1 of the state law, which binds 'organi uprave na svim drugim nivoima vlasti' and their employees (čl. 2), the officer must keep the data secret 'sve do skidanja oznake tajnosti', and the marking ends only as čl. 22 and 25 say, by an act of the authorised person. The cantonal provision has no 'u skladu sa zakonom', unlike those of Kanton Sarajevo (čl. 43 st. 3), Bosansko-podrinjski (čl. 45 st. 3) and Posavski kanton (čl. 49 st. 3). Priority: different legal orders. The state law's čl. 87 st. 2 prefers its own rules over 'trenutno važeći propisi', that is the regulations in force in 2005; the cantonal law was passed later and is not reached in terms, though the clause shows the claim to precedence. Doubts: (1) the duty released may be only the officer's own under the cantonal law, leaving the state duty as it is; the text releases from 'the duty' of keeping the data without that limit; (2) a minister who marked the data as head of the body (čl. 13 st. 2 tač. o) may lift the marking, and then both laws agree, so the conflict is limited to data marked by others or whose marking was not lifted; (3) a 'valjan razlog' could be read as present only when the marking has been removed, which would leave the power with nothing to do.",
+    "explanation": "Found in MH-981, proved once in MH-1275 (the same question in BIH-1753 to 1758, read alike). Addressee: a present or former police officer with legal authority for access to classified data. Situation: the data were marked by another body, for instance a state agency that shared them with the canton's police; the marking stands; the minister, for a good reason, releases the officer from secrecy. Under čl. 37 st. 3 of the cantonal law the officer is then free of the duty and may tell the data to someone with no right of access. Under čl. 11 st. 1 of the state law, which binds 'organi uprave na svim drugim nivoima vlasti' and their employees (čl. 2), the officer must keep the data secret 'sve do skidanja oznake tajnosti'. The marking ends only as čl. 22 and 25 say; no provision of the state law releases one person while it stands. The laws of Kanton Sarajevo (čl. 43 st. 3), Posavski kanton (čl. 49 st. 3) and Kanton 10 (čl. 47 st. 3) allow the release only 'u skladu sa Zakonom o zaštiti tajnih podataka', that of Bosansko-podrinjski kanton (čl. 45 st. 3) 'u skladu sa zakonom'; this law has no such words, and with them nothing would collide (theorem apart_with_clause). Priority: different legal orders. The state law's čl. 87 st. 2 prefers its own rules over 'trenutno važeći propisi', the regulations in force in 2005; the cantonal law was passed later and is not reached in terms. Doubts of MH-981, as settled: (1) that the release ends only the officer's cantonal duty and leaves the state one: the text releases from the duty of keeping the data without that limit, while st. 4 names 'st. 1' where it means the cantonal duty; on that reading the release would have no effect for marked data. A reader who prefers it, so as to keep the two laws in agreement, will see no conflict: the finding rests on the wording. (2) A minister who is the authorised person for the data (čl. 13 st. 2 tač. o) may lift the marking, and then both laws agree; the conflict is limited to data whose marking stands. (3) 'Valjan razlog' is for the minister to judge (open term). Reading it as present only once the marking is removed would leave nothing to release from. For the other ground of the sentence, a request of an authorised body, the theorem conflict_on_request needs no open term. Telling the data to a person entitled to access, such as a judge or prosecutor (čl. 5), breaks neither law.",
     "found_in": "MH-981",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1755",
+      "theorem": "BihLaw.Findings.Bih1755.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "iz valjanog razloga",
+        "article": "čl. 37 st. 3",
+        "decided_by": "the cantonal minister of internal affairs",
+        "why": "the law gives no criteria for a good reason"
+      }
+    ]
   },
   {
     "id": "BIH-1756",
-    "title": "Police officer of Srednjobosanski kanton holding data with a secrecy marking: the minister may release the officer from the duty of secrecy 'iz valjanog razloga' (SBK Zakon o policijskim službenicima čl. 37 st. 3) vs the officer must keep them secret until the marking is removed, also after leaving the service (state Zakon o zaštiti tajnih podataka čl. 11 st. 1)",
+    "title": "Police officer of Srednjobosanski kanton holding data with a secrecy marking: the minister may release the officer from the duty of secrecy 'iz valjanoga razloga' (SBK Zakon o policijskim službenicima čl. 37 st. 3) vs the officer must keep them secret until the marking is removed, also after leaving the service (state Zakon o zaštiti tajnih podataka čl. 11 st. 1)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
     "status": "candidate",
@@ -93362,11 +93452,41 @@
         "article": "čl. 87 st. 2",
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
         "quote": "Do usaglašavanja zakona iz stava (1) ovog člana trenutno važeći propisi primjenjivat će se uporedo sa Zakonom, a u slučaju različitih rješenja, primjenjivat će se odredbe ovoga zakona."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Središnja Bosna",
+        "gazette": "Službene novine Kantona Središnja Bosna 12/06, 1/08, 12/09, 9/18, 7/24",
+        "article": "čl. 37 st. 2",
+        "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-policijskim-sluzbenicima-Srednjobosanskog-kantona.pdf",
+        "quote": "podacima koji su određeni kao tajni"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti tajnih podataka",
+        "gazette": "Službeni glasnik BiH 54/05, 12/09",
+        "article": "čl. 24 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+        "quote": "svaki podatak ili dokument mora se obrađivati kao tajan ako je označen stepenom tajnosti"
       }
     ],
-    "explanation": "Found in MH-981. Addressee: a present or former police officer with lawful access to classified data. Situation: the data were marked by another body, for instance a state agency that shared them with the canton's police; the marking stands; the minister, for a good reason, releases the officer from secrecy. Under čl. 37 st. 3 of the cantonal law the officer is then free of the duty. Under čl. 11 st. 1 of the state law, which binds 'organi uprave na svim drugim nivoima vlasti' and their employees (čl. 2), the officer must keep the data secret 'sve do skidanja oznake tajnosti', and the marking ends only as čl. 22 and 25 say, by an act of the authorised person. The cantonal provision has no 'u skladu sa zakonom', unlike those of Kanton Sarajevo (čl. 43 st. 3), Bosansko-podrinjski (čl. 45 st. 3) and Posavski kanton (čl. 49 st. 3). Priority: different legal orders. The state law's čl. 87 st. 2 prefers its own rules over 'trenutno važeći propisi', that is the regulations in force in 2005; the cantonal law was passed later and is not reached in terms, though the clause shows the claim to precedence. Doubts: (1) the duty released may be only the officer's own under the cantonal law, leaving the state duty as it is; the text releases from 'the duty' of keeping the data without that limit; (2) a minister who marked the data as head of the body (čl. 13 st. 2 tač. o) may lift the marking, and then both laws agree, so the conflict is limited to data marked by others or whose marking was not lifted; (3) a 'valjan razlog' could be read as present only when the marking has been removed, which would leave the power with nothing to do.",
+    "explanation": "Found in MH-981, proved once in MH-1275 (the same question in BIH-1753 to 1758, read alike). Addressee: a present or former police officer with legal authority for access to classified data. Situation: the data were marked by another body, for instance a state agency that shared them with the canton's police; the marking stands; the minister, for a good reason, releases the officer from secrecy. Under čl. 37 st. 3 of the cantonal law the officer is then free of the duty and may tell the data to someone with no right of access. Under čl. 11 st. 1 of the state law, which binds 'organi uprave na svim drugim nivoima vlasti' and their employees (čl. 2), the officer must keep the data secret 'sve do skidanja oznake tajnosti'. The marking ends only as čl. 22 and 25 say; no provision of the state law releases one person while it stands. The laws of Kanton Sarajevo (čl. 43 st. 3), Posavski kanton (čl. 49 st. 3) and Kanton 10 (čl. 47 st. 3) allow the release only 'u skladu sa Zakonom o zaštiti tajnih podataka', that of Bosansko-podrinjski kanton (čl. 45 st. 3) 'u skladu sa zakonom'; this law has no such words, and with them nothing would collide (theorem apart_with_clause). Priority: different legal orders. The state law's čl. 87 st. 2 prefers its own rules over 'trenutno važeći propisi', the regulations in force in 2005; the cantonal law was passed later and is not reached in terms. Doubts of MH-981, as settled: (1) that the release ends only the officer's cantonal duty and leaves the state one: the text releases from the duty of keeping the data without that limit, while st. 4 names 'st. 1' where it means the cantonal duty; on that reading the release would have no effect for marked data. A reader who prefers it, so as to keep the two laws in agreement, will see no conflict: the finding rests on the wording. (2) A minister who is the authorised person for the data (čl. 13 st. 2 tač. o) may lift the marking, and then both laws agree; the conflict is limited to data whose marking stands. (3) 'Valjan razlog' is for the minister to judge (open term). Reading it as present only once the marking is removed would leave nothing to release from. For the other ground of the sentence, a request of an authorised body, the theorem conflict_on_request needs no open term. Telling the data to a person entitled to access, such as a judge or prosecutor (čl. 5), breaks neither law.",
     "found_in": "MH-981",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1756",
+      "theorem": "BihLaw.Findings.Bih1756.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "iz valjanoga razloga",
+        "article": "čl. 37 st. 3",
+        "decided_by": "the cantonal minister of internal affairs",
+        "why": "the law gives no criteria for a good reason"
+      }
+    ]
   },
   {
     "id": "BIH-1757",
@@ -93438,11 +93558,41 @@
         "article": "čl. 87 st. 2",
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
         "quote": "Do usaglašavanja zakona iz stava (1) ovog člana trenutno važeći propisi primjenjivat će se uporedo sa Zakonom, a u slučaju različitih rješenja, primjenjivat će se odredbe ovoga zakona."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+        "article": "čl. 37 st. 2",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_28-asset-639113308870528646.pdf",
+        "quote": "podacima koji su određeni kao tajni"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti tajnih podataka",
+        "gazette": "Službeni glasnik BiH 54/05, 12/09",
+        "article": "čl. 24 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+        "quote": "svaki podatak ili dokument mora se obrađivati kao tajan ako je označen stepenom tajnosti"
       }
     ],
-    "explanation": "Found in MH-981. Addressee: a present or former police officer with lawful access to classified data. Situation: the data were marked by another body, for instance a state agency that shared them with the canton's police; the marking stands; the minister, for a good reason, releases the officer from secrecy. Under čl. 37 st. 3 of the cantonal law the officer is then free of the duty. Under čl. 11 st. 1 of the state law, which binds 'organi uprave na svim drugim nivoima vlasti' and their employees (čl. 2), the officer must keep the data secret 'sve do skidanja oznake tajnosti', and the marking ends only as čl. 22 and 25 say, by an act of the authorised person. The cantonal provision has no 'u skladu sa zakonom', unlike those of Kanton Sarajevo (čl. 43 st. 3), Bosansko-podrinjski (čl. 45 st. 3) and Posavski kanton (čl. 49 st. 3). Priority: different legal orders. The state law's čl. 87 st. 2 prefers its own rules over 'trenutno važeći propisi', that is the regulations in force in 2005; the cantonal law was passed later and is not reached in terms, though the clause shows the claim to precedence. Doubts: (1) the duty released may be only the officer's own under the cantonal law, leaving the state duty as it is; the text releases from 'the duty' of keeping the data without that limit; (2) a minister who marked the data as head of the body (čl. 13 st. 2 tač. o) may lift the marking, and then both laws agree, so the conflict is limited to data marked by others or whose marking was not lifted; (3) a 'valjan razlog' could be read as present only when the marking has been removed, which would leave the power with nothing to do.",
+    "explanation": "Found in MH-981, proved once in MH-1275 (the same question in BIH-1753 to 1758, read alike). Addressee: a present or former police officer with legal authority for access to classified data. Situation: the data were marked by another body, for instance a state agency that shared them with the canton's police; the marking stands; the minister, for a good reason, releases the officer from secrecy. Under čl. 37 st. 3 of the cantonal law the officer is then free of the duty and may tell the data to someone with no right of access. Under čl. 11 st. 1 of the state law, which binds 'organi uprave na svim drugim nivoima vlasti' and their employees (čl. 2), the officer must keep the data secret 'sve do skidanja oznake tajnosti'. The marking ends only as čl. 22 and 25 say; no provision of the state law releases one person while it stands. The laws of Kanton Sarajevo (čl. 43 st. 3), Posavski kanton (čl. 49 st. 3) and Kanton 10 (čl. 47 st. 3) allow the release only 'u skladu sa Zakonom o zaštiti tajnih podataka', that of Bosansko-podrinjski kanton (čl. 45 st. 3) 'u skladu sa zakonom'; this law has no such words, and with them nothing would collide (theorem apart_with_clause). Priority: different legal orders. The state law's čl. 87 st. 2 prefers its own rules over 'trenutno važeći propisi', the regulations in force in 2005; the cantonal law was passed later and is not reached in terms. Doubts of MH-981, as settled: (1) that the release ends only the officer's cantonal duty and leaves the state one: the text releases from the duty of keeping the data without that limit, while st. 4 names 'st. 1' where it means the cantonal duty; on that reading the release would have no effect for marked data. A reader who prefers it, so as to keep the two laws in agreement, will see no conflict: the finding rests on the wording. (2) A minister who is the authorised person for the data (čl. 13 st. 2 tač. o) may lift the marking, and then both laws agree; the conflict is limited to data whose marking stands. (3) 'Valjan razlog' is for the minister to judge (open term). Reading it as present only once the marking is removed would leave nothing to release from. For the other ground of the sentence, a request of an authorised body, the theorem conflict_on_request needs no open term. Telling the data to a person entitled to access, such as a judge or prosecutor (čl. 5), breaks neither law.",
     "found_in": "MH-981",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1757",
+      "theorem": "BihLaw.Findings.Bih1757.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "iz valjanog razloga",
+        "article": "čl. 37 st. 3",
+        "decided_by": "the cantonal minister of internal affairs",
+        "why": "the law gives no criteria for a good reason"
+      }
+    ]
   },
   {
     "id": "BIH-1758",
@@ -93514,11 +93664,41 @@
         "article": "čl. 87 st. 2",
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
         "quote": "Do usaglašavanja zakona iz stava (1) ovog člana trenutno važeći propisi primjenjivat će se uporedo sa Zakonom, a u slučaju različitih rješenja, primjenjivat će se odredbe ovoga zakona."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "article": "čl. 37 st. 2",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "quote": "podacima koji su određeni kao povjerljivi"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti tajnih podataka",
+        "gazette": "Službeni glasnik BiH 54/05, 12/09",
+        "article": "čl. 24 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+        "quote": "svaki podatak ili dokument mora se obrađivati kao tajan ako je označen stepenom tajnosti"
       }
     ],
-    "explanation": "Found in MH-981. Addressee: a present or former police officer with lawful access to classified data. Situation: the data were marked by another body, for instance a state agency that shared them with the canton's police; the marking stands; the minister, for a good reason, releases the officer from secrecy. Under čl. 37 st. 3 of the cantonal law the officer is then free of the duty. Under čl. 11 st. 1 of the state law, which binds 'organi uprave na svim drugim nivoima vlasti' and their employees (čl. 2), the officer must keep the data secret 'sve do skidanja oznake tajnosti', and the marking ends only as čl. 22 and 25 say, by an act of the authorised person. The cantonal provision has no 'u skladu sa zakonom', unlike those of Kanton Sarajevo (čl. 43 st. 3), Bosansko-podrinjski (čl. 45 st. 3) and Posavski kanton (čl. 49 st. 3). Priority: different legal orders. The state law's čl. 87 st. 2 prefers its own rules over 'trenutno važeći propisi', that is the regulations in force in 2005; the cantonal law was passed later and is not reached in terms, though the clause shows the claim to precedence. Doubts: (1) the duty released may be only the officer's own under the cantonal law, leaving the state duty as it is; the text releases from 'the duty' of keeping the data without that limit; (2) a minister who marked the data as head of the body (čl. 13 st. 2 tač. o) may lift the marking, and then both laws agree, so the conflict is limited to data marked by others or whose marking was not lifted; (3) a 'valjan razlog' could be read as present only when the marking has been removed, which would leave the power with nothing to do. (4) this article speaks of 'povjerljivi podaci' and never of 'tajni'; if they are only data confidential under the cantonal rules, the state law's marked data are outside it. Against that, st. 2 has the minister regulate a 'stupanj povjerljivosti', and st. 1 covers all such data the officer comes across.",
+    "explanation": "Found in MH-981, proved once in MH-1275 (the same question in BIH-1753 to 1758, read alike). Addressee: a present or former police officer with legal authority for access to classified data. Situation: the data were marked by another body, for instance a state agency that shared them with the canton's police; the marking stands; the minister, for a good reason, releases the officer from secrecy. Under čl. 37 st. 3 of the cantonal law the officer is then free of the duty and may tell the data to someone with no right of access. Under čl. 11 st. 1 of the state law, which binds 'organi uprave na svim drugim nivoima vlasti' and their employees (čl. 2), the officer must keep the data secret 'sve do skidanja oznake tajnosti'. The marking ends only as čl. 22 and 25 say; no provision of the state law releases one person while it stands. The laws of Kanton Sarajevo (čl. 43 st. 3), Posavski kanton (čl. 49 st. 3) and Kanton 10 (čl. 47 st. 3) allow the release only 'u skladu sa Zakonom o zaštiti tajnih podataka', that of Bosansko-podrinjski kanton (čl. 45 st. 3) 'u skladu sa zakonom'; this law has no such words, and with them nothing would collide (theorem apart_with_clause). Priority: different legal orders. The state law's čl. 87 st. 2 prefers its own rules over 'trenutno važeći propisi', the regulations in force in 2005; the cantonal law was passed later and is not reached in terms. Doubts of MH-981, as settled: (1) that the release ends only the officer's cantonal duty and leaves the state one: the text releases from the duty of keeping the data without that limit, while st. 4 names 'st. 1' where it means the cantonal duty; on that reading the release would have no effect for marked data. A reader who prefers it, so as to keep the two laws in agreement, will see no conflict: the finding rests on the wording. (2) A minister who is the authorised person for the data (čl. 13 st. 2 tač. o) may lift the marking, and then both laws agree; the conflict is limited to data whose marking stands. (3) 'Valjan razlog' is for the minister to judge (open term). Reading it as present only once the marking is removed would leave nothing to release from. For the other ground of the sentence, a request of an authorised body, the theorem conflict_on_request needs no open term. Telling the data to a person entitled to access, such as a judge or prosecutor (čl. 5), breaks neither law. (4) This article says 'povjerljivi podaci', not 'tajni'. St. 1 covers all such data the officer comes across, whoever they come from, and st. 2 has data 'određeni kao povjerljivi' with a 'stupanj povjerljivosti'; čl. 107 of the same law punishes the disclosure of 'tajni podaci'. The proof does not need the wider reading: its witness is a datum marked with the state law's own degree POVJERLJIVO (čl. 19 tač. c).",
     "found_in": "MH-981",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1758",
+      "theorem": "BihLaw.Findings.Bih1758.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "iz valjanog razloga",
+        "article": "čl. 37 st. 3",
+        "decided_by": "the cantonal minister of internal affairs",
+        "why": "the law gives no criteria for a good reason"
+      }
+    ]
   },
   {
     "id": "BIH-1759",
