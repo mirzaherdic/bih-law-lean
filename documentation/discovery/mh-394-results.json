@@ -4032,6 +4032,597 @@
       "known": []
     },
     {
+      "id": "fbih-pz-15",
+      "title": "FBiH Porodični zakon čl. 15: age for marriage, with and without the court's permission",
+      "module": "BihLaw.Discovery.FbihPz15",
+      "rules": 2,
+      "features": [
+        {
+          "field": "permitted",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 15 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 15 st. 1",
+          "exception": "čl. 15 st. 2",
+          "when": {
+            "permitted": true
+          },
+          "reading": "st. 2 opens with 'Izuzetno' and lets the court permit the marriage st. 1 bars"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 39 st. 3",
+          "status": "unsupported",
+          "why": "a time limit counted from a date, not an age condition for the marriage"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 15 st. 1",
+                "čl. 15 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "permitted": true
+                },
+                "point": [
+                  16
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "permitted": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "permitted": true
+                },
+                "point": [
+                  18
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 15 st. 1",
+            "čl. 15 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "permitted": true
+            },
+            "point": [
+              16
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "fbih-pz-249",
+      "title": "FBiH Porodični zakon čl. 249 and 376: interim maintenance ordered ex officio or only on a proposal, by who claims it",
+      "module": "BihLaw.Discovery.FbihPz249",
+      "rules": 4,
+      "features": [
+        {
+          "field": "minor",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 249 st. 1"
+        },
+        {
+          "field": "care",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 249 st. 1"
+        },
+        {
+          "field": "unable",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 376 st. 1"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 276 st. 1",
+          "status": "unsupported",
+          "why": "only minors in marital and parentage disputes, where čl. 249 st. 1 and 376 st. 1 say the same"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 249 st. 2",
+                "čl. 376 st. 1"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "minor": false,
+                  "care": false,
+                  "unable": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "minor": false,
+                  "care": false,
+                  "unable": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "minor": false,
+                  "care": true,
+                  "unable": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2095",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 249 st. 1",
+                "čl. 376 st. 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "minor": false,
+                  "care": true,
+                  "unable": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 3,
+                "features": {
+                  "minor": false,
+                  "care": true,
+                  "unable": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "minor": false,
+                  "care": false,
+                  "unable": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2096",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-pz-320",
+      "title": "FBiH Porodični zakon čl. 320 and 337 st. 1: time limit for an appeal in non-contentious proceedings",
+      "module": "BihLaw.Discovery.FbihPz320",
+      "rules": 2,
+      "features": [
+        {
+          "field": "capacity",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 337 st. 1"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 354",
+          "status": "unsupported",
+          "why": "a reference 'shodno': whether it carries the three days over to rulings on parental care is a question of interpretation"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 320",
+                "čl. 337 st. 1"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "capacity": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 337 st. 1",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "capacity": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-pz-73",
+      "title": "FBiH Porodični zakon čl. 73–90: time limit for actions on maternity and paternity, by who sues for what",
+      "module": "BihLaw.Discovery.FbihPz73",
+      "rules": 11,
+      "features": [
+        {
+          "field": "action",
+          "kind": "enum",
+          "values": [
+            "woman73",
+            "man74",
+            "man76",
+            "woman80",
+            "claimant80",
+            "husband82",
+            "mother83",
+            "man84",
+            "recogniser85",
+            "man87"
+          ],
+          "article": "čl. 73"
+        },
+        {
+          "field": "assisted",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 90 st. 2"
+        }
+      ],
+      "assignments": 20,
+      "exceptions": [
+        {
+          "rule": "čl. 82 st. 3",
+          "exception": "čl. 90 st. 2",
+          "when": {
+            "assisted": true
+          },
+          "reading": "čl. 90 opens with 'Izuzetno' (st. 1), lifts the bar of čl. 89 for this husband and gives him its own time limit in st. 3; čl. 82 is the general rule for every husband"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 65 st. 2",
+          "status": "unsupported",
+          "why": "a time limit set only by reference; compared by reading with čl. 73 (finding of MH-1254)"
+        },
+        {
+          "article": "čl. 80 st. 2",
+          "status": "unsupported",
+          "why": "an ordinal, and a second limit beside the first"
+        },
+        {
+          "article": "čl. 77 st. 2",
+          "status": "unsupported",
+          "why": "two alternative limits with different starting points"
+        },
+        {
+          "article": "čl. 79 st. 2",
+          "status": "unsupported",
+          "why": "an ordinal; the child's own limit"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 82 st. 3",
+                "čl. 90 st. 3"
+              ],
+              "witness": {
+                "assignment": 11,
+                "features": {
+                  "action": "husband82",
+                  "assisted": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 10,
+                "features": {
+                  "action": "husband82",
+                  "assisted": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 7,
+                "features": {
+                  "action": "woman80",
+                  "assisted": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 82 st. 3",
+            "čl. 90 st. 3"
+          ],
+          "witness": {
+            "assignment": 11,
+            "features": {
+              "action": "husband82",
+              "assisted": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "fbih-pz-96",
+      "title": "FBiH Porodični zakon čl. 96 st. 1 and 3: the adopter's age and the difference in age to the adoptee",
+      "module": "BihLaw.Discovery.FbihPz96",
+      "rules": 3,
+      "features": [
+        {
+          "field": "reasons",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 96 st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 96 st. 1 (a contrario)",
+          "exception": "čl. 96 st. 3",
+          "when": {
+            "reasons": true
+          },
+          "reading": "st. 3 says that also a person older than 45 may adopt where such reasons exist"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 96 st. 3",
+          "status": "unsupported",
+          "why": "the paragraph has the number 45 twice with different endpoints, which the tool cannot tell apart; the greatest difference is left out of the rule, and it only narrows the permission"
+        },
+        {
+          "article": "čl. 96 st. 2",
+          "status": "unsupported",
+          "why": "two adopters at once; a condition on either of two persons"
+        },
+        {
+          "article": "čl. 101",
+          "status": "unsupported",
+          "why": "an ordinal ('10. godine'), which the grid does not read as a count; compared by reading with čl. 103"
+        },
+        {
+          "article": "čl. 103 st. 1",
+          "status": "unsupported",
+          "why": "an ordinal; compared by reading"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 96 st. 1 (a contrario)",
+                "čl. 96 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "reasons": true
+                },
+                "point": [
+                  46,
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 96 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "reasons": false
+                },
+                "point": [
+                  46,
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 96 st. 1 (a contrario)",
+            "čl. 96 st. 3"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "reasons": true
+            },
+            "point": [
+              46,
+              0
+            ]
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "fbih-spec-35",
       "title": "FBiH Pravilnik o specijalizacijama čl. 35 st. 1–3 and 5: what follows a specialist examination that was not passed, by the attempt and by whether the candidate stayed away or gave up without a justified reason",
       "module": "BihLaw.Discovery.FbihSpec35",

@@ -1,0 +1,60 @@
+{
+  "id": "BIH-2102",
+  "title": "Family relations between 28 June and 28 December 2005: the old Porodični zakon ceased to apply when the new one entered into force (FBiH Porodični zakon čl. 387), the new one applies only six months after that (čl. 388)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Porodični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+      "quote": "Ovim Zakonom uređuju se: porodica, brak i pravni odnosi u braku, odnosi roditelja i djece, usvojenje, starateljstvo"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Porodični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 387",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+      "quote": "Danom stupanja na snagu ovog Zakona prestaje primjena Porodičnog zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Porodični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 388",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+      "quote": "Ovaj Zakon stupa na snagu osmog dana od dana objavljivanja u «Službenim novinama Federacije BiH», a počet će se primjenjivati istekom roka od šest mjeseci od dana stupanja na snagu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Porodični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 384 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+      "quote": "Postupak u predmetima u kojima do dana stupanja na snagu ovog Zakona ne bude donesena prvostepena odluka suda ili organa starateljstva završit će se prema odredbama ovog Zakona."
+    }
+  ],
+  "explanation": "This finding rests on čl. 387, and the correction 41/05 of this law was NOT read: its text was not found (MH-1256), and some copies that cite it print 'Danom početka primjene' in čl. 387. If the correction made that change there never was a gap, and the finding must be rejected. On the text in the corpus: the law was published on 20 June 2005 and entered into force on the eighth day after; from that day the old law no longer applied, while the new one applied only six months later. For a marriage, an adoption or a maintenance claim in the autumn of 2005 neither law gave an answer. Čl. 384 st. 1 has pending first-instance cases finished under the new law, but says nothing of new ones. Doubts: (1) the correction; (2) courts will have applied the old law on, reading čl. 387 with čl. 388; (3) only facts of those six months are affected. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
+  "found_in": "MH-1254",
+  "found_at": "2026-12-24",
+  "defect": {
+    "domain": "Marriage and legal relations in marriage, relations of parents and children, adoption, guardianship, maintenance in the Federation (čl. 1)",
+    "domain_norm": 1,
+    "situation": "A couple gives notice of marriage in September 2005: the old law ceased to apply in June 2005, the new one applies from the end of December 2005.",
+    "searched": [
+      "Porodični zakon FBiH čl. 1–388 (read whole)",
+      "Porodični zakon FBiH čl. 384–388 (transitional provisions)",
+      "not read: the correction 41/05 and the old law (21/79, 44/89, 6/94, 13/94), which are not in the corpus"
+    ],
+    "not_discretion": "The act says it regulates marriage and the other relations and fixes both dates itself; no provision leaves the six months to a body, refers them to another act or keeps the old law for them. Čl. 384 st. 1 covers only cases pending on the day of entry into force."
+  }
+}

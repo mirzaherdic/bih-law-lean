@@ -1,0 +1,366 @@
+{
+ "act_dir": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+ "act": "Porodični zakon Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+ "version": "35/05 with 31/14 and the judgment U-22/16 (32/19) applied here; the correction 41/05 was not read",
+ "id": "fbih-pz-73",
+ "module": "FbihPz73",
+ "title": "FBiH Porodični zakon čl. 73–90: time limit for actions on maternity and paternity, by who sues for what",
+ "situation": {
+  "name": "ParentageAction",
+  "doc": "One action to establish or contest maternity or paternity that has a subjective time limit, by plaintiff and claim, and by whether the child was conceived by medically assisted fertilisation without the plaintiff's written consent (čl. 90)."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "action",
+   "kind": "enum",
+   "type": "ActionKind",
+   "name": "who sues for what",
+   "values": [
+    {
+     "ctor": "woman73",
+     "label": "Žena koja sebe smatra majkom djeteta",
+     "evidence": {
+      "article": "čl. 73",
+      "quote": "Žena koja sebe smatra majkom djeteta"
+     }
+    },
+    {
+     "ctor": "man74",
+     "label": "Muškarac koji sebe smatra ocem djeteta može podnijeti tužbu radi utvrđivanja materinstva",
+     "evidence": {
+      "article": "čl. 74",
+      "quote": "Muškarac koji sebe smatra ocem djeteta može podnijeti tužbu radi utvrđivanja materinstva"
+     }
+    },
+    {
+     "ctor": "man76",
+     "label": "Muškarac koji sebe smatra ocem djeteta može podnijeti tužbu radi utvrđivanja očinstva",
+     "evidence": {
+      "article": "čl. 76 st. 2",
+      "quote": "Muškarac koji sebe smatra ocem djeteta može podnijeti tužbu radi utvrđivanja očinstva"
+     }
+    },
+    {
+     "ctor": "woman80",
+     "label": "Tužbu iz stava 1. ovog člana žena može podnijeti",
+     "evidence": {
+      "article": "čl. 80 st. 2",
+      "quote": "Tužbu iz stava 1. ovog člana žena može podnijeti"
+     }
+    },
+    {
+     "ctor": "claimant80",
+     "label": "Tužbu iz stava 3. ovog člana žena može podnijeti",
+     "evidence": {
+      "article": "čl. 80 st. 4",
+      "quote": "Tužbu iz stava 3. ovog člana žena može podnijeti"
+     }
+    },
+    {
+     "ctor": "husband82",
+     "label": "Tužba iz st. 1. i 2. ovog člana",
+     "evidence": {
+      "article": "čl. 82 st. 3",
+      "quote": "Tužba iz st. 1. i 2. ovog člana"
+     }
+    },
+    {
+     "ctor": "mother83",
+     "label": "Tužba iz st. 1. i 2. ovog člana",
+     "evidence": {
+      "article": "čl. 83 st. 3",
+      "quote": "Tužba iz st. 1. i 2. ovog člana"
+     }
+    },
+    {
+     "ctor": "man84",
+     "label": "Tužbu radi osporavanja očinstva iz stava 1. ovog člana",
+     "evidence": {
+      "article": "čl. 84 st. 2",
+      "quote": "Tužbu radi osporavanja očinstva iz stava 1. ovog člana"
+     }
+    },
+    {
+     "ctor": "recogniser85",
+     "label": "Tužbu iz stava 1. ovog člana muškarac",
+     "evidence": {
+      "article": "čl. 85 st. 2",
+      "quote": "Tužbu iz stava 1. ovog člana muškarac"
+     }
+    },
+    {
+     "ctor": "man87",
+     "label": "Tužba iz stava 1. ovog člana",
+     "evidence": {
+      "article": "čl. 87 st. 2",
+      "quote": "Tužba iz stava 1. ovog člana"
+     }
+    }
+   ],
+   "evidence": {
+    "article": "čl. 73",
+    "quote": "može podnijeti tužbu radi utvrđivanja materinstva"
+   }
+  },
+  {
+   "field": "assisted",
+   "kind": "bool",
+   "name": "conceived by assisted fertilisation without the plaintiff's written consent",
+   "evidence": {
+    "article": "čl. 90 st. 2",
+    "quote": "u postupku medicinski pomognute oplodnje dijete začeto sjemenom drugog muškarca, bez pisane saglasnosti muža"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Limit73",
+  "doc": "the length of the subjective time limit",
+  "values": [
+   {
+    "ctor": "y",
+    "label": "jedne godine",
+    "spellings": [
+     "jedne godine",
+     "godinu dana"
+    ]
+   },
+   {
+    "ctor": "m",
+    "label": "šest mjeseci"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "the listed actions",
+  "evidence": {
+   "article": "čl. 73",
+   "quote": "može podnijeti tužbu radi utvrđivanja materinstva"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 73",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-73",
+   "given": [
+    [
+     "action",
+     "woman73",
+     "Žena koja sebe smatra majkom djeteta"
+    ]
+   ],
+   "when": [],
+   "out": "y",
+   "evidence": "Žena koja sebe smatra majkom djeteta može podnijeti tužbu radi utvrđivanja materinstva u roku od jedne godine od prijema obavijesti o tome da nije pribavljena saglasnost organa starateljstva, odnosno pristanak djeteta iz člana 60. ovog Zakona, a najkasnije do navršene 18. godine života djeteta."
+  },
+  {
+   "cite": "čl. 74",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-74",
+   "given": [
+    [
+     "action",
+     "man74",
+     "Muškarac koji sebe smatra ocem djeteta može podnijeti tužbu radi utvrđivanja materinstva"
+    ]
+   ],
+   "when": [],
+   "out": "m",
+   "evidence": "Muškarac koji sebe smatra ocem djeteta može podnijeti tužbu radi utvrđivanja materinstva u roku od šest mjeseci od dana saznanja za rođenje djeteta, a najkasnije do navršene 18. godine života djeteta."
+  },
+  {
+   "cite": "čl. 76 st. 2",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-76-2",
+   "given": [
+    [
+     "action",
+     "man76",
+     "Muškarac koji sebe smatra ocem djeteta može podnijeti tužbu radi utvrđivanja očinstva"
+    ]
+   ],
+   "when": [],
+   "out": "y",
+   "evidence": "Muškarac koji sebe smatra ocem djeteta može podnijeti tužbu radi utvrđivanja očinstva u roku od jedne godine od prijema obavještenja o tome da nije dobiven pristanak majke i djeteta, odnosno saglasnost organa starateljstva iz čl. 62. i 63. ovog Zakona, a najkasnije do navršene 18. godine života djeteta."
+  },
+  {
+   "cite": "čl. 80 st. 2",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-80-2",
+   "given": [
+    [
+     "action",
+     "woman80",
+     "Tužbu iz stava 1. ovog člana žena može podnijeti"
+    ]
+   ],
+   "when": [],
+   "out": "m",
+   "evidence": "Tužbu iz stava 1. ovog člana žena može podnijeti u roku od šest mjeseci od saznanja za činjenicu koja isključuje njeno materinstvo, a najkasnije do navršene 10. godine života djeteta."
+  },
+  {
+   "cite": "čl. 80 st. 4",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-80-4",
+   "given": [
+    [
+     "action",
+     "claimant80",
+     "Tužbu iz stava 3. ovog člana žena može podnijeti"
+    ]
+   ],
+   "when": [],
+   "out": "m",
+   "evidence": "Tužbu iz stava 3. ovog člana žena može podnijeti u roku od šest mjeseci od saznanja da je ona majka djeteta, a najkasnije do navršene 10. godine života djeteta."
+  },
+  {
+   "cite": "čl. 82 st. 3",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-82-3",
+   "given": [
+    [
+     "action",
+     "husband82",
+     "Tužba iz st. 1. i 2. ovog člana"
+    ]
+   ],
+   "when": [],
+   "out": "y",
+   "evidence": "Tužba iz st. 1. i 2. ovog člana može se podnijeti u roku od jedne godine od dana saznanja za činjenicu koja dovodi u sumnju očinstvo.",
+   "unless": [
+    {
+     "field": "assisted",
+     "is": true,
+     "cite": "čl. 90 st. 2",
+     "words": "Muž majke može osporavati očinstvo djeteta rođenog u braku ili u periodu do 300 dana od prestanka braka ako je u postupku medicinski pomognute oplodnje dijete začeto sjemenom drugog muškarca",
+     "reading": "čl. 90 opens with 'Izuzetno' (st. 1), lifts the bar of čl. 89 for this husband and gives him its own time limit in st. 3; čl. 82 is the general rule for every husband"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 83 st. 3",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-83-3",
+   "given": [
+    [
+     "action",
+     "mother83",
+     "Tužba iz st. 1. i 2. ovog člana"
+    ]
+   ],
+   "when": [],
+   "out": "m",
+   "evidence": "Tužba iz st. 1. i 2. ovog člana može se podnijeti u roku od šest mjeseci od rođenja djeteta."
+  },
+  {
+   "cite": "čl. 84 st. 2",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-84-2",
+   "given": [
+    [
+     "action",
+     "man84",
+     "Tužbu radi osporavanja očinstva iz stava 1. ovog člana"
+    ]
+   ],
+   "when": [],
+   "out": "y",
+   "evidence": "Tužbu radi osporavanja očinstva iz stava 1. ovog člana može podnijeti u roku od jedne godine od dana rođenja djeteta."
+  },
+  {
+   "cite": "čl. 85 st. 2",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-85-2",
+   "given": [
+    [
+     "action",
+     "recogniser85",
+     "Tužbu iz stava 1. ovog člana muškarac"
+    ]
+   ],
+   "when": [],
+   "out": "m",
+   "evidence": "Tužbu iz stava 1. ovog člana muškarac može podnijeti u roku od šest mjeseci od dana saznanja za činjenicu koja isključuje njegovo očinstvo."
+  },
+  {
+   "cite": "čl. 87 st. 2",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-87-2",
+   "given": [
+    [
+     "action",
+     "man87",
+     "Tužba iz stava 1. ovog člana"
+    ]
+   ],
+   "when": [],
+   "out": "y",
+   "evidence": "Tužba iz stava 1. ovog člana može se podnijeti u roku od godinu dana od upisa priznanja očinstva u matičnu knjigu rođenih."
+  },
+  {
+   "cite": "čl. 90 st. 3",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-90-3",
+   "given": [
+    [
+     "action",
+     "husband82",
+     "Tužba radi osporavanja materinstva, odnosno očinstva"
+    ],
+    [
+     "assisted",
+     true,
+     "za začeće djeteta na način iz st. 1., 2. i 3. ovog člana"
+    ]
+   ],
+   "when": [],
+   "out": "m",
+   "evidence": "Tužba radi osporavanja materinstva, odnosno očinstva, može se podnijeti u roku od šest mjeseci od dana saznanja za začeće djeteta na način iz st. 1., 2. i 3. ovog člana, a najkasnije do navršene 10. godine života djeteta.",
+   "or": [
+    {
+     "given": [
+      [
+       "action",
+       "woman80",
+       "Tužba radi osporavanja materinstva, odnosno očinstva"
+      ],
+      [
+       "assisted",
+       true,
+       "za začeće djeteta na način iz st. 1., 2. i 3. ovog člana"
+      ]
+     ],
+     "when": [],
+     "evidence": "Tužba radi osporavanja materinstva, odnosno očinstva, može se podnijeti u roku od šest mjeseci od dana saznanja za začeće djeteta na način iz st. 1., 2. i 3. ovog člana, a najkasnije do navršene 10. godine života djeteta."
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "The list of actions is the reader's, one per paragraph that sets a time limit.",
+  "čl. 90 st. 3 applies to the two plaintiffs of čl. 90 st. 1 and 2, the woman who gave birth and the mother's husband."
+ ],
+ "outside": [
+  {
+   "article": "čl. 65 st. 2",
+   "quote": "u roku određenom u članu 74., odnosno u stavu 2. člana 76. ovog Zakona",
+   "status": "unsupported",
+   "why": "a time limit set only by reference; compared by reading with čl. 73 (finding of MH-1254)"
+  },
+  {
+   "article": "čl. 80 st. 2",
+   "quote": "a najkasnije do navršene 10. godine života djeteta",
+   "status": "unsupported",
+   "why": "an ordinal, and a second limit beside the first"
+  },
+  {
+   "article": "čl. 77 st. 2",
+   "quote": "šest mjeseci od pravomoćnosti rješenja o nasljeđivanju",
+   "status": "unsupported",
+   "why": "two alternative limits with different starting points"
+  },
+  {
+   "article": "čl. 79 st. 2",
+   "quote": "do navršene 25. godine života",
+   "status": "unsupported",
+   "why": "an ordinal; the child's own limit"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

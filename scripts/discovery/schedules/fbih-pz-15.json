@@ -1,0 +1,112 @@
+{
+ "act_dir": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+ "act": "Porodični zakon Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+ "version": "35/05 with 31/14 and the judgment U-22/16 (32/19) applied here; the correction 41/05 was not read",
+ "id": "fbih-pz-15",
+ "module": "FbihPz15",
+ "title": "FBiH Porodični zakon čl. 15: age for marriage, with and without the court's permission",
+ "situation": {
+  "name": "MarriageAge",
+  "doc": "A person who wants to marry, by completed years of age and by whether a court has given the permission of čl. 15 st. 2."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "completed years of age",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 15 st. 1",
+    "quote": "Brak ne može sklopiti osoba koja nije navršila 18 godina života."
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "permitted",
+   "kind": "bool",
+   "name": "a court has permitted the marriage (st. 2, with its reasons)",
+   "evidence": {
+    "article": "čl. 15 st. 2",
+    "quote": "sud može u vanparničnom postupku dozvoliti sklapanje braka"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Marriage15",
+  "doc": "whether the person may marry",
+  "values": [
+   {
+    "ctor": "barred",
+    "label": "ne može sklopiti"
+   },
+   {
+    "ctor": "allowed",
+    "label": "dozvoliti sklapanje braka"
+   }
+  ]
+ },
+ "no_domain_why": "st. 1 and 2 say only who may not marry and whom the court may permit to; that a person of 18 may marry follows from čl. 8 and 10 to 14, not from this article",
+ "rules": [
+  {
+   "cite": "čl. 15 st. 1",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-15-1",
+   "given": [],
+   "when": [
+    [
+     "lt",
+     "age",
+     18
+    ]
+   ],
+   "out": "barred",
+   "evidence": "Brak ne može sklopiti osoba koja nije navršila 18 godina života.",
+   "unless": [
+    {
+     "field": "permitted",
+     "is": true,
+     "cite": "čl. 15 st. 2",
+     "words": "Izuzetno, sud može u vanparničnom postupku dozvoliti sklapanje braka",
+     "reading": "st. 2 opens with 'Izuzetno' and lets the court permit the marriage st. 1 bars"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 15 st. 2",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-15-2",
+   "given": [
+    [
+     "permitted",
+     true,
+     "sud može u vanparničnom postupku dozvoliti sklapanje braka"
+    ]
+   ],
+   "when": [
+    [
+     "ge",
+     "age",
+     16
+    ]
+   ],
+   "out": "allowed",
+   "evidence": "Izuzetno, sud može u vanparničnom postupku dozvoliti sklapanje braka osobi koja je navršila 16 godina života ako utvrdi da postoje opravdani razlozi da je ta osoba tjelesno i duševno sposobna za vršenje prava i dužnosti koje proizlaze iz braka i da je brak u njenom interesu."
+  }
+ ],
+ "readings": [
+  "The feature stands for the permission itself; the reasons the court must find (justified reasons, bodily and mental fitness, the person's interest) are inside it.",
+  "A permission given to a person under 16 would be unlawful under st. 2; the grid has no rule for it, and that is not a gap: st. 1 still bars that marriage, because the exception reaches only persons of 16."
+ ],
+ "outside": [
+  {
+   "article": "čl. 39 st. 3",
+   "quote": "u roku od jedne godine od punoljetnosti",
+   "status": "unsupported",
+   "why": "a time limit counted from a date, not an age condition for the marriage"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

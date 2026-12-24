@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2101",
+  "title": "FBiH Porodični zakon čl. 3: 'vanbračna zajednica' is a union of persons who are not in a 'vanbračna zajednica' with someone else, so for a person living with two partners at once the definition fits either union and does not say which",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Porodični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+      "quote": "Vanbračna zajednica, u smislu ovog Zakona, jeste zajednica života žene i muškarca koji nisu u braku ili vanbračnoj zajednici sa drugom osobom, koja traje najmanje tri godine ili kraće ako je u njoj rođeno zajedničko dijete."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Porodični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 230 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+      "quote": "Vanbračni parnter koji ispunjava uvjete iz čl. 3. i 224. ovog Zakona ima pravo na izdržavanje od drugog vanbračnog partnera nakon prestanka vanbračne zajednice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Porodični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 263 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+      "quote": "Imovina koju su vanbračni partneri stekli radom u vanbračnoj zajednici koja ispunjava uvjete iz člana 3. ovog Zakona smatra se njihovom vanbračnom stečevinom."
+    }
+  ],
+  "explanation": "A man has for more than three years lived in a community of life with two unmarried women, in two households. If his union with the first is a 'vanbračna zajednica' in the sense of the law, he is in one 'sa drugom osobom', so the second is not; and the other way round. Both answers satisfy čl. 3 and it does not pick one. Maintenance (čl. 230), property (čl. 263) and, through Zakon o nasljeđivanju čl. 9 st. 2, inheritance depend on it. definitions.py does not list the definition ('Vanbračna zajednica, u smislu ovog Zakona, jeste'); it was found by reading. Doubts: (1) a court may hold that two such relations at once are no 'zajednica života' at all, or that the one that reached three years first counts; the text says neither; (2) the inner use may be meant in the ordinary sense, any factual union: then neither qualifies and the definition is determined. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
+  "found_in": "MH-1254",
+  "found_at": "2026-12-24",
+  "defect": {
+    "term": "Vanbračna zajednica",
+    "definition_norms": [
+      1
+    ],
+    "failure": "indeterminate",
+    "why": "With two unions that each last three years, 'the first is one and the second is not' and 'the second is one and the first is not' both satisfy čl. 3; no rule of the act chooses between them.",
+    "reading": "'Vanbračnoj zajednici sa drugom osobom' inside čl. 3 is taken in the sense čl. 3 itself defines ('u smislu ovog Zakona'). The definition refers to itself through a negation, so there is no least meaning to fall back on: making neither union one fails, because each then meets every condition."
+  }
+}

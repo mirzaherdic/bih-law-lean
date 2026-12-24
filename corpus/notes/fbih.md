@@ -67,8 +67,9 @@ Acts: `fbih/porodicni-zakon-federacije-bosne-i-hercegovine`
 - čl. 383 st. 1 lists fifteen offences a) to n) with `lj)`, which `tač.` cannot cite: they are norms of `čl. 383 st. 1`, the item named in `action`.
 - **Several rules can look like one.** The procedural part repeats the substantive one (čl. 153 and 350, 154 and 351, 192 and 325, 15 and 342):
   read both before calling a time limit or a condition missing.
-- **Leads, not findings.** čl. 74 gives the man who considers himself the father an action 'radi utvrđivanja materinstva' (six months from
-  learning of the birth), čl. 76 st. 2 an action for paternity (one year from the notice that consent was not given). čl. 90 st. 3 cites
+- **Searched whole in MH-1254**: candidates BIH-2093 to 2102, dropped pairs and further leads in `documentation/leads/mh-1254-fbih-family-law.md`.
+- **Leads, not findings.** čl. 74 is on maternity, asked for by the man who considers himself the father (čl. 296 st. 1 lists him), čl. 76 st. 2 on
+  paternity: no conflict (MH-1254). čl. 90 st. 3 cites
   st. 3 of itself. čl. 293 cites čl. 47 for the conditions of a consensual divorce, which čl. 44 sets.
   čl. 383 st. 1 i) and j) cite čl. 154 for duties of čl. 150 and 153, and l) cites čl. 184 for čl. 183. čl. 350 st. 1 has the court 'take' a
   right for up to one year (st. 4); compare čl. 153. čl. 342 st. 2 still says 'roditeljsko pravo'.

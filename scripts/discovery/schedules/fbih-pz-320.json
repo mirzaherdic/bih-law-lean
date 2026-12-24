@@ -1,0 +1,87 @@
+{
+ "act_dir": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+ "act": "Porodični zakon Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+ "version": "35/05 with 31/14 and the judgment U-22/16 (32/19) applied here; the correction 41/05 was not read",
+ "id": "fbih-pz-320",
+ "module": "FbihPz320",
+ "title": "FBiH Porodični zakon čl. 320 and 337 st. 1: time limit for an appeal in non-contentious proceedings",
+ "situation": {
+  "name": "Appeal320",
+  "doc": "A first-instance ruling in non-contentious proceedings under the Family Law, by whether it removes or restores legal capacity."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "capacity",
+   "kind": "bool",
+   "name": "the ruling removes or restores legal capacity",
+   "evidence": {
+    "article": "čl. 337 st. 1",
+    "quote": "Protiv rješenja o oduzimanju ili vraćanju poslovne sposobnosti"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "AppealDays",
+  "doc": "the time limit for the appeal",
+  "values": [
+   {
+    "ctor": "d8",
+    "label": "osam dana"
+   },
+   {
+    "ctor": "d3",
+    "label": "tri dana"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every first-instance ruling in non-contentious proceedings",
+  "evidence": {
+   "article": "čl. 320",
+   "quote": "Protiv rješenja donesenog u prvom stepenu može se izjaviti žalba u roku od osam dana od dana dostavljanja rješenja."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 320",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-320",
+   "given": [],
+   "when": [],
+   "out": "d8",
+   "evidence": "Protiv rješenja donesenog u prvom stepenu može se izjaviti žalba u roku od osam dana od dana dostavljanja rješenja."
+  },
+  {
+   "cite": "čl. 337 st. 1",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-337-1",
+   "given": [
+    [
+     "capacity",
+     true,
+     "Protiv rješenja o oduzimanju ili vraćanju poslovne sposobnosti"
+    ]
+   ],
+   "when": [],
+   "out": "d3",
+   "evidence": "Protiv rješenja o oduzimanju ili vraćanju poslovne sposobnosti žalbu mogu izjaviti osobe koje su učestvovale u postupku u roku od tri dana od dana prijema rješenja."
+  }
+ ],
+ "readings": [
+  "čl. 337 is not written as an exception to čl. 320; the collision is left in and its order is lex specialis."
+ ],
+ "outside": [
+  {
+   "article": "čl. 354",
+   "quote": "shodno se primjenjuju odredbe ovog Zakona o oduzimanju i vraćanju poslovne sposobnosti",
+   "status": "unsupported",
+   "why": "a reference 'shodno': whether it carries the three days over to rulings on parental care is a question of interpretation"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

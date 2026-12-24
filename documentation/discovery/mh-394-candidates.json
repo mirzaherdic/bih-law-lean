@@ -2821,6 +2821,180 @@
       }
     },
     {
+      "schedule": "fbih-pz-249",
+      "pair": [
+        "čl. 249 st. 2",
+        "čl. 376 st. 1"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "minor": false,
+          "care": false,
+          "unable": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPz249",
+        "theorem": "BihLaw.Discovery.FbihPz249.genuine_c249_2_c376_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2095",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Porodični zakon čl. 249 and 376: čl. 249 st. 2 and čl. 376 st. 1 both apply at  (minor = false, care = false, unable = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Porodični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+            "article": "čl. 249 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+            "quote": "U ostalim parnicama za izdržavanje sud će odrediti privremene mjere radi davanja izdržavanja samo na prijedlog osobe koja traži izdržavanje."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Porodični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+            "article": "čl. 376 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+            "quote": "Privremene mjere osiguranja radi izdržavanja maloljetnog djeteta ili punoljetnog djeteta iz stava 2. član 216. ovog Zakona sud će, ako za to postoji potreba, odrediti i provesti po službenoj dužnosti."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pz-249: at  (minor = false, care = false, unable = true) both čl. 249 st. 2 and čl. 376 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Privremene mjere radi davanja izdržavanja' (čl. 249) and 'privremene mjere osiguranja radi izdržavanja' (čl. 376) are read as the same measure: čl. 373 st. 1 and 2 know one interim measure for maintenance. A person who is both a minor and an adult child does not exist; the assignments with both flags add nothing, because every rule treats a minor alike. Not modelled: čl. 276 st. 1 (only minors in marital and parentage disputes, where čl. 249 st. 1 and 376 st. 1 say the same).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pz-249",
+      "pair": [
+        "čl. 249 st. 1",
+        "čl. 376 st. 2"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "minor": false,
+          "care": true,
+          "unable": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPz249",
+        "theorem": "BihLaw.Discovery.FbihPz249.genuine_c249_1_c376_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2096",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Porodični zakon čl. 249 and 376: čl. 249 st. 1 and čl. 376 st. 2 both apply at  (minor = false, care = true, unable = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Porodični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+            "article": "čl. 249 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+            "quote": "U postupku za izdržavanje maloljetnog djeteta ili punoljetnog djeteta nad kojim roditelji ostvaruju roditeljsko staranje, sud može po službenoj dužnosti odrediti privremene mjere radi davanja izdržavanja."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Porodični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+            "article": "čl. 376 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+            "quote": "U drugim slučajevima mjere osiguranja radi izdržavanja sud može odrediti samo na prijedlog povjerioca izdržavanja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pz-249: at  (minor = false, care = true, unable = false) both čl. 249 st. 1 and čl. 376 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Privremene mjere radi davanja izdržavanja' (čl. 249) and 'privremene mjere osiguranja radi izdržavanja' (čl. 376) are read as the same measure: čl. 373 st. 1 and 2 know one interim measure for maintenance. A person who is both a minor and an adult child does not exist; the assignments with both flags add nothing, because every rule treats a minor alike. Not modelled: čl. 276 st. 1 (only minors in marital and parentage disputes, where čl. 249 st. 1 and 376 st. 1 say the same).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pz-320",
+      "pair": [
+        "čl. 320",
+        "čl. 337 st. 1"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "capacity": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPz320",
+        "theorem": "BihLaw.Discovery.FbihPz320.settled_c320_c337_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Porodični zakon čl. 320 and 337 st. 1: čl. 320 and čl. 337 st. 1 both apply at  (capacity = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Porodični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+            "article": "čl. 320",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+            "quote": "Protiv rješenja donesenog u prvom stepenu može se izjaviti žalba u roku od osam dana od dana dostavljanja rješenja."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Porodični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+            "article": "čl. 337 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+            "quote": "Protiv rješenja o oduzimanju ili vraćanju poslovne sposobnosti žalbu mogu izjaviti osobe koje su učestvovale u postupku u roku od tri dana od dana prijema rješenja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pz-320: at  (capacity = true) both čl. 320 and čl. 337 st. 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 337 st. 1 is strictly narrower): not a candidate. Readings taken as input: čl. 337 is not written as an exception to čl. 320; the collision is left in and its order is lex specialis. Not modelled: čl. 354 (a reference 'shodno': whether it carries the three days over to rulings on parental care is a question of interpretation).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-spec-35",
       "pair": [
         "čl. 35 st. 3",

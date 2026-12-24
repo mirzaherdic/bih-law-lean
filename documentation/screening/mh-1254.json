@@ -1,0 +1,574 @@
+{
+ "issue": "MH-1254",
+ "kind": "sweep",
+ "title": "FBiH Family Law, whole law, within itself and against the inheritance, registers, property, land register, misdemeanour and pension laws",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+   "fingerprint": "db66b43227a8fd88927d7ecbba9bf7c470c862b5341d48e8c2bd7c750c1ca11c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "a6cc5f9ec0034a7f81c061f94a252e24b2ad3b1429f5041a199958c641e37a25",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-maticnim-knjigama",
+   "fingerprint": "4de470deb9e43111a17c98a7dfd69ddda0858975a740ef84845fb66421b975ac",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+   "fingerprint": "d776329d178307f9c33a20092ec063a38047de3dee13527fbf1ba534b18e3f1f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-stvarnim-pravima",
+   "fingerprint": "d4a850faa504e33f916c547692d4531b5683cb65cfde2f9218ed0ecef3b649a6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine",
+   "fingerprint": "37c7a068e35469fa30cb53f3c53c188a36168404d92104f1bacfe995df9fd8c5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-prekrsajima",
+   "fingerprint": "f74a87f3b53a727c244b137208e28d7d61372cbd73c25f7489efd3f6e3ef50f7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju",
+   "fingerprint": "33e5e6f88cb8373b1223c7bed75bbeb4aa36738b83d0497f467de10f10868494",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "PZ čl. 1–388 (all)"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "PZ = FBiH Porodični zakon. Read whole within itself, the matters it regulates twice pair by pair; dropped pairs with reasons in the leads file.",
+    "findings": [
+     "BIH-2094",
+     "BIH-2095",
+     "BIH-2096",
+     "BIH-2097",
+     "BIH-2098",
+     "BIH-2099",
+     "BIH-2100"
+    ],
+    "related": [
+     "BIH-1703",
+     "BIH-1740"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-1251"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "PZ čl. 3, 114, 119, 156, 179, 266, 290",
+     "ZN čl. 4, 8–10, 22, 25, 161, 163, 275"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "Inheritance law: the articles found by search for the family law's terms, and those they rest on.",
+    "findings": [
+     "BIH-2093"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZMK čl. 6, 12, 16–19, 23–25, 30, 40, 48, 71",
+     "Uputstvo tač. 26, 83, 86, 88, 100–106",
+     "ZSP čl. 23, 27, 37, 38, 52",
+     "ZZK čl. 2 st. 4",
+     "ZP čl. 2, 10, 22, 113",
+     "ZPIO čl. 69, 73"
+    ],
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama",
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "fbih/zakon-o-stvarnim-pravima",
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-prekrsajima",
+     "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "Compared with the PZ provisions on the same matter; found by search and read in those articles only. BIH-1740 is already recorded."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "PZ čl. 249, 376"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md",
+     "scripts/discovery/schedules/fbih-pz-249.json"
+    ],
+    "note": "Interim maintenance by kind of claimant: two collisions, reread and recorded.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-pz-249"
+    ],
+    "findings": [
+     "BIH-2095",
+     "BIH-2096"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PZ čl. 73, 74, 76, 80, 82–85, 87, 90"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md",
+     "scripts/discovery/schedules/fbih-pz-73.json"
+    ],
+    "note": "Time limits by plaintiff and claim: no collision with the express exception of čl. 90.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-pz-73"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PZ čl. 320, 337 st. 1"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md",
+     "scripts/discovery/schedules/fbih-pz-320.json"
+    ],
+    "note": "One collision, proved settled by lex specialis.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-pz-320"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "PZ čl. 354",
+     "PZ čl. 65 st. 2"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "A reference 'shodno' and a time limit set only by reference; čl. 65 was compared by reading (semantic)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles of PZ"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "No further list of cases with one fixed outcome each."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the articles of the other seven acts read for the comparison"
+    ],
+    "acts": [
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-maticnim-knjigama",
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "fbih/zakon-o-stvarnim-pravima",
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-prekrsajima",
+     "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "The other acts are in this record only for the pairwise comparison with PZ; this technique was not run on them here."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PZ čl. 15",
+     "PZ čl. 96 st. 1, 3"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md",
+     "scripts/discovery/schedules/fbih-pz-15.json",
+     "scripts/discovery/schedules/fbih-pz-96.json"
+    ],
+    "note": "Age for marriage and age of the adopter: no collision with the express exceptions.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-pz-15 fbih-pz-96"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "PZ čl. 80 st. 2, 4",
+     "PZ čl. 90 st. 3",
+     "PZ čl. 92 st. 2",
+     "PZ čl. 96 st. 2, 3 (difference in age), 4",
+     "PZ čl. 101, 103",
+     "PZ čl. 77 st. 2, 79 st. 2"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "Limits written as ordinals ('do 10. godine života'), alternative limits, conditions on either of two adopters. Compared by reading, nothing found."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles of PZ"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "triage.py: 16 groups, only čl. 96 eligible; the others are single conditions with nothing to compare on a grid."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the articles of the other seven acts read for the comparison"
+    ],
+    "acts": [
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-maticnim-knjigama",
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "fbih/zakon-o-stvarnim-pravima",
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-prekrsajima",
+     "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "The other acts are in this record only for the pairwise comparison with PZ; this technique was not run on them here."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PZ čl. 1–388 (all)"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "Every condition read. čl. 45 st. 4 joins two conditions with 'i' that can hold together; čl. 74 can apply (leads file).",
+    "whole_act": true,
+    "replaces": [
+     "MH-1251"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the articles of the other seven acts read for the comparison"
+    ],
+    "acts": [
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-maticnim-knjigama",
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "fbih/zakon-o-stvarnim-pravima",
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-prekrsajima",
+     "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "The other acts are in this record only for the pairwise comparison with PZ; this technique was not run on them here."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PZ čl. 1–388 (all)"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "Duties to send, enclose and decide within a time limit read; no duty that cannot be met by the text. čl. 110 with 101 and čl. 47 with 45 st. 4 are leads.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1251"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the articles of the other seven acts read for the comparison"
+    ],
+    "acts": [
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-maticnim-knjigama",
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "fbih/zakon-o-stvarnim-pravima",
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-prekrsajima",
+     "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "The other acts are in this record only for the pairwise comparison with PZ; this technique was not run on them here."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "PZ čl. 1–388 (all)"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "definitions.py lists čl. 4 st. 2 and 314 st. 2 and one harmless circle; it misses čl. 2, 3 and 6, read by hand, and čl. 3 is the finding.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-2101"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-1251"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the articles of the other seven acts read for the comparison"
+    ],
+    "acts": [
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-maticnim-knjigama",
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "fbih/zakon-o-stvarnim-pravima",
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-prekrsajima",
+     "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "The other acts are in this record only for the pairwise comparison with PZ; this technique was not run on them here."
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "PZ čl. 1–388 (all)"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "The domains of čl. 1 read against the articles. The one gap is in time and rests on čl. 387; the correction 41/05 was not read. Names: leads of MH-1251.",
+    "findings": [
+     "BIH-2102"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-1251"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the articles of the other seven acts read for the comparison"
+    ],
+    "acts": [
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-maticnim-knjigama",
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "fbih/zakon-o-stvarnim-pravima",
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-prekrsajima",
+     "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "The other acts are in this record only for the pairwise comparison with PZ; this technique was not run on them here."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PZ čl. 43, 45, 258, 384–388"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "Transitional provisions and the changes by 31/14 and 32/19 read: no two versions govern the same day. The six months of 2005 are recorded under gap; čl. 386 is a lasting option, not a clash. The correction 41/05 was not read.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1251"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the articles of the other seven acts read for the comparison"
+    ],
+    "acts": [
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-maticnim-knjigama",
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "fbih/zakon-o-stvarnim-pravima",
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-prekrsajima",
+     "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "The other acts are in this record only for the pairwise comparison with PZ; this technique was not run on them here."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "PZ čl. 1–388 (all)"
+    ],
+    "acts": [
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "No shares of one whole and no composition rules beyond single ones (čl. 275 st. 2).",
+    "whole_act": true,
+    "replaces": [
+     "MH-1251"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the articles of the other seven acts read for the comparison"
+    ],
+    "acts": [
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-maticnim-knjigama",
+     "fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga",
+     "fbih/zakon-o-stvarnim-pravima",
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-prekrsajima",
+     "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1254-fbih-family-law.md"
+    ],
+    "note": "The other acts are in this record only for the pairwise comparison with PZ; this technique was not run on them here."
+   }
+  ]
+ }
+}

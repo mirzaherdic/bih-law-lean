@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **613** (cross-checked: **613**) · Candidates: **788** · Rejected: **438**
+Certified: **613** (cross-checked: **613**) · Candidates: **798** · Rejected: **438**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -11484,6 +11484,19 @@ A man born in Banja Luka lived in Zenica on 6 April 1992 and still lives there. 
 - **BiH (state)**, Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine, čl. 4 st. 4 (Službeni glasnik BiH 32/01, 56/08, 58/15) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf)
   > Državljani mogu prijaviti samo jedno prebivalište na teritoriji Bosne i Hercegovine.
 
+### BIH-2093 · Child fully adopted by a stepparent and the parent who is the adopter's spouse: rights with blood relatives continue (FBiH Porodični zakon čl. 114) vs mutual inheritance rights with blood relatives end in full adoption (FBiH Zakon o nasljeđivanju čl. 4 st. 2)
+
+Severity: high · Kind: duty conflict · Scope: law vs law
+
+A widowed mother remarries and her husband fully adopts her child, as Porodični zakon čl. 102 st. 1 allows. Later the mother dies. Under čl. 114 the mutual rights of the child and its blood relatives do not end when a stepparent adopts, so the child inherits from its mother (and from her parents) as before; čl. 156 st. 2 likewise leaves the mother her parental care. The inheritance law says without an exception that in full adoption the mutual inheritance rights of the adoptee and the blood relatives end, and the mother is a blood relative. The probate court cannot both count the child among the heirs on that ground and leave it out. The rule of čl. 114 is the special and earlier one (2005), the inheritance law the later one (2014) and the special one on inheritance, so specialis and posterior point apart. Doubts: (1) čl. 4 st. 2 can be read together with čl. 114, as speaking only of the ordinary full adoption that breaks the blood tie; (2) the child may be held to inherit from the mother simply as 'djeca' (čl. 10 st. 1), but that is what st. 2 takes away from an adoptee; (3) Zakon o nasljeđivanju čl. 275 st. 2 keeps special provisions on inheritance only if they are not contrary to it: whether čl. 114, a rule on all mutual rights, is such a provision is open; (4) čl. 114 does not say whether the exception reaches the relatives of the other parent too: the witness should be the parent married to the adopter. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).
+
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 114 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Potpunim usvojenjem prestaju međusobna prava i dužnosti usvojenika i njegovih krvnih srodnika, osim ako dijete usvoji maćeha ili očuh.
+- **Federation of BiH**, Zakon o nasljeđivanju u Federaciji Bosne i Hercegovine, čl. 4 st. 2 (Službene novine Federacije BiH 80/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/43.htm)
+  > U slučaju potpunog usvojenja prestaju međusobna nasljedna prava usvojenika i njegovih potomaka sa njegovim srodnicima po krvi.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 156 st. 2 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Zasnivanjem usvojenja ne prestaje roditeljsko staranje roditelju čiji je bračni partner usvojio dijete.
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -19102,6 +19115,92 @@ Found in MH-1197. Addressee: the canton and its municipalities. The cantonal law
 - **Federation of BiH**, Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine, čl. 3 st. 2 (Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm)
   > Raspodjela ovih sredstava utvrđuje se i iskazuje u budžetu
 
+### BIH-2094 · Woman whose recognition of maternity got no consent: action within the time limit of čl. 74, six months from learning of the birth (FBiH Porodični zakon čl. 65 st. 2) vs within one year of the notice that consent was not obtained (čl. 73)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+A woman recognises her maternity of a child born some years ago and the guardianship authority does not give the consent of čl. 60. Čl. 73 is written for exactly this case: one year from the notice. Čl. 65 st. 2 is on the same case, but sends the person who recognised maternity to the time limit of čl. 74, which is six months from learning of the birth. She has known of the birth from the start, so that time limit is long over: by čl. 65 st. 2 she may no longer sue, by čl. 73 she may. Neither paragraph is the special one: both are on the person whose recognition got no consent. Doubts: (1) the reference is very probably a slip for čl. 73, since čl. 74 is on a man who considers himself the father, and a court would correct it by interpretation; it is recorded because čl. 74 exists, sets another time limit and is what the law says; (2) that čl. 65 st. 2 bars a later action is read from 'može … u roku', the usual form of a time limit; read as a mere permission it would not forbid what čl. 73 allows. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).
+
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 65 st. 2 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > osoba koja je priznala materinstvo ili očinstvo može pokrenuti sudski postupak za utvrđivanje materinstva ili očinstva u roku određenom u članu 74., odnosno u stavu 2. člana 76. ovog Zakona
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 73 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Žena koja sebe smatra majkom djeteta može podnijeti tužbu radi utvrđivanja materinstva u roku od jedne godine od prijema obavijesti o tome da nije pribavljena saglasnost organa starateljstva, odnosno pristanak djeteta iz člana 60. ovog Zakona
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 74 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > u roku od šest mjeseci od dana saznanja za rođenje djeteta
+
+### BIH-2095 · Interim maintenance for an adult child unable to work who is not under continued parental care: only on the claimant's proposal (FBiH Porodični zakon čl. 249 st. 2) vs ordered by the court ex officio (čl. 376 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+An adult daughter who cannot work because of an illness, and whose legal capacity was never touched, sues her parents for maintenance and does not ask for an interim measure, though she needs one. Čl. 249 st. 1 lets the court act ex officio only for a minor and for an adult over whom the parents still exercise parental care (čl. 158: adults without full legal capacity); she is neither, so by st. 2 the court orders the measure only on her proposal. Čl. 376 st. 1 names the adult child of čl. 216 st. 2, which she is, and has the court order the measure ex officio where needed. The two articles draw the group differently, and neither group contains the other. Found also by the schedule fbih-pz-249. Doubts: (1) čl. 249 is in the part on maintenance and speaks of measures 'radi davanja izdržavanja', čl. 376 in the part on enforcement and security and speaks of 'privremene mjere osiguranja radi izdržavanja'; they are read as the same measure because čl. 373 st. 1 and 2 know one interim measure for maintenance, ordered before and during the proceeding; (2) čl. 376 names this group and could be called the special rule, but čl. 249 st. 2 is limited to pending actions, which čl. 376 is not. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).
+
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 249 st. 2 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > U ostalim parnicama za izdržavanje sud će odrediti privremene mjere radi davanja izdržavanja samo na prijedlog osobe koja traži izdržavanje.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 376 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Privremene mjere osiguranja radi izdržavanja maloljetnog djeteta ili punoljetnog djeteta iz stava 2. član 216. ovog Zakona sud će, ako za to postoji potreba, odrediti i provesti po službenoj dužnosti.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 249 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > U postupku za izdržavanje maloljetnog djeteta ili punoljetnog djeteta nad kojim roditelji ostvaruju roditeljsko staranje, sud može po službenoj dužnosti odrediti privremene mjere radi davanja izdržavanja.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 216 st. 2 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Ako je punoljetno dijete zbog bolesti, fizičkih ili psihičkih nedostataka nesposobno za rad, a nema dovoljno sredstava za život ili ih ne može ostvariti iz svoje imovine, roditelji su dužni izdržavati ga dok ta nesposobnost traje.
+
+### BIH-2097 · Adult who because of mental illness or addiction cannot look after his rights and also directly endangers rights or interests: legal capacity is removed (FBiH Porodični zakon čl. 192 st. 1) vs limited (čl. 192 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+A person with severe dementia cannot look after his rights at all and, signing whatever is put before him, directly endangers his property. St. 1 fits (not able to look after his rights, because of a listed cause): capacity is removed. St. 2 fits too (directly endangers his rights because of the same cause): capacity is limited. The two outcomes exclude each other (čl. 194 st. 1 and 2 give the guardian different duties). Neither group contains the other: a person can be unable without endangering anything, and can endanger without being unable. Doubts: (1) the usual reading takes st. 2 as the milder case, for persons who are not wholly unable, though it does not say so; read that way nothing collides; (2) čl. 333 lets the court, when it finds grounds for removal, 'oduzeti ili ograničiti' capacity, which leaves the choice to the court and can be taken as the rule that joins the two; but čl. 325 st. 1 has the court examine only the grounds of st. 1, and st. 1 says 'oduzima se'. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).
+
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 192 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Punoljetnoj osobi koja zbog duševne bolesti, zaostalog duševnog razvoja ili prekomjernog uživanja alkohola ili opojnih droga, senilnosti ili drugih uzroka nije sposobna sama brinuti se o svojim pravima i interesima oduzima se poslovna sposobnost.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 192 st. 2 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Punoljetnoj osobi koja zbog uzroka iz stava 1. ovog člana neposredno ugrožava svoja prava i interese ili prava i interese drugih osoba ograničava se poslovna sposobnost.
+
+### BIH-2098 · Property of a minor who is married or was given legal capacity as a parent: managed by the parents until the age of 18 (FBiH Porodični zakon čl. 264, 139) vs parental care ended when the child acquired legal capacity (čl. 156 st. 1, 157 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+A girl of 17 marries with the court's permission and owns an inherited flat. By čl. 157 st. 1 she has legal capacity from the marriage, and by čl. 156 st. 1 parental care, which covers the protection of property rights (čl. 129 st. 1), has ended: she manages the flat herself. Čl. 264 and 139 have the parents manage a minor child's property until 'punoljetnost', which čl. 157 st. 2 fixes at 18; the only exception is property earned by work. The same holds for a parent of 16 or 17 to whom the court gave capacity (čl. 157 st. 3). Doubts: (1) management of property is one part of parental care, so its end may be taken to end the management too, and čl. 156 then prevails by systematic reading, but čl. 139 and 264 name another end date; (2) 'maloljetno dijete' in čl. 264 may be meant as a child without capacity, against the wording of čl. 157, which keeps the two apart. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).
+
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 264 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Imovinom maloljetnog djeteta do njegove punoljetnosti, u njegovom interesu, upravljaju roditelji maloljetnika, osim onom koju je maloljetnik stekao radom.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 156 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Roditeljsko staranje prestaje kada dijete stekne poslovnu sposobnost ili kad bude usvojeno.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 157 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Poslovna sposobnost stiče se punoljetstvom ili sklapanjem braka prije punoljetstva.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 157 st. 2 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Punoljetnom postaje osoba koja je navršila 18 godina života.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 139 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Dužnost i pravo roditelja je da, u skladu sa odredbama ovog Zakona, upravljaju imovinom djeteta do njegovog punoljetstva.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 129 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Roditeljsko staranje je skup odgovornosti, dužnosti i prava roditelja koje imaju za cilj zaštitu osobnih i imovinskih prava i interesa.
+
+### BIH-2099 · Dispute between parents about the exercise of parental care: decided in non-contentious proceedings, by a ruling (FBiH Porodični zakon čl. 141 st. 3, 319 st. 1) vs a dispute on parental care is a contentious case decided by a judgment (čl. 272 st. 2, 273 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Two parents cannot agree on how to exercise parental care and one of them goes to court. Čl. 141 st. 3 sends the 'spor između roditelja o ostvarivanju roditeljskog staranja' to non-contentious proceedings, where the court decides by a ruling (čl. 319 st. 1), may do without a hearing (čl. 315 st. 1), and the appeal is due in eight days (čl. 320). Čl. 272 st. 2 counts 'sporovi … o roditeljskom staranju', also when decided on their own, among the disputes of the special contentious procedure, for which čl. 273 orders a main hearing within 15 days and a judgment, and čl. 286 excludes a revision. One case cannot be decided both ways. Doubts: (1) čl. 141 st. 3 may be meant only for single disagreements of parents who exercise care together, and čl. 272 st. 2 for who exercises it (čl. 142 st. 2, 304); then the scopes part, but both use the same words and draw no such line; (2) if čl. 141 st. 3 is the special rule on one kind of such dispute it prevails; (3) čl. 318 lets the court move a case to the right procedure, but does not say which that is; (4) the procedure laws of the Federation are not in the corpus. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).
+
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 141 st. 3 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > U slučaju spora između roditelja o ostvarivanju roditeljskog staranja, odluku donosi sud u vanparničnom postupku na prijedlog roditelja
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 273 st. 3 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Prvostepeni sud dužan je donijeti presudu i izraditi pisani otpravak presude najkasnije u roku od 15 dana od dana zaključenja glavne rasprave.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 272 st. 2 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > te sporovi o tome sa kojim će roditeljem dijete živjeti, o načinu održavanja osobnih odnosa i neposrednih kontakata djeteta sa drugim roditeljem i o roditeljskom staranju i sporovi o izdržavanju djeteta, bez obzira na to da li se rješavaju samostalno ili zajedno sa bračnim sporovima
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 319 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > U vanparničnom postupku odluke se donose u obliku rješenja.
+
+### BIH-2100 · Minor of 14 or more, able to understand, who wants to sue to establish maternity or paternity himself: may take procedural acts independently as a party (FBiH Porodični zakon čl. 271 st. 1) vs may file that action only if he acquired legal capacity before majority (čl. 72 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+A boy of 16 wants the court to establish who his father is; his mother does not want to sue. Čl. 271 st. 1 lets a child of 14 whom the court finds able to understand take procedural acts by himself as a party, and filing the action is the first of them. Čl. 72 st. 2 gives the action of a minor to the mother or guardian, and st. 3 lets the minor file it only if he acquired legal capacity early (marriage or parenthood, čl. 157), which he has not. Neither rule contains the other: čl. 271 covers all proceedings but only children of 14 and more, čl. 72 covers only these actions but children of any age. Doubts: (1) the bar is read a contrario from 'može … ako'; (2) čl. 271 st. 3 has the representative act until the child declares that he takes over the case, which suggests that čl. 271 is on acts in a case already begun and čl. 72 on who begins it; (3) čl. 72 can be held the special rule for these actions. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).
+
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 271 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Dijete koje je navršilo 14 godina i osoba kojoj je ograničena poslovna sposobnost, za koje sud utvrdi da su sposobni shvatiti značenje i pravne posljedice svojih radnji, mogu kao stranka ili učesnik u postupku samostalno poduzimati parnične radnje.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 72 st. 3 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Maloljetno dijete može podnijeti tužbu iz stava 1. ovog člana ako je steklo poslovnu sposobnost prije punoljetstva.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 72 st. 2 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Ako je dijete maloljetno ili mu je oduzeta poslovna sposobnost, u njegovo ime tužbu radi utvrđivanja materinstva može podnijeti staratelj, uz saglasnost organa starateljstva, a tužbu radi utvrđivanja očinstva može podnijeti njegova majka ako ostvaruje roditeljsko staranje, odnosno njegov staratelj, uz saglasnost organa starateljstva.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -23693,6 +23792,61 @@ Found in MH-1197. Addressee: the municipality spending the money of the fees tha
   > sukladno Zakonom o građevinskom zemljištu Federacije Bosne i Hercegovine
 - **Federation of BiH**, Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine, čl. 63 st. 3 (Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm)
   > koriste se za troškove naknade ranijim vlasnicima, za troškove uređenja zemljišta i troškove izrade prostorno-planske dokumentacije
+
+### BIH-2096 · Interim maintenance for an adult child under continued parental care who is able to work or has means: the court may act ex officio (FBiH Porodični zakon čl. 249 st. 1) vs only on the maintenance creditor's proposal (čl. 376 st. 2)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+The mirror case of the finding on čl. 249 st. 2 and čl. 376 st. 1. An adult student whose legal capacity is limited and over whom the parents still exercise parental care is supported because of regular schooling (čl. 216 st. 1), not because of inability to work (st. 2). In the proceeding for maintenance čl. 249 st. 1 allows the court to order an interim measure ex officio; čl. 376 allows that only for minors and the adult child of čl. 216 st. 2, and in all other cases only on the creditor's proposal. Found also by the schedule fbih-pz-249. Doubts: (1) whether the two articles are on the same measure (čl. 373 st. 1 and 2 suggest so); (2) the case is rare: a person under continued parental care is mostly also unable to work; (3) 'može odrediti samo na prijedlog' is read as a prohibition to act without one. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).
+
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 249 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > U postupku za izdržavanje maloljetnog djeteta ili punoljetnog djeteta nad kojim roditelji ostvaruju roditeljsko staranje, sud može po službenoj dužnosti odrediti privremene mjere radi davanja izdržavanja.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 376 st. 2 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > U drugim slučajevima mjere osiguranja radi izdržavanja sud može odrediti samo na prijedlog povjerioca izdržavanja.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 376 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Privremene mjere osiguranja radi izdržavanja maloljetnog djeteta ili punoljetnog djeteta iz stava 2. član 216. ovog Zakona sud će, ako za to postoji potreba, odrediti i provesti po službenoj dužnosti.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 158 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Sud u vanparničnom postupku može odlučiti da roditelji ostvaruju roditeljsko staranje i nakon punoljetstva djeteta kojem je oduzeta ili ograničena poslovna sposobnost
+
+### BIH-2101 · FBiH Porodični zakon čl. 3: 'vanbračna zajednica' is a union of persons who are not in a 'vanbračna zajednica' with someone else, so for a person living with two partners at once the definition fits either union and does not say which
+
+Severity: low · Kind: definition defect · Scope: intra act
+
+A man has for more than three years lived in a community of life with two unmarried women, in two households. If his union with the first is a 'vanbračna zajednica' in the sense of the law, he is in one 'sa drugom osobom', so the second is not; and the other way round. Both answers satisfy čl. 3 and it does not pick one. Maintenance (čl. 230), property (čl. 263) and, through Zakon o nasljeđivanju čl. 9 st. 2, inheritance depend on it. definitions.py does not list the definition ('Vanbračna zajednica, u smislu ovog Zakona, jeste'); it was found by reading. Doubts: (1) a court may hold that two such relations at once are no 'zajednica života' at all, or that the one that reached three years first counts; the text says neither; (2) the inner use may be meant in the ordinary sense, any factual union: then neither qualifies and the definition is determined. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).
+
+- Term: Vanbračna zajednica
+- defined in: Porodični zakon Federacije Bosne i Hercegovine, čl. 3
+- Failure: indeterminate
+- Why: With two unions that each last three years, 'the first is one and the second is not' and 'the second is one and the first is not' both satisfy čl. 3; no rule of the act chooses between them.
+- Reading it rests on: 'Vanbračnoj zajednici sa drugom osobom' inside čl. 3 is taken in the sense čl. 3 itself defines ('u smislu ovog Zakona'). The definition refers to itself through a negation, so there is no least meaning to fall back on: making neither union one fails, because each then meets every condition.
+
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 3 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Vanbračna zajednica, u smislu ovog Zakona, jeste zajednica života žene i muškarca koji nisu u braku ili vanbračnoj zajednici sa drugom osobom, koja traje najmanje tri godine ili kraće ako je u njoj rođeno zajedničko dijete.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 230 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Vanbračni parnter koji ispunjava uvjete iz čl. 3. i 224. ovog Zakona ima pravo na izdržavanje od drugog vanbračnog partnera nakon prestanka vanbračne zajednice.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 263 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Imovina koju su vanbračni partneri stekli radom u vanbračnoj zajednici koja ispunjava uvjete iz člana 3. ovog Zakona smatra se njihovom vanbračnom stečevinom.
+
+### BIH-2102 · Family relations between 28 June and 28 December 2005: the old Porodični zakon ceased to apply when the new one entered into force (FBiH Porodični zakon čl. 387), the new one applies only six months after that (čl. 388)
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+This finding rests on čl. 387, and the correction 41/05 of this law was NOT read: its text was not found (MH-1256), and some copies that cite it print 'Danom početka primjene' in čl. 387. If the correction made that change there never was a gap, and the finding must be rejected. On the text in the corpus: the law was published on 20 June 2005 and entered into force on the eighth day after; from that day the old law no longer applied, while the new one applied only six months later. For a marriage, an adoption or a maintenance claim in the autumn of 2005 neither law gave an answer. Čl. 384 st. 1 has pending first-instance cases finished under the new law, but says nothing of new ones. Doubts: (1) the correction; (2) courts will have applied the old law on, reading čl. 387 with čl. 388; (3) only facts of those six months are affected. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).
+
+- Intended domain: Marriage and legal relations in marriage, relations of parents and children, adoption, guardianship, maintenance in the Federation (čl. 1)
+- declared in: Porodični zakon Federacije Bosne i Hercegovine, čl. 1
+- Situation with no applicable outcome: A couple gives notice of marriage in September 2005: the old law ceased to apply in June 2005, the new one applies from the end of December 2005.
+- Provisions read: Porodični zakon FBiH čl. 1–388 (read whole); Porodični zakon FBiH čl. 384–388 (transitional provisions); not read: the correction 41/05 and the old law (21/79, 44/89, 6/94, 13/94), which are not in the corpus
+- Why not silence or a discretion: The act says it regulates marriage and the other relations and fixes both dates itself; no provision leaves the six months to a body, refers them to another act or keeps the old law for them. Čl. 384 st. 1 covers only cases pending on the day of entry into force.
+
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Ovim Zakonom uređuju se: porodica, brak i pravni odnosi u braku, odnosi roditelja i djece, usvojenje, starateljstvo
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 387 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Danom stupanja na snagu ovog Zakona prestaje primjena Porodičnog zakona
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 388 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Ovaj Zakon stupa na snagu osmog dana od dana objavljivanja u «Službenim novinama Federacije BiH», a počet će se primjenjivati istekom roka od šest mjeseci od dana stupanja na snagu.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 384 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Postupak u predmetima u kojima do dana stupanja na snagu ovog Zakona ne bude donesena prvostepena odluka suda ili organa starateljstva završit će se prema odredbama ovog Zakona.
 
 ## Rejected candidates
 

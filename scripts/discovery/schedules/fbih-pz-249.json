@@ -1,0 +1,176 @@
+{
+ "act_dir": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+ "act": "Porodični zakon Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+ "version": "35/05 with 31/14 and the judgment U-22/16 (32/19) applied here; the correction 41/05 was not read",
+ "id": "fbih-pz-249",
+ "module": "FbihPz249",
+ "title": "FBiH Porodični zakon čl. 249 and 376: interim maintenance ordered ex officio or only on a proposal, by who claims it",
+ "situation": {
+  "name": "InterimMaintenance",
+  "doc": "A claim for maintenance in which an interim measure is considered, by whether the claimant is a minor child, an adult child under continued parental care (čl. 158), or an adult child unable to work without means (čl. 216 st. 2)."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "minor",
+   "kind": "bool",
+   "name": "the claimant is a minor child",
+   "evidence": {
+    "article": "čl. 249 st. 1",
+    "quote": "maloljetnog djeteta"
+   }
+  },
+  {
+   "field": "care",
+   "kind": "bool",
+   "name": "an adult child over whom the parents exercise parental care",
+   "evidence": {
+    "article": "čl. 249 st. 1",
+    "quote": "punoljetnog djeteta nad kojim roditelji ostvaruju roditeljsko staranje"
+   }
+  },
+  {
+   "field": "unable",
+   "kind": "bool",
+   "name": "an adult child of čl. 216 st. 2 (unable to work, without sufficient means)",
+   "evidence": {
+    "article": "čl. 376 st. 1",
+    "quote": "punoljetnog djeteta iz stava 2. član 216. ovog Zakona"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Initiative",
+  "doc": "on whose initiative the court orders the measure",
+  "values": [
+   {
+    "ctor": "exOfficio",
+    "label": "po službenoj dužnosti"
+   },
+   {
+    "ctor": "onProposal",
+    "label": "samo na prijedlog"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every proceeding for maintenance",
+  "evidence": {
+   "article": "čl. 249 st. 2",
+   "quote": "U ostalim parnicama za izdržavanje sud će odrediti privremene mjere radi davanja izdržavanja samo na prijedlog osobe koja traži izdržavanje."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 249 st. 1",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-249-1",
+   "given": [
+    [
+     "minor",
+     true,
+     "maloljetnog djeteta"
+    ]
+   ],
+   "when": [],
+   "out": "exOfficio",
+   "evidence": "U postupku za izdržavanje maloljetnog djeteta ili punoljetnog djeteta nad kojim roditelji ostvaruju roditeljsko staranje, sud može po službenoj dužnosti odrediti privremene mjere radi davanja izdržavanja.",
+   "or": [
+    {
+     "given": [
+      [
+       "care",
+       true,
+       "punoljetnog djeteta nad kojim roditelji ostvaruju roditeljsko staranje"
+      ]
+     ],
+     "when": [],
+     "evidence": "U postupku za izdržavanje maloljetnog djeteta ili punoljetnog djeteta nad kojim roditelji ostvaruju roditeljsko staranje, sud može po službenoj dužnosti odrediti privremene mjere radi davanja izdržavanja."
+    }
+   ]
+  },
+  {
+   "cite": "čl. 249 st. 2",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-249-2",
+   "given": [
+    [
+     "minor",
+     false,
+     "U ostalim parnicama za izdržavanje"
+    ],
+    [
+     "care",
+     false,
+     "U ostalim parnicama za izdržavanje"
+    ]
+   ],
+   "when": [],
+   "out": "onProposal",
+   "evidence": "U ostalim parnicama za izdržavanje sud će odrediti privremene mjere radi davanja izdržavanja samo na prijedlog osobe koja traži izdržavanje."
+  },
+  {
+   "cite": "čl. 376 st. 1",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-376-1",
+   "given": [
+    [
+     "minor",
+     true,
+     "maloljetnog djeteta"
+    ]
+   ],
+   "when": [],
+   "out": "exOfficio",
+   "evidence": "Privremene mjere osiguranja radi izdržavanja maloljetnog djeteta ili punoljetnog djeteta iz stava 2. član 216. ovog Zakona sud će, ako za to postoji potreba, odrediti i provesti po službenoj dužnosti.",
+   "or": [
+    {
+     "given": [
+      [
+       "unable",
+       true,
+       "punoljetnog djeteta iz stava 2. član 216. ovog Zakona"
+      ]
+     ],
+     "when": [],
+     "evidence": "Privremene mjere osiguranja radi izdržavanja maloljetnog djeteta ili punoljetnog djeteta iz stava 2. član 216. ovog Zakona sud će, ako za to postoji potreba, odrediti i provesti po službenoj dužnosti."
+    }
+   ]
+  },
+  {
+   "cite": "čl. 376 st. 2",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-376-2",
+   "given": [
+    [
+     "minor",
+     false,
+     "U drugim slučajevima"
+    ],
+    [
+     "unable",
+     false,
+     "U drugim slučajevima"
+    ]
+   ],
+   "when": [],
+   "out": "onProposal",
+   "evidence": "U drugim slučajevima mjere osiguranja radi izdržavanja sud može odrediti samo na prijedlog povjerioca izdržavanja."
+  }
+ ],
+ "readings": [
+  "'Privremene mjere radi davanja izdržavanja' (čl. 249) and 'privremene mjere osiguranja radi izdržavanja' (čl. 376) are read as the same measure: čl. 373 st. 1 and 2 know one interim measure for maintenance.",
+  "A person who is both a minor and an adult child does not exist; the assignments with both flags add nothing, because every rule treats a minor alike."
+ ],
+ "outside": [
+  {
+   "article": "čl. 276 st. 1",
+   "quote": "sud može, po službenoj dužnosti, rješenjem odrediti privremene mjere radi davanja izdržavanja maloljetnoj djeci",
+   "status": "unsupported",
+   "why": "only minors in marital and parentage disputes, where čl. 249 st. 1 and 376 st. 1 say the same"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

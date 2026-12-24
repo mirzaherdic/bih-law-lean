@@ -1,0 +1,168 @@
+{
+ "act_dir": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+ "act": "Porodični zakon Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+ "version": "35/05 with 31/14 and the judgment U-22/16 (32/19) applied here; the correction 41/05 was not read",
+ "id": "fbih-pz-96",
+ "module": "FbihPz96",
+ "title": "FBiH Porodični zakon čl. 96 st. 1 and 3: the adopter's age and the difference in age to the adoptee",
+ "situation": {
+  "name": "AdopterAge",
+  "doc": "One person who wants to adopt one child, by age, by the difference in age and by whether especially justified reasons (st. 3) exist. Joint adoption (st. 2) and adoption of siblings (st. 4) are left out."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "the adopter's age in years",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 96 st. 1",
+    "quote": "osoba koja je u životnoj dobi od 25 do 45 godina"
+   }
+  },
+  {
+   "field": "diff",
+   "name": "years the adopter is older than the adoptee",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 96 st. 1",
+    "quote": "koja je starija od usvojenika najmanje 18 godina"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "reasons",
+   "kind": "bool",
+   "name": "especially justified reasons exist (st. 3)",
+   "evidence": {
+    "article": "čl. 96 st. 3",
+    "quote": "Ako postoje osobno opravdani razlozi"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Adopter96",
+  "doc": "whether the person may be an adopter by age",
+  "values": [
+   {
+    "ctor": "may",
+    "label": "može biti"
+   },
+   {
+    "ctor": "mayNot",
+    "label": "ne može biti"
+   }
+  ]
+ },
+ "no_domain_why": "st. 1 and 3 say who may adopt; who may not follows from 'samo', so a hole in the grid (under 25) is no gap",
+ "rules": [
+  {
+   "cite": "čl. 96 st. 1",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-96-1",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "age",
+     25
+    ],
+    [
+     "le",
+     "age",
+     45
+    ],
+    [
+     "ge",
+     "diff",
+     18
+    ]
+   ],
+   "out": "may",
+   "evidence": "Usvojilac može biti samo osoba koja je u životnoj dobi od 25 do 45 godina i koja je starija od usvojenika najmanje 18 godina."
+  },
+  {
+   "cite": "čl. 96 st. 1 (a contrario)",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-96-1",
+   "given": [],
+   "when": [
+    [
+     "gt",
+     "age",
+     45
+    ]
+   ],
+   "out": "mayNot",
+   "evidence": "Usvojilac može biti samo osoba koja je u životnoj dobi od 25 do 45 godina i koja je starija od usvojenika najmanje 18 godina.",
+   "contrario": {
+    "of": "may",
+    "words": "samo osoba",
+    "reading": "'može biti samo osoba … od 25 do 45 godina' excludes an older one"
+   },
+   "unless": [
+    {
+     "field": "reasons",
+     "is": true,
+     "cite": "čl. 96 st. 3",
+     "words": "usvojilac može biti i osoba starija od 45 godina",
+     "reading": "st. 3 says that also a person older than 45 may adopt where such reasons exist"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 96 st. 3",
+   "norm": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine#cl-96-3",
+   "given": [
+    [
+     "reasons",
+     true,
+     "Ako postoje osobno opravdani razlozi"
+    ]
+   ],
+   "when": [
+    [
+     "gt",
+     "age",
+     45
+    ]
+   ],
+   "out": "may",
+   "evidence": "Ako postoje osobno opravdani razlozi, usvojilac može biti i osoba starija od 45 godina, ali dobna razlika između usvojioca i usvojenika ne smije biti veća od 45 godina."
+  }
+ ],
+ "readings": [
+  "Age is counted in completed years, 'od 25 do 45' including both ends.",
+  "The least difference of 18 years is not repeated in st. 3. It makes no difference: only a child up to 18 can be adopted (čl. 101, 103), so an adopter over 45 is always more than 18 years older."
+ ],
+ "outside": [
+  {
+   "article": "čl. 96 st. 3",
+   "quote": "dobna razlika između usvojioca i usvojenika ne smije biti veća od 45 godina",
+   "status": "unsupported",
+   "why": "the paragraph has the number 45 twice with different endpoints, which the tool cannot tell apart; the greatest difference is left out of the rule, and it only narrows the permission"
+  },
+  {
+   "article": "čl. 96 st. 2",
+   "quote": "ako samo jedan od njih ispunjava uvjete iz stava 1. ovog člana",
+   "status": "unsupported",
+   "why": "two adopters at once; a condition on either of two persons"
+  },
+  {
+   "article": "čl. 101",
+   "quote": "do 10. godine života",
+   "status": "unsupported",
+   "why": "an ordinal ('10. godine'), which the grid does not read as a count; compared by reading with čl. 103"
+  },
+  {
+   "article": "čl. 103 st. 1",
+   "quote": "do navršene 18. godine života",
+   "status": "unsupported",
+   "why": "an ordinal; compared by reading"
+  }
+ ],
+ "variants": [],
+ "known": []
+}
