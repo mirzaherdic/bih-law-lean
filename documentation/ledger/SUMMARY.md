@@ -12,15 +12,15 @@ Acts: 544 (516 with extracted norms). Techniques: 10. Pairs: 5440.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 9 | 28 | 164 | 128 | 0 | 0 | 0 | 215 | 329 |
-| finite_case | 7 | 28 | 208 | 123 | 1 | 18 | 144 | 15 | 366 |
-| threshold_grid | 10 | 28 | 225 | 90 | 35 | 66 | 83 | 7 | 353 |
-| dead_rule | 11 | 28 | 79 | 254 | 0 | 0 | 15 | 157 | 372 |
-| impossible_duty | 11 | 28 | 80 | 255 | 0 | 0 | 15 | 155 | 374 |
-| definition_defect | 9 | 0 | 101 | 47 | 0 | 0 | 24 | 363 | 157 |
-| gap | 11 | 28 | 81 | 286 | 0 | 0 | 15 | 123 | 406 |
-| temporal_scope | 10 | 28 | 79 | 304 | 0 | 0 | 19 | 104 | 421 |
-| joint_compliance | 9 | 28 | 224 | 124 | 0 | 33 | 126 | 0 | 385 |
+| semantic | 9 | 28 | 163 | 128 | 0 | 0 | 0 | 216 | 328 |
+| finite_case | 7 | 28 | 207 | 123 | 1 | 18 | 144 | 16 | 365 |
+| threshold_grid | 10 | 28 | 224 | 90 | 35 | 66 | 84 | 7 | 352 |
+| dead_rule | 11 | 28 | 79 | 253 | 0 | 0 | 15 | 158 | 371 |
+| impossible_duty | 11 | 28 | 80 | 254 | 0 | 0 | 15 | 156 | 373 |
+| definition_defect | 9 | 0 | 101 | 46 | 0 | 0 | 24 | 364 | 156 |
+| gap | 11 | 28 | 80 | 287 | 0 | 0 | 15 | 123 | 406 |
+| temporal_scope | 10 | 28 | 77 | 306 | 0 | 0 | 19 | 104 | 421 |
+| joint_compliance | 9 | 28 | 223 | 124 | 0 | 33 | 127 | 0 | 384 |
 | amendment_regression | 2 | 0 | 175 | 2 | 0 | 106 | 232 | 27 | 179 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -34,9 +34,9 @@ Acts: 544 (516 with extracted norms). Techniques: 10. Pairs: 5440.
 | education | 10 | 0 | 131 | 269 | 11 | 61 | 117 | 391 | 410 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 85 | 154 | 3 | 20 | 61 | 152 | 264 |
-| internal-affairs | 12 | 0 | 29 | 134 | 15 | 15 | 60 | 35 | 175 |
+| internal-affairs | 12 | 0 | 27 | 136 | 15 | 15 | 60 | 35 | 175 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 21 | 24 | 764 | 287 | 6 | 51 | 248 | 319 | 1096 |
+| other | 21 | 24 | 759 | 285 | 6 | 51 | 250 | 324 | 1089 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 72 | 136 | 0 | 7 | 20 | 45 | 208 |
 | property | 7 | 0 | 96 | 147 | 0 | 19 | 20 | 51 | 250 |
@@ -58,9 +58,9 @@ Acts: 544 (516 with extracted norms). Techniques: 10. Pairs: 5440.
 | canton-unsko-sanski | 0 | 0 | 9 | 107 | 1 | 9 | 23 | 21 | 116 |
 | canton-zapadnohercegovacki | 21 | 0 | 19 | 51 | 2 | 23 | 67 | 117 | 91 |
 | canton-zenicko-dobojski | 0 | 0 | 10 | 34 | 3 | 10 | 30 | 63 | 44 |
-| fbih | 22 | 96 | 459 | 318 | 4 | 38 | 134 | 189 | 895 |
+| fbih | 22 | 96 | 457 | 320 | 4 | 38 | 134 | 189 | 895 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
-| state | 29 | 48 | 467 | 316 | 0 | 29 | 99 | 152 | 860 |
+| state | 29 | 48 | 462 | 314 | 0 | 29 | 101 | 157 | 853 |
 
 ## Acts with recorded analysis
 
@@ -319,6 +319,7 @@ Acts: 544 (516 with extracted norms). Techniques: 10. Pairs: 5440.
 | `fbih/zakon-o-penzijskom-i-invalidskom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine` | partial | not_applicable | limited | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine` | searched | not_applicable | limited | searched | searched | searched | searched | searched | not_applicable | pending |
+| `fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine` | partial | pending | pending | pending | pending | pending | pending | partial | pending | pending |
 | `fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-porezu-na-dohodak` | searched | partial | partial | searched | partial | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-prekrsajima` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | pending |
@@ -512,7 +513,7 @@ Acts: 544 (516 with extracted norms). Techniques: 10. Pairs: 5440.
 | `state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/zakon-o-strancima` | searched | partial | partial | searched | searched | partial | partial | partial | not_applicable | unsupported |
 | `state/zakon-o-upravnom-postupku` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
-| `state/zakon-o-zastiti-tajnih-podataka` | partial | pending | pending | partial | partial | partial | pending | pending | pending | unsupported |
+| `state/zakon-o-zastiti-tajnih-podataka` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | unsupported |
 
 ## Sources
 
@@ -675,9 +676,10 @@ Acts: 544 (516 with extracted norms). Techniques: 10. Pairs: 5440.
 - `documentation/screening/mh-975.json (MH-975)`
 - `documentation/screening/mh-978.json (MH-978)`
 - `documentation/screening/mh-979.json (MH-979)`
+- `documentation/screening/mh-981.json (MH-981)`
 - `documentation/screening/mh-983.json (MH-983)`
 - `documentation/screening/mh-984.json (MH-984)`
 - `documentation/screening/mh-987.json (MH-987)`
 - `documentation/screening/mh-995.json (MH-995)`
 
-Findings named by `searched` entries (new or related): 1111.
+Findings named by `searched` entries (new or related): 1124.

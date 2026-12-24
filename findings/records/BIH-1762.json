@@ -1,0 +1,63 @@
+{
+  "id": "BIH-1762",
+  "title": "Pay withheld from a Tuzlanski kanton police officer suspended only because of an additional security check that ends without a security obstacle: full pay is restored only when the officer is found not responsible for a serious breach of duty or a criminal offence (TK Zakon o policijskim službenicima čl. 123 st. 2), and no provision covers the security check (čl. 122 st. 3, 5)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 7/22 – prečišćeni tekst, 17/23, 10/26",
+      "article": "čl. 122 st. 3",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-policijski-sluzbenici-TK/Zakon%20o%20policijskim%20slu%C5%BEbenicima%20TK%20pre%C4%8Di%C5%A1%C4%87eni%20tekst%207%2022.pdf",
+      "quote": "može odmah biti privremeno suspendiran sa zadataka i dužnosti koje obavlja ili suspendiran iz policijskog organa … ako je protiv policijskog službenika pokrenut postupak dodatne sigurnosne provjere sukladno Zakonu o zaštiti tajnih podataka"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 7/22 – prečišćeni tekst, 17/23, 10/26",
+      "article": "čl. 122 st. 5",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-policijski-sluzbenici-TK/Zakon%20o%20policijskim%20slu%C5%BEbenicima%20TK%20pre%C4%8Di%C5%A1%C4%87eni%20tekst%207%2022.pdf",
+      "quote": "može trajati do okončanja disciplinskog ili kaznenog postupka ili do okončanja dodatne sigurnosne provjere sukladno Zakonu o zaštiti tajnih podataka"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 7/22 – prečišćeni tekst, 17/23, 10/26",
+      "article": "čl. 123 st. 1",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-policijski-sluzbenici-TK/Zakon%20o%20policijskim%20slu%C5%BEbenicima%20TK%20pre%C4%8Di%C5%A1%C4%87eni%20tekst%207%2022.pdf",
+      "quote": "Tijekom suspenzije iz policijskog organa policijski službenik ima pravo na iznos 70% od svoje plaće."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 7/22 – prečišćeni tekst, 17/23, 10/26",
+      "article": "čl. 123 st. 2",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-policijski-sluzbenici-TK/Zakon%20o%20policijskim%20slu%C5%BEbenicima%20TK%20pre%C4%8Di%C5%A1%C4%87eni%20tekst%207%2022.pdf",
+      "quote": "Policijski službenik ima pravo na punu naknadu svoje plaće i druga prava po osnovu rada ako se utvrdi da nije odgovoran za težu povredu službene dužnosti niti za počinjenje kaznenog djela."
+    }
+  ],
+  "defect": {
+    "domain": "the pay of a police officer suspended from the police body: čl. 123 rules it for every suspension of čl. 122, whose st. 3 has the additional security check as a ground of its own",
+    "domain_norm": 1,
+    "situation": "An officer with a permit for classified data is suspended from the police body because an additional security check was started on a suspicion of a security obstacle; there is no criminal or disciplinary procedure. The officer gets 70% of the salary. The check ends, no obstacle is found, the suspension ends. The officer asks for the withheld 30%.",
+    "searched": [
+      "ZPS čl. 122 st. 5 (end of the suspension: nothing on pay)",
+      "ZPS čl. 123 st. 1 (70%, 85%), st. 2 (full pay when not responsible for a serious breach or an offence)",
+      "ZPS čl. 74, 130 st. 1 tač. n (an obstacle is found)",
+      "the Tuzla police pay law 16/22, 7/24, 8/26 (no provision on suspension pay after a security check)",
+      "State law on classified information čl. 45 st. 4 (all rights 'utvrđena Zakonom' after a court procedure), 57 (the additional check: nothing on pay)",
+      "not in corpus/ and not read: a collective agreement for the police of the canton and the bylaws of the ZPS"
+    ],
+    "not_discretion": "Čl. 123 gives the officer rights ('ima pravo') with fixed amounts and a fixed condition. No provision lets the director or the minister choose whether the withheld part is paid after a security check."
+  },
+  "explanation": "Kind `gap`: a candidate only. Found in MH-981. The Tuzla counterpart of BIH-1438 (Kanton 10). Express domain: čl. 122 st. 3 has a pending additional security check as a ground of suspension of its own, and čl. 123 st. 1 cuts the pay to 70% (85% with a family to support) in every suspension from the police body. St. 2 gives the rest back only 'ako se utvrdi' that the officer is not responsible for a serious breach nor for an offence. Situation without a rule: the check was started only on suspicion of a security obstacle (state law čl. 57 st. 1), with no criminal or disciplinary procedure; it ends with no obstacle found. Nobody decides on responsibility, so the condition of st. 2 is never established, and no provision says whether the withheld part is paid. Doubts: (1) st. 2 may be read widely, since an officer against whom nothing was found is all the more not responsible; (2) the silence may mean that the part is lost, which is an outcome and not a gap; (3) suspension in this case is optional ('može'), and suspension from tasks only does not reduce pay.",
+  "found_in": "MH-981",
+  "found_at": "2026-12-24"
+}

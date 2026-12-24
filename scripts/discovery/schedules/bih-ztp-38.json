@@ -1,0 +1,174 @@
+{
+  "act_dir": "state/zakon-o-zastiti-tajnih-podataka",
+  "act": "Zakon o zaštiti tajnih podataka",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 54/05, 12/09",
+  "version": "54/05 with 12/09 applied (corpus/)",
+  "id": "bih-ztp-38",
+  "module": "BihZtp38",
+  "title": "State Zakon o zaštiti tajnih podataka čl. 38 and 43: the kind of security check by level of secrecy",
+  "situation": {
+    "name": "ClearanceRequest",
+    "doc": "A request for a clearance (čl. 38, 43), by the level of secrecy of the data the person is to have access to."
+  },
+  "features": [
+    {
+      "field": "level",
+      "kind": "enum",
+      "type": "SecrecyLevel",
+      "name": "the level of secrecy the clearance is for",
+      "evidence": {
+        "article": "čl. 38",
+        "quote": "Zavisno od karaktera tajnih podataka kojima će određena osoba imati pristup prije izdavanja dozvole, ovlašteni zvaničnik osigurat će provođenje"
+      },
+      "values": [
+        {
+          "ctor": "conf",
+          "label": "POVJERLJIVO",
+          "evidence": {
+            "article": "čl. 38 tač. a",
+            "quote": "osnovne sigurnosne provjere za imenovanje na dužnost ili zasnivanje radnog odnosa u organu i izdavanje dozvole za pristup podacima stepena POVJERLJIVO,"
+          }
+        },
+        {
+          "ctor": "secret",
+          "label": "TAJNO",
+          "evidence": {
+            "article": "čl. 38 tač. b",
+            "quote": "proširene sigurnosne provjere za izdavanje dozvole za pristup podacima stepena TAJNO, i"
+          }
+        },
+        {
+          "ctor": "top",
+          "label": "VRLO TAJNO",
+          "evidence": {
+            "article": "čl. 38 tač. c",
+            "quote": "proširene sigurnosne provjere sa sigurnosnim istraživanjem za izdavanje dozvole za pristup podacima stepena VRLO TAJNO."
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Check",
+    "doc": "the kind of security check that leads to the clearance",
+    "values": [
+      {
+        "ctor": "basic",
+        "label": "osnovne sigurnosne provjere"
+      },
+      {
+        "ctor": "extended",
+        "label": "proširene sigurnosne provjere"
+      },
+      {
+        "ctor": "research",
+        "label": "proširene sigurnosne provjere sa sigurnosnim istraživanjem"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every request for a clearance: the three levels for which čl. 38 knows a clearance",
+    "evidence": {
+      "article": "čl. 38",
+      "quote": "Zavisno od karaktera tajnih podataka kojima će određena osoba imati pristup prije izdavanja dozvole, ovlašteni zvaničnik osigurat će provođenje"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 38 tač. a",
+      "norm": "state/zakon-o-zastiti-tajnih-podataka#cl-38-ta",
+      "given": [
+        [
+          "level",
+          "conf",
+          "stepena POVJERLJIVO"
+        ]
+      ],
+      "when": [],
+      "out": "basic",
+      "evidence": "osnovne sigurnosne provjere za imenovanje na dužnost ili zasnivanje radnog odnosa u organu i izdavanje dozvole za pristup podacima stepena POVJERLJIVO,"
+    },
+    {
+      "cite": "čl. 38 tač. b",
+      "norm": "state/zakon-o-zastiti-tajnih-podataka#cl-38-tb",
+      "given": [
+        [
+          "level",
+          "secret",
+          "stepena TAJNO"
+        ]
+      ],
+      "when": [],
+      "out": "extended",
+      "evidence": "proširene sigurnosne provjere za izdavanje dozvole za pristup podacima stepena TAJNO, i"
+    },
+    {
+      "cite": "čl. 38 tač. c",
+      "norm": "state/zakon-o-zastiti-tajnih-podataka#cl-38-tc",
+      "given": [
+        [
+          "level",
+          "top",
+          "stepena VRLO TAJNO"
+        ]
+      ],
+      "when": [],
+      "out": "research",
+      "evidence": "proširene sigurnosne provjere sa sigurnosnim istraživanjem za izdavanje dozvole za pristup podacima stepena VRLO TAJNO."
+    },
+    {
+      "cite": "čl. 43 tač. a",
+      "norm": "state/zakon-o-zastiti-tajnih-podataka#cl-43-ta",
+      "given": [
+        [
+          "level",
+          "conf",
+          "stepena POVJERLJIVO"
+        ]
+      ],
+      "when": [],
+      "out": "basic",
+      "evidence": "osnovne sigurnosne provjere, ako nisu utvrđene sigurnosne smetnje, izdaju dozvolu za pristup tajnim podacima stepena POVJERLJIVO,"
+    },
+    {
+      "cite": "čl. 43 tač. b",
+      "norm": "state/zakon-o-zastiti-tajnih-podataka#cl-43-tb",
+      "given": [
+        [
+          "level",
+          "secret",
+          "stepena TAJNO"
+        ]
+      ],
+      "when": [],
+      "out": "extended",
+      "evidence": "proširene sigurnosne provjere, ako nisu utvrđene sigurnosne smetnje, izdaju dozvolu za pristup tajnim podacima stepena TAJNO,"
+    },
+    {
+      "cite": "čl. 43 tač. c",
+      "norm": "state/zakon-o-zastiti-tajnih-podataka#cl-43-tc",
+      "given": [
+        [
+          "level",
+          "top",
+          "stepena VRLO TAJNO"
+        ]
+      ],
+      "when": [],
+      "out": "research",
+      "evidence": "proširene sigurnosne provjere sa sigurnosnim istraživanjem, ako nisu utvrđene sigurnosne smetnje, izdaju dozvolu za pristup tajnim podacima stepena VRLO TAJNO."
+    }
+  ],
+  "readings": [
+    "One clearance rests on one kind of check, so two different kinds for one level clash.",
+    "Čl. 43 is read as saying which check the clearance of each level follows: the authority issues it 'nakon provedene' check of that kind.",
+    "INTERNO is left out: čl. 34 st. 1 and 38 know no clearance for it."
+  ],
+  "outside": [],
+  "known": []
+}

@@ -1,0 +1,76 @@
+{
+  "id": "BIH-1754",
+  "title": "Police officer of Tuzlanski kanton holding data with a secrecy marking: the minister may release the officer from the duty of secrecy 'iz valjanog razloga' (TK Zakon o policijskim službenicima čl. 43 st. 4) vs the officer must keep them secret until the marking is removed, also after leaving the service (state Zakon o zaštiti tajnih podataka čl. 11 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 7/22 – prečišćeni tekst, 17/23, 10/26",
+      "article": "čl. 43 st. 4",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-policijski-sluzbenici-TK/Zakon%20o%20policijskim%20slu%C5%BEbenicima%20TK%20pre%C4%8Di%C5%A1%C4%87eni%20tekst%207%2022.pdf",
+      "quote": "Ministar može, iz valjanog razloga ili po zahtjevu ovlaštenog organa, osloboditi sadašnjeg ili bivšeg policijskog službenika obveze čuvanja tajnosti podataka."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti tajnih podataka",
+      "gazette": "Službeni glasnik BiH 54/05, 12/09",
+      "article": "čl. 11 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+      "quote": "imaju obavezu čuvati tajnim podatke sve do skidanja oznake tajnosti s njih bez obzira na to kako su do njih došli, a to važi i nakon isteka njihovog mandata, prestanka radnog odnosa, odnosno prestanka obavljanja dužnosti"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 7/22 – prečišćeni tekst, 17/23, 10/26",
+      "article": "čl. 43 st. 1",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-policijski-sluzbenici-TK/Zakon%20o%20policijskim%20slu%C5%BEbenicima%20TK%20pre%C4%8Di%C5%A1%C4%87eni%20tekst%207%2022.pdf",
+      "quote": "Policijski službenik će čuvati kao tajne sve povjerljive podatke i materijale do kojih dođe"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti tajnih podataka",
+      "gazette": "Službeni glasnik BiH 54/05, 12/09",
+      "article": "čl. 25 st. 1 tač. d",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+      "quote": "ukidanjem tajnosti od strane ovlaštene osobe"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti tajnih podataka",
+      "gazette": "Službeni glasnik BiH 54/05, 12/09",
+      "article": "čl. 22 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+      "quote": "Ovlaštena osoba dužna je ukinuti tajnost podatka kada se za to steknu uslovi određeni Zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti tajnih podataka",
+      "gazette": "Službeni glasnik BiH 54/05, 12/09",
+      "article": "čl. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+      "quote": "dužni su ih se pridržavati državni i entitetski organi, vršioci javnih dužnosti, organi lokalne uprave, organi uprave na svim drugim nivoima vlasti"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti tajnih podataka",
+      "gazette": "Službeni glasnik BiH 54/05, 12/09",
+      "article": "čl. 87 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+      "quote": "Do usaglašavanja zakona iz stava (1) ovog člana trenutno važeći propisi primjenjivat će se uporedo sa Zakonom, a u slučaju različitih rješenja, primjenjivat će se odredbe ovoga zakona."
+    }
+  ],
+  "explanation": "Found in MH-981. Addressee: a present or former police officer with lawful access to classified data. Situation: the data were marked by another body, for instance a state agency that shared them with the canton's police; the marking stands; the minister, for a good reason, releases the officer from secrecy. Under čl. 43 st. 4 of the cantonal law the officer is then free of the duty. Under čl. 11 st. 1 of the state law, which binds 'organi uprave na svim drugim nivoima vlasti' and their employees (čl. 2), the officer must keep the data secret 'sve do skidanja oznake tajnosti', and the marking ends only as čl. 22 and 25 say, by an act of the authorised person. The cantonal provision has no 'u skladu sa zakonom', unlike those of Kanton Sarajevo (čl. 43 st. 3), Bosansko-podrinjski (čl. 45 st. 3) and Posavski kanton (čl. 49 st. 3). Priority: different legal orders. The state law's čl. 87 st. 2 prefers its own rules over 'trenutno važeći propisi', that is the regulations in force in 2005; the cantonal law was passed later and is not reached in terms, though the clause shows the claim to precedence. Doubts: (1) the duty released may be only the officer's own under the cantonal law, leaving the state duty as it is; the text releases from 'the duty' of keeping the data without that limit; (2) a minister who marked the data as head of the body (čl. 13 st. 2 tač. o) may lift the marking, and then both laws agree, so the conflict is limited to data marked by others or whose marking was not lifted; (3) a 'valjan razlog' could be read as present only when the marking has been removed, which would leave the power with nothing to do.",
+  "found_in": "MH-981",
+  "found_at": "2026-12-24"
+}

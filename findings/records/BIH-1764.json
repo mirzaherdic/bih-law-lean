@@ -1,0 +1,76 @@
+{
+  "id": "BIH-1764",
+  "title": "Document with a valid secrecy marking held by a state institution: the institution may publish it despite the exception when the public interest justifies it (state Zakon o slobodi pristupa informacijama čl. 20 st. 1, with čl. 19 st. 4 tač. a) vs officials and employees must keep it secret until the marking is removed (state Zakon o zaštiti tajnih podataka čl. 11 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 20 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Institucija BiH može objaviti traženu informaciju, bez obzira na utvrđeni izuzetak propisan ovim zakonom, ako je to opravdano javnim interesom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti tajnih podataka",
+      "gazette": "Službeni glasnik BiH 54/05, 12/09",
+      "article": "čl. 11 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+      "quote": "imaju obavezu čuvati tajnim podatke sve do skidanja oznake tajnosti s njih bez obzira na to kako su do njih došli, a to važi i nakon isteka njihovog mandata, prestanka radnog odnosa, odnosno prestanka obavljanja dužnosti"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 19 st. 4 tač. a",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "nacionalne sigurnosti i međunarodnih odnosa ako informacija nosi oznaku tajnosti, u skladu sa zakonom ili općim aktom donesenim na osnovu zakona kojim se propisuje tajnost podataka"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Odredbe ovog zakona ne primjenjuju se na informacije za koje postoji obaveza čuvanja tajnosti, u skladu s posebnim propisima kojima se uređuje oblast tajnih podataka."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 28 st. 8",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Za informacije iz člana 19. stav (4) tačka a) ovog zakona Žalbeno vijeće može zatražiti mišljenje od Ministarstva sigurnosti Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti tajnih podataka",
+      "gazette": "Službeni glasnik BiH 54/05, 12/09",
+      "article": "čl. 22 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+      "quote": "Ovlaštena osoba dužna je ukinuti tajnost podatka kada se za to steknu uslovi određeni Zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti tajnih podataka",
+      "gazette": "Službeni glasnik BiH 54/05, 12/09",
+      "article": "čl. 25 st. 1 tač. d",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs",
+      "quote": "ukidanjem tajnosti od strane ovlaštene osobe"
+    }
+  ],
+  "explanation": "Found in MH-981. Addressee: the state institution that holds the document, and its officials. Situation: a document marked by another body shows an abuse of public funds; the marking stands; the holder finds that the public interest prevails. Čl. 19 st. 4 tač. a makes the secrecy marking one of the exceptions of the act, and čl. 20 st. 1 lets the institution publish 'bez obzira na utvrđeni izuzetak propisan ovim zakonom'. The law on classified information binds everybody with access to keep the data secret 'sve do skidanja oznake tajnosti' (čl. 11 st. 1), and the marking ends only by the ways of čl. 22 and 25, with no public interest test for the holder. Priority: same rank; the freedom of information law is later (2023), the other special (2005, 2009). Doubts: (1) the main one: čl. 2 st. 2 takes information that must be kept secret under the special regulations out of the act, and if it governs, čl. 20 never reaches such a document and the pair is settled by an express clause; but čl. 19 st. 4 tač. a and čl. 28 st. 8 then have nothing to apply to (the same inconsistency is recorded as a candidate of its own within the act); (2) lex specialis would decide for the law on classified information; (3) an institution that marked the document itself may lift the marking first, and then there is no conflict.",
+  "found_in": "MH-981",
+  "found_at": "2026-12-24"
+}

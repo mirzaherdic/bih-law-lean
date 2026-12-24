@@ -1,0 +1,367 @@
+{
+ "issue": "MH-981",
+ "kind": "sweep",
+ "title": "The state law on the protection of classified information (54/05, 12/09) within itself, against other state laws and against the police laws of the Federation and of nine cantons (Kanton 10: MH-900)",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "state/zakon-o-zastiti-tajnih-podataka",
+   "fingerprint": "fde2ba187c5cfe08b23b86079f2fb98f344558054e302a27cbf6bac7c5b6d8c8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+   "fingerprint": "7d505f2aeb9a5a8031580c8c4739aac89734a510ac5cb4314d6dc5c620d8afa1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+   "fingerprint": "fbfdb943244fb86374cd45c62932951a754d0dbebb5ea6b3b6b9219aa9b2ea49",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+   "fingerprint": "96468a565e10ed4fcc0089dc739a24ccdc818942aae3bda14efdd1e469c998b0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+   "fingerprint": "a797c8de8ee1a917048843e627448f72668f817aeb4daf14a586671f58153e3d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+   "fingerprint": "cbcd8d11cf764b9af54b7c8b786baa58f923e56138a77e07ff0c07970cf0ff9b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+   "fingerprint": "6419b2ffea2c850e50c8523633fc578107c1e587e067a564219430c1132e2728",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+   "fingerprint": "305f1c584510b2a3af01988799d09253963fc23e02168ab2b5aff330a60dec12",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+   "fingerprint": "a139613a6a154e133bdb69d0713ccc73fa23e87eecddf4bc7e0458854a92cce8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+   "fingerprint": "ea06ce528afaedbe08218113fb6b1f213bc5f16389c55e405740681b8b74c428",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine",
+   "fingerprint": "bd1cf1f60d2fc51d0e87bed16950a0b905b7ecadb7ab11d8755ebd80a7183562",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "State law čl. 1–88 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-981-classified-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-zastiti-tajnih-podataka"
+    ],
+    "note": "Every article read, scope and transitional ones first, within the act and against the provisions on classified information of the state laws on freedom of information, aliens, asylum, the border police, procurement, ministries, money laundering, the central bank and administrative procedure, found by search. Border control has none. The two candidates with the freedom of information law (which has no extracted norms, so it is not among the acts here) come from čl. 2, 3, 5, 19, 20, 23–28 and 32 of that law. MH-900 replaced for this act.",
+    "findings": [
+     "BIH-1763",
+     "BIH-1764"
+    ],
+    "related": [
+     "BIH-1425"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-900"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "USK, ZDK, SBK, HNK, ZHK ZPS čl. 37, 68, 92, 122",
+     "TK ZPS čl. 43, 70, 74, 98, 122, 123, 130",
+     "KS ZPS čl. 43, 77, 118",
+     "BPK ZPS čl. 45, 54, 75",
+     "Posavina ZPS čl. 49, 65, 77",
+     "FBiH ZPS čl. 37, 68",
+     "State law čl. 2, 11, 13, 22, 25, 30–32, 45, 57, 61, 87"
+    ],
+    "evidence": [
+     "documentation/leads/mh-981-classified-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-zastiti-tajnih-podataka",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+     "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine"
+    ],
+    "note": "The police laws read only in their provisions on security checks, secrecy and the consequences of an obstacle; the interior laws of the same bodies by search (all refer to the state law or agree). The rest of each police law was searched in its own canton's issues and is not searched again.",
+    "findings": [
+     "BIH-1753",
+     "BIH-1754",
+     "BIH-1755",
+     "BIH-1756",
+     "BIH-1757",
+     "BIH-1758",
+     "BIH-1759",
+     "BIH-1760",
+     "BIH-1761"
+    ],
+    "related": [
+     "BIH-1425"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "State law čl. 38, 43"
+    ],
+    "evidence": [
+     "documentation/leads/mh-981-classified-information.md",
+     "scripts/discovery/schedules/bih-ztp-38.json",
+     "BihLaw/Discovery/BihZtp38.lean"
+    ],
+    "acts": [
+     "state/zakon-o-zastiti-tajnih-podataka"
+    ],
+    "note": "The kind of check by level of secrecy, stated twice: fresh Lean search, no overlap, no gap.",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only bih-ztp-38"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "State law čl. 13–15, 19, 20, 30, 34–36, 53, 58, 78, 79"
+    ],
+    "evidence": [
+     "documentation/leads/mh-981-classified-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-zastiti-tajnih-podataka"
+    ],
+    "note": "Lists of persons, levels, periods or offences where each case has one outcome in one provision; read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "State law čl. 15b, 15d, 21, 31, 45, 53, 58, 59, 78, 79, 87"
+    ],
+    "evidence": [
+     "documentation/leads/mh-981-classified-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-zastiti-tajnih-podataka"
+    ],
+    "note": "Single constant limits, time limits and fine ranges, each named by one provision; no bands of one measure to compare."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "State law čl. 1–88 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-981-classified-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-zastiti-tajnih-podataka"
+    ],
+    "note": "Every joined condition and in-text reference read; čl. 79 tač. g and i can be met. Wrong references are mechanical.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "State law čl. 1–88 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-981-classified-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-zastiti-tajnih-podataka"
+    ],
+    "note": "Every duty and time limit read; each can be met, also čl. 55 st. 2, 3 with 36 st. 5.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "State law čl. 4, 8 and the other definitions of the act"
+    ],
+    "evidence": [
+     "documentation/leads/mh-981-classified-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-zastiti-tajnih-podataka"
+    ],
+    "note": "definitions.py: 14 definitions, two circles (čl. 4 tač. f names itself; tač. l and m name each other): harmless mentions. By hand: čl. 8 gives 'tajni podatak' a second meaning, which the tool did not list.",
+    "findings": [
+     "BIH-1752"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-zastiti-tajnih-podataka"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "TK ZPS čl. 122, 123"
+    ],
+    "evidence": [
+     "documentation/leads/mh-981-classified-information.md"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona"
+    ],
+    "note": "The three grounds of suspension against the rule on pay afterwards; as BIH-1438 for Kanton 10.",
+    "findings": [
+     "BIH-1762"
+    ],
+    "related": [
+     "BIH-1438"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "State law čl. 1, 2, 5–7, 30–32, 34, 38, 43, 61"
+    ],
+    "evidence": [
+     "documentation/leads/mh-981-classified-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-zastiti-tajnih-podataka"
+    ],
+    "note": "Express domains (the persons, the levels, the persons with an obstacle) against the rules on them; INTERNO needs no clearance by čl. 6, 7 and 34."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "State law čl. 80–88 and the transitional rules of 12/09",
+     "The adoption years of the police laws compared"
+    ],
+    "evidence": [
+     "documentation/leads/mh-981-classified-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-zastiti-tajnih-podataka",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+     "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine"
+    ],
+    "note": "The act governs together with every compared law. Čl. 87 st. 2 prefers the act over the regulations in force in 2005: it settles the pairs with FBiH ZPS (27/05); the cantonal laws of the candidates are of 2006 and 2007, and the explanation of each says what remains open."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "State law čl. 1–88 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-981-classified-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-zastiti-tajnih-podataka"
+    ],
+    "note": "No several duties on the parts of one whole."
+   }
+  ]
+ }
+}

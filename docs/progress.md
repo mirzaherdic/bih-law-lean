@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-981 · State law on classified information (54/05, 12/09) read whole and compared with other state laws and the FBiH and nine cantonal police laws: 13 candidates (BIH-1752 to 1764); schedule bih-ztp-38 clean; follow-ups MH-1275 to MH-1278
 - 2026-12-24 · MH-998 · Kanton Sarajevo research law: BIH-1336 and BIH-1338 rejected (Lean: the conditions are cumulative; the minister can hold a competition); BIH-1337 and BIH-1339 stay candidates with their groups, the open question named; rulebook 22/22 is the one on the Register, its ingestion filed
 - 2026-12-24 · MH-982 · Kanton Sarajevo pay batch: BIH-1283 (severance at exactly 15 years, 25/06 čl. 92 st. 2 and 3) proved for the law alone, with a theorem that the police collective agreement 13/26 removes the clash while it applies; BIH-1280, 1281, 1282 rejected, because U-25/17 and U-30/11, read in full, leave coefficients and the seniority percentage to the canton (corpus/notes/fbih.md says what still binds)
 - 2026-12-24 · MH-997 · Kanton Sarajevo textbook and student organisation laws: BIH-1331, 1332, 1333, 1334 proved once (each on a named reading); BIH-1330 rejected as settled for the later school law, BIH-1335 rejected (no collision)

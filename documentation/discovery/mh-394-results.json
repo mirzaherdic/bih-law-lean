@@ -386,6 +386,40 @@
       "known": []
     },
     {
+      "id": "bih-ztp-38",
+      "title": "State Zakon o zaštiti tajnih podataka čl. 38 and 43: the kind of security check by level of secrecy",
+      "module": "BihLaw.Discovery.BihZtp38",
+      "rules": 6,
+      "features": [
+        {
+          "field": "level",
+          "kind": "enum",
+          "values": [
+            "conf",
+            "secret",
+            "top"
+          ],
+          "article": "čl. 38"
+        }
+      ],
+      "assignments": 3,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bpk-zoo-28",
       "title": "BPK Goražde Zakon o osnovnom odgoju i obrazovanju čl. 28 st. 3–4: how many working days teaching lasts, by grade",
       "module": "BihLaw.Discovery.BpkZoo28",
