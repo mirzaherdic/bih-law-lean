@@ -1,7 +1,7 @@
 {
   "id": "BIH-1732",
   "title": "Copy of a travel document: may be asked for only in citizenship proceedings or where a law expressly prescribes it (state Zakon o putnim ispravama čl. 2 st. 3) vs required by the FBiH rulebook on tax identification numbers (čl. 41 st. 3)",
-  "kind": "permission_conflict",
+  "kind": "duty_conflict",
   "scope": "entity_vs_state",
   "status": "candidate",
   "severity": "low",
@@ -25,7 +25,11 @@
       "quote": "Nerezidento fizičko lice iz stava (1) ovog člana dostavlja nadležnoj organizacionoj jedinici Porezne uprave Obrazac EB – 506 i kopija putne isprave."
     }
   ],
-  "explanation": "A citizen of BiH who lives in Austria and is not a tax resident has a bank account in the Federation. The rulebook makes that person deliver a copy of the travel document to the Tax Administration. The state law allows such a copy to be asked for only in citizenship proceedings or where a law expressly prescribes it, and čl. 25b st. 1 tač. 3 fines whoever asks a citizen for a copy otherwise. A rulebook is not a law. The same rulebook asks for the copy also in čl. 16 st. 5 tač. b. Compare BIH-1699 (identity cards). Doubts: (1) most non-residents are foreigners with foreign passports, to whom the state law does not apply; the clash is confined to citizens of BiH living abroad; (2) only the rulebook was read as the source of the duty; a law that expressly prescribes the copy would remove the clash. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
+  "explanation": "Formalized and proved in MH-1269 (BihLaw.Findings.Bih1732.conflict : GenuineConflict); awaits the cross-check. A citizen of BiH who lives in Austria, has no other passport and has a bank account in the Federation, without taxable income there, must by the rulebook deliver a copy of the travel document to the Tax Administration. The state law allows such a copy to be asked for only in citizenship proceedings or where a law expressly prescribes it, and čl. 25b st. 1 tač. 3 fines whoever asks a citizen for a copy otherwise. A rulebook is not a law. Two legal orders and no clause between them, so nothing settles the pair. The kind was changed from permission_conflict: both norms bind the Tax Administration, as in the parallel BIH-1699 (identity cards), whose reading is followed. Search for a law that prescribes the copy: every state and FBiH law in the corpus was searched for a copy of a travel, identification or personal document, and every FBiH law for travel documents. The FBiH Zakon o Poreznoj upravi lets the Administration ask for documents (čl. 7, 8, 14) and leaves the application form to a bylaw (čl. 16 st. 2), but names no travel document; the rulebook rests on its general clause (čl. 95 st. 1); the laws on income and profit tax name none. The state law on money laundering (čl. 15 st. 14) has obliged entities copy their clients' documents, here the bank and not the Administration. The FBiH law on foreign exchange, which the rulebook mentions, is not in the corpus and was not read. Limits: a foreigner is outside the state rule (apart_for_foreigner), and a citizen who also holds a foreign travel document can give a copy of that (apart_with_foreign_document). The same rulebook asks for the copy also in čl. 16 st. 5 tač. b, for non-residents with a residence in BiH; not modelled. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md); formalized in MH-1269.",
   "found_in": "MH-971",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1732",
+    "theorem": "BihLaw.Findings.Bih1732.conflict"
+  }
 }

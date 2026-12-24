@@ -3,7 +3,7 @@
   "title": "Proof of citizenship with an application for a travel document: the applicant shows it (state Zakon o putnim ispravama čl. 19 st. 1) vs the body obtains data from official records ex officio (state Zakon o upravnom postupku čl. 127 st. 3)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "Službena osoba koja vodi postupak obavezna je pribaviti po službenoj dužnosti podatke o činjenicama o kojima službenu evidenciju vodi organ nadležan za rješavanje. Na isti način postupit će službena osoba u pogledu činjenica o kojima službenu evidenciju vodi drugi organ, odnosno preduzeće (društvo), ustanova ili druga pravna osoba."
     }
   ],
-  "explanation": "An applicant for a passport does not bring the certificate of citizenship. Citizenship is recorded in the registers of births, an official record. The travel documents law makes the applicant show the proof and has the application refused without it; the procedure law makes the official obtain the data. The special law is the earlier one (4/97), the general law the later one (29/02), so the priority rules point apart. In the Federation, Zakon o matičnim knjigama čl. 6 st. 3 repeats the ex officio duty for register data (compare BIH-1701). Doubts: (1) both can be met if the applicant shows the proof and the official also checks the record, so the clash lies in whether the applicant can be refused for not showing it; (2) the special earlier rule is commonly held to survive; (3) the last sentence of čl. 19 st. 1 foresees electronic checks of the data. The unique number law čl. 10 st. 3 and 6 puts the same burden on parents of a child born abroad. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
+  "explanation": "Rejected in MH-1269 (see rejected_reason). The case considered: an applicant for a passport before a body of BiH does not bring the certificate of citizenship. The travel documents law makes the applicant show the proof and has the application refused without it; the procedure law makes the official obtain data from official records. If the ex officio duty only asks the body to obtain the data, whatever it asks of the applicant besides, there is no collision at all. In practice the body checks citizenship electronically in the registers (last sentence of čl. 19 st. 1 and the instruction on electronic checks, čl. 2 and 3). 93/09 and 41/13 do not change ZUP čl. 127; the amending laws 12/04, 88/07 and 53/16 were not read on this point. Entity bodies apply their own procedure and registers laws, a pair across legal orders that this finding does not decide. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md); formalized in MH-1269.",
   "found_in": "MH-971",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1729",
+    "theorem": "BihLaw.Findings.Bih1729.not_genuine"
+  },
+  "rejected_reason": "Settled for the travel documents law, proved in Lean (MH-1269): BihLaw.Findings.Bih1729.not_genuine (settled). Three rules point one way. Express: ZUP čl. 3 has the provisions of a special procedure prescribed by law applied, and the ZUP only to questions that law leaves open; čl. 19 st. 1 regulates who proves citizenship. Specialis: one kind of application against every administrative matter. Posterior: 33/08 čl. 13 replaced čl. 19 st. 1 as a whole (in force 30 April 2008), after the ZUP (in force 20 October 2002); the candidate had counted the law from 4/97. The result does not need the dates (not_genuine_any_date, with čl. 3 as an exception). BIH-1701 differs: there the ex officio duty stands in the registers law, which is later than the special law and has no clause like ZUP čl. 3. The rejection rests on ZUP čl. 127 st. 3 not being one of the principles that čl. 2 protects against special laws: those are the 'osnovna načela' of part one, chapter I, and čl. 128 st. 2 itself has the party offer proof. The last sentence of that paragraph (no proof is asked of the party that the body obtains faster and more easily) is a general rule too and gives way in the same manner. Were it one, the pair would stay open (conflict_if_principle)."
 }

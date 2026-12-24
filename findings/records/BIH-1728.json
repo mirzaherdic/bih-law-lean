@@ -3,7 +3,7 @@
   "title": "Incomplete application for a travel document: refused (state Zakon o putnim ispravama čl. 21 st. 1 tač. 1) vs may not be rejected for that alone, a time limit for correction is set (state Zakon o upravnom postupku čl. 60 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -25,7 +25,12 @@
       "quote": "Ako podnesak sadrži koji formalni nedostatak koji sprečava postupanje po podnesku, ili je podnesak nerazumljiv ili nepotpun, ne može se samo zbog toga odbaciti. Organ koji je primio takav podnesak dužan je učiniti one radnje koje će osigurati da se nedostaci otklone i odredit će podnosiocu rok u kome je dužan to učiniti."
     }
   ],
-  "explanation": "A person applies for a passport and does not enclose the proof of payment. The travel documents law says the application 'odbiće se' in that case; the procedure law says the body must first set a time limit for correction. The travel documents law is the special and older law (4/97), the procedure law the general and later one (29/02), so specialis and posterior point apart. čl. 2 of the procedure law allows a special law to differ only exceptionally. Doubts: (1) 'odbiti' is a refusal on the merits and 'odbaciti' a rejection on formal grounds, and both can be met if the body sets the time limit first and refuses only after it has passed; the travel documents law mentions no such step; (2) the special earlier rule is commonly held to survive a later general one; (3) passports are issued by cantonal and entity bodies, which may apply the entity procedure law; the FBiH law (čl. 67) has the same rule. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
+  "explanation": "Rejected in MH-1269 (see rejected_reason). The case considered: a person applies to a body of BiH for a passport and does not enclose the proof of payment. The travel documents law says the application 'odbiće se'; the procedure law says the body must first set a time limit for correction. The state procedure law binds the bodies of BiH only (čl. 1 st. 1); entity bodies apply their own. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md); formalized in MH-1269.",
   "found_in": "MH-971",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1728",
+    "theorem": "BihLaw.Findings.Bih1728.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1269): BihLaw.Findings.Bih1728.not_genuine (no_collision). Čl. 21 st. 1 tač. 1 says what happens when the applicant does not supply the documents ('ako podnosilac ne dostavi'), not that the body must refuse before asking for them, and it says nothing of correction. What the special law leaves open the ZUP governs (čl. 3), so the body sets the term of ZUP čl. 60 st. 1 and refuses when the documents still do not come: both are honoured. Čl. 60 st. 1 forbids to dismiss ('odbaciti') merely for the defect and does not forbid the later refusal. The other readings give no finding either: were čl. 21 to mean refusal at once, it would itself regulate the incomplete application, and ZUP čl. 3 leaves such a question to the special law (not_genuine_if_at_once); for the outcome after the term, ZUP čl. 60 st. 2 (counts as not filed) gives way to the refusal of čl. 21 for the same reason (not_genuine_outcome)."
 }

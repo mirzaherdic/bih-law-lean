@@ -2,7 +2,7 @@
   "id": "BIH-1726",
   "title": "Form and content of the travel certificate (putni list): prescribed by the Ministry of Civil Affairs (state Zakon o putnim ispravama čl. 12 st. 2) vs by the Ministry of Foreign Affairs (čl. 12 st. 4)",
   "kind": "duty_conflict",
-  "scope": "intra_act",
+  "scope": "amendment",
   "status": "candidate",
   "severity": "low",
   "norms": [
@@ -25,7 +25,11 @@
       "quote": "Oblik i sadržaj putnog lista će propisati Ministarstvo inostranih poslova Bosne i Hercegovine."
     }
   ],
-  "explanation": "The form of the travel certificate for citizens abroad has to be prescribed or changed. st. 2 gives this to the Ministry of Civil Affairs, st. 4 in the same words to the Ministry of Foreign Affairs. One form has one author; an act of one ministry leaves the other's duty unmet, and two acts may differ. The scope is the same and the act is one, so no priority rule decides. Doubts: (1) the Ministries can agree on the same text, which would meet both paragraphs in substance; (2) one of the paragraphs may be a remainder of an amendment. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
+  "explanation": "Formalized and proved in MH-1269 (BihLaw.Findings.Bih1726.conflict : GenuineConflict); awaits the cross-check. The form of the travel certificate for citizens abroad has to be prescribed or changed. St. 2 gives this to the Ministry of Civil Affairs, st. 4 in the same words to the Ministry of Foreign Affairs. One form has one author, so an act of either ministry leaves the other paragraph unmet. The cause is 47/04 čl. 6, which wrote st. 2 in place of a sentence on another matter and left the last paragraph standing. Same scope, one act, no clause: no priority rule decides. Practice follows st. 2: the Ministry of Civil Affairs issued the rulebook on the form and content of the certificate (Službeni glasnik BiH 55/09, 9/15). Decision on the doubt: an act both ministries adopt together would meet both paragraphs only if each were read as leaving room for a joint act (apart_if_joint); neither gives a joint power. Čl. 16 st. 2, which gives the foreign ministry the application form for the certificate, concerns another form. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md); formalized in MH-1269.",
   "found_in": "MH-971",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1726",
+    "theorem": "BihLaw.Findings.Bih1726.conflict"
+  }
 }
