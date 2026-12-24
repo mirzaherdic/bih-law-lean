@@ -32,6 +32,10 @@ How čl. 113 st. 2 and 4 bear on a pair is decided in `docs/method/conflicts.md`
 | BIH-1783 | ZP čl. 107 tač. 1: reopening to the detriment of the accused | dead_rule |
 | BIH-1784 | ZP čl. 66 tač. 1 with 55 st. 6 vs čl. 55 st. 1 tač. 12, 58 st. 1 | permission_conflict |
 
+**Is a ban on running programmes an additional kind of measure (ZP čl. 28 st. 3)?** Decided in MH-1283 for BIH-1765, 1766, 1771, 1772 and 1773: no. It is the
+listed ban on an activity (čl. 28 st. 2 tač. 2) or a restriction on it (čl. 32 st. 4), and a longer duration makes no new kind. The reasons, the readings not taken
+and the shared Lean model are in `BihLaw/Findings/Bih1765.lean`.
+
 ## Read and dropped: other acts
 
 - **Bans within six months:** adult education in Kanton 10 (čl. 39), HNK (čl. 57 st. 3) and Posavina (čl. 55 st. 3); the health and pharmacy
