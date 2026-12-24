@@ -26,6 +26,8 @@ namespace BihLaw.Findings.Bih1334
 structure Student where
   /-- The body is a student representative body set up under the institution's statute (framework čl. 36 st. 2). -/
   statutoryBody : Bool
+  /-- The institution is a theological faculty, school or academy (framework čl. 65). -/
+  theological : Bool
   /-- The body is one of a student organisation of the KS law (čl. 13). -/
   studentOrganisation : Bool
   /-- The membership fee is paid (KS čl. 9 st. 3). -/
@@ -51,13 +53,20 @@ inductive Reading where
 /-- Framework čl. 36 st. 2: 'Studenti imaju sljedeća prava, koja mogu biti dodatno razrađena u statutu ustanove: … učestvovati na
 izborima za studentska mjesta u studentskim predstavničkim i drugim tijelima ustanovljenim u skladu sa statutom ustanove'.
 
-Conditions encoded: a student (every situation), a body set up under the statute. Allowed: voting and, on `.standing`, standing. -/
+Conditions encoded: a student (every situation), a body set up under the statute. Exception (added by the cross-check, MH-1287):
+čl. 65, 'Odredbe ovog zakona ne odnose se na teološke fakultete, visoke teološke škole i akademije.' Allowed: voting and, on `.standing`, standing. -/
 def right (r : Reading) : Norm Student Act :=
   { source :=
       { jurisdiction := .state, rank := .law,
         act := "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
         gazette := "Službeni glasnik BiH 59/07, 59/09", article := "čl. 36 st. 2" }
     scope := fun s => s.statutoryBody = true
+    exceptions := [
+      { source :=
+          { jurisdiction := .state, rank := .law,
+            act := "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+            gazette := "Službeni glasnik BiH 59/07, 59/09", article := "čl. 65" }
+        holds := fun s => s.theological = true }]
     deontic := .permission fun _ a => a = .stand → r = .standing }
 
 /-- KS čl. 8 st. 1 (60 ECTS in the last two study years 'odnosno' no year repeated twice, for the old curriculum) and čl. 9 st. 3, 4
@@ -79,13 +88,16 @@ def bar : Norm Student Act :=
 
 /-- A second-year student with 40 ECTS in all, fee paid, and the election of the faculty's students' council. -/
 def witness : Student :=
-  { statutoryBody := true, studentOrganisation := true, feePaid := true, credits := 40, oldCurriculum := false,
+  { statutoryBody := true, theological := false, studentOrganisation := true, feePaid := true, credits := 40, oldCurriculum := false,
     repeatedTwice := false }
 
 /-- In the witness the framework law lets the student stand and the cantonal law forbids it. Different legal orders and no
 deferring clause: genuine. -/
 theorem conflict : GenuineConflict (right .standing) bar :=
-  ⟨witness, ⟨Norm.applies_of_no_exceptions rfl rfl,
+  ⟨witness, ⟨⟨rfl, fun e he => by
+      simp only [right, List.mem_singleton] at he
+      subst he
+      exact fun h => Bool.noConfusion h⟩,
     Norm.applies_of_no_exceptions rfl ⟨rfl, by simp [Qualified, witness]⟩,
     ⟨.stand, fun _ => rfl, fun h => h rfl⟩⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1287 · Cross-check: BIH-1331, 1332, 1333, 1334 certified (Kanton Sarajevo textbooks and student organisations); BIH-1332 limited to international programmes; čl. 65 of the framework law added as an exception to the first module of BIH-1334
 - 2026-12-24 · MH-1580 · Kanton Sarajevo police collective agreements before 13/26 ingested (14/20, 42/20, 6/22, 4/24, all ended; no norms): each applies the most favourable right, without a gap from 1. 4. 2020, so BIH-1283 covers no dismissal from then until 13/26 ends; the amendment 20/22 (but for its signature page) and 4/18 with 46/19 not found
 - 2026-12-24 · MH-1286 · Certified the FBiH games of chance and misdemeanour law batch (MH-988 batch 4): BIH-1779 (GenuineConflict) and BIH-1780 (DeadRule) proved, BIH-1781 (¬ ImpossibleDuty) and BIH-1784 (lex specialis) rejected, BIH-1783 left a candidate (depends on whether ZKP Glava XXIV applies); cross-check filed
 - 2026-12-24 · MH-1290 · BIH-1785 (start of work of a research institute in Kanton Sarajevo before the entry in the Register) and BIH-1337 (proofs of the number of researchers, twin of BIH-1265 and BIH-1717) proved once, with controls for the other readings; cross-check filed
