@@ -84,5 +84,14 @@ Acts: `canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-us
 - **Addressees.** `child` for the rights, though a parent files the request; `municipality (općina)`, which decides, and the two ministries by name.
   Value keys: `percent`, `amount_km_per_month`, `count_children_min`, `percent_of_average_pay_max`, `absence_days_over`.
 - **Bar of čl. 8.** Every norm of čl. 5 to 7 carries it as a condition, as the text excepts no group.
-- **Not read**: the canton's social protection law (38/14 with its amendments), which defines the terms and the average pay of čl. 6 st. (2); the Instruction on enrolment 2026/2027.
+- **Not read**: the Instruction on enrolment 2026/2027. The social protection law, which defines the average pay of čl. 6 st. (2), was ingested in MH-1529 (section below).
 - **Leads**: `documentation/leads/mh-1520-ks-kindergarten-places.md`.
+
+## Social protection law (MH-1529)
+
+Act: `canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` (38/14 – prečišćeni tekst, with 38/16 to 13/25)
+
+- **Average pay.** Čl. 13 st. 1: the average net pay in the canton in the previous calendar year times a coefficient the Government sets each year, defined as 'prosječna plaća'. The amounts are in the Minister's yearly
+  instruction (st. 3). This is the pay of čl. 6 st. (2) of the kindergarten Decree. Maternity benefits use another base, the 'najniža federalna plaća' (čl. 148 st. 2).
+- **Two child benefits.** 'Dodatak na djecu' (čl. 136, no income test) is the canton's own; 'dječiji dodatak' is the federal one (52/22, not in the corpus), and 'dječiji dodatak za vrijeme redovnog studiranja' (čl. 141) the canton's again.
+- **Kindergartens**: čl. 162 to 164. **No norms yet**; leads: `documentation/leads/mh-1529-ks-social-protection.md`.

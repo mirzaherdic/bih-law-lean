@@ -189,8 +189,8 @@ DECREE_NOTES = [
     "their rules; 46/22 has no such provision.",
     "Kept as printed: the item i) of čl. 5 ends with a full stop and j) and k) after it have no punctuation (the amending acts print none inside the quotation "
     "marks); 46/22 prints no closing quotation mark after 'propisima.'; 'pozitivno - pravnim' with spaces.",
-    "Not read: the social protection law of the canton, on which the decree rests and to whose definitions and pay limit čl. 2 st. (5) and čl. 6 st. (2) "
-    "refer; it is not in the corpus and was amended after the decree (52/21, 40/22, 13/25, act lists).",
+    "The social protection law of the canton, on which the decree rests and to whose definitions and pay limit čl. 2 st. (5) and čl. 6 st. (2) "
+    "refer, was ingested in MH-1529, after the norms of the decree were extracted; it was amended after the decree (52/21, 40/22, 13/25).",
     "Amendment check (2026-12-24, MH-1520): the act lists of every issue of Službene novine Kantona Sarajevo 2020–2026 to 50/26 "
     "(scripts/corpus/gazette_toc.py --gazette ks; 3/21 lists no act) searched for 'SUBVENCION' and 'PREDŠKOLSK': the decree, the four amending acts, and no "
     "other act amending, correcting or repealing it.",

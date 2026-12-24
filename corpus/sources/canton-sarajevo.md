@@ -272,7 +272,7 @@ Gap found in MH-1515. Recipe: `scripts/corpus/ks_kindergartens.py`; edit list `s
 | Program sufinansiranja boravka djece predškolske dobi u privatnim predškolskim ustanovama … u školskoj 2026/27. godini | 16/26 (23. 4. 2026), pp. 68–69 | **Ingested**, as published; one entry, 48 norms |
 | Uredba o subvencioniranju troškova boravka djece … | 23/02 | Repealed by 9/20 čl. 16; not ingested (`U23-02.pdf` on the list below) |
 | Program sufinansiranja … u školskoj 2023./2024. godini; Odluka o sufinansiranju boravka djece … sa liste čekanja JU "Djeca Sarajeva" za školsku 2021./2022. godinu | 24/23; 32/21 | Earlier school years; act lists only |
-| Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom (basis of the decree) | 38/14 – prečišćeni tekst, 38/16, 44/17, 28/18, 52/21, 40/22, 13/25 | **Gap**: filed as MH-1529 |
+| Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom (basis of the decree) | 38/14 – prečišćeni tekst, 38/16, 44/17, 28/18, 52/21, 40/22, 13/25 | **Ingested** in MH-1529, last section |
 
 - **Where.** 9/20 and 16/26: `https://mo.ks.gov.ba/propisi-ministarstvo?page=12` and `?page=2`. All five decrees stand in one row of the list of the Ministry for Labour, Social Policy,
   Displaced Persons and Refugees, `https://mrsri.ks.gov.ba/propisi?page=2` (`16_21.pdf`, `22-22.pdf`, `46_22.pdf`; 46/23 is named `uredba.pdf`). That list has 11 pages (`?page=0` … `10`). File
@@ -281,3 +281,18 @@ Gap found in MH-1515. Recipe: `scripts/corpus/ks_kindergartens.py`; edit list `s
   Ministry for Labour's own copy of 9/20 gives only parts of its text and was not used. 46/22: a scan of page 1 of the issue (JPEG background, CCITT masks), transcribed from renderings of `g4.py --place`,
   which now reads a filter given as a list of one. 46/23: a text layer with ĉ, Ĉ, ţ, Ţ, Ċ for č, Č, ž, Ž, đ. 16/26: proper Unicode.
 - **Amendment check.** Act lists of 2020 to 50/26 (`gazette_toc.py --gazette ks`; SUBVENCION, SUFINANSIRANJ, PREDŠKOLSK; only 3/21 could not be checked): no other act.
+
+## Kanton Sarajevo: social protection law (MH-1529)
+
+Gap found in MH-1520. Recipe: `scripts/corpus/ks_social_protection.py` (notes in `ks_social_protection_notes.py`); edit list `scripts/corpus/amendments/canton-sarajevo-zakon-o-socijalnoj-zastiti-….json`. Read on 2026-12-24.
+
+| Act | Gazette (Službene novine KS) | Status |
+|---|---|---|
+| Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, prečišćeni tekst | 38/14 (25. 9. 2014) | **Ingested**, base text; takes in 16/02, 8/03, 2/06, 21/06, 17/10, 26/12, 15/13, 18/14, 25/14 (not read by themselves) |
+| Amending laws | 38/16 (22. 9. 2016), 44/17 (9. 11. 2017), 28/18 (5. 7. 2018), 52/21 (30. 12. 2021), 40/22 (6. 10. 2022), 13/25 (3. 4. 2025) | **Ingested**, applied (213 edits) |
+| The Minister's yearly instructions with the amounts (čl. 13 st. 3) | to 20/26 | Not ingested; on the same list, page 7 |
+| Federal laws it rests on: Zakon o osnovama socijalne zaštite … (36/99 with amendments); Zakon o materijalnoj podršci porodicama s djecom (52/22) | Službene novine FBiH | **Gap**: filed as MH-1536 and MH-1537 |
+
+- **Where.** All seven files on `https://mrsri.ks.gov.ba/propisi` (page 0); URLs and SHA-256 in `meta.json`.
+- **Kinds of file.** 38/14, 44/17, 28/18: YU fonts. 38/16: the same with every code mirrored (0x120 − b). 52/21, 40/22: Type 3 fonts (two bold drawings added to the MH-808 table). 13/25: Unicode.
+- **Amendment check.** Act lists 2014 to 50/26; the issues whose list shows no act are named in `meta.json` (28/18 falls in one of them and is known from the Ministry's list and from 13/25).
