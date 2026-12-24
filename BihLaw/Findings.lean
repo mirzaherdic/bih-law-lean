@@ -841,6 +841,7 @@ import BihLaw.Findings.Bih0658CrossCheck
 import BihLaw.Findings.Bih0659
 import BihLaw.Findings.Bih0659CrossCheck
 import BihLaw.Findings.Bih0660
+import BihLaw.Findings.Bih0660CrossCheck
 import BihLaw.Findings.Bih0661
 import BihLaw.Findings.Bih0661CrossCheck
 import BihLaw.Findings.Bih0662
@@ -862,6 +863,7 @@ import BihLaw.Findings.Bih0670
 import BihLaw.Findings.Bih0671
 import BihLaw.Findings.Bih0671CrossCheck
 import BihLaw.Findings.Bih0672
+import BihLaw.Findings.Bih0672CrossCheck
 import BihLaw.Findings.Bih0673
 import BihLaw.Findings.Bih0673CrossCheck
 import BihLaw.Findings.Bih0674
