@@ -789,7 +789,7 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
 
 - **Text.** 35/03 with ten amending laws and two corrections applied here, to 74/20; the amendments' literal results that read badly are listed in
   `meta.json` notes. čl. 144a–144e (house arrest) apply six months after 74/20 entered into force. Norms: čl. 1–64 and 162–227 (MH-1293),
-  the rest by MH-1294 to MH-1296; words for the persons in `corpus/conventions/criminal-procedure.md`.
+  čl. 65–161 (MH-1294), the rest by MH-1295 and MH-1296; words for the persons in `corpus/conventions/criminal-procedure.md`.
 - **Terms.** The amending laws change the words, not the persons: 'tužilac' = 'tužitelj', 'branilac' = 'branitelj', 'glavna rasprava' = 'glavni pretres',
   'pravosnažan' = 'pravomoćan'. 'Vijeće apelacionog odjeljenja', 'vijeće žalbenog odjeljenja' and 'drugostepeni sud' are the same court.
 - **Use in misdemeanour cases.** Zakon o prekršajima čl. 18 st. 2 applies the chapters it lists, mutatis mutandis and unless it says otherwise itself; st. 3 gives it
@@ -810,6 +810,29 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
   - čl. 14 st. 1 has the trial at the latest within one year from the confirmation of the indictment; čl. 151 st. 2 lets detention before the
     first judgment last up to three years from it (a limit on detention, not a time limit for the trial: may be compatible).
   - čl. 38 st. 3 lets the court transfer territorial jurisdiction ex officio on the conditions of čl. 35, whose st. 3 speaks of a proposal.
+- **Leads of čl. 65–161 (MH-1294), not findings.**
+  - čl. 97 st. 4 bars a decision based on the statement of a witness who 'may refuse to testify or was not warned'; read literally also of one who was warned and
+    waived the right. čl. 96 st. 2 has the same rule only for want of warning, waiver or record.
+  - čl. 98 st. 4 c) (74/20) lists offences of the criminal code that 58/25 deleted (čl. 204, 207, 211), and paragraphs that code no longer has or does not have
+    (čl. 222 st. 5 and 6: it has four; čl. 295 st. 3: it has two).
+  - čl. 65 st. 2 (9/09) binds every user of a computer or telephone to give access and lets a refusal be punished under čl. 79 st. 5; čl. 79 st. 9 exempts the suspect,
+    the accused and persons exempt from testifying from the measures of st. 5, but čl. 65 does not cite it.
+  - čl. 94 has the suspect questioned through an interpreter 'in the cases of čl. 101' (deaf or mute witnesses only); the interpreter of language is in čl. 92 st. 2 e).
+  - A prosecutor's order to bring a witness needs a judge's approval within 24 hours (čl. 95 st. 6); one to bring a suspect needs none (čl. 139 st. 2).
+  - čl. 130 and 132: st. 3 sets no longest duration for undercover investigators and informants (čl. 130 st. 2 e)). Its longer limits are for offences of 'over five years',
+    while čl. 131 b) admits those of 'five years or a heavier penalty': an offence of exactly five years has the shorter limits. čl. 133 st. 3 has the person informed
+    without delay after the actions, with no exception for an investigation under way.
+  - čl. 137 st. 1 lists the measures without the travel ban and other prohibitions (čl. 140–140g, 9/09) and house detention (čl. 144a–144e, 74/20).
+  - čl. 144a st. 4 always wants the suspect heard before house detention; čl. 145 st. 2 does without it for detention on the ground of flight (čl. 146 st. 1 a)).
+  - Detention, longest times: investigation 1 + 2 + 3 + 3 + 3 months (čl. 149); from the confirmed indictment to the first judgment 12, 18, 24 or 36 months (čl. 151 st. 2);
+    after it 9 + 6 months, and one year from a decision quashing it 'within nine months' (čl. 152 st. 3). Which period the last two sentences of čl. 152 st. 3 mean by 'that time' depends on the
+    place of its second sentence (`meta.json`); the norms follow the text as set here, and a candidate on it must say so.
+  - The appeal against detention is due in 24 hours in čl. 148 st. 4; čl. 153 st. 8 gives an appeal with no time limit. Both are decided in 48 hours, that on prohibitions in three days (čl. 140b st. 7).
+  - čl. 158 st. 1 and 2 give visits to detainees only to the judges for preliminary proceedings and for the preliminary hearing; st. 4 (telephone) also names the trial judge.
+  - čl. 113 st. 2, second sentence, prints a double negative ('osim ako … nije koristio'): the exception reads against its evident purpose.
+- **Misdemeanour cases, čl. 65–161.** Zakon o prekršajima čl. 18 st. 2 lists Glava VIII Odjeljak 1, 2 and 4 to 7, not Odjeljak 3 (čl. 89–90), Glava IX (čl. 130–136) and X
+  (čl. 137–161). So the fine of up to 50,000 KM and the imprisonment of up to 90 days for not handing over objects (čl. 79 st. 5) and the fines of witnesses of up to 5,000 and
+  30,000 KM (čl. 95 st. 5 and 7) come within the reference, mutatis mutandis, unless that law says otherwise: to be compared with its own fines (MH-1298).
 - **Misdemeanour cases, chapters left out.** Of čl. 1–64 and 162–227, Zakon o prekršajima čl. 18 st. 2 does not list Glava II (čl. 21), IV Odjeljak 1, 4 and 5
   (čl. 24–25, 34–38), VI (čl. 45–52), XIII (čl. 177–181), XV (čl. 192–198) and XVIII (čl. 219–227): a norm of theirs is not a norm of misdemeanour
   proceedings by that reference. Restoration to the previous state (čl. 174–176) is in Glava XII, which it lists, beside its own čl. 93–95 (three months, no eight days).

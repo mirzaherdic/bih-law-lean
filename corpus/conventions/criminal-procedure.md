@@ -28,3 +28,14 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
 - Value keys: `penalty_years_max` / `penalty_years_min` (the penalty prescribed for the offence, a condition on the norm, not a penalty the
   norm imposes), `count` (judges, witnesses), `collateral_degree_max`, `in_law_degree_max`, `experience_years_min`, `hours_per_day`,
   `fine_max_km`, and the `deadline_…` keys with `deadline_from`.
+- **Evidence and detention (MH-1294, čl. 65–161).** Further persons: `prosecutor or authorised official (tužitelj ili ovlaštena službena osoba)` questions the suspect and
+  requests a search; `prosecutor or court (tužitelj, odnosno sud)` hears witnesses and orders expert examinations (each in its stage); `competent chief prosecutor (nadležni
+  glavni tužilac)`, `witness`, `expert witness`, `forensic medicine expert witness (vještak sudske medicine)`, `police body (policijski organ)`, `court police (sudska policija)`,
+  `detainee (pritvorenik)`, `administration of the institution (uprava ustanove)`, `president of the court (predsjednik suda)`, `Federal Minister of Justice (federalni ministar pravde)`.
+- `pritvor` detention, `kućni pritvor` house detention, `lišenje slobode` deprivation of liberty, `dovođenje` bringing, `jamstvo` bail, `mjere zabrane` prohibitive measures,
+  `posebne istražne radnje` special investigative actions, `naredba za pretresanje` search warrant.
+- 'Na iskazu (dokazu) se ne može zasnivati sudska odluka' is a `prohibition` for the court ("base a court decision on …"), a norm beside the duty whose breach it follows. A
+  measure allowed 'samo ako' is a `prohibition` with "unless …" ("except …") in the conditions; 'može … ako' is a `permission`.
+- **Longest times.** 'Može trajati najduže' is a `definition` with `duration_months_max` or `duration_days_max` (years in months: 'dvije godine' 24) and `period_from`; a power to
+  extend is a `permission` with `extension_months_max` (`count_max` where it may be used more than once). They are not `deadline_…` keys: compare them only with each other, on the same
+  measure, stage and penalty. `penalty_years_above` is 'preko pet godina', `penalty_years_min` 'pet godina ili teža kazna'; `interval_months` a periodic review.
