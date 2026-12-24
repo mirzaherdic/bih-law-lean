@@ -12,7 +12,9 @@ Each within itself and against: FBiH Zakon o plaćama i naknadama u organima vla
 plaće čl. 1; Uredba o naknadama troškova za službena putovanja čl. 1) cover only federal bodies: no situation in common, nothing compared.
 
 What of 45/10 binds a canton is read as in MH-892 and MH-1022: čl. 57–63, 5 st. 3 and 32 st. 2, which name the cantons; amounts and ways of exercising allowances are the
-canton's (čl. 62 st. 2). How čl. 60 and 61 fit U-25/17 is open (MH-982).
+canton's (čl. 62 st. 2). How čl. 60 and 61 fit U-25/17 was open when
+this was written. MH-982 settled it for čl. 60 st. 3 and 61 (`corpus/notes/fbih--labour-and-civil-service.md`, "What binds cantons and local units"); MH-1057
+rejected BIH-1514 to 1519, 1522 and 1523 with that reason, extended to the floor (čl. 6 st. 3) and the ceiling of čl. 60 st. 2.
 
 ## Candidates added (14)
 

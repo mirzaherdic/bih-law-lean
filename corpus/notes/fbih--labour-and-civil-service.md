@@ -52,8 +52,9 @@ Acts: `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-her
   - Čl. 61 carries over the elements of čl. 6, not its percentage of increase for years of service (BIH-1280 rejected). This is an inference:
     neither judgment names čl. 61.
   - The base (čl. 59 st. 2) is not in the list of U-25/17, and U-30/11 names it as fixed: that ceiling is not removed by these judgments.
-  - The ceiling of čl. 60 st. 2 concerns coefficients, so U-25/17 reaches it by its words; the floor of 70 % (čl. 6 st. 2, 3 through čl. 61) is
-    named by neither. Candidates on them are decided one by one.
+  - The ceiling of čl. 60 st. 2 concerns coefficients, so U-25/17 reaches it by its words (BIH-1522 rejected, MH-1057). The floor of 70 % (čl. 6
+    st. 2, 3 through čl. 61) is named by no judgment, and U-34/19 leaves čl. 61 out of the obligations it lists; a lower cantonal floor applies the
+    element, as with the percentage for years of service (BIH-1515, 1516 rejected, MH-1057). Both are inferences.
 - **Versions.** Norms of čl. 3 tač. 3, 5, 6 and 8 st. 5 carry 'as replaced by 20/17', of čl. 59 and 60 'as replaced by 111/12'. The ceilings of 90%
   and the floor of 80% in čl. 60 as first enacted are gone since 111/12: do not cite them.
 - Citation: paragraphs by position; a pay table is st. 1 of its article (one norm per row, `pay_grade` and `coefficient`); dash items are
