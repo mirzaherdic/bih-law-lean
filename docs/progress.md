@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1246 · Not started: the runner took it on 24. 12. 2026, but it may not be searched before January 2027. No search made, corpus unchanged; handed back to wait in Backlog, to be moved to Todo in January 2027
 - 2026-12-24 · MH-1241 · Cross-check BIH-1188, BIH-1189, BIH-1191: BIH-1189 and BIH-1191 certified; BIH-1188 stays a candidate (open reading of 'propisi BiH' in FBiH Zakon o inspekcijama čl. 137 st. 2)
 - 2026-12-24 · MH-1238 · FBiH pay law of the authorities: BIH-1663 (severance at exactly 15 years), 1667 (minister's travel under 30 km), 1668 (aid for a disability below 60 %), 1669 (owner of a dwelling at the place of work) proved; BIH-1665 ('osnovna plaća') and BIH-1666 (paid leave) rejected with theorems; cross-check issue filed
 - 2026-12-24 · MH-1242 · Cross-check: BIH-1192, BIH-1193 and BIH-1194 certified (Zapadnohercegovački kanton adult education law against the framework law on free primary education and the FBiH crafts law on the master's exam)
