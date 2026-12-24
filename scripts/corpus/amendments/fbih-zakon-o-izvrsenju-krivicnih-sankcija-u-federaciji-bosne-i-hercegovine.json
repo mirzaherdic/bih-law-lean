@@ -1,0 +1,678 @@
+[
+ {
+  "op": "replace",
+  "by": "42/99 tač. 1",
+  "article": "čl. 29",
+  "old": "prijema rješenja nadležnog",
+  "new": "prijema rješenja, predsjedniku nadležnog",
+  "paragraph": 1,
+  "inserts": [
+   "rješenja, predsjedniku nadležnog kantonalnog"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/99 tač. 1",
+  "article": "čl. 29",
+  "old": "Nadležni kantonalni/županijski sud dužan",
+  "new": "Predsjednik nadležnog kantonalnog/županijskog suda dužan",
+  "paragraph": 3,
+  "inserts": [
+   "Predsjednik nadležnog kantonalnog"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/99 tač. 1",
+  "article": "čl. 29",
+  "old": "rješenja kantonalnog/",
+  "new": "rješenja predsjednika nadležnog kantonalnog/",
+  "paragraph": 4,
+  "inserts": [
+   "rješenja predsjednika nadležnog kantonalnog"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/99 tač. 2",
+  "article": "čl. 119",
+  "old": "nemaju svojstvo",
+  "new": "imaju svojstvo",
+  "paragraph": 3
+ },
+ {
+  "op": "replace",
+  "by": "42/99 tač. 3",
+  "article": "čl. 176",
+  "old": "vrši sud koji",
+  "new": "vrši Federalno ministarstvo, sud koji",
+  "paragraph": 2
+ },
+ {
+  "op": "insert_article",
+  "by": "12/09 čl. 1",
+  "after": "čl. 1",
+  "article": {
+   "article": "čl. 1a",
+   "paragraphs": [
+    "(1) Na izvršenje krivičnih sankcija koje je izrekao Sud Bosne i Hercegovine primjenjuje se zakon Bosne i Hercegovine o izvršenju krivičnih sankcija.",
+    "(2) Na izvršenje pritvora određenog od strane Suda Bosne i Hercegovine primjenjuju se zakoni Bosne i Hercegovine kojima se uređuje izvršenje pritvora."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "12/09 čl. 2",
+  "article": "čl. 4",
+  "old": "zakonom kantona/županija (",
+  "new": "zakonom kantona/županija ili drugi nadležni sud (",
+  "paragraph": 1,
+  "inserts": [
+   "ili drugi nadležni sud"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/09 čl. 3",
+  "article": "čl. 19",
+  "after": 1,
+  "text": "(2) O uvjetnom otpustu osoba osuđenih u skladu s nadležnosti Bosne i Hercegovine u krivičnim stvarima, konsultovat će se Sud Bosne i Hercegovine po pitanju primjenjivog zakona."
+ },
+ {
+  "op": "replace",
+  "by": "12/09 čl. 4",
+  "article": "čl. 22",
+  "old": "prebivalište, odnosno boravište.",
+  "new": "prebivalište, odnosno boravište ili Sud Bosne i Hercegovine kada je taj sud izrekao kaznu.",
+  "paragraph": 1,
+  "inserts": [
+   "ili Sud Bosne i Hercegovine kada je taj sud izrekao kaznu"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "12/09 čl. 5 st. 1",
+  "article": "čl. 24",
+  "old": "u roku od osam dana",
+  "new": "što prije, ali najkasnije u toku istog dana",
+  "paragraph": 6
+ },
+ {
+  "op": "replace",
+  "by": "12/09 čl. 5 st. 2",
+  "article": "čl. 24",
+  "old": "najkasnije u roku od tri dana",
+  "new": "što prije, ali najkasnije u toku istog dana",
+  "paragraph": 7
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/09 čl. 6",
+  "article": "čl. 61",
+  "after": 4,
+  "text": "(5) O premještaju osobe osuđene od strane Suda Bosne i Hercegovine može se odlučiti isključivo u skladu sa zakonom Bosne i Hercegovine o izvršenju krivičnih sankcija."
+ },
+ {
+  "op": "replace_article",
+  "by": "12/09 čl. 7",
+  "article": "čl. 89",
+  "expect": "Osuđenoj osobi može se odobriti vikend",
+  "paragraphs": [
+   "(1) Osuđenoj osobi se mogu odobriti sljedeće pogodnosti koje se koriste van ustanove, i to:\na) slobodno kretanje van kruga ustanove u trajanju do 24 sata nakon svakih izdržanih sedam dana kazne zatvora (četiri puta u mjesecu koje u principu treba koristiti neradnim danom);\nb) slobodan izlaz u grad u trajanju do pet sati jednom u mjesecu;\nc) dopust do šest dana u toku jedne godine izdržavanja kazne zatvora. Nakon svakih dva mjeseca provedenih na izdržavanju kazne zatvora osuđenom se može odobriti do jedan dan dopusta;\nd) dopust do sedam dana u toku jedne godine izdržavanja kazne zatvora u slučaju teške bolesti ili smrti člana porodice, elementarnih nepogoda ili teških socijalnih slučajeva;\ne) slobodno kretanje van kruga ustanove do dva dana u toku jedne godine za vjerske praznike;\nf) za svaki državni praznik slobodno kretanje van kruga ustanove do jedan dan u toku jedne godine;\ng) godišnji odmor u krugu porodice."
+  ],
+  "inserts": [
+   "(1) Osuđenoj osobi se mogu odobriti sljedeće pogodnosti koje se koriste van ustanove, i to:\na) slobodno kretanje van kruga ustanove u trajanju do 24 sata nakon svakih izdržanih sedam dana kazne zatvora (četiri puta u mjesecu koje u principu treba koristiti neradnim danom);\nb) slobodan izlaz u grad u trajanju do pet sati jednom u mjesecu;\nc) dopust do šest dana u toku jedne godine izdržavanja kazne zatvora. Nakon svakih dva mjeseca provedenih na izdržavanju kazne zatvora osuđenom se može odobriti do jedan dan dopusta;\nd) dopust do sedam dana u toku jedne godine izdržavanja kazne zatvora u slučaju teške bolesti ili smrti člana porodice, elementarnih nepogoda ili teških socijalnih slučajeva;\ne) slobodno kretanje van kruga ustanove do dva dana u toku jedne godine za vjerske praznike;\nf) za svaki državni praznik slobodno kretanje van kruga ustanove do jedan dan u toku jedne godine;\ng) godišnji odmor u krugu porodice."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "12/09 čl. 8",
+  "after": "čl. 89",
+  "article": {
+   "article": "čl. 89a",
+   "paragraphs": [
+    "(1) Nadzor je obavezan ako je pogodnost koja se koristi izvan ustanove odobrena:\na) osobi osuđenoj na kaznu zatvora do deset godina za krivično djelo genocida, zločina protiv čovječnosti, ratnog zločina, terorizma, neovlaštene proizvodnje i prometa opojnim drogama, sprječavanja provratka izbjeglih i raseljenih osoba;\nb) osobi osuđenoj na kaznu zatvora dužu od deset godina, bez obzira na vrstu krivičnog djela;\nc) alkoholičaru, ovisniku o drogama ili višestrukom povratniku.",
+    "(2) Ako se pogodnost koja se koristi van ustanove odobrava osobi koju je osudio Sud Bosne i Hercegovine, o tome se što prije obavještava Ministarstvo pravde Bosne i Hercegovine, ali najkasnije prije početka korištenja pogodnosti."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "12/09 čl. 9",
+  "article": "čl. 90",
+  "expect": "Osuđenoj osobi može se odobriti dopust",
+  "paragraphs": [
+   "(1) Sljedećim se osobama neće odobiriti korištenje pogodnosti izvan ustanove prije isteka jedne polovine zatvorske kazne:\na) osobama osuđenim na kaznu zatvora u trajanju do deset godina za krivično djelo genocida, zločina protiv čovječnosti, ratnog zločina, terorizma, neovlaštene proizvodnje i prometa opojnim drogama, sprječavanja povratka izbjeglih i raseljenih osoba;\nb) svim osobama osuđenim na kaznu zatvora dužu od deset godina, bez obzira na vrstu krivičnog djela;\nc) alkoholičarima, ovisnicima o drogama ili višestrukim povratnicima.",
+   "(2) Osobama osuđenim na kaznu zatvora od pet do deset godina, koje nisu počinile krivična djela iz stava (1), tačaka a) i b) ovog člana i koje nisu višestruki povratnici, alkoholičari ili ovisnici o drogama, može se odobriti pogodnost koja se koristi van kruga ustanove, nakon izdržane jedne trećine zatvorske kazne.",
+   "(3) Drugim osuđenicima može se odobriti pogodnost koja se koristi van kruga ustanove nakon izdržane jedne četvrtine zatvorske kazne.",
+   "(4) Mišljenje nadležnog policijskog organa i nadležne općinske službe za socijalnu zaštitu potrebno je prilikom odlučivanja o odobravanju korištenja pogodnosti iz člana 89. ovog Zakona osuđenicima koji su počinili krivično djelo iz stava (1) tačaka a) i b) ovog člana, ili osuđenicima za koje se procijeni da bi boravkom na slobodi izazvali javne nerede ili ukoliko je to potrebno iz sigurnosnih razloga",
+   "(5) Kriteriji iz stavova (1), (2), (3) i (4) ovog člana ne primjenjuju se na odobrenje pogodnosti iz člana 89. tačke d) ovog Zakona koje se koriste isključivo u iznimnim slučajevima.",
+   "(6) Pored zahtjeva za odobrenje pogodnosti iz člana 89. tačke d) ovog Zakona, osuđenik je dužan podnijeti pismeno obrazloženje razloga za traženje dopusta.",
+   "(7) Nevraćanje sa dopusta u roku od 24 sata po isteku odobrenog perioda, bez odgovarajućeg i po mogućnosti prethodnog opravdanja, smatraće se bjekstvom.",
+   "(8) Pogodnosti iz člana 89. ovog Zakona ne smiju se koristiti izvan teritorije Bosne i Hercegovine."
+  ],
+  "inserts": [
+   "(1) Sljedećim se osobama neće odobiriti korištenje pogodnosti izvan ustanove prije isteka jedne polovine zatvorske kazne:\na) osobama osuđenim na kaznu zatvora u trajanju do deset godina za krivično djelo genocida, zločina protiv čovječnosti, ratnog zločina, terorizma, neovlaštene proizvodnje i prometa opojnim drogama, sprječavanja povratka izbjeglih i raseljenih osoba;\nb) svim osobama osuđenim na kaznu zatvora dužu od deset godina, bez obzira na vrstu krivičnog djela;\nc) alkoholičarima, ovisnicima o drogama ili višestrukim povratnicima.",
+   "(2) Osobama osuđenim na kaznu zatvora od pet do deset godina, koje nisu počinile krivična djela iz stava (1), tačaka a) i b) ovog člana i koje nisu višestruki povratnici, alkoholičari ili ovisnici o drogama, može se odobriti pogodnost koja se koristi van kruga ustanove, nakon izdržane jedne trećine zatvorske kazne.",
+   "(3) Drugim osuđenicima može se odobriti pogodnost koja se koristi van kruga ustanove nakon izdržane jedne četvrtine zatvorske kazne.",
+   "(4) Mišljenje nadležnog policijskog organa i nadležne općinske službe za socijalnu zaštitu potrebno je prilikom odlučivanja o odobravanju korištenja pogodnosti iz člana 89. ovog Zakona osuđenicima koji su počinili krivično djelo iz stava (1) tačaka a) i b) ovog člana, ili osuđenicima za koje se procijeni da bi boravkom na slobodi izazvali javne nerede ili ukoliko je to potrebno iz sigurnosnih razloga",
+   "(5) Kriteriji iz stavova (1), (2), (3) i (4) ovog člana ne primjenjuju se na odobrenje pogodnosti iz člana 89. tačke d) ovog Zakona koje se koriste isključivo u iznimnim slučajevima.",
+   "(6) Pored zahtjeva za odobrenje pogodnosti iz člana 89. tačke d) ovog Zakona, osuđenik je dužan podnijeti pismeno obrazloženje razloga za traženje dopusta.",
+   "(7) Nevraćanje sa dopusta u roku od 24 sata po isteku odobrenog perioda, bez odgovarajućeg i po mogućnosti prethodnog opravdanja, smatraće se bjekstvom.",
+   "(8) Pogodnosti iz člana 89. ovog Zakona ne smiju se koristiti izvan teritorije Bosne i Hercegovine."
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/09 čl. 10 st. 1",
+  "article": "čl. 91",
+  "after": 0,
+  "text": "(1) Uvjeti i način korištenja pogodnosti iz člana 89. ovog Zakona, kao i onih koje se koriste unutar ustanove, propisuju se kućnim redom."
+ },
+ {
+  "op": "replace",
+  "by": "12/09 čl. 10 st. 2",
+  "article": "čl. 91",
+  "old": "Za dobro ponašanje",
+  "new": "(2) Za dobro ponašanje",
+  "paragraph": 2,
+  "inserts": []
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/09 čl. 11 st. 1",
+  "article": "čl. 92",
+  "after": 0,
+  "text": "(1) Pritužbe protiv odluka o korištenju pogodnosti mogu se podnositi Ombudsmenu za ljudska prava Bosne i Hercegovine."
+ },
+ {
+  "op": "replace",
+  "by": "12/09 čl. 11 st. 2",
+  "article": "čl. 92",
+  "old": "Osuđena osoba ima pravo pritužbi",
+  "new": "(2) Osuđena osoba ima pravo pritužbi",
+  "paragraph": 2,
+  "inserts": []
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/09 čl. 12",
+  "article": "čl. 108",
+  "after": 5,
+  "text": "(6) U vezi s uvjetnim otpustom osoba osuđenih prema nadležnosti Bosne i Hercegovine u krivičnim stvarima, konsultovat će se Sud Bosne i Hercegovine i Ministarstvo pravde Bosne i Hercegovine po pitanju primjenjivog zakona."
+ },
+ {
+  "op": "replace",
+  "by": "12/09 čl. 13",
+  "article": "čl. 112",
+  "old": "u roku od osam dana",
+  "new": "što prije, ali najkasnije tokom istog dana",
+  "paragraph": 4
+ },
+ {
+  "op": "replace",
+  "by": "42/11 čl. 1",
+  "article": "čl. 1",
+  "old": "dugotrajnog i maloljetničkog zatvora,",
+  "new": "dugotrajnog i maloljetničkog zatvora, kućnog zatvora sa elektronskim nadzorom,",
+  "paragraph": 1,
+  "inserts": [
+   "kućnog zatvora sa elektronskim nadzorom"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/11 čl. 2",
+  "article": "*",
+  "field": "part",
+  "old": "II IZVRŠENJE KAZNE ZATVORA, DUGOTRAJNOG ZATVORA I MALOLJETNIČKOG ZATVORA",
+  "new": "II IZVRŠENJE KAZNE ZATVORA, DUGOTRAJNOG ZATVORA, MALOLJETNIČKOG ZATVORA I KUĆNOG ZATVORA SA ELEKTRONSKIM NADZOROM",
+  "count": 28
+ },
+ {
+  "op": "replace",
+  "by": "42/11 čl. 3",
+  "article": "čl. 10",
+  "old": "(u daljem tekstu: kazna zatvora) je",
+  "new": "(u daljem tekstu: kazna zatvora) kao i kućnog zatvora sa elektronskim nadzorom je",
+  "paragraph": 1,
+  "inserts": [
+   "kao i kućnog zatvora sa elektronskim nadzorom"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/11 čl. 4",
+  "article": "*",
+  "field": "section",
+  "old": "2. Upućivanje na izdržavanje kazne zatvora",
+  "new": "2. Upućivanje na izdržavanje kazne zatvora i kućnog zatvora sa elektronskim nadzorom",
+  "count": 6,
+  "inserts": [
+   "i kućnog zatvora sa elektronskim nadzorom"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/11 čl. 5",
+  "article": "čl. 21",
+  "old": "izrečena.",
+  "new": "izrečena, a ako im je određeno izdržavanje kućnog zatvora sa elektronskim nadzorom, izdržavaju ga u prostorijama u kojima stanuju u mjestu prebivališta, odnosno boravišta.",
+  "paragraph": 1,
+  "inserts": [
+   "a ako im je određeno izdržavanje kućnog zatvora sa elektronskim nadzorom, izdržavaju ga u prostorijama u kojima stanuju u mjestu prebivališta, odnosno boravišta"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/11 čl. 6",
+  "article": "čl. 23",
+  "after": 1,
+  "text": "Sud nadležan za izvršenje kazne zatvora može u slučajevima osude na kaznu zatvora do jedne godine zatražiti od centra za socijalni rad nadležnog po mjestu prebivališta, odnosno boravišta osuđene osobe izvještaj o osobnim, porodičnim i socijalnim prilikama te osobe radi ocjene da li se radi o osobi pogodnoj da bude upućena na izdržavanje kućnog zatvora sa elektronskim nadzorom."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/11 čl. 6",
+  "article": "čl. 23",
+  "after": 2,
+  "text": "Sud će prije donošenja odluke o određivanju izvršenja kućnog zatvora sa elektronskim nadzorom ispitati tehničke mogućnosti za takvo izvršenje u prostorijama u kojima će osuđena osoba stanovati kao i druge okolnosti od značaja za izvršenje."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/11 čl. 6",
+  "article": "čl. 23",
+  "after": 3,
+  "text": "Kada sud ocijeni da su ispunjeni uvjeti za upućivanje osuđene osobe na izdržavanje kućnog zatvora sa elektronskim nadzorom pozvat će osuđenu osobu da se upozna sa načinom i uvjetima izvršenja i izjasni se pristaje li na ovakav način izvršenja kazne zatvora."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/11 čl. 6",
+  "article": "čl. 23",
+  "after": 4,
+  "text": "Nakon provedenog postupka sud donosi odluku o upućivanju osuđene osobe na izdržavanje kućnog zatvora sa elektronskim nadzorom kojom se određuje dan i mjesto početka izdržavanja."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/11 čl. 6",
+  "article": "čl. 23",
+  "after": 5,
+  "text": "Odlukom kojom se osuđena osoba upućuje na izdržavanje kućnog zatvora sa elektronskim nadzorom može se odrediti pravo te osobe da u određene dane i sate može napustiti prostorije u kojima stanuje radi:\n1) obavljanja redovnih radnih dužnosti;\n2) dobivanja neophodne zdravstvene zaštite za sebe i osobe za koje se prema zakonu dužna starati;\n3) pohađanja redovne nastave ili polaganja ispita;\n4) posjećivanja određenih savjetovališta."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/11 čl. 6",
+  "article": "čl. 23",
+  "after": 6,
+  "text": "Na zahtjev osuđene osobe posebnom odlukom može joj se odobriti odsustvovanje iz prostorija u kojima stanuje za određeni vremenski period u opravdanim slučajevima."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/11 čl. 6",
+  "article": "čl. 23",
+  "after": 7,
+  "text": "O zahtjevu za odsustvovanje u trajanju do 24 sata odlučuje direktor ustanove na čijem teritoriju osuđenik izdržava kućni zatvor sa elektronskim nadzorom, a o odsustvovanju u trajanju dužem od 24 sata odlučuje nadležni sud na zahtjev osuđene osobe."
+ },
+ {
+  "op": "replace_article",
+  "by": "42/11 čl. 7",
+  "article": "čl. 24",
+  "expect": "Sud poziva",
+  "paragraphs": [
+   "Sud poziva osuđenu osobu koja se nalazi na slobodi i saopštava joj dan kada se treba javiti radi izvršenja kazne zatvora u određenu ustanovu.",
+   "Dan javljanja toj ustanovi, odnosno dan započinjanja izdržavanja kućnog zatvora sa elektronskim nadzorom određuje se tako da osuđenoj osobi ostane najmanje osam, a najviše 15 dana do dana javljanja na izdržavanje kazne, odnosno započinjanja izvršenja kućnog zatvora sa elektronskim nadzorom.",
+   "Pri saopštavanju sud predaje osuđenoj osobi uputni akt i voznu kartu ako za odlazak treba koristiti usluge javnog saobraćaja.",
+   "Sud je dužan prilikom upućivanja osuđene osobe na izdržavanje kazne zatvora, odnosno kućnog zatvora sa elektronskim nadzorom, istovremeno ili najkasnije u roku od tri dana obavijestiti ustanovu kojeg se dana osuđena osoba treba javiti na izdržavanje kazne zatvora, a ako se radi o osobi koja izdržava kućni zatvor sa elektronskim nadzorom dostaviti joj odluku o upućivanju na izdržavanje kućnog zatvora sa elektronskim nadzorom.",
+   "Uz uputni akt, odnosno odluku o upućivanju na izdržavanje kućnog zatvora sa elektronskim nadzorom sud će obavezno dostaviti prijepis presude i izvod iz kaznene evidencije.",
+   "Ustanova je dužna u roku od 24 sata obavijestiti sud o stupanju osuđene osobe na izdržavanje kazne zatvora, odnosno o započinjanju izdržavanja kućnog zatvora sa elektronskim nadzorom.",
+   "Ako se osuđena osoba koja je na slobodi ne javi određenog dana radi izdržavanja kazne zatvora, odnosno radi započinjanja izdržavanja kućnog zatvora sa elektronskim nadzorom ne bude u prostorijama u kojima stanuje, ustanova će o tome obavijestiti sud najkasnije u roku od 24 sata od dana određenog za javljanje u ustanovu, odnosno započinjanje izdržavanja kućnog zatvora sa elektronskim nadzorom.",
+   "Ako se uredno upućena osuđena osoba ne javi ustanovi u određenom roku ili ne bude u prostorijama u kojima stanuje na dan određen za započinjanje izdržavanja kućnog zatvora sa elektronskim nadzorom, sud će izdati naredbu sudskoj policiji da se ta osoba prinudno sprovede.",
+   "Za osuđene osobe koje se kriju ili se nalaze u bjekstvu sud donosi naredbu za izdavanje potjernice koju dostavlja nadležnom organu za unutrašnje poslove.",
+   "Kada osuđena osoba bude uhvaćena sprovodi se u ustanovu na izdržavanje kazne.",
+   "Troškove sprovođenja u slučaju iz st. 8. i 9. ovog člana snosi osuđena osoba."
+  ],
+  "inserts": [
+   "Sud poziva osuđenu osobu koja se nalazi na slobodi i saopštava joj dan kada se treba javiti radi izvršenja kazne zatvora u određenu ustanovu.",
+   "Dan javljanja toj ustanovi, odnosno dan započinjanja izdržavanja kućnog zatvora sa elektronskim nadzorom određuje se tako da osuđenoj osobi ostane najmanje osam, a najviše 15 dana do dana javljanja na izdržavanje kazne, odnosno započinjanja izvršenja kućnog zatvora sa elektronskim nadzorom.",
+   "Pri saopštavanju sud predaje osuđenoj osobi uputni akt i voznu kartu ako za odlazak treba koristiti usluge javnog saobraćaja.",
+   "Sud je dužan prilikom upućivanja osuđene osobe na izdržavanje kazne zatvora, odnosno kućnog zatvora sa elektronskim nadzorom, istovremeno ili najkasnije u roku od tri dana obavijestiti ustanovu kojeg se dana osuđena osoba treba javiti na izdržavanje kazne zatvora, a ako se radi o osobi koja izdržava kućni zatvor sa elektronskim nadzorom dostaviti joj odluku o upućivanju na izdržavanje kućnog zatvora sa elektronskim nadzorom.",
+   "Uz uputni akt, odnosno odluku o upućivanju na izdržavanje kućnog zatvora sa elektronskim nadzorom sud će obavezno dostaviti prijepis presude i izvod iz kaznene evidencije.",
+   "Ustanova je dužna u roku od 24 sata obavijestiti sud o stupanju osuđene osobe na izdržavanje kazne zatvora, odnosno o započinjanju izdržavanja kućnog zatvora sa elektronskim nadzorom.",
+   "Ako se osuđena osoba koja je na slobodi ne javi određenog dana radi izdržavanja kazne zatvora, odnosno radi započinjanja izdržavanja kućnog zatvora sa elektronskim nadzorom ne bude u prostorijama u kojima stanuje, ustanova će o tome obavijestiti sud najkasnije u roku od 24 sata od dana određenog za javljanje u ustanovu, odnosno započinjanje izdržavanja kućnog zatvora sa elektronskim nadzorom.",
+   "Ako se uredno upućena osuđena osoba ne javi ustanovi u određenom roku ili ne bude u prostorijama u kojima stanuje na dan određen za započinjanje izdržavanja kućnog zatvora sa elektronskim nadzorom, sud će izdati naredbu sudskoj policiji da se ta osoba prinudno sprovede.",
+   "Za osuđene osobe koje se kriju ili se nalaze u bjekstvu sud donosi naredbu za izdavanje potjernice koju dostavlja nadležnom organu za unutrašnje poslove.",
+   "Kada osuđena osoba bude uhvaćena sprovodi se u ustanovu na izdržavanje kazne.",
+   "Troškove sprovođenja u slučaju iz st. 8. i 9. ovog člana snosi osuđena osoba."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/11 čl. 8",
+  "article": "čl. 25",
+  "old": "u ustanovu.",
+  "new": "u ustanovu, a početak izvršenja kućnog zatvora sa elektronskim nadzorom računa se od dana određenog za započinjanje izvršenja.",
+  "paragraph": 1,
+  "inserts": [
+   "a početak izvršenja kućnog zatvora sa elektronskim nadzorom računa se od dana određenog za započinjanje izvršenja"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "42/11 čl. 9",
+  "article": "čl. 26",
+  "expect": "Ako osuđena osoba",
+  "paragraphs": [
+   "Ako osuđena osoba koja se upućuje na izdržavanje kazne zatvora ili kućnog zatvora sa elektronskim nadzorom ima maloljetnu djecu ili druge osobe o kojima se isključivo stara, sud će o tome obavijestiti nadležni organ starateljstva.",
+   "Federalni ministar donosi propis o kriterijima za upućivanje osuđenih osoba na izdržavanje kazne zatvora."
+  ],
+  "inserts": [
+   "Ako osuđena osoba koja se upućuje na izdržavanje kazne zatvora ili kućnog zatvora sa elektronskim nadzorom ima maloljetnu djecu ili druge osobe o kojima se isključivo stara, sud će o tome obavijestiti nadležni organ starateljstva.",
+   "Federalni ministar donosi propis o kriterijima za upućivanje osuđenih osoba na izdržavanje kazne zatvora."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/11 čl. 10",
+  "article": "čl. 27",
+  "old": "dok bolest traje",
+  "new": "najduže godinu dana",
+  "paragraph": 2
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/11 čl. 11",
+  "article": "čl. 34",
+  "after": 3,
+  "text": "U matičnu knjigu se upisuju i osobe koje izdržavaju kućni zatvor sa elektronskim nadzorom i za njih se formira osobni list.",
+  "renumber": "Dosadašnji stav 4. postaje stav 5."
+ },
+ {
+  "op": "replace",
+  "by": "42/11 čl. 12",
+  "article": "čl. 37",
+  "old": " odnosno boravišta, kao i nadležni organ za poslove odbrane kod koga se ta osoba vodi u vojnoj evidenciji (u daljem tekstu: nadležni organ odbrane).",
+  "new": " odnosno boravišta.",
+  "paragraph": 1,
+  "inserts": []
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/11 čl. 12",
+  "article": "čl. 37",
+  "after": 1,
+  "text": "Odredbe iz stava 1. ovog člana primjenjuju se i na osobe koje izdržavaju kućni zatvor sa elektronskim nadzorom."
+ },
+ {
+  "op": "insert_article",
+  "by": "42/11 čl. 13",
+  "after": "čl. 91",
+  "article": {
+   "article": "čl. 91a",
+   "paragraphs": [
+    "Osuđene osobe se za vrijeme korištenja vanzavodskih pogodnosti mogu elektronski nadzirati."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "42/11 čl. 13",
+  "after": "čl. 91a",
+  "article": {
+   "article": "čl. 91b",
+   "paragraphs": [
+    "Federalni ministar propisat će način provođenja elektronskog nadzora u roku od 30 dana od dana stupanja na snagu ovog zakona."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "42/11 čl. 14",
+  "article": "čl. 93",
+  "old": "\n18) sve druge",
+  "new": "\n18) kršenje odredbi o elektronskom nadzoru;\n19) sve druge",
+  "paragraph": 4,
+  "inserts": [
+   "18) kršenje odredbi o elektronskom nadzoru;"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "42/11 čl. 15",
+  "article": "čl. 108",
+  "expect": "O uvjetnom otpustu osuđenih",
+  "paragraphs": [
+   "Uvjetni otpust predstavlja otpuštanje zatvorenika sa izdržavanja kazne zatvora prije njenog isteka pod uvjetima propisanim Krivičnim zakonom Federacije, s tim da se za vrijeme trajanja neizdržanog ostatka kazne zatvora nad njim može odrediti elektronski nadzor, a može ga se obavezati i na nastavak mjera propisanih programom tretmana.",
+   "Otpuštanje zatvorenika u smislu odredbe stava 1. ovog člana vrši se radi poticanja osobnih napora osuđenih osoba za uključivanje u život na slobodi ukoliko se procijeni da zatvorenik više neće činiti krivična djela, da je kazna postigla svrhu kažnjavanja i da osoba koja se otpušta ne predstavlja neprihvatljiv rizik za zajednicu."
+  ],
+  "inserts": [
+   "Uvjetni otpust predstavlja otpuštanje zatvorenika sa izdržavanja kazne zatvora prije njenog isteka pod uvjetima propisanim Krivičnim zakonom Federacije, s tim da se za vrijeme trajanja neizdržanog ostatka kazne zatvora nad njim može odrediti elektronski nadzor, a može ga se obavezati i na nastavak mjera propisanih programom tretmana.",
+   "Otpuštanje zatvorenika u smislu odredbe stava 1. ovog člana vrši se radi poticanja osobnih napora osuđenih osoba za uključivanje u život na slobodi ukoliko se procijeni da zatvorenik više neće činiti krivična djela, da je kazna postigla svrhu kažnjavanja i da osoba koja se otpušta ne predstavlja neprihvatljiv rizik za zajednicu."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "42/11 čl. 16",
+  "article": "čl. 109",
+  "expect": "O uvjetnom otpustu Komisija",
+  "paragraphs": [
+   "Molbu za uvjetni otpust može podnijeti zatvorenik ili članovi njegove uže porodice u skladu sa odredbama člana 108. ovog zakona.",
+   "Prijedlog za uvjetni otpust može podnijeti i direktor ustanove.",
+   "Molba, odnosno prijedlog za uvjetni otpust dostavlja se Komisiji za uvjetni otpust (u daljnjem tekstu: Komisija) putem ustanove."
+  ],
+  "inserts": [
+   "Molbu za uvjetni otpust može podnijeti zatvorenik ili članovi njegove uže porodice u skladu sa odredbama člana 108. ovog zakona.",
+   "Prijedlog za uvjetni otpust može podnijeti i direktor ustanove.",
+   "Molba, odnosno prijedlog za uvjetni otpust dostavlja se Komisiji za uvjetni otpust (u daljnjem tekstu: Komisija) putem ustanove."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "42/11 čl. 17",
+  "article": "čl. 110",
+  "paragraphs": [
+   "O uvjetnom otpustu zatvorenika kojima su kaznu zatvora izrekli sudovi u Federaciji odlučuje Komisija koju imenuje federalni ministar.",
+   "Komisija ima predsjednika i šest članova i njihove zamjenike od kojih su predsjednik i jedan član iz Federalnog ministarstva, po jedan član iz reda sudija i tužilaca a tri člana iz relevantnih stručnih oblasti (krivično pravo, socijalna zaštita, psihologija, andragogija i sl.).",
+   "Članovi Komisije imenuju se na period od četiri godine sa mogućnošću ponovnog izbora.",
+   "Komisija donosi poslovnik o radu kojim će se pobliže odrediti način rada, okvirna mjerila za odobravanje uvjetnog otpusta, opoziva rješenja o uvjetnom otpustu i način provođena nadzora nad osuđenom osobom."
+  ],
+  "inserts": [
+   "O uvjetnom otpustu zatvorenika kojima su kaznu zatvora izrekli sudovi u Federaciji odlučuje Komisija koju imenuje federalni ministar.",
+   "Komisija ima predsjednika i šest članova i njihove zamjenike od kojih su predsjednik i jedan član iz Federalnog ministarstva, po jedan član iz reda sudija i tužilaca a tri člana iz relevantnih stručnih oblasti (krivično pravo, socijalna zaštita, psihologija, andragogija i sl.).",
+   "Članovi Komisije imenuju se na period od četiri godine sa mogućnošću ponovnog izbora.",
+   "Komisija donosi poslovnik o radu kojim će se pobliže odrediti način rada, okvirna mjerila za odobravanje uvjetnog otpusta, opoziva rješenja o uvjetnom otpustu i način provođena nadzora nad osuđenom osobom."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "42/11 čl. 18",
+  "article": "čl. 111",
+  "paragraphs": [
+   "Uz molbu, odnosno prijedlog za uvjetni otpust, ustanova Komisiji dostavlja podatke o postignutom uspjehu u programu tretmana zatvorenika, podatke o eventualnim ranijim osudama, opis krivičnog djela, podatke o ponašanju zatvorenika, kao i ostale izvještaje drugih stručnih osoba koje su angažirane u radu sa zatvorenikom, te druge podatke značajne za odluku. Uz molbu zatvorenika prilaže se i mišljenje ustanove o osnovanosti molbe, odnosno prijedloga za uvjetni otpust.",
+   "Pri donošenju odluke o uvjetnom otpustu Komisija uzima u obzir i procjenjuje podatke i činjenice koje se odnose na:\n1) raniju osuđivanost;\n2) ponašanje tokom izdržavanja kazne;\n3) osobno učestvovanje u programu tretmana;\n4) stav prema počinjenom krivičnom djelu i žrtvi krivičnog djela;\n5) rizik ponovnog činjenja krivičnih djela;\n6) ostatak neizdržanog dijela kazne;\n7) mišljenje zavoda o osnovanosti molbe, odnosno prijedloga za uvjetni otpust i\n8) mjere u okviru postpenalne zaštite."
+  ],
+  "inserts": [
+   "Uz molbu, odnosno prijedlog za uvjetni otpust, ustanova Komisiji dostavlja podatke o postignutom uspjehu u programu tretmana zatvorenika, podatke o eventualnim ranijim osudama, opis krivičnog djela, podatke o ponašanju zatvorenika, kao i ostale izvještaje drugih stručnih osoba koje su angažirane u radu sa zatvorenikom, te druge podatke značajne za odluku. Uz molbu zatvorenika prilaže se i mišljenje ustanove o osnovanosti molbe, odnosno prijedloga za uvjetni otpust.",
+   "Pri donošenju odluke o uvjetnom otpustu Komisija uzima u obzir i procjenjuje podatke i činjenice koje se odnose na:\n1) raniju osuđivanost;\n2) ponašanje tokom izdržavanja kazne;\n3) osobno učestvovanje u programu tretmana;\n4) stav prema počinjenom krivičnom djelu i žrtvi krivičnog djela;\n5) rizik ponovnog činjenja krivičnih djela;\n6) ostatak neizdržanog dijela kazne;\n7) mišljenje zavoda o osnovanosti molbe, odnosno prijedloga za uvjetni otpust i\n8) mjere u okviru postpenalne zaštite."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "42/11 čl. 19",
+  "article": "čl. 112",
+  "expect": "Osuđena osoba se otpušta",
+  "paragraphs": [
+   "Direktor ustanove po službenoj dužnosti obavezno upućuje Komisiji prijedloge za uvjetni otpust za svakog osuđenika koji se može uzeti u razmatranje i to u roku od 30 dana prije datuma isteka dvije trećine od izrečene kazne i koji ispunjavaju zakonom predviđene uvjete za uvjetni otpust.",
+   "Direktor ustanove dostavljat će Komisiji prijedloge iz stava 1. ovog člana u skladu sa članom 111. ovog zakona."
+  ],
+  "inserts": [
+   "Direktor ustanove po službenoj dužnosti obavezno upućuje Komisiji prijedloge za uvjetni otpust za svakog osuđenika koji se može uzeti u razmatranje i to u roku od 30 dana prije datuma isteka dvije trećine od izrečene kazne i koji ispunjavaju zakonom predviđene uvjete za uvjetni otpust.",
+   "Direktor ustanove dostavljat će Komisiji prijedloge iz stava 1. ovog člana u skladu sa članom 111. ovog zakona."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "42/11 čl. 20",
+  "article": "čl. 113",
+  "expect": "Osuđena osoba koja se otpušta",
+  "paragraphs": [
+   "Uvjetni otpust odobrava se, odbija ili odbacuje rješenjem. Rješenje mora biti obrazloženo.",
+   "Rješenje Komisije o uvjetnom otpustu dostavlja se ustanovi koja je dužna po jedan primjerak dostaviti podnosiocu, osuđeniku, nadležnom sudu koji je uvjetno otpuštenog zatvorenika uputio na izdržavanje kazne, policijskoj upravi i organu socijalne zaštite nadležnim po mjestu prebivališta, odnosno boravišta.",
+   "Ako je podnosilac molbe član porodice osuđenika, o ishodu ga obavještava Federalno ministarstvo."
+  ],
+  "inserts": [
+   "Uvjetni otpust odobrava se, odbija ili odbacuje rješenjem. Rješenje mora biti obrazloženo.",
+   "Rješenje Komisije o uvjetnom otpustu dostavlja se ustanovi koja je dužna po jedan primjerak dostaviti podnosiocu, osuđeniku, nadležnom sudu koji je uvjetno otpuštenog zatvorenika uputio na izdržavanje kazne, policijskoj upravi i organu socijalne zaštite nadležnim po mjestu prebivališta, odnosno boravišta.",
+   "Ako je podnosilac molbe član porodice osu|enika, o ishodu ga obavještava Federalno ministarstvo."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "42/11 čl. 21",
+  "article": "čl. 114",
+  "expect": "Prilikom otpuštanja",
+  "paragraphs": [
+   "Ako u periodu nakon donošenja rješenja o uvjetnom otpustu a prije dana otpusta sa izdržavanja kazne zatvora na uvjetni otpust osuđenik učini teški disciplinski prekršaj, Komisija može, na prijedlog ustanove, rješenje o uvjetnom otpustu staviti izvan snage.",
+   "Osuđenik za vrijeme trajanja uvjetnog otpusta može biti elektronski nadziran o čemu odluku donosi Komisija. Prije donošenja odluke o uvjetnom otpustu Komisija može uvjetovati uvjetno otpuštanje pisanim pristankom zatvorenika na elektronski nadzor.",
+   "Rješenje o stavljanju rješenja o uvjetnom otpustu van snage dostavlja se ustanovi koja je obavezna po jedan primjerak rješenja uručiti osuđeniku, sudu koji je uvjetno otpuštenog osuđenika uputio na izdržavanje kazne zatvora, nadležnoj policijskoj upravi i nadležnom organu socijalne zaštite.",
+   "Po prijemu rješenja iz stava 3. ovog člana osuđenik je dužan odmah se javiti u ustanovu na izdržavanje preostalog dijela neizdržane kazne zatvora.",
+   "Kao preostali dio neizdržane kazne zatvora računa se vrijeme od dana otpusta na uvjetni otpust do dana redovnog isteka kazne zatvora.",
+   "Ukoliko se osuđenik ne javi u ustanovu nakon opoziva uvjetnog otpusta, ustanova je dužna poduzeti radnje na raspisivanju potjernice."
+  ],
+  "inserts": [
+   "Ako u periodu nakon donošenja rješenja o uvjetnom otpustu a prije dana otpusta sa izdržavanja kazne zatvora na uvjetni otpust osuđenik učini teški disciplinski prekršaj, Komisija može, na prijedlog ustanove, rješenje o uvjetnom otpustu staviti izvan snage.",
+   "Osuđenik za vrijeme trajanja uvjetnog otpusta može biti elektronski nadziran o čemu odluku donosi Komisija. Prije donošenja odluke o uvjetnom otpustu Komisija može uvjetovati uvjetno otpuštanje pisanim pristankom zatvorenika na elektronski nadzor.",
+   "Rješenje o stavljanju rješenja o uvjetnom otpustu van snage dostavlja se ustanovi koja je obavezna po jedan primjerak rješenja uručiti osuđeniku, sudu koji je uvjetno otpuštenog osuđenika uputio na izdržavanje kazne zatvora, nadležnoj policijskoj upravi i nadležnom organu socijalne zaštite.",
+   "Po prijemu rješenja iz stava 3. ovog člana osuđenik je dužan odmah se javiti u ustanovu na izdržavanje preostalog dijela neizdržane kazne zatvora.",
+   "Kao preostali dio neizdržane kazne zatvora računa se vrijeme od dana otpusta na uvjetni otpust do dana redovnog isteka kazne zatvora.",
+   "Ukoliko se osuđenik ne javi u ustanovu nakon opoziva uvjetnog otpusta, ustanova je dužna poduzeti radnje na raspisivanju potjernice."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "42/11 čl. 22",
+  "article": "čl. 115",
+  "expect": "Osuđenoj osobi, koja",
+  "paragraphs": [
+   "Protiv odluka Komisije iz čl. 113. i 114. ovog zakona ne može se izjaviti žalba, niti pokrenuti upravni spor.",
+   "Osuđenik ima pravo ponovo podnijeti molbu za uvjetni otpust nakon isteka tri mjeseca od posljednje odluke Komisije."
+  ],
+  "inserts": [
+   "Protiv odluka Komisije iz čl. 113. i 114. ovog zakona ne može se izjaviti žalba, niti pokrenuti upravni spor.",
+   "Osuđenik ima pravo ponovo podnijeti molbu za uvjetni otpust nakon isteka tri mjeseca od posljednje odluke Komisije."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "42/11 čl. 23",
+  "article": "čl. 116",
+  "expect": "Ako je osuđenoj osobi",
+  "paragraphs": [
+   "Prilikom otpuštanja iz ustanove uvjetno otpuštena osoba naznačit će mjesto gdje će boraviti za vrijeme trajanja uvjetnog otpusta. Po dolasku u mjesto boravka uvjetno otpuštena osoba dužna je prijaviti se nadležnoj policijskoj upravi u roku od 24 sata od dana otpuštanja.",
+   "U slučaju promjene mjesta boravka uvjetno otpuštenog osuđenika, ustanova je dužna obavijestiti policijsku upravu iz stava 1. ovog člana.",
+   "O prijavi uvjetno otpuštene osobe iz stava 1. ovog člana nadležna policijska uprava dostavlja informaciju direktoru ustanove iz koje je ta osoba otpuštena."
+  ],
+  "inserts": [
+   "Prilikom otpuštanja iz ustanove uvjetno otpuštena osoba naznačit će mjesto gdje će boraviti za vrijeme trajanja uvjetnog otpusta. Po dolasku u mjesto boravka uvjetno otpuštena osoba dužna je prijaviti se nadležnoj policijskoj upravi u roku od 24 sata od dana otpuštanja.",
+   "U slučaju promjene mjesta boravka uvjetno otpuštenog osuđenika, ustanova je dužna obavijestiti policijsku upravu iz stava 1. ovog člana.",
+   "O prijavi uvjetno otpuštene osobe iz stava 1. ovog člana nadležna policijska uprava dostavlja informaciju direktoru ustanove iz koje je ta osoba otpuštena."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "42/11 čl. 24",
+  "article": "čl. 117",
+  "expect": "Nadležni organ za poslove",
+  "paragraphs": [
+   "Komisija federalnom ministru dostavlja godišnji izvještaj o svom radu."
+  ],
+  "inserts": [
+   "Komisija federalnom ministru dostavlja godišnji izvještaj o svom radu."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "42/11 čl. 25",
+  "article": "čl. 118",
+  "expect": "Ustanova će omogućiti",
+  "paragraphs": [
+   "Osuđenika koji se primjereno ponaša, ističe se na radu i aktivno učestvuje u procesu resocijalizacije, a izdržao je najmanje četiri petine (4/5) kazne zatvora, direktor ustanove može uvjetno pustiti na slobodu do tri mjeseca prije isteka kazne.",
+   "Uvjetni otpust iz stava 1. ovog člana ne primjenjuje se na zatvorenike kojima je novčana kazna zamijenjena kaznom zatvora."
+  ],
+  "inserts": [
+   "Osuđenika koji se primjereno ponaša, ističe se na radu i aktivno učestvuje u procesu resocijalizacije, a izdržao je najmanje četiri petine (4/5) kazne zatvora, direktor ustanove može uvjetno pustiti na slobodu do tri mjeseca prije isteka kazne.",
+   "Uvjetni otpust iz stava 1. ovog člana ne primjenjuje se na zatvorenike kojima je novčana kazna zamijenjena kaznom zatvora."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "42/11 čl. 26",
+  "article": "čl. 232",
+  "paragraph": 1,
+  "expect": "Kazneno-popravni dom u Zenici",
+  "text": "Kazneno-popravni dom u Zenici nastavlja raditi kao Kazneno-popravni zavod zatvorenog tipa sa Odjeljenjem maloljetničkog zatvora za maloljetnike u Zenici i Odjeljenjem u općini Usora."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "42/11 čl. 26",
+  "article": "čl. 232",
+  "paragraph": 4,
+  "expect": "Kazneno-popravni dom poluotvorenog",
+  "text": "Kazneno-popravni dom poluotvorenog tipa Butmir (dio koji se nalazi na teritoriju Federacije) i Okružni zatvor u Sarajevu nastavljaju raditi kao Kazneno-popravni zavod poluotvorenog tipa u Sarajevu sa odjeljenjima u Ustikolini i općini Pale-Prača."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "42/11 čl. 26",
+  "article": "čl. 232",
+  "paragraph": 7,
+  "expect": "Okružni zatvor u Tuzli",
+  "text": "Okružni zatvor u Tuzli i Okružni zatvor u Orašju nastavljaju raditi kao Kazneno-popravni zavod poluotvorenog tipa u Tuzli i Kazneno-popravni zavod poluotvorenog tipa u Orašju."
+ },
+ {
+  "op": "replace_article",
+  "by": "42/11 čl. 27",
+  "article": "čl. 233",
+  "expect": "Osniva se Kazneno-popravni zavod",
+  "paragraphs": [
+   "Osniva se kazneno-popravni zavod poluotvorenog tipa u Busovači."
+  ],
+  "inserts": [
+   "Osniva se kazneno-popravni zavod poluotvorenog tipa u Busovači."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "42/11 čl. 28",
+  "after": "čl. 234",
+  "article": {
+   "article": "čl. 234a",
+   "paragraphs": [
+    "Osniva se odgojno-popravni dom u Orašju."
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "39/24 čl. 1",
+  "article": "čl. 8",
+  "after": 1,
+  "text": "(2) Radi unaprjeđivanja komunikacije, razmjene podataka unutar i van sistema, vođenja i praćenja statističkih podataka u sistemu izvršenja sankcija, može se uvesti integralni informatički sistem sa jedinstvenom bazom podataka."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "39/24 čl. 1",
+  "article": "čl. 8",
+  "after": 2,
+  "text": "(3) Propis o funkcioniranju integralnog informatičkog sistema donosi federalni ministar."
+ },
+ {
+  "op": "replace_article",
+  "by": "39/24 čl. 2",
+  "article": "čl. 137",
+  "expect": "Osoba koja se prima na rad",
+  "paragraphs": [
+   "Osoba koja se prima na rad u službu osiguranja kao pripravnik, pored uvjeta iz člana 129. ovog zakona mora ispunjavati i sljedeće posebne uvjete:\na) da nije stariji od 27 godina;\nb) da ima srednju stručnu spremu."
+  ],
+  "inserts": [
+   "Osoba koja se prima na rad u službu osiguranja kao pripravnik, pored uvjeta iz člana 129. ovog zakona mora ispunjavati i sljedeće posebne uvjete:\na) da nije stariji od 27 godina;\nb) da ima srednju stručnu spremu."
+  ]
+ }
+]

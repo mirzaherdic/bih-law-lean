@@ -1315,4 +1315,25 @@ Krivični zakon Federacije Bosne i Hercegovine, built by `scripts/corpus/fbih_cr
 - **Amendments**: no other in the act lists 2003–2026 (`gazette_toc.py --gazette fbih`; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive). 58/25 čl. 62 authorises an
   official consolidated text; none is in the lists yet.
 - The Prosecutor's Office answers only a browser's User-Agent. Its consolidated texts and those of the judiciary's portal were not used.
-- **Not ingested**: the law on the execution of criminal sanctions and the law on the register of persons convicted of sexual offences against children (13/24).
+- The law on the execution of criminal sanctions: section MH-1310. **Not ingested**: the law on the register of persons convicted of sexual offences against children (13/24).
+
+## Execution of criminal sanctions (MH-1310)
+
+`corpus/fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/fbih_criminal_sanctions.py`. Read on 2026-12-24.
+
+| Text | Where | Use |
+|---|---|---|
+| 44/98 (23. 11. 1998), Bosnian, and 12/09 in full after it | Kanton Sarajevo Ministry of Internal Affairs, `mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf` (404 now), read from `https://web.archive.org/web/20240913005857id_/…` (964,963 bytes) | The text: one paragraph per line, with diacritics. Slips corrected (SLIPS in the recipe) |
+| 44/98, Bosnian | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/1998/zakoni/58%20zak%20b%20izvrsenje%20kaznenih%20sankcija.htm` | Compared word by word. No diacritics, paragraphs run together; **defective**: repeats čl. 114–132, lacks 133–151 |
+| 44/98, Croatian | register, `…/58%20zak%20h%20izvrsenje%20kaznenih%20sankcija.htm` | Compared for čl. 132–151; complete. čl. 28 st. 4: 'predsjednik suda' where the Bosnian copies have 'sud' |
+| 44/98 and the correction 42/99 (19. 10. 1999), English | ohr.int, folder `Execution%20of%20Criminal%20Sanctions/FBH` | 42/99 known only from here; the Bosnian text was **not found** on an official site |
+| 44/98 with 42/99, 12/09, 42/11, 39/24, Croatian | judiciary's portal, Kantonalni sud u Livnu, `https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/103591` | Unofficial consolidation; only the wording of the five changes of 42/99 |
+| 12/09 (25. 2. 2009), decision 25/09 of the High Representative | `http://www.ohr.int/odluka-kojom-se-donosi-zakon-o-izmjenama-i-dopunama-zakona-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine-2/` (answered 508; Internet Archive, 8. 7. 2022) | Same words as the Ministry's copy |
+| 42/11 (13. 7. 2011) | register, `2011/zakoni/10bos.html`; as adopted: `https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20izmjenama%20i%20dopunama%20zakona%20o%20izvrsenju%20krivicnih%20sankcija.pdf` | Applied; paragraph breaks of the Parliament's PDF where the page runs two together |
+| 39/24 (29. 5. 2024) | `https://fbihvlada.gov.ba/bs/zakon-o-izmjeni-i-dopuni-zakona-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine` | Applied; same as the Parliament's PDF as adopted |
+
+- **Amendment check**: act lists of Službene novine FBiH 1996–2026 (`gazette_toc.py --gazette fbih`, match SANKCIJ): 42/99, 42/11, 39/24, no replacing law. The list of 12/09 does
+  not name the High Representative's law. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Bills, not adopted as far as found**: a draft new law (2014), a draft amending law (2016), a proposal (2022), all on parlamentfbih.gov.ba.
+- `propisi.ks.gov.ba` offers a '12-09' file that is Službeni glasnik **BiH** 12/09, another gazette. Law-firm copies were used to check the result, not as a source.
+- **Not searched**: the FBiH Constitutional Court's judgments on this law; bylaws made under it.

@@ -1142,6 +1142,61 @@ Act: `fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-rad
   Čl. 35 st. 4 and 39 st. 2 cite the applicant 'iz člana 12.' (the application is in čl. 14). Who sets the plan and who approves in the cantonal laws:
   Posavina čl. 84, Zapadnohercegovački čl. 131 st. 2, Kanton 10 čl. 88 (BIH-0883).
 
+## Zakon o izvršenju krivičnih sankcija FBiH (MH-1310)
+
+Acts: `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine` (ZIKS below), `fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku` (7/14 below, MH-1297), `fbih/krivicni-zakon-federacije-bosne-i-hercegovine` (KZ)
+
+- **Text.** 44/98 with 42/99, 12/09, 42/11, 39/24. Norms are not extracted yet. Paragraphs are cited by position; the few printed numbers come from 12/09 and 39/24. Read
+  `meta.json` notes first: 42/99 is known only in translation. 'Sud' is the court named by cantonal law (čl. 4 st. 1), 'kazna zatvora' includes long-term and juvenile imprisonment
+  (čl. 10), 'ustanova' is the prison, 'federalni ministar' the minister of justice (čl. 8), 'Komisija' the conditional release commission since 42/11 (čl. 109 st. 3). 42/11 writes
+  'direktor', 'zatvorenik' and 'osuđenik' where 44/98 has 'rukovodilac ustanove' and 'osuđena osoba'.
+- **Which law governs juveniles.** ZIKS chapters VI (juvenile imprisonment, čl. 101–107) and XI–XIV (educational and institutional measures, čl. 191–224) were never repealed; 7/14 čl. 201 only says
+  that ZIKS 'uskladit će se', and 39/24 left them alone. 7/14 is later and special and has its own precedence: ZIKS applies where 7/14 does not provide otherwise (čl. 11), to juvenile imprisonment
+  as far as not contrary to 7/14 (čl. 179 st. 2), and on postponement and interruption of institutional measures 'shodno' (čl. 162). So a difference in the table is as a rule a stale rule,
+  **not a conflict**. The open cases are named below it.
+
+| Matter | ZIKS | 7/14 |
+|---|---|---|
+| Start of an educational measure | may start before the decision is final (193) | after it is final, unless 7/14 says otherwise (134 st. 1) |
+| Who carries out measures | social care institution, by cantonal law (196) | guardianship body (134 st. 2) |
+| Postponement of an institutional measure: source of rules | cantonal law (219) | 7/14 itself, on grounds taken from ZIKS (160 st. 1), other questions by ZIKS rules on imprisonment (162) |
+| Its grounds | adults' (27 st. 1): illness, death in the family, urgent farm work, a job begun, school or exams, spouse in prison, pregnancy or a child under one, breadwinner | the same, by reference |
+| Its length | since 42/11 at most one year for illness, three or six months for the rest, up to the child's first birthday (27 st. 2) | up to one year on any ground; for illness **as long as it lasts** (160 st. 2), the ZIKS rule before 42/11 |
+| Its decision | 5 days (28 st. 4); appeal in 3 days to the president of the cantonal court, decided in 3 days (29) | 3 days, by the judge who imposed the measure; appeal in 3 days to the panel of the same court, decided in 3 days (160 st. 2, 3) |
+| Repeated request | same grounds: dismissed (28 st. 8) | abuse: the appeal does not suspend (160 st. 5) |
+| Interruption | first-instance court (57 st. 4; panel of three, st. 5); request forwarded in 15 days (58); appeal in 8 days to the second-instance court (59) | judge who imposed it, in 3 days; appeal in 3 days to the panel (161 st. 2, 3); up to one year, illness as long as it lasts |
+| Interruption ended | return at once, at most 3 days (60 st. 1) | the same (161 st. 5), with an appeal that does not suspend |
+| Place of juvenile imprisonment | separate prisons **or departments** in prisons (102 st. 1; 120 st. 2; 232 st. 1; 234) | separate prison with no contact with one for adults (176 st. 1); a department only for girls, in the juveniles' prison (176 st. 2) |
+| Stay past 23 | to 25, to finish school or training (102 st. 2) | the same, or if at most six months of the sentence remain (177 st. 2) |
+| Discipline | solitary up to 5 days in juvenile prison (107 st. 1); isolation in a room up to 5 days in the correctional home (215 st. 2) | solitary **prohibited** (155); only a warning and loss of privileges (156); both also in juvenile prison (179 st. 1) |
+| Weapons and force | guards armed, firearms allowed (136, 144, 145), by 101 also in juvenile prison | staff may not carry or use weapons (157 st. 1); force only as a last resort (157 st. 2, 3); also in juvenile prison (179 st. 1) |
+| Food | juveniles in prison 14.500 'džula' (44 st. 2); correctional home 16.000 (205) | 16.000 (152 st. 1 c), also in juvenile prison) |
+| Work outside working hours | one hour a day (208 st. 2) | two hours (152 st. 1 o)) |
+| Annual rest | 24 to 30 working days; school holidays (209) | 18 to 30 days (152 st. 1 s)) |
+| Letters | without limit (105, 213) | at least two contacts a week (152 st. 1 i)) |
+| Leave | twice a year, each up to 20 days (106 st. 2) | extra absence up to 15 days (153 st. 1 e)) |
+| Conditional release from juvenile prison | by 101 the general rules: Commission (110), no appeal (115) | the first-instance judge, on the juvenile's request (178 st. 1, 2); after a third and at least six months (53 st. 1) |
+| Its revocation | Commission, before release (114); court for a new offence (KZ 46) | the court that granted it (178 st. 5) |
+| Release before school ends | stay on request; the measure is not applied meanwhile (221) | stay on request (163 st. 3), past the age limit (st. 4) |
+| Preparing the return | institution informs the guardianship body 'in time' (222 st. 2) | 90 days before release (181 st. 2) |
+| Travel and basic outfit on release | paid (220 st. 2) | no rule |
+
+- **Open, for the candidate search.** (1) 7/14 čl. 160 and 161 allow more than ZIKS čl. 27 st. 2 for illness and for the other grounds; čl. 160 st. 2 is a rule of its own, so ZIKS periods seem not to apply, but 'iz razloga predviđenih'
+  ZIKS could be read as bringing them in. (2) 7/14 čl. 160 st. 1 lets the juvenile ask for postponement and st. 3 gives the appeal to parents, adoptive parent or guardian only; čl. 161 st. 3 gives it to all persons named in its st. 1.
+  (3) čl. 179 st. 1 applies čl. 150–157 and 159–161 to juvenile imprisonment and leaves out čl. 158 and 162; čl. 179 st. 2 fills the gap with ZIKS. (4) ZIKS čl. 106, 105 and 209 are better for the juvenile than 7/14; whether they survive
+  beside čl. 152 and 153 depends on whether those lists are complete. (5) ZIKS čl. 118 lets the director release a convicted person up to three months early after four fifths: whether it reaches juvenile prisoners through 7/14
+  čl. 179 st. 2, beside the judge of čl. 178, is not said. (6) KZ čl. 113 st. 5 asks for one year in the institution before conditional release, 7/14 čl. 53 st. 1 for six months.
+- **Leads inside ZIKS, not findings.**
+  - čl. 229 fines a released person who does not report 'u roku od sedam dana' and cites čl. 114. Since 42/11 the duty is in čl. 116 st. 1 with 24 hours, and čl. 114 is about setting release aside.
+  - 42/11 replaced čl. 113 and 115–118 on travel costs, clothing, a certificate and aftercare of adults. čl. 20 still promises help on release and the title over čl. 116–118 still names it, but only the house rules mention it (čl. 100 st. 1); no article says who gives it.
+    12/09's čl. 108 st. 6 (consulting the Court of BiH) fell with the replaced article; its twin čl. 19 st. 2 stands.
+  - čl. 28 st. 1 cites the referral act 'iz stava 1. člana 24'; it is in st. 3. čl. 60 st. 1 cancels 'rješenje iz člana 59', the decision on appeal; the decision granting the interruption is in čl. 57. Both are so in 44/98.
+  - čl. 114 st. 1 and 4 deal with setting release aside before it starts, yet have the person report back and count the remainder from the day of release.
+  - čl. 114 st. 2: electronic monitoring during release 'može' be decided by the Commission, and release may be conditioned on the prisoner's written consent; čl. 108 st. 1 has no consent.
+  - čl. 95 punishes an offence committed in prison (fine or up to a year) as a disciplinary breach, while KZ čl. 56 has the court sentence for an offence committed while serving.
+  - čl. 112 st. 1 obliges the director to propose release 30 days before two thirds; KZ čl. 45 allows it after a half, exceptionally a third. A duty to propose, not a condition: read with čl. 109 st. 1 there is no conflict.
+  - Stale: čl. 30 (military service); čl. 231–238 (deadlines of 1998). čl. 91b sets the minister 30 days from 42/11 for the bylaw on electronic monitoring; not looked for.
+
 ## Zakon o građevinskom zemljištu FBiH (MH-1195)
 
 Acts: `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine`
