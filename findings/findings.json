@@ -67385,16 +67385,20 @@
         "quote": "Osnovna plaća utvrđuje se množenjem osnovice za plaću iz članka 5. ovoga Zakona i boda za obračun plaće s utvrđenim koeficijentom platnog razreda"
       }
     ],
-    "explanation": "Found in MH-947. Addressee: the school heads, who set each salary by decision (čl. 50 st. 2), under one act for one canton. Čl. 3 orders that in setting salaries the principle 'jednaka plaća za isto radno mjesto' 'primjenjivat će se': staff of the primary and secondary schools who do the work of the same post, or the same or similar work, have a right to the same basic salary by kind and level of qualification. Čl. 47 gives a school librarian with a degree of level VII/1 in a primary school 4,30, čl. 48 the same post and level in a secondary school 4,40; the base and point are the same for both (čl. 5), so the basic salaries differ (čl. 6 st. 1). Witness: two librarians with the same degree and the same years of service, one in each kind of school. The same holds for the pedagogue, psychologist, defectologist, educational rehabilitator, social worker and secretary, and for the deputy head with a university degree (4,40 against 4,60). The posts at level VI and below that both tables share have equal coefficients. Priority: one act and date; čl. 3 names both kinds of school expressly, so it is not only a rule for one of them. Doubts: čl. 3 states principles and the tables may be read as the concrete rule that carries them out (then specialis settles it), or the work in the two kinds of school may be held not to be 'isto radno mjesto'; the text gives the posts the same names.",
+    "explanation": "Found in MH-947. Addressee: the school heads, who set each salary by decision (čl. 50 st. 2), under one act for one canton. Čl. 3 orders that in setting salaries the principle 'jednaka plaća za isto radno mjesto' 'primjenjivat će se': staff of the primary and secondary schools who do the work of the same post, or the same or similar work, have a right to the same basic salary by kind and level of qualification. Čl. 47 gives a school librarian with a degree of level VII/1 in a primary school 4,30, čl. 48 the same post and level in a secondary school 4,40; the base and point are the same for both (čl. 5), so the basic salaries differ (čl. 6 st. 1). Witness: two librarians with the same degree and the same years of service, one in each kind of school. The same holds for the pedagogue, psychologist, defectologist, educational rehabilitator, social worker and secretary, and for the deputy head with a university degree (4,40 against 4,60). The posts at level VI and below that both tables share have equal coefficients. Priority: one act and date; čl. 3 names both kinds of school expressly, so it is not only a rule for one of them. Formalized in MH-990 (BihLaw.Findings.Bih1304.conflict, GenuineConflict). Settled from the text: the conditions of čl. 3 a) and of the two tables cross (two inspectors of cantonal bodies fall under the principle only; a secretary in one kind of school and a librarian in the other under the tables only), and čl. 3 a) names both kinds of school itself, so specialis does not decide. 'Ista osnovna plaća' is read as the amount before the seniority increase, as in BIH-1305 (rejected); the conflict does not depend on it (conflict_with_seniority, equal seniority). Unlike seniority, the coefficient is the part of the basic salary that belongs to the post, so no reading of 'osnovna plaća' removes the difference. The floor of čl. 6 st. 3 is an exception; the products lie above it in the witness. Reading taken, and the doubt that remains: the two librarians are on 'isto radno mjesto', because the act's own tables name the post alike in the column 'Radno mjesto' and čl. 46 ties the pay of school staff to post and qualification, not to the kind of school. Čl. 2 st. 1 e) calls a post the position set by the rulebook on internal organisation, and each school has its own; but čl. 3 a) compares staff across bodies and schools. If the work in the two kinds of school is held to differ, or the principle to compare staff within one table only, there is no conflict.",
     "found_in": "MH-947",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1304",
+      "theorem": "BihLaw.Findings.Bih1304.conflict"
+    }
   },
   {
     "id": "BIH-1305",
     "title": "Basic salary of two Zapadnohercegovački kanton budget users in the same post with the same qualification and different years of service: the same basic salary (ŽZH pay law čl. 3 tač. a) vs a basic salary raised by 0,5% for each started year of service, up to 20% (čl. 6 st. 1)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -67427,14 +67431,19 @@
     ],
     "explanation": "Found in MH-947. The counterpart of BIH-0909 (ŽZH police pay law, published in the same gazette issue) and BIH-0960; read BIH-0909's explanation for the priority question, which is the same here. Addressee: the head of the body, who sets each salary by decision (čl. 44 st. 2). Čl. 3 a) gives those who do the work of the same post a right to the same basic salary by kind and level of qualification. Čl. 6 st. 1 puts seniority into the basic salary: base x point x coefficient, raised by 0,5% for each started year of service. Witness: two expert associates (coefficient 3,70) with the same degree, one in the first and one in the 21st started year of service, both above the floor of čl. 6 st. 2–3: increases of 0,5% and 10,5%, so no setting of the two basic salaries honours both. The act itself knows another notion, 'osnovna plaća bez dijela plaće na temelju radnog staža' (čl. 26 st. 2, 27 st. 3), which shows that the basic salary of čl. 6 contains seniority. Priority: one act and date, both for every budget user, no clause. Doubts: as in BIH-0909, čl. 3 may be read as a principle that čl. 6 carries out, or 'ista osnovna plaća' as the product before the increase.",
     "found_in": "MH-947",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1305",
+      "theorem": "BihLaw.Findings.Bih1305.not_genuine"
+    },
+    "rejected_reason": "No conflict, proved in Lean (MH-990): BihLaw.Findings.Bih1305.not_genuine (and compatible: no collision for any two employees on one post). Decided as its Kanton 10 twin BIH-0960, on this act's own words. Čl. 6 st. 1 builds the basic salary in two steps, a product that depends on the post alone (base x point x coefficient) and an increase that depends on the person's years of service; čl. 3 tač. a is read as asking that the first be the same. The act uses 'osnovna plaća' for that product: čl. 3 tač. b has the 'pripadajuća osnovna neto plaća' of an advertised post published before anyone has applied; čl. 6 st. 3 and 4 have the basic salary given by the multiplication and stated 'prema radnom mjestu i odgovarajućem platnom razredu'; čl. 40 st. 1 speaks of the 'osnovne plaće radnog mjesta'. The principle is headed 'Jednaka plaća za isto radno mjesto' and measures by kind and level of qualification. The act also uses the word for the sum (čl. 6 st. 1, 26 st. 2, 27 st. 3, 43 st. 2), and on that literal reading the two would collide (literal_genuine, kept for the reader). That reading is not taken: it would forbid the seniority increase wherever two employees on one post differ in seniority, and so leave the second step of čl. 6 st. 1, enacted on the same day, almost without application. The other gives both provisions an effect."
   },
   {
     "id": "BIH-1306",
     "title": "Pay of an adviser (savjetnik) in Zapadnohercegovački kanton after the end of the office: advisers are excepted from the right to continued pay (ŽZH pay law čl. 11 st. 2) vs they have it for six months after more than two years in office (čl. 19 st. 2)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -67467,7 +67476,12 @@
     ],
     "explanation": "Found in MH-947. Addressee: the body that decides on and pays the continued pay. Čl. 11 st. 2 lists who has the right to the compensation of čl. 19 after the end of office and takes advisers out of the list ('sa izuzetkom savjetnika'). Čl. 19 st. 2 gives advisers the rights of its st. 1 for six months if they served more than two years. Witness: an adviser to a minister leaves after three years and has no new employment: under čl. 11 st. 2 nothing is due, under čl. 19 st. 2 six months of pay. Reading: the exception in čl. 11 st. 2 is taken as denying the right, since the paragraph regulates exactly who has it. Priority: one act and date. Doubts: čl. 19 st. 2 covers only advisers with more than two years in office, so it is narrower and specialis may settle the pair in its favour, leaving čl. 11 st. 2 for the others; čl. 11 st. 2 also points to čl. 19 ('u skladu sa člankom 19.'), which may be read as taking its st. 2 with it, or the exception may only mean that advisers do not have the twelve months of st. 1. It is kept because the exception is express and names the same right without a condition of time.",
     "found_in": "MH-947",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1306",
+      "theorem": "BihLaw.Findings.Bih1306.not_genuine"
+    },
+    "rejected_reason": "Settled by lex specialis, proved in Lean (MH-990): BihLaw.Findings.Bih1306.settled (and not_genuine). Even if the words 'sa izuzetkom savjetnika' in čl. 11 st. 2 are read as denying advisers the compensation, čl. 19 st. 2 is strictly narrower in the same act: advisers only, and of these only those with more than two years in office, for six months, without new employment and before the conditions for a pension are met. No clause orders the two otherwise, and čl. 11 st. 2 itself sends the matter to čl. 19. Both keep an effect: an adviser with two years in office or less gets nothing (denial_remains). If the exception only means that advisers do not have the right of čl. 19 st. 1 (up to twelve months), nothing collides at all."
   },
   {
     "id": "BIH-1307",
@@ -67559,9 +67573,13 @@
         "quote": "od 10 do 20 godina 2,66"
       }
     ],
-    "explanation": "Found in MH-947. The boundary shape of BIH-0804 and BIH-0711. Addressee: the head of the body, who decides on the severance pay in the decision ending the employment (čl. 79 st. 1). Search: schedule zzh-zds-78, collisions at 5 and at 10 years, no gap. Witness: a servant with exactly five completed years of insurance service, whose employment ends in the revision of čl. 75: row a) gives 1,33 times the salary, row b) 2,00. Priority: rows of one table, the ranges cross at the end point, no clause. Doubts: 'do 5' may be read as below five where the next row begins with the same number, which removes both collisions. Practical weight is small: čl. 77 has the revision end within a year of the law's entry into force (18. 11. 2008), so čl. 78 can matter only for revisions finished late or cases still pending; a certifying session should decide on that first.",
+    "explanation": "Found in MH-947. The boundary shape of BIH-0804 and BIH-0711. Addressee: the head of the body, who decides on the severance pay in the decision ending the employment (čl. 79 st. 1). Search: schedule zzh-zds-78, collisions at 5 and at 10 years, no gap. Witness: a servant with exactly five completed years of insurance service, whose employment ends in the revision of čl. 75: row a) gives 1,33 times the salary, row b) 2,00. Priority: rows of one table, the ranges cross at the end point, no clause. Formalized in MH-990 (BihLaw.Findings.Bih1308.conflict, GenuineConflict; conflict_at_ten for exactly ten years). Whether čl. 78 still governs a case, decided first: it cannot be excluded. The revision concerns servants employed on 18. 11. 2008, and čl. 77 has it done within a year, so the cases belong almost all to 2008 and 2009; but čl. 77 attaches no consequence to a late decision and is no condition of čl. 78. No law ended čl. 78 as such: the pay law 14/26 čl. 57 st. 1 f) ends, from 1. 6. 2026, only the provisions on pay and compensations of servants of cantonal bodies (its čl. 58 keeps the older rules for procedures begun before 18. 6. 2026), not of municipal and city bodies. Read at its widest it reaches the severance of cantonal servants, which the module encodes as an exception (not_genuine_cantonal_since); for a municipal servant the collision does not depend on the date (collide_municipal). This differs from BIH-0711, where a later law had ended both provisions for everyone. The witness is a municipal servant whose revision ended in June 2009. Not found out: whether any revision or dispute is still open. Reading taken: 'do' includes its end, as in BIH-0804; the table's last row, 'preko 20 godina', supports it, since exactly 20 years have a row only if 'od 10 do 20 godina' includes 20. Doubt that remains: 'do 5' may be read as below five where the next row begins with the same number, which removes both collisions (apart_if_exclusive). Severity low: the provision is transitional and nearly spent.",
     "found_in": "MH-947",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1308",
+      "theorem": "BihLaw.Findings.Bih1308.conflict"
+    }
   },
   {
     "id": "BIH-1310",

@@ -1222,7 +1222,11 @@ import BihLaw.Findings.Bih1300
 import BihLaw.Findings.Bih1301
 import BihLaw.Findings.Bih1302
 import BihLaw.Findings.Bih1303
+import BihLaw.Findings.Bih1304
+import BihLaw.Findings.Bih1305
+import BihLaw.Findings.Bih1306
 import BihLaw.Findings.Bih1307
+import BihLaw.Findings.Bih1308
 import BihLaw.Findings.Bih1310
 import BihLaw.Findings.Bih1311
 import BihLaw.Findings.Bih1632

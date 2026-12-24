@@ -3,7 +3,7 @@
   "title": "Pay of an adviser (savjetnik) in Zapadnohercegovački kanton after the end of the office: advisers are excepted from the right to continued pay (ŽZH pay law čl. 11 st. 2) vs they have it for six months after more than two years in office (čl. 19 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-947. Addressee: the body that decides on and pays the continued pay. Čl. 11 st. 2 lists who has the right to the compensation of čl. 19 after the end of office and takes advisers out of the list ('sa izuzetkom savjetnika'). Čl. 19 st. 2 gives advisers the rights of its st. 1 for six months if they served more than two years. Witness: an adviser to a minister leaves after three years and has no new employment: under čl. 11 st. 2 nothing is due, under čl. 19 st. 2 six months of pay. Reading: the exception in čl. 11 st. 2 is taken as denying the right, since the paragraph regulates exactly who has it. Priority: one act and date. Doubts: čl. 19 st. 2 covers only advisers with more than two years in office, so it is narrower and specialis may settle the pair in its favour, leaving čl. 11 st. 2 for the others; čl. 11 st. 2 also points to čl. 19 ('u skladu sa člankom 19.'), which may be read as taking its st. 2 with it, or the exception may only mean that advisers do not have the twelve months of st. 1. It is kept because the exception is express and names the same right without a condition of time.",
   "found_in": "MH-947",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1306",
+    "theorem": "BihLaw.Findings.Bih1306.not_genuine"
+  },
+  "rejected_reason": "Settled by lex specialis, proved in Lean (MH-990): BihLaw.Findings.Bih1306.settled (and not_genuine). Even if the words 'sa izuzetkom savjetnika' in čl. 11 st. 2 are read as denying advisers the compensation, čl. 19 st. 2 is strictly narrower in the same act: advisers only, and of these only those with more than two years in office, for six months, without new employment and before the conditions for a pension are met. No clause orders the two otherwise, and čl. 11 st. 2 itself sends the matter to čl. 19. Both keep an effect: an adviser with two years in office or less gets nothing (denial_remains). If the exception only means that advisers do not have the right of čl. 19 st. 1 (up to twelve months), nothing collides at all."
 }
