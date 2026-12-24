@@ -3,7 +3,7 @@
   "title": "Accused who misses the hearing whose date the misdemeanour order set, before the time to ask for a court decision ends: the order becomes final on the day of the hearing (FBiH Zakon o prekršajima čl. 66 tač. 1 with čl. 55 st. 6) vs eight days from delivery to ask for a court decision (čl. 55 st. 1 tač. 12, čl. 58 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Who: a person served with an order that sets a hearing. Witness: the order is issued on day 0 and sets the hearing for day 9; the post delivers it on day 5, so the time to ask for a court decision runs to day 13. The person does not appear on day 9 and asks for a court decision on day 11. Under čl. 66 the order became final on day 9; under čl. 55 and 58 the request on day 11 is in time and the order is not final. The hearing is counted from issue, the request from delivery, which is what makes the overlap possible. Doubts for the certify session: (1) čl. 66 may be read as covering only a person who has already asked for a court decision, since without a request there is nothing to hear; then the two never meet; (2) čl. 66 may be read as the special rule for orders that set a hearing; its closing words 'u skladu sa članom 58.' point back to the general rule instead. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
   "found_in": "MH-988",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1784",
+    "theorem": "BihLaw.Findings.Bih1784.not_genuine"
+  },
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1286): BihLaw.Findings.Bih1784.not_genuine (settled, more_specific). The rules do collide where the order is delivered late (collide: issued on day 0, hearing on day 9, delivered on day 5, request on day 11). But the eight days hold for every delivered order, while čl. 66 tač. 1 governs only orders for which a hearing was set and the accused did not appear; it is strictly narrower and prevails. Čl. 59 st. 1 confirms it: who wants the court to decide must ask in time and also appear on the day the order sets. Restitution under čl. 93 covers an accused who was not served and had good reasons. If čl. 66 is read to ask for more (a request already made, or an expired time limit because of 'u skladu sa članom 58.'), the result is the same (not_genuine_on_any_reading), and in the second case nothing collides (no_collision_if_time_must_end)."
 }

@@ -84,6 +84,8 @@ it only to 12/10; the answers are the same for that version (8/13 and 59/14 chan
   withdrew it, and the withdrawal came from corruption or an offence against official duty. ZKP čl. 342: where proceedings were finally stopped before the trial, on the
   prosecutor's request. In both, no penalty had been imposed, and čl. 107 gives damages only to a person who had one, so the exception in čl. 107 tač. 1 still finds no
   case. BIH-1783 stays a candidate, with the remaining doubts in its explanation.
+  Corrected in MH-1286: a case does exist if čl. 342 and 344 apply (punished, reopened in the person's favour, stopped on withdrawal, reopened to
+  their detriment, stopped on death). Whether they apply beside čl. 96 and 98 st. 4 is open, so BIH-1783 stays a candidate.
 - **Who decides appeals against decisions that impose no fine?** A panel. čl. 88 st. 2 sets the single judge (to 3.000 KM) and the panel of three (above) by the amount of
   the fine only. For the rest Glava XXIII Odjeljak 1 applies: ZKP čl. 318 (president of the appeals panel, sitting of the panel), 319, 320 and 325. No applied provision says how
   many judges: ZKP čl. 25 st. 3 (three) stands in Glava IV Odjeljak 1, and ZKP čl. 337 (appeals against decisions other than judgments) in Glava XXIII Odjeljak 3, and čl. 18 st. 2 lists

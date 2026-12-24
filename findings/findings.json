@@ -95228,7 +95228,7 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "The BIH-1600 shape. Who: the misdemeanour court and an organiser of games of chance. Witness: a company that did not publish the draw report once (čl. 129 st. 1 tač. 6) and has since put this right; the court finds no measure needed to prevent new offences. Čl. 129 st. 3 orders the ban with every fine; čl. 32 st. 4 leaves it to the court. For a natural person (čl. 132) the court may impose a ban only after finding a danger of new offences. Priority: the games of chance law (48/15) is later than 63/14 and special, but čl. 113 st. 2 says the Zakon o prekršajima applies where other laws of the Federation are contrary to it; the rules point opposite ways. Doubts: (1) čl. 113 st. 2 of the earlier law may be held not to bind the later legislator, which would settle the pair for the games of chance law; (2) the games of chance law gives no length for the ban, which čl. 32 can supply; that part is not a conflict; (3) čl. 28 st. 1 lets laws prescribe protective measures. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+    "explanation": "Formalized and proved in MH-1286 (BihLaw.Findings.Bih1779.conflict for legal persons, conflict_natural for natural persons, both GenuineConflict); awaits the cross-check. Decided as BIH-1600. Who: the misdemeanour court and an organiser of games of chance. Witness: a company is fined for not publishing the report on the draw (čl. 129 st. 1 tač. 6). Čl. 129 st. 3 orders the ban with every fine; čl. 32 st. 4 leaves it to the court. For a natural person who runs games of chance (čl. 132) the ban is likewise ordered, while čl. 32 st. 3 lets the court impose it only after finding a danger of new offences, and even then leaves it to the court. The court may thus always leave the ban out, so the conflict does not depend on how it determines the two open terms; where it finds no danger the ban is not even allowed (legal_ban_not_allowed, natural_ban_not_allowed). The responsible person of čl. 129 st. 2 is left out: čl. 32 st. 2 yields to the special law there. Priority: the games of chance law (in force 2. 7. 2015) is later than the Zakon o prekršajima (14. 8. 2014; 19/25 left čl. 32 and 113 as they were) and, for legal persons, special, but čl. 113 st. 2 says the Zakon o prekršajima applies where other laws of the Federation are contrary to it. The rules point opposite ways, which docs/method/conflicts.md keeps as a finding. Doubts: (1) čl. 113 st. 2 of an earlier law may be held not to bind the later legislator, and then the games of chance law prevails (settled_if_clause_not_prospective); (2) čl. 28 st. 1 lets laws prescribe protective measures and čl. 30 speaks of measures 'za koje je propisano da će se izreći u određenom trajanju', which may show that the Zakon o prekršajima reckons with mandatory ones; against that, čl. 32 st. 2 reserves other rules of the special law and st. 3 and 4 do not. The games of chance law gives no length for the ban, which čl. 32 can supply; that is no part of the conflict. Text: 48/15 with the correction 60/15 and 63/14 with 19/25 from the Government's register and the Tax Administration; the gazette pages were not read. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
     "found_in": "MH-988",
     "found_at": "2026-12-24",
     "open_terms": [
@@ -95237,8 +95237,18 @@
         "article": "čl. 32 st. 3",
         "decided_by": "the misdemeanour court",
         "why": "the law leaves the forecast to the court in each case"
+      },
+      {
+        "term": "koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja",
+        "article": "čl. 32 st. 4",
+        "decided_by": "the misdemeanour court",
+        "why": "the law leaves the choice of a suitable measure to the court in each case"
       }
-    ]
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih1779",
+      "theorem": "BihLaw.Findings.Bih1779.conflict"
+    }
   },
   {
     "id": "BIH-1780",
@@ -95267,13 +95277,17 @@
         "quote": "Prekršajni nalog može se uručiti okrivljenom osobnim uručenjem ili uručenjem putem pošte."
       }
     ],
-    "explanation": "Since 19/25 čl. 56 st. 2 has no items and knows two ways of delivery, in person and by post. The third, leaving the order on the vehicle, is gone, and with it every case čl. 58 st. 3 covers. LINT-00164 records the reference that leads nowhere; this finding is that the rule itself has lost its cases. Doubt: an order left on a vehicle before 19/25 entered into force could still meet the condition; none can since. Text: 63/14 with 19/25 from the Government's register. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+    "explanation": "Proved in MH-1286 (BihLaw.Findings.Bih1780.defect : DeadRule); awaits the cross-check. Since 19/25 čl. 56 st. 2 has no items and knows two ways of delivery, in person and by post. The third, leaving the order on the vehicle, is gone, and with it every case čl. 58 st. 3 covers. LINT-00164 records the reference that leads nowhere; this finding is that the rule itself has lost its cases. Reading: the reference works anew for each order and takes čl. 56 as it reads when the order is delivered (as in BIH-0431). It cannot be read as naming one of the two ways left: st. 2 names both in one sentence, and neither concerns a vehicle; read so, the rule would live (live_if_post). Doubt: an order left on a vehicle before 19/25 entered into force meets the condition (live_under_first_text); none can since. That the former tačka 3 was an order left on the vehicle is taken from the corpus notes on U-18/22 and 19/25; the articles in corpus/ hold only the present text. Text: 63/14 with 19/25 from the Government's register. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
     "found_in": "MH-988",
     "found_at": "2026-12-24",
     "defect": {
       "rule_norm": 1,
       "condition": "prekršajni nalog uručen u skladu sa članom 56. stav (2) tačka 3) ovog zakona",
       "why_unsatisfiable": "čl. 56 st. 2 as amended by 19/25 has no tačka 3 and allows only delivery in person and by post"
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih1780",
+      "theorem": "BihLaw.Findings.Bih1780.defect"
     }
   },
   {
@@ -95281,7 +95295,7 @@
     "title": "Misdemeanour order must contain the date of its delivery 'kao što je određeno u članu 56. stav (3)' (FBiH Zakon o prekršajima čl. 55 st. 1 tač. 5): with delivery by post that date is unknown when the order is issued, and st. 3 no longer exists",
     "kind": "impossible_duty",
     "scope": "amendment",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -95310,7 +95324,12 @@
       "duty_norm": 1,
       "situation": "an order issued since 19/25 and delivered to the person by post",
       "why_impossible": "the date of delivery by post is only known after the order has been issued and sent, and the rule that fixed the date in advance (čl. 56 st. 3) no longer exists"
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih1781",
+      "theorem": "BihLaw.Findings.Bih1781.not_defect"
+    },
+    "rejected_reason": "The duty can be met, proved in Lean (MH-1286): BihLaw.Findings.Bih1781.not_defect (¬ ImpossibleDuty). The candidate took delivery by post as given, but čl. 56 st. 2 lets the body deliver any order in person or by post. Handed over in person, the order can state that day, even if the date must stand in it when it leaves the body. A duty that rules out one of two ways open to the addressee is not impossible. Were post the only way, that reading would make it impossible (impossible_if_only_post); if the date may be entered at delivery, on the original the body keeps (čl. 56 st. 1), post does as well (post_does_if_entered_on_delivery). The reference to the removed čl. 56 st. 3 stays recorded as LINT-00164."
   },
   {
     "id": "BIH-1782",
@@ -95409,7 +95428,7 @@
         "quote": "Sud će usvojiti zahtjev za ponavljanje prekršajnog postupka samo ako novi dokazi navedeni u zahtjevu mogu voditi značajnijoj promjeni odluke suda u korist kažnjenika."
       }
     ],
-    "explanation": "The exception needs a request for reopening to the detriment of the accused. In this law only the punished person may ask for reopening (čl. 96), and the court grants it only for a change in that person's favour (čl. 98 st. 4). The other possible source is Glava XXIV of the FBiH Zakon o krivičnom postupku (35/03, read as amended to 74/20 in MH-1289), which čl. 18 st. 2 applies mutatis mutandis 'ukoliko nije drugačije propisano'. That chapter does allow reopening to the detriment of the accused, but narrowly: čl. 344 st. 1, where the charge was rejected because the prosecutor withdrew it and the withdrawal came from corruption or an offence against official duty; and čl. 342, on the prosecutor's request, where proceedings were finally stopped before the trial began. In neither case was a penalty imposed. čl. 107 gives damages only to a person on whom a misdemeanour penalty or protective measure was imposed by a final decision. So a reopening under Glava XXIV to a person's detriment does not concern a person čl. 107 covers, and the exception still has no case. Doubt: (1) whether čl. 342 and 344 apply to misdemeanours at all, since čl. 96 and 98 regulate who may ask and with what effect and čl. 18 st. 3 gives this law precedence (if they do not, the finding is only stronger); (2) one decision may punish a person for one misdemeanour and reject the charge for another; a reopening of the second could then be read as falling under the exception, though the damages concern the first. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+    "explanation": "Examined in MH-1286 and left a candidate: whether the rule is dead depends on a reading the text leaves open. The exception needs a request for reopening to the detriment of the accused. Reading (1), the misdemeanour law regulates reopening completely: only the punished person may ask for it (čl. 96) and the court grants a request only for a change in that person's favour (čl. 98 st. 4 'samo ako'). Then the exception has no case. Reading (2), Glava XXIV of the FBiH Zakon o krivičnom postupku (35/03, read as amended to 74/20) fills in what čl. 96 to 98 do not regulate: čl. 18 st. 2 applies that chapter mutatis mutandis 'ukoliko nije drugačije propisano', and čl. 96 speaks only of decisions that punish. The chapter allows reopening to the detriment of the accused where the charge was dropped because of an offence of the prosecutor (čl. 342 st. 2, čl. 344 st. 1) and on new evidence where proceedings were stopped before the trial (čl. 342 st. 1). On this reading the exception has a case, though a rare one: a person is punished by a final decision; at their request the proceedings are reopened; the authorised body withdraws and the court stops them (čl. 76 tač. 9), which is a stop 'povodom vanrednog pravnog lijeka' of čl. 107; the withdrawal proves to come from an offence of the body's officer and the case is reopened to the person's detriment; the person dies and the new proceedings are stopped (čl. 76 tač. 8). An earlier note (MH-1289) held that no penalty had been imposed in the cases of čl. 342 and 344, so that čl. 107 could not reach them; this sequence shows that both can hold. A rule whose only cases are rare is not dead (docs/method/defects.md). For reading (1): 'samo' in čl. 98 st. 4 covers every request, and čl. 18 st. 3 gives this law precedence. For reading (2): čl. 107 tač. 1 itself presupposes such reopening, and čl. 18 st. 2 names the chapter without leaving out čl. 342 and 344. Nothing was proved in Lean, since a theorem on either reading would only restate the choice. A court decision or commentary on reopening to the detriment of the accused in misdemeanour proceedings would settle it. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
     "found_in": "MH-988",
     "found_at": "2026-12-24",
     "defect": {
@@ -95423,7 +95442,7 @@
     "title": "Accused who misses the hearing whose date the misdemeanour order set, before the time to ask for a court decision ends: the order becomes final on the day of the hearing (FBiH Zakon o prekršajima čl. 66 tač. 1 with čl. 55 st. 6) vs eight days from delivery to ask for a court decision (čl. 55 st. 1 tač. 12, čl. 58 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -95465,7 +95484,12 @@
     ],
     "explanation": "Who: a person served with an order that sets a hearing. Witness: the order is issued on day 0 and sets the hearing for day 9; the post delivers it on day 5, so the time to ask for a court decision runs to day 13. The person does not appear on day 9 and asks for a court decision on day 11. Under čl. 66 the order became final on day 9; under čl. 55 and 58 the request on day 11 is in time and the order is not final. The hearing is counted from issue, the request from delivery, which is what makes the overlap possible. Doubts for the certify session: (1) čl. 66 may be read as covering only a person who has already asked for a court decision, since without a request there is nothing to hear; then the two never meet; (2) čl. 66 may be read as the special rule for orders that set a hearing; its closing words 'u skladu sa članom 58.' point back to the general rule instead. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
     "found_in": "MH-988",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1784",
+      "theorem": "BihLaw.Findings.Bih1784.not_genuine"
+    },
+    "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1286): BihLaw.Findings.Bih1784.not_genuine (settled, more_specific). The rules do collide where the order is delivered late (collide: issued on day 0, hearing on day 9, delivered on day 5, request on day 11). But the eight days hold for every delivered order, while čl. 66 tač. 1 governs only orders for which a hearing was set and the accused did not appear; it is strictly narrower and prevails. Čl. 59 st. 1 confirms it: who wants the court to decide must ask in time and also appear on the day the order sets. Restitution under čl. 93 covers an accused who was not served and had good reasons. If čl. 66 is read to ask for more (a request already made, or an expired time limit because of 'u skladu sa članom 58.'), the result is the same (not_genuine_on_any_reading), and in the second case nothing collides (no_collision_if_time_must_end)."
   },
   {
     "id": "BIH-1785",

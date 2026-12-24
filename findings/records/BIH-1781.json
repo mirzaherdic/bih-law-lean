@@ -3,7 +3,7 @@
   "title": "Misdemeanour order must contain the date of its delivery 'kao što je određeno u članu 56. stav (3)' (FBiH Zakon o prekršajima čl. 55 st. 1 tač. 5): with delivery by post that date is unknown when the order is issued, and st. 3 no longer exists",
   "kind": "impossible_duty",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -32,5 +32,10 @@
     "duty_norm": 1,
     "situation": "an order issued since 19/25 and delivered to the person by post",
     "why_impossible": "the date of delivery by post is only known after the order has been issued and sent, and the rule that fixed the date in advance (čl. 56 st. 3) no longer exists"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih1781",
+    "theorem": "BihLaw.Findings.Bih1781.not_defect"
+  },
+  "rejected_reason": "The duty can be met, proved in Lean (MH-1286): BihLaw.Findings.Bih1781.not_defect (¬ ImpossibleDuty). The candidate took delivery by post as given, but čl. 56 st. 2 lets the body deliver any order in person or by post. Handed over in person, the order can state that day, even if the date must stand in it when it leaves the body. A duty that rules out one of two ways open to the addressee is not impossible. Were post the only way, that reading would make it impossible (impossible_if_only_post); if the date may be entered at delivery, on the original the body keeps (čl. 56 st. 1), post does as well (post_does_if_entered_on_delivery). The reference to the removed čl. 56 st. 3 stays recorded as LINT-00164."
 }
