@@ -27,7 +27,10 @@ The reading of 'na prijedlog opštinskog načelnika' (`Reading`).
 Other provisions read.
 * Federal čl. 64 st. 17 sends the 'način izbora, opoziva i mandat' of members to the regulations on institutions 'ako ovim
   zakonom nije drugačije određeno'; who appoints on whose proposal is determined by st. 8 itself. The cantonal health law
-  is no regulation on institutions either. No regulation on institutions of the Federation is in `corpus/`.
+  is no regulation on institutions either. The decree on institutions (Službeni list RBiH 6/92, 8/93, 13/94; added to
+  `corpus/` after MH-739, read in MH-1107) has the municipality's executive body appoint the board of a public
+  institution in the founder's name (čl. 25 st. 3); st. 8 determines otherwise, and the decree gives the council's
+  commission no part either.
 * Federal čl. 64 st. 16 and cantonal čl. 60 st. 15 refer to the law on ministerial, governmental and other appointments
   (applies to municipalities, its čl. 1 st. 2): its selection commission reviews applications and recommends a ranking to
   the responsible public official (čl. 9, 10, 12); it names no substitute for the municipal head's proposal.
