@@ -1069,3 +1069,12 @@ Acts: `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine`
   another thing: part of the fee for allotted land, not challenged. A finding on facts before the judgment needs the wording of 67/05 (the
   Government's register, `corpus/sources/fbih.md`).
 - **The Law has no rule on whose revenue the fees are**: čl. 63 st. 3 fixes their use only. Leads: `documentation/leads/mh-1195-building-land.md`.
+
+- **Krivični zakon Federacije Bosne i Hercegovine** (MH-1292; 36/03 with eleven amending acts to 58/25). Conventions: `conventions/criminal-law.md`. Extracted: čl. 1–148 and
+  419–421; the special part is MH-1302 to MH-1304.
+  - **Mixed words.** The law writes 'učinitelj', 42/10 'počinitelj', 58/25 'učinitelj' again; 'sigurnosna mjera' and 'mjera sigurnosti', 'oduzimanje' and 'lišenje' name the same thing.
+  - **A child is a person under 18** (čl. 2 st. 12, since 58/25); 'dijete starije od 14 godina' is the former minor. Chapter X (čl. 79–109) is deleted; čl. 110–113 and čl. 14 st. 2
+    still speak of juvenile imprisonment, governed by the law 7/14.
+  - **Legal consequences of a conviction** (čl. 117–121, 125) bound other laws' bars on convicted persons: at most ten years, none after a fine or suspended sentence. Read
+    `documentation/leads/mh-1292-convictions.md` before comparing a condition 'nije osuđivan'.
+  - **Wrong references kept as published**: čl. 56 (čl. 53), čl. 75 st. 5 (čl. 65), čl. 77 st. 4 (čl. 66 st. 5), čl. 382b st. 10 (čl. 113, 114).

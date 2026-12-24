@@ -1,0 +1,175 @@
+{
+ "issue": "MH-1292",
+ "kind": "sweep",
+ "title": "FBiH Krivični zakon (36/03 to 58/25): legal consequences of a conviction, rehabilitation and deletion against the bars on convicted persons in cantonal laws",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+   "fingerprint": "2e04430b6dea60da0eb4d504280c6b8c1d52cf22dd731ceb635f4c7bef7c3123",
+   "coverage": {
+    "paragraphs_unread": 704,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 44,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "The special part (čl. 149 to 398) has no norms yet (MH-1302 to MH-1304); nothing of it was searched here."
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125, 125a"
+    ],
+    "note": "Read against every bar on convicted persons in the FBiH and cantonal laws found by a word search; 14 cantonal acts that bar after any conviction are candidates. The misdemeanour part of the KS student organisation law was dropped (Zakon o prekršajima čl. 99–102).",
+    "evidence": [
+     "documentation/leads/mh-1292-convictions.md"
+    ],
+    "findings": [
+     "BIH-1792",
+     "BIH-1793",
+     "BIH-1794",
+     "BIH-1795",
+     "BIH-1796",
+     "BIH-1797",
+     "BIH-1798",
+     "BIH-1799",
+     "BIH-1800",
+     "BIH-1801",
+     "BIH-1802",
+     "BIH-1803",
+     "BIH-1804",
+     "BIH-1805"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125 against bars after listed offences (cantonal education and police laws) and bars in federal laws"
+    ],
+    "note": "Listed in the leads file, not read article by article.",
+    "issue": "MH-1306"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 1–148 except čl. 117–121, 125, 125a"
+    ],
+    "note": "Read for the extraction, not compared pair by pair; leads in the leads file.",
+    "issue": "MH-1305"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 1–148 except čl. 117–121, 125, 125a"
+    ],
+    "note": "Kinds of sanction and of offence sort many cases; no schedule was written.",
+    "issue": "MH-1305"
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 1–148 except čl. 117–121, 125, 125a"
+    ],
+    "note": "Prison and fine bounds (čl. 43–54, 62, 136–148), limitation and deletion periods; no schedule was written.",
+    "issue": "MH-1305"
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125, 125a"
+    ],
+    "note": "Read for conditions that never hold together: none; čl. 125 st. 4 (never deleted) takes cases out of st. 1 and 2."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 1–148 except čl. 117–121, 125, 125a"
+    ],
+    "note": "Lead: čl. 61 st. 5, a chapter that was deleted.",
+    "issue": "MH-1305"
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125, 125a"
+    ],
+    "note": "Read: periods run from events that have happened, and no provision asks for a document or step that cannot exist yet."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 1–148 except čl. 117–121, 125, 125a"
+    ],
+    "note": "Not searched.",
+    "issue": "MH-1305"
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 2, 7, 21, 42, 72, 201 st. 4, 203a, 210a st. 3, 210h st. 6, 210i st. 6 (the 13 definitions the tool finds)"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "note": "13 definitions, no term defined twice; the four circles are a definition using its own term beside other words (pravna osoba, izbjeglica, krivično djelo, iskorištavanje), none without a meaning. The unquoted definitions of čl. 2 the tool does not see were read for the extraction only.",
+    "evidence": [
+     "documentation/leads/mh-1292-convictions.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 125 st. 1, 2, 4"
+    ],
+    "note": "Read: remitted, suspended, fine, prison to one, three, five, ten and over ten years, and long-term imprisonment each have a rule on deletion. Court admonition is no punishment and names none; what the record does with it is left to its own rules."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 1–148 except čl. 117–121, 125, 125a"
+    ],
+    "note": "Not searched.",
+    "issue": "MH-1305"
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 117–121, 125, 125a"
+    ],
+    "note": "čl. 125 in the wording of 42/10 and 58/25 and čl. 121 st. 1 in that of 58/25 govern now; the cantonal acts compared are in force and none is replaced by a later act in the corpus. The witness is a person whose ten years end after 2025, so older wordings do not matter."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 1–148 except čl. 117–121, 125, 125a"
+    ],
+    "note": "Transitional rules of the amending acts not screened.",
+    "issue": "MH-1305"
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No duties on parts of one whole (quotas, shares, composition)."
+   }
+  ]
+ }
+}

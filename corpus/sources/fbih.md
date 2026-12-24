@@ -1253,3 +1253,25 @@ this court as 'PRESUDU' without the law's name; the judgments not matched yet: M
   slip. Whether 41/05 changed čl. 387 stays open. What would settle it: the page of 41/05 from a subscriber or a library.
 - **Not ingested**: the bylaws the law calls for (rulebooks on mediation, the adoption register, guardianship records), the separate FBiH law
   on protection from violence in the family (čl. 382), and the Family Laws of Republika Srpska and Brčko District.
+
+## Criminal code (MH-1292)
+
+Krivični zakon Federacije Bosne i Hercegovine, built by `scripts/corpus/fbih_criminal_code.py` (edit list `scripts/corpus/amendments/fbih-krivicni-zakon-federacije-bosne-i-hercegovine.json`).
+
+| Gazette | Source | Read |
+|---|---|---|
+| 36/03 (29. 7. 2003) | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm`; Prosecutor's Office of BiH, `https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_36_03_bos.pdf` | Base text; the two compared word by word, 185 differences, the register's typing slips corrected |
+| 37/03, correction | `https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_FBiH_ispravka_37_03_bos.pdf` | Only a signatory's name |
+| 21/04, correction (17. 4. 2004) | `https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_ispravka_21_04_bos.pdf` | Applied |
+| 69/04 (7. 12. 2004), decision 302/04 of the High Representative | `https://tuzilastvobih.gov.ba/files/docs/zakoni/Krivicni_zakon_FBiH_izmjene_69_04_bos.pdf` | Applied |
+| 18/05 (23. 3. 2005) | `https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/7bos.htm` | The same changes as adopted by the Parliament |
+| 42/10 (21. 7. 2010), 42/11 (13. 7. 2011) | `https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html`, `https://fbihvlada.gov.ba/bosanski/zakoni/2011/zakoni/9bos.html` | Applied |
+| 59/14 (23. 7. 2014), 76/14 (19. 9. 2014) | `https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/21.html`, `https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/35.htm` | Applied |
+| 46/16 (15. 6. 2016), 75/17 (4. 10. 2017) | `https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/15.html`, `https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/19.html` | Applied |
+| 31/23 (28. 4. 2023), decision 11/23 of the High Representative | `https://tuzilastvobih.gov.ba/files/docs/KZ_FBiH_dopuna_31_23_bos.pdf` | Applied (čl. 382b) |
+| 58/25 (1. 8. 2025) | `https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih`; gazette page `https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_FBiH_izmjene_i_dopune_58_25_bos.pdf` | Applied; compared word by word, the two differ in one place, the spacing of a compound word |
+
+- **Amendments**: no other in the act lists 2003–2026 (`gazette_toc.py --gazette fbih`; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive). 58/25 čl. 62 authorises an
+  official consolidated text; none is in the lists yet.
+- The Prosecutor's Office answers only a browser's User-Agent. Its consolidated texts and those of the judiciary's portal were not used.
+- **Not ingested**: the law on the execution of criminal sanctions and the law on the register of persons convicted of sexual offences against children (13/24).

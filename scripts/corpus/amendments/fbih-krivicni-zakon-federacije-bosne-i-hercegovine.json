@@ -1,0 +1,3175 @@
+[
+ {
+  "op": "replace",
+  "by": "21/04",
+  "article": "čl. 409",
+  "paragraph": 1,
+  "old": "na poziv",
+  "new": "na regrutaciju"
+ },
+ {
+  "op": "replace",
+  "by": "21/04",
+  "article": "čl. 409",
+  "paragraph": 3,
+  "old": "izbjegavanja poziva",
+  "new": "izbjegavanja regrutacije",
+  "inserts": [
+   "regrutacije"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "69/04 čl. 1",
+  "article": "čl. 123",
+  "paragraph": 1,
+  "old": "oslobođenje od krivičnog gonjenja ili ",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "69/04 čl. 1",
+  "article": "čl. 123",
+  "paragraph": 2,
+  "old": "propisana krivičnim zakonodavstvom u Federaciji",
+  "new": "koja spadaju u nadležnost Federacije"
+ },
+ {
+  "op": "replace",
+  "by": "69/04 čl. 1",
+  "article": "čl. 123",
+  "paragraph": 2,
+  "old": "u skladu sa zakonom",
+  "new": "na osnovu posebnog zakona"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "42/10 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 4,
+  "expect": "(4) Vojna osoba je",
+  "text": "(4) Vojna osoba, u smislu ovog Zakona, je profesionalna vojna osoba i osoba u rezervnom sastavu dok je na službi u Oružanim snagama Bosne i Hercegovine, u skladu sa Zakonom o službi u Oružanim snagama Bosne i Hercegovine."
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 8,
+  "old": "službujući u Federaciji.",
+  "new": "službujući u Federaciji koja radi za naknadu ili bez naknade.",
+  "inserts": [
+   "koja radi za naknadu ili bez naknade."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 14,
+  "old": " ili više njih",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 15,
+  "old": " ili više njih",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 18,
+  "old": "Zločinačka organizacija",
+  "new": "Grupa za organizirani kriminal"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 18,
+  "old": "kazna zatvora tri godine",
+  "new": "kazna zatvora preko tri godine",
+  "inserts": [
+   "preko"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "42/10 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 30,
+  "expect": "(30) Motorno vozilo je",
+  "text": "(30) Prijevozno sredstvo je svako plovilo, vozilo i letjelica, kao i bilo kakvo drugo sredstvo koje se može koristiti za prijevoz u suhozemnom, vodenom ili zračnom prometu, bez obzira na vrstu pogona."
+ },
+ {
+  "op": "insert_article",
+  "by": "42/10 čl. 2",
+  "after": "čl. 4",
+  "article": {
+   "article": "čl. 4a",
+   "heading": "Načelo krivice",
+   "paragraphs": [
+    "Niko ne može biti kažnjen niti se prema njemu mogu izreći druge krivičnopravne sankcije, ako nije kriv za počinjeno krivično djelo."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "42/10 čl. 3",
+  "article": "čl. 7",
+  "expect": "Svrha krivičnopravnih sankcija jeste:",
+  "paragraphs": [
+   "Svrha krivičnopravnih sankcija je:\na) zaštita društva od činjenja krivičnih djela preventivnim uticajem na druge da poštuju pravni sistem i ne počine krivična djela te sprječavanjem počinitelja da počini krivična djela kao i poticanje njegovog prevaspitanja;\nb) zaštita i satisfakcija žrtve krivičnog djela."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 4",
+  "article": "čl. 8",
+  "old": "u skladu sa međunarodnim",
+  "new": "u skladu sa zakonom i međunarodnim",
+  "inserts": [
+   "zakonom i"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 5",
+  "article": "čl. 18",
+  "paragraph": 3,
+  "old": "motornim vozilom",
+  "new": "prijevoznim sredstvom",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 5",
+  "article": "čl. 71",
+  "old": "motornim vozilom",
+  "new": "prijevoznim sredstvom",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 5",
+  "article": "čl. 77",
+  "field": "heading",
+  "old": "motornim vozilom",
+  "new": "prijevoznim sredstvom",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 5",
+  "article": "čl. 77",
+  "paragraph": 1,
+  "old": "motornim vozilom",
+  "new": "prijevoznim sredstvom",
+  "count": 2,
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 5",
+  "article": "čl. 77",
+  "paragraph": 2,
+  "old": "motornim vozilom",
+  "new": "prijevoznim sredstvom",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 5",
+  "article": "čl. 77",
+  "paragraph": 2,
+  "old": "motornih vozila",
+  "new": "prijevoznih sredstava",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 5",
+  "article": "čl. 77",
+  "paragraph": 3,
+  "old": "motornim vozilom",
+  "new": "prijevoznim sredstvom",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 5",
+  "article": "čl. 77",
+  "paragraph": 4,
+  "old": "motornim vozilom",
+  "new": "prijevoznim sredstvom",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 5",
+  "article": "čl. 291",
+  "paragraph": 2,
+  "old": "motorno vozilo",
+  "new": "prijevozno sredstvo"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 5",
+  "article": "čl. 291",
+  "paragraph": 3,
+  "old": "motorno vozilo",
+  "new": "prijevozno sredstvo"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 5",
+  "article": "čl. 333",
+  "paragraph": 1,
+  "old": "motornim vozilom",
+  "new": "prijevoznim sredstvom",
+  "inserts": []
+ },
+ {
+  "op": "replace_article",
+  "by": "42/10 čl. 6",
+  "article": "čl. 25",
+  "expect": "Nije krivično djelo ono",
+  "paragraphs": [
+   "Nije krivično djelo ono djelo koje, iako sadrži zakonom određena obilježja krivičnog djela, zbog prirode i težine djela, ili načina počinjenja djela, ili neznatnosti ili nepostojanja štetnih posljedica, odnosno pribavljene imovinske koristi i niskog stepena krivice počinitelja, predstavlja beznačajno djelo."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "42/10 čl. 7",
+  "after": "čl. 27",
+  "article": {
+   "article": "čl. 27a",
+   "heading": "Sila i prijetnja",
+   "paragraphs": [
+    "(1) Nije krivično djelo ono djelo koje je počinjeno pod djelovanjem neodoljive sile.",
+    "(2) Počinitelj koji je počinio krivično djelo pod djelovanjem odoljive sile ili prijetnje može se blaže kazniti.",
+    "(3) U slučaju iz stava (1) ovog člana, počiniteljem krivičnog djela smatrat će se osoba koja je primjenila neodoljivu silu."
+   ]
+  }
+ },
+ {
+  "op": "set_title",
+  "by": "42/10 čl. 8",
+  "article": "čl. 31",
+  "field": "heading",
+  "text": "Saučiniteljstvo"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/10 čl. 9",
+  "article": "čl. 32",
+  "after": 2,
+  "text": "(3) Podstrekavanjem na počinjenje krivičnog djela smatra se naročito: upućivanje molbe, ubjeđivanje ili nagovaranje, prikazivanje koristi od počinjenja krivičnog djela, davanje ili obećavanje poklona, zloupotreba odnosa podređenosti ili ovisnosti, dovođenje ili održavanje osobe u stanju stvarne ili pravne zablude."
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 10",
+  "article": "čl. 34",
+  "field": "heading",
+  "old": "krivične odgovornosti",
+  "new": "krivice"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 10",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "old": "krivično odgovoran",
+  "new": "kriv"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 10",
+  "article": "čl. 34",
+  "paragraph": 3,
+  "old": "krivičnu odgovornost",
+  "new": "krivicu"
+ },
+ {
+  "op": "set_title",
+  "by": "42/10 čl. 11",
+  "article": "čl. 35",
+  "through": "čl. 40",
+  "field": "part",
+  "text": "OPĆI DIO / VI - GLAVA ŠESTA - KRIVICA"
+ },
+ {
+  "op": "set_title",
+  "by": "42/10 čl. 12",
+  "article": "čl. 35",
+  "field": "heading",
+  "text": "Sadržaj krivice"
+ },
+ {
+  "op": "replace_article",
+  "by": "42/10 čl. 12",
+  "article": "čl. 35",
+  "expect": "(1) Krivično je odgovoran",
+  "paragraphs": [
+   "(1) Krivica postoji ako je počinitelj u vrijeme počinjenja krivičnog djela bio uračunljiv i pri tome postupao s umišljajem.",
+   "(2) Krivica za krivično djelo postoji i ako je počinitelj postupao iz nehata, ako to zakon izričito predviđa."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 13",
+  "article": "čl. 36",
+  "paragraph": 3,
+  "old": "Krivično je odgovoran",
+  "new": "Kriv je"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 13",
+  "article": "čl. 36",
+  "paragraph": 3,
+  "old": "postojao nehat a zakon za takvo krivično djelo propisuje krivičnu odgovornost i za nehat (samoskrivljena neuračunljivost).",
+  "new": "postojao nehat.",
+  "inserts": []
+ },
+ {
+  "op": "replace_article",
+  "by": "42/10 čl. 14",
+  "article": "čl. 39",
+  "expect": "(1) Nije krivično odgovorna",
+  "paragraphs": [
+   "(1) Nije kriv počinitelj koji počini djelo u neotklonjivoj stvarnoj zabludi.",
+   "(2) Stvarna zabluda je neotklonjiva ako počinitelj u vrijeme počinjenja krivičnog djela nije bio svjestan nekog njegovog zakonom propisanog obilježja, ili je pogrešno smatrao da postoje okolnosti prema kojima bi, da su one stvarno postojale, to djelo činile dozvoljenim.",
+   "(3) Ako je počinitelj bio u stvarnoj zabludi iz nehata, postojat će krivično djelo počinjeno iz nehata, ako zakon za to krivično djelo propisuje kažnjavanje i za nehat."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "42/10 čl. 15",
+  "article": "čl. 41",
+  "expect": "(1) Krivično odgovornim učiniteljima",
+  "paragraphs": [
+   "Počinitelju krivičnog djela koji je kriv mogu se izreći:\na) kazna zatvora;\nb) kazna dugotrajnog zatvora;\nc) novčana kazna."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 16",
+  "article": "čl. 42",
+  "old": "ne učini krivična djela;\nc)",
+  "new": "ne učini krivična djela i potakne njegovo prevaspitanje;\nc)",
+  "inserts": [
+   "i potakne njegovo prevaspitanje"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "42/10 čl. 17",
+  "article": "čl. 43",
+  "expect": "(1) Kazna zatvora ne",
+  "paragraphs": [
+   "(1) Kazna zatvora ne može biti kraća od 30 dana ni duža od 20 godina.",
+   "(2) Kazna zatvora izriče se na pune godine i mjesece, a do šest mjeseci i na pune dane.",
+   "(3) Kazna zatvora iz st. (1) i (2) ovog člana ne može se izreći maloljetnicima. Maloljetnicima se može izreći kazna maloljetničkog zatvora pod uslovima propisanim glavom X (PRAVILA O VASPITNIM PREPORUKAMA, VASPITNIM MJERAMA I O KAŽNJAVANJU MALOLJETNIKA) ovog zakona. Kazna maloljetničkog zatvora po svojoj je svrsi, prirodi, trajanju i načinu izvršenja posebna kazna lišenja slobode."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "42/10 čl. 18",
+  "after": "čl. 43",
+  "article": {
+   "article": "čl. 43a",
+   "heading": "Zamjena kazne zatvora",
+   "paragraphs": [
+    "(1) Izrečena kazna zatvora u trajanju do jedne godine može se, na zahtjev osuđenika, zamijeniti novčanom kaznom koja se plaća u jednokratnom iznosu u roku do 30 dana.",
+    "(2) Kazna zatvora zamjenjuje se novčanom kaznom tako što se svaki dan izrečene kazne zatvora izjednačuje s jednim dnevnim iznosom novčane kazne ili sa 100 KM ako se novčana kazna utvrđuje u određenom iznosu.",
+    "(3) Ako se novčana kazna ne plati u roku iz stava (1) ovog člana, sud će donijeti odluku o izvršenju kazne zatvora. Ako se novčana kazna plati samo djelimično, izvršit će se kazna zatvora srazmjerno iznosu koji nije plaćen."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "42/10 čl. 18",
+  "after": "čl. 43a",
+  "article": {
+   "article": "čl. 43b",
+   "heading": "Kazna dugotrajnog zatvora",
+   "paragraphs": [
+    "(1) Za najteže oblike teških krivičnih djela počinjenih s umišljajem može se propisati kazna dugotrajnog zatvora u trajanju od 21 do 45 godina.",
+    "(2) Kazna dugotrajnog zatvora nikada se ne može propisati kao jedina glavna kazna za pojedino krivično djelo.",
+    "(3) Kazna dugotrajnog zatvora ne može se izreći počinitelju koji u vrijeme počinjenja krivičnog djela nije navršio 21 godinu života.",
+    "(4) Kazna dugotrajnog zatvora izriče se samo na pune godine.",
+    "(5) Ako je izrečena kazna dugotrajnog zatvora, amnestija i pomilovanje mogu se dati tek nakon izdržanih tri petine te kazne."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 19",
+  "article": "čl. 44",
+  "paragraph": 1,
+  "old": "od najviše šest mjeseci",
+  "new": "u trajanju do jedne godine"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 19",
+  "article": "čl. 44",
+  "paragraph": 3,
+  "old": "šezdeset",
+  "new": "devedeset"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 20",
+  "article": "čl. 46",
+  "paragraph": 1,
+  "old": "zatvora od jedne godine",
+  "new": "zatvora preko jedne godine",
+  "inserts": [
+   "preko"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 21",
+  "article": "čl. 47",
+  "paragraph": 3,
+  "old": "150 KM",
+  "new": "500 KM",
+  "inserts": [
+   "500"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 21",
+  "article": "čl. 47",
+  "paragraph": 3,
+  "old": "50.000 KM",
+  "new": "100.000 KM",
+  "inserts": [
+   "100.000"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 21",
+  "article": "čl. 47",
+  "paragraph": 8,
+  "old": "dvije godine",
+  "new": "jedne godine",
+  "inserts": [
+   "jedne"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 22",
+  "article": "čl. 48",
+  "paragraph": 2,
+  "old": "ne može u cijelosti ili djelimično naplatiti",
+  "new": "ne plati",
+  "inserts": [
+   "plati"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 22",
+  "article": "čl. 48",
+  "paragraph": 3,
+  "old": "50 KM",
+  "new": "100 KM",
+  "inserts": [
+   "100"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 22",
+  "article": "čl. 48",
+  "paragraph": 3,
+  "old": "ali zatvor u tom slučaju ne može biti duži od jedne godine",
+  "new": "s tim što ne može prekoračiti propisanu kaznu za to djelo"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 23",
+  "article": "čl. 49",
+  "paragraph": 1,
+  "old": "krivične odgovornosti",
+  "new": "krivice"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 24",
+  "article": "čl. 51",
+  "paragraph": 1,
+  "old": "150 KM",
+  "new": "500 KM",
+  "inserts": [
+   "500"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "42/10 čl. 25",
+  "article": "čl. 54",
+  "paragraph": 1,
+  "expect": "(1) Ako je učinitelj",
+  "text": "(1) Ako je počinitelj jednom radnjom ili s više radnji počinio više krivičnih djela za koja mu se istovremeno sudi, sud će najprije utvrditi kazne za svako od tih krivičnih djela, pa će za sva krivična djela izreći jedinstvenu kaznu dugotrajnog zatvora, jedinstvenu kaznu zatvora ili jedinstvenu novčanu kaznu."
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 25",
+  "article": "čl. 54",
+  "paragraph": 2,
+  "old": "a) ako je za neko od krivičnih djela u stjecaju sud utvrdio kaznu dugotrajnog zatvora, izreći će samo tu kaznu;",
+  "new": "a) ako je za krivična djela u sticaju sud utvrdio kazne dugotrajnog zatvora ili dugotrajnog zatvora i zatvora, jedinstvena kazna dugotrajnog zatvora mora biti veća od svake pojedine utvrđene kazne, ali ne smije prijeći 45 godina;"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 25",
+  "article": "čl. 54",
+  "paragraph": 2,
+  "old": "\nc) ako su",
+  "new": "\nc) ako je za dva ili više krivičnih djela počinjenih u sticaju utvrdio kazne zatvora u trajanju dužem od deset godina, sud može izreći jedinstvenu kaznu dugotrajnog zatvora koja ne smije dosegnuti zbir pojedinačnih kazni zatvora;\nd) ako su",
+  "inserts": [
+   "c) ako je za dva ili više krivičnih djela počinjenih u sticaju utvrdio kazne zatvora u trajanju dužem od deset godina, sud može izreći jedinstvenu kaznu dugotrajnog zatvora koja ne smije dosegnuti zbir pojedinačnih kazni zatvora;"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 25",
+  "article": "čl. 54",
+  "paragraph": 2,
+  "old": "\nd) ako je za krivična djela u stjecaju sud utvrdio samo",
+  "new": "\ne) ako je za krivična djela u stjecaju sud utvrdio samo",
+  "inserts": []
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "42/10 čl. 26",
+  "article": "čl. 56",
+  "paragraph": 3,
+  "expect": "(3) Prema osuđenom koji"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 27",
+  "article": "čl. 57",
+  "paragraph": 3,
+  "old": "50 KM",
+  "new": "100 KM",
+  "inserts": [
+   "100"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 28",
+  "article": "čl. 62",
+  "paragraph": 2,
+  "old": "krivične odgovornosti",
+  "new": "krivice"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "42/10 čl. 28",
+  "article": "čl. 62",
+  "paragraph": 4,
+  "expect": "(4) Za krivična djela"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 28",
+  "article": "čl. 62",
+  "paragraph": 4,
+  "old": "(5) Uvjetna se osuda",
+  "new": "(4) Uvjetna se osuda",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 28",
+  "article": "čl. 62",
+  "paragraph": 5,
+  "old": "(6) Ako je učinitelju",
+  "new": "(5) Ako je učinitelju",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 28",
+  "article": "čl. 62",
+  "paragraph": 6,
+  "old": "(7) Sigurnosne mjere, izrečene",
+  "new": "(6) Sigurnosne mjere, izrečene",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 29",
+  "article": "čl. 74",
+  "paragraph": 1,
+  "old": "u stanju bitno smanjene uračunljivosti ili smanjene uračunljivosti",
+  "new": "u stanju bitno smanjene ili smanjene uračunljivosti"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "42/10 čl. 29",
+  "article": "čl. 74",
+  "paragraph": 4,
+  "expect": "(4) Kao u slučaju"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 29",
+  "article": "čl. 74",
+  "paragraph": 4,
+  "old": "(5) Pod uvjetima iz",
+  "new": "(4) Pod uvjetima iz",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 29",
+  "article": "čl. 74",
+  "paragraph": 5,
+  "old": "(6) Prema učinitelju krivičnog",
+  "new": "(5) Prema učinitelju krivičnog",
+  "inserts": []
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "42/10 čl. 30",
+  "article": "čl. 76",
+  "paragraph": 1,
+  "expect": "(1) Sigurnosna mjera zabrane",
+  "text": "(1) Sigurnosna mjera zabrane obavljanja određenog zvanja, djelatnosti ili dužnosti može se izreći počinitelju koji je počinio krivično djelo vezano uz svoj poziv, djelatnost ili dužnost, ako postoji opasnost da bi takvo obavljanje moglo poticajno djelovati da počini novo krivično djelo vezano uz svoj poziv, djelatnost ili dužnost."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "42/10 čl. 31",
+  "article": "čl. 78",
+  "paragraph": 3,
+  "expect": "(3) U slučajevima iz",
+  "text": "(3) Zakonom se može propisati obavezno oduzimanje predmeta."
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 32",
+  "article": "čl. 99",
+  "old": "samo krivično odgovoran stariji",
+  "new": "samo stariji",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 32",
+  "article": "čl. 99",
+  "old": "visokog stepena krivične odgovornosti",
+  "new": "stepena krivice"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "42/10 čl. 33",
+  "article": "čl. 114",
+  "paragraph": 3,
+  "expect": "(3) Sud može oduzeti"
+ },
+ {
+  "op": "insert_article",
+  "by": "42/10 čl. 34",
+  "after": "čl. 114",
+  "article": {
+   "article": "čl. 114a",
+   "heading": "Prošireno oduzimanje imovinske koristi pribavljene krivičnim djelom",
+   "paragraphs": [
+    "Kada se krivični postupak vodi za krivična djela iz glava XXII, XXIX i XXXI ovog zakona, sud može odlukom iz člana 114. stav (2) oduzeti i onu imovinsku korist za koju tužitelj pruži dovoljno dokaza da se opravdano vjeruje da je takva imovinska korist pribavljena počinjenjem ovih krivičnih djela, a počinitelj nije pružio dokaze da je korist zakonito pribavljena."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 35",
+  "article": "čl. 118",
+  "paragraph": 1,
+  "old": "\nc) lišenje",
+  "new": "\nc) oduzimanje dozvola ili odobrenja koja se izdaju odlukom organa vlasti ili statusa koji se priznaje odlukom organa vlasti;\nd) lišenje",
+  "inserts": [
+   "c) oduzimanje dozvola ili odobrenja koja se izdaju odlukom organa vlasti ili statusa koji se priznaje odlukom organa vlasti;"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 35",
+  "article": "čl. 118",
+  "paragraph": 2,
+  "old": "c) zabrana sticanja određenih dozvola ili odobrenja koja se izdaju odlukom tijela vlasti.",
+  "new": "c) zabrana sticanja dozvola ili odobrenja koja se izdaju odlukom organa vlasti ili statusa koji se priznaje odlukom organa vlasti."
+ },
+ {
+  "op": "replace_article",
+  "by": "42/10 čl. 36",
+  "article": "čl. 125",
+  "expect": "(1) Osuda kojom je",
+  "paragraphs": [
+   "(1) Pod uslovom da počinitelj krivičnog djela nije ponovo osuđen za novo krivično djelo, osuda se briše po sili zakona kada proteknu sljedeći rokovi:\na) osuda kojom je počinitelj oslobođen kazne briše se iz kaznene evidencije ako osuđenik u roku od jedne godine od dana pravosnažnosti presude ne počini novo krivično djelo,\nb) uslovna osuda briše se iz kaznene evidencije po proteku roka od jedne godine od dana prestanka vremena provjeravanja, ako za to vrijeme osuđenik ne počini novo krivično djelo,\nc) osuda na novčanu kaznu i na kaznu zatvora u trajanju do jedne godine briše se iz kaznene evidencije po proteku roka od tri godine od dana izvršenja, zastare ili oprosta kazne, ako za to vrijeme osuđenik ne počini novo krivično djelo,\nd) osuda na kaznu zatvora u trajanju preko jedne do tri godine briše se iz kaznene evidencije po proteku roka od pet godina od dana izvršenja, zastare ili oprosta kazne, ako za to vrijeme osuđenik ne počini novo krivično djelo,\ne) osuda na kaznu zatvora u trajanju preko tri do pet godina briše se iz kaznene evidencije po proteku roka od deset godina od dana izvršenja, zastare ili oprosta kazne, ako za to vrijeme osuđenik ne počini novo krivično djelo,\nf) osuda na kaznu zatvora u trajanju preko pet do deset godina briše se iz kaznene evidencije po proteku roka od 15 godina od dana izvršenja, zastare ili oprosta kazne, ako za to vrijeme osuđenik ne počini novo krivično djelo.",
+   "(2) Sud može, na molbu osuđenika, odrediti da se iz kaznene evidencije briše osuda na kaznu zatvora u trajanju preko deset godina ako je protekao rok od 20 godina od dana izdržavanja, zastare ili oprosta kazne, a u tom vremenu osuđenik nije počinio novo krivično djelo.",
+   "(3) Prilikom odlučivanja o brisanju osude iz stava (2) ovog člana, sud će voditi računa o vladanju osuđenika poslije izdržavanja kazne, o prirodi krivičnog djela i o drugim okolnostima koje mogu biti od značaja za ocjenu opravdanosti brisanja osude.",
+   "(4) Osuda na kaznu dugotrajnog zatvora se ne briše.",
+   "(5) Osuda se ne može brisati iz kaznene evidencije dok traje krivični postupak za novo krivično djelo.",
+   "(6) Osuda se ne može brisati iz kaznene evidencije dok traje primjena mjera sigurnosti niti dok oduzimanje imovinske koristi pribavljene krivičnim djelom nije potpuno izvršeno.",
+   "(7) Brisanjem osude iz kaznene evidencije pod uslovima iz st. (1) do (3) ovog člana počinitelj krivičnog djela smatra se neosuđivanim."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "42/10 čl. 37",
+  "after": "čl. 125",
+  "article": {
+   "article": "čl. 125a",
+   "heading": "Podaci iz kaznene evidencije",
+   "paragraphs": [
+    "(1) Podaci iz kaznene evidencije nisu javni podaci.",
+    "(2) Građanin ima pravo tražiti i dobiti podatke iz kaznene evidencije o sebi, ako su mu ti podaci potrebni za ostvarivanje prava ili interesa.",
+    "(3) Zamjena izrečene novčane kazne radom za opće dobro na slobodi ili kaznom zatvora, kao i zamjena izrečene kazne zatvora radom za opće dobro na slobodi ili novčanom kaznom, upisuju se u kaznenu evidenciju."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 38",
+  "article": "čl. 129",
+  "paragraph": 1,
+  "old": "nije krivično odgovoran",
+  "new": "nije kriv"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 38",
+  "article": "čl. 129",
+  "paragraph": 2,
+  "old": "krivičnu odgovornost",
+  "new": "krivicu"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 39",
+  "article": "čl. 130",
+  "paragraph": 1,
+  "old": "može biti krivično odgovorna",
+  "new": "može biti odgovorna",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 39",
+  "article": "čl. 130",
+  "paragraph": 2,
+  "old": "krivičnom je postupku utvrđena krivična odgovornost",
+  "new": "krivičnom je postupku utvrđena odgovornost",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 39",
+  "article": "čl. 130",
+  "paragraph": 2,
+  "old": "kojoj je utvrđena krivična odgovornost",
+  "new": "kojoj je utvrđena odgovornost",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 39",
+  "article": "čl. 130",
+  "paragraph": 3,
+  "old": "utvrđena krivična odgovornost",
+  "new": "utvrđena odgovornost",
+  "inserts": []
+ },
+ {
+  "op": "set_title",
+  "by": "42/10 čl. 40",
+  "article": "čl. 132",
+  "field": "heading",
+  "text": "Produženo krivično djelo i odgovornost pravnih osoba"
+ },
+ {
+  "op": "replace_article",
+  "by": "42/10 čl. 40",
+  "article": "čl. 132",
+  "expect": "Kad je kod pravne",
+  "paragraphs": [
+   "Kada je kod pravne osobe prisutan istovjetan osnov odgovornosti u pogledu više istovrsnih i vremenski povezanih krivičnih djela više počinitelja, pravna je osoba odgovorna kao da je počinjeno jedno krivično djelo."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 41",
+  "article": "čl. 133",
+  "paragraph": 2,
+  "old": "pravna osoba krivično odgovorna",
+  "new": "pravna osoba odgovorna",
+  "inserts": []
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/10 čl. 42",
+  "article": "čl. 136",
+  "after": 2,
+  "text": "(3) Ako se novčana kazna ne plati u roku utvrđenom presudom, bez odgađanja će se provesti postupak prisilne naplate."
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 43",
+  "article": "čl. 141",
+  "old": "određene privredne djelatnosti",
+  "new": "određene djelatnosti",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 44",
+  "article": "čl. 142",
+  "paragraph": 1,
+  "old": "ili za privredu",
+  "new": "ili za zaštitu ili promicanje društvenih vrijednosti"
+ },
+ {
+  "op": "set_title",
+  "by": "42/10 čl. 45",
+  "article": "čl. 143",
+  "field": "heading",
+  "text": "Zabrana obavljanja određene djelatnosti"
+ },
+ {
+  "op": "replace_article",
+  "by": "42/10 čl. 45",
+  "article": "čl. 143",
+  "expect": "(1) Sigurnosnom mjerom zabrane",
+  "paragraphs": [
+   "Mjerom sigurnosti zabrane obavljanja određene djelatnosti sud može pravnoj osobi zabraniti proizvodnju određenih proizvoda ili obavljanje određenih poslova, ili joj zabraniti bavljenje određenim poslovima prometa robe ili drugom djelatnošću odnosno djelatnostima.",
+   "Sigurnosna mjera iz stava 1. ovog člana izriče se pravnoj osobi ako bi njezino daljnje bavljenje određenom djelatnošću bilo opasno za život ili zdravlje ljudi ili štetno za privredno ili finansijsko poslovanje drugih osoba ili za privredu, ili ukoliko je pravna osoba u posljednje dvije godine prije počinjenog krivičnog djela već bila kažnjena za isto ili slično krivično djelo.",
+   "Sigurnosna mjera iz stava 1. ovog člana može se izreći u trajanju od šest mjeseci do pet godina, računajući od pravosnažnosti presude."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 46",
+  "article": "čl. 146",
+  "field": "heading",
+  "old": "Zastarjelost krivičnog gonjenja",
+  "new": "Zastarjelost gonjenja",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 46",
+  "article": "čl. 146",
+  "paragraph": 1,
+  "old": "krivičnog gonjenja pravne",
+  "new": "gonjenja pravne",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 46",
+  "article": "čl. 146",
+  "paragraph": 3,
+  "old": "određene privredne djelatnosti",
+  "new": "određene djelatnosti",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 47",
+  "article": "čl. 147",
+  "old": "mogu biti krivično odgovorne",
+  "new": "mogu biti odgovorne",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 48",
+  "article": "čl. 163",
+  "paragraph": 1,
+  "old": "jedne do pet godina",
+  "new": "tri mjeseca do tri godine"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "42/10 čl. 48",
+  "article": "čl. 163",
+  "paragraph": 3,
+  "expect": "(3) Kaznom iz stava",
+  "text": "(3) Ko krivično djelo iz stava (1) ovog člana počini zloupotrebom svoga položaja ili ovlaštenja kaznit će se kaznom zatvora od jedne do deset godina."
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 49",
+  "article": "čl. 165",
+  "old": "od jedne do deset godina",
+  "new": "najmanje tri godine"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 50",
+  "article": "čl. 192",
+  "old": "zatvora do jedne godine",
+  "new": "zatvora do tri godine",
+  "inserts": [
+   "tri"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 51",
+  "article": "čl. 195",
+  "paragraph": 1,
+  "old": "ili kaznom zatvora do tri godine",
+  "new": "i kaznom zatvora do tri godine"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 52",
+  "article": "čl. 196",
+  "old": "novčanom kaznom ili kaznom zatvora do tri godine",
+  "new": "kaznom zatvora od tri mjeseca do pet godina"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 53",
+  "article": "čl. 198",
+  "old": "ili objavi rezultate",
+  "new": "ili objavi kao konačne rezultate",
+  "inserts": [
+   "kao konačne"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "42/10 čl. 54",
+  "after": "čl. 199",
+  "article": {
+   "article": "čl. 199a",
+   "heading": "Davanje lažnih izjava tokom postupka imenovanja",
+   "paragraphs": [
+    "(1) Ko sa ciljem obmanjivanja ili održavanja u obmani organa nadležnog za imenovanje u Federaciji o tome da li ispunjava uslove za imenovanje na položaj premijera ili ministra Vlade Federacije, odnosno za potvrdu na te položaje, tokom postupka imenovanja i potvrde na te položaje koji se provodi na osnovu zakona, da lažnu izjavu, u pisanom ili usmenom obliku, o podatku ili informaciji potrebnoj za utvrđivanje da li ispunjava uslove, a koju je obavezan po zakonu ili drugom propisu pružiti, te time prikrije ili izmijeni činjenice značajne za odluku o imenovanju ili potvrdi, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine.",
+    "(2) Ako počinitelj dobrovoljno opozove svoju lažnu izjavu prije nego što je donesena konačna odluka o potvrđivanju, kaznit će se novčanom kaznom ili kaznom zatvora do šest mjeseci, a može biti i oslobođen od kazne."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 55",
+  "article": "čl. 273",
+  "paragraph": 1,
+  "old": "novčanom kaznom ili kaznom zatvora do tri godine",
+  "new": "kaznom zatvora od šest mjeseci do pet godina"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 56",
+  "article": "čl. 295",
+  "paragraph": 2,
+  "old": "zločinačke organizacije",
+  "new": "grupe za organizirani kriminal"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 57",
+  "article": "čl. 296",
+  "paragraph": 2,
+  "old": "zločinačke organizacije",
+  "new": "grupe za organizirani kriminal"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 58",
+  "article": "čl. 337",
+  "paragraph": 1,
+  "old": "motornog vozila ili drugog ",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 59",
+  "article": "čl. 340",
+  "paragraph": 1,
+  "old": "za koja se može izreći kazna zatvora tri godine ili teža kazna, ",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 59",
+  "article": "čl. 340",
+  "paragraph": 1,
+  "old": "šest mjeseci do pet godina",
+  "new": "jedne do deset godina"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 59",
+  "article": "čl. 340",
+  "paragraph": 2,
+  "old": "do jedne godine",
+  "new": "do tri godine",
+  "inserts": [
+   "tri"
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "42/10 čl. 60",
+  "article": "čl. 342",
+  "field": "heading",
+  "text": "Organizirani kriminal"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 60",
+  "article": "čl. 342",
+  "paragraph": 1,
+  "old": "član zločinačke organizacije",
+  "new": "član grupe za organizirani kriminal",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 60",
+  "article": "čl. 342",
+  "paragraph": 2,
+  "old": "član zločinačke organizacije",
+  "new": "član grupe za organizirani kriminal",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 60",
+  "article": "čl. 342",
+  "paragraph": 3,
+  "old": "zločinačkom organizacijom",
+  "new": "grupom za organizirani kriminal",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 60",
+  "article": "čl. 342",
+  "paragraph": 4,
+  "old": "zločinačke organizacije",
+  "new": "grupe za organizirani kriminal",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 60",
+  "article": "čl. 342",
+  "paragraph": 2,
+  "old": "tri godine",
+  "new": "pet godina"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "42/10 čl. 60",
+  "article": "čl. 342",
+  "paragraph": 5,
+  "expect": "(5) Član zločinačke organizacije",
+  "text": "(5) Pripadnik grupe za organizirani kriminal iz st. (1) do (4) ovoga člana, koji tu grupu otkrije, može se osloboditi kazne."
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 61",
+  "article": "čl. 358",
+  "paragraph": 2,
+  "old": "tri godine",
+  "new": "pet godina"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 61",
+  "article": "čl. 358",
+  "paragraph": 3,
+  "old": "tri mjeseca do pet godina",
+  "new": "jedne do deset godina"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 62",
+  "article": "čl. 380",
+  "paragraph": 1,
+  "old": "kakvu drugu korist",
+  "new": "kakvu drugu korist za sebe ili za drugu osobu",
+  "inserts": [
+   "za sebe ili za drugu osobu"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 62",
+  "article": "čl. 380",
+  "paragraph": 1,
+  "old": "kakve koristi",
+  "new": "kakve koristi za sebe ili za drugu osobu",
+  "inserts": [
+   "za sebe ili za drugu osobu"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 62",
+  "article": "čl. 380",
+  "paragraph": 2,
+  "old": "kakvu korist",
+  "new": "kakvu korist za sebe ili za drugu osobu",
+  "inserts": [
+   "za sebe ili za drugu osobu"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 62",
+  "article": "čl. 380",
+  "paragraph": 2,
+  "old": "kakve koristi",
+  "new": "kakve koristi za sebe ili za drugu osobu",
+  "inserts": [
+   "za sebe ili za drugu osobu"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 62",
+  "article": "čl. 380",
+  "paragraph": 3,
+  "old": "kakvu drugu korist",
+  "new": "kakvu drugu korist za sebe ili za drugu osobu",
+  "inserts": [
+   "za sebe ili za drugu osobu"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/10 čl. 63",
+  "article": "čl. 382",
+  "after": 3,
+  "text": "(4) Primljena nagrada ili kakva druga korist bit će oduzeta."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/10 čl. 64",
+  "article": "čl. 383",
+  "after": 3,
+  "text": "(4) Pribavljena korist bit će oduzeta."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/10 čl. 65",
+  "article": "čl. 384",
+  "after": 3,
+  "text": "(4) Novac, vrijednosni papiri ili druge pokretnine te pribavljena korist bit će oduzeti."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/10 čl. 66",
+  "article": "čl. 385",
+  "after": 3,
+  "text": "(4) Pribavljena imovinska korist bit će oduzeta."
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 67",
+  "article": "čl. 387",
+  "paragraph": 1,
+  "old": "novčanom kaznom ili kaznom zatvora do tri godine",
+  "new": "kaznom zatvora od tri mjeseca do pet godina"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 67",
+  "article": "čl. 387",
+  "paragraph": 2,
+  "old": "šest mjeseci do pet godina",
+  "new": "jedne do deset godina"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 68",
+  "article": "čl. 391",
+  "old": "omogućava",
+  "new": "omogući"
+ },
+ {
+  "op": "replace",
+  "by": "42/10 čl. 68",
+  "article": "čl. 391",
+  "old": "šest mjeseci do pet godina",
+  "new": "jedne do deset godina"
+ },
+ {
+  "op": "repeal",
+  "by": "42/10 čl. 69",
+  "article": "čl. 399",
+  "through": "čl. 418"
+ },
+ {
+  "op": "insert_article",
+  "by": "42/11 čl. 1",
+  "after": "čl. 43b",
+  "article": {
+   "article": "čl. 43c",
+   "heading": "Kućni zatvor sa elektronskim nadzorom",
+   "paragraphs": [
+    "(1) Osobe osuđene na kaznu zatvora do jedne godine, uz svoj pristanak, mogu izdržavati tu kaznu i kao kućni zatvor sa elektronskim nadzorom što podrazumijeva da osuđena osoba ne smije napuštati prostorije u kojima stanuje osim u slučajevima propisanim zakonom koji uređuje izvršenje krivičnih sankcija.",
+    "(2) Odluka da se kazna zatvora može izvršiti i kao kućni zatvor sa elektronskim nadzorom zasniva se na ocjeni da, uzimajući u obzir sve okolnosti koje određuju vrstu i mjeru kazne, počinioca krivičnog djela nije prijeko potrebno uputiti u ustanovu na izdržavanje kazne zatvora, već da se i na ovakav način može postići svrha kažnjavanja i svrha izvršenja kazne zatvora.",
+    "(3) Osuđenoj osobi koja izdržava kućni zatvor sa elektronskim nadzorom i koja neopravdano napusti prostorije u kojima stanuje sud će odrediti izdržavanje ostatka kazne zatvora u ustanovi za izdržavanje kazne.",
+    "(4) Osobama osuđenim za krivična djela protiv braka, porodice i omladine koje žive sa oštećenim u istom domaćinstvu ne može biti određeno izvršenje kazne zatvora na način propisan u stavu 1. ovog člana."
+   ]
+  },
+  "inserts": [
+   "Kućni zatvor sa elektronskim nadzorom",
+   "(1) Osobe osuđene na kaznu zatvora do jedne godine, uz svoj pristanak, mogu izdržavati tu kaznu i kao kućni zatvor sa elektronskim nadzorom što podrazumijeva da osuđena osoba ne smije napuštati prostorije u kojima stanuje osim u slučajevima propisanim zakonom koji uređuje izvršenje krivičnih sankcija.",
+   "(2) Odluka da se kazna zatvora može izvršiti i kao kućni zatvor sa elektronskim nadzorom zasniva se na ocjeni da, uzimajući u obzir sve okolnosti koje određuju vrstu i mjeru kazne, počinioca krivičnog djela nije prijeko potrebno uputiti u ustanovu na izdržavanje kazne zatvora, već da se i na ovakav način može postići svrha kažnjavanja i svrha izvršenja kazne zatvora.",
+   "(3) Osuđenoj osobi koja izdržava kućni zatvor sa elektronskim nadzorom i koja neopravdano napusti prostorije u kojima stanuje sud će odrediti izdržavanje ostatka kazne zatvora u ustanovi za izdržavanje kazne.",
+   "(4) Osobama osu|enim za krivična djela protiv braka, porodice i omladine koje žive sa oštećenim u istom domaćinstvu ne može biti određeno izvršenje kazne zatvora na način propisan u stavu 1. ovog člana."
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "42/11 čl. 2",
+  "article": "čl. 110",
+  "after": 2,
+  "text": "(3) Kućni zatvor sa elektronskim nadzorom izvršava se u prostorijama u kojima osuđena osoba stanuje u mjestu prebivališta, odnosno boravišta."
+ },
+ {
+  "op": "replace",
+  "by": "59/14 čl. 1",
+  "article": "čl. 43a",
+  "paragraph": 1,
+  "old": "može se",
+  "new": "će se",
+  "inserts": [
+   "će"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "76/14 čl. 1",
+  "article": "čl. 163",
+  "after": 4,
+  "text": "(5) Ko krivično djelo iz stava (1) ovog člana učini javnim poricanjem ili opravdanjem genocida, zločina protiv čovječnosti ili počinjenih ratnih zločina utvrđenih pravosnažnom odlukom Međunarodnog suda pravde, Međunarodnog krivičnog suda za bivšu Jugoslaviju ili domaćeg suda kaznit će se kaznom zatvora od tri mjeseca do tri godine."
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 8,
+  "old": ", službujući u Federaciji koja radi za naknadu ili bez naknade.",
+  "new": ".",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 33,
+  "old": "(33) Izražavanje u jednom",
+  "new": "(36) Izražavanje u jednom",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 32,
+  "old": "(32) Opojna droga je",
+  "new": "(35) Opojna droga je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 31,
+  "old": "(31) Sila je i",
+  "new": "(34) Sila je i",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 30,
+  "old": "(30) Prijevozno sredstvo je",
+  "new": "(33) Prijevozno sredstvo je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 29,
+  "old": "(29) Pokretnina je i",
+  "new": "(32) Pokretnina je i",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 28,
+  "old": "(28) Znaci za vrijednost",
+  "new": "(31) Znaci za vrijednost",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 27,
+  "old": "(27) Novac je kovano",
+  "new": "(30) Novac je kovano",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 26,
+  "old": "(26) Isprava je svaki",
+  "new": "(29) Isprava je svaki",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 25,
+  "old": "(25) Profesionalna tajna je",
+  "new": "(28) Profesionalna tajna je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 24,
+  "old": "(24) Poslovna tajna je",
+  "new": "(27) Poslovna tajna je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 23,
+  "old": "(23) Službena tajna je",
+  "new": "(26) Službena tajna je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 22,
+  "old": "(22) Vojna tajna je",
+  "new": "(25) Vojna tajna je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 21,
+  "old": "(21) Tajna Federacije, kantona,",
+  "new": "(24) Tajna Federacije, kantona,",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 20,
+  "old": "(20) Članovi porodice, u",
+  "new": "(23) Članovi porodice, u",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 19,
+  "old": "(19) Izbjeglica ili raseljena",
+  "new": "(22) Izbjeglica ili raseljena",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 18,
+  "old": "(18) Grupa za organizirani",
+  "new": "(21) Grupa za organizirani",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 17,
+  "old": "(17) Organizirana grupa ljudi",
+  "new": "(20) Organizirana grupa ljudi",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 16,
+  "old": "(16) Grupa ljudi je",
+  "new": "(19) Grupa ljudi je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 15,
+  "old": "(15) Skupina ljudi je",
+  "new": "(18) Skupina ljudi je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 14,
+  "old": "(14) Više osoba je",
+  "new": "(17) Više osoba je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 13,
+  "old": "(13) Udruženje je bilo",
+  "new": "(16) Udruženje je bilo",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 12,
+  "old": "(12) Privredno društvo je,",
+  "new": "(15) Privredno društvo je,",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 11,
+  "old": "(11) Pravna osoba je,",
+  "new": "(14) Pravna osoba je,",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 10,
+  "old": "(10) Maloljetnik je, u",
+  "new": "(13) Maloljetnik je, u",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 9,
+  "old": "(9) Dijete je, u",
+  "new": "(12) Dijete je, u",
+  "inserts": []
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "after": 8,
+  "text": "(9) Sudija porotnik je osoba koja je član kolegijalnog tijela koje ima odgovornost odlučivanja o krivnji optužene osobe i izricanja krivično-pravne sankcije u postupku suđenja."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "after": 9,
+  "text": "(10) Arbitar je osoba koja je, na osnovu sporazuma o arbitraži, pozvana da donese pravno obavezujuću odluku u sporu koji mu podnesu stranke sporazuma."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "46/16 čl. 1",
+  "article": "čl. 2",
+  "after": 10,
+  "text": "(11) Krivično djelo iz mržnje je svako krivično djelo učinjeno zbog rasne pripadnosti, boje kože, vjerskog uvjerenja, nacionalnog ili etničkog porijekla, jezika, invaliditeta, spola, seksualne orijentacije ili rodnog identiteta druge osobe. Takvo postupanje uzet će se kao otežavajuća okolnost ako ovim zakonom nije izričito propisano teže kažnjavanje za kvalifikovani oblik krivičnog djela učinjenog iz mržnje."
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 2",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "old": "krivično djelo učinjeno.",
+  "new": "krivično djelo učinjeno. Zastarijevanje krivičnog gonjenja za krivična djela trajnog karaktera počinje teći u trenutku prestanka protivpravnog stanja.",
+  "inserts": [
+   "Zastarijevanje krivičnog gonjenja za krivična djela trajnog karaktera počinje teći u trenutku prestanka protivpravnog stanja."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 3",
+  "article": "čl. 43a",
+  "paragraph": 2,
+  "old": "s jednim dnevnim iznosom novčane kazne ili ",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 4",
+  "article": "čl. 43b",
+  "paragraph": 5,
+  "old": "amnestija i pomilovanje mogu se",
+  "new": "pomilovanje se može"
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 5",
+  "article": "čl. 110",
+  "paragraph": 3,
+  "old": "(3) Kućni zatvor sa",
+  "new": "(5) Kućni zatvor sa",
+  "inserts": []
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "46/16 čl. 5",
+  "article": "čl. 110",
+  "after": 2,
+  "text": "(3) Izuzetno od odredbe stava (2) ovog člana, kazna dugotrajnog zatvora može se izvršavati i u ustanovama poluotvorenog tipa pod uvjetom da je osuđena osoba izdržala dvije trećine kazne dugotrajnog zatvora i pod uvjetom da uredno koristi vanzavodske pogodnosti."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "46/16 čl. 5",
+  "article": "čl. 110",
+  "after": 3,
+  "text": "(4) Na postupak premještaja osuđene osobe iz stava (3) ovog člana shodno se primjenjuju odredbe o premještaju osuđenih osoba propisanih odredbama Zakona o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine."
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 6",
+  "article": "čl. 166",
+  "paragraph": 2,
+  "old": "rasnih, narodnosnih ili vjerskih pobuda",
+  "new": "mržnje"
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 6",
+  "article": "čl. 166",
+  "paragraph": 2,
+  "old": "e) ko usmrti službenu ili vojnu osobu pri vršenju poslova sigurnosti ili dužnosti čuvanja javnoga reda, uhićenja učinitelja krivičnog djela ili čuvanja osobe kojoj je oduzeta sloboda.",
+  "new": "e) ko usmrti sudiju ili tužioca u vezi sa vršenjem njihove sudijske ili tužilačke dužnosti, službenu ili vojnu osobu pri obavljanju poslova sigurnosti ili dužnosti čuvanja javnog reda, hapšenja učinitelja krivičnog djela ili čuvanja osobe kojoj je oduzeta sloboda.",
+  "inserts": [
+   "e) ko usmrti sudiju ili tužioca u vezi sa vršenjem njihove sudijske ili tužilačke dužnosti, službenu ili vojnu osobu pri obavljanju poslova sigurnosti ili dužnosti čuvanja javnog reda, hapšenja učinitelja krivičnog djela ili čuvanja osobe kojoj je oduzeta sloboda"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 7",
+  "article": "čl. 172",
+  "paragraph": 4,
+  "old": "rasnih, narodnosnih ili vjerskih pobuda",
+  "new": "mržnje"
+ },
+ {
+  "op": "replace_article",
+  "by": "46/16 čl. 8",
+  "article": "čl. 202",
+  "expect": "Ko bilo na koji",
+  "paragraphs": [
+   "(1) Ko na bilo koji način, direktno ili indirektno, daje ili prikuplja sredstva s ciljem da se upotrijebe ili znajući da će se upotrijebiti u cjelini ili djelimično za učinjenje:\na) krivičnog djela iz člana 200. (Uzimanje talaca) i člana 201. (Terorizam) ovog zakona;\nb) drugog krivičnog djela koje može prouzrokovati smrt ili težu tjelesnu ozljedu civilne osobe ili osobe koja aktivno ne učestvuje u neprijateljstvima u oružanom sukobu, kad je svrha takvog djela, po njegovoj prirodi ili okolnosti, zastrašivanje stanovništva ili prisiljavanje organa vlasti u Federaciji da što učini ili ne učini, bez obzira na to da li su terorističke aktivnosti izvršene i da li su sredstva korištena za izvršavanje terorističkih aktivnosti, bit će kažnjen kaznom zatvora od jedne do 10 godina.",
+   "(2) Kaznom iz stava (1) ovog člana bit će kažnjen onaj ko na bilo koji način, neposredno ili posredno, dâ ili prikupi ili na drugi način osigura sredstva:\na) s ciljem da se ona u potpunosti ili djelimično upotrijebe u bilo koju svrhu od terorističkih organizacija ili pojedinačnih terorista ili\nb) znajući da će, u potpunosti ili djelimično, biti upotrijebljena za izvršenje krivičnih djela iz stava (1) ovog člana od strane terorističkih organizacija ili pojedinačnih terorista.",
+   "(3) Prikupljena sredstva namijenjena za izvršenje ili nastala izvršenjem krivičnog djela iz stava (1) ovog člana bit će oduzeta.",
+   "(4) Sredstvima iz st. (1) i (2) ovog člana smatraju se sredstva svake vrste, bilo da se sastoje u stvarima ili pravima, bilo materijalna ili nematerijalna, pokretna ili nepokretna, bez obzira na to kako su stečena te pravni dokumenti ili instrumenti u svakom obliku, uključujući i elektronske ili digitalne koji dokazuju vlasništvo ili pravo vlasništva nad imovinom uključujući, ali ne ograničavajući se na bankarske kredite, putničke čekove, bankarske čekove, novčane naloge, udjele, vrijednosne papire, obveznice, mjenice i kreditna pisma."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 9",
+  "article": "čl. 203",
+  "paragraph": 4,
+  "old": "etničke, narodnosne, rasne, vjerske ili jezičke netrpeljivosti",
+  "new": "mržnje"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "46/16 čl. 10",
+  "article": "čl. 210",
+  "paragraph": 1,
+  "expect": "(1) Ko radi ostvarenja",
+  "text": "(1) Ko radi zarade ili druge koristi navodi, potiče ili namamljuje drugog na pružanje seksualnih usluga ili na drugi način omogući njegovu predaju drugome radi pružanja seksualnih usluga, ili na bilo koji način učestvuje u organiziranju ili vođenju pružanja seksualnih usluga, bit će kažnjen kaznom zatvora od šest mjeseci do pet godina."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "46/16 čl. 10",
+  "article": "čl. 210",
+  "paragraph": 2,
+  "expect": "(2) Ko radi ostvarenja",
+  "text": "(2) Bez uticaja je za učinjenje krivičnog djela iz ovog člana da li se osoba koja se navodi, potiče ili namamljuje već ranije bavila prostitucijom."
+ },
+ {
+  "op": "insert_article",
+  "by": "46/16 čl. 11",
+  "after": "čl. 210",
+  "article": {
+   "article": "čl. 210a",
+   "heading": "Trgovina ljudima",
+   "paragraphs": [
+    "(1) Ko upotrebom sile ili prijetnjom upotrebe sile ili drugim oblicima prinude, otmicom, prevarom ili obmanom, zloupotrebom vlasti ili uticaja ili položaja bespomoćnosti ili davanjem ili primanjem isplata ili drugih koristi kako bi privolio osobu koja ima kontrolu nad drugom osobom vrbuje, preveze, preda, sakrije ili primi osobu u svrhu iskorištavanja te osobe, bit će kažnjen kaznom zatvora najmanje pet godina.",
+    "(2) Ko vrbuje, navodi, preveze, preda, sakrije ili primi osobu koja nije navršila 18 godina života u svrhu iskorištavanja prostitucijom ili drugim oblikom seksualnog iskorištavanja, prisilnim radom ili uslugama, prisilnim prosjačenjem, ropstvom ili njemu sličnim odnosom, služenjem, odstranjivanjem dijelova ljudskog tijela ili kakvim drugim iskorištavanjem, bit će kažnjen kaznom zatvora najmanje 10 godina.",
+    "(3) Iskorištavanje, u smislu ovog člana, podrazumijeva: prostituciju druge osobe ili druge oblike seksualnog iskorištavanja, prisilni rad ili usluge, prisilno prosjačenje, ropstvo ili njemu sličan odnos, služenje, odstranjivanje dijelova ljudskog tijela ili kakvo drugo iskorištavanje.",
+    "(4) Ako je krivično djelo iz st. (1) i (2) ovog člana učinila službena osoba prilikom obavljanja službene dužnosti, učinitelj će biti kažnjen kaznom zatvora od najmanje 10 godina.",
+    "(5) Ko krivotvori, pribavi ili izda putnu ili ličnu ispravu ili koristi, zadržava, oduzima, mijenja, oštećuje, uništava putnu ili ličnu ispravu druge osobe u svrhu omogućavanja trgovine ljudima, bit će kažnjen kaznom zatvora od jedne do pet godina.",
+    "(6) Ko koristi usluge žrtve trgovine ljudima bit će kažnjen kaznom zatvora od šest mjeseci do pet godina.",
+    "(7) Ako je učinjenjem krivičnog djela iz st. (1) i (2) ovog člana prouzrokovano teže narušenje zdravlja, teška tjelesna povreda ili smrt osoba iz st. (1) i (2) ovog člana, učinitelj će biti kažnjen kaznom zatvora najmanje 10 godina ili kaznom dugotrajnog zatvora.",
+    "(8) Predmeti, prijevozna sredstva i objekti upotrijebljeni za učinjenje djela će se oduzeti.",
+    "(9) Na postojanje krivičnog djela trgovine ljudima bez uticaja je okolnost da li je osoba koja je žrtva trgovine ljudima pristala na iskorištavanje.",
+    "(10) Protiv žrtve trgovine ljudima koja je bila prisiljena od strane učinitelja krivičnog djela učestvovati u izvršenju drugog krivičnog djela, neće se voditi krivični postupak ako je takvo njeno postupanje bilo neposredna posljedica njenog statusa žrtve trgovine ljudima."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "46/16 čl. 11",
+  "after": "čl. 210a",
+  "article": {
+   "article": "čl. 210b",
+   "heading": "Organizirana trgovina ljudima",
+   "paragraphs": [
+    "(1) Ko organizira ili rukovodi grupom ljudi, organiziranom grupom ljudi, ili grupom ljudi za organizirani kriminal koja zajedničkim djelovanjem učini ili pokuša krivično djelo iz člana 210a. (Trgovina ljudima) ovog zakona, bit će kažnjen kaznom zatvora najmanje 10 godina ili dugotrajnim zatvorom.",
+    "(2) Ko učini krivično djelo u okviru grupe iz stava (1) ovog člana bit će kažnjen kaznom zatvora najmanje 10 godina.",
+    "(3) Pripadnik grupe iz stava (1) ovog člana koji tu grupu ili udruženje otkrije može se osloboditi kazne."
+   ]
+  },
+  "inserts": [
+   "Organizirana trgovina ljudima",
+   "(1) Ko organizira ili rukovodi grupom ljudi, organiziranom grupom ljudi, ili grupom ljudi za organizirani kriminal koja zajedničkim djelovanjem učini ili pokuša krivično cijelo iz člana 210a. (Trgovina ljudima) ovog zakona, bit će kažnjen kaznom zatvora najmanje 10 godina ili dugotrajnim zatvorom.",
+   "(2) Ko učini krivično djelo u okviru grupe iz stava (1) ovog člana bit će kažnjen kaznom zatvora najmanje 10 godina.",
+   "(3) Pripadnik grupe iz stava (1) ovog člana koji tu grupu ili udruženje otkrije može se osloboditi kazne."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "46/16 čl. 12",
+  "article": "čl. 272",
+  "expect": "(1) Ko novac ili",
+  "paragraphs": [
+   "(1) Ko novac ili drugu imovinu za koje zna da su pribavljeni učinjenjem krivičnog djela direktno ili indirektno primi, zamijeni, drži, raspolaže njima, koristi u privrednom ili drugom poslovanju, vrši konverziju ili njihov prijenos ili na drugi način prikrije ili pokuša prikriti njihovu prirodu, izvor, lokaciju, raspolaganje, kretanje, vlasništvo ili drugo pravo, a takav novac ili imovinska korist su pribavljeni učinjenjem krivičnog djela koje je propisano ovim zakonom, bit će kažnjen kaznom zatvora od šest mjeseci do pet godina.",
+   "(2) Ako je učinitelj djela iz stava (1) ovog člana istovremeno i učinitelj ili saučesnik u krivičnom djelu kojim je pribavljen novac ili imovinska korist iz prethodnog stava, bit će kažnjen kaznom zatvora od jedne do osam godina.",
+   "(3) Ako je novac ili imovinska korist iz stava (1) ovog člana velike vrijednosti, učinitelj će biti kažnjen kaznom zatvora od jedne do 10 godina.",
+   "(4) Ako djela iz st. (1), (2) i (3) ovog člana izvrši više lica koja su se udružila za vršenje takvih djela, učinitelj će biti kažnjen kaznom zatvora od dvije do 12 godina.",
+   "(5) Ako je pri učinjenju krivičnog djela iz st. (1) i (2) ovog člana učinitelj postupio iz nehata u odnosu na okolnost da su novac ili imovinska korist pribavljeni krivičnim djelom, bit će kažnjen novčanom kaznom ili kaznom zatvora do tri godine.",
+   "(6) Novac, imovinska korist, prihod, profit ili druga korist iz imovinske koristi ostvarene krivičnim djelom iz st. od (1) do (4) ovog člana će se oduzeti."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 13",
+  "article": "čl. 293",
+  "paragraph": 3,
+  "old": "zbog razlike u etničkoj ili narodnosnoj pripadnosti, rasi, vjeroispovijesti, spolu ili jeziku",
+  "new": "iz mržnje"
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 14",
+  "article": "čl. 358",
+  "paragraph": 3,
+  "old": "učini prema službenoj",
+  "new": "učini prema sudiji ili tužiocu, ili službenoj",
+  "inserts": [
+   "sudiji ili tužiocu, ili"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 15",
+  "article": "čl. 359",
+  "paragraph": 1,
+  "old": "da će napasti službenu",
+  "new": "da će napasti sudiju ili tužioca, ili službenu",
+  "inserts": [
+   "sudiju ili tužioca, ili"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "46/16 čl. 16",
+  "after": "čl. 359",
+  "article": {
+   "article": "čl. 359a",
+   "heading": "Prinuda prema osobi koja vrši pravosudnu funkciju",
+   "paragraphs": [
+    "(1) Ko sudiju ili tužioca silom ili ozbiljnom prijetnjom prinudi da nešto učini, ne učini ili trpi, bit će kažnjen kaznom zatvora do dvije godine.",
+    "(2) Ko djelo iz stava (1) ovog člana učini prijetnjom ubistvom, teškom tjelesnom povredom, otmicom ili u sastavu grupe za organizirani kriminal, bit će kažnjen kaznom zatvora od šest mjeseci do pet godina."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 17",
+  "article": "čl. 380",
+  "paragraph": 1,
+  "old": "stranu službenu osobu",
+  "new": "stranu službenu osobu ili arbitra ili sudiju porotnika",
+  "inserts": [
+   "ili arbitra ili sudiju porotnika"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 17",
+  "article": "čl. 380",
+  "paragraph": 2,
+  "old": "stranu službenu osobu",
+  "new": "stranu službenu osobu ili arbitra ili sudiju porotnika",
+  "inserts": [
+   "ili arbitra ili sudiju porotnika"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 17",
+  "article": "čl. 380",
+  "paragraph": 3,
+  "old": "stranu službenu osobu",
+  "new": "stranu službenu osobu ili arbitra ili sudiju porotnika",
+  "inserts": [
+   "ili arbitra ili sudiju porotnika"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 17",
+  "article": "čl. 380",
+  "paragraph": 1,
+  "old": "svog ovlašćenja",
+  "new": "svoje funkcije"
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 17",
+  "article": "čl. 380",
+  "paragraph": 2,
+  "old": "svog ovlašćenja",
+  "new": "svoje funkcije"
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 18",
+  "article": "čl. 381",
+  "paragraph": 1,
+  "old": "stranu službenu osobu",
+  "new": "stranu službenu osobu ili arbitra ili sudiju porotnika",
+  "inserts": [
+   "ili arbitra ili sudiju porotnika"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 18",
+  "article": "čl. 381",
+  "paragraph": 2,
+  "old": "stranu službenu osobu",
+  "new": "stranu službenu osobu ili arbitra ili sudiju porotnika",
+  "inserts": [
+   "ili arbitra ili sudiju porotnika"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 18",
+  "article": "čl. 381",
+  "paragraph": 3,
+  "old": "stranu službenu osobu",
+  "new": "stranu službenu osobu ili arbitra ili sudiju porotnika",
+  "inserts": [
+   "ili arbitra ili sudiju porotnika"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 18",
+  "article": "čl. 381",
+  "paragraph": 1,
+  "old": "svog ovlašćenja",
+  "new": "svoje funkcije"
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 18",
+  "article": "čl. 381",
+  "paragraph": 2,
+  "old": "svog ovlašćenja",
+  "new": "svoje funkcije"
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 17",
+  "article": "čl. 380",
+  "paragraph": 1,
+  "old": "morala učiniti",
+  "new": "morala učiniti ili ko posreduje pri ovakvom podmićivanju službene ili odgovorne osobe",
+  "inserts": [
+   "ili ko posreduje pri ovakvom podmićivanju službene ili odgovorne osobe"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 17",
+  "article": "čl. 380",
+  "paragraph": 2,
+  "old": "ne bi smjela učiniti",
+  "new": "ne bi smjela učiniti ili ko posreduje pri ovakvom podmićivanju službene ili odgovorne osobe",
+  "inserts": [
+   "ili ko posreduje pri ovakvom podmićivanju službene ili odgovorne osobe"
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "46/16 čl. 19",
+  "article": "čl. 382",
+  "field": "heading",
+  "text": "Primanje nagrade ili drugog oblika koristi za trgovinu uticajem"
+ },
+ {
+  "op": "replace_article",
+  "by": "46/16 čl. 19",
+  "article": "čl. 382",
+  "expect": "(1) Ko primi nagradu",
+  "paragraphs": [
+   "(1) Ko posredno ili neposredno zahtijeva ili zaprimi ili prihvati nagradu ili kakvu drugu korist ili obećanje nagrade ili kakve druge koristi za sebe ili drugog, da korištenjem svog stvarnog ili pretpostavljenog službenog ili društvenog ili uticajnog položaja ili drugog statusa posreduje da službena ili odgovorna osoba u Federaciji ili strana službena osoba ili arbitar ili sudija porotnik izvrši ili ne izvrši službenu iii drugu radnju bit će kažnjen kaznom zatvora u trajanju od šest mjeseci do pet godina.",
+   "(2) Ko posreduje, koristeći svoj službeni ili društveni ili uticajni položaj ili drugi status, da službena ili odgovorna osoba u institucijama u Federaciji ili strana službena osoba ili arbitar ili sudija porotnik izvrši ili ne izvrši službenu ili drugu radnju, bit će kažnjen kaznom zatvora u trajanju od jedne do osam godina.",
+   "(3) Ako je učinitelj za učinjenje krivičnog djela iz stava (2) ovog člana zahtijevao ili primio ili prihvatio nagradu ili kakvu drugu korist za sebe ili drugog, bit će kažnjen kaznom zatvora u trajanju od jedne do 10 godina.",
+   "(4) Primljena nagrada ili kakva druga korist bit će oduzeta."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "46/16 čl. 19",
+  "article": "čl. 382",
+  "paragraph": 1,
+  "old": "iii drugu",
+  "new": "ili drugu",
+  "inserts": []
+ },
+ {
+  "op": "insert_article",
+  "by": "46/16 čl. 20",
+  "after": "čl. 382",
+  "article": {
+   "article": "čl. 382a",
+   "heading": "Davanje nagrade ili drugog oblika koristi za trgovinu uticajem",
+   "paragraphs": [
+    "(1) Ko posredno ili neposredno osobi koja ima službeni ili društveni ili uticajni položaj ili drugi status učini ili ponudi ili obeća nagradu ili kakvu drugu korist da posreduje da službena ili odgovorna osoba u Federaciji ili strana službena osoba ili arbitar ili sudija porotnik izvrši ili ne izvrši službenu ili drugu radnju, bit će kažnjen kaznom zatvora u trajanju od šest mjeseci do pet godina.",
+    "(2) Ko posredno ili neposredno, na zahtjev osobe koja ima službeni ili društveni ili uticajni položaj ili drugi status, učini krivično djelo iz stava (1) ovog člana i prijavi krivično djelo prije njegovog otkrivanja ili prije saznanja da je djelo otkriveno, može biti oslobođen kazne.",
+    "(3) Primljena nagrada ili kakva druga korist bit će oduzeta, a u slučaju iz stava 2. ovog člana može se vratiti osobi koja je dala nagradu ili kakvu drugu korist."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "75/17 čl. 1",
+  "article": "čl. 78",
+  "expect": "(1) Predmeti koji su",
+  "paragraphs": [
+   "(1) Predmeti koji su na bilo koji način, u cjelini ili djelimično, upotrijebljeni ili su bili namijenjeni da budu upotrijebljeni za učinjenje krivičnog djela ili koji su nastali učinjenjem krivičnog djela bit će oduzeti ako su vlasništvo učinitelja.",
+   "(2) Predmeti iz stava 1. ovog člana bit će oduzeti i kad nisu vlasništvo učinitelja, ali time se ne dira u prava trećih osoba na naknadu štete od učinitelja."
+  ]
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "75/17 čl. 2",
+  "article": "čl. 210",
+  "paragraph": 3,
+  "expect": "(3) Kaznom iz stava"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "75/17 čl. 2",
+  "article": "čl. 210",
+  "paragraph": 3,
+  "expect": "(4) Ko krivično djelo"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "75/17 čl. 2",
+  "article": "čl. 210",
+  "paragraph": 3,
+  "expect": "(5) Bez uticaja je"
+ },
+ {
+  "op": "replace",
+  "by": "75/17 čl. 3",
+  "article": "čl. 272",
+  "paragraph": 1,
+  "old": "propisano ovim zakonom",
+  "new": "propisano zakonom u Federaciji",
+  "inserts": [
+   "zakonom u Federaciji"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "31/23 čl. 1",
+  "after": "čl. 382a",
+  "article": {
+   "article": "čl. 382b",
+   "heading": "Podmićivanje na izborima i u službi koja se finansira iz javnih sredstava",
+   "paragraphs": [
+    "(1) Ko posredno ili neposredno zatraži, zahtijeva ili uzme novac ili bilo koji finansijski instrument ili drugu vrijednost ili drugu materijalnu ili nematerijalnu korist ili prednost ili uslugu ili bilo kakvu vrstu poticaja za sebe ili za drugoga, uključujući i pravnu osobu, ili ponudu ili obećanje takve koristi ili prednosti ili poticaja za sebe ili za drugoga, uključujući i pravnu osobu, kako bi učinio nešto što inače ne bi smio učiniti ili propustio da učini nešto što bi inače bio dužan učiniti u vršenju službene dužnosti ili predstojeće službene dužnosti, u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, ili ko posreduje u takvom pasivnom podmićivanju, kaznit će se kaznom zatvora od jedne do deset godina i novčanom kaznom.",
+    "(2) Ko posredno ili neposredno zatraži, zahtijeva ili uzme novac ili bilo koji finansijski instrument ili drugu vrijednost ili drugu materijalnu ili nematerijalnu korist ili prednost ili uslugu ili bilo koju vrstu poticaja za sebe ili za drugoga, uključujući i pravnu osobu, ili ponudu ili obećanje takve koristi ili prednosti ili poticaja za sebe ili za drugoga, uključujući i pravnu osobu, kako bi učinio nešto što bi inače i bio dužan učiniti ili propustio da učini nešto što inače i ne bi smio učiniti u vršenju službene dužnosti ili predstojeće službene dužnost u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, ili ko posreduje u takvom pasivnom podmićivanju, kaznit će se kaznom zatvora od šest mjeseci do pet godina i novčanom kaznom.",
+    "(3) Ko posredno ili neposredno ponudi, obeća ili dade novac ili bilo koji finansijski instrument ili drugu vrijednost ili drugu materijalnu ili nematerijalnu korist ili prednost ili uslugu ili bilo kakvu vrstu poticaja, nekoj osobi, i za tu osobu ili za drugoga, uključujući i pravnu osobu, a koja može iskoristiti službenu dužnost ili predstojeću službenu dužnost u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, da učini nešto što inače ne bi smjela učiniti ili propusti da učini nešto što bi inače bila dužna učiniti, ili ko posreduje u takvom aktivnom podmićivanju, kaznit će se kaznom zatvora od šest mjeseci do pet godina i novčanom kaznom.",
+    "(4) Ko posredno ili neposredno ponudi, obeća ili dade novac ili bilo koji finansijski instrument ili drugu vrijednost ili drugu materijalnu ili nematerijalnu korist ili prednost ili uslugu ili bilo kakvu vrstu poticaja, nekoj osobi, i za tu osobu ili drugoga, uključujući i pravnu osobu, a koja može iskoristiti službenu dužnost ili predstojeću službenu dužnost u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, da učini nešto što bi inače i bila dužna učiniti ili da propusti da učini nešto što inače i ne bi smjela učiniti, ili ko posreduje u takvom aktivnom podmićivanju, kaznit će se kaznom zatvora do tri godine i novčanom kaznom.",
+    "(5) Ko u vršenju službene dužnosti u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, učini nešto što inače ne bi smio učiniti ili propusti da učini nešto što bi inače bio dužan učiniti, kad ne bi bilo novca ili finansijskog instrumenta ili druge vrijednosti ili druge materijalne ili nematerijalne koristi ili prednosti ili usluge ili bilo kakve vrste poticaja za sebe ili za drugoga, uključujući i pravnu osobu, bez obzira kada je takav neprikladan poticaj zaprimljen ili obećan, kaznit će se kaznom zatvora od jedne do deset godina i novčanom kaznom.",
+    "(6) Krivična djela iz ovog člana postoje bez obzira na to jesu li učinilac iz stava (1), (2) i (5) ovog člana ili osoba koju je učinilac iz stava (3) i (4) ovog člana nastojao pobuditi, ispunjavali uvjete da djeluju, iz razloga što nisu preuzeli dužnost ili nisu bili nadležni ili iz bilo kojeg drugog razloga.",
+    "(7) Za krivična djela iz stava (1) do (5) izreći će se sigurnosna mjera zabrane vršenja dužnosti iz stava (1) do (5) ovog člana.",
+    "(8) Novac ili drugi finansijski instrument ili druga vrijednost ili korist ili drugi poticaj iz stava (1) do (5) oduzet će se.",
+    "(9) Imovinska korist, prihod, dobit ili druga korist proistekla iz imovinske koristi stečene izvršenjem krivičnih djela iz stava (1) do (5) i svaka druga korist proistekla iz vrijednosti ili koristi ili prednosti ili usluge ili drugog poticaja iz stava (1) do (5) ovog člana, oduzet će se.",
+    "(10) U skladu s članovima 113. i 114. ovog zakona, osude za krivična djela iz stava (1) do (5) ovog člana imaju za pravnu posljedicu osude:\na) prestanak službene dužnosti u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, i prestanak takvog zaposlenja;\nb) oduzimanje odlikovanja;\nc) zabranu obavljanja službene dužnosti u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, u trajanju od pet godina od dana izdržane, oproštene ili zastarjele kazne; i\nd) zabranu sticanja službene dužnosti u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, u trajanju od pet godina od dana izdržane, oproštene ili zastarjele kazne."
+   ]
+  },
+  "inserts": [
+   "Podmićivanje na izborima i u službi koja se finansira iz javnih sredstava",
+   "(2) Ko posredno ili neposredno zatraži, zahtijeva ili uzme novac ili bilo koji finansijski instrument ili drugu vrijednost ili drugu materijalnu ili nematerijalnu korist ili prednost ili uslugu ili bilo koju vrstu poticaja za sebe ili za drugoga, uključujući i pravnu osobu, ili ponudu ili obećanje takve koristi ili prednosti ili poticaja za sebe ili za drugoga, uključujući i pravnu osobu, kako bi učinio nešto što bi inače i bio dužan učiniti ili propustio da učini nešto što inače i ne bi smio učiniti u vršenju službene dužnosti ili predstojeće službene dužnost u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, ili ko posreduje u takvom pasivnom podmićivanju, kaznit će se kaznom zatvora od šest mjeseci do pet godina i novčanom kaznom.",
+   "(3) Ko posredno ili neposredno ponudi, obeća ili dade novac ili bilo koji finansijski instrument ili drugu vrijednost ili drugu materijalnu ili nematerijalnu korist ili prednost ili uslugu ili bilo kakvu vrstu poticaja, nekoj osobi, i za tu osobu ili za drugoga, uključujući i pravnu osobu, a koja može iskoristiti službenu dužnost ili predstojeću službenu dužnost u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, da učini nešto što inače ne bi smjela učiniti ili propusti da učini nešto što bi inače bila dužna učiniti, ili ko posreduje u takvom aktivnom podmićivanju, kaznit će se kaznom zatvora od šest mjeseci do pet godina i novčanom kaznom.",
+   "(4) Ko posredno ili neposredno ponudi, obeća ili dade novac ili bilo koji finansijski instrument ili drugu vrijednost ili drugu materijalnu ili nematerijalnu korist ili prednost ili uslugu ili bilo kakvu vrstu poticaja, nekoj osobi, i za tu osobu ili drugoga, uključujući i pravnu osobu, a koja može iskoristiti službenu dužnost ili predstojeću službenu dužnost u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, da učini nešto što bi inače i bila dužna učiniti ili da propusti da učini nešto što inače i ne bi smjela učiniti, ili ko posreduje u takvom aktivnom podmićivanju, kaznit će se kaznom zatvora do tri godine i novčanom kaznom.",
+   "(5) Ko u vršenju službene dužnosti u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, učini nešto što inače ne bi smio učiniti ili propusti da učini nešto što bi inače bio dužan učiniti, kad ne bi bilo novca ili finansijskog instrumenta ili druge vrijednosti ili druge materijalne ili nematerijalne koristi ili prednosti ili usluge ili bilo kakve vrste poticaja za sebe ili za drugoga, uključujući i pravnu osobu, bez obzira kada je takav neprikladan poticaj zaprimljen ili obećan, kaznit će se kaznom zatvora od jedne do deset godina i novčanom kaznom.",
+   "(6) Krivična djela iz ovog člana postoje bez obzira na to jesu li učinilac iz stava (1), (2) i (5) ovog člana ili osoba koju je učinilac iz stava (3) i (4) ovog člana nastojao pobuditi, ispunjavali uvjete da djeluju, iz razloga što nisu preuzeli dužnost ili nisu bili nadležni ili iz bilo kojeg drugog razloga.",
+   "(7) Za krivična djela iz stava (1) do (5) izreći će se sigurnosna mjera zabrane vršenja dužnosti iz stava (1) do (5) ovog člana.",
+   "(8) Novac ili drugi finansijski instrument ili druga vrijednost ili korist ili drugi poticaj iz stava (1) do (5) oduzet će se.",
+   "(9) Imovinska korist, prihod, dobit ili druga korist proistekla iz imovinske koristi stečene izvršenjem krivičnih djela iz stava (1) do (5) i svaka druga korist proistekla iz vrijednosti ili koristi ili prednosti ili usluge ili drugog poticaja iz stava (1) do (5) ovog člana, oduzet će se.",
+   "(10) U skladu s članovima 113. i 114. ovog zakona, osude za krivična djela iz stava (1) do (5) ovog člana imaju za pravnu posljedicu osude:\na) prestanak službene dužnosti u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, i prestanak takvog zaposlenja;\nb) oduzimanje odlikovanja;\nc) zabranu obavljanja službene dužnosti u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, u trajanju od pet godina od dana izdržane, oproštene ili zastarjele kazne; i\nd) zabranu sticanja službene dužnosti u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, u trajanju od pet godina od dana izdržane, oproštene ili zastarjele kazne.",
+   "(1) Ko posredno ili neposredno zatraži, zahtijeva ili uzme novac ili bilo koji finansijski instrument ili drugu vrijednost ili drugu materijalnu ili nematerijalnu korist ili prednost ili uslugu ili bilo kakvu vrstu poticaja za sebe ili za drugoga, uključujući i pravnu osobu, ili ponudu ili obećanje takve koristi ili prednosti ili poticaja za sebe ili za drugoga, uključujući i pravnu osobu, kako bi učinio nešto što ",
+   "propustio da učini nešto što bi inače bio dužan učiniti u vršenju službene dužnosti ili predstojeće službene dužnosti, u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Federacije, ili ko posreduje u takvom pasivnom podmićivanju, kaznit će se kaznom zatvora od jedne do deset godina i novčanom kaznom."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 1",
+  "after": "čl. 1",
+  "article": {
+   "article": "čl. 1a",
+   "heading": "(Usklađenost s pravnom stečevinom Evropske unije)",
+   "paragraphs": [
+    "Ovim zakonom se u zakonodavstvu Federacije Bosne i Hercegovine djelimično preuzima Direktiva (EU) 2024/1385 Evropskog parlamenta i Vijeća od 14. maja 2024. godine o suzbijanju nasilja prema ženama i nasilja u porodici (SL L2024/1385)."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 12,
+  "expect": "(12) Dijete je, u",
+  "text": "(12) Dijete je osoba koja nije navršila 18 godina života."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 13,
+  "expect": "(13) Maloljetnik je, u",
+  "text": "(13) Mlađa punoljetna osoba je osoba koja je u vrijeme učinjenja krivičnog djela navršila 18, a nije navršila 21 godinu života."
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 36,
+  "old": "(36) Izražavanje u jednom",
+  "new": "(43) Izražavanje u jednom",
+  "inserts": []
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 23,
+  "expect": "(23) Članovi porodice, u"
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 34,
+  "old": "(35) Opojna droga je",
+  "new": "(38) Opojna droga je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 33,
+  "old": "(34) Sila je i",
+  "new": "(37) Sila je i",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 32,
+  "old": "(33) Prijevozno sredstvo je",
+  "new": "(36) Prijevozno sredstvo je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 31,
+  "old": "(32) Pokretnina je i",
+  "new": "(35) Pokretnina je i",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 30,
+  "old": "(31) Znaci za vrijednost",
+  "new": "(34) Znaci za vrijednost",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 29,
+  "old": "(30) Novac je kovano",
+  "new": "(33) Novac je kovano",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 28,
+  "old": "(29) Isprava je svaki",
+  "new": "(32) Isprava je svaki",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 27,
+  "old": "(28) Profesionalna tajna je",
+  "new": "(31) Profesionalna tajna je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 26,
+  "old": "(27) Poslovna tajna je",
+  "new": "(30) Poslovna tajna je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 25,
+  "old": "(26) Službena tajna je",
+  "new": "(29) Službena tajna je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 24,
+  "old": "(25) Vojna tajna je",
+  "new": "(28) Vojna tajna je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 23,
+  "old": "(24) Tajna Federacije, kantona,",
+  "new": "(27) Tajna Federacije, kantona,",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 22,
+  "old": "(22) Izbjeglica ili raseljena",
+  "new": "(26) Izbjeglica ili raseljena",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 21,
+  "old": "(21) Grupa za organizirani",
+  "new": "(25) Grupa za organizirani",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 20,
+  "old": "(20) Organizirana grupa ljudi",
+  "new": "(24) Organizirana grupa ljudi",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 19,
+  "old": "(19) Grupa ljudi je",
+  "new": "(23) Grupa ljudi je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 18,
+  "old": "(18) Skupina ljudi je",
+  "new": "(22) Skupina ljudi je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 17,
+  "old": "(17) Više osoba je",
+  "new": "(21) Više osoba je",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 16,
+  "old": "(16) Udruženje je bilo",
+  "new": "(20) Udruženje je bilo",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 15,
+  "old": "(15) Privredno društvo je,",
+  "new": "(19) Privredno društvo je,",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 14,
+  "old": "(14) Pravna osoba je,",
+  "new": "(18) Pravna osoba je,",
+  "inserts": []
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "after": 13,
+  "text": "(14) Žrtva krivičnog djela je fizička osoba koja zbog učinjenog krivičnog djela direktno trpi tjelesne i duševne posljedice, imovinsku štetu ili povredu osnovnih prava i sloboda. Žrtvom krivičnog djela smatraju se bračni odnosno izvanbračni partner, intimni partner te potomak, a ako njih nema, predak, brat i sestra one osobe čija je smrt direktno prouzrokovana krivičnim djelom, te osobe koju je ona na osnovu zakona bila dužna izdržavati."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "after": 14,
+  "text": "(15) Članovi porodice su: bračni partneri ili bivši bračni partneri i njihova djeca ili djeca svakog od njih, izvanbračni partneri ili bivši izvanbračni partneri i njihova djeca ili djeca svakog od njih, krvni srodnici i srodnici iz odnosa potpunog usvojenja u pravoj liniji bez ograničenja, a u pobočnoj liniji zaključno sa četvrtim stepenom, očuh, maćeha, posvojenik i usvojitelj iz odnosa nepotpunog usvojenja, srodnici po tazbini zaključno s drugim stepenom bez obzira na činjenicu da je bračna zajednica prestala, osobe koje vezuje odnos starateljstva i udomiteljstva, osobe koje žive ili su živjele u istom domaćinstvu bez obzira na srodstvo, osobe koje imaju zajedničko dijete ili je dijete začeto iako nikada nisu živjele u istom domaćinstvu, nezavisno od toga da li učinitelj dijeli ili je dijelio domaćinstvo sa žrtvom."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "after": 15,
+  "text": "(16) Bliske osobe su članovi porodice, te životni partner, bivši životni partner, sadašnji ili bivši partner u emotivnoj ili intimnoj vezi, nezavisno od toga da li učinitelj dijeli ili je dijelio domaćinstvo sa žrtvom."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "after": 16,
+  "text": "(17) Životni partner je osoba koja s drugom osobom suprotnog spola živi u zajednici koja ima trajniji karakter."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "after": 38,
+  "text": "(39) Informaciono – komunikacione tehnologije su postupci, metode, elektronska sredstva i programi koji omogućavaju prikupljanje, čuvanje, obradu, upravljanje, prijenos i prezentaciju kompjuterskih podataka i informacija u elektronskom obliku, kao i mrežna telekomunikacijska oprema koja omogućava ostvarivanje komunikacije, traženje, slanje, primanje i pristupanje kompjuterskim podacima i informacijama u elektronskom obliku."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "after": 39,
+  "text": "(40) Nasilje jeste kršenje ljudskih prava i označava sva djela nasilja koja imaju za posljedicu ili će vjerovatno imati za posljedicu tjelesnu, seksualnu, psihičku ili ekonomsku štetu ili patnju, uključujući prijetnje takvim djelima, prisilu ili namjerno oduzimanje slobode, bilo da se pojavljuju u javnom ili privatnom životu."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "after": 40,
+  "text": "(41) Rodno zasnovano nasilje prema ženama je nasilje usmjereno na ženu zbog toga što je žena ili koje nerazmjerno pogađa žene. Takvo postupanje uzet će se kao otežavajuća okolnost ako ovim zakonom nije izričito propisano teže kažnjavanje."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "58/25 čl. 2",
+  "article": "čl. 2",
+  "after": 41,
+  "text": "(42) Ženska osoba uključuje i ženske osobe mlađe od 18 godina."
+ },
+ {
+  "op": "set_title",
+  "by": "58/25 čl. 3",
+  "article": "čl. 9",
+  "field": "heading",
+  "text": "(Isključenje primjene krivičnog zakonodavstva u Federaciji prema djeci koja nisu navršila 14 godina života)"
+ },
+ {
+  "op": "replace_article",
+  "by": "58/25 čl. 3",
+  "article": "čl. 9",
+  "expect": "Krivično zakonodavstvo u Federaciji",
+  "paragraphs": [
+   "Krivično zakonodavstvo u Federaciji ne primjenjuje se prema djeci koja u vrijeme učinjenja krivičnog djela nisu navršila 14 godina života."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "58/25 čl. 4",
+  "article": "čl. 10",
+  "field": "heading",
+  "text": "(Primjena krivičnog zakonodavstva u Federaciji prema djeci starijoj od 14 godina i mlađim punoljetnim osobama)"
+ },
+ {
+  "op": "replace_article",
+  "by": "58/25 čl. 4",
+  "article": "čl. 10",
+  "expect": "Krivično zakonodavstvo u Federaciji",
+  "paragraphs": [
+   "Prema djeci koja su u vrijeme učinjenja krivičnog djela starija od 14 godina i prema mlađim punoljetnim osobama primjenjuje se ovaj zakon ako posebnim zakonom nije drukčije propisano."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "58/25 čl. 5",
+  "article": "čl. 14",
+  "paragraph": 2,
+  "expect": "(2) Odredbe Općeg dijela",
+  "text": "(2) Odredbe općeg dijela ovog zakona primjenjuju se prema djeci starijoj od 14 godina i mlađim punoljetnim osobama, osim ako posebnim zakonom nije drukčije propisano."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "58/25 čl. 6",
+  "article": "čl. 16",
+  "after": 6,
+  "text": "(7) Za krivična djela trgovine ljudima i organizirane trgovine ljudima, krivična djela protiv spolne slobode i morala, krivična djela spolnog zlostavljanja i iskorištavanja djeteta i krivična djela protiv braka, porodice i mladeži učinjena na štetu djeteta, zastarjelost krivičnog gonjenja počinje teći od punoljetstva žrtve."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "58/25 čl. 7",
+  "article": "čl. 41",
+  "after": 1,
+  "text": "(2) Učinitelju krivičnog djela iz koristoljublja novčana kazna se može izreći kao sporedna kazna i kad nije propisana zakonom ili kad je propisano da će se učinitelj kazniti kaznom zatvora ili novčanom kaznom, a sud kao glavnu izrekne kaznu zatvora."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "58/25 čl. 8",
+  "article": "čl. 43",
+  "paragraph": 3,
+  "expect": "(3) Kazna zatvora iz",
+  "text": "(3) Kazna zatvora iz st. (1) i (2) ovog člana ne može se izreći djeci starijoj od 14 godina. Djeci starijoj od 16 godina može se izreći kazna maloljetničkog zatvora pod uvjetima propisanim posebnim zakonom."
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 9",
+  "article": "čl. 43a",
+  "paragraph": 2,
+  "old": "100 KM",
+  "new": "150 KM",
+  "inserts": [
+   "150"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "58/25 čl. 9",
+  "article": "čl. 43a",
+  "after": 3,
+  "text": "(4) Kazna zatvora izrečena u trajanju do jedne godine ne može se zamijeniti novčanom kaznom za krivična djela protiv ustavnog poretka Federacije, trgovine ljudima i organizirane trgovine ljudima, krivična djela protiv spolne slobode i morala, krivična djela spolnog zlostavljanja i iskorištavanja djeteta i krivična djela protiv braka, porodice i mladeži."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "58/25 čl. 10",
+  "article": "čl. 43c",
+  "paragraph": 4,
+  "expect": "(4) Osobama osuđenim za",
+  "text": "(4) Osobama osuđenim za krivična djela protiv braka, porodice i omladine ne može biti određeno izvršenje kazne zatvora na način propisan u stavu (1) ovog člana."
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 11",
+  "article": "čl. 47",
+  "paragraph": 3,
+  "old": "500 KM",
+  "new": "1000 KM",
+  "inserts": [
+   "1000"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 12",
+  "article": "čl. 48",
+  "paragraph": 3,
+  "old": "100 KM",
+  "new": "150 KM",
+  "inserts": [
+   "150"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 13",
+  "article": "čl. 49",
+  "paragraph": 3,
+  "old": "(3) Pri odmjeravanju novčane",
+  "new": "(4) Pri odmjeravanju novčane",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 13",
+  "article": "čl. 49",
+  "paragraph": 2,
+  "old": "(2) Kad sud odmjerava",
+  "new": "(3) Kad sud odmjerava",
+  "inserts": []
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "58/25 čl. 13",
+  "article": "čl. 49",
+  "after": 1,
+  "text": "(2) Kod odmjeravanja kazne za krivična djela protiv života i tijela, trgovine ljudima i organizirane trgovine ljudima, krivična djela protiv spolne slobode i morala, krivična djela spolnog zlostavljanja i iskorištavanja djeteta i krivična djela protiv braka, porodice i mladeži, ne mogu se uzeti kao olakšavajuće okolnosti kultura, običaji, religija, tradicija i takozvana čast."
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 14",
+  "article": "čl. 51",
+  "paragraph": 1,
+  "old": "e) ako je za krivično djelo propisana kazna zatvora od najviše jedne godine, kazna se može ublažiti do trideset dana zatvora;",
+  "new": "e) ako je za krivično djelo kao najmanja mjera kazne propisana kazna zatvora ispod jedne godine, kazna se može ublažiti do 30 dana zatvora;"
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 14",
+  "article": "čl. 51",
+  "paragraph": 1,
+  "old": "g) ako je za krivično djelo propisana novčana kazna s naznakom najmanje mjere, kazna se može ublažiti do pet dnevnih iznosa, a ako se izriče u određenom iznosu do 500 KM.",
+  "new": "g) ako je za krivično djelo propisana novčana kazna s naznakom najmanje mjere, kazna se može ublažiti do pet dnevnih iznosa, a ako se izriče u određenom iznosu do 1000 KM."
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 15",
+  "article": "čl. 54",
+  "paragraph": 5,
+  "old": "jedinstvenu kaznu",
+  "new": "jedinstvenu kaznu zatvora",
+  "inserts": [
+   "zatvora"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 16",
+  "article": "čl. 57",
+  "paragraph": 3,
+  "old": "100 KM",
+  "new": "150 KM",
+  "inserts": [
+   "150"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 17",
+  "article": "čl. 71",
+  "old": "e) lišenje predmeta.",
+  "new": "e) lišenje predmeta.\nf) zabrana približavanja i komunikacije sa žrtvom;\ng) udaljenje iz domaćinstva.",
+  "inserts": [
+   "f) zabrana približavanja i komunikacije sa žrtvom;",
+   "g) udaljenje iz domaćinstva."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 18",
+  "after": "čl. 78",
+  "article": {
+   "article": "čl. 78a",
+   "heading": "(Zabrana približavanja i komunikacije sa žrtvom)",
+   "paragraphs": [
+    "(1) Učinitelju krivičnog djela protiv života i tijela, krivičnog djela protiv spolne slobode i morala, krivičnog djela spolnog zlostavljanja i iskorištavanja djeteta, krivičnog djela protiv braka, porodice i mladeži kao i krivičnog djela uhođenja može se izreći sigurnosna mjera zabrane približavanja i komunikacije sa žrtvom, ako postoji opasnost da bi učinitelj mogao ponoviti takvo krivično djelo.",
+    "(2) Sigurnosna mjera zabrane približavanja i komunikacije sa žrtvom uključuje zabranu približavanja žrtvi na određenoj udaljenosti, zabranu pristupa u prostor oko mjesta stanovanja ili mjesta rada žrtve, kao i zabranu uznemiravanja ili komunikacije sa žrtvom, bilo putem informaciono - komunikacijskih tehnologija ili na drugi način.",
+    "(3) Sigurnosna mjera zabrane približavanja i komunikacije sa žrtvom može se izreći u trajanju koje ne može biti kraće od šest mjeseci ni duže od pet godina, računajući od pravosnažnosti sudske odluke, s tim da se vrijeme izvršenja kazne zatvora ne uračunava u vrijeme trajanja ove mjere.",
+    "(4) Prema učinitelju krivičnog djela koji prekrši zabranu približavanja i komunikacije sa žrtvom određenoj u uvjetnoj osudi, može se postupiti po odredbi člana 66. Krivičnog zakona Federacije Bosne i Hercegovine (u daljnjem tekstu: Krivični zakon Federacije)."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 18",
+  "after": "čl. 78a",
+  "article": {
+   "article": "čl. 78b",
+   "heading": "(Udaljenje iz domaćinstva)",
+   "paragraphs": [
+    "(1) Sigurnosnu mjeru udaljenja iz domaćinstva sud može izreći učinitelju krivičnog djela protiv života i tijela, krivičnog djela protiv spolne slobode i morala, krivičnog djela spolnog zlostavljanja i iskorištavanja djeteta, krivičnog djela protiv braka, porodice i mladeži, ako postoji opasnost da bi učinitelj mogao ponovo počiniti krivično djelo prema članu domaćinstva.",
+    "(2) Sigurnosna mjera udaljenja iz domaćinstva može se izreći u trajanju koje ne može biti kraće od šest mjeseci ni duže od pet godina, računajući od pravosnažnosti sudske odluke, s tim da se vrijeme izvršenja kazne zatvora ne uračunava u vrijeme trajanja ove mjere.",
+    "(3) Osoba kojoj je izrečena mjera iz stava (1) ovog člana dužna je, uz prisustvo policijskog službenika, odmah po pravosnažnosti presude napustiti stan, kuću ili drugi stambeni prostor koji čini domaćinstvo.",
+    "(4) Po proteku polovine trajanja sigurnosne mjere izrečene na osnovu stava (1) ovog člana, sud može, na prijedlog osuđenika, obustaviti njeno izvršenje, ako ustanovi da više ne postoji opasnost iz stava (1) ovog člana. Osuđenik može ponoviti prijedlog, ali ne prije proteka šest mjeseci od zadnjeg preispitivanja.",
+    "(5) Prema učinitelju krivičnog djela koji ne postupi po sigurnosnoj mjeri udaljenja iz domaćinstva ili koji prekrši ovu mjeru, može se postupiti po odredbi člana 66. Krivičnog zakona Federacije."
+   ]
+  }
+ },
+ {
+  "op": "repeal",
+  "by": "58/25 čl. 19",
+  "article": "čl. 79",
+  "through": "čl. 109"
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 20",
+  "article": "čl. 110",
+  "paragraph": 1,
+  "old": "i kazna maloljetničkog zatvora izvršavaju",
+  "new": "izvršava"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "58/25 čl. 21",
+  "article": "čl. 112",
+  "paragraph": 1,
+  "expect": "(1) Osoba osuđena na",
+  "text": "(1) Osoba osuđena na kaznu zatvora ili kaznu dugotrajnog zatvora, koja je sposobna za rad, može raditi ukoliko ona na to pristane."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "58/25 čl. 22",
+  "article": "čl. 113",
+  "paragraph": 1,
+  "expect": "(1) Prema starijem maloljetniku,",
+  "text": "(1) Prema osobi koja je navršila 16 godina, kazna maloljetničkog zatvora izvršava se u posebnim kazneno-popravnim ustanovama za maloljetnike. Prema osobi koja je navršila 18 godina života, ali nije navršila 23 godine života, kazna maloljetničkog zatvora se izvršava u posebnim ustanovama za mlađe punoljetne osobe ili u posebnom odjeljenju ustanove u kojoj se kazna izvršava prema punoljetnim osobama, pri čemu se osigurava da ona ne dođe u kontakt sa starijim zatvorenicima. Prema osobi koja je navršila 23 godine života prije kraja izdržavanja kazne ostatak kazne se izvršava u kazneno-popravnoj ustanovi za odrasle."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "58/25 čl. 23",
+  "article": "čl. 121",
+  "paragraph": 1,
+  "expect": "(1) Poslije izdržane, oproštene",
+  "text": "(1) Poslije izdržane, oproštene ili zastarjele kazne zatvora ili kazne dugotrajnog zatvora, osuđene osobe uživaju sva prava utvrđena ustavom, zakonom i drugim propisima i mogu sticati sva prava, osim onih koja su im ograničena sigurnosnom mjerom ili nastupanjem pravne posljedice osude."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "58/25 čl. 24",
+  "article": "čl. 125",
+  "paragraph": 4,
+  "expect": "(4) Osuda na kaznu",
+  "text": "(4) Osuda na kaznu dugotrajnog zatvora i osuda zbog krivičnih djela spolnog zlostavljanja i iskorištavanje djeteta te krivičnih djela trgovina ljudima i organizirana trgovina ljudima učinjenih na štetu djeteta se ne briše."
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 25",
+  "article": "čl. 166",
+  "paragraph": 2,
+  "old": "e) ko usmrti sudiju ili tužioca u vezi sa vršenjem njihove sudijske ili tužilačke dužnosti, službenu ili vojnu osobu pri obavljanju poslova sigurnosti ili dužnosti čuvanja javnog reda, hapšenja učinitelja krivičnog djela ili čuvanja osobe kojoj je oduzeta sloboda.",
+  "new": "e) ko usmrti sudiju ili tužioca u vezi sa vršenjem njihove sudijske ili tužilačke dužnosti, službenu ili vojnu osobu pri obavljanju poslova sigurnosti ili dužnosti čuvanja javnog reda, hapšenja učinitelja krivičnog djela ili čuvanja osobe kojoj je oduzeta sloboda;\nf) ko usmrti člana porodice ili blisku osobu;\ng) ko usmrti dijete ili trudnu ženu.",
+  "inserts": [
+   "f) ko usmrti člana porodice ili blisku osobu;",
+   "g) ko usmrti dijete ili trudnu ženu."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 26",
+  "after": "čl. 166",
+  "article": {
+   "article": "čl. 166a",
+   "heading": "(Teško ubistvo ženske osobe)",
+   "paragraphs": [
+    "(1) Ko učini rodno zasnovano ubistvo ženske osobe, kaznit će se kaznom zatvora od deset godina ili kaznom dugotrajnog zatvora.",
+    "(2) Pri utvrđivanju krivičnog djela iz stava (1) ovog člana, uzet će se u obzir da je djelo učinjeno prema bliskoj osobi, osobi koju je učinitelj već ranije zlostavljao, ranjivoj osobi, osobi koja se nalazi u odnosu podređenosti ili zavisnosti ili je djelo učinjeno u okolnostima spolnog nasilja ili zbog odnosa koji žene stavlja u neravnopravan položaj ili da postoje druge okolnosti koje upućuju da se radi o rodno zasnovanom nasilju."
+   ]
+  }
+ },
+ {
+  "op": "set_title",
+  "by": "58/25 čl. 27",
+  "article": "čl. 170",
+  "field": "heading",
+  "text": "(Učestvovanje u samoubistvu)"
+ },
+ {
+  "op": "replace_article",
+  "by": "58/25 čl. 27",
+  "article": "čl. 170",
+  "expect": "(1) Ko navede drugog",
+  "paragraphs": [
+   "(1) Ko navede drugog na samoubistvo ili mu pomogne u samoubistvu, pa ono bude učinjeno ili pokušano, kaznit će se kaznom zatvora od šest mjeseci do pet godina.",
+   "(2) Ko djelo iz stava (1) ovog člana učini prema djetetu koje je navršilo 14 godina ili prema osobi čija je sposobnost shvaćanja značenja svog djela ili upravljanja svojim postupcima bitno smanjena, kaznit će se kaznom zatvora od jedne do deset godina.",
+   "(3) Ko djelo iz stava (1) ovog člana učini prema djetetu koje nije navršilo 14 godina ili prema osobi koja nije mogla shvatiti značaj svog djela ili upravljati svojim postupcima, kaznit će se po članu 166. (Ubistvo) stav (1) ovog zakona.",
+   "(4) Ko okrutno ili nečovječno postupa s osobom koja se prema njemu nalazi u odnosu kakve podređenosti ili zavisnosti i time iz nehata izazove samoubistvo ili pokušaj samoubistva te osobe, kaznit će se kaznom zatvora od šest mjeseci do tri godine."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "58/25 čl. 28",
+  "article": "čl. 171",
+  "field": "heading",
+  "text": "(Protupravni prekid trudnoće)"
+ },
+ {
+  "op": "replace_article",
+  "by": "58/25 čl. 28",
+  "article": "čl. 171",
+  "expect": "(1) Ko protivno propisima",
+  "paragraphs": [
+   "(1) Ko protivno propisima o prekidu trudnoće trudnoj ženi s njezinim pristankom započne činiti ili učini prekid trudnoće ili je potakne ili joj pomogne učiniti prekid trudnoće, kaznit će se kaznom zatvora od tri mjeseca do tri godine.",
+   "(2) Ko trudnoj ženi bez njezina pristanka započne činiti ili učini prekid trudnoće, kaznit će se kaznom zatvora od jedne do osam godina.",
+   "(3) Ako je krivičnim djelom iz stava (1) ovog člana trudnoj ženi zdravlje teško narušeno ili je prouzrokovana smrt trudne žene ili je djelo učinjeno prema djetetu, učinitelj će se kazniti kaznom zatvora od jedne do deset godina.",
+   "(4) Ako je krivičnim djelom iz stava (2) ovog člana trudnoj ženi zdravlje teško narušeno ili je prouzrokovana smrt trudne žene ili je djelo učinjeno prema djetetu, učinitelj će se kazniti kaznom zatvora od tri do 15 godina."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "58/25 čl. 29",
+  "article": "čl. 172",
+  "field": "heading",
+  "text": "(Teška tjelesna ozljeda)"
+ },
+ {
+  "op": "replace_article",
+  "by": "58/25 čl. 29",
+  "article": "čl. 172",
+  "expect": "(1) Ko drugoga teško",
+  "paragraphs": [
+   "(1) Ko drugoga teško tjelesno ozlijedi ili mu zdravlje teško naruši, kaznit će se kaznom zatvora od šest mjeseci do pet godina.",
+   "(2) Ko drugoga tjelesno ozlijedi ili mu zdravlje naruši tako teško da je zbog toga doveden u opasnost život ozljeđenog ili je uništen ili trajno i u znatnoj mjeri oslabljen koji važan dio njegova tijela ili koji važan organ ili je prouzrokovana trajna nesposobnost za rad ozljeđenog ili trajno i teško narušenje njegova zdravlja ili unakaženost, kaznit će se kaznom zatvora od jedne do osam godina.",
+   "(3) Ako ozlijeđeni umre zbog ozljede iz st. (1) i (2) ovog člana, učinitelj će se kazniti kaznom zatvora od dvije do 12 godina.",
+   "(4) Ako je krivično djelo iz st. (1) do (3) ovog člana učinjeno prema djetetu ili trudnoj ženi ili članu porodice ili bliskoj osobi ili prema osobi posebno ranjivoj zbog teže tjelesne ili duševne smetnje ili iz mržnje, kaznit će se za krivično djelo iz stava (1) ovog člana kaznom zatvora od jedne do osam godina, za krivično djelo iz stava (2) ovog člana kaznom zatvora od dvije do deset godina, a za krivično djelo iz stava (3) ovog člana kaznom zatvora od tri do 15 godina.",
+   "(5) Ko krivično djelo iz st. (1) i (2) ovog člana učini iz nehata, kaznit će se kaznom zatvora do tri godine.",
+   "(6) Ko krivično djelo iz st. (1) do (3) ovog člana učini na mah, doveden bez svoje krivnje u jaku razdraženost ili prepast napadom, zlostavljanjem ili teškim vrijeđanjem od ozlijeđenog, kaznit će se za krivično djelo iz st. (1) i (2) kaznom zatvora od tri mjeseca do tri godine, a za krivično djelo iz stava (3) kaznom zatvora od šest mjeseci do pet godina."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "58/25 čl. 30",
+  "article": "čl. 173",
+  "paragraph": 2,
+  "expect": "(2) Ko krivično djelo",
+  "text": "(2) Ko krivično djelo iz stava (1) ovog člana učini prema članu porodice ili bliskoj osobi ili prema djetetu ili trudnoj ženi ili osobi posebno ranjivoj zbog njezine teže tjelesne ili duševne smetnje ili iz mržnje, kaznit će se kaznom zatvora do tri godine."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "58/25 čl. 30",
+  "article": "čl. 173",
+  "paragraph": 3,
+  "expect": "(3) Sud može učinitelju"
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 31",
+  "after": "čl. 173",
+  "article": {
+   "article": "čl. 173a",
+   "heading": "(Sakaćenje ženskih spolnih organa)",
+   "paragraphs": [
+    "(1) Ko ženskoj osobi potpuno ili djelimično odstrani, obreže ili na drugi način izvrši sakaćenje vanjskih spolnih organa ili je na to prinudi, potiče ili joj pomogne u tome, kaznit će se kaznom zatvora od jedne do osam godina.",
+    "(2) Ako je djelo iz stava (1) ovog člana učinjeno iz mržnje ili prema djetetu ili prema članu porodice ili bliskoj osobi ili prema osobi posebno ranjivoj zbog teže tjelesne ili duševne smetnje, učinitelj će se kazniti kaznom zatvora od jedne do deset godina.",
+    "(3) Ako je uslijed krivičnog djela iz st. (1) i (2) ovog člana nastupila smrt ženske osobe, učinitelj će se za krivično djelo iz stava (1) ovog člana kazniti kaznom zatvora od tri do 12 godina, a za krivično djelo iz stava (2) kaznom zatvora od tri do 15 godina."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 31",
+  "after": "čl. 173a",
+  "article": {
+   "article": "čl. 173b",
+   "heading": "(Prinudna sterilizacija)",
+   "paragraphs": [
+    "(1) Ko na drugoj osobi izvrši operaciju u svrhu ili sa posljedicom onemogućavanja prirodne reprodukcije bez informiranog pristanka te osobe i razumijevanja postupka, kaznit će se kaznom zatvora od jedne do osam godina.",
+    "(2) Ako je djelo iz stava (1) ovog člana izvršeno iz mržnje ili prema djetetu ili članu porodice ili bliskoj osobi ili prema osobi posebno ranjivoj zbog teže tjelesne ili duševne smetnje, učinitelj će se kazniti kaznom zatvora od jedne do deset godina.",
+    "(3) Ako je uslijed djela iz stava (1) ovog člana nastupila smrt osobe, učinitelj će se kazniti kaznom zatvora od tri do 15 godina."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 32",
+  "after": "čl. 179",
+  "article": {
+   "article": "čl. 179a",
+   "heading": "(Uhođenje)",
+   "paragraphs": [
+    "(1) Ko ponovljeno prati ili uhodi drugu osobu ili s njom direktno ili preko treće osobe ili putem informaciono-komunikacijske tehnologije nastoji uspostaviti ili uspostavlja neželjeni kontakt ili je na drugi način zastrašuje i time kod nje izazove tjeskobu ili strah za njezinu sigurnost ili sigurnost njenog člana porodice ili njoj bliske osobe, kaznit će se kaznom zatvora do jedne godine.",
+    "(2) Ako je djelo iz stava (1) ovog člana učinjeno u odnosu na člana porodice ili blisku osobu ili prema djetetu ili prema osobi posebno ranjivoj zbog teže tjelesne ili duševne smetnje ili iz mržnje, učinitelj će se kazniti kaznom zatvora do tri godine."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 33",
+  "article": "čl. 180",
+  "paragraph": 2,
+  "old": " ili maloljetniku",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 34",
+  "after": "čl. 181",
+  "article": {
+   "article": "čl. 181a",
+   "heading": "(Prinuda)",
+   "paragraphs": [
+    "Ko drugog silom ili ozbiljnom prijetnjom prinudi da nešto učini ili ne učini ili trpi, ako za pojedino krivično djelo nije propisana posebna kazna, kaznit će se kaznom zatvora do tri godine."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 34",
+  "after": "čl. 181a",
+  "article": {
+   "article": "čl. 181b",
+   "heading": "(Psihičko nasilje)",
+   "paragraphs": [
+    "(1) Ko zlostavlja drugog ili prema njemu postupa na način kojim se vrijeđa ljudsko dostojanstvo i time naruši njegov psihički integritet, kaznit će se kaznom zatvora do jedne godine.",
+    "(2) Ako je djelo iz stava (1) ovog člana učinjeno prema djetetu ili prema osobi posebno ranjivoj zbog teže tjelesne ili duševne smetnje ili iz mržnje ili putem informaciono – komunikacijske tehnologije, učinitelj će se kazniti kaznom zatvora od šest mjeseci do pet godina."
+   ]
+  }
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "58/25 čl. 35",
+  "article": "čl. 183",
+  "paragraph": 3,
+  "expect": "(3) Ko prikradanjem, učestalim"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "58/25 čl. 36",
+  "article": "čl. 189",
+  "paragraph": 3,
+  "expect": "(3) Ko dijete ili",
+  "text": "(3) Predmeti koji su bili namijenjeni ili upotrijebljeni za učinjenje krivičnog djela iz st. (1) i (2) ovog člana i predmeti koji su nastali učinjenjem tih krivičnih djela oduzet će se."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "58/25 čl. 36",
+  "article": "čl. 189",
+  "paragraph": 4,
+  "expect": "(4) Predmeti koji su"
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 37",
+  "after": "čl. 189",
+  "article": {
+   "article": "čl. 189a",
+   "heading": "(Zloupotreba snimke spolno eksplicitnog sadržaja)",
+   "paragraphs": [
+    "(1) Ko zloupotrijebi odnos povjerenja i bez pristanka snimane osobe učini dostupnim trećoj osobi snimku spolno eksplicitnog sadržaja koja je snimljena uz pristanak te osobe za osobnu upotrebu i na taj način povrijedi privatnost te osobe, kaznit će se kaznom zatvora do tri godine.",
+    "(2) Kaznom iz stava (1) ovog člana kaznit će se ko upotrebom računalnog sistema ili na drugi način izradi novu ili preinači postojeću snimku spolno eksplicitnog sadržaja i tu snimku upotrijebi kao pravu te time povrijedi privatnost osobe na toj snimci.",
+    "(3) Ko krivično djelo iz st. (1) i (2) ovog člana učini putem računalnog sistema ili mreže ili na drugi način zbog čega je snimka postala dostupna većem broju osoba, kaznit će se kaznom zatvora od šest mjeseci do pet godina.",
+    "(4) Snimke i posebne naprave kojima je učinjeno krivično djelo iz ovog člana će se oduzeti."
+   ]
+  }
+ },
+ {
+  "op": "set_title",
+  "by": "58/25 čl. 38",
+  "article": "čl. 193",
+  "field": "heading",
+  "text": "(Nedozvoljeno korištenje osobnih podataka)"
+ },
+ {
+  "op": "replace_article",
+  "by": "58/25 čl. 38",
+  "article": "čl. 193",
+  "expect": "Službena ili odgovorna osoba",
+  "paragraphs": [
+   "(1) Ko grubo kršeći uvjete koji su propisani zakonom ili propisom donesenim na osnovu zakona prikuplja, obrađuje ili koristi osobne podatke fizičkih osoba, kaznit će se kaznom zatvora do jedne godine.",
+   "(2) Ako krivično djelo iz stava (1) ovog člana učini službena ili odgovorna osoba u vršenju službe ili javnih ovlašćenja kaznit će se kaznom zatvora do tri godine."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "58/25 čl. 39",
+  "article": "čl. 203",
+  "field": "heading",
+  "text": "(Silovanje)"
+ },
+ {
+  "op": "replace_article",
+  "by": "58/25 čl. 39",
+  "article": "čl. 203",
+  "expect": "(1) Ko drugu osobu",
+  "paragraphs": [
+   "(1) Ko s drugom osobom bez njezina pristanka izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili navede drugu osobu da bez svog pristanka s trećom osobom izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili da bez svog pristanka nad samom sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do pet godina.",
+   "(2) Učinitelj koji je bio u otklonjivoj zabludi u pogledu postojanja pristanka iz stava (1) ovog člana, kaznit će se kaznom zatvora do tri godine.",
+   "(3) Ko drugu osobu upotrebom sile ili prijetnje da će izravno napasti na njezin život ili tijelo ili na život ili tijelo njoj bliske osobe prisili na spolni odnošaj ili s njim izjednačenu spolnu radnju, na spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samom sobom izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do deset godina.",
+   "(4) Ko krivično djelo iz stava (1) ovog člana učini prema članu porodice ili bliskoj osobi ili prema osobi posebno ranjivoj zbog bolesti, zavisnosti, trudnoće, invaliditeta, teže tjelesne ili duševne smetnje ili prema djetetu starijem od 15 godina ili na osobito okrutan ili osobito ponižavajući način ili iz mržnje ili zajedno s jednim ili više učinitelja pri čemu je prema istoj osobi izvršeno više spolnih odnošaja ili s njim izjednačenih spolnih radnji ili uz upotrebu oružja ili opasnog oruđa ili ako je silovana osoba teško tjelesno ozlijeđena ili je ostala trudna, kaznit će se kaznom zatvora od tri do 12 godina.",
+   "(5) Ko krivično djelo iz stava (3) ovog člana učini pod okolnostima iz stava (4) ovog člana, kaznit će se kaznom zatvora od pet do 15 godina.",
+   "(6) Ako je krivičnim djelom iz st. (1) i (3) ovog člana prouzrokovana smrt osobe, učinitelj će se kazniti kaznom zatvora najmanje pet godina.",
+   "(7) Pristanak iz stava (1) ovog člana postoji ako je osoba svojom voljom odlučila stupiti u spolni odnošaj ili s njime izjednačenu spolnu radnju i bila je sposobna donijeti i izraziti takvu odluku. Smatra se da takvog pristanka nema osobito ako je spolni odnošaj ili s njime izjednačena spolna radnja izvršena uz upotrebu prijetnje, prijevare, zloupotrebe položaja prema osobi koja se prema učinitelju nalazi u odnosu zavisnosti, iskorištavanja stanja osobe zbog kojeg ona nije bila sposobna izraziti svoje odbijanje ili nad osobom kojoj je protupravno oduzeta sloboda."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 40",
+  "after": "čl. 203",
+  "article": {
+   "article": "čl. 203a",
+   "heading": "(Spolno uznemiravanje)",
+   "paragraphs": [
+    "(1) Spolno uznemiravanje je svako verbalno, neverbalno ili tjelesno neželjeno ponašanje spolne prirode koje ima za cilj ili stvarno predstavlja povredu dostojanstva osobe, koje uzrokuje strah, neprijateljsko, ponižavajuće ili uvredljivo okruženje.",
+    "(2) Ko spolno uznemirava drugu osobu, kaznit će se kaznom zatvora do jedne godine.",
+    "(3) Ko djelo iz stava (2) ovog člana učini prema osobi koja se prema njemu nalazi u odnosu podređenosti ili zavisnosti ili koja je posebno ranjiva zbog uzrasta, bolesti, invaliditeta, trudnoće, teže tjelesne ili duševne smetnje, članu porodice, bliskoj osobi ili iz mržnje ili putem informaciono – komunikacijskih tehnologija, kaznit će se kaznom zatvora od tri mjeseca do tri godine."
+   ]
+  }
+ },
+ {
+  "op": "repeal",
+  "by": "58/25 čl. 41",
+  "article": "čl. 204",
+  "through": "čl. 207"
+ },
+ {
+  "op": "set_title",
+  "by": "58/25 čl. 42",
+  "article": "čl. 208",
+  "field": "heading",
+  "text": "(Bludne radnje)"
+ },
+ {
+  "op": "replace_article",
+  "by": "58/25 čl. 42",
+  "article": "čl. 208",
+  "expect": "(1) Ko u slučajevima",
+  "paragraphs": [
+   "(1) Ko u slučajevima iz člana 203. (Silovanje) ovog zakona, kada nije učinjen ni pokušaj tog krivičnog djela, učini samo bludnu radnju, kaznit će se kaznom zatvora od tri mjeseca do tri godine.",
+   "(2) Ko djelo iz stava (1) ovog člana učini prema djetetu starijem od 15 godina ili ako djelo iz stava (1) ovog člana učini srodnik po krvi u pravoj liniji do bilo kojeg stepena, u pobočnoj liniji zaključno s četvrtim stepenom, očuh, maćeha, usvojitelj, staratelj, nastavnik, vaspitač, ljekar, vjerski službenik ili druga osoba kojoj je dijete povjereno radi učenja, vaspitanja, čuvanja, staranja ili njege, učinitelj će se kazniti kaznom zatvora od jedne godine do pet godina."
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "58/25 čl. 43",
+  "article": "čl. 209"
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 44",
+  "after": "čl. 210b",
+  "article": {
+   "article": "čl. 210c",
+   "heading": "(Spolni odnošaj s djetetom mlađim od 15 godina)",
+   "paragraphs": [
+    "(1) Ko izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s djetetom mlađim od 15 godina ili ga navede da izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samim sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do deset godina.",
+    "(2) Ako djelo iz stava (1) ovog člana učini srodnik po krvi u pravoj liniji do bilo kojeg stepena, u pobočnoj liniji zaključno s četvrtim stepenom, očuh, maćeha, usvojitelj, staratelj, nastavnik, vaspitač, ljekar, vjerski službenik ili druga osoba kojoj je dijete povjereno radi učenja, vaspitanja, čuvanja, staranja ili njege, učinitelj će se kazniti kaznom zatvora od tri do 12 godina.",
+    "(3) Ako je djelo iz stava (1) ovog člana učinjeno upotrebom sile ili prijetnje ili iskorištavanjem duševne poremećenosti ili nemoćnog stanja djeteta ili na naročito svirep ili ponižavajući način ili od strane više osoba ili je uslijed djela nastupila teška tjelesna povreda, teško narušavanje zdravlja ili trudnoća osobe prema kojoj je djelo učinjeno, učinitelj će se kazniti kaznom zatvora najmanje tri godine.",
+    "(4) Ako je djelo iz stava (2) ovog člana učinjeno upotrebom sile ili prijetnje ili iskorištavanjem duševne poremećenosti ili nemoćnog stanja djeteta ili na naročito svirep ili ponižavajući način ili od strane više osoba ili je uslijed djela nastupila teška tjelesna povreda, teško narušavanje zdravlja ili trudnoća osobe prema kojoj je djelo učinjeno, učinitelj će se kazniti kaznom zatvora najmanje pet godina.",
+    "(5) Ako je uslijed djela iz st. (1) do (4) ovog člana nastupila smrt djeteta, učinitelj će se kazniti kaznom zatvora najmanje deset godina.",
+    "(6) Ko nad djetetom mlađim od 15 godina izvrši bludnu radnju ili ga navede da izvrši bludnu radnju s drugom osobom ili da nad samim sobom izvrši bludnu radnju, kaznit će se kaznom zatvora od šest mjeseci do pet godina.",
+    "(7) Ko pod uvjetima iz st. (2) do (4) ovog člana nad djetetom mlađim od 15 godina izvrši bludnu radnju, kaznit će se kaznom zatvora od jedne do osam godina.",
+    "(8) Učinitelj koji je bio u otklonjivoj zabludi u odnosu na životnu dob djeteta iz stava (1) ovog člana, kaznit će se kaznom zatvora od jedne do pet godina, a ako je bio u otklonjivoj zabludi u odnosu na životnu dob djeteta iz stava (6) ovog člana, kaznit će se kaznom zatvora od šest mjeseci do tri godine.",
+    "(9) Neće se kazniti učinitelj za djelo iz st. (1) i (6) ovog člana ako razlika u dobi između osoba koje vrše spolni odnošaj ili s njim izjednačenu spolnu radnju nije veća od tri godine."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 44",
+  "after": "čl. 210c",
+  "article": {
+   "article": "čl. 210d",
+   "heading": "(Spolna zloupotreba djeteta starijeg od 15 godina)",
+   "paragraphs": [
+    "(1) Srodnik po krvi u pravoj liniji do bilo kojeg stepena, u pobočnoj liniji zaključno s četvrtim stepenom, očuh, maćeha, usvojitelj, staratelj, nastavnik, vaspitač, ljekar, vjerski službenik ili druga osoba koja izvrši obljubu ili s njom izjednačenu spolnu radnju s djetetom koje je navršilo 15 godina koje mu je povjereno na čuvanje, učenje, vaspitanje, staranje ili njegu ili ga navede da izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samim sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do deset godina.",
+    "(2) Kaznom iz stava (1) ovog člana kaznit će se i ko izvrši obljubu ili s njom izjednačenu spolnu radnju s djetetom starijim od 15 godina, iskoristivši njegovu psihičku nezrelost ili lakomislenost ili stanje nemoći ili ga navede da izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samim sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju.",
+    "(3) Ko pod uvjetima iz st. (1) i (2) ovog člana izvrši bludnu radnju, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 44",
+  "after": "čl. 210d",
+  "article": {
+   "article": "čl. 210e",
+   "heading": "(Mamljenje djece za zadovoljenje spolnih potreba)",
+   "paragraphs": [
+    "(1) Punoljetna osoba koja osobi mlađoj od 15 godina, koristeći kompjutersku mrežu ili drugu informaciono-komunikacionu tehnologiju, dogovori sastanak radi vršenja obljube ili s njom izjednačene spolne radnje ili radi proizvodnje pornografskog materijala ili radi drugih oblika spolnog iskorištavanja i koja preduzme radnje da do tog sastanka dođe, kaznit će se kaznom zatvora do tri godine.",
+    "(2) Ko prikuplja, daje ili prenosi podatke o osobi mlađoj od 15 godina radi učinjenja krivičnog djela iz stava (1) ovog člana, kaznit će se kaznom zatvora do jedne godine."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 44",
+  "after": "čl. 210e",
+  "article": {
+   "article": "čl. 210f",
+   "heading": "(Zadovoljenje pohote pred djetetom)",
+   "paragraphs": [
+    "(1) Ko pred djetetom mlađim od 15 godina čini radnje namijenjene zadovoljavanju vlastite ili tuđe pohote ili ko navede dijete mlađe od 15 godina da pred njim ili s drugom osobom čini takve radnje, kaznit će se kaznom zatvora od šest mjeseci do tri godine.",
+    "(2) Ko pod okolnostima iz st. (1) i (2) člana 210d. pred djetetom starijim od 15 godina čini radnje namijenjene zadovoljavanju vlastite ili tuđe pohote ili ko navede dijete starije od 15 godina da pred njim ili pred drugom osobom čini takve radnje, kaznit će se kaznom zatvora od tri mjeseca do tri godine."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 44",
+  "after": "čl. 210f",
+  "article": {
+   "article": "čl. 210g",
+   "heading": "(Navođenje djeteta na prostituciju)",
+   "paragraphs": [
+    "(1) Ko radi zarade ili druge koristi dijete navodi, podstiče ili namamljuje na pružanje seksualnih usluga ili na drugi način omogući njegovu predaju drugome radi pružanja seksualnih usluga ili na bilo koji način učestvuje u organiziranju ili vođenju pružanja seksualnih usluga, a znao je ili je bio dužan i mogao znati da se radi o djetetu, kaznit će se kaznom zatvora od jedne do osam godina.",
+    "(2) Ko koristi seksualne usluge djeteta koje je navršilo 15 godina uz davanje bilo kakve naknade ili protuusluge, a znao je ili je bio dužan i mogao znati da se radi o djetetu, kaznit će se kaznom zatvora od šest mjeseci do pet godina.",
+    "(3) Ko djelo iz stava (1) ovog člana izvrši prema više osoba, kaznit će se kaznom zatvora od jedne do deset godina.",
+    "(4) Ko osobu za koju je znao ili bio dužan i mogao znati da je dijete, radi zarade silom ili prijetnjom, obmanom, prijevarom, zloupotrebom ovlašćenja ili teškog položaja ili odnosa zavisnosti, prisili ili navede na pružanje seksualnih usluga ili ko koristi seksualne usluge tog djeteta uz naplatu, a znao je ili je morao i mogao znati za navedene okolnosti, kaznit će se kaznom zatvora od tri do 15 godina.",
+    "(5) Ko oglašava pružanje seksualnih usluga djeteta, kaznit će se kaznom zatvora od šest mjeseci do pet godina.",
+    "(6) Nije od značaja za postojanje djela da li se osoba koja se navodi, podstiče ili namamljuje već ranije bavila prostitucijom."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 44",
+  "after": "čl. 210g",
+  "article": {
+   "article": "čl. 210h",
+   "heading": "(Iskorištavanje djeteta radi pornografije)",
+   "paragraphs": [
+    "(1) Ko navodi dijete na učestvovanje u snimanju dječje pornografije ili ko organizira ili omogući snimanje dječje pornografije, kaznit će se kaznom zatvora od šest mjeseci do pet godina.",
+    "(2) Ko snimi, proizvede, nudi, čini dostupnim, distribuira, širi, uvozi, izvozi, pribavlja za sebe ili za drugoga, prodaje, daje, prikazuje ili posjeduje dječju pornografiju ili joj svjesno pristupa putem informaciono - komunikacionih tehnologija, kaznit će se kaznom zatvora od jedne do osam godina.",
+    "(3) Ko upotrebom sile, prijetnjom, obmanom, prijevarom, zloupotrebom položaja ili teških prilika djeteta ili odnosa zavisnosti, prisili ili navede dijete na snimanje dječje pornografije, kaznit će se kaznom zatvora od jedne do deset godina.",
+    "(4) Predmeti, uređaji, sredstva, računalni programi i podaci namijenjeni ili upotrijebljeni za učinjenje krivičnog djela iz st. (1) do (3) ovog člana ili koji su nastali učinjenjem tih krivičnih djela će se oduzeti.",
+    "(5) Dijete se neće kazniti za proizvodnju i posjedovanje pornografskog materijala koji prikazuje njega osobno ili njega i drugo dijete ako su oni sami taj materijal proizveli i posjeduju ga uz pristanak svakog od njih i isključivo za njihovu osobnu upotrebu.",
+    "(6) Dječja pornografija u smislu ovog člana je materijal koji vizuelno ili na drugi način prikazuje dijete ili realno prikazano nepostojeće dijete ili osobu koja izgleda kao dijete u pravom ili simuliranom spolno eksplicitnom ponašanju ili koji prikazuje spolne organe djece u seksualne svrhe.",
+    "(7) Materijali koji imaju umjetnički, medicinski ili naučni značaj ne smatraju se pornografijom u smislu ovog člana."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 44",
+  "after": "čl. 210h",
+  "article": {
+   "article": "čl. 210i",
+   "heading": "(Iskorištavanje djeteta za pornografske predstave)",
+   "paragraphs": [
+    "(1) Ko navodi dijete na učestvovanje u pornografskim predstavama, kaznit će se kaznom zatvora od šest mjeseci do pet godina.",
+    "(2) Ko upotrebom sile, prijetnjom, obmanom, prijevarom, zloupotrebom položaja ili teških prilika djeteta ili odnosa zavisnosti, prisili ili navede dijete da učestvuje u pornografskoj predstavi, kaznit će se kaznom zatvora od jedne do deset godina.",
+    "(3) Ko zarađuje od pornografskih predstava u kojima učestvuje dijete ili na drugi način iskorištava dijete za pornografske predstave, kaznit će se kaznom zatvora od jedne do 12 godina.",
+    "(4) Kaznom zatvora iz stava (1) ovog člana kaznit će se ko posjećuje pornografsku predstavu ako je znao ili je morao i mogao znati da u njoj učestvuje dijete.",
+    "(5) Predmeti, uređaji, sredstva, računalni programi i podaci namijenjeni ili upotrebljeni za učinjenje krivičnog djela iz st. (1) do (4) ovog člana ili koji su nastali učinjenjem tih krivičnih djela će se oduzeti.",
+    "(6) Pornografska predstava u smislu ovog člana je prikazivanje uživo ili putem informaciono-komunikacionih tehnologija pravog djeteta ili realno prikazanog nepostojećeg djeteta ili osobe koja izgleda kao dijete u pravom ili simuliranom spolno eksplicitnom ponašanju ili spolnih organa pravog djeteta, realno prikazanog nepostojećeg djeteta ili osobe koja izgleda kao dijete u seksualne svrhe."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 44",
+  "after": "čl. 210i",
+  "article": {
+   "article": "čl. 210j",
+   "heading": "(Upoznavanje djeteta s pornografijom)",
+   "paragraphs": [
+    "(1) Ko djetetu mlađem od 15 godina proda, pokloni, prikaže ili javnim izlaganjem posredstvom računalnog sistema, mreže ili medija za pohranu računalnih podataka ili drugih vidova komunikacije ili na drugi način učini dostupnim spise, slike, audio-vizuelni materijal ili druge predmete pornografske sadržine ili mu prikaže pornografsku predstavu, kaznit će se kaznom zatvora od šest mjeseci do tri godine.",
+    "(2) Predmeti, uređaji, sredstva, računalni programi i podaci namijenjeni ili upotrebljeni za učinjenje krivičnog djela iz stava (1) ovog člana ili koji su nastali učinjenjem krivičnog djela će se oduzeti.",
+    "(3) Pornografijom u smislu ovog člana se smatra materijal koji vizuelno ili na drugi način prikazuje osobu u pravom ili simuliranom spolno eksplicitnom ponašanju ili koji prikazuje spolne organe ljudi u seksualne svrhe.",
+    "(4) Materijali koji imaju umjetnički, medicinski ili naučni značaj ne smatraju se pornografijom u smislu ovoga člana."
+   ]
+  }
+ },
+ {
+  "op": "set_title",
+  "by": "58/25 čl. 44",
+  "article": "čl. 210c",
+  "through": "čl. 210j",
+  "field": "part",
+  "text": "POSEBNI DIO / XIXa - GLAVA DEVETNAEST A - KRIVIČNA DJELA SPOLNOG ZLOSTAVLJANJA I ISKORIŠTAVANJA DJETETA"
+ },
+ {
+  "op": "repeal",
+  "by": "58/25 čl. 45",
+  "article": "čl. 211",
+  "through": "čl. 213"
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 46",
+  "after": "čl. 215",
+  "article": {
+   "article": "čl. 215a",
+   "heading": "(Prinudno sklapanje braka)",
+   "paragraphs": [
+    "(1) Ko upotrebom sile ili prijetnjom prisili drugu osobu da zaključi brak, kaznit će se kaznom zatvora od šest mjeseci do pet godina.",
+    "(2) Ko radi učinjenja djela iz stava (1) ovog člana drugu osobu potiče da ode u inostranstvo, kaznit će se kaznom zatvora do tri godine.",
+    "(3) Ako je djelo iz st. (1) i (2) ovog člana učinjeno prema djetetu, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+   ]
+  }
+ },
+ {
+  "op": "set_title",
+  "by": "58/25 čl. 47",
+  "article": "čl. 216",
+  "field": "heading",
+  "text": "(Izvanbračna zajednica s djetetom koje nije navršilo 16 godina)"
+ },
+ {
+  "op": "replace_article",
+  "by": "58/25 čl. 47",
+  "article": "čl. 216",
+  "expect": "(1) Punoljetna osoba koja",
+  "paragraphs": [
+   "(1) Punoljetna osoba koja izvanbračno živi s djetetom koje nije navršilo 16 godina života, kaznit će se kaznom zatvora od tri mjeseca do tri godine.",
+   "(2) Kaznom iz stava (1) ovog člana kaznit će se ko djetetu koje nije navršilo 16 godina života omogući izvanbračni život s drugom osobom ili ga na to navede, a time ne čini neko drugo krivično djelo za koje je propisana teža kazna.",
+   "(3) Ko krivično djelo iz stava (2) ovog člana učini iz koristoljublja, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "58/25 čl. 48",
+  "article": "čl. 217",
+  "field": "heading",
+  "text": "(Oduzimanje djeteta)"
+ },
+ {
+  "op": "replace_article",
+  "by": "58/25 čl. 48",
+  "article": "čl. 217",
+  "expect": "(1) Ko dijete ili",
+  "paragraphs": [
+   "(1) Ko dijete protupravno oduzme roditelju, usvojitelju, staratelju ili ustanovi kojoj je povjereno ili ko ga protupravno zadržava ili sprečava da bude s osobom koja ima to pravo ili ko onemogući izvršenje izvršne odluke o staranju prema djetetu, kaznit će se kaznom zatvora do tri godine.",
+   "(2) Ako je krivičnim djelom iz stava (1) ovog člana dijete napustilo teritoriju Bosne i Hercegovine, učinitelj će se kazniti kaznom zatvora od tri mjeseca do pet godina.",
+   "(3) Učinitelj koji dobrovoljno preda dijete može se osloboditi kazne."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 49",
+  "article": "čl. 218",
+  "old": "tri mjeseca do tri godine",
+  "new": "šest mjeseci do pet godina"
+ },
+ {
+  "op": "set_title",
+  "by": "58/25 čl. 50",
+  "article": "čl. 219",
+  "field": "heading",
+  "text": "(Zapuštanje ili zlostavljanje djeteta)"
+ },
+ {
+  "op": "replace_article",
+  "by": "58/25 čl. 50",
+  "article": "čl. 219",
+  "expect": "(1) Roditelj, usvojitelj, staratelj",
+  "paragraphs": [
+   "(1) Roditelj, usvojitelj, staratelj ili druga osoba koja grubo zanemaruje svoje funkcije zbrinjavanja ili odgoja djeteta, kaznit će se kaznom zatvora od tri mjeseca do tri godine.",
+   "(2) Kaznom iz stava (1) ovog člana kaznit će se roditelj, usvojitelj, staratelj ili druga osoba koja zlostavi dijete, prisili ga na rad koji ne odgovara njegovoj životnoj dobi ili na pretjerani rad ili na prosjačenje ili ga iz koristoljublja navodi na ponašanje koje je štetno za njegov razvoj.",
+   "(3) Ako je krivičnim djelom iz st. (1) i (2) ovog člana dijete teško tjelesno ozlijeđeno ili mu je teško narušeno zdravlje ili se zbog krivičnog djela iz st. (1) ili (2) ovog člana dijete odalo prosjačenju, prostituciji ili drugim oblicima asocijalnog ponašanja ili delikvenciji, učinitelj će se kazniti kaznom zatvora od tri mjeseca do pet godina."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 51",
+  "after": "čl. 219",
+  "article": {
+   "article": "čl. 219a",
+   "heading": "(Povreda privatnosti djeteta)",
+   "paragraphs": [
+    "(1) Ko iznese ili prenese nešto iz osobnog ili porodičnog života djeteta ili suprotno propisima objavi djetetovu fotografiju ili otkrije identitet djeteta i time kod djeteta stvori stanje uznemirenosti ili ga izloži poruzi vršnjaka ili drugih osoba ili na neki drugi način ugrozi dobrobit djeteta, kaznit će se novčanom kaznom ili kaznom zatvora do jedne godine.",
+    "(2) Ko djelo iz stava (1) ovog člana izvrši putem informaciono – komunikacione tehnologije, na javnom skupu ili na drugi način, zbog čega je ono postalo pristupačno većem broju osoba, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine.",
+    "(3) Ko djelo iz st. (1) i (2) ovog člana učini kao službena osoba ili u obavljanju profesionalne djelatnosti, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 52",
+  "article": "čl. 220",
+  "old": "tri godine",
+  "new": "pet godina"
+ },
+ {
+  "op": "set_title",
+  "by": "58/25 čl. 53",
+  "article": "čl. 222",
+  "field": "heading",
+  "text": "(Nasilje u porodici)"
+ },
+ {
+  "op": "replace_article",
+  "by": "58/25 čl. 53",
+  "article": "čl. 222",
+  "expect": "(1) Ko nasiljem, drskim",
+  "paragraphs": [
+   "(1) Ko fizičkim, seksualnim, psihičkim ili ekonomskim nasiljem ugrožava mir, tjelesnu, seksualnu, psihičku ili ekonomsku cjelovitost člana svoje porodice ili domaćinstva ili bliske osobe, nezavisno od toga da li učinitelj dijeli ili je dijelio domaćinstvo sa žrtvom, kaznit će se sa kaznom zatvora do tri godine.",
+   "(2) Ako je pri učinjenju krivičnog djela iz stava (1) ovog člana upotrijebljeno oružje, opasno oruđe ili drugo sredstvo prikladno teško ozlijediti tijelo ili narušiti zdravlje, učinitelj će se kazniti kaznom zatvora od tri mjeseca do tri godine.",
+   "(3) Ako je krivičnim djelom iz st. (1) i (2) ovog člana, član porodice ili domaćinstva ili bliska osoba teško tjelesno ozlijeđena ili joj je zdravlje teško narušeno ili ako je krivično djelo iz st. (1) i (2) ovog člana učinjeno prema djetetu, učinitelj će se kazniti kaznom zatvora od jedne do pet godina.",
+   "(4) Ako je krivičnim djelom iz st. (1) do (3) ovog člana prouzrokovana smrt člana porodice ili domaćinstva ili bliske osobe, učinitelj će se kazniti kaznom zatvora od tri do 15 godina."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 54",
+  "after": "čl. 222",
+  "article": {
+   "article": "čl. 222a",
+   "heading": "(Rodoskvrnuće)",
+   "paragraphs": [
+    "(1) Ko izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s krvnim srodnikom u pravoj liniji ili s bratom ili sestrom, kaznit će se novčanom kaznom ili kaznom zatvora od tri mjeseca do tri godine.",
+    "(2) Ko djelo iz stava (1) ovog člana učini s djetetom, kaznit će se kaznom zatvora od jedne do deset godina."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 55",
+  "article": "čl. 224",
+  "field": "heading",
+  "old": "maloljetnika",
+  "new": "djeteta"
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 55",
+  "article": "čl. 224",
+  "old": "maloljetnika",
+  "new": "djeteta",
+  "count": 3
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 56",
+  "article": "čl. 231",
+  "paragraph": 5,
+  "old": "umrle maloljetne",
+  "new": "umrlog djeteta ili umrle"
+ },
+ {
+  "op": "set_title",
+  "by": "58/25 čl. 57",
+  "article": "čl. 237",
+  "field": "heading",
+  "text": "(Služenje alkoholnih pića djetetu)"
+ },
+ {
+  "op": "replace_article",
+  "by": "58/25 čl. 57",
+  "article": "čl. 237",
+  "expect": "Ko u ugostiteljskom objektu",
+  "paragraphs": [
+   "Ko u ugostiteljskom objektu ili drugom objektu u kojem se prodaju alkoholna pića posluži djetetu žestoko alkoholno piće ili ga posluži drugim alkoholnim pićem u količinama koje mogu izazvati pijanstvo djeteta, kaznit će se novčanom kaznom ili kaznom zatvora do šest mjeseci."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 58",
+  "article": "čl. 239",
+  "paragraph": 2,
+  "old": "djetetu, maloljetniku ili",
+  "new": "djetetu ili",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "58/25 čl. 59",
+  "article": "čl. 345",
+  "paragraph": 4,
+  "old": " ili maloljetniku",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 60",
+  "after": "čl. 353",
+  "article": {
+   "article": "čl. 353a",
+   "heading": "(Kršenje zabrane utvrđene sigurnosnom mjerom)",
+   "paragraphs": [
+    "Ko prekrši zabranu utvrđenu sigurnosnom mjerom izrečenom pravosnažnom sudskom odlukom, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "58/25 čl. 61",
+  "after": "čl. 359a",
+  "article": {
+   "article": "čl. 359b",
+   "heading": "(Prisila prema zdravstvenom radniku)",
+   "paragraphs": [
+    "(1) Ko doktora medicine, doktora stomatologije ili drugog zdravstvenog radnika koji zdravstvenu djelatnost obavlja kao javnu službu silom ili prijetnjom da će izravno upotrijebiti silu spriječi u obavljanju njegove zdravstvene djelatnosti ili ga prisili na izvršenje postupka ili intervencije koji nisu u skladu s pravilima medicinske struke ili etike, kaznit će se kaznom zatvora do tri godine.",
+    "(2) Ako je krivičnim djelom iz stava (1) ovog člana doveden u opasnost život ili tijelo doktora medicine, doktora stomatologije ili drugog zdravstvenog radnika ili mu je nanesena tjelesna ozljeda ili je upotrijebljeno oružje ili opasno oruđe, učinitelj će se kazniti kaznom zatvora od šest mjeseci do pet godina.",
+    "(3) Ako je učinitelj krivičnog djela iz st. (1) i (2) ovog člana bio izazvan protuzakonitim ili grubim ponašanjem doktora medicine, doktora stomatologije ili drugog zdravstvenog radnika može se osloboditi od kazne."
+   ]
+  }
+ }
+]
