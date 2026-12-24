@@ -1155,8 +1155,8 @@ Acts: `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine`
   Government's register, `corpus/sources/fbih.md`).
 - **The Law has no rule on whose revenue the fees are**: čl. 63 st. 3 fixes their use only. Leads: `documentation/leads/mh-1195-building-land.md`.
 
-- **Krivični zakon Federacije Bosne i Hercegovine** (MH-1292; 36/03 with eleven amending acts to 58/25). Conventions: `conventions/criminal-law.md`. Extracted: čl. 1–302 and
-  419–421 (čl. 149–224: MH-1302; čl. 225–302: MH-1303); čl. 303–398 are MH-1304.
+- **Krivični zakon Federacije Bosne i Hercegovine** (MH-1292; 36/03 with eleven amending acts to 58/25). Conventions: `conventions/criminal-law.md`. Extracted whole
+  (čl. 149–224: MH-1302; čl. 225–302: MH-1303; čl. 303–398: MH-1304).
   - **Mixed words.** The law writes 'učinitelj', 42/10 'počinitelj', 58/25 'učinitelj' again; 'sigurnosna mjera' and 'mjera sigurnosti', 'oduzimanje' and 'lišenje' name the same thing.
   - **A child is a person under 18** (čl. 2 st. 12, since 58/25); 'dijete starije od 14 godina' is the former minor. Chapter X (čl. 79–109) is deleted; čl. 110–113 and čl. 14 st. 2
     still speak of juvenile imprisonment, governed by the law 7/14.
@@ -1204,3 +1204,32 @@ Acts: `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine`
       The extracted norms name st. 1 and st. 2 as a whole for the first, st. 1 for the second.
     - Wording kept as published: čl. 289 st. 1 'život ili organ' (čl. 288 st. 1: 'tijelo'), čl. 245 st. 3 'kaznit će ko' (without 'se'), čl. 241 st. 2 repeats a clause, čl. 277
       st. 1 'službenu funkcija', čl. 257 st. 3 and 4 'pribavljena imovinsku korist', čl. 240 st. 1 'Zapošljavanje osoba' (heading of čl. 228: 'lica').
+  - **Leads of čl. 303–398 (MH-1304), not findings.** Search: MH-1313.
+    - čl. 387 (careless work in service): the grave violation of another's right is named in st. 1 (three months to five years) and again in st. 2 (one to ten), with no word that
+      tells them apart; only the damage differs (1,000 and 10,000 KM).
+    - čl. 345 st. 3 exempts the perpetrator's doctor (and kin) from punishment for not reporting; st. 4 (an offence against a child) punishes a doctor, also for st. 1 and 2, without
+      saying which prevails. For st. 1 the offence must still be punishable by long-term prison.
+    - čl. 359a st. 1 (coercing a judge or prosecutor by force to do or omit something) up to two years; čl. 358 st. 1 (any official, an official act) three months to three
+      years, st. 3 (a judge or prosecutor) one to ten.
+    - čl. 358 st. 3 with st. 2 (obstructing a security official, slight injury) one to ten years; čl. 359 st. 2 (attacking one, slight injury) six months to five.
+    - čl. 361 st. 1 (resisting an official in an official act: fine or up to three years) beside čl. 358 st. 1 (three months to three years).
+    - čl. 393 st. 2 (access to data in spite of protective measures: fine or up to three years) and čl. 397 st. 1 (connecting to a system by breaking them: fine or up to one).
+      čl. 393 st. 3 and 396 (stopping a system) have the same penalty; čl. 393 st. 4 (considerable damage) and 398 (over 500,000 KM) divide by amount.
+    - čl. 322 st. 1 (unauthorised works after which a monument is destroyed: fine or up to one year) and čl. 321 st. 1 (destroying one: fine or up to three).
+    - čl. 380 and 381 beside čl. 382b (bribery in bodies financed from public funds): the same acts, 382b with a cumulative fine; giving for a due act, čl. 381 st. 2 fine or prison,
+      čl. 382b st. 4 prison and fine. čl. 381 st. 3 can release the giver who reports, čl. 382b has no such rule. čl. 382b st. 5 overlaps čl. 383 st. 1.
+    - čl. 382b st. 7 makes the security measure obligatory (čl. 73: the court may impose it), and st. 10 adds a ban of five years for the same duty. St. 10 tač. c and d lay the ban
+      down with no exception for a suspended sentence (čl. 117 st. 2).
+    - čl. 336 st. 1 and 3: grave injury or large damage has the same penalty for the intentional and for the negligent traffic offence. st. 2 (death) has no maximum of its own.
+    - čl. 338 (agreeing on an offence: up to one year) and čl. 339 (preparing it: up to three): for an offence with a maximum of three years preparing it carries as much as committing it.
+    - čl. 346 st. 1 helps with an offence 'za koje se može izreći kazna zatvora tri godine' (no 'ili teža kazna'), st. 2 from five years: a maximum of four years, or under three, is not named.
+    - čl. 384 st. 1 (appropriating entrusted things) and čl. 386 (only using them): the same penalty.
+    - čl. 353 (enabling another to break a ban: fine or up to one year) and čl. 353a (breaking it: fine or up to three).
+    - čl. 351 st. 2 names the 'Dom za ljudska prava za Federaciju'; whether that body still exists was not checked in the corpus.
+    - Against other laws: čl. 303–306 and the environment laws, čl. 307–314 and the veterinary and plant laws, čl. 315–317 and the forest law, čl. 332–337 and the road traffic law, čl. 309, 364 and
+      377 and the laws on professions, čl. 371 and the cantonal weapons laws, čl. 388 and the state law on classified information.
+    - Compared again word by word with the Prosecutor's Office's copy of 36/03 (MH-1304): the articles no later act amended agree but for slips of the Government register's page, left in
+      `articles.jsonl` and without effect on a norm: čl. 367 'javn' (copy: 'javna'), čl. 328 st. 4 'stava 4.' ('stav'), čl. 347 st. 1 'šest mjeseca' ('mjeseci'), čl. 331 st. 1 'blagovremeno
+      prijavom' ('blagovremenom'). For čl. 398 the copy prints '500.00 KM'; the register's 500.000 KM is kept.
+    - Wording in both copies: čl. 345 st. 2 'kazna zatvora pet godina zatvora', čl. 335 st. 2 'imovnu', čl. 350 'instititucije', čl. 348 st. 5 'šest mjeseca', čl. 370 st. 2 'Ko … učinitelj će se
+      kazniti'; 'većih razmjera' (čl. 332, 354) beside 'velikih razmjera' and 'većeg opsega'.

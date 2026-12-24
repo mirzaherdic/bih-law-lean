@@ -28,3 +28,7 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
   Where the paragraph names other alternatives beside it (čl. 246 st. 3, 252 st. 2, 267 st. 1 and 2, 301 st. 2) the condition or action says so: below the amount
   the paragraph can still apply. A paragraph whose items are offences (čl. 244 st. 1, 247 st. 1, 287 st. 1 and 2) has a norm of its own and one per item, all with
   its penalty. A punishable attempt ('pokušaj će se kazniti', čl. 291 st. 2) is a `prohibition` without values.
+- Offences against safety, justice, public order, office and data (MH-1304, čl. 303–398): further value keys `offence_prison_from_years` (the punishment the other offence must
+  carry: agreeing on, preparing, not reporting it, helping its perpetrator; never the penalty of the norm itself), `threshold_m3` (felled wood), `persons_min`, `ban_years` (a legal
+  consequence of a fixed length). A milder punishment for revealing or revoking (čl. 340 st. 4, 348 st. 5) is an `obligation` for the court with its values, the release beside it a
+  `permission` (`.2`). A legal consequence of a conviction laid down with an offence (čl. 382b st. 10) is a `definition`, one per item: it comes by force of law.
