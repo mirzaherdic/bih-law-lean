@@ -1,0 +1,193 @@
+{
+ "issue": "MH-1508",
+ "kind": "sweep",
+ "title": "FBiH rulebook on leasing the capacities of health care institutions (28/12): norms, and candidates against the health care and pharmacy laws",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-blizim-uvjetima-i-postupku-davanja-u-zakup-kapaciteta-zdravstvenih-ustanova",
+   "fingerprint": "b62ed0867881955b959e2abce0c8e853f3735b612a9b93c77a49ac856672950b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pravilnik 28/12 čl. 1–13 (all)",
+     "against the FBiH Zakon o zdravstvenoj zaštiti čl. 134–136 (with čl. 31–33, 36–43, 53–60, 64–69, 82–108 in part, 113, 162, 233)",
+     "against the FBiH Zakon o apotekarskoj djelatnosti čl. 54",
+     "against the lease provisions of the cantonal health care and pharmacy laws: ŽZH čl. 112–114 and 52, TK čl. 120–122 and the UKC law čl. 10, Kanton 10 čl. 135, ŽP čl. 130, ZDK Institut čl. 20"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1508-fbih-lease-rulebook.md"
+    ],
+    "note": "All 13 articles read within the act and against the provisions named. Found: non-health space leased alone against law čl. 135 (BIH-2091). The leads of the issue (čl. 8 st. 1 and 2; čl. 7 st. 1 and 10 st. 2 against law čl. 136 st. 2; čl. 4 st. 3 and 5) dropped with reasons in the leads file. The cantonal collisions are those already recorded. Not compared, not in corpus: the rulebook on private practice, the procurement commission bylaw, the law on obligations.",
+    "findings": [
+     "BIH-2091"
+    ],
+    "related": [
+     "BIH-0801",
+     "BIH-0976",
+     "BIH-1676"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 4 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1508-fbih-lease-rulebook.md"
+    ],
+    "note": "The kind of institution sorts which minister gives the opinion, but the kinds (primary, hospital, institutes, and the polyclinic neither names) are defined in the law, and a schedule quotes one act only. Not searched by the tool; read by hand, which gave the gap BIH-2092."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–3, 4 st. 2–5, 5–13"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1508-fbih-lease-rulebook.md"
+    ],
+    "note": "No categories that lead to different outcomes, apart from the owner of the equipment (čl. 8 st. 2 and 3), whose cases are disjoint. Triage: no lead. Read by hand.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/fbih/pravilnik-o-blizim-uvjetima-i-postupku-davanja-u-zakup-kapaciteta-zdravstvenih-ustanova"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 8 st. 1–2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1508-fbih-lease-rulebook.md"
+    ],
+    "note": "The endpoint of st. 1, 'do najmanje 50.000 KM' (up to at least), is no definite endpoint, so a schedule would rest on a corrected text. Not searched by the tool; read by hand: with st. 2 ('iznad 50.000 KM') it is 'do 50.000 KM', no overlap and no hole."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–7, 8 st. 3–4, 9–13"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1508-fbih-lease-rulebook.md"
+    ],
+    "note": "30 days, 1 March, three months (čl. 8 st. 4 and čl. 12): each a single rule on its measure. Triage: two groups in čl. 8, neither eligible.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/fbih/pravilnik-o-blizim-uvjetima-i-postupku-davanja-u-zakup-kapaciteta-zdravstvenih-ustanova"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 28/12 čl. 1–13 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1508-fbih-lease-rulebook.md"
+    ],
+    "note": "Every joined condition and every internal reference read; each can hold.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/fbih/pravilnik-o-blizim-uvjetima-i-postupku-davanja-u-zakup-kapaciteta-zdravstvenih-ustanova"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 28/12 čl. 1–13 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1508-fbih-lease-rulebook.md"
+    ],
+    "note": "Time limits and required documents read: čl. 4 st. 2, 3 and 5 (the request can be made in time for a decision by 1 March), čl. 8 st. 4, čl. 12 (three months, for 2012). All can be met.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/fbih/pravilnik-o-blizim-uvjetima-i-postupku-davanja-u-zakup-kapaciteta-zdravstvenih-ustanova"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 28/12 čl. 1–13 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1508-fbih-lease-rulebook.md"
+    ],
+    "note": "The tool finds no definition and no circle, only the aliases 'Federacija' and 'Komisija'. By hand: 'nadležni ministar zdravstva' (čl. 4 st. 3, 4) takes its meaning from st. 1; where st. 1 names nobody the defect is the gap BIH-2092.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-blizim-uvjetima-i-postupku-davanja-u-zakup-kapaciteta-zdravstvenih-ustanova"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pravilnik 28/12 čl. 1–13 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1508-fbih-lease-rulebook.md"
+    ],
+    "note": "Domain: čl. 1 (conditions and procedure of leasing the capacities of health care institutions). Found: no minister is named to give the opinion for an independent polyclinic (čl. 4 st. 1, 4; law čl. 134 st. 3). Subsidiary rules read: čl. 10 st. 3, law čl. 57 and 136 st. 3. Dropped: dear equipment owned by a municipality or private founder (čl. 8).",
+    "findings": [
+     "BIH-2092"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/fbih/pravilnik-o-blizim-uvjetima-i-postupku-davanja-u-zakup-kapaciteta-zdravstvenih-ustanova"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 28/12 čl. 1–13 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1508-fbih-lease-rulebook.md"
+    ],
+    "note": "One version, in force from 7. 4. 2012; čl. 12 is the special rule for 2012 and is spent. The rulebook and the law (46/10, 75/13) govern together. The procurement law cited in čl. 5 is outdated, but law čl. 136 st. 1 refers to the procurement regulations in general.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/fbih/pravilnik-o-blizim-uvjetima-i-postupku-davanja-u-zakup-kapaciteta-zdravstvenih-ustanova"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pravilnik 28/12 čl. 1–13 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1508-fbih-lease-rulebook.md"
+    ],
+    "note": "One composition rule (čl. 6 st. 2: three, one and one member), with nothing to add up against it; no quota or share.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/fbih/pravilnik-o-blizim-uvjetima-i-postupku-davanja-u-zakup-kapaciteta-zdravstvenih-ustanova"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}

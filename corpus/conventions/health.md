@@ -96,3 +96,7 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   quoted and cited as printed with a condition "reference as printed: … (… presumably meant …)". Value keys besides
   those above: `hours`, `hours_per_day`, `period_working_days`, `period_months_max`, `private_practice_years_min`,
   `age_years_min` / `age_years_max`, `count_max` (a further term of office).
+
+- The FBiH rulebook on leasing the capacities of health care institutions (MH-1508, 28/12) adds `lessee (zakupac)`, `health care institution
+  (lessor; zakupodavac)` and `Commission for selecting the most favourable bidder (Komisija)`; a contract both sides must conclude has both as
+  addressee. Dash items are norms on their paragraph ("(item k) …"). An amount printed 'do najmanje 50.000 KM' is `amount_km_max` with a condition quoting it.

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2091",
+  "title": "Lease of a health institution's non-health space alone: allowed if its registered activity is not disturbed (FBiH rulebook 28/12 čl. 2 with čl. 7 st. 1) vs every lease unit must meet the conditions for private practice (FBiH Zakon o zdravstvenoj zaštiti čl. 135)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima i postupku davanja u zakup kapaciteta zdravstvenih ustanova, kao i vrsti kapaciteta zdravstvenih ustanova koji se mogu dati u zakup",
+      "gazette": "Službene novine Federacije BiH 28/12",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/Pravilnik%2520o%2520uvjetima%2520i%2520postupku%2520davanja%2520u%2520zakup%2520slnfbih%252028-12.pdf",
+      "article": "čl. 2",
+      "quote": "Zdravstvena ustanova može dio svojih zdravstvenih i nezdravstvenih kapaciteta (prostora i opreme) izdati u zakup ukoliko se ne remeti obavljanje njene registrirane djelatnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima i postupku davanja u zakup kapaciteta zdravstvenih ustanova, kao i vrsti kapaciteta zdravstvenih ustanova koji se mogu dati u zakup",
+      "gazette": "Službene novine Federacije BiH 28/12",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/Pravilnik%2520o%2520uvjetima%2520i%2520postupku%2520davanja%2520u%2520zakup%2520slnfbih%252028-12.pdf",
+      "article": "čl. 7 st. 1",
+      "quote": "Direktor zdravstvene ustanove donosi odluku o početku davanja u zakup viška prostora u kojem se obavlja zdravstvena djelatnost, odnosno viška nezdravstvenog prostora"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 135",
+      "quote": "Jedinica zakupa treba činiti funkcionalnu cjelinu koja u pogledu prostorija, medicinsko-tehničke i druge opreme udovoljava uslovima propisanim pravilnikom kojim se regulišu uslovi za obavljanje privatne prakse."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 134 st. 1",
+      "quote": "Zdravstvena ustanova može dio svojih zdravstvenih i nezdravstvenih kapaciteta (prostora i opreme) izdati u zakup (u daljnjem tekstu: jedinica zakupa), ukoliko to ne remeti obavljanje njene registrovane djelatnosti."
+    }
+  ],
+  "explanation": "Found in MH-1508 (documentation/leads/mh-1508-fbih-lease-rulebook.md). Who is affected: health care institutions with surplus non-health space, and those who would rent it. Situation: a dom zdravlja has a surplus room that never served health activity (a former canteen). The board has determined the surplus with the cantonal minister's positive opinion, the director has advertised it, and the director lets the room alone, without medical equipment, for a buffet; the work of the institution is not disturbed. Why it collides: the rulebook lets an institution lease 'zdravstvenih i nezdravstvenih kapaciteta' on one condition, that its activity is not disturbed (čl. 2), and treats the surplus of non-health space as an object of lease of its own ('odnosno viška nezdravstvenog prostora', čl. 4 st. 4, čl. 5, čl. 7 st. 1). The law calls any leased part of the health and non-health capacities a 'jedinica zakupa' (čl. 134 st. 1) and requires a unit to be a functional whole that meets, as to rooms and medical-technical and other equipment, the conditions for private practice (čl. 135), with no exception for non-health space. Private practice is the work of a health worker (čl. 162); a room without medical equipment let for a buffet does not meet its conditions, so the law forbids the lease the rulebook allows. Doubts: (1) the strongest: čl. 134 st. 1 and 2 of the law themselves name non-health capacities and their surplus, so čl. 135 may be read as meant only for units let for health activity; then nothing collides. Its words make no such limit. (2) 'zdravstvenih i nezdravstvenih' may mean that non-health space is let only together with health space, as part of one unit; the law then has no inner tension, but the rulebook's 'odnosno' goes further. (3) The rulebook on the conditions for private practice is not in corpus/; that it has no conditions a buffet could meet is inferred from čl. 135 and 162 of the law. Control: a surgery with its equipment let to a doctor meets both. Priority: a law and a federal minister's rulebook of one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md); specialis and posterior do not reach across ranks; čl. 134 st. 4 lets the minister set the conditions, procedure and kinds of capacities, not depart from čl. 135. Dates: rulebook in force from 7. 4. 2012, no amendment found in the act lists; law 46/10 with 75/13.",
+  "found_in": "MH-1508",
+  "found_at": "2026-12-24"
+}

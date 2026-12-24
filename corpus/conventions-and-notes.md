@@ -59,6 +59,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Health insurance and health care laws (MH-125) | `conventions/health.md` |
 | Health insurance bylaws (MH-126) | `conventions/health.md` |
 | The cantonal health care law of Kanton 10 / Hercegbosanska županija (MH-231 …) | `conventions/health.md` |
+| The FBiH rulebook on leasing the capacities of health care institutions (MH-1508, 28/12) | `conventions/health.md` |
 | Cantonal internal affairs laws (MH-152, the USK Zakon o unutrašnjim poslovima and Zakon o policijskim službenicima) | `conventions/internal-affairs.md` |
 | Županija Posavska internal affairs laws (MH-161, the Zakon o unutarnjim poslovima 14/21 and the Zakon o policijskim službenicima 17/25, in Croatian) | `conventions/internal-affairs.md` |
 | FBiH internal affairs and appointments laws (MH-499, the Zakon o unutrašnjim poslovima FBiH 81/14 and the Zakon o ministarskim, vladinim i drugim imenovanjima FBiH) | `conventions/internal-affairs.md` |

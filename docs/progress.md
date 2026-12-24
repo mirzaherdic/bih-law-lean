@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1508 · FBiH rulebook on leasing the capacities of health care institutions (28/12): 37 norms from 13 articles; searched within itself and against the health care and pharmacy laws; candidates BIH-2091 (non-health space leased alone) and BIH-2092 (gap: no minister named for an independent polyclinic)
 - 2026-12-24 · MH-1262 · Aliens, border control and asylum (MH-967 batch 1): BIH-1704, 1705, 1709 proved (cross-check filed); BIH-1706, 1707, 1708, 1710 rejected with theorems
 - 2026-12-24 · MH-1515 · Government criteria on financing the compulsory preschool year in Kanton Sarajevo: searched, not found (record in corpus/sources/canton-sarajevo.md); BIH-1206 stays certified under its condition, explanation updated
 - 2026-12-24 · MH-1260 · Cross-check certifies BIH-1245 (oral inspection decision left unwritten vs eight days) and BIH-1247 (birth and citizenship certificates asked of the applicant); BIH-1244 stays a candidate on open readings of Zakon o inspekcijama čl. 137 st. 2 (inspections organised by cantonal law; 'propisi BiH')

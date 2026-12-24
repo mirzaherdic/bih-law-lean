@@ -108475,6 +108475,128 @@
     "found_at": "2026-12-24"
   },
   {
+    "id": "BIH-2091",
+    "title": "Lease of a health institution's non-health space alone: allowed if its registered activity is not disturbed (FBiH rulebook 28/12 čl. 2 with čl. 7 st. 1) vs every lease unit must meet the conditions for private practice (FBiH Zakon o zdravstvenoj zaštiti čl. 135)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o bližim uvjetima i postupku davanja u zakup kapaciteta zdravstvenih ustanova, kao i vrsti kapaciteta zdravstvenih ustanova koji se mogu dati u zakup",
+        "gazette": "Službene novine Federacije BiH 28/12",
+        "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/Pravilnik%2520o%2520uvjetima%2520i%2520postupku%2520davanja%2520u%2520zakup%2520slnfbih%252028-12.pdf",
+        "article": "čl. 2",
+        "quote": "Zdravstvena ustanova može dio svojih zdravstvenih i nezdravstvenih kapaciteta (prostora i opreme) izdati u zakup ukoliko se ne remeti obavljanje njene registrirane djelatnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o bližim uvjetima i postupku davanja u zakup kapaciteta zdravstvenih ustanova, kao i vrsti kapaciteta zdravstvenih ustanova koji se mogu dati u zakup",
+        "gazette": "Službene novine Federacije BiH 28/12",
+        "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/Pravilnik%2520o%2520uvjetima%2520i%2520postupku%2520davanja%2520u%2520zakup%2520slnfbih%252028-12.pdf",
+        "article": "čl. 7 st. 1",
+        "quote": "Direktor zdravstvene ustanove donosi odluku o početku davanja u zakup viška prostora u kojem se obavlja zdravstvena djelatnost, odnosno viška nezdravstvenog prostora"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "article": "čl. 135",
+        "quote": "Jedinica zakupa treba činiti funkcionalnu cjelinu koja u pogledu prostorija, medicinsko-tehničke i druge opreme udovoljava uslovima propisanim pravilnikom kojim se regulišu uslovi za obavljanje privatne prakse."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "article": "čl. 134 st. 1",
+        "quote": "Zdravstvena ustanova može dio svojih zdravstvenih i nezdravstvenih kapaciteta (prostora i opreme) izdati u zakup (u daljnjem tekstu: jedinica zakupa), ukoliko to ne remeti obavljanje njene registrovane djelatnosti."
+      }
+    ],
+    "explanation": "Found in MH-1508 (documentation/leads/mh-1508-fbih-lease-rulebook.md). Who is affected: health care institutions with surplus non-health space, and those who would rent it. Situation: a dom zdravlja has a surplus room that never served health activity (a former canteen). The board has determined the surplus with the cantonal minister's positive opinion, the director has advertised it, and the director lets the room alone, without medical equipment, for a buffet; the work of the institution is not disturbed. Why it collides: the rulebook lets an institution lease 'zdravstvenih i nezdravstvenih kapaciteta' on one condition, that its activity is not disturbed (čl. 2), and treats the surplus of non-health space as an object of lease of its own ('odnosno viška nezdravstvenog prostora', čl. 4 st. 4, čl. 5, čl. 7 st. 1). The law calls any leased part of the health and non-health capacities a 'jedinica zakupa' (čl. 134 st. 1) and requires a unit to be a functional whole that meets, as to rooms and medical-technical and other equipment, the conditions for private practice (čl. 135), with no exception for non-health space. Private practice is the work of a health worker (čl. 162); a room without medical equipment let for a buffet does not meet its conditions, so the law forbids the lease the rulebook allows. Doubts: (1) the strongest: čl. 134 st. 1 and 2 of the law themselves name non-health capacities and their surplus, so čl. 135 may be read as meant only for units let for health activity; then nothing collides. Its words make no such limit. (2) 'zdravstvenih i nezdravstvenih' may mean that non-health space is let only together with health space, as part of one unit; the law then has no inner tension, but the rulebook's 'odnosno' goes further. (3) The rulebook on the conditions for private practice is not in corpus/; that it has no conditions a buffet could meet is inferred from čl. 135 and 162 of the law. Control: a surgery with its equipment let to a doctor meets both. Priority: a law and a federal minister's rulebook of one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md); specialis and posterior do not reach across ranks; čl. 134 st. 4 lets the minister set the conditions, procedure and kinds of capacities, not depart from čl. 135. Dates: rulebook in force from 7. 4. 2012, no amendment found in the act lists; law 46/10 with 75/13.",
+    "found_in": "MH-1508",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2092",
+    "title": "Lease of surplus space of an independent polyclinic: no minister is named to give the opinion without which its board may not decide (FBiH rulebook 28/12 čl. 4 st. 1 and 4; Zakon o zdravstvenoj zaštiti čl. 134 st. 3)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o bližim uvjetima i postupku davanja u zakup kapaciteta zdravstvenih ustanova, kao i vrsti kapaciteta zdravstvenih ustanova koji se mogu dati u zakup",
+        "gazette": "Službene novine Federacije BiH 28/12",
+        "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/Pravilnik%2520o%2520uvjetima%2520i%2520postupku%2520davanja%2520u%2520zakup%2520slnfbih%252028-12.pdf",
+        "article": "čl. 1",
+        "quote": "Ovim pravilnikom utvrđuju se bliži uvjeti i postupak davanja u zakup kapaciteta zdravstvenih ustanova"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o bližim uvjetima i postupku davanja u zakup kapaciteta zdravstvenih ustanova, kao i vrsti kapaciteta zdravstvenih ustanova koji se mogu dati u zakup",
+        "gazette": "Službene novine Federacije BiH 28/12",
+        "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/Pravilnik%2520o%2520uvjetima%2520i%2520postupku%2520davanja%2520u%2520zakup%2520slnfbih%252028-12.pdf",
+        "article": "čl. 4 st. 1",
+        "quote": "upravni odbor zdravstvene ustanove podnosi zahtjev za davanje mišljenja o tom prijedlogu kantonalnom ministru zdravstva za zdravstvene ustanove primarne zdravstvene zaštite i kantonalne zdravstvene zavode, odnosno federalnom ministru zdravstva za zdravstvene ustanove bolničke zdravstvene zaštite i federalne zdravstvene zavode."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o bližim uvjetima i postupku davanja u zakup kapaciteta zdravstvenih ustanova, kao i vrsti kapaciteta zdravstvenih ustanova koji se mogu dati u zakup",
+        "gazette": "Službene novine Federacije BiH 28/12",
+        "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/Pravilnik%2520o%2520uvjetima%2520i%2520postupku%2520davanja%2520u%2520zakup%2520slnfbih%252028-12.pdf",
+        "article": "čl. 4 st. 4",
+        "quote": "Nakon dobijanja pozitivnog mišljenja nadležnog ministra zdravstva, upravni odbor zdravstvene ustanove donosi odluku"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "article": "čl. 134 st. 3",
+        "quote": "Odluka upravnog odbora zdravstvene ustanove iz stava 2. ovog člana donosi se uz prethodno pribavljeno pozitivno mišljenje kantonalnog ministra za zdravstvene ustanove primarne zdravstvene zaštite i kantonalne zdravstvene zavode, odnosno uz pozitivno mišljenje federalnog ministra za zdravstvene ustanove bolničke zdravstvene zaštite i federalne zdravstvene zavode."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "article": "čl. 95 st. 1",
+        "quote": "Poliklinika je zdravstvena ustanova u kojoj se obavlja specijalističko-konsultativna zdravstvena zaštita, dijagnostika i medicinska rehabilitacija, osim bolničkog liječenja."
+      }
+    ],
+    "defect": {
+      "domain": "the detailed conditions and procedure for leasing the capacities of health care institutions in the Federation, of every health care institution",
+      "domain_norm": 1,
+      "situation": "A polyclinic founded as an independent health care institution (law čl. 95 st. 2) has surplus rooms it wants to lease. Its board has adopted the draft decision and must ask for the opinion of the 'nadležni ministar zdravstva'. A polyclinic gives specialist-consultative care without hospital treatment (čl. 95 st. 1), which the law separates from primary and from hospital care (čl. 31 st. 2, 38 st. 1), and it is not one of the cantonal or federal health institutes (čl. 113 st. 2-3). Neither minister is named for it.",
+      "searched": [
+        "Pravilnik 28/12 čl. 1-13 (all)",
+        "Zakon o zdravstvenoj zaštiti FBiH čl. 31-33, 36-43, 53-60, 64-69, 82, 83, 85, 89, 90, 92-108, 113, 134-136, 233, 236 (čl. 57 st. 2-3 shares out the ministers by founder, but only for the ruling on the conditions for work)",
+        "Zakon o apotekarskoj djelatnosti FBiH čl. 54",
+        "Zakon o zdravstvenoj zaštiti Tuzlanskog kantona čl. 120-122",
+        "Zakon o zdravstvenoj zaštiti ŽZH čl. 112-114",
+        "Zakon o zdravstvenoj zaštiti HBŽ čl. 135",
+        "Zakon o zdravstvenoj zaštiti Županije Posavske čl. 130"
+      ],
+      "not_discretion": "The rulebook applies to 'zdravstvena ustanova' without limit (čl. 1, 2) and makes the opinion a condition of every board decision (čl. 4 st. 4), so it is not silent on a matter it leaves alone; no body is given a choice of the minister; the subsidiary rule (čl. 10 st. 3, law čl. 136 st. 3: the regulations on obligations) covers only the lease contract, not the opinion."
+    },
+    "explanation": "Found in MH-1508 (documentation/leads/mh-1508-fbih-lease-rulebook.md). Who is affected: independent polyclinics; likewise a dialysis centre that is an institution of its own (law čl. 96 st. 2) and a specialised institute (čl. 107), if they are not counted as hospital care. What is missing: which minister gives the opinion. The rulebook lets every health care institution lease surplus capacities (čl. 2) and lets the board decide only after the positive opinion of the 'nadležnog ministra zdravstva' (čl. 4 st. 4), but čl. 4 st. 1, like čl. 134 st. 3 of the law, names the minister only for primary care institutions and cantonal institutes (cantonal) and for hospital institutions and federal institutes (federal). Doubts: (1) čl. 57 st. 3 of the law makes the cantonal minister competent for the ruling on the conditions of a polyclinic, whose founders are private persons (čl. 53 st. 6), and could be applied by analogy; (2) čl. 134 st. 3 of the law alone could be read as asking no opinion where it names no minister, but čl. 4 st. 4 of the rulebook asks for one in every case; (3) the annual surplus decision may be meant only for publicly owned institutions, though neither text says so. A polyclinic that is part of a hospital (čl. 95 st. 2) is covered by the federal minister. A gap has no proof predicate and stays a candidate.",
+    "found_in": "MH-1508",
+    "found_at": "2026-12-24"
+  },
+  {
     "id": "BIH-2093",
     "title": "Child fully adopted by a stepparent and the parent who is the adopter's spouse: rights with blood relatives continue (FBiH Porodični zakon čl. 114) vs mutual inheritance rights with blood relatives end in full adoption (FBiH Zakon o nasljeđivanju čl. 4 st. 2)",
     "kind": "duty_conflict",
