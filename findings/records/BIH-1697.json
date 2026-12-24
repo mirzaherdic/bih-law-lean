@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1697",
+  "title": "Copy of the identity card with a request for a diplomatic passport: may be asked for only in citizenship revision or where a law prescribes it (state Zakon o ličnoj karti čl. 3 st. 7) vs required by a rulebook (Pravilnik o izdavanju diplomatskih pasoša čl. 6 tač. a)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ličnoj karti državljana Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12",
+      "article": "čl. 3 st. 7",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf",
+      "quote": "Od državljanina BiH može se tražiti kopija lične karte, samo u postupku revizije ili prestanka državljanstva BiH i kada je to zakonom propisano."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o izdavanju diplomatskih pasoša",
+      "gazette": "Službeni glasnik BiH 95/14, 28/18, 36/20",
+      "article": "čl. 6 tač. a",
+      "url": "https://www.sluzbenilist.ba/page/akt/NQO4b25tmLc=",
+      "quote": "Za izdavanje diplomatskog pasoša prilaže se sljedeće: … fotokopija lične karte;"
+    }
+  ],
+  "explanation": "A diplomat, a citizen of BiH, asks for a diplomatic passport and is told to enclose a copy of the identity card. The last words can be read as 'and also where a law prescribes it' (as in the parallel čl. 2 st. 3 of the travel documents law) or as a further condition; a rulebook is not a law on either reading. The parent law on travel documents (čl. 19) asks only that the identity card be shown ('daje na uvid'), so it prescribes no copy. Lex superior would let the law prevail; the finding is that the rulebook orders what the law forbids. Doubt: the applicant may be said to 'enclose' a copy without a body 'asking' for it. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "found_in": "MH-951",
+  "found_at": "2026-12-24"
+}

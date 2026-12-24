@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **759** · Rejected: **316**
+Certified: **352** (cross-checked: **352**) · Candidates: **783** · Rejected: **316**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -6597,6 +6597,36 @@ Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md).
   > Danom stupanja na snagu ovog Zakona u Županiji Zapadnohercegovačkoj prestaje se primjenjivati Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine
 - **Federation of BiH**, Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine, čl. 1 st. 2 (Službene novine Federacije BiH 12/03, 34/03, 65/13) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html)
   > Ovaj zakon primjenjuje se na svim nivoima vlasti u Federaciji Bosne i Hercegovine (u daljem tekstu: Federacija), uključujući kantone, općine i gradove.
+
+### BIH-1679 · Driving with more than 1,50 g/kg of alcohol: fine of 400–1.000 KM and a driving ban of two to six months (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 234a st. 1 tač. 4, st. 2) vs fine of 2.000–3.000 KM and a ban of six months as reckless driving (čl. 42a st. 2 tač. 4, 234b st. 1–2)
+
+Severity: high · Kind: permission conflict · Scope: intra act
+
+A driver of a car is stopped with 1,8 g/kg of alcohol in the blood and causes no accident. čl. 234a st. 1 tač. 4 fines that conduct with 400–1.000 KM; čl. 42a st. 2 tač. 4 counts the same conduct, with the same threshold, as reckless driving, and čl. 234b st. 1 fines it with 2.000–3.000 KM. The ranges do not meet: every amount one allows, the other forbids. The same holds if an accident follows (čl. 234a st. 3: 1.000–5.000 KM and six months; čl. 234b st. 3: 3.000–5.000 KM and nine months). No clause says which article goes first. čl. 234a st. 1 tač. 4 is wider only for vehicles without a motor and for a driver who has just begun to drive, and for the instructor; for the motor-vehicle driver above 1,50 g/kg the conditions are the same. Doubts: (1) čl. 234b st. 1 also speaks of extreme negligence that seriously endangers others; čl. 42a st. 2 says the listed conduct 'smatra se' reckless driving, so the reading here is that the listed conduct is enough. If a separate proof of such negligence is required, čl. 234b is the narrower rule and specialis settles the pair. (2) the rule on reckless driving was added later than the alcohol brackets, so posterior may be argued, but 35/26 amended both articles in one law and kept both. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 234a st. 1 tač. 4 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 400,00 KM do 1.000,00 KM kaznit će se za prekršaj: … vozač koji upravlja ili počne upravljati vozilom u saobraćaju na putu ili instruktor vožnje dok osposobljava kandidata za vozača motornog vozila u praktičnom upravljanju vozilom, kod kojeg se utvrdi količina alkohola u krvi preko 1.5 g/kg (član 174. (2));
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 42a st. 2 tač. 4 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > kada vozač upravlja vozilom s koncentracijom alkohola većom od 1,50 g/kg, ili pod uticajem narkotika ili drugih psihoaktivnih supstanci.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 234b st. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 2.000,00 KM do 3.000,00 KM kaznit će se za prekršaj vozač motornog vozila koji krajnjom nepažnjom ozbiljno narušava sigurnost drugih učesnika u saobraćaju na način da se njegovo postupanje karakterizira kao obijesna vožnja (član 42a).
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 234b st. 2 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Za prekršaj iz stava (1) ovog člana vozaču će se uz novčanu kaznu izreći zaštitna mjera zabrane upravljanja motornim vozilom u trajanju od šest mjeseci i dva kaznena boda.
+
+### BIH-1680 · Driving under the influence of narcotics: fine of 100–300 KM and a ban of one to four months (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 235 st. 1 tač. 25, st. 2) vs fine of 2.000–3.000 KM and a ban of six months as reckless driving (čl. 42a st. 2 tač. 4, 234b st. 1–2)
+
+Severity: high · Kind: permission conflict · Scope: intra act
+
+A driver of a car is stopped under the influence of a narcotic drug and causes no accident. čl. 235 st. 1 tač. 25 fines this with 100–300 KM (ban of one to four months, st. 2); čl. 42a st. 2 tač. 4 with čl. 234b st. 1 fines it with 2.000–3.000 KM (ban of six months). The ranges do not meet. For marked medicines that are not psychoactive only čl. 235 applies; for a drug that is a narcotic both do. Doubts: (1) čl. 234b st. 1 also speaks of extreme negligence that seriously endangers others; čl. 42a st. 2 says the listed conduct 'smatra se' reckless driving, so the reading here is that the listed conduct is enough. If a separate proof of such negligence is required, čl. 234b is the narrower rule and specialis settles the pair. (2) posterior may be argued for čl. 42a, but 35/26 amended čl. 234b and 235 in one law and kept both. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 235 st. 1 tač. 25 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 100,00 KM do 300,00 KM kaznit će se za prekršaj: … vozač koji upravlja vozilom pod djelovanjem opojnih droga ili lijekova na kojima je označeno da se ne smiju upotrebljavati prije i za vrijeme vožnje (član 173.);
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 42a st. 2 tač. 4 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > kada vozač upravlja vozilom s koncentracijom alkohola većom od 1,50 g/kg, ili pod uticajem narkotika ili drugih psihoaktivnih supstanci.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 234b st. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 2.000,00 KM do 3.000,00 KM kaznit će se za prekršaj vozač motornog vozila koji krajnjom nepažnjom ozbiljno narušava sigurnost drugih učesnika u saobraćaju na način da se njegovo postupanje karakterizira kao obijesna vožnja (član 42a).
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 234b st. 2 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Za prekršaj iz stava (1) ovog člana vozaču će se uz novčanu kaznu izreći zaštitna mjera zabrane upravljanja motornim vozilom u trajanju od šest mjeseci i dva kaznena boda.
 
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
@@ -13932,6 +13962,189 @@ Found in MH-950 (documentation/leads/mh-950-fbih-pharmacy-rulebooks.md). Who is 
 - **Federation of BiH**, Pravilnik o bližim uvjetima prostora, opreme i kadra za specijalizirane trgovine za promet medicinskim sredstvima na malo, čl. 4 st. 2 (Službene novine Federacije BiH 41/12) [source](https://fmoh.gov.ba/uploads/files/Pravilnik_spec_trgovine_med_sredstvima_na_malo_41_12.pdf)
   > namijenjena su za liječenje određenog pacijenta ili grupe pacijenata i za koje je Agencija izdala saglasnost za uvoz medicinskih sredstava
 
+### BIH-1681 · Damaging road equipment: fine of 400–1.000 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 234a st. 1 tač. 1, čl. 3 st. 2) vs fine of 100–300 KM (čl. 235 st. 1 tač. 22, čl. 132 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+A person breaks a guard rail, which is equipment of the road. čl. 234a st. 1 tač. 1 ('oštećuje … opremu na putu') gives 400–1.000 KM, čl. 235 st. 1 tač. 22 ('ošteti … opremu puta') 100–300 KM; no amount satisfies both. The conditions cross: čl. 234a also covers the road itself and obstruction, čl. 235 also removal, signs and changing their meaning. Doubts: (1) the prohibition behind čl. 234a (čl. 3 st. 2) binds 'učesnici u saobraćaju', the one behind čl. 235 everybody, so the pair is about a person who takes part in traffic; (2) čl. 235 may be taken as the narrower rule for damage to equipment alone. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 234a st. 1 tač. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 400,00 KM do 1.000,00 KM kaznit će se za prekršaj: … lice koje ometa saobraćaj, oštećuje puteve, objekte i opremu na putu (član 3. stav (2));
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 235 st. 1 tač. 22 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 100,00 KM do 300,00 KM kaznit će se za prekršaj: … lice koje ukloni ili ošteti saobraćajnu signalizaciju ili opremu puta, ili izmijeni značenje saobraćajne signalizacije (član 132. stav (2));
+
+### BIH-1682 · Child under two carried on the front seat without the child seat of čl. 34a: fine of 400–1.000 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 234a st. 1 tač. 3a, čl. 34 st. 3) vs fine of 40 KM (čl. 238 st. 1 tač. 1b, čl. 34a st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+A driver carries a one-year-old on the front passenger seat with no child seat. The exception of čl. 34a st. 1 is not met, so čl. 34 st. 3 is broken and čl. 234a st. 1 tač. 3a gives 400–1.000 KM; the child is also carried contrary to čl. 34a st. 1, for which čl. 238 st. 1 tač. 1b gives a fixed 40 KM. Doubt: čl. 34a st. 1 is an exception that permits, and carrying a child outside it may be read as breaking čl. 34 st. 3 only, which would leave čl. 238 st. 1 tač. 1b to the back seat (čl. 34a st. 2 and 3). A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 234a st. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 400,00 KM do 1.000,00 KM kaznit će se za prekršaj: … vozač koji na sjedištu suvozača prevozi dijete mlađe od 12 godina (član 34. stav (3));
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 238 st. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 40,00 KM kaznit će se za prekršaj: … vozač koji u putničkom automobilu prevozi dijete protivno odredbama člana 34a.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 34a st. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Izuzetno od člana 34. stav (3) ovog Zakona, u putničkom automobilu vozač može prevoziti dijete mlađe od dvije godine na prednjem sjedištu vozila ako vozilo nema suvozački zračni jastuk ili je suvozački zračni jastuk isključen i ako se dijete prevozi u sigurnosnoj sjedalici postavljenoj suprotno od smjera kretanja vozila
+
+### BIH-1683 · Mobile phone used while riding a moped or motorcycle: fine of 200–400 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 235a st. 1 tač. 1, čl. 33) vs fine of 40 KM (čl. 238 st. 1 tač. 22, čl. 100 tač. 8)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+A motorcyclist holds and uses a mobile phone while riding on a public road. čl. 33 st. 1 forbids it to every driver and čl. 235a fines it with 200–400 KM; čl. 100 tač. 8 forbids it to the rider and čl. 238 st. 1 tač. 22 fines it with 40 KM. The conditions cross: čl. 100 also forbids a hands-free call, čl. 33 does not depend on the kind of vehicle. Doubts: čl. 238 st. 1 tač. 22 may be taken as the special rule for riders, čl. 235a as the later one; the two criteria then point to different amounts. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 235a st. 1 tač. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 200,00 KM do 400,00 KM kaznit će se za prekršaj: … vozač koji prilikom upravljanja vozilom koristi mobilni telefon ili drugi uređaj protivno odredbama člana 33. ovog zakona;
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 238 st. 1 tač. 22 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 40,00 KM kaznit će se za prekršaj: … vozač bicikla, mopeda ili lahkog motocikla ili motocikla koji postupi protivno odredbama člana 100.;
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 100 tač. 8 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > upotrebljavati mobilni telefon.
+
+### BIH-1687 · Road not maintained for safe traffic: responsible person fined 500–1.000 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 232 st. 1 tač. 1, st. 2) vs 100–300 KM (čl. 233 st. 1 tač. 1, st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+The company that maintains a public road leaves deep potholes, so the road is not safe. Its responsible person is to be fined 500–1.000 KM under čl. 232 st. 2 and 100–300 KM under čl. 233 st. 2; no amount satisfies both. For the company itself the ranges overlap (2.000–10.000 KM and 1.000–8.000 KM), so 1.500 KM and 9.000 KM are each allowed by one only. The same pair stands for road signs that are not maintained (čl. 232 st. 1 tač. 1 'saobraćajne signalizacije'; čl. 233 st. 1 tač. 7). Doubts: (1) the 'ne … i ne …' list of čl. 233 may be read as four failures together, though each is a separate duty in čl. 11; (2) čl. 4 may address those who organise maintenance and čl. 11 those who carry it out, but both name maintenance. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 232 st. 1 tač. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > ne održava javne puteve za siguran i nesmetan saobraćaj ili ne organizira i trajno kontrolira stanje i održavanje javnih puteva, objekata, saobraćajne signalizacije i opreme na putevima (član 4.);
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 232 st. 2 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Za prekršaj iz stava (1) kaznit će se novčanom kaznom u iznosu od 500,00 KM do 1.000,00 KM odgovorno lice u preduzeću, drugom pravnom licu ili drugom organu.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 233 st. 1 tač. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > ne projektuje, ne izgrađuje, ne oprema i ne održava puteve tako da odgovaraju svojoj namjeni i sigurnosti saobraćaja (član 11. stav (1));
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 233 st. 2 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Za prekršaj iz stava (1) kaznit će se novčanom kaznom u iznosu od 100,00 KM do 300,00 KM i odgovorno lice u preduzeću, drugom pravnom licu ili drugom organu.
+
+### BIH-1690 · Holder of category DE without category C driving a CE combination: has the right (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 185 st. 19) vs acquires it only after category C (čl. 185 st. 20)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+A driver went from category B to D and then to DE (čl. 184a st. 5 and 7 do not ask for C). St. 19 gives this driver the right to drive an articulated lorry of category CE; st. 20 says that the right to CE is acquired only by a person who first acquired C. St. 18 gives a holder of D the categories B, B1 and D1, not C, so the driver may not even drive the lorry without its trailer. Doubt: st. 19 may be read as the special rule on what a DE licence carries, with st. 20 limited to the direct issue of a licence for CE (čl. 184a st. 3). Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 19 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > a vozač kome je izdata vozačka dozvola kategorije DE ima pravo upravljati motornim vozilom kategorija BE i CE i potkategorije C1E i D1E.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 20 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Pravo upravljanja motornim vozilom kategorija BE, CE i DE vozač stiče samo ako je prethodno stekao pravo upravljanja vozilima odgovarajućih kategorija B, C i D.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 184a st. 7 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Vozačku dozvolu za kategoriju D mogu dobiti samo oni vozači koji već imaju vozačku dozvolu za kategorije B ili C ili D1 najmanje dvije godine.
+
+### BIH-1691 · Driving licence category of a goods vehicle of exactly 7.500 kg: subcategory C1 ends below 7.500 kg and category C begins above it (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 185 st. 6 and 13)
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Lorries are commonly built to a permitted mass of exactly 7.500 kg. Such a lorry is not in C1 ('manja od 7.500 kg'), not in C ('veća od'), not in B (up to 3.500 kg). čl. 172 st. 1 then asks for a licence of a category that the law does not name. Doubt: practice may treat it as C1, and a holder of C may argue from the greater to the lesser; the text gives neither. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- Intended domain: the sorting of motor vehicles into driving licence categories
+- declared in: Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 1
+- Situation with no applicable outcome: a driver with a C1 licence is to drive a lorry whose highest permitted mass is exactly 7.500 kg
+- Provisions read: čl. 185 st. 1–22 (all categories and subcategories, and the rights of holders); čl. 184, 184a, 186 and 172 (conditions for the licence and the right to drive); čl. 9 (definitions of the kinds of vehicles); the acts of corpus/state and corpus/fbih that name 3.500 kg: only this law does; the ministerial rulebook on driving licences is not in corpus/ and was not read
+- Why not silence or a discretion: The classes are set by law and čl. 172 st. 1 asks for a licence of the 'odgovarajuća kategorija'; no provision lets the authority choose or create a category, and there is no residual class for these vehicles.
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Vozačka dozvola izdaje se za upravljanje motornim i priključnim vozilima koja se razvrstavaju u kategorije: A, B, BE, C, CE, D i DE i potkategorije: A1, B1, C1, D1, C1E i D1E.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 6 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > U kategoriju C ubrajaju se motorna vozila za prijevoz tereta čija je najveća dozvoljena masa veća od 7. 500 kg.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 13 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > U potkategoriju C1 ubrajaju se motorna vozila za prijevoz tereta čija je najveća dozvoljena masa veća od 3.500 kg, a manja od 7.500 kg.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 172 st. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Motornim vozilom u saobraćaju na putu može upravljati samo lice koje ima važeću vozačku dozvolu, stranu vozačku dozvolu ili međunarodnu vozačku dozvolu, odgovarajuće kategorije.
+
+### BIH-1693 · Driving licence category of a category B car with a trailer over 750 kg when the combination exceeds 3.500 kg: outside BE, C1E and the light-trailer rule (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 185 st. 5, 14 and 17)
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+A car with a permitted mass of 2.500 kg (unladen 1.900 kg) tows a caravan of 1.500 kg: together 4.000 kg. The trailer is not light (over 750 kg), so B with st. 17 does not cover it; BE ends at 3.500 kg for the combination; C1E and CE need a towing vehicle of C1 or C. The same holds for a trailer heavier than the unladen car. No category contains the combination. Doubt: the limits of st. 5 may be read as a prohibition of heavier combinations for everybody, which is an outcome; but st. 5 only sorts vehicles, and the technical limits on towing stand elsewhere (čl. 81 st. 2). Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- Intended domain: the sorting of motor vehicles and combinations into driving licence categories
+- declared in: Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 1
+- Situation with no applicable outcome: a driver with a BE licence is to tow a caravan of 1.500 kg with a car of 2.500 kg permitted mass (1.900 kg unladen), 4.000 kg together
+- Provisions read: čl. 185 st. 1–22 (all categories and subcategories, and the rights of holders); čl. 184, 184a, 186 and 172 (conditions for the licence and the right to drive); čl. 9 (definitions of the kinds of vehicles); the acts of corpus/state and corpus/fbih that name 3.500 kg: only this law does; the ministerial rulebook on driving licences is not in corpus/ and was not read
+- Why not silence or a discretion: The classes are set by law and čl. 172 st. 1 asks for a licence of the 'odgovarajuća kategorija'; no provision lets the authority choose or create a category, and there is no residual class for these vehicles.
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Vozačka dozvola izdaje se za upravljanje motornim i priključnim vozilima koja se razvrstavaju u kategorije: A, B, BE, C, CE, D i DE i potkategorije: A1, B1, C1, D1, C1E i D1E.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 5 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > U kategoriju BE ubrajaju se skupovi vozila čija se vučna vozila ubrajaju u kategoriju B, a priključna vozila imaju najveću dozvoljenu masu preko 750 kg, koja nije veća od mase vučnog vozila bez tereta, a ukupna dozvoljena masa vučnog i priključnog vozila nije veća od 3.500 kg.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 14 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > U potkategoriju C1E ubrajaju se skupovi vozila čija se vučna vozila ubrajaju u potkategoriju C1, a priključna vozila imaju najveću dozvoljenu masu veću od 750 kg
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 17 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Vozači motornih vozila kategorija B, C, i D i potkategorija C1 i D1 imaju pravo upravljati motornim vozilima tih kategorija i kad su im pridodate lahke prikolice.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 172 st. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Motornim vozilom u saobraćaju na putu može upravljati samo lice koje ima važeću vozačku dozvolu, stranu vozačku dozvolu ili međunarodnu vozačku dozvolu, odgovarajuće kategorije.
+
+### BIH-1695 · Appeal against a second-instance decision on an identity card: allowed, to the Ministry of Civil Affairs (state Zakon o ličnoj karti čl. 7 st. 4) vs not allowed (state Zakon o upravnom postupku čl. 15 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+A cantonal ministry refuses an identity card and refuses the appeal as the second-instance body (čl. 7 st. 3). čl. 7 st. 4 lets the party appeal once more, to the state ministry; the state procedure law, among its basic principles, allows no appeal against a second-instance decision. Lex specialis would normally give way to the identity card law, but čl. 2 of the procedure law lets a special law depart only exceptionally and not against its principles, and čl. 15 is one of them; both are ordinary laws. The appeal stands since 32/01, before the procedure law (29/02), but 56/08 rewrote čl. 7 st. 3 and kept st. 4, so posterior is not clean. Doubts: (1) the first two decisions are made by cantonal or entity bodies, which may apply the entity procedure law; FBiH Zakon o upravnom postupku čl. 11 has the same rule; (2) čl. 214 st. 3 of the state law lets a sectoral law name the appeal body, but for first-instance decisions; (3) whether one law can bind another by its principles is open. The residence law (čl. 5) and the unique number law (čl. 3) have the same three-step appeal. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 7 st. 4 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > Stranka nezadovoljna odlukom drugostepenog organa može uložiti žalbu Ministarstvu civilnih poslova BiH
+- **BiH (state)**, Zakon o upravnom postupku, čl. 15 st. 3 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > Protiv rješenja donesenog u drugom stepenu, žalba nije dopuštena.
+- **BiH (state)**, Zakon o upravnom postupku, čl. 2 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > s tim da ne mogu biti protivna načelima ovog zakona.
+
+### BIH-1696 · Records of replaced identity cards: to be kept (state Zakon o ličnoj karti čl. 22 st. 1 and 3) vs data deleted when the new card is issued (čl. 25 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+A citizen replaces a card after a change of surname. A replaced card exists only once a new one is issued, and at that moment čl. 25 st. 2 orders the data of čl. 23 (the data on the card, the notes on its loss) to be deleted; čl. 22 orders a record of replaced cards. Doubts: (1) a bare entry that a card was replaced, without the data of čl. 23, may satisfy both, though čl. 23 st. 1 says that the records contain exactly those data; (2) 'ili' may let the body choose the second moment, five years after expiry, which would satisfy both. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 22 st. 1 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > vodi se i održava centralna evidencija putem elektronske obrade podataka (u daljnjem tekstu: centralna evidencija) o izdatim, zamijenjenim i poništenim ličnim kartama.
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 22 st. 3 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > Nadležni organ vodi i održava mjesnu evidenciju putem elektronske obrade podataka ( u daljem tekstu: mjesna evidencija) o ličnim kartama koje su u njegovoj jurisdikciji izdate, zamijenjene i poništene.
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 25 st. 2 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > Podaci iz člana 23. ovog zakona brišu se pri izdavanju nove lične karte ili pet godina nakon isteka roka važenja lične karte.
+
+### BIH-1697 · Copy of the identity card with a request for a diplomatic passport: may be asked for only in citizenship revision or where a law prescribes it (state Zakon o ličnoj karti čl. 3 st. 7) vs required by a rulebook (Pravilnik o izdavanju diplomatskih pasoša čl. 6 tač. a)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+A diplomat, a citizen of BiH, asks for a diplomatic passport and is told to enclose a copy of the identity card. The last words can be read as 'and also where a law prescribes it' (as in the parallel čl. 2 st. 3 of the travel documents law) or as a further condition; a rulebook is not a law on either reading. The parent law on travel documents (čl. 19) asks only that the identity card be shown ('daje na uvid'), so it prescribes no copy. Lex superior would let the law prevail; the finding is that the rulebook orders what the law forbids. Doubt: the applicant may be said to 'enclose' a copy without a body 'asking' for it. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 3 st. 7 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > Od državljanina BiH može se tražiti kopija lične karte, samo u postupku revizije ili prestanka državljanstva BiH i kada je to zakonom propisano.
+- **BiH (state)**, Pravilnik o izdavanju diplomatskih pasoša, čl. 6 tač. a (Službeni glasnik BiH 95/14, 28/18, 36/20) [source](https://www.sluzbenilist.ba/page/akt/NQO4b25tmLc=)
+  > Za izdavanje diplomatskog pasoša prilaže se sljedeće: … fotokopija lične karte;
+
+### BIH-1698 · Copy of the identity card for registration as an excise payer: may be asked for only in citizenship revision or where a law prescribes it (state Zakon o ličnoj karti čl. 3 st. 7) vs required by a rulebook (Pravilnik o registraciji i upisu u Jedinstveni registar obveznika indirektnih poreza čl. 15 st. 1 tač. f)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+A company taken over from a natural person, a citizen of BiH, registers for excise and must enclose a certified copy of the previous owner's identity card. The same article asks for copies of the identity cards of owners and responsible persons (st. 1 tač. a, b, c and d: 'podnosi u fotokopiji uz predočenje originala ili ovjerenoj fotokopiji'). The last words can be read as 'and also where a law prescribes it' (as in the parallel čl. 2 st. 3 of the travel documents law) or as a further condition; a rulebook is not a law on either reading. A search of the indirect tax procedure law in the corpus found no provision that prescribes a copy; the certify stage should read it for that. Doubt: the copy is asked of the taxpayer, who may be another person than the holder. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 3 st. 7 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > Od državljanina BiH može se tražiti kopija lične karte, samo u postupku revizije ili prestanka državljanstva BiH i kada je to zakonom propisano.
+- **BiH (state)**, Pravilnik o registraciji i upisu u Jedinstveni registar obveznika indirektnih poreza, čl. 15 st. 1 (Službeni glasnik BiH 51/12, 68/16) [source](https://www.sluzbenilist.ba/page/akt/2aEb0HD87is=)
+  > ako je firma preuzeta od fizičkog lica, uz zahtjev je neophodno priložiti ovjerenu fotokopiju lične karte prethodnog vlasnika;
+
+### BIH-1700 · Identity card after a change of name: replacement to be requested within 15 days, on pain of a fine and annulment of the change (FBiH Zakon o ličnom imenu čl. 17 st. 3–4, 22 tač. 2) vs within 60 days (state Zakon o ličnoj karti čl. 15 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+A person's new surname is entered in the register and the person asks for a new identity card on day 40. The state law gives 60 days, so the request is in time; under the FBiH law the person is fined 300–1.000 KM and the cantonal ministry annuls the change of name (čl. 17 st. 4). Doubt: a request within 15 days satisfies both duties, so there is a collision only if the state term is read as leaving the holder free until day 60. The identity card is regulated by the state law; whether the entity may shorten its term is the question. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **Federation of BiH**, Zakon o ličnom imenu, čl. 17 st. 3 (Službene novine Federacije BiH 7/12) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html)
+  > dužno je u roku od 15 dana od dana izvršenog upisa promjene u matične knjige podnijeti zahtjev za zamjenu ličnih isprava (lična karta, putna isprava, vozačka dozvola i druge isprave) nadležnom organu.
+- **Federation of BiH**, Zakon o ličnom imenu, čl. 22 tač. 2 (Službene novine Federacije BiH 7/12) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html)
+  > u roku od 15 dana od dana izvršenog upisa promjene ličnog imena u matičnu knjigu ne podnese zahtjev za zamjenu ličnih isprava nadležnom organu (član 17. stav 3.).
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 15 st. 2 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > U okolnostima predviđenim u članu 13. tač. 2. i 3. ovog zakona, imalac lične karte dužan je da podnese zahtjev za zamjenu lične karte u roku od 60 dana od nastanka razloga za njenu zamjenu.
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 13 tač. 3 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > ako je došlo do promjene podataka koji su o imaocu lične karte navedeni u ličnoj karti
+
+### BIH-1701 · Change of personal name: applicant encloses the birth certificate and other register extracts (FBiH Zakon o ličnom imenu čl. 14 st. 2) vs the authority obtains register data ex officio (FBiH Zakon o matičnim knjigama čl. 6 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+A person asks the cantonal ministry for a new surname and encloses no birth certificate. Under the names law the request is incomplete; under the registers law the ministry must obtain the data itself. The names law is the special one (7/12), the registers law the later one (37/12), both laws of the Federation of 2012, so posterior and specialis point apart. Doubts: (1) the special earlier rule is commonly held to survive a later general one; (2) both can be met if the applicant encloses the extract and the ministry obtains it again, so the clash lies in whether the applicant can be refused for not enclosing it. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **Federation of BiH**, Zakon o ličnom imenu, čl. 14 st. 2 (Službene novine Federacije BiH 7/12) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html)
+  > Uz zahtjev za promjenu ličnog imena prilaže se: … Izvod iz matične knjige rođenih i Uvjerenje o državljanstvu za podnosioca zahtjeva; … izvodi iz matičnih knjiga u kojima je upisana činjenica čija je promjena predmet postupka;
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 6 st. 3 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Kada organi uprave i drugi organi ili pravna lica rješavaju po zahtjevu građana ili po službenoj dužnosti o određenim pravima i dužnostima građana, a za rješavanje tih zahtjeva potrebne su činjenice ili podaci iz matičnih knjiga, dužni su dokaz o tim činjenicama i podacima pribaviti po službenoj dužnosti od organa uprave općine i grada nadležnog za matične knjige
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -19075,6 +19288,139 @@ Found in MH-950 (documentation/leads/mh-950-fbih-pharmacy-rulebooks.md). Who is 
   > Izraz apoteka u smislu ovog pravilnika se upotrebljava za sve vrste organizacionih oblika iz stava 1. ovog člana, ukoliko ovim pravilnikom nije drugačije određeno.
 - **Federation of BiH**, Pravilnik o bližim uvjetima u pogledu prostora, opreme i kadra, kriterijima za osnivanje i obavljanje apotekarske djelatnosti u svim organizacionim oblicima, kao i načinu i postupku njihove verifikacije, čl. 2 st. 1 (Službene novine Federacije BiH 44/12, 23/13, 27/14, 36/19) [source](https://fmoh.gov.ba/uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf)
   > apotekama zdravstvenim ustanovama, u svim oblicima svojine i njihovim ograncima i depoima
+
+### BIH-1684 · Towing a trailer contrary to čl. 81: fine of 50–250 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 236 st. 1 tač. 12) vs fine of 30 KM (čl. 239 st. 1 tač. 17)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+A lorry tows two trailers on a motorway, contrary to čl. 81 st. 1. čl. 236 st. 1 tač. 12 gives 50–250 KM; čl. 239 st. 1 tač. 17, which names a breach of čl. 81 when towing 'drugo vozilo', gives 30 KM. A trailer is a vehicle. Doubts: (1) čl. 239 may mean only another motor vehicle (čl. 81 st. 3 and 4, čl. 82), and then the two do not meet; (2) 'člana 81. i člana 82.' may be read as requiring a breach of both articles. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 236 st. 1 tač. 12 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 50,00 KM do 250,00 KM kaznit će se za prekršaj: … vozač motornog vozila koji prilikom vuče priključnog vozila postupi protivno odredbama člana 81.;
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 239 st. 1 tač. 17 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 30,00 KM kaznit će se za prekršaj: … vozač motornog vozila koji svojim vozilom vuče drugo vozilo protivno odredbama člana 81. i člana 82.;
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 81 st. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > U saobraćaju na javnom putu motornom vozilu mogu se pridodati najviše dva priključna vozila za prijevoz tereta, odnosno jedno priključno vozilo za prijevoz lica, a na autoputu i putu rezerviranom za saobraćaj motornih vozila samo jedno priključno vozilo.
+
+### BIH-1685 · Entering a road reserved for motor vehicles while towing a broken-down vehicle: fine of 50–250 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 236 st. 1 tač. 17) vs fine of 40 KM (čl. 238 st. 1 tač. 32)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+A driver tows a broken-down car onto a road reserved for motor vehicles, which čl. 118 with čl. 122 forbids. Both points name exactly this breach on this road: one gives 50–250 KM, the other 40 KM. Doubt: the lists 'i … i' may be read as separate breaches (the reading here) or as a joint condition; čl. 238 may be the narrower rule by the kind of road and čl. 236 by the towing, so specialis does not clearly decide. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 236 st. 1 tač. 17 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 50,00 KM do 250,00 KM kaznit će se za prekršaj: … vozač motornog vozila koje vuče drugo motorno vozilo ako postupi protivno odredbama člana 118. stav (1) i člana 122.;
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 238 st. 1 tač. 32 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 40,00 KM kaznit će se za prekršaj: … vozač motornog vozila koji na putu rezerviranom za saobraćaj motornih vozila postupi protivno odredbama člana 117. st. (1) i (3) i člana 118. stav (1) i čl. 120. i 122.;
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 118 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Na autoput se ne smije uključiti motorno vozilo koje vuče drugo motorno vozilo koje se zbog neispravnosti ne može kretati.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 122 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Odredbe čl. od 116. do 121. ovog Zakona primjenjuju se i na saobraćaj na putu rezerviranom za saobraćaj motornih vozila i brzom putu.
+
+### BIH-1686 · Stopping or parking in a tunnel: fine of 50 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 237 st. 1 tač. 21, čl. 123) vs fine of 40 KM (čl. 238 st. 1 tač. 14, čl. 73 tač. 5)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+A driver parks in a tunnel. čl. 123 and čl. 73 tač. 5 both forbid it; the fixed fines differ, 50 KM and 40 KM, so no fine follows both. The conditions cross (čl. 123: other manoeuvres in tunnels; čl. 73: other places). Doubt: čl. 123 with čl. 237 may be taken as the special rule for tunnels. Severity low: 10 KM. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 237 st. 1 tač. 21 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 50,00 KM kaznit će se za prekršaj: … vozač koji vozilom na putu kroz tunel izvodi radnje čije je izvođenje u tunelu zabranjeno (član 123.);
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 238 st. 1 tač. 14 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 40,00 KM kaznit će se za prekršaj: … vozač koji zaustavi ili parkira svoje vozilo protivno odredbama čl. 73. i 74.;
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 123 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Vozač koji se vozilom kreće kroz tunel ne smije zaustavljati niti parkirati vozilo, polukružno okretati vozilo ili se kretati unazad u tunelu.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 73 tač. 5 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > u tunelima, na mostovima, u podvožnjacima i na nadvožnjacima, kao i na dijelovima puta ispod mostova i nadvožnjaka i na udaljenosti manjoj od 15 m od tih objekata;
+
+### BIH-1688 · Company that lets a person without the right to drive use its vehicle: fine of 1.000–8.000 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 233 st. 1 tač. 15) vs fine of 500–5.000 KM (čl. 234 st. 1 tač. 16)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+A company orders a worker without a driving licence to drive its van. The two points describe the offence in the same words; 700 KM is allowed by čl. 234 and forbidden by čl. 233, 7.000 KM the reverse. The ranges overlap at 1.000–5.000 KM, as in BIH-0096: read only as duties, a fine in the overlap satisfies both. The responsible person is fined alike (100–300 KM). Doubt: čl. 234 st. 1 tač. 16 cites čl. 172 st. 3 (the learner driver); its words do not limit it to learners. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 233 st. 1 tač. 15 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 1.000,00 KM do 8.000,00 KM kaznit će se za prekršaj preduzeće ili drugo pravno lice ako: … naredi ili dozvoli da njegovim vozilom upravlja lice koje nema pravo upravljati motornim vozilom ili nema pravo upravljati vozilom one kategorije u koju se ubraja vozilo (član 172.);
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 234 st. 1 tač. 16 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Novčanom kaznom u iznosu od 500,00 KM do 5.000,00 KM kaznit će se za prekršaj preduzeće ili drugo pravno lice ako: … upravlja vozilom, ili dozvoli, ili naredi da njegovim vozilom upravlja lice koje nema pravo upravljati motornim vozilom, ili nema pravo upravljati vozilom one kategorije u koju se ubraja vozilo (član 172. stav (3));
+
+### BIH-1689 · Driving licence of a holder over 55 whose health certificate supports a shorter term: term never shorter than three years (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 186 st. 6) vs shorter than the terms laid down, down to two years (čl. 186 st. 7)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+A driver aged 58 renews the licence with a health certificate that supports driving for two years only. St. 7 lets the authority issue the licence for two years; st. 6 says that the term of a person over 55 cannot be shorter than three. St. 7 is an exception 'od odredbe stava (3)' and does not name st. 6. Doubt: st. 6 can be read as a detail of st. 3, or the health limit as the more special rule for every age, and then two years stand. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 186 st. 6 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Licima koja u vrijeme izdavanja vozačke dozvole imaju više od 55 godina izdaje se vozačka dozvola čiji ji rok važenja do navršenih 65 godina, s tim da taj rok ne može biti kraći od tri godine.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 186 st. 7 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Izuzetno od odredbe stava (3), vozačka dozvola može se izdati ili se njeno važenje može ograničiti i na rokove kraće od utvrđenih na osnovu nalaza i mišljenja zdravstvene ustanove datim u uvjerenju o zdravstvenoj sposobnosti lica, ali ne na rok kraći od dvije godine.
+
+### BIH-1692 · Driving licence category of a passenger vehicle above 3.500 kg with at most eight passenger seats: outside B, C, C1, D and D1 (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 185 st. 4, 6, 8, 13 and 15)
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+An armoured car or a large camper carries people, has five seats and a permitted mass of 4.200 kg. It is too heavy for B, C and C1 cover only vehicles 'za prijevoz tereta', and D and D1 need more than eight seats. Doubt: some such vehicles may be registered as goods or special vehicles. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- Intended domain: the sorting of motor vehicles into driving licence categories
+- declared in: Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 1
+- Situation with no applicable outcome: a driver is to drive an armoured passenger car with four passenger seats and a highest permitted mass of 4.200 kg
+- Provisions read: čl. 185 st. 1–22 (all categories and subcategories, and the rights of holders); čl. 184, 184a, 186 and 172 (conditions for the licence and the right to drive); čl. 9 (definitions of the kinds of vehicles); the acts of corpus/state and corpus/fbih that name 3.500 kg: only this law does; the ministerial rulebook on driving licences is not in corpus/ and was not read
+- Why not silence or a discretion: The classes are set by law and čl. 172 st. 1 asks for a licence of the 'odgovarajuća kategorija'; no provision lets the authority choose or create a category, and there is no residual class for these vehicles.
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Vozačka dozvola izdaje se za upravljanje motornim i priključnim vozilima koja se razvrstavaju u kategorije: A, B, BE, C, CE, D i DE i potkategorije: A1, B1, C1, D1, C1E i D1E.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 4 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > U kategoriju B ubrajaju se motorna vozila, osim vozila kategorije A, čija najveća dozvoljena masa nije veća od 3.500 kg i koja nemaju više od osam sjedišta ne računajući sjedište za vozača.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 6 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > U kategoriju C ubrajaju se motorna vozila za prijevoz tereta čija je najveća dozvoljena masa veća od 7. 500 kg.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 8 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > U kategoriju D ubrajaju se motorna vozila za prijevoz lica koja, osim sjedišta za vozača, imaju više od osam sjedišta.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 185 st. 13 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > U potkategoriju C1 ubrajaju se motorna vozila za prijevoz tereta čija je najveća dozvoljena masa veća od 3.500 kg, a manja od 7.500 kg.
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 172 st. 1 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1235)
+  > Motornim vozilom u saobraćaju na putu može upravljati samo lice koje ima važeću vozačku dozvolu, stranu vozačku dozvolu ili međunarodnu vozačku dozvolu, odgovarajuće kategorije.
+
+### BIH-1694 · Replacement of an identity card because its term has run out: request due at the latest 15 days before the date of expiry (state Zakon o ličnoj karti čl. 15 st. 1), a date that has passed when the ground arises (čl. 13 tač. 1)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+The duty of čl. 15 st. 1 applies 'u okolnostima predviđenim u članu 13. tačka 1', that is when the term 'je istekao', but asks for the request 15 days before the expiry. On the words, a holder is under the duty only once it can no longer be met. Doubt: read by its purpose, čl. 15 st. 1 binds the holder of a card about to expire, and čl. 15 st. 5 gives the effect of missing the date (the card ends on its expiry); that reading removes the defect. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- Duty: Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 15 st. 1
+- Situation in its scope: the term of a citizen's identity card ran out yesterday, so the ground of čl. 13 tač. 1 exists for the first time
+- Why it cannot be met: the request had to be made at least 15 days before the expiry, and the expiry is already past when the ground arises
+
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 15 st. 1 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > U okolnostima predviđenim u članu 13. tačka 1. ovog zakona, imalac lične karte dužan je da podnese zahtjev za zamjenu lične karte najkasnije do 15 dana prije datuma isteka važnosti sadašnje lične karte.
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 13 tač. 1 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > Lična karta se mora zamijeniti: … ako je istekao rok njenog važenja
+
+### BIH-1699 · Copy of the founder's identity card with a request for a banking licence: may be asked for only in citizenship revision or where a law prescribes it (state Zakon o ličnoj karti čl. 3 st. 7) vs required by a decision of the FBiH Banking Agency (Odluka o uslovima i postupku za izdavanje dozvole za rad banke čl. 13 st. 3 tač. a)
+
+Severity: low · Kind: permission conflict · Scope: entity vs state
+
+A citizen of BiH founds a bank and must enclose a certified copy of the identity card 'odnosno pasoša'. The last words can be read as 'and also where a law prescribes it' (as in the parallel čl. 2 st. 3 of the travel documents law) or as a further condition; a rulebook is not a law on either reading. A search of the FBiH law on banks found no provision that prescribes a copy. Doubts: (1) the founder may enclose a copy of the passport instead, but the state law on travel documents čl. 2 st. 3 limits that copy in the same way; (2) for a foreign founder the state law does not apply. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 3 st. 7 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > Od državljanina BiH može se tražiti kopija lične karte, samo u postupku revizije ili prestanka državljanstva BiH i kada je to zakonom propisano.
+- **Federation of BiH**, Odluka o uslovima i postupku za izdavanje, odbijanje izdavanja i ukidanje dozvole za rad banke, čl. 13 st. 3 tač. a (Službene novine Federacije BiH 90/17) [source](https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izdavanje_i_ukidanje_bankarske_dozvole_bos.pdf)
+  > za fizička lica - ovjerenu fotokopiju lične karte, odnosno pasoša;
+
+### BIH-1702 · Fine for not delivering the decision on a change of name to the registrar: addressed to the registrar or the guardianship official (FBiH Zakon o ličnom imenu čl. 20 tač. 5), while the decision is made and delivered by the cantonal ministry (čl. 15 st. 1, 17 st. 1)
+
+Severity: low · Kind: dead rule · Scope: intra act
+
+The duty to deliver the decision when it becomes final falls on the body that made it, the cantonal ministry; the fine of tač. 5 reaches only the registrar, who receives the decision, and the official of the guardianship body, who has no part in it. So the fined failure is one that the fined persons cannot commit. Doubt: čl. 17 st. 1 is written without a subject, and a registrar who receives the decision might be taken to owe its delivery to the 'drugim organima'. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).
+
+- Condition no situation meets: odmah po pravomoćnosti rješenje o promjeni ličnog imena ne dostavi matičaru
+- in: Zakon o ličnom imenu, čl. 20 tač. 5
+- Why: only the cantonal ministry makes and delivers the decision (čl. 15 st. 1, 17 st. 1); the registrar and the guardianship official owe no delivery to the registrar that they could omit
+
+- **Federation of BiH**, Zakon o ličnom imenu, čl. 20 tač. 5 (Službene novine Federacije BiH 7/12) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html)
+  > bit će kažnjen za prekršaj matičar ili odgovorno lice organa starateljstva ako: … odmah po pravomoćnosti rješenje o promjeni ličnog imena ne dostavi matičaru ili drugim organima iz člana 17. stav 1. ovog zakona.
+- **Federation of BiH**, Zakon o ličnom imenu, čl. 17 st. 1 (Službene novine Federacije BiH 7/12) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html)
+  > Rješenje o promjeni ličnog imena dostavlja se odmah po pravomoćnosti matičaru koji vodi matične knjige za lice koje je izvršilo promjenu ličnog imena
+- **Federation of BiH**, Zakon o ličnom imenu, čl. 15 st. 1 (Službene novine Federacije BiH 7/12) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html)
+  > O zahtjevu za promjenu ličnog imena rješava kantonalno ministarstvo unutrašnjih poslova prema mjestu prebivališta podnosioca zahtjeva.
 
 ## Rejected candidates
 

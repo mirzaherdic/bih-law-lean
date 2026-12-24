@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1701",
+  "title": "Change of personal name: applicant encloses the birth certificate and other register extracts (FBiH Zakon o ličnom imenu čl. 14 st. 2) vs the authority obtains register data ex officio (FBiH Zakon o matičnim knjigama čl. 6 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ličnom imenu",
+      "gazette": "Službene novine Federacije BiH 7/12",
+      "article": "čl. 14 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html",
+      "quote": "Uz zahtjev za promjenu ličnog imena prilaže se: … Izvod iz matične knjige rođenih i Uvjerenje o državljanstvu za podnosioca zahtjeva; … izvodi iz matičnih knjiga u kojima je upisana činjenica čija je promjena predmet postupka;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 6 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Kada organi uprave i drugi organi ili pravna lica rješavaju po zahtjevu građana ili po službenoj dužnosti o određenim pravima i dužnostima građana, a za rješavanje tih zahtjeva potrebne su činjenice ili podaci iz matičnih knjiga, dužni su dokaz o tim činjenicama i podacima pribaviti po službenoj dužnosti od organa uprave općine i grada nadležnog za matične knjige"
+    }
+  ],
+  "explanation": "A person asks the cantonal ministry for a new surname and encloses no birth certificate. Under the names law the request is incomplete; under the registers law the ministry must obtain the data itself. The names law is the special one (7/12), the registers law the later one (37/12), both laws of the Federation of 2012, so posterior and specialis point apart. Doubts: (1) the special earlier rule is commonly held to survive a later general one; (2) both can be met if the applicant encloses the extract and the ministry obtains it again, so the clash lies in whether the applicant can be refused for not enclosing it. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "found_in": "MH-951",
+  "found_at": "2026-12-24"
+}

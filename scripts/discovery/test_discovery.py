@@ -435,6 +435,12 @@ class Mh209(unittest.TestCase):
     """MH-209: a count in digits restated in words in brackets ('najmanje 3 (tri) godine iskustva', HNK Zakon o gradnji
     čl. 17 st. 4), with negative controls (the words alone in brackets, another unit word)."""
 
+    def test_thousands_point_with_a_stray_space(self):
+        # MH-951: the traffic law čl. 185 st. 6 prints '7. 500 kg'
+        q = "čija je najveća dozvoljena masa veća od 7. 500 kg."
+        self.assertEqual([(v, run.endpoint_at(q, p, "kg")) for v, p in run.counted_amounts(q, "kg")], [(7500, "gt")])
+        self.assertEqual([v for v, _ in run.counted_amounts("iz člana 7. 15 kg", "kg")], [15])
+
     def test_restated_count(self):
         q = "ako je diplomirani inženjer ili inženjer odgovarajuće struke, ima najmanje 3 (tri) godine iskustva u struci"
         self.assertEqual([(v, run.endpoint_at(q, p, "godina")) for v, p in run.counted_amounts(q, "godina")],

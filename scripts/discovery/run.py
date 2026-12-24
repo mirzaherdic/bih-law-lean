@@ -430,7 +430,8 @@ _O, _TEEN, _T, _H = _alt(NUM_ONES), _alt(NUM_TEENS), _alt(NUM_TENS), _alt(NUM_HU
 _SEP = r"\s+(?:i\s+)?"
 _BELOW100 = rf"(?:{_T}(?:{_SEP}{_O})?|{_TEEN}|{_O})"
 NUMBER_WORDS = rf"(?:{_H}(?:{_SEP}{_BELOW100})?|{_BELOW100})"
-NUMBER_DIGITS = r"(?:\d{1,3}(?:\.\d{3})+|\d+)(?![.,]\d)"
+# MH-951: '7. 500 kg', a thousands point printed with a stray space, is 7500
+NUMBER_DIGITS = r"(?:\d{1,3}(?:\.\d{3})+|\d{1,3}\. \d{3}(?!\d)|\d+)(?![.,]\d)"
 MONTHS = ["januara", "februara", "marta", "aprila", "maja", "juna", "jula", "augusta", "septembra", "oktobra",
           "novembra", "decembra"]
 DATE = re.compile(r"(?<![\d.])(\d{1,2})\.\s*(?:(\d{1,2})\.|(" + "|".join(MONTHS) + r"))\s*((?:19|20)\d{2})\b", re.I)
@@ -440,7 +441,7 @@ def number_value(s: str) -> int:
     """'1.000' -> 1000; 'dvadeset i pet' -> 25 (the grammar of NUMBER_WORDS: the parts add up)."""
     s = norm_ws(s.lower())
     if s[0].isdigit():
-        return int(s.replace(".", ""))
+        return int(s.replace(".", "").replace(" ", ""))
     return sum(NUM_WORDS[t] for t in s.split(" ") if t != "i")
 
 

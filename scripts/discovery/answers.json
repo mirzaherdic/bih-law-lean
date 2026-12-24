@@ -212919,6 +212919,119 @@
       ]
     }
   },
+  "bih-zosbs-185": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c185_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c185_13": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3501
+              ]
+            ]
+          }
+        ],
+        "c185_6": [
+          {
+            "result": "found",
+            "points": [
+              [
+                7501
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c185_4 c185_13": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c185_4 c185_6": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c185_13 c185_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3501
+              ]
+            ]
+          }
+        ],
+        "c185_13 c185_6": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3501
+              ]
+            ]
+          }
+        ],
+        "c185_6 c185_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                7501
+              ]
+            ]
+          }
+        ],
+        "c185_6 c185_13": [
+          {
+            "result": "found",
+            "points": [
+              [
+                7501
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              7500
+            ]
+          ]
+        }
+      ]
+    }
+  },
   "fbih-zpnov-54": {
     "text": {
       "overlaps": [

@@ -1,0 +1,527 @@
+{
+ "issue": "MH-951",
+ "kind": "sweep",
+ "title": "State laws on road traffic safety and identity cards and the FBiH law on personal names: within themselves, with each other, and against the FBiH registers law, the state administrative procedure law and bylaws that demand a copy of the identity card",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+   "fingerprint": "01aa7924108966e8afbea45cafe5b3004cdccb7308ba7baae24af2e4039cc70c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+   "fingerprint": "8c8368c3183b7040926f9540cdaaaa0855db5936a12d1fd906a64c16cac08b14",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-licnom-imenu",
+   "fingerprint": "4798b8b2ee0fb6499da0eecb6e881f0dfe75552ba470f864190208c255112bef",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-maticnim-knjigama",
+   "fingerprint": "5e0a9a9323e0a12a0ee062f685f5a8662de6e8744dbcbaa2315f90f4af42b379",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-upravnom-postupku",
+   "fingerprint": "0889601a4751d31447df39c73fc5ef95b31dbbe59e680b8a5166b2b74dadbaf5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-izdavanju-diplomatskih-pasosa",
+   "fingerprint": "9b1908ee9eeabfd83f1608de964c437fd042e891439e10d658971ad82faced02",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza",
+   "fingerprint": "2103b864760189210d075b3e4ca875433085a0b1a230f23aaf583a08f8048999",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke",
+   "fingerprint": "744232f157a5dcba203a8ee9c1e7e7b95f841b2fdfc060d7f91d7d9d4dc21086",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Traffic law čl. 1–256 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini"
+    ],
+    "note": "Read whole within itself; every fine compared with the duty it cites and with the other fines. Dropped pairs are in the leads file.",
+    "findings": [
+     "BIH-1679",
+     "BIH-1680",
+     "BIH-1681",
+     "BIH-1682",
+     "BIH-1683",
+     "BIH-1684",
+     "BIH-1685",
+     "BIH-1686",
+     "BIH-1687",
+     "BIH-1688",
+     "BIH-1689",
+     "BIH-1690"
+    ],
+    "related": [
+     "BIH-0096",
+     "BIH-0274",
+     "BIH-1260",
+     "BIH-1261",
+     "BIH-1430"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ID law čl. 1–42 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine"
+    ],
+    "note": "Read whole within itself.",
+    "findings": [
+     "BIH-1696"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Names law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "Read whole within itself; its defect is under dead_rule, its conflicts with other laws are separate entries.",
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ID law čl. 7 st. 2–4",
+     "ZUP čl. 1, 2, 15, 213–217"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "state/zakon-o-upravnom-postupku"
+    ],
+    "note": "The third-instance appeal; one authority in both instances was dropped.",
+    "findings": [
+     "BIH-1695"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ID law čl. 3 st. 7",
+     "diplomatic passports čl. 6",
+     "register of indirect tax payers čl. 15",
+     "bank licences čl. 13 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "state/pravilnik-o-izdavanju-diplomatskih-pasosa",
+     "state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza",
+     "fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke"
+    ],
+    "note": "Every act of corpus/state and corpus/fbih that names a copy of the identity card, found by search.",
+    "findings": [
+     "BIH-1697",
+     "BIH-1698",
+     "BIH-1699"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Names law čl. 17 st. 3–4, 22 tač. 2",
+     "ID law čl. 13, 15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-licnom-imenu",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine"
+    ],
+    "note": "Time to replace the documents after a change of name.",
+    "findings": [
+     "BIH-1700"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Names law čl. 6–17",
+     "Registers law čl. 1–27, 38, 50a, 56"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-licnom-imenu",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "Entry of names, change of name and evidence.",
+    "findings": [
+     "BIH-1701"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Names law čl. 7 against the FBiH Family Law (not in corpus/)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "The ingest issue also compares the name provisions.",
+    "issue": "MH-1251"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ID law čl. 22–28 and traffic law on the registers against the state law on personal data (not in corpus/)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini"
+    ],
+    "note": "Data protection stage: ingest MH-105, candidates MH-108.",
+    "issue": "MH-108"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Traffic law čl. 184a, 185 st. 17–22"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini"
+    ],
+    "note": "Which vehicles a licence carries depends on the licences held before; read by hand, BIH-1690 is under semantic."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ID law čl. 1–42 (all)",
+     "Names law (all)",
+     "Traffic law čl. 184 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu",
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini"
+    ],
+    "note": "No category gets two values: čl. 184 st. 2 names each of the thirteen categories once, with one age."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "Traffic law čl. 185 st. 4, 6, 13"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bih-zosbs-185.json",
+     "BihLaw/Discovery/BihZosbs185.lean",
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini"
+    ],
+    "note": "Goods vehicles by their highest permitted mass: fresh Lean search, no overlap, one gap at 7.500 kg.",
+    "findings": [
+     "BIH-1691"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build BihLaw.Discovery.Core",
+     "python3 scripts/discovery/run.py --search --only bih-zosbs-185"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Traffic law čl. 42a, 44–46, 174, 185 st. 5, 14, 16, 186, 234a–239"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini"
+    ],
+    "note": "Speeds in km/h, alcohol in g/kg with decimals and combinations that compare two masses are not units or shapes the grid takes. Read by hand; results are under semantic and gap."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ID law čl. 17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine"
+    ],
+    "note": "Validity by age: 'stariji od 18' and 'mlađi od 18' meet at the birthday, which a grid of whole years would report as a false gap at 18. Read by hand; st. 3 is the narrower rule over 60."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Names law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "One threshold per measure; periods are outcomes."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "Names law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "Every condition read.",
+    "findings": [
+     "BIH-1702"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Traffic law čl. 1–256 (all)",
+     "ID law čl. 1–42 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine"
+    ],
+    "note": "Every condition read; none is unsatisfiable by the text of its law.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ID law čl. 1–42 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine"
+    ],
+    "note": "Every period and duty read.",
+    "findings": [
+     "BIH-1694"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Traffic law čl. 1–256 (all)",
+     "Names law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "Every period and duty read; each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Traffic law čl. 9; the other two laws define no terms in a list"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "definitions.py: 82 definitions; the circles run through ordinary words and leave every term a meaning (leads file, section 4).",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini corpus/state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine corpus/fbih/zakon-o-licnom-imenu"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "Traffic law čl. 185"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini"
+    ],
+    "note": "The express domain is the sorting of all motor vehicles and combinations into categories (st. 1).",
+    "findings": [
+     "BIH-1692",
+     "BIH-1693"
+    ],
+    "related": [
+     "BIH-1691"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Traffic law čl. 1–184a, 186–256",
+     "ID law čl. 1–42 (all)",
+     "Names law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "Express domains read: speed limits, alcohol, penalty points, validity of cards, bodies that decide on names. Residual rules cover the edges."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Traffic law čl. 1–256 (all)",
+     "ID law čl. 1–42 (all)",
+     "Names law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "All three laws and the acts compared are in force together. The traffic law is read with 35/26 (19. 5. 2026), which kept both articles of BIH-1679 and BIH-1680. Order of enactment is named in the candidates where posterior may matter (BIH-1695, BIH-1701)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Traffic law čl. 1–256 (all)",
+     "ID law čl. 1–42 (all)",
+     "Names law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-951-road-traffic-identity-cards-names.md"
+    ],
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

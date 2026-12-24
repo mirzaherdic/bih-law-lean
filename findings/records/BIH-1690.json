@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1690",
+  "title": "Holder of category DE without category C driving a CE combination: has the right (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 185 st. 19) vs acquires it only after category C (čl. 185 st. 20)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 185 st. 19",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "a vozač kome je izdata vozačka dozvola kategorije DE ima pravo upravljati motornim vozilom kategorija BE i CE i potkategorije C1E i D1E."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 185 st. 20",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "Pravo upravljanja motornim vozilom kategorija BE, CE i DE vozač stiče samo ako je prethodno stekao pravo upravljanja vozilima odgovarajućih kategorija B, C i D."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 184a st. 7",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "Vozačku dozvolu za kategoriju D mogu dobiti samo oni vozači koji već imaju vozačku dozvolu za kategorije B ili C ili D1 najmanje dvije godine."
+    }
+  ],
+  "explanation": "A driver went from category B to D and then to DE (čl. 184a st. 5 and 7 do not ask for C). St. 19 gives this driver the right to drive an articulated lorry of category CE; st. 20 says that the right to CE is acquired only by a person who first acquired C. St. 18 gives a holder of D the categories B, B1 and D1, not C, so the driver may not even drive the lorry without its trailer. Doubt: st. 19 may be read as the special rule on what a DE licence carries, with st. 20 limited to the direct issue of a licence for CE (čl. 184a st. 3). Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "found_in": "MH-951",
+  "found_at": "2026-12-24"
+}

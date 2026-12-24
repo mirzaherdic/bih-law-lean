@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1696",
+  "title": "Records of replaced identity cards: to be kept (state Zakon o ličnoj karti čl. 22 st. 1 and 3) vs data deleted when the new card is issued (čl. 25 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ličnoj karti državljana Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12",
+      "article": "čl. 22 st. 1",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf",
+      "quote": "vodi se i održava centralna evidencija putem elektronske obrade podataka (u daljnjem tekstu: centralna evidencija) o izdatim, zamijenjenim i poništenim ličnim kartama."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ličnoj karti državljana Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12",
+      "article": "čl. 22 st. 3",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf",
+      "quote": "Nadležni organ vodi i održava mjesnu evidenciju putem elektronske obrade podataka ( u daljem tekstu: mjesna evidencija) o ličnim kartama koje su u njegovoj jurisdikciji izdate, zamijenjene i poništene."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ličnoj karti državljana Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12",
+      "article": "čl. 25 st. 2",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf",
+      "quote": "Podaci iz člana 23. ovog zakona brišu se pri izdavanju nove lične karte ili pet godina nakon isteka roka važenja lične karte."
+    }
+  ],
+  "explanation": "A citizen replaces a card after a change of surname. A replaced card exists only once a new one is issued, and at that moment čl. 25 st. 2 orders the data of čl. 23 (the data on the card, the notes on its loss) to be deleted; čl. 22 orders a record of replaced cards. Doubts: (1) a bare entry that a card was replaced, without the data of čl. 23, may satisfy both, though čl. 23 st. 1 says that the records contain exactly those data; (2) 'ili' may let the body choose the second moment, five years after expiry, which would satisfy both. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "found_in": "MH-951",
+  "found_at": "2026-12-24"
+}

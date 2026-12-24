@@ -1,0 +1,61 @@
+{
+  "id": "BIH-1691",
+  "title": "Driving licence category of a goods vehicle of exactly 7.500 kg: subcategory C1 ends below 7.500 kg and category C begins above it (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 185 st. 6 and 13)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 185 st. 1",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "Vozačka dozvola izdaje se za upravljanje motornim i priključnim vozilima koja se razvrstavaju u kategorije: A, B, BE, C, CE, D i DE i potkategorije: A1, B1, C1, D1, C1E i D1E."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 185 st. 6",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "U kategoriju C ubrajaju se motorna vozila za prijevoz tereta čija je najveća dozvoljena masa veća od 7. 500 kg."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 185 st. 13",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "U potkategoriju C1 ubrajaju se motorna vozila za prijevoz tereta čija je najveća dozvoljena masa veća od 3.500 kg, a manja od 7.500 kg."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 172 st. 1",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "Motornim vozilom u saobraćaju na putu može upravljati samo lice koje ima važeću vozačku dozvolu, stranu vozačku dozvolu ili međunarodnu vozačku dozvolu, odgovarajuće kategorije."
+    }
+  ],
+  "explanation": "Lorries are commonly built to a permitted mass of exactly 7.500 kg. Such a lorry is not in C1 ('manja od 7.500 kg'), not in C ('veća od'), not in B (up to 3.500 kg). čl. 172 st. 1 then asks for a licence of a category that the law does not name. Doubt: practice may treat it as C1, and a holder of C may argue from the greater to the lesser; the text gives neither. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "found_in": "MH-951",
+  "found_at": "2026-12-24",
+  "defect": {
+    "domain": "the sorting of motor vehicles into driving licence categories",
+    "domain_norm": 1,
+    "situation": "a driver with a C1 licence is to drive a lorry whose highest permitted mass is exactly 7.500 kg",
+    "searched": [
+      "čl. 185 st. 1–22 (all categories and subcategories, and the rights of holders)",
+      "čl. 184, 184a, 186 and 172 (conditions for the licence and the right to drive)",
+      "čl. 9 (definitions of the kinds of vehicles)",
+      "the acts of corpus/state and corpus/fbih that name 3.500 kg: only this law does; the ministerial rulebook on driving licences is not in corpus/ and was not read"
+    ],
+    "not_discretion": "The classes are set by law and čl. 172 st. 1 asks for a licence of the 'odgovarajuća kategorija'; no provision lets the authority choose or create a category, and there is no residual class for these vehicles."
+  }
+}

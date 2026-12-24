@@ -1,0 +1,45 @@
+{
+  "id": "BIH-1702",
+  "title": "Fine for not delivering the decision on a change of name to the registrar: addressed to the registrar or the guardianship official (FBiH Zakon o ličnom imenu čl. 20 tač. 5), while the decision is made and delivered by the cantonal ministry (čl. 15 st. 1, 17 st. 1)",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ličnom imenu",
+      "gazette": "Službene novine Federacije BiH 7/12",
+      "article": "čl. 20 tač. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html",
+      "quote": "bit će kažnjen za prekršaj matičar ili odgovorno lice organa starateljstva ako: … odmah po pravomoćnosti rješenje o promjeni ličnog imena ne dostavi matičaru ili drugim organima iz člana 17. stav 1. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ličnom imenu",
+      "gazette": "Službene novine Federacije BiH 7/12",
+      "article": "čl. 17 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html",
+      "quote": "Rješenje o promjeni ličnog imena dostavlja se odmah po pravomoćnosti matičaru koji vodi matične knjige za lice koje je izvršilo promjenu ličnog imena"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ličnom imenu",
+      "gazette": "Službene novine Federacije BiH 7/12",
+      "article": "čl. 15 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html",
+      "quote": "O zahtjevu za promjenu ličnog imena rješava kantonalno ministarstvo unutrašnjih poslova prema mjestu prebivališta podnosioca zahtjeva."
+    }
+  ],
+  "explanation": "The duty to deliver the decision when it becomes final falls on the body that made it, the cantonal ministry; the fine of tač. 5 reaches only the registrar, who receives the decision, and the official of the guardianship body, who has no part in it. So the fined failure is one that the fined persons cannot commit. Doubt: čl. 17 st. 1 is written without a subject, and a registrar who receives the decision might be taken to owe its delivery to the 'drugim organima'. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "found_in": "MH-951",
+  "found_at": "2026-12-24",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "odmah po pravomoćnosti rješenje o promjeni ličnog imena ne dostavi matičaru",
+    "why_unsatisfiable": "only the cantonal ministry makes and delivers the decision (čl. 15 st. 1, 17 st. 1); the registrar and the guardianship official owe no delivery to the registrar that they could omit"
+  }
+}

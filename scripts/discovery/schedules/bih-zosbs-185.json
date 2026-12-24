@@ -1,0 +1,119 @@
+{
+  "act_dir": "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+  "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+  "version": "the Parliamentary Assembly's unofficial consolidation of July 2026 (corpus text)",
+  "id": "bih-zosbs-185",
+  "module": "BihZosbs185",
+  "title": "State Zakon o osnovama sigurnosti saobraćaja na putevima čl. 185 st. 4, 6, 13: the driving licence category of a goods vehicle by its highest permitted mass",
+  "situation": {
+    "name": "GoodsVehicle",
+    "doc": "A motor vehicle for the carriage of goods with at most eight passenger seats, by its highest permitted mass in whole kilograms."
+  },
+  "measures": [
+    {
+      "field": "mass",
+      "name": "najveća dozvoljena masa (kg)",
+      "unit": "kg",
+      "evidence": {
+        "article": "čl. 185 st. 13",
+        "quote": "U potkategoriju C1 ubrajaju se motorna vozila za prijevoz tereta čija je najveća dozvoljena masa veća od 3.500 kg, a manja od 7.500 kg."
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Category",
+    "doc": "the category or subcategory the vehicle is sorted into",
+    "values": [
+      {
+        "ctor": "b",
+        "label": "kategoriju B"
+      },
+      {
+        "ctor": "c1",
+        "label": "potkategoriju C1"
+      },
+      {
+        "ctor": "c",
+        "label": "kategoriju C"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every goods vehicle: st. 1 issues the licence for motor vehicles that are sorted into the listed categories and subcategories",
+    "evidence": {
+      "article": "čl. 185 st. 1",
+      "quote": "Vozačka dozvola izdaje se za upravljanje motornim i priključnim vozilima koja se razvrstavaju u kategorije"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 185 st. 4",
+      "norm": "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini#cl-185-4",
+      "when": [
+        [
+          "le",
+          "mass",
+          3500
+        ]
+      ],
+      "out": "b",
+      "evidence": "U kategoriju B ubrajaju se motorna vozila, osim vozila kategorije A, čija najveća dozvoljena masa nije veća od 3.500 kg"
+    },
+    {
+      "cite": "čl. 185 st. 13",
+      "norm": "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini#cl-185-13",
+      "when": [
+        [
+          "gt",
+          "mass",
+          3500
+        ],
+        [
+          "lt",
+          "mass",
+          7500
+        ]
+      ],
+      "out": "c1",
+      "evidence": "U potkategoriju C1 ubrajaju se motorna vozila za prijevoz tereta čija je najveća dozvoljena masa veća od 3.500 kg, a manja od 7.500 kg."
+    },
+    {
+      "cite": "čl. 185 st. 6",
+      "norm": "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini#cl-185-6",
+      "when": [
+        [
+          "gt",
+          "mass",
+          7500
+        ]
+      ],
+      "out": "c",
+      "evidence": "U kategoriju C ubrajaju se motorna vozila za prijevoz tereta čija je najveća dozvoljena masa veća od 7. 500 kg."
+    }
+  ],
+  "readings": [
+    "The mass in whole kilograms. 'nije veća od 3.500 kg' takes the end in (le); 'veća od' and 'manja od' leave it out (gt, lt).",
+    "St. 4 also needs at most eight passenger seats; the situation is limited to vehicles that meet it. 'motorna vozila' of st. 4 includes goods vehicles.",
+    "The outcomes are the category a vehicle is sorted into, not what a holder may drive (st. 18, 22)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 185 st. 5",
+      "quote": "ukupna dozvoljena masa vučnog i priključnog vozila nije veća od 3.500 kg",
+      "status": "unsupported",
+      "why": "combinations compare two masses with each other (the trailer with the unladen towing vehicle); read by hand, BIH-1693"
+    },
+    {
+      "article": "čl. 185 st. 8",
+      "quote": "imaju više od osam sjedišta",
+      "status": "unsupported",
+      "why": "vehicles for the carriage of persons are sorted by seats and not by mass; read by hand, BIH-1692"
+    }
+  ],
+  "known": []
+}

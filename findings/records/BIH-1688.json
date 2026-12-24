@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1688",
+  "title": "Company that lets a person without the right to drive use its vehicle: fine of 1.000–8.000 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 233 st. 1 tač. 15) vs fine of 500–5.000 KM (čl. 234 st. 1 tač. 16)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 233 st. 1 tač. 15",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "Novčanom kaznom u iznosu od 1.000,00 KM do 8.000,00 KM kaznit će se za prekršaj preduzeće ili drugo pravno lice ako: … naredi ili dozvoli da njegovim vozilom upravlja lice koje nema pravo upravljati motornim vozilom ili nema pravo upravljati vozilom one kategorije u koju se ubraja vozilo (član 172.);"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 234 st. 1 tač. 16",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "Novčanom kaznom u iznosu od 500,00 KM do 5.000,00 KM kaznit će se za prekršaj preduzeće ili drugo pravno lice ako: … upravlja vozilom, ili dozvoli, ili naredi da njegovim vozilom upravlja lice koje nema pravo upravljati motornim vozilom, ili nema pravo upravljati vozilom one kategorije u koju se ubraja vozilo (član 172. stav (3));"
+    }
+  ],
+  "explanation": "A company orders a worker without a driving licence to drive its van. The two points describe the offence in the same words; 700 KM is allowed by čl. 234 and forbidden by čl. 233, 7.000 KM the reverse. The ranges overlap at 1.000–5.000 KM, as in BIH-0096: read only as duties, a fine in the overlap satisfies both. The responsible person is fined alike (100–300 KM). Doubt: čl. 234 st. 1 tač. 16 cites čl. 172 st. 3 (the learner driver); its words do not limit it to learners. A range is read as bounding the court or the officer who issues the order, as in BIH-0096 and BIH-0274. Doubt common to these pairs: under the general misdemeanour law one act can be two offences, and the fines are then set for each and joined into one (FBiH Zakon o prekršajima čl. 24); MH-1161 examines whether that settles such pairs. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "found_in": "MH-951",
+  "found_at": "2026-12-24"
+}

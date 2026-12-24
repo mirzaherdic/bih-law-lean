@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1699",
+  "title": "Copy of the founder's identity card with a request for a banking licence: may be asked for only in citizenship revision or where a law prescribes it (state Zakon o ličnoj karti čl. 3 st. 7) vs required by a decision of the FBiH Banking Agency (Odluka o uslovima i postupku za izdavanje dozvole za rad banke čl. 13 st. 3 tač. a)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ličnoj karti državljana Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12",
+      "article": "čl. 3 st. 7",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf",
+      "quote": "Od državljanina BiH može se tražiti kopija lične karte, samo u postupku revizije ili prestanka državljanstva BiH i kada je to zakonom propisano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o uslovima i postupku za izdavanje, odbijanje izdavanja i ukidanje dozvole za rad banke",
+      "gazette": "Službene novine Federacije BiH 90/17",
+      "article": "čl. 13 st. 3 tač. a",
+      "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izdavanje_i_ukidanje_bankarske_dozvole_bos.pdf",
+      "quote": "za fizička lica - ovjerenu fotokopiju lične karte, odnosno pasoša;"
+    }
+  ],
+  "explanation": "A citizen of BiH founds a bank and must enclose a certified copy of the identity card 'odnosno pasoša'. The last words can be read as 'and also where a law prescribes it' (as in the parallel čl. 2 st. 3 of the travel documents law) or as a further condition; a rulebook is not a law on either reading. A search of the FBiH law on banks found no provision that prescribes a copy. Doubts: (1) the founder may enclose a copy of the passport instead, but the state law on travel documents čl. 2 st. 3 limits that copy in the same way; (2) for a foreign founder the state law does not apply. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "found_in": "MH-951",
+  "found_at": "2026-12-24"
+}

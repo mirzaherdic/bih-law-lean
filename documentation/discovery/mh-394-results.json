@@ -2,6 +2,48 @@
   "issue": "MH-394",
   "schedules": [
     {
+      "id": "bih-zosbs-185",
+      "title": "State Zakon o osnovama sigurnosti saobraćaja na putevima čl. 185 st. 4, 6, 13: the driving licence category of a goods vehicle by its highest permitted mass",
+      "module": "BihLaw.Discovery.BihZosbs185",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 185 st. 5",
+          "status": "unsupported",
+          "why": "combinations compare two masses with each other (the trailer with the unladen towing vehicle); read by hand, BIH-1693"
+        },
+        {
+          "article": "čl. 185 st. 8",
+          "status": "unsupported",
+          "why": "vehicles for the carriage of persons are sorted by seats and not by mass; read by hand, BIH-1692"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                7500
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bpk-zoo-28",
       "title": "BPK Goražde Zakon o osnovnom odgoju i obrazovanju čl. 28 st. 3–4: how many working days teaching lasts, by grade",
       "module": "BihLaw.Discovery.BpkZoo28",

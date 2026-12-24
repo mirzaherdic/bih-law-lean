@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1689",
+  "title": "Driving licence of a holder over 55 whose health certificate supports a shorter term: term never shorter than three years (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 186 st. 6) vs shorter than the terms laid down, down to two years (čl. 186 st. 7)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 186 st. 6",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "Licima koja u vrijeme izdavanja vozačke dozvole imaju više od 55 godina izdaje se vozačka dozvola čiji ji rok važenja do navršenih 65 godina, s tim da taj rok ne može biti kraći od tri godine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 186 st. 7",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "Izuzetno od odredbe stava (3), vozačka dozvola može se izdati ili se njeno važenje može ograničiti i na rokove kraće od utvrđenih na osnovu nalaza i mišljenja zdravstvene ustanove datim u uvjerenju o zdravstvenoj sposobnosti lica, ali ne na rok kraći od dvije godine."
+    }
+  ],
+  "explanation": "A driver aged 58 renews the licence with a health certificate that supports driving for two years only. St. 7 lets the authority issue the licence for two years; st. 6 says that the term of a person over 55 cannot be shorter than three. St. 7 is an exception 'od odredbe stava (3)' and does not name st. 6. Doubt: st. 6 can be read as a detail of st. 3, or the health limit as the more special rule for every age, and then two years stand. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "found_in": "MH-951",
+  "found_at": "2026-12-24"
+}

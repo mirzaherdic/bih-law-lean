@@ -1,0 +1,79 @@
+{
+  "id": "BIH-1692",
+  "title": "Driving licence category of a passenger vehicle above 3.500 kg with at most eight passenger seats: outside B, C, C1, D and D1 (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 185 st. 4, 6, 8, 13 and 15)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 185 st. 1",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "Vozačka dozvola izdaje se za upravljanje motornim i priključnim vozilima koja se razvrstavaju u kategorije: A, B, BE, C, CE, D i DE i potkategorije: A1, B1, C1, D1, C1E i D1E."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 185 st. 4",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "U kategoriju B ubrajaju se motorna vozila, osim vozila kategorije A, čija najveća dozvoljena masa nije veća od 3.500 kg i koja nemaju više od osam sjedišta ne računajući sjedište za vozača."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 185 st. 6",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "U kategoriju C ubrajaju se motorna vozila za prijevoz tereta čija je najveća dozvoljena masa veća od 7. 500 kg."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 185 st. 8",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "U kategoriju D ubrajaju se motorna vozila za prijevoz lica koja, osim sjedišta za vozača, imaju više od osam sjedišta."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 185 st. 13",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "U potkategoriju C1 ubrajaju se motorna vozila za prijevoz tereta čija je najveća dozvoljena masa veća od 3.500 kg, a manja od 7.500 kg."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 172 st. 1",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1235",
+      "quote": "Motornim vozilom u saobraćaju na putu može upravljati samo lice koje ima važeću vozačku dozvolu, stranu vozačku dozvolu ili međunarodnu vozačku dozvolu, odgovarajuće kategorije."
+    }
+  ],
+  "explanation": "An armoured car or a large camper carries people, has five seats and a permitted mass of 4.200 kg. It is too heavy for B, C and C1 cover only vehicles 'za prijevoz tereta', and D and D1 need more than eight seats. Doubt: some such vehicles may be registered as goods or special vehicles. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "found_in": "MH-951",
+  "found_at": "2026-12-24",
+  "defect": {
+    "domain": "the sorting of motor vehicles into driving licence categories",
+    "domain_norm": 1,
+    "situation": "a driver is to drive an armoured passenger car with four passenger seats and a highest permitted mass of 4.200 kg",
+    "searched": [
+      "čl. 185 st. 1–22 (all categories and subcategories, and the rights of holders)",
+      "čl. 184, 184a, 186 and 172 (conditions for the licence and the right to drive)",
+      "čl. 9 (definitions of the kinds of vehicles)",
+      "the acts of corpus/state and corpus/fbih that name 3.500 kg: only this law does; the ministerial rulebook on driving licences is not in corpus/ and was not read"
+    ],
+    "not_discretion": "The classes are set by law and čl. 172 st. 1 asks for a licence of the 'odgovarajuća kategorija'; no provision lets the authority choose or create a category, and there is no residual class for these vehicles."
+  }
+}

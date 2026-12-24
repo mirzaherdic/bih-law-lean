@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1698",
+  "title": "Copy of the identity card for registration as an excise payer: may be asked for only in citizenship revision or where a law prescribes it (state Zakon o ličnoj karti čl. 3 st. 7) vs required by a rulebook (Pravilnik o registraciji i upisu u Jedinstveni registar obveznika indirektnih poreza čl. 15 st. 1 tač. f)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ličnoj karti državljana Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12",
+      "article": "čl. 3 st. 7",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf",
+      "quote": "Od državljanina BiH može se tražiti kopija lične karte, samo u postupku revizije ili prestanka državljanstva BiH i kada je to zakonom propisano."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o registraciji i upisu u Jedinstveni registar obveznika indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 51/12, 68/16",
+      "article": "čl. 15 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/2aEb0HD87is=",
+      "quote": "ako je firma preuzeta od fizičkog lica, uz zahtjev je neophodno priložiti ovjerenu fotokopiju lične karte prethodnog vlasnika;"
+    }
+  ],
+  "explanation": "A company taken over from a natural person, a citizen of BiH, registers for excise and must enclose a certified copy of the previous owner's identity card. The same article asks for copies of the identity cards of owners and responsible persons (st. 1 tač. a, b, c and d: 'podnosi u fotokopiji uz predočenje originala ili ovjerenoj fotokopiji'). The last words can be read as 'and also where a law prescribes it' (as in the parallel čl. 2 st. 3 of the travel documents law) or as a further condition; a rulebook is not a law on either reading. A search of the indirect tax procedure law in the corpus found no provision that prescribes a copy; the certify stage should read it for that. Doubt: the copy is asked of the taxpayer, who may be another person than the holder. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "found_in": "MH-951",
+  "found_at": "2026-12-24"
+}
