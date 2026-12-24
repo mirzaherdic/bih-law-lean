@@ -32,9 +32,31 @@
       "article": "čl. 2",
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
       "quote": "s tim da ne mogu biti protivna načelima ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "article": "čl. 1 st. 1",
+      "quote": "Ovim zakonom utvrđuju se pravila upravnog postupka po kojima postupaju organi uprave Bosne i Hercegovine kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima fizičkih lica, pravnih osoba ili drugih stranaka u upravnim stvarima koje su u nadležnosti institucija Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "article": "čl. 3",
+      "quote": "U upravnim oblastima za koje je zakonom propisan poseban postupak, postupa se po odredbama tog zakona"
     }
   ],
-  "explanation": "A cantonal ministry refuses to register a residence and refuses the appeal as the second-instance body (čl. 5 st. 2). čl. 5 st. 3 lets the party appeal once more, to the state ministry; the state procedure law allows no appeal against a second-instance decision. The same shape as BIH-1695 (identity card law). Lex specialis would normally give way to the residence law, but čl. 2 of the procedure law lets a special law depart only exceptionally and not against its principles, and čl. 15 is among them. st. 3 stands since 32/01, before the procedure law (29/02); 56/08 changed only the name of the ministry in it. Doubts: (1) the first two decisions are made by cantonal or entity bodies, which may apply the entity procedure law; (2) whether one law can bind another by its principles is open. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+  "explanation": "A cantonal ministry refuses to register a residence and refuses the appeal as the second-instance body (čl. 5 st. 2). čl. 5 st. 3 lets the party appeal once more, to the state ministry; the state procedure law allows no appeal against a second-instance decision. The same shape as BIH-1695 (identity card law). Lex specialis would normally give way to the residence law, but čl. 2 of the procedure law lets a special law depart only exceptionally and not against its principles, and čl. 15 is among them. st. 3 stands since 32/01, before the procedure law (29/02); 56/08 changed only the name of the ministry in it. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md). The state procedure law governs the third step whichever procedure law the first two instances applied: the appeal is decided by a state ministry in a matter the state law gives it (čl. 1 st. 1), and in Brčko the first two instances are a body that acts as a state institution (residence law čl. 5 st. 1). Priority: lex specialis points to the residence law; lex posterior to the procedure law (32/01, in force 27 January 2002; 29/02, in force 20 October 2002). Čl. 3 of the procedure law gives way to special procedures, and čl. 2 forbids special laws to depart from its principles. The proof holds whichever effect čl. 2 and 3 are given. It rests on čl. 5 st. 3 being a provision of 32/01: 56/08 (čl. 11) changed only the name of the ministry in it, 58/15 does not touch čl. 5. Were it taken as enacted anew in 2008, the conflict would remain only if čl. 2 protects the principles against other ordinary laws, which is open; otherwise the residence law would prevail (settled_if_reenacted_and_unprotected). The procedure law is read in the Parliamentary Assembly's unofficial consolidation of August 2016. Decided as BIH-1695 (MH-1249); formalized in MH-1263.",
   "found_in": "MH-967",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1711",
+    "theorem": "BihLaw.Findings.Bih1711.conflict"
+  }
 }

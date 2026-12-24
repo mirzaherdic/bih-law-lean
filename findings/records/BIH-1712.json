@@ -41,6 +41,15 @@
       "article": "čl. 16 st. 3",
       "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf",
       "quote": "Nadležni organ je dužan da zamijeni ličnu kartu odmah ili najkasnije u roku od 15 dana nakon podnošenja zahtjeva za zamjenu lične karte"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/01, 56/08, 58/15",
+      "article": "čl. 20 st. 1",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf",
+      "quote": "u roku od 60 dana nakon povratka u svoje prebivalište prije sukoba. Za olakšano ponovno prijavljivanje ne može se tražiti nijedan drugi dokument osim dokumenata kojima se dokazuje identitet ili prebivalište prije sukoba."
     }
   ],
   "defect": {
@@ -48,7 +57,11 @@
     "situation": "a returnee applies for the facilitated registration on the first day after the return and, lawfully, for the identity card on the fiftieth",
     "why_impossible": "the notice that opens the procedure may be sent only after the card is issued, and the card cannot be issued before it is applied for, 34 days after the 15 days ended"
   },
-  "explanation": "The procedure of čl. 22 begins with the notice sent after the card is issued and has to end 15 days after the returnee applied for the facilitated registration. The card depends on the returnee's own application, for which the identity card law leaves 60 days from the return, and on up to 15 more days for the authority. Doubt: the residence law may assume that both applications are made together, which neither law requires. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+  "explanation": "The procedure of čl. 22 begins with the notice sent after the card is issued and has to end 15 days after the returnee applied for the facilitated registration. The card depends on the returnee's own application, for which the identity card law leaves 60 days from the return, and on up to 15 more days for the authority. Doubt: the residence law may assume that both applications are made together, which neither law requires. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md). Certify session (MH-1263): neither law asks that the two applications be made together, and the authority cannot ask for it, since for the facilitated registration no document may be required but proof of identity and of the former residence (residence law čl. 20 st. 1). Each application has its own 60 days from the return (čl. 20 st. 1; identity card law čl. 32 st. 1), so the defect is proved for a returnee who registers on day 1 and applies for the card, issued the same day, on day 50. The proof reads 'ovaj postupak' as the steps of st. 1 to 3, the first of which follows the issue of the card; a message sent before the card is not the notice of st. 1. The duty is impossible exactly where the card is issued more than 15 days after the registration was applied for (impossible_iff); where both applications are made on one day it can be met (meetable_if_together). Returnees never deregistered (čl. 17) and those from abroad (čl. 22 st. 5) are outside it.",
   "found_in": "MH-967",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1712",
+    "theorem": "BihLaw.Findings.Bih1712.defect"
+  }
 }

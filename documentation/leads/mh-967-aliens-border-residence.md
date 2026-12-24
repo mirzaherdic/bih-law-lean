@@ -24,7 +24,7 @@ sluzbenilist.ba for the provisions below.
 | BIH-1715 | residence law čl. 32 st. 3 | impossible_duty | 90 days from 'ovog zakona' (56/08, 58/15) |
 | BIH-1716 | ID law čl. 40 st. 3, 4 | impossible_duty | the same (56/08, 18/12) |
 
-Certify batches: MH-1262 (BIH-1704 to 1710), MH-1263 (BIH-1711 to 1716).
+Certify batches: MH-1262 (BIH-1704 to 1710), MH-1263 (BIH-1711 to 1716). MH-1263 proved all six of its batch once.
 
 ## 2. The leads the issue listed
 

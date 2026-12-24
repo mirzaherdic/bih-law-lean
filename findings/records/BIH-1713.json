@@ -32,6 +32,15 @@
       "article": "čl. 29 st. 2",
       "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf",
       "quote": "Raseljeno lice podnosi zahtjev za izdavanje lične karte u roku od 60 dana od dana privremenog nastanjenja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/01, 56/08, 58/15",
+      "article": "čl. 25 st. 1",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf",
+      "quote": "u roku od 60 dana nakon uspostave svog novog boravišta. Za olakšano prijavljivanje ne može se tražiti nijedan drugi dokument osim dokumenata kojima se dokazuje identitet ili ranije boravište raseljenog lica."
     }
   ],
   "defect": {
@@ -39,7 +48,11 @@
     "situation": "a displaced person applies for the facilitated registration on the first day in the new residence and, lawfully, for the identity card on the fiftieth",
     "why_impossible": "the notice that opens the procedure may be sent only after the card is issued, and the card cannot be issued before it is applied for, 34 days after the 15 days ended"
   },
-  "explanation": "The same defect as for returnees (čl. 22), for displaced persons who set up a new residence: the notice follows the issue of the identity card, the procedure has to end 15 days after the registration was applied for, and the identity card law leaves the person 60 days to apply for the card. Doubt: the residence law may assume that both applications are made together, which neither law requires. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+  "explanation": "The same defect as for returnees (čl. 22), for displaced persons who set up a new residence: the notice follows the issue of the identity card, the procedure has to end 15 days after the registration was applied for, and the identity card law leaves the person 60 days to apply for the card. Doubt: the residence law may assume that both applications are made together, which neither law requires. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md). Certify session (MH-1263): neither law asks that the two applications be made together, and the authority cannot ask for it, since for the facilitated registration no document may be required but proof of identity and of the earlier residence (residence law čl. 25 st. 1). Each application has its own 60 days (čl. 25 st. 1; identity card law čl. 29 st. 2), so the defect is proved for a person who registers on day 1 and applies for the card, issued the same day, on day 50. The proof reads 'ovaj postupak' as the steps of st. 1 to 3, the first of which follows the issue of the card. The duty is impossible exactly where the card is issued more than 15 days after the registration was applied for (impossible_iff); where both applications are made on one day it can be met (meetable_if_together). A person whose earlier residence was abroad is outside it (čl. 27 st. 5).",
   "found_in": "MH-967",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1713",
+    "theorem": "BihLaw.Findings.Bih1713.defect"
+  }
 }
