@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1015 · Proved BIH-1368, 1373, 1378, 1384 (Kanton 10 employees rules vs the FBiH employees law); BIH-1378 is now a permission conflict (čl. 95 st. 3 frees who passed elsewhere); BIH-1387 stays a candidate (čl. 66 tač. n may take in the federal case, as BIH-1385)
 - 2026-12-24 · MH-1299 · FBiH law on children and juveniles in criminal proceedings (7/14 with 74/20): 584 norms of čl. 1–123, every paragraph and item linked; ten leads in the notes; čl. 124–202 left to MH-1300
 - 2026-12-24 · MH-1316 · Norms of the FBiH Zakon o izvršenju krivičnih sankcija, part 2 (čl. 119–239): 332 norms, the act is extracted whole (739 norms, no unread paragraph); leads in the notes for the search MH-1317
 - 2026-12-24 · MH-1012 · Certify Županija Posavska employees rules against the FBiH Zakon o namještenicima: BIH-1344 (public competition without an internal advertisement, now a permission conflict), 1349 (fixed term without a public advertisement), 1362 (who decides the appeal; the canton's Appeals Commission is appointed), 1367 (two days' absence, severe or light) and 1372 (fine for leaving work) proved once; cross-check filed

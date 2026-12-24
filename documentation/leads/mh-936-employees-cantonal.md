@@ -148,3 +148,11 @@ internal advertisement). The canton's Appeals Commission exists: appointed in Na
   cantonal law may give way to ZN. The USK modules are therefore limited to the canton's own administration bodies; take the witness there.
 - **Census**: Ustav FBiH čl. V.1 tač. c and IX.11a set the 1991 base for cantonal ministries themselves, so BIH-1389 does not fall there if ZN
   does not bind the canton (`conflict_constitution`); the same can be done for BIH-1390 and BIH-1391.
+
+## Clauses met while certifying (MH-1015, Kanton 10)
+
+- **BIH-1387 stays a candidate** for the reason of BIH-1385: Kanton 10 čl. 66 st. 1 tač. n may take in ZN's case of an absence over three
+  months. BIH-1384 is proved: tač. n adds grounds and removes none.
+- **Exam already passed** (Kanton 10 čl. 95 st. 3, 'Kandidati koji su položili stručni upravni ispit pred mjerodavnim tijelom u Bosni i
+  Hercegovini oslobođeni su polaganja tog ispita'): an employee may meet the cantonal law with the federal exam, so BIH-1378 is proved as a permission
+  against ZN's rule; read narrowly it is two duties (`conflict_if_duty`).

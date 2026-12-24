@@ -1,7 +1,7 @@
 {
   "id": "BIH-1378",
   "title": "Professional exam of an employee (namještenik) in the cantonal bodies of Kanton 10: content by the cantonal Government, before a commission appointed by the cantonal minister of justice (Kanton 10 Zakon o državnim službenicima i namještenicima čl. 94 st. 6, 95 st. 1) vs content and commission by the federal minister of justice (FBiH Zakon o namještenicima čl. 31 st. 2, 32 st. 6)",
-  "kind": "duty_conflict",
+  "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
   "severity": "medium",
@@ -23,6 +23,15 @@
       "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
       "article": "čl. 95 st. 1",
       "quote": "stručni upravni ispit polažu pred povjerenstvom koje imenuje Županijski ministar pravosuđa i uprave."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+      "article": "čl. 95 st. 3",
+      "quote": "Kandidati koji su položili stručni upravni ispit pred mjerodavnim tijelom u Bosni i Hercegovini oslobođeni su polaganja tog ispita."
     },
     {
       "jurisdiction": "fbih",
@@ -52,7 +61,11 @@
       "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
     }
   ],
-  "explanation": "Found in MH-936. Addressee: the authority that prescribes the exam and the employee who must pass it to keep the job. Witness: an employee with secondary education is admitted to a cantonal body without the exam and has six months to pass it: one exam, two authorities prescribing it and two commissions competent to hold it. Counterpart of BIH-1168. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and was left so when 103/21 amended it after U-27/09. That judgment struck the same words from čl. 1 of the Zakon o državnoj službi only. Main doubt: a law journal reports its reasoning as this: the matter is one of joint competence (Ustav FBiH čl. III.2, social policy) and the Parliament of the Federation regulated it for the cantons without their consent. On that ground the employees law would fall for the cantons too; no judgment says so in anything read here, and until one does the law stands as written. The judgment itself could not be read (the Court's site did not answer). If the federal law does not bind the canton, the pair falls. Priority: two legal orders, so specialis and posterior do not order the norms. The regulations themselves were not read, so a clash of content is not claimed. For employees with secondary education in municipal and city bodies the federal law leaves the commission to the head of the cantonal administration body, so the witness is a cantonal body.",
+  "explanation": "Found in MH-936, formalized in MH-1015 (BihLaw.Findings.Bih1378.conflict). Addressee: the authorities that prescribe and hold the exam, and the employee who must pass it to keep the job. Witness: an employee with secondary education is admitted to a cantonal ministry without the exam and has six months to pass it. The cantonal law has the exam held by the Government's regulation before the cantonal minister's commission; the federal law accepts only the regulation and the commission of the federal minister of justice. Counterpart of BIH-1168 and BIH-1376. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1) and told the cantons to repeal their own laws on employees (čl. 79); 103/21 amended it after U-27/09 and left čl. 1 as it was. Settled as in MH-937 and MH-1008, where the judgment was read: it applies to the canton as long as the Constitutional Court of FBiH has not found that law itself unconstitutional (Ustav FBiH čl. IV.C.12 tač. b; a court that doubts a law refers it to that Court, čl. IV.C.11). U-27/09 (20. 4. 2010, 34/10) found only the words 'kantona, grada i općine' in čl. 1 st. 1 of the Zakon o državnoj službi unconstitutional. Main doubt: its reasons fit the employees law (the employment of officials is social policy, a joint competence, čl. III.2 tač. e, which the Parliament may not regulate alone for other levels). If the Court applied them to that law, this pair would fall; no such decision was found. The judgment was read in the Wayback Machine's copy of the Court's page (pid=95), not in the gazette. The cantonal law ends the application of 'drugi propisi koji su u suprotnosti' with it (čl. 118) and names the federal law only for procedures begun before it (čl. 115); a canton cannot end the application of a federal law, so this does not remove the pair. Priority: two legal orders, so specialis and posterior do not order the norms. The pair is limited to the bodies of the canton itself (cantonal čl. 1 st. 1): in municipalities the federal law leaves the commission for secondary education to the head of the cantonal administration body, and the cantonal law lets a special law go first (čl. 1 st. 2, 112). Readings followed: (1) Cantonal čl. 95 st. 3 frees from the exam those who passed it before a competent body in BiH. If that also covers an employee who passes the federal exam after admission, the employee can meet both laws by sitting the federal exam (both_met_by_federal_exam); what remains is that the cantonal law allows an exam the federal law does not accept. The main theorem rests on this milder reading, so the kind was changed from duty_conflict to permission_conflict. If st. 3 covers only those who had passed before admission, the two laws order two different exams (conflict_if_duty). (2) The two laws mean one exam: the cantonal law describes it in the words of federal čl. 31 st. 4 and čl. 32 st. 2 to 4, for the same posts, with the same six months and the same end of employment. If the cantonal exam were a separate one, both could be sat and there would be no conflict (apart_if_two_exams). The regulations themselves were not read, so a clash of their content is not claimed, only of the authority.",
   "found_in": "MH-936",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1378",
+    "theorem": "BihLaw.Findings.Bih1378.conflict"
+  }
 }
