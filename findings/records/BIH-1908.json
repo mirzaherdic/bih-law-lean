@@ -1,0 +1,45 @@
+{
+  "id": "BIH-1908",
+  "title": "Extract from the register of births enclosed with an application to enter a birth that is in no register: person who acquired citizenship by birth in BiH of unknown or stateless parents (state instruction 30/16 čl. 2 st. 2 with čl. 1 st. 1)",
+  "kind": "impossible_duty",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o naknadnom upisu činjenice rođenja i činjenice državljanstva u matične knjige lica koja su državljanstvo Bosne i Hercegovine stekla po propisima Republike Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 30/16",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/0JcAJwxgDbc=",
+      "quote": "Uz zahtjev za naknadni upis, lice koje je steklo državljanstvo BiH rođenjem na teritoriji BiH prilaže dokaz o identitetu, izvod iz matične knjige rođenih"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o naknadnom upisu činjenice rođenja i činjenice državljanstva u matične knjige lica koja su državljanstvo Bosne i Hercegovine stekla po propisima Republike Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 30/16",
+      "article": "čl. 1 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/0JcAJwxgDbc=",
+      "quote": "utvrđuje se način i postupak naknadnog upisa činjenice rođenja i činjenice državljanstva u matične knjige lica koja nisu upisana u matične knjige u Bosni i Hercegovini"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 65 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Izvodi iz matičnih knjiga i uvjerenja o činjenicama i podacima iz matičnih knjiga izdaju se na osnovu podataka sadržanih u pisanom izvorniku odgovarajuće matične knjige."
+    }
+  ],
+  "explanation": "The instruction governs the later entry of a birth and of citizenship for persons who are in no register in BiH. A person who became a citizen because they were born in BiH to unknown or stateless parents must enclose an extract from the register of births. An extract is issued from the entry in the register (FBiH registers law čl. 65), and a birth in BiH is entered in BiH, so a person whose birth was never entered has no extract; the entry they apply for is what would produce one. Doubts: (1) a person already entered in a register of births who lacks only the entry of citizenship (čl. 3 st. 4) has an extract, and the paragraph may be meant for them; but čl. 1 names persons not entered and the birth itself; (2) the FBiH registers law čl. 42 st. 3 and 4 lets the facts be proved by other documents under the procedure law, and an authority may accept them; (3) Republika Srpska's registers law was not compared; (4) the birth may be entered in a foreign register, for example a consular one. The citizenship law is not in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "found_in": "MH-1054",
+  "found_at": "2026-12-24",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A person born in BiH before the end of the Republic’s citizenship law to unknown parents, whose birth was never entered in a register, applies for the later entry of the birth and the citizenship.",
+    "why_impossible": "An extract from the register of births is issued from the entry in the register (FBiH registers law čl. 65 st. 1), and the person is by čl. 1 st. 1 in no register in BiH, where their birth would have been entered; the extract can exist only after the entry it must be enclosed for."
+  }
+}

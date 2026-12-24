@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **915** · Rejected: **371**
+Certified: **352** (cross-checked: **352**) · Candidates: **935** · Rejected: **371**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -6831,6 +6831,68 @@ A citizen's passport was seized because they let another person use it (law čl.
   > može se izreći zaštitna mjera oduzimanja putne isprave, odnosno zaštitna mjera zabrane izdavanja putne isprave do dvije godine.
 - **BiH (state)**, Uputstvo o načinu oduzimanja i poništavanja putnih isprava, čl. 4 st. 5 (Službeni glasnik BiH 55/09, 103/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Putne%20isprave/25/Uputstvo_o_nacinu_oduzimanja_i_ponistavanja_putnih_isprava_55-09_bos.pdf)
   > Oduzimanje putne isprave predstavlja zabranu za izdavanje nove putne isprave istoj osobi.
+
+### BIH-1890 · Stateless person's travel document while criminal or misdemeanour proceedings run with the consent of the body conducting them: not barred (state Zakon o strancima čl. 44 st. 1 tač. a, travel documents law čl. 3 st. 2) vs refused unless there is no consent (rulebook 65/16 čl. 7 st. 1 tač. c)
+
+Severity: high · Kind: permission conflict · Scope: law vs bylaw
+
+A stateless person with approved residence is a defendant, and the court consents to their travelling. Under the law the consent lifts the bar, and the person has a right to the document. The rulebook orders a refusal while proceedings run 'osim ako nema saglasnosti', except if there is no consent, so exactly the person with consent is refused. In the opposite case (no consent) the rulebook does not refuse and the law forbids issuing. The same words govern seizure (čl. 12 st. 1 tač. c). Doubts: (1) this is probably a drafting slip ('nema' for 'ima'), and an authority may read it as the law does; (2) the law has higher rank and prevails, which names the norm to apply but does not cure the bylaw. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 3 st. 2 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > lice bez državljanstva koje ima odobren boravak u Bosni i Hercegovini ima pravo na putnu ispravu za lica bez državljanstva
+- **BiH (state)**, Zakon o strancima, čl. 44 st. 1 tač. a (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > protiv kojeg se vodi krivični ili prekršajni postupak, osim ako postoji saglasnost organa koji vodi postupak;
+- **BiH (state)**, Pravilnik o putnoj ispravi za lice bez državljanstva, čl. 7 st. 1 tač. c (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/uKTCF78Gh5o=)
+  > ako se protiv podnosioca zahtjeva vodi krivični ili prekršajni postupak, osim ako nema saglasnosti organa koji vodi postupak;
+
+### BIH-1893 · Certificate of identity enclosed with every application for a stateless person's travel document (state rulebook 65/16 čl. 6 st. 1 tač. a), also by a stateless person with permanent residence, to whom the aliens law gives an identity card and no such certificate (čl. 58 st. 9, 94 st. 1)
+
+Severity: high · Kind: impossible duty · Scope: law vs bylaw
+
+The rulebook asks every applicant for a certified copy of the certificate of identity and refuses an application without it (čl. 7 st. 1 tač. a). The aliens law provides that certificate only for foreigners with temporary residence on the humanitarian grounds of čl. 58 st. 2 who have no valid travel document. A stateless person with permanent residence gets an identity card for foreigners instead. Such a person has the right to the travel document (travel documents law čl. 3 st. 2) and cannot enclose the certificate. The same holds for a stateless person with temporary residence on another ground, such as family reunification. Doubts: (1) the ministry's bylaw under čl. 104 st. 1 of the aliens law regulates the certificate and is not in the corpus; it may give it to more people; (2) a person may still hold a certificate from an earlier temporary residence; (3) an authority may accept the identity card instead. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- Duty: Pravilnik o putnoj ispravi za lice bez državljanstva, čl. 6 st. 1 tač. a
+- Situation in its scope: A stateless person with approved permanent residence, who holds an identity card for foreigners and never had temporary residence under čl. 58 st. 2, applies for the travel document.
+- Why it cannot be met: The aliens law has the certificate of identity issued only to foreigners with temporary residence under čl. 58 st. 2 and no valid travel document (čl. 58 st. 9); a person with permanent residence is given an identity card (čl. 94 st. 1), so there is no certificate to copy and enclose.
+
+- **BiH (state)**, Pravilnik o putnoj ispravi za lice bez državljanstva, čl. 6 st. 1 tač. a (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/uKTCF78Gh5o=)
+  > ovjerena fotokopija potvrde o identitetu,
+- **BiH (state)**, Zakon o strancima, čl. 58 st. 9 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Strancu kojem je odobren privremeni boravak na osnovu stava (2) ovog člana, a koji ne posjeduje važeći putni dokument, izdaje se potvrda o identitetu.
+- **BiH (state)**, Zakon o strancima, čl. 94 st. 1 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Strancu kojem je odobren stalni boravak nadležni organ u mjestu u kojem ima prebivalište izdaje ličnu kartu za stranca.
+
+### BIH-1897 · New travel document for a refugee after a seizure: a right of every refugee (state Zakon o azilu čl. 78 st. 2), a ban being a protective measure of at most two years (travel documents law čl. 25a st. 2) vs any seizure bans a new document (rulebook 65/16 čl. 13 st. 7)
+
+Severity: high · Kind: permission conflict · Scope: law vs bylaw
+
+A refugee's travel document was seized because they let another person use it; years later the refugee, whose status continues, applies for a new one. The asylum law gives them the right, an earlier seizure is not among the grounds of refusal of čl. 7 of the rulebook, and the travel documents law knows a ban on issue only as a protective measure of up to two years. The rulebook makes every seizure a ban without an end. The rulebook for stateless persons, of the same day, ends the same ban when the reasons for the seizure end (čl. 13 st. 8). BIH-1878 is the same clash for citizens under another act. Doubts: (1) the asylum law čl. 75 says the Ministry 'može izdati' the document, which may leave it a discretion, although čl. 78 st. 2 calls it a right; (2) the ban may be read as lasting only while the reasons last, as st. 10 provides for a temporary seizure. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o azilu, čl. 78 st. 2 (Službeni glasnik BiH 11/16, 16/16) [source](https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=)
+  > izbjeglica ima pravo na spajanje s porodicom u skladu s članom 13. ovog zakona i pravo na putnu ispravu u skladu s članom 75. ovog zakona.
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 25a st. 2 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > može se izreći zaštitna mjera oduzimanja putne isprave, odnosno zaštitna mjera zabrane izdavanja putne isprave do dvije godine.
+- **BiH (state)**, Pravilnik o putnoj ispravi za izbjeglice, čl. 12 st. 1 tač. b (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=)
+  > ako drugom licu dozvoli korištenje svoje putne isprave;
+- **BiH (state)**, Pravilnik o putnoj ispravi za izbjeglice, čl. 13 st. 7 (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=)
+  > Oduzimanje putne isprave predstavlja zabranu za izdavanje nove putne isprave istoj osobi.
+
+### BIH-1908 · Extract from the register of births enclosed with an application to enter a birth that is in no register: person who acquired citizenship by birth in BiH of unknown or stateless parents (state instruction 30/16 čl. 2 st. 2 with čl. 1 st. 1)
+
+Severity: high · Kind: impossible duty · Scope: cross jurisdiction
+
+The instruction governs the later entry of a birth and of citizenship for persons who are in no register in BiH. A person who became a citizen because they were born in BiH to unknown or stateless parents must enclose an extract from the register of births. An extract is issued from the entry in the register (FBiH registers law čl. 65), and a birth in BiH is entered in BiH, so a person whose birth was never entered has no extract; the entry they apply for is what would produce one. Doubts: (1) a person already entered in a register of births who lacks only the entry of citizenship (čl. 3 st. 4) has an extract, and the paragraph may be meant for them; but čl. 1 names persons not entered and the birth itself; (2) the FBiH registers law čl. 42 st. 3 and 4 lets the facts be proved by other documents under the procedure law, and an authority may accept them; (3) Republika Srpska's registers law was not compared; (4) the birth may be entered in a foreign register, for example a consular one. The citizenship law is not in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- Duty: Uputstvo o naknadnom upisu činjenice rođenja i činjenice državljanstva u matične knjige lica koja su državljanstvo Bosne i Hercegovine stekla po propisima Republike Bosne i Hercegovine, čl. 2 st. 2
+- Situation in its scope: A person born in BiH before the end of the Republic’s citizenship law to unknown parents, whose birth was never entered in a register, applies for the later entry of the birth and the citizenship.
+- Why it cannot be met: An extract from the register of births is issued from the entry in the register (FBiH registers law čl. 65 st. 1), and the person is by čl. 1 st. 1 in no register in BiH, where their birth would have been entered; the extract can exist only after the entry it must be enclosed for.
+
+- **BiH (state)**, Uputstvo o naknadnom upisu činjenice rođenja i činjenice državljanstva u matične knjige lica koja su državljanstvo Bosne i Hercegovine stekla po propisima Republike Bosne i Hercegovine, čl. 2 st. 2 (Službeni glasnik BiH 30/16) [source](https://www.sluzbenilist.ba/page/akt/0JcAJwxgDbc=)
+  > Uz zahtjev za naknadni upis, lice koje je steklo državljanstvo BiH rođenjem na teritoriji BiH prilaže dokaz o identitetu, izvod iz matične knjige rođenih
+- **BiH (state)**, Uputstvo o naknadnom upisu činjenice rođenja i činjenice državljanstva u matične knjige lica koja su državljanstvo Bosne i Hercegovine stekla po propisima Republike Bosne i Hercegovine, čl. 1 st. 1 (Službeni glasnik BiH 30/16) [source](https://www.sluzbenilist.ba/page/akt/0JcAJwxgDbc=)
+  > utvrđuje se način i postupak naknadnog upisa činjenice rođenja i činjenice državljanstva u matične knjige lica koja nisu upisana u matične knjige u Bosni i Hercegovini
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 65 st. 1 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Izvodi iz matičnih knjiga i uvjerenja o činjenicama i podacima iz matičnih knjiga izdaju se na osnovu podataka sadržanih u pisanom izvorniku odgovarajuće matične knjige.
 
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
@@ -15892,6 +15954,132 @@ Found in MH-1381 (documentation/leads/mh-1381-sbk-organisation-of-administration
 - **Federation of BiH**, Zakon o matičnim knjigama, čl. 47 st. 2 tač. 1 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
   > ispravka se obavlja na osnovu rješenja koje donosi nadležna općinska, odnosno gradska služba za matične knjige
 
+### BIH-1891 · Stateless person's travel document while proceedings to cancel the residence or expel the person have only been started: a right of a person with approved residence (state travel documents law čl. 3 st. 2) vs refused (rulebook 65/16 čl. 7 st. 1 tač. e)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+The Service has started proceedings to cancel a stateless person's residence but has not decided. The residence is still approved, so the person has the right to a travel document, and none of the grounds of čl. 44 of the aliens law, nor of čl. 21 of the travel documents law, applies. The aliens law attaches a consequence (returning the document) only to a residence already cancelled. The rulebook refuses because proceedings have begun, and čl. 12 st. 1 tač. c lets the document be seized for the same reason. Doubts: (1) the aliens law čl. 46 st. 2 empowers the ministry to prescribe 'postupanje prilikom izdavanja', which could be read to cover grounds of refusal; (2) čl. 42 st. 1 refers to the conditions of international conventions, which are not in the corpus; (3) čl. 22 of the travel documents law speaks of refusals 'iz drugih razloga'; (4) public order (čl. 44 st. 1 tač. c) may apply in some of these cases. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 3 st. 2 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > lice bez državljanstva koje ima odobren boravak u Bosni i Hercegovini ima pravo na putnu ispravu za lica bez državljanstva
+- **BiH (state)**, Pravilnik o putnoj ispravi za lice bez državljanstva, čl. 7 st. 1 tač. e (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/uKTCF78Gh5o=)
+  > ako je protiv podnosioca zahtjeva, od strane Službe pokrenut postupak otkaza boravka ili protjerivanja;
+- **BiH (state)**, Zakon o strancima, čl. 45 st. 2 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Stranac kojem je otkazan boravak u skladu s ovim zakonom ili je stekao državljanstvo BiH dužan je odmah, a najkasnije u roku od tri dana od dana nastupanja navedenih okolnosti, vratiti putnu ispravu za stranca
+
+### BIH-1892 · Stateless person's travel document applied for in the last three months of the approved residence: a right of a person with approved residence (state travel documents law čl. 3 st. 2) vs refused (rulebook 65/16 čl. 7 st. 1 tač. f)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+A stateless person whose temporary residence (up to one year, aliens law čl. 48 st. 3) runs out in two months applies for a travel document. The residence is approved, so the right exists; neither the aliens law čl. 44 nor čl. 21 of the travel documents law lists the remaining length of the residence as a ground of refusal. The rulebook refuses. Doubts: (1) 'podnio tri mjeseca prije isteka' is unclear: read here as within the last three months; read as at least three months before, it would refuse nearly everybody, and read as on that very day it would hardly ever apply; (2) the document is valid for two years, and the ministry may have meant to avoid documents that outlive the residence, under its power to prescribe 'postupanje prilikom izdavanja' (aliens law čl. 46 st. 2); (3) the person may apply again once the residence is extended; (4) čl. 22 of the travel documents law speaks of refusals 'iz drugih razloga'. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 3 st. 2 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > lice bez državljanstva koje ima odobren boravak u Bosni i Hercegovini ima pravo na putnu ispravu za lica bez državljanstva
+- **BiH (state)**, Pravilnik o putnoj ispravi za lice bez državljanstva, čl. 7 st. 1 tač. f (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/uKTCF78Gh5o=)
+  > ako je podnosilac zahtjeva, zahtjev za izdavanje putne isprave podnio tri mjeseca prije isteka važenja odobrenja boravka;
+
+### BIH-1894 · Refugee's application for a travel document through an authorised person: allowed (state Zakon o azilu čl. 75) vs filed in person (rulebook 65/16 čl. 5 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+An adult refugee sends an authorised person to file the application. The asylum law lets the Ministry of Security issue the document on the application of the refugee, a guardian, an authorised person ('opunomoćenik') or a legal representative. The rulebook has the refugee file in person; its exceptions are the mobile station for the seriously ill (st. 2) and parents or representatives for minors and persons without legal capacity (st. 3), not an authorised person. Doubts: (1) the applicant must give a photograph, fingerprints and a signature (čl. 6 st. 2), which needs their presence at some point, but not for the filing itself; (2) the older travel documents law čl. 18 st. 1 also has applications filed in person; the asylum law is the later and special one. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o azilu, čl. 75 (Službeni glasnik BiH 11/16, 16/16) [source](https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=)
+  > Na lični zahtjev, odnosno zahtjev staratelja, opunomoćenika ili zakonskog zastupnika stranca kome je konačnom odlukom iz člana 41. (1) a) ovog zakona priznat status izbjeglice u BiH Ministarstvo može izdati putnu ispravu
+- **BiH (state)**, Pravilnik o putnoj ispravi za izbjeglice, čl. 5 st. 1 (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=)
+  > Zahtjev za izdavanje putne isprave, lice s priznatim izbjegličkim statusom u Bosni i Hercegovini podnosi lično Ministarstvu sigurnosti
+
+### BIH-1895 · Refugee's travel document applied for in the last three months of the refugee card: a right (state Zakon o azilu čl. 78 st. 2) vs to be applied for at the latest three months before the card expires (rulebook 65/16 čl. 5 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+A refugee whose card runs out in two months needs a travel document, for the first time or because the old one was lost. The status does not depend on the card's validity, and the asylum law gives every refugee the right to the document without a time limit for applying. The rulebook allows applications only up to three months before the card expires. The card itself is replaced on an application filed 30 days before it expires, so for some two months the refugee can neither apply nor obtain a new card. Doubts: (1) a late application is not among the grounds of refusal of čl. 7 of the rulebook, so the time limit may be meant as an instruction only; (2) the asylum law čl. 75 says the Ministry 'može izdati' the document, which may leave it a discretion, although čl. 78 st. 2 calls it a right; (3) the rulebook's power (asylum law čl. 81 st. 2) covers 'postupanje kod izdavanja'. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o azilu, čl. 78 st. 2 (Službeni glasnik BiH 11/16, 16/16) [source](https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=)
+  > izbjeglica ima pravo na spajanje s porodicom u skladu s članom 13. ovog zakona i pravo na putnu ispravu u skladu s članom 75. ovog zakona.
+- **BiH (state)**, Pravilnik o putnoj ispravi za izbjeglice, čl. 5 st. 1 (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=)
+  > najkasnije tri mjeseca prije isteka važenja izbjegličkog kartona.
+- **BiH (state)**, Zakon o azilu, čl. 74 st. 3 (Službeni glasnik BiH 11/16, 16/16) [source](https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=)
+  > Zahtjev za zamjenu izbjegličkog kartona ili kartona o supsidijarnoj zaštiti podnosi se 30 dana prije isteka roka važenja
+
+### BIH-1896 · Refugee's travel document while proceedings to end or revoke the status have only been started: a right of a refugee (state Zakon o azilu čl. 78 st. 2) vs refused (rulebook 65/16 čl. 7 tač. c)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+The Ministry of Security has started proceedings to end a person's refugee status. Until its decision, and during a court action against it, which suspends its execution, the person is still a refugee with the rights of čl. 78, the travel document among them. The rulebook orders a refusal as soon as proceedings have started. Such a document already issued is not seized on this ground (čl. 12 st. 1 tač. c names only tač. b and e of čl. 7), and the Ministry seizes it only once the status has ended by a final decision (st. 4). Doubts: (1) the asylum law čl. 75 says the Ministry 'može izdati' the document, which may leave it a discretion, although čl. 78 st. 2 calls it a right; (2) the travel documents law čl. 22 speaks of refusals 'iz drugih razloga'; (3) proceedings may be started by the refugee (čl. 54 st. 1). Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o azilu, čl. 78 st. 2 (Službeni glasnik BiH 11/16, 16/16) [source](https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=)
+  > izbjeglica ima pravo na spajanje s porodicom u skladu s članom 13. ovog zakona i pravo na putnu ispravu u skladu s članom 75. ovog zakona.
+- **BiH (state)**, Zakon o azilu, čl. 54 st. 3 (Službeni glasnik BiH 11/16, 16/16) [source](https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=)
+  > Tužba odgađa izvršenje rješenja.
+- **BiH (state)**, Pravilnik o putnoj ispravi za izbjeglice, čl. 7 tač. c (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=)
+  > ako je u slučaju podnosioca zahtjeva pokrenut postupak prestanka ili ukidanja izbjegličkog statusa;
+
+### BIH-1898 · Appeal against the refusal or seizure of a refugee's or stateless person's travel document: decided by the Council of Ministers (state travel documents law čl. 22 tač. a, 24 st. 2 tač. a) vs by the Appeals Council at the Council of Ministers (rulebooks 65/16 čl. 8 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+The Ministry of Security refuses a refugee, or the Service for Foreigners' Affairs a stateless person, a travel document. The law, which covers these documents too (čl. 4 st. 3, 13 st. 4), sends the appeal to the Council of Ministers; the rulebooks send it to the Appeals Council attached to it, a different body. One appeal has one deciding body. BIH-1881 is the same clash for citizens' passports under another act. Doubts: (1) the state Zakon o upravnom postupku čl. 215 st. 1 names the Appeals Council for appeals against first-instance decisions of the state's administrative bodies and may be held to have replaced the older rule, but its čl. 214 st. 3 leaves the appeal body to the law of the field; (2) the Service's other decisions are appealed to the Ministry of Security (for example aliens law čl. 87 st. 5), but the aliens law is silent on travel documents; (3) the Appeals Council may be seen as the form in which the Council of Ministers decides appeals. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 22 st. 1 tač. a (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > se žali Vijeću ministara Bosne i Hercegovine ako je o odbijanju zahtjeva odlučio nadležni organ Bosne i Hercegovine;
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 24 st. 2 tač. a (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Vijeće ministara Bosne i Hercegovine u slučaju kada je putnu ispravu izdao nadležni organ Bosne i Hercegovine;
+- **BiH (state)**, Pravilnik o putnoj ispravi za izbjeglice, čl. 8 st. 2 (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=)
+  > može izjaviti žalbu Žalbenom Vijeću pri Vijeću ministara Bosne i Hercegovine u roku od 15 dana od dana prijema rješenja.
+- **BiH (state)**, Pravilnik o putnoj ispravi za lice bez državljanstva, čl. 8 st. 2 (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/uKTCF78Gh5o=)
+  > može izjaviti žalbu Žalbenom Vijeću pri Vijeću ministara Bosne i Hercegovine u roku od 15 dana od dana prijema rješenja.
+
+### BIH-1899 · Collecting a stateless person's travel document by proxy: open to every holder (state travel documents law čl. 18 st. 7) vs in person, by proxy only where the application was taken by the mobile station (rulebook 65/16 čl. 10 st. 1 and 4)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+An adult stateless person applied at the Service's counter and sends an authorised person to collect the document. The law lets any travel document be collected in person, by proxy or by post; documents for stateless persons are travel documents under it (čl. 4 st. 3). The rulebook makes collection in person the rule and a proxy an exception for applications taken by the mobile station. BIH-1876 is the same clash for citizens under another act. Doubts: (1) the law leaves the manner to an instruction of the Ministry of Civil Affairs, and this later rulebook is an act of that ministry; it may regulate the manner but not remove the choice; (2) the aliens law čl. 46 st. 2 lets the ministry prescribe 'postupanje prilikom izdavanja'. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 18 st. 7 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Putna isprava može se preuzeti lično, posredstvom opunomoćenika i poštom
+- **BiH (state)**, Pravilnik o putnoj ispravi za lice bez državljanstva, čl. 10 st. 1 (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/uKTCF78Gh5o=)
+  > Putnu ispravu podnosilac zahtjeva preuzima lično u Službi.
+- **BiH (state)**, Pravilnik o putnoj ispravi za lice bez državljanstva, čl. 10 st. 4 (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/uKTCF78Gh5o=)
+  > Izuzetno, putna isprava može biti preuzeta putem punomoćnika, u slučaju kada je zahtjev za izdavanje putne isprave Služba zaprimila putem mobilne radne stanice.
+
+### BIH-1903 · Request for the personal number of a foreigner with permanent residence: filed by the body that decided on the status, the Service (state number law čl. 32 st. 1, aliens law čl. 87 st. 1) vs by the cantonal or entity interior authority or Brčko's (rulebook 39/02 čl. 3 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A foreigner is granted permanent residence and needs a personal number. The law has the number assigned at the request of the body that established the status, which is now the Service for Foreigners' Affairs. The rulebook names the interior authority of the canton, the entity or Brčko, as when those bodies decided on residence. The number is assigned on one body's request, and the interior authority did not establish the status. For refugees the asylum law čl. 72 st. 1 has the Ministry of Security file the request; the rulebook's čl. 3 st. 2 again says 'nadležni organ', the bodies defined in st. 1. Doubts: (1) st. 2 adds that the body 'koji je taj status odredio' files the request, which may be read to follow the present competence; (2) the rulebook may be held to have lost its object when the competence passed to the Service, but no act repealing it was found. The rulebook of 39/02 with 2/09 was read in IDDEEA's copies, which were not compared with the gazette's pages; the amendment is applied in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o jedinstvenom matičnom broju, čl. 32 st. 1 (Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs)
+  > JMB za strane državljane se dodjeljuje na zahtjev organa koji je utvrdio status stranog državljanina u skladu sa članom 30. ovog zakona.
+- **BiH (state)**, Zakon o strancima, čl. 87 st. 1 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > O zahtjevu za odobrenje stalnog boravka odlučuje nadležna organizaciona jedinica Službe
+- **BiH (state)**, Pravilnik o načinu određivanja jedinstvenog matičnog broja stranim državljanima, čl. 3 st. 1 (Službeni glasnik BiH 39/02, 2/09) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Jedinstveni%20mati%C4%8Dni%20broj/2/pravilnik_o_nacinu_odredjivanja_jmb_stranim_drzavljanima_39-02_hrv.pdf)
+  > na zahtjev nadležnog kantonalnog ministarstva unutrašnjih poslova Federacije Bosne i Hercegovine, centra javne bezbjednosti Ministarstva unutarnjih poslova Republike Srpske i nadležnog organa koji funkcionalno djeluje kao državna institucija u Brčko Distriktu Bosne i Hercegovine
+
+### BIH-1904 · Personal number of a citizen living abroad who has none and once had a residence in BiH: assigned by the authority of the last residence (state number law čl. 47 st. 1) vs of the place of entry in the register of births (rulebook 39/02 čl. 2 st. 5)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A citizen born and registered in Tuzla last lived in Sarajevo, emigrated and never had a personal number. The law sends the application to the authority of the last residence (Sarajevo), and if there was none, of the place with an effective link; the rulebook gives it to the authority of the place of entry in the register of births (Tuzla). Each number is assigned by one authority. čl. 5 st. 5 of the rulebook repeats the rule. Doubts: (1) čl. 47 is a transitional provision that asked for applications within six months, and may be held not to govern later ones; the law then names the authority only by residence (čl. 3 st. 2) and has no rule for this person; (2) for a person who never lived in BiH the place of birth registration may be the effective link. The rulebook of 39/02 with 2/09 was read in IDDEEA's copies, which were not compared with the gazette's pages; the amendment is applied in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o jedinstvenom matičnom broju, čl. 47 st. 1 (Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs)
+  > dokumentaciju dalje prosljeđuje nadležnom organu u mjestu posljednjeg prebivališta lica, a ako takvog mjesta nema, nadležnom organu u mjestu u BiH sa kojim lice može uspostaviti efektivnu vezu.
+- **BiH (state)**, Pravilnik o obrascima, načinu određivanja, izdavanja, poništavanja i zamjene jedinstvenog matičnog broja, evidencijama i načinu upisivanja jedinstvenog matičnog broja u matične knjige, čl. 2 st. 5 (Službeni glasnik BiH 39/02, 2/09) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Jedinstveni%20mati%C4%8Dni%20broj/1/pravinik_o_obrascima_nacinu_odredjivanja_izdavanja_ponistavanja_zamjene_jmb_evidencijama_nacinu_upisivanja_u_maticne_knjige_39-02_h.pdf)
+  > Državljaninu BiH koji nema prebivalište na području BiH, a nije mu određen JMB po dosadašnjim propisima, JMB će odrediti nadležni organ po mjestu upisa u matičnu knjigu rođenih u BiH.
+
+### BIH-1909 · Later entry of the birth of a citizen by descent born abroad: in the register of the parents' last common residence (FBiH Zakon o matičnim knjigama čl. 54 st. 1 tač. 1) vs decided and entered by the authority of the applicant's own residence (state instruction 30/16 čl. 3 st. 1, 4 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+A person born in Germany in 1994 to citizens whose last common residence was Zenica now lives in Sarajevo and is in no register in BiH. The Federation's law enters a birth abroad in the register of the parents' last common residence (Zenica); the state instruction has the authority of the applicant's residence (Sarajevo) decide and make the entry. A birth is entered in one register. A similar clash arises with čl. 20 st. 3 of the law (birth abroad of a person in the old books of citizens: the municipality of that book). Doubts: (1) the instruction covers only citizenship acquired under the Republic's law and may be special for these persons; (2) the FBiH rulebook on entering citizenship (čl. 56) itself sends the entry of their citizenship to the instruction; (3) registers are the entities' matter, and whether the state minister may name the register of birth rests on the state citizenship law, which is not in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 54 st. 1 tač. 1 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > rođenje djeteta u matičnu knjigu rođenih koja se vodi za naseljeno mjesto u kojem je posljednje zajedničko prebivalište roditelja djeteta u Federaciji
+- **BiH (state)**, Uputstvo o naknadnom upisu činjenice rođenja i činjenice državljanstva u matične knjige lica koja su državljanstvo Bosne i Hercegovine stekla po propisima Republike Bosne i Hercegovine, čl. 3 st. 1 (Službeni glasnik BiH 30/16) [source](https://www.sluzbenilist.ba/page/akt/0JcAJwxgDbc=)
+  > Zahtjev za naknadni upis podnosi se nadležnom organu jedinice lokalne samouprave entiteta i Brčko distrikta BiH (u daljem tekstu: nadležni organ) prema prebivalištu, odnosno boravištu podnosioca zahtjeva.
+- **BiH (state)**, Uputstvo o naknadnom upisu činjenice rođenja i činjenice državljanstva u matične knjige lica koja su državljanstvo Bosne i Hercegovine stekla po propisima Republike Bosne i Hercegovine, čl. 4 st. 1 (Službeni glasnik BiH 30/16) [source](https://www.sluzbenilist.ba/page/akt/0JcAJwxgDbc=)
+  > O zahtjevima za naknadni upis odlučuje nadležni organ iz člana 3. i u skladu sa rješenjem kojim je odobren naknadni upis isti vrši u matičnu knjigu.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -21649,6 +21837,81 @@ Found in MH-1381 (documentation/leads/mh-1381-sbk-organisation-of-administration
   > Samostalne kantonalne upravne organizacije su: … Kantonalni arhiv
 - **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 47 st. 2 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
   > Kantonalne upravne organizacije su: kantonalni zavodi, kantonalne direkcije i kantonalne agencije.
+
+### BIH-1900 · Collecting a refugee's travel document by post: allowed (state travel documents law čl. 18 st. 7) vs in person or by proxy at the Ministry (rulebook 65/16 čl. 10 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+A refugee living far from Sarajevo asks for the document by post. The law offers collection by post for every travel document; the rulebook has it collected at the Ministry, in person or by proxy. The application form for the same document (64/16 čl. 3 st. 3 tač. l) lists collection 'putem pošte', as the law does. Doubts: (1) čl. 10 may be read as naming the usual ways, not all of them; (2) the law leaves the manner to an instruction of the Ministry of Civil Affairs, which issued this rulebook. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 18 st. 7 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Putna isprava može se preuzeti lično, posredstvom opunomoćenika i poštom
+- **BiH (state)**, Pravilnik o putnoj ispravi za izbjeglice, čl. 10 st. 1 (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=)
+  > Putnu ispravu podnosilac zahtjeva preuzima lično ili putem punomoćnika u Ministarstvu.
+
+### BIH-1901 · Cover of a refugee's travel document: 'BOSNA I HERCEGOVINA' first and the mark of an electronic document (state travel documents law čl. 7a) vs 'PUTNA ISPRAVA' first, the state's name last and no mark (rulebook 65/16 čl. 2)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+Both provisions fix the order of the words on the front cover of the same document, and the orders differ: the law puts the state's name first, the rulebook last. The law also requires the mark of an electronic travel document (tač. d), which the rulebook leaves out although the document has a chip (čl. 4 st. 2). One cover cannot follow both orders. The rulebook for stateless persons of the same day follows the law's order (čl. 2 st. 2). Doubt: the asylum law čl. 81 st. 2 later empowered the ministry to prescribe the document's form, which an authority may read as leaving the order to the rulebook; it does not repeal čl. 7a. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 7a st. 1 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > prednja strana korica sadrži sljedećim redom:
+a) riječi: “BOSNA I HERCEGOVINA”
+b) riječi: “PUTNA ISPRAVA”,
+- **BiH (state)**, Pravilnik o putnoj ispravi za izbjeglice, čl. 2 tač. c (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=)
+  > Prednja strana korica sadrži riječi slijedećim redoslijedom:
+1) "PUTNA ISPRAVA"
+2) "(Konvencija od 28.jula 1951) "
+3) "BOSNA I HERCEGOVINA".
+
+### BIH-1902 · Loss of a travel certificate for foreigners reported by a foreigner without lawful residence: a certificate of the report is issued (state Zakon o strancima čl. 45 st. 4) vs issued only once the lawfulness of the residence is established (rulebook 65/16 čl. 8 st. 1)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+A foreigner in removal proceedings, who has no lawful residence, was given a travel certificate (putni list) and reports its loss to the Service. The law has the body that receives the report issue a certificate of the report, without conditions. The rulebook has the Service issue it only after establishing, among other things, that the residence is lawful, which it cannot establish here, so no certificate follows. Doubts: (1) the headings and texts of čl. 7 and 8 mix the loss of the travel certificate with that of a foreign passport, and the condition may be meant only for the second, whose certificate replaces the passport during a lawful stay (čl. 8 st. 2); (2) 'nakon što utvrdi zakonitost' may be read as checking the status, not as a condition. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o strancima, čl. 45 st. 4 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Organ kojem je prijavljena činjenica iz stava (3) ovog člana izdaje strancu potvrdu o prijavi gubitka, uništenja ili drugačijeg nestanka putne isprave za stranca.
+- **BiH (state)**, Zakon o strancima, čl. 43 st. 1 tač. e (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > koji je u postupku prisilnog udaljenja iz BiH radi povratka u državu porijekla ili državu uobičajenog boravka ili treću državu koja ga prihvata.
+- **BiH (state)**, Pravilnik o putnom listu za stranca, čl. 8 st. 1 (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/Mx0TSPJXCa4=)
+  > Nadležna organizaciona jedinica Službe, nakon što utvrdi identitet stranca, zakonitost njegovog boravka i istinitost navoda, izdat će strancu "Potvrdu o prijavi gubitka ili uništenja ili iz drugih razloga neupotrebljivosti putne isprave"
+
+### BIH-1905 · Personal number of a child born abroad whose parents never had a residence in BiH: assigned by the authority of a place with which a parent can establish an effective link (state number law čl. 10 st. 1) vs of the parents' place of birth (rulebook 39/02 čl. 2 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+Both parents are citizens who never lived in BiH; one was born in Bihać, and the family's only link is a house and relatives in Mostar. The law lets them establish the link with Mostar, the rulebook sends the application to the parents' place of birth. For parents born abroad the rulebook names no authority at all. Doubts: (1) 'nije poznato' (the residence is not known) is not the same as never having had one, and the rulebook may leave this case to the law; (2) the place of birth can often serve as the effective link. The rulebook of 39/02 with 2/09 was read in IDDEEA's copies, which were not compared with the gazette's pages; the amendment is applied in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o jedinstvenom matičnom broju, čl. 10 st. 1 (Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs)
+  > Ako ni jedan od roditelja nije nikada imao prebivalište u BiH, lice upisuje nadležni organ u mjestu u BiH sa kojim jedan ili oba roditelja mogu uspostaviti efektivnu vezu.
+- **BiH (state)**, Pravilnik o obrascima, načinu određivanja, izdavanja, poništavanja i zamjene jedinstvenog matičnog broja, evidencijama i načinu upisivanja jedinstvenog matičnog broja u matične knjige, čl. 2 st. 3 (Službeni glasnik BiH 39/02, 2/09) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Jedinstveni%20mati%C4%8Dni%20broj/1/pravinik_o_obrascima_nacinu_odredjivanja_izdavanja_ponistavanja_zamjene_jmb_evidencijama_nacinu_upisivanja_u_maticne_knjige_39-02_h.pdf)
+  > a ukoliko isto nije poznato, nadležni organ po mjestu rođenja roditelja, nakon upisa djeteta u matičnu knjigu rođenih.
+
+### BIH-1906 · Price of a diplomatic passport for an employee of the Ministry of Foreign Affairs: 40 KM, set under the law (state travel documents law čl. 28 st. 5, price rulebook 86/14 čl. 2 tač. c) vs no payment, and the real cost of the form for the others (rulebook 95/14 čl. 6 tač. b)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+A diplomatic passport is issued to an employee of the Ministry of Foreign Affairs. The price rulebook, issued by the ministry the law empowers, sets 40 KM for every diplomatic passport and has the money paid into a treasury account (čl. 3). The foreign ministry's rulebook has other applicants pay the real cost of the form to that ministry and exempts its own employees. The law gives that ministry no power over prices. Doubts: (1) the foreign ministry's rulebook is five weeks younger (published 9. 12. 2014, the price rulebook 4. 11. 2014) and special; between two bylaws it could prevail if it had the power; (2) čl. 28 st. 4 gives the price to the Council of Ministers (BIH-1725); (3) an exemption from proving payment may not mean that no price is due; the ministry could pay it. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 28 st. 5 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Ministarstvo civilnih poslova BiH će posebnim aktom definirati cijene putnih isprava.
+- **BiH (state)**, Pravilnik o cijeni putnih isprava, čl. 2 tač. c (Službeni glasnik BiH 86/14) [source](https://www.sluzbenilist.ba/page/akt/PY6Tj32FaEk=)
+  > Diplomatski pasoš 40 KM
+- **BiH (state)**, Pravilnik o izdavanju diplomatskih pasoša, čl. 6 tač. b (Službeni glasnik BiH 95/14, 28/18, 36/20) [source](https://www.sluzbenilist.ba/page/akt/NQO4b25tmLc=)
+  > dokaz o izvršenoj uplati stvarnih troškova za obrazac diplomatskog pasoša na račun Ministarstva, izuzev za zaposlene u Ministarstvu;
+
+### BIH-1907 · Lost official passport declared invalid: by a decision of the competent authority (state travel documents law čl. 19a st. 2) vs by the person it was issued to (rulebook 79/21 čl. 11 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+An official loses an official passport at home and reports it. The law has the competent authority declare the document invalid by a decision, published in the official gazette (st. 4). The rulebook has the declaration made by the holder, and a new passport follows only after it. Doubts: (1) 'oglašavanje' in the rulebook may mean only placing the notice in the gazette, at the holder's expense, while the authority's decision remains necessary; then both can be followed; (2) čl. 13 of the rulebook has the ministry declare passports invalid in another case, which supports the first reading of the law. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 19a st. 2 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Nadležni organ će rješenjem proglasiti putnu ispravu nevažećom.
+- **BiH (state)**, Pravilnik o izdavanju službenih pasoša i viza, čl. 11 st. 3 (Službeni glasnik BiH 79/21) [source](https://www.sluzbenilist.ba/page/akt/ohz4nh78h77B4y6YSzgztz5k76kjn45hYQ=)
+  > Oglašavanje nevažećim vrši osoba na koju je pasoš izdat.
 
 ## Rejected candidates
 

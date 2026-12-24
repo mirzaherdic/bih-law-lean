@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1054 · State bylaws on the personal number, subsequent entry and special travel documents searched; 20 candidates (BIH-1890 to 1909)
 - 2026-12-24 · MH-1378 · Kanton Sarajevo Zakon o lokalnoj samoupravi (22/00): 177 norms, all 57 articles covered; provisions ended by the FBiH law 49/06 marked; leads for MH-1380 in the act's notes
 - 2026-12-24 · MH-1379 · Zeničko-dobojski kanton law on local self-government ingested (13/98 with 8/00 and 2/05 applied; 60 articles, 17 edits; transcribed from scans). Bosansko-podrinjski (8/97, 17/00) and Kanton 10 (13/00) recorded as gaps: those issues are not online. Follow-ups MH-1388 (norms) and the candidate search after it.
 - 2026-12-24 · MH-1375 · Unsko-sanski kanton Zakon o lokalnoj samoupravi (8/11): 301 norms, all 101 articles covered; leads for the candidate search (MH-1380) in the act's notes

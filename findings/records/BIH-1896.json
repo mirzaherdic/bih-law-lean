@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1896",
+  "title": "Refugee's travel document while proceedings to end or revoke the status have only been started: a right of a refugee (state Zakon o azilu čl. 78 st. 2) vs refused (rulebook 65/16 čl. 7 tač. c)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o azilu",
+      "gazette": "Službeni glasnik BiH 11/16, 16/16",
+      "article": "čl. 78 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=",
+      "quote": "izbjeglica ima pravo na spajanje s porodicom u skladu s članom 13. ovog zakona i pravo na putnu ispravu u skladu s članom 75. ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o azilu",
+      "gazette": "Službeni glasnik BiH 11/16, 16/16",
+      "article": "čl. 54 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=",
+      "quote": "Tužba odgađa izvršenje rješenja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o putnoj ispravi za izbjeglice",
+      "gazette": "Službeni glasnik BiH 65/16",
+      "article": "čl. 7 tač. c",
+      "url": "https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=",
+      "quote": "ako je u slučaju podnosioca zahtjeva pokrenut postupak prestanka ili ukidanja izbjegličkog statusa;"
+    }
+  ],
+  "explanation": "The Ministry of Security has started proceedings to end a person's refugee status. Until its decision, and during a court action against it, which suspends its execution, the person is still a refugee with the rights of čl. 78, the travel document among them. The rulebook orders a refusal as soon as proceedings have started. Such a document already issued is not seized on this ground (čl. 12 st. 1 tač. c names only tač. b and e of čl. 7), and the Ministry seizes it only once the status has ended by a final decision (st. 4). Doubts: (1) the asylum law čl. 75 says the Ministry 'može izdati' the document, which may leave it a discretion, although čl. 78 st. 2 calls it a right; (2) the travel documents law čl. 22 speaks of refusals 'iz drugih razloga'; (3) proceedings may be started by the refugee (čl. 54 st. 1). Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "found_in": "MH-1054",
+  "found_at": "2026-12-24"
+}

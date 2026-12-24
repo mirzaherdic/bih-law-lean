@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1895",
+  "title": "Refugee's travel document applied for in the last three months of the refugee card: a right (state Zakon o azilu čl. 78 st. 2) vs to be applied for at the latest three months before the card expires (rulebook 65/16 čl. 5 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o azilu",
+      "gazette": "Službeni glasnik BiH 11/16, 16/16",
+      "article": "čl. 78 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=",
+      "quote": "izbjeglica ima pravo na spajanje s porodicom u skladu s članom 13. ovog zakona i pravo na putnu ispravu u skladu s članom 75. ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o putnoj ispravi za izbjeglice",
+      "gazette": "Službeni glasnik BiH 65/16",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=",
+      "quote": "najkasnije tri mjeseca prije isteka važenja izbjegličkog kartona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o azilu",
+      "gazette": "Službeni glasnik BiH 11/16, 16/16",
+      "article": "čl. 74 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=",
+      "quote": "Zahtjev za zamjenu izbjegličkog kartona ili kartona o supsidijarnoj zaštiti podnosi se 30 dana prije isteka roka važenja"
+    }
+  ],
+  "explanation": "A refugee whose card runs out in two months needs a travel document, for the first time or because the old one was lost. The status does not depend on the card's validity, and the asylum law gives every refugee the right to the document without a time limit for applying. The rulebook allows applications only up to three months before the card expires. The card itself is replaced on an application filed 30 days before it expires, so for some two months the refugee can neither apply nor obtain a new card. Doubts: (1) a late application is not among the grounds of refusal of čl. 7 of the rulebook, so the time limit may be meant as an instruction only; (2) the asylum law čl. 75 says the Ministry 'može izdati' the document, which may leave it a discretion, although čl. 78 st. 2 calls it a right; (3) the rulebook's power (asylum law čl. 81 st. 2) covers 'postupanje kod izdavanja'. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "found_in": "MH-1054",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1894",
+  "title": "Refugee's application for a travel document through an authorised person: allowed (state Zakon o azilu čl. 75) vs filed in person (rulebook 65/16 čl. 5 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o azilu",
+      "gazette": "Službeni glasnik BiH 11/16, 16/16",
+      "article": "čl. 75",
+      "url": "https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=",
+      "quote": "Na lični zahtjev, odnosno zahtjev staratelja, opunomoćenika ili zakonskog zastupnika stranca kome je konačnom odlukom iz člana 41. (1) a) ovog zakona priznat status izbjeglice u BiH Ministarstvo može izdati putnu ispravu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o putnoj ispravi za izbjeglice",
+      "gazette": "Službeni glasnik BiH 65/16",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=",
+      "quote": "Zahtjev za izdavanje putne isprave, lice s priznatim izbjegličkim statusom u Bosni i Hercegovini podnosi lično Ministarstvu sigurnosti"
+    }
+  ],
+  "explanation": "An adult refugee sends an authorised person to file the application. The asylum law lets the Ministry of Security issue the document on the application of the refugee, a guardian, an authorised person ('opunomoćenik') or a legal representative. The rulebook has the refugee file in person; its exceptions are the mobile station for the seriously ill (st. 2) and parents or representatives for minors and persons without legal capacity (st. 3), not an authorised person. Doubts: (1) the applicant must give a photograph, fingerprints and a signature (čl. 6 st. 2), which needs their presence at some point, but not for the filing itself; (2) the older travel documents law čl. 18 st. 1 also has applications filed in person; the asylum law is the later and special one. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "found_in": "MH-1054",
+  "found_at": "2026-12-24"
+}

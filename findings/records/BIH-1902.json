@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1902",
+  "title": "Loss of a travel certificate for foreigners reported by a foreigner without lawful residence: a certificate of the report is issued (state Zakon o strancima čl. 45 st. 4) vs issued only once the lawfulness of the residence is established (rulebook 65/16 čl. 8 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 45 st. 4",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "Organ kojem je prijavljena činjenica iz stava (3) ovog člana izdaje strancu potvrdu o prijavi gubitka, uništenja ili drugačijeg nestanka putne isprave za stranca."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 43 st. 1 tač. e",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "koji je u postupku prisilnog udaljenja iz BiH radi povratka u državu porijekla ili državu uobičajenog boravka ili treću državu koja ga prihvata."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o putnom listu za stranca",
+      "gazette": "Službeni glasnik BiH 65/16",
+      "article": "čl. 8 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/Mx0TSPJXCa4=",
+      "quote": "Nadležna organizaciona jedinica Službe, nakon što utvrdi identitet stranca, zakonitost njegovog boravka i istinitost navoda, izdat će strancu \"Potvrdu o prijavi gubitka ili uništenja ili iz drugih razloga neupotrebljivosti putne isprave\""
+    }
+  ],
+  "explanation": "A foreigner in removal proceedings, who has no lawful residence, was given a travel certificate (putni list) and reports its loss to the Service. The law has the body that receives the report issue a certificate of the report, without conditions. The rulebook has the Service issue it only after establishing, among other things, that the residence is lawful, which it cannot establish here, so no certificate follows. Doubts: (1) the headings and texts of čl. 7 and 8 mix the loss of the travel certificate with that of a foreign passport, and the condition may be meant only for the second, whose certificate replaces the passport during a lawful stay (čl. 8 st. 2); (2) 'nakon što utvrdi zakonitost' may be read as checking the status, not as a condition. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "found_in": "MH-1054",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1904",
+  "title": "Personal number of a citizen living abroad who has none and once had a residence in BiH: assigned by the authority of the last residence (state number law čl. 47 st. 1) vs of the place of entry in the register of births (rulebook 39/02 čl. 2 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o jedinstvenom matičnom broju",
+      "gazette": "Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15",
+      "article": "čl. 47 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs",
+      "quote": "dokumentaciju dalje prosljeđuje nadležnom organu u mjestu posljednjeg prebivališta lica, a ako takvog mjesta nema, nadležnom organu u mjestu u BiH sa kojim lice može uspostaviti efektivnu vezu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o obrascima, načinu određivanja, izdavanja, poništavanja i zamjene jedinstvenog matičnog broja, evidencijama i načinu upisivanja jedinstvenog matičnog broja u matične knjige",
+      "gazette": "Službeni glasnik BiH 39/02, 2/09",
+      "article": "čl. 2 st. 5",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Jedinstveni%20mati%C4%8Dni%20broj/1/pravinik_o_obrascima_nacinu_odredjivanja_izdavanja_ponistavanja_zamjene_jmb_evidencijama_nacinu_upisivanja_u_maticne_knjige_39-02_h.pdf",
+      "quote": "Državljaninu BiH koji nema prebivalište na području BiH, a nije mu određen JMB po dosadašnjim propisima, JMB će odrediti nadležni organ po mjestu upisa u matičnu knjigu rođenih u BiH."
+    }
+  ],
+  "explanation": "A citizen born and registered in Tuzla last lived in Sarajevo, emigrated and never had a personal number. The law sends the application to the authority of the last residence (Sarajevo), and if there was none, of the place with an effective link; the rulebook gives it to the authority of the place of entry in the register of births (Tuzla). Each number is assigned by one authority. čl. 5 st. 5 of the rulebook repeats the rule. Doubts: (1) čl. 47 is a transitional provision that asked for applications within six months, and may be held not to govern later ones; the law then names the authority only by residence (čl. 3 st. 2) and has no rule for this person; (2) for a person who never lived in BiH the place of birth registration may be the effective link. The rulebook of 39/02 with 2/09 was read in IDDEEA's copies, which were not compared with the gazette's pages; the amendment is applied in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "found_in": "MH-1054",
+  "found_at": "2026-12-24"
+}

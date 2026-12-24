@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1905",
+  "title": "Personal number of a child born abroad whose parents never had a residence in BiH: assigned by the authority of a place with which a parent can establish an effective link (state number law čl. 10 st. 1) vs of the parents' place of birth (rulebook 39/02 čl. 2 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o jedinstvenom matičnom broju",
+      "gazette": "Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15",
+      "article": "čl. 10 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs",
+      "quote": "Ako ni jedan od roditelja nije nikada imao prebivalište u BiH, lice upisuje nadležni organ u mjestu u BiH sa kojim jedan ili oba roditelja mogu uspostaviti efektivnu vezu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o obrascima, načinu određivanja, izdavanja, poništavanja i zamjene jedinstvenog matičnog broja, evidencijama i načinu upisivanja jedinstvenog matičnog broja u matične knjige",
+      "gazette": "Službeni glasnik BiH 39/02, 2/09",
+      "article": "čl. 2 st. 3",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Jedinstveni%20mati%C4%8Dni%20broj/1/pravinik_o_obrascima_nacinu_odredjivanja_izdavanja_ponistavanja_zamjene_jmb_evidencijama_nacinu_upisivanja_u_maticne_knjige_39-02_h.pdf",
+      "quote": "a ukoliko isto nije poznato, nadležni organ po mjestu rođenja roditelja, nakon upisa djeteta u matičnu knjigu rođenih."
+    }
+  ],
+  "explanation": "Both parents are citizens who never lived in BiH; one was born in Bihać, and the family's only link is a house and relatives in Mostar. The law lets them establish the link with Mostar, the rulebook sends the application to the parents' place of birth. For parents born abroad the rulebook names no authority at all. Doubts: (1) 'nije poznato' (the residence is not known) is not the same as never having had one, and the rulebook may leave this case to the law; (2) the place of birth can often serve as the effective link. The rulebook of 39/02 with 2/09 was read in IDDEEA's copies, which were not compared with the gazette's pages; the amendment is applied in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "found_in": "MH-1054",
+  "found_at": "2026-12-24"
+}

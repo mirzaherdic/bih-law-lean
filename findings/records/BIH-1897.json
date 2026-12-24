@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1897",
+  "title": "New travel document for a refugee after a seizure: a right of every refugee (state Zakon o azilu čl. 78 st. 2), a ban being a protective measure of at most two years (travel documents law čl. 25a st. 2) vs any seizure bans a new document (rulebook 65/16 čl. 13 st. 7)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o azilu",
+      "gazette": "Službeni glasnik BiH 11/16, 16/16",
+      "article": "čl. 78 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=",
+      "quote": "izbjeglica ima pravo na spajanje s porodicom u skladu s članom 13. ovog zakona i pravo na putnu ispravu u skladu s članom 75. ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o putnim ispravama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13",
+      "article": "čl. 25a st. 2",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf",
+      "quote": "može se izreći zaštitna mjera oduzimanja putne isprave, odnosno zaštitna mjera zabrane izdavanja putne isprave do dvije godine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o putnoj ispravi za izbjeglice",
+      "gazette": "Službeni glasnik BiH 65/16",
+      "article": "čl. 12 st. 1 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=",
+      "quote": "ako drugom licu dozvoli korištenje svoje putne isprave;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o putnoj ispravi za izbjeglice",
+      "gazette": "Službeni glasnik BiH 65/16",
+      "article": "čl. 13 st. 7",
+      "url": "https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=",
+      "quote": "Oduzimanje putne isprave predstavlja zabranu za izdavanje nove putne isprave istoj osobi."
+    }
+  ],
+  "explanation": "A refugee's travel document was seized because they let another person use it; years later the refugee, whose status continues, applies for a new one. The asylum law gives them the right, an earlier seizure is not among the grounds of refusal of čl. 7 of the rulebook, and the travel documents law knows a ban on issue only as a protective measure of up to two years. The rulebook makes every seizure a ban without an end. The rulebook for stateless persons, of the same day, ends the same ban when the reasons for the seizure end (čl. 13 st. 8). BIH-1878 is the same clash for citizens under another act. Doubts: (1) the asylum law čl. 75 says the Ministry 'može izdati' the document, which may leave it a discretion, although čl. 78 st. 2 calls it a right; (2) the ban may be read as lasting only while the reasons last, as st. 10 provides for a temporary seizure. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "found_in": "MH-1054",
+  "found_at": "2026-12-24"
+}

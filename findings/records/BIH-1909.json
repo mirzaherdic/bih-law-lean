@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1909",
+  "title": "Later entry of the birth of a citizen by descent born abroad: in the register of the parents' last common residence (FBiH Zakon o matičnim knjigama čl. 54 st. 1 tač. 1) vs decided and entered by the authority of the applicant's own residence (state instruction 30/16 čl. 3 st. 1, 4 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 54 st. 1 tač. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "rođenje djeteta u matičnu knjigu rođenih koja se vodi za naseljeno mjesto u kojem je posljednje zajedničko prebivalište roditelja djeteta u Federaciji"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o naknadnom upisu činjenice rođenja i činjenice državljanstva u matične knjige lica koja su državljanstvo Bosne i Hercegovine stekla po propisima Republike Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 30/16",
+      "article": "čl. 3 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/0JcAJwxgDbc=",
+      "quote": "Zahtjev za naknadni upis podnosi se nadležnom organu jedinice lokalne samouprave entiteta i Brčko distrikta BiH (u daljem tekstu: nadležni organ) prema prebivalištu, odnosno boravištu podnosioca zahtjeva."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o naknadnom upisu činjenice rođenja i činjenice državljanstva u matične knjige lica koja su državljanstvo Bosne i Hercegovine stekla po propisima Republike Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 30/16",
+      "article": "čl. 4 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/0JcAJwxgDbc=",
+      "quote": "O zahtjevima za naknadni upis odlučuje nadležni organ iz člana 3. i u skladu sa rješenjem kojim je odobren naknadni upis isti vrši u matičnu knjigu."
+    }
+  ],
+  "explanation": "A person born in Germany in 1994 to citizens whose last common residence was Zenica now lives in Sarajevo and is in no register in BiH. The Federation's law enters a birth abroad in the register of the parents' last common residence (Zenica); the state instruction has the authority of the applicant's residence (Sarajevo) decide and make the entry. A birth is entered in one register. A similar clash arises with čl. 20 st. 3 of the law (birth abroad of a person in the old books of citizens: the municipality of that book). Doubts: (1) the instruction covers only citizenship acquired under the Republic's law and may be special for these persons; (2) the FBiH rulebook on entering citizenship (čl. 56) itself sends the entry of their citizenship to the instruction; (3) registers are the entities' matter, and whether the state minister may name the register of birth rests on the state citizenship law, which is not in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "found_in": "MH-1054",
+  "found_at": "2026-12-24"
+}

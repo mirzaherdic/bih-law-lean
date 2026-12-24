@@ -109,7 +109,7 @@ Acts (all `state/`): the rulebooks and instructions on the JMB (39/02 with 2/09,
 
 - **Text.** The three rulebooks of 39/02 come only from IDDEEA's Croatian copies; 2/09 amends two of them, the one on supervision keeps the
   ministry's old name. The diplomatic passports text has 28/18 and 36/20 applied; its lists of officials are `Lista A` and `Lista B`.
-- **Leads, not findings.** Stateless persons, čl. 7 st. 1 tač. c: refusal while proceedings run 'osim ako nema saglasnosti' (except if there is
+- **Leads, not findings** (searched by MH-1054, results in `documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md`). Stateless persons, čl. 7 st. 1 tač. c: refusal while proceedings run 'osim ako nema saglasnosti' (except if there is
   *no* consent), the reverse of the Zakon o strancima čl. 44 st. 1 tač. a ('osim ako postoji saglasnost'). Refugees and stateless persons, čl. 5 st. 4
   tač. d: one parent with custody applies alone 'osim u slučaju da … *nije* uvjetovano saglasnošću oba roditelja', again the reverse of what is meant.
 - Stateless persons, čl. 7 st. 1 tač. f refuses a request filed 'three months before' the stay expires; the refugees' rulebook (čl. 5 st. 1)

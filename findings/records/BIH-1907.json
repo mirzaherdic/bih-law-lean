@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1907",
+  "title": "Lost official passport declared invalid: by a decision of the competent authority (state travel documents law čl. 19a st. 2) vs by the person it was issued to (rulebook 79/21 čl. 11 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o putnim ispravama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13",
+      "article": "čl. 19a st. 2",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf",
+      "quote": "Nadležni organ će rješenjem proglasiti putnu ispravu nevažećom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o izdavanju službenih pasoša i viza",
+      "gazette": "Službeni glasnik BiH 79/21",
+      "article": "čl. 11 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/ohz4nh78h77B4y6YSzgztz5k76kjn45hYQ=",
+      "quote": "Oglašavanje nevažećim vrši osoba na koju je pasoš izdat."
+    }
+  ],
+  "explanation": "An official loses an official passport at home and reports it. The law has the competent authority declare the document invalid by a decision, published in the official gazette (st. 4). The rulebook has the declaration made by the holder, and a new passport follows only after it. Doubts: (1) 'oglašavanje' in the rulebook may mean only placing the notice in the gazette, at the holder's expense, while the authority's decision remains necessary; then both can be followed; (2) čl. 13 of the rulebook has the ministry declare passports invalid in another case, which supports the first reading of the law. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "found_in": "MH-1054",
+  "found_at": "2026-12-24"
+}

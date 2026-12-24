@@ -1,0 +1,112 @@
+{
+  "act_dir": "state/pravilnik-o-putnoj-ispravi-za-lice-bez-drzavljanstva",
+  "act": "Pravilnik o putnoj ispravi za lice bez državljanstva",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 65/16",
+  "version": "65/16, no amendment found",
+  "id": "bih-ppbd-10",
+  "module": "BihPpbd10",
+  "title": "State Pravilnik o putnoj ispravi za lice bez državljanstva čl. 10: who collects the travel document, by the applicant's age",
+  "situation": {
+    "name": "CollectionCase",
+    "doc": "A stateless person's travel document ready for collection at the Service for Foreigners' Affairs, by the completed years of age of the person it was issued to."
+  },
+  "measures": [
+    {
+      "field": "age",
+      "name": "navršene godine života",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 10 st. 2",
+        "quote": "Za maloljetne osobe do navršenih 14 godina starosti putnu ispravu preuzima jedan od roditelja, staratelj ili drugi zakonski zastupnik."
+      }
+    }
+  ],
+  "features": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Collector",
+    "doc": "who collects the travel document",
+    "values": [
+      {
+        "ctor": "applicant",
+        "label": "preuzima lično"
+      },
+      {
+        "ctor": "parent",
+        "label": "preuzima jedan od roditelja"
+      },
+      {
+        "ctor": "accompanied",
+        "label": "mora biti u pratnji jednog od roditelja"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every applicant who collects at the authority",
+    "evidence": {
+      "article": "čl. 10 st. 1",
+      "quote": "Putnu ispravu podnosilac zahtjeva preuzima lično u Službi."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 10 st. 1",
+      "norm": "state/pravilnik-o-putnoj-ispravi-za-lice-bez-drzavljanstva#cl-10-1",
+      "given": [],
+      "when": [],
+      "out": "applicant",
+      "evidence": "Putnu ispravu podnosilac zahtjeva preuzima lično u Službi."
+    },
+    {
+      "cite": "čl. 10 st. 2",
+      "norm": "state/pravilnik-o-putnoj-ispravi-za-lice-bez-drzavljanstva#cl-10-2",
+      "given": [],
+      "when": [
+        [
+          "le",
+          "age",
+          14
+        ]
+      ],
+      "out": "parent",
+      "evidence": "Za maloljetne osobe do navršenih 14 godina starosti putnu ispravu preuzima jedan od roditelja, staratelj ili drugi zakonski zastupnik."
+    },
+    {
+      "cite": "čl. 10 st. 3",
+      "norm": "state/pravilnik-o-putnoj-ispravi-za-lice-bez-drzavljanstva#cl-10-3",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "age",
+          14
+        ],
+        [
+          "le",
+          "age",
+          18
+        ]
+      ],
+      "out": "accompanied",
+      "evidence": "Maloljetna osoba sa navršenih 14 godina do navršenih 18 godina starosti, prilikom preuzimanja putne isprave mora biti u pratnji jednog od roditelja, staratelja ili drugog zakonskog zastupnika."
+    }
+  ],
+  "readings": [
+    "Ages are completed years. 'Do navršenih 14 godina' ends when the fourteenth year is completed, and the next paragraph starts there ('sa navršenih 14'); written with the endpoint of the word 'do', the two paragraphs meet at 14, an artefact of the endpoint and not claimed as a defect.",
+    "The first paragraph is the general rule; the two age groups are narrower, so their collisions with it are settled by lex specialis.",
+    "Collection by the applicant alone, by a parent, and by the applicant accompanied by a parent are taken as three different ways that exclude each other."
+  ],
+  "outside": [
+    {
+      "article": "čl. 10 st. 4",
+      "quote": "Izuzetno, putna isprava može biti preuzeta putem punomoćnika, u slučaju kada je zahtjev za izdavanje putne isprave Služba zaprimila putem mobilne radne stanice.",
+      "status": "unsupported",
+      "why": "a permission for an exceptional case, compared by reading with the Zakon o putnim ispravama čl. 18 st. 7, which is another act"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1900",
+  "title": "Collecting a refugee's travel document by post: allowed (state travel documents law čl. 18 st. 7) vs in person or by proxy at the Ministry (rulebook 65/16 čl. 10 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o putnim ispravama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13",
+      "article": "čl. 18 st. 7",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf",
+      "quote": "Putna isprava može se preuzeti lično, posredstvom opunomoćenika i poštom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o putnoj ispravi za izbjeglice",
+      "gazette": "Službeni glasnik BiH 65/16",
+      "article": "čl. 10 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=",
+      "quote": "Putnu ispravu podnosilac zahtjeva preuzima lično ili putem punomoćnika u Ministarstvu."
+    }
+  ],
+  "explanation": "A refugee living far from Sarajevo asks for the document by post. The law offers collection by post for every travel document; the rulebook has it collected at the Ministry, in person or by proxy. The application form for the same document (64/16 čl. 3 st. 3 tač. l) lists collection 'putem pošte', as the law does. Doubts: (1) čl. 10 may be read as naming the usual ways, not all of them; (2) the law leaves the manner to an instruction of the Ministry of Civil Affairs, which issued this rulebook. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "found_in": "MH-1054",
+  "found_at": "2026-12-24"
+}
