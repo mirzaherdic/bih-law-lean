@@ -88,13 +88,13 @@ def src (article : String) : Source :=
 potrebnoj radi ostvarenja zakonitog cilja." -/
 def necessary : OpenTerm Encounter :=
   { term := "prijeko potrebno", source := src "čl. 27 st. 1"
-    decidedBy := "the police officer; the police commissioner on review (čl. 32 st. 5); the courts"
+    decidedBy := "the police officer; the police commissioner on review (čl. 32 st. 4); the courts"
     why := "the law gives no criteria for when force is necessary" }
 
 /-- Čl. 8 st. 1: "Primjena policijskih ovlasti mora biti prikladna i razmjerna potrebi radi koje se poduzima." -/
 def proportionate : OpenTerm Encounter :=
   { term := "prikladna i razmjerna", source := src "čl. 8 st. 1"
-    decidedBy := "the police officer; the police commissioner on review (čl. 32 st. 5); the courts"
+    decidedBy := "the police officer; the police commissioner on review (čl. 32 st. 4); the courts"
     why := "the law gives no measure of proportionality" }
 
 /-- The limits that other articles put on every use of force or of a firearm. -/
