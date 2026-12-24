@@ -1,0 +1,50 @@
+{
+  "id": "BIH-1989",
+  "title": "'Namjenski prihodi' defined twice in the FBiH budget law: revenue whose use is set by special regulations (čl. 2 tač. 40) vs that revenue and also donations, proceeds of selling Federation property and earmarked receipts from borrowing (čl. 47 st. 1)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 2 tač. 40",
+      "url": "https://fbihvlada.gov.ba/bs/17-zakon-o-izmjenama-i-dopunama-zakona-o-budzetima-u-federaciji-bosne-i-hercegovine",
+      "quote": "namjenski prihodi su prihodi čije je korištenje i namjena utvrđena posebnim propisima;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 47 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Namjenski prihodi su javni prihodi koji su utvrđeni u skladu s posebnim zakonima i čije je korištenje i namjena utvrđeno tim zakonima, kao i donacije, prihodi od prodaje ili zamjene imovine u vlasništvu Federacije i namjenski primici od zaduživanja, emisije vrijednosnih papira i prodaje dionica i učešća."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 60 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Sredstva tekuće rezerve iz stava 1. ovog člana mogu iznositi najviše do 3% planiranih prihoda bez namjenskih prihoda, vlastitih prihoda i bez primitaka."
+    }
+  ],
+  "defect": {
+    "term": "namjenski prihodi",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "A donation given for a purpose that only the donor's contract sets is within the words 'kao i donacije' of čl. 47 st. 1, and no special regulation sets its use and purpose, as čl. 2 tač. 40 requires; no meaning of the term agrees with both definitions on it",
+    "reading": "Each is read as a full definition of the term for the whole law ('su'). Read with čl. 47 st. 1 as an extension of čl. 2 tač. 40, or as a definition for the chapter on execution only, the term has one meaning in each place and there is no defect."
+  },
+  "explanation": "Found in MH-1082. A donation whose purpose is set only by the donor's contract, or money from selling a building of the Federation whose use no regulation fixes, is earmarked revenue under čl. 47 st. 1 and not under čl. 2 tač. 40. The term decides the base of the reserve (čl. 26 st. 4, 60 st. 2), what is carried over to the next year (čl. 48) and how it is spent (čl. 49). Čl. 2 tač. 15 also calls a donation 'namjenski prihod'. Doubts: (1) čl. 47 st. 1 may be a wider rule for its own chapter that prevails over the general definition; (2) čl. 2 tač. 12 counts inflows from non-financial property and borrowing as receipts ('primici'), which čl. 60 st. 2 leaves out anyway, so for the reserve only donations matter.",
+  "found_in": "MH-1082",
+  "found_at": "2026-12-24"
+}

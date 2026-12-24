@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **991** · Rejected: **390**
+Certified: **352** (cross-checked: **352**) · Candidates: **997** · Rejected: **390**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -16449,6 +16449,59 @@ A resident of Zenica dies in a hospital in Sarajevo and is buried in Serbia. The
 - **Federation of BiH**, Zakon o matičnim knjigama, čl. 28 st. 3 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
   > Činjenicu smrti lica koje je umrlo u zdravstvenoj ustanovi, kasarni, kazneno-popravnoj ustanovi, hotelu, internatu ili drugoj ustanovi ili pravnom licu ili organizaciji - dužni su prijaviti pravni subjekti u kojima je lice umrlo.
 
+### BIH-1986 · Fine for the responsible person of a federal extra-budgetary user that borrows without the prior consent: 5.000–20.000 KM (FBiH budget law čl. 103 tač. 4) vs 1.500–3.000 KM (FBiH debt law čl. 89 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Found in MH-1082. The director of a federal extra-budgetary user signs a loan contract without the written consent of the Federal Ministry of Finance. That breaches the conditions of the debt law, to which čl. 67 st. 2 of the budget law ties such borrowing, so čl. 103 tač. 4 prescribes 5.000 to 20.000 KM and the debt law čl. 89 st. 2 prescribes 1.500 to 3.000 KM. No amount lies in both ranges and neither law refers to the other's fine. The federal twin of BIH-1586. Priority is open: the debt law (45/25) is later than čl. 103 and special for borrowing; the budget law claims priority (čl. 105), and čl. 67 was given its present text by 6/26, after the debt law. Doubts: (1) čl. 103 names the responsible persons of budget users and of extra-budgetary funds, and an extra-budgetary user's only as 'drugo odgovorno lice'; (2) 'postupak zaduženja' can be read as the procedure of the Federation, cantons, cities and municipalities only.
+
+- **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 103 tač. 4 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
+  > Novčanom kaznom u iznosu od 5.000 KM do 20.000 KM bit će kažnjeno za prekršaj odgovorno lice budžetskog korisnika, odgovorno lice vanbudžetskog fonda, nosilac izvršne vlasti kantona, grada ili općine, nadležan za budžet ili drugo odgovorno lice ako: … postupak zaduženja provedu suprotno čl. od 67. do 70. ovog zakona,
+- **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 67 st. 2 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bs/3-zakon-o-izmjenama-i-dopunama-zakona-o-budzetima-u-federaciji-bosne-i-hercegovine)
+  > Vanbudžetski korisnici mogu se zadužiti pod uslovima propisanim Zakonom o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, u skladu s propisima koji uređuju njihovo poslovanje.
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 89 st. 2 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > Za prekršaj iz stava (1) ovog člana novčanom kaznom u iznosu od 1.500 KM do 3.000 KM kaznit će se i odgovorno lice vanbudžetskog korisnika, javnog preduzeća i pravnog lica iz stava (1) ovog člana.
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 89 st. 1 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > ako zaključi ugovor o kreditu, zajmu i finansijskom lizingu bez prethodne pisane saglasnosti Federalnog ministarstva finansija, ministarstva finansija kantona i gradskog odnosno općinskog vijeća iz člana 15., 16. i 17. Zakona.
+- **Federation of BiH**, Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, čl. 15 st. 1 (Službene novine Federacije BiH 45/25) [source](https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih)
+  > U skladu sa odredbama ovog Zakona bez prethodne pisane saglasnosti Federalnog ministarstva finansija ne mogu se zaduživati: … federalni vanbudžetski korisnici,
+- **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 105 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
+  > U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon.
+
+### BIH-1987 · Taking appropriated money from a court during the year: the Government may reallocate between budget users (FBiH budget law čl. 59 st. 3) vs only the legislature may decide to reduce the courts' budget (FBiH courts law čl. 71 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Found in MH-1082. The Government of FBiH, on the Ministry of Finance's proposal, moves 100.000 KM from the Supreme Court's appropriations to a ministry. Čl. 59 st. 3 allows it between any budget users and excepts no court; under čl. 71 st. 2 of the courts law only the legislature may decide a change that lowers the courts' budget. For cantonal and municipal courts the same follows through čl. 66 ('shodno'). Priority is open: the budget law (102/13, later) claims it over laws that contradict it (čl. 105) and the courts law claims it over other laws in the Federation (čl. 80 st. 2; st. 3, which only excepts the Supreme Court's special jurisdiction, was inserted by 52/14, after the budget law); the courts law is the special one for courts. Doubts: (1) 'izmjena budžeta' may mean only a revision passed by the legislature (budget law čl. 37), and a reallocation 'u okviru odobrenog budžeta' may not be one; čl. 71 st. 2 then says nothing about it, though its st. 4 to 6 regulate reallocation only inside a court's budget; (2) the courts law, special and with its own priority clause, may simply prevail.
+
+- **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 59 st. 3 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
+  > Izuzetno, u okviru odobrenog budžeta preraspodjela sredstava dozvoljena je između budžetskih korisnika o čemu odlučuje Vlada na prijedlog Ministarstva finansija.
+- **Federation of BiH**, Zakon o sudovima u Federaciji Bosne i Hercegovine, čl. 71 st. 2 (Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm)
+  > Odluku o izmjeni budžeta kojim se smanjuje iznos budžeta sudova može donijeti samo zakonodavno tijelo.
+- **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 105 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
+  > U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon.
+- **Federation of BiH**, Zakon o sudovima u Federaciji Bosne i Hercegovine, čl. 80 st. 2 (Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm)
+  > U slučaju da je ovaj Zakon u suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon.
+
+### BIH-1988 · Reallocation inside a court's budget on the court's request: the Ministry of Justice must carry it out and then only notifies the Ministry of Finance (FBiH courts law čl. 71 st. 6) vs only on a decision of the minister of finance (FBiH budget law čl. 59 st. 1, 5)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Found in MH-1082. A court asks to move 5 % of one position of its budget to another; the minister of finance has made no decision. The Ministry of Justice must grant the request and report the reallocation as carried out (courts law čl. 71 st. 6); the budget law forbids any reallocation other than on its own terms, and those require the finance minister's decision (čl. 59 st. 1, 5). The two ceilings of 10 % (per position; of the user's total) can be met together and are not the conflict. Priority is open: the budget law (102/13, later) claims it over laws that contradict it (čl. 105) and the courts law claims it over other laws in the Federation (čl. 80 st. 2; st. 3, which only excepts the Supreme Court's special jurisdiction, was inserted by 52/14, after the budget law); the courts law is the special one for courts. Doubts: (1) the Ministry of Justice might meet both by first obtaining the finance minister's decision, but the courts law makes the grant a duty and informs the finance ministry only of the request and afterwards; (2) čl. 59 st. 5 lets the yearly budget execution law set other terms; none of the Federation is in the corpus.
+
+- **Federation of BiH**, Zakon o sudovima u Federaciji Bosne i Hercegovine, čl. 71 st. 6 (Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm)
+  > Ministarstvo pravde dužno je udovoljiti zahtjevu suda iz stava 4. ovog člana, te o izvršenoj preraspodjeli obavijestiti nadležno ministarstvo finansija i Visoko sudsko i tužilačko vijeće.
+- **Federation of BiH**, Zakon o sudovima u Federaciji Bosne i Hercegovine, čl. 71 st. 4 (Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm)
+  > U toku budžetske godine sud može zahtijevati preraspodjelu novčanih sredstava u okviru različitih pozicija usvojenog budžeta, s tim da nijedna pozicija ne može biti smanjena za više od 10 % od odobrenog iznosa za tu poziciju.
+- **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 59 st. 1 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
+  > Preraspodjela sredstava na budžetskim stavkama na zahtjev budžetskog korisnika može se izvršiti najviše do 10% ukupno odobrenih rashoda i izdataka za tog budžetskog korisnika na osnovu rješenja ministra finansija.
+- **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 59 st. 5 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
+  > Budžetska sredstva ne mogu se preraspodijeliti, osim pod uvjetima i na način kako je utvrđeno ovim zakonom i zakonom o izvršavanju budžeta.
+- **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 105 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
+  > U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon.
+- **Federation of BiH**, Zakon o sudovima u Federaciji Bosne i Hercegovine, čl. 80 st. 2 (Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm)
+  > U slučaju da je ovaj Zakon u suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -22663,6 +22716,55 @@ The printer of the registers must print sheets on one side only, yet both pages 
   > Listovi izvornika matičnih knjiga se štampaju jednostrano, osim posebne matične knjige državljana kod Obrazac broj 2 i Obrazac broj 2A koji se štampaju jednostrano.
 - **Federation of BiH**, Pravilnik o obrascima matičnih knjiga i drugim aktima iz matičnih knjiga, čl. 6 st. 3 (Službene novine Federacije BiH 86/12, 25/13, 36/13, 45/13, 66/13, 8/15) [source](https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20maticnih%20knjiga%20dr_aktima%20iz%20maticnih%20knjiga.doc)
   > Jedna stranica lista matične knjige rođenih, matične knjige vjenčanih, matične knjige umrlih i posebne matične knjige državljana kod Obrasca broj 2B, predstavlja rubrike u koje se upisuju podaci u okviru osnovnog upisa, a druga stranica predstavlja samo rubriku za "Naknadni upisi i zabilješke".
+
+### BIH-1985 · Budget revision in FBiH: the Government must propose it 15 days before the temporary suspension of expenditure ends (FBiH budget law čl. 37 st. 2), but a suspension may last any time up to 45 days, so also 15 days or less (čl. 36 st. 1)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Found in MH-1082. The duty arises when, while the suspension runs, the budget cannot be balanced (čl. 37 st. 1). Its time limit is counted back from the end of the suspension, and čl. 36 st. 1 sets only a maximum length. In a suspension of ten days the limit is five days before the suspension began. The same happens in a suspension of 45 days when the imbalance shows only in its last 15 days. The Zapadnohercegovački kanton twin is BIH-1581, whose text has 'najkasnije'. Doubts: (1) 'u roku 15 dana prije isteka' has no 'najkasnije' and can be read as 'within the last 15 days before the end'; then the duty can be met; (2) the Government chooses the length and can avoid the situation; (3) čl. 37 st. 4 lets it extend the suspension, but only during the revision procedure.
+
+- Duty: Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 37 st. 2
+- Situation in its scope: the Government suspends expenditure for ten days and during those days it turns out that the budget cannot be balanced
+- Why it cannot be met: read as a last day, the proposal is due 15 days before the suspension ends, which is five days before a suspension of ten days began; no proposal made after the duty arose can meet it
+
+- **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 37 st. 2 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
+  > Vlada mora u roku 15 dana prije isteka roka za privremeno obustavu izvršavanja budžeta predložiti Parlamentu izmjene i dopune budžeta.
+- **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 37 st. 1 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
+  > Ako se za vrijeme provođenja mjera privremene obustave izvršavanja budžeta budžet ne može uravnotežiti, vrše se izmjene i dopune budžeta.
+- **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 36 st. 1 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
+  > donijeti odluku o obustavljanju izvršavanja pojedinih rashoda i/ili izdataka u trajanju do 45 dana.
+
+### BIH-1989 · 'Namjenski prihodi' defined twice in the FBiH budget law: revenue whose use is set by special regulations (čl. 2 tač. 40) vs that revenue and also donations, proceeds of selling Federation property and earmarked receipts from borrowing (čl. 47 st. 1)
+
+Severity: low · Kind: definition defect · Scope: intra act
+
+Found in MH-1082. A donation whose purpose is set only by the donor's contract, or money from selling a building of the Federation whose use no regulation fixes, is earmarked revenue under čl. 47 st. 1 and not under čl. 2 tač. 40. The term decides the base of the reserve (čl. 26 st. 4, 60 st. 2), what is carried over to the next year (čl. 48) and how it is spent (čl. 49). Čl. 2 tač. 15 also calls a donation 'namjenski prihod'. Doubts: (1) čl. 47 st. 1 may be a wider rule for its own chapter that prevails over the general definition; (2) čl. 2 tač. 12 counts inflows from non-financial property and borrowing as receipts ('primici'), which čl. 60 st. 2 leaves out anyway, so for the reserve only donations matter.
+
+- Term: namjenski prihodi
+- defined in: Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 2 tač. 40; Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 47 st. 1
+- Failure: unsatisfiable
+- Why: A donation given for a purpose that only the donor's contract sets is within the words 'kao i donacije' of čl. 47 st. 1, and no special regulation sets its use and purpose, as čl. 2 tač. 40 requires; no meaning of the term agrees with both definitions on it
+- Reading it rests on: Each is read as a full definition of the term for the whole law ('su'). Read with čl. 47 st. 1 as an extension of čl. 2 tač. 40, or as a definition for the chapter on execution only, the term has one meaning in each place and there is no defect.
+
+- **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 2 tač. 40 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bs/17-zakon-o-izmjenama-i-dopunama-zakona-o-budzetima-u-federaciji-bosne-i-hercegovine)
+  > namjenski prihodi su prihodi čije je korištenje i namjena utvrđena posebnim propisima;
+- **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 47 st. 1 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
+  > Namjenski prihodi su javni prihodi koji su utvrđeni u skladu s posebnim zakonima i čije je korištenje i namjena utvrđeno tim zakonima, kao i donacije, prihodi od prodaje ili zamjene imovine u vlasništvu Federacije i namjenski primici od zaduživanja, emisije vrijednosnih papira i prodaje dionica i učešća.
+- **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 60 st. 2 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
+  > Sredstva tekuće rezerve iz stava 1. ovog člana mogu iznositi najviše do 3% planiranih prihoda bez namjenskih prihoda, vlastitih prihoda i bez primitaka.
+
+### BIH-1990 · Government's opinion on a draft law required only 'ako Vlada nije predlagač zakona' (FBiH budget law čl. 42 st. 1), in a rule that covers only acts the Government itself passes or proposes
+
+Severity: low · Kind: dead rule · Scope: intra act
+
+Found in MH-1082. The first half of the sentence names its subject: proposals of laws, decrees, regulations and other acts 'koje Vlada donosi ili predlaže na donošenje Parlamentu'. A law is never passed by the Government, so a proposal of a law is within the rule only when the Government proposes it. The second half asks for the Government's opinion when it is not the proposer of the law. No proposal meets both, and draft laws of members of Parliament, for which the words were plainly meant, are left without the duty. Doubts: (1) the clause 'koje Vlada donosi ili predlaže' may belong only to 'drugih akata', and then every draft law is within the rule and the condition is live; (2) the text may be applied by its evident purpose.
+
+- Condition no situation meets: ako Vlada nije predlagač zakona
+- in: Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 42 st. 1
+- Why: the rule covers a proposal of a law only if the Government proposes it to Parliament ('koje Vlada donosi ili predlaže na donošenje Parlamentu'; a law is passed by Parliament, not by the Government), and the condition requires that the Government is not its proposer
+
+- **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 42 st. 1 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
+  > Prijedlozi zakona, uredbi, propisa i drugih akata koje Vlada donosi ili predlaže na donošenje Parlamentu moraju sadržavati procjenu finansijskih efekata na budžet, kao i mišljenje Vlade, ako Vlada nije predlagač zakona.
 
 ## Rejected candidates
 

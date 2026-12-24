@@ -1,0 +1,45 @@
+{
+  "id": "BIH-1985",
+  "title": "Budget revision in FBiH: the Government must propose it 15 days before the temporary suspension of expenditure ends (FBiH budget law čl. 37 st. 2), but a suspension may last any time up to 45 days, so also 15 days or less (čl. 36 st. 1)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 37 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Vlada mora u roku 15 dana prije isteka roka za privremeno obustavu izvršavanja budžeta predložiti Parlamentu izmjene i dopune budžeta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 37 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Ako se za vrijeme provođenja mjera privremene obustave izvršavanja budžeta budžet ne može uravnotežiti, vrše se izmjene i dopune budžeta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 36 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "donijeti odluku o obustavljanju izvršavanja pojedinih rashoda i/ili izdataka u trajanju do 45 dana."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the Government suspends expenditure for ten days and during those days it turns out that the budget cannot be balanced",
+    "why_impossible": "read as a last day, the proposal is due 15 days before the suspension ends, which is five days before a suspension of ten days began; no proposal made after the duty arose can meet it"
+  },
+  "explanation": "Found in MH-1082. The duty arises when, while the suspension runs, the budget cannot be balanced (čl. 37 st. 1). Its time limit is counted back from the end of the suspension, and čl. 36 st. 1 sets only a maximum length. In a suspension of ten days the limit is five days before the suspension began. The same happens in a suspension of 45 days when the imbalance shows only in its last 15 days. The Zapadnohercegovački kanton twin is BIH-1581, whose text has 'najkasnije'. Doubts: (1) 'u roku 15 dana prije isteka' has no 'najkasnije' and can be read as 'within the last 15 days before the end'; then the duty can be met; (2) the Government chooses the length and can avoid the situation; (3) čl. 37 st. 4 lets it extend the suspension, but only during the revision procedure.",
+  "found_in": "MH-1082",
+  "found_at": "2026-12-24"
+}

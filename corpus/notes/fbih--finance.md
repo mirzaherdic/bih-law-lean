@@ -293,3 +293,4 @@ Acts: `fbih/zakon-o-budzetima-u-federaciji-bosne-i-hercegovine`
   financing to the Government (7/25). čl. 53 st. 3 and 4, čl. 57 st. 1, čl. 58 st. 4 and čl. 103 item 3 speak of the operative budget, čl. 2 item 38 defines only the operative plan.
   čl. 60 st. 1 lets the Government use the reserve whenever it so decides (6/26), beside the closed purposes before it. čl. 67 st. 2 and čl. 68
   (6/26) refer to the debt law 45/25 (MH-1081, its own section above); so does čl. 43 st. 3.
+- **Searched (MH-1082).** BIH-1985 to BIH-1990; every lead above has its result in `documentation/leads/mh-1082-fbih-budget.md`.

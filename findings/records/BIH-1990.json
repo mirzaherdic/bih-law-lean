@@ -1,0 +1,27 @@
+{
+  "id": "BIH-1990",
+  "title": "Government's opinion on a draft law required only 'ako Vlada nije predlagač zakona' (FBiH budget law čl. 42 st. 1), in a rule that covers only acts the Government itself passes or proposes",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 42 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Prijedlozi zakona, uredbi, propisa i drugih akata koje Vlada donosi ili predlaže na donošenje Parlamentu moraju sadržavati procjenu finansijskih efekata na budžet, kao i mišljenje Vlade, ako Vlada nije predlagač zakona."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "ako Vlada nije predlagač zakona",
+    "why_unsatisfiable": "the rule covers a proposal of a law only if the Government proposes it to Parliament ('koje Vlada donosi ili predlaže na donošenje Parlamentu'; a law is passed by Parliament, not by the Government), and the condition requires that the Government is not its proposer"
+  },
+  "explanation": "Found in MH-1082. The first half of the sentence names its subject: proposals of laws, decrees, regulations and other acts 'koje Vlada donosi ili predlaže na donošenje Parlamentu'. A law is never passed by the Government, so a proposal of a law is within the rule only when the Government proposes it. The second half asks for the Government's opinion when it is not the proposer of the law. No proposal meets both, and draft laws of members of Parliament, for which the words were plainly meant, are left without the duty. Doubts: (1) the clause 'koje Vlada donosi ili predlaže' may belong only to 'drugih akata', and then every draft law is within the rule and the condition is live; (2) the text may be applied by its evident purpose.",
+  "found_in": "MH-1082",
+  "found_at": "2026-12-24"
+}

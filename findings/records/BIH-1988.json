@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1988",
+  "title": "Reallocation inside a court's budget on the court's request: the Ministry of Justice must carry it out and then only notifies the Ministry of Finance (FBiH courts law čl. 71 st. 6) vs only on a decision of the minister of finance (FBiH budget law čl. 59 st. 1, 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "article": "čl. 71 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "quote": "Ministarstvo pravde dužno je udovoljiti zahtjevu suda iz stava 4. ovog člana, te o izvršenoj preraspodjeli obavijestiti nadležno ministarstvo finansija i Visoko sudsko i tužilačko vijeće."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "article": "čl. 71 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "quote": "U toku budžetske godine sud može zahtijevati preraspodjelu novčanih sredstava u okviru različitih pozicija usvojenog budžeta, s tim da nijedna pozicija ne može biti smanjena za više od 10 % od odobrenog iznosa za tu poziciju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 59 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Preraspodjela sredstava na budžetskim stavkama na zahtjev budžetskog korisnika može se izvršiti najviše do 10% ukupno odobrenih rashoda i izdataka za tog budžetskog korisnika na osnovu rješenja ministra finansija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 59 st. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Budžetska sredstva ne mogu se preraspodijeliti, osim pod uvjetima i na način kako je utvrđeno ovim zakonom i zakonom o izvršavanju budžeta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 105",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "article": "čl. 80 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "quote": "U slučaju da je ovaj Zakon u suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon."
+    }
+  ],
+  "explanation": "Found in MH-1082. A court asks to move 5 % of one position of its budget to another; the minister of finance has made no decision. The Ministry of Justice must grant the request and report the reallocation as carried out (courts law čl. 71 st. 6); the budget law forbids any reallocation other than on its own terms, and those require the finance minister's decision (čl. 59 st. 1, 5). The two ceilings of 10 % (per position; of the user's total) can be met together and are not the conflict. Priority is open: the budget law (102/13, later) claims it over laws that contradict it (čl. 105) and the courts law claims it over other laws in the Federation (čl. 80 st. 2; st. 3, which only excepts the Supreme Court's special jurisdiction, was inserted by 52/14, after the budget law); the courts law is the special one for courts. Doubts: (1) the Ministry of Justice might meet both by first obtaining the finance minister's decision, but the courts law makes the grant a duty and informs the finance ministry only of the request and afterwards; (2) čl. 59 st. 5 lets the yearly budget execution law set other terms; none of the Federation is in the corpus.",
+  "found_in": "MH-1082",
+  "found_at": "2026-12-24"
+}

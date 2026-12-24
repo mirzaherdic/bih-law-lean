@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1082 · FBiH budget law (102/13 … 6/26) searched within itself and against the debt law and the acts that set budget rules; 6 candidates (BIH-1985 to 1990)
 - 2026-12-24 · MH-1072 · Searched the six FBiH register bylaws (registrars' exam, training, technical protection, forms, birth and death reports, prices) within themselves and against the law on registers, the other register bylaws and the procedure, service, residence and number laws: 9 candidates (BIH-1976 to 1984); schedule fbih-popr-4; not compared with the data protection law, which is not in the corpus (MH-1424)
 - 2026-12-24 · MH-1074 · Županija Posavska municipal attorneys' pay against the FBiH pay law: BIH-1549 (coefficient fixed by the cantonal law against the council's power, 45/10 čl. 60 st. 1) proved as a permission conflict; BIH-1548 (whose budget) rejected, because a transfer between the two budgets honours both
 - 2026-12-24 · MH-1076 · Županija Posavska attorney's office law: BIH-1550 rejected (settled by lex posterior, the pay law names the attorneys), BIH-1551 rejected (čl. 9 lists the offices the councils found, no collision), both with theorems; no cross-check issue, as nothing was proven
