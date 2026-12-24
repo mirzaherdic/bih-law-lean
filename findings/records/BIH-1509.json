@@ -43,7 +43,19 @@
       "quote": "Ovim zakonom uređuje se vršenje inspekcijskog nadzora iz nadležnosti federalnih organa uprave, inspekcijski poslovi federalnih inspekcija i njihov djelokrug, jedinstveni postupak inspekcijskog nadzora u Federaciji BiH"
     }
   ],
-  "explanation": "Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the inspector. Within the cantonal law čl. 117a is special to čl. 105. The federal law has no such exception (its articles were searched for one). Witness: an inspector suspects a café of not issuing receipts, orders a coffee, pays, and shows the card afterwards. The cantonal law permits it and itself calls it an inspection (st. 3); the federal law required the card first. Doubt: a sectoral federal law may allow test purchases; none was searched. Main doubt, scope: the federal law regulates 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' (čl. 1) and its part VII speaks of 'inspektor' without a level, but čl. 2 tač. 1 defines 'inspekcijski organ' as the federal one, and čl. 178 st. 3 ended only the federal laws' rules on this procedure. If part VII binds only federal inspectors, there is no clash. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 of the cantonal law gives it precedence only over other cantonal rules. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.",
+  "explanation": "Found in MH-1036; formalized and proved in MH-1063 (BihLaw.Findings.Bih1509.conflict); awaits the cross-check. Addressee: the inspector. Within the cantonal law čl. 117a is special to čl. 105. Witness: a cantonal inspector checking compliance with a federal law suspects a café of not issuing receipts, orders a coffee, pays, and shows the card afterwards. The cantonal law allows it and itself calls it an inspection (heading, st. 3); the federal law requires the card before the inspection begins and has no such exception (čl. 60 to 111 were read for one). The theorem holds if the suspicion is 'osnovana' (open term). Doubt: a federal law for one field may allow test purchases; the corpus was searched by words for one and none was found, but not every law was read whole. Scope of the federal law, decided once for both MH-1036 batches (MH-1062, MH-1063): part VII of the FBiH Zakon o inspekcijama (ZI) binds cantonal inspectors where an article says 'inspektor' without a level. For it: čl. 1 names 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' beside the federal bodies' supervision; čl. 2 tač. 2 defines 'inspektor' without a level; čl. 107 st. 2 and čl. 101 st. 3 reckon with 'nivoa postupajućeg inspektora (Federacija, kanton)'; where one level is meant the law writes 'federalni' (čl. 88, 136, 137 st. 1) or 'kantonalni' (čl. 137 st. 2). Against it: čl. 2 tač. 1 defines 'inspekcijski organ' as the federal one, čl. 178 st. 3 ended only federal laws' rules on the procedure, and some articles suit only the Federal Administration (čl. 83). The witness applies a federal regulation, so the conflict also stands if part VII binds cantonal inspectors only then (conflict_narrow). If it binds federal inspectors only, there is no clash (no_collision_federal_only); a cross-check that takes that reading should not certify. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 of the cantonal law gives it precedence only over other cantonal rules (unsettled_of_order_ne). Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke (4/09 with 12/25 applied by the project, no official consolidation); corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.",
   "found_in": "MH-1036",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1509",
+    "theorem": "BihLaw.Findings.Bih1509.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "osnovana sumnja da subjekt nadzora obavlja djelatnost u suprotnosti sa zakonom",
+      "article": "čl. 117a st. 1",
+      "decided_by": "the cantonal inspector, under review on appeal and by the courts",
+      "why": "the law does not say what makes a suspicion 'osnovana'"
+    }
+  ]
 }
