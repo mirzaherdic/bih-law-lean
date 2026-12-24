@@ -25,7 +25,7 @@ The texts.
 Readings the proof rests on.
 * **The same post.** The act's own tables have a column 'Radno mjesto', and in both it names the 'knjižničar' with the
   degree VII/1. Čl. 46 ties the pay of school staff to the post 'po vrsti i stupnju stručne spreme', not to the kind of
-  school. Two employees whose post has one name and who have one level of qualification are read as doing 'poslove istog
+  school. Two employees whose post has one name and who have one kind and level of qualification are read as doing 'poslove istog
   radnog mjesta'. Čl. 2 st. 1 tač. e calls a post the position set by the rulebook on internal organisation; each school
   has its own, but čl. 3 tač. a compares staff across bodies and schools, so the comparison cannot stop at one rulebook.
   Whoever holds that a librarian's work differs with the kind of school does not reach the conflict: the finding's doubt.
@@ -85,6 +85,8 @@ structure Employee where
   workplace : Workplace
   post : Post
   degree : Degree
+  /-- kind of qualification ('vrsta stručne spreme'), by a number (added in the cross-check, MH-1279) -/
+  field : Nat
   /-- started years of service -/
   years : Nat
   deriving Repr
@@ -145,11 +147,12 @@ def increase (years : Nat) : Nat := min (5 * years) 200
 /-- Čl. 3 tač. a (quoted above).
 
 Conditions encoded: employees of the cantonal bodies and of the primary and secondary schools (every `Workplace`); the same
-post; the same level of qualification ('po vrsti i stupnju stručne spreme'). Compliant: the same basic salary. -/
+post; the same kind and level of qualification ('po vrsti i stupnju stručne spreme'). Compliant: the same basic salary. -/
 def equalPay (r : Reading) : Norm Pair Pay :=
   { source := src "čl. 3 tač. a"
     enacted := 20260618
-    scope := fun s => s.first.post = s.second.post ∧ s.first.degree = s.second.degree
+    scope := fun s => s.first.post = s.second.post ∧ s.first.degree = s.second.degree ∧
+      s.first.field = s.second.field
     deontic := .duty fun _ p => match r with
       | .postAmount => p.product₁ = p.product₂
       | .withSeniority => p.total₁ = p.total₂ }
@@ -180,7 +183,7 @@ def tables : Norm Pair Pay :=
       p.total₂ = p.product₂ * (1000 + increase s.second.years) }
 
 /-- A librarian with a degree of level VII/1 in the first started year of service. -/
-def librarianIn (w : Workplace) : Employee := { workplace := w, post := .librarian, degree := .vii1, years := 1 }
+def librarianIn (w : Workplace) : Employee := { workplace := w, post := .librarian, degree := .vii1, field := 1, years := 1 }
 
 /-- Witness: two such librarians, one in a primary and one in a secondary school. The base is the 680 of the 2026 budget
 execution law; the floor is an example below both products. -/
@@ -188,7 +191,7 @@ def witness : Pair :=
   { first := librarianIn .primarySchool, second := librarianIn .secondarySchool, base := 680, floor := 120000 }
 
 theorem collide (r : Reading) : Collide (equalPay r) tables witness := by
-  refine ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩, ⟨⟨rfl, rfl, rfl, rfl⟩, ?_⟩, ?_⟩
+  refine ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩, ⟨⟨rfl, rfl, rfl, rfl⟩, ?_⟩, ?_⟩
   · intro e he
     simp only [tables, List.mem_singleton] at he
     subst he
@@ -214,8 +217,8 @@ theorem collide (r : Reading) : Collide (equalPay r) tables witness := by
 /-- Two inspectors of cantonal bodies: compared by čl. 3 tač. a, in neither school table. -/
 def inspectors : Pair :=
   { witness with
-    first := { workplace := .stateBody, post := .inspector, degree := .vii1, years := 1 }
-    second := { workplace := .stateBody, post := .inspector, degree := .vii1, years := 1 } }
+    first := { workplace := .stateBody, post := .inspector, degree := .vii1, field := 1, years := 1 }
+    second := { workplace := .stateBody, post := .inspector, degree := .vii1, field := 1, years := 1 } }
 
 /-- A secretary of a primary and a librarian of a secondary school: in the tables, not compared by čl. 3 tač. a. -/
 def differentPosts : Pair :=
@@ -223,12 +226,12 @@ def differentPosts : Pair :=
 
 theorem unsettled (r : Reading) : ¬ Settled (equalPay r) tables ∧ ¬ Settled tables (equalPay r) :=
   unsettled_within_act_of_incomparable rfl
-    (not_moreSpecific_of (t := inspectors) ⟨rfl, rfl⟩ (fun h => nomatch h.1))
+    (not_moreSpecific_of (t := inspectors) ⟨rfl, rfl, rfl⟩ (fun h => nomatch h.1))
     (not_moreSpecific_of (t := differentPosts) ⟨rfl, rfl, rfl, rfl⟩ (fun h => nomatch h.1))
     (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)
 
 /-- The witness in words: two librarians with the same degree work one in a primary, one in a secondary school. They have the
-same post and level of qualification, so čl. 3 tač. a gives them the same basic salary; čl. 47 multiplies the common base by
+same post and kind and level of qualification, so čl. 3 tač. a gives them the same basic salary; čl. 47 multiplies the common base by
 4,30 and čl. 48 by 4,40. No pair of decisions honours both, and no rule of priority decides. -/
 theorem conflict : GenuineConflict (equalPay .postAmount) tables :=
   ⟨witness, collide _, unsettled _⟩
