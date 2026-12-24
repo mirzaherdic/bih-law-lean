@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **628** (cross-checked: **628**) · Candidates: **768** · Rejected: **459**
+Certified: **628** (cross-checked: **628**) · Candidates: **784** · Rejected: **459**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -19171,6 +19171,259 @@ A child with a disability attends a kindergarten in Sarajevo; the father has a r
 - **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 164 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf)
   > kao i druge kriterije utvrdit će Vlada Kantona svojim propisom
 
+### BIH-2107 · Request to a state institution for an opinion, an analysis or new information: no decision is made, only a written notice within eight days (state Zakon o slobodi pristupa informacijama čl. 26 st. 2 tač. e, st. 3, with čl. 23 st. 6) vs the request is refused by a decision (čl. 26 st. 6 tač. c, with čl. 5 tač. c)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Found in MH-1278. Addressee: the state institution that receives the submission. Situation: a citizen asks a ministry to draw up an analysis that nobody has made. Čl. 23 st. 6 says that creating new information and making an analysis is not a request, so čl. 26 st. 2 tač. e says that the institution 'ne donosi rješenje' and st. 3 orders a written notice within eight days. The same analysis is not content recorded and held by an institution, so it is not information within čl. 5 tač. c, and čl. 26 st. 6 tač. c says that the institution 'će rješenjem odbiti zahtjev'. The two forms exclude each other. Priority: one act, one article, no clause between the paragraphs. Doubts: (1) a submission that is not a request may never reach st. 6, which speaks of refusing a 'zahtjev'; but st. 2 tač. e itself stands among the cases of a 'zahtjev', and then tač. c would be left with little beyond requests for content no institution holds, which st. 5 rejects by a conclusion (a separate finding); (2) čl. 26 st. 6 tač. c cites 'član 5. stav (1)', though čl. 5 has one unnumbered paragraph; the meaning is plain.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 26 st. 2 tač. e (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > kad obavještava podnosioca zahtjeva da se podnesak ne smatra zahtjevom u smislu člana 23. ovog zakona
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 26 st. 6 tač. c (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > se traži informacija koja se ne smatra informacijom u smislu člana 5. stav (1) tačka c) ovog zakona
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 26 st. 2 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH ne donosi rješenje po zahtjevu u slučaju
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 26 st. 6 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH će rješenjem odbiti zahtjev ako
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 23 st. 6 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Zahtjevom za pristup informacijama ne smatra se: davanje mišljenja, objašnjenja ili uputa vezano uz ostvarivanje nekog prava ili izvršavanje obaveze, izrada analize ili tumačenje nekog propisa, kao ni stvaranje nove informacije
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 5 tač. c (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > informacija podrazumijeva svaki sadržaj u posjedu institucija BiH, zabilježen u bilo kojoj formi, a koji je institucija BiH sačinila, primijenila ili dobila
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 26 st. 3 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > najkasnije u roku od osam dana od dana prijema zahtjeva obavijestiti podnosioca zahtjeva pisanim putem i omogućiti pravo na žalbu Žalbenom vijeću
+
+### BIH-2109 · Repeated requests for information already received less than 90 days ago, so frequent that they burden the institution: no decision is made (state Zakon o slobodi pristupa informacijama čl. 26 st. 2 tač. a) vs the request is refused by a decision for abuse of the right (čl. 26 st. 6 tač. d)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Found in MH-1278. Addressee: the state institution that receives the request. Situation: an applicant who has received a document asks for the same document again every day for a month, and the requests burden the institution. The same information was already received and 90 days have not passed, so čl. 26 st. 2 tač. a says that the institution 'ne donosi rješenje' and only informs the user. The requests are plainly an abuse through frequent requests for the same information, so čl. 26 st. 6 tač. d says that it 'će rješenjem odbiti zahtjev'. Both cannot be done. Priority: one act, one article, no clause between the paragraphs. Doubts: (1) tač. d may be read as the special rule for abuse, or tač. a as the special rule for the same information; each has a condition the other lacks, so neither is contained in the other; (2) 'obavještava' in tač. a may leave the institution the choice of informing or deciding, but the paragraph says 'ne donosi rješenje' without a choice; (3) čl. 26 st. 3 sets no time limit and no form for the notice of tač. a. The same overlap exists between tač. b (information publicly published) and tač. d.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 26 st. 2 tač. a (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > kad obavještava korisnika da je istu informaciju već dobio, a nije protekao rok od 90 dana računajući od dana podnošenja prethodnog zahtjeva
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 26 st. 6 tač. d (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > očito zloupotrebljava pravo na pristup informacijama, a posebno kad zbog učestalih zahtjeva za njihovu dostavu ili istovrsnih informacija ili zahtjeva kojima se traži veliki broj informacija dolazi do opterećivanja rada i redovnog funkcioniranja institucija BiH
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 26 st. 2 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH ne donosi rješenje po zahtjevu u slučaju
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 26 st. 6 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH će rješenjem odbiti zahtjev ako
+
+### BIH-2110 · Material costs of the re-use of documents: every state institution may charge them (state Zakon o slobodi pristupa informacijama čl. 34 st. 3) vs only exceptionally, when the institution is financed mainly from its own revenue or the information secures revenue that covers its costs (čl. 34 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-1278. Addressee: a state institution financed from the budget, and the person who asks to re-use its documents. Situation: the institution copies and sends documents for re-use, is not financed mainly from its own revenue and secures no revenue from the information. Čl. 34 st. 3 lets it charge the material costs of reproduction and delivery without a condition. St. 4 says that it may charge 'troškove iz stava (3)', the same costs, 'iznimno', if one of two conditions is met; read a contrario, it may not charge them here. An exception that allows what the rule already allows has no meaning unless the rule is a prohibition. Priority: one act, one article; st. 4 cites st. 3 but narrows it instead of departing from it. Doubts: (1) the a contrario reading of 'iznimno … ako je ispunjen jedan od sljedećih uslova' is the main one; (2) st. 5 and 6 (a fee by criteria, with 'razuman povrat') suggest that st. 4 was meant to allow more than the material costs, but its words name only the costs of st. 3; (3) st. 4 may be read as the special rule that limits st. 3, and then st. 3 has no effect of its own.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 34 st. 3 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH može podnosiocu zahtjeva naplatiti stvarne materijalne troškove ponovne upotrebe dokumenata nastale zbog reprodukcije, davanja na upotrebu i dostavu dokumenata
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 34 st. 4 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Iznimno, institucija BiH može korisniku naplatiti troškove iz stava (3) ovog člana ako je ispunjen jedan od sljedećih uslova
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 34 st. 4 tač. a (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > institucija BiH pretežno se finansira iz vlastitih prihoda
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 34 st. 4 tač. b (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > korisnik zahtijeva informacije kojima institucija BiH osigurava odgovarajuće prihode kojim pokriva troškove njihovog prikupljanja, izrade, reprodukcije i objave
+
+### BIH-2111 · State institution that holds international information it does not own, and no other institution holds it: it must cede the request within eight days to the institution that holds the information (state Zakon o slobodi pristupa informacijama čl. 23 st. 7), though it is itself the only holder
+
+Severity: medium · Kind: impossible duty · Scope: intra act
+
+Found in MH-1278. Addressee: the state institution that receives the request. Situation: a citizen asks a ministry for an unclassified report that an international organisation gave to it; no other state institution has the report. Under čl. 5 tač. i the owner of international information is the foreign body, so the ministry 'nije vlasnik informacije' and čl. 23 st. 7 binds it to cede the request within eight days to the institution of BiH that holds the information. The only institution that holds it is the ministry itself, and a request cannot be ceded to oneself. Nor does any institution of BiH own the information, so čl. 23 st. 1 names nobody to decide. The same happens with a document that an entity body or a private person gave to the institution. Doubts: (1) the main one: st. 7 may be meant only for an institution that does not hold the information, and čl. 25 st. 1 then binds the holder to decide; but the condition of st. 7 is ownership, not possession, and st. 8 shows that the act separates the two; (2) if the holder is taken for the owner, the definition of čl. 5 tač. i is not applied; (3) classified information is governed by st. 9 and by the law on classified information and is left out.
+
+- Duty: Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 23 st. 7
+- Situation in its scope: An institution of BiH receives a request for unclassified international information that it holds and no other institution of BiH holds; the owner is the foreign body from which it came.
+- Why it cannot be met: The request has to be ceded to an institution of BiH that holds the information. The only one is the institution that has to cede it, so there is nobody to whom the request can be ceded.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 23 st. 7 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Ako institucija BiH koja je zaprimila zahtjev nije vlasnik informacije, dužna je u roku od osam dana od zaprimanja zahtjeva ustupiti zahtjev instituciji BiH koja, u skladu sa svojim nadležnostima, posjeduje informaciju
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 5 tač. i (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > vlasnik informacije je institucija BiH u okviru čijeg djelokruga je nastala informacija, odnosno organ druge države ili međunarodne organizacije u okviru čijeg djelokruga je nastala međunarodna informacija
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 5 tač. e (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > međunarodna informacija je informacija koju je Bosni i Hercegovini ustupila strana država ili međunarodna organizacija
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 23 st. 1 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > O zahtjevu za pristup informacijama odlučuje institucija BiH koja je vlasnik informacije tražene zahtjevom
+
+### BIH-2112 · Tax data of a taxpayer held by the Indirect Taxation Authority: may be published despite the tax secret when the public interest justifies it (state Zakon o slobodi pristupa informacijama čl. 20 st. 1, with čl. 19 st. 7 tač. a) vs may not be ceded or published to any other party outside the listed cases (state Zakon o postupku indirektnog oporezivanja čl. 52 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Found in MH-1278. Addressee: the Indirect Taxation Authority, a state institution. Situation: a journalist asks for data from a company's tax control that point to an abuse of office; the public interest outweighs the harm, and the data are not a due and unpaid debt. The tax secret is an exception of the freedom of information law (čl. 19 st. 7 tač. a), and čl. 20 st. 1 lets the institution publish 'bez obzira na utvrđeni izuzetak'. Čl. 52 st. 1 of the tax procedure law forbids ceding or publishing the data to any party outside a closed list of bodies, with no public interest test. Priority: same rank; the freedom of information law is later (2023) and general, the tax law special (2005, 2013). Doubts: (1) lex specialis may decide for the tax law; but the later law names the tax secret itself as an exception that čl. 20 can override; (2) čl. 2 st. 2 takes out of the act only information kept secret under 'posebnim propisima kojima se uređuje oblast tajnih podataka', which this law is not; if it were read to cover every statutory duty of secrecy, the pair would be settled; (3) the permission of čl. 20 is a discretion, so an institution that refuses breaches neither law.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 20 st. 1 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH može objaviti traženu informaciju, bez obzira na utvrđeni izuzetak propisan ovim zakonom, ako je to opravdano javnim interesom
+- **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 52 st. 1 (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > Podaci se ne mogu ustupiti ili objaviti bilo kojoj drugoj strani, osim u sljedećim slučajevima suradnje
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 19 st. 7 tač. a (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > ako je informacija poreska tajna, shodno zakonu
+- **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 52 st. 2 (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > ne smatra se posebno povjerljivim podatak o dospjelom a neplaćenom dugu obveznika indirektnih poreza
+
+### BIH-2113 · Information from an asylum procedure: may be published despite the protection of privacy when the public interest justifies it (state Zakon o slobodi pristupa informacijama čl. 20 st. 1, with čl. 19 st. 2) vs is confidential and not disclosed to third parties without the consent of the person (state Zakon o azilu čl. 17 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Found in MH-1278. Addressee: the Ministry of Security, which conducts the asylum procedure. Situation: a journalist asks for information from the procedure of one asylum seeker, who does not consent; the case points to neglect of duty, and the ministry finds that the public interest prevails. Privacy is an exception of the freedom of information law (čl. 19 st. 2), and čl. 20 st. 1 lets the institution publish despite it. Čl. 17 st. 1 of the asylum law makes the information confidential and forbids its disclosure to a third party without the person's consent. Priority: same rank; the freedom of information law is later (2023) and general, the asylum law special (2016). Doubts: (1) lex specialis may decide for the asylum law; (2) čl. 2 st. 2 takes out of the act only information kept secret under 'posebnim propisima kojima se uređuje oblast tajnih podataka', which this law is not; if it were read to cover every statutory duty of secrecy, the pair would be settled; (3) čl. 6 st. 4 and čl. 19 st. 2 of the freedom of information law bind the institution to the law on personal data, which is not in the corpus and may forbid the publication by itself; (4) čl. 2 st. 1 excludes only the parties to the procedure, not a journalist.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 20 st. 1 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH može objaviti traženu informaciju, bez obzira na utvrđeni izuzetak propisan ovim zakonom, ako je to opravdano javnim interesom
+- **BiH (state)**, Zakon o azilu, čl. 17 st. 1 (Službeni glasnik BiH 11/16, 16/16) [source](https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=)
+  > Informacije do kojih se u postupcima dođe smatraju se povjerljivim. Informacije o strancu koji iskaže namjeru za podnošenje zahtjeva za azil, tražitelju azila, izbjeglici ili strancu pod supsidijarnom i privremenom zaštitom neće se odavati zemlji porijekla ili trećoj strani bez prethodne saglasnosti lica na koje se odnose
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 19 st. 2 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Pristup informacijama može se ograničiti s ciljem zaštite privatnosti fizičkih lica, zaštite ličnih podataka korisnika i trećih lica
+
+### BIH-2114 · Steps on a complaint against a judge or prosecutor before the formal disciplinary action: may be published when the public interest justifies it (state Zakon o slobodi pristupa informacijama čl. 20 st. 1, with čl. 19 st. 5) vs are confidential unless the judge or prosecutor waives it (state Zakon o Visokom sudskom i tužilačkom vijeću čl. 70 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Found in MH-1278. Addressee: the High Judicial and Prosecutorial Council and its Office of the Disciplinary Counsel, a state institution founded by a special law. Situation: a complaint against a judge is being examined, no formal action has been filed and the judge has not waived confidentiality; the public does not know of it; a journalist asks for the file, and the public interest prevails. Preliminary disciplinary proceedings are an exception of the freedom of information law (čl. 19 st. 5), and čl. 20 st. 1 lets the institution publish despite it. Čl. 70 st. 1 of the law on the Council makes all these steps confidential; st. 2 allows only a statement, and only once the public has learnt of the investigation. Priority: same rank; the freedom of information law is later (2023) than čl. 70 and general, the law on the Council special. Doubts: (1) lex specialis may decide for the law on the Council; (2) čl. 2 st. 2 takes out of the act only information kept secret under 'posebnim propisima kojima se uređuje oblast tajnih podataka', which this law is not; if it were read to cover every statutory duty of secrecy, the pair would be settled; (3) čl. 19 st. 5 itself yields where a special law provides otherwise, though its words join that to a second condition; (4) 'povjerljive su prirode' states a quality, not a prohibition in so many words; čl. 56 to 57a make the disclosure of confidential information a disciplinary offence.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 20 st. 1 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH može objaviti traženu informaciju, bez obzira na utvrđeni izuzetak propisan ovim zakonom, ako je to opravdano javnim interesom
+- **BiH (state)**, Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine, čl. 70 st. 1 (Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs)
+  > a koje su poduzete prije nego što Ured disciplinskog tužioca podnese zvaničnu tužbu, povjerljive su prirode, osim ako se sudija ili tužilac na kojeg se navodi odnose u pisanoj formi ne odrekne prava na povjerljivost
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 19 st. 5 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH ograničit će pristup informacijama koje se tiču jednakosti stranaka u sudskim postupcima i efikasnosti pravosuđa, postupaka koje vode nadležni organi u prethodnom krivičnom ili disciplinskom postupku za vrijeme trajanja tih postupaka
+- **BiH (state)**, Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine, čl. 70 st. 2 (Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs)
+  > Ured disciplinskog tužioca može dati izjavu kako bi potvrdio da je istraga u toku
+
+### BIH-2115 · Evaluation of tenders by a state institution before the result is communicated: may be published when the public interest justifies it (state Zakon o slobodi pristupa informacijama čl. 20 st. 1, with čl. 19 st. 6) vs no information may be disclosed to any participant or third person (state Zakon o javnim nabavkama čl. 11 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Found in MH-1278. Addressee: a state institution that is a contracting authority. Situation: tenders have been opened, the commission is evaluating them, the result has not been communicated; a journalist asks for the draft evaluation, which points to unauthorised use of public funds. Information still being drawn up by a commission is an exception of the freedom of information law (čl. 19 st. 6), and čl. 20 st. 1 lets the institution publish despite it; st. 2 names 'neovlašteno korištenje javnih fondova' as a ground. Čl. 11 st. 3 of the procurement law forbids disclosing any information on the evaluation to a third person until the result is communicated. Priority: same rank; the freedom of information law (2023) is general and later than the procurement law (39/14), which is special; the amendments 59/22 (which only added st. 6 to čl. 11) and 50/24 did not touch st. 3. Doubts: (1) lex specialis may decide for the procurement law; (2) čl. 2 st. 2 takes out of the act only information kept secret under 'posebnim propisima kojima se uređuje oblast tajnih podataka', which this law is not; if it were read to cover every statutory duty of secrecy, the pair would be settled; (3) the prohibition is short: it ends when the decision reaches the participants.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 20 st. 1 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH može objaviti traženu informaciju, bez obzira na utvrđeni izuzetak propisan ovim zakonom, ako je to opravdano javnim interesom
+- **BiH (state)**, Zakon o javnim nabavkama, čl. 11 st. 3 (Službeni glasnik BiH 39/14, 59/22, 50/24) [source](https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=)
+  > Nakon javnog otvaranja ponuda nijedna informacija u vezi sa ispitivanjem, pojašnjenjem ili ocjenom ponuda ne smije se otkrivati nijednom učesniku u postupku ili trećem licu
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 19 st. 6 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH može ograničiti pristup informaciji ako je riječ o informaciji u postupku izrade unutar jednog ili među više institucija BiH, radnih grupa ili komisija
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 20 st. 2 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > neovlašteno korištenje javnih fondova
+
+### BIH-2116 · Documentation filed with the Medicines Agency for a marketing authorisation: may be published when the public interest justifies it (state Zakon o slobodi pristupa informacijama čl. 20 st. 1, with čl. 19 st. 4 tač. d) vs is an official secret except for the summary, the leaflet and the packaging data (state Zakon o lijekovima i medicinskim sredstvima čl. 35 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Found in MH-1278. Addressee: the Agency for Medicines and Medical Devices, a state institution. Situation: a patients' association asks for the results of trials filed with an application; they show a danger to health, and disclosure would harm the maker's commercial interests. Commercial interests are an exception of the freedom of information law (čl. 19 st. 4 tač. d); čl. 20 st. 1 lets the institution publish despite it, and st. 2 names danger to health as a ground. Čl. 35 st. 2 of the medicines law makes the documentation an official secret, with three exceptions that do not include the trials, and čl. 13 st. 4 makes a breach of secrecy a breach of official duty. Priority: same rank; the freedom of information law is later (2023) and general, the medicines law special (2008). Doubts: (1) lex specialis may decide for the medicines law; (2) 'službena tajna' may be read as classified data, which čl. 2 st. 2 takes out of the act; but the law on classified information classifies data by a marking and a level, and čl. 16 st. 3 of the medicines law refers for official secrets to 'propisima o slobodi pristupa informacijama'; (3) the permission is a discretion, so an agency that refuses breaches neither law.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 20 st. 1 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH može objaviti traženu informaciju, bez obzira na utvrđeni izuzetak propisan ovim zakonom, ako je to opravdano javnim interesom
+- **BiH (state)**, Zakon o lijekovima i medicinskim sredstvima, čl. 35 st. 2 (Službeni glasnik BiH 58/08) [source](https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf)
+  > Zaprimljena dokumentacija smatra se službenom tajnom, osim sažetka glavnih karakteristika lijeka, uputstva za pacijenta i podataka s pakiranja lijeka
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 19 st. 4 tač. d (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > komercijalnih i drugih ekonomskih interesa, te ekonomske, monetarne i tečajne politike
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 20 st. 2 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > opasnost po zdravlje ili sigurnost pojedinca, javnosti ili okoline
+- **BiH (state)**, Zakon o lijekovima i medicinskim sredstvima, čl. 13 st. 4 (Službeni glasnik BiH 58/08) [source](https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf)
+  > povreda čuvanja tajnosti podataka predstavlja povredu službene dužnosti
+
+### BIH-2117 · Post, education and pay of the staff of the Indirect Taxation Authority: to be published on its website (state Zakon o slobodi pristupa informacijama čl. 14 st. 1, st. 2 tač. b) vs confidential data of the staff records, only for the Authority's own needs and the competent bodies (state Zakon o Upravi za indirektno oporezivanje čl. 49 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Found in MH-1278. Addressee: the Indirect Taxation Authority, a state institution. Situation: the Authority holds the post, level of education and pay of its staff in the staff records. Čl. 14 st. 1 and st. 2 tač. b of the freedom of information law order it to publish the name, post, education, pay and contact of each employee, and čl. 19 st. 3 says that privacy does not restrict names, pay and qualifications. Čl. 49 st. 3 of the law on the Authority makes the professional and personal data in the records confidential and limits their use to the Authority's needs and to delivery to competent bodies. Priority: same rank; the freedom of information law is later (2023) and general as to institutions, the law on the Authority special (2005). Doubts: (1) which law is the special one is open: the later law regulates exactly the publication of staff data; (2) the confidentiality may be read as covering the records and not the same data held elsewhere, for example in the payroll; (3) 'dostavljati nadležnim organima u skladu sa zakonom' does not reach publication; (4) which data the records hold is left to a bylaw not in the corpus.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 14 st. 2 tač. b (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > informacije o zaposlenima (ime i prezime, radno mjesto, stepen školske spreme, iznos plaće i kontakt-informacije)
+- **BiH (state)**, Zakon o Upravi za indirektno oporezivanje, čl. 49 st. 3 (Službeni glasnik BiH 89/05) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > Podaci iz evidencije su povjerljivi i mogu se koristiti za potrebe UIO i dostavljati nadležnim organima u skladu sa zakonom
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 14 st. 1 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH dužna je na svojoj internetskoj stranici ili na drugi pogodan način redovno objavljivati i ažurirati informacije iz svog djelokruga rada
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 19 st. 3 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Ograničenje iz stava (2) ovog člana se ne primjenjuje na informacije o imenima zaposlenih, rukovodećih službenika i drugih lica koja učestvuju u javnim poslovima, njihovim plaćama
+- **BiH (state)**, Zakon o Upravi za indirektno oporezivanje, čl. 49 st. 1 (Službeni glasnik BiH 89/05) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > vodi evidenciju relevantnih profesionalnih i ličnih podataka svih zaposlenih
+
+### BIH-2118 · Education, post and pay of civil servants and employees of state institutions: to be published (state Zakon o slobodi pristupa informacijama čl. 14 st. 1, st. 2 tač. b, čl. 19 st. 3) vs personal data in the register of employees, except the name, are not public (state Zakon o državnoj službi čl. 62a st. 5)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Found in MH-1278. Addressee: a state institution and the Agency for Civil Service, which keeps the register with the institutions. Situation: a civil servant's education, appointment and pay are in the register of employees. The freedom of information law orders the institution to publish the name, post, education and pay of its employees (čl. 14 st. 1, st. 2 tač. b) and lifts the restriction for privacy from names, pay and qualifications (čl. 19 st. 3). Čl. 62a st. 5 of the civil service law says that the personal data kept in the register, except the name, are not public; st. 4 lists education, appointments and pay among them. Priority: same rank; čl. 62a was inserted by 18/24, in force from 23 March 2024, so it is later than the freedom of information law of 2023. Doubts: (1) the main one: čl. 62a may be both later and special (one register), and then the pair is settled for data taken from the register; but čl. 14 and 19 st. 3 regulate exactly the publicity of staff data, so which law is the special one is open; (2) čl. 62a st. 5 may protect only the register and not the same data the institution holds itself; (3) the register was to be set up within two years of the entry into force of 18/24, and whether it was is not checked; the text of the law is the Assembly's unofficial consolidation with 18/24 applied by the project.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 14 st. 2 tač. b (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > informacije o zaposlenima (ime i prezime, radno mjesto, stepen školske spreme, iznos plaće i kontakt-informacije)
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 62a st. 5 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs)
+  > Lični podaci koji se vode u Registru zaposlenih, osim imena i prezimena, nisu javni
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 14 st. 1 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH dužna je na svojoj internetskoj stranici ili na drugi pogodan način redovno objavljivati i ažurirati informacije iz svog djelokruga rada
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 19 st. 3 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Ograničenje iz stava (2) ovog člana se ne primjenjuje na informacije o imenima zaposlenih, rukovodećih službenika i drugih lica koja učestvuju u javnim poslovima, njihovim plaćama
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 62a st. 4 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs)
+  > obrazovanju i stručnom usavršavanju, vještinama, postavljenjima, razrješenjima, stažu i iskustvu, plaćama i naknadama
+
+### BIH-2119 · Minutes and conclusions of the sessions of the Governing Board of the Central Bank: to be published (state Zakon o slobodi pristupa informacijama čl. 14 st. 1, st. 2 tač. e) vs the debates are secret and only their results may be disclosed, if the Board so decides (state Zakon o Centralnoj banci čl. 15 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Found in MH-1278. Addressee: the Central Bank of BiH, a state institution founded by a special law. Situation: the Governing Board has held a session, the minutes record the debate, and the Board has not decided to disclose the results. Čl. 14 st. 1 and st. 2 tač. e of the freedom of information law order the institution to publish information on its sessions, conclusions and minutes within 15 days of their origin. Čl. 15 st. 1 of the law on the Central Bank makes the debates secret and leaves the disclosure of the results to the Board. Priority: same rank; the freedom of information law is later (2023) and general, the law on the Central Bank special (1997 to 2007). Doubts: (1) lex specialis may decide for the law on the Central Bank; (2) 'informacije o … zapisnicima' may be met by saying that minutes exist, without their content, but the conclusions would still have to be published; (3) čl. 16 st. 2 frees the institution only from direct insight into its work, not from publication; (4) čl. 19 st. 4 tač. d (monetary policy) allows a restriction where serious harm can be expected, so the finding concerns sessions with no such harm; (5) the secrecy of čl. 15 is not a classification under the law on classified information, so čl. 2 st. 2 does not plainly apply.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 14 st. 2 tač. e (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > informacije o sjednicama, dnevnom redu, zaključcima i zapisnicima sa sjednica
+- **BiH (state)**, Zakon o Centralnoj banci Bosne i Hercegovine, čl. 15 st. 1 (Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07) [source](https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs)
+  > Rasprave sjednica Upravnog vijeća su tajne. Upravno vijeće može odlučiti da objelodani rezultate svojih rasprava.
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 14 st. 1 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH dužna je na svojoj internetskoj stranici ili na drugi pogodan način redovno objavljivati i ažurirati informacije iz svog djelokruga rada
+- **BiH (state)**, Zakon o Centralnoj banci Bosne i Hercegovine, čl. 15 st. 2 (Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07) [source](https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs)
+  > Na svakoj sjednici Upravnog vijeća se vodi zapisnik
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 16 st. 2 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH nije dužna osigurati neposredan uvid u svoj rad kada je riječ o pitanjima u kojima se po zakonu javnost mora isključiti
+
+### BIH-2120 · Commercial data in the state register of concession contracts: to be given on request unless serious harm can be expected (state Zakon o slobodi pristupa informacijama čl. 22 st. 1 tač. b, čl. 19 st. 4 tač. d) vs given only with the prior written consent of the contracting parties (Pravilnik o registru ugovora o koncesijama čl. 8 st. 5)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1278. Addressee: the Commission for Concessions of BiH, a state institution. Situation: a citizen asks for the agreed concession fee; it touches confidential commercial interests, no serious harm can be expected, and the concessionaire refuses consent. Under the law of 2023 access can be restricted for commercial interests only where serious harm can reasonably be expected (čl. 19 st. 4 tač. d), so the Commission has to give the information (čl. 22 st. 1 tač. b). The rulebook of 2012 makes the written consent of the contracting parties a condition of giving it, under an article of the former law, which čl. 52 st. 2 of the new law repealed. Priority: the law is of higher rank and later; a higher rank names the norm to apply but does not settle the pair. Doubts: (1) the rulebook says only that the Commission obtains consent beforehand, not what follows if it is refused; 'prethodno pribaviti' makes the consent a condition all the same; (2) čl. 52 st. 4 of the new law keeps bylaws in force, but only those adopted 'na osnovu' the former freedom of information law, and the rulebook was adopted under the concessions law; (3) the pointer to the former law may be read as a pointer to the new one, which has no rule on consent.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 22 st. 1 tač. b (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > davanjem informacije korisniku koji je podnio zahtjev
+- **BiH (state)**, Pravilnik o registru ugovora o koncesijama, čl. 8 st. 5 (Službeni glasnik BiH 55/12) [source](https://www.sluzbenilist.ba/page/akt/ZbiFHETNSgM=)
+  > Komisija će prethodno pribaviti pismenu saglasnost ugovornih strana iz Ugovora o dodjeli koncesije, a u skladu sa članom 7. Zakona o slobodi pristupa informacijama u Bosni i Hercegovini
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 22 st. 1 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH obavezna je omogućiti pristup informacijama
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 19 st. 4 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Pristup informacijama može biti ograničen ako se može razumno očekivati da bi omogućavanjem pristupa informaciji nastala ozbiljna šteta
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 19 st. 4 tač. d (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > komercijalnih i drugih ekonomskih interesa
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 52 st. 2 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Stupanjem na snagu ovog zakona prestaje da važi Zakon o slobodi pristupa informacijama u Bosni i Hercegovini
+
+### BIH-2121 · Data on medical devices held by the Medicines Agency outside its registers: to be given on request unless an exception prescribed by law applies (state Zakon o slobodi pristupa informacijama čl. 22 st. 1 tač. b, čl. 6 st. 1, čl. 19 st. 4) vs all of them are a business secret (Pravilnik o medicinskim sredstvima čl. 67 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1278. Addressee: the Agency for Medicines and Medical Devices, a state institution. Situation: a patient asks for a certificate of conformity filed with an application for a medical device; its disclosure harms nobody. Under the law every item of information is public unless an exception prescribed by law applies (čl. 6 st. 1), commercial interests restrict access only where serious harm can be expected (čl. 19 st. 4), and the institution has to give the information on request (čl. 22 st. 1 tač. b). The rulebook makes the whole documentation and all data outside the registers a business secret, whatever they contain and without a test of harm. Priority: the law is of higher rank and later than the rulebook (2010, 2022); a higher rank does not settle the pair. Doubts: (1) the medicines law may give the rulebook a basis: its čl. 16 st. 3 lets the Expert Council adopt instructions that make data an official secret 'u skladu s propisima o slobodi pristupa informacijama', which still points to the limits of that law; (2) 'predstavljaju poslovnu tajnu' states a quality and forbids disclosure only by its meaning; (3) the amendment 21/22 is read as applied in the corpus.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 22 st. 1 tač. b (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > davanjem informacije korisniku koji je podnio zahtjev
+- **BiH (state)**, Pravilnik o medicinskim sredstvima, čl. 67 st. 2 (Službeni glasnik BiH 4/10, 21/22) [source](https://www.sluzbenilist.ba/page/akt/G6iS6vOUz88=)
+  > Dokumentacija zaprimljena u Agenciji i svi podaci vezani uz medicinska sredstva, osim podataka koji su upisani u registre Agencije, predstavljaju poslovnu tajnu
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 22 st. 1 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH obavezna je omogućiti pristup informacijama
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 6 st. 1 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Sve informacije institucija BiH smatraju se otvorenim i javnim, osim ako je neobjavljivanje u potpunosti opravdano i zasnovano na zakonom propisanim izuzecima
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 19 st. 4 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Pristup informacijama može biti ograničen ako se može razumno očekivati da bi omogućavanjem pristupa informaciji nastala ozbiljna šteta
+- **BiH (state)**, Zakon o lijekovima i medicinskim sredstvima, čl. 16 st. 3 (Službeni glasnik BiH 58/08) [source](https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf)
+  > smatrati službenom tajnom u skladu s propisima o slobodi pristupa informacijama BiH i entiteta
+
+### BIH-2122 · Information on the vigilance system for medical devices: to be given on request unless an exception prescribed by law applies (state Zakon o slobodi pristupa informacijama čl. 22 st. 1 tač. b, čl. 6 st. 1, čl. 19 st. 4) vs confidential without exception for the public (Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva čl. 22 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1278. Addressee: the Agency for Medicines and Medical Devices, a state institution. Situation: a journalist asks how many reports of adverse events a device received in a year, without data on patients; disclosure would harm nobody seriously. Under the law the information is public unless an exception prescribed by law applies (čl. 6 st. 1), access is restricted only where serious harm can be expected (čl. 19 st. 4), and the institution has to give it (čl. 22 st. 1 tač. b). The rulebook makes all information on the vigilance system confidential; its st. 4 opens the reports only to other competent authorities. Priority: the law is of higher rank and later (2023 against 2012); a higher rank does not settle the pair. Doubts: (1) čl. 22 st. 1 tač. c and čl. 29 of the rulebook let the Agency spread information that prevents further events, so the confidentiality is not complete; it leaves that to the Agency and gives a person who asks no access; (2) 'informacije o sistemu' may mean only information exchanged within the system; (3) 'smatraju povjerljivim' forbids disclosure only by its meaning.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 22 st. 1 tač. b (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > davanjem informacije korisniku koji je podnio zahtjev
+- **BiH (state)**, Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava), čl. 22 st. 3 (Službeni glasnik BiH 58/12) [source](https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=)
+  > Informacije o sistemu vigilanse medicinskih sredstava se smatraju povjerljivim
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 22 st. 1 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH obavezna je omogućiti pristup informacijama
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 6 st. 1 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Sve informacije institucija BiH smatraju se otvorenim i javnim, osim ako je neobjavljivanje u potpunosti opravdano i zasnovano na zakonom propisanim izuzecima
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 19 st. 4 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Pristup informacijama može biti ograničen ako se može razumno očekivati da bi omogućavanjem pristupa informaciji nastala ozbiljna šteta
+- **BiH (state)**, Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava), čl. 22 st. 4 (Službeni glasnik BiH 58/12) [source](https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=)
+  > treba biti dostupna na zahtjev drugih evropskih nadležnih tijela i drugih nacionalnih nadležnih tijela
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -23676,6 +23929,23 @@ The Programme co-finances places from 1 September 2026 to 30 August 2027, and ha
   > U mjesecu augustu 2026. godine sufinansiranje po djetetu umanjuje se za 50% u odnosu na ostale mjesece u godini.
 - **Canton Sarajevo**, Program sufinansiranja boravka djece predškolske dobi u privatnim predškolskim ustanovama na području Kantona Sarajevo u školskoj 2026/27. godini, Program (Službene novine Kantona Sarajevo 16/26) [source](https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2026-04/PROGRAM%20SUFINANSIRANJA%20BORAVKA%20DJECE%20PRED%C5%A0KOLSKE%20DOBI%20U%20PRIVATNIM%20PRED%C5%A0KOLSKIM%20USTANOVAMA%20NA%20PODRU%C4%8CJU%20KANTONA%20SARAJEVO%20U%20%C5%A0KOLSKOJ%202026_27.%20GODINI.pdf)
   > vrši se za period od 01. septembra 2026. godine, do 30. augusta 2027. godine
+
+### BIH-2108 · Request for information that no state institution holds: rejected by a conclusion (state Zakon o slobodi pristupa informacijama čl. 26 st. 5, čl. 23 st. 8) vs refused by a decision (čl. 26 st. 6 tač. c, with čl. 5 tač. c)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Found in MH-1278. Addressee: the state institution that receives the request. Situation: the request seeks a report that no state institution ever made or received. The institution does not hold it and cannot find an institution that does, so čl. 26 st. 5 (and čl. 23 st. 8) orders a conclusion (zaključak) that rejects the request. Content no institution holds is not information within čl. 5 tač. c ('sadržaj u posjedu institucija BiH'), so čl. 26 st. 6 tač. c orders a decision (rješenje) that refuses it. A rejection for lack of competence and a refusal on the merits are different acts. Priority: one act, one article, no clause between the paragraphs. Doubts: (1) st. 5 may be the special rule for the case where possession is unknown and tač. c may be meant only for content that is not recorded; the definition makes possession part of the notion all the same; (2) an institution that cannot find the holder does not always know that no institution holds the information; the finding concerns the case where it does. The practical effect is small, because both acts can be appealed to the Appeals Council.
+
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 26 st. 5 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH će zaključkom u zakonskom roku odbaciti zahtjev s uputom o mogućnosti podnošenja žalbe Žalbenom vijeću ako ne posjeduje informaciju i ne može uz razumno uloženi trud utvrditi koja institucija BiH posjeduje informaciju
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 26 st. 6 tač. c (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > se traži informacija koja se ne smatra informacijom u smislu člana 5. stav (1) tačka c) ovog zakona
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 26 st. 6 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > Institucija BiH će rješenjem odbiti zahtjev ako
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 5 tač. c (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > informacija podrazumijeva svaki sadržaj u posjedu institucija BiH, zabilježen u bilo kojoj formi, a koji je institucija BiH sačinila, primijenila ili dobila
+- **BiH (state)**, Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine, čl. 23 st. 8 (Službeni glasnik BiH 61/23) [source](https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=)
+  > o zahtjevu će u roku od osam dana donijeti zaključak kojim će odbaciti zahtjev zbog nenadležnosti
 
 ## Rejected candidates
 

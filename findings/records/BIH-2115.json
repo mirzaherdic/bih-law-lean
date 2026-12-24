@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2115",
+  "title": "Evaluation of tenders by a state institution before the result is communicated: may be published when the public interest justifies it (state Zakon o slobodi pristupa informacijama čl. 20 st. 1, with čl. 19 st. 6) vs no information may be disclosed to any participant or third person (state Zakon o javnim nabavkama čl. 11 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 20 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Institucija BiH može objaviti traženu informaciju, bez obzira na utvrđeni izuzetak propisan ovim zakonom, ako je to opravdano javnim interesom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 11 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "quote": "Nakon javnog otvaranja ponuda nijedna informacija u vezi sa ispitivanjem, pojašnjenjem ili ocjenom ponuda ne smije se otkrivati nijednom učesniku u postupku ili trećem licu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 19 st. 6",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Institucija BiH može ograničiti pristup informaciji ako je riječ o informaciji u postupku izrade unutar jednog ili među više institucija BiH, radnih grupa ili komisija"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 20 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "neovlašteno korištenje javnih fondova"
+    }
+  ],
+  "explanation": "Found in MH-1278. Addressee: a state institution that is a contracting authority. Situation: tenders have been opened, the commission is evaluating them, the result has not been communicated; a journalist asks for the draft evaluation, which points to unauthorised use of public funds. Information still being drawn up by a commission is an exception of the freedom of information law (čl. 19 st. 6), and čl. 20 st. 1 lets the institution publish despite it; st. 2 names 'neovlašteno korištenje javnih fondova' as a ground. Čl. 11 st. 3 of the procurement law forbids disclosing any information on the evaluation to a third person until the result is communicated. Priority: same rank; the freedom of information law (2023) is general and later than the procurement law (39/14), which is special; the amendments 59/22 (which only added st. 6 to čl. 11) and 50/24 did not touch st. 3. Doubts: (1) lex specialis may decide for the procurement law; (2) čl. 2 st. 2 takes out of the act only information kept secret under 'posebnim propisima kojima se uređuje oblast tajnih podataka', which this law is not; if it were read to cover every statutory duty of secrecy, the pair would be settled; (3) the prohibition is short: it ends when the decision reaches the participants.",
+  "found_in": "MH-1278",
+  "found_at": "2026-12-24"
+}

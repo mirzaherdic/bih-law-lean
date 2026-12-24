@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2113",
+  "title": "Information from an asylum procedure: may be published despite the protection of privacy when the public interest justifies it (state Zakon o slobodi pristupa informacijama čl. 20 st. 1, with čl. 19 st. 2) vs is confidential and not disclosed to third parties without the consent of the person (state Zakon o azilu čl. 17 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 20 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Institucija BiH može objaviti traženu informaciju, bez obzira na utvrđeni izuzetak propisan ovim zakonom, ako je to opravdano javnim interesom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o azilu",
+      "gazette": "Službeni glasnik BiH 11/16, 16/16",
+      "article": "čl. 17 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=",
+      "quote": "Informacije do kojih se u postupcima dođe smatraju se povjerljivim. Informacije o strancu koji iskaže namjeru za podnošenje zahtjeva za azil, tražitelju azila, izbjeglici ili strancu pod supsidijarnom i privremenom zaštitom neće se odavati zemlji porijekla ili trećoj strani bez prethodne saglasnosti lica na koje se odnose"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 19 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Pristup informacijama može se ograničiti s ciljem zaštite privatnosti fizičkih lica, zaštite ličnih podataka korisnika i trećih lica"
+    }
+  ],
+  "explanation": "Found in MH-1278. Addressee: the Ministry of Security, which conducts the asylum procedure. Situation: a journalist asks for information from the procedure of one asylum seeker, who does not consent; the case points to neglect of duty, and the ministry finds that the public interest prevails. Privacy is an exception of the freedom of information law (čl. 19 st. 2), and čl. 20 st. 1 lets the institution publish despite it. Čl. 17 st. 1 of the asylum law makes the information confidential and forbids its disclosure to a third party without the person's consent. Priority: same rank; the freedom of information law is later (2023) and general, the asylum law special (2016). Doubts: (1) lex specialis may decide for the asylum law; (2) čl. 2 st. 2 takes out of the act only information kept secret under 'posebnim propisima kojima se uređuje oblast tajnih podataka', which this law is not; if it were read to cover every statutory duty of secrecy, the pair would be settled; (3) čl. 6 st. 4 and čl. 19 st. 2 of the freedom of information law bind the institution to the law on personal data, which is not in the corpus and may forbid the publication by itself; (4) čl. 2 st. 1 excludes only the parties to the procedure, not a journalist.",
+  "found_in": "MH-1278",
+  "found_at": "2026-12-24"
+}

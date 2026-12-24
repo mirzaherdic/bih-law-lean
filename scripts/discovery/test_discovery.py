@@ -993,6 +993,11 @@ class Answers(unittest.TestCase):
         ("rs-pous-26", "čl. 26 st. 1 tač. 3", "čl. 26 st. 1 tač. 4"): "MH-1100: recorded as BIH-0302, which also cites the law (another act), so it is matched as related, not as a duplicate",
         ("bpk-zvo-75", "čl. 75 st. 1 tač. a", "čl. 75 st. 5"): "MH-764: st. 5 extends 'период на који је изабран' and so presupposes the first period; genuine to the grid only because st. 5 covers assistants at both kinds of institution",
         ("bpk-zvo-75", "čl. 75 st. 3 tač. a", "čl. 75 st. 5"): "MH-764: st. 5 extends 'период на који је изабран' and so presupposes the first period; genuine to the grid only because st. 5 covers assistants at both kinds of institution",
+        ("bih-zospi-26", "čl. 26 st. 2 tač. a", "čl. 26 st. 5"): "MH-1278: cannot meet: information the user has already received is held by an institution",
+        ("bih-zospi-26", "čl. 26 st. 2 tač. a", "čl. 26 st. 6 tač. c"): "MH-1278: cannot meet: what the user has already received is information in the sense of čl. 5 tač. c",
+        ("bih-zospi-26", "čl. 26 st. 2 tač. e", "čl. 26 st. 5"): "MH-1278: a request for an analysis nobody holds; the same facts as BIH-2107, not recorded apart",
+        ("bih-zospi-26", "čl. 26 st. 2 tač. e", "čl. 26 st. 6 tač. d"): "MH-1278: abuse by requests that are none: a rare case, named in the leads file, not recorded",
+        ("bih-zospi-26", "čl. 26 st. 5", "čl. 26 st. 6 tač. d"): "MH-1278: abuse by requests for information nobody holds: a rare case, named in the leads file, not recorded",
     }
 
     def test_no_new_candidates(self):

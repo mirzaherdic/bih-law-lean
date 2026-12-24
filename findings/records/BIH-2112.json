@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2112",
+  "title": "Tax data of a taxpayer held by the Indirect Taxation Authority: may be published despite the tax secret when the public interest justifies it (state Zakon o slobodi pristupa informacijama čl. 20 st. 1, with čl. 19 st. 7 tač. a) vs may not be ceded or published to any other party outside the listed cases (state Zakon o postupku indirektnog oporezivanja čl. 52 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 20 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Institucija BiH može objaviti traženu informaciju, bez obzira na utvrđeni izuzetak propisan ovim zakonom, ako je to opravdano javnim interesom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 52 st. 1",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Podaci se ne mogu ustupiti ili objaviti bilo kojoj drugoj strani, osim u sljedećim slučajevima suradnje"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 19 st. 7 tač. a",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "ako je informacija poreska tajna, shodno zakonu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 52 st. 2",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "ne smatra se posebno povjerljivim podatak o dospjelom a neplaćenom dugu obveznika indirektnih poreza"
+    }
+  ],
+  "explanation": "Found in MH-1278. Addressee: the Indirect Taxation Authority, a state institution. Situation: a journalist asks for data from a company's tax control that point to an abuse of office; the public interest outweighs the harm, and the data are not a due and unpaid debt. The tax secret is an exception of the freedom of information law (čl. 19 st. 7 tač. a), and čl. 20 st. 1 lets the institution publish 'bez obzira na utvrđeni izuzetak'. Čl. 52 st. 1 of the tax procedure law forbids ceding or publishing the data to any party outside a closed list of bodies, with no public interest test. Priority: same rank; the freedom of information law is later (2023) and general, the tax law special (2005, 2013). Doubts: (1) lex specialis may decide for the tax law; but the later law names the tax secret itself as an exception that čl. 20 can override; (2) čl. 2 st. 2 takes out of the act only information kept secret under 'posebnim propisima kojima se uređuje oblast tajnih podataka', which this law is not; if it were read to cover every statutory duty of secrecy, the pair would be settled; (3) the permission of čl. 20 is a discretion, so an institution that refuses breaches neither law.",
+  "found_in": "MH-1278",
+  "found_at": "2026-12-24"
+}

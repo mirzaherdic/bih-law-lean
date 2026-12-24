@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2111",
+  "title": "State institution that holds international information it does not own, and no other institution holds it: it must cede the request within eight days to the institution that holds the information (state Zakon o slobodi pristupa informacijama čl. 23 st. 7), though it is itself the only holder",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 23 st. 7",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Ako institucija BiH koja je zaprimila zahtjev nije vlasnik informacije, dužna je u roku od osam dana od zaprimanja zahtjeva ustupiti zahtjev instituciji BiH koja, u skladu sa svojim nadležnostima, posjeduje informaciju"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 5 tač. i",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "vlasnik informacije je institucija BiH u okviru čijeg djelokruga je nastala informacija, odnosno organ druge države ili međunarodne organizacije u okviru čijeg djelokruga je nastala međunarodna informacija"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 5 tač. e",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "međunarodna informacija je informacija koju je Bosni i Hercegovini ustupila strana država ili međunarodna organizacija"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 23 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "O zahtjevu za pristup informacijama odlučuje institucija BiH koja je vlasnik informacije tražene zahtjevom"
+    }
+  ],
+  "explanation": "Found in MH-1278. Addressee: the state institution that receives the request. Situation: a citizen asks a ministry for an unclassified report that an international organisation gave to it; no other state institution has the report. Under čl. 5 tač. i the owner of international information is the foreign body, so the ministry 'nije vlasnik informacije' and čl. 23 st. 7 binds it to cede the request within eight days to the institution of BiH that holds the information. The only institution that holds it is the ministry itself, and a request cannot be ceded to oneself. Nor does any institution of BiH own the information, so čl. 23 st. 1 names nobody to decide. The same happens with a document that an entity body or a private person gave to the institution. Doubts: (1) the main one: st. 7 may be meant only for an institution that does not hold the information, and čl. 25 st. 1 then binds the holder to decide; but the condition of st. 7 is ownership, not possession, and st. 8 shows that the act separates the two; (2) if the holder is taken for the owner, the definition of čl. 5 tač. i is not applied; (3) classified information is governed by st. 9 and by the law on classified information and is left out.",
+  "found_in": "MH-1278",
+  "found_at": "2026-12-24",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "An institution of BiH receives a request for unclassified international information that it holds and no other institution of BiH holds; the owner is the foreign body from which it came.",
+    "why_impossible": "The request has to be ceded to an institution of BiH that holds the information. The only one is the institution that has to cede it, so there is nobody to whom the request can be ceded."
+  }
+}

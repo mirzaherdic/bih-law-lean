@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2118",
+  "title": "Education, post and pay of civil servants and employees of state institutions: to be published (state Zakon o slobodi pristupa informacijama čl. 14 st. 1, st. 2 tač. b, čl. 19 st. 3) vs personal data in the register of employees, except the name, are not public (state Zakon o državnoj službi čl. 62a st. 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 14 st. 2 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "informacije o zaposlenima (ime i prezime, radno mjesto, stepen školske spreme, iznos plaće i kontakt-informacije)"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+      "article": "čl. 62a st. 5",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs",
+      "quote": "Lični podaci koji se vode u Registru zaposlenih, osim imena i prezimena, nisu javni"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 14 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Institucija BiH dužna je na svojoj internetskoj stranici ili na drugi pogodan način redovno objavljivati i ažurirati informacije iz svog djelokruga rada"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 19 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Ograničenje iz stava (2) ovog člana se ne primjenjuje na informacije o imenima zaposlenih, rukovodećih službenika i drugih lica koja učestvuju u javnim poslovima, njihovim plaćama"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+      "article": "čl. 62a st. 4",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs",
+      "quote": "obrazovanju i stručnom usavršavanju, vještinama, postavljenjima, razrješenjima, stažu i iskustvu, plaćama i naknadama"
+    }
+  ],
+  "explanation": "Found in MH-1278. Addressee: a state institution and the Agency for Civil Service, which keeps the register with the institutions. Situation: a civil servant's education, appointment and pay are in the register of employees. The freedom of information law orders the institution to publish the name, post, education and pay of its employees (čl. 14 st. 1, st. 2 tač. b) and lifts the restriction for privacy from names, pay and qualifications (čl. 19 st. 3). Čl. 62a st. 5 of the civil service law says that the personal data kept in the register, except the name, are not public; st. 4 lists education, appointments and pay among them. Priority: same rank; čl. 62a was inserted by 18/24, in force from 23 March 2024, so it is later than the freedom of information law of 2023. Doubts: (1) the main one: čl. 62a may be both later and special (one register), and then the pair is settled for data taken from the register; but čl. 14 and 19 st. 3 regulate exactly the publicity of staff data, so which law is the special one is open; (2) čl. 62a st. 5 may protect only the register and not the same data the institution holds itself; (3) the register was to be set up within two years of the entry into force of 18/24, and whether it was is not checked; the text of the law is the Assembly's unofficial consolidation with 18/24 applied by the project.",
+  "found_in": "MH-1278",
+  "found_at": "2026-12-24"
+}

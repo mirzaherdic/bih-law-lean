@@ -440,6 +440,449 @@
       "known": []
     },
     {
+      "id": "bih-zospi-26",
+      "title": "State Zakon o slobodi pristupa informacijama čl. 26 st. 2, 5 and 6: the form in which an institution disposes of a request",
+      "module": "BihLaw.Discovery.BihZospi26",
+      "rules": 5,
+      "features": [
+        {
+          "field": "sameWithin90",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 26 st. 2 tač. a"
+        },
+        {
+          "field": "notRequest",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 26 st. 2 tač. e"
+        },
+        {
+          "field": "notHeld",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 26 st. 5"
+        },
+        {
+          "field": "notInformation",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 26 st. 6 tač. c"
+        },
+        {
+          "field": "abuse",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 26 st. 6 tač. d"
+        }
+      ],
+      "assignments": 32,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 26 st. 5",
+                "čl. 26 st. 6 tač. d"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": false,
+                  "notHeld": true,
+                  "notInformation": false,
+                  "abuse": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": false,
+                  "notHeld": true,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": false,
+                  "notHeld": false,
+                  "notInformation": false,
+                  "abuse": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 5",
+                "čl. 26 st. 6 tač. c"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": false,
+                  "notHeld": true,
+                  "notInformation": true,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": false,
+                  "notHeld": true,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": false,
+                  "notHeld": false,
+                  "notInformation": true,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2108",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 2 tač. e",
+                "čl. 26 st. 6 tač. d"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": true,
+                  "notHeld": false,
+                  "notInformation": false,
+                  "abuse": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": true,
+                  "notHeld": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": false,
+                  "notHeld": false,
+                  "notInformation": false,
+                  "abuse": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 2 tač. e",
+                "čl. 26 st. 6 tač. c"
+              ],
+              "witness": {
+                "assignment": 10,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": true,
+                  "notHeld": false,
+                  "notInformation": true,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": true,
+                  "notHeld": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": false,
+                  "notHeld": false,
+                  "notInformation": true,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2107",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 2 tač. e",
+                "čl. 26 st. 5"
+              ],
+              "witness": {
+                "assignment": 12,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": true,
+                  "notHeld": true,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": true,
+                  "notHeld": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": false,
+                  "notHeld": true,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 2 tač. a",
+                "čl. 26 st. 6 tač. d"
+              ],
+              "witness": {
+                "assignment": 17,
+                "features": {
+                  "sameWithin90": true,
+                  "notRequest": false,
+                  "notHeld": false,
+                  "notInformation": false,
+                  "abuse": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 16,
+                "features": {
+                  "sameWithin90": true,
+                  "notRequest": false,
+                  "notHeld": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": false,
+                  "notHeld": false,
+                  "notInformation": false,
+                  "abuse": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2109",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 2 tač. a",
+                "čl. 26 st. 6 tač. c"
+              ],
+              "witness": {
+                "assignment": 18,
+                "features": {
+                  "sameWithin90": true,
+                  "notRequest": false,
+                  "notHeld": false,
+                  "notInformation": true,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 16,
+                "features": {
+                  "sameWithin90": true,
+                  "notRequest": false,
+                  "notHeld": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": false,
+                  "notHeld": false,
+                  "notInformation": true,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 2 tač. a",
+                "čl. 26 st. 5"
+              ],
+              "witness": {
+                "assignment": 20,
+                "features": {
+                  "sameWithin90": true,
+                  "notRequest": false,
+                  "notHeld": true,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 16,
+                "features": {
+                  "sameWithin90": true,
+                  "notRequest": false,
+                  "notHeld": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "sameWithin90": false,
+                  "notRequest": false,
+                  "notHeld": true,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bih-zpi-29",
       "title": "State Zakon o putnim ispravama čl. 29 st. 1 and 3: validity of an ordinary passport, by the holder's age and the status of displaced person",
       "module": "BihLaw.Discovery.BihZpi29",

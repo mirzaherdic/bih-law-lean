@@ -316,3 +316,13 @@ Acts: `state/zakon-o-upravi-za-indirektno-oporezivanje`
   - operational managers: čl. 26 st. 1 refers to the system law, whose čl. 8 st. 8 limits them to two terms of four years and makes them 'odgovorni … samo direktoru'; čl. 27 makes heads of units
     answer also to the head of department and the assistant director;
   - appraisal: čl. 50 st. 7 gives the general rulebook to the Governing Board, čl. 52 st. 9 the one on probation and čl. 50 st. 1 the appraisal forms to the director.
+
+## Zakon o slobodi pristupa informacijama na nivou institucija BiH (MH-1278)
+
+Acts: `state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine`
+
+- **Norms**: all 53 articles, every paragraph and list item.
+- **References that do not fit**, kept as printed: čl. 26 st. 2 tač. d (čl. 2 st. 3, which does not exist), čl. 49 st. 1 (čl. 28 st. 10; st. 11 fits), čl. 50 st. 2 (čl. 32; čl. 33 fits),
+  čl. 17 st. 9 (an annual report of st. 6 and 7, which are on quarterly ones), čl. 28 st. 7 (čl. 19 st. 3).
+- **Garbled condition**: čl. 19 st. 5 ('osim ako … i ako bi se … onemogućilo') read literally lifts the restriction where publication does harm.
+- **Pairs compared and dropped**: `documentation/leads/mh-1278-freedom-of-information.md`.

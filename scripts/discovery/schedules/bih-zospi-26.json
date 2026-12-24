@@ -1,0 +1,61 @@
+{
+  "act_dir": "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine",
+  "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 61/23",
+  "version": "61/23 (never amended)",
+  "id": "bih-zospi-26",
+  "module": "BihZospi26",
+  "title": "State Zakon o slobodi pristupa informacijama čl. 26 st. 2, 5 and 6: the form in which an institution disposes of a request",
+  "situation": {
+    "name": "Request",
+    "doc": "A request for access to information before an institution of BiH, by whether the same information was already received within 90 days, whether it is a request in the sense of čl. 23, whether the institution holds the information and can find who does, whether it seeks information in the sense of čl. 5, and whether it abuses the right."
+  },
+  "measures": [],
+  "features": [
+    {"field": "sameWithin90", "kind": "bool", "name": "korisnik je istu informaciju već dobio, a nije protekao rok od 90 dana",
+     "evidence": {"article": "čl. 26 st. 2 tač. a", "quote": "kad obavještava korisnika da je istu informaciju već dobio, a nije protekao rok od 90 dana računajući od dana podnošenja prethodnog zahtjeva"}},
+    {"field": "notRequest", "kind": "bool", "name": "podnesak se ne smatra zahtjevom u smislu člana 23",
+     "evidence": {"article": "čl. 26 st. 2 tač. e", "quote": "kad obavještava podnosioca zahtjeva da se podnesak ne smatra zahtjevom u smislu člana 23. ovog zakona"}},
+    {"field": "notHeld", "kind": "bool", "name": "institucija ne posjeduje informaciju i ne može utvrditi koja je posjeduje",
+     "evidence": {"article": "čl. 26 st. 5", "quote": "ako ne posjeduje informaciju i ne može uz razumno uloženi trud utvrditi koja institucija BiH posjeduje informaciju"}},
+    {"field": "notInformation", "kind": "bool", "name": "traži se informacija koja se ne smatra informacijom u smislu člana 5",
+     "evidence": {"article": "čl. 26 st. 6 tač. c", "quote": "se traži informacija koja se ne smatra informacijom u smislu člana 5. stav (1) tačka c) ovog zakona"}},
+    {"field": "abuse", "kind": "bool", "name": "očito zloupotrebljava pravo na pristup informacijama",
+     "evidence": {"article": "čl. 26 st. 6 tač. d", "quote": "očito zloupotrebljava pravo na pristup informacijama"}}
+  ],
+  "outcome": {
+    "kind": "enum", "type": "Form", "doc": "the form in which the request is disposed of",
+    "values": [
+      {"ctor": "noDecision", "label": "ne donosi rješenje"},
+      {"ctor": "conclusion", "label": "zaključkom"},
+      {"ctor": "decision", "label": "rješenjem"}
+    ]
+  },
+  "no_domain_why": "the cases of čl. 26 st. 2, 5 and 6 are not the act's whole list: a request met in full is granted by a decision under st. 4 and čl. 25 st. 1, which decides every other request; the gap was read by hand (documentation/leads/mh-1278-freedom-of-information.md)",
+  "rules": [
+    {"cite": "čl. 26 st. 2 tač. a", "norm": "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine#cl-26-2-ta",
+     "given": [["sameWithin90", true, "istu informaciju već dobio"]], "when": [], "out": "noDecision",
+     "evidence": "kad obavještava korisnika da je istu informaciju već dobio, a nije protekao rok od 90 dana računajući od dana podnošenja prethodnog zahtjeva"},
+    {"cite": "čl. 26 st. 2 tač. e", "norm": "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine#cl-26-2-te",
+     "given": [["notRequest", true, "podnesak ne smatra zahtjevom"]], "when": [], "out": "noDecision",
+     "evidence": "kad obavještava podnosioca zahtjeva da se podnesak ne smatra zahtjevom u smislu člana 23. ovog zakona"},
+    {"cite": "čl. 26 st. 5", "norm": "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine#cl-26-5",
+     "given": [["notHeld", true, "ako ne posjeduje informaciju"]], "when": [], "out": "conclusion",
+     "evidence": "Institucija BiH će zaključkom u zakonskom roku odbaciti zahtjev s uputom o mogućnosti podnošenja žalbe Žalbenom vijeću ako ne posjeduje informaciju i ne može uz razumno uloženi trud utvrditi koja institucija BiH posjeduje informaciju"},
+    {"cite": "čl. 26 st. 6 tač. c", "norm": "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine#cl-26-6-tc",
+     "given": [["notInformation", true, "ne smatra informacijom"]], "when": [], "out": "decision",
+     "evidence": "se traži informacija koja se ne smatra informacijom u smislu člana 5. stav (1) tačka c) ovog zakona"},
+    {"cite": "čl. 26 st. 6 tač. d", "norm": "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine#cl-26-6-td",
+     "given": [["abuse", true, "očito zloupotrebljava pravo"]], "when": [], "out": "decision",
+     "evidence": "jedan ili više međusobno povezanih podnosilaca putem jednog ili više funkcionalno povezanih zahtjeva očito zloupotrebljava pravo na pristup informacijama"}
+  ],
+  "readings": [
+    "One request is disposed of in one form: 'ne donosi rješenje' excludes 'rješenjem', and a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact).",
+    "The act says nowhere which paragraph or item comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-1278-freedom-of-information.md)."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

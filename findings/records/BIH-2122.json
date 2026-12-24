@@ -1,0 +1,67 @@
+{
+  "id": "BIH-2122",
+  "title": "Information on the vigilance system for medical devices: to be given on request unless an exception prescribed by law applies (state Zakon o slobodi pristupa informacijama čl. 22 st. 1 tač. b, čl. 6 st. 1, čl. 19 st. 4) vs confidential without exception for the public (Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva čl. 22 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 22 st. 1 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "davanjem informacije korisniku koji je podnio zahtjev"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+      "gazette": "Službeni glasnik BiH 58/12",
+      "article": "čl. 22 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+      "quote": "Informacije o sistemu vigilanse medicinskih sredstava se smatraju povjerljivim"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 22 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Institucija BiH obavezna je omogućiti pristup informacijama"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 6 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Sve informacije institucija BiH smatraju se otvorenim i javnim, osim ako je neobjavljivanje u potpunosti opravdano i zasnovano na zakonom propisanim izuzecima"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 19 st. 4",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Pristup informacijama može biti ograničen ako se može razumno očekivati da bi omogućavanjem pristupa informaciji nastala ozbiljna šteta"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+      "gazette": "Službeni glasnik BiH 58/12",
+      "article": "čl. 22 st. 4",
+      "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+      "quote": "treba biti dostupna na zahtjev drugih evropskih nadležnih tijela i drugih nacionalnih nadležnih tijela"
+    }
+  ],
+  "explanation": "Found in MH-1278. Addressee: the Agency for Medicines and Medical Devices, a state institution. Situation: a journalist asks how many reports of adverse events a device received in a year, without data on patients; disclosure would harm nobody seriously. Under the law the information is public unless an exception prescribed by law applies (čl. 6 st. 1), access is restricted only where serious harm can be expected (čl. 19 st. 4), and the institution has to give it (čl. 22 st. 1 tač. b). The rulebook makes all information on the vigilance system confidential; its st. 4 opens the reports only to other competent authorities. Priority: the law is of higher rank and later (2023 against 2012); a higher rank does not settle the pair. Doubts: (1) čl. 22 st. 1 tač. c and čl. 29 of the rulebook let the Agency spread information that prevents further events, so the confidentiality is not complete; it leaves that to the Agency and gives a person who asks no access; (2) 'informacije o sistemu' may mean only information exchanged within the system; (3) 'smatraju povjerljivim' forbids disclosure only by its meaning.",
+  "found_in": "MH-1278",
+  "found_at": "2026-12-24"
+}

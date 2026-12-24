@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1278 · State law on freedom of access to information (61/23): 284 norms, whole act searched within itself and against other state acts; 16 candidates (BIH-2107 to BIH-2122), one new schedule.
 - 2026-12-24 · MH-1547 · Ingested the FBiH law on material support of persons with disabilities (13/25 with 36/26 applied, 54 articles); 1 probable lint entry; leads against 36/99 and the Kanton Sarajevo law noted; extraction and candidate search filed (MH-1558, MH-1559)
 - 2026-12-24 · MH-1528 · Candidate search of the Kanton Sarajevo kindergarten subsidy decree (9/20) and co-financing programme (16/26): 4 candidates (BIH-2103 to 2106); comparison with the social protection law left to MH-1531, certification to MH-1530
 - 2026-12-24 · MH-1545 · Extracted the norms of the FBiH law on the basics of social protection (36/99 to 16/23): 142 norms on the 57 articles in force, every paragraph and list item read; conventions for social protection laws

@@ -1,0 +1,67 @@
+{
+  "id": "BIH-2121",
+  "title": "Data on medical devices held by the Medicines Agency outside its registers: to be given on request unless an exception prescribed by law applies (state Zakon o slobodi pristupa informacijama čl. 22 st. 1 tač. b, čl. 6 st. 1, čl. 19 st. 4) vs all of them are a business secret (Pravilnik o medicinskim sredstvima čl. 67 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 22 st. 1 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "davanjem informacije korisniku koji je podnio zahtjev"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 4/10, 21/22",
+      "article": "čl. 67 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/G6iS6vOUz88=",
+      "quote": "Dokumentacija zaprimljena u Agenciji i svi podaci vezani uz medicinska sredstva, osim podataka koji su upisani u registre Agencije, predstavljaju poslovnu tajnu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 22 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Institucija BiH obavezna je omogućiti pristup informacijama"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 6 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Sve informacije institucija BiH smatraju se otvorenim i javnim, osim ako je neobjavljivanje u potpunosti opravdano i zasnovano na zakonom propisanim izuzecima"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 61/23",
+      "article": "čl. 19 st. 4",
+      "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+      "quote": "Pristup informacijama može biti ograničen ako se može razumno očekivati da bi omogućavanjem pristupa informaciji nastala ozbiljna šteta"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "article": "čl. 16 st. 3",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "quote": "smatrati službenom tajnom u skladu s propisima o slobodi pristupa informacijama BiH i entiteta"
+    }
+  ],
+  "explanation": "Found in MH-1278. Addressee: the Agency for Medicines and Medical Devices, a state institution. Situation: a patient asks for a certificate of conformity filed with an application for a medical device; its disclosure harms nobody. Under the law every item of information is public unless an exception prescribed by law applies (čl. 6 st. 1), commercial interests restrict access only where serious harm can be expected (čl. 19 st. 4), and the institution has to give the information on request (čl. 22 st. 1 tač. b). The rulebook makes the whole documentation and all data outside the registers a business secret, whatever they contain and without a test of harm. Priority: the law is of higher rank and later than the rulebook (2010, 2022); a higher rank does not settle the pair. Doubts: (1) the medicines law may give the rulebook a basis: its čl. 16 st. 3 lets the Expert Council adopt instructions that make data an official secret 'u skladu s propisima o slobodi pristupa informacijama', which still points to the limits of that law; (2) 'predstavljaju poslovnu tajnu' states a quality and forbids disclosure only by its meaning; (3) the amendment 21/22 is read as applied in the corpus.",
+  "found_in": "MH-1278",
+  "found_at": "2026-12-24"
+}

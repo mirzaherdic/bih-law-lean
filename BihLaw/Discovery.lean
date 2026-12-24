@@ -7,6 +7,7 @@ import BihLaw.Discovery.BihPnpi2
 import BihLaw.Discovery.BihPpbd10
 import BihLaw.Discovery.BihPpii10
 import BihLaw.Discovery.BihZosbs185
+import BihLaw.Discovery.BihZospi26
 import BihLaw.Discovery.BihZpi29
 import BihLaw.Discovery.BihZs105
 import BihLaw.Discovery.BihZtp38

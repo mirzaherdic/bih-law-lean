@@ -470,6 +470,475 @@
       }
     },
     {
+      "schedule": "bih-zospi-26",
+      "pair": [
+        "čl. 26 st. 5",
+        "čl. 26 st. 6 tač. d"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "sameWithin90": false,
+          "notRequest": false,
+          "notHeld": true,
+          "notInformation": false,
+          "abuse": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BihZospi26",
+        "theorem": "BihLaw.Discovery.BihZospi26.genuine_c26_5_c26_6_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "State Zakon o slobodi pristupa informacijama čl. 26 st. 2, 5 and 6: čl. 26 st. 5 and čl. 26 st. 6 tač. d both apply at  (sameWithin90 = false, notRequest = false, notHeld = true, notInformation = false, abuse = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 5",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "Institucija BiH će zaključkom u zakonskom roku odbaciti zahtjev s uputom o mogućnosti podnošenja žalbe Žalbenom vijeću ako ne posjeduje informaciju i ne može uz razumno uloženi trud utvrditi koja institucija BiH posjeduje informaciju"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 6 tač. d",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "jedan ili više međusobno povezanih podnosilaca putem jednog ili više funkcionalno povezanih zahtjeva očito zloupotrebljava pravo na pristup informacijama"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-zospi-26: at  (sameWithin90 = false, notRequest = false, notHeld = true, notInformation = false, abuse = true) both čl. 26 st. 5 and čl. 26 st. 6 tač. d apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is disposed of in one form: 'ne donosi rješenje' excludes 'rješenjem', and a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which paragraph or item comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-1278-freedom-of-information.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-zospi-26",
+      "pair": [
+        "čl. 26 st. 5",
+        "čl. 26 st. 6 tač. c"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "sameWithin90": false,
+          "notRequest": false,
+          "notHeld": true,
+          "notInformation": true,
+          "abuse": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BihZospi26",
+        "theorem": "BihLaw.Discovery.BihZospi26.genuine_c26_5_c26_6_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2108",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "State Zakon o slobodi pristupa informacijama čl. 26 st. 2, 5 and 6: čl. 26 st. 5 and čl. 26 st. 6 tač. c both apply at  (sameWithin90 = false, notRequest = false, notHeld = true, notInformation = true, abuse = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 5",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "Institucija BiH će zaključkom u zakonskom roku odbaciti zahtjev s uputom o mogućnosti podnošenja žalbe Žalbenom vijeću ako ne posjeduje informaciju i ne može uz razumno uloženi trud utvrditi koja institucija BiH posjeduje informaciju"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 6 tač. c",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "se traži informacija koja se ne smatra informacijom u smislu člana 5. stav (1) tačka c) ovog zakona"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-zospi-26: at  (sameWithin90 = false, notRequest = false, notHeld = true, notInformation = true, abuse = false) both čl. 26 st. 5 and čl. 26 st. 6 tač. c apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is disposed of in one form: 'ne donosi rješenje' excludes 'rješenjem', and a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which paragraph or item comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-1278-freedom-of-information.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-zospi-26",
+      "pair": [
+        "čl. 26 st. 2 tač. e",
+        "čl. 26 st. 6 tač. d"
+      ],
+      "witness": {
+        "assignment": 9,
+        "features": {
+          "sameWithin90": false,
+          "notRequest": true,
+          "notHeld": false,
+          "notInformation": false,
+          "abuse": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BihZospi26",
+        "theorem": "BihLaw.Discovery.BihZospi26.genuine_c26_2_e_c26_6_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "State Zakon o slobodi pristupa informacijama čl. 26 st. 2, 5 and 6: čl. 26 st. 2 tač. e and čl. 26 st. 6 tač. d both apply at  (sameWithin90 = false, notRequest = true, notHeld = false, notInformation = false, abuse = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 2 tač. e",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "kad obavještava podnosioca zahtjeva da se podnesak ne smatra zahtjevom u smislu člana 23. ovog zakona"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 6 tač. d",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "jedan ili više međusobno povezanih podnosilaca putem jednog ili više funkcionalno povezanih zahtjeva očito zloupotrebljava pravo na pristup informacijama"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-zospi-26: at  (sameWithin90 = false, notRequest = true, notHeld = false, notInformation = false, abuse = true) both čl. 26 st. 2 tač. e and čl. 26 st. 6 tač. d apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is disposed of in one form: 'ne donosi rješenje' excludes 'rješenjem', and a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which paragraph or item comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-1278-freedom-of-information.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-zospi-26",
+      "pair": [
+        "čl. 26 st. 2 tač. e",
+        "čl. 26 st. 6 tač. c"
+      ],
+      "witness": {
+        "assignment": 10,
+        "features": {
+          "sameWithin90": false,
+          "notRequest": true,
+          "notHeld": false,
+          "notInformation": true,
+          "abuse": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BihZospi26",
+        "theorem": "BihLaw.Discovery.BihZospi26.genuine_c26_2_e_c26_6_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2107",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "State Zakon o slobodi pristupa informacijama čl. 26 st. 2, 5 and 6: čl. 26 st. 2 tač. e and čl. 26 st. 6 tač. c both apply at  (sameWithin90 = false, notRequest = true, notHeld = false, notInformation = true, abuse = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 2 tač. e",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "kad obavještava podnosioca zahtjeva da se podnesak ne smatra zahtjevom u smislu člana 23. ovog zakona"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 6 tač. c",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "se traži informacija koja se ne smatra informacijom u smislu člana 5. stav (1) tačka c) ovog zakona"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-zospi-26: at  (sameWithin90 = false, notRequest = true, notHeld = false, notInformation = true, abuse = false) both čl. 26 st. 2 tač. e and čl. 26 st. 6 tač. c apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is disposed of in one form: 'ne donosi rješenje' excludes 'rješenjem', and a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which paragraph or item comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-1278-freedom-of-information.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-zospi-26",
+      "pair": [
+        "čl. 26 st. 2 tač. e",
+        "čl. 26 st. 5"
+      ],
+      "witness": {
+        "assignment": 12,
+        "features": {
+          "sameWithin90": false,
+          "notRequest": true,
+          "notHeld": true,
+          "notInformation": false,
+          "abuse": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BihZospi26",
+        "theorem": "BihLaw.Discovery.BihZospi26.genuine_c26_2_e_c26_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "State Zakon o slobodi pristupa informacijama čl. 26 st. 2, 5 and 6: čl. 26 st. 2 tač. e and čl. 26 st. 5 both apply at  (sameWithin90 = false, notRequest = true, notHeld = true, notInformation = false, abuse = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 2 tač. e",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "kad obavještava podnosioca zahtjeva da se podnesak ne smatra zahtjevom u smislu člana 23. ovog zakona"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 5",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "Institucija BiH će zaključkom u zakonskom roku odbaciti zahtjev s uputom o mogućnosti podnošenja žalbe Žalbenom vijeću ako ne posjeduje informaciju i ne može uz razumno uloženi trud utvrditi koja institucija BiH posjeduje informaciju"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-zospi-26: at  (sameWithin90 = false, notRequest = true, notHeld = true, notInformation = false, abuse = false) both čl. 26 st. 2 tač. e and čl. 26 st. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is disposed of in one form: 'ne donosi rješenje' excludes 'rješenjem', and a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which paragraph or item comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-1278-freedom-of-information.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-zospi-26",
+      "pair": [
+        "čl. 26 st. 2 tač. a",
+        "čl. 26 st. 6 tač. d"
+      ],
+      "witness": {
+        "assignment": 17,
+        "features": {
+          "sameWithin90": true,
+          "notRequest": false,
+          "notHeld": false,
+          "notInformation": false,
+          "abuse": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BihZospi26",
+        "theorem": "BihLaw.Discovery.BihZospi26.genuine_c26_2_a_c26_6_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2109",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "State Zakon o slobodi pristupa informacijama čl. 26 st. 2, 5 and 6: čl. 26 st. 2 tač. a and čl. 26 st. 6 tač. d both apply at  (sameWithin90 = true, notRequest = false, notHeld = false, notInformation = false, abuse = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 2 tač. a",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "kad obavještava korisnika da je istu informaciju već dobio, a nije protekao rok od 90 dana računajući od dana podnošenja prethodnog zahtjeva"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 6 tač. d",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "jedan ili više međusobno povezanih podnosilaca putem jednog ili više funkcionalno povezanih zahtjeva očito zloupotrebljava pravo na pristup informacijama"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-zospi-26: at  (sameWithin90 = true, notRequest = false, notHeld = false, notInformation = false, abuse = true) both čl. 26 st. 2 tač. a and čl. 26 st. 6 tač. d apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is disposed of in one form: 'ne donosi rješenje' excludes 'rješenjem', and a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which paragraph or item comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-1278-freedom-of-information.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-zospi-26",
+      "pair": [
+        "čl. 26 st. 2 tač. a",
+        "čl. 26 st. 6 tač. c"
+      ],
+      "witness": {
+        "assignment": 18,
+        "features": {
+          "sameWithin90": true,
+          "notRequest": false,
+          "notHeld": false,
+          "notInformation": true,
+          "abuse": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BihZospi26",
+        "theorem": "BihLaw.Discovery.BihZospi26.genuine_c26_2_a_c26_6_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "State Zakon o slobodi pristupa informacijama čl. 26 st. 2, 5 and 6: čl. 26 st. 2 tač. a and čl. 26 st. 6 tač. c both apply at  (sameWithin90 = true, notRequest = false, notHeld = false, notInformation = true, abuse = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 2 tač. a",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "kad obavještava korisnika da je istu informaciju već dobio, a nije protekao rok od 90 dana računajući od dana podnošenja prethodnog zahtjeva"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 6 tač. c",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "se traži informacija koja se ne smatra informacijom u smislu člana 5. stav (1) tačka c) ovog zakona"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-zospi-26: at  (sameWithin90 = true, notRequest = false, notHeld = false, notInformation = true, abuse = false) both čl. 26 st. 2 tač. a and čl. 26 st. 6 tač. c apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is disposed of in one form: 'ne donosi rješenje' excludes 'rješenjem', and a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which paragraph or item comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-1278-freedom-of-information.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-zospi-26",
+      "pair": [
+        "čl. 26 st. 2 tač. a",
+        "čl. 26 st. 5"
+      ],
+      "witness": {
+        "assignment": 20,
+        "features": {
+          "sameWithin90": true,
+          "notRequest": false,
+          "notHeld": true,
+          "notInformation": false,
+          "abuse": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BihZospi26",
+        "theorem": "BihLaw.Discovery.BihZospi26.genuine_c26_2_a_c26_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "State Zakon o slobodi pristupa informacijama čl. 26 st. 2, 5 and 6: čl. 26 st. 2 tač. a and čl. 26 st. 5 both apply at  (sameWithin90 = true, notRequest = false, notHeld = true, notInformation = false, abuse = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 2 tač. a",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "kad obavještava korisnika da je istu informaciju već dobio, a nije protekao rok od 90 dana računajući od dana podnošenja prethodnog zahtjeva"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 61/23",
+            "article": "čl. 26 st. 5",
+            "url": "https://www.sluzbenilist.ba/page/akt/fRNPvuRCIiQ=",
+            "quote": "Institucija BiH će zaključkom u zakonskom roku odbaciti zahtjev s uputom o mogućnosti podnošenja žalbe Žalbenom vijeću ako ne posjeduje informaciju i ne može uz razumno uloženi trud utvrditi koja institucija BiH posjeduje informaciju"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-zospi-26: at  (sameWithin90 = true, notRequest = false, notHeld = true, notInformation = false, abuse = false) both čl. 26 st. 2 tač. a and čl. 26 st. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is disposed of in one form: 'ne donosi rješenje' excludes 'rješenjem', and a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which paragraph or item comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-1278-freedom-of-information.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "bih-zpi-29",
       "pair": [
         "čl. 29 st. 1 sentence 1",

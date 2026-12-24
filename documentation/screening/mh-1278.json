@@ -1,0 +1,304 @@
+{
+ "issue": "MH-1278",
+ "kind": "sweep",
+ "title": "State law on freedom of access to information within itself and against the state laws on administrative procedure, ministries, misdemeanours, and other state acts with rules on access or secrecy",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine",
+   "fingerprint": "d0a5739e5e4d47411506c58201135c42f53e95f5c335e937ae08ba8354f95434",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOSPI čl. 1–53 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "Read whole within itself (ZOSPI = state Zakon o slobodi pristupa informacijama); pairs dropped with reasons in the leads file.",
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZOSPI čl. 34 st. 3, 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "Costs of re-use.",
+    "findings": [
+     "BIH-2110"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZOSPI čl. 19, 20 st. 1",
+     "tax procedure čl. 52",
+     "asylum čl. 17",
+     "Council of judges and prosecutors čl. 70",
+     "procurement čl. 11",
+     "medicines čl. 35"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "Publication in the public interest against duties of secrecy in special state laws.",
+    "findings": [
+     "BIH-2112",
+     "BIH-2113",
+     "BIH-2114",
+     "BIH-2115",
+     "BIH-2116"
+    ],
+    "related": [
+     "BIH-1763",
+     "BIH-1764"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZOSPI čl. 14, 19 st. 3",
+     "Indirect Taxation Authority čl. 49",
+     "civil service čl. 62a",
+     "Central Bank čl. 15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "Proactive publication against secrecy in special state laws.",
+    "findings": [
+     "BIH-2117",
+     "BIH-2118",
+     "BIH-2119"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZOSPI čl. 6, 19 st. 4, 22 st. 1",
+     "rulebooks on the concession register čl. 8, medical devices čl. 67, vigilance čl. 22"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "Bylaws that keep information secret beyond the exceptions of the law.",
+    "findings": [
+     "BIH-2120",
+     "BIH-2121",
+     "BIH-2122"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOSPI against the state laws on administrative procedure, ministries, misdemeanours, and the other state acts named in the leads file, beyond the pairs above"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "The articles that meet ZOSPI were read, not those acts whole; the state laws on personal data and on administrative disputes are not in the corpus."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZOSPI čl. 26 st. 2 tač. a, e, st. 5, st. 6 tač. c, d"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bih-zospi-26.json",
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "Form of the answer by kind of request: three recorded pairs; the other raw pairs disposed of in the leads file; no gap search.",
+    "findings": [
+     "BIH-2107",
+     "BIH-2108",
+     "BIH-2109"
+    ],
+    "related": [
+     "BIH-1763"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bih-zospi-26"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZOSPI čl. 1–25, 27–53"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "No further list of cases with one outcome each."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZOSPI čl. 1–53 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "triage.py: one period condition (čl. 41 st. 1), none to compare it with; the ranges of fines are single.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOSPI čl. 1–53 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "Every condition read; the wrong references are listed in the leads file and have one evident reading.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZOSPI čl. 23 st. 7, 5 tač. e, i"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "Duty to cede a request to the holder, when the institution itself is the only holder.",
+    "findings": [
+     "BIH-2111"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOSPI čl. 1–22, 23 st. 1–6, 8, 9, 24–53"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "Every other duty and time limit read; each can be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOSPI čl. 1–53 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "17 definitions; one circle ('lični podatak', a reference to another law), harmless; no duplicate.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOSPI čl. 1–53 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "By reading: čl. 25 st. 1 orders a decision on every request and čl. 51 calls in the procedure law for what is not regulated.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOSPI čl. 1–53 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "One version; čl. 52 (pending cases, old bylaws) can be applied. The order of enactment is named in each finding.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZOSPI čl. 1–53 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1278-freedom-of-information.md"
+    ],
+    "acts": [
+     "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}
