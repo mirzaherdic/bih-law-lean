@@ -1,0 +1,213 @@
+# Notes on single acts: Federation of BiH: labour, safety at work, civil service and pay
+
+Part of `corpus/notes/fbih.md`, which names the other parts; moved here word for word.
+
+## Zakon o državnoj službi and Zakon o namještenicima (MH-792)
+
+Acts: `fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine`,
+`fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine`
+
+- **Cantons.** Since 4/12 the Zakon o državnoj službi binds a cantonal, city or municipal body only where a law of the canton
+  applies it (čl. 74a; U-27/09). Do not report a cantonal law as contrary to it without that cantonal law. The Zakon o
+  namještenicima still names the cantons, cities and municipalities (čl. 1) and told the cantons to repeal their own laws (čl. 79).
+  The ground of U-27/09 (joint competence; the Parliament may not regulate it alone for other levels) would fit that law too, but no judgment on it was found: compare,
+  state the doubt, and read `documentation/leads/mh-936-employees-cantonal.md` (MH-936) first.
+  Settled in MH-937: until the Constitutional Court finds that law itself unconstitutional it applies (Ustav FBiH čl. IV.C.11, IV.C.12 tač. b). MH-1008 read U-27/09 itself
+  (address: `corpus/sources/fbih.md`): its operative part names čl. 1 st. 1 of the Zakon o državnoj službi only.
+- **99/15 is not in the text** of the Zakon o državnoj službi: the Constitutional Court of FBiH held that law unconstitutional as a
+  whole (U-13/16, 9/17). That the wording before it applies again is this project's reading, supported by U-31/18, which cites the law to 4/12.
+- **Pay.** 45/10 čl. 69 ended the application of the 'odredbi … koje se odnose na plaće i naknade' of both laws, naming no articles. In the
+  Zakon o namještenicima the norms of čl. 40–47, 74 tač. 10 and 77 carry a condition saying so. MH-864 read them against 45/10: each is a
+  provision on pay or allowances, also where 45/10 has no counterpart (pay rises by rating čl. 42, education costs and jubilee
+  awards čl. 45 tač. 5 and 6). The severance pay of čl. 39 st. 4 carries it too: it only points to the severance of čl. 46 (printed
+  '47'), and 45/10 čl. 40 now sets the 'naknada u slučaju prekobrojnosti'; the unemployment benefit in the same paragraph
+  (`#cl-39-4.2`) is no pay provision and stays. Left without it, as readings to settle in a search: čl. 67 tač. 1 (full pay
+  during suspension) and čl. 54 tač. 2 (a fine measured in pay, and suspension of the rise of čl. 42).
+- čl. 73 (employees) and čl. 74 (civil servants) do not reach the Constitutional Court of the Federation (U-31/18, 22/19).
+- Addressees where they fit: `civil servant (državni službenik)`, `employee (namještenik)`, `head of civil service body (rukovodilac
+  organa državne službe)`, `civil service body (organ državne službe)`, `Agency (Agencija za državnu službu)`, `Appeals Board (Odbor
+  državne službe za žalbe)`, `disciplinary committee (Disciplinska komisija)` (employees: `first-instance …` and `second-instance
+  disciplinary committee`), `government (Vlada Federacije)`, `cantonal government (vlada kantona)`, `trainee (pripravnik)`, `job
+  applicant (kandidat)`. Penal items (employees čl. 74) are prohibitions with `fine_min_km` / `fine_max_km`; the lead-in is a definition.
+- Citation: 'st. P' is the printed number in the Zakon o državnoj službi (čl. 31 has no st. 2) and the P-th paragraph in the Zakon o
+  namještenicima. 'tač. 1)' and 'tač. a)' are items; dash items are quoted within their paragraph or item.
+
+## Zakon o plaćama i naknadama u organima vlasti (MH-864)
+
+Acts: `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine`
+
+- **Scope.** Federal level: elected officials, executive office-holders, advisers, civil servants, employees, the federal attorney, court
+  police and prison guards. Cantons, cities and municipalities are bound through čl. 57–63 (and čl. 5 st. 3 and 32 st. 2, which name
+  them), upheld in U-30/11. Police officers (MH-896, below) and judges (not in `corpus/`) have laws of their own; čl. 46 st. 1 still names the
+  'policijski službenik'.
+- **U-31/18 (22/19).** 'sekretari Ustavnog suda' (čl. 20, grade II) and 'savjetnik u Ustavnom sudu Federacije' (grade IV) are not in conformity
+  with the Constitution but stand in the text; each has a norm of its own with that condition.
+- **What binds cantons and local units** (MH-982; the judgments read in full). U-25/17 (24. 1. 2023, on the law with 111/12 and 20/17): the
+  whole matter of setting 'koeficijenata, platnih razreda, pa i naknada i dodataka na plaće' in cantonal, city and municipal bodies is
+  'izvan … domašaja tog zakona', except for the principles of čl. 3. U-30/11 (28. 2. 2012): chapter V is 'isključivo principijelni okvir'
+  that fixes 'samo osnovica … te maksimalni procenat'. U-34/19 (26. 2. 2020) still lists čl. 59 st. 2, 60 st. 2 and 60 st. 3 as obligations,
+  without deciding on them. All this is reasoning, not operative part. So:
+  - Do not report a cantonal or local coefficient that differs from čl. 20 and 21 (čl. 60 st. 3; BIH-1281, 1282 rejected), nor a supplement
+    outside čl. 23 (U-34/19, U-25/17: čl. 23 st. 1 does not bind them).
+  - Čl. 61 carries over the elements of čl. 6, not its percentage of increase for years of service (BIH-1280 rejected). This is an inference:
+    neither judgment names čl. 61.
+  - The base (čl. 59 st. 2) is not in the list of U-25/17, and U-30/11 names it as fixed: that ceiling is not removed by these judgments.
+  - The ceiling of čl. 60 st. 2 concerns coefficients, so U-25/17 reaches it by its words; the floor of 70 % (čl. 6 st. 2, 3 through čl. 61) is
+    named by neither. Candidates on them are decided one by one.
+- **Versions.** Norms of čl. 3 tač. 3, 5, 6 and 8 st. 5 carry 'as replaced by 20/17', of čl. 59 and 60 'as replaced by 111/12'. The ceilings of 90%
+  and the floor of 80% in čl. 60 as first enacted are gone since 111/12: do not cite them.
+- Citation: paragraphs by position; a pay table is st. 1 of its article (one norm per row, `pay_grade` and `coefficient`); dash items are
+  further norms on the paragraph. Penal items (čl. 65) are prohibitions with `fine_min_km` / `fine_max_km`.
+- Addressees are those of the two laws above and of the police salaries laws (`corpus/conventions/internal-affairs.md`), with `elected official (izabrani
+  dužnosnik)`, `holder of executive function (nosilac izvršne funkcije)`, `adviser (savjetnik)`, `court police officer (službenik sudske
+  policije)`, `prison guard (zatvorski policajac - stražar)`. Value keys as in MH-737, and `bases_max`, `salary_percent`,
+  `duration_months`, `allowance_percent_min`, `service_years_min`, `times_per_month_max`, `distance_km_above`, `count_months`.
+- **Leads read at extraction, searched in MH-941** (`documentation/leads/mh-941-fbih-pay-law.md`)**:** čl. 7 st. 4 and 5 give holders of executive functions two different days; čl. 28 lists the
+  allowances as čl. 30 to 44 and leaves out čl. 29; čl. 65 item 1 cites čl. 6 where čl. 18 sets pay by post; čl. 22 st. 2 makes supplements part of
+  the basic salary, on which čl. 23 st. 2 calculates them, and calls them part of the 'plaća'; čl. 54 st. 1 'do 15' and st. 2 'najmanje 15'
+  years of service both take exactly 15; čl. 40 leaves the service between 10 and 11 years open; čl. 16 severance is not said to
+  be net, čl. 39 is; čl. 12, 30 and 31 against the Uredba 29/25 and čl. 17, 34 against the Uredba 44/16.
+
+## Zakon o plaćama i naknadama policijskih službenika (MH-896)
+
+Acts: `fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine`
+
+- **Scope.** The police officers of the Federation's interior bodies (čl. 2 tač. 1). The cantons are bound through čl. 31–35 only: their own
+  rule must contain the principles of čl. 4 and be aligned with čl. 3 st. 2, 6, 7 and 9 (čl. 31 st. 1; **not čl. 8**, the base), tie the
+  coefficients to the rank held (čl. 31 st. 2), keep the basic salary at or below 90% of the federal salary for the same post (čl. 33 st. 1)
+  and, without the union's agreement, the coefficients at or above 80% of the federal ones (čl. 33 st. 2). Supplements and allowances of the
+  law extend to cantonal officers, but the cantonal government sets their amount (čl. 34): do not report a different amount in a canton
+  as a conflict. U-36/11 upheld čl. 31–35 as a frame of principles.
+- **The base (čl. 8)** is an amount: the lowest agreed net hourly wage times the month's working hours. 'Obračun plaće iz člana 8.' in the
+  Tuzlanski law (čl. 6) means this base.
+- Citation: paragraphs by position; čl. 2, 38 (items 1, 2) and 40 have `tač.`; dash items, the unlabelled items of čl. 38 and the rows of čl. 9
+  are further norms on the article. Addressees and value keys: the police salaries laws (`corpus/conventions/internal-affairs.md`, MH-737,
+  MH-750), with `percent_max_of_federal_salary`, `percent_min_of_federal_coefficient`, `percent_of_average_salary`, `reference_months`.
+- **Leads read at extraction** (searched in MH-975, `documentation/leads/mh-975-fbih-police-pay.md`: BIH-1742 and 1743, the rest dropped with reasons): čl. 6 st. 1 puts the years
+  of service into the basic salary and čl. 7 st. 3 raises the salary that contains it by them again; čl. 4 'ista plaća za isti čin' against
+  both; čl. 10 st. 1 a right of every officer against st. 3; čl. 8 st. 3 gives no base after 90 days (as BIH-0962, BIH-1011); čl. 31 st. 1 with
+  čl. 6 st. 3 (floor) against čl. 33 st. 1 (cap), see BIH-1270; čl. 31 (cantonal rule) against čl. 34 (cantonal government); čl. 19 st. 3 cites
+  st. 1 where the family is paid under st. 2; čl. 18 st. 1 against st. 2 for more than 15 years of service not all as a police officer; čl. 35 counts
+  90 days from adoption, not from entry into force.
+
+## Zakon o policijskim službenicima (MH-977)
+
+Acts: `fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine`
+
+- **Scope.** The police officers of the Federal Police Administration and, as far as their laws say so, of other federal bodies (čl. 2). The cantons have
+  laws of their own on the same model; the article numbers mostly agree with the FBiH text of 2005, not always with its amended paragraphs.
+- **Pay.** 44/11 deleted čl. 84–88 and 91–96; čl. 40 of the pay law 45/10 (MH-896) ended the pay provisions here that it regulates
+  differently. Weigh it before relying on čl. 89, 90, 99 st. 5, 112 or 127.
+- **Leads read at extraction, searched in MH-1019** (`documentation/leads/mh-1019-fbih-police-officials.md`: BIH-1829 to 1834; what MH-975 noticed on čl. 90 and 64 against the pay law: `documentation/leads/mh-975-fbih-police-pay.md`, "Left"): references the amendments left behind (čl. 74 st. 3, 76 st. 1, 114 st. 3, 4, 6, 130, 131,
+  132; LINT-00166 to 00169 are four of them); čl. 116 and 136 still name the 'Odjel za unutrašnju kontrolu'; čl. 82 st. 1 item 2 (one failed
+  repeat) against čl. 122 item 5 (two consecutive); čl. 113 st. 2 (30 days) against čl. 124 st. 5 (20 days); čl. 117 (limitation) against the
+  length of the procedure in čl. 116 st. 2; čl. 133 st. 4 against čl. 46; pay law čl. 17 (70 km) against čl. 64 st. 2 (60 km).
+
+## Laws on representativeness (103/21) and on the peaceful settlement of labour disputes (49/21) (MH-1000)
+
+Acts: `fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca`, `fbih/zakon-o-mirnom-rjesavanju-radnih-sporova`
+
+- **Text.** Both as adopted by the Parliament, no amendment found; in force 30. 12. 2021 and 1. 7. 2021 (eighth day after publication).
+- **What they end.** 103/21 čl. 34 ends čl. 122–136 and 49/21 čl. 32 ends čl. 150–155 of the FBiH Zakon o radu, from entry into force; pending
+  procedures are finished under the old articles, and representativeness already established is kept (103/21 čl. 35). Neither names
+  a cantonal law. Whether they are the 'poseban propis' of the Kanton 10 labour law čl. 171 is for MH-1003.
+- **Cantons.** 103/21 sets the conditions for a canton itself (čl. 7 st. 2, 8, 14 st. 2, 15) and leaves the cantonal ministry the decision, not
+  the rules. 49/21 leaves the cantonal conciliation and arbitration councils to a cantonal regulation (čl. 10, 18 st. 10) and applies
+  to them until there is one (čl. 33).
+- **Changed against the Zakon o radu.** The share for an activity and for the Federation was 30 % (čl. 124, 125); now 15 % and 20 % with
+  five activities and three cantons (103/21 čl. 7, 9). The arbitration decision had the effect of a collective agreement always (čl.
+  155 st. 4); now only where one is concluded between the parties (49/21 čl. 20 st. 4).
+- **Leads, settled in MH-1042** (`documentation/leads/mh-1042-fbih-labour-disputes-representativeness.md`; none became a finding, BIH-1846 to
+  1849 came from the reading). Zakon o radu čl. 156 st. 3 still bars a strike before the end of the conciliation 'predviđenog ovim zakonom', which
+  no longer applies. 49/21 čl. 11 st. 1 sends every proposal to the Federal Ministry, also for a canton's council (čl. 8 st. 3). 49/21 čl. 2
+  tač. g says the parties found the conciliation council by agreement; the minister forms it (čl. 9 st. 2) and may start it ex officio
+  (čl. 15 st. 3). 49/21 čl. 28 gives leave for conciliation only, though it names the arbitrator too. 103/21 čl. 23 lets a review be
+  asked only after 30 days, with no end date.
+
+## Zakon o štrajku (MH-1077)
+
+Act: `fbih/zakon-o-strajku`
+
+- **Text.** 14/00, in force 2. 5. 2000, no amendment found. The inspectorate's copy, not a gazette page; paragraphs are not numbered and are
+  cited by position. The items "1.", "2.", … of čl. 13 and 14 are further norms on the article or paragraph, each with its fine.
+- **Conventions.** The labour addressees, with `strike organiser (organizator štrajka)`, `arbitration (arbitraža)` for the body of čl. 5 and
+  `municipal court`. 'Isključenje sa rada / iz procesa rada' is the employer's lockout. Value key: `hours_max` (the length of a
+  warning strike).
+- **Who it leaves out.** čl. 1 st. 2 leaves the strike in the Army, of members of the ministries of internal affairs and of administration
+  bodies to a special law. No act with 'štrajk' in its title other than this law and a trade union's rules (54/01, 57/03) is in the act lists.
+- **Leads, not findings.**
+  - The Zakon o državnoj službi čl. 18 and the Zakon o namještenicima čl. 5 give a right to strike 'u skladu sa zakonom', the case
+    čl. 1 st. 2 leaves to a special law. A police collective agreement that applies this law meets the same clause.
+    (KS police agreement 13/26: read in MH-1080, no candidate, `documentation/leads/mh-1080-ks-police-agreement-strike-safety.md`.)
+  - čl. 5 st. 8 has the union publish the agreement on minimum service by the day of notice, but st. 1 has the employer propose it: what if
+    the employer proposes nothing (MH-1080, for MH-1089)?
+  - čl. 6 st. 1 and 3 rest on the conciliation and arbitration of the Zakon o radu 43/99, repealed by 26/16 čl. 183; those of 26/16 (čl. 150–155)
+    were ended by 49/21 čl. 32.
+  - čl. 6 st. 2 lets conciliation last five days from the request. 49/21 gives five days only to answer a proposal (čl. 11 st. 6) and 15 days from
+    the hearing to reach an agreement (čl. 17 st. 5).
+  - The arbitration of čl. 5 (five days, chair appointed by the court) and the arbitration council of 49/21 (čl. 18, 20: 30 days, chair
+    appointed by the minister) are different bodies; they may meet where the jobs in a strike are disputed.
+  - The Zakon o zdravstvenoj zaštiti čl. 190 bans strikes in emergency care, transfusion and public health institutes; čl. 5 st. 2 counts health
+    care among the activities that agree on a minimum, and čl. 5 st. 3 forbids that agreement to restrict the right.
+
+## Zakon o zaštiti na radu (79/20) (MH-1078)
+
+Act: `fbih/zakon-o-zastiti-na-radu`
+
+- **Text.** As adopted by the Parliament, no amendment found; in force 7. 11. 2020 (eighth day after publication). Čl. 59 has two
+  paragraphs without numbers (cited `st. 1`, `st. 2`).
+- **Police.** Applies to police officers and members of the armed forces until special regulations on safety at work are made for them
+  (čl. 6 st. 1), and not where it conflicts with the regulations on their service (čl. 6 st. 2). Their health is established by an
+  examination the employer organises (čl. 24 st. 4). For MH-1080 (Kanton Sarajevo police collective agreement 13/26).
+- **Old rulebooks.** Six SR BiH rulebooks apply until the bylaws of čl. 89 (čl. 90), 29 older ones until new ones (čl. 91); none is in
+  the corpus. Bylaws made under this law: 23/21 (three), 34/21, 83/21 (two, amended by 78/23), 42/25: next
+  section (MH-1087).
+- **Inspection.** Cantonal, except the activities and works of čl. 75, which are federal; appeals from the cantonal inspector go to the
+  federal inspector (čl. 82 st. 1).
+- **Leads, not findings.** Work with increased risk is 'utvrđeni aktom o procjeni rizika' in čl. 3 st. 1 tač. m, but identified by the
+  internal act in čl. 57 st. 2 (čl. 23 st. 1 and 2 link the two acts). Čl. 64 st. 3 asks for the documentation 'na kraju svake kalendarske
+  godine, najkasnije do 15. januara'. Čl. 24 st. 2 asks for a medical certificate before any employment, čl. 57 st. 1 for a prior
+  examination only for work with increased risk. Čl. 71 st. 2 has working time shortened in the listed cases, čl. 72 st. 2 leaves the
+  decision to the ministry. Čl. 84 st. 2 fines no employer who is a natural person, unlike čl. 83, 85 and 86.
+
+## Rulebooks under the Zakon o zaštiti na radu (MH-1087)
+
+Acts: `fbih/pravila-o-procjeni-rizika`, `fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu`,
+`fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu`, `fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca`,
+`fbih/pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu`,
+`fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu`, `fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu`
+
+- **Citing.** Paragraphs are numbered '(1)'; lists printed '1.' (periodic inspections, čl. 6, 9, 11, 12, 16, 23, 24) have no `tač.` form.
+- **Text.** 78/23 is applied to the two rulebooks on examinations (48 months for 24 in both; three questions for five and members from
+  psychology and pedagogy in the one for authorised organisations). The act titles are shortened in the directory names.
+- **Annexes and programmes (MH-1093).** Prilozi 1–3 of 42/25 and the two examination programmes as replaced by 78/23 are entries after the
+  articles (`Prilog 1`–`Prilog 3`; `Program`, `#program`, as it has no number), transcribed from page scans (`sources/fbih.md`, MH-1093). The tables' rows have no
+  numbers in print, so every norm cites the whole annex (`Prilog 3`, `#prilog-3.17`) and its quote starts with the risk or group the row
+  stands under. Prilog 1 is the risk-assessment form the employer fills in (`obligation`); Prilog 2 (types of equipment), Prilog 3
+  (equipment, jobs and activities by risk) and the programmes are `definition`. Prilog 3 only gives examples ('i dr.'): it orders no
+  equipment for a job by itself.
+- **Left out.** The other forms, so a norm that refers to them says only that they exist.
+- **Leads, not findings.** Examination deadline of the same workers: 24 months from the rulebook on examinations in 23/21 čl. 24
+  (organisations), 48 months in 83/21 čl. 16 after 78/23. The worker who does safety work: a university degree, two
+  years and a passed examination in 83/21 čl. 5 st. 1 (employers with jobs with increased risk), secondary education with five years, or a
+  degree with one year, and no examination in 34/21 čl. 5 st. 2 (activities of st. 1, where no such jobs exist): different employers. Who may take the examination: one year of experience
+  (83/21 čl. 4 and čl. 6 st. 1), while the work needs two (23/21 čl. 8, 9; 83/21 čl. 5 st. 1 b). 23/21 (organisations) čl. 19 st. 4:
+  'na kraju svake kalendarske godine, najkasnije do 15. januara', as in čl. 64 st. 3 of the law. 42/25 čl. 8 st. 3 cites points of st. 1 that
+  stand in st. 2 (LINT-00180). 42/25 čl. 4 st. 3 c) leaves out equipment of the police.
+
+## Rulebooks on jobs with increased risk and on injury reports (MH-1092)
+
+Acts: `fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom`, `fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika`,
+`fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju`
+
+- **Citing.** Paragraphs are numbered '(1)', items 'a)'. Prilozi I–III of the examinations rulebook are entries after the articles, one
+  paragraph per risk (1 to 57 in I and III); they have no `tač.` form, so the norms name the entry.
+- **Text.** 29/25 replaces čl. 11 st. 3 of the examinations rulebook (its text is from a news portal and has the same words as the gazette page, MH-1097). The forms are left out.
+- **Prilog III in the norms.** The time limits and contraindications are extracted; the lists of tests of the preliminary and periodic
+  examination of each risk are only in `articles.jsonl` ('with the content printed for the risk'). Risks 8, 47, 48 and 54 refer to special regulations.
+- **Leads, not findings.** Night work: a periodic examination at least once in two years (čl. 10 st. 1), but every 12 months under Prilog III,
+  risk 56 (čl. 12). Čl. 10 st. 2 cites 'člana 10. stav (1)' for what čl. 11 st. 1 sets. Workers of 18 to 21 yearly (čl. 8 st. 9) against
+  longer limits in Prilog III. 24/21 čl. 23: 24 months for the professional examination, 48 months in 83/21 after 78/23 (MH-1087). 24/21 čl. 8
+  st. 5: a doctor or psychologist engaged by contract must meet st. 1, which asks for permanent full-time employment. 24/21 čl. 12 st. 5: 'na kraju
+  svake kalendarske godine, najkasnije do 15. januara'. Injury reports: čl. 4 st. 1 g) puts the inspector's opinion in every report, čl. 6 st. 5
+  asks for it only in severe, collective and fatal cases.

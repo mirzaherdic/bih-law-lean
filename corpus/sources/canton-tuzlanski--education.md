@@ -1,0 +1,156 @@
+# Sources: Tuzlanski kanton: education and research
+
+Part of `corpus/sources/canton-tuzlanski.md`, which names the other parts; moved here word for word.
+
+## Tuzlanski kanton: education laws (MH-166)
+
+Roadmap phase 5, Tuzlanski kanton, education. Recipe: `scripts/corpus/tk_education.py`; edit lists
+`scripts/corpus/amendments/canton-tuzlanski-<slug>.json`. Searched on 2026-12-19.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o osnovnom odgoju i obrazovanju | Službene novine TK 10/20 – prečišćeni tekst (item 660, Serbian edition), 8/21, 11/21, 22/21, 5/22, 6/22 – presuda US FBiH U-31/21, 10/22, 11/22, 9/23 – presuda US FBiH U-25/22, 12/23, 5/25 | **Ingested**, the eight amending laws applied; čl. 104a and 114a (10/22 čl. 7, 11) emptied after U-25/22 |
+| Zakon o srednjem obrazovanju i odgoju | 10/20 – prečišćeni tekst (item 661, Serbian edition), 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25 | **Ingested**, the eleven amending laws applied; U-30/21 (6/22) concerns 8/21 čl. 16, a transitional article not part of the text |
+| Zakon o visokom obrazovanju | 21/21 – prečišćeni tekst (item 1103, Bosnian edition), 22/21 – autentično tumačenje (item 1140), 5/22, 11/22, 16/22, 5/25, 14/25 | **Ingested**, the five amending laws applied |
+| Zakon o predškolskom odgoju i obrazovanju, Zakon o obrazovanju odraslih, Zakon o naučnoistraživačkom radu | see MH-697 below | **Ingested in MH-697** |
+| Zakon o Univerzitetu u Tuzli | 9/08, 8/10, 7/11, 13/24 | **Ingested in MH-701** (below) |
+
+Files (all `https://skupstinatk.gov.ba/Dokumenti/sl_novine/<year>/<file>`, whole issues with a text layer and ToUnicode
+maps): 2020/SluzbenenoviniTKr10juni2020.pdf (10/20), 2020/SluzbenenovinetKBR11020.pdf (11/20), 2021/Sluzbene novine TK BR.
+8-2021.pdf, 2021/Sluzbene novine TK BR. 11-2021.pdf, 2021/SluzbenenovineTKBR21-2021.pdf, 2021/SluzbenenovineTKbroj22-2021.pdf,
+2022/SluzbennovineTKBR5-2022.pdf, 2022/Sluzbene novine TK BR. 6-2022.pdf, 2022/Službene novineTK BR. 10-2022.pdf,
+2022/Sluzbenenovine11-22јuni2022WEB.pdf (a Cyrillic 'ј' in the file name), 2022/SluzenenovineTKbr162022.pdf,
+2023/SluzbenenovineTKBR9-2023.pdf, 2023/SlužbenenovineTKBR12-20223.pdf, 2025/Sluzbene_novine_TK_BR_{5,14,18}-2025.pdf. The
+file names follow no pattern before 2024; take them from the page's links. The issues are large (18/25: 8 MB, 700 000
+lines of text layer with tables), so the recipe caches the amending texts it reads in `raw/amending_texts.json`.
+
+How the current versions were found: the Assembly's chronological registers ('Hronološki registar', one PDF a year,
+linked on the same page; 2014 has none on the page, 2021 is 'Hronoloskiegistar2021.pdf') for 2020–2025, searched for
+the three laws, and the text of every 2026 issue on the site (1/26–14/26; 15/26 and later return 404 on 2026-12-19). The
+2026 bylaws cite the laws with the same gazette numbers (meta.json notes). The registers list each act in the language
+of its issue ('Zakon o dopunama Zakona o visokoj naobrazbi' for 5/22), so a search must use the Croatian and Serbian
+titles too ('naobrazb', 'образовањ').
+
+Quirks: each issue is printed in one language ('Izdanje na bosanskom / hrvatskom / srpskom jeziku'): 10/20, 11/20,
+8/21, 11/21, 10/22, 11/22, 9/23 and 12/23 in Serbian (Cyrillic), 21/21, 22/21, 16/22, 14/25, 18/25 in Bosnian, 5/22, 6/22
+and 5/25 in Croatian. Judgments of the Constitutional Court of FBiH are printed in all three languages in one issue.
+The Cyrillic text layer holds a few Latin look-alike letters ('поштoвања'), kept as published. Every line ending in a
+hyphen in 10/20 and 21/21 ends in the first part of a compound ('одгојно-' / 'образовни'), so hyphens at line ends are
+kept (`pdf_text.py` on its own drops them: 'едукацијскорехабилитацијским'). Two items in a masthead read in an old YU
+font ('IZDAWE NA SRPSKOM', 11/21), not in the acts. The Ministry of Education and Science (montk.gov.ba, 'Obrazovanje i
+nauka → … → propisi') posts each law as a PDF of the gazette pages of the consolidated text and its amending laws
+(several editions in one file, e.g. `wp-content/uploads/2025/03/Zakon-o-osnovnom-odgoju-i-obrazovanju-25.pdf`), not as a
+text of its own; it also lists the canton's education bylaws (pedagogical standards, rulebooks), not ingested.
+
+## Tuzlanski kanton: preschool, adult education and research laws (MH-697)
+
+Follow-up of MH-166. Recipe: `scripts/corpus/tk_education.py` (ACTS entries of the three laws); edit lists
+`scripts/corpus/amendments/canton-tuzlanski-<slug>.json`. Searched on 2026-12-20.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o predškolskom odgoju i obrazovanju | Službene novine TK 10/20 – prečišćeni tekst (item 659, Serbian edition), 5/22 (item 293, Croatian), 5/25 (item 326, Croatian), 18/25 (item 1047, Bosnian) | **Ingested**, the three amending laws applied (60 edits); 451 norms |
+| Zakon o obrazovanju odraslih | 9/15 (item 484, Serbian edition), 5/22 (item 292, Croatian) | **Ingested**, the amending law applied (51 edits; čl. 38 deleted without renumbering); 309 norms |
+| Zakon o naučnoistraživačkom radu | 14/17 (item 549, Bosnian), 8/21 (item 434, Serbian), 16/22 (item 855, Bosnian), 9/23 (item 593, Serbian), 3/24 (item 238, Croatian), 2/25 (item 167, Croatian), 18/25 (item 1049, Bosnian) | **Ingested**, the six amending laws applied (38 edits; čl. 21, 23, 24 deleted by 8/21 without renumbering); 410 norms |
+| Zakon o Univerzitetu u Tuzli | 9/08, 8/10, 7/11 (the Ministry's list and 13/24 čl. 1), 13/24 (item 812, Bosnian) | **Ingested in MH-701** (section below); MH-697 filed it as a follow-up (the Ministry's copy, montk.gov.ba `wp-content/uploads/2020/01/zakon-o-univerzitetu.pdf`, is a scan with no text layer; the gazette issues are on the Assembly's site, `2008/kanton9-08.pdf`, `2010/Sluzbene 8 - 2110_cirilica.pdf`, `2011/Sluzbene_TK_broj_7.pdf`, `2024/SluzbenenovineTKBR.13-2024.pdf`; only 13/24 was read) |
+
+New files (all `https://skupstinatk.gov.ba/Dokumenti/sl_novine/<year>/<file>`): 2015/SluzbeneNovineTK BR 9 2015.pdf (9/15,
+57 MB), 2017/Sluzbene novine TK br. 14 - 2017.pdf (14/17), 2024/SluzbenenovineTKBR.3-2024.pdf (3/24; the law is near the
+end of a 1.8-million-character budget issue), 2025/Sluzbene_novine_TK_BR_2-2025.pdf (2/25); the others as listed under
+MH-166. The Ministry (montk.gov.ba, 'Obrazovanje i nauka') lists the laws on its pages 'Predškolski propisi'
+(`wp-content/uploads/2026/01/zakon-o-predskolskom-odgoju-i-obrazovanju.pdf`, link text '10/20, 5/22, 5/25 i 18/25'),
+'Obrazovanje odraslih – propisi' (`wp-content/uploads/2022/04/zakon-o-obrazovanju-odraslih-sa-izmjenama.pdf`, the
+gazette pages of 9/15 and 5/22, with the same font problem) and 'Nauka – propisi' (`wp-content/uploads/2026/01/zakon-NIR.pdf`,
+the gazette pages of the amending laws; its link text names '1/25' where the register and the 2026 bylaws give 2/25).
+vladatk.gov.ba/zakoni-tk lists only older amending laws (preschool 8/11, University 8/10 and 7/11).
+
+How the current versions were found: the chronological registers on the Assembly's page (1994–2025; none for 2014,
+whose issues cannot hold an amendment of 9/15 or later) searched for 'predškol', 'odrasl', 'naobrazb', 'Univerzitet',
+'istraživačk', 'znanstven' and their Cyrillic forms; the text of the issues 1/26–14/26 searched for the laws' titles
+(15/26–18/26 return 404 on 2026-12-20). Bylaws of 2026 cite the preschool law as '10/20, 5/22, 5/25 i 18/25' (3/26) and
+the research law as '14/17, 8/21, 16/22, 9/23, 3/24, 2/25 i 18/25' (3/26, 6/26, 14/26; 6/26 also prints '14/18' for 14/17
+and 4/26 lists the law without 18/25). No bylaw of 2026 cites the adult education law by its gazette numbers; the
+Government's work programmes (5/25, 2/26) plan an amending law to it, not adopted in the issues read.
+
+Quirks:
+- 9/15 draws its text in Type0 fonts (Identity-H) without a ToUnicode map (subsets of TimesNewRomanPSMT,
+  TimesNewRomanPS-BoldMT, Arial-BoldMT with no cmap or post table). Read as printed, the text layer shifts every Cyrillic
+  letter ('ɁȺɄɈɇ') and drops the digits, parentheses and full stops (glyph ids below 32). The recipe reads glyph ids:
+  + 29 for ASCII (the widths confirm '(' ')' at 11–12 and the digits at 19–28), + 0x1D6 for А–я, and `GLYPHS` for
+  the ten letters Ј Љ Њ Ћ ђ ј љ њ ћ џ, the quotation marks, an en dash and a minus sign (width 564), each read from its
+  words and width. Its text is filled in a Separation colour at tint 1, which pdf_text's white test would drop
+  (`skip_white` off). One line of čl. 6 is justified by letter spacing ('respaced').
+- 9/15 and 14/17 do divide words at a line end ('обра-' / 'зовања', 'orga-' / 'nizacija'), unlike 10/20 and 21/21: the
+  divisions are listed per act (`syllable_breaks`) and every other line-end hyphen is kept as a compound's.
+- 10/20 prints the Legislative Commission's signature in the column beside the preschool law's čl. 5 (`drop`); 14/17
+  splits a sentence of čl. 39 st. (2) at "d) i e)", which the layout reads as an item (`rejoin`); 8/21 reads the masthead
+  of the next page inside its new čl. 22 and divides 'научноистра-живачког' (`amending_fixes`, applied to the copy
+  checked, not to the cache).
+- The issues 3/24 and 2/25 are Croatian editions: the research law there is 'Zakon o znanstvenoistraživačkom radu', and
+  the text it inserts keeps 'znanstveno-' words inside the Bosnian law.
+
+## Tuzlanski kanton: Zakon o Univerzitetu u Tuzli (MH-701)
+
+Follow-up of MH-697. Recipe: `scripts/corpus/tk_education.py` (ACTS entry `zakon-o-univerzitetu-u-tuzli`, YU font decoding
+`YU_ISSUES`); edit list `scripts/corpus/amendments/canton-tuzlanski-zakon-o-univerzitetu-u-tuzli.json` (42 edits). Searched on
+2026-12-20.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o Univerzitetu u Tuzli | Službene novine TK 9/08 (item 271, Bosnian), 8/10 (item 148, Serbian, Cyrillic), 7/11 (item 180, Serbian, Cyrillic), 13/24 (item 812, Bosnian) | **Ingested**, the three amending laws applied; 49 articles (čl. 35a, 35b inserted by 8/10); 247 norms |
+
+Files (all `https://skupstinatk.gov.ba/Dokumenti/sl_novine/<year>/<file>`): 2008/kanton9-08.pdf (9/08), 2010/Sluzbene 8 -
+2110_cirilica.pdf (8/10), 2011/Sluzbene_TK_broj_7.pdf (7/11), 2024/SluzbenenovineTKBR.13-2024.pdf (13/24). The Ministry's copy
+(montk.gov.ba `wp-content/uploads/2020/01/zakon-o-univerzitetu.pdf`) is a scan with no text layer and was not used.
+
+How the current version was found: the chronological registers on the Assembly's page for 2008–2025 (the page now also
+links one for 2014, `2014/hronoloski-2014.pdf`) searched for 'Univerzitetu', 'Универзитету' and 'Sveučilištu' (the
+Croatian name): they list items 271 (9/08), 148 (8/10), 180 (7/11) and 812 (13/24) and no other act on the law (no
+authentic interpretation, no judgment); the text of the issues 1/26–14/26 searched for the title and '9/08' (15/26–18/26
+return 404 on 2026-12-20). 13/24 cites the law as '9/08, 8/10 i 7/11'. The Zakon o visokom obrazovanju (21/21 – prečišćeni
+tekst) does not repeal it: its čl. 173 st. (2) says that from the entry into force of the law 7/16 the University law's
+provisions contrary to it cease to apply, and čl. 16 st. (2) refers the University's matters to a special law.
+
+Quirks:
+- 9/08, 8/10 and 7/11 draw their text in old YU fonts (`scripts/corpus/yu_fonts.py`). 9/08 (Bosnian) uses Latin YU faces
+  'SSTimesNewRomanPS' (regular, bold, italic), whose ToUnicode maps give ASCII for č ć đ š ž Č Š Ž ('~' '}' '|' '{' '`'
+  '^' '[' '@'; ž also as '‘', U+2018, 109 times in the law, never a quotation mark there). Its 'q', 'w', 'x' are the Latin
+  letters, not lj, nj, dž as `yu_font.decode` assumes: their widths (500, 722, 500) are Times' q, w, x, and the law's list
+  of activities runs 'p), q), r), …, v), w), x), y), z), aa)' ('izrada softwera', 'hardwer'); so the recipe maps only the
+  single letters (`tk_education.LATIN_YU`). 8/10 and 7/11 (Serbian editions) use Cyrillic YU faces 'YUCTimes',
+  'YUCTimesBold', 'YUCSwissBold', 'YUCFrizQuadrata' (И 722–834 wide where I is 278–333; љ, њ 778 on 'q', 'w'), read with
+  `yu_font.decode_cyrillic`; their 'SSTimes-Roman' text (page numbers, the Latin item labels 'x)', 'y)' of 8/10 čl. 1, the
+  numbers '17)', '18', '24'–'27' of 7/11 čl. 1) is kept as drawn.
+- 9/08 divides words at a line end ('tehno-' / 'loškim', 'Unive-' / 'rziteta'): the ten divisions are listed in ACTS
+  `syllable_breaks`; 'Tuzli-Universitas' (the seal's text, čl. 6) and the 'naučno-nastavno' compounds keep their hyphens.
+  It prints 'bb)poslovi' and 'dd)djelatnost' (čl. 8 st. (1)) with no space, which the layout step joined to the item before
+  (`item_breaks`).
+- The masthead of 9/08 says 'IZDANJE NA BOSANSKOM JEZIKU', those of 8/10 and 7/11 'ИЗДАЊЕ НА СРПСКОМ ЈЕЗИКУ' (7/11 prints
+  'БРОЈ - 7'). 8/10 relabels the Latin items b)–k) of čl. 18 st. (1) as Cyrillic ц)–л); 13/24 quotes in Latin the words
+  'od 2) do 27)' that 7/11 prints in Cyrillic.
+- vladatk.gov.ba/zakoni-tk links 8/10 and 7/11 only; montk.gov.ba ('Visokoškolsko obrazovanje – propisi', read 2026-12-20) lists the law
+  as '9/08, 8/10 i 7/11', without 13/24.
+
+## Tuzlanski kanton: research bylaws (MH-1265)
+
+Lead of MH-969. Recipe: `scripts/corpus/tk_research_bylaws.py` (data: `tk_research_bylaws_acts.json`; edit lists
+`scripts/corpus/amendments/canton-tuzlanski-<slug>.json`). Searched on 2026-12-24.
+
+| Act | Gazette (Službene novine TK) | Status |
+|---|---|---|
+| Pravilnik o uslovima i postupku upisa naučnoistraživačkih organizacija u Registar … (research law čl. 59 st. 4) | 15/18 (item 801, 19. 10. 2018), 18/22 (item 1111, 2. 11. 2022) | **Ingested**, 9 edits; 22 articles, 68 norms |
+| Pravilnik o načinu provjere rada naučnoistraživačkih organizacija (čl. 62 st. 3) | 16/18 (item 901, 29. 11. 2018) | **Ingested** as published; 11 articles, 43 norms |
+| Pravilnik o uslovima i postupku upisa lica u Registar istraživača … (čl. 87 st. 3) | 17/18 (item 1023, 25. 12. 2018), 20/22 (item 1144, 21. 11. 2022), 4/26 (item 352, 23. 3. 2026) | **Ingested**, 21 edits; 12 articles, 61 norms |
+| Pravilnik o postupku upisa u Registar pravnih i fizičkih lica koja se bave razvojem tehnologija … (čl. 98 st. 2) | 18/18 (item 1087, 28. 12. 2018), 3/26 (item 284, 26. 2. 2026) | **Ingested**, 1 edit; 25 articles, 104 norms |
+| Decision on the fees of the entry commission | 1/23 (item 147) | Read, not ingested |
+
+Files: the whole issues on the Assembly's site (`https://skupstinatk.gov.ba/Dokumenti/sl_novine/<year>/…`; URLs and SHA-256 in the recipe and each
+`meta.json`). The Ministry's copies (https://montk.gov.ba/obrazovanje-i-nauka/nauka/nauka-propisi/) were compared with them line by line:
+15/18, 18/22, 16/18, 17/18 and 18/18 agree; 20/22 differs in one word of čl. 2 ('alineja' / 'alineji', the gazette's taken).
+**The Ministry does not list the amendments 3/26 and 4/26**: they were found in the gazette.
+
+How the versions were found: the chronological registers 2018–2025 (the 2020 one from its raw text layer) and the text of 1/26 to 14/26 were
+searched for acts naming the rulebooks or their registers. Not read: issues after 14/26 (15/26 to 18/26 return 404).
+
+Quirks: running headers and the mastheads inside the text column are dropped by position and pattern; 4/26 has 'Č' as two characters (joined,
+NFC); 3/26 and 4/26 are Croatian editions, so the consolidated texts mix 'članka' and 'člana'.

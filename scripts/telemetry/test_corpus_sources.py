@@ -20,10 +20,14 @@ import hashlib
 import json
 import re
 import subprocess
+import sys
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from split_doc import PARTS  # noqa: E402
+
 CORPUS = ROOT / "corpus"
 FIXTURE = json.loads((Path(__file__).parent / "corpus_sources_blocks.json").read_text(encoding="utf8"))
 SOURCES_MAX_CHARS = 55_000   # one Read call (about 25k tokens; MH-642 read the 52.9k-character file in one call)
@@ -77,14 +81,14 @@ def sha(text: str) -> str:
 
 
 def new_files() -> dict[str, str]:
-    paths = [CORPUS / "SOURCES.md", *sorted((CORPUS / "sources").glob("*.md"))]
+    paths = [CORPUS / "SOURCES.md", *sorted(CORPUS.glob("SOURCES--*.md")), *sorted((CORPUS / "sources").glob("*.md"))]
     return {str(p.relative_to(CORPUS)): p.read_text(encoding="utf8") for p in paths}
 
 
 def moved_sections() -> dict[str, list[str]]:
     """Heading text of each moved section -> the files that hold it (from the fixture)."""
     return {e["lead"][3:]: e["files"] for e in FIXTURE
-            if e["kind"] == "heading" and e["lead"].startswith("## ") and e["files"] != ["SOURCES.md"]}
+            if e["kind"] == "heading" and e["lead"].startswith("## ") and not e["files"][0].startswith("SOURCES")}
 
 
 class CorpusSourcesSplit(unittest.TestCase):
@@ -136,6 +140,7 @@ class CorpusSourcesSplit(unittest.TestCase):
                 self.assertEqual(us[0][0], "heading", name)
                 self.assertEqual(us[1][0], "para", name)   # the file's opening: what it holds and where to look
                 us = us[2:]
+            us = [u for u in us if not u[1].startswith(PARTS)]   # the list of a split file's parts (scripts/split_doc.py)
             moved = {e["sha256"] for e in FIXTURE if e["kind"] == "heading"}
             in_new_section = False
             for kind, text in us:
@@ -170,7 +175,7 @@ class CorpusSourcesSplit(unittest.TestCase):
         self.assertLessEqual(set(sections), set(rows))
         moved = {e["sha256"] for e in FIXTURE if e["kind"] == "heading"}
         for name, us in self.units.items():
-            if name not in ("SOURCES.md", INDEX):
+            if not name.startswith("SOURCES") and name != INDEX:
                 for kind, text in us[2:]:
                     if kind == "heading" and text.startswith("## ") and sha(text) not in moved:
                         self.assertIn(text[3:], rows, f"{name}: section not in the index: {text}")
@@ -186,7 +191,7 @@ class CorpusSourcesSplit(unittest.TestCase):
         cantons = set(re.findall(r"\(`(canton-[a-z0-9-]+)`\)", self.files["SOURCES.md"]))
         for name in self.files:
             if name.startswith("sources/") and name not in ("sources/several.md", INDEX):
-                stem = Path(name).stem
+                stem = Path(name).stem.split("--")[0]   # a part is named after its file: `fbih--finance`
                 self.assertTrue((CORPUS / stem).is_dir() or stem in cantons, name)
 
     def test_references_name_existing_files_and_no_moved_section_is_cited_in_sources_md(self):

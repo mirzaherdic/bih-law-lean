@@ -4,7 +4,8 @@ run the fast stages and build only the Lean modules they changed (MH-954, MH-115
 
   python3 scripts/check_all.py --regenerate   rewrite the generated files (scripts/integrate.py; refused in CI)
   python3 scripts/check_all.py --preflight    the fast stages, no Lean build: before every push, and first in CI
-  python3 scripts/check_all.py --changed      build only the Lean modules changed since origin/main: sessions, before pushing
+  python3 scripts/check_all.py --changed      the Markdown files you changed are not too long (scripts/text_sizes.py); build only
+                                              the Lean modules changed since origin/main: sessions, before pushing
   python3 scripts/check_all.py                every stage: the whole of CI (not on the runner host: CI runs it)
   python3 scripts/check_all.py --stage tests  one stage (json, fast, tests, lean); CI runs `tests` and `lean` so
   python3 scripts/check_all.py --no-build     every stage, when `lake build` has just passed
@@ -37,6 +38,7 @@ from typing import NamedTuple
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import integrate  # noqa: E402  the generators
+import text_sizes  # noqa: E402
 
 STAGES = ("json", "fast", "tests", "lean")
 PREFLIGHT = ("json", "fast")
@@ -63,6 +65,8 @@ STEPS = [
     Step("site", "fast", tests("site"), "findings website: every finding printed once (MH-656)"),
     Step("instructions", "fast", tests("telemetry"),
          "source index and records, method split and routing, blind view, telemetry, validation manifest (MH-637)"),
+    Step("text sizes", "fast", "python3 scripts/text_sizes.py --check",
+         "no Markdown file that sessions read is too long for one Read call"),
     Step("indexes", "fast", "python3 scripts/indexes.py --check",
          "import indexes, the source index and the conventions and notes index are current (MH-953, MH-1039)"),
     Step("report", "fast", "python3 scripts/render_report.py --check", "FINDINGS.md is current"),
@@ -294,7 +298,7 @@ def main(argv=None) -> int:
     mode = ap.add_mutually_exclusive_group()
     mode.add_argument("--regenerate", action="store_true", help="rewrite the generated files, verify nothing")
     mode.add_argument("--preflight", action="store_true", help="only the fast stages (no Lean build)")
-    mode.add_argument("--changed", action="store_true", help="build only the Lean modules changed since origin/main")
+    mode.add_argument("--changed", action="store_true", help="sizes of the Markdown files and build of the Lean modules changed since origin/main")
     mode.add_argument("--stage", choices=STAGES, help="only this stage")
     mode.add_argument("--list", action="store_true", help="print the steps")
     mode.add_argument("--ci", action="store_true", help="every stage (the default; kept for older instructions)")
@@ -312,7 +316,7 @@ def main(argv=None) -> int:
     if args.preflight:
         return verify(PREFLIGHT, logs, title="Preflight")
     if args.changed:
-        return verify_changed(logs)
+        return max(text_sizes.main(["--changed"]), verify_changed(logs))
     if args.stage:
         return verify((args.stage,), logs, not args.no_build, f"Stage {args.stage}")
     return verify(STAGES, logs, not args.no_build, "Full validation")

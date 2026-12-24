@@ -20,34 +20,34 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Investigation to reopening (MH-1295, čl. 228–349) | `conventions/criminal-procedure.md` |
 | Special proceedings and final provisions (MH-1296, čl. 350–459) | `conventions/criminal-procedure.md` |
 | Education laws (MH-144) | `conventions/education.md` |
-| Cantonal education laws (MH-148, the Unsko-sanski kanton laws on primary, secondary and higher education) | `conventions/education.md` |
-| Cantonal pedagogical standards (MH-435, the USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje) | `conventions/education.md` |
-| Cantonal education laws of Županija Posavska (MH-157 …) | `conventions/education.md` |
-| Cantonal education laws of Zeničko-dobojski kanton (MH-175 …) | `conventions/education.md` |
-| Cantonal preschool, adult education and research laws of Zeničko-dobojski kanton (MH-744 …) | `conventions/education.md` |
-| The Zeničko-dobojski kanton University law (MH-745: Zakon o Javnoj ustanovi Univerzitet u Zenici, 1/18 – prečišćeni tekst with 10/18, 13/21 and 12/26; Bosnian, Latin) | `conventions/education.md` |
-| Cantonal education laws of Bosansko-podrinjski kanton Goražde (MH-184 …) | `conventions/education.md` |
-| Cantonal preschool and adult education laws of Bosansko-podrinjski kanton Goražde (MH-759 …) | `conventions/education.md` |
-| Cantonal education laws of Srednjobosanski kanton (MH-193 …) | `conventions/education.md` |
-| Cantonal preschool, adult education and recognition laws of Srednjobosanski kanton (MH-767 …) | `conventions/education.md` |
-| The Srednjobosanski kanton rulebook on assessing teachers (MH-1222: 7/21 with 4/22, 6/23, 2/25; Bosnian, Latin) | `conventions/education.md` |
-| Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202 …) | `conventions/education.md` |
-| HNK secondary school law (MH-779 …) | `conventions/education.md` |
-| Cantonal education laws of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-211 …) | `conventions/education.md` |
-| Cantonal preschool, adult education, recognition and education inspection laws of Zapadnohercegovački kanton (MH-795 …) | `conventions/education.md` |
-| The vocational secondary education law of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-794: Zakon o srednjem strukovnom obrazovanju i obuci 2/25, as published; Croatian) | `conventions/education.md` |
-| The textbook law of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-865: Zakon o udžbenicima i drugim nastavnim sredstvima za osnovne i srednje škole 3/09 with 11/24 applied; Croatian) | `conventions/education.md` |
-| Cantonal education laws of Kanton Sarajevo (MH-220 …) | `conventions/education.md` |
-| Cantonal preschool and adult education laws of Kanton Sarajevo (MH-808 …) | `conventions/education.md` |
-| Textbook, scientific research and student organisation laws of Kanton Sarajevo (MH-874 …) | `conventions/education.md` |
-| Cantonal education laws of Kanton 10 / Hercegbosanska županija (MH-229 …) | `conventions/education.md` |
-| The Kanton 10 / Hercegbosanska županija preschool, adult education, recognition, education inspection and research laws (MH-827 …) | `conventions/education.md` |
 | Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state acts of the Agency for Development of Higher Education and Quality Assurance) | `conventions/education.md` |
-| Cantonal education laws of Tuzlanski kanton (MH-166 …) | `conventions/education.md` |
 | The state framework law on scientific research (MH-730 …) | `conventions/education.md` |
 | The Ministry of Civil Affairs' instructions on scientific research (MH-886: Službeni glasnik BiH 47/12 (two), 17/15, 10/18) | `conventions/education.md` |
-| The Tuzlanski kanton research bylaws (MH-1265: Službene novine TK 15/18 with 18/22, 16/18, 17/18 with 20/22 and 4/26, 18/18 with 3/26) | `conventions/education.md` |
-| The Kanton Sarajevo rulebook on the Register of research institutes (MH-1288: Službene novine KS 22/22) | `conventions/education.md` |
+| Cantonal education laws of Srednjobosanski kanton (MH-193 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| Cantonal preschool, adult education and recognition laws of Srednjobosanski kanton (MH-767 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| The Srednjobosanski kanton rulebook on assessing teachers (MH-1222: 7/21 with 4/22, 6/23, 2/25; Bosnian, Latin) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| HNK secondary school law (MH-779 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| Cantonal education laws of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-211 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| Cantonal preschool, adult education, recognition and education inspection laws of Zapadnohercegovački kanton (MH-795 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| The vocational secondary education law of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-794: Zakon o srednjem strukovnom obrazovanju i obuci 2/25, as published; Croatian) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| The textbook law of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-865: Zakon o udžbenicima i drugim nastavnim sredstvima za osnovne i srednje škole 3/09 with 11/24 applied; Croatian) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| Cantonal education laws of Kanton 10 / Hercegbosanska županija (MH-229 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| The Kanton 10 / Hercegbosanska županija preschool, adult education, recognition, education inspection and research laws (MH-827 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| Cantonal education laws of Kanton Sarajevo (MH-220 …) | `conventions/education--cantons-ks-tk.md` |
+| Cantonal preschool and adult education laws of Kanton Sarajevo (MH-808 …) | `conventions/education--cantons-ks-tk.md` |
+| Textbook, scientific research and student organisation laws of Kanton Sarajevo (MH-874 …) | `conventions/education--cantons-ks-tk.md` |
+| Cantonal education laws of Tuzlanski kanton (MH-166 …) | `conventions/education--cantons-ks-tk.md` |
+| The Tuzlanski kanton research bylaws (MH-1265: Službene novine TK 15/18 with 18/22, 16/18, 17/18 with 20/22 and 4/26, 18/18 with 3/26) | `conventions/education--cantons-ks-tk.md` |
+| The Kanton Sarajevo rulebook on the Register of research institutes (MH-1288: Službene novine KS 22/22) | `conventions/education--cantons-ks-tk.md` |
+| Cantonal education laws (MH-148, the Unsko-sanski kanton laws on primary, secondary and higher education) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
+| Cantonal pedagogical standards (MH-435, the USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
+| Cantonal education laws of Županija Posavska (MH-157 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
+| Cantonal education laws of Zeničko-dobojski kanton (MH-175 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
+| Cantonal preschool, adult education and research laws of Zeničko-dobojski kanton (MH-744 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
+| The Zeničko-dobojski kanton University law (MH-745: Zakon o Javnoj ustanovi Univerzitet u Zenici, 1/18 – prečišćeni tekst with 10/18, 13/21 and 12/26; Bosnian, Latin) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
+| Cantonal education laws of Bosansko-podrinjski kanton Goražde (MH-184 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
+| Cantonal preschool and adult education laws of Bosansko-podrinjski kanton Goražde (MH-759 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Family law (MH-1251, the FBiH Porodični zakon) | `conventions/family.md` |
 | Health insurance and health care laws (MH-125) | `conventions/health.md` |
 | Health insurance bylaws (MH-126) | `conventions/health.md` |
@@ -60,37 +60,37 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zeničko-dobojski kanton internal affairs laws (MH-179 …) | `conventions/internal-affairs.md` |
 | Zeničko-dobojski kanton police salaries law (MH-750, the Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona 13/17 with 4/22, 4/24, 16/25; Bosnian) | `conventions/internal-affairs.md` |
 | Bosansko-podrinjski kanton Goražde internal affairs laws (MH-188 …) | `conventions/internal-affairs.md` |
-| Srednjobosanski kanton / Kanton Središnja Bosna police officials law (MH-197, the Zakon o policijskim službenicima Kantona Središnja Bosna 12/06, 1/08, 12/09 with 9/18 and 7/24; Croatian edition) | `conventions/internal-affairs.md` |
-| Srednjobosanski kanton / Kanton Središnja Bosna interior law (MH-773, the Zakon o unutarnjim poslovima 3/97 with 8/02, 10/02, 17/02, 2/03, 4/05; Croatian edition) | `conventions/internal-affairs.md` |
-| Hercegovačko-neretvanski kanton internal affairs law (MH-206 …) | `conventions/internal-affairs.md` |
-| Zapadnohercegovački kanton / Županija Zapadnohercegovačka internal affairs laws (MH-215 …) | `conventions/internal-affairs.md` |
-| Zapadnohercegovački kanton / Županija Zapadnohercegovačka police salaries law (MH-797, the Zakon o plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke, 14/26; Croatian) | `conventions/internal-affairs.md` |
 | Kanton Sarajevo internal affairs laws (MH-224 …) | `conventions/internal-affairs.md` |
-| Zapadnohercegovački kanton / Županija Zapadnohercegovačka civil service laws and budget users' pay law (MH-869 …) | `conventions/internal-affairs.md` |
-| Zapadnohercegovački kanton law on the organisation of administration bodies (MH-948, 9/06 with 6/20; Croatian) | `conventions/internal-affairs.md` |
-| Zapadnohercegovački kanton laws on the attorney's office and the legal aid institute (MH-994, 13/07 with 17/11, 21/17, 20/19; 5/08 with 4/09, 20/13, 10/17, 26/24; Croatian) | `conventions/internal-affairs.md` |
-| FBiH law on the Federal Attorney's Office and four ŽZH acts (MH-1066) | `conventions/internal-affairs.md` |
-| Zapadnohercegovački kanton inspections law (MH-992, 4/09 with 12/25; Croatian) | `conventions/internal-affairs.md` |
-| Zapadnohercegovački kanton laws on the rights of elected officials (8/07 … 26/22) and on executing the 2026 budget (28/25, 14/26; MH-993; Croatian) | `conventions/internal-affairs.md` |
-| Zapadnohercegovački kanton budget law (30/20 … 8/26; MH-1038; Croatian) | `conventions/internal-affairs.md` |
-| Unsko-sanski kanton civil service law (MH-933, the Zakon o državnoj službi u Unsko-sanskom kantonu 14/17 with 15/20, 27/25; Bosnian; one law for civil servants and employees) | `conventions/internal-affairs.md` |
-| Tuzlanski kanton civil service law (MH-932, the Zakon o državnoj službi u Tuzlanskom kantonu, consolidated text 11/24; Serbian edition, Cyrillic) | `conventions/internal-affairs.md` |
-| Acts applying the FBiH civil service law (MH-935 …) | `conventions/internal-affairs.md` |
-| Kanton Sarajevo civil service law (MH-822, the Zakon o državnoj službi u Kantonu Sarajevo 31/16 with 45/19, 6/25; Bosnian) | `conventions/internal-affairs.md` |
-| Bosansko-podrinjski kanton Goražde civil service law (MH-934, the Закон о државној служби 3/18 with 6/20, 5/24; Cyrillic, 5/24's words Latin) | `conventions/internal-affairs.md` |
-| Županija Posavska civil service law (MH-934, the Zakon o državnim službenicima i namještenicima 9/13 with 11/13, 2/14, 6/17; Croatian; one law for civil servants and employees) | `conventions/internal-affairs.md` |
-| Bosansko-podrinjski kanton Goražde and Županija Posavska pay laws of the authorities (MH-986, 12/21 with 13/23, 5/24, Bosnian; 9/23 with 2/25, Croatian) | `conventions/internal-affairs.md` |
-| Kanton Sarajevo pay laws (MH-881, the Zakon o plaćama i naknadama u organima vlasti Kantona Sarajevo 5/19 with 40/22, 6/25, and čl. 84–96 of the old police law 25/06, 4/08; Bosnian) | `conventions/internal-affairs.md` |
 | Kanton Sarajevo collective agreement for the police (MH-1053, 13/26, applied 1. 1. 2026 to 31. 12. 2027; Bosnian) | `conventions/internal-affairs.md` |
-| Tuzlanski kanton pay law of the authorities (MH-980, the Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona 2/25; Croatian) | `conventions/internal-affairs.md` |
-| Kanton 10 / Hercegbosanska županija internal affairs laws (MH-233 …) | `conventions/internal-affairs.md` |
-| Kanton 10 / Hercegbosanska županija police salaries law (MH-828, the Zakon o plaćama i naknadama policijskih službenika Kantona 10, 8/22 with 1/24; Croatian) | `conventions/internal-affairs.md` |
 | The FBiH police officers law (MH-977, the Zakon o policijskim službenicima Federacije BiH 27/05 with 70/08, 44/11, 13/18) | `conventions/internal-affairs.md` |
-| Srednjobosanski kanton police salaries law (MH-977, the Zakon o plaćama i naknadama policijskih službenika Srednjobosanskog kantona, 11/11 with 5/14, 6/19, 8/26; Bosnian) | `conventions/internal-affairs.md` |
-| Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija police officials law (MH-785, the Zakon o policijskim službenicima 9/07 with 9/12, 7/19, 5/22, 12/22, 5/23, 12/25; Croatian edition) | `conventions/internal-affairs.md` |
-| Kanton 10 / Hercegbosanska županija budget users' pay law (MH-885, the Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije 8/22 with 9/22, 1/24; Croatian) | `conventions/internal-affairs.md` |
 | Classified information (MH-899, the state Zakon o zaštiti tajnih podataka) | `conventions/internal-affairs.md` |
-| Hercegovačko-neretvanski kanton Constitution and Zakon o Vladi (MH-1326; Bosnian) | `conventions/internal-affairs.md` |
+| Srednjobosanski kanton / Kanton Središnja Bosna police officials law (MH-197, the Zakon o policijskim službenicima Kantona Središnja Bosna 12/06, 1/08, 12/09 with 9/18 and 7/24; Croatian edition) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
+| Srednjobosanski kanton / Kanton Središnja Bosna interior law (MH-773, the Zakon o unutarnjim poslovima 3/97 with 8/02, 10/02, 17/02, 2/03, 4/05; Croatian edition) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
+| Hercegovačko-neretvanski kanton internal affairs law (MH-206 …) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
+| Zapadnohercegovački kanton / Županija Zapadnohercegovačka internal affairs laws (MH-215 …) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
+| Zapadnohercegovački kanton / Županija Zapadnohercegovačka police salaries law (MH-797, the Zakon o plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke, 14/26; Croatian) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
+| Kanton 10 / Hercegbosanska županija internal affairs laws (MH-233 …) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
+| Kanton 10 / Hercegbosanska županija police salaries law (MH-828, the Zakon o plaćama i naknadama policijskih službenika Kantona 10, 8/22 with 1/24; Croatian) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
+| Srednjobosanski kanton police salaries law (MH-977, the Zakon o plaćama i naknadama policijskih službenika Srednjobosanskog kantona, 11/11 with 5/14, 6/19, 8/26; Bosnian) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
+| Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija police officials law (MH-785, the Zakon o policijskim službenicima 9/07 with 9/12, 7/19, 5/22, 12/22, 5/23, 12/25; Croatian edition) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
+| Zapadnohercegovački kanton / Županija Zapadnohercegovačka civil service laws and budget users' pay law (MH-869 …) | `conventions/internal-affairs--civil-service.md` |
+| Zapadnohercegovački kanton law on the organisation of administration bodies (MH-948, 9/06 with 6/20; Croatian) | `conventions/internal-affairs--civil-service.md` |
+| Zapadnohercegovački kanton laws on the attorney's office and the legal aid institute (MH-994, 13/07 with 17/11, 21/17, 20/19; 5/08 with 4/09, 20/13, 10/17, 26/24; Croatian) | `conventions/internal-affairs--civil-service.md` |
+| FBiH law on the Federal Attorney's Office and four ŽZH acts (MH-1066) | `conventions/internal-affairs--civil-service.md` |
+| Zapadnohercegovački kanton inspections law (MH-992, 4/09 with 12/25; Croatian) | `conventions/internal-affairs--civil-service.md` |
+| Zapadnohercegovački kanton laws on the rights of elected officials (8/07 … 26/22) and on executing the 2026 budget (28/25, 14/26; MH-993; Croatian) | `conventions/internal-affairs--civil-service.md` |
+| Zapadnohercegovački kanton budget law (30/20 … 8/26; MH-1038; Croatian) | `conventions/internal-affairs--civil-service.md` |
+| Unsko-sanski kanton civil service law (MH-933, the Zakon o državnoj službi u Unsko-sanskom kantonu 14/17 with 15/20, 27/25; Bosnian; one law for civil servants and employees) | `conventions/internal-affairs--civil-service.md` |
+| Tuzlanski kanton civil service law (MH-932, the Zakon o državnoj službi u Tuzlanskom kantonu, consolidated text 11/24; Serbian edition, Cyrillic) | `conventions/internal-affairs--civil-service.md` |
+| Acts applying the FBiH civil service law (MH-935 …) | `conventions/internal-affairs--civil-service.md` |
+| Kanton Sarajevo civil service law (MH-822, the Zakon o državnoj službi u Kantonu Sarajevo 31/16 with 45/19, 6/25; Bosnian) | `conventions/internal-affairs--civil-service.md` |
+| Bosansko-podrinjski kanton Goražde civil service law (MH-934, the Закон о државној служби 3/18 with 6/20, 5/24; Cyrillic, 5/24's words Latin) | `conventions/internal-affairs--civil-service.md` |
+| Županija Posavska civil service law (MH-934, the Zakon o državnim službenicima i namještenicima 9/13 with 11/13, 2/14, 6/17; Croatian; one law for civil servants and employees) | `conventions/internal-affairs--civil-service.md` |
+| Bosansko-podrinjski kanton Goražde and Županija Posavska pay laws of the authorities (MH-986, 12/21 with 13/23, 5/24, Bosnian; 9/23 with 2/25, Croatian) | `conventions/internal-affairs--civil-service.md` |
+| Kanton Sarajevo pay laws (MH-881, the Zakon o plaćama i naknadama u organima vlasti Kantona Sarajevo 5/19 with 40/22, 6/25, and čl. 84–96 of the old police law 25/06, 4/08; Bosnian) | `conventions/internal-affairs--civil-service.md` |
+| Tuzlanski kanton pay law of the authorities (MH-980, the Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona 2/25; Croatian) | `conventions/internal-affairs--civil-service.md` |
+| Kanton 10 / Hercegbosanska županija budget users' pay law (MH-885, the Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije 8/22 with 9/22, 1/24; Croatian) | `conventions/internal-affairs--civil-service.md` |
+| Hercegovačko-neretvanski kanton Constitution and Zakon o Vladi (MH-1326; Bosnian) | `conventions/internal-affairs--civil-service.md` |
 | Labour laws (MH-69) | `conventions/labour.md` |
 | Labour bylaws (MH-70) | `conventions/labour.md` |
 | Representativeness and peaceful settlement of labour disputes (MH-1000, the FBiH laws 103/21 and 49/21) | `conventions/labour.md` |
@@ -130,26 +130,6 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Pravilnik o bližim uvjetima prostora, opreme i kadra … u zdravstvenim ustanovama (MH-514, MH-515) | `notes/fbih.md` |
 | Zakon o organizaciji organa uprave u FBiH (MH-513) | `notes/fbih.md` |
 | Zakon o inspekcijama FBiH (MH-530) | `notes/fbih.md` |
-| Zakon o prostornom planiranju i korištenju zemljišta na nivou FBiH (MH-501) | `notes/fbih.md` |
-| Zakon o računovodstvu i reviziji u FBiH (MH-615) | `notes/fbih.md` |
-| Zakon o porezu na dohodak: čl. 27 st. 7 after 7/13 (MH-664) | `notes/fbih.md` |
-| Zakon o doprinosima (MH-665) | `notes/fbih.md` |
-| Zakon o porezu na dohodak and Zakon o Poreznoj upravi FBiH: norms (MH-680) | `notes/fbih.md` |
-| Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (MH-688) | `notes/fbih.md` |
-| Zakon o pripadnosti javnih prihoda u FBiH (MH-695) | `notes/fbih.md` |
-| Zakon o igrama na sreću (MH-703) | `notes/fbih.md` |
-| Dates that stay unknown (MH-358): replaced banking decisions | `notes/fbih.md` |
-| Zakon o šumama and Uredba o šumama (MH-699) | `notes/fbih.md` |
-| Naputak o načinu obračunavanja … naknada za zaštitu i unaprjeđenje šuma (MH-705) | `notes/fbih.md` |
-| Veterinary charge rulebooks (MH-707) | `notes/fbih.md` |
-| Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata (MH-751) | `notes/fbih.md` |
-| Uredba o prostornim standardima … za sprječavanje arhitektonsko-urbanističkih prepreka (MH-847) | `notes/fbih.md` |
-| Uredba o sadržaju i nosiocima jedinstvenog informacionog sistema … (MH-848) | `notes/fbih.md` |
-| Zakon o obrtu i srodnim djelatnostima (MH-754) | `notes/fbih.md` |
-| Zakon o državnoj službi and Zakon o namještenicima (MH-792) | `notes/fbih.md` |
-| Zakon o plaćama i naknadama u organima vlasti (MH-864) | `notes/fbih.md` |
-| Zakon o plaćama i naknadama policijskih službenika (MH-896) | `notes/fbih.md` |
-| Zakon o policijskim službenicima (MH-977) | `notes/fbih.md` |
 | Zakon o apotekarskoj djelatnosti (MH-802) | `notes/fbih.md` |
 | Porodični zakon FBiH (MH-1251) | `notes/fbih.md` |
 | Zakon o ličnom imenu (MH-870) | `notes/fbih.md` |
@@ -158,27 +138,47 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Rulebooks on inspection of registers, the electronic base and entry of citizenship (MH-1025) | `notes/fbih.md` |
 | Rulebooks on the registrars' exam and training, technical protection, forms and birth and death reports; prices (MH-1055) | `notes/fbih.md` |
 | Pharmacy rulebooks (MH-873) | `notes/fbih.md` |
-| Uredba o uređenju gradilišta … and Uredba o tehničkim svojstvima … građevina (MH-912) | `notes/fbih.md` |
-| Zakon o prekršajima (MH-939) | `notes/fbih.md` |
-| Zakon o krivičnom postupku Federacije BiH (MH-1289) | `notes/fbih.md` |
-| Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku FBiH (MH-1297) | `notes/fbih.md` |
-| Zakon o dugu, zaduživanju i garancijama u Federaciji BiH (MH-1081) | `notes/fbih.md` |
-| Bylaws of the debt law 45/25 (MH-1091) | `notes/fbih.md` |
-| Zakon o budžetima u Federaciji Bosne i Hercegovine (MH-1068) | `notes/fbih.md` |
 | Zakon o udruženjima i fondacijama (MH-996) | `notes/fbih.md` |
 | Zakon o upravnim sporovima (MH-996) | `notes/fbih.md` |
-| Laws on representativeness (103/21) and on the peaceful settlement of labour disputes (49/21) (MH-1000) | `notes/fbih.md` |
-| Zakon o štrajku (MH-1077) | `notes/fbih.md` |
 | Uredba sa zakonskom snagom o ustanovama (MH-1185) | `notes/fbih.md` |
 | Zakon o ustanovama: which canton has a law of its own (MH-1190) | `notes/fbih.md` |
 | Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih.md` |
-| Zakon o zaštiti na radu (79/20) (MH-1078) | `notes/fbih.md` |
-| Rulebooks under the Zakon o zaštiti na radu (MH-1087) | `notes/fbih.md` |
-| Rulebooks on jobs with increased risk and on injury reports (MH-1092) | `notes/fbih.md` |
 | Rulebook on specialisations of health workers and health associates (MH-1159) | `notes/fbih.md` |
-| Zakon o izvršenju krivičnih sankcija FBiH (MH-1310) | `notes/fbih.md` |
-| Zakon o građevinskom zemljištu FBiH (MH-1195) | `notes/fbih.md` |
-| Krivični zakon FBiH (MH-1292) | `notes/fbih.md` |
+| Zakon o prekršajima (MH-939) | `notes/fbih--criminal-law.md` |
+| Zakon o izvršenju krivičnih sankcija FBiH (MH-1310) | `notes/fbih--criminal-law.md` |
+| Krivični zakon FBiH (MH-1292) | `notes/fbih--criminal-law.md` |
+| Zakon o krivičnom postupku Federacije BiH (MH-1289) | `notes/fbih--criminal-procedure.md` |
+| Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku FBiH (MH-1297) | `notes/fbih--criminal-procedure.md` |
+| Zakon o računovodstvu i reviziji u FBiH (MH-615) | `notes/fbih--finance.md` |
+| Zakon o porezu na dohodak: čl. 27 st. 7 after 7/13 (MH-664) | `notes/fbih--finance.md` |
+| Zakon o doprinosima (MH-665) | `notes/fbih--finance.md` |
+| Zakon o porezu na dohodak and Zakon o Poreznoj upravi FBiH: norms (MH-680) | `notes/fbih--finance.md` |
+| Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (MH-688) | `notes/fbih--finance.md` |
+| Zakon o pripadnosti javnih prihoda u FBiH (MH-695) | `notes/fbih--finance.md` |
+| Zakon o igrama na sreću (MH-703) | `notes/fbih--finance.md` |
+| Dates that stay unknown (MH-358): replaced banking decisions | `notes/fbih--finance.md` |
+| Zakon o dugu, zaduživanju i garancijama u Federaciji BiH (MH-1081) | `notes/fbih--finance.md` |
+| Bylaws of the debt law 45/25 (MH-1091) | `notes/fbih--finance.md` |
+| Zakon o budžetima u Federaciji Bosne i Hercegovine (MH-1068) | `notes/fbih--finance.md` |
+| Zakon o državnoj službi and Zakon o namještenicima (MH-792) | `notes/fbih--labour-and-civil-service.md` |
+| Zakon o plaćama i naknadama u organima vlasti (MH-864) | `notes/fbih--labour-and-civil-service.md` |
+| Zakon o plaćama i naknadama policijskih službenika (MH-896) | `notes/fbih--labour-and-civil-service.md` |
+| Zakon o policijskim službenicima (MH-977) | `notes/fbih--labour-and-civil-service.md` |
+| Laws on representativeness (103/21) and on the peaceful settlement of labour disputes (49/21) (MH-1000) | `notes/fbih--labour-and-civil-service.md` |
+| Zakon o štrajku (MH-1077) | `notes/fbih--labour-and-civil-service.md` |
+| Zakon o zaštiti na radu (79/20) (MH-1078) | `notes/fbih--labour-and-civil-service.md` |
+| Rulebooks under the Zakon o zaštiti na radu (MH-1087) | `notes/fbih--labour-and-civil-service.md` |
+| Rulebooks on jobs with increased risk and on injury reports (MH-1092) | `notes/fbih--labour-and-civil-service.md` |
+| Zakon o prostornom planiranju i korištenju zemljišta na nivou FBiH (MH-501) | `notes/fbih--property-and-planning.md` |
+| Zakon o šumama and Uredba o šumama (MH-699) | `notes/fbih--property-and-planning.md` |
+| Naputak o načinu obračunavanja … naknada za zaštitu i unaprjeđenje šuma (MH-705) | `notes/fbih--property-and-planning.md` |
+| Veterinary charge rulebooks (MH-707) | `notes/fbih--property-and-planning.md` |
+| Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata (MH-751) | `notes/fbih--property-and-planning.md` |
+| Uredba o prostornim standardima … za sprječavanje arhitektonsko-urbanističkih prepreka (MH-847) | `notes/fbih--property-and-planning.md` |
+| Uredba o sadržaju i nosiocima jedinstvenog informacionog sistema … (MH-848) | `notes/fbih--property-and-planning.md` |
+| Zakon o obrtu i srodnim djelatnostima (MH-754) | `notes/fbih--property-and-planning.md` |
+| Uredba o uređenju gradilišta … and Uredba o tehničkim svojstvima … građevina (MH-912) | `notes/fbih--property-and-planning.md` |
+| Zakon o građevinskom zemljištu FBiH (MH-1195) | `notes/fbih--property-and-planning.md` |
 | Правилник о условима за избор у научно-наставна … звања (MH-484) | `notes/rs.md` |
 | Zakon o poljoprivrednom zemljištu (MH-483) | `notes/rs.md` |
 | Zakon o uređenju prostora i građenju (MH-502, MH-503) | `notes/rs.md` |

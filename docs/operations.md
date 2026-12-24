@@ -31,5 +31,5 @@ A batch session should never run here; if one does, report `not_deployed` with t
 - `findings/findings.json`: the machine-readable findings, generated from one file per finding in `findings/records/`
   (`documentation/findings-storage.md`); `findings/lint.json`: the mechanical errors, generated from one file per act in
   `findings/lint/`.
-- `corpus/INDEX.md`: which acts are ingested, with versions.
+- `corpus/INDEX.md` and `corpus/index/`: which acts are ingested, with versions.
 - `docs/progress.md`: what each issue did.

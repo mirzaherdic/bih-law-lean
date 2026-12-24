@@ -13,7 +13,9 @@ the sources of single acts in `corpus/sources/<jurisdiction>.md`, with the block
 
 Fetch from official sites only (gazettes, parliaments, governments). Write reusable fetchers in `scripts/corpus/`
 (Python 3 standard library, or `pip install --user` a small dependency and list it in
-`scripts/corpus/requirements.txt`). Put text in `corpus/` as `corpus/README.md` says and update `corpus/INDEX.md`. Give
+`scripts/corpus/requirements.txt`). Put text in `corpus/` as `corpus/README.md` says and add the act's row to
+`corpus/index/<jurisdiction>.md` (what a sweep left out, and why: `corpus/INDEX.md`). A long file has parts named by subject
+(`corpus/sources/fbih--finance.md`); its opening names them, and new text goes to the part of its subject. Give
 each act its legal domains (`python3 scripts/corpus/legal_domains.py set …`; `corpus/README.md`, MH-955). If a
 site blocks automated access or needs an account, record that in `corpus/SOURCES.md` and use another official source;
 never use paid databases. Record where each act's text came from (URLs, file names, quirks of the source) under a heading

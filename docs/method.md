@@ -63,13 +63,30 @@ build logs.
   Use them instead of ad-hoc `articles.jsonl` scripts; an output over about 30,000 bytes (some 17,000 characters
   of a Cyrillic act) is saved to a file and has to be read a second time.
 - A file to be read whole that is longer than that (`corpus/README.md`, `corpus/SOURCES.md`, the education and
-  internal-affairs conventions: `wc -c`), or several modules together: the Read tool, one file per call, not `cat`.
+  internal-affairs conventions and their parts: `wc -c`), or several modules together: the Read tool, one file per call, not `cat`.
 - `python3 scripts/show.py findings --act <act dir>` / `--status candidate`: ids and titles only;
   `show.py finding BIH-0123 BIH-0124 --fields status,lean`: several findings at once.
 - `python3 scripts/check_all.py --changed`: builds only the Lean modules you changed. Without an option: all of CI (GitHub runs it on every PR; not on the runner host), one line per passing step and the full output of a failing one
   (`--preflight`: the fast checks only; `--regenerate`: rewrite the generated files, `scripts/integrate.py`; its `--merge origin/main` also brings in main).
 - `python3 scripts/progress.py add MH-123 "…"`: adds the session's line to `docs/progress.md` without opening it.
 - Read a module section with `sed -n '/^## Title/,/^## /p' docs/method/<module>.md` when only it applies.
+
+## File size
+
+A Markdown file that sessions read or edit stays under 40,000 characters, so that one Read call shows all of it and
+parallel PRs rarely meet in it. This is every session's job, without an issue of its own: `check_all.py --changed` fails
+when you changed a file over that size (CI only at 55,000, which leaves room for PRs that land together).
+
+- **Split it in the same PR**, by what a reader looks for (legal order, domain, kind of act, kind of work), never by date,
+  number or "part 2": a session should be able to tell from the name which part it needs. Leave room to grow: no part over
+  about 30,000 characters where the subject allows it.
+- `python3 scripts/split_doc.py FILE` lists the blocks with their sizes; with `--to TOPIC --about "…" PATTERN …` it moves
+  blocks, word for word, to `FILE--TOPIC.md`. The old file stays, names its parts and keeps what is general. Then run
+  `python3 scripts/integrate.py`.
+- Add new text to the part of its subject, not to the file that names the parts. No fitting part: the file itself.
+- An index of files or sections is generated (`scripts/indexes.py`), never a table that every PR edits by hand.
+- Never shorten a rule, a source record or a note to get under the size, and never raise a limit or add an exemption
+  (`scripts/text_sizes.py`) for a file that sessions read. Records of one issue, logs and generated reports are exempt.
 
 ## Modules
 

@@ -5,96 +5,96 @@ Every section of the source records in this directory and the files that hold it
 | Section | Files (`corpus/sources/…md`) |
 |---|---|
 | Administrative procedure bylaws (MH-58) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Labour bylaws (MH-68, MH-257) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Tax laws (MH-73) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Tax bylaws (MH-74) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Company laws (MH-79) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Public procurement laws (MH-110) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Public procurement bylaws (MH-111) | `state` |
-| Banking and AML laws (MH-117) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Banking and AML bylaws (MH-118) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Health insurance laws (MH-123) | `fbih`, `rs`, `brcko`, `several` |
-| Health insurance bylaws (MH-124) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Pension and disability insurance laws (MH-129) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Pension and disability insurance bylaws (MH-130) | `fbih`, `rs`, `several` |
-| Property and inheritance laws (MH-135) | `fbih`, `rs`, `brcko`, `several` |
-| Property and inheritance bylaws (MH-136) | `state`, `fbih`, `rs`, `brcko`, `several` |
+| Labour bylaws (MH-68, MH-257) | `state`, `fbih--labour-and-civil-service`, `rs`, `brcko`, `several` |
+| Tax laws (MH-73) | `state--finance`, `fbih--finance`, `rs--finance`, `brcko`, `several` |
+| Tax bylaws (MH-74) | `state--finance`, `fbih--finance`, `rs--finance`, `brcko`, `several` |
+| Company laws (MH-79) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
+| Public procurement laws (MH-110) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
+| Public procurement bylaws (MH-111) | `state--finance` |
+| Banking and AML laws (MH-117) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
+| Banking and AML bylaws (MH-118) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
+| Health insurance laws (MH-123) | `fbih--health-and-pensions`, `rs--health-and-pensions`, `brcko`, `several` |
+| Health insurance bylaws (MH-124) | `state`, `fbih--health-and-pensions`, `rs--health-and-pensions`, `brcko`, `several` |
+| Pension and disability insurance laws (MH-129) | `state`, `fbih--health-and-pensions`, `rs--health-and-pensions`, `brcko`, `several` |
+| Pension and disability insurance bylaws (MH-130) | `fbih--health-and-pensions`, `rs--health-and-pensions`, `several` |
+| Property and inheritance laws (MH-135) | `fbih--property-and-planning`, `rs--property-and-planning`, `brcko`, `several` |
+| Property and inheritance bylaws (MH-136) | `state`, `fbih--property-and-planning`, `rs--property-and-planning`, `brcko`, `several` |
 | Education bylaws (MH-143) | `state`, `fbih`, `rs`, `brcko`, `several` |
 | Unsko-sanski kanton: health care laws (MH-150) | `canton-unsko-sanski` |
 | Unsko-sanski kanton: internal affairs laws (MH-152) | `canton-unsko-sanski` |
-| Unsko-sanski kanton: spatial planning and construction (MH-154) | `fbih`, `canton-unsko-sanski` |
+| Unsko-sanski kanton: spatial planning and construction (MH-154) | `fbih--property-and-planning`, `canton-unsko-sanski` |
 | Županija Posavska: education laws (MH-157) | `canton-posavski` |
 | Posavski kanton: health care laws (MH-159) | `canton-posavski` |
 | Županija Posavska: internal affairs laws (MH-161) | `canton-posavski` |
 | Županija Posavska: spatial planning and construction (MH-163) | `canton-posavski` |
-| Tuzlanski kanton: education laws (MH-166) | `canton-tuzlanski` |
-| Tuzlanski kanton: health care laws (MH-168) | `canton-tuzlanski` |
+| Tuzlanski kanton: education laws (MH-166) | `canton-tuzlanski--education` |
+| Tuzlanski kanton: health care laws (MH-168) | `canton-tuzlanski--health` |
 | Tuzlanski kanton: internal affairs laws (MH-170) | `canton-tuzlanski` |
 | Tuzlanski kanton: spatial planning and construction (MH-172) | `canton-tuzlanski` |
 | ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski` |
 | BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759) | `canton-bosansko-podrinjski` |
-| SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, police pay, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773, MH-977) | `canton-srednjobosanski` |
-| HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski` |
-| ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki` |
-| KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053, MH-1211, MH-1288) | `canton-sarajevo` |
+| SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, police pay, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773, MH-977) | `canton-srednjobosanski`, `canton-srednjobosanski--education` |
+| HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski`, `canton-hercegovacko-neretvanski--education` |
+| ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki`, `canton-zapadnohercegovacki--education`, `canton-zapadnohercegovacki--health-and-planning`, `canton-zapadnohercegovacki--police` |
+| KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053, MH-1211, MH-1288) | `canton-sarajevo`, `canton-sarajevo--police-and-pay` |
 | Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898, MH-974, MH-1211) | `canton-10` |
-| Judgment U-22/16 of the Constitutional Court of FBiH: real rights, inheritance, land registers, registration (MH-238) | `fbih` |
-| Concession bylaws (MH-307) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Concession bylaws (MH-308) | `fbih`, `rs`, `brcko` |
-| Concession fee rulebooks of the other ministries (MH-309) | `rs` |
-| Health insurance bylaws, part 2 (MH-395) | `fbih`, `rs`, `brcko`, `several` |
-| Asylum law (MH-415) | `state` |
-| Health insurance bylaws, part 3 (MH-416) | `rs` |
+| Judgment U-22/16 of the Constitutional Court of FBiH: real rights, inheritance, land registers, registration (MH-238) | `fbih--property-and-planning` |
+| Concession bylaws (MH-307) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
+| Concession bylaws (MH-308) | `fbih--business`, `rs--finance`, `brcko` |
+| Concession fee rulebooks of the other ministries (MH-309) | `rs--finance` |
+| Health insurance bylaws, part 2 (MH-395) | `fbih--health-and-pensions`, `rs--health-and-pensions`, `brcko`, `several` |
+| Asylum law (MH-415) | `state--registers-and-travel` |
+| Health insurance bylaws, part 3 (MH-416) | `rs--health-and-pensions` |
 | Preschool and adult education laws (MH-418) | `state`, `rs`, `brcko`, `several` |
-| Property and inheritance bylaws, part 2 (MH-419) | `fbih`, `rs`, `brcko`, `several` |
+| Property and inheritance bylaws, part 2 (MH-419) | `fbih--property-and-planning`, `rs--property-and-planning`, `brcko`, `several` |
 | Education bylaws, part 2 (MH-420) | `state`, `rs`, `brcko`, `several` |
 | Education bylaws, part 3 (MH-427) | `rs` |
-| Property and inheritance bylaws, part 3 (MH-430) | `rs` |
+| Property and inheritance bylaws, part 3 (MH-430) | `rs--property-and-planning` |
 | Sports law (MH-433) | `rs` |
 | Non-contentious procedure law (MH-440) | `rs` |
 | Treaty dates (MH-445) | `state` |
-| Health insurance bylaws, repealed rulebook on medical rehabilitation (MH-447) | `rs` |
-| Agricultural land law (MH-471) | `state`, `rs` |
+| Health insurance bylaws, repealed rulebook on medical rehabilitation (MH-447) | `rs--health-and-pensions` |
+| Agricultural land law (MH-471) | `state`, `rs--property-and-planning` |
 | Rulebook on election to academic titles (MH-484) | `rs` |
-| Spatial planning and legalisation laws (MH-490) | `rs` |
-| FBiH rulebook on space, equipment and staff of health institutions (MH-495) | `fbih` |
+| Spatial planning and legalisation laws (MH-490) | `rs--property-and-planning` |
+| FBiH rulebook on space, equipment and staff of health institutions (MH-495) | `fbih--health-and-pensions` |
 | FBiH framework laws for the cantonal internal affairs laws (MH-499) | `fbih` |
-| FBiH spatial planning framework law (MH-501) | `fbih` |
+| FBiH spatial planning framework law (MH-501) | `fbih--property-and-planning` |
 | FBiH Zakon o organizaciji organa uprave (MH-513) | `fbih` |
-| FBiH law on citizenship of the Federation (MH-517) | `fbih` |
+| FBiH law on citizenship of the Federation (MH-517) | `fbih--criminal-law-and-registers` |
 | FBiH Zakon o inspekcijama (MH-530) | `fbih` |
 | Texts for education candidates BIH-0317, BIH-0318, BIH-0320 (MH-580) | `rs` |
 | RS Criminal Code, chapters for BIH-0318 (MH-584) | `rs` |
 | Medical devices rulebooks of the Agency (MH-653) | `state` |
 | Lexifina lead: data exclusivity in the Zakon o lijekovima i medicinskim sredstvima (MH-664) | `state` |
-| Lexifina leads: FBiH Constitution 18/03 and Zakon o porezu na dohodak čl. 27 (MH-664) | `fbih` |
-| FBiH Zakon o doprinosima (MH-665) | `fbih` |
+| Lexifina leads: FBiH Constitution 18/03 and Zakon o porezu na dohodak čl. 27 (MH-664) | `fbih--finance` |
+| FBiH Zakon o doprinosima (MH-665) | `fbih--finance` |
 | Repeal of 4/10 čl. 29–33 and 75–84 by 71/12 (MH-668) | `state` |
 | Unsko-sanski kanton: Pravilnik o radu školskih odbora, for BIH-0275 (MH-676) | `canton-unsko-sanski` |
-| FBiH Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (MH-688) | `fbih` |
-| FBiH Zakon o pripadnosti javnih prihoda (MH-695) | `fbih` |
-| Tuzlanski kanton: preschool, adult education and research laws (MH-697) | `canton-tuzlanski` |
-| FBiH Zakon o šumama and Uredba o šumama (MH-699) | `fbih` |
-| Tuzlanski kanton: Zakon o Univerzitetu u Tuzli (MH-701) | `canton-tuzlanski` |
-| FBiH Zakon o igrama na sreću (MH-703) | `fbih` |
-| FBiH Naputak 44/10 on the forest charges (MH-705) | `fbih` |
-| FBiH veterinary charge rulebooks (MH-707) | `fbih` |
+| FBiH Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (MH-688) | `fbih--finance` |
+| FBiH Zakon o pripadnosti javnih prihoda (MH-695) | `fbih--finance` |
+| Tuzlanski kanton: preschool, adult education and research laws (MH-697) | `canton-tuzlanski--education` |
+| FBiH Zakon o šumama and Uredba o šumama (MH-699) | `fbih--property-and-planning` |
+| Tuzlanski kanton: Zakon o Univerzitetu u Tuzli (MH-701) | `canton-tuzlanski--education` |
+| FBiH Zakon o igrama na sreću (MH-703) | `fbih--finance` |
+| FBiH Naputak 44/10 on the forest charges (MH-705) | `fbih--property-and-planning` |
+| FBiH veterinary charge rulebooks (MH-707) | `fbih--property-and-planning` |
 | State framework law on scientific research (MH-730) | `state`, `fbih` |
-| Tuzlanski kanton: health institutions and the health insurance institute (MH-731) | `canton-tuzlanski` |
+| Tuzlanski kanton: health institutions and the health insurance institute (MH-731) | `canton-tuzlanski--health` |
 | Tuzlanski kanton: Zakon o plaćama i naknadama policijskih službenika (MH-737) | `canton-tuzlanski` |
 | Tuzlanski kanton: legalisation law (MH-740) | `canton-tuzlanski` |
 | Tuzlanski kanton: amendment check, 9/26 to 14/26 (MH-741) | `canton-tuzlanski` |
 | ZDK: preschool, adult education and research laws (MH-744) | `canton-zenicko-dobojski` |
 | ZDK: University of Zenica law (MH-745) | `canton-zenicko-dobojski` |
 | ZDK: health insurance institute's founding law (MH-746) | `canton-zenicko-dobojski` |
-| FBiH planning decrees (MH-751, MH-848) | `fbih` |
-| FBiH Zakon o obrtu i srodnim djelatnostima (MH-754) | `fbih` |
-| FBiH civil service and pay laws (MH-792, MH-864, MH-896, MH-977) | `fbih` |
-| FBiH pharmacy law (MH-802) | `fbih` |
-| Road traffic, identity cards, names (MH-870) | `state`, `fbih` |
-| FBiH pharmacy rulebooks (MH-873) | `fbih` |
-| Aliens, border, residence laws (MH-878) | `state` |
-| Travel documents, JMB, registers (MH-890) | `state`, `fbih` |
+| FBiH planning decrees (MH-751, MH-848) | `fbih--property-and-planning` |
+| FBiH Zakon o obrtu i srodnim djelatnostima (MH-754) | `fbih--property-and-planning` |
+| FBiH civil service and pay laws (MH-792, MH-864, MH-896, MH-977) | `fbih--labour-and-civil-service` |
+| FBiH pharmacy law (MH-802) | `fbih--health-and-pensions` |
+| Road traffic, identity cards, names (MH-870) | `state--registers-and-travel`, `fbih--criminal-law-and-registers` |
+| FBiH pharmacy rulebooks (MH-873) | `fbih--health-and-pensions` |
+| Aliens, border, residence laws (MH-878) | `state--registers-and-travel` |
+| Travel documents, JMB, registers (MH-890) | `state--registers-and-travel`, `fbih--criminal-law-and-registers` |
 | Classified information (MH-899) | `state` |
 | Tuzlanski kanton: legalisation law: the amending laws (MH-902) | `canton-tuzlanski` |
 | Tuzlanski kanton: civil service law (MH-932) | `canton-tuzlanski` |
@@ -102,11 +102,11 @@ Every section of the source records in this directory and the files that hold it
 | BPK Goražde: civil service law (MH-934) | `canton-bosansko-podrinjski` |
 | Županija Posavska: civil service law (MH-934) | `canton-posavski` |
 | ZDK, SBK, HNK: the acts applying the FBiH civil service law (MH-935) | `canton-hercegovacko-neretvanski`, `canton-srednjobosanski`, `canton-zenicko-dobojski` |
-| FBiH Zakon o prekršajima (MH-939) | `fbih` |
+| FBiH Zakon o prekršajima (MH-939) | `fbih--criminal-law-and-registers` |
 | ŽZH: law on the organisation of administration bodies (MH-948) | `canton-zapadnohercegovacki` |
 | Struck-through text in the parlament.ba consolidations (MH-952) | `state` |
-| Bylaws on registers (MH-972) | `fbih` |
-| Bylaws on travel documents and the unique personal number (MH-972) | `state` |
+| Bylaws on registers (MH-972) | `fbih--criminal-law-and-registers` |
+| Bylaws on travel documents and the unique personal number (MH-972) | `state--registers-and-travel` |
 | Tuzlanski kanton: pay law of the authorities (MH-980) | `canton-tuzlanski` |
 | BPK Goražde: pay law of the authorities (MH-986) | `canton-bosansko-podrinjski` |
 | Županija Posavska: pay law of the authorities (MH-986) | `canton-posavski` |
@@ -114,37 +114,37 @@ Every section of the source records in this directory and the files that hold it
 | ŽZH: elected officials' rights and 2026 budget execution laws (MH-993) | `canton-zapadnohercegovacki` |
 | ŽZH: laws on the attorney's office and the legal aid institute (MH-994) | `canton-zapadnohercegovacki` |
 | FBiH laws on associations and foundations and on administrative disputes (MH-996) | `fbih` |
-| FBiH laws on representativeness and labour disputes (MH-1000) | `fbih` |
-| Travel document bylaws of 45/09 to 59/14 (MH-1023) | `state` |
-| Bylaws on the personal number, subsequent entry and special travel documents (MH-1024) | `state` |
+| FBiH laws on representativeness and labour disputes (MH-1000) | `fbih--labour-and-civil-service` |
+| Travel document bylaws of 45/09 to 59/14 (MH-1023) | `state--registers-and-travel` |
+| Bylaws on the personal number, subsequent entry and special travel documents (MH-1024) | `state--registers-and-travel` |
 | ŽZH: budget law (MH-1038) | `canton-zapadnohercegovacki` |
 | ŽZH: protection and rescue law 23/20, second search (MH-1041) | `canton-zapadnohercegovacki` |
 | Local self-government law (MH-1043) | `fbih` |
 | Županija Posavska: law on the attorney's office (MH-1059) | `canton-posavski` |
 | FBiH law on the Federal Attorney's Office (MH-1066) | `fbih` |
 | ŽZH: constitution, appointments law and two rulebooks (MH-1066) | `canton-zapadnohercegovacki` |
-| FBiH budget law (MH-1068) | `fbih` |
-| FBiH law on strike (MH-1077) | `fbih` |
-| FBiH law on safety at work (MH-1078) | `fbih` |
-| FBiH debt law (MH-1081) | `fbih` |
-| FBiH rulebooks under the law on safety at work (MH-1087) | `fbih` |
-| FBiH bylaws of the debt law (MH-1091) | `fbih` |
-| FBiH rulebooks on jobs with increased risk and on injury reports (MH-1092) | `fbih` |
-| FBiH rulebooks on safety at work: annexes and examination programmes (MH-1093) | `fbih` |
-| FBiH list of occupational diseases (91/26) and the gazette page of 29/25 (MH-1097) | `fbih` |
-| FBiH rulebook on specialisations of health workers (MH-1159) | `fbih` |
+| FBiH budget law (MH-1068) | `fbih--finance` |
+| FBiH law on strike (MH-1077) | `fbih--labour-and-civil-service` |
+| FBiH law on safety at work (MH-1078) | `fbih--labour-and-civil-service` |
+| FBiH debt law (MH-1081) | `fbih--finance` |
+| FBiH rulebooks under the law on safety at work (MH-1087) | `fbih--labour-and-civil-service` |
+| FBiH bylaws of the debt law (MH-1091) | `fbih--finance` |
+| FBiH rulebooks on jobs with increased risk and on injury reports (MH-1092) | `fbih--labour-and-civil-service` |
+| FBiH rulebooks on safety at work: annexes and examination programmes (MH-1093) | `fbih--labour-and-civil-service` |
+| FBiH list of occupational diseases (91/26) and the gazette page of 29/25 (MH-1097) | `fbih--labour-and-civil-service` |
+| FBiH rulebook on specialisations of health workers (MH-1159) | `fbih--health-and-pensions` |
 | HNK: the decree on police pay (MH-1175, MH-1179) | `canton-hercegovacko-neretvanski` |
 | Decree with the force of law on institutions, the 'Zakon o ustanovama' (MH-1185) | `fbih` |
 | Zakon o ustanovama: whether the canton has a law of its own (MH-1190) | `canton-bosansko-podrinjski`, `canton-hercegovacko-neretvanski`, `canton-posavski`, `canton-sarajevo`, `canton-srednjobosanski`, `canton-tuzlanski`, `canton-unsko-sanski`, `canton-zenicko-dobojski` |
-| FBiH building land law (MH-1195) | `fbih` |
+| FBiH building land law (MH-1195) | `fbih--property-and-planning` |
 | HNK: accessibility regulation, not found (MH-1211) | `canton-hercegovacko-neretvanski` |
 | ŽZH: accessibility regulation, not found (MH-1211) | `canton-zapadnohercegovacki` |
 | BPK Goražde: decree on architectural barriers (MH-1216) | `canton-bosansko-podrinjski` |
 | ŽZH: December 2026 amendment of the 2026 budget execution law, not found yet (MH-1243) | `canton-zapadnohercegovacki` |
-| FBiH family law (MH-1251) | `fbih` |
-| Tuzlanski kanton: research bylaws (MH-1265) | `canton-tuzlanski` |
-| FBiH Zakon o krivičnom postupku (MH-1289) | `fbih` |
-| Criminal code (MH-1292) | `fbih` |
-| FBiH law on children and juveniles in criminal proceedings (MH-1297) | `fbih` |
-| Execution of criminal sanctions (MH-1310) | `fbih` |
+| FBiH family law (MH-1251) | `fbih--criminal-law-and-registers` |
+| Tuzlanski kanton: research bylaws (MH-1265) | `canton-tuzlanski--education` |
+| FBiH Zakon o krivičnom postupku (MH-1289) | `fbih--criminal-law-and-registers` |
+| Criminal code (MH-1292) | `fbih--criminal-law-and-registers` |
+| FBiH law on children and juveniles in criminal proceedings (MH-1297) | `fbih--criminal-law-and-registers` |
+| Execution of criminal sanctions (MH-1310) | `fbih--criminal-law-and-registers` |
 | HNK: Constitution and Government law (MH-1326) | `canton-hercegovacko-neretvanski` |

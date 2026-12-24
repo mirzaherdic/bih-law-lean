@@ -8,4 +8,5 @@ are read by issue type (the skill's step 2). The plan is `docs/roadmap.md`, less
 - Lean 4 core only (no Mathlib): `lake build <module>` for what you change; GitHub Actions runs the full build on every PR. Toolchain in `lean-toolchain`; elan in `~/.elan/bin`.
 - Python 3 standard library for scripts.
 - Never edit the main checkout; work in `.worktrees/<issue>`.
+- Keep Markdown files that sessions read under 40,000 characters: split by subject in the same PR (`docs/method.md`, "File size").
 - Never cite a legal text you have not read in `corpus/`.

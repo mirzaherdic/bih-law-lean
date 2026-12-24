@@ -70,7 +70,8 @@ def imports(root: Path, package: str) -> str:
 
 
 def file_order(stem: str) -> tuple:
-    return (FIRST.index(stem) if stem in FIRST else len(FIRST) + (stem == "several"), stem)
+    order = stem.split("--")[0]   # a part (`fbih--finance`, scripts/split_doc.py) follows its file
+    return (FIRST.index(order) if order in FIRST else len(FIRST) + (order == "several"), stem)
 
 
 def source_index(root: Path, errors: list[str]) -> str:
@@ -176,6 +177,7 @@ def main(argv: list[str], root: Path = ROOT) -> int:
         print(f"{len(files)} index files: {len(changed)} stale")
         return 1 if changed else 0
     for p in changed:
+        (root / p).parent.mkdir(parents=True, exist_ok=True)
         (root / p).write_text(files[p], encoding="utf8")
     print(f"{len(files)} index files: {len(changed)} rewritten")
     return 0

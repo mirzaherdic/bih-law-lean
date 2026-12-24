@@ -1,0 +1,140 @@
+# Sources: Bosnia and Herzegovina (state): personal documents, registers, travel documents, aliens and asylum
+
+Part of `corpus/sources/state.md`, which names the other parts; moved here word for word.
+
+## Asylum law (MH-415)
+
+The state Zakon o azilu, parent law of the health insurance Pravilnik for persons under international protection (MH-124,
+MH-126). Recipe: `scripts/corpus/state_asylum.py`. Searched on 2026-12-16: the act lists of Službeni glasnik BiH 2016–2026
+(`gazette_toc.py --gazette bih --match AZIL --match 'MEĐUNARODN.*ZAŠTIT'`, 972 issues; 57 issues list no act and their PDFs
+were not conclusive, listed in the act's notes).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Zakon o azilu (Parliamentary Assembly) | Službeni glasnik BiH 11/16, Ispravka 16/16 (no amending act found) | sluzbenilist.ba act pages `/page/akt/inCqYohz4nh78h77PG4gI=` (11/16) and `/page/akt/c2pUXEz6Nok=` (16/16), free HTML | **Ingested** (83 articles), the Ispravka applied (3 edits); 440 norms |
+| state | Pravilnik o azilu (Ministry of Security; čl. 81 st. 1), Pravilnik o dopunama Pravilnika o azilu | 69/16, 75/21 | act lists only (not opened) | Not ingested: outside this issue (procedure, forms, documents) |
+| state | Pravilnik o standardima funkcioniranja i drugim pitanjima značajnim za rad centra za prihvat i smještaj tražilaca azila (Council of Ministers; čl. 81 st. 4) | 85/22 | act list only (not opened) | Not ingested: outside this issue |
+| state | Zakon o kretanju i boravku stranaca i azilu, Chapter VII (36/08, 87/12) | — | — | Not ingested: ended by čl. 82 st. 1; applies only to cases pending on 27. 2. 2016 (čl. 82 st. 3) |
+
+## Road traffic, identity cards, names (MH-870)
+
+| Jurisdiction | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini | 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23 (two laws), 88/23, 35/26 | the Parliamentary Assembly's 'Neslužbeni prečišćeni tekst (juli 2026.)', `https://www.parlament.ba/law/LawDetails?lawId=1235`; the single acts are PDFs of IDDEEA (`iddeea.gov.ba`, 'Zakoni vezani za rad Agencije') and act pages of sluzbenilist.ba (URLs in `meta.json`) | **Ingested** (271 articles, 1282 norms) |
+| state | Zakon o ličnoj karti državljana Bosne i Hercegovine | 32/01, 16/02, 32/07, 53/07, 56/08, 18/12 | IDDEEA's PDFs of the base law and of 16/02, 32/07, 56/08, 18/12; 53/07 from the High Representative's site (ohr.int), because IDDEEA's link for it opens a decision on travel documents. No consolidated text found | **Ingested** (44 articles, 163 norms), amendments applied by hand |
+
+- **Struck-through text.** The Assembly's PDF prints deleted words with a line drawn over them. A plain text extraction (`pdftotext`)
+  reads them as law. `python3 scripts/corpus/state_road_traffic.py --offline --struck` lists the 133 stretches. Expect the same in
+  other 'neslužbeni prečišćeni tekst' files of parlament.ba, and check any act taken from one.
+- **Bylaws**, not ingested: identity cards 39/02, 2/09, 102/12, 8/13, 13/13, 14/13, 41/14, 46/21, 10/26; the rulebooks under the road
+  traffic law were not looked for.
+
+## Travel documents, JMB, registers (MH-890)
+
+| Jurisdiction | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Zakon o putnim ispravama Bosne i Hercegovine | 4/97, 1/99, 9/99, 27/00, 32/00, 19/01 (two laws), 47/04, 53/07, 15/08, 33/08, 39/08, 60/13 | IDDEEA's PDFs of each act ('Zakoni vezani za rad Agencije'; URLs in `meta.json`). No consolidated text found | **Ingested** (48 articles, 177 norms), amendments applied by hand |
+| state | Zakon o jedinstvenom matičnom broju | 32/01, 63/08, 103/11, 87/13, 84/15 | the Parliamentary Assembly's 'Neslužbeni prečišćeni tekst' (parlament.ba, `lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978`), without 84/15; 84/15 is `https://www.sluzbenilist.ba/page/akt/qCm85jT0tqI=` | **Ingested** (59 articles, 167 norms), 84/15 applied |
+
+- **Two laws in 19/01.** IDDEEA's page links only the shorter one. The other (no. 122) is under `wp-content/uploads/IDDEEA/PROPISI/ZAKONI/…`,
+  found by a web search; the act list of the issue shows both. Check the act list when an issue is cited once for two acts.
+- **Files under a wrong name.** IDDEEA's `…32_01_bos.pdf` of the personal number law is the Croatian edition. IDDEEA does not list 84/15.
+- **Later amendments**: none in the act lists 1997–2026 (`gazette_toc.py --gazette bih`). Not conclusive:
+  2000/025; 2007/017, 025; 2013/016; 2014/091; 2015/015, 047, 049, 064, 066; 2016/027, 050, 073; 2017/031, 061, 063, 065;
+  2018/073; 2019/018, 031, 047, 049, 051, 057, 058, 067, 071; 2020/003, 005, 009, 011, 019, 037, 042, 050; 2021/037, 055,
+  072; 2022/002, 007, 009, 020, 032, 034, 036, 048, 052, 058, 061, 063, 088; 2023/033, 067, 069, 073, 089; 2024/001, 030,
+  045, 076; 2025/019, 027, 055, 061, 080; 2026/001, 005.
+- **Bylaws not ingested**, by the act lists: travel documents 45/09 (four), 55/09 (nine), 73/13 with 59/14 and 2/17, 83/13, 86/14 (price),
+  95/14, 79/21; personal number 39/02 (three) with 2/09, 86/13, 91/13.
+
+## Bylaws on travel documents and the unique personal number (MH-972)
+
+Sources: act pages of the gazette, `https://www.sluzbenilist.ba/page/akt/<id>` (free HTML for these issues, id in brackets), and IDDEEA's list
+(`https://www.iddeea.gov.ba/bs/podzakonski-akti/`; it leaves out 28/18, 36/20 and 79/21, and the text layer of its PDFs is garbled for some tools; `pdf_text.py` reads it, MH-1023, and the Croatian PDFs on the personal number, MH-1024). The free PDF of
+a whole issue, `https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=86&NivoIzdavanja_FK=1&GodinaIzdanja=2014`, has a good text layer: use it
+to compare. An act page may say 'Ovaj akt nije unešen na bosanskom jeziku' and still carry the Bosnian text. mcp.gov.ba and msb.gov.ba
+did not answer (2026-12-23). Status by the act lists of Službeni glasnik BiH 2009–2026.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Pravilnik o cijeni putnih isprava | 86/14 (`PY6Tj32FaEk=`) | **Ingested** (6 articles, 19 norms); it replaced 56/14 (earlier 80/09) |
+| Uputstvo o postupku, cijeni i nadležnosti organa za izdavanje putnih isprava u roku kraćem od propisanog | 86/14 | **Ingested** (6 articles, 14 norms); earlier 55/09, 103/13 |
+| Data exchange; data protection in the central records; seized and lost documents; technical conditions; electronic check (amended 55/13, 22/15) | 45/09 (five acts) | **Ingested** (MH-1023). A sixth act of the issue (biometric data, amended 27/10), repealed by 83/13, was **not found** |
+| Joint passport; collection of documents; supervision; passport where the entity did not issue; putni list (amended 9/15); notice to the control authorities; seizure and cancellation (amended 103/13); čl. 18 st. 3 (amended 12/14) | 55/09 | **Ingested** (MH-1023). The act on procuring forms was repealed by 101/11 |
+| Competence and procedure for procuring the forms | 101/11 (`1G1blaBM2ik=`) | **Ingested** (MH-1023); earlier 55/09 |
+| Form, content and protection elements of the passport, diplomatic and official passport | 73/13 (`Q9gztz5k76kjn45hlvWW6uEY=`) with 59/14 (`mE60GDhIxSg=`), 2/17 (`6S718Clo5QU=`) | **Ingested** (MH-1023); earlier 51/09 |
+| Taking biometric data; application away from the office for officially recorded reasons; when fingerprints cannot be taken; technical conditions for the mobile station (four instructions; the second is on certificates from the records applied for electronically, not on applications away from the office) | 83/13 (`MIReijigztz5k76kjn45hyF0=`, `oUReveBweac=`, `8Azx1mv3c4s=`, `Ldlg672JjZU=`) | **Ingested** (MH-1023) |
+| Collection by proxy or post | 79/13 (`hUdmTEY1BM8=`) | **Ingested** (MH-1023) |
+| Application form | 59/14 (`ohz4nh78h776J068WQohz4nh78h77F4=`) | **Ingested** (MH-1023); earlier 58/09 |
+| Diplomatic passports | 95/14 (`NQO4b25tmLc=`), 28/18 (`Agztz5k76kjn45h4ISGohz4nh78h77Tgztz5k76kjn45h9k=`), 36/20 (`M7JiebeihRA=`) | in force; **ingested** (MH-1024, below) |
+| Official passports | 79/21 (`ohz4nh78h77B4y6YSzgztz5k76kjn45hYQ=`) | in force; earlier 42/16, 16/19; **ingested** (MH-1024, below) |
+| Travel documents of refugees and stateless persons | 65/16; application forms 41/16, 64/16 | in force; earlier 80/09; **ingested** (MH-1024, below) |
+| Exemption from the fee, Milan | 81/18 | single measure; not ingested |
+| Amendments of 2013–2014 to the acts of 55/09 | 103/13 (`D7sG1AbmKG0=`, `JHTExIuUeIo=`), 12/14 (`tSohz4nh78h77BJ5Eq3oI=`) | applied (MH-1023), except the 103/13 amendment of the shorter-time-limit instruction, replaced by 86/14 |
+| Three rulebooks on the unique personal number | 39/02 (Croatian PDFs, IDDEEA), amended 2/09 (two acts), 86/13 (`wBtIEfECgztz5k76kjn45hsA=`), 91/13 (`TWFgPF7pngztz5k76kjn45hg=`) | in force; **ingested** (MH-1024, below) |
+| Instruction on subsequent entry of data in the registers | 30/16 | in force; earlier 27/00, 57/09; **ingested** (MH-1024, below) |
+
+"In force" means: no repealing act seen in the act lists.
+
+## Travel document bylaws of 45/09 to 59/14 (MH-1023)
+
+`scripts/corpus/state_travel_document_rules.py`; the acts, addresses and notes are in `state_travel_document_rules_acts.py`.
+
+- **45/09 (five acts), 55/09 (eight acts).** The gazette's issue pages list the acts without act pages, and the PDFs of both issues need a subscription. The
+  texts are IDDEEA's PDF copies ('Podzakonski akti', files `…45-09_bos.pdf`, `…55-09_bos.pdf`, made in June and September 2009), Bosnian text, read
+  by `pdf_text.py` without loss of letters. They are not gazette pages and could not be compared with one.
+- **101/11, 73/13, 79/13, 83/13 (four), 59/14**, and the amending acts 55/13 (`rrttPogztz5k76kjn45hxG6w=`), 103/13, 12/14, 59/14, 9/15
+  (`cupbQHg2rX0=`), 22/15 (`2qWQJyFHg2M=`), 2/17: act pages, each line found in the free PDF of the issue. The act page of the biometric data instruction has a
+  stray line 'm: 24.10.2013. godine' that the PDF does not print.
+- The act page `zJ8HiAeahlk=` (9/15) amends the Pravilnik o putnom listu za stranca (80/09), replaced by 65/16: not used here.
+- **Not found:** the forms' text (GPI-1, GPI-2, Obrazac broj 1, the joint passport, putni list and application forms are drawings or left out) and the Agency's
+  standards and rulebooks the acts of 45/09 and 83/13 refer to.
+
+## Bylaws on the personal number, subsequent entry and special travel documents (MH-1024)
+
+Act pages as in the section above (id in brackets); IDDEEA's files are under
+`https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Jedinstveni%20mati%C4%8Dni%20broj/` (folders 1, 2, 3;
+full URLs in each `meta.json`). Every act the issue asked for was found.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Pravilnik o obrascima, načinu određivanja, izdavanja, poništavanja i zamjene jedinstvenog matičnog broja, evidencijama i načinu upisivanja jedinstvenog matičnog broja u matične knjige | 39/02, 2/09 (IDDEEA's PDF) | **Ingested** (26 articles, 80 norms) |
+| Pravilnik o načinu određivanja jedinstvenog matičnog broja stranim državljanima | 39/02, 2/09 (IDDEEA's PDF) | **Ingested** (8 articles, 23 norms) |
+| Pravilnik o vršenju nadzora nad provedbom Zakona o jedinstvenom matičnom broju | 39/02 (IDDEEA's PDF) | **Ingested** (7 articles, 12 norms) |
+| Uputstvo o načinu podnošenja zahtjeva za izdavanje uvjerenja o činjenicama iz službene evidencije o jedinstvenom matičnom broju elektronskim putem | 86/13 (`wBtIEfECgztz5k76kjn45hsA=`) | **Ingested** (7 articles, 12 norms) |
+| Uputstvo o rasporedu i načinu definiranja raspona cifara V grupe jedinstvenog matičnog broja | 91/13 (`TWFgPF7pngztz5k76kjn45hg=`) | **Ingested** (5 articles, 5 norms) |
+| Uputstvo o naknadnom upisu činjenice rođenja i činjenice državljanstva u matične knjige lica koja su državljanstvo Bosne i Hercegovine stekla po propisima Republike Bosne i Hercegovine | 30/16 (`0JcAJwxgDbc=`) | **Ingested** (9 articles, 25 norms) |
+| Pravilnik o izdavanju diplomatskih pasoša | 95/14, 28/18, 36/20 (`NQO4b25tmLc=`, `Agztz5k76kjn45h4ISGohz4nh78h77Tgztz5k76kjn45h9k=`, `M7JiebeihRA=`) | **Ingested** (11 articles, 47 norms) |
+| Pravilnik o izdavanju službenih pasoša i viza | 79/21 (`ohz4nh78h77B4y6YSzgztz5k76kjn45hYQ=`) | **Ingested** (17 articles, 48 norms) |
+| Pravilnik o putnoj ispravi za izbjeglice | 65/16 (`06wz2NCzIAU=`) | **Ingested** (17 articles, 75 norms) |
+| Pravilnik o putnoj ispravi za lice bez državljanstva | 65/16 (`uKTCF78Gh5o=`) | **Ingested** (17 articles, 74 norms) |
+| Pravilnik o putnom listu za stranca | 65/16 (`Mx0TSPJXCa4=`) | **Ingested** (12 articles, 49 norms) |
+| Pravilnik o izgledu i sadržaju zahtjeva za izdavanje putne isprave za lica bez državljanstva i putnog lista za strance | 41/16 (`YAUxhvNX9Ug=`) | **Ingested** (9 articles, 22 norms) |
+| Pravilnik o izgledu i sadržaju zahtjeva za izdavanje putne isprave za izbjeglice | 64/16 (`gztz5k76kjn45hgztz5k76kjn45hYGi0ceazA=`) | **Ingested** (8 articles, 17 norms) |
+
+- **39/02 and 2/09**: the PDF of the whole issue is not free (the address returns a web page). Only IDDEEA's
+  Croatian text was read; a Bosnian edition was not found.
+- **Amendments**: act lists 2009–2026 for all thirteen, 2002–2008 too for the acts of 39/02. No later amending or repealing act. Issues that
+  could not be checked (no act listed, PDF not conclusive): 2007: 17, 25; 2013: 16; 2014: 91; 2015: 15, 47, 49, 64, 66; 2016: 27, 50, 73; 2017: 31, 61,
+  63, 65; 2018: 73; 2019: 18, 31, 47, 49, 51, 57, 58, 67, 71; 2020: 3, 5, 9, 11, 19, 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52,
+  58, 61, 63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
+- **Replaced, not ingested**: 80/09 (travel documents of refugees and stateless persons; putni list, amended 9/15), 78/09 (application forms), 42/16 and
+  16/19 (official passports), 27/00 and 57/09 (subsequent entry), 10/02, 1/03, 37/04,
+  22/05, 90/08 and 41/13 (diplomatic passports and visas).
+
+## Aliens, border, residence laws (MH-878)
+
+| Jurisdiction | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Zakon o strancima | 88/15, 34/21, 63/23 | the Parliamentary Assembly's 'Neslužbeni prečišćeni tekst (novembar 2023.)', `https://www.parlament.ba/law/LawDetails?lawId=1210`; the three acts are act pages of sluzbenilist.ba (URLs in `meta.json`) | **Ingested** (148 articles, 1100 norms: MH-966) |
+| state | Zakon o graničnoj kontroli | 7/25 | act page of sluzbenilist.ba, `/page/akt/Xj3WJohz4nh78h77Vs38U=` | **Ingested** (85 articles, 398 norms). It replaced 53/09, 54/10, 47/14, which are not ingested |
+| state | Zakon o Graničnoj policiji Bosne i Hercegovine | 50/04, 27/07, 59/09 | the Parliamentary Assembly's 'Neslužbeni prečišćeni tekst (april 2021.)', `https://www.parlament.ba/law/LawDetails?lawId=1181`; the three acts as PDFs of the Prosecutor's Office of BiH (`tuzilastvobih.gov.ba/files/docs/`) | **Ingested** (25 articles and 2 deleted, 116 norms) |
+| state | Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine | 32/01, 56/08, 58/15 | IDDEEA's PDFs of 32/01 and 56/08 (`iddeea.gov.ba`, 'Zakoni vezani za rad Agencije'), act page of 58/15. No consolidated text found | **Ingested** (46 articles, 141 norms), amendments applied by hand |
+
+- **Struck-through text.** The Assembly's PDF of the aliens law prints deleted words with a line drawn over them; a plain extraction
+  reads them as law. `python3 scripts/corpus/struck_text.py FILE.pdf` lists them for any parlament.ba consolidation. The PDF of the
+  Border Police law has none.
+- **parlament.ba** sends large files slowly and cuts them off: compare the size with `Content-Length` and repeat (the aliens law is
+  936,037 bytes). granpol.gov.ba (Border Police) did not answer from the runner on 2026-12-22.
+- **Not ingested**: the Zakon o Službi za poslove sa strancima 54/05, 36/08; bylaws under the aliens law (e.g. 57/24), under the
+  border control law (21/26 temporary crossing points, 35/26 standards of crossing points) and on residence (39/02, 2/09, 10/26).

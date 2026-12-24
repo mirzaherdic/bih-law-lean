@@ -37,8 +37,8 @@ and every rule in the modules applies as written. Read them in full before start
 
 | Type | Read |
 |---|---|
-| Sources / ingest | `corpus-work.md`, `mechanical-errors.md`; `corpus/README.md` (whole: the general rules), the notes on your legal order's acts (`corpus/notes/<jurisdiction>.md`), `corpus/SOURCES.md` (whole: licence, sites and access per legal order, gaps), the source records of earlier sweeps for your legal order and domain (`corpus/sources/<jurisdiction>.md` and `corpus/sources/several.md`, by section: `grep -n '^## '`; index of all sections: `corpus/sources/README.md`) |
-| Extract norms | `corpus-work.md`; `corpus/README.md` (whole: the general rules, "Coverage by paragraph and list item"), the conventions of your acts' kind (`corpus/conventions/<domain>.md`, index: `corpus/conventions-and-notes.md`), the notes on your acts (`corpus/notes/<jurisdiction>.md`) |
+| Sources / ingest | `corpus-work.md`, `mechanical-errors.md`; `corpus/README.md` (whole: the general rules), the notes on your legal order's acts (`corpus/notes/<jurisdiction>.md`), `corpus/SOURCES.md` (whole; for the state also `corpus/SOURCES--state.md`: licence, sites and access per legal order, gaps), the source records of earlier sweeps for your legal order and domain (`corpus/sources/<jurisdiction>.md` and `corpus/sources/several.md`, by section: `grep -n '^## '`; index of all sections: `corpus/sources/README.md`) |
+| Extract norms | `corpus-work.md`; `corpus/README.md` (whole: the general rules, "Coverage by paragraph and list item"), the conventions of your acts' kind (`corpus/conventions/<domain>.md`, index: `corpus/conventions-and-notes.md`; a file's opening names its parts, `<name>--<subject>.md`: read those of your acts), the notes on your acts (`corpus/notes/<jurisdiction>.md`) |
 | Find candidates (any issue that searches for candidates, also a canton or follow-up one, whatever its body says) | `candidates.md`, `conflicts.md`, `findings.md`, `defects.md`; `search-tools.md` and `discovery.md` before writing a schedule; `temporal.md` when acts have several versions or dates |
 | Bulk and retrospective runs (MH-509, MH-525, any issue that takes its acts from `documentation/ledger/outstanding.jsonl`) | `candidates.md` ("Procedure: bulk …"), `conflicts.md`, `documentation/bulk/README.md`, `discovery.md`; `findings.md` and `defects.md` before adding a candidate |
 | Certify (batch N) | `formalizing.md`, `conflicts.md`, `findings.md`, `cross-check.md`; `defects.md` for a defect kind; `temporal.md` or `search-tools.md` when the norms need them |
@@ -65,7 +65,8 @@ Then build the Lean modules you changed, and fix until they pass:
 python3 scripts/check_all.py --changed
 ```
 
-It builds each module changed since `origin/main` with what it imports, and nothing else. Without a changed module it does nothing.
+It first checks the size of the Markdown files you changed: one over 40,000 characters you split by subject in this PR
+(`docs/method.md`, "File size"; `python3 scripts/split_doc.py`). Then it builds each module changed since `origin/main` with what it imports, and nothing else. Without a changed module it does nothing.
 
 - **Never run the full validation or a full build here** (`python3 scripts/check_all.py` without an option, `--stage lean`,
   `--stage tests`, `lake build` without a module name): the host's CPU is shared by all sessions. GitHub Actions runs all of

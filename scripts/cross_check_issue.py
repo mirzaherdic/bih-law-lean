@@ -40,7 +40,7 @@ def folder(jurisdiction: str, act: str, dirs: dict[tuple, str], gazette: str = "
         jurisdiction = "canton-" + jurisdiction[len("canton:"):].strip().lower().replace(" ", "-").translate(str.maketrans("čćšžđ", "ccszd"))
     found = (dirs.get((jurisdiction, act, gazette)) or dirs.get((jurisdiction, plain, gazette))
              or dirs.get((jurisdiction, act)) or dirs.get((jurisdiction, plain)))
-    return f"`{found}/articles.jsonl`" if found else "not found by title: look it up in `corpus/INDEX.md`"
+    return f"`{found}/articles.jsonl`" if found else "not found by title: look it up in `corpus/index/`"
 
 
 # what the second formalization proves, by kind (scripts/check_findings.py PROOF_PREDICATE)
