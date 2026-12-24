@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2053",
+  "title": "Specialisation of a health worker aged 40 or more in Kanton Posavski: only a worker younger than 40 may be approved (ZP Zakon o zdravstvenoj zaštiti čl. 84 st. 1) vs may be approved without a limit of age (FBiH Zakon o zdravstvenoj zaštiti čl. 154 st. 1, Pravilnik 75/20 čl. 12 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+      "article": "čl. 84 st. 1",
+      "quote": "Specijalizacija se može odobriti zdravstvenom djelatniku s položenim stručnim ispitom, najmanje jednom godinom radnog iskustva u struci, koji je u radnom odnosu u zdravstvenoj ustanovi ili ima privatnu praksu ili radi kod zdravstvenog djelatnika visoke stručne spreme privatne prakse, a mlađi je od 40 godina."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 154 st. 1",
+      "quote": "Specijalizacija se može odobriti zdravstvenom radniku i zdravstvenom saradniku koji ima izdato odobrenje za samostalan rad, te koji je u radnom odnosu u zdravstvenoj ustanovi koja dodjeljuje specijalizaciju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o specijalizacijama i subspecijalizacijama zdravstvenih radnika i zdravstvenih saradnika",
+      "gazette": "Službene novine Federacije BiH 75/20, 99/21, 53/26, 84/26",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik%20o%20spec.%20i%20subspec.%20zdravstvenih%20radnika%20i%20saradnika%2075_20.pdf",
+      "article": "čl. 12 st. 1",
+      "quote": "Specijalizacija, odnosno subspecijalizacija se može odobriti zdravstvenom radniku koji ima najmanje godinu dana radnog iskustva u struci nakon položenog stručnog ispita."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 155 st. 2",
+      "quote": "Federalni ministar pravilnikom utvrđuje: • kriterijume za prijem specijalizanata, odnosno subspecijalizanata"
+    }
+  ],
+  "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a doctor of 45, licensed, employed for fifteen years at the Dom zdravlja Orašje, whom the institution chooses for a specialisation in family medicine that stands in the plan. The federal law and the rulebook let the federal minister approve it; the cantonal law lets only a worker under 40 be approved. The decision is the federal minister's in both laws (ZP čl. 84 st. 3), and the criteria for admission are the federal minister's to set by rulebook (čl. 155 st. 2), which sets no age. Two legal orders: lex posterior and lex specialis do not order them, and lex superior names the federal norm without making the collision of the texts disappear, as in BIH-0883. The cantonal bar is read a contrario from its list of conditions ('može se odobriti … a mlađi je od 40 godina'). Doubts: (1) stricter cantonal conditions may be read as adding to the federal ones, since 'može' gives no right to an approval: a refusal honours both. MH-232 dropped the Kanton 10 conditions (čl. 88 st. 1) on that ground; there the canton's own ministry decides, and its st. 2 opens the approval above the age limit. Here a cantonal law binds the federal minister, and without an exception: 13/19 čl. 13 raised the limit from 35 to 40 and replaced st. 2, which until then began 'Iznimno, zdravstvenom djelatniku', by the present one on workers who are not employed. (2) Whether an age limit is compatible with the anti-discrimination law is another question and not claimed.",
+  "found_in": "MH-1178",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,100 @@
+{
+ "act_dir": "fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-radnika-i-zdravstvenih-saradnika",
+ "act": "Pravilnik o specijalizacijama i subspecijalizacijama zdravstvenih radnika i zdravstvenih saradnika",
+ "jurisdiction": "fbih",
+ "rank": "bylaw",
+ "gazette": "Službene novine Federacije BiH 75/20, 99/21, 53/26, 84/26",
+ "version": "75/20 with 53/26 and 84/26; of 99/21 only čl. 45b and 45c (its čl. 1 and čl. 45a were not available)",
+ "id": "fbih-spec-35",
+ "module": "FbihSpec35",
+ "title": "FBiH Pravilnik o specijalizacijama čl. 35 st. 1–3 and 5: what follows a specialist examination that was not passed, by the attempt and by whether the candidate stayed away or gave up without a justified reason",
+ "situation": {
+  "name": "FailedExam",
+  "doc": "A specialist or subspecialist examination the candidate did not pass, by the attempt (first, second, third) and by whether the candidate did not come or gave up without a justified reason."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "attempt",
+   "kind": "enum",
+   "type": "Attempt",
+   "name": "izlazak na ispit po redu",
+   "evidence": {"article": "čl. 35 st. 1", "quote": "Kandidat koji nije položio specijalistički, odnosno subspecijalistički ispit prvi put"},
+   "values": [
+    {"ctor": "first", "label": "prvi put", "evidence": {"article": "čl. 35 st. 1", "quote": "Kandidat koji nije položio specijalistički, odnosno subspecijalistički ispit prvi put"}},
+    {"ctor": "second", "label": "drugi put", "evidence": {"article": "čl. 35 st. 2", "quote": "Ako kandidat ne položi ispit drugi put"}},
+    {"ctor": "third", "label": "nakon ponovljenog roka iz stava (2)", "evidence": {"article": "čl. 35 st. 3", "quote": "Ako niti nakon ponovljenog roka iz stava (2) ovog člana, kandidat ne položi ispit"}}
+   ]
+  },
+  {
+   "field": "stayedAway",
+   "kind": "bool",
+   "name": "ne pristupi ispitu ili odustane bez opravdanog razloga",
+   "evidence": {"article": "čl. 35 st. 5", "quote": "Ako kandidat ne pristupi polaganju specijalističkog, odnosno subspecijalističkog ispita ili odustane od započetog ispita bez opravdanog razloga"}
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "NextStep",
+  "doc": "what the candidate does next",
+  "values": [
+   {"ctor": "examAgain", "label": "ponoviti", "spellings": ["može ga ponoviti", "može ga još jednom ponoviti", "mora ga ponoviti"]},
+   {"ctor": "trainingAgain", "label": "upućuje se na ponovno obavljanje specijalizantskog, odnosno subspecijalizantskog staža"}
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every specialist examination that was not passed, on the first, second or third attempt",
+  "evidence": {"article": "čl. 35 st. 1", "quote": "Kandidat koji nije položio specijalistički, odnosno subspecijalistički ispit prvi put"}
+ },
+ "rules": [
+  {
+   "cite": "čl. 35 st. 1",
+   "norm": "fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-radnika-i-zdravstvenih-saradnika#cl-35-1",
+   "given": [["attempt", "first", "prvi put"]],
+   "when": [],
+   "out": "examAgain",
+   "evidence": "Kandidat koji nije položio specijalistički, odnosno subspecijalistički ispit prvi put, može ga ponoviti u roku koji zapisnički utvrdi ispitna komisija"
+  },
+  {
+   "cite": "čl. 35 st. 2",
+   "norm": "fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-radnika-i-zdravstvenih-saradnika#cl-35-2",
+   "given": [["attempt", "second", "drugi put"]],
+   "when": [],
+   "out": "examAgain",
+   "evidence": "Ako kandidat ne položi ispit drugi put, može ga još jednom ponoviti kroz daljih 90 dana."
+  },
+  {
+   "cite": "čl. 35 st. 3",
+   "norm": "fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-radnika-i-zdravstvenih-saradnika#cl-35-3",
+   "given": [["attempt", "third", "nakon ponovljenog roka iz stava (2)"]],
+   "when": [],
+   "out": "trainingAgain",
+   "evidence": "Ako niti nakon ponovljenog roka iz stava (2) ovog člana, kandidat ne položi ispit, upućuje se na ponovno obavljanje specijalizantskog, odnosno subspecijalizantskog staža"
+  },
+  {
+   "cite": "čl. 35 st. 5",
+   "norm": "fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-radnika-i-zdravstvenih-saradnika#cl-35-5.2",
+   "given": [["stayedAway", true, "ne pristupi polaganju specijalističkog, odnosno subspecijalističkog ispita ili odustane od započetog ispita bez opravdanog razloga"]],
+   "when": [],
+   "out": "examAgain",
+   "evidence": "Ako kandidat ne pristupi polaganju specijalističkog, odnosno subspecijalističkog ispita ili odustane od započetog ispita bez opravdanog razloga, smatra se da ispit taj put nije položio i mora ga ponoviti u roku koji odredi ispitna komisija, a koji ne smije biti duži od 90 dana."
+  }
+ ],
+ "readings": [
+  "The third attempt is the examination taken in the repeated time limit of st. 2; čl. 35 orders no fourth.",
+  "The next step is one of two: the examination again within at most 90 days (st. 1, 2, 5), or first at least 90 days of additional training (st. 3), after which the examination is taken (čl. 26 st. 1). Since the training comes before the examination and fills at least the whole limit of st. 5, the two exclude each other (Outcomes.exact).",
+  "St. 1 and 2 are permissions of the candidate ('može') and st. 5 a duty ('mora'); they lead to the same step, so the grid's reading of all as fixed outcomes makes no collision among them.",
+  "A stay away or withdrawal without a justified reason counts as a failure of that attempt (st. 5 'smatra se da ispit taj put nije položio'), so st. 1 to 3 cover it too."
+ ],
+ "outside": [
+  {
+   "article": "čl. 35 st. 4",
+   "quote": "Troškove dodatnog specijalizantskog, odnosno subspecijalizantskog staža iz stava (3) ovog člana snosi podnositelj zahtjeva",
+   "status": "unsupported",
+   "why": "who bears the costs is another outcome than the candidate's next step; compared with čl. 38 st. 3 and čl. 39 st. 2 by reading"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

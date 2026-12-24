@@ -4032,6 +4032,98 @@
       "known": []
     },
     {
+      "id": "fbih-spec-35",
+      "title": "FBiH Pravilnik o specijalizacijama čl. 35 st. 1–3 and 5: what follows a specialist examination that was not passed, by the attempt and by whether the candidate stayed away or gave up without a justified reason",
+      "module": "BihLaw.Discovery.FbihSpec35",
+      "rules": 4,
+      "features": [
+        {
+          "field": "attempt",
+          "kind": "enum",
+          "values": [
+            "first",
+            "second",
+            "third"
+          ],
+          "article": "čl. 35 st. 1"
+        },
+        {
+          "field": "stayedAway",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 35 st. 5"
+        }
+      ],
+      "assignments": 6,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 35 st. 4",
+          "status": "unsupported",
+          "why": "who bears the costs is another outcome than the candidate's next step; compared with čl. 38 st. 3 and čl. 39 st. 2 by reading"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 35 st. 3",
+                "čl. 35 st. 5"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "attempt": "third",
+                  "stayedAway": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "attempt": "third",
+                  "stayedAway": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "attempt": "first",
+                  "stayedAway": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2061",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-uplata-23",
       "title": "FBiH Pravilnik o načinu uplate tač. 2.3.3 and 2.3.5: the account each kind of arrears of sales tax of tač. 2.3.2 is paid to",
       "module": "BihLaw.Discovery.FbihUplata23",

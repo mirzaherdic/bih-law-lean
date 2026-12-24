@@ -12,15 +12,15 @@ Acts: 580 (553 with extracted norms). Techniques: 10. Pairs: 5800.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 10 | 27 | 100 | 189 | 0 | 0 | 0 | 254 | 326 |
-| finite_case | 8 | 27 | 148 | 129 | 1 | 20 | 220 | 27 | 312 |
-| threshold_grid | 11 | 27 | 154 | 112 | 38 | 77 | 153 | 8 | 304 |
-| dead_rule | 12 | 27 | 24 | 259 | 0 | 0 | 12 | 246 | 322 |
-| impossible_duty | 12 | 27 | 25 | 261 | 0 | 0 | 12 | 243 | 325 |
-| definition_defect | 10 | 0 | 47 | 48 | 0 | 0 | 54 | 421 | 105 |
-| gap | 12 | 27 | 25 | 328 | 1 | 0 | 12 | 175 | 392 |
-| temporal_scope | 11 | 27 | 25 | 323 | 0 | 0 | 37 | 157 | 386 |
-| joint_compliance | 10 | 27 | 167 | 137 | 0 | 35 | 203 | 1 | 341 |
+| semantic | 10 | 27 | 99 | 189 | 0 | 0 | 0 | 255 | 325 |
+| finite_case | 8 | 27 | 147 | 129 | 2 | 20 | 220 | 27 | 311 |
+| threshold_grid | 11 | 27 | 153 | 112 | 38 | 77 | 154 | 8 | 303 |
+| dead_rule | 12 | 27 | 23 | 259 | 0 | 0 | 12 | 247 | 321 |
+| impossible_duty | 12 | 27 | 24 | 261 | 0 | 0 | 12 | 244 | 324 |
+| definition_defect | 10 | 0 | 46 | 48 | 0 | 0 | 54 | 422 | 104 |
+| gap | 12 | 27 | 24 | 329 | 1 | 0 | 12 | 175 | 392 |
+| temporal_scope | 11 | 27 | 24 | 324 | 0 | 0 | 37 | 157 | 386 |
+| joint_compliance | 10 | 27 | 166 | 137 | 0 | 35 | 204 | 1 | 340 |
 | amendment_regression | 3 | 0 | 190 | 2 | 0 | 109 | 246 | 30 | 195 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -33,7 +33,7 @@ Acts: 580 (553 with extracted norms). Techniques: 10. Pairs: 5800.
 | constitutions | 1 | 24 | 21 | 34 | 0 | 6 | 10 | 24 | 80 |
 | education | 10 | 0 | 127 | 271 | 12 | 53 | 139 | 388 | 408 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
-| health | 17 | 8 | 75 | 159 | 3 | 20 | 71 | 147 | 259 |
+| health | 17 | 8 | 66 | 161 | 4 | 20 | 73 | 151 | 252 |
 | internal-affairs | 12 | 0 | 20 | 129 | 15 | 9 | 75 | 40 | 161 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
 | other | 30 | 16 | 310 | 447 | 9 | 80 | 454 | 694 | 803 |
@@ -58,7 +58,7 @@ Acts: 580 (553 with extracted norms). Techniques: 10. Pairs: 5800.
 | canton-unsko-sanski | 0 | 0 | 9 | 107 | 1 | 10 | 28 | 25 | 116 |
 | canton-zapadnohercegovacki | 21 | 0 | 30 | 56 | 2 | 24 | 75 | 132 | 107 |
 | canton-zenicko-dobojski | 0 | 0 | 11 | 36 | 3 | 8 | 34 | 68 | 47 |
-| fbih | 31 | 88 | 215 | 425 | 7 | 55 | 214 | 355 | 759 |
+| fbih | 31 | 88 | 206 | 427 | 8 | 55 | 216 | 359 | 752 |
 | rs | 0 | 32 | 305 | 473 | 0 | 42 | 83 | 125 | 810 |
 | state | 29 | 48 | 211 | 358 | 0 | 32 | 209 | 333 | 646 |
 
@@ -323,6 +323,7 @@ Acts: 580 (553 with extracted norms). Techniques: 10. Pairs: 5800.
 | `fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika` | partial | partial | unsupported | partial | partial | partial | partial | partial | not_applicable | pending |
 | `fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `fbih/pravilnik-o-sadrzaju-zahtjeva-i-postupku-stvaranja-vanjskog-duga` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | partial | not_applicable |
+| `fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-radnika-i-zdravstvenih-saradnika` | searched | limited | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `fbih/pravilnik-o-strucnoj-obuci-maticara` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `fbih/pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/pravilnik-o-tehnickoj-zastiti-maticnih-knjiga` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
@@ -646,6 +647,7 @@ Acts: 580 (553 with extracted norms). Techniques: 10. Pairs: 5800.
 - `documentation/screening/mh-1153.json (MH-1153)`
 - `documentation/screening/mh-1168.json (MH-1168)`
 - `documentation/screening/mh-1175.json (MH-1175)`
+- `documentation/screening/mh-1178.json (MH-1178)`
 - `documentation/screening/mh-1179.json (MH-1179)`
 - `documentation/screening/mh-1180.json (MH-1180)`
 - `documentation/screening/mh-1200.json (MH-1200)`
@@ -807,4 +809,4 @@ Acts: 580 (553 with extracted norms). Techniques: 10. Pairs: 5800.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1414.
+Findings named by `searched` entries (new or related): 1425.

@@ -2821,6 +2821,66 @@
       }
     },
     {
+      "schedule": "fbih-spec-35",
+      "pair": [
+        "čl. 35 st. 3",
+        "čl. 35 st. 5"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "attempt": "third",
+          "stayedAway": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihSpec35",
+        "theorem": "BihLaw.Discovery.FbihSpec35.genuine_c35_3_c35_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2061",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Pravilnik o specijalizacijama čl. 35 st. 1–3 and 5: čl. 35 st. 3 and čl. 35 st. 5 both apply at  (attempt = third, stayedAway = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o specijalizacijama i subspecijalizacijama zdravstvenih radnika i zdravstvenih saradnika",
+            "gazette": "Službene novine Federacije BiH 75/20, 99/21, 53/26, 84/26",
+            "article": "čl. 35 st. 3",
+            "url": "https://fmoh.gov.ba/uploads/files/Pravilnik o spec. i subspec. zdravstvenih radnika i saradnika 75_20.pdf",
+            "quote": "Ako niti nakon ponovljenog roka iz stava (2) ovog člana, kandidat ne položi ispit, upućuje se na ponovno obavljanje specijalizantskog, odnosno subspecijalizantskog staža"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o specijalizacijama i subspecijalizacijama zdravstvenih radnika i zdravstvenih saradnika",
+            "gazette": "Službene novine Federacije BiH 75/20, 99/21, 53/26, 84/26",
+            "article": "čl. 35 st. 5",
+            "url": "https://fmoh.gov.ba/uploads/files/Pravilnik o spec. i subspec. zdravstvenih radnika i saradnika 75_20.pdf",
+            "quote": "Ako kandidat ne pristupi polaganju specijalističkog, odnosno subspecijalističkog ispita ili odustane od započetog ispita bez opravdanog razloga, smatra se da ispit taj put nije položio i mora ga ponoviti u roku koji odredi ispitna komisija, a koji ne smije biti duži od 90 dana."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-spec-35: at  (attempt = third, stayedAway = true) both čl. 35 st. 3 and čl. 35 st. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The third attempt is the examination taken in the repeated time limit of st. 2; čl. 35 orders no fourth. The next step is one of two: the examination again within at most 90 days (st. 1, 2, 5), or first at least 90 days of additional training (st. 3), after which the examination is taken (čl. 26 st. 1). Since the training comes before the examination and fills at least the whole limit of st. 5, the two exclude each other (Outcomes.exact). St. 1 and 2 are permissions of the candidate ('može') and st. 5 a duty ('mora'); they lead to the same step, so the grid's reading of all as fixed outcomes makes no collision among them. A stay away or withdrawal without a justified reason counts as a failure of that attempt (st. 5 'smatra se da ispit taj put nije položio'), so st. 1 to 3 cover it too. Not modelled: čl. 35 st. 4 (who bears the costs is another outcome than the candidate's next step; compared with čl. 38 st. 3 and čl. 39 st. 2 by reading).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-uplata-91",
       "pair": [
         "čl. 9.1 st. 2",

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2057",
+  "title": "Specialisation of a health associate whose year of work lies before the professional examination: may be approved (Pravilnik 75/20 čl. 12 st. 2) vs only with a year of work after the examination (FBiH Zakon o zdravstvenoj zaštiti čl. 154 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o specijalizacijama i subspecijalizacijama zdravstvenih radnika i zdravstvenih saradnika",
+      "gazette": "Službene novine Federacije BiH 75/20, 99/21, 53/26, 84/26",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik%20o%20spec.%20i%20subspec.%20zdravstvenih%20radnika%20i%20saradnika%2075_20.pdf",
+      "article": "čl. 12 st. 2",
+      "quote": "Specijalizacija se može odobriti zdravstvenom saradniku koji ima najmanje godinu dana radnog iskustva u struci, u zdravstvenoj ustanovi, odnosno privatnoj praksi i položen stručni ispit, koji organizira zdravstvena ustanova."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 154 st. 1",
+      "quote": "Specijalizacija se može odobriti zdravstvenom radniku i zdravstvenom saradniku … koji ima najmanje godinu dana radnog iskustva u struci nakon položenog stručnog ispita."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o specijalizacijama i subspecijalizacijama zdravstvenih radnika i zdravstvenih saradnika",
+      "gazette": "Službene novine Federacije BiH 75/20, 99/21, 53/26, 84/26",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik%20o%20spec.%20i%20subspec.%20zdravstvenih%20radnika%20i%20saradnika%2075_20.pdf",
+      "article": "čl. 12 st. 1",
+      "quote": "koji ima najmanje godinu dana radnog iskustva u struci nakon položenog stručnog ispita"
+    }
+  ],
+  "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a psychologist employed at a hospital for fourteen months passes the professional examination the hospital organises, and a month later the hospital applies for a specialisation in clinical psychology. Rulebook čl. 12 st. 2 asks for a year of work and a passed examination, in no order: approval is allowed. The law asks, for health associates by name, for a year of work after the examination: it is not. That the difference is not a slip of silence is shown by st. 1, which repeats the law's words 'nakon položenog stručnog ispita' for health workers and leaves them out for associates. Priority: only lex superior orders a rulebook and its law, and that names the law without settling the collision (subordinate illegality). Doubts: (1) the rulebook's conditions may be read together with the law's, so that the minister refuses under the law; the permission of st. 2 then goes further than it can. (2) The bar of the law is read a contrario from its list of conditions. (3) The change that 99/21 čl. 1 makes to the rulebook was not available; it may touch čl. 12.",
+  "found_in": "MH-1178",
+  "found_at": "2026-12-24"
+}

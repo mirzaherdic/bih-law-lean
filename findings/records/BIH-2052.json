@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2052",
+  "title": "Plan of needed specialisations and subspecialisations in the Zapadnohercegovački kanton: adopted by the cantonal minister (ŽZH Zakon o zdravstvenoj zaštiti čl. 131 st. 2) vs adopted by the federal minister on the proposal of the cantonal ministries (FBiH Zakon o zdravstvenoj zaštiti čl. 154 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+      "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf (with https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%2023-20.pdf)",
+      "article": "čl. 131 st. 2",
+      "quote": "Plan potrebnih specijalizacija i subspecijalizacija donosi Ministar. Odobrenje za specijalizaciju odnosno subspecijalizaciju daje federalni ministar."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 154 st. 3",
+      "quote": "Odobrenje za specijalizaciju, odnosno subspecijalizaciju daje federalni ministar, na osnovu godišnjeg plana potrebnih specijalizacija i subspecijalizacija koji donosi na prijedlog kantonalnih ministarstava zdravstva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o specijalizacijama i subspecijalizacijama zdravstvenih radnika i zdravstvenih saradnika",
+      "gazette": "Službene novine Federacije BiH 75/20, 99/21, 53/26, 84/26",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik%20o%20spec.%20i%20subspec.%20zdravstvenih%20radnika%20i%20saradnika%2075_20.pdf",
+      "article": "čl. 11 st. 1",
+      "quote": "može se odobriti na osnovu godišnjeg plana potrebnih specijalizacija i subspecijalizacija koji utvrđuje Ministarstvo na prijedlog kantonalnih ministarstava zdravstva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o specijalizacijama i subspecijalizacijama zdravstvenih radnika i zdravstvenih saradnika",
+      "gazette": "Službene novine Federacije BiH 75/20, 99/21, 53/26, 84/26",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik%20o%20spec.%20i%20subspec.%20zdravstvenih%20radnika%20i%20saradnika%2075_20.pdf",
+      "article": "čl. 11 st. 3",
+      "quote": "Konačan prijedlog godišnjeg plana iz stava (2) ovog člana, kantonalno ministarstvo zdravstva dostavlja Ministarstvu do kraja mjeseca septembra tekuće godine, za narednu godinu."
+    }
+  ],
+  "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Who: the cantonal and the federal ministry of health. 'Ministar' in ŽZH čl. 131 st. 2 is the cantonal minister: the next sentence names the federal minister apart. Both texts speak of the same thing in the same words, the plan 'potrebnih specijalizacija i subspecijalizacija'; the canton has its minister adopt it ('donosi'), the federal law the federal minister ('donosi na prijedlog kantonalnih ministarstava'). Witness: in October 2026 a specialisation stands in the plan the cantonal minister adopted and not in the federal annual plan. Two legal orders: lex posterior and lex specialis do not order them, and lex superior names the federal norm without making the collision of the texts disappear, as in BIH-0883. MH-214 dropped this pair: the cantonal plan can be the canton's proposal on which the federal plan rests. It is taken up because the rulebook 75/20, not read then, separates the steps: what the canton sends is a 'prijedlog', and the plan is set by the Federal Ministry. Doubt: MH-214's reading remains open, since the cantonal st. 2 does not say that the approval rests on the cantonal plan (unlike Posavina čl. 84 st. 3); on it the two texts are met by a cantonal act that is called a plan and works as the proposal. A certify session decides that first.",
+  "found_in": "MH-1178",
+  "found_at": "2026-12-24"
+}

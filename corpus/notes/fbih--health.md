@@ -132,3 +132,5 @@ Act: `fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-rad
 - **Leads, not findings.** Čl. 25 st. 2 lets the minister approve a part of the training abroad, while st. 1 and 3 a) and čl. 32 st. 2 d) speak of the whole.
   Čl. 35 st. 4 and 39 st. 2 cite the applicant 'iz člana 12.' (the application is in čl. 14). Who sets the plan and who approves in the cantonal laws:
   Posavina čl. 84, Zapadnohercegovački čl. 131 st. 2, Kanton 10 čl. 88 (BIH-0883).
+- **Searched in MH-1178** (`documentation/leads/mh-1178-specialisations.md`): the leads above became BIH-2051, BIH-2052, BIH-2059, BIH-2060 or were
+  dropped with reasons there; further candidates BIH-2053 to 2058 and 2061.

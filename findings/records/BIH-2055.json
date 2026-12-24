@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2055",
+  "title": "Place of the specialist training: only in authorised health institutions in Kanton 10 (HBŽ Zakon o zdravstvenoj zaštiti čl. 88 st. 4) vs also at faculties of health sciences (FBiH Zakon o zdravstvenoj zaštiti čl. 155 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Hercegbosanske županije 11/05, 10/22",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf",
+      "article": "čl. 88 st. 4",
+      "quote": "Specijalizacija i subspecijalizacija mogu se obavljati samo u ovlaštenim zdravstvenim ustanovama za provedbu specijalizantskog staža."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 155 st. 1",
+      "quote": "Specijalizacije i subspecijalizacije mogu se obavljati na fakultetima zdravstvenog usmjerenja i ovlašćenim zdravstvenim ustanovama."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o specijalizacijama i subspecijalizacijama zdravstvenih radnika i zdravstvenih saradnika",
+      "gazette": "Službene novine Federacije BiH 75/20, 99/21, 53/26, 84/26",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik%20o%20spec.%20i%20subspec.%20zdravstvenih%20radnika%20i%20saradnika%2075_20.pdf",
+      "article": "čl. 9 st. 1",
+      "quote": "ministar donosi rješenje kojim odobrava zdravstvenoj ustanovi, odnosno fakultetu zdravstvenog usmjerenja obavljanje cjelovitog programa ili dijela programa specijalizantskog, odnosno subspecijalizantskog staža"
+    }
+  ],
+  "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a doctor employed in Kanton 10 is approved a specialisation, and part of the programme is to be done at a medical or pharmaceutical faculty that the federal minister has authorised under the rulebook čl. 9 st. 1. The federal law names faculties beside authorised health institutions as places of the training; the cantonal law allows it 'samo' in authorised health institutions. A faculty is no health institution: both laws list the kinds of health institutions without it, and the federal article sets the two side by side. Two legal orders: lex posterior and lex specialis do not order them, and lex superior names the federal norm without making the collision of the texts disappear, as in BIH-0883. Doubts: (1) a canton may be taken to rule only on training done on its territory, where no faculty of health sciences may exist; the article has no such limit and stands among the rules on the canton's health workers. (2) A teaching base of a faculty in a hospital is itself a health institution, so the case is limited to the parts done at the faculty.",
+  "found_in": "MH-1178",
+  "found_at": "2026-12-24"
+}

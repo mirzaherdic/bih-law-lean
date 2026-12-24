@@ -1,0 +1,187 @@
+{
+ "issue": "MH-1178",
+ "kind": "sweep",
+ "title": "Find candidates: the FBiH rulebook on specialisations of health workers and associates (75/20, 99/21, 53/26, 84/26) within itself and against the federal and cantonal health care laws",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-radnika-i-zdravstvenih-saradnika",
+   "fingerprint": "b760c5d6c52b63e41de1c47cd324186f4dc6398d0f7ed3f84b9485a6d56af89a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "SPEC čl. 1–49 (with 45b, 45c), Prilog 1–3 (rows of the branches)",
+     "ZZZ čl. 146–162, 247",
+     "ZP čl. 83, 84",
+     "K10 čl. 87, 88",
+     "ŽZH čl. 129–131"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1178-specialisations.md"
+    ],
+    "note": "Every article and annex row in the corpus read and compared within the act, with the federal law and with the cantonal health care laws that rule on specialisations. The leads of MH-1159 and the pairs dropped, with reasons, are in the leads file. Not read, because not available: 99/21 čl. 1 and čl. 45a (MH-1186), and the teaching programmes.",
+    "findings": [
+     "BIH-2051",
+     "BIH-2052",
+     "BIH-2053",
+     "BIH-2054",
+     "BIH-2055",
+     "BIH-2056",
+     "BIH-2057",
+     "BIH-2058",
+     "BIH-2059",
+     "BIH-2060"
+    ],
+    "related": [
+     "BIH-0883"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "SPEC čl. 35 st. 1, 2, 3, 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1178-specialisations.md",
+     "scripts/discovery/schedules/fbih-spec-35.json",
+     "BihLaw/Discovery/FbihSpec35.lean"
+    ],
+    "note": "What follows a failed examination, by the attempt and by whether the candidate stayed away or gave up without a justified reason: one collision (st. 3 with st. 5 on the third attempt), no gap in the domain.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-spec-35"
+    ],
+    "findings": [
+     "BIH-2061"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "SPEC Prilog 1–3",
+     "SPEC čl. 1 st. 3, čl. 2 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1178-specialisations.md"
+    ],
+    "note": "Duration by branch and basic training: the rows have no numbers to cite, and whether two rows name one branch (interventional neuroradiology) is a reading, not a category of the text. Compared by hand: BIH-2059, BIH-2060."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SPEC čl. 3–34, 36–49"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1178-specialisations.md"
+    ],
+    "note": "The categories (health worker or associate, whole or part of the programme, kind of applicant) each lead to one rule, with exceptions marked as such."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SPEC čl. 3 st. 1, 2, 6, čl. 5 st. 2–5, čl. 10, 12, 17, 19, 22, 26, 28, 29, 30, 35, 41, 43–45, 45b, 47"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1178-specialisations.md"
+    ],
+    "note": "Years of experience are single minimum conditions, each for another role (staff, mentor, co-mentor, examiner) and compared by reading; days and months are outcomes or limits, not measures that sort cases. The limits of čl. 35 st. 3 and 5 were compared through the schedule of finite_case. The age of ZP čl. 84 st. 1 has no federal threshold to meet."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SPEC čl. 1–49 (with 45b, 45c), Prilog 1–3 (rows of the branches)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1178-specialisations.md"
+    ],
+    "note": "Every joined condition and in-text reference read. Closest: the first two dashes of čl. 17 st. 4 (longer than four years; epidemiology, which lasts 36 months), dead only if joined; the second is an alternative. The applicant iz člana 12. (čl. 35 st. 4, 39 st. 2) is a wrong reference.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SPEC čl. 1–49 (with 45b, 45c), Prilog 1–3 (rows of the branches)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1178-specialisations.md"
+    ],
+    "note": "Every time limit read with what starts it and every document with who issues it. Closest: čl. 32 st. 2 d) (decision approving the whole training abroad, while čl. 25 st. 2 names a part), met on the reading čl. 25 st. 3 a) gives; čl. 15 st. 2 with 18 st. 2 for employees of ministries, hard but possible.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the definitions of SPEC"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1178-specialisations.md"
+    ],
+    "note": "definitions.py: 0 definitions, 3 aliases, no circle, no pair. By hand: čl. 1 st. 2 and 3 (health worker, health associate for the rulebook) and čl. 2 st. 3 (specialisation) define each term once, without a circle.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-radnika-i-zdravstvenih-saradnika"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SPEC čl. 1 st. 1 (express domain) with čl. 2–47"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1178-specialisations.md"
+    ],
+    "note": "Each matter of čl. 1 st. 1 read against its rules. The whole training abroad is covered by čl. 25 st. 1, 3 a) and 32; the contract of a worker in a private practice by labour law; the recognition of postgraduate study (ZZZ čl. 155 st. 2) is a rule the rulebook lacks, a failure to implement. Whether 99/21 čl. 1 or čl. 45a change this could not be read (MH-1186)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SPEC čl. 40–49",
+     "99/21 čl. 3",
+     "53/26, 84/26",
+     "ZZZ čl. 247 st. 4",
+     "ZP 13/19 čl. 13"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1178-specialisations.md"
+    ],
+    "note": "75/20 in force 27. 10. 2020, 99/21 on 16. 12. 2021, 53/26 on 23. 7. 2026, 84/26 on 31. 10. 2026: the norms of every candidate govern together today. The transitional periods of 48, 24, 18 and 12 months are over. ZZZ čl. 247 st. 4 ended with the special regulation. Whether 53/26 as the later rule settles BIH-2060 is a doubt written there."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SPEC čl. 1–49 (with 45b, 45c), Prilog 1–3 (rows of the branches)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1178-specialisations.md"
+    ],
+    "note": "No quota, share or composition rule on parts of one whole; the examination commission has no fixed number (čl. 28)."
+   }
+  ]
+ }
+}

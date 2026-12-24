@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2056",
+  "title": "Part of the specialist training of masters of pharmacy in the pharmaceutical and food industry and in laboratories: allowed (Pravilnik 75/20 čl. 3 st. 4) vs specialisations may be done at faculties of health sciences and authorised health institutions (FBiH Zakon o zdravstvenoj zaštiti čl. 155 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o specijalizacijama i subspecijalizacijama zdravstvenih radnika i zdravstvenih saradnika",
+      "gazette": "Službene novine Federacije BiH 75/20, 99/21, 53/26, 84/26",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik%20o%20spec.%20i%20subspec.%20zdravstvenih%20radnika%20i%20saradnika%2075_20.pdf",
+      "article": "čl. 3 st. 4",
+      "quote": "dio programa specijalizantskog, odnosno subspecijalizantskog staža za magistre farmacije može se obavljati i u farmaceutskoj industriji, prehrambenoj industriji, laboratorijama za ispitivanje lijekova pri agencijama za lijekove i medicinska sredstva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 155 st. 1",
+      "quote": "Specijalizacije i subspecijalizacije mogu se obavljati na fakultetima zdravstvenog usmjerenja i ovlašćenim zdravstvenim ustanovama."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 155 st. 2",
+      "quote": "uslove za zdravstvene ustanove i fakultete zdravstvenog usmjerenja u kojima se obavlja specijalizantski, odnosno subspecijalizantski staž, kao i postupak njihove verifikacije"
+    }
+  ],
+  "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a master of pharmacy specialising in pharmaceutical technology does a part of the programme in a drug factory the federal minister has authorised (čl. 9 st. 4 of the rulebook). The rulebook allows it; the law names two places, faculties and authorised health institutions, and lets the rulebook set conditions for these two only (čl. 155 st. 2). A factory or an agency's laboratory is neither. Priority: only lex superior orders a rulebook and its law, and that names the law without settling the collision (subordinate illegality). Doubts: (1) the bar is read a contrario from 'mogu se obavljati na …'; the law does not say 'samo', and the training abroad (čl. 155 st. 2) shows that the list is not complete in every respect. (2) The rulebook allows only a part of the programme there, which may be seen as the manner of the training (st. 2 'način obavljanja'), with the institution that runs the whole programme still a faculty or health institution.",
+  "found_in": "MH-1178",
+  "found_at": "2026-12-24"
+}

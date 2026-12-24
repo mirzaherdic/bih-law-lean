@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2058",
+  "title": "Specialisation in medical physics recognised on seven years of work and a qualification, without training or examination (Pravilnik 75/20 čl. 45b st. 1) vs the title of specialist only after completed training and a passed examination (FBiH Zakon o zdravstvenoj zaštiti čl. 157 st. 1), recognition being provided only for training done and examinations passed abroad (čl. 158 st. 1 and 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o specijalizacijama i subspecijalizacijama zdravstvenih radnika i zdravstvenih saradnika",
+      "gazette": "Službene novine Federacije BiH 75/20, 99/21, 53/26, 84/26",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik%20o%20pripravnickom%20stazu%20i%20strucnom%20ispitu%20zdravstvenih%20radnika%2099_21.pdf",
+      "article": "čl. 45b st. 1",
+      "quote": "Изузетно од одредби овог правилника, специјализација из медицинске физике може се признати здравственом сараднику инжињеру физике"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 157 st. 1",
+      "quote": "Nakon uspješno završenog specijalističkog, odnosno subspecijalističkog staža kandidat polaže specijalistički odnosno subspecijalistički ispit pred ispitnom komisijom i stiče pravo na naziv specijaliste određene specijalnosti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 158 st. 1",
+      "quote": "Federalni ministar može specijalizantski, odnosno subspecijalizantski staž obavljen u inostranstvu, priznati u cijelosti ili djelimično"
+    }
+  ],
+  "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: an engineer of physics with eight years of work in medical physics at a clinical centre in the Federation and the decisions of the state regulator on his or her qualification applies for recognition. Čl. 45b lets the minister recognise the specialisation; no training under a programme and no examination is asked. The law gives the right to the title only after the training and the examination before a commission, and lets the minister recognise only what was done abroad. An exception 'od odredbi ovog pravilnika' cannot make an exception from the law, and čl. 153 st. 2 and 155 st. 2, under which the rulebook is issued, name no recognition of work in place of training (the postgraduate study of čl. 155 st. 2 and 156 is another case). Priority: only lex superior orders a rulebook and its law, and that names the law without settling the collision (subordinate illegality). Doubts: (1) čl. 45b recognises 'специјализација', not in words the title of specialist; it may mean recognition only for work under the state radiation rules (čl. 45c st. 1 speaks of rights and duties from employment). (2) Of 99/21 only the Serbian text of čl. 45b, 45c and 3 was read; its čl. 1 and čl. 45a, which may explain the recognition, were not available. (3) The law does not say expressly that a specialisation is acquired in no other way; the bar is read from čl. 157 and 158 together.",
+  "found_in": "MH-1178",
+  "found_at": "2026-12-24"
+}

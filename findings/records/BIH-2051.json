@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2051",
+  "title": "Plan on which a specialisation is approved in Kanton Posavski: adopted by the cantonal ministry on the proposal of the competent chamber (ZP Zakon o zdravstvenoj zaštiti čl. 84 st. 3) vs adopted by the federal minister on the proposal of the cantonal ministries (FBiH Zakon o zdravstvenoj zaštiti čl. 154 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+      "article": "čl. 84 st. 3",
+      "quote": "Odobrenje za specijalizaciju i subspecijalizaciju izdaje Federalni ministar zdravstva na temelju utvrđenog plana potrebnih kadrova, kojeg donosi županijsko ministarstvo zdravstva na prijedlog nadležne komore."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 154 st. 3",
+      "quote": "Odobrenje za specijalizaciju, odnosno subspecijalizaciju daje federalni ministar, na osnovu godišnjeg plana potrebnih specijalizacija i subspecijalizacija koji donosi na prijedlog kantonalnih ministarstava zdravstva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o specijalizacijama i subspecijalizacijama zdravstvenih radnika i zdravstvenih saradnika",
+      "gazette": "Službene novine Federacije BiH 75/20, 99/21, 53/26, 84/26",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik%20o%20spec.%20i%20subspec.%20zdravstvenih%20radnika%20i%20saradnika%2075_20.pdf",
+      "article": "čl. 11 st. 1",
+      "quote": "može se odobriti na osnovu godišnjeg plana potrebnih specijalizacija i subspecijalizacija koji utvrđuje Ministarstvo na prijedlog kantonalnih ministarstava zdravstva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o specijalizacijama i subspecijalizacijama zdravstvenih radnika i zdravstvenih saradnika",
+      "gazette": "Službene novine Federacije BiH 75/20, 99/21, 53/26, 84/26",
+      "url": "https://fmoh.gov.ba/uploads/files/Pravilnik%20o%20spec.%20i%20subspec.%20zdravstvenih%20radnika%20i%20saradnika%2075_20.pdf",
+      "article": "čl. 11 st. 4",
+      "quote": "Ministarstvo utvrđuje godišnji plan potrebnih specijalizacija i subspecijalizacija za područja kantona do kraja mjeseca decembra tekuće godine, za narednu godinu."
+    }
+  ],
+  "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Who: the federal minister deciding on an application, and a health institution in Orašje whose doctor asks for a specialisation. Both laws give the approval to the federal minister; they differ on the plan it rests on. Under ZP čl. 84 st. 3 the plan is adopted by the cantonal ministry, on the chamber's proposal; under FBiH čl. 154 st. 3 the federal minister adopts it, and the cantonal ministry only proposes (the rulebook čl. 11 st. 1–4 says the same, with the cantonal proposal due by the end of September and the plan by the end of December). Witness: the cantonal ministry's plan holds a specialisation that the federal annual plan leaves out. The cantonal rule has the approval rest on the first plan, the federal one on the second. Two legal orders: lex posterior and lex specialis do not order them, and lex superior names the federal norm without making the collision of the texts disappear, as in BIH-0883. Same shape as the plan part of BIH-0883 (Kanton 10), where the approving body differs too. Doubts: (1) the cantonal 'plan potrebnih kadrova' (staff) may be another document than the 'godišnji plan potrebnih specijalizacija', which the canton then turns into its proposal; but the cantonal article makes the approval itself rest on it. (2) Approving only what stands in both plans would honour both texts for the approval, not for the question who adopts the plan it rests on. Outside the claim: applicants under čl. 154 st. 2 and 4 (no plan needed; the cantonal st. 2 says the same). The special regulation of federal čl. 247 st. 4 has been adopted (75/20), so that clause no longer keeps earlier rules in application.",
+  "found_in": "MH-1178",
+  "found_at": "2026-12-24"
+}

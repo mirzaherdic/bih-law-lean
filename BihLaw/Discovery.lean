@@ -40,6 +40,7 @@ import BihLaw.Discovery.FbihPripadnostNaknade
 import BihLaw.Discovery.FbihPripadnostOstalo
 import BihLaw.Discovery.FbihPsi29
 import BihLaw.Discovery.FbihPsi906
+import BihLaw.Discovery.FbihSpec35
 import BihLaw.Discovery.FbihUplata23
 import BihLaw.Discovery.FbihUplata31
 import BihLaw.Discovery.FbihUplata41
