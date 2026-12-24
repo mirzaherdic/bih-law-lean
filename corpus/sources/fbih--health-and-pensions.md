@@ -225,3 +225,14 @@ intermittently and sends no intermediate certificate: add the Sectigo one, do no
 - **Act lists** 1999–2026 (`gazette_toc.py --gazette fbih`): no other amendment; not conclusive 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.
 - **Bylaws seen, not ingested**: 46/05, 39/09, 73/10 (Pravilnik o ocjenjivanju oštećenja organizma, for čl. 18a ff.), 55/06. Constitutional Court of BiH U 9/12 on the old čl. 18d st. 4: not read.
 - `propisi.ks.gov.ba` answered 404; `fbihvlada.gov.ba` asks for a browser: Wayback copies used.
+
+## The law on the protection of civilian victims of war (MH-1546)
+
+`corpus/fbih/zakon-o-zastiti-civilnih-zrtava-rata`, built by `scripts/corpus/fbih_civilian_victims.py`. Probed on 2026-12-24.
+
+- **Text**: `https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc` (SHA-256 `78da55b4c8c9b160f415ad44eff7d55433884976fce68a322598a05fe0c3dce0`), eight gazette pages of 60/23 with a text layer in Unicode: the end of the
+  Cyrillic print (čl. 51 st. 4 to 58), the whole Bosnian one, then other acts. The two prints differ in čl. 52–58 only in 'opštinski' / 'općinski' and the spelling of the future tense. No Croatian print in the file.
+- **Certificate**: the server sends none of its intermediate; the recipe adds the Sectigo one (`banking_bylaws.FBA_INTERMEDIATE`) and verification stays on.
+- **Act lists** 2023–2026 (`gazette_toc.py --gazette fbih --match CIVILN --match 'ŽRTAVA RATA'`): no amendment. Titles seen, **texts not read or ingested**: 62/23 (16. 8. 2023), Pravilnik o uspostavi, sadržaju i vođenju registra
+  organizacija i reprezentativnih organizacija osoba sa invaliditetom i civilnih žrtava rata; 5/24 (19. 1. 2024), Pravilnik o radu Komisije (čl. 41); 6/24 (24. 1. 2024), Uputstvo o postupku za priznavanje statusa (čl. 40); 27/24
+  (12. 4. 2024) with 53/24 and 7/25, Pravilnik o ocjenjivanju oštećenja organizma (čl. 21).

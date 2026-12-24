@@ -1,0 +1,45 @@
+{
+  "title": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 60/23",
+  "source_urls": [
+    "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc"
+  ],
+  "fetched_at": "2026-12-24T21:27:56Z",
+  "consolidated": false,
+  "articles": 58,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 60/23 (9. 8. 2023); in force on the eighth day after publication and applied from 1. 1. 2024 (čl. 58).",
+    "Text: the Bosnian print of the law in the gazette pages (a PDF with a text layer) on the site of the Federal Ministry of Labour and Social Policy. The PDF begins inside the Cyrillic print (čl. 51 st. 4 to čl. 58), which was read against the Bosnian one (MH-1546); the Croatian print is not in the PDF.",
+    "Act lists of Službene novine FBiH 2023-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-24): no amending act. Bylaws seen, not ingested: 62/23 (register of organisations), 5/24 (work of the Commission of čl. 41), 6/24 (instruction on the procedure for recognising the status), 27/24 with 53/24 and 7/25 (assessment of damage to the organism).",
+    "Čl. 57 ends the application of 'član 1. stav (1) tač. 4. i 5., st. (2), (3) i (4)' and of čl. 54-85 of the law 36/99 from the day this law enters into force, while čl. 58 applies this law only from 1. 1. 2024. Čl. 1 of 36/99 has one paragraph (see that act's notes).",
+    "Kept as published: 'finanisiraju' (čl. 11), 'ošećenja' (čl. 19), 'utvđeno' (čl. 42), 'zašite' (čl. 56). Čl. 14 st. 2 has a second, unnumbered paragraph; it is the last line of st. 2 here.",
+    "Lines the PDF breaks inside a sentence joined before: '(bombardovanje, ulične borbe, ', 'ne pripadaju ta prava za vrije', 'nastavi obavljati roditeljske ', 'e) ovog zakona.', '81. do 85. Zakona o osnovama s'."
+  ],
+  "published": {
+    "issue": "60/23",
+    "date": "2023-08-09",
+    "source": "act list of Službene novine FBiH 60/23 on sluzbenilist.ba (gazette_toc.py, MH-1546)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2023-08-17",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 58",
+      "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\", a primjenjivat će se od 01.01.2024. godine."
+    },
+    "applies_from": {
+      "date": "2024-01-01",
+      "evidence": "text",
+      "article": "čl. 58",
+      "words": "a primjenjivat će se od 01.01.2024. godine"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2023-2026 (gazette_toc.py --gazette fbih --match 'CIVILN' --match 'ŽRTAVA RATA', read 2026-12-24, MH-1546) list the law (60/23) and no act amending or repealing it"
+    },
+    "note": "Čl. 57 ends the application of the old provisions (36/99) on the day this law enters into force, not on the day it begins to apply.",
+    "issue": "MH-1546"
+  }
+}

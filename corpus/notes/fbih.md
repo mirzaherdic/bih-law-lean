@@ -171,6 +171,17 @@ Acts: `fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-za
   a condition naming the ended or misprinted reference.
 - **Leads, not findings**: `documentation/leads/mh-1536-fbih-social-protection.md`.
 
+## Zakon o zaštiti civilnih žrtava rata (MH-1546)
+
+Acts: `fbih/zakon-o-zastiti-civilnih-zrtava-rata`
+
+- **Dates.** In force 17. 8. 2023, applied from 1. 1. 2024 (`validity`). Time limits 'od dana stupanja na snagu' (čl. 20, 40, 41, 54, 56) run from the first date; čl. 57 ends the old provisions on it too.
+- **Terms.** 'Nadležni općinski organ' is the centre for social work or the municipal service (čl. 12 st. 6): `first-instance authority` in the norms. 'Korisnik' is the victim (čl. 43). 'Revizija' is the check of a first-instance decision
+  by the cantonal body, not a revision in court.
+- **Two circles of family**: 'uža porodica' (čl. 11 st. 5, for the special category's rights of st. 4) and the family members of čl. 33 (family disability allowance), which adds parents, adoptive parents, stepfather and stepmother.
+- **Groups.** Čl. 19 and 23 list the groups in Roman numerals ('I grupa - …'): each is a further norm on the paragraph.
+- **Leads, not findings**: `documentation/leads/mh-1546-civilian-victims.md`.
+
 ## Zakon o udruženjima i fondacijama (MH-996)
 
 Acts: `fbih/zakon-o-udruzenjima-i-fondacijama`
