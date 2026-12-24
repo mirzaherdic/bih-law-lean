@@ -1,0 +1,54 @@
+{
+  "id": "BIH-1834",
+  "title": "Minister to adopt the regulation on special police uniforms (čl. 5 st. 5, inserted by 44/11) 'U roku od tri mjeseca od stupanja na snagu ovog Zakona' (FBiH Zakon o policijskim službenicima čl. 131 st. 1, first indent, inserted by 44/11): read in the act, the three months ended in August 2005, almost six years before the duty existed (21 July 2011)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+      "article": "čl. 131 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2011/zakoni/12bos.html",
+      "quote": "U roku od tri mjeseca od stupanja na snagu ovog Zakona ministar će donijeti propise o: … posebnim policijskim uniformama i dopunskim dijelovima policijske uniforme za obavljanje poslova i zadataka u specifičnim geografskim i klimatskim uvjetima za policijske službenike zaposlene u policijskom organu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+      "article": "čl. 5 st. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2011/zakoni/12bos.html",
+      "quote": "Federalni ministar unutrašnjih poslova propisat će posebne policijske uniforme"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+      "article": "čl. 137",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+      "quote": "Ovaj Zakon stupa na snagu narednog dana od dana objavljivanja u \"Službenim novinama Federacije Bosne i Hercegovine\"."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+      "article": "čl. 131 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/29bos.htm",
+      "quote": "U roku od tri mjeseca od stupanja na snagu ovog Zakona ministar će donijeti propise o: … zapošljavanju i selekciji policijskih službenika (član 128°. stav 5.)"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the federal minister of internal affairs on 21 July 2011, when the amending law 44/11 (which inserted čl. 5 st. 5 and the first indent of čl. 131) entered into force, with no regulation on special police uniforms under čl. 5 st. 5 adopted",
+    "why_impossible": "read as a provision of the act, the lead-in of čl. 131 ('U roku od tri mjeseca od stupanja na snagu ovog Zakona') is the text of 27/05 and counts from that law's entry into force: published 4 May 2005, in force the next day (čl. 137), 5 May 2005, so the three months ended on 5 August 2005; the indent and its legal basis, čl. 5 st. 5, were inserted by 44/11 (published 20 July 2011, in force 21 July 2011), so no conduct after the duty arose meets its time limit"
+  },
+  "explanation": "Found in MH-1019 by reading, with the edit list scripts/corpus/amendments/ and meta.json for which law wrote what; the federal counterpart of BIH-0719 (ZDK) and the shape of BIH-0517 (USK, certified) and BIH-0410: an item added under a lead-in whose period runs from the original act. Text: no official consolidation; corpus/ holds 27/05 with 70/08, 44/11 and 13/18 applied (meta.json). 44/11 čl. 1 inserted čl. 5 st. 5 and 6; 44/11 čl. 8 inserted the first indent of čl. 131 before 'načinu držanja i nošenja oružja'; the lead-in is 27/05 text no amending law touched. Witness: the minister on 21 July 2011 without the regulation; complying means adopting it on čl. 5 st. 5 on a day no later than 5 August 2005; no such day is left. Norm 4 is the same shape: 70/08 čl. 27 (in force 13 November 2008) added the last indent for the regulation of čl. 128a, itself inserted by 70/08; it stands or falls with the first and is not recorded apart (čl. 128a st. 5, as rewritten by 44/11, sets 30 days counted from 44/11, 'ovog zakona' against 'Zakona' for the act, and can be met). The finding rests on the literal reading on which BIH-0409, 0410 and 0517 were certified: words an amending law writes into the act speak as the act, so 'ovog Zakona' in the lead-in is the act of 2005. The alternative (the period counts from 44/11's entry into force) is what the legislature evidently meant; if the certify session holds it, the finding is rejected with it. Not verified: whether the regulation was missing on 21 July 2011 (no bylaw of this act is in corpus/); the gazette pages themselves (corpus/ holds the Government register's copies). Severity low: an implementing regulation.",
+  "status": "candidate",
+  "found_in": "MH-1019",
+  "found_at": "2026-12-24"
+}

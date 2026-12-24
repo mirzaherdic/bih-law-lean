@@ -1,0 +1,335 @@
+{
+ "issue": "MH-1019",
+ "kind": "sweep",
+ "title": "Find candidates: FBiH Zakon o policijskim službenicima (27/05 … 13/18) within itself, against the FBiH police pay, interior, labour and civil service laws",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine",
+   "fingerprint": "bd1cf1f60d2fc51d0e87bed16950a0b905b7ecadb7ab11d8755ebd80a7183562",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine",
+   "fingerprint": "7d6ea6b5ebc5471a239931f3389c3dd18616658d632e6ed15089a2ba32a8762f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "1e2ca061ccf7ff320f6326f78d5ed7964b5bffae877b0e985aa78a56e156ed41",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH ZPS čl. 1–137 (all, with 33a–33e, 104a, 104b, 128a)"
+    ],
+    "acts": [
+     "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1019-fbih-police-officials.md"
+    ],
+    "note": "Every entry read, then compared within the act and with the pay, interior, labour and civil service laws. BIH-1829 (census, against ZUP čl. 11), BIH-1831 (firearm against a fleeing vessel). Leads of the issue settled or dropped: leads file.",
+    "findings": [
+     "BIH-1829",
+     "BIH-1831"
+    ],
+    "related": [
+     "BIH-0391",
+     "BIH-0854",
+     "BIH-0914",
+     "BIH-0393",
+     "BIH-0398"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH ZUP čl. 2, 8, 11, 14, 25, 36, 43, 48, 54–62, 64, 79–81, 85–95, 102 against the FBiH ZPS",
+     "FBiH ZUP čl. 11 against Ustav FBiH čl. IX.7, IX.11a, Amandman CXXVIII"
+    ],
+    "acts": [
+     "fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1019-fbih-police-officials.md"
+    ],
+    "note": "Only against the police officials law, not within itself, and čl. 11 against the Constitution. The rules on the director are later and special.",
+    "findings": [
+     "BIH-1829",
+     "BIH-1830"
+    ],
+    "related": [
+     "BIH-0390",
+     "BIH-0748"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 14, 16, 17, 40 against the FBiH Zakon o policijskim službenicima"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1019-fbih-police-officials.md"
+    ],
+    "note": "Čl. 40 tač. 1 ended the ZPS pay rules regulated differently; what is left is compatible. 60 km and 70 km have different consequences."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o radu čl. 1–4, 21, 38, 40, 44, 47, 53, 54, 72, 81, 89, 94, 97, 98, 101, 111, 114",
+     "Zakon o državnoj službi čl. 1–9, 74, 75"
+    ],
+    "acts": [
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1019-fbih-police-officials.md"
+    ],
+    "note": "Read only against the police officials law. The labour law yields (its čl. 1, ZPS čl. 97); the civil service law does not apply to 'pripadnike policije' (čl. 5 st. 6)."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH ZPS čl. 28–31, 42, 69–71, 76, 81, 106, 107, 122"
+    ],
+    "acts": [
+     "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1019-fbih-police-officials.md"
+    ],
+    "note": "Read for categories that two norms map to values: entry level to rank, grade to consequence, breach to points map once each. The use of firearms by target is BIH-1831, found by reading."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH ZPS čl. 101 st. 2 (table rows 2–9)"
+    ],
+    "acts": [
+     "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zps-101.json",
+     "BihLaw/Discovery/FbihZps101.lean",
+     "documentation/leads/mh-1019-fbih-police-officials.md"
+    ],
+    "note": "Leave by years of working experience: fresh Lean search, overlaps at 5, 7, 10, 12, 15 and 20 years on the inclusive reading, no gap from 3 years; reread and recorded once.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zps-101"
+    ],
+    "findings": [
+     "BIH-1832"
+    ],
+    "related": [
+     "BIH-0912",
+     "BIH-0804"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "FBiH ZPS čl. 101 st. 2 row 1",
+     "FBiH ZPS čl. 112 st. 3, 6, 7, 9",
+     "FBiH ZPS čl. 90",
+     "FBiH ZPS čl. 106 item 4, 107 st. 1 items 4, 20"
+    ],
+    "acts": [
+     "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1019-fbih-police-officials.md"
+    ],
+    "note": "Material the grid does not take: months with years, points plus a fifth of past points (read: BIH-1833), percentages that add up, absences counted in two ways."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other provisions of the FBiH ZPS"
+    ],
+    "acts": [
+     "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1019-fbih-police-officials.md"
+    ],
+    "note": "One threshold per measure and right, or periods that are outcomes."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH ZPS čl. 1–137 (all, with 33a–33e, 104a, 104b, 128a)"
+    ],
+    "acts": [
+     "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1019-fbih-police-officials.md"
+    ],
+    "note": "Every joined condition and in-text reference read. Čl. 31 st. 2 and 78 can hold; čl. 128a is spent. The wrong references are slips.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH ZPS čl. 1–137 (all, with 33a–33e, 104a, 104b, 128a)"
+    ],
+    "acts": [
+     "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1019-fbih-police-officials.md"
+    ],
+    "note": "Every time limit dated to the law that wrote it. Čl. 131: the indents 44/11 and 70/08 added stand under three months that ended on 5. 8. 2005 (BIH-1834). The other periods can be met.",
+    "findings": [
+     "BIH-1834"
+    ],
+    "related": [
+     "BIH-0719",
+     "BIH-0517"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the definitions of the FBiH ZPS, ZUP and police pay law"
+    ],
+    "acts": [
+     "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1019-fbih-police-officials.md"
+    ],
+    "note": "17 definitions, 35 aliases, no pair of one term; three circles outside the ZPS are names mentioned. Read by hand: čl. 2, 'policijski službenik'.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH ZPS čl. 1–137 (all, with 33a–33e, 104a, 104b, 128a)"
+    ],
+    "acts": [
+     "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1019-fbih-police-officials.md"
+    ],
+    "note": "The fine table has no row for totals with a fraction (BIH-1833). The point groups cover every breach once; absences have no exhaustive domain; leave below six months is left to the labour law.",
+    "findings": [
+     "BIH-1833"
+    ],
+    "related": [
+     "BIH-0920",
+     "BIH-0811",
+     "BIH-0602",
+     "BIH-0686",
+     "BIH-1624"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH ZPS čl. 1–137 (all, with 33a–33e, 104a, 104b, 128a)"
+    ],
+    "acts": [
+     "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1019-fbih-police-officials.md"
+    ],
+    "note": "In force 5. 5. 2005, 13. 11. 2008, 21. 7. 2011 and 1. 3. 2018. Pay law čl. 40 (30. 7. 2010) ended the pay rules it regulates differently; ZUP 81/14 is later. The norms of each conflict candidate govern together.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "FBiH ZPS čl. 48, 77, 110, 125, 128"
+    ],
+    "acts": [
+     "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1019-fbih-police-officials.md"
+    ],
+    "note": "Composition rules are there; no Collective/Shares module was written, so no tool searched them. Read: each commission and the police board can be formed."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other provisions of the FBiH ZPS"
+    ],
+    "acts": [
+     "fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1019-fbih-police-officials.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

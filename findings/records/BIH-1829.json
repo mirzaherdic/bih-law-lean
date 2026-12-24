@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1829",
+  "title": "National composition of the federal police officers: by the 1991 census (FBiH Zakon o policijskim službenicima čl. 4) vs the composition of all employees of the Federal Ministry of Internal Affairs and the Police Administration by the last census (FBiH Zakon o unutrašnjim poslovima čl. 11); no staffing meets both where the other employees are too few to offset the police officers' 1991 shares",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+      "article": "čl. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+      "quote": "Struktura policijskih službenika u policijskom organu odražava nacionalnu strukturu stanovništva FBiH prema popisu stanovništva iz 1991. godine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 81/14",
+      "article": "čl. 11",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+      "quote": "Struktura uposlenika Federalnog ministarstva i Uprave policije odražava nacionalnu strukturu stanovništva prema posljednjem važećem popisu stanovništva u Bosni i Hercegovini."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+      "article": "čl. 2 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+      "quote": "Ovaj Zakon primjenjuje se na policijske službenike zaposlene u Federalnoj upravi policije (u daljnjem tekstu: policijski organ)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 81/14",
+      "article": "čl. 85 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+      "quote": "Policijski službenici Uprave policije ostvaruju prava, dužnosti i odgovornosti iz radnih odnosa u skladu sa Zakonom o policijskim službenicima."
+    }
+  ],
+  "explanation": "Found in MH-1019 (candidate search of the FBiH police officials law) by reading; the federal counterpart of BIH-0391 (Unsko-sanski kanton, certified). Text: no official consolidation; corpus/ holds 27/05 with 70/08, 44/11 and 13/18 applied (meta.json). Čl. 4 is the wording of 27/05, not amended; ZUP čl. 11 is the wording of 81/14, not amended. Addressees: the director of the Federal Police Administration, who recruits and appoints police officers (ZPS čl. 43, 54, 58; ZUP čl. 43 tač. 6) and decides on its civil servants and employees (ZUP čl. 43 tač. 7), and the Ministry for the rest of its staff (ZUP čl. 14 st. 1 tač. 20). ZPS čl. 4: the structure of the police officers in the police body reflects the national structure of the population of the Federation by the 1991 census. ZUP čl. 11: the structure of the employees of the Ministry and the Police Administration reflects the national structure of the population by the last valid census in BiH. Police officers are employees of the Police Administration ('Policijski službenici koji su uposlenici Uprave policije', ZUP čl. 36), so both provisions bind their composition. Witness: a people whose share differs between the two censuses, and police officers who are most of the employees counted; their number by the 1991 share alone exceeds what the last census allows among all employees, so no staffing meets both. Priority: one legal order, one rank, two acts. The police law is the more special (police officers are a part of the employees) and the earlier (in force 5. 5. 2005; 70/08, 44/11 and 13/18 did not touch čl. 4), the interior law the more general and the later (81/14): an earlier special rule against a later general one is not settled. Neither yields expressly: ZUP čl. 85 st. 2 sends the police officers' rights, duties and liabilities from employment to the police law, which is not a rule on the composition of the staff, and st. 1 sends the civil servants and employees to their own laws in the same way, so čl. 11 would have no case if it were. Doubts: (1) the two provisions measure different groups; where the other employees are many enough, or if the shares do not differ, both can be met; headcounts and census results are not in corpus/. (2) ZPS čl. 4 speaks of the population 'FBiH', ZUP čl. 11 of 'stanovništva' and names only the census of BiH: if it means the population of the whole country, the shares differ even more. (3) 'posljednjem važećem popisu' could be argued to mean the census the Constitution declares applicable (1991); the words name the last one (the same words in BIH-0748). The Constitution sides with ZPS čl. 4 (čl. IX.11a, IX.7); ZUP čl. 11 against it is a finding of its own of this issue.",
+  "status": "candidate",
+  "found_in": "MH-1019",
+  "found_at": "2026-12-24"
+}

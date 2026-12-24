@@ -92636,5 +92636,371 @@
     "severity": "medium",
     "found_in": "MH-1006",
     "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1829",
+    "title": "National composition of the federal police officers: by the 1991 census (FBiH Zakon o policijskim službenicima čl. 4) vs the composition of all employees of the Federal Ministry of Internal Affairs and the Police Administration by the last census (FBiH Zakon o unutrašnjim poslovima čl. 11); no staffing meets both where the other employees are too few to offset the police officers' 1991 shares",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Struktura policijskih službenika u policijskom organu odražava nacionalnu strukturu stanovništva FBiH prema popisu stanovništva iz 1991. godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 81/14",
+        "article": "čl. 11",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+        "quote": "Struktura uposlenika Federalnog ministarstva i Uprave policije odražava nacionalnu strukturu stanovništva prema posljednjem važećem popisu stanovništva u Bosni i Hercegovini."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 2 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Ovaj Zakon primjenjuje se na policijske službenike zaposlene u Federalnoj upravi policije (u daljnjem tekstu: policijski organ)."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 81/14",
+        "article": "čl. 85 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+        "quote": "Policijski službenici Uprave policije ostvaruju prava, dužnosti i odgovornosti iz radnih odnosa u skladu sa Zakonom o policijskim službenicima."
+      }
+    ],
+    "explanation": "Found in MH-1019 (candidate search of the FBiH police officials law) by reading; the federal counterpart of BIH-0391 (Unsko-sanski kanton, certified). Text: no official consolidation; corpus/ holds 27/05 with 70/08, 44/11 and 13/18 applied (meta.json). Čl. 4 is the wording of 27/05, not amended; ZUP čl. 11 is the wording of 81/14, not amended. Addressees: the director of the Federal Police Administration, who recruits and appoints police officers (ZPS čl. 43, 54, 58; ZUP čl. 43 tač. 6) and decides on its civil servants and employees (ZUP čl. 43 tač. 7), and the Ministry for the rest of its staff (ZUP čl. 14 st. 1 tač. 20). ZPS čl. 4: the structure of the police officers in the police body reflects the national structure of the population of the Federation by the 1991 census. ZUP čl. 11: the structure of the employees of the Ministry and the Police Administration reflects the national structure of the population by the last valid census in BiH. Police officers are employees of the Police Administration ('Policijski službenici koji su uposlenici Uprave policije', ZUP čl. 36), so both provisions bind their composition. Witness: a people whose share differs between the two censuses, and police officers who are most of the employees counted; their number by the 1991 share alone exceeds what the last census allows among all employees, so no staffing meets both. Priority: one legal order, one rank, two acts. The police law is the more special (police officers are a part of the employees) and the earlier (in force 5. 5. 2005; 70/08, 44/11 and 13/18 did not touch čl. 4), the interior law the more general and the later (81/14): an earlier special rule against a later general one is not settled. Neither yields expressly: ZUP čl. 85 st. 2 sends the police officers' rights, duties and liabilities from employment to the police law, which is not a rule on the composition of the staff, and st. 1 sends the civil servants and employees to their own laws in the same way, so čl. 11 would have no case if it were. Doubts: (1) the two provisions measure different groups; where the other employees are many enough, or if the shares do not differ, both can be met; headcounts and census results are not in corpus/. (2) ZPS čl. 4 speaks of the population 'FBiH', ZUP čl. 11 of 'stanovništva' and names only the census of BiH: if it means the population of the whole country, the shares differ even more. (3) 'posljednjem važećem popisu' could be argued to mean the census the Constitution declares applicable (1991); the words name the last one (the same words in BIH-0748). The Constitution sides with ZPS čl. 4 (čl. IX.11a, IX.7); ZUP čl. 11 against it is a finding of its own of this issue.",
+    "status": "candidate",
+    "found_in": "MH-1019",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1830",
+    "title": "National composition of the employees of the Federal Ministry of Internal Affairs and the Police Administration: by the last census (FBiH Zakon o unutrašnjim poslovima čl. 11) vs proportional representation in the ministries of the Government of the Federation by the 1991 census until Annex 7 is fully implemented (Ustav FBiH čl. IX.11a, čl. IX.7)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 81/14",
+        "article": "čl. 11",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+        "quote": "Struktura uposlenika Federalnog ministarstva i Uprave policije odražava nacionalnu strukturu stanovništva prema posljednjem važećem popisu stanovništva u Bosni i Hercegovini."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; of the later 32/07, 79/22, 80/22 and 31/23 only Amendment CXXVIII (79/22) touches a provision cited here, čl. IX.7, cited separately)",
+        "article": "čl. IX.11a",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Konstitutivni narodi i grupa Ostalih će biti proporcionalno zastupljeni u javnim institucijama u Federaciji BiH. Kao ustavni princip, takva proporcionalna zastupljenost će se bazirati na popisu iz 1991. godine, dok se Aneks 7. u potpunosti ne provede, u skladu sa Zakonom o državnoj službi Bosne i Hercegovine. … Javne institucije u smislu ovog člana su ministarstva u Vladi Federacije BiH i vladama kantona, općinski organi vlasti, kantonalni i općinski sudovi u Federaciji Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; of the later 32/07, 79/22, 80/22 and 31/23 only Amendment CXXVIII (79/22) touches a provision cited here, čl. IX.7, cited separately)",
+        "article": "čl. IX.7",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Objavljeni rezultati popisa stanovništva iz 1991. godine na odgovarajući način će se koristiti za sva izračunavanja koja zahtijevaju demografske podatke dok se Aneks 7. u potpunosti ne provede."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Odluka kojom se donose amandmani na Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 79/22 (5. 10. 2022), ispravka 80/22 (7. 10. 2022)",
+        "article": "Amandman CXXVIII",
+        "url": "https://www.ohr.int/decision-enacting-amendments-to-the-constitution-of-the-federation-of-bosnia-and-herzegovina-4/",
+        "quote": "Izuzetno od odredbe stava (1) ovog člana, objavljeni rezultati posljednjeg popisa stanovništva u Bosni i Hercegovini koristit će se za izračunavanja koja zahtijevaju demografske podatke a potrebna su za izbor delegata u Dom naroda."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 81/14",
+        "article": "čl. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+        "quote": "Uprava policije je federalna uprava u sastavu Federalnog ministarstva"
+      }
+    ],
+    "explanation": "Found in MH-1019 while comparing ZUP čl. 11 with čl. 4 of the police officials law; the federal counterpart of BIH-0390 (Unsko-sanski kanton, certified) and BIH-0748 (Bosansko-podrinjski kanton). ZUP 81/14 čl. 11 (not amended): the structure of the employees of the Ministry and the Police Administration reflects the national structure of the population by the last valid census. Ustav FBiH čl. IX.11a: the constituent peoples and the Others are proportionally represented in public institutions, which expressly include 'ministarstva u Vladi Federacije BiH', and as a constitutional principle that representation is based on the 1991 census until Annex 7 is fully implemented; čl. IX.7: the 1991 results are used for all calculations that need demographic data until then; Amendment CXXVIII (79/22) uses the last census only for the election of delegates to the House of Peoples, 'izuzetno od odredbe stava (1)', which confirms the 1991 base elsewhere. The Police Administration is part of the Ministry (ZUP čl. 2). Witness: the Ministry fills posts while Annex 7 is not fully implemented, and one people's share of the population differs between the two censuses: no composition of the staff reflects both. Priority: the Constitution is of higher rank; that names the norm to apply and does not settle the collision (docs/method.md). Neither yields expressly. Open term for the formalization: 'dok se Aneks 7. u potpunosti ne provede' (no body named), as in BIH-0390; the norm to formalize here is čl. IX.11a with čl. IX.7, since čl. V.1 tač. c binds the cantons only. Doubts: (1) čl. IX.11a leaves the principle to be made precise by entity laws ('će se precizirati entitetskim zakonima'); ZUP čl. 11 does not present itself as such a law, and a law that makes the principle precise may not change its census; the FBiH Zakon o državnoj službi čl. 2 st. 2 repeats the 1991 base. (2) 'nacionalnu strukturu stanovništva' is read as the Constitution's peoples and Others. (3) 'posljednjem važećem popisu' could be read as the census the Constitution declares applicable; the words do not say that. (4) the census results are not in corpus/. ZUP čl. 48 st. 4 (the Independent Board, a body of the Parliament, not a ministry) also uses the last census; it is not part of this candidate.",
+    "status": "candidate",
+    "found_in": "MH-1019",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1831",
+    "title": "Firearm against a vessel that does not stop when chased: permitted on waterways (FBiH Zakon o policijskim službenicima čl. 31 st. 2) vs firearms may not be used 'samo iz razloga da bi se spriječio bijeg osobe' unless it is the only defence against a direct attack or danger or the person fleeing is an arrested person or an escaping convict (čl. 28 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 31 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "U toku izvršavanja policijskih zadataka na morskim ili kopnenim plovnim putevima, policijski službenik ima pravo upotrijebiti vatreno oružje ako se plovilo za kojim se vrši potjera ne zaustavi nakon što mu je upućen vidljiv ili čujan signal da se zaustavi i to sa razdaljine sa koje je nedvojbeno moguće primiti i razumjeti takav signal."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 28 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Vatreno i specijalno oružje ne može se koristiti samo iz razloga da bi se spriječio bijeg osobe, osim ukoliko je to jedini način odbrane od izravnog napada ili opasnosti, ili se radi o bijegu uhapšene osobe ili osuđene osobe koja bježi iz ustanove za izvršavanje krivičnih sankcija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 29 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Primjenjujući član 8. ovog Zakona policijski službenik može upotrijebiti vatreno oružje ako su već upotrijebljena sredstva prisile bila neefikasna, ili ako upotreba drugih sredstava prisile ne garantira uspjeh."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 29 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Policijski službenik može upotrijebiti vatreno oružje ako nema drugog načina da:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 8 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Primjena policijskih ovlasti mora biti prikladna i proporcionalna potrebi radi koje se poduzima."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 27 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Policijski službenik može upotrijebiti silu samo kada je to prijeko potrebno i isključivo u mjeri potrebnoj radi ostvarenja zakonitog cilja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 30 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Upotreba vatrenog oružja nije dozvoljena ako bi ugrozila živote drugih ljudi, osim ako je to jedini način odbrane od izravnog napada ili opasnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 30 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Upotreba vatrenog oružja nije dozvoljena prema maloljetniku, osim ako je to jedini način odbrane od napada ili opasnosti."
+      }
+    ],
+    "explanation": "Found in MH-1019 by reading; the federal counterpart, on the model text the cantons took over, of BIH-0854 (Kanton Sarajevo), BIH-0914 (HNK), BIH-0891 (Kanton 10), BIH-0806, 0761, 0743, 0712, 0687 and 0603. Text: no official consolidation; corpus/ holds 27/05 with 70/08, 44/11 and 13/18 applied (meta.json). Čl. 8 and 27 to 31 are the wording of 27/05, not amended. Addressee: a police officer of the Federal Police Administration chasing a vessel on a sea or inland waterway. Čl. 31 st. 2 gives the right to use a firearm if the vessel does not stop after a visible or audible signal from a distance at which it can be received; its only condition is the failure to stop. Čl. 28 st. 2 forbids firearms used only to prevent a person's escape, except as the only defence against a direct attack or danger, or against an arrested person or a convict escaping from an institution. Witness: an adult crew suspected of a minor offence, not arrested, ignores the signal and sails away; nobody is attacked or endangered; other means have failed. Čl. 31 st. 2 permits firing, čl. 28 st. 2 forbids it. Priority: one act and one date; čl. 31 st. 2 is narrower in its setting, čl. 28 st. 2 in its reason; neither contains the other (a crew that shoots falls only under the first, a suspect fleeing on land only under the second) and no clause orders them. ZUP 81/14 čl. 8 st. 2 (only measures of coercion the police law and other federal laws provide, 'apsolutno nužne') limits the use and refers back to this law; it does not decide the pair. Doubts, as in the cantonal findings: čl. 31 st. 2 may be read as the special rule for vessels, or čl. 29 st. 2 as a closed list of grounds that binds it too; its text says neither. Necessity and proportionality (čl. 8, 27 st. 1) are open terms: the clash stands where firing is judged necessary and proportionate. Severity medium: the use of firearms.",
+    "status": "candidate",
+    "found_in": "MH-1019",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1832",
+    "title": "Annual leave of a federal police officer with exactly five years of working experience: 20 working days 'od 3 do 5 godina' vs 22 'od 5 do 7 godina' (FBiH Zakon o policijskim službenicima čl. 101 st. 2, table); the rows also share 3, 7, 10, 12, 15 and 20 years",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 101 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Godišnji odmor na koji policijski službenici imaju pravo određen je kako slijedi u tabeli: … od 3 do 5 godina | 20"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 101 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Godišnji odmor na koji policijski službenici imaju pravo određen je kako slijedi u tabeli: … od 5 do 7 godina | 22"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 101 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "od 6 mjeseci do 3 godine | 18"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 101 st. 6",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Trajanje i raspored godišnjih odmora za narednu godinu utvrđuju se prije kraja tekuće godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 97",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Zakon o radu FBiH i ostali zakoni kojima se uređuju prava i obaveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drugačije određeno ovim Zakonom."
+      }
+    ],
+    "explanation": "Found in MH-1019 by the threshold-grid search of schedule fbih-zps-101 (BihLaw.Discovery.FbihZps101: overlaps at 5, 7, 10, 12, 15 and 20 years, no gap from 3 years) and reread against the article; the federal counterpart of BIH-0912 (HNK), BIH-0804 (ŽZH) and the other cantonal leave tables on the same model. Text: no official consolidation; corpus/ holds 27/05 with 70/08, 44/11 and 13/18 applied (meta.json). Čl. 101 is the wording of 27/05, not amended. Addressee: the police body, which fixes each officer's leave for the next year (st. 6). Witness: an officer with exactly five years of working experience. With 'od … do' read as both ends inclusive, the table gives 20 and 22 working days; the rows are alternatives and fix one number, so no decision honours both. Support for that reading: the last row is 'preko 25 godina', so exactly 25 years has a row only if 'od 20 do 25 godina' includes 25. The same holds at 7, 10, 12, 15 and 20 years (grid) and at 3 years between the first two rows (read by hand: the first row counts months and years, which the grid does not convert); they are not recorded one by one. Priority: one act and one provision; neither row contains the other; no clause decides. The FBiH Zakon o radu applies only where this law does not provide otherwise (čl. 97; its own čl. 1), so its minimum of 20 days (čl. 47) does not decide it. Doubt: 'do 5 godina' may be read as exclusive where the next row begins with the same number, which removes every collision; the text does not say which. Severity low: one or two days of leave.",
+    "status": "candidate",
+    "found_in": "MH-1019",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1833",
+    "title": "Fine for a severe breach of duty of a federal police officer whose points, with a fifth of the points of the past five years added, fall between two rows of the table (e.g. 9,2): the table gives sanctions for 'od 5 do 9' and 'od 10 do 14' points only (FBiH Zakon o policijskim službenicima čl. 112 st. 3, 6, 7)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 112 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Novčana kazna za teže povrede službene dužnosti te prestanak radnog odnosa izriču se prema sljedećoj tabeli:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 112 st. 6",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Prilikom odlučivanja o disciplinskoj sankciji bodovi pripisani za svaku povredu u proteklih pet godina se zbrajaju, množe sa faktorom 0,2 i pribrajaju bodovima pripisanim za povredu službene dužnosti po kojoj se postupa."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 112 st. 7",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Svakoj lakšoj povredi službene dužnosti pripisuje se jedan bod koji se dodjeljuje za period od dvije godine od dana izricanja disciplinske sankcije i primjenjuje za buduće povrede službene dužnosti u tom roku."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 107 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/29bos.htm",
+        "quote": "Teže povrede službene dužnosti iz stava (1) ovog člana stepenuju se bodovima na sljedeći način:"
+      }
+    ],
+    "defect": {
+      "domain": "fines and termination for severe breaches of duty, which 'izriču se prema sljedećoj tabeli' by points: rows 'od 5 do 9', 'od 10 do 14', 'od 15 do 19', 'od 20 do 24' and 'od 25 ili više', each with a minimum and a maximum sanction",
+      "domain_norm": 1,
+      "situation": "A police officer commits a severe breach of čl. 107 st. 1 tač. 1 (5 points, čl. 107 st. 2). In the past five years the officer was sanctioned for a breach of tač. 12 (20 points) and, within the last two years, for a minor breach (1 point, čl. 112 st. 7). Under čl. 112 st. 6 the past points (21) are added up, multiplied by 0,2 and added: 5 + 4,2 = 9,2 points. The disciplinary commission decides to impose a fine (st. 2 tač. a). The table ends a row at 9 and begins the next at 10, so it gives neither a minimum nor a maximum fine. The same holds between 14 and 15, 19 and 20, 24 and 25 points; fractions arise only from minor breaches (severe ones carry multiples of five).",
+      "searched": [
+        "ZPS čl. 105–118 (disciplinary liability: breaches and their points, čl. 106, 107; sanctions čl. 112 st. 1–11; procedure čl. 108–111, 113–118)",
+        "čl. 112 st. 4, 5, 8, 9 and 10 (further sanctions by points or offences: none gives the amount of a fine)",
+        "the FBiH Zakon o unutrašnjim poslovima (čl. 87 st. 2 refers back to this law; čl. 88–94 govern the director only)",
+        "the FBiH Zakon o plaćama i naknadama policijskih službenika and the FBiH Zakon o radu (nothing on the amount of a disciplinary fine by points)",
+        "the minister's bylaw on the disciplinary procedure (čl. 105 st. 4) is not in corpus/ and was not read"
+      ],
+      "not_discretion": "The table fixes the range of the sanction by points ('izriču se prema sljedećoj tabeli') and the law gives no rounding rule; the commission's choice is within a row, not of the row. Its power to impose another sanction of st. 2 is no outcome for the fine it has chosen, and no residual rule gives the amount of a fine."
+    },
+    "explanation": "Found in MH-1019 by reading; the federal counterpart of BIH-0920 (HNK), BIH-0811 (ŽZH), BIH-1624 (USK), BIH-0686 (Tuzlanski) and BIH-0602 (Posavski), on the same model text. Text: no official consolidation; corpus/ holds 27/05 with 70/08, 44/11 and 13/18 applied (meta.json). In čl. 112 only the lower end of the third row was corrected (70/08 čl. 23: 'od 14' to 'od 15'), which closed an overlap between whole numbers and left the fractions; čl. 107 st. 2 is as amended by 70/08. A total with a fraction between two rows (9,2 to 9,8; 14,2 to 14,8; 19,2 to 19,8; 24,2 to 24,8) has no row. The grid did not take it: the total is a computed value (unsupported in the threshold_grid entry of the record). Doubt: the commission may round the total, or the bylaw of čl. 105 st. 4 may say how; a reader may also take the rows as 'from 5 to below 10'. On the text as written no fine range applies. Severity low: an officer with past minor breaches near a row boundary.",
+    "status": "candidate",
+    "found_in": "MH-1019",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-1834",
+    "title": "Minister to adopt the regulation on special police uniforms (čl. 5 st. 5, inserted by 44/11) 'U roku od tri mjeseca od stupanja na snagu ovog Zakona' (FBiH Zakon o policijskim službenicima čl. 131 st. 1, first indent, inserted by 44/11): read in the act, the three months ended in August 2005, almost six years before the duty existed (21 July 2011)",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 131 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2011/zakoni/12bos.html",
+        "quote": "U roku od tri mjeseca od stupanja na snagu ovog Zakona ministar će donijeti propise o: … posebnim policijskim uniformama i dopunskim dijelovima policijske uniforme za obavljanje poslova i zadataka u specifičnim geografskim i klimatskim uvjetima za policijske službenike zaposlene u policijskom organu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 5 st. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2011/zakoni/12bos.html",
+        "quote": "Federalni ministar unutrašnjih poslova propisat će posebne policijske uniforme"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 137",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/17bos.pdf",
+        "quote": "Ovaj Zakon stupa na snagu narednog dana od dana objavljivanja u \"Službenim novinama Federacije Bosne i Hercegovine\"."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18",
+        "article": "čl. 131 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/29bos.htm",
+        "quote": "U roku od tri mjeseca od stupanja na snagu ovog Zakona ministar će donijeti propise o: … zapošljavanju i selekciji policijskih službenika (član 128°. stav 5.)"
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "the federal minister of internal affairs on 21 July 2011, when the amending law 44/11 (which inserted čl. 5 st. 5 and the first indent of čl. 131) entered into force, with no regulation on special police uniforms under čl. 5 st. 5 adopted",
+      "why_impossible": "read as a provision of the act, the lead-in of čl. 131 ('U roku od tri mjeseca od stupanja na snagu ovog Zakona') is the text of 27/05 and counts from that law's entry into force: published 4 May 2005, in force the next day (čl. 137), 5 May 2005, so the three months ended on 5 August 2005; the indent and its legal basis, čl. 5 st. 5, were inserted by 44/11 (published 20 July 2011, in force 21 July 2011), so no conduct after the duty arose meets its time limit"
+    },
+    "explanation": "Found in MH-1019 by reading, with the edit list scripts/corpus/amendments/ and meta.json for which law wrote what; the federal counterpart of BIH-0719 (ZDK) and the shape of BIH-0517 (USK, certified) and BIH-0410: an item added under a lead-in whose period runs from the original act. Text: no official consolidation; corpus/ holds 27/05 with 70/08, 44/11 and 13/18 applied (meta.json). 44/11 čl. 1 inserted čl. 5 st. 5 and 6; 44/11 čl. 8 inserted the first indent of čl. 131 before 'načinu držanja i nošenja oružja'; the lead-in is 27/05 text no amending law touched. Witness: the minister on 21 July 2011 without the regulation; complying means adopting it on čl. 5 st. 5 on a day no later than 5 August 2005; no such day is left. Norm 4 is the same shape: 70/08 čl. 27 (in force 13 November 2008) added the last indent for the regulation of čl. 128a, itself inserted by 70/08; it stands or falls with the first and is not recorded apart (čl. 128a st. 5, as rewritten by 44/11, sets 30 days counted from 44/11, 'ovog zakona' against 'Zakona' for the act, and can be met). The finding rests on the literal reading on which BIH-0409, 0410 and 0517 were certified: words an amending law writes into the act speak as the act, so 'ovog Zakona' in the lead-in is the act of 2005. The alternative (the period counts from 44/11's entry into force) is what the legislature evidently meant; if the certify session holds it, the finding is rejected with it. Not verified: whether the regulation was missing on 21 July 2011 (no bylaw of this act is in corpus/); the gazette pages themselves (corpus/ holds the Government register's copies). Severity low: an implementing regulation.",
+    "status": "candidate",
+    "found_in": "MH-1019",
+    "found_at": "2026-12-24"
   }
 ]
