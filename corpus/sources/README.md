@@ -151,15 +151,15 @@ Every section of the source records in this directory and the files that hold it
 | HNK: Constitution and Government law (MH-1326) | `canton-hercegovacko-neretvanski` |
 | Office work rulebook (MH-1355) | `fbih` |
 | ŽZH: office work rulebook (MH-1355) | `canton-zapadnohercegovacki` |
-| Bosansko-podrinjski kanton: local self-government law (MH-1360) | `canton-bosansko-podrinjski` |
+| Bosansko-podrinjski kanton: local self-government law (MH-1360, MH-1379) | `canton-bosansko-podrinjski` |
 | FBiH cantons: laws on local self-government (MH-1360) | `several` |
 | Hercegovačko-neretvanski kanton: local self-government law (MH-1360) | `canton-hercegovacko-neretvanski` |
-| Kanton 10: local self-government law (MH-1360) | `canton-10` |
+| Kanton 10: local self-government law (MH-1360, MH-1379) | `canton-10` |
 | Kanton Sarajevo: local self-government law (MH-1360) | `canton-sarajevo` |
 | Srednjobosanski kanton: local self-government law (MH-1360) | `canton-srednjobosanski` |
 | Tuzlanski kanton: local self-government law (MH-1360) | `canton-tuzlanski` |
 | Unsko-sanski kanton: local self-government law (MH-1360) | `canton-unsko-sanski` |
-| Zeničko-dobojski kanton: local self-government law (MH-1360) | `canton-zenicko-dobojski` |
+| Zeničko-dobojski kanton: local self-government law (MH-1360, MH-1379) | `canton-zenicko-dobojski` |
 | ŽZH: local self-government law (MH-1360) | `canton-zapadnohercegovacki` |
 | Županija Posavska: local self-government law (MH-1360) | `canton-posavski` |
 | SBK: organisation of the administration (MH-1365) | `canton-srednjobosanski` |

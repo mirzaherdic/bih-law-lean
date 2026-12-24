@@ -283,10 +283,10 @@ the same first numbers and says that only Unsko-sanski, Posavski and Zapadnoherc
 | Unsko-sanski | 8/11 (ended 5/97, 1/98, 2/00, 13/04) | **Ingested** |
 | Posavski | 15/19 (ended 7/00) | **Ingested** |
 | Tuzlanski | none in force: 6/98, 13/99, 7/02 ended by the law 13/07 | Settled: 49/06 applies directly |
-| Zeničko-dobojski | 13/98, 8/00, 2/05 | Not ingested: scans to be read (MH-1379) |
-| Bosansko-podrinjski | 8/97, 17/00 | Not ingested: scans to be read (MH-1379) |
+| Zeničko-dobojski | 13/98, 8/00, 2/05 | **Ingested** (MH-1379), amendments applied; scans transcribed |
+| Bosansko-podrinjski | 8/97, 17/00 | **Gap** (MH-1379): the archive holds neither issue |
 | Srednjobosanski | 1/98 | **Gap**: no official text online |
 | Hercegovačko-neretvanski | 4/00 | **Gap**: the gazette's text is not free |
 | Zapadnohercegovački | 3/09, 18/11, 11/17 (ended 2/99, 9/00, 5/03, 10/04) | **Ingested**, amendments applied |
 | Sarajevo | 22/00 – prečišćeni tekst (19/97, 14/00) | **Ingested**: the official consolidated text |
-| Kanton 10 | 4/98, 13/00, 10/05 | Not ingested: 4/98 and 10/05 found, 13/00 not (MH-1379) |
+| Kanton 10 | 4/98, 13/00, 10/05 | **Gap** (MH-1379): 4/98 and 10/05 read, 13/00 (pp. 241–242) is not online and changed at least čl. 44 and 45 |

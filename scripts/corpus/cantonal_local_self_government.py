@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""Ingests the laws on local self-government of four FBiH cantons (MH-1360).
+"""Ingests the laws on local self-government of five FBiH cantons (MH-1360, MH-1379).
 
-  python3 scripts/corpus/cantonal_local_self_government.py [--act usk|zp|zzh|ks] [--offline] [--dump]
+  python3 scripts/corpus/cantonal_local_self_government.py [--act usk|zp|zzh|ks|zdk] [--offline] [--dump]
 
   * usk: Zakon o lokalnoj samoupravi Unsko-sanskog kantona, 8/11 (the gazette's own archive);
   * zp:  Zakon o lokalnoj samoupravi Županije Posavske, 15/19 (the Government's Proton Drive share);
   * zzh: Zakon o lokalnoj samoupravi Županije Zapadnohercegovačke, 3/09 with 18/11 and 11/17 applied
          (scripts/corpus/amendments/canton-zapadnohercegovacki-zakon-o-lokalnoj-samoupravi-zupanije-zapadnohercegovacke.json;
          the Ministry of Justice and Administration's scan of the gazette pages with a recognised text layer);
-  * ks:  Zakon o lokalnoj samoupravi (prečišćeni tekst), 22/00 (Općina Centar Sarajevo's copy).
+  * ks:  Zakon o lokalnoj samoupravi (prečišćeni tekst), 22/00 (Općina Centar Sarajevo's copy);
+  * zdk: Zakon o lokalnoj samoupravi, Službene novine ZDK 13/98 with 8/00 and 2/05 applied (MH-1379): scans without a text
+         layer, transcribed by hand (scripts/corpus/transcribed/); the recipe checks that the issues are the files transcribed.
 
 The text layers are read with the functions of the cantons' other recipes. FIXES sets the words a scan's recognition
 misread, or the breaks a layout step lost, to those of the rendered page; each fix is met the number of times it says.
@@ -39,6 +41,7 @@ from fetch_act import USER_AGENT, check_sequence, count_articles  # noqa: E402
 ARTICLE = re.compile(r"^(?:Član|Članaka?) (\d+)\.$")
 PART = re.compile(r"^(?:POGLAVLJE )?[IVX]+(?:\.| -) ?(?:- )?[A-ZČĆŽŠĐ]{4}")
 CAPS = re.compile(r"^[A-ZČĆŽŠĐ ]+$")
+DASH = re.compile(r"^- ")               # list items of the transcribed act
 SECTION = re.compile(r"^\d\. (?:Zajedničke odredbe|Općinsko vijeće|Općinski načelnik|Savjet općinskog načelnika)$")
 ITEM = re.compile(r"^(?:[a-zčćžšđ]{1,2}\)|\d{1,2}[.)]) ")
 # Items labelled with a letter of two characters or a diacritic, which the layout step runs into the item before.
@@ -89,6 +92,19 @@ def act_lines(act: dict, raw: bytes) -> list[str]:
     return between(lines, act["first"], act["last"])
 
 
+def transcription(act: dict, number: str) -> list[str]:
+    """The transcribed law's lines, page markers and comments left out."""
+    path = HERE / "transcribed" / f"{act['jurisdiction']}-{act['slug']}-{number.replace('/', '-')}.txt"
+    return [t for t in path.read_text(encoding="utf8").splitlines() if t.strip() and not t.startswith(("#", "=== str. "))]
+
+
+def transcribed_articles(act: dict, offline: bool) -> list[dict]:
+    """The first text of a transcribed act, once each issue is known to be the file that was transcribed."""
+    for issue in act["issues"].values():
+        read(act | issue, offline)
+    return split_act(act, between(transcription(act, act["base"]), act["first"], act["last"]))
+
+
 def fixed(act: dict, text: str) -> str:
     for old, new, *count in act["fixes"]:
         if text.count(old) != (count[0] if count else 1):
@@ -124,7 +140,7 @@ def split_act(act: dict, lines: list[str]) -> list[dict]:
             articles[-1]["heading"] = t
         elif not paragraphs:
             paragraphs.append(t)
-        elif ITEM.match(t):
+        elif ITEM.match(t) or (act["key"] == "zdk" and DASH.match(t)):
             paragraphs[-1] += "\n" + t
         elif m := re.match(r"^\((\d+)\) ", t):
             if int(m[1]) != len(paragraphs) + 1:
@@ -133,7 +149,7 @@ def split_act(act: dict, lines: list[str]) -> list[dict]:
         elif t[0].islower():
             # a list without labels (KS čl. 42), or a paragraph cut by the end of a column or page
             paragraphs[-1] += ("\n" if act["key"] == "ks" else " ") + t
-        elif act["key"] == "ks":
+        elif act["key"] in ("ks", "zdk"):
             paragraphs.append(t)        # no paragraph of the act is numbered
         else:
             raise SystemExit(f"{articles[-1]['article']}: a line of no known shape: {t[:80]!r}")
@@ -158,6 +174,10 @@ def apply_edits(act: dict, raw: bytes, articles: list[dict]) -> int:
     if not path.exists():
         return 0
     edits = json.loads(path.read_text(encoding="utf8"))
+    if "issues" in act:
+        usk.check_inserted(edits, {n: " ".join(" ".join(transcription(act, n)).split()) for n in act["issues"]})
+        amend.apply(articles, edits)
+        return len(edits)
     text = "\n".join(pdf_text.pdf_lines(raw))
     known = words(text[text.index("U Zakonu o lokalnoj sam oupravi"):])
     for e in edits:
@@ -170,16 +190,19 @@ def apply_edits(act: dict, raw: bytes, articles: list[dict]) -> int:
 
 
 def build(act: dict, offline: bool, dump: bool) -> None:
-    raw = read(act, offline)
+    raw = b"" if "issues" in act else read(act, offline)
     joined: list[str] = []
-    if act["key"] == "usk":
+    if "issues" in act:
+        articles = transcribed_articles(act, offline)
+    elif act["key"] == "usk":
         articles, joined = usk_articles(act, raw)
     else:
         articles = split_act(act, act_lines(act, raw))
     if len(articles) != act["base_articles"]:
         raise SystemExit(f"{act['key']}: {len(articles)} articles in the first text")
     edits = apply_edits(act, raw, articles)
-    if problems := check_sequence(articles):
+    empty = {f"{a} has no text" for a in act.get("repealed", {})}     # deleted without renumbering
+    if problems := [p for p in check_sequence(articles) if p not in empty]:
         raise SystemExit(f"{act['key']}: {problems[:5]}")
     if dump:
         for a in articles:
@@ -189,7 +212,7 @@ def build(act: dict, offline: bool, dump: bool) -> None:
     meta = {"title": act["title"], "jurisdiction": act["jurisdiction"], "rank": "law", "gazette": act["gazette"],
             "source_urls": act["source_urls"], "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "consolidated": "consolidation" in act}
-    meta |= {k: act[k] for k in ("consolidation", "published", "paragraphs_by_position") if k in act}
+    meta |= {k: act[k] for k in ("consolidation", "published", "paragraphs_by_position", "repealed") if k in act}
     meta |= {"articles": count_articles(articles), "notes": act["notes"]
              + ([f"Lines rejoined where the layout step broke a paragraph at a column or page end: {'; '.join(joined)}."]
                 if joined else []) + ([f"Edits applied: {edits}."] if edits else [])}

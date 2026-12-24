@@ -1,0 +1,152 @@
+[
+ {
+  "op": "insert_article",
+  "by": "8/00 čl. 1",
+  "after": "čl. 10",
+  "article": {
+   "article": "čl. 10a",
+   "paragraphs": [
+    "Lokalne vlasti imaju pravo na pravna sredstva radi osiguranja slobodnog obavljanja svojih dužnosti i poštivanja načela lokalne samouprave uspostavljenih ustavom ili zakonom"
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/00 čl. 2",
+  "article": "čl. 51",
+  "paragraph": 2,
+  "expect": "Predsjednik Kantona ako cijeni",
+  "text": "Ako ocijeni da su usvojeni statut općine odnosno drugi opći akti koje donosi općinsko vijeće u suprotnosti sa ustavom odnosno kantonalnim zakonom predsjednik Kantona upozorit će na to općinsko vijeće."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/00 čl. 2",
+  "article": "čl. 51",
+  "paragraph": 3,
+  "expect": "U slučaju iz prethodnog stava",
+  "text": "Ukoliko općinsko vijeće ne postupi u skladu sa upozorenjem iz prethodnog stava predsjednik Kantona će podnijeti zahtjev Ustavnom sudu Federacije BiH, u skladu sa ovlašćenjima utvrđenim u Ustavu Federacije BiH"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "8/00 čl. 2",
+  "article": "čl. 51",
+  "paragraph": 4,
+  "expect": "Ako predsjednik Kantona ne pokrene"
+ },
+ {
+  "op": "repeal",
+  "by": "8/00 čl. 3",
+  "article": "čl. 52",
+  "through": "čl. 53",
+  "expect": [
+   "Skupština Kantona može raspustiti",
+   "Kada je, na osnovu prethodnog člana"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "2/05 čl. 1",
+  "article": "čl. 9",
+  "after": 2,
+  "text": "Općina može pokrenuti postupak pred Ustavnim sudom za zaštitu prava na lokalnu samoupravu"
+ },
+ {
+  "op": "repeal",
+  "by": "2/05 čl. 2",
+  "article": "čl. 21",
+  "expect": [
+   "Općinskog načelnika bira i razrješava"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "2/05 čl. 3",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "old": "smjenjuje načelnika, predsjedavajućeg",
+  "new": "smjenjuje predsjedavajućeg",
+  "note": "the comma after the deleted word goes with it"
+ },
+ {
+  "op": "replace",
+  "by": "2/05 čl. 3",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "old": "\n14. vrši",
+  "new": "\n15. vrši",
+  "note": "'dosadašnja tačka 14. postaje tačka 15.'"
+ },
+ {
+  "op": "replace",
+  "by": "2/05 čl. 3",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "old": "mostova i dr.;",
+  "new": "mostova i dr.;\n14. Podnosi zahtjev Ustavnom sudu radi rješavanja sporova između općine i kantona ili Federacije;",
+  "words": "14. Podnosi zahtjev Ustavnom sudu radi rješavanja sporova između općine i kantona ili Federacije;"
+ },
+ {
+  "op": "replace",
+  "by": "2/05 čl. 4",
+  "article": "čl. 23",
+  "paragraph": 2,
+  "old": "općinskog suda;",
+  "new": "općinskog suda za prekršaje;",
+  "added": "za prekršaje"
+ },
+ {
+  "op": "replace",
+  "by": "2/05 čl. 4",
+  "article": "čl. 23",
+  "paragraph": 2,
+  "old": "\n9. vrši",
+  "new": "\n10. vrši",
+  "note": "'dosadašnja tačka 9. postaje tačka 10.'"
+ },
+ {
+  "op": "replace",
+  "by": "2/05 čl. 4",
+  "article": "čl. 23",
+  "paragraph": 2,
+  "old": "povjereno općini;",
+  "new": "povjereno općini;\n9. podnosi zahtjev Ustavnom sudu radi rješavanja sporova između općine i kantona ili Federacije;",
+  "words": "9. podnosi zahtjev Ustavnom sudu radi rješavanja sporova između općine i kantona ili Federacije;"
+ },
+ {
+  "op": "replace_article",
+  "by": "2/05 čl. 5",
+  "article": "čl. 26",
+  "expect": "Ukoliko mjesto općinskog načelnika",
+  "paragraphs": [
+   "Na sva pitanja u vezi izbora, opoziva i zamjene općinskog načelnika u slučaju privremene spriječenosti obavljanja poslova općinskog načelnika, koja nisu izričito određena ovim zakonom, primjenjuju se odredbe Zakona o neposrednom izboru općinskog načelnika u Federaciji Bosne i Hercegovine («Službene novine Federacije BiH», broj 20/04) i odredbe Izbornog zakona Bosne i Hercegovine («Službeni glasnik BiH», broj 23/01, 7/02, 9/02, 20/02, 35/02, 4/04 i 20/04)"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "2/05 čl. 6",
+  "article": "čl. 51",
+  "paragraph": 1,
+  "old": "predsjedniku Kantona i predsjedniku Vlade Kantona",
+  "new": "premijeru Kantona",
+  "inflected": true,
+  "note": "named as 'premijer Kantona'; put in the dative the sentence needs"
+ },
+ {
+  "op": "replace",
+  "by": "2/05 čl. 6",
+  "article": "čl. 51",
+  "paragraph": 2,
+  "old": "predsjednik",
+  "new": "premijer",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "2/05 čl. 6",
+  "article": "čl. 51",
+  "paragraph": 3,
+  "old": "predsjednik",
+  "new": "premijer",
+  "word": true
+ }
+]

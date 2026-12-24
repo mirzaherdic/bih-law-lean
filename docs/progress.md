@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1379 · Zeničko-dobojski kanton law on local self-government ingested (13/98 with 8/00 and 2/05 applied; 60 articles, 17 edits; transcribed from scans). Bosansko-podrinjski (8/97, 17/00) and Kanton 10 (13/00) recorded as gaps: those issues are not online. Follow-ups MH-1388 (norms) and the candidate search after it.
 - 2026-12-24 · MH-1375 · Unsko-sanski kanton Zakon o lokalnoj samoupravi (8/11): 301 norms, all 101 articles covered; leads for the candidate search (MH-1380) in the act's notes
 - 2026-12-24 · MH-1368 · Ingested the FBiH Zakon o sudovima u Federaciji BiH (38/05, 22/06, 63/10, 72/10, 7/13, 52/14, 85/21): 84 articles, 311 norms, full coverage. Čl. 24: ten municipal courts keep the registers of legal persons, since 12. 7. 2005; added to BIH-1866 and 1867. New legal domain 'Courts and the judiciary'.
 - 2026-12-24 · MH-1381 · Srednjobosanski kanton law on the organisation of the cantonal administration (15/12, 11/19) searched within itself, against 35/05 and the canton's laws: 4 candidates (BIH-1886 to 1889) on fire inspection, pedagogical supervision, register corrections and the cantonal archive; schedule sbk-org-5.

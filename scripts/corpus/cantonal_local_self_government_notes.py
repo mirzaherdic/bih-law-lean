@@ -1,4 +1,4 @@
-"""Data of the four acts of cantonal_local_self_government.py (MH-1360): sources, notes, and the corrections of the text layers."""
+"""Data of the five acts of cantonal_local_self_government.py (MH-1360, MH-1379): sources, notes, and the corrections of the text layers."""
 import zp_education as zp
 
 FRAMEWORK = (
@@ -6,6 +6,8 @@ FRAMEWORK = (
     "(corpus/fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine), whose čl. 58 st. 2 told the cantons "
     "to bring their laws into line within six months and whose st. 4 ended the provisions of cantonal laws on local "
     "self-government contrary to it")
+
+ZDK_SITE = "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId="
 
 ACTS = {
     "usk": {
@@ -166,6 +168,53 @@ ACTS = {
             "14/00, and no later amendment, repeal or new law. The list for 22/00 names only a correction and not this text. Issues whose list is empty and could not be checked: among others 6/00, 25/01, 9/03, 21/03, 12/05, 15/06, 14/13, 26/14 to 53/14, 8/19, 3/21.",
             "Kept as printed in the copy: 'odluživanja' (čl. 13), 'nadzoronog' (čl. 50), 'izgubljenje zarade' (čl. 27), two parts numbered X (čl. 54 and čl. 55 to 57) and none numbered IX. "
             "Čl. 42 st. 3 lists the revenues on lines without labels. Paragraphs are not numbered and are cited by position. The preamble and the signature are left out.",
+        ],
+    },
+    "zdk": {
+        "slug": "zakon-o-lokalnoj-samoupravi",
+        "jurisdiction": "canton-zenicko-dobojski",
+        "title": "Zakon o lokalnoj samoupravi",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 13/98, 8/00, 2/05",
+        "source_urls": [ZDK_SITE + n for n in ("6885", "6927", "7028")],
+        "base": "13/98",
+        "issues": {
+            "13/98": {"url": ZDK_SITE + "6885", "file": "slzdk-13-1998-bs-hr.pdf",
+                      "sha256": "1a12ca8521d168d896e0a1aedb39ccf33213f11e47047b622d015c76725567a5"},
+            "8/00": {"url": ZDK_SITE + "6927", "file": "slzdk-08-2000-bs-hr.pdf",
+                     "sha256": "af1b05cdcc92a112448b2a89f497b6ca098cc2e7fbeaa2d5720f839acbebf483"},
+            "2/05": {"url": ZDK_SITE + "7028", "file": "slzdk-02-2005-bs.pdf",
+                     "sha256": "e66e7d4d2eb102fb3ac2106ff94cabe59d7d86a7c1f279a58bc971ad87b15081"},
+        },
+        "first": "I - OSNOVNE ODREDBE",
+        "last": "Broj: 01-207/98",
+        "titles": False,
+        "base_articles": 59,
+        "paragraphs_by_position": True,
+        "published": {"issue": "13/98", "date": "1998-08-28", "source": "the issue's masthead ('Godina III - Broj 13 ZENICA, Petak, 28. 08. 1998.g')"},
+        "repealed": {
+            "čl. 21": {"by": "2/05 čl. 2", "footnote": "Član 21. se briše."},
+            "čl. 52": {"by": "8/00 čl. 3", "footnote": "Članovi 52. i 53. brišu se."},
+            "čl. 53": {"by": "8/00 čl. 3", "footnote": "Članovi 52. i 53. brišu se."},
+        },
+        "fixes": [],
+        "notes": [
+            "Original text: Službene novine ZDK 13/98 (28. 8. 1998, item 257, pp. 415-420; adopted by the Assembly at its 22nd session on 5. 8. 1998, Broj: 01-207/98); in force on the eighth day after publication "
+            "(čl. 59). No official consolidated text was found: the amending laws 8/00 (15. 5. 2000, item 63, p. 343; 19. 4. 2000, Broj 01-43/2000) and 2/05 (18. 3. 2005, item 30, p. 38; 28. 1. 2005, Broj: 01-02-1991/05), each in "
+            "force on the eighth day after publication, are applied here. " + FRAMEWORK + ". No law bringing this one into line was found, so a provision contrary to 49/06 ended with that law's entry into force, although the text here still prints it.",
+            "Source: the whole issues in the gazette archive on the Government's site (https://zdk.ba/preuzimanja/sluzbene-novine): 13/98 fileId=6885, 8/00 fileId=6927, 2/05 fileId=7028. Scans with one JBIG2 image per page and "
+            "no text layer, rendered by scripts/corpus/jbig2.py and transcribed by hand (scripts/corpus/transcribed/canton-zenicko-dobojski-zakon-o-lokalnoj-samoupravi-13-98.txt, -8-00.txt, -2-05.txt): the Bosnian text, compared with the "
+            "Croatian text of the same issues (2/05: the Croatian edition, fileId=7029), which has the same articles, paragraphs and items. The bar of 'đ' is lost at the scan's resolution and is restored; words divided at a line end are joined, "
+            "also 'stano-vnika', divided inside a line (čl. 13). Pen or dirt marks cover a few letters of čl. 5 st. 1 ('čiji', 'općine') and čl. 39 tač. 3 ('prihoda', 'skladu', 'zajednice', 'općine'), read with the Croatian text.",
+            "The act numbers no paragraph and cites them by position ('stava 2. ovog člana'). The last sentence of čl. 42 is printed at the indent of the list above it in the Bosnian text and as a paragraph of its own in the Croatian one: read as st. 3.",
+            "Applying 8/00: čl. 1 (new čl. 10a), čl. 2 (čl. 51 st. 2 and 3 replaced, st. 4 deleted), čl. 3 (čl. 52 and 53, the dissolution of the municipal council and the commissioner, deleted; no renumbering: empty entries under 'repealed'). Applying 2/05: "
+            "čl. 1 (čl. 9 new st. 3), čl. 2 (čl. 21, election of the mayor by the council, deleted; empty entry under 'repealed'), čl. 3 (čl. 22 tač. 4: 'načelnika' deleted, with the comma after it; new tač. 14, the former 14 is 15), čl. 4 (čl. 23 st. 2 "
+            "tač. 5: 'za prekršaje'; new tač. 9, the former 9 is 10), čl. 5 (čl. 26 replaced), čl. 6 (čl. 51 st. 1: it names 'predsjednika Kantona i predsjednika Vlade Kantona' and 'premijer Kantona', put in the dative, 'premijeru Kantona'; st. 2 and 3: "
+            "'premijer'). Where the quoted new text ends before the closing quotation mark without a full stop, none is added (čl. 9 st. 3, 10a, 26, 51 st. 3).",
+            "Amendment check (2026-12-24): the gazette's chronological registers of 1999 to 2005 (scans, rendered; the lists of the Assembly's laws read, MH-1379) hold 8/00 and 2/05 and nothing else on this law; the text of the issues of 2006 to 2026 was "
+            "searched in MH-1360: no amendment, repeal or new law, and 4/16 still cites 'kantonalni Zakon iz 1998'. Not checked: the register of 1998 after 13/98 (the file is cut short), the issues of 2006 (scans, and no register for that year). "
+            "The FBiH association of municipalities' analysis of 12. 10. 2022 names the law with 13/98.",
+            "Kept as printed: 'samopravnog' (čl. 8), 'druga akta' (čl. 1), the comma ending čl. 9 tač. 3, 'ombdusmenima' (čl. 23 tač. 6), 'utvrđenim' and 'cijeni' as they stand, 'odlučuje' with 'građana' (čl. 55 tač. 1), 'Podnosi' with a capital in čl. 22 "
+            "tač. 14. A space is added in 'SR BiH\",broj' (čl. 58). Left inconsistent by the amendments: čl. 23 st. 1 (the mayor answers to the council) beside the deleted čl. 21. The enacting clause and the signature are left out.",
         ],
     },
 }

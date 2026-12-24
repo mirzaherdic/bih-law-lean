@@ -357,7 +357,13 @@ its contents page. The volumes for 1997 to 2004 hold only such pages, not whole 
 applies the decree. Not covered: the 1997–2004 volumes hold only some pages, with poor OCR, and the text
 layer of 2, 3, 5, 6, 7 and 13/05 and 10/06 is unreadable (no usable character codes). An act in any of these could be missed.
 
-## Bosansko-podrinjski kanton: local self-government law (MH-1360)
+## Bosansko-podrinjski kanton: local self-government law (MH-1360, MH-1379)
+Zakon o lokalnoj samoupravi, Službene novine BPK 8/97 (pp. 336–341), amended by 17/00. **Gap** (2026-12-24, MH-1379): no official text online. The yearly files on bpkg.gov.ba (`/media/images/2011/07/sl-nov-bpk-1997.pdf`, `sl-nov-bpk-2000.pdf`) were read page by page:
 
-Zakon o lokalnoj samoupravi, Službene novine BPK 8/97, amended by 17/00. **Not ingested** (2026-12-24): the yearly volumes 1997 and 2000 on bpkg.gov.ba are scans with a poor recognised text, in which the law's title was not found; the pages
-must be read (MH-1379). The text of the issues 1997 to 2026 (495 files) shows no other amendment, repeal or new law: programmes of 2008 to 2017 plan a new law or a repeal, and an act of 2012 still cites '8/97 i 17/00'. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
+- 1997 (8 pages) is only the year's chronological register; its p. 2 lists '27. ZAKON o lokalnoj samoupravi', issue 8, p. 336 (the next law begins on p. 342). No page of 8/97 itself is in it.
+- 2000 (28 pages) holds the front and contents pages of issues 1/00 to 14/00 (the last is 'Broj 14 - strana 211' of August 2000); nothing of 17/00.
+- `novine-10-10-97-2003.pdf` in the archive's list is a part of issue 10/10 (Cyrillic, text layer), not a volume of 1997 to 2003.
+- `/media/images/2014/02/zakon-o-lokalnoj-samoupravi.pdf` is the notice of a public debate of February 2014 with the draft of a new law, which was not adopted: not a source for the law in force.
+
+A search of the site and the web found no other copy. Needed: pp. 336–341 of 8/97 and the amending law in 17/00, from the Assembly or the gazette's publisher. The text of the issues 1997 to 2026 (495 files, MH-1360) shows no other amendment, repeal or new law: programmes
+of 2008 to 2017 plan a new law or a repeal, and an act of 2012 still cites '8/97 i 17/00'. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".

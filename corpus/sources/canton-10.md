@@ -324,8 +324,14 @@ the gazette's is taken) and a stretch of čl. 44 st. (1) that the gazette's laye
 
 **Amendment check.** The text layers of the free issues 3/17 to 10/25 (123 files) name no later act on the decree. 2026 needs a subscription.
 
-## Kanton 10: local self-government law (MH-1360)
+## Kanton 10: local self-government law (MH-1360, MH-1379)
+Zakon o lokalnoj samoupravi, Narodne novine HBŽ 4/98 (27. 3. 1998, items 49 and 50, from p. 89), amended by 13/00 and 10/05 (20. 11. 2005, item 200, p. 307). **Gap** (2026-12-24, MH-1379): 4/98 and 10/05 can be read, 13/00 cannot, so the text in force cannot be built.
 
-Zakon o lokalnoj samoupravi, Narodne novine HBŽ 4/98 (27. 3. 1998, items 49 and 50, from p. 89), amended by 13/00 (items 241 and 242) and 10/05 (20. 11. 2005, item 200, p. 307). **Not ingested** (2026-12-24): 4/98 is a scan with a
-recognised text without diacritics and 10/05 has a text layer, but 13/00 was not found among the files read from vladahbz.com (`/sadrzaj/dokumenti/narodne-novine/2000/`), so the text in force cannot be built yet (MH-1379). Later issues with a text layer show no
-other amendment or repeal; 16 or 17 files, among them 13 to 15/99 and 1 to 3/01, have none. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
+- 13/00: the register of 2000 (`/sadrzaj/dokumenti/narodne-novine/registar/Registar_NN_2000.pdf`, text layer) lists the proclamation (item 8, p. 241) and 'Zakon o izmjenama i dopunama zakona o lokalnoj samoupravi' (item 20, p. 242; the next law begins on p. 243). The archive page lists
+  for 2000 that register alone and no issue; the names other years use (`NN_13_2000.pdf`, `broj%2013-00.pdf`, `Broj_13_2000.pdf` …) answer 404, and the Wayback Machine has nothing under `/2000/`.
+- The Ministry of Justice's copy (`/sadrzaj/slike/objave/2023/07/Zakon-o-lokalnoj-samoupravi.pdf`, 14 pages, text layer with diacritics, SHA-256 664e10a4…; its list of regulations names '4/98, 13/00, 10/05') holds 4/98 and 10/05 one after the other, and not 13/00. Two media
+  entries of 2015, 'Zakon o lokalnoj samoupravi i izmjene', which may have held it, answer with an HTML page and are not in the Wayback Machine.
+- 13/00 changed at least čl. 44 and 45: 10/05 čl. 1 replaces 'Župan' in čl. 44 st. 2, 3 and 4 and in čl. 45 st. 1 tač. 1, while čl. 44 of 4/98 has three paragraphs and čl. 45 has neither points nor the word 'Župan'. A text built from 4/98 and 10/05 alone would be wrong.
+
+Needed: pp. 241–242 of 13/00, from the Assembly or the Government. The base text is then ready to ingest from the Ministry's copy, checked against the scan of 4/98 (`/1998/NN_04_1998.pdf`, CCITT images, `scripts/corpus/g4.py`). Later issues with a text layer show no other amendment or repeal
+(MH-1360; 16 or 17 files, among them 13 to 15/99 and 1 to 3/01, have none). All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".

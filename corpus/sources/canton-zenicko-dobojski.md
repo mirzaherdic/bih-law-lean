@@ -356,7 +356,15 @@ Files (`https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=<id
 (`884329b47a768603fcf55d96e0e1b6a767f0569ee0707a9782df6dbb2167b9b8`). Amendment check: the act's `meta.json` notes. The register of
 2012 does not give the law's title in one piece in its text layer; the issue itself was read.
 
-## Zeničko-dobojski kanton: local self-government law (MH-1360)
+## Zeničko-dobojski kanton: local self-government law (MH-1360, MH-1379)
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o lokalnoj samoupravi | Službene novine ZDK 13/98 (28. 8. 1998, item 257, pp. 415–420; Broj: 01-207/98), Zakon o izmjenama i dopunama 8/00 (15. 5. 2000, item 63, p. 343; the contents page says 342), Zakon o izmjenama i dopunama 2/05 (18. 3. 2005, item 30, p. 38) | **Ingested** (MH-1379), both amending laws applied; 60 numbered articles, three of them deleted (čl. 21, 52, 53) |
 
-Zakon o lokalnoj samoupravi, Službene novine ZDK 13/98, amended by 8/00 and 2/05. **Not ingested** (2026-12-24): the registers of 1997 to 2003 and the old issues are scans without a text layer, to be read page
-by page (MH-1379). No repeal or new law was found in the text of the issues of 2006 to 2026 (not readable as text: the registers of 1997 to 2005 and of 2013–2014, and the issues of 2006); 4/16 still cites 'kantonalni Zakon iz 1998'. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
+Recipe: `scripts/corpus/cantonal_local_self_government.py --act zdk`; edit list `scripts/corpus/amendments/canton-zenicko-dobojski-zakon-o-lokalnoj-samoupravi.json`; transcriptions `scripts/corpus/transcribed/canton-zenicko-dobojski-zakon-o-lokalnoj-samoupravi-13-98.txt`, `-8-00.txt`, `-2-05.txt`.
+
+Files (`https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=<id>`): 13/98 fileId 6885 (pages 10–15 of the file, counted from 0; Croatian text 15–20), 8/00 fileId 6927 (page 32, both languages), 2/05 fileId 7028 (Bosnian edition, page 1) and
+7029 (Croatian). Each page is one JBIG2 image without a text layer, rendered by `scripts/corpus/jbig2.py`; all the pages of the law are readable.
+
+Amendment check (2026-12-24): the lists of the Assembly's laws in the registers of 1999 to 2005 (scans: fileId 6919, 6937, 6951, 6966, 6993, 7024, 7052) hold 8/00 and 2/05 and nothing else on this law. The text of the issues of 2006 to 2026 was searched in
+MH-1360: no repeal or new law; 4/16 still cites 'kantonalni Zakon iz 1998'. Not checked: the register of 1998 (its file is cut short) and the issues of 2006 (scans, no register for that year). All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
