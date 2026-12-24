@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2146",
+  "title": "Police officer of Unsko-sanski kanton charged with an offence punishable by up to five years: must be suspended as soon as proceedings are started or the indictment confirmed (USK Zakon o policijskim službenicima čl. 114 st. 1) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "article": "čl. 114 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "quote": "Policijski službenik će biti suspendiran iz policijskog organa ako je protiv njega pokrenut krivični postupak, odnosno ako je protiv njega potvrđena optužnica ili ako mu je određen pritvor i to u roku od 24 sata od momenta saznanja za postojanje navedenih okolnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+    }
+  ],
+  "explanation": "Who: the director of the police administration. Witness: the indictment of an officer for an offence punishable by up to three years is confirmed; there is no detention and no judgment. The cantonal law orders suspension within 24 hours (with 70% of the pay, čl. 115); under the federal law a limitation of rights prescribed for the start of proceedings begins, for such an offence, on the day of the convicting judgment. For heavier offences the canton's first alternative, proceedings 'pokrenut', can also come before the confirmation of the indictment. Doubts: (1) čl. 19 speaks of cases where 'pokretanje krivičnog postupka' is prescribed to limit rights; suspension may be seen as a measure of the police service and not as such a consequence; (2) čl. 114 st. 3 allows a suspension in the interest of the service on grounds of suspicion, so the same result could often be reached lawfully on another ground. Found in MH-1298 (documentation/screening/mh-1298.json).",
+  "found_in": "MH-1298",
+  "found_at": "2026-12-24"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2143",
+  "title": "Suspect who uses a searched computer or telephone: must give the information needed to use it (FBiH Zakon o krivičnom postupku čl. 65 st. 2) vs the suspect need not answer questions (čl. 6 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 65 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Osobe koje se koriste ovim uređajima dužne su omogućiti pristup, predati medij na kojem su pohranjeni podaci, te pružiti potrebna obavještenja za upotrebu tih uređaja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 6 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Osumnjičeni, odnosno optuženi nije dužan iznijeti svoju odbranu niti odgovarati na postavljena pitanja."
+    }
+  ],
+  "explanation": "Who: the suspect or accused whose own device is searched. Witness: the officer asks the suspect for the code of the telephone. Čl. 65 st. 2 binds everyone who uses the device to give the information needed for its use, with no exception for the suspect named in st. 1; čl. 6 st. 3 frees the suspect from answering any question. It is a different pair from the punishment for refusing to hand the device over (čl. 79 st. 9): there the act is handing over, here it is giving information. Doubts: (1) čl. 6 stands among the basic principles and will probably be read as limiting čl. 65 to other users; (2) čl. 65 st. 2 is the narrower rule and could be read as an exception; (3) čl. 6 may be read as concerning questioning only. The European Convention is not in the corpus and is not relied on. Found in MH-1298 (documentation/screening/mh-1298.json).",
+  "found_in": "MH-1298",
+  "found_at": "2026-12-24"
+}

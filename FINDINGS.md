@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **634** (cross-checked: **634**) · Candidates: **793** · Rejected: **462**
+Certified: **634** (cross-checked: **634**) · Candidates: **806** · Rejected: **462**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -19601,6 +19601,144 @@ Who: the court fining a person who takes in and looks after old people at home f
 - **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
   > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
 
+### BIH-2141 · Statement of a relative of the accused who was warned and expressly gave up the right to refuse: usable (FBiH Zakon o krivičnom postupku čl. 96 st. 2) vs no judgment may rest on the statement of any person who may refuse to testify (čl. 97 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the court. Witness: the spouse of the accused is warned, expressly gives up the right to refuse, both are entered in the record, and the spouse testifies. Čl. 96 st. 2 bars the statement only where one of these three is missing, so here the court may use it. Čl. 97 st. 4 lists as its first alternative the hearing of 'osoba koja može odbiti svjedočenje' with no further condition, so the court may not. The two paragraphs have the same subject and the same sanction and neither is more special. Doubts: (1) the first 'ili' in čl. 97 st. 4 is probably a drafting slip for 'a', since otherwise the warning of st. 2 has no use and the two other alternatives are superfluous; a court will most likely read it so; (2) čl. 96 st. 2 says when the statement is barred and leaves its use otherwise to the general rules, so the permission is read by contrast. Found in MH-1298 (documentation/screening/mh-1298.json).
+
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 97 st. 4 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Ako je kao svjedok saslušana osoba koja može odbiti svjedočenje ili je saslušana osoba koja nije upozorena da može odbiti svjedočenje ili to upozorenje nije uneseno u zapisnik, na takvom iskazu se ne može zasnivati sudska odluka.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 96 st. 2 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Ako je kao svjedok saslušana osoba koja može odbiti svjedočenje, a nije na to upozorena ili se nije izričito odrekla tog prava ili to upozorenje i odricanje nije uneseno u zapisnik, na takvom iskazu se ne može zasnivati sudska odluka.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 97 st. 2 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Organ koji vodi postupak dužan je da osobe iz stava 1. ovog člana, prije njihovog saslušanja ili čim sazna za njihov odnos prema osumnjičenom, odnosno optuženom upozori da mogu odbiti svjedočenje.
+
+### BIH-2142 · Suspect or relative who refuses to hand over a computer or telephone: may be punished under čl. 79 st. 5 (FBiH Zakon o krivičnom postupku čl. 65 st. 2) vs the measures of čl. 79 st. 5 may not be applied to the suspect, the accused or persons freed from testifying (čl. 79 st. 9)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the court. Witness: in a search of the suspect's flat (čl. 65 st. 1 names the suspect first) the suspect refuses to hand over a telephone. Čl. 65 st. 2 lets the court punish 'osoba koja odbije njihovu predaju', every user of the device; čl. 79 st. 9 forbids the same measure against the suspect, the accused and those freed from testifying. Doubts: (1) čl. 65 st. 2 refers to 'odredba člana 79. stav (5)', and the reference may be read as taking over čl. 79 with its exception in st. 9, which is the likely reading; (2) the other way, čl. 65 st. 2 is the special rule for devices found in a search. The text does not say which. Found in MH-1298 (documentation/screening/mh-1298.json).
+
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 65 st. 2 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Osoba koja odbije njihovu predaju može se kazniti prema odredbi člana 79. stav (5) ovog Zakona.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 79 st. 9 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Mjere iz st. 5. i 6. ovog člana ne mogu se primijeniti prema osumnjičenom, odnosno optuženom niti osobama koje su oslobođene dužnosti svjedočenja.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 79 st. 5 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Osoba koja ih odbije predati može se kazniti do 50.000 KM, a u slučaju daljnjeg odbijanja - može se zatvoriti.
+
+### BIH-2143 · Suspect who uses a searched computer or telephone: must give the information needed to use it (FBiH Zakon o krivičnom postupku čl. 65 st. 2) vs the suspect need not answer questions (čl. 6 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the suspect or accused whose own device is searched. Witness: the officer asks the suspect for the code of the telephone. Čl. 65 st. 2 binds everyone who uses the device to give the information needed for its use, with no exception for the suspect named in st. 1; čl. 6 st. 3 frees the suspect from answering any question. It is a different pair from the punishment for refusing to hand the device over (čl. 79 st. 9): there the act is handing over, here it is giving information. Doubts: (1) čl. 6 stands among the basic principles and will probably be read as limiting čl. 65 to other users; (2) čl. 65 st. 2 is the narrower rule and could be read as an exception; (3) čl. 6 may be read as concerning questioning only. The European Convention is not in the corpus and is not relied on. Found in MH-1298 (documentation/screening/mh-1298.json).
+
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 65 st. 2 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Osobe koje se koriste ovim uređajima dužne su omogućiti pristup, predati medij na kojem su pohranjeni podaci, te pružiti potrebna obavještenja za upotrebu tih uređaja.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 6 st. 3 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Osumnjičeni, odnosno optuženi nije dužan iznijeti svoju odbranu niti odgovarati na postavljena pitanja.
+
+### BIH-2145 · Substitute panel of the higher court when a first-instance court has too few judges (FBiH Zakon o krivičnom postupku čl. 450 st. 1): tied to the panel 'predviđeno u članu 25. stav 5.', but čl. 25 st. 5 provides for no panel; the three-judge panel stands in st. 6
+
+Severity: medium · Kind: dead rule · Scope: amendment
+
+The rule is meant for small first-instance courts: when three judges cannot be found, the panel of the next higher court takes over, among other things the appeals on detention with a time limit of 48 hours (čl. 153 st. 9). By its letter it never applies, because the paragraph it names speaks only of single judges and presidents. The other articles that need this panel cite st. 6 (čl. 58, 95, 140b, 148, 149, 150, 153, 243, 337 and others). The linter does not report the reference, since a st. 5 exists. The same shape as BIH-0624, BIH-0441 and BIH-0431. Doubt: the purpose is clear and a court will probably read st. 6 for st. 5. Found in MH-1298 (documentation/screening/mh-1298.json).
+
+- Condition no situation meets: ne može obrazovati vijeće predviđeno u članu 25. stav 5. ovog zakona
+- in: Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 450 st. 1
+- Why: čl. 25 st. 5 provides for no panel: it lists the judge for preliminary proceedings, the preliminary hearing judge, the president of the court and the president of a panel; the panel of three judges is in st. 6
+
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 450 st. 1 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Ako se kod suda koji sudi samo u prvom stepenu zbog nedovoljnog broja sudija ne može obrazovati vijeće predviđeno u članu 25. stav 5. ovog zakona, poslove iz nadležnosti tog vijeća obavljat će vijeće neposredno višeg suda, ako odredbama st. 2. i 3. ovog člana nije drugačije određeno.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 25 st. 5 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Sudija za prethodni postupak, sudija za prethodno saslušanje, predsjednik suda i predsjednik vijeća odlučuju u slučajevima predviđenim ovim zakonom.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 25 st. 6 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > U vijeću sastavljenom od trojice sudija, sud odlučuje o žalbama protiv rješenja kada je to određeno ovim zakonom i donosi druge odluke izvan glavnog pretresa.
+
+### BIH-2146 · Police officer of Unsko-sanski kanton charged with an offence punishable by up to five years: must be suspended as soon as proceedings are started or the indictment confirmed (USK Zakon o policijskim službenicima čl. 114 st. 1) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the director of the police administration. Witness: the indictment of an officer for an offence punishable by up to three years is confirmed; there is no detention and no judgment. The cantonal law orders suspension within 24 hours (with 70% of the pay, čl. 115); under the federal law a limitation of rights prescribed for the start of proceedings begins, for such an offence, on the day of the convicting judgment. For heavier offences the canton's first alternative, proceedings 'pokrenut', can also come before the confirmation of the indictment. Doubts: (1) čl. 19 speaks of cases where 'pokretanje krivičnog postupka' is prescribed to limit rights; suspension may be seen as a measure of the police service and not as such a consequence; (2) čl. 114 st. 3 allows a suspension in the interest of the service on grounds of suspicion, so the same result could often be reached lawfully on another ground. Found in MH-1298 (documentation/screening/mh-1298.json).
+
+- **Canton Unsko-sanski**, Zakon o policijskim službenicima Unsko-sanskog kantona, čl. 114 st. 1 (Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst) [source](https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf)
+  > Policijski službenik će biti suspendiran iz policijskog organa ako je protiv njega pokrenut krivični postupak, odnosno ako je protiv njega potvrđena optužnica ili ako mu je određen pritvor i to u roku od 24 sata od momenta saznanja za postojanje navedenih okolnosti.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 19 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 19 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna.
+
+### BIH-2147 · Police officer of Bosansko-podrinjski kanton Goražde charged with an offence punishable by up to five years: must be suspended when the indictment is confirmed (BPK Zakon o policijskim službenicima čl. 131 st. 1 tač. c) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the police commissioner. Witness: the indictment of an officer for an offence punishable by up to three years is confirmed; there is no detention and no judgment. The cantonal law orders the suspension at once, whatever the offence; under the federal law a limitation of rights prescribed for the start of proceedings begins, for such an offence, on the day of the convicting judgment. Doubts: (1) čl. 19 speaks of cases where 'pokretanje krivičnog postupka' is prescribed to limit rights; suspension may be seen as a measure of the police service and not as such a consequence; (2) čl. 131 st. 2 allows a suspension on suspicion where the reputation of the service would suffer, so the same result could often be reached on another ground; (3) the cantonal rule names the confirmed indictment and not the start of proceedings. Found in MH-1298 (documentation/screening/mh-1298.json).
+
+- **Canton Bosansko-podrinjski**, Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde, čl. 131 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21) [source](https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf)
+  > Policijski službenik će biti suspendovan iz Uprave policije:
+- **Canton Bosansko-podrinjski**, Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde, čl. 131 st. 1 tač. c (Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21) [source](https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf)
+  > ako je protiv njega potvrđena optužnica.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 19 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 19 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna.
+
+### BIH-2148 · Police officer of Tuzlanski kanton charged with a corruption offence punishable by up to five years: must be suspended when the indictment is confirmed (TK Zakon o policijskim službenicima čl. 122 st. 1 tač. b) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the director of the police administration. Witness: the indictment of an officer for a corruption offence punishable by up to five years is confirmed; there is no detention and no judgment. The cantonal law orders the suspension; under the federal law a limitation of rights prescribed for the start of proceedings begins, for such an offence, on the day of the convicting judgment. Doubts: (1) čl. 19 speaks of cases where 'pokretanje krivičnog postupka' is prescribed to limit rights; suspension may be seen as a measure of the police service and not as such a consequence; (2) čl. 122 st. 2 allows a suspension once proceedings are started, by decision and not by duty; (3) the pair is empty for corruption offences punishable by more than five years, and the law does not list which offences it calls 'koruptivna'. Found in MH-1298 (documentation/screening/mh-1298.json).
+
+- **Canton Tuzlanski**, Zakon o policijskim službenicima Tuzlanskog kantona, čl. 122 st. 1 (Službene novine Tuzlanskog kantona 7/22 – prečišćeni tekst, 17/23, 10/26) [source](https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-policijski-sluzbenici-TK/Zakon%20o%20policijskim%20slu%C5%BEbenicima%20TK%20pre%C4%8Di%C5%A1%C4%87eni%20tekst%207%2022.pdf)
+  > Policijski službenik će biti suspendiran:
+- **Canton Tuzlanski**, Zakon o policijskim službenicima Tuzlanskog kantona, čl. 122 st. 1 tač. b (Službene novine Tuzlanskog kantona 7/22 – prečišćeni tekst, 17/23, 10/26) [source](https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-policijski-sluzbenici-TK/Zakon%20o%20policijskim%20slu%C5%BEbenicima%20TK%20pre%C4%8Di%C5%A1%C4%87eni%20tekst%207%2022.pdf)
+  > ako je protiv njega potvrđena optužnica za koruptivna kaznena djela.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 19 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 19 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna.
+
+### BIH-2149 · Guard working in a school of Unsko-sanski kanton: must have a certificate of no convictions (USK Zakon o srednjem obrazovanju čl. 188 st. 7 tač. a) vs nobody may demand from citizens proof that they have or have not been convicted (FBiH Zakon o krivičnom postupku čl. 227 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: a guard, and the school and inspection that check the guard. Witness: a guard sent to a school by a licensed agency is asked for the certificate. The cantonal law makes having it a condition of the work, and the inspection checks it (st. 9). Čl. 227 st. 3 lets citizens obtain the data when they need them for their rights, but st. 4 forbids anyone to demand them; a condition of no conviction as such is not touched, only the way it is proved. Doubts: (1) 'mora imati' may be met without anyone demanding the document from the guard, if the agency or the canton obtains the data another way; but čl. 227 st. 1–2 opens the record to authorities only in narrow cases; (2) st. 4 may be read as binding only those who act in or around criminal proceedings, though its words are 'niko'. Found in MH-1298 (documentation/screening/mh-1298.json).
+
+- **Canton Unsko-sanski**, Zakon o srednjem obrazovanju, čl. 188 st. 7 (Službeni glasnik Unsko-sanskog kantona 29/25) [source](https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf)
+  > Svaki zaštitar angažovan u školskom okruženju mora imati:
+- **Canton Unsko-sanski**, Zakon o srednjem obrazovanju, čl. 188 st. 7 tač. a (Službeni glasnik Unsko-sanskog kantona 29/25) [source](https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf)
+  > uvjerenje o nekažnjavanju,
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 227 st. 4 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Niko nema pravo tražiti od građana da podnose dokaze o svojoj osuđivanosti, odnosno neosuđivanosti.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 227 st. 3 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Građanima se, na njihov zahtjev, mogu davati podaci o njihovoj osuđivanosti ili neosuđivanosti ako su im ti podaci potrebni radi ostvarivanja njihovih prava.
+
+### BIH-2152 · Citizen asking for release from the citizenship of the Federation: must enclose an extract from the criminal record, a certificate of no convictions (FBiH rulebook on entering citizenship čl. 35 tač. e) vs nobody may demand such proof from citizens (FBiH Zakon o krivičnom postupku čl. 227 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: the interior ministry and a citizen of the Federation who asks for release. Witness: the citizen encloses everything but the extract. The rulebook binds the citizen to enclose it; the law, of higher rank, gives nobody the right to demand it. The citizenship law (34/16, čl. 20 tač. b) sets conditions on criminal proceedings and a served sentence but does not say that the applicant must prove them with this extract, and its čl. 34 st. 3 has the cantonal ministry obtain missing documents. The rulebook's čl. 27 st. 1 tač. b asks the same of other applicants, most of them foreigners, to whom 'građani' may not apply. Doubts: (1) čl. 48 of the citizenship law lets the minister regulate the evidence, which may be read as a later special basis; (2) čl. 227 st. 3 lets citizens obtain the data for exercising their rights; (3) st. 4 may be read as a rule for the criminal record service only. Found in MH-1298 (documentation/screening/mh-1298.json).
+
+- **Federation of BiH**, Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana, čl. 35 (Službene novine Federacije BiH 85/16, 38/22, 26/25) [source](https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf)
+  > Za prestanak državljanstva Federacije na osnovu otpusta, u skladu sa članom 20. Zakona, stranka je dužna uz zahtjev priložiti:
+- **Federation of BiH**, Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana, čl. 35 tač. e (Službene novine Federacije BiH 85/16, 38/22, 26/25) [source](https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf)
+  > izvod iz kaznene evidencije izdat od nadležnog organa koji vodi tu evidenciju prema mjestu rođenja lica (uvjerenje o nekažnjavanju), a ako je osuđen na kaznu zatvora u Federaciji - da je ta kazna izdržana;
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 227 st. 4 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Niko nema pravo tražiti od građana da podnose dokaze o svojoj osuđivanosti, odnosno neosuđivanosti.
+
+### BIH-2153 · Police entering a university without a court order to catch an offender found in the act or hiding from pursuit: may enter 'stan i druge prostorije' (FBiH Zakon o krivičnom postupku čl. 78 st. 1) vs no access without the rector's approval (state Okvirni zakon o visokom obrazovanju čl. 23)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Who: the police. Witness: a person whom the court ordered to be detained, or who is being pursued after a finished offence, goes into a faculty building; the rector does not approve the entry. The federal law lets the officer go in; the state law gives no access, and its exception covers only preventing an offence or stopping one that is under way. The state law has no exception for a court order either, so a search ordered under čl. 67 meets the same bar. Seven other cantonal laws repeat the state rule and those of Kanton Sarajevo (čl. 11) and Unsko-sanski kanton (čl. 9) add an exception for a court order; they are not separate pairs. Doubts: (1) the state law sets principles of higher education and may not have been meant to limit criminal procedure, a field of the entity here; (2) the exception for 'zaustavljanje izvršenja' may be read to include the pursuit that follows at once. Found in MH-1298 (documentation/screening/mh-1298.json).
+
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 23 st. 2 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > Bez odobrenja rektora univerziteta, direktora visoke škole ili lica koje su oni ovlastili, policija i drugi organi za gonjenje i sprečavanje krivičnih djela nemaju pristup univerzitetu ili visokoj školi.
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 23 st. 3 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > Izuzetno, s ciljem sprečavanja krivičnog djela ili zaustavljanja izvršenja krivičnog djela mogu se preduzeti neophodne mjere, s tim da se o preduzetim radnjama odmah obavijesti uprava univerziteta, odnosno visoke škole.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 78 st. 1 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Ovlaštena službena osoba može ući u stan i druge prostorije bez naredbe i bez svjedoka i, po potrebi, izvršiti pretresanje ako stanar tog stana to želi, ako neko zove u pomoć, ako je potrebno uhvatiti učinitelja krivičnog djela koji je zatečen na djelu ili radi sigurnosti ljudi i imovine, ako se u stanu ili drugoj prostoriji nalazi osoba koja se po naredbi suda ima pritvoriti ili prinudno dovesti ili koja se tu sklonila od gonjenja.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -24193,6 +24331,45 @@ Who: a beneficiary whose right depends on facts about other people. The duty cov
   > da nemaju članova porodice koji su po zakonu obavezni da ih izdržavaju ili ako ih imaju, da ta lica nisu u mogućnosti da izvršavaju obavezu izdržavanja.
 - **Federation of BiH**, Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom, čl. 98a (Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23) [source](https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm)
   > Lice, korisnik prava, koje postupi suprotno odredbama člana 24. ovog Zakona kaznit će se za prekršaj novčanom kaznom u iznosu od 100 do 400 KM.
+
+### BIH-2144 · Accused who falls mentally ill after the offence but can still take part: proceedings must be interrupted (FBiH Zakon o krivičnom postupku čl. 221) vs interrupted only when the illness makes them unable to take part, and continued when they can (čl. 409 st. 1–2)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the court. Witness: after the offence the accused develops a mental illness, is treated and by the expert's opinion is able to take part, though still ill. Čl. 221 orders an interruption for 'kakvo duševno oboljenje', any such illness; under čl. 409 st. 2 the proceedings of an accused who is again able to take part must go on. Doubt: čl. 221 ends with a reference to čl. 409, so it may be read as announcing that article, whose st. 1 is the fuller rule with its own condition; then nothing is left of the conflict except loose wording. Found in MH-1298 (documentation/screening/mh-1298.json).
+
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 221 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Kad se u toku krivičnog postupka utvrdi da je osumnjičeni, odnosno optuženi po učinjenom krivičnom djelu obolio od kakvog duševnog oboljenja, rješenjem će se prekinuti krivični postupak (član 409.).
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 409 st. 1 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Ako je kod optuženog nakon učinjenja krivičnog djela nastupila takva duševna bolest da nije sposoban učestvovati u postupku, sud će rješenjem, nakon psihijatrijskog vještačenja, prekinuti postupak i optuženog uputiti organu nadležnom za pitanja socijalnog staranja.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 409 st. 2 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Kada se zdravstveno stanje optuženog poboljša u mjeri da je sposoban učestvuje u postupku, krivični postupak će se nastaviti.
+
+### BIH-2150 · Natural person founding a private college in Unsko-sanski kanton: must enclose proof of no convictions (USK Zakon o visokom obrazovanju čl. 36 st. 1) vs nobody may demand such proof from citizens (FBiH Zakon o krivičnom postupku čl. 227 st. 4)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the ministry and a citizen who applies to found a college. Witness: a domestic natural person with ten years of experience applies; the application must contain 'dokaz o nekažnjavanju'. The federal law forbids demanding it. The condition itself (čl. 35 st. 6, no conviction for listed offences) is not touched, only the duty of the citizen to prove it. Doubts: (1) founders are mostly legal persons, to whom 'građani' does not apply; (2) st. 4 may be read as a rule for the criminal record service, though its words are 'niko'; (3) čl. 227 st. 3 lets citizens obtain the data for exercising their rights, which suggests they will use them somewhere. Found in MH-1298 (documentation/screening/mh-1298.json).
+
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 36 st. 1 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Osnivač visokoškolske ustanove podnosi zahtjev Ministarstvu za osnivanje nove visokoškolske ustanove uz koji obavezno prilaže elaborat o osnivanju, dokaze o urednoj finansijskoj i poslovnoj historiji, dokaz o nekažnjavanju,
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 35 st. 5 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Osnivač visoke škole može biti domaće pravno ili fizičko lice, kao i strano pravno ili fizičko lice,
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 227 st. 4 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Niko nema pravo tražiti od građana da podnose dokaze o svojoj osuđivanosti, odnosno neosuđivanosti.
+
+### BIH-2151 · Natural person founding a private college in Kanton Sarajevo: must enclose, where needed, proof of no convictions (KS Zakon o visokom obrazovanju čl. 41 st. 1) vs nobody may demand such proof from citizens (FBiH Zakon o krivičnom postupku čl. 227 st. 4)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the ministry and a citizen who applies to found a college. Witness: a domestic natural person applies. Čl. 41 st. 1 lists the proof among what the founder 'obavezno prilaže', and 'po potrebi' with the reference to čl. 40 st. 6 (a rule on natural persons) means exactly this founder. The federal law forbids demanding it. Doubts: (1) 'po potrebi' leaves room not to ask; (2) st. 4 may be read as a rule for the criminal record service, though its words are 'niko'; (3) čl. 227 st. 3 lets citizens obtain the data for exercising their rights. Found in MH-1298 (documentation/screening/mh-1298.json).
+
+- **Canton Sarajevo**, Zakon o visokom obrazovanju, čl. 41 st. 1 (Službene novine Kantona Sarajevo 36/22, 28/25) [source](https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf)
+  > po potrebi dokaz o nekažnjavanju u skladu sa članom 40. stav (6) ovog zakona,
+- **Canton Sarajevo**, Zakon o visokom obrazovanju, čl. 40 st. 5 (Službene novine Kantona Sarajevo 36/22, 28/25) [source](https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf)
+  > Osnivač visoke škole može biti domaće pravno ili fizičko lice, kao i strano pravno ili fizičko lice,
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 227 st. 4 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Niko nema pravo tražiti od građana da podnose dokaze o svojoj osuđivanosti, odnosno neosuđivanosti.
 
 ## Rejected candidates
 

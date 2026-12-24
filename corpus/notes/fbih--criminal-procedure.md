@@ -17,6 +17,8 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
     from corruption or an offence against official duty; čl. 342 allows it, on the prosecutor's request, where proceedings were stopped before the trial (BIH-1783).
   - *Appeals.* Glava XXIII Odjeljak 1 applies, and its čl. 318–320 and 325 have the appeal decided in a sitting of a panel. The provisions on the size of the
     panel (čl. 25 st. 3: three judges) and on appeals against decisions other than judgments (čl. 337) are not among those applied.
+- **The leads below were worked through in MH-1298**: candidates BIH-2141 to 2145 within the law, BIH-2146 to 2153 against other acts; every dropped lead has its
+  reason in `documentation/leads/mh-1298-criminal-procedure.md`. Zakon o prekršajima čl. 18 st. 3 gives that law precedence where the two differ.
 - **Leads, not findings.** čl. 389 cites čl. 298 tač. d) to f), which 9/09 čl. 108 made c) to e) (LINT-00187). čl. 149 st. 4 cites čl. 240 st. 2 (59/14) for a panel's statement ('izjavu kolegija
   tužilaštva'), but since 74/20 čl. 240 st. 2 gives that step to the chief prosecutor. čl. 450 st. 1 speaks of 'the panel
   provided in čl. 25 st. 5' (st. 6 before 9/09 čl. 141), but st. 5 names single judges; the panel is in st. 6. Glava XXVII (juveniles, čl. 361–395) was never repealed in words, though 7/14 regulates the same matter: next section.
@@ -51,7 +53,7 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
   - čl. 113 st. 2, second sentence, prints a double negative ('osim ako … nije koristio'): the exception reads against its evident purpose.
 - **Misdemeanour cases, čl. 65–161.** Zakon o prekršajima čl. 18 st. 2 lists Glava VIII Odjeljak 1, 2 and 4 to 7, not Odjeljak 3 (čl. 89–90), Glava IX (čl. 130–136) and X
   (čl. 137–161). So the fine of up to 50,000 KM and the imprisonment of up to 90 days for not handing over objects (čl. 79 st. 5) and the fines of witnesses of up to 5,000 and
-  30,000 KM (čl. 95 st. 5 and 7) come within the reference, mutatis mutandis, unless that law says otherwise: to be compared with its own fines (MH-1298).
+  30,000 KM (čl. 95 st. 5 and 7) come within the reference, mutatis mutandis, unless that law says otherwise (compared in MH-1298: its limits on fines concern misdemeanour fines).
 - **Leads of čl. 228–349 (MH-1295), not findings.**
   - čl. 231 st. 1 has an investigation ordered on 'osnovana sumnja' (9/09), but st. 2 has the order state the circumstances confirming 'osnove sumnje' and st. 3 refuses one only where there are no
     'osnovi sumnje': with grounds for suspicion that are not yet a reasonable suspicion, neither order is provided. čl. 233 st. 3 likewise binds the official on 'osnovi sumnje' and counts the
@@ -71,7 +73,7 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
   - Reopening because the prosecutor desisted: čl. 342 st. 2 asks for the offence of abuse of official position, čl. 344 st. 1 for corruption or any offence against official duty.
 - **Misdemeanour cases, čl. 228–349.** Zakon o prekršajima čl. 18 st. 2 lists Glava XXI, XXIII Odjeljak 1 and XXIV, not Glava XIX, XX, XXII and XXIII Odjeljak 2 and 3 (investigation, indictment, judgment,
   appeals against second-instance judgments and against procedural decisions). So the fines of up to 5,000, 10,000 and 30,000 KM (čl. 257, 260, 263, 264, 283), the 30 days' imprisonment of a witness (čl. 283) and
-  the ban on trial in absentia (čl. 262) come within the reference unless that law says otherwise: for MH-1298.
+  the ban on trial in absentia (čl. 262) come within the reference unless that law says otherwise (compared in MH-1298, no candidate).
 - **Leads of čl. 350–459 (MH-1296), not findings.** For Glava XXVII see the table of the next section; its norms are extracted although 7/14 regulates the same matter.
   - čl. 366 st. 3 lists čl. 386 twice: once among the articles that apply 'when questions concerning the juvenile are clarified', once with čl. 392 as always applied. The parallel list in čl. 361 st. 2 ends
     with čl. 387, so the first is likely a slip for 387.
@@ -87,7 +89,7 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
   - čl. 441 st. 4 sets six months for the request to publish a statement and does not say from when.
   - čl. 450 st. 3 has a single judge decide on reopening in a court with too few judges; čl. 25 st. 4 and 346 st. 1 a panel of three. čl. 450 is the special rule for such courts.
 - **Misdemeanour cases, čl. 350–459.** Zakon o prekršajima čl. 18 st. 2 lists Glava XXVII, XXVIII and XXIX (juveniles, legal persons, security measures and material gain), not XXV, XXVI and XXX to XXXV. So the
-  detention of juveniles of čl. 379 comes within the reference though detention itself (Glava X) is not listed: for MH-1298. The reference is to Glava XXVII of this law, not to 7/14.
+  detention of juveniles of čl. 379 comes within the reference though detention itself (Glava X) is not listed (juveniles: MH-1301). The reference is to Glava XXVII of this law, not to 7/14.
 - **Misdemeanour cases, chapters left out.** Of čl. 1–64 and 162–227, Zakon o prekršajima čl. 18 st. 2 does not list Glava II (čl. 21), IV Odjeljak 1, 4 and 5
   (čl. 24–25, 34–38), VI (čl. 45–52), XIII (čl. 177–181), XV (čl. 192–198) and XVIII (čl. 219–227): a norm of theirs is not a norm of misdemeanour
   proceedings by that reference. Restoration to the previous state (čl. 174–176) is in Glava XII, which it lists, beside its own čl. 93–95 (three months, no eight days).

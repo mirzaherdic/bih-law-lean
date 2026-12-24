@@ -7283,6 +7283,62 @@
       "known": []
     },
     {
+      "id": "fbih-zkp-151",
+      "title": "FBiH Zakon o krivičnom postupku čl. 151 st. 2: longest detention between the confirmed indictment and the first-instance judgment, by the prescribed sentence",
+      "module": "BihLaw.Discovery.FbihZkp151",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 151 st. 2 tač. d",
+          "status": "unsupported",
+          "why": "long-term imprisonment is another kind of sentence, not a number of years on this measure; read by hand: tač. c excludes it in words, so the two do not meet"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 151 st. 2 tač. a",
+                "čl. 151 st. 2 tač. b"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 151 st. 2 tač. a",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  6
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zmk-27",
       "title": "FBiH Zakon o matičnim knjigama čl. 27 st. 2–5: the register of deaths in which a death is entered",
       "module": "BihLaw.Discovery.FbihZmk27",

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2149",
+  "title": "Guard working in a school of Unsko-sanski kanton: must have a certificate of no convictions (USK Zakon o srednjem obrazovanju čl. 188 st. 7 tač. a) vs nobody may demand from citizens proof that they have or have not been convicted (FBiH Zakon o krivičnom postupku čl. 227 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+      "article": "čl. 188 st. 7",
+      "url": "https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf",
+      "quote": "Svaki zaštitar angažovan u školskom okruženju mora imati:"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+      "article": "čl. 188 st. 7 tač. a",
+      "url": "https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf",
+      "quote": "uvjerenje o nekažnjavanju,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 227 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Niko nema pravo tražiti od građana da podnose dokaze o svojoj osuđivanosti, odnosno neosuđivanosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 227 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Građanima se, na njihov zahtjev, mogu davati podaci o njihovoj osuđivanosti ili neosuđivanosti ako su im ti podaci potrebni radi ostvarivanja njihovih prava."
+    }
+  ],
+  "explanation": "Who: a guard, and the school and inspection that check the guard. Witness: a guard sent to a school by a licensed agency is asked for the certificate. The cantonal law makes having it a condition of the work, and the inspection checks it (st. 9). Čl. 227 st. 3 lets citizens obtain the data when they need them for their rights, but st. 4 forbids anyone to demand them; a condition of no conviction as such is not touched, only the way it is proved. Doubts: (1) 'mora imati' may be met without anyone demanding the document from the guard, if the agency or the canton obtains the data another way; but čl. 227 st. 1–2 opens the record to authorities only in narrow cases; (2) st. 4 may be read as binding only those who act in or around criminal proceedings, though its words are 'niko'. Found in MH-1298 (documentation/screening/mh-1298.json).",
+  "found_in": "MH-1298",
+  "found_at": "2026-12-24"
+}

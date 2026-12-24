@@ -1,0 +1,45 @@
+{
+  "id": "BIH-2145",
+  "title": "Substitute panel of the higher court when a first-instance court has too few judges (FBiH Zakon o krivičnom postupku čl. 450 st. 1): tied to the panel 'predviđeno u članu 25. stav 5.', but čl. 25 st. 5 provides for no panel; the three-judge panel stands in st. 6",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 450 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako se kod suda koji sudi samo u prvom stepenu zbog nedovoljnog broja sudija ne može obrazovati vijeće predviđeno u članu 25. stav 5. ovog zakona, poslove iz nadležnosti tog vijeća obavljat će vijeće neposredno višeg suda, ako odredbama st. 2. i 3. ovog člana nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 25 st. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Sudija za prethodni postupak, sudija za prethodno saslušanje, predsjednik suda i predsjednik vijeća odlučuju u slučajevima predviđenim ovim zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 25 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "U vijeću sastavljenom od trojice sudija, sud odlučuje o žalbama protiv rješenja kada je to određeno ovim zakonom i donosi druge odluke izvan glavnog pretresa."
+    }
+  ],
+  "explanation": "The rule is meant for small first-instance courts: when three judges cannot be found, the panel of the next higher court takes over, among other things the appeals on detention with a time limit of 48 hours (čl. 153 st. 9). By its letter it never applies, because the paragraph it names speaks only of single judges and presidents. The other articles that need this panel cite st. 6 (čl. 58, 95, 140b, 148, 149, 150, 153, 243, 337 and others). The linter does not report the reference, since a st. 5 exists. The same shape as BIH-0624, BIH-0441 and BIH-0431. Doubt: the purpose is clear and a court will probably read st. 6 for st. 5. Found in MH-1298 (documentation/screening/mh-1298.json).",
+  "found_in": "MH-1298",
+  "found_at": "2026-12-24",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "ne može obrazovati vijeće predviđeno u članu 25. stav 5. ovog zakona",
+    "why_unsatisfiable": "čl. 25 st. 5 provides for no panel: it lists the judge for preliminary proceedings, the preliminary hearing judge, the president of the court and the president of a panel; the panel of three judges is in st. 6"
+  }
+}

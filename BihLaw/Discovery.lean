@@ -80,6 +80,7 @@ import BihLaw.Discovery.FbihVetNaknade18
 import BihLaw.Discovery.FbihVetNaknade20
 import BihLaw.Discovery.FbihVetNaknade8
 import BihLaw.Discovery.FbihVetNaknade9
+import BihLaw.Discovery.FbihZkp151
 import BihLaw.Discovery.FbihZmk27
 import BihLaw.Discovery.FbihZmrrs8
 import BihLaw.Discovery.FbihZo35

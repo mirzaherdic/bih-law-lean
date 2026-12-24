@@ -4677,6 +4677,58 @@
       }
     },
     {
+      "schedule": "fbih-zkp-151",
+      "pair": [
+        "čl. 151 st. 2 tač. a",
+        "čl. 151 st. 2 tač. b"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZkp151",
+        "theorem": "BihLaw.Discovery.FbihZkp151.settled_c151_2_a_c151_2_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o krivičnom postupku čl. 151 st. 2: čl. 151 st. 2 tač. a and čl. 151 st. 2 tač. b both apply at propisana kazna zatvora = 0 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+            "article": "čl. 151 st. 2 tač. a",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+            "quote": "jednu godinu u slučaju krivičnog djela za koje je propisana kazna zatvora do pet godina"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+            "article": "čl. 151 st. 2 tač. b",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+            "quote": "jednu godinu i šest mjeseci u slučaju krivičnog djela za koje je propisana kazna zatvora do deset godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zkp-151: at propisana kazna zatvora = 0 godina both čl. 151 st. 2 tač. a and čl. 151 st. 2 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 151 st. 2 tač. a is strictly narrower): not a candidate. Readings taken as input: 'do pet godina' and 'do deset godina' are read as printed, at most 5 and at most 10, with no lower limit for tač. b: an offence punishable by up to five years meets both, and tač. a is the narrower rule. 'preko deset godina' is above 10. Not modelled: čl. 151 st. 2 tač. d (long-term imprisonment is another kind of sentence, not a number of years on this measure; read by hand: tač. c excludes it in words, so the two do not meet).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-zmk-27",
       "pair": [
         "čl. 27 st. 2",

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2153",
+  "title": "Police entering a university without a court order to catch an offender found in the act or hiding from pursuit: may enter 'stan i druge prostorije' (FBiH Zakon o krivičnom postupku čl. 78 st. 1) vs no access without the rector's approval (state Okvirni zakon o visokom obrazovanju čl. 23)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 23 st. 2",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Bez odobrenja rektora univerziteta, direktora visoke škole ili lica koje su oni ovlastili, policija i drugi organi za gonjenje i sprečavanje krivičnih djela nemaju pristup univerzitetu ili visokoj školi."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 23 st. 3",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Izuzetno, s ciljem sprečavanja krivičnog djela ili zaustavljanja izvršenja krivičnog djela mogu se preduzeti neophodne mjere, s tim da se o preduzetim radnjama odmah obavijesti uprava univerziteta, odnosno visoke škole."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 78 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ovlaštena službena osoba može ući u stan i druge prostorije bez naredbe i bez svjedoka i, po potrebi, izvršiti pretresanje ako stanar tog stana to želi, ako neko zove u pomoć, ako je potrebno uhvatiti učinitelja krivičnog djela koji je zatečen na djelu ili radi sigurnosti ljudi i imovine, ako se u stanu ili drugoj prostoriji nalazi osoba koja se po naredbi suda ima pritvoriti ili prinudno dovesti ili koja se tu sklonila od gonjenja."
+    }
+  ],
+  "explanation": "Who: the police. Witness: a person whom the court ordered to be detained, or who is being pursued after a finished offence, goes into a faculty building; the rector does not approve the entry. The federal law lets the officer go in; the state law gives no access, and its exception covers only preventing an offence or stopping one that is under way. The state law has no exception for a court order either, so a search ordered under čl. 67 meets the same bar. Seven other cantonal laws repeat the state rule and those of Kanton Sarajevo (čl. 11) and Unsko-sanski kanton (čl. 9) add an exception for a court order; they are not separate pairs. Doubts: (1) the state law sets principles of higher education and may not have been meant to limit criminal procedure, a field of the entity here; (2) the exception for 'zaustavljanje izvršenja' may be read to include the pursuit that follows at once. Found in MH-1298 (documentation/screening/mh-1298.json).",
+  "found_in": "MH-1298",
+  "found_at": "2026-12-24"
+}

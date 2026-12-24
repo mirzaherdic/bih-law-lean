@@ -1,0 +1,108 @@
+{
+  "act_dir": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine",
+  "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+  "version": "35/03 with the amendments to 74/20 applied (not an official consolidated text)",
+  "id": "fbih-zkp-151",
+  "module": "FbihZkp151",
+  "title": "FBiH Zakon o krivičnom postupku čl. 151 st. 2: longest detention between the confirmed indictment and the first-instance judgment, by the prescribed sentence",
+  "situation": {
+    "name": "DetentionAfterIndictment",
+    "doc": "The detention of one accused after the indictment is confirmed and before the first-instance judgment, by the longest imprisonment prescribed for the offence; offences punishable by long-term imprisonment are left out (tač. d)."
+  },
+  "measures": [
+    {
+      "field": "sentence",
+      "name": "propisana kazna zatvora",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 151 st. 2 tač. a",
+        "quote": "jednu godinu u slučaju krivičnog djela za koje je propisana kazna zatvora do pet godina"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "LongestDetention",
+    "doc": "how long the detention may last at the longest",
+    "values": [
+      {
+        "ctor": "y1",
+        "label": "jednu godinu"
+      },
+      {
+        "ctor": "y1m6",
+        "label": "jednu godinu i šest mjeseci"
+      },
+      {
+        "ctor": "y2",
+        "label": "dvije godine"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every detention after the confirmation of the indictment and before the first-instance judgment for an offence punishable by imprisonment, long-term imprisonment left out",
+    "evidence": {
+      "article": "čl. 151 st. 2",
+      "quote": "Nakon potvrđivanja optužnice i prije izricanja prvostepene presude, pritvor može trajati najduže:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 151 st. 2 tač. a",
+      "norm": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine#cl-151-2-ta",
+      "when": [
+        [
+          "le",
+          "sentence",
+          5
+        ]
+      ],
+      "out": "y1",
+      "evidence": "jednu godinu u slučaju krivičnog djela za koje je propisana kazna zatvora do pet godina"
+    },
+    {
+      "cite": "čl. 151 st. 2 tač. b",
+      "norm": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine#cl-151-2-tb",
+      "when": [
+        [
+          "le",
+          "sentence",
+          10
+        ]
+      ],
+      "out": "y1m6",
+      "evidence": "jednu godinu i šest mjeseci u slučaju krivičnog djela za koje je propisana kazna zatvora do deset godina"
+    },
+    {
+      "cite": "čl. 151 st. 2 tač. c",
+      "norm": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine#cl-151-2-tc",
+      "when": [
+        [
+          "gt",
+          "sentence",
+          10
+        ]
+      ],
+      "out": "y2",
+      "evidence": "dvije godine u slučaju krivičnog djela za koje je propisana kazna zatvora preko deset godina, ali ne i kazna dugotrajnog zatvora"
+    }
+  ],
+  "readings": [
+    "'do pet godina' and 'do deset godina' are read as printed, at most 5 and at most 10, with no lower limit for tač. b: an offence punishable by up to five years meets both, and tač. a is the narrower rule.",
+    "'preko deset godina' is above 10."
+  ],
+  "outside": [
+    {
+      "article": "čl. 151 st. 2 tač. d",
+      "quote": "tri godine u slučaju krivičnog djela za koje je propisana kazna dugotrajnog zatvora",
+      "status": "unsupported",
+      "why": "long-term imprisonment is another kind of sentence, not a number of years on this measure; read by hand: tač. c excludes it in words, so the two do not meet"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

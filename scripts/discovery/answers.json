@@ -254929,5 +254929,124 @@
         }
       ]
     }
+  },
+  "fbih-zkp-151": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                0
+              ],
+              "čl. 151 st. 2 tač. a",
+              "čl. 151 st. 2 tač. b"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 151 st. 2 tač. b",
+              "čl. 151 st. 2 tač. a"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c151_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c151_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c151_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c151_2_a c151_2_b": [
+          {
+            "result": "none"
+          }
+        ],
+        "c151_2_a c151_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c151_2_b c151_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c151_2_b c151_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c151_2_c c151_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c151_2_c c151_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

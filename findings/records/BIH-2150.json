@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2150",
+  "title": "Natural person founding a private college in Unsko-sanski kanton: must enclose proof of no convictions (USK Zakon o visokom obrazovanju čl. 36 st. 1) vs nobody may demand such proof from citizens (FBiH Zakon o krivičnom postupku čl. 227 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 36 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Osnivač visokoškolske ustanove podnosi zahtjev Ministarstvu za osnivanje nove visokoškolske ustanove uz koji obavezno prilaže elaborat o osnivanju, dokaze o urednoj finansijskoj i poslovnoj historiji, dokaz o nekažnjavanju,"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 35 st. 5",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Osnivač visoke škole može biti domaće pravno ili fizičko lice, kao i strano pravno ili fizičko lice,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 227 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Niko nema pravo tražiti od građana da podnose dokaze o svojoj osuđivanosti, odnosno neosuđivanosti."
+    }
+  ],
+  "explanation": "Who: the ministry and a citizen who applies to found a college. Witness: a domestic natural person with ten years of experience applies; the application must contain 'dokaz o nekažnjavanju'. The federal law forbids demanding it. The condition itself (čl. 35 st. 6, no conviction for listed offences) is not touched, only the duty of the citizen to prove it. Doubts: (1) founders are mostly legal persons, to whom 'građani' does not apply; (2) st. 4 may be read as a rule for the criminal record service, though its words are 'niko'; (3) čl. 227 st. 3 lets citizens obtain the data for exercising their rights, which suggests they will use them somewhere. Found in MH-1298 (documentation/screening/mh-1298.json).",
+  "found_in": "MH-1298",
+  "found_at": "2026-12-24"
+}
