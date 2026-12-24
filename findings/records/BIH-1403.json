@@ -3,7 +3,7 @@
   "title": "Moving a civil servant of Tuzlanski kanton to a vacant higher post that asks for the same level of education, in the same body: by a transfer decision of the head, also without consent and without an advertisement (TK Zakon o državnoj službi čl. 33 st. 3) vs a promotion to a higher post, made through an internal advertisement (čl. 46 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -50,9 +50,31 @@
       "article": "čl. 45",
       "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
       "quote": "Унапређење државног службеника на више радно мјесто из члана 10. став (1) тачке б) до к) овог закона, заснива се на позитивној оцјени рада и о њему одлучује руководилац органа државне службе, у складу са чланом 46. овог закона."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о државној служби у Тузланском кантону",
+      "gazette": "Službene novine Tuzlanskog kantona 11/24 – prečišćeni tekst",
+      "article": "čl. 44 st. 6",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
+      "quote": "Оцјена рада из претходне године узима се у обзир приликом унапређења и интерних премјештаја."
     }
   ],
-  "explanation": "Found in MH-979. The Tuzlanski counterpart of BIH-0935 (Kanton Sarajevo), with a weaker text on the transfer side. Addressee: the head of a civil service body. Situation: a post of čl. 10 st. 1 tač. б to к is vacant in his body, higher than the one a civil servant of that body holds (viši stručni saradnik to stručni savjetnik), it asks for the same level of education, the civil servant meets its conditions, and the head judges that the service needs it filled. Čl. 33 st. 1 allows a transfer to a 'similar' post, which st. 2 defines only by the same level of education and the conditions being met, not by rank; st. 3 allows it from one post to another within čl. 10 st. 1 tač. б to к, with or without consent, and asks for no advertisement. Čl. 46 st. 1 calls the move to a higher vacant post within the same range a promotion, and st. 2 says a promotion 'се врши путем интерног огласа' of at least seven days, open to the others (st. 3), with a commission and an interview (st. 5). Conduct on which they differ: placing the civil servant on the higher vacant post without an internal advertisement. Priority: one act; neither rule names the other; čl. 32 lets the head choose the way to fill a vacancy 'у складу са овим законом' without ordering the two. Neither is plainly special: čl. 33 also covers equal posts and other bodies, čl. 46 also moves without a need of the service. Doubts: (1) 'слично радно мјесто' may in its ordinary sense exclude a higher post, and unlike the Kanton Sarajevo law čl. 33 does not say that a transfer may go one step up; against this, st. 2 defines the term and leaves rank out; (2) the act may treat transfer and promotion as two institutions, so that a transfer upwards is no transfer at all. If the certifying session reads čl. 33 st. 1 so, the finding falls. Severity medium: the choice decides whether colleagues may compete for the post.",
+  "explanation": "Rejected in MH-1018 (see rejected_reason); the candidate as recorded: Found in MH-979. The Tuzlanski counterpart of BIH-0935 (Kanton Sarajevo), with a weaker text on the transfer side. Addressee: the head of a civil service body. Situation: a post of čl. 10 st. 1 tač. б to к is vacant in his body, higher than the one a civil servant of that body holds (viši stručni saradnik to stručni savjetnik), it asks for the same level of education, the civil servant meets its conditions, and the head judges that the service needs it filled. Čl. 33 st. 1 allows a transfer to a 'similar' post, which st. 2 defines only by the same level of education and the conditions being met, not by rank; st. 3 allows it from one post to another within čl. 10 st. 1 tač. б to к, with or without consent, and asks for no advertisement. Čl. 46 st. 1 calls the move to a higher vacant post within the same range a promotion, and st. 2 says a promotion 'се врши путем интерног огласа' of at least seven days, open to the others (st. 3), with a commission and an interview (st. 5). Conduct on which they differ: placing the civil servant on the higher vacant post without an internal advertisement. Priority: one act; neither rule names the other; čl. 32 lets the head choose the way to fill a vacancy 'у складу са овим законом' without ordering the two. Neither is plainly special: čl. 33 also covers equal posts and other bodies, čl. 46 also moves without a need of the service. Doubts: (1) 'слично радно мјесто' may in its ordinary sense exclude a higher post, and unlike the Kanton Sarajevo law čl. 33 does not say that a transfer may go one step up; against this, st. 2 defines the term and leaves rank out; (2) the act may treat transfer and promotion as two institutions, so that a transfer upwards is no transfer at all. If the certifying session reads čl. 33 st. 1 so, the finding falls. Severity medium: the choice decides whether colleagues may compete for the post.",
   "found_in": "MH-979",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1403",
+    "theorem": "BihLaw.Findings.Bih1403.not_genuine"
+  },
+  "open_terms": [
+    {
+      "term": "ако постоји потреба службе",
+      "article": "čl. 33 st. 3",
+      "decided_by": "the head of the civil service body",
+      "why": "the article leaves it to the head's assessment and gives no criteria"
+    }
+  ],
+  "rejected_reason": "No collision, proved in Lean (MH-1018): BihLaw.Findings.Bih1403.not_genuine, on the ground of BIH-0935 (Kanton Sarajevo). The act keeps transfer ('премјештај') and promotion ('унапређење') apart as two instruments: čl. 44 st. 6 names both side by side ('приликом унапређења и интерних премјештаја'), each has its own decision (čl. 33 st. 4, 46 st. 6) and its own limits (čl. 33 st. 3 service need, st. 6 once a year; čl. 45 a positive grade), and čl. 32 leaves the way of filling a vacancy to the head. Čl. 46 st. 2 asks an internal advertisement of a promotion, not of every filling of a higher post, so a transfer without one honours both. This holds whether or not a higher post can be a 'слично радно мјесто' (čl. 33 st. 2), which is left open; if it cannot, čl. 33 does not reach the case at all (apart_if_similar_excludes_higher). The two collide only if a higher post is 'similar' and every move to a higher post of the body is also a promotion (collide_if_every_rise_is_promotion); the text says neither, and the second would take away the reason for the first. That a head may use a transfer to avoid a competition among colleagues is a question of misuse in the single case, not a contradiction in the act."
 }

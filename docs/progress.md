@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1018 · Tuzlanski kanton civil service law: BIH-1404 proved (awaits its cross-check), BIH-1400 and BIH-1403 rejected in Lean, BIH-1401 and BIH-1402 left candidates with BIH-0381 and BIH-0396
 - 2026-12-24 · MH-1019 · FBiH police officials law (27/05 … 13/18) searched within itself and against the police pay, interior, labour and civil service laws: BIH-1829 to 1834 added.
 - 2026-12-24 · MH-1326 · HNK Constitution (2/98 with Amendments I-XVIII, 251 norms) and Government law (3/07, 5/09, 62 norms) ingested; BIH-1392 stays a candidate: neither act authorises the decree; candidate search filed (MH-1329).
 - 2026-12-24 · MH-1021 · Kanton 10 pay laws: BIH-1433 (floor of 70% vs cap of 90%) and BIH-1434 (coefficient of a higher post) proved; BIH-1432 (started vs full years) proved on the open term 'usklađen'; BIH-1435 (equal pay vs seniority) and BIH-1436 (grade 'naročito uspješan', which the FBiH law on employees has) rejected with theorems

@@ -3,7 +3,7 @@
   "title": "Acting head of a cantonal administration or administrative organisation in Tuzlanski kanton: appointed without a competition for up to six months (TK Zakon o državnoj službi čl. 24 st. 4) vs appointments without the open procedure for at most three months, not renewable (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 4, 3 st. 1, 6 st. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -77,9 +77,32 @@
       "article": "čl. 24 st. 1",
       "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
       "quote": "Руководиоца самосталне управе и самосталне управне организације именује и разрјешава Влада, градоначелник односно начелник."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 2 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+      "quote": "nije obuhvaćen Zakonom o državnoj službi niti je izričito izuzet navedenim zakonima"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о државној служби у Тузланском кантону",
+      "gazette": "Službene novine Tuzlanskog kantona 11/24 – prečišćeni tekst",
+      "article": "čl. 2 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
+      "quote": "Органима државне службе у смислу овог закона сматрају се органи управе, управне организације, службе за управу и други органи Кантона, града и општина на подручју Кантона"
     }
   ],
-  "explanation": "Found in MH-979. Addressee: the Government of the Canton, a mayor or a municipal head, who appoints the heads of independent administrations and administrative organisations and of those within a ministry (čl. 24 st. 1, 2). Čl. 24 st. 4 of the cantonal law: where the head's mandate ends or he cannot work for a longer time, the appointing body may, without a competition, appoint an acting head until the procedure ends, for at most six months. The federal appointments law applies at every level, cantons included (čl. 1 st. 2); it lets no final appointment be made outside its open procedure (čl. 3 st. 1, 6 st. 1) and exempts only appointments for a shorter period, which čl. 4 defines as 'na najviše tri mjeseca koja se ne mogu ponoviti'. Witness: a mandate ends, and the Government appoints an acting head without a competition for five months. Čl. 24 st. 4 allows it; under the federal law an appointment of more than three months is not one 'na kraći period' and needs the open procedure. The cantonal law itself says that these appointments are made under the federal law (čl. 24 st. 3), which speaks for the federal limit. Priority: different legal orders, no express clause between st. 4 and čl. 4; inside the cantonal law st. 4 is the exception to st. 3, but that orders the cantonal rules, not the federal one. Federal čl. 18 st. 1 is no way out: it reads the law together with other regulations only where they are not contrary to it. Doubts: (1) whether these bodies are 'regulirani organi': čl. 2 st. 1 tač. 1.5 (ii) leaves out a body covered by a civil service law; the heads are not civil servants (čl. 9 st. 2) and čl. 24 st. 3 applies the federal law to their appointment, so they are read as within it; (2) an acting head may be argued to be no 'konačno imenovanje' at all, but then čl. 4 is the only provision of the federal law on such appointments and still limits them to three months. The Government honours both by appointing for three months or less, so the conflict is between a permission and a prohibition, not two duties. Severity medium: only acting appointments of more than three months are reached.",
+  "explanation": "Rejected in MH-1018 (see rejected_reason); the candidate as recorded: Found in MH-979. Addressee: the Government of the Canton, a mayor or a municipal head, who appoints the heads of independent administrations and administrative organisations and of those within a ministry (čl. 24 st. 1, 2). Čl. 24 st. 4 of the cantonal law: where the head's mandate ends or he cannot work for a longer time, the appointing body may, without a competition, appoint an acting head until the procedure ends, for at most six months. The federal appointments law applies at every level, cantons included (čl. 1 st. 2); it lets no final appointment be made outside its open procedure (čl. 3 st. 1, 6 st. 1) and exempts only appointments for a shorter period, which čl. 4 defines as 'na najviše tri mjeseca koja se ne mogu ponoviti'. Witness: a mandate ends, and the Government appoints an acting head without a competition for five months. Čl. 24 st. 4 allows it; under the federal law an appointment of more than three months is not one 'na kraći period' and needs the open procedure. The cantonal law itself says that these appointments are made under the federal law (čl. 24 st. 3), which speaks for the federal limit. Priority: different legal orders, no express clause between st. 4 and čl. 4; inside the cantonal law st. 4 is the exception to st. 3, but that orders the cantonal rules, not the federal one. Federal čl. 18 st. 1 is no way out: it reads the law together with other regulations only where they are not contrary to it. Doubts: (1) whether these bodies are 'regulirani organi': čl. 2 st. 1 tač. 1.5 (ii) leaves out a body covered by a civil service law; the heads are not civil servants (čl. 9 st. 2) and čl. 24 st. 3 applies the federal law to their appointment, so they are read as within it; (2) an acting head may be argued to be no 'konačno imenovanje' at all, but then čl. 4 is the only provision of the federal law on such appointments and still limits them to three months. The Government honours both by appointing for three months or less, so the conflict is between a permission and a prohibition, not two duties. Severity medium: only acting appointments of more than three months are reached.",
   "found_in": "MH-979",
-  "found_at": "2026-12-23"
+  "found_at": "2026-12-23",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1400",
+    "theorem": "BihLaw.Findings.Bih1400.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1018): BihLaw.Findings.Bih1400.not_genuine. The appointments law binds appointments to a 'regulirani organ', and point (ii) of its definition (čl. 2 st. 1 tač. 1.5), joined to the others by 'i', leaves out a body covered by the civil service law. Cantonal administrations and administrative organisations are such bodies: TK čl. 2 st. 1 names them as civil service bodies, and the FBiH Zakon o državnoj službi covers them too (čl. 1 st. 1) and lists their heads among its posts (čl. 6 st. 1 tač. a). The candidate's answer, that the heads are not civil servants (TK čl. 9 st. 2), does not meet the text: the point speaks of the body, not of the post. The federal law therefore reaches these heads only because TK čl. 24 st. 3 refers to it, and st. 4 of the same article is the exception to that reference ('може без конкурса'), so the reference does not govern an acting head (reference_not_collide). Whether an acting head is a 'konačno imenovanje' need not be decided. If a lawyer reads point (ii) of the post, so that these bodies are regulated, the pair is a genuine conflict (conflict_if_heads_regulated) and the finding should be reopened. The rejection says nothing of bodies outside the civil service law (BIH-1572)."
 }
