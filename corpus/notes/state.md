@@ -258,13 +258,15 @@ Act: `state/zakon-o-zastiti-licnih-podataka` (12/25)
 
 Acts: `state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine`
 
-- **Whole act, norms for čl. 1–67** (`norms_partial`): Poglavlje I (the Council's organisation) and II (competitions, interviews, scoring, appointment). Čl. 68–121 are text only.
+- **Whole act, all norms**: čl. 1–67 (MH-1794, with čl. 32i–32z from MH-1790) and čl. 68–121 (MH-1804: legal associates, disciplinary procedure, incompatibility and immunity, end of the term, final provisions).
 - **Čl. 4 is not applied** until a new law on the Council is adopted (9/24 čl. 2); its norms have that condition. No finding on it as law in force.
 - **Čl. 121 st. 2** says Poglavlje II and III apply 'do' (until) 1. 5. 2014 since 96/13; later acts amend both as law in force. Read as 'od'; do not build a finding on it.
 - **Competitions**: which version governs one depends on when it was announced (transitional rules in the notes of `meta.json`).
 - **Never use the Pravilnik o sukobu interesa članova 61/14**: ended in June 2021 (35/21 čl. 53). Čl. 10 st. 2 and čl. 10a st. 3 of the law send to a 'Pravilnik Vijeća'; the rules are in
   this Poslovnik.
-- **'Zakon' is the law on the Council**, always. 'Komisija' in čl. 32k–32n is the special commission of čl. 6a of that law (čl. 32k st. 2), in čl. 41–59 the interview commission.
+- **'Zakon' is the law on the Council**, always. 'Komisija' in čl. 32k–32n is the special commission of čl. 6a of that law (čl. 32k st. 2), in čl. 41–59 and 72–73 the interview commission,
+  in čl. 76–113g a disciplinary commission, in čl. 96–97 the one that considers an agreement on liability. 'Predsjednik' in čl. 76, 96 and 103 is the president of the Council, 'predsjednik komisije' in čl. 94–102 the
+  chair the other articles call 'predsjedavajući'.
 - **Unnamed bodies.** Many sentences are passive ('objavljuje se', 'dostavlja se'): the addressee says '(not named)'. Points tables (čl. 54a–54e, 59a) have one norm per item, `points`, `points_max` or `points_min`.
 - **Versions.** Čl. 32k to 32o and 32r to 32t stand in the wording of 27/24 (in force about 27. 4. 2024), čl. 32v and 32z in that of 68/21. The čl. 32o of 35/21 was another article.
 - **Norms**: every paragraph and list item. Addressees as in the law on the Council (MH-1431), and `special commission for the removal of a member of the Council (Komisija)`.
@@ -283,6 +285,21 @@ Acts: `state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine`
   - čl. 62b sends only to st. 2 and 3 of čl. 59b, čl. 60 st. 2 and 62c also to st. 4 (minimum success);
   - čl. 10 st. 2 (president elected at most 'dva puta uzastopno') and čl. 11, 12 with the law on the Council čl. 11; čl. 31 st. 2 (votes by e-mail and telephone) with čl. 14 of the law (quorum of members present);
   - čl. 65 st. 4 names a 'stalna komisija … nadležna za pitanja pravosudne uprave' that čl. 17 st. 1 does not list.
+- **Leads in čl. 68–121, not findings** (read at extraction in MH-1804, not searched; 'law' is the law on the Council):
+  - čl. 110 st. 1 has the Council decide on temporary suspension for incapacity; čl. 79 st. 1 of the law gives decisions under čl. 76 and 77 (tač. e: mental, emotional or physical state) to the First-instance Commission,
+    čl. 75 st. 1 brings incapacity before the Council. Čl. 111 st. 3 sends the request for an extension to the Council, čl. 110 st. 2 has the First-instance Commission extend;
+  - čl. 113f st. 4 closes the sound recording to everyone who inspects the file, parties included; čl. 92a st. 3 and 4 lets a party get it and makes it part of the file;
+  - čl. 84 st. 4 forbids a new action on the same facts; čl. 97 st. 5 lets the Office start new proceedings after a rejected agreement (law čl. 69 st. 6);
+  - čl. 98 st. 1 counts the 15 days for the appeal from the day the decision is available at the Council, čl. 94 st. 8 delivers it under the law on civil procedure and st. 9 makes availability the exception;
+  - čl. 103 st. 2 and 104 limit the appeal to the Council to the measure and let it dismiss, reject or alter (law čl. 60 st. 6);
+  - čl. 96 st. 5: the commission that rejected the agreement goes on as First-instance Commission (law čl. 69 st. 5: the admission may not be used); čl. 97 st. 7 says 'komisija' for all cases, also the Second-instance one of čl. 96 st. 6;
+  - čl. 108 st. 9 calls the second-instance decision on suspension 'konačna'; čl. 79 st. 3 of the law allows an action before the Court of BiH (final in the administrative procedure only: probably no conflict);
+  - čl. 78b: a judge or prosecutor from a list replaces the recused chief disciplinary prosecutor; čl. 64 st. 4 of the law has the Council engage a 'pravnik' from outside the Office;
+  - čl. 76 st. 5 (all commission members may be appointed again) with čl. 61b st. 4 of the law (members in proceedings against a member of the Council may not);
+  - čl. 117 st. 2 needs a final decision of the competent body on lost capacity, čl. 88 st. 1 tač. f of the law medical documents;
+  - čl. 72a: neighbouring bands share their limit (6,5; 7,5; 8,5; 9,5; on the other scale 2,5; 3; 3,5; 4), and st. 3 'do 2', 'do 3', 'do 4', 'do 5 godina' are nested;
+  - čl. 115 st. 3 and 5 name a standing commission 'nadležna za pitanja spojivosti' that čl. 17 st. 1 does not list; čl. 78 st. 2 sets no time for the request of st. 1 tač. a;
+  - čl. 108 st. 3 cites čl. 77 of the law by points alone, čl. 111 as 'član 77. stav (1)'; that article has no numbered paragraphs.
 
 ## Zakon o upravnim sporovima BiH (MH-1778)
 
