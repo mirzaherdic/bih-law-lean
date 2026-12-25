@@ -240,6 +240,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o nabavci, držanju i nošenju oružja i municije (MH-1676) | `notes/canton-srednjobosanski.md` |
 | Zakon o zaštiti od požara i vatrogastvu (MH-1726) | `notes/canton-srednjobosanski.md` |
 | Laws on the execution of the budget, 2024 to 2026 (MH-1842) | `notes/canton-srednjobosanski.md` |
+| Odluka o osnivanju Komisije za drugostepeno upravno rješavanje (MH-2058) | `notes/canton-srednjobosanski.md` |
 | Zakon o zdravstvenoj zaštiti Tuzlanskog kantona (MH-168) | `notes/canton-tuzlanski.md` |
 | Zakon o prostornom uređenju i građenju (MH-172) | `notes/canton-tuzlanski.md` |
 | Health institutions and the health insurance institute (MH-731) | `notes/canton-tuzlanski.md` |

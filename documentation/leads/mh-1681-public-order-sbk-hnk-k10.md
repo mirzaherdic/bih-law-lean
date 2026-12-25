@@ -95,9 +95,24 @@ one item is only the special one.
 
 ## Not decided
 
-- **SBK čl. 5 st. 3, 7 and 8**: for an event in two or more municipalities the Ministry itself bans, and st. 8 speaks of an appeal without naming who decides it. ZUP čl. 222 st. 4 and 224 st. 1 leave that to cantonal law. The laws on
-  internal affairs and on the ministries (15/12) have no such rule; the Zakon o kantonalnoj upravi (5/98, 10/01, 15/01) is not in `corpus/`. A gap is neither found nor excluded (MH-2058). The same question for Kanton Sarajevo: MH-2042.
 - **K10 čl. 47**: the law of 2007 applies to every earlier misdemeanour, also where the new law is milder. ZP has no rule on the milder law, and its čl. 18 does not take over čl. 5 of the KZ, which has one. The International Covenant on Civil
   and Political Rights and the European Convention on Human Rights are not in `corpus/` (only protocols), so the comparison was **not made** (MH-2059).
 - **Working hours** (HNK čl. 7 st. 1, K10 čl. 38 st. 1) against the FBiH catering law, which is not in `corpus/`: **not searched** (MH-2060).
 - **Fireworks and public events**: the laws on public gatherings and events of the three cantons are compared in MH-2036.
+
+## Appeal against the Ministry's own ban in SBK (decided in MH-2058)
+
+**The question.** SBK čl. 5 st. 3, 7 and 8: for an event in two or more municipalities the Ministry itself bans, and st. 8 speaks of an appeal without naming who decides it. ZUP čl. 224 st. 1 sends the appeal to 'nadležni organ kantona određen zakonom kantona'
+(also čl. 222 st. 4).
+
+**The answer: the Government's Commission for second-instance administrative decisions.** The Odluka o osnivanju Komisije za drugostepeno upravno rješavanje (7/26, in `corpus/` since MH-2058) čl. 1 sets it up 'za rješavanje o žalbama izjavljenim protiv
+prvostepenih rješenja kantonalnih organa uprave i upravnih ustanova, donesenih na osnovu zakona i drugih propisa Srednjobosanskog kantona'. The Ministry is a cantonal administrative body and the ban rests on a cantonal law. A decision of
+2003, replaced by this one (čl. 10), had set up the commission before. So čl. 5 is **not a `gap`**, and no candidate is recorded.
+
+**What stays open:**
+
+- The body is named by a decision of the Government, not by a law, as ZUP čl. 224 st. 1 asks. The decision cites čl. 17 st. 1 tač. g) of the Zakon o Vladi (5/03, 14/03), which is on no official site found. If that law gives the Government these appeals, the
+  condition is met; if not, the question is the Commission's competence, not a missing outcome. The candidate search of the decision takes it up.
+- The Zakon o kantonalnoj upravi (5/98, 10/01, 15/01) could not be read in an official text (`corpus/sources/canton-srednjobosanski.md`, "SBK: appeals against the cantonal administration"). If it names another body for a ministry's
+  decisions, the two texts would have to be compared; čl. 5 would still have an outcome.
+- The bans of a police station go to the Ministry (ZUP čl. 224 st. 2 and 3): no such question there.

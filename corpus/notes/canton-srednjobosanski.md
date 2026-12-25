@@ -307,3 +307,13 @@ Acts: `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kanto
 - **The base of the first half-year is not in the text**: each amendment of July replaces the amount in čl. 21 st. 2. From 1 January to 30 June it was 385 KM (2024), 425 KM (2025), 480 KM (2026): `meta.json`.
 - **Conflict clause**: čl. 57 puts the law before other laws and rules on the rights of budget users; it is a cantonal law, so this does not reach federal law.
 - **Leads**: `documentation/leads/mh-1842-cantonal-police-pay-bases.md`.
+
+## Odluka o osnivanju Komisije za drugostepeno upravno rješavanje (MH-2058)
+
+Act: `canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno-rjesavanje`
+
+- **Who decides appeals in the canton**: čl. 1 gives the Government's Commission the appeals against first-instance decisions of all cantonal administrative bodies and institutions made under cantonal law. Read it whenever a cantonal law lets a ministry
+  decide and names nobody for the appeal (public order law čl. 5). A law that names a body or excludes the appeal goes before it (building law čl. 37 st. 6, laws of 10/24 on gatherings čl. 16 and on events čl. 10).
+- **Not for decisions under federal law**: those go to the federal body (FBiH law on administrative procedure čl. 224 st. 4).
+- **Before 21 May 2026** the decision of 2003 set up the same Commission (čl. 10).
+- **It is a Government decision.** The FBiH law (čl. 224 st. 1) wants the body 'određen zakonom kantona'; the cantonal law it rests on, Zakon o Vladi čl. 17 st. 1 tač. g), was not read.

@@ -297,3 +297,4 @@ Every section of the source records in this directory and the files that hold it
 | Zapadnohercegovački kanton: laws on public gatherings (MH-2000) | `canton-zapadnohercegovacki--police` |
 | Law on protection against defamation (MH-2030) | `fbih--business` |
 | Kanton Sarajevo: law on the ministries and other administrative bodies (MH-2042) | `canton-sarajevo` |
+| SBK: appeals against the cantonal administration; the law on cantonal administration (MH-2058) | `canton-srednjobosanski` |

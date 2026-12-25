@@ -159,15 +159,15 @@
     "note": "The subjects named in čl. 1 of each act read against the articles. Appeals and durations left out are supplied by the FBiH laws on administrative procedure and misdemeanours, except the appeal below."
    },
    {
-    "state": "deferred",
+    "state": "searched_no_defect",
     "provisions": [
      "SBK čl. 5"
     ],
     "evidence": [
-     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md",
+     "corpus/canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno-rjesavanje/articles.jsonl"
     ],
-    "note": "Who decides the appeal when the Ministry itself bans an event (st. 3, 7, 8). ZUP leaves it to cantonal law, and the canton's law on administration is not in corpus/.",
-    "issue": "MH-2058"
+    "note": "Who decides the appeal when the Ministry itself bans an event (st. 3, 7, 8). Decided in MH-2058: the Government's Commission for second-instance administrative decisions (Odluka 7/26 čl. 1) hears appeals against every cantonal administrative body's first-instance decision under cantonal law, so the case has an outcome. The Zakon o kantonalnoj upravi (5/98) has no official text online and was not read."
    }
   ],
   "temporal_scope": [

@@ -238,7 +238,7 @@ Recipe: `scripts/corpus/sbk_administration.py`; edit list `scripts/corpus/amendm
 | Zakon o organizovanju i djelokrugu kantonalnih ministarstava i drugih tijela kantonalne uprave (Croatian edition: Zakon o ustrojstvu i djelokrugu …) | 15/12 (item 473; Broj: 01-02-533/12, 2. 11. 2012), Zakon o izmjeni i dopuni 11/19 (31. 10. 2019, item 695, pp. 2931–2932; Broj: 01-02-779/19) | **Ingested** (Bosnian edition, 11/19 applied): 34 articles, 234 norms (MH-1371) |
 | Correction of the text ('ispravka teksta') | 17/12 | **Not found, not applied**; what it corrects is unknown |
 | Zakon o kantonalnim ministarstvima i drugim tijelima kantonalne uprave | 8/03 (consolidated), 14/03 | Not looked for: repealed by 15/12 čl. 33 |
-| Zakon o kantonalnoj upravi | 5/98, 10/01, 15/01 | **Not ingested, a lead**: 15/12 does not repeal it, and acts of the canton still cite it (road programmes, health rulebooks). Not in the issues posted |
+| Zakon o kantonalnoj upravi | 5/98, 10/01, 15/01 | **Not ingested, a lead**: 15/12 does not repeal it, and acts of the canton still cite it (road programmes, health rulebooks). No official text online (MH-2058, below) |
 
 - **15/12**: the Government's extract with the Ukaz and the law, a text-layer PDF, in the Wayback Machine (capture 20191015160754 of
   `sbk-ksb.gov.ba/images/Propisi_Min.Obnove/Zakon_o_organizovanju_i_djelokrugu_…_SBK_SN_15_2012.pdf`, SHA-256 `3c130644…8681`; 404 on the
@@ -329,3 +329,23 @@ Recipe: `scripts/corpus/cantonal_gatherings_2.py`. File: `https://www.sbk-ksb.go
 | Zakon o javnim skupovima | 15/2000, 4/05 | Not ingested: its provisions on the right to and manner of public gathering ended by the two laws of 10/24 (čl. 33 and čl. 24); whether anything else of it is left was not checked |
 
 This section replaces what the 'Not ingested' row of the internal affairs record above says of assembly and public events. Amendment check (2026-12-25): the registers of 2024 and 2025 and the text of 11/24, 12/24, 1/25 to 4/25, 7/25, 9/25 to 13/25 and 1/26 to 15/26; nothing amends them. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". Norms: 135 (assembly) and 100 (events), MH-2031; conventions: `corpus/conventions/misdemeanours.md`.
+
+## SBK: appeals against the cantonal administration; the law on cantonal administration (MH-2058)
+
+Recipe: `scripts/corpus/sbk_appeals_commission.py`. Searched on 2026-12-25.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Odluka o osnivanju Komisije za drugostepeno upravno rješavanje (Government) | 7/26 (9. 6. 2026, item 583, pp. 2338–2339) | **Ingested**, Bosnian edition, as published |
+| The decision of 2003 on the same commission | 11/03, 7/06, 9/06, 12/08, 4/20, 11/22 | Ended by 7/26 čl. 10; only 4/20 and 11/22 are online. Not ingested |
+| Zakon o kantonalnoj upravi (Croatian edition: Zakon o županijskoj upravi) | 5/98, 10/01, 15/01 | **Not ingested: no official text online** |
+| Zakon o Vladi Srednjobosanskog kantona | 5/03 (consolidated), 14/03 | **Not ingested: no official text found.** The decision rests on its čl. 17 st. 1 tač. g) and čl. 30 |
+
+- **7/26**: the whole issue, `https://www.sbk-ksb.gov.ba/media/documents/NOVINE%207-26.pdf` (SHA-256 `357ae9cd…e15350`), 249 pages with a text layer; Croatian edition on p. 2188.
+- **Zakon o kantonalnoj upravi, where it was looked for**: the Government's gazette list (nothing before 2013), the Assembly's pages 'Propisi' and 'Zakoni' (laws of 2023 to 2026 only), five web searches. The Wayback Machine was offline that day,
+  so its list of the Government's site was not searched again for this title.
+- **Whether it is in force**: no repeal was found in the issues posted from 2013 to 15/26, and acts of the canton cite it as valid, as '5/98, 10/01 i 15/01' (čl. 30 and 53, as the basis of ministers' and Government acts; last in 15/26 of 24. 12. 2026). Issues before 2013 were not read.
+- **A lead only**: a law office's site (advokat-prnjavorac.com) shows a text of the law. It is not an official source, so nothing was taken from it and no conclusion rests on it. It gives a rule on appeals only for administrations within a ministry (čl. 24)
+  and for inspectors (čl. 89), none for a ministry's own decisions. To check against 5/98 when the gazette office supplies it.
+- **Constitution of the canton** (`https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-hr.pdf`, SHA-256 `b985751c…01cc6`, Croatian): searched for 'žalb', 'priziv' and 'drugostup'; no hit. Not ingested.
+- **To request from the Government's gazette office**: 5/98, 10/01, 15/01, 5/03, 14/03.
