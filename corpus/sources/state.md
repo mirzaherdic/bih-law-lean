@@ -9,6 +9,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/state--education.md`: education, preschool and adult education, scientific research.
 `corpus/sources/state--courts-and-officials.md`: courts, the High Judicial and Prosecutorial Council, administrative procedure and disputes, misdemeanours, civil service, conflict of interest.
 `corpus/sources/state--labour.md`: treaties on work and social rights (European Social Charter, ILO Convention 183, CEDAW).
+`corpus/sources/state--human-rights.md`: general human rights treaties (Covenant on Civil and Political Rights, European Convention with its protocols).
 
 ## Labour bylaws (MH-68, MH-257)
 

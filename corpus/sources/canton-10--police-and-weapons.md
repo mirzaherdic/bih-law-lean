@@ -51,6 +51,7 @@ Recipe: `scripts/corpus/cantonal_weapons_order_2.py` (`ho`). The public order la
 | Zakon o javnom redu i miru | 6/23 (item 217), 7/23 (ispravak, item 301) | **Ingested**, the correction applied; ended 4/07 |
 | Zakon o oružju i streljivu Hercegbosanske županije | 7/26 of 11. 5. 2026 (pp. 656–695; Assembly session of 27. 4. 2026, Broj: 01-02-11.2/26; in force 19. 5. 2026) | **Ingested** in MH-1677 (below), as published; 93 articles, 881 norms (MH-1684) |
 | Zakon o oružju i streljivu | 6/13, 8/13, 7/18, 6/21 | Not ingested: replaced by the law of 2026 |
+| Zakon o javnom redu i miru (4/07) | 4/07 (item 64, 15. 6. 2007) | **Ingested** in MH-2059 (46 articles), though ended: 6/23 čl. 47 keeps it for earlier misdemeanours. `scripts/corpus/human_rights_treaties.py`; the file is on vladahbz.com (`sadrzaj/dokumenti/narodne-novine/2007/NN_04_2007.pdf`), which answered on 2026-12-25 |
 
 - vladahbz.com, mupk10.gov.ba and skupstinahbz.com answer with a challenge page; all files come from the Wayback Machine. The Ministry's files of 6/23 (page images) and 7/23 are under `mupk10.gov.ba/public/zakonski_propisi/`.
 - The new weapons law: the gazette's issues of 2026 need a subscription. Archived are the draft (`mupk10.gov.ba/public/javna-rasprava-oruzje-25/`, capture 20251211054240) and the proposal sent to the Assembly, in three parts

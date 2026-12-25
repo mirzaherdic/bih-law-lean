@@ -155657,5 +155657,81 @@
     },
     "rejected_reason": "Not shown to be impossible. The reference is to čl. 126 of the pension insurance law of 1998 (29/98 to 55/12), in force when 41/13 was adopted and repealed in 2018 (čl. 152); 6/26 deleted its gazette numbers from čl. 5 without touching čl. 16. That law is not in the corpus, so what the sub-account was cannot be read. The duty can still be met in substance: contributions are now revenue of the budget kept on a deposit account (čl. 124 st. 2), and nothing in the corpus forbids charging half of the pension to them. A stale reference is a mechanical error, not a finding. Prose, because the content of the repealed law is unknown.",
     "id": "BIH-2988"
+  },
+  {
+    "id": "BIH-2989",
+    "title": "Punishing an old misdemeanour whose fine the new law has lowered: Kanton 10 public order law (čl. 47) keeps the law of 2007 for it vs the lighter penalty under the Covenant on Civil and Political Rights (čl. 15 st. 1) and the European Convention (čl. 7 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "article": "čl. 47",
+        "quote": "Na prekršaje počinjene prije stupanja na snagu ovog Zakona primijenit će se odredbe Zakona o javnom redu i miru (“Narodne novine Hercegbosanske županije”, broj 4/07).",
+        "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+        "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru (4/07)",
+        "article": "čl. 9 st. 2",
+        "quote": "Pravna ili fizička osoba koja iznajmi, odnosno ustupi na korištenje prostorije za vršenje prostitucije, kaznit će se novčanom kaznom od 1.000,00 do 2.000,00 KM.",
+        "gazette": "Narodne novine Hercegbosanske županije 4/07",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2007/NN_04_2007.pdf"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "article": "čl. 32 st. 2",
+        "quote": "(2) Tko iznajmi, odnosno ustupi na korištenje prostorije za vršenje prostitucije, kaznit će se novčanom kaznom u iznosu od 200,00 KM do 800,00 KM.",
+        "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+        "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru (4/07)",
+        "article": "čl. 26",
+        "quote": "Pravna ili fizička osoba koja priredi bakljadu, vatromet ili sličnu priredbu bez propisane najave ili odobrenja, odnosno protivno zabrani nadležnog tijela ili tko ne poduzme mjere osiguranja koje je dužan poduzeti, kaznit će se novčanom kaznom od 500,00 do 700,00 KM.",
+        "gazette": "Narodne novine Hercegbosanske županije 4/07",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2007/NN_04_2007.pdf"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "article": "čl. 25 st. 1",
+        "quote": "ili tko priredi bakljadu, vatromet ili sličnu priredbu bez propisane najave ili odobrenja, odnosno protivno zabrani nadležnog tijela ili tko ne poduzme mjere osiguranja koje je dužan poduzeti, te time izazove uznemirenost i dovede u pitanje sigurnost građana, kaznit će se novčanom kaznom u iznosu od 200,00 KM do 400,00 KM.",
+        "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+        "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 15 st. 1",
+        "quote": "Ako poslije izvršenja ovog krivičnog djela zakon predviđa lakšu kaznu, krivac treba da se koristi time.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 7 st. 1",
+        "quote": "Isto tako, izrečena kazna neće biti teža od one koja se primjenjivala u vrijeme izvršenja krivičnog djela.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      }
+    ],
+    "explanation": "Found in MH-2059. Who: a private person who let premises for prostitution in Kanton 10 before 2 August 2023, when the new law came into force, and whose case is decided after it, without mitigating circumstances. Čl. 47 tells the court to apply the law of 2007: a fine of 1.000 to 2.000 KM (čl. 9 st. 2). The new law punishes the same act with 200 to 800 KM (čl. 32 st. 2). The Covenant gives the offender the benefit of the lighter penalty, so the court owes a fine of at most 800 KM; no fine satisfies both. The same holds for a private person who held an unannounced fireworks show that disturbed people: 500 to 700 KM under 4/07 čl. 26, 200 to 400 KM under 6/23 čl. 25 st. 1. The European Convention prints only the ban on a heavier penalty, but the Court reads the rule of the milder later law into čl. 7 st. 1 for every case without a final judgment (Scoppola v. Italy (No. 2) [GC], 10249/03, 17 September 2009, §§ 103-109). Other lowered fines leave a range that meets both laws, such as gambling by a natural person: 500 to 800 KM (4/07 čl. 10 st. 1), 400 to 600 KM (6/23 čl. 14 st. 1). Do these rules reach misdemeanours? Both texts say 'krivično djelo'. For the Convention, yes: in Muslija v. Bosnia and Herzegovina (32042/11, 14 January 2014, §§ 25-31) the Court held a minor offence of a cantonal public order law of the FBiH criminal by its nature, and reads 'criminal charge' and 'penalty' in čl. 6 and 7 the same way; Maresti v. Croatia (55759/07, 25 June 2009, §§ 55-61) likewise. For the Covenant no decision was read. The Constitution of BiH applies the Convention directly, with priority over all other law (čl. II st. 2), and lists the Covenant in Aneks I tač. 7. Doubts to decide before a proof. (1) The Covenant's word 'krivično djelo' may be read as leaving out misdemeanours. (2) The Convention's text alone does not state the milder-law rule; it rests on case law. (3) Priority: the constitution's rule settles which provision a court applies, but čl. 47 stays in the law and commands the opposite; the higher rank does not remove the conflict (docs/method/conflicts.md). (4) The Zakon o prekršajima FBiH has no milder-law rule, and its čl. 18 does not take over čl. 5 of the Krivični zakon; a court could still read one into čl. 47. (5) Its čl. 19 lets a fine go below the minimum where there are mitigating circumstances, so the case is one without them. (6) Time: such a misdemeanour is barred after two years, and in any case after four (čl. 50, 52 st. 3), so by 1 August 2027 no case is left. (7) The texts of both treaties are unofficial translations. Severity low: a transitional rule for few cases.",
+    "found_in": "MH-2059",
+    "found_at": "2026-12-25"
   }
 ]

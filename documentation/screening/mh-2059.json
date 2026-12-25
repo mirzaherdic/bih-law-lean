@@ -1,0 +1,198 @@
+{
+ "issue": "MH-2059",
+ "kind": "sweep",
+ "title": "Ingest the Covenant on Civil and Political Rights and the European Convention with its protocols, and compare the Kanton 10 public order law čl. 47 with the milder-law rule",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-10/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "7f509a668eb65bf587b922292d1fe35d50bce6300ae2e24d610b0c52ef96332a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-javnom-redu-i-miru-4-07",
+   "fingerprint": "29c1699837d76ff3931c48e09da42e3345094d5de638f99c2709e6feda083fb7",
+   "coverage": {
+    "paragraphs_unread": 90,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Ended law, read whole. Norms only from čl. 9 st. 2 and 26 (norms_partial): the fines the comparison rests on."
+  },
+  {
+   "dir": "state/konvencija-za-zastitu-ljudskih-prava-i-osnovnih-sloboda",
+   "fingerprint": "6d92c423276596695cd811f77a149517b8434843c98af6cd39879730e7dc82c6",
+   "coverage": {
+    "paragraphs_unread": 124,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Norms only from čl. 7 (norms_partial). Dio I was read; the rest was read for the ingest, not searched. Extraction: MH-2071."
+  },
+  {
+   "dir": "state/medjunarodni-pakt-o-gradjanskim-i-politickim-pravima",
+   "fingerprint": "739391201b9064653a8a3283a87b55e8fd1a91c3b55f3d49fe217e8729824afb",
+   "coverage": {
+    "paragraphs_unread": 132,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 25,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Norms only from čl. 15 (norms_partial). The rest was read for the ingest, not searched. Extraction: MH-2071."
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Kanton 10 Zakon o javnom redu i miru (6/23, 7/23) čl. 47",
+     "Zakon o javnom redu i miru (4/07) čl. 4–32",
+     "Covenant čl. 15",
+     "European Convention čl. 7",
+     "FBiH Zakon o prekršajima čl. 4, 18, 19, 50, 52"
+    ],
+    "note": "Čl. 47 read against the two milder-law rules, and whether they reach misdemeanours answered from the Court's case law (Muslija v. BiH; Maresti v. Croatia; Scoppola v. Italy (No. 2)).",
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "findings": [
+     "BIH-2989"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Covenant čl. 1–53",
+     "European Convention čl. 1–59"
+    ],
+    "note": "The treaties have norms for one article each. Their candidate search follows the extraction. The Kanton 10 law itself was searched in MH-1681.",
+    "issue": "MH-2071",
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Covenant čl. 1–53",
+     "European Convention čl. 1–59"
+    ],
+    "note": "The treaties have norms for one article each. Their candidate search follows the extraction. The Kanton 10 law itself was searched in MH-1681.",
+    "issue": "MH-2071",
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o javnom redu i miru (4/07) čl. 4–32",
+     "Kanton 10 Zakon o javnom redu i miru (6/23, 7/23) čl. 4–35"
+    ],
+    "note": "The fine ranges of the two laws were compared by reading only (table in the leads file; BIH-2989 rests on the two pairs that do not meet). No schedule was run; the proof of BIH-2989 will state its ranges.",
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "issue": "MH-2072"
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Covenant čl. 1–53",
+     "European Convention čl. 1–59"
+    ],
+    "note": "The treaties have norms for one article each. Their candidate search follows the extraction. The Kanton 10 law itself was searched in MH-1681.",
+    "issue": "MH-2071",
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Covenant čl. 1–53",
+     "European Convention čl. 1–59"
+    ],
+    "note": "The treaties have norms for one article each. Their candidate search follows the extraction. The Kanton 10 law itself was searched in MH-1681.",
+    "issue": "MH-2071",
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Covenant čl. 1–53",
+     "European Convention čl. 1–59"
+    ],
+    "note": "The treaties have norms for one article each. Their candidate search follows the extraction. The Kanton 10 law itself was searched in MH-1681.",
+    "issue": "MH-2071",
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Covenant čl. 1–53",
+     "European Convention čl. 1–59"
+    ],
+    "note": "The treaties have norms for one article each. Their candidate search follows the extraction. The Kanton 10 law itself was searched in MH-1681.",
+    "issue": "MH-2071",
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "Kanton 10 Zakon o javnom redu i miru (6/23, 7/23) čl. 47–49",
+     "Zakon o javnom redu i miru (4/07) čl. 46"
+    ],
+    "note": "Čl. 47 is the transitional rule in question; limitation (FBiH Zakon o prekršajima čl. 50, 52 st. 3) ends its effect by 1 August 2027.",
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "findings": [
+     "BIH-2989"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Covenant čl. 1–53",
+     "European Convention čl. 1–59"
+    ],
+    "note": "The treaties have norms for one article each. Their candidate search follows the extraction. The Kanton 10 law itself was searched in MH-1681.",
+    "issue": "MH-2071",
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ]
+   }
+  ]
+ }
+}

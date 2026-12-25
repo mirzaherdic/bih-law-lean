@@ -86,6 +86,16 @@ The state Zakon o prekršajima (41/07 to 65/20) limits the fines of state acts (
 - **A bylaw outside the limits**: a candidate (`law_vs_bylaw`).
 - Whether čl. 19, worded for the legislator, reaches the power to fine without such a clause is open (BIH-2396 to 2400).
 
+## The milder later law and misdemeanours
+
+A law that keeps the old, heavier fines for earlier misdemeanours ('na prekršaje počinjene prije … primijenit će se'), without an exception for a milder new law (MH-2059, BIH-2989, candidate):
+
+- **The rules**: Covenant on Civil and Political Rights čl. 15 st. 1, third sentence (printed); European Convention čl. 7 st. 1 (the Court's reading: Scoppola v. Italy (No. 2), §§ 103–109). The FBiH and state misdemeanour laws have none,
+  and FBiH čl. 18 does not take over KZ čl. 5.
+- **They reach misdemeanours** on the Court's case law: what is 'criminal' follows the nature of the offence, not its name (Muslija v. BiH, §§ 25–31). For the Covenant that is open.
+- **Witness**: an offence whose old and new ranges do not meet, by one person under both laws, without mitigating circumstances, not yet barred by limitation (FBiH čl. 50, 52 st. 3).
+- Silence of the new law is no conflict: only an express rule that keeps the old fines is.
+
 ## Two fine ranges for one act
 
 FBiH Zakon o prekršajima čl. 24: where one act is several misdemeanours ("više prekršaja"), a fine is fixed for each and a single one imposed

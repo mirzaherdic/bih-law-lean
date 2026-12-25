@@ -95,8 +95,23 @@ one item is only the special one.
 
 ## Not decided
 
-- **K10 čl. 47**: the law of 2007 applies to every earlier misdemeanour, also where the new law is milder. ZP has no rule on the milder law, and its čl. 18 does not take over čl. 5 of the KZ, which has one. The International Covenant on Civil
-  and Political Rights and the European Convention on Human Rights are not in `corpus/` (only protocols), so the comparison was **not made** (MH-2059).
+- **K10 čl. 47**: decided in MH-2059, candidate BIH-2989. The law of 2007 (4/07) applies to every earlier misdemeanour, also where the new law is milder. ZP has no rule on the milder law, and its čl. 18 does not take over čl. 5
+  of the KZ, which has one. The International Covenant on Civil and Political Rights čl. 15 st. 1 gives the offender the lighter later penalty in terms; the European Convention čl. 7 st. 1 does so as the Court reads it (Scoppola v. Italy
+  (No. 2), 10249/03, §§ 103–109). **Do they reach misdemeanours?** The Convention's rule does: the Court treats a public order misdemeanour of a canton as 'criminal' by its nature (Muslija v. Bosnia and Herzegovina, 32042/11, §§ 25–31;
+  Maresti v. Croatia, 55759/07, §§ 55–61). For the Covenant ('krivično djelo') no decision was read, so that stays a doubt of the candidate. The fines of the two laws were compared; those that the new law lowers:
+
+  | Act | 4/07 | 6/23 | Outcome |
+  |---|---|---|---|
+  | letting premises for prostitution, natural person | čl. 9 st. 2: 1.000–2.000 KM | čl. 32 st. 2: 200–800 KM | ranges do not meet: the witness of BIH-2989 |
+  | fireworks without notice, disturbing people, natural person | čl. 26: 500–700 KM | čl. 25 st. 1: 200–400 KM | ranges do not meet: the second witness |
+  | letting business premises for gambling, craftsman | čl. 10 st. 2: 1.000–2.000 KM | čl. 14 st. 2: 600–1.200 KM | 1.000–1.200 KM meets both |
+  | offence on national, racial or like grounds | čl. 8: 300–600 KM | čl. 10: 200–800 KM | only the lower limit falls |
+  | tables on a public surface | čl. 20 st. 2: 200–500 KM | čl. 22 st. 2: 200–400 KM | only the upper limit falls |
+  | gambling in public, natural person | čl. 10 st. 1: 500–800 KM | čl. 14 st. 1: 400–600 KM | the lower limit falls; 500–600 KM meets both |
+  | very insolent conduct | čl. 6: 400–700 KM | čl. 6 st. 1: 400–600 KM | only the upper limit falls |
+  | false official capacity; unlawful insignia | čl. 13: 300–500; 400–700 KM | čl. 34: 200–400 KM | false capacity: 300–400 KM meets both; insignia: only 400 KM does |
+
+  Few cases are left: such a misdemeanour is barred after two years, and in any case after four (ZP čl. 50, 52 st. 3), so by 1 August 2027.
 - **Working hours** (HNK čl. 7 st. 1, K10 čl. 38 st. 1) against the FBiH catering law, which is not in `corpus/`: **not searched** (MH-2060).
 - **Fireworks and public events**: the laws on public gatherings and events of the three cantons are compared in MH-2036.
 

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2059 · Covenant on Civil and Political Rights and European Convention with Protocols 1, 4, 7, 12, 16 ingested, with the ended Kanton 10 public order law 4/07. Its successor's čl. 47 keeps the old, heavier fines against the milder-law rule: candidate BIH-2989; the rule reaches misdemeanours under the Convention's case law. Follow-ups MH-2071 (norms), MH-2072 (certify)
 - 2026-12-25 · MH-2026 · Norms of the FBiH Zakon o obligacionim odnosima, čl. 262 to 453 (effects and end of obligations, limitation, kinds of obligations, assignment): 427 norms on 183 articles, 923 in the act, no unread unit in the general part; conventions and notes; filed the norms of the laws on bills, cheques and the securities market and two candidate searches
 - 2026-12-25 · MH-2054 · Kanton Sarajevo: Constitution (1/96 with Amendments I to LVII applied, 67 articles) and law on the Government (official consolidated text 36/14 with correction 37/14, 38 articles) ingested; no linter entry; extraction and candidate search filed (MH-2063, MH-2064)
 - 2026-12-25 · MH-2022 · Norms of the FBiH Zakon o parničnom postupku, part 3 (čl. 236–356: revision, reopening, security measures, parties and proxies, time limits, submissions, delivery): 478 norms, 1189 in all; every paragraph and list item linked; oddities noted for the search (MH-2024)

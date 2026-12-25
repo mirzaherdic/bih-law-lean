@@ -8,6 +8,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/state--agriculture.md`: agriculture, animals, plants and veterinary matters.
 `corpus/notes/state--indirect-taxation.md`: the Indirect Taxation Authority's bylaws on its staff.
 `corpus/notes/state--labour.md`: treaties on work and social rights.
+`corpus/notes/state--human-rights.md`: general human rights treaties.
 `corpus/notes/state--registers-and-travel.md`: personal documents, registers, travel documents, citizenship, aliens and the Agency for identification documents.
 `corpus/notes/state--pay.md`: pay in the institutions of BiH: the pay law and the Council of Ministers' bylaws under it.
 
