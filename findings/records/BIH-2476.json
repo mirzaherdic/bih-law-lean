@@ -1,0 +1,36 @@
+{
+  "id": "BIH-2476",
+  "status": "candidate",
+  "found_in": "MH-1843",
+  "found_at": "2026-12-25",
+  "title": "Quarterly operative plan of a federal budget user for the first quarter of 2026: due 15 days before the quarter begins, 17 December 2025 (FBiH budget execution law for 2026 čl. 9 st. 1), under a law in force only from 25 January 2026 (čl. 54)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Federacije Bosne i Hercegovine za 2026. godinu",
+      "gazette": "Službene novine Federacije BiH 6/26",
+      "article": "čl. 9 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/2-zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu",
+      "quote": "Budžetski korisnici su dužni Ministarstvu finansija dostavljati tromjesečne operativne planove za izvršenje Budžeta 15 dana prije početka tromjesečja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Federacije Bosne i Hercegovine za 2026. godinu",
+      "gazette": "Službene novine Federacije BiH 6/26",
+      "article": "čl. 54",
+      "url": "https://fbihvlada.gov.ba/bs/2-zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu",
+      "quote": "Ovaj Zakon stupa na snagu narednog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\", a primjenjivat će se za fiskalnu 2026. godinu."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a budget user of the Federation on 25 January 2026, when the law entered into force, that has not delivered its plan for the quarter that began on 1 January 2026",
+    "why_impossible": "the plan is due 15 days before 1 January 2026, on 17 December 2025; the law was published on 24 January 2026 and entered into force on 25 January 2026 (čl. 54), when that day and the start of the quarter had passed"
+  },
+  "explanation": "The same shape as BIH-1536 (certified; the 2026 law of Zapadnohercegovački kanton). The law governs the fiscal year 2026 (čl. 54) and the duty is stated for every quarter, but it arose after the time limit for the first one; the plans for the other three quarters can be delivered in time. Čl. 9 st. 3 lets the Ministry of Finance set a missing monthly plan, not a quarterly one, and no transitional article deals with the first quarter (every article was read). The monthly plan for January (st. 2, by 25 December) had passed too, but there st. 3 gives an outcome. Doubts: (1) the law can be read as asking only for the plans whose time limit is still open when it enters into force; (2) users may have delivered plans before that day on the Ministry's instruction (budgets law čl. 53 st. 2, which sets no time limit), but that is another duty; (3) until the budget was adopted the Federation was financed temporarily (budgets law čl. 35), and one can say that 'izvršenje Budžeta' had no first-quarter plan before then. The effect ended with the quarter; the same wording is repeated each year."
+}

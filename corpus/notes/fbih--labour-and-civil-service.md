@@ -105,7 +105,7 @@ Acts: `fbih/sporazum-o-osnovici-za-obracun-placa-policijskih-sluzbenika-2024`, `
 
 - **Which text gives the amount**: for 2024 the agreement (čl. 1). For 2025 and 2026 the law on the execution of the budget (čl. 18 st. 2, čl. 19 st. 2): the consent of 2025 is published without its agreement, that of 2026 was not found.
 - **Not only the police**: st. 2 of those articles sets one base for the salaries under every law st. 1 lists, the authorities' pay law among them.
-- **The budget laws are in `corpus/` for this only** (`norms_partial`): čl. 1, the salary article and the last two. Do not take an absent norm for an absent rule.
+- **The budget laws** came in for this; since MH-1843 all their articles have norms (`corpus/notes/fbih--finance.md`).
 - **Citing**: the 2024 agreement has čl. 1, 2 and 4, no čl. 3; the Government's consent stands in the same file as the entry 'odluka' and gets no norm.
 - **Leads**: `documentation/leads/mh-1836-federal-police-pay-base.md` (cap and floor with the figures of each year).
 

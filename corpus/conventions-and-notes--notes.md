@@ -92,6 +92,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o dugu, zaduživanju i garancijama u Federaciji BiH (MH-1081) | `notes/fbih--finance.md` |
 | Bylaws of the debt law 45/25 (MH-1091) | `notes/fbih--finance.md` |
 | Zakon o budžetima u Federaciji Bosne i Hercegovine (MH-1068) | `notes/fbih--finance.md` |
+| Laws on the execution of the federal budget for 2025 and 2026 (MH-1843) | `notes/fbih--finance.md` |
 | Pravilnik o podnošenju prijava za upis u Jedinstveni sistem doprinosa (MH-1554) | `notes/fbih--finance.md` |
 | Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa (MH-1542) | `notes/fbih--finance.md` |
 | Pravilnik o bližim uvjetima prostora, opreme i kadra … u zdravstvenim ustanovama (MH-514, MH-515) | `notes/fbih--health.md` |

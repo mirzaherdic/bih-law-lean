@@ -15,6 +15,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   item; penal items are `prohibition` norms with `fine_min_km` / `fine_max_km`. Value keys besides these: `deadline_date` ('31 October', of the
   current year), `deadline_days_before`, `duration_days_max`, `duration_months_max`, `years_ahead`, `interval_months`, `fiscal_year`,
   `budget_year`, `percent_max`, `damage_percent_min`, `amount_min_km_federation`, `amount_min_km_canton`.
+- Budget execution laws (MH-1843, the yearly FBiH Zakon o izvršavanju Budžeta Federacije BiH, 7/25 and 6/26; Bosnian) use the budget law's addressees and besides them
+  `users of the budget funds (korisnici sredstava)` (the lists of divisions and codes that need a spending programme or a consent), `line ministries (resorna ministarstva)`,
+  `implementers of projects (implementatori)`, `payers of public revenues`, `Guarantee Fund (Garancijski fond)`. A list of divisions has one norm per item, with `budget_division` as a
+  string ('17/1701') and `economic_code` as a number (614400). Other value keys: `priority` (the order of payment), `financing_source_code`, `amount_km`, `amount_max_km`,
+  `deadline_day_of_month`, `deadline_from`, `due_until`, `base_km`, `point`, `premium_km`, `commission_km`, `interest_km`. A ceiling 'ne može biti veći od' is a `prohibition` with `percent_max`.
 - Debt law (MH-1081, the FBiH Zakon o dugu, zaduživanju i garancijama u Federaciji BiH 45/25; Bosnian) uses the budget law's addressees (`Ministry of Finance (Federalno
   ministarstvo finansija)`, `minister of finance (…)`, `Government (…)`, `Parliament (…)`, `cantonal ministry of finance (…)`, `municipal and city finance services (…)`,
   `extra-budgetary users (…)`, `extra-budgetary funds (…)`, `cantons, cities, municipalities`) and besides them `Federation, canton, city and municipality`,

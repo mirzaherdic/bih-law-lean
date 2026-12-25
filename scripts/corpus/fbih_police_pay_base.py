@@ -130,9 +130,6 @@ SHORT = {
     },
 }
 
-PARTIAL = ("Ingested for the base of police salaries (MH-1836): only the article on the subject of the law, the article on salaries and the last "
-           "two articles (conflict with other acts, entry into force) are extracted. The whole text was not read for norms.")
-
 
 def budget_law(year: int, slug_verb: str, stamp: str, day: str, issue: str, date: str, page: str, articles: int, more: list[str]) -> dict:
     return {
@@ -168,12 +165,9 @@ def main() -> int:
     for slug, act in LAWS.items():
         if args.only in (None, slug):
             procurement.build_act(act, args.offline)
-            meta_path = procurement.folder(act) / "meta.json"
-            meta = json.loads(meta_path.read_text(encoding="utf8"))
+            meta = json.loads((procurement.folder(act) / "meta.json").read_text(encoding="utf8"))
             if meta["articles"] != act["expected"]:
                 raise SystemExit(f"{slug}: {meta['articles']} articles, expected {act['expected']}")
-            meta["norms_partial"] = PARTIAL
-            meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     return 0
 
 

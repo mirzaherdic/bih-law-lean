@@ -1,0 +1,210 @@
+{
+ "issue": "MH-1843",
+ "kind": "sweep",
+ "title": "The laws on the execution of the federal budget for 2026 and 2025 against the budgets law, the debt law and the pay laws of the Federation",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu",
+   "fingerprint": "6f7d51e1c99189338989931ce47230c08f409e34182eb94b295bd58cc242b9c3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu",
+   "fingerprint": "9a8c6b3e4c81a6e0b106e9c41d287300a30d3214fa2f661153dd4e2b11a74441",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–54",
+     "budget execution law for 2025 čl. 1–51"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu",
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1843-fbih-budget-execution-laws.md"
+    ],
+    "note": "Every article read against the budgets law, the debt law 45/25, the pay laws 45/10, the courts law, the Tax Administration law and the FBiH Constitution. Four pairs recorded, the dropped ones are in the leads file with reasons.",
+    "findings": [
+     "BIH-2478",
+     "BIH-2479",
+     "BIH-2480",
+     "BIH-2481"
+    ],
+    "related": [
+     "BIH-1582",
+     "BIH-1987",
+     "BIH-1988"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–54",
+     "budget execution law for 2025 čl. 1–51"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu",
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1843-fbih-budget-execution-laws.md"
+    ],
+    "note": "triage.py finds one feature group (who decides on the current reserve); the two amounts are for different persons, so no case falls under both."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "budget execution law for 2026 čl. 11, 12, 18, 47",
+     "budget execution law for 2025 čl. 10, 11, 17, 44, 46"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu",
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1843-fbih-budget-execution-laws.md"
+    ],
+    "note": "The limits (3% reserve, 10% reallocation, 5% short-term debt) are shares of computed bases, which the grid does not take. Compared by reading with the limits of the budgets law and the debt law."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–54",
+     "budget execution law for 2025 čl. 1–51"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu",
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1843-fbih-budget-execution-laws.md"
+    ],
+    "note": "Read: no rule has conditions that exclude each other; triage.py gives no lead.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–54",
+     "budget execution law for 2025 čl. 1–51"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu",
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1843-fbih-budget-execution-laws.md"
+    ],
+    "note": "Every time limit compared with the day of entry into force: the first quarterly plan was due before it in both years. The missing January plan has an outcome in the same article.",
+    "findings": [
+     "BIH-2476",
+     "BIH-2477"
+    ],
+    "related": [
+     "BIH-1536"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–54",
+     "budget execution law for 2025 čl. 1–51"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu",
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1843-fbih-budget-execution-laws.md"
+    ],
+    "note": "No defined term in the two laws; they use those of the budgets law.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu corpus/fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu corpus/fbih/zakon-o-budzetima-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–54",
+     "budget execution law for 2025 čl. 1–51"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu",
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1843-fbih-budget-execution-laws.md"
+    ],
+    "note": "Read: the procedures name who decides; where the text is passive the budgets law names the body.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–54",
+     "budget execution law for 2025 čl. 1–51"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu",
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1843-fbih-budget-execution-laws.md"
+    ],
+    "note": "Each law governs its own fiscal year, so the two never apply to one payment. The debt law 45/25 came into force during 2025; the pair that follows from it is BIH-2481.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–54",
+     "budget execution law for 2025 čl. 1–51"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu",
+     "fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1843-fbih-budget-execution-laws.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

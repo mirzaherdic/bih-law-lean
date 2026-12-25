@@ -270,7 +270,7 @@ The register's pages were read from the Internet Archive, each `source_urls` ent
 |---|---|---|---|
 | Consent with the agreement on the base, 425 KM (26. 1. 2024) | 8/24 (31. 1. 2024) | `64-odluka-o-davanju-saglasnosti-na-sporazum-o-osnovici-za-obracun-placa-policijskih-sluzbenika` | **Ingested** |
 | Consent with the agreement for 2025 (30. 1. 2025) | 7/25 (31. 1. 2025) | `31-odluka-o-davanju-saglasnosti-na-sporazum-o-osnovici-za-obracun-placa-policijskih-sluzbenika` | **Ingested**; the agreement is left out, also on the Croatian page |
-| Law on the execution of the budget for 2025 (base 480 KM, čl. 18) | 7/25 | `3-zakon-o-izvrsenju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu` | **Ingested**, norms of the salary provisions only (MH-1843) |
+| Law on the execution of the budget for 2025 (base 480 KM, čl. 18) | 7/25 | `3-zakon-o-izvrsenju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu` | **Ingested**, all norms (MH-1843) |
 | Law on the execution of the budget for 2026 (base 540 KM, čl. 19) | 6/26 (24. 1. 2026) | see `meta.json` | **Ingested**, the same |
 | Consent with the agreement for 2026 | 8/26 | none found in the Archive | **Not found**; the Government's report of its 278th urgent session (28. 1. 2026) names 540 KM |
 | Agreements for 2022 (346,50 KM) and 2023 (385 KM) | 33/22, 101/22 | `848-…-na-sporazum-o-osnovici-i-bodu-za-obracun-placa-policijskih-sluzbenika` (101/22) | Read, not ingested: before the cantonal bases in `corpus/` |

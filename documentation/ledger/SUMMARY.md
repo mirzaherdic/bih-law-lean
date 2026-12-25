@@ -12,15 +12,15 @@ Acts: 700 (675 with extracted norms). Techniques: 10. Pairs: 7000.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 13 | 25 | 170 | 221 | 0 | 0 | 0 | 271 | 429 |
-| finite_case | 7 | 25 | 206 | 145 | 5 | 33 | 254 | 25 | 383 |
-| threshold_grid | 8 | 25 | 224 | 134 | 42 | 87 | 171 | 9 | 391 |
-| dead_rule | 13 | 25 | 96 | 274 | 0 | 0 | 11 | 281 | 408 |
-| impossible_duty | 13 | 25 | 96 | 279 | 0 | 0 | 11 | 276 | 413 |
-| definition_defect | 12 | 0 | 116 | 67 | 0 | 0 | 65 | 440 | 195 |
-| gap | 13 | 25 | 95 | 352 | 0 | 0 | 11 | 204 | 485 |
-| temporal_scope | 12 | 25 | 96 | 352 | 0 | 0 | 37 | 178 | 485 |
-| joint_compliance | 7 | 25 | 223 | 128 | 0 | 37 | 279 | 1 | 383 |
+| semantic | 15 | 25 | 170 | 219 | 0 | 0 | 0 | 271 | 429 |
+| finite_case | 9 | 25 | 206 | 145 | 5 | 33 | 252 | 25 | 385 |
+| threshold_grid | 10 | 25 | 224 | 132 | 42 | 87 | 171 | 9 | 391 |
+| dead_rule | 15 | 25 | 96 | 272 | 0 | 0 | 11 | 281 | 408 |
+| impossible_duty | 15 | 25 | 96 | 277 | 0 | 0 | 11 | 276 | 413 |
+| definition_defect | 14 | 0 | 116 | 65 | 0 | 0 | 65 | 440 | 195 |
+| gap | 15 | 25 | 95 | 350 | 0 | 0 | 11 | 204 | 485 |
+| temporal_scope | 14 | 25 | 96 | 350 | 0 | 0 | 37 | 178 | 485 |
+| joint_compliance | 9 | 25 | 223 | 128 | 0 | 37 | 277 | 1 | 385 |
 | amendment_regression | 3 | 0 | 241 | 2 | 0 | 113 | 309 | 32 | 246 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 700 (675 with extracted norms). Techniques: 10. Pairs: 7000.
 | health | 17 | 8 | 75 | 163 | 4 | 22 | 84 | 157 | 263 |
 | internal-affairs | 14 | 0 | 23 | 208 | 16 | 11 | 97 | 41 | 245 |
 | labour | 11 | 24 | 55 | 70 | 0 | 7 | 12 | 31 | 160 |
-| other | 22 | 40 | 890 | 548 | 14 | 105 | 572 | 809 | 1500 |
+| other | 40 | 40 | 890 | 534 | 14 | 105 | 568 | 809 | 1504 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 98 | 138 | 0 | 7 | 29 | 48 | 236 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -58,7 +58,7 @@ Acts: 700 (675 with extracted norms). Techniques: 10. Pairs: 7000.
 | canton-unsko-sanski | 0 | 0 | 29 | 156 | 1 | 10 | 45 | 29 | 185 |
 | canton-zapadnohercegovacki | 21 | 0 | 40 | 55 | 2 | 24 | 80 | 138 | 116 |
 | canton-zenicko-dobojski | 0 | 0 | 31 | 36 | 3 | 8 | 30 | 72 | 67 |
-| fbih | 31 | 88 | 510 | 471 | 12 | 75 | 318 | 415 | 1100 |
+| fbih | 49 | 88 | 510 | 457 | 12 | 75 | 314 | 415 | 1104 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
 | state | 29 | 0 | 382 | 381 | 0 | 39 | 247 | 382 | 792 |
 
@@ -384,8 +384,8 @@ Acts: 700 (675 with extracted norms). Techniques: 10. Pairs: 7000.
 | `fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine` | stale | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | pending |
 | `fbih/zakon-o-izboru-prestanku-mandata-opozivu-i-zamjeni-nacelnika-opcina-u-federaciji-bosne-i-hercegovine` | searched | not_applicable | searched | searched | searched | not_applicable | partial | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
-| `fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
-| `fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
+| `fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
+| `fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
 | `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-koncesijama` | partial | pending | pending | partial | partial | searched | partial | partial | not_applicable | searched |
 | `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine` | partial | unsupported | unsupported | partial | partial | searched | partial | partial | not_applicable | pending |
@@ -783,6 +783,7 @@ Acts: 700 (675 with extracted norms). Techniques: 10. Pairs: 7000.
 - `documentation/screening/mh-1825.json (MH-1825)`
 - `documentation/screening/mh-1827.json (MH-1827)`
 - `documentation/screening/mh-1836.json (MH-1836)`
+- `documentation/screening/mh-1843.json (MH-1843)`
 - `documentation/screening/mh-185.json (MH-185)`
 - `documentation/screening/mh-189.json (MH-189)`
 - `documentation/screening/mh-191.json (MH-191)`
@@ -910,4 +911,4 @@ Acts: 700 (675 with extracted norms). Techniques: 10. Pairs: 7000.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1799.
+Findings named by `searched` entries (new or related): 1805.

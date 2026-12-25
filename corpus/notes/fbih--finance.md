@@ -298,6 +298,16 @@ Acts: `fbih/zakon-o-budzetima-u-federaciji-bosne-i-hercegovine`
   (6/26) refer to the debt law 45/25 (MH-1081, its own section above); so does čl. 43 st. 3.
 - **Searched (MH-1082).** BIH-1985 to BIH-1990; every lead above has its result in `documentation/leads/mh-1082-fbih-budget.md`.
 
+## Laws on the execution of the federal budget for 2025 and 2026 (MH-1843)
+
+Acts: `fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu`, `fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu`
+
+- **Text.** Two yearly laws with nearly the same articles; the law for 2026 has three more. Ingested for the base of police salaries (MH-1836), read whole in MH-1843.
+- **Reach.** Each governs one fiscal year and the federal budget only. It goes before contrary provisions on the execution of the budget (čl. 53 in 2026, čl. 50 in 2025), while the budgets
+  law goes before every contrary law (its čl. 105): compare a pair with both clauses in view.
+- **Leads, not findings.** 2026 čl. 20 cites the travel decree up to 31/23, although 100/25 changed it later.
+- **Searched (MH-1843).** BIH-2476 to BIH-2481; the pairs read and dropped are in `documentation/leads/mh-1843-fbih-budget-execution-laws.md`.
+
 ## Pravilnik o podnošenju prijava za upis u Jedinstveni sistem doprinosa (MH-1554)
 
 Acts: `fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa`

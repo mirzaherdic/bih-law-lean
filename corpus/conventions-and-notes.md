@@ -165,6 +165,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | FBiH cadastre law (MH-1469, the Zakon o premjeru i katastru nekretnina) | `conventions/property.md` |
 | FBiH land cadastre law (MH-1473, the Zakon o premjeru i katastru zemljišta) | `conventions/property.md` |
 | Budget law (MH-1068, the FBiH Zakon o budžetima u Federaciji Bosne i Hercegovine 102/13 … 6/26; Bosnian) | `conventions/public-finance.md` |
+| Budget execution laws (MH-1843, the yearly FBiH Zakon o izvršavanju Budžeta Federacije BiH, 7/25 and 6/26; Bosnian) | `conventions/public-finance.md` |
 | Debt law (MH-1081, the FBiH Zakon o dugu, zaduživanju i garancijama u Federaciji BiH 45/25; Bosnian) | `conventions/public-finance.md` |
 | Public procurement and concession laws (MH-112) | `conventions/public-procurement.md` |
 | Public procurement bylaws (MH-113) | `conventions/public-procurement.md` |
