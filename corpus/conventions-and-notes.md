@@ -136,6 +136,10 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Public order laws of Županija Posavska and Županija Zapadnohercegovačka (MH-1667) | `conventions/misdemeanours.md` |
 | Pension and disability insurance laws (MH-131) | `conventions/pensions.md` |
 | Pension and disability insurance bylaws (MH-132: the four RS bylaws in corpus/; no FBiH one is ingested) | `conventions/pensions.md` |
+| Plant health laws (MH-1662, the state Zakon o zaštiti zdravlja bilja 23/03) | `conventions/plant-health.md` |
+| Terms and modality (MH-1662) | `conventions/plant-health.md` |
+| Lists (MH-1662) | `conventions/plant-health.md` |
+| Value keys besides deadlines and fines (MH-1662) | `conventions/plant-health.md` |
 | Property and inheritance laws (MH-137) | `conventions/property.md` |
 | Property and inheritance bylaws (MH-138: the 16 bylaws in corpus/, Brčko 3, FBiH 1, RS 12) | `conventions/property.md` |
 | Building land law (MH-1195, the FBiH Zakon o građevinskom zemljištu 67/05, 94/18; Bosnian) | `conventions/property.md` |

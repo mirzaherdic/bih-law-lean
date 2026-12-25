@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1662 · Norms of the state Zakon o zaštiti zdravlja bilja (23/03): 465 norms, all 94 articles, every paragraph and list item; new conventions file plant-health.md; leads noted for MH-1664
 - 2026-12-25 · MH-1655 · FBiH laws on the early retirement of veterans (41/13 to 6/26) and on holders of war honours (70/05 to 6/26) ingested and consolidated, 158 and 80 norms; candidate search filed as MH-1682
 - 2026-12-25 · MH-1667 · Norms of the public order laws of Županija Posavska (2/16, 18/21; 132) and Županija Zapadnohercegovačka (4/09; 127), 259 norms, every paragraph and item linked; čl. 10 st. 5 of the ŽP law split from st. 4; leads for MH-1669
 - 2026-12-25 · MH-1647 · Weapons and public order laws of Kanton Sarajevo and Bosansko-podrinjski kanton ingested (4 acts, 215 articles, 13 edits); 7/08 found for the KS public order law, and 11/14 as the BPK one in force instead of 10/00, 8/08; 3 lint entries; extraction filed as MH-1670 to MH-1672, candidate searches as MH-1673 and MH-1674
