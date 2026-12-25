@@ -228,4 +228,4 @@ Recipe: `scripts/corpus/cantonal_gatherings_2.py`. File: issue 17/24 in the Asse
 | Zakon o javnim priredbama | 17/24 (item 524) | **Ingested**, as published |
 | Zakon o javnom okupljanju | 5/15 | Not ingested: ended by Zakon o mirnom okupljanju čl. 34 |
 
-This section replaces what the 'Not ingested' row of the internal affairs record above says of events and assembly. Amendment check (2026-12-25): the text of 18/24 to 27/25; nothing amends them. 28/25 and the issues of 2026 are for subscribers and were not searched. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-2031).
+This section replaces what the 'Not ingested' row of the internal affairs record above says of events and assembly. Amendment check (2026-12-25): the text of 18/24 to 27/25; nothing amends them. 28/25 and the issues of 2026 are for subscribers and were not searched. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". Norms: 146 (assembly) and 107 (events), MH-2031; conventions: `corpus/conventions/misdemeanours.md`.

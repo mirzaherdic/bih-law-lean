@@ -126,4 +126,4 @@ Recipe: `scripts/corpus/cantonal_gatherings_2.py`. Files: the gazette pages that
 | Zakon o javnim priredbama | 5/24 (pp. 358–364) | **Ingested**, as published |
 | Zakon o javnom okupljanju | 8/14 | Not ingested: ended by Zakon o mirnom okupljanju čl. 33 |
 
-Amendment check (2026-12-25): the court's list, which has laws up to 12/26, names no later act. The gazette's issues are not free online and were not searched. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-2031).
+Amendment check (2026-12-25): the court's list, which has laws up to 12/26, names no later act. The gazette's issues are not free online and were not searched. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". Norms: 144 (assembly) and 110 (events), MH-2031; conventions: `corpus/conventions/misdemeanours.md`.
