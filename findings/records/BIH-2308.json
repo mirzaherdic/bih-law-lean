@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2308",
+  "title": "Deciding without a hearing: allowed whenever the Constitutional Court sees no need for one (Poslovnik Ustavnog suda FBiH čl. 13 st. 1, 25) vs only where the law provides for it (Zakon o postupku pred Ustavnim sudom FBiH čl. 18)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Poslovnik Ustavnog suda Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 40/10, 18/16",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/poslovnik.pdf",
+      "article": "čl. 25 st. 2",
+      "quote": "О потреби одржавања јавне расправе одлучује Суд."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Poslovnik Ustavnog suda Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 40/10, 18/16",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/poslovnik.pdf",
+      "article": "čl. 13 st. 1",
+      "quote": "Сједнице Суда одржавају се са јавном расправом и без јавне расправе."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Poslovnik Ustavnog suda Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 40/10, 18/16",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/poslovnik.pdf",
+      "article": "čl. 25 st. 1",
+      "quote": "Јавна расправа заказује се када је потребно непосредно расправити односно разјаснити питање значајно за доношење одлуке."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_postupku.pdf",
+      "article": "čl. 18",
+      "quote": "Уставни суд одлучује на расправи у свим случајевима, осим кад је овим законом предвиђено да може одлучивати на сједници без расправе."
+    }
+  ],
+  "explanation": "Addressee: the Constitutional Court. Witness: an admissible request for the review of the constitutionality of a law, with no disputed facts; the Court decides on the merits at a session without a hearing. The rules allow it: a hearing is scheduled when a question must be discussed directly, and the Court decides whether it is needed. The law has the Court decide at a hearing in all cases, except where 'this law' provides that it may decide without one; the law does so only for rejecting a request (čl. 26 st. 1) and for the appeal on immunity (čl. 49 st. 2: it may call the parties to the session). Čl. 27 regulates how a case is presented at a session without a hearing, but names no case in which one may be held. Doubts: (1) čl. 27 mentions 'the proposed decision' and can be read as assuming sessions without a hearing beyond čl. 26; (2) čl. 25 st. 2 can be read as a power within the exceptions of the law only; the Court does not read it so: judgment U-18/24 (2. 10. 2024) decided on the merits 'u skladu članu 13. stav 1. u vezi sa članom 25. Poslovnika' at a session without a public hearing, because no facts had to be clarified. The same holds for the Council, which 'as a rule' schedules a hearing (čl. 49 st. 7). Found in MH-1735 (documentation/leads/mh-1735-constitutional-court-rules.md). Text: the rules are read as published in 40/10 with 18/16 applied, in the Constitutional Court's own Serbian copies, not in the gazette. Three later decisions changing them (26/23, 37/24, 98/25) were not found. U-18/24 relies on čl. 13 st. 1 and čl. 25 and cites the rules with 37/24, but does not quote them; whether a later decision reworded them is not known.",
+  "status": "candidate",
+  "found_in": "MH-1735",
+  "found_at": "2026-12-25"
+}

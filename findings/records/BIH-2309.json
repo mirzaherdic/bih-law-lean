@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2309",
+  "title": "Persons present when the Constitutional Court decides: its secretary and advisers attend the session (Poslovnik Ustavnog suda FBiH čl. 14) vs only the judges and the record keeper (Zakon o postupku pred Ustavnim sudom FBiH čl. 28 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Poslovnik Ustavnog suda Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 40/10, 18/16",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/poslovnik.pdf",
+      "article": "čl. 14",
+      "quote": "Сједници Суда присуствује секретар Суда и савјетници Суда који су радили на предметима"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Poslovnik Ustavnog suda Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 40/10, 18/16",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/poslovnik.pdf",
+      "article": "čl. 19 st. 1",
+      "quote": "Послије завршеног расправљања, Суд приступа гласању и доноси одлуку."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_postupku.pdf",
+      "article": "čl. 28 st. 2",
+      "quote": "Приликом одлучивања сједници присуствују само судије и записничар."
+    }
+  ],
+  "explanation": "Addressee: the secretary of the Court (and the Court, which holds the session). Witness: a session without a public hearing at which the rapporteur presents the case, the judges discuss it, vote and decide (rules čl. 18 and 19). The rules have the secretary and all advisers who worked on the cases attend the session, and others the secretary names; they do not send them out for the vote. The law lets only the judges and the record keeper be present when the Court decides. The rules know the law's circle for the separate session after a hearing (čl. 36 st. 5: the judges and the record keeper, who is the adviser in charge, st. 6), but čl. 14 stands in the general chapter on sessions. Doubts: (1) čl. 14 may be read together with the law: present during the session, but not while the Court decides; the text does not say so; (2) one of the persons may be the record keeper, but not both the secretary and an adviser; the witness has both. Found in MH-1735 (documentation/leads/mh-1735-constitutional-court-rules.md). Text: the rules are read as published in 40/10 with 18/16 applied, in the Constitutional Court's own Serbian copies, not in the gazette. Three later decisions changing them (26/23, 37/24, 98/25) were not found. Čl. 14 is not quoted in the later judgments read; whether it was changed after 18/16 is not known.",
+  "status": "candidate",
+  "found_in": "MH-1735",
+  "found_at": "2026-12-25"
+}

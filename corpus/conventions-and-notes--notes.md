@@ -56,6 +56,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o sudovima u Federaciji BiH (MH-1368) | `notes/fbih--courts.md` |
 | Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih--courts.md` |
 | Zakon o postupku pred Ustavnim sudom Federacije BiH (MH-1723) | `notes/fbih--courts.md` |
+| Poslovnik Ustavnog suda Federacije BiH (MH-1735) | `notes/fbih--courts.md` |
 | Zakon o prekršajima (MH-939) | `notes/fbih--criminal-law.md` |
 | Zakon o izvršenju krivičnih sankcija FBiH (MH-1310) | `notes/fbih--criminal-law.md` |
 | Krivični zakon FBiH (MH-1292) | `notes/fbih--criminal-law.md` |

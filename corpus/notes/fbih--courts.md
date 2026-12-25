@@ -48,4 +48,14 @@ Acts: `fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine`
   session (čl. 49 st. 2). No time limit: 37/03 čl. 10 deleted čl. 48 with its 30 days. In criminal cases three days (Zakon o krivičnom postupku čl. 335 st. 2, through Zakon o imunitetu čl. 5);
   in civil cases it depends on the Zakon o parničnom postupku, not in the corpus.
 - **Searched for candidates in MH-1723** (`documentation/leads/mh-1723-constitutional-court-procedure.md`): BIH-2289 to BIH-2293.
-- **Not in the corpus**: the Court's rules of procedure (Poslovnik 40/10 with 18/16, 26/23, 37/24, 98/25); čl. 51 still names those of 34/98.
+- Čl. 51 still names the rules of procedure of 34/98; those in force are of 40/10 (next section).
+
+## Poslovnik Ustavnog suda Federacije BiH (MH-1735)
+
+Acts: `fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine` (40/10, 18/16), in Cyrillic; 198 norms, every paragraph linked.
+
+- **Not consolidated to date.** 26/23, 37/24 and 98/25 were not found. Before resting anything on an article, look in `meta.json` for a later judgment that quotes it; say in the finding when there is none.
+- **Two articles are čl. 64**: 18/16 added one without renumbering. Čl. 59 cites chapter VI and means VIII.
+- **Čl. 49 st. 1 names čl. IV.A.18a and Amendment XL**, deleted by 79/22; the content is in čl. IV.A.18, where two chairs can now start a case too.
+- **The rules fill what the law leaves open** (law čl. 5 st. 2, čl. 51; rules čl. 1), so a difference from the law is a collision, not a special rule.
+- **Searched for candidates in MH-1735** (`documentation/leads/mh-1735-constitutional-court-rules.md`): BIH-2306 to BIH-2313.

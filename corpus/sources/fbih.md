@@ -306,10 +306,24 @@ Recipe: `scripts/corpus/fbih_constitutional_court.py` (`--compare` lists the dif
 | 6/95, the Court's Serbian copy | `http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_postupku.pdf`, Internet Archive's copy of 22. 12. 2018 | The base text |
 | 37/03 (31. 7. 2003), the Court's Serbian copy | `http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_izmjenama_zakona_o_postupku.pdf`, copy of 22. 12. 2018; its footnote names the gazette | Applied (`scripts/corpus/amendments/`) |
 | 6/95, the Court's Bosnian page, with the decree of promulgation | `http://www.ustavnisudfbih.ba/bos/osnov/zakon.html`, copy of 15. 7. 2004 (windows-1250) | Compared word by word: differences of language only |
-| Poslovnik of 24. 6. 2010 (40/10), Bosnian | `http://www.ustavnisudfbih.ba/bs/dokumenti/poslovnik.pdf`, copy of 28. 3. 2016 | Read for the leads, not ingested |
+| Poslovnik of 24. 6. 2010 (40/10), Bosnian | `http://www.ustavnisudfbih.ba/bs/dokumenti/poslovnik.pdf`, copy of 28. 3. 2016 | Ingested by MH-1735, next section |
 
 - **Access.** The Court's site timed out from the runner on 2026-12-25. The Internet Archive answered on and off ('Temporarily Offline', status 200): check that a download is not that page.
 - **No Bosnian copy of 37/03**: `/bs/dokumenti/` and `/hr/dokumenti/` with the same file name have no copy in the Archive (404), nor `/bos/osnov/izmjene.html`.
 - **Amendment check**: act lists of Službene novine FBiH 1996–2026 (`gazette_toc.py --gazette fbih --match 'USTAVNIM SUDOM' --match 'USTAVNOM SUDU' --match 'POSLOVNIK.*USTAVNOG SUDA'`): only 37/03;
   the Court cites '6/95 i 37/03' in 20/26. Rules of procedure: 2/96, 34/98, 39/04, 40/10, changed by 18/16, 26/23, 37/24, 98/25. Not conclusive: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.
 - **Not read**: the gazette pages of 6/95 and 37/03 (subscription; the lists start in 1996).
+
+## Rules of procedure of the Constitutional Court of FBiH (MH-1735)
+
+Recipe: `scripts/corpus/fbih_constitutional_court_rules.py` (`--compare` lists the differences from the Bosnian copy).
+
+| Text | Where | Use |
+|---|---|---|
+| 40/10 (14. 7. 2010), Serbian | `http://www.ustavnisudfbih.ba/sr/dokumenti/poslovnik.pdf`, Internet Archive's copy of 23. 11. 2018 | The base text |
+| 40/10, Bosnian | `http://www.ustavnisudfbih.ba/bs/dokumenti/poslovnik.pdf` (the same text still on 11. 5. 2024) | Compared word by word: differences of language only; its paragraph breaks are followed |
+| 18/16 (9. 3. 2016), Serbian, a scan | the Court's site, copy of 23. 11. 2018 (address in the recipe) | Applied; read by eye, `scripts/corpus/transcribed/fbih-odluka-o-izmjenama-i-dopunama-poslovnika-ustavnog-suda-18-16.txt` |
+| 26/23 (12. 4. 2023), 37/24 (22. 5. 2024), 98/25 (24. 12. 2025) | act lists of sluzbenilist.ba only | **Not found, not applied** |
+
+- **What was tried for the three** (2026-12-25): the Court's site (times out), the Archive's list of the whole domain (its page 'Poslovnik' was never archived), web searches. The gazette's texts need a subscription.
+- **Judgments that quote the rules in force** (the Court's site in the Archive) are listed by article in `meta.json`: the way to see what the three did not change.

@@ -38,7 +38,7 @@
 | ZPUS čl. 4 vs Ustav čl. I.6 | Same languages and scripts since 37/03 |
 | ZPUS čl. 46 read literally with 37/03 čl. 8 (the President no party) | A slip of the amending law (`meta.json`); čl. 9 makes the President a party anyway |
 
-## 4. The rules of procedure (not ingested)
+## 4. The rules of procedure (not ingested here; done in MH-1735, `mh-1735-constitutional-court-rules.md`)
 
 The Poslovnik of 24. 6. 2010, čl. 39 st. 3, has the Court decide on the removal of the President and on immunity by a ruling (rješenje); ZPUS čl. 47 says 'presudom', čl. 29 st. 2 a judgment whenever it decides on
 the merits. The later changes were not read. Left to the issue that ingests it (screening record, `semantic`, deferred).

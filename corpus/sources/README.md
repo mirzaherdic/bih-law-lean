@@ -232,3 +232,4 @@ Every section of the source records in this directory and the files that hold it
 | Law on proceedings before the Constitutional Court of FBiH (MH-1723) | `fbih` |
 | SBK: law on fire protection and firefighting (MH-1726, MH-1731); the issue 15/12 | `canton-srednjobosanski` |
 | Access to the Agency's systems, its fee, technical protection of personal data (MH-1733) | `state--registers-and-travel` |
+| Rules of procedure of the Constitutional Court of FBiH (MH-1735) | `fbih` |

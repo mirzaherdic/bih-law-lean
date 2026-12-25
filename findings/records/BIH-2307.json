@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2307",
+  "title": "Appeal on immunity decided on the merits: by a ruling (Poslovnik Ustavnog suda FBiH čl. 39 st. 3, 58) vs by a judgment (Zakon o postupku pred Ustavnim sudom FBiH čl. 29 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Poslovnik Ustavnog suda Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 40/10, 18/16",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/poslovnik.pdf",
+      "article": "čl. 58 st. 1",
+      "quote": "Суд ће рјешењем одбити жалбу као неосновану ако утврди да не постоје разлози због којих се побија одлука надлежног суда о имунитету."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Poslovnik Ustavnog suda Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 40/10, 18/16",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/poslovnik.pdf",
+      "article": "čl. 39 st. 3",
+      "quote": "Рјешење доноси ако одлучује о смјени Предсједника односно Потпредсједника Федерације, када одлучује о имунитету"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_postupku.pdf",
+      "article": "čl. 29 st. 2",
+      "quote": "Уставни суд доноси пресуду кад одлучује о суштини ствари, а у свим другим случајевима доноси рјешење."
+    }
+  ],
+  "explanation": "Addressee: the Constitutional Court, deciding on an appeal against a court's ruling on immunity. Witness: the appeal is timely and allowed, the Court examines the reasons and finds them unfounded. The rules, whose čl. 58 is itself titled 'Одлука о меритуму' (decision on the merits), have it refuse the appeal by ruling. The law has it give a judgment whenever it decides on the substance of the matter, and a ruling in all other cases. The law has no exception for immunity: its čl. 49 and 50 regulate the parties, the session and the urgency only, and čl. 51 leaves 'closer provisions' on this procedure to the rules. Doubts: (1) 'суштина ствари' may be read as the constitutional matter itself, so that an appeal against a ruling of another court, on a question of procedure, is not decided 'on the substance' (procedural laws decide appeals against rulings by rulings); against that, the rules call it merits; (2) čl. 51 might be read as allowing the rules to choose the form, but closer provisions do not depart from the law. In practice the Court decides by ruling (U-20/23, 20. 6. 2023; U-32/23, 1. 11. 2023). Found in MH-1735 (documentation/leads/mh-1735-constitutional-court-rules.md). Text: the rules are read as published in 40/10 with 18/16 applied, in the Constitutional Court's own Serbian copies, not in the gazette. Three later decisions changing them (26/23, 37/24, 98/25) were not found. Čl. 39 st. 3 and čl. 58 st. 2 are quoted as in force in these words in those two rulings, after 26/23; čl. 58 st. 1 is not quoted there. Whether 37/24 or 98/25 changed them is not known. U-3/25 (17. 9. 2025, with 37/24) quotes the paragraph on opinions, st. 4 here, as 'stav 3': a slip, or a sign that 37/24 changed the paragraphs of čl. 39.",
+  "status": "candidate",
+  "found_in": "MH-1735",
+  "found_at": "2026-12-25"
+}

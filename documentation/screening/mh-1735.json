@@ -1,0 +1,218 @@
+{
+ "issue": "MH-1735",
+ "kind": "sweep",
+ "title": "Rules of procedure of the Constitutional Court of the Federation (40/10, 18/16) within themselves and against the law on proceedings before the Court and the Constitution of the Federation",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine",
+   "fingerprint": "1fe080f97b251c245fa893bd10f1a3a749454da76ef453a82df689ddacbae334",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine",
+   "fingerprint": "5c7de0cf03186b41d9f298b807d1fb6bf258648e1a28ed69985108cf85460b2d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Poslovnik Ustavnog suda čl. 1–65 (all)",
+     "Ustav Federacije čl. IV.A.17a–18a, IV.B.3, IV.B.7, IV.C.9–12, IV.D.1, V.7b, Amendments CXVI–CXIX, CXXIV"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1735-constitutional-court-rules.md"
+    ],
+    "note": "Read whole within themselves, against the law on the proceedings and against the constitutional provisions on the Court. Dropped pairs with reasons in the leads file. The rules are read with 18/16; 26/23, 37/24 and 98/25 were not found and are not covered.",
+    "acts": [
+     "fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-2306",
+     "BIH-2307",
+     "BIH-2308",
+     "BIH-2309",
+     "BIH-2310",
+     "BIH-2311",
+     "BIH-2312"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o postupku pred Ustavnim sudom čl. 1–52 against the rules of procedure"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1735-constitutional-court-rules.md"
+    ],
+    "note": "The pairs MH-1723 left to this issue: every article of the law read against the rules; the law's side of the same findings. The rules are read with 18/16; 26/23, 37/24 and 98/25 were not found and are not covered.",
+    "acts": [
+     "fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-2306",
+     "BIH-2307",
+     "BIH-2308",
+     "BIH-2309",
+     "BIH-2310",
+     "BIH-2312"
+    ],
+    "replaces": [
+     "MH-1723"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Poslovnik Ustavnog suda čl. 1–65 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1735-constitutional-court-rules.md"
+    ],
+    "note": "No two provisions sort the same cases into different outcomes by finite conditions: čl. 39 and 40 assign a form of decision to each kind of proceeding; their collision with the law (one case, one form) was found by reading.",
+    "acts": [
+     "fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Poslovnik Ustavnog suda čl. 1–65 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1735-constitutional-court-rules.md"
+    ],
+    "note": "Time limits on different acts (8, 15, 30, 90 days, two years), one figure each; triage.py finds one group (čl. 43, period), not eligible.",
+    "acts": [
+     "fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py"
+    ],
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Poslovnik Ustavnog suda čl. 1–65 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1735-constitutional-court-rules.md"
+    ],
+    "note": "Read: the conditions of čl. 16, 17, 40 to 43, 46, 49, 53, 57, 58 and 60 can each be met. The references of čl. 49 st. 1 (čl. IV.A.18a, Amendment XL) and čl. 59 (chapter VI) are outdated or wrong but can be read on to the present provisions. The rules are read with 18/16; 26/23, 37/24 and 98/25 were not found and are not covered.",
+    "acts": [
+     "fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Poslovnik Ustavnog suda čl. 1–65 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1735-constitutional-court-rules.md"
+    ],
+    "note": "Every duty read for a case in which it cannot be met; none found. Čl. 6 st. 2 names no language for a president from among the Others: recorded as a gap, not as a duty that cannot be met. The rules are read with 18/16; 26/23, 37/24 and 98/25 were not found and are not covered.",
+    "acts": [
+     "fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Poslovnik Ustavnog suda čl. 1–65 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1735-constitutional-court-rules.md"
+    ],
+    "note": "definitions.py finds no definition and no circle; run together with the law, one definition (čl. 9 of the law) and no pair on one term.",
+    "acts": [
+     "fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine",
+     "python3 scripts/corpus/definitions.py corpus/fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "Poslovnik Ustavnog suda čl. 1–65 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1735-constitutional-court-rules.md"
+    ],
+    "note": "Domain of čl. 1: the rules of the proceedings the law does not lay down. Each rule read for a case of its own domain it leaves out. The rules are read with 18/16; 26/23, 37/24 and 98/25 were not found and are not covered.",
+    "acts": [
+     "fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-2313"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Poslovnik Ustavnog suda čl. 1–65 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1735-constitutional-court-rules.md"
+    ],
+    "note": "Read: 40/10 in force since 15. 7. 2010 (čl. 65), 18/16 applied; the witness of the finding against Amendment CXVIII lies after 5. 10. 2022, before which the two agreed. From 26/23 on the text is confirmed only where a later judgment quotes it (`meta.json`).",
+    "acts": [
+     "fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Poslovnik Ustavnog suda čl. 1–65 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1735-constitutional-court-rules.md"
+    ],
+    "note": "No set of duties that must be met together on one schedule or count: the time limits run one after another or bind different persons.",
+    "acts": [
+     "fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}

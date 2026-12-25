@@ -1,0 +1,51 @@
+{
+  "id": "BIH-2313",
+  "title": "Language of the minutes and procedural acts of the Constitutional Court: set by the constituent people of its president (Poslovnik čl. 6 st. 2), with no rule for a president from among the Others",
+  "kind": "gap",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Poslovnik Ustavnog suda Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 40/10, 18/16",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/poslovnik.pdf",
+      "article": "čl. 1",
+      "quote": "Овим пословником прописују се правила поступка пред Уставним судом Федерације Босне и Херцеговине (у даљем тексту: Суд) која нису прописана Законом о поступку пред Уставним судом Федерације Босне и Херцеговине"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Poslovnik Ustavnog suda Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 40/10, 18/16",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/poslovnik.pdf",
+      "article": "čl. 6 st. 2",
+      "quote": "пишу се на босанском, хрватском или српском језику, зависно од тога из којег је конститутивног народа изабран предсједник Суда"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Odluka kojom se donose amandmani na Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 79/22 (5. 10. 2022), ispravka 80/22 (7. 10. 2022)",
+      "url": "https://www.ohr.int/decision-enacting-amendments-to-the-constitution-of-the-federation-of-bosnia-and-herzegovina-4/",
+      "article": "Amandman CXXIV",
+      "quote": "može popuniti iz reda jednog konstitutivnog naroda ili iz reda Ostalih: … Predsjednik Ustavnog suda;"
+    }
+  ],
+  "defect": {
+    "domain": "The rules of the proceedings before the Constitutional Court that the law on those proceedings does not lay down (čl. 1), here the language of its minutes and procedural acts",
+    "domain_norm": 1,
+    "situation": "The president of the Court was elected from among the Others and signs the minutes of a session.",
+    "searched": [
+      "Poslovnik čl. 1 to 65",
+      "Zakon o postupku pred Ustavnim sudom čl. 4 (the three languages are in official use and used equally; it does not say which one a document is written in)",
+      "Ustav Federacije čl. I.6, IV.C.9, IV.D.1 with Amendment CXXIV"
+    ],
+    "not_discretion": "The rule leaves no choice to the president or the Court: it fixes the language by one fact, which is missing for a president from among the Others; no residual rule names another. That any of the three languages is then lawful under čl. 4 of the law is a reading, noted here as the doubt."
+  },
+  "explanation": "The minutes and the acts on the conduct of proceedings signed by the president are written in one of three languages, depending on the constituent people from which the president was elected. At least one judge of the Court comes from among the Others (Constitution čl. IV.C.9), and the Constitution foresees that the president of the Court may (čl. IV.D.1 as amended by Amendment CXXIV). For such a president the rule names no language. Little depends on it: decisions are published in all three languages (st. 1) and served in the language of the party (st. 3). A gap has no proof predicate and stays a candidate. Found in MH-1735 (documentation/leads/mh-1735-constitutional-court-rules.md). Text: the rules are read as published in 40/10 with 18/16 applied, in the Constitutional Court's own Serbian copies, not in the gazette. Three later decisions changing them (26/23, 37/24, 98/25) were not found. Čl. 6 is not quoted in the later judgments read; whether it was changed after 18/16 is not known.",
+  "status": "candidate",
+  "found_in": "MH-1735",
+  "found_at": "2026-12-25"
+}
