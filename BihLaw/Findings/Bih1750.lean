@@ -34,8 +34,9 @@ list only has to be in the file, both can be met (`apart_if_anyone_may_supply`).
 * the Tax Administration is a federal administration within the Ministry of Finance (Zakon o Poreznoj upravi čl. 4 st. 1), so an
   administrative body.
 
-The law that sets the system up (Službene novine Federacije BiH 42/09) is not in `corpus/` and is not cited for its content. The record stays
-a condition of the federal norm (`officialRecord`; `apart_without_record`), as in the twins. A list issued from it is a public document,
+The law that sets the system up (Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa, Službene novine Federacije BiH 42/09,
+109/12, 86/15, 30/16, 96/21) came into `corpus/` after MH-1274 and confirms it (MH-1541): the database is the "jedinstvena evidencija o svim
+obveznicima uplate doprinosa i osiguranim licima" (čl. 3 tač. 3), kept in the Tax Administration (čl. 6 st. 1). The record stays a condition of the federal norm (`officialRecord`; `apart_without_record`), as in the twins. A list issued from it is a public document,
 whatever its name (ZUP čl. 169 st. 1 and 3: "uvjerenja, odnosno druge isprave"). A legal person of the other entity, whose insured persons are on
 record there, is left outside the federal norm.
 

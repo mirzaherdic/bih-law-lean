@@ -2099,9 +2099,12 @@ import BihLaw.Findings.Bih1742
 import BihLaw.Findings.Bih1742CrossCheck
 import BihLaw.Findings.Bih1746
 import BihLaw.Findings.Bih1747
+import BihLaw.Findings.Bih1747CrossCheck
 import BihLaw.Findings.Bih1748
 import BihLaw.Findings.Bih1749
+import BihLaw.Findings.Bih1749CrossCheck
 import BihLaw.Findings.Bih1750
+import BihLaw.Findings.Bih1750CrossCheck
 import BihLaw.Findings.Bih1752
 import BihLaw.Findings.Bih1753
 import BihLaw.Findings.Bih1754
