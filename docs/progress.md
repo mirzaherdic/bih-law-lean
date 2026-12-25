@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1313 · FBiH Krivični zakon čl. 303–398 searched within the act and against the misdemeanour fines in corpus/: 15 candidates (BIH-2251 to 2265), the other leads of MH-1304 dropped with reasons; 3 certify batches (MH-1621 to 1623); the environment, animal, weapons and public-order laws are not in corpus/ (MH-1624, 1625)
 - 2026-12-24 · MH-1589 · FBiH law on the rights of veterans (33/04 with 56/05, 70/07, 9/10, 90/17, two laws of 29/22, 60/24 and 6/26) consolidated and ingested, 272 norms; the 41/04 rulebooks now point to it; leads noted; lint LINT-00208, 00209 (references to the deleted čl. 7); filed MH-1608 (candidates), MH-1609 (demobilised veterans, 82/09, medical commissions)
 - 2026-12-25 · MH-1625 · Weapons and public order laws of Unsko-sanski, Zeničko-dobojski and Tuzlanski kanton ingested (6 acts, 315 articles, 121 edits); gazette numbers of most other cantons' laws recorded; extraction filed as MH-1643 to MH-1646, candidate searches as MH-1650 and MH-1651, the other seven cantons as MH-1647 to MH-1649
 - 2026-12-25 · MH-1320 · Cross-checked BIH-1340, 1342, 1348, 1359, 1361 (employees of Tuzlanski kanton: cantonal civil service law vs FBiH Zakon o namještenicima): all five certified; TK čl. 101 (proceedings begun before 7/17) added to the first BIH-1340 module

@@ -148,7 +148,8 @@ Acts: `fbih/krivicni-zakon-federacije-bosne-i-hercegovine`
       The extracted norms name st. 1 and st. 2 as a whole for the first, st. 1 for the second.
     - Wording kept as published: čl. 289 st. 1 'život ili organ' (čl. 288 st. 1: 'tijelo'), čl. 245 st. 3 'kaznit će ko' (without 'se'), čl. 241 st. 2 repeats a clause, čl. 277
       st. 1 'službenu funkcija', čl. 257 st. 3 and 4 'pribavljena imovinsku korist', čl. 240 st. 1 'Zapošljavanje osoba' (heading of čl. 228: 'lica').
-  - **Leads of čl. 303–398 (MH-1304), not findings.** Search: MH-1313.
+  - **Leads of čl. 303–398 (MH-1304), not findings.** Searched in MH-1313: which became candidates (BIH-2251 to 2265), which were dropped and why, is in
+    `documentation/leads/mh-1313-criminal-code-303-398.md`.
     - čl. 387 (careless work in service): the grave violation of another's right is named in st. 1 (three months to five years) and again in st. 2 (one to ten), with no word that
       tells them apart; only the damage differs (1,000 and 10,000 KM).
     - čl. 345 st. 3 exempts the perpetrator's doctor (and kin) from punishment for not reporting; st. 4 (an offence against a child) punishes a doctor, also for st. 1 and 2, without

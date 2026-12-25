@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2251",
+  "title": "FBiH Krivični zakon čl. 387: careless work in service that gravely violates another's right, three months to five years (st. 1) vs one to ten years (st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 387 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+      "quote": "Službena ili odgovorna osoba u Federaciji koja povredom zakona, drugog propisa ili općeg akta ili propuštanjem dužnosti nadzora, očito nesavjesno postupi u vršenju dužnosti, pa zbog toga pravo drugog bude teško povrijeđeno ili nastupi imovinska šteta koja prelazi 1.000 KM, kaznit će se kaznom zatvora od tri mjeseca do pet godina."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 387 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+      "quote": "Ako je krivičnim djelom iz stava 1. ovog člana teško povrijeđeno pravo drugog ili nastupi imovinska šteta koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 49 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+    }
+  ],
+  "explanation": "Who: an official or responsible person whose plainly careless breach of duty gravely violates another's right, without damage over 1,000 KM. St. 1 names exactly this result and gives three months to five years; st. 2 names it again and gives one to ten years. A sentence of six months, or of eight years, is allowed by one paragraph and forbidden by the other, in every such case. For damage the paragraphs are graded (1,000 and 10,000 KM) and st. 2 is the special rule; for the violated right nothing tells them apart. 42/10 čl. 67 raised both bands and left the words. Doubts: (1) one might read a graver violation into st. 2, but both say 'teško'; (2) compared as whole paragraphs st. 2 is narrower (its amount is higher) and *lex specialis* settles it, which is the verdict of the schedule fbih-kz-387 (BihLaw.Discovery.FbihKz387); the two results are different facts joined by 'ili' and are compared one by one, as docs/method/conflicts.md does since MH-1247. Prove the other division as a control; (3) one could apply the more lenient paragraph in doubt, a rule the law does not state for two paragraphs in force together. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1313-criminal-code-303-398.md.",
+  "found_in": "MH-1313",
+  "found_at": "2026-12-24"
+}

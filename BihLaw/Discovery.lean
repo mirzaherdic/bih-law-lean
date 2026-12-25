@@ -33,6 +33,9 @@ import BihLaw.Discovery.FbihIgreOdobrenje
 import BihLaw.Discovery.FbihKz125
 import BihLaw.Discovery.FbihKz148
 import BihLaw.Discovery.FbihKz18
+import BihLaw.Discovery.FbihKz332
+import BihLaw.Discovery.FbihKz384
+import BihLaw.Discovery.FbihKz387
 import BihLaw.Discovery.FbihKz46
 import BihLaw.Discovery.FbihKzDijeteSila
 import BihLaw.Discovery.FbihKzDijete

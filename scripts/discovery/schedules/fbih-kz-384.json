@@ -1,0 +1,263 @@
+{
+ "act_dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+ "act": "Krivični zakon Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+ "version": "36/03 with every amending act to 58/25 applied here (no official consolidated text)",
+ "id": "fbih-kz-384",
+ "module": "FbihKz384",
+ "title": "FBiH Krivični zakon čl. 384, 385 and 395: penalty bands by the gain",
+ "situation": {
+  "name": "Offence",
+  "doc": "One offence of these articles, by the property gain."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "pribavljena imovinska korist",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 384 st. 2",
+    "quote": "pribavljena imovinska korist koja prelazi 10.000 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "pronevjera",
+   "kind": "bool",
+   "name": "čl. 384 st. 1",
+   "evidence": {
+    "article": "čl. 384 st. 1",
+    "quote": "koje su mu povjerene u službi"
+   }
+  },
+  {
+   "field": "prijevara",
+   "kind": "bool",
+   "name": "čl. 385 st. 1",
+   "evidence": {
+    "article": "čl. 385 st. 1",
+    "quote": "podnošenjem lažnih obračuna"
+   }
+  },
+  {
+   "field": "racunalna",
+   "kind": "bool",
+   "name": "čl. 395 st. 1",
+   "evidence": {
+    "article": "čl. 395 st. 1",
+    "quote": "utiče na ishod elektronske obrade podataka"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the penalty band",
+  "values": [
+   {
+    "ctor": "m6to5",
+    "label": "kaznom zatvora od šest mjeseci do pet godina"
+   },
+   {
+    "ctor": "y1to10",
+    "label": "kaznom zatvora od jedne do deset godina"
+   },
+   {
+    "ctor": "y3",
+    "label": "kaznom zatvora najmanje tri godine"
+   },
+   {
+    "ctor": "y2to10",
+    "label": "kaznom zatvora od dvije do deset godina"
+   },
+   {
+    "ctor": "y2to12",
+    "label": "kaznom zatvora od dvije do dvanaest godina"
+   }
+  ]
+ },
+ "no_domain_why": "The schedule compares the paragraphs of single offences.",
+ "rules": [
+  {
+   "cite": "čl. 384 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-384-1",
+   "when": [],
+   "given": [
+    [
+     "pronevjera",
+     true,
+     "koje su mu povjerene u službi"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Ko s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist prisvoji novac, vrijednosne papire ili druge pokretnine koje su mu povjerene u službi ili uopće na radu u institucijama u Federaciji, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 384 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-384-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "pronevjera",
+     true,
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 384 st. 3",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-384-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "pronevjera",
+     true,
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y3",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+  },
+  {
+   "cite": "čl. 385 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-385-1",
+   "when": [],
+   "given": [
+    [
+     "prijevara",
+     true,
+     "podnošenjem lažnih obračuna"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Službena ili odgovorna osoba u Federaciji koja s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist podnošenjem lažnih obračuna ili na drugi način dovede u zabludu ovlašćenu osobu da učini nezakonitu isplatu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 385 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-385-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "prijevara",
+     true,
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 385 st. 3",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-385-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "prijevara",
+     true,
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y3",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+  },
+  {
+   "cite": "čl. 395 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-395-1",
+   "when": [],
+   "given": [
+    [
+     "racunalna",
+     true,
+     "utiče na ishod elektronske obrade podataka"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Ko neovlašćeno unese, ošteti, izmijeni ili prikrije računalni podatak ili program ili na drugi način utiče na ishod elektronske obrade podataka s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist i time drugom prouzrokuje imovinsku štetu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 395 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-395-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "racunalna",
+     true,
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+  },
+  {
+   "cite": "čl. 395 st. 3",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-395-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "racunalna",
+     true,
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y2to12",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do dvanaest godina."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead.",
+  "'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1.",
+  "The three offences may meet in one act on the grid; whether they can in law is read by hand."
+ ],
+ "outside": [
+  {
+   "article": "čl. 395 st. 4",
+   "quote": "Ko krivično djelo iz stava 1. ovog člana učini samo s ciljem da drugog ošteti, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine.",
+   "status": "unsupported",
+   "why": "the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

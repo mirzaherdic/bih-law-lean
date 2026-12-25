@@ -1,0 +1,118 @@
+{
+ "act_dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+ "act": "Krivični zakon Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+ "version": "36/03 with every amending act to 58/25 applied here (no official consolidated text)",
+ "id": "fbih-kz-332",
+ "module": "FbihKz332",
+ "title": "FBiH Krivični zakon čl. 332 and 333: a drunk driver who endangers road traffic, by the damage",
+ "situation": {
+  "name": "Endangering",
+  "doc": "One intentional endangering of road traffic, by the damage to another and whether the driver is plainly unfit because of alcohol or drugs."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "imovinska šteta kod drugoga",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 332 st. 1",
+    "quote": "imovinska šteta preko 5.000 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "breach",
+   "kind": "bool",
+   "name": "kršenje prometnih propisa kojim se ugrozi promet",
+   "evidence": {
+    "article": "čl. 332 st. 1",
+    "quote": "ne pridržava prometnih propisa"
+   }
+  },
+  {
+   "field": "drunk",
+   "kind": "bool",
+   "name": "očita nesposobnost za vožnju zbog alkohola ili omamljujućih sredstava",
+   "evidence": {
+    "article": "čl. 333 st. 1",
+    "quote": "zbog toga očito nesposoban za sigurnu vožnju"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the penalty band",
+  "values": [
+   {
+    "ctor": "y0to5",
+    "label": "kaznom zatvora do pet godina"
+   },
+   {
+    "ctor": "y0to3",
+    "label": "kaznom zatvora do tri godine"
+   }
+  ]
+ },
+ "no_domain_why": "The schedule compares two offences; the act lays down no outcome for every endangering of traffic.",
+ "rules": [
+  {
+   "cite": "čl. 332 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-332-1",
+   "when": [
+    [
+     "gt",
+     "amount",
+     5000
+    ]
+   ],
+   "given": [
+    [
+     "breach",
+     true,
+     "ne pridržava prometnih propisa"
+    ]
+   ],
+   "out": "y0to5",
+   "evidence": "Učesnik u prometu na putevima koji se ne pridržava prometnih propisa i time tako ugrozi javni promet da dovede u opasnost život ljudi ili imovinu većih razmjera, pa zbog toga kod drugoga nastupi imovinska šteta preko 5.000 KM, kaznit će se kaznom zatvora do pet godina."
+  },
+  {
+   "cite": "čl. 333 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-333-1",
+   "when": [],
+   "given": [
+    [
+     "drunk",
+     true,
+     "zbog toga očito nesposoban za sigurnu vožnju"
+    ]
+   ],
+   "out": "y0to3",
+   "evidence": "Ko pod uticajem alkohola ili drugih omamljujućih sredstava upravlja prijevoznim sredstvom, iako je zbog toga očito nesposoban za sigurnu vožnju i time tako ugrozi javni promet na putevima da dovede u opasnost život ili tijelo ljudi ili imovinu većeg opsega, kaznit će se kaznom zatvora do tri godine."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "Life or property of larger extent is endangered in every situation, as both paragraphs ask."
+ ],
+ "outside": [
+  {
+   "article": "čl. 332 st. 3",
+   "quote": "Ko krivično djelo iz st. 1. i 2. ovog člana učini iz nehata, kaznit će se kaznom zatvora do tri godine.",
+   "status": "unsupported",
+   "why": "the negligent form names the amount only by reference to st. 1; read by hand with čl. 333 st. 2"
+  },
+  {
+   "article": "čl. 333 st. 2",
+   "quote": "Ko krivično djelo iz stava 1. ovog člana učini iz nehata, kaznit će se novčanom kaznom ili kaznom zatvora do jedne godine.",
+   "status": "unsupported",
+   "why": "the negligent form, read by hand with čl. 332 st. 3"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

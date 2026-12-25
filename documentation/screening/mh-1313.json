@@ -1,0 +1,171 @@
+{
+ "issue": "MH-1313",
+ "kind": "sweep",
+ "title": "FBiH Krivični zakon (36/03 to 58/25), special part čl. 303–398: environment, general safety, traffic, justice, public order, bribery and office, electronic data, within the act and against the misdemeanour fines for the same conduct",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+   "fingerprint": "a8e6bbf688d7b8b3fc2c55cd82adb61c2b94e84311e88d0d8d4a8b29a96d507b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 303–398"
+    ],
+    "note": "Read whole and compared with each other, with the general part and with the offences of the other chapters on the same conduct; then with the fines of the acts of corpus/ on the same conduct (forests, spatial planning and building, safety at work, protection and rescue, road traffic, crafts, classified information). 14 pairs of offences whose conditions cross and whose penalty bands differ, and one pair of a duty and an exemption (čl. 345). The fines give no finding: Zakon o prekršajima čl. 76 tač. 5 and Krivični zakon čl. 57 st. 2 settle how the two meet.",
+    "evidence": [
+     "documentation/leads/mh-1313-criminal-code-303-398.md"
+    ],
+    "findings": [
+     "BIH-2251",
+     "BIH-2252",
+     "BIH-2253",
+     "BIH-2254",
+     "BIH-2255",
+     "BIH-2256",
+     "BIH-2257",
+     "BIH-2258",
+     "BIH-2259",
+     "BIH-2260",
+     "BIH-2261",
+     "BIH-2262",
+     "BIH-2263",
+     "BIH-2264",
+     "BIH-2265"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 303–314, 318–320, 327, 329, 363 st. 1, 377"
+    ],
+    "note": "Only against the fines for the same conduct: the laws on the environment, waste, nature, animals, plants, hunting, fishing, monuments, dangerous goods, communications and advocates are not in corpus/.",
+    "issue": "MH-1624"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 362, 363 st. 2, 371"
+    ],
+    "note": "Only against the fines for the same conduct: the cantonal laws on weapons and public order are not in corpus/.",
+    "issue": "MH-1625"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Krivični zakon čl. 303–398 except čl. 332, 333, 384, 385, 387, 395"
+    ],
+    "note": "The crossing pairs turn on facts of the offence (aim, person, means, consequence); no finite type was written for them. Compared by reading, see semantic. The yes/no features of the articles left out are searched with their amounts, see threshold_grid."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 332 st. 1, 333 st. 1, 384 st. 1–3, 385, 387 st. 1, 2, 395"
+    ],
+    "note": "Inside one article the higher amount is the narrower rule (settled). Damage over 5,000 KM and drunkenness cross between čl. 332 and 333. The raw collisions of čl. 384, 385 and 395 are dropped by reading: the same bands (384, 385) or different acts (395).",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-kz-332.json",
+     "scripts/discovery/schedules/fbih-kz-384.json",
+     "scripts/discovery/schedules/fbih-kz-387.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-kz-332 fbih-kz-384 fbih-kz-387"
+    ],
+    "findings": [
+     "BIH-2257"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Krivični zakon čl. 316, 321 st. 2, 332 st. 3, 333 st. 2, 382b st. 5, 383, 387 st. 1, 2, 392, 393 st. 4, 398"
+    ],
+    "note": "The amount is one alternative beside a fact (čl. 387, the violated right), is not a number (čl. 321, 393), is a volume of wood with one band (čl. 316), belongs to one article of the pair only (čl. 383, 398), or the paragraph is the negligent form of one that was searched (čl. 332, 333). Read by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 303–398"
+    ],
+    "note": "Read for conditions that never hold together: none. čl. 351 st. 2 names the 'Dom za ljudska prava za Federaciju' beside the Constitutional Court of the Federation, which keeps the rule alive; čl. 382b st. 10 cites wrong article numbers but can be read.",
+    "evidence": [
+     "documentation/leads/mh-1313-criminal-code-303-398.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 303–398"
+    ],
+    "note": "Read: the provisions forbid conduct or bind the court to a band, a measure or confiscation; the duties to act (čl. 331, 344, 345, 365) can be met.",
+    "evidence": [
+     "documentation/leads/mh-1313-criminal-code-303-398.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 2, 303–398"
+    ],
+    "note": "The act's 13 definitions the tool finds were reread for the terms čl. 303–398 use (službena i odgovorna osoba, službena tajna, isprava, sila, grupa ljudi, dijete): no term is defined twice and no circle leaves a term used here without a meaning.",
+    "evidence": [
+     "documentation/leads/mh-1313-criminal-code-303-398.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 303–398"
+    ],
+    "note": "The act names no domain it means to punish completely; what no offence covers is not punished (čl. 4). A road death without damage over 5,000 KM falls outside čl. 336 but has an outcome in čl. 168; see the leads file.",
+    "evidence": [
+     "documentation/leads/mh-1313-criminal-code-303-398.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 303–398"
+    ],
+    "note": "One consolidated version; the articles amended later (by 42/10, 46/16, 31/23, 58/25) and those of 2003 are all in force and apply to an act done today (čl. 5). No transitional clause concerns them.",
+    "evidence": [
+     "documentation/leads/mh-1313-criminal-code-303-398.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No duties on parts of one whole (quotas, shares, composition)."
+   }
+  ]
+ }
+}

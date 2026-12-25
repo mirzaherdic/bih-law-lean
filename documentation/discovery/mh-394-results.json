@@ -3365,6 +3365,1511 @@
       "known": []
     },
     {
+      "id": "fbih-kz-332",
+      "title": "FBiH Krivični zakon čl. 332 and 333: a drunk driver who endangers road traffic, by the damage",
+      "module": "BihLaw.Discovery.FbihKz332",
+      "rules": 2,
+      "features": [
+        {
+          "field": "breach",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 332 st. 1"
+        },
+        {
+          "field": "drunk",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 333 st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 332 st. 3",
+          "status": "unsupported",
+          "why": "the negligent form names the amount only by reference to st. 1; read by hand with čl. 333 st. 2"
+        },
+        {
+          "article": "čl. 333 st. 2",
+          "status": "unsupported",
+          "why": "the negligent form, read by hand with čl. 332 st. 3"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 332 st. 1",
+                "čl. 333 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "breach": true,
+                  "drunk": true
+                },
+                "point": [
+                  5001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "breach": true,
+                  "drunk": false
+                },
+                "point": [
+                  5001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "breach": false,
+                  "drunk": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2257",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-kz-384",
+      "title": "FBiH Krivični zakon čl. 384, 385 and 395: penalty bands by the gain",
+      "module": "BihLaw.Discovery.FbihKz384",
+      "rules": 9,
+      "features": [
+        {
+          "field": "pronevjera",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 384 st. 1"
+        },
+        {
+          "field": "prijevara",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 385 st. 1"
+        },
+        {
+          "field": "racunalna",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 395 st. 1"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 395 st. 4",
+          "status": "unsupported",
+          "why": "the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 395 st. 1",
+                "čl. 395 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 395 st. 2",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 395 st. 1",
+                "čl. 395 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 395 st. 3",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 395 st. 2",
+                "čl. 395 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 395 st. 3",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 385 st. 1",
+                "čl. 385 st. 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 385 st. 2",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 385 st. 1",
+                "čl. 385 st. 3"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 385 st. 3",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 385 st. 2",
+                "čl. 385 st. 3"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 385 st. 3",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 385 st. 1",
+                "čl. 395 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 385 st. 2",
+                "čl. 395 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 385 st. 2",
+                "čl. 395 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 385 st. 1",
+                "čl. 395 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 385 st. 2",
+                "čl. 395 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 385 st. 3",
+                "čl. 395 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 385 st. 3",
+                "čl. 395 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 385 st. 3",
+                "čl. 395 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 1",
+                "čl. 384 st. 2"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 384 st. 2",
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 1",
+                "čl. 384 st. 3"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 384 st. 3",
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 2",
+                "čl. 384 st. 3"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 384 st. 3",
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 1",
+                "čl. 395 st. 2"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 2",
+                "čl. 395 st. 1"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 2",
+                "čl. 395 st. 2"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 1",
+                "čl. 395 st. 3"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 2",
+                "čl. 395 st. 3"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 3",
+                "čl. 395 st. 1"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 3",
+                "čl. 395 st. 2"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 3",
+                "čl. 395 st. 3"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": false,
+                  "racunalna": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 1",
+                "čl. 385 st. 2"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 2",
+                "čl. 385 st. 1"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 1",
+                "čl. 385 st. 3"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 2",
+                "čl. 385 st. 3"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 3",
+                "čl. 385 st. 1"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 384 st. 3",
+                "čl. 385 st. 2"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "pronevjera": true,
+                  "prijevara": false,
+                  "racunalna": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "pronevjera": false,
+                  "prijevara": true,
+                  "racunalna": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-kz-387",
+      "title": "FBiH Krivični zakon čl. 387: careless work in service, by the damage and the violation of a right",
+      "module": "BihLaw.Discovery.FbihKz387",
+      "rules": 2,
+      "features": [
+        {
+          "field": "right",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 387 st. 1"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 387 st. 1",
+                "čl. 387 st. 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "right": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 387 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "right": false
+                },
+                "point": [
+                  1001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2251",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-kz-46",
       "title": "FBiH Krivični zakon čl. 46 st. 1 and 2: revoking conditional release for a new offence, by the prison imposed for it",
       "module": "BihLaw.Discovery.FbihKz46",

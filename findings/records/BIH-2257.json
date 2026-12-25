@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2257",
+  "title": "FBiH Krivični zakon: a drunk driver who by negligence endangers road traffic and causes damage over 5,000 KM, prison up to three years (čl. 332 st. 3) vs a fine or up to one year (čl. 333 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 332 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko krivično djelo iz st. 1. i 2. ovog člana učini iz nehata, kaznit će se kaznom zatvora do tri godine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 332 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Učesnik u prometu na putevima koji se ne pridržava prometnih propisa i time tako ugrozi javni promet da dovede u opasnost život ljudi ili imovinu većih razmjera, pa zbog toga kod drugoga nastupi imovinska šteta preko 5.000 KM, kaznit će se kaznom zatvora do pet godina."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 333 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko krivično djelo iz stava 1. ovog člana učini iz nehata, kaznit će se novčanom kaznom ili kaznom zatvora do jedne godine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 333 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+      "quote": "Ko pod uticajem alkohola ili drugih omamljujućih sredstava upravlja prijevoznim sredstvom, iako je zbog toga očito nesposoban za sigurnu vožnju i time tako ugrozi javni promet na putevima da dovede u opasnost život ili tijelo ljudi ili imovinu većeg opsega, kaznit će se kaznom zatvora do tri godine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 49 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+    }
+  ],
+  "explanation": "Who: a driver plainly unfit because of alcohol who breaks a traffic rule by negligence, endangers people and damages another's car by 6,000 KM. As endangering traffic by negligence (čl. 332 st. 3 with st. 1) the sentence is prison up to three years, with no fine; as endangering it while intoxicated (čl. 333 st. 2 with st. 1) a fine or up to one year. A fine, or two years, is allowed by one and forbidden by the other. With intent the bands are up to five and up to three years. The conditions cross: čl. 332 needs damage over 5,000 KM and any breach of traffic rules, čl. 333 plain unfitness through alcohol or drugs and no damage. The intentional forms were found also by the schedule fbih-kz-332 (BihLaw.Discovery.FbihKz332). If someone is gravely injured čl. 336 gives one band for both and the clash is gone. Doubts: (1) driving drunk is itself a breach of traffic rules, so čl. 333 may be meant as the special case; it is not narrower, for it asks no damage; (2) with the special case milder, being drunk would lower the sentence of a driver who causes the damage. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1313-criminal-code-303-398.md.",
+  "found_in": "MH-1313",
+  "found_at": "2026-12-24"
+}

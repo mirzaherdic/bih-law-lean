@@ -2365,6 +2365,1865 @@
       }
     },
     {
+      "schedule": "fbih-kz-332",
+      "pair": [
+        "čl. 332 st. 1",
+        "čl. 333 st. 1"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "breach": true,
+          "drunk": true
+        },
+        "point": [
+          5001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz332",
+        "theorem": "BihLaw.Discovery.FbihKz332.genuine_c332_1_c333_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2257",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 332 and 333: čl. 332 st. 1 and čl. 333 st. 1 both apply at imovinska šteta kod drugoga = 5001 KM (breach = true, drunk = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 332 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Učesnik u prometu na putevima koji se ne pridržava prometnih propisa i time tako ugrozi javni promet da dovede u opasnost život ljudi ili imovinu većih razmjera, pa zbog toga kod drugoga nastupi imovinska šteta preko 5.000 KM, kaznit će se kaznom zatvora do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 333 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko pod uticajem alkohola ili drugih omamljujućih sredstava upravlja prijevoznim sredstvom, iako je zbog toga očito nesposoban za sigurnu vožnju i time tako ugrozi javni promet na putevima da dovede u opasnost život ili tijelo ljudi ili imovinu većeg opsega, kaznit će se kaznom zatvora do tri godine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-332: at imovinska šteta kod drugoga = 5001 KM (breach = true, drunk = true) both čl. 332 st. 1 and čl. 333 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. Life or property of larger extent is endangered in every situation, as both paragraphs ask. Not modelled: čl. 332 st. 3 (the negligent form names the amount only by reference to st. 1; read by hand with čl. 333 st. 2); čl. 333 st. 2 (the negligent form, read by hand with čl. 332 st. 3).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 395 st. 1",
+        "čl. 395 st. 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "pronevjera": false,
+          "prijevara": false,
+          "racunalna": true
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.settled_c395_1_c395_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 395 st. 1 and čl. 395 st. 2 both apply at pribavljena imovinska korist = 10001 KM (pronevjera = false, prijevara = false, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko neovlašćeno unese, ošteti, izmijeni ili prikrije računalni podatak ili program ili na drugi način utiče na ishod elektronske obrade podataka s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist i time drugom prouzrokuje imovinsku štetu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 10001 KM (pronevjera = false, prijevara = false, racunalna = true) both čl. 395 st. 1 and čl. 395 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 395 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 395 st. 1",
+        "čl. 395 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "pronevjera": false,
+          "prijevara": false,
+          "racunalna": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.settled_c395_1_c395_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 395 st. 1 and čl. 395 st. 3 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = false, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko neovlašćeno unese, ošteti, izmijeni ili prikrije računalni podatak ili program ili na drugi način utiče na ishod elektronske obrade podataka s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist i time drugom prouzrokuje imovinsku štetu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do dvanaest godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = false, racunalna = true) both čl. 395 st. 1 and čl. 395 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 395 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 395 st. 2",
+        "čl. 395 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "pronevjera": false,
+          "prijevara": false,
+          "racunalna": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.settled_c395_2_c395_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 395 st. 2 and čl. 395 st. 3 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = false, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do dvanaest godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = false, racunalna = true) both čl. 395 st. 2 and čl. 395 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 395 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 385 st. 1",
+        "čl. 385 st. 2"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "pronevjera": false,
+          "prijevara": true,
+          "racunalna": false
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.settled_c385_1_c385_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 385 st. 1 and čl. 385 st. 2 both apply at pribavljena imovinska korist = 10001 KM (pronevjera = false, prijevara = true, racunalna = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Službena ili odgovorna osoba u Federaciji koja s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist podnošenjem lažnih obračuna ili na drugi način dovede u zabludu ovlašćenu osobu da učini nezakonitu isplatu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 10001 KM (pronevjera = false, prijevara = true, racunalna = false) both čl. 385 st. 1 and čl. 385 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 385 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 385 st. 1",
+        "čl. 385 st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "pronevjera": false,
+          "prijevara": true,
+          "racunalna": false
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.settled_c385_1_c385_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 385 st. 1 and čl. 385 st. 3 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = true, racunalna = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Službena ili odgovorna osoba u Federaciji koja s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist podnošenjem lažnih obračuna ili na drugi način dovede u zabludu ovlašćenu osobu da učini nezakonitu isplatu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = true, racunalna = false) both čl. 385 st. 1 and čl. 385 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 385 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 385 st. 2",
+        "čl. 385 st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "pronevjera": false,
+          "prijevara": true,
+          "racunalna": false
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.settled_c385_2_c385_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 385 st. 2 and čl. 385 st. 3 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = true, racunalna = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = true, racunalna = false) both čl. 385 st. 2 and čl. 385 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 385 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 385 st. 1",
+        "čl. 395 st. 2"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "pronevjera": false,
+          "prijevara": true,
+          "racunalna": true
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c385_1_c395_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 385 st. 1 and čl. 395 st. 2 both apply at pribavljena imovinska korist = 10001 KM (pronevjera = false, prijevara = true, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Službena ili odgovorna osoba u Federaciji koja s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist podnošenjem lažnih obračuna ili na drugi način dovede u zabludu ovlašćenu osobu da učini nezakonitu isplatu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 10001 KM (pronevjera = false, prijevara = true, racunalna = true) both čl. 385 st. 1 and čl. 395 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 385 st. 2",
+        "čl. 395 st. 1"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "pronevjera": false,
+          "prijevara": true,
+          "racunalna": true
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c385_2_c395_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 385 st. 2 and čl. 395 st. 1 both apply at pribavljena imovinska korist = 10001 KM (pronevjera = false, prijevara = true, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko neovlašćeno unese, ošteti, izmijeni ili prikrije računalni podatak ili program ili na drugi način utiče na ishod elektronske obrade podataka s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist i time drugom prouzrokuje imovinsku štetu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 10001 KM (pronevjera = false, prijevara = true, racunalna = true) both čl. 385 st. 2 and čl. 395 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 385 st. 2",
+        "čl. 395 st. 2"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "pronevjera": false,
+          "prijevara": true,
+          "racunalna": true
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c385_2_c395_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 385 st. 2 and čl. 395 st. 2 both apply at pribavljena imovinska korist = 10001 KM (pronevjera = false, prijevara = true, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 10001 KM (pronevjera = false, prijevara = true, racunalna = true) both čl. 385 st. 2 and čl. 395 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 385 st. 1",
+        "čl. 395 st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "pronevjera": false,
+          "prijevara": true,
+          "racunalna": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c385_1_c395_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 385 st. 1 and čl. 395 st. 3 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = true, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Službena ili odgovorna osoba u Federaciji koja s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist podnošenjem lažnih obračuna ili na drugi način dovede u zabludu ovlašćenu osobu da učini nezakonitu isplatu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do dvanaest godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = true, racunalna = true) both čl. 385 st. 1 and čl. 395 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 385 st. 2",
+        "čl. 395 st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "pronevjera": false,
+          "prijevara": true,
+          "racunalna": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c385_2_c395_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 385 st. 2 and čl. 395 st. 3 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = true, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do dvanaest godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = true, racunalna = true) both čl. 385 st. 2 and čl. 395 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 385 st. 3",
+        "čl. 395 st. 1"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "pronevjera": false,
+          "prijevara": true,
+          "racunalna": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c385_3_c395_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 385 st. 3 and čl. 395 st. 1 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = true, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko neovlašćeno unese, ošteti, izmijeni ili prikrije računalni podatak ili program ili na drugi način utiče na ishod elektronske obrade podataka s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist i time drugom prouzrokuje imovinsku štetu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = true, racunalna = true) both čl. 385 st. 3 and čl. 395 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 385 st. 3",
+        "čl. 395 st. 2"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "pronevjera": false,
+          "prijevara": true,
+          "racunalna": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c385_3_c395_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 385 st. 3 and čl. 395 st. 2 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = true, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = true, racunalna = true) both čl. 385 st. 3 and čl. 395 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 385 st. 3",
+        "čl. 395 st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "pronevjera": false,
+          "prijevara": true,
+          "racunalna": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c385_3_c395_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 385 st. 3 and čl. 395 st. 3 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = true, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do dvanaest godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = false, prijevara = true, racunalna = true) both čl. 385 st. 3 and čl. 395 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 1",
+        "čl. 384 st. 2"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "pronevjera": true,
+          "prijevara": false,
+          "racunalna": false
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.settled_c384_1_c384_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 1 and čl. 384 st. 2 both apply at pribavljena imovinska korist = 10001 KM (pronevjera = true, prijevara = false, racunalna = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist prisvoji novac, vrijednosne papire ili druge pokretnine koje su mu povjerene u službi ili uopće na radu u institucijama u Federaciji, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 10001 KM (pronevjera = true, prijevara = false, racunalna = false) both čl. 384 st. 1 and čl. 384 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 384 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 1",
+        "čl. 384 st. 3"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "pronevjera": true,
+          "prijevara": false,
+          "racunalna": false
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.settled_c384_1_c384_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 1 and čl. 384 st. 3 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = false, racunalna = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist prisvoji novac, vrijednosne papire ili druge pokretnine koje su mu povjerene u službi ili uopće na radu u institucijama u Federaciji, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = false, racunalna = false) both čl. 384 st. 1 and čl. 384 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 384 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 2",
+        "čl. 384 st. 3"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "pronevjera": true,
+          "prijevara": false,
+          "racunalna": false
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.settled_c384_2_c384_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 2 and čl. 384 st. 3 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = false, racunalna = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = false, racunalna = false) both čl. 384 st. 2 and čl. 384 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 384 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 1",
+        "čl. 395 st. 2"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "pronevjera": true,
+          "prijevara": false,
+          "racunalna": true
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c384_1_c395_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 1 and čl. 395 st. 2 both apply at pribavljena imovinska korist = 10001 KM (pronevjera = true, prijevara = false, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist prisvoji novac, vrijednosne papire ili druge pokretnine koje su mu povjerene u službi ili uopće na radu u institucijama u Federaciji, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 10001 KM (pronevjera = true, prijevara = false, racunalna = true) both čl. 384 st. 1 and čl. 395 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 2",
+        "čl. 395 st. 1"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "pronevjera": true,
+          "prijevara": false,
+          "racunalna": true
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c384_2_c395_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 2 and čl. 395 st. 1 both apply at pribavljena imovinska korist = 10001 KM (pronevjera = true, prijevara = false, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko neovlašćeno unese, ošteti, izmijeni ili prikrije računalni podatak ili program ili na drugi način utiče na ishod elektronske obrade podataka s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist i time drugom prouzrokuje imovinsku štetu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 10001 KM (pronevjera = true, prijevara = false, racunalna = true) both čl. 384 st. 2 and čl. 395 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 2",
+        "čl. 395 st. 2"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "pronevjera": true,
+          "prijevara": false,
+          "racunalna": true
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c384_2_c395_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 2 and čl. 395 st. 2 both apply at pribavljena imovinska korist = 10001 KM (pronevjera = true, prijevara = false, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 10001 KM (pronevjera = true, prijevara = false, racunalna = true) both čl. 384 st. 2 and čl. 395 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 1",
+        "čl. 395 st. 3"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "pronevjera": true,
+          "prijevara": false,
+          "racunalna": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c384_1_c395_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 1 and čl. 395 st. 3 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = false, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist prisvoji novac, vrijednosne papire ili druge pokretnine koje su mu povjerene u službi ili uopće na radu u institucijama u Federaciji, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do dvanaest godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = false, racunalna = true) both čl. 384 st. 1 and čl. 395 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 2",
+        "čl. 395 st. 3"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "pronevjera": true,
+          "prijevara": false,
+          "racunalna": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c384_2_c395_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 2 and čl. 395 st. 3 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = false, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do dvanaest godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = false, racunalna = true) both čl. 384 st. 2 and čl. 395 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 3",
+        "čl. 395 st. 1"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "pronevjera": true,
+          "prijevara": false,
+          "racunalna": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c384_3_c395_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 3 and čl. 395 st. 1 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = false, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko neovlašćeno unese, ošteti, izmijeni ili prikrije računalni podatak ili program ili na drugi način utiče na ishod elektronske obrade podataka s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist i time drugom prouzrokuje imovinsku štetu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = false, racunalna = true) both čl. 384 st. 3 and čl. 395 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 3",
+        "čl. 395 st. 2"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "pronevjera": true,
+          "prijevara": false,
+          "racunalna": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c384_3_c395_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 3 and čl. 395 st. 2 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = false, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = false, racunalna = true) both čl. 384 st. 3 and čl. 395 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 3",
+        "čl. 395 st. 3"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "pronevjera": true,
+          "prijevara": false,
+          "racunalna": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c384_3_c395_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 3 and čl. 395 st. 3 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = false, racunalna = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 395 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do dvanaest godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = false, racunalna = true) both čl. 384 st. 3 and čl. 395 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 1",
+        "čl. 385 st. 2"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "pronevjera": true,
+          "prijevara": true,
+          "racunalna": false
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c384_1_c385_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 1 and čl. 385 st. 2 both apply at pribavljena imovinska korist = 10001 KM (pronevjera = true, prijevara = true, racunalna = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist prisvoji novac, vrijednosne papire ili druge pokretnine koje su mu povjerene u službi ili uopće na radu u institucijama u Federaciji, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 10001 KM (pronevjera = true, prijevara = true, racunalna = false) both čl. 384 st. 1 and čl. 385 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 2",
+        "čl. 385 st. 1"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "pronevjera": true,
+          "prijevara": true,
+          "racunalna": false
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c384_2_c385_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 2 and čl. 385 st. 1 both apply at pribavljena imovinska korist = 10001 KM (pronevjera = true, prijevara = true, racunalna = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Službena ili odgovorna osoba u Federaciji koja s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist podnošenjem lažnih obračuna ili na drugi način dovede u zabludu ovlašćenu osobu da učini nezakonitu isplatu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 10001 KM (pronevjera = true, prijevara = true, racunalna = false) both čl. 384 st. 2 and čl. 385 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 1",
+        "čl. 385 st. 3"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "pronevjera": true,
+          "prijevara": true,
+          "racunalna": false
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c384_1_c385_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 1 and čl. 385 st. 3 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = true, racunalna = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist prisvoji novac, vrijednosne papire ili druge pokretnine koje su mu povjerene u službi ili uopće na radu u institucijama u Federaciji, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = true, racunalna = false) both čl. 384 st. 1 and čl. 385 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 2",
+        "čl. 385 st. 3"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "pronevjera": true,
+          "prijevara": true,
+          "racunalna": false
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c384_2_c385_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 2 and čl. 385 st. 3 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = true, racunalna = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = true, racunalna = false) both čl. 384 st. 2 and čl. 385 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 3",
+        "čl. 385 st. 1"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "pronevjera": true,
+          "prijevara": true,
+          "racunalna": false
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c384_3_c385_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 3 and čl. 385 st. 1 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = true, racunalna = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Službena ili odgovorna osoba u Federaciji koja s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist podnošenjem lažnih obračuna ili na drugi način dovede u zabludu ovlašćenu osobu da učini nezakonitu isplatu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = true, racunalna = false) both čl. 384 st. 3 and čl. 385 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-384",
+      "pair": [
+        "čl. 384 st. 3",
+        "čl. 385 st. 2"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "pronevjera": true,
+          "prijevara": true,
+          "racunalna": false
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz384",
+        "theorem": "BihLaw.Discovery.FbihKz384.genuine_c384_3_c385_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 384, 385 and 395: čl. 384 st. 3 and čl. 385 st. 2 both apply at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = true, racunalna = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 384 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 385 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-384: at pribavljena imovinska korist = 50001 KM (pronevjera = true, prijevara = true, racunalna = false) both čl. 384 st. 3 and čl. 385 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the feature of st. 1. The three offences may meet in one act on the grid; whether they can in law is read by hand. Not modelled: čl. 395 st. 4 (the aim to harm only, without a gain; it excludes st. 1 to 3 by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-387",
+      "pair": [
+        "čl. 387 st. 1",
+        "čl. 387 st. 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "right": false
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz387",
+        "theorem": "BihLaw.Discovery.FbihKz387.settled_c387_1_c387_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2251",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 387: čl. 387 st. 1 and čl. 387 st. 2 both apply at imovinska šteta = 10001 KM (right = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 387 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Službena ili odgovorna osoba u Federaciji koja povredom zakona, drugog propisa ili općeg akta ili propuštanjem dužnosti nadzora, očito nesavjesno postupi u vršenju dužnosti, pa zbog toga pravo drugog bude teško povrijeđeno ili nastupi imovinska šteta koja prelazi 1.000 KM, kaznit će se kaznom zatvora od tri mjeseca do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 387 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana teško povrijeđeno pravo drugog ili nastupi imovinska šteta koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-387: at imovinska šteta = 10001 KM (right = false) both čl. 387 st. 1 and čl. 387 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 387 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. 'Ili' joins two different facts, a violated right and an amount of damage; each suffices alone. The act (careless breach of duty) is assumed in every situation. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-kz-dijete-sila",
       "pair": [
         "čl. 203 st. 3",
