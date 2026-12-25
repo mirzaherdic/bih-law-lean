@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1734 · Cross-check of BIH-1904 (personal number of a citizen abroad): certified; exceptions for displaced persons, returnees and naturalised citizens added to the first module
 - 2026-12-25 · MH-1728 · Cross-check: BIH-1894 to BIH-1898 (travel documents of refugees and stateless persons, rulebooks 65/16 against the asylum and travel documents laws) certified
 - 2026-12-25 · MH-1730 · Cross-check of BIH-1899 to BIH-1903 (bylaws of 65/16 on travel documents for foreigners, rulebook 39/02 on their personal numbers): all five certified.
 - 2026-12-25 · MH-2078 · Srednjobosanski kanton law on pay and fees in the bodies of government (12/25) ingested, 181 norms; its čl. 38 compared with the decree on working bodies and the commission for appeals (BIH-2991 to 2993 updated); deferred searches of the decree done; 3 candidates (BIH-3010 to 3012); MH-2090, MH-2091 filed
