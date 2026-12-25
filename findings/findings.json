@@ -120010,13 +120010,17 @@
         "quote": "uz upotrebu oružja ili opasnog oruđa ili ako je silovana osoba teško tjelesno ozlijeđena ili je ostala trudna"
       }
     ],
-    "explanation": "A stranger forces a 14-year-old to intercourse with a weapon. Čl. 210c st. 3 allows three to 20 years; čl. 203 st. 5 (force of st. 3 with a circumstance of st. 4) five to 15. Four years, or 18, is allowed by the first and forbidden by the second; the law thus sets a lower minimum for the younger victim. The conditions cross: čl. 210c st. 3 needs a child under 15 but no weapon, čl. 203 st. 5 a circumstance of st. 4 but no age. The same holds for the other circumstances st. 3 does not name. Where the perpetrator is a relative, čl. 210c st. 4 has the same minimum of five. All are from 58/25. The discovery schedule fbih-kz-dijete-sila proves the crossing (genuine_c203_5_c210c_3). Doubt: chapter XIXa may be meant to govern every offence against a child under 15; čl. 203 st. 4 names only a child 'starijem od 15 godina', which points that way, but čl. 203 st. 3 says 'drugu osobu' without an age and no provision excludes the younger child. A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out, the witness having no mitigating ground. First objection, concurrence (čl. 54): if a court saw two offences, each range would bound its own sentence and nothing would collide. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
+    "explanation": "A stranger forces a 14-year-old to intercourse with a weapon. Čl. 210c st. 3 allows three to 20 years (the upper limit is the general one, čl. 43 st. 1); čl. 203 st. 5 (force of st. 3 with a circumstance of st. 4) five to 15. Four years, or 18, is allowed by the first and forbidden by the second; the law thus sets a lower minimum for the younger victim. The conditions cross: čl. 210c st. 3 needs a child under 15 but no weapon, čl. 203 st. 5 a circumstance of st. 4 but no age. The same holds for the other circumstances st. 3 does not name. Every sentence within čl. 203 st. 5 also lies within čl. 210c st. 3 (rape_range_inside), so a court that keeps to five to 15 years breaks neither. Where the perpetrator is a relative, čl. 210c st. 4 has the same minimum of five. All are from 58/25. Proved in MH-1616. Doubt: chapter XIXa may be meant to govern every offence against a child under 15; čl. 203 st. 4 names only a child 'starijem od 15 godina', which points that way, but čl. 203 st. 3 says 'drugu osobu' without an age and no provision excludes the younger child. On that reading nothing collides (not_genuine_if_chapter_governs). One offence or two (čl. 54): the law does not say when one act is several offences. Taken here: one, since the same force against the same child is punished by both paragraphs, which differ only in what else they reach. If a court saw two, each range would bound its own sentence and nothing would collide (no_collision_if_two). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out, the witness having no mitigating ground. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
     "found_in": "MH-1311",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2220",
+      "theorem": "BihLaw.Findings.Bih2220.conflict"
+    }
   },
   {
     "id": "BIH-2221",
-    "title": "FBiH Krivični zakon: intercourse without consent with a child older than 15 in the perpetrator's care or in a helpless state, three to 12 years (čl. 203 st. 4) vs one to ten years (čl. 210d st. 1, 2)",
+    "title": "FBiH Krivični zakon: intercourse without consent with a child older than 15 who is in the perpetrator's care or whose weakness is used, three to 12 years (čl. 203 st. 4) vs one to ten years (čl. 210d st. 1, 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
     "status": "candidate",
@@ -120059,13 +120063,17 @@
         "quote": "Kaznom iz stava (1) ovog člana kaznit će se i ko izvrši obljubu ili s njom izjednačenu spolnu radnju s djetetom starijim od 15 godina, iskoristivši njegovu psihičku nezrelost ili lakomislenost ili stanje nemoći"
       }
     ],
-    "explanation": "A teacher abuses their position over a 16-year-old pupil, or anyone uses the helpless state of a 16-year-old. By čl. 203 st. 7 there is no consent where a position over a dependent person or a state in which the person could not refuse is abused, so čl. 203 st. 4 applies (three to 12 years); čl. 210d st. 1 or 2 describes the same act with one to ten. Two years is allowed by čl. 210d and forbidden by čl. 203 st. 4; 11 years the reverse. The conditions cross: čl. 210d needs care or weakness, not the lack of consent; čl. 203 st. 4 the lack of consent, not care or weakness. All from 58/25. The schedule fbih-kz-dijete proves the crossing (genuine_c203_4_c210d_1, genuine_c203_4_c210d_2). Doubt: čl. 210d may be meant only for intercourse to which the child agreed; its text does not say so, and 'stanje nemoći' is hard to square with consent. A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out, the witness having no mitigating ground. First objection, concurrence (čl. 54): if a court saw two offences, each range would bound its own sentence and nothing would collide. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
+    "explanation": "A teacher has intercourse with a pupil of 16 who refuses, without force. Čl. 210d st. 1 (a child of 15 or more entrusted to the perpetrator) sets one to ten years; čl. 203 st. 4 (no consent, a child older than 15) three to 12. Two years is allowed by čl. 210d and forbidden by čl. 203 st. 4; 11 years the reverse (conflict, conflict_above_ceiling). The same for a stranger who uses the immaturity of a 16-year-old and deceives them (čl. 210d st. 2; deceit excludes consent, čl. 203 st. 7: conflict_weakness). The conditions cross: čl. 210d needs care or weakness, not the lack of consent; čl. 203 st. 4 the lack of consent, not care or weakness. All from 58/25. Proved in MH-1616. Doubts: (1) čl. 210d may be meant only for intercourse to which the child agreed; its text does not say so, and 'stanje nemoći' is hard to square with consent. Nothing then collides (not_genuine_if_only_with_consent). (2) If intercourse with an entrusted child were always an abuse of position that excludes consent (čl. 203 st. 7), čl. 210d st. 1 would be the special rule and its milder range would prevail (settled_if_care_excludes_consent); čl. 210d does not speak of abuse in its text, only its heading does ('Spolna zloupotreba'). (3) The same holds for the alternative 'stanje nemoći' of st. 2 taken alone, where the child could not refuse (settled_if_helpless_cannot_refuse); the finding does not rest on that alternative. One offence or two (čl. 54): the law does not say when one act is several offences. Taken here: one, since čl. 203 st. 7 itself counts the abuse of a position and of a helpless state among the cases without consent, so both articles protect the same child against the same act. If a court saw two, each range would bound its own sentence and nothing would collide (no_collision_if_two). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out, the witness having no mitigating ground. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
     "found_in": "MH-1311",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2221",
+      "theorem": "BihLaw.Findings.Bih2221.conflict"
+    }
   },
   {
     "id": "BIH-2222",
-    "title": "FBiH Krivični zakon: lewd act without consent on a child older than 15 in the perpetrator's care, one to five years (čl. 208 st. 2) vs six months to five years (čl. 210d st. 3)",
+    "title": "FBiH Krivični zakon: lewd act without consent on a child older than 15 whose weakness is used or who is in the perpetrator's care, one to five years (čl. 208 st. 2) vs six months to five years (čl. 210d st. 3)",
     "kind": "permission_conflict",
     "scope": "intra_act",
     "status": "candidate",
@@ -120088,11 +120096,33 @@
         "article": "čl. 210d st. 3",
         "url": "https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih",
         "quote": "Ko pod uvjetima iz st. (1) i (2) ovog člana izvrši bludnu radnju, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 210d st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih",
+        "quote": "Kaznom iz stava (1) ovog člana kaznit će se i ko izvrši obljubu ili s njom izjednačenu spolnu radnju s djetetom starijim od 15 godina, iskoristivši njegovu psihičku nezrelost ili lakomislenost ili stanje nemoći"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 203 st. 7",
+        "url": "https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih",
+        "quote": "Smatra se da takvog pristanka nema osobito ako je spolni odnošaj ili s njime izjednačena spolna radnja izvršena uz upotrebu prijetnje, prijevare, zloupotrebe položaja prema osobi koja se prema učinitelju nalazi u odnosu zavisnosti, iskorištavanja stanja osobe zbog kojeg ona nije bila sposobna izraziti svoje odbijanje"
       }
     ],
-    "explanation": "A teacher commits a lewd act, without consent, on a 16-year-old pupil. Čl. 208 st. 2 (the cases of čl. 203, a child older than 15 or a perpetrator in charge of the child) sets at least one year; čl. 210d st. 3 (a child of 15 in the perpetrator's care, or whose weakness is used) six months. Eight months is allowed by one and forbidden by the other. The conditions cross: čl. 208 needs a case of čl. 203 (no consent, or force), čl. 210d care or weakness. Both from 58/25. Doubt: if čl. 210d covers only acts to which the child agreed, they never meet; and against the second alternative of čl. 208 st. 2 (lack of consent and a person in charge) čl. 208 is the narrower for a child over 15, which would settle it for the teacher but not for one who uses the child's weakness. A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out, the witness having no mitigating ground. First objection, concurrence (čl. 54): if a court saw two offences, each range would bound its own sentence and nothing would collide. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
+    "explanation": "A stranger uses the immaturity of a 16-year-old and deceives them into a lewd act. Čl. 208 st. 2 (the cases of čl. 203, a child older than 15) sets one to five years; čl. 210d st. 3 (a child older than 15 whose weakness is used, or who is in the perpetrator's care) six months to five. Eight months is allowed by the second and forbidden by the first. The conditions cross: čl. 208 needs a case of čl. 203 (no consent, or force; deceit excludes consent, čl. 203 st. 7), čl. 210d care or weakness. Both from 58/25. Proved in MH-1616, with the paragraphs compared whole (conflict) and alternative by alternative (conflict_alternatives). A teacher who does the same to a pupil: compared whole, the clash is the same (conflict_teacher); but the second alternative of čl. 208 st. 2 (lack of consent and a person in charge of the child) taken alone is the narrower for a child over 15 and its minimum of one year prevails (settled_teacher_if_alternative_alone). The finding therefore rests on the stranger's case. Doubt: if čl. 210d covers only acts to which the child agreed, the two never meet (not_genuine_if_only_with_consent). One offence or two (čl. 54): the law does not say when one act is several offences. Taken here: one, since both paragraphs punish the same lewd act on the same child. If a court saw two, each range would bound its own sentence and nothing would collide (no_collision_if_two). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out, the witness having no mitigating ground. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
     "found_in": "MH-1311",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2222",
+      "theorem": "BihLaw.Findings.Bih2222.conflict"
+    }
   },
   {
     "id": "BIH-2223",
@@ -120130,9 +120160,13 @@
         "quote": "Ko krivično djelo iz stava (1) ovog člana učini prema članu porodice ili bliskoj osobi … kaznit će se kaznom zatvora od tri do 12 godina."
       }
     ],
-    "explanation": "A father has intercourse with his 12-year-old daughter. Čl. 222a st. 2 (incest with a child, any age under 18) sets one to ten years, čl. 210c st. 2 (a blood relative, child under 15) three to 12. Two years is allowed by the first and forbidden by the second; 11 the reverse. The conditions cross: čl. 222a reaches a child of 16, čl. 210c a cousin or a teacher. For a child over 15 who does not consent čl. 203 st. 4 stands in the place of čl. 210c. All from 58/25. The schedule fbih-kz-dijete proves the crossing (genuine_c210c_2_c222a_2, genuine_c203_4_c222a_2). Doubt: the offences stand in different chapters (family; abuse of children), so concurrence is a stronger objection here than elsewhere. Against it: st. 2 of čl. 222a is itself the heavier form for a child victim, so both punish the same thing, a relative's intercourse with a child. A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out, the witness having no mitigating ground. First objection, concurrence (čl. 54): if a court saw two offences, each range would bound its own sentence and nothing would collide. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
+    "explanation": "A parent has intercourse with their child of 12. Čl. 222a st. 2 (incest with a child, any age under 18) sets one to ten years, čl. 210c st. 2 (a blood relative, child under 15) three to 12. Two years is allowed by the first and forbidden by the second; 11 the reverse (conflict, conflict_above_ceiling). The conditions cross: čl. 222a reaches a child of 16, čl. 210c a cousin or a teacher. For a child over 15 who does not consent čl. 203 st. 4 stands in the place of čl. 210c (conflict_without_consent). All from 58/25. Proved in MH-1616. Main doubt, one offence or two (čl. 54): the law does not say when one act is several offences. Taken here: one. Čl. 222a st. 2 and čl. 210c st. 2 both name the kinship and both name the child, so for a victim under 15 neither takes in a harm the other leaves out (incest_under_15_within_210c), and two sentences would punish both twice. For two: incest is an offence against the family (chapter XX), punished also between consenting adults (st. 1), and no clause makes it give way. Each range would then bound its own sentence and nothing would collide (no_collision_if_two). This objection is stronger here than for BIH-2220 to 2222, and stronger still for the pair with čl. 203 st. 4, since čl. 222a does not name the lack of consent. A court could also let čl. 210c st. 2, which names every element of the incest with a child under 15, absorb it; the law has no rule for that. A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out, the witness having no mitigating ground. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
     "found_in": "MH-1311",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2223",
+      "theorem": "BihLaw.Findings.Bih2223.conflict"
+    }
   },
   {
     "id": "BIH-2224",

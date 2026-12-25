@@ -37,6 +37,9 @@ Act: `fbih/krivicni-zakon-federacije-bosne-i-hercegovine` (36/03 to 58/25). Reco
 | BIH-2235 | official who refuses someone the use of their language because of their nationality, fine or up to one year (čl. 177 st. 3) vs one to eight years (čl. 177 st. 2) |
 | BIH-2236 | kidnapping that lasts over 30 days or ends in death, six months to five years (čl. 180 st. 1) vs two to eight years, or at least five (čl. 179 st. 2, 3) |
 
+**Batch 1 certified once (MH-1616):** BIH-2220 to 2223 proved, each read as one offence described twice, with the control `no_collision_if_two`. BIH-2222 rests on a stranger who
+uses the child's immaturity (for a teacher čl. 208 st. 2 may be special). BIH-2223 has the strongest objection (incest and abuse as two offences).
+
 ## 3. Leads of MH-1302
 
 | Lead | Outcome |
