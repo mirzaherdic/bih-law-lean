@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1346 · Cross-check certifies BIH-1422 (USK: head of an administration within a ministry, promotion by the minister vs appointment by the Government on a competition) and BIH-1426 (USK: reserve list gone before a failed probation ends)
 - 2026-12-25 · MH-1340 · Cross-check of BIH-1404 (Tuzlanski kanton, reserve list after a failed probation): both modules prove the impossible duty only if čl. 78 st. 5 caps the list at three months; read as keeping it to the end of the probation, the claimed case can be met; stays a candidate
 - 2026-12-25 · MH-1344 · BIH-1835, 1836, 1840, 1842 proved once (FBiH instruction on keeping registers vs the law: crossing out, several entries, parents' data); BIH-1838 rejected (law čl. 2 st. 3 lets a bylaw name cases ex officio)
 - 2026-12-25 · MH-1690 · Kanton 10 law on local self-government (4/98, 13/00, 10/05) searched within itself and against 49/06, 19/08, the budget law and the FBiH Constitution: 6 candidates (BIH-2272 to 2277); provisions ended by 49/06 čl. 58 st. 4 listed; schedule k10-ls-18; certify issue MH-1699
