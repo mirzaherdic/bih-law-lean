@@ -103,6 +103,10 @@ What sets some apart:
 
 ## Certified so far
 
+- **MH-1599** (BIH-2190, 2202, 2204, 2211, 2212: school heads after an offence punishable by three months of prison): all proved.
+  `BihLaw/Findings/Bih2190.lean` holds `offenceBar`, a bar that looks at the offence and not at the sentence. 'Može izreći' is read by the highest punishment
+  (as BIH-1805); on the other reading the cases after prison and after a suspended sentence still stand, the one after a fine falls. The ZDK exceptions for
+  rehabilitation (čl. 76, čl. 120) belong to those articles alone.
 - **MH-1596** (BIH-2187, 2194, 2206, 2207, 2208): all proved. `BihLaw/Findings/Bih2187.lean` holds what the bars after listed offences share: the kinds of
   offences, `listedBar`, `listed_genuine_after_prison`, `listed_genuine_without_prison` (fine or suspended sentence).
 - Choose the sanction the offence allows: an offence with a least measure below one year (KZ čl. 219) allows a suspended sentence but no fine (čl. 51 st. 1

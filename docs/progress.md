@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1599 · BIH-2190, 2202, 2204, 2211, 2212 proved: convicted persons barred as school heads (KS, USK, ZDK), as primary school staff (USK) and pupils' home staff (ZDK) vs the FBiH Krivični zakon čl. 117, 119, 121
 - 2026-12-25 · MH-1614 · Cross-check of BIH-1797 to BIH-1801 (convicted persons in police boards and as heads of police in Kanton Sarajevo, Tuzlanski and Unsko-sanski kanton vs the FBiH Krivični zakon): all five certified
 - 2026-12-25 · MH-1611 · FBiH Krivični zakon, double descriptions of one act (MH-1312 batch 1): BIH-2237, 2238, 2239, 2240, 2241 proved; the test when one act is one offence or several (čl. 54) is in docs/method/conflicts.md for batches 2 and 3
 - 2026-12-25 · MH-1592 · Suspension or removal because of an indictment or started proceedings in cantonal education, civil service, attorney and internal affairs laws vs the FBiH Zakon o krivičnom postupku čl. 19: 17 candidates (BIH-2674 to 2690), the rest dropped with reasons, record mh-1592.json; appointment bars and the civil service law čl. 59 left to MH-1947

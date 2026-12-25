@@ -125,8 +125,12 @@ inductive Post where
   | secondaryTeaching
   /-- Preschool teacher ('odgojitelj') or professional associate of a preschool institution. -/
   | preschoolTeaching
-  /-- Head ('direktor', 'ravnatelj') of a school or a preschool institution (BIH-2197 on). -/
+  /-- Head ('direktor', 'ravnatelj'), acting head or assistant head of a school, or head of a preschool institution (BIH-2190, BIH-2197 on). -/
   | schoolHead
+  /-- Any employee of a primary school (BIH-2202). -/
+  | primarySchoolEmployee
+  /-- Educator or other employee of a pupils' home (BIH-2212). -/
+  | pupilsHomeEmployee
   deriving Repr, DecidableEq
 
 /-- A person once convicted, by a final judgment under the criminal law of the Federation, who seeks a post. -/
