@@ -32,6 +32,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Odluka o visini dnevnica za službena putovanja (MH-1916) | `notes/state--pay.md` |
 | Allowances: transport, jubilee, support, training, overtime, leave pay, extended status (MH-1891) | `notes/state--pay.md` |
 | Collective agreement for employees in the institutions of BiH (MH-1892) | `notes/state--pay.md` |
+| Police officers' law and strike law of the institutions of BiH (MH-1906) | `notes/state--pay.md` |
 | Zakon o ličnoj karti državljana BiH (MH-870) | `notes/state--registers-and-travel.md` |
 | Zakon o putnim ispravama BiH (MH-890) | `notes/state--registers-and-travel.md` |
 | Zakon o jedinstvenom matičnom broju (MH-890) | `notes/state--registers-and-travel.md` |

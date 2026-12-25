@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1906 · State Zakon o policijskim službenicima BiH (27/04 to 7/12, 470 norms) and Zakon o štrajku zaposlenih u institucijama BiH (41/16, 68 norms) ingested and compared with the collective agreement 14/25: five candidates, BIH-2635 to 2639 (probation, aid on death, night and Sunday work, appeal against a transfer, transfer allowances); no clash on leave, surplus, discipline, insurance or strike; certify MH-1922, search of the two laws themselves MH-1923
 - 2026-12-25 · MH-1595 · Certify, convicted persons vs the FBiH Krivični zakon, batch 1 of MH-1306: BIH-2174, 2175, 2176 (Kanton 10 primary, secondary, preschool) and BIH-2185, 2186 (Županija Posavska primary, secondary) proved after prison and after a fine; BIH-2176 rests on the open term of čl. 39 st. 2; the shape of a bar after listed offences is in Bih2174.lean
 - 2026-12-25 · MH-1591 · FBiH Zakon o krivičnom postupku against police, education, citizenship and higher education acts: BIH-2146, 2147, 2148, 2150, 2151, 2152, 2153 proved; BIH-2149 rejected
 - 2026-12-25 · MH-1916 · Council of Ministers' decision on per diem amounts for official travel (32/07, 6/12, 42/12, 52/24) ingested with 38 norms and compared with the travel decision and the state pay law; 1 candidate (BIH-2634, gap: USA outside New York and Washington)

@@ -156,7 +156,23 @@ Nine decisions of the Council of Ministers in `corpus/state/`, built by `scripts
 `https://www.sluzbenilist.ba/page/akt/QVkSHNe4JDA=` (Službeni glasnik BiH 14/25, 11. 3. 2025; free). Read on 2026-12-25.
 
 - **Amendment check**: act lists 2008–2026 (`gazette_toc.py --gazette bih --match KOLEKTIVN`) show no amendment and no earlier agreement for these employees; issues not conclusive are in `meta.json`.
-- **Seen in the act lists, not ingested**: the decision appointing its joint commission (70/25); the Zakon o štrajku zaposlenih u institucijama BiH (41/16).
+- **Seen in the act lists, not ingested**: the decision appointing its joint commission (70/25).
+
+## Police officers' law and strike law of the institutions (MH-1906)
+
+`corpus/state/zakon-o-policijskim-sluzbenicima-bosne-i-hercegovine` and `corpus/state/zakon-o-strajku-zaposlenih-u-institucijama-bosne-i-hercegovine`, built by
+`scripts/corpus/state_police_officers.py` (`--offline` once the files are fetched). Read on 2026-12-25.
+
+| Text | Where | Use |
+|---|---|---|
+| Police officers' law, consolidated text of September 2017 (to 7/12) | parlament.ba, `lawId=1147` (`DownloadDocument` URL in `meta.json`), unofficial | The text; deleted words are struck through in the PDF (`struck_text.py`) |
+| 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09 | msb.gov.ba, Word copies of the Ministry of Security, Wayback Machine | Compared line by line |
+| 7/12 | act page of sluzbenilist.ba, free | Compared |
+| Strike law 41/16 | act page of sluzbenilist.ba, free; it says there is no Bosnian text and shows another Latin one | The text |
+
+- **The archive refuses quick repeats**: fetch the Word copies one after the other. granpol.gov.ba has PDF copies of the same laws, not used.
+- **Amendment check**: act lists 2004–2026 (`gazette_toc.py --gazette bih`); issues not conclusive are in `meta.json`.
+- **Seen, not ingested**: the rulebook on ranks (7/06); the Zakon o nezavisnim i nadzornim tijelima policijske strukture BiH, which governs the Police Officers' Appeals Board (MH-1923).
 
 ## Conflict of interest law (MH-1779)
 

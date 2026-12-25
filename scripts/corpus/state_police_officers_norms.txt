@@ -1,0 +1,542 @@
+# Norms of the state police officers' law (27/04 to 7/12) and the strike law of the institutions of BiH (41/16), written by hand
+# after reading each article (MH-1906). Format and addressee codes: scripts/corpus/state_police_officers_norms.py.
+@ zakon-o-policijskim-sluzbenicima-bosne-i-hercegovine
+1 | d | LAW | regulates the police powers and the employment status of the police officers of BiH: duties and rights, recruitment, education and training, assignment, ranks, appraisal and promotion, allowances, working conditions, disciplinary liability, liability for damage and end of employment
+2.1 | d | LAW | applies to police officers employed in the State Investigation and Protection Agency (SIPA), the Border Police of BiH (GPBiH) and the Directorate for Coordination of Police Bodies of BiH
+2.2 | d | police officers (policijski službenici) | are the members of the police bodies of st. 1 who apply the police powers of this Law and act as authorised official persons under the criminal procedure laws in BiH
+2.3 | d | posts of police officers | are prescribed under the law that establishes the police body
+3.1 | d | work of police officers | rests on the Constitution of BiH, the law and other regulations applied in BiH
+3.2 | o | PO | acts impartially and lawfully, led by the public interest to serve and help the public, promoting democratic practice in line with human rights and basic freedoms
+4 | o | PB | the structure of police officers in general reflects the national structure of the population of BiH under the 1991 census
+5.1 | c | H | issues the official police card and badge to the police officer
+5.2 | o | PO | wears the uniform in line with the rulebook of the police body and other regulations
+5.3 | c | CM | prescribes the form of the police card and badge and the look of the police uniform
+6 | o | PO | holds and carries weapons and ammunition in line with the rulebook the minister issues
+6 | c | M | issues the rulebook on holding and carrying weapons and ammunition |  |  | pravilnikom koji donosi ministar
+7.1 | o | PO | identifies themselves by showing the police card or badge before starting to apply police powers
+7.2 | p | PO | may identify themselves in another way or postpone it | in exceptional cases when identification may endanger the safety of the officer or another person or the lawful aim
+7.3 | o | PO | identifies themselves as in st. 1 | as soon as the circumstances of st. 2 end
+8.1 | o | PO | applies police powers in a way suitable and proportionate to the need
+8.2 | o | PO | applies police powers by means that reach the lawful aim with the least harm and in the shortest time
+9.1 | o | PO | applies police powers by their own decision under the law and on a lawful order of a superior or the competent body
+9.2 | x | PO | does not carry out an order by which they would commit a criminal offence |  |  | Policijski službenik neće...u BiH.
+9.2 | o | PO | reports at once to the immediate superior, or to the higher superior where the immediate one gave the order, that the order was not carried out |  |  | Policijski službenik će odmah
+9.3 | o | PO | sends the report to the internal control department | the order is repeated despite the report
+*10.1 | p | PO | may use, to prevent criminal offences and keep public order, these powers: 1. checking and establishing the identity of persons and things; 2. interview; 3. bringing in; 4. search for persons and things; 5. temporary restriction of movement; 6. warnings and orders; 7. temporary seizure of objects; 8. use of others' vehicles and means of communication; 9. examination of persons, things and vehicles; 10. recording in public places; 11. use of force; 12. processing of personal data and keeping of records; 13. receiving reports | besides the duties and powers of the criminal procedure code | count=13
+10.2 | d | powers given by this Law | may be restricted by the law that establishes a particular body
+*11.1 | p | PO | may check the identity of a person: 1. who is a threat to another person or to public order or safety; 2. who is examined or against whom other measures are taken; 3. found in a building, other premises or vehicle being examined; 4. found in an area or building where movement is restricted; 5. whose behaviour raises suspicion of an offence or who looks like a wanted person; 6. found where the identity of all persons must be established for safety | items 3 and 4: the check is necessary | count=6
+11.2 | o | PO | tells the person why the identity check is needed
+12.1 | o | PO | checks identity by looking at the identity card or another public document with the person's photograph and signature
+12.2 | p | PO | may check identity on the statement of another person whose identity is established | exception to st. 1
+12.3 | p | PO | may include a check of residence or stay | when necessary
+13.1 | p | PO | may establish identity by the methods and means of forensic technique | the person has no document of čl. 12 st. 1, or there is doubt that it is genuine
+13.2 | p | PB | may publish a photofit, drawing, recording or description of the person | to establish identity
+13.3 | p | PB | may publish the photograph of a person unable to give personal data or of an unknown body | identity cannot be established in another way
+14.1 | p | PO | may check and establish the identity of an object | the features of the object or the relation of a person or event to it must be established
+14.2 | p | PB | may publish a picture, drawing, recording or description of the object | it matters for establishing the identity of the object
+15.1 | p | PO | may call a person to the premises of the police body for an interview | a lawful reason exists
+15.2 | o | PO | holds interviews between 6:00 and 21:00 |  | hour_from=6; hour_to=21 | Razgovori se obavljaju...21,00 sata
+15.2 | x | PO | does not let an interview last longer than six hours |  | period_hours_max=6 | ne mogu trajati
+15.3 | o | PO | states in the call the person's name, the department, the place, date, time and reason, and the warning that the person will be brought by force if they do not respond
+15.4 | p | PO | may call a person orally or by telecommunication | in exceptional cases; the reason is told and the person warned that they may be brought by force | | U iznimnim slučajevima...dovedena.
+15.4 | p | PO | may drive the person to the premises | with the person's consent | | Uz saglasnost
+15.5 | o | PO | confirms the delivery of the call by a delivery note
+*16.1 | p | PO | may bring to the premises of the police body a person: 1. whose identity must be established when there is no other way; 2. for whom a search is officially started; 3. who does not respond to the call for an interview of čl. 15 | without a written order of the competent body
+16.2 | d | bringing in without an order (privođenje) | may last as long as the police action needs, at most six hours |  | period_hours_max=6
+17.1 | p | PO | may carry out measures of search for persons and things
+17.2 | o | PB | starts a search for a person declared missing or sought under the law
+*17.3 | c | PB | officially issues wanted notices: 1. to establish the residence or stay of a person; 2. to establish the identity of a person unable to give their data or of a body; 3. to find an object
+18.1 | p | PO | may temporarily restrict the movement of a person in an area or building | absolutely necessary to prevent criminal offences, misdemeanours, other forbidden conduct or danger to public order and safety
+18.2 | x | PO | does not continue the restriction after its aim is reached, nor beyond six hours without official approval |  | period_hours_max=6
+19 | o | PO | carries out search measures and the restriction of movement by forensic and tactical actions (search, examination of buildings and premises, ambush, raid, partial or full blockade of traffic and other areas)
+20 | o | PO | warns a person who by conduct or omission may endanger their own or others' safety or property, or break the law and order, or where there is grounded suspicion that they could commit or provoke a criminal offence
+*21.1 | d | police orders (naredbe) | are issued: 1. to remove danger to life and personal safety; 2. to remove danger to property; 3. to prevent a criminal offence, catch the offender and find and secure traces; 4. to keep or restore law and order; 5. to prevent access to or stay in a forbidden space or building
+21.2 | c | head of the police body (rukovodilac); police officer authorised by the head | issues police orders | | | Naredbe izdaje...ovlasti.
+21.2 | p | PO | may issue orders on their own | only in urgent cases | | Policijski službenik može
+21.3 | d | warnings and orders | are given orally, in writing or in another suitable way (light or sound signals, by hand)
+*22.1 | o | PO | temporarily seizes an object: 1. when necessary to protect public safety; 2. held by a person deprived of liberty who may use it to injure themselves, attack another or escape
+22.2 | o | PO | issues a receipt for the seized object with the features of the object, data on the person it was taken from, and the officer's name, badge data and signature
+23.1 | p | PB | may store or secure seized objects in a suitable way until the competent body decides | keeping them on its premises is impossible or very difficult
+23.2 | o | PB | returns the seized object to the person it was taken from | the reasons for the seizure end; unless the law or a decision of the competent body says otherwise
+24.1 | p | PO | may use another's vehicle and means of communication, only for the time the pursuit or arrest needs | to pursue or arrest an offender
+24.1 | o | PO | issues a receipt for the use |  |  | o čemu izdaje potvrdu
+24.2 | p | owner or user of the vehicle or means of communication | is entitled to compensation of the actual damage caused by the use
+24.3 | o | PB | compensates the damage of st. 2 under the law and the rulebook
+24.4 | p | PO | is entitled to free public transport and passenger insurance in it | while performing official tasks
+25.1 | p | PO | may examine a person, the objects they carry and a vehicle | necessary to find objects not allowed in a space or building or usable for an attack or self-injury
+25.2 | d | examination of a person | covers looking into the contents of clothes and footwear
+25.3 | d | examination of a vehicle | covers all open and closed spaces, the vehicle and the objects carried in it
+25.4 | d | examination of objects a person carries | covers objects on or close to the person, or of the person on whose order and in whose company they are carried
+25.5 | o | person of the same sex | examines the person | except when an urgent examination is necessary to take away a weapon or other objects usable for an attack or self-injury
+25.6 | p | PO | may use technical aids and service dogs in an examination
+26.1 | p | police agency (policijska agencija) | may make audio and video recordings of persons, groups, surroundings and other circumstances or objects | to prevent criminal offences or keep order and safety
+26.2 | o | police agency (policijska agencija) | places recording devices in public places so that the public easily notices them
+27.1 | p | PO | may use force | only when absolutely necessary and only as far as needed for the lawful aim
+27.2 | p | PO | may use means of coercion: physical force including martial arts, baton, means of restraint, device to stop persons and vehicles, chemical means, firearms, water cannon, special vehicles, service dogs, special weapons and explosive devices | needed to protect human lives, repel an attack, overcome resistance or prevent escape; unless this Law provides otherwise
+27.3 | o | PO | gives a warning before using any means of coercion | unless it could endanger the officer or another person or would be plainly inappropriate or pointless
+27.4 | c | M | issues the detailed regulations on the use of force on the proposal of the head of the police body
+28.1 | x | PO | does not use physical force or a baton against children, older persons, disabled or seriously ill persons and visibly pregnant women | unless they directly endanger the life of the officer or others
+28.2 | x | PO | does not use firearms and special weapons only to prevent a person's escape | unless it is the only defence from a direct attack or danger, or an arrested person or a convict escaping from an institution is escaping
+28.3 | x | PO | does not use explosive devices to prevent a person's escape
+29.1 | p | PO | may use firearms | other means of coercion were ineffective or do not guarantee success; čl. 8 is applied
+*29.2 | p | PO | may use firearms if there is no other way: 1. to protect themselves or others from a direct threat of death or serious injury; 2. to prevent a criminal offence that is a serious threat to life or integrity, or arrest a person who is such a danger and resists
+29.3 | o | PO | gives enough time to comply with the warning | unless it would create a risk for the officer or of serious or deadly injury to others and the circumstances call for immediate action
+29.4 | x | PO | does not give the warning of st. 3 | it would endanger the police task
+29.5 | x | PO | does not fire warning shots
+30.1 | x | PO | does not use firearms if that would endanger the lives of other people | unless it is the only defence from a direct attack or danger
+30.2 | x | PO | does not use firearms against a minor | unless it is the only defence from an attack or danger
+31.1 | x | PO | does not use firearms against a moving vehicle | unless the vehicle is used to injure officers or others, or it is necessary to prevent serious or deadly injuries by shooting at officers or others
+31.2 | p | PO | may use firearms against a pursued vessel | the vessel does not stop after a visible or audible signal given from a distance at which it can certainly be received and understood
+32.1 | o | PO | writes and signs a report on the use of force before the end of the shift and sends a copy to the internal control department within 24 hours of its end |  | deadline_hours=24
+32.2 | o | superior officer (nadređeni starješina) | submits the report in the time limit of st. 1 | the officer is unable to submit it
+32.3 | o | superior officer (nadređeni starješina) | sends an opinion on whether the use of force was justified to the head of the police body and the internal control department |  | deadline_days=3; deadline_from=receipt of the report
+32.4 | c | IC | decides on the lawfulness and regularity of the use of force |  | deadline_days=8; deadline_from=receipt of the report
+32.5 | o | H | takes measures at once to establish the officer's liability | the internal control department finds the use of force unlawful or irregular
+32.6 | d | police officer who used force within their powers | is free of liability
+33.1 | p | PO | processes information including personal data in line with the powers of this Law and special regulations
+33.2 | o | PO | acts under the Law on Protection of Personal Data when processing personal data | unless this Law provides otherwise | | | Zakon o zaštiti ličnih podataka
+33a.1 | d | processing of personal data for police purposes | is processing by the police body to prevent and suppress crime and keep public order
+33a.2.a | o | PB | keeps a record of all collections of personal data and reports them to the Personal Data Protection Agency | | | | Zakon o zaštiti ličnih podataka
+33a.2.b | o | PB | keeps these data apart from other information
+33a.2.c | p | PB | may combine personal data processed for other purposes | necessary for police purposes
+33a.2.d | o | PB | limits the collection of data on race, religious belief, sexual orientation, political opinion or membership of movements or organisations not forbidden by law; collects them only when necessary for a particular investigation
+33a.2.e | o | PB | marks personal data by accuracy and reliability and separates facts from personal opinions and assessments
+33a.2.f | o | PB | checks constantly, and at least once in three years, whether the data are still necessary and erases those that are not | | period_years_max=3
+33a.2.g | d | check of item f) | is not made for data for basic identification of offenders (fingerprints, DNA); those are erased five years after the offender's death | | deadline_years=5; deadline_from=death of the offender
+33a.2.h | d | check and erasure | are not made where the data stand in files not kept by automated means and archive rules apply
+33a.2.i | x | PB | does not process personal data through a processor
+33a.3 | o | bodies in criminal procedure | give timely information on final decisions and limitation of criminal offences
+33b.1.a | p | PB | uses the data processed under čl. 33a when necessary to fulfil the tasks of the police body
+33b.1.b | p | PB | uses the data when necessary to fulfil obligations from an international treaty of BiH or within Interpol
+33b.1.c | p | PB | uses the data when a law so provides
+33b.1.d | p | PB | uses the data in the interest of the data subject who gave consent, where the consent can be foreseen
+33b.1.e | p | PB | uses the data when necessary to avoid a serious and immediate danger
+33b.2 | o | applicant for personal data | states in the request who asks, the reason and the purpose
+33b.3 | p | PB | may give data without a request | the giving follows from the law, a treaty or the needs of Interpol, or in the case of st. 1 item e)
+33b.4 | o | PB | gives, with each delivery, information on final decisions in criminal procedure | if possible
+33b.5 | x | PB | does not give untrue and inaccurate personal data | | | Neistiniti...dostavljeni
+33b.5 | o | PB | marks unverified personal data on delivery and states how reliable they are | | | neprovjereni lični
+33b.6 | x | user of the data | does not process personal data for a purpose other than that for which they were given
+33b.7 | p | user of the data | may process personal data for other purposes | one of the conditions of st. 1 is met
+*33c.1 | x | PB | does not give information to the data subject if it could a) endanger the tasks of the police body in criminal procedure or b) endanger authorised interests of a third person | | | | Zakon o zaštiti ličnih podataka
+33c.2 | o | PB | issues a written, reasoned decision | the conditions of st. 1 are not met, or personal data are erased
+33c.3 | o | PB | tells the applicant that it does not process their personal data | it does not process them, or the reasons for refusal could endanger its tasks
+33c.4 | o | PB | informs the data subject | it got the data without their knowledge and will process them further; this cannot endanger the police task or the interests of third persons
+33d.1 | d | personal data | include the data on dead persons
+33d.2 | d | rights of dead data subjects | are exercised through the legal successor
+33e.1 | p | PB | may publish personal data to the extent needed | necessary to establish identity or search for persons and things
+33e.2 | d | processing of personal data under this Law | is not subject to the duties of the Freedom of Access to Information Act | | | | Zakon o slobodi pristupa informacijama
+*34.1 | o | PB | keeps records of: 1. persons deprived of liberty; 2. persons under grounded suspicion of criminal offences; 3. criminal offences and injured persons; 4. criminal offences by unknown offenders; 5. criminal and misdemeanour reports; 6. persons and objects sought; 7. identity checks; 8. persons whose identity was established; 9. operative reports, sources and protected persons; 10. events; 11. use of force; 12. complaints of citizens | | count=12
+34.2 | p | PB | may keep other records without personal data in line with čl. 33 | for efficient work
+35 | o | PO | receives and records reports of criminal offences
+36.1 | o | PO | is led by the general interest and serves and helps the public
+36.2 | o | PO | is impartial and avoids activities or omissions incompatible with or in breach of the duties of this Law
+36.3 | x | PO | does not show political beliefs in public at any time, nor religious beliefs in public while on duty
+36.4 | x | PO | does not seek or accept for themselves or relatives any gain, benefit, service or other reward | except those this Law allows
+36.5 | x | PO | does not occupy property of a refugee or displaced person, a flat such a person lawfully claims back, or a flat run by the housing body meant for alternative accommodation
+36.6 | o | PO | acts in line with the interest and reputation of the police body in and out of working time
+36.7 | o | PO | keeps all other duties of this Law and its bylaws
+37.1 | o | PO | keeps secret all confidential material they come across | unless duty or a statutory provision requires otherwise
+37.2 | c | H | issues the regulations on confidential information and official secrets used in the police body that are not a military or state secret, with the criteria of what is confidential
+37.3 | p | M | may release a present or former police officer from the duty to keep an official secret | for a valid reason or at the request of an authorised body
+37.4 | o | former police officer | keeps the duty of st. 1 and 3 after the employment ends
+38.1.a | x | PO | does not hold any public office
+38.1.b | x | PO | does not do any additional paid activity | without the approval of the head of the police body
+38.1.c | x | PO | is not a member of a political party, does not follow its instructions and does not attend party or other political gatherings in police uniform | attendance in uniform: unless on duty
+38.1.d | x | PO | does not give public statements or comment on the work of the police body | without the approval of the head of the police body
+38.2 | o | PO | resigns when they stand for an elected public office or are appointed to a post in any authority in BiH
+38.3 | o | PO | gives, on appointment, all information on functions and activities of their own and of close family and on their property | | | Po postavljenju...raspolažu.
+38.3 | d | close family (članovi uže porodice) | is the spouse or unmarried partner, blood relatives in direct line, adopter and adoptee, guardian and ward, and the partner's child | | | Članovi uže porodice su
+38.4 | o | PB | stores the data of this article in the personnel records under the personal data rules
+39.a | p | PO | is entitled to a permanent post until the conditions for retirement are met | unless this Law provides otherwise
+39.b | p | PO | is entitled to rest as this Law provides
+39.c | p | PO | is entitled to be rewarded for duties and work as this Law and the regulations provide
+39.d | p | PO | is entitled to a salary and allowances under the law and the regulations
+39.e | p | PO | is entitled to career advancement and professional development
+39.f | p | PO | is entitled to found and join a trade union or professional association under the law
+39.g | p | PO | is entitled to fair and just treatment regardless of sex, race, national or social origin, religion, entity citizenship, residence, opinion, birth, age, property, marital or other status
+39.h | p | PO | is entitled to be treated with dignity by superiors and subordinates and not to be put in physical danger without need
+40.1 | x | PB | does not dismiss a police officer for temporary incapacity for work or an injury on duty | | | Policijski organ...na dužnosti.
+40.1 | d | injury on the way to or from work | counts as an injury at the workplace | | | Povreda koja nastane
+40.2 | x | PB | temporary incapacity or an injury on duty does not affect the officer's rights
+41.1 | o | ministry (Ministarstvo sigurnosti BiH) | secures legal aid to the officer | criminal proceedings are started over the use of force or other action in service; unless the officer acted outside or abused their powers
+41.2 | o | ministry (Ministarstvo sigurnosti BiH) | secures the legal aid after the employment ends too | conditions of st. 1; unless the officer has the same aid on another ground
+41.3 | o | ministry (Ministarstvo sigurnosti BiH) | secures legal aid to a citizen who helped an officer | criminal proceedings are started over that help
+*42.1 | d | entry into the police body | is 1. in the rank of policeman (policajac), first level, with at least level IV education; 2. in the rank of junior inspector (mlađi inspektor), second level, with at least level VI education
+42.2 | o | PB | recruits into the initial ranks by public competition
+43.1 | c | H | determines the posts for the recruitment of policemen and junior inspectors
+43.2 | o | H | determines vacancies for the periodic recruitment of new officers, to keep the prescribed maximum of posts and the body operational
+44 | c | M | prescribes how vacancies for junior inspectors are filled, and how many by new officers and how many by promotion, on the proposal of the head of the police body
+45.1 | o | PB | employs the best candidates and excludes those who do not meet the conditions
+*45.2 | d | recruitment of police officers | rests on available posts, advertising in the media, public competition, conditions set in advance and a transparent selection
+46.a | o | candidate | has the citizenship of BiH
+46.b | o | candidate | is between eighteen and thirty-five years of age | | age_min=18; age_max=35
+46.c | o | candidate | has at least level IV education (policeman) or level VI (junior inspector)
+46.d | o | candidate | has a medical certificate of physical and mental fitness for work not older than three months | | age_months_max=3
+46.e | o | candidate | has not been dismissed from a state administration institution or the military in BiH as a disciplinary sanction
+46.f | o | candidate | is not in criminal proceedings and has no final prison sentence | except for offences against traffic safety
+46.g | o | candidate | has not refused to appear before the ICTY as an accused
+46.h | o | candidate | has not been refused certification, and no temporary authorisation was withdrawn, by the IPTF | item still printed; see meta.json on 63/08 čl. 1
+47 | p | H | may set additional special conditions | necessary for the nature of the work, in line with the rulebook on internal organisation
+48.1 | o | H | appoints a selection commission for each selection
+*48.2 | d | selection commission (Komisija za izbor) | has five members: a) three police officers with at least the rank of senior inspector (viši inspektor); b) two civil servants of the ministry, at least expert adviser, appointed by the minister | | members_total=5
+48.3 | d | member with the highest police rank | chairs the selection commission
+48.4 | c | H | issues the rules of procedure of the selection commission
+49.1 | o | SC | advertises the vacancies
+49.2 | o | SC | publishes the notice at least a month before the application period ends, in at least three daily newspapers distributed throughout BiH | | deadline_months_min=1; count_min=3
+*49.3 | o | SC | states in the notice: a) the exact number of posts for each level of entry; b) general and special conditions; c) documents, time limit and place of application; d) kinds of tests; e) length of training; f) length of probation; g) other conditions if needed
+49.4 | o | SC | tests at least 30 days after the application period ends | | deadline_days_min=30; deadline_from=end of the application period
+49.5 | o | SC | publishes the test results on the notice board 30 days after the tests | | deadline_days=30; deadline_from=the tests
+50 | c | H | decides on the way and schedule of the tests and the scoring of each
+51.1 | p | candidate | has access to the tests | only a candidate who meets the general and special conditions and filed all the documents asked for
+*51.2 | o | SC | tests the candidates in this order: a) general knowledge with a written paper; b) physical fitness; c) medical examination; d) psychological examination with test and interview; e) another test the police body finds needed or justified
+51.3 | o | SC | excludes a candidate who does not pass one of the tests
+*51.4 | c | SC | a) sets the contents of the tests with the approval of the head; b) sets the final result of each candidate from the sum of all tests; c) issues by decision the list of candidates tested; d) nominates those with the most points up to the number of posts advertised
+52.1 | o | PB | publishes on its notice board the ranking of all candidates tested, with those who passed and those nominated | | deadline_days=3; deadline_from=decision of čl. 51 st. 4 item d)
+52.2 | p | candidate | has free access to the results of their tests
+53.1 | p | candidate | may appeal to the Police Officers' Appeals Board | | deadline_days=8; deadline_from=publication of the list
+53.2 | d | selection | is suspended | an appeal of st. 1 is filed
+53.3 | o | H | approves the final list of nominated candidates | only after the Appeals Board decided all appeals
+53.4 | o | SC | publishes the final list on the notice board
+54 | o | H | signs the employment contracts on the basis of the final list | | | Na osnovu
+54 | c | M | prescribes the form and contents of the employment contract | | | Oblik i
+55.1 | o | selected candidate | attends basic training as a cadet in the Agency for Education and Professional Training
+55.2 | c | M | adopts the training curricula, on the proposal of the Agency for Education and Professional Training and with the prior consent of the police bodies
+55.3 | c | M | adopts the rulebook on the length of basic training and the duties of cadets, on the proposal of the police body and with the prior consent of the Agency
+55.4 | d | cadets for the rank of junior inspector | have a different curriculum from cadets for the rank of policeman
+56 | o | CAD | compensates the police body for the costs of training | leaves the training voluntarily or is expelled through their own fault
+57.1 | o | PO | constantly trains and improves professionally
+57.2 | c | M | sets by bylaw the contents and form of professional training, on the proposal of the Agency and with the prior consent of the police bodies
+57.3 | o | PO | takes part in professional training (courses, seminars)
+58.1 | o | H | employs the cadet as a policeman or junior inspector and publishes it on the notice board | after successful basic training | | Po uspješnom...organa.
+58.1 | o | CAD | takes up duty by taking the oath | | | Zaposleni kadet
+58.2 | c | CM | prescribes the uniform text of the oath and how it is taken
+59.1 | o | candidate for head or deputy head of the police body | has higher education, the rank of chief inspector (glavni inspektor) or higher, and at least three years in that rank | | years_in_rank_min=3
+59.2 | o | candidate for head or deputy head of the police body | meets the other conditions set by law
+60 | d | director and deputy director of the police body | are appointed under the Law on Independent and Supervisory Bodies of the Police Structure of BiH and the law that establishes the police body| | | | Zakon o nezavisnim i nadzornim tijelima policijske strukture Bosne i Hercegovine
+61 | d | term of the head and deputy head of the police body | is four years and may be renewed only for one more consecutive term | | term_years=4; consecutive_renewals_max=1
+62.a | p | H or deputy head | may be dismissed before the term ends at their own request
+62.b | p | H or deputy head | may be dismissed before the term ends if a final decision imposed a disciplinary measure for a serious breach of duty
+62.c | p | H or deputy head | may be dismissed before the term ends if convicted of a criminal offence | except traffic safety offences
+62.d | p | H or deputy head | may be dismissed before the term ends if found to be an active member of a political party
+62.e | p | H or deputy head | may be dismissed before the term ends if found permanently unable to perform the duty
+63.1 | d | probation (probni rad) of a cadet assigned as policeman or junior inspector | covers introduction to the work and a working period and lasts 12 months in total | | period_months=12
+63.2 | o | immediate superior | is appointed as mentor and appraises the work after probation ends | | | Neposredno nadređeni...probnog rada.
+63.2 | d | probation (probni rad) | includes regular police duties | | | Probni rad uključuje
+63.3.a | o | PB | confirms the employment | the appraisal is "satisfies" or higher
+63.3.b | o | PB | dismisses the officer, who loses the status with no compensation | the appraisal is "does not satisfy" | | "ne zadovoljava"...iz službe
+63.3.b | p | dismissed police officer | may appeal to the Police Officers' Appeals Board | | deadline_days=8; deadline_from=receipt of the dismissal decision | Otpušteni policijski
+64.1 | p | H | may transfer the officer to another post of the same rank within the police body, also to another location
+*64.2 | d | transfer to a location 80 km or more away | is possible: a) when the head chose the officer after they applied for an internally published vacancy, or b) when the officer receives an order of internal transfer | | distance_km_min=80
+64.3 | p | H | may issue an order of internal transfer | in the interest of the police body and only when no officer could be chosen under st. 2 item a)
+64.4 | x | H | does not let a transfer under st. 2 item b) last longer than one year or be repeated | | period_years_max=1
+64.5 | p | PO | may appeal against the transfer order to the Police Officers' Appeals Board | | deadline_days=8; deadline_from=receipt of the order | Na dobijenu...naredbe.
+64.5 | d | appeal against the transfer order | does not postpone the transfer | | | Žalba ne odgađa
+64.6 | o | PO | complies with the order of internal transfer
+64.7 | c | M | prescribes the procedure of internal transfer on the proposal of the head of the police body
+65.1 | p | PB | may move the officer temporarily to another police body, office or state institution for at most four years, renewable once in a consecutive period | | period_years_max=4
+65.2 | d | temporary external transfer | is possible only with the officer's consent
+65.3 | p | PO | keeps the rank and rights during the temporary external transfer | unless agreed otherwise
+65.4 | c | CM | regulates the temporary external transfer in detail
+66.1 | p | PB | may assign the officer to work outside BiH, in regular duties or in cooperation with foreign bodies or international organisations | the interest of the police body requires it
+66.2 | d | transfer abroad | is possible only with the officer's consent
+66.3 | c | CM | prescribes the rights, duties and responsibilities of officers transferred abroad
+67.1 | p | H | may assign the officer to a post of a lower rank | with the officer's consent
+*67.2 | p | H | may assign the officer without consent to a post of a lower rank: a) when urgent tasks must be done in a limited time; or b) to help an officer doing other tasks or replace an absent one temporarily | exceptionally
+67.3 | d | assignment of st. 1 and 2 | lasts at most six months and may be made once in four years | | period_months_max=6; interval_years_min=4
+67.4 | p | PO | keeps the rank, salary, increase and allowances during the assignment
+68.1 | d | surplus of staff (višak radne snage) | may arise only from a reorganisation or a smaller volume of work of the police body
+68.2 | p | H | may declare an officer surplus | only when the officer cannot be transferred internally under čl. 64
+68.3 | p | police officer (declared surplus) | may be moved to another police body to a vacant post of the same rank | unless the law provides otherwise
+68.4 | p | PB | may offer early retirement under the law to the surplus officer | no transfer is possible
+68.5 | o | PB | dismisses the surplus officer | no early retirement is possible | | Ukoliko...viškom.
+68.5 | p | dismissed police officer | may appeal to the Police Officers' Appeals Board | | deadline_days=8; deadline_from=receipt of the dismissal decision | Otpušteni policijski
+68.6 | c | CM | sets by bylaw the procedure for surplus staff and for the transfer of st. 3
+69.1 | d | initial rank | depends on the level of entry
+69.2 | d | next rank | is gained by promotion under this Law
+*69.3 | d | ranks of police officers | are: 1. policeman (policajac); 2. senior policeman; 3. sergeant (narednik); 4. senior sergeant; 5. junior inspector; 6. inspector; 7. senior inspector (viši inspektor); 8. independent inspector (samostalni inspektor); 9. chief inspector (glavni inspektor); 10. general inspector of police; 11. chief general inspector of police | | count=11
+69.4 | d | CAD | has no rank but the title of cadet during training
+69.5 | c | CM | regulates the granting and withdrawal of ranks
+69.6 | o | PB | brings each post in line with the rank under the bylaw of st. 5 and builds the same into the rulebook on internal organisation
+70.1 | d | officer with at least level IV education | gets the initial rank of policeman
+70.2 | d | officer with at least level VI education | gets the initial rank of junior inspector
+70.3 | d | initial rank | is confirmed after successful probation of čl. 63
+71.1 | d | rank of chief general inspector of police | goes only to the chief inspector appointed head of the police body
+71.2 | d | rank of general inspector of police | goes only to the chief inspector appointed deputy head of the police body
+71.3 | d | head and deputy head of the police body | lose the ranks of st. 1 and 2 when the term ends and return to the rank of chief inspector
+71.4 | o | former head or deputy head of the police body | returns to the police body they worked in before, to a post matching the rank
+71.5 | d | former head or deputy head who came from a police body outside this Law | has employment regulated by the laws that apply there
+72.1 | x | PB | does not take away a rank | except under čl. 71 st. 3 or after the employment ends
+72.2 | p | M | may let the officer keep the rank held at retirement on an honorary basis
+*73.1 | d | rank insignia | are: 1. policeman, one yellow stripe; 2. senior policeman, two stripes; 3. sergeant, two angled stripes; 4. senior sergeant, three angled stripes; 5. junior inspector, one star; 6. inspector, two stars; 7. senior inspector, three stars; 8. independent inspector, four stars; 9. chief inspector, crest and one small star; 10. general inspector, crest and two small stars; 11. chief general inspector, crest and three small stars, each at the measures given
+73.2 | d | shoulder patch | is dark blue, 45 mm wide and 100 mm long | | width_mm=45; length_mm=100
+74.1 | d | promotion | follows only the guidelines and procedure of this Law and the rulebook on promotion
+74.2 | o | officer applying for promotion from senior policeman to sergeant, senior sergeant to junior inspector, or senior inspector to independent inspector | passes the internal promotion examinations
+74.3 | p | PO | may apply for the initial rank matching a new, higher level of education | three years in the police body; čl. 75 st. 2 items 2 and 3 met; a vacant post exists | service_years_min=3
+*75.1 | d | next higher rank | is given when: 1. a vacancy for it is published internally; 2. the officer applied; and 3. the Promotion Commission recommends them
+*75.2 | o | PC | checks that the officer: 1. spent the prescribed time in the previous rank; 2. was appraised "good" or higher in the last three years; 3. is not in criminal proceedings or disciplinary proceedings for a serious breach; 4. passed the internal examinations of čl. 74 st. 2; 5. has no suspended promotion under čl. 110 st. 4
+75.3 | o | PC | takes disciplinary measures into account in its recommendation
+75.4 | c | M | regulates the internal publication of posts on the proposal of the head of the police body
+*76.1 | d | shortest time in the previous rank | is: 1) policeman to senior policeman, three years; 2) senior policeman up to junior inspector, four years in each rank; 3) junior inspector up to senior inspector, four years in each rank with level IV or VI education, two years with level VII; 4) senior inspector up to chief inspector, three years in each rank
+76.2 | o | officer applying for promotion from senior inspector to independent inspector or from there to chief inspector | has at least level VI education
+76.3 | d | time of st. 1 | counts only the time actually spent on duty in the police body
+76.4 | d | time actually spent on duty | also covers external transfer (čl. 65), transfer abroad (čl. 66) and work in another police training institution | the text says 'exception to st. 2'; the rule on counting is st. 3
+77.1 | o | personnel service of the police body (kadrovska služba) | prepares a yearly list of vacancies for all ranks | except the initial ranks
+77.2 | c | H | decides whether to start the promotion procedure on the list
+77.3 | c | H | sets up the Promotion Commission of three members with ranks equal to or higher than those of the posts, and at least senior inspector | | members_total=3
+77.4 | o | PC | considers all special promotions of čl. 78 before the vacancies are published
+77.5 | o | PC | recommends the candidates with the most points in the internal tests, up to the number of vacancies
+77.6 | d | appraisals | are the main indicator for officers who need not take the internal tests, and are stated in the promotion decision
+78.1 | p | PO | may be specially promoted to the next rank | highest appraisal in the last three years; outstanding results and contribution to safety; at least half of the prescribed time in the rank; čl. 75 met
+78.2 | x | PB | does not specially promote an officer more than twice in a career | | count_max=2
+78.3 | x | PB | does not specially promote to senior inspector or above
+78.4 | o | PC | considers all special promotions
+78.5 | c | H | approves the special promotion on the proposal of the Promotion Commission
+79.1 | o | PB | gives written reasons for promotion decisions
+79.2 | o | PB | publishes the list of promoted officers on the notice board
+79.3 | p | officer who applied for promotion | may appeal to the Police Officers' Appeals Board | | deadline_days=8; deadline_from=publication of the list | Policijski službenik...ovog člana.
+79.3 | d | appeal against promotion | postpones the promotion procedure | | | Žalba odgađa
+79.4 | o | PC | publishes the final list of nominated candidates | the Appeals Board decided all appeals
+79.5 | o | H | assigns the promoted officer to a post in the new rank, taking their preference into account and giving priority to those with the most points
+79.6 | o | promoted police officer | accepts the post of st. 5
+79.7 | d | how the Promotion Commission gives points | is set by the rulebook of čl. 74 st. 1
+80.1 | o | PB | appraises the work of all police officers at least once a year | | times_per_year_min=1
+*80.2 | d | appraisal | is made to: a) have an effective means of assessing officers; b) encourage them to give their best; c) identify shortcomings and problems; d) recognise outstanding work, encourage better work and set new goals
+80.3 | o | immediate superior | makes and signs the appraisal
+80.4 | o | deputy head of the police body | makes the appraisal of an officer in a managing post, which the head signs
+80.5 | c | M | prescribes the procedure and criteria of appraisal on the proposal of the head of the police body
+*81.1 | d | appraisal grades | are: 1. does not satisfy; 2. satisfies; 3. good; 4. very good; 5. excellent
+81.2 | o | immediate superior with at least the rank of senior sergeant and one rank above the officer | starts the appraisal | | | Postupak ocjene...ocjenjuje.
+81.2 | c | head of the superior's organisational unit, at least inspector | sets the grades | | | Ocjene utvrđuje
+81.3 | p | PO | gets a copy of the appraisal and signs it
+81.4 | p | PO | may appeal against the appraisal to the Police Officers' Appeals Board | | deadline_days=8; deadline_from=receipt of the copy
+82.1 | o | PB | appraises again, three months after the yearly appraisal, an officer who got "does not satisfy", and watches them closely | | period_months=3 | U slučaju...nadgledan.
+*82.1 | p | PB | may 1. transfer the officer internally within the rank or 2. end the employment | after the three months the work did not improve enough | | Po proteku...prestanak radnog odnosa.
+82.2 | d | repeated appraisal | does not prevent disciplinary proceedings for bad results
+83.1 | o | personnel service of the police body (kadrovska služba) | records and keeps the signed appraisal forms in the officer's file
+83.2 | p | PO | has free access to their appraisals
+83.3 | o | PB | keeps the form in the personal file, and in the archive after the officer leaves
+84.2 | d | allowances of the police officer | are the salary, supplements and other allowances of the state pay law | | | | Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine
+84.3 | d | salary of the police officer | is tied to the rank
+89 | p | PO | is entitled to a salary compensation up to one salary, together with the supplement for special working conditions, during annual leave, paid leave and absence for illness or disability that the police body must pay under the health insurance rules
+90.1 | p | officer transferred under čl. 64 to a post 80 km or more away | is entitled to the allowances for a temporary internal transfer | | distance_km_min=80
+*90.2 | d | allowances of st. 1 | are, besides the basic salary by rank, a) the costs of living apart from the family; b) suitable accommodation
+90.3 | x | officer transferred at their own request | has no right to those allowances
+90.4 | d | st. 1 | does not apply to an officer assigned to a job for the first time
+91.1 | p | police officer (dismissed as surplus) | is entitled to severance pay of at least six monthly salaries | | salaries_min=6
+91.2 | p | police officer (dismissed as surplus) with at least 15 years of work experience | is entitled to severance pay of 12 monthly salaries | | salaries=12; service_years_min=15
+92.1 | o | PB | pays for the burial of an officer who lost their life on duty, at the place the family of čl. 38 st. 3 chooses
+*92.2 | o | PB | bears: a) transport of the remains; b) travel of two companions; c) the grave if not otherwise secured; d) other usual costs in the amount the minister sets
+92.3 | p | family the late officer supported | is entitled to one-time aid of six times the last net salary the officer received | | salaries=6
+94 | c | CM | sets by bylaw the criteria, conditions and amounts of the allowances of this section
+95 | d | labour law and other laws on employment | apply to police officers and cadets | unless this Law provides otherwise
+96.1 | d | average working time | is 40 hours a week | | hours_per_week=40
+96.2 | d | usual working time | is eight hours a day | | hours_per_day=8 | Uobičajeno...dnevno.
+*96.2 | p | H | may set different working time: a) when continuity of work is needed; b) when tasks must be done within set time limits or a planned period | | | Rukovodilac može...vremenskom periodu
+97.1 | o | PO | works in special conditions | such conditions are necessary for the tasks of the police body
+97.2 | d | special conditions of work | are work by an extraordinary schedule, split shifts, shifts, on Saturday, Sunday, holidays and other free days, at night and at particular locations
+97.3 | p | PB | may set other ways of work in special conditions | the security situation requires it, or it is the only way to do tasks that cannot be postponed or must be done in time
+97.4 | c | H | determines the reasons for st. 3 and may authorise officers in managing posts to order it
+97.5 | p | PO | is entitled to compensation in money or free hours for the work of st. 2 | | | Za poslove...satima.
+97.5 | c | M | sets by bylaw the way of payment and the amount of these allowances on the proposal of the head of the police body | | | Na prijedlog
+98.1 | c | PB | orders overtime work | an urgent job or task must be done by a set time or in a set period
+98.2 | x | PB | does not order overtime of more than four hours a day and 20 hours a week | | overtime_hours_per_day_max=4; overtime_hours_per_week_max=20
+99.1 | p | PO | is entitled to at least 18 and at most 30 working days of paid annual leave, depending on work experience | | leave_days_min=18; leave_days_max=30
+99.2 | p | PO | has 18 working days of annual leave | work experience from 6 months to 3 years | service_months_min=6; service_years_max=3; leave_days=18 | - od 6 mjeseci...18
+99.2 | p | PO | has 20 working days of annual leave | work experience from 3 to 5 years | service_years_min=3; service_years_max=5; leave_days=20 | - od 3 do 5...20
+99.2 | p | PO | has 22 working days of annual leave | work experience from 5 to 7 years | service_years_min=5; service_years_max=7; leave_days=22 | - od 5 do 7...22
+99.2 | p | PO | has 23 working days of annual leave | work experience from 7 to 10 years | service_years_min=7; service_years_max=10; leave_days=23 | - od 7 do 10...23
+99.2 | p | PO | has 24 working days of annual leave | work experience from 10 to 12 years | service_years_min=10; service_years_max=12; leave_days=24 | - od 10 do 12...24
+99.2 | p | PO | has 25 working days of annual leave | work experience from 12 to 15 years | service_years_min=12; service_years_max=15; leave_days=25 | - od 12 do 15...25
+99.2 | p | PO | has 27 working days of annual leave | work experience from 15 to 20 years | service_years_min=15; service_years_max=20; leave_days=27 | - od 15 do 20...27
+99.2 | p | PO | has 29 working days of annual leave | work experience from 20 to 25 years | service_years_min=20; service_years_max=25; leave_days=29 | - od 20 do 25...29
+99.2 | p | PO | has 30 working days of annual leave | work experience over 25 years | service_years_min=25; leave_days=30 | - preko 25...30
+99.3 | d | days of annual leave | do not include Saturdays, Sundays, holidays and other non-working days
+99.4 | p | PO | is entitled to two more free working days as a reward for outstanding results | by decision of the head of the police body | leave_days=2
+99.5 | p | PO | may use annual leave whole or in two parts, the first without a break of at least 12 working days in the calendar year, the second by 30 June of the next year | | leave_days_min=12
+99.6 | o | PB | sets the length and schedule of annual leave for the next year before the end of the current one
+99.7 | p | H | may change the schedule of annual leave | exceptionally important operative reasons
+*100.1 | p | PO | is entitled to paid leave of up to five working days in a calendar year: death of a close family member up to three; death of a relative up to one; care of a close family member up to three; birth of a child up to three; marriage up to five; moving house up to two | | leave_days_max=5
+100.2 | c | H | approves the paid leave
+101 | p | H | may approve unpaid leave of at most 30 days in a calendar year | at the officer's request | leave_days_max=30
+102 | p | PO | is entitled to increased pension service: every 12 months on duty count as 16 | | months_served=12; months_counted=16
+103.1 | d | PO | is disciplinarily liable for the breaches of duty of this Law committed through their fault
+103.2 | d | criminal liability | does not exclude disciplinary liability | the offence is also a breach of duty
+103.3 | d | release from criminal liability | does not mean release from disciplinary liability
+103.4 | c | M | prescribes the disciplinary procedure after consulting the heads of the bodies
+*103.5 | p | PO | has in the disciplinary procedure the right: 1. to be informed in time of the charge and the evidence and to answer in writing or orally on record; 2. to a fair and public hearing in a reasonable time; 3. not to testify against themselves, to defend themselves alone or with a lawyer of their choice and to attend every hearing; 4. to a public decision; 5. to appeal against the decision of the disciplinary commission
+*104 | d | minor breaches of duty (lakše povrede) | are: 1. not wearing or wrongly wearing uniform, weapons or equipment; 2. coming late or leaving early; 3. careless keeping of documents and data; 4. unjustified absence of one day in a month; 5. causing quarrels; 6. improper behaviour to colleagues, employees or visitors; 7. alcohol during working time; 8. sleeping on duty | | count=8
+*105.1 | d | serious breaches of duty (teže povrede) | are: 1. not performing tasks or performing them carelessly or late; 2. avoiding training duties; 3. four or more minor breaches; 4. unjustified absence of more than one and less than three days in a month; 5. unauthorised use of means; 6. activities against the interests of the body or without approval; 7. hindering others in official tasks; 8. not giving expert help to citizens; 9. harming the reputation of the body; 10. not taking measures to secure buildings, persons and things; 11. preventing persons from filing submissions or not deciding on them in time; 12. not helping another officer; 13. hiding facts on another officer's official act or use of force; 14. disclosing an official secret; 15. leaving the duty or guarded place; 16. coming to work drunk or using drugs; 17. avoiding internal procedure or tests; 18. disturbing public order; 19. giving false data; 20. unjustified absence of three days in a row or five days in a year; 21. abuse of sick leave; 22. use of force or firearms against this Law; 23. abuse of office; 24. refusing lawful orders; 25. political activity incompatible with service; 26. discrimination | | count=26
+105.2 | d | serious breaches of items 1 to 3 | carry 5 points | | points=5 | - povrede iz tač. 1. do 3. - 5 bodova
+105.2 | d | serious breaches of items 4 to 6 | carry 10 points | | points=10 | - povrede iz tač. 4. do 6. - 10 bodova
+105.2 | d | serious breaches of items 7 to 11 | carry 15 points | | points=15 | - povrede iz tač. 7. do 11. - 15 bodova
+105.2 | d | serious breach of item 12 | carries 20 points | | points=20 | - povreda iz tač. 12. - 20 bodova
+105.2 | d | serious breaches of items 13 to 19 | carry 25 points | | points=25 | - povrede iz tač. 13. do 19. - 25 bodova
+105.2 | d | serious breaches of items 20 to 26 | carry 30 points | | points=30 | - povrede iz tač. 20. do 26. - 30 bodova
+*106.1 | d | internal procedure for a breach of duty | is started on: a) a citizen's complaint; b) a request of one or more employees of the police body; c) a request of the immediate superior; or d) a request of the chief of the office for citizens' complaints at the ministry
+106.2 | c | IC | conducts the internal procedure
+106.3 | o | anyone who receives information or a complaint about an officer | passes it to the internal control department | | deadline_hours=24
+106.4 | o | IC | finishes the internal procedure for minor breaches | | deadline_days=30; deadline_from=report to the internal control department
+106.5 | o | IC | finishes the internal procedure for serious breaches, with two more months possible for a complex case | | deadline_months=3; extension_months_max=2; deadline_from=report to the internal control department
+107.1 | c | H | imposes sanctions for minor breaches after the internal procedure
+107.2 | c | DC | imposes sanctions for serious breaches after the disciplinary procedure
+107.3 | o | PB | delivers the decision on disciplinary liability to the officer
+108.1 | c | H | sets up the disciplinary commission of a chair, two members and as many deputy members | | members_total=3 | Disciplinsku komisiju...zamjenika članova.
+108.1 | o | H | two members and one deputy have at least the rank of independent inspector, the other member and deputy are civil servants, and at least two members are law graduates | | count_law_graduates_min=2 | Dva člana
+108.2 | d | chair of the disciplinary commission | is the police officer of the highest rank who is a law graduate
+108.3 | d | work, voting and decisions of the commission | are regulated by the bylaw of čl. 103 st. 4
+109.1 | o | IC | sends the disciplinary commission the request to start the disciplinary procedure for a serious breach | | deadline_days=7; deadline_from=the internal procedure
+109.2 | o | DC | starts the disciplinary procedure by decision | | deadline_days=7; deadline_from=receipt of the request
+109.3 | o | DC | delivers the request and the decision to the officer
+109.4 | o | DC | decides on disciplinary liability | | deadline_days=60; deadline_from=receipt of the request
+110.1.a | d | sanction for a minor breach | is a written warning
+110.1.b | d | sanction for a minor breach | is a fine of 15% of one basic monthly salary | | fine_percent=15
+*110.2 | d | sanctions for serious breaches | are a) a fine; b) suspension of promotion; c) end of employment
+110.3 | o | DC | imposes, for 5 to 9 points, a fine of 15% for 2 months to 15% for 3 months | | points_min=5; points_max=9; fine_percent_min=15; fine_months_min=2; fine_percent_max=15; fine_months_max=3 | 5 do 9...15% za 3 mjeseca
+110.3 | o | DC | imposes, for 10 to 14 points, a fine of 15% for 3 months to 20% for 4 months | | points_min=10; points_max=14; fine_percent_min=15; fine_months_min=3; fine_percent_max=20; fine_months_max=4 | 10 do 14...20% za 4 mjeseca
+110.3 | o | DC | imposes, for 14 to 19 points, a fine of 20% for 4 months to 30% for 5 months | | points_min=14; points_max=19; fine_percent_min=20; fine_months_min=4; fine_percent_max=30; fine_months_max=5 | 14 do 19...30% za 5 mjeseci
+110.3 | o | DC | imposes, for 20 to 24 points, a fine of 20% for 5 months to 30% for 6 months | | points_min=20; points_max=24; fine_percent_min=20; fine_months_min=5; fine_percent_max=30; fine_months_max=6 | 20 do 24...30% za 6 mjeseci
+110.3 | o | DC | imposes, for 25 or more points, at least a fine of 20% for 6 months and at most the end of employment | | points_min=25; fine_percent_min=20; fine_months_min=6 | 25 ili više...prestanak radnog odnosa
+110.4 | o | DC | also suspends promotion for 12 months to 3 years | 20 or more points | points_min=20; period_months_min=12; period_months_max=36
+110.5 | o | DC | establishes liability for each of several breaches from one event and imposes one sanction by the breach with the most points, the others being aggravating circumstances
+110.6 | o | DC | adds the points of breaches of the last five years, multiplied by 0.2, to the points of the breach at hand | | points_multiplier=0.2; period_years=5
+110.7 | d | each minor breach | carries one point for two years from the sanction | | points=1; period_years=2
+110.8 | o | DC | ends the employment | a serious breach of čl. 105 st. 1 items 13 to 26 with intent or extreme negligence and no mitigating circumstances
+110.9 | o | DC | ends the employment | the officer has 60 or more points for the breach at hand and those of the last five years | points_min=60; period_years=5
+110.10 | o | DC | ends the employment | the officer is finally sentenced to six months in prison or more | imprisonment_months_min=6
+110.11 | o | PB | enters all sanctions in the officer's personal file
+111.1 | p | PO | may appeal against the decision on disciplinary liability to the Police Officers' Appeals Board | | deadline_days=15; deadline_from=receipt of the decision
+111.2 | o | AB | decides on the appeal | | deadline_days=30; deadline_from=receipt of the appeal
+112.1 | p | H | may suspend the officer from tasks or from the police body | criminal or disciplinary proceedings are started; it may be reasonably believed that the service or the internal procedure would otherwise be harmed
+112.2 | c | H | decides on temporary suspension
+112.3 | d | suspension | may last until the disciplinary or criminal proceedings end
+112.4 | x | police officer (suspended) | does not wear the uniform; the weapon and card are taken away
+112.5 | p | police officer (suspended) | may appeal to the Police Officers' Appeals Board; the appeal does not postpone the suspension | | deadline_days=3; deadline_from=receipt of the decision
+113.1 | p | police officer (suspended) | is entitled to 55% of the salary, and up to 65% in special cases when supporting a family | suspension from the police body | percent=55; percent_max=65
+113.2 | p | police officer (suspended) | is entitled to the full salary and other rights | found not liable for a serious breach or a criminal offence
+114.1 | o | IC; H | finish the internal procedure and the decision on a minor breach | | deadline_days=60; deadline_from=the breach or its report
+114.2 | o | IC; DC | finish the internal and disciplinary procedure for a serious breach | | deadline_months=9; deadline_from=report to the internal control department
+114.3 | o | PB | starts disciplinary proceedings and suspends the officer until the criminal procedure or investigation ends | a criminal investigation is conducted against the officer
+115.1 | o | PB | keeps a record of disciplinary sanctions
+115.2 | o | PB | puts a copy of the decision in the officer's personal file
+116.1 | o | PO | compensates damage to the property of the police body | caused on duty on purpose or by gross negligence
+116.2 | o | PO | compensates the police body for damage it must pay to citizens and legal persons | caused on duty on purpose or by gross negligence
+116.3 | o | every officer of the police body | reports damage as soon as they learn of it
+117.1 | c | commission set up by the head of the police body | establishes the damage, its amount and circumstances
+117.2 | p | head of the police body; police officer | may make a written agreement on the amount and way of compensation
+117.3 | c | H | decides on the compensation, its amount, time limit and way, and may allow instalments at the officer's request
+117.4 | p | H | may approve that the damage to property is made good by restoring the former state at the officer's cost | at the officer's request
+118.1 | o | Bosnia and Herzegovina | is liable for damage to natural and legal persons from the acts of police officers in or in connection with their tasks
+118.2 | p | Bosnia and Herzegovina | may claim from the officer the amount paid | damage from gross negligence, intent or unauthorised acts
+*119 | d | employment and status of the police officer | end: 1. by resignation; 2. on "does not satisfy" at the end of probation; 3. at 65 years of age with the statutory pension service, or 40 years of pension service; 4. on permanent incapacity with no other suitable post; 5. on two negative appraisals in a row; 6. on loss of citizenship of BiH; 7. on gaining another citizenship against the laws of BiH; 8. on surplus; 9. on a final prison sentence of six months or more; 10. on the disciplinary sanction of end of employment; 11. when the term of the head or deputy head ends who came from a police body outside this Law | | age_years=65; service_years=40; imprisonment_months_min=6
+120.1 | o | former police officer | returns all means, devices and equipment | | deadline_days=7; deadline_from=end of employment
+120.2 | o | PB | takes away the weapon and card on the day the employment ends; the officer may not wear the uniform
+121.1 | d | AB | is an independent body of the Council of Ministers with the powers of čl. 9 of the Law on Independent and Supervisory Bodies of the Police Structure of BiH| | | | Zakon o nezavisnim i nadzornim tijelima policijske strukture Bosne i Hercegovine
+121.2 | c | AB | decides on appeals of police officers against decisions of the police bodies on their status, or the failure to decide
+121.3 | d | decisions of the Appeals Board | are final, carried out without delay, open to judicial review and delivered within eight days | | deadline_days=8; deadline_from=the decision
+121.4 | o | AB | decides on the appeal within 30 days, and within three days on an appeal against suspension | | deadline_days=30; deadline_suspension_days=3; deadline_from=receipt of the appeal
+121.5 | d | appeal to the Appeals Board | postpones the decision of the police body | except an appeal against suspension
+121.6 | o | AB | processes data and keeps records under the law and other regulations
+122.1 | d | AB | has seven members, four police officers and three civil servants | | members_total=7; members_police=4; members_civil_servants=3
+122.2 | o | AB | its police members have at least the rank of independent inspector, and at least five members are law graduates | | count_law_graduates_min=5
+122.3 | c | CM | elects and appoints the police members for four years, on the minister's proposal, from two officers each police body proposes | | term_years=4
+122.4 | o | member of the Appeals Board | is independent and impartial
+122.5 | p | member of the Appeals Board | may be dismissed before the term ends under the Law on Independent and Supervisory Bodies| | | | Zakon o nezavisnim i nadzornim tijelima policijske strukture Bosne i Hercegovine
+122.6 | o | AB | has all constituent peoples represented
+122a | c | CM | adopts the rules of procedure of the Appeals Board, for what the Law on Independent and Supervisory Bodies does not regulate| | | | Zakon o nezavisnim i nadzornim tijelima policijske strukture Bosne i Hercegovine
+123.1 | p | PB | may employ officers of other law enforcement services in BiH by public competition for all ranks; Chapter V does not apply unless this article says so | until 31 December 2012
+123.2 | d | police officer of st. 1 | is a person authorised to apply police powers and act as an authorised official person, not one who only does related tasks
+123.3 | d | čl. 55 and 58 | do not apply to persons employed under st. 1
+123.4 | o | PB | recruits cadets under Chapters V and VI at the two levels of čl. 42 | in the transitional period
+123.5 | o | H | issues the rulebook on selection and recruitment in the transitional period, with the ratio of officers and cadets and the list of law enforcement services
+123.6 | d | rules on promotion (Chapter VIII, Section 2) | do not apply | in the transitional period | | Za vrijeme...neće se primjenjivati
+123.6 | o | M | issues the rulebook on promotion in the transitional period on the proposal of the head of the police body | | deadline_days=30; deadline_from=entry into force of this Law | ministar će
+124.1 | d | first appointment of the head and deputy head of the police body under this Law | is made at the latest six months after entry into force | | deadline_months=6; deadline_from=entry into force
+124.2 | d | candidates in the first appointment | need not have three years in the rank of chief inspector
+126.1 | d | officers employed in the police body when this Law enters into force | get a rank under this article
+*126.2 | d | conditions for the rank | are: a) years of police experience of čl. 76; b) previous posts; c) years in the current post; d) education; e) disciplinary record
+126.3 | d | police work experience | is effective experience as a person authorised to apply police powers and act as an authorised official person
+126.4 | d | experience of an officer with level VI or VII education | counts from the day the education ended
+126.5 | d | granting of ranks | is regulated by the bylaw of čl. 69 st. 5
+*128 | o | CM | adopts regulations on: the police card, badge and uniform (čl. 5 st. 3); the use of force (čl. 27 st. 4); the oath (čl. 58 st. 2); temporary transfer to another institution (čl. 65 st. 4); officers working outside BiH (čl. 66 st. 3); ranks (čl. 69 st. 5); other allowances (čl. 94); the salary rulebook (čl. 125 st. 1) | | deadline_months=3; deadline_from=entry into force of this Law
+*129.1 | o | M | issues regulations on: weapons and ammunition (čl. 6); tests (čl. 50); training curricula; length of basic training and duties of cadets; professional training (čl. 57 st. 2); internal transfer (čl. 64 st. 7); promotion (čl. 74); internal publication of posts (čl. 75 st. 4); appraisal (čl. 80 st. 5); allowances for work in special conditions (čl. 97 st. 5); disciplinary procedure (čl. 103 st. 4); rewards | | deadline_months=3; deadline_from=entry into force of this Law
+129a | o | issuers of the bylaws of this Law | bring them into line with this Law | | deadline_months=1; deadline_from=entry into force of this Law
+130.1 | x | any person | is not employed under this Law | the IPTF refused certification or withdrew the authorisation; unless this Law provides otherwise
+130.2 | o | PB | ends the employment and does not extend it in any form | the IPTF refused the officer certification or withdrew the authorisation; unless this Law provides otherwise
+130.3 | d | st. 1 and 2 | do not apply to persons the IPTF refused certification who will be employed under this Law after its entry into force
+130.4 | d | persons of st. 3 | are exempt from čl. 46 item b)
+130.5 | o | person whom the IPTF refused certification | attaches proof of it to the job application
+*130.6 | d | proof of st. 5 | is a requested document of čl. 51 st. 1, filed a) in writing and b) with a copy of the IPTF document confirming the refusal
+*131 | o | H | issues regulations on: wearing the uniform (čl. 5 st. 2); confidential information (čl. 37 st. 2); recruitment in the transitional period (čl. 123 st. 5) | | deadline_months=3; deadline_from=entry into force of this Law
+132.1 | d | regulations of the police body and other regulations on matters of this Law | cease to apply on the day this Law enters into force
+132.2 | o | PB | applies the regulations of st. 1 as far as they do not contradict this Law | until the regulations of this Law are issued
+133 | d | LAW | enters into force on the eighth day after publication in Službeni glasnik BiH
+@ zakon-o-strajku-zaposlenih-u-institucijama-bosne-i-hercegovine
+1.1 | d | LAW | regulates the right of employees to strike in the institutions of BiH, the procedure, conditions and way of organising a strike, and the rights and duties of employees and employer during it
+1.2 | d | LAW | aims to regulate the mutual rights and duties of employees and employer in connection with a strike
+2.1 | d | strike (štrajk) | is an organised stoppage of work to realise and protect economic and social interests and rights from employment and on the basis of work
+2.2 | p | employees | may organise a warning strike (štrajk upozorenja), a temporary stoppage that warns the employer
+2.3 | p | trade union of employees of one employer | may organise a solidarity strike (štrajk solidarnosti) in support of a strike at another employer
+3.1.a | d | institutions of BiH | are those founded by the Constitution of BiH, a law or another regulation of BiH
+3.1.b | d | employer (poslodavac) | is the institution of BiH
+3.1.c | d | employee (zaposlenik) | is a natural person employed by the employer under the labour rules in force
+3.1.d | d | strike committee (štrajkački odbor) | is made up of authorised union representatives who negotiate and organise and lead the strike for the union
+3.1.e | d | organiser of the strike | is the trade union prescribed by the Labour Law in the institutions of BiH | | | | Zakon o radu u institucijama Bosne i Hercegovine
+3.2 | d | terms in one grammatical gender | cover men and women
+4.1 | p | EMP | decides freely and voluntarily on taking part in a strike
+4.2 | x | any person | does not prevent or force an employee to take part in a strike
+5 | d | right to strike in particular institutions of BiH | may be limited only on the basis of a special law
+6 | x | any person | does not hinder an employee who does not take part in the strike from working or reaching the workplace
+7 | x | EMR | does not put an employee in a worse position or call them to account for organising or taking part in a strike under this Law; the employee commits no breach of duty
+8 | o | ORG | organises the strike so that the employer's property is not damaged
+9 | o | ORG; EMR | try to settle the dispute by agreement after the strike is announced
+10.1 | o | employees; EMR | entrust the dispute to a special council for peaceful settlement | direct negotiations of čl. 9 failed
+10.2 | c | strike committee; EMR | appoint the council for each dispute, with an equal number of representatives of each side
+10.3 | o | COU | gives the parties a proposal or states that the settlement failed | | deadline_days=7; deadline_from=its appointment
+10.4 | o | parties to the dispute | say whether they accept the proposal | | deadline_days=3; deadline_from=delivery of the proposal
+10.5 | d | accepted proposal of the council | binds employees and employers
+11 | p | ORG | may organise the strike by stopping work at the workplace and gathering in the premises or in front of the seat of the employer
+12.1 | d | warning strike and solidarity strike | are a single stoppage of work at the workplace of up to two hours in working time | | period_hours_max=2
+12.2 | o | ORG | announces them in writing with the decision on the start attached | | deadline_hours_min=48; deadline_from=before the strike
+13.1 | o | ORG | announces the strike to the employer in writing through the strike committee
+13.2 | o | ORG | states in the announcement the disputed question with reasons
+13.3 | o | strike committee | gives the employer the notice of the start and the decision to strike at least 48 hours ahead | 15 days after the disputed question was sent to the employer it is not settled | waiting_days=15; deadline_hours_min=48
+*14.1 | o | ORG | states in the decision to strike: a) its name; b) proof of its registration; c) the disputed questions and reasons; d) the demands; e) the start; f) the place; g) the names of the strike committee
+14.2 | o | members of the strike committee | sign the decision
+15.1 | c | CM | sets the minimum work process (minimum procesa rada) by a decision, on the employer's proposal approved by the trade union
+15.2 | x | employees | do not start a strike before the minimum work process is set
+15.3 | p | EMR | may assign employees to posts to secure the minimum work process during the strike | the dispute is not settled peacefully before the strike starts
+15.4 | x | EMR | does not assign members of the strike committee to work | without the consent of the strike committee
+15.5 | o | EMR; ORG | cooperate during the strike to secure the minimum work process
+16.1 | o | employees who go on strike | set up a special body of employees that keeps safety at the entrance and on the premises
+16.2 | o | employees who go on strike | deliver the decision on the special body to the participants and the employer with the decision to strike or as a separate act during the strike
+16.3 | o | employees who go on strike | give reasons in the decision and the number and names of the members of the special body
+16.4.a | x | special body for safety | does not use physical force
+16.4.b | x | special body for safety | does not place obstacles or blockades to employees who want to work
+16.4.c | x | special body for safety | does not threaten or insult employees and the employer
+16.4.d | x | special body for safety | does not prevent the employer from doing its work
+17.1 | d | strike | ends by the organiser's withdrawal, direct agreement, a decision of the council of čl. 10 or a court decision
+17.2 | o | ORG | makes a new decision for each new strike
+18.1 | d | organising or taking part in a strike under this Law | is no breach of duties from employment and no ground for disciplinary or material liability
+18.2 | p | employees on strike | keep the rights based on work, except salary and allowances based on presence at work
+18.3 | p | employees who work during the strike or for the minimum work process | keep all rights based on work
+18.4 | d | organisers of and participants in a strike not organised under this Law | do not enjoy the protection of this article
+19.1 | o | ORG; employees on strike | lead the strike so that the safety of persons and property and health are not endangered and no damage is done, so that work can go on afterwards
+19.2 | x | ORG; employees on strike | do not prevent the employer from using the means of its statutory work
+19.3 | x | ORG; employees on strike | do not prevent employees who do not strike from working
+20.1.a | d | employee who organises or joins a strike that endangers safety, property or health, does damage and prevents work afterwards | is liable for a serious breach of duty
+20.1.b | d | employee who prevents the employer from using the means of its work | is liable for a serious breach of duty
+20.1.c | d | employee who prevents employees not on strike from working | is liable for a serious breach of duty
+20.1.d | d | employee who refuses to work under čl. 15 | is liable for a serious breach of duty
+20.1.e | d | employee who prevents another from striking by threats, mobbing, humiliation or otherwise | is liable for a serious breach of duty
+20.2 | p | EMR | may suspend the employee of st. 1 until the disciplinary procedure ends under čl. 63 st. 1 of the Labour Law in the institutions of BiH | | | | Zakon o radu u institucijama Bosne i Hercegovine
+21.1 | x | EMR | does not employ persons to replace the participants in a lawful strike | unless international obligations and the minimum work process are endangered
+21.2 | x | EMR | does not prevent employees from organising or joining a lawful strike, use coercion to end it, or offer better pay or conditions for not taking part
+22 | c | Administrative Inspectorate of the Ministry of Justice of BiH | supervises the application of this Law
+23.1 | p | EMR | may sue before the Court of BiH to establish whether the strike is lawful | it considers that the strike was not organised under this Law
+23.2 | d | proceedings of st. 1 | are urgent
+24 | x | responsible person of the employer | is fined for acting against this Law or a bylaw or preventing the administrative inspector's supervision | | fine_min_km=250; fine_max_km=1000
+25 | x | ORG | is fined for organising a strike against this Law or a bylaw or preventing the administrative inspector's supervision | | fine_min_km=250; fine_max_km=1000
+26 | o | CM | adopts the act on the minimum work process of čl. 15, on the employer's proposal approved by the trade union | | deadline_days=90; deadline_from=entry into force of this Law
+27 | d | Strike Act of the SFRY (23/91) and RBiH (2/92) | ceases to apply when this Law enters into force
+28 | d | LAW | enters into force on the eighth day after publication in Službeni glasnik BiH

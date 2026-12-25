@@ -74,4 +74,17 @@ Acts: `state/kolektivni-ugovor-za-zaposlene-u-institucijama-bosne-i-hercegovine`
 - **Who is covered**: čl. 1 names civil servants, police officers and employees; čl. 4 st. 2 takes in anyone employed on an act of employment, 'ugovor o službi' included, so soldiers are an open question. Elected and appointed officials and judges are not.
 - **Pay base** (čl. 24): the law's floor of half the average net salary, then growth by the rise of the average salary. The law's čl. 7 st. 4 respects a base set by an agreement.
 - **Slips**: čl. 45 sends to čl. 42 and means čl. 43; čl. 7 st. 1 has no item e).
-- **Searched**: `documentation/leads/mh-1892-collective-agreement.md`. The Zakon o policijskim službenicima BiH and the Zakon o štrajku 41/16 it cites are not in `corpus/`.
+- **Searched**: `documentation/leads/mh-1892-collective-agreement.md`. Against the police officers' law and the strike law: the next section.
+
+## Police officers' law and strike law of the institutions of BiH (MH-1906)
+
+Acts: `state/zakon-o-policijskim-sluzbenicima-bosne-i-hercegovine`, `state/zakon-o-strajku-zaposlenih-u-institucijama-bosne-i-hercegovine`
+
+- **Pay of police officers is in the pay law.** Its čl. 60 ended čl. 84 st. 1, 85 to 88, 93 and 125 of the police law on 1. 7. 2008; čl. 84 st. 2 (35/09) sends to it. What stayed: čl. 89 to 92 (leave and sick pay,
+  transfer, surplus, death), 97 st. 5 (night, Sunday and holiday work) and 113 (suspension). The Assembly's text still prints the ended articles.
+- **čl. 46 h)**: 63/08 deleted 'tačka i)', but 15/08 had already made it h). The Assembly's text and `corpus/` still show it. Do not build a finding on it before that is decided (MH-1923).
+- **Whom the police law covers** (čl. 2): SIPA, the Border Police and the Directorate. The labour laws apply where it has no rule (čl. 95).
+- **Appeals Board**: 35/09 replaced the Policijski odbor by the Odbor za žalbe policijskih službenika; čl. 121 st. 5 is of 35/09, the older sentences on the effect of an appeal are not (BIH-2638).
+- **Transitional rule** čl. 123 ran to 31. 12. 2012 (7/12).
+- **Strike law**: later and special against the labour law's čl. 95 to 97, which were not repealed. The police law has no rule on strikes, so čl. 5 of the strike law (limits only by a special law) leaves police officers the right to strike, with the minimum of čl. 15.
+- **Searched**: `documentation/leads/mh-1906-state-police-law-strike.md` (against the agreement and the pay law only; the laws themselves: MH-1923).

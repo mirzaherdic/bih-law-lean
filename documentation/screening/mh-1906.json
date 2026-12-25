@@ -1,0 +1,181 @@
+{
+ "issue": "MH-1906",
+ "kind": "sweep",
+ "title": "Ingest the state police officers' law and the strike law of the institutions of BiH (41/16), extract their norms and compare them with the collective agreement 14/25",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/zakon-o-policijskim-sluzbenicima-bosne-i-hercegovine",
+   "fingerprint": "45b1068aff0b2d683555e68f3ba9f21398e19f6082a6b032cf966d98f4ca489a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-strajku-zaposlenih-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "7ddfdae16214db5c12cbbf764e1dacb6bbd5dabf130e591bc17ed17f6e13ce32",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o policijskim službenicima BiH čl. 40, 41, 62–64, 67, 68, 84, 89–92, 95–103, 105–114, 119, 121",
+     "Zakon o štrajku (41/16) čl. 1–28"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1906-state-police-law-strike.md"
+    ],
+    "note": "Both laws read whole and compared with the collective agreement 14/25 (MH-1892), the state pay law and, where they send there, the state labour law, the misdemeanours law and the Council of Ministers' decision on accommodation. Dropped pairs with their reasons are in the leads file.",
+    "findings": [
+     "BIH-2635",
+     "BIH-2636",
+     "BIH-2637",
+     "BIH-2638",
+     "BIH-2639"
+    ],
+    "related": [
+     "BIH-2451",
+     "BIH-2614",
+     "BIH-2615",
+     "BIH-2617",
+     "BIH-2620"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o policijskim službenicima BiH čl. 1–133",
+     "Zakon o štrajku (41/16) čl. 1–28"
+    ],
+    "note": "The two laws within themselves and against the other state laws (civil service, border police, border control, labour) are searched there; the points met in the reading are listed in the leads file.",
+    "issue": "MH-1923",
+    "evidence": [
+     "documentation/leads/mh-1906-state-police-law-strike.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o policijskim službenicima BiH čl. 1–133",
+     "Zakon o štrajku (41/16) čl. 1–28"
+    ],
+    "note": "Decision tables (who decides, on what kind of appeal or transfer) are left to the search of the laws themselves.",
+    "issue": "MH-1923",
+    "evidence": [
+     "documentation/leads/mh-1906-state-police-law-strike.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o policijskim službenicima BiH čl. 91, 98–101, 105, 110",
+     "Zakon o štrajku (41/16) čl. 12, 13"
+    ],
+    "note": "Tables of leave by years of work, fines by points and points by breach need a schedule; two rows share a boundary in both tables.",
+    "issue": "MH-1923",
+    "evidence": [
+     "documentation/leads/mh-1906-state-police-law-strike.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o policijskim službenicima BiH čl. 1–133",
+     "Zakon o štrajku (41/16) čl. 1–28"
+    ],
+    "note": "Seen in the reading: čl. 46 h) and čl. 130, čl. 128 item 2.",
+    "issue": "MH-1923",
+    "evidence": [
+     "documentation/leads/mh-1906-state-police-law-strike.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o policijskim službenicima BiH čl. 1–133",
+     "Zakon o štrajku (41/16) čl. 1–28"
+    ],
+    "note": "Seen in the reading: the composition of the disciplinary commission (čl. 108), the strike before the minimum is set (strike law čl. 15 st. 2).",
+    "issue": "MH-1923",
+    "evidence": [
+     "documentation/leads/mh-1906-state-police-law-strike.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o policijskim službenicima BiH čl. 33a, 33d, 38, 63, 103",
+     "Zakon o štrajku (41/16) čl. 2, 3, 12"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1906-state-police-law-strike.md"
+    ],
+    "note": "'poslodavac' and 'zaposlenik' are defined in the strike law and in the labour law, each for its own act, with the same meaning for the institutions; the one circle (zaposlenik, ugovor o radu) is in the labour law and harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-policijskim-sluzbenicima-bosne-i-hercegovine corpus/state/zakon-o-strajku-zaposlenih-u-institucijama-bosne-i-hercegovine corpus/state/kolektivni-ugovor-za-zaposlene-u-institucijama-bosne-i-hercegovine corpus/state/zakon-o-radu-u-institucijama-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o policijskim službenicima BiH čl. 1–133",
+     "Zakon o štrajku (41/16) čl. 1–28"
+    ],
+    "note": "Seen in the reading: three separate days of absence in a month (čl. 104 item 4, čl. 105 items 4, 20).",
+    "issue": "MH-1923",
+    "evidence": [
+     "documentation/leads/mh-1906-state-police-law-strike.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o policijskim službenicima BiH čl. 63, 64, 84, 90, 92, 97, 121",
+     "Zakon o štrajku (41/16) čl. 15, 25, 27"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1906-state-police-law-strike.md"
+    ],
+    "note": "The police law as last amended by 7/12 and the strike law of 2016 are in force with the agreement of 26. 2. 2025. The provisions the pay law ended on 1. 7. 2008 are empty in corpus/ and are not compared. The strike law is later than the labour law's čl. 95 to 97 and than 36/14 on the least fines: those pairs are settled."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o policijskim službenicima BiH čl. 108, 122"
+    ],
+    "note": "The composition of the disciplinary commission (čl. 108) and of the Appeals Board (čl. 122) is searched there.",
+    "issue": "MH-1923",
+    "evidence": [
+     "documentation/leads/mh-1906-state-police-law-strike.md"
+    ]
+   }
+  ]
+ }
+}

@@ -70,6 +70,6 @@ The pay law fines a head of an institution who approves an allowance contrary to
 - **Definitions**: `definitions.py` on the agreement, the pay law, ZoR and ZDS. Three terms are defined twice (institucija, poslodavac, zaposleni), each for its own act; the agreement's 'zaposleni' is wider than ZoR's 'zaposlenik' because it takes in civil servants.
 - **Dates**: the agreement is of 26. 2. 2025. The pay law was amended after it by 20/25, 30/25 and 41/26, none of which touched čl. 34, 36 or 46.
 
-**Not read**: the state Zakon o policijskim službenicima BiH and Zakon o štrajku 41/16 (MH-1906). The bylaw on overtime pay is MH-1891's.
+The state Zakon o policijskim službenicima BiH and Zakon o štrajku 41/16 were read later: `documentation/leads/mh-1906-state-police-law-strike.md`. The bylaw on overtime pay is MH-1891's.
 
 Certify: MH-1913 (BIH-2612 to 2615), MH-1914 (BIH-2616 to 2620).

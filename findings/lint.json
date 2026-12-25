@@ -4023,5 +4023,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.StateOdlukaONacinuIPostupkuOstvarivanjaPravaZaposlenihUInsti.lint_00269",
   "found_in": "MH-1890"
+ },
+ {
+  "id": "LINT-00270",
+  "category": "ref_to_deleted",
+  "act": "state/zakon-o-policijskim-sluzbenicima-bosne-i-hercegovine",
+  "article": "čl. 128",
+  "quote": "(član 125., stav 1.)",
+  "target": "čl. 125",
+  "target_act": "state/zakon-o-policijskim-sluzbenicima-bosne-i-hercegovine",
+  "target_article": "čl. 125",
+  "target_paragraph": null,
+  "evidence": "state/zakon-o-policijskim-sluzbenicima-bosne-i-hercegovine čl. 125 was repealed by 50/08 čl. 60 tač. c (Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, in force from 1 July 2008), which reads 'Danom stupanja na snagu ovog zakona prestaju da važe: … c) član 84. stav 1., čl. 85., 86., 87., 88., 93. i 125. Zakona o policijskim službenicima (\"Službeni glasnik BiH\", br. 27/04, 63/04, 5/06, 33/06, 58/06 i 15/08);'; it is kept without text (meta.json 'repealed'). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StateZakonOPolicijskimSluzbenicimaBosneIHercegovine.lint_00270",
+  "found_in": "MH-1906"
  }
 ]

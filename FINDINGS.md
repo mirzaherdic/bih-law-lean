@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **874** (cross-checked: **874**) · Candidates: **953** · Rejected: **584**
+Certified: **874** (cross-checked: **874**) · Candidates: **958** · Rejected: **584**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -16296,6 +16296,17 @@ Who: a person who survived sexual violence in the war and asks for the status of
 - **Federation of BiH**, Pravilnik o radu Komisije za davanje stručnog mišljenja radi utvrđivanja statusa posebne kategorije civilnih žrtava rata, čl. 5 st. 1 tač. g (Službene novine Federacije BiH 5/24) [source](https://api.fmrsp.gov.ba/files/f1b2825c-3189-44e0-9726-18ace93579f5)
   > kopiju izjave o preživljenom seksualnom zlostavljanju i silovanju datu akreditovanom udruženju prilikom dobijanja uvjerenja iz tačke f) ovog stava
 
+### BIH-2638 · Appeal of a police officer in the institutions of BiH against an order of internal transfer: does not postpone it (state Zakon o policijskim službenicima BiH čl. 64 st. 5) vs an appeal to the Police Officers' Appeals Board postpones the decision of the police body, except an appeal against suspension (čl. 121 st. 5)
+
+Severity: high · Kind: duty conflict · Scope: intra act
+
+Found in MH-1906. Addressee: the head of the police body, who carries out the transfer, and the officer, who must comply with the order (čl. 64 st. 6). Witness: an officer ordered to a post in another town appeals to the Appeals Board in time. By čl. 64 the transfer goes ahead at once; by čl. 121 it waits for the Board's decision. The transfer order is a decision of the police body on the officer's status, and the appeal goes to the same Board in both articles. Priority: both are in one law, and 35/09 touched both: in čl. 64 st. 5 it changed only the name of the body and left the sentence on the effect, which is of 27/04; čl. 121 it wrote anew, with a single exception, suspension. čl. 64 is the special rule for transfers; čl. 121 names its exceptions itself and the transfer is not among them. Doubts: (1) čl. 64 st. 5 may be read as lex specialis, which would settle the pair; against that stands the closed exception of čl. 121 st. 5; (2) an order of transfer may be read as not being a decision 'u pogledu statusa' (čl. 121 st. 2), but st. 5 covers every appeal filed with the Board.
+
+- **BiH (state)**, Zakon o policijskim službenicima Bosne i Hercegovine, čl. 64 st. 5 (Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs)
+  > Žalba ne odgađa izvršenje rješenja o internom premještaju.
+- **BiH (state)**, Zakon o policijskim službenicima Bosne i Hercegovine, čl. 121 st. 5 (Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs)
+  > Žalba podnesena Odboru za žalbe policijskih službenika odgađa izvršenje odluke policijskog tijela, osim žalbe na odluku o suspenziji.
+
 ### BIH-2642 · First application for the status of war invalid after 10 September 2021: the percentage is set by the rulebook 41/04 and its Lista procenta vojnog invaliditeta (FBiH Pravilnik o utvrđivanju procenta vojnog invaliditeta čl. 2) vs the Lista invaliditeta applies to first applicants 'u bilo kojoj oblasti invaliditeta' (Lista invaliditeta 63/21 čl. 1 st. 3)
 
 Severity: high · Kind: duty conflict · Scope: law vs bylaw
@@ -25093,6 +25104,66 @@ Who: a foster carer who keeps living in their own home and looks after, say, an 
 - **Federation of BiH**, Pravilnik o stambenim i materijalnim uslovima za obavljanje hraniteljstva u Federaciji Bosne i Hercegovine, čl. 3 st. 4 (Službene novine Federacije BiH 31/18) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/31_18.pdf)
   > Stambeni prostor koji hranitelj koristi za stanovanje i prostor za smještaj hranjenika moraju predstavljati jednu građevinsku cjelinu sa zajedničkim ulazom.
 
+### BIH-2635 · Probation of a police officer in the institutions of BiH who was absent with good reason: prolonged by the days of absence (collective agreement 14/25 čl. 11 st. 6) vs 12 months in all (state Zakon o policijskim službenicima BiH čl. 63 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1906. Addressee: the police body (SIPA, Border Police, Directorate), which after probation confirms the employment or dismisses the officer (law čl. 63 st. 3). Witness: an officer on probation is on sick leave for 60 days. By the law probation ends after 12 months in all and the appraisal is due; by the agreement it goes on for 60 more days, in which the officer has no confirmed employment. The law has no rule that prolongs probation. BIH-2451 is the same clash in a cantonal police agreement, BIH-2617 that of civil servants. Priority: a collective agreement is concluded 'u skladu sa zakonom i drugim propisima' (Zakon o radu u institucijama BiH čl. 91 st. 1), so it stands below the law; a lower act against a law stays a conflict while both are in force. Doubts: (1) the agreement applies to matters 'koja nisu uređena posebnim propisima' (čl. 5 st. 1), which may be read as yielding to the law wherever the law has a rule; against that, it regulates these very matters itself; (2) čl. 11 st. 1 speaks of probation the parties agree on, so st. 6 may mean only that one, although čl. 1 counts police officers among the 'zaposleni'; (3) the 12 months may be read as time actually worked. The text of the police law is the Parliamentary Assembly's unofficial consolidated text, compared with the amending laws; 15/08 čl. 7 worded čl. 63 anew and left out the words of 27/04 'osim ako nije drugačije određeno ovim zakonom'.
+
+- **BiH (state)**, Kolektivni ugovor za zaposlene u institucijama Bosne i Hercegovine, čl. 11 st. 6 (Službeni glasnik BiH 14/25) [source](https://www.sluzbenilist.ba/page/akt/QVkSHNe4JDA=)
+  > probni rad se produžava za onoliko dana koliko je zaposleni bio opravdano odsutan
+- **BiH (state)**, Kolektivni ugovor za zaposlene u institucijama Bosne i Hercegovine, čl. 1 (Službeni glasnik BiH 14/25) [source](https://www.sluzbenilist.ba/page/akt/QVkSHNe4JDA=)
+  > policijskih službenika
+- **BiH (state)**, Zakon o policijskim službenicima Bosne i Hercegovine, čl. 63 st. 1 (Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs)
+  > Probni rad obuhvata uvođenje u posao i radni period, te ukupno traje 12 mjeseci.
+
+### BIH-2636 · One-time aid on the death of a police officer in the institutions of BiH: six average net salaries in BiH to the members of the closest household (collective agreement 14/25 čl. 31 st. 1) vs six times the officer's own last net salary to the family the officer supported (state Zakon o policijskim službenicima BiH čl. 92 st. 3, applied by the pay law čl. 43 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1906. Addressee: the police body that pays the aid. Witness: an officer whose last net salary was above the average net salary in BiH dies and leaves a spouse and children the officer supported. The law gives them six times that salary; the agreement six average salaries, a different sum of one one-time aid. For other employees the pay law has the agreement's amount (čl. 43 st. 1), but its st. 3 takes police officers out of it. The receivers differ too: members of the closest household against the family the officer supported. Priority: a collective agreement is concluded 'u skladu sa zakonom i drugim propisima' (Zakon o radu u institucijama BiH čl. 91 st. 1), so it stands below the law; a lower act against a law stays a conflict while both are in force. Doubts: (1) the agreement applies to matters 'koja nisu uređena posebnim propisima' (čl. 5 st. 1), which may be read as yielding to the law; (2) if both sums were owed side by side nothing would collide, but each act speaks of one one-time aid for the same death; (3) čl. 92 st. 1 and 2 speak of death on duty; if st. 3 is read with them, a death off duty leaves only the words of the pay law čl. 43 st. 3, and the witness should be a death on duty.
+
+- **BiH (state)**, Kolektivni ugovor za zaposlene u institucijama Bosne i Hercegovine, čl. 31 st. 1 (Službeni glasnik BiH 14/25) [source](https://www.sluzbenilist.ba/page/akt/QVkSHNe4JDA=)
+  > članovima njegovog užeg domaćinstva, poslodavac je dužan isplatiti jednokratnu novčanu pomoć, u visini šest prosječnih mjesečnih neto plaća u Bosni i Hercegovini
+- **BiH (state)**, Kolektivni ugovor za zaposlene u institucijama Bosne i Hercegovine, čl. 1 (Službeni glasnik BiH 14/25) [source](https://www.sluzbenilist.ba/page/akt/QVkSHNe4JDA=)
+  > policijskih službenika
+- **BiH (state)**, Zakon o policijskim službenicima Bosne i Hercegovine, čl. 92 st. 3 (Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs)
+  > Porodica koju je preminuli policijski službenik izdržavao ima pravo na jednokratnu finansijsku pomoć u iznosu posljednje neto plaće koju je primio preminuli uvećane šest puta.
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 43 st. 3 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0afcf2c8-e6be-456c-a5d5-f58eba3f22c4&langTag=bs)
+  > u slučaju smrti policijskog službenika primjenjuju se odgovarajuće odredbe člana 92. Zakona o policijskim službenicima Bosne i Hercegovine
+
+### BIH-2637 · Night, Sunday and holiday work of a police officer in the institutions of BiH: compensation in money or free hours, in the amount the minister sets (state Zakon o policijskim službenicima BiH čl. 97 st. 5) vs the basic salary for that time increased by fixed percentages, under a bylaw of the Council of Ministers (state Zakon o plaćama i naknadama u institucijama BiH čl. 36 st. 1, 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Found in MH-1906. Addressee: the minister and the head of the police body that pays the officer. Witness: an officer of the Border Police works a night shift. The police law lets the minister give free hours instead of money, or another amount; the pay law gives money, 30% above the basic salary for those hours, and leaves only the way of payment to the Council of Ministers. The pay law does not take police officers out: its st. 2 sends to the police law for overtime (item a) only, which čl. 97 of that law does not name, so items b) to d) apply as they stand. Priority: the police law is special and of 2004; the pay law is general for all pay in the institutions and later (50/08). Its čl. 60 ended čl. 84 st. 1, 85 to 88, 93 and 125 of the police law but not čl. 97, and in 2009 a new čl. 84 st. 2 of the police law (35/09) said the allowances of officers are those of the pay law. That is a later general law against an earlier special one, with signs both ways. Doubts: (1) čl. 84 st. 2 may be read as settling it for the pay law; (2) the list left out of čl. 60 may be read as keeping čl. 97 st. 5 as the special rule. The collective agreement 14/25 (čl. 28 st. 3) repeats the percentages for nights, non-working days and holidays, and leaves work in special conditions to special rules (čl. 17 st. 4).
+
+- **BiH (state)**, Zakon o policijskim službenicima Bosne i Hercegovine, čl. 97 st. 2 (Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs)
+  > rad subotom, nedjeljom, praznicima i ostalim slobodnim danima, rad noću
+- **BiH (state)**, Zakon o policijskim službenicima Bosne i Hercegovine, čl. 97 st. 5 (Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs)
+  > Za poslove iz stava 2. ovog člana policijski službenici imaju pravo na naknadu u novcu ili slobodnim satima. Na prijedlog rukovodioca, ministar će podzakonskim aktom utvrditi način isplate i iznos ovih naknada.
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 36 st. 1 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0afcf2c8-e6be-456c-a5d5-f58eba3f22c4&langTag=bs)
+  > ima pravo na naknadu osnovne plaće, srazmjerno vremenu trajanja tog rada, uvećanom za procenat kako slijedi
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 36 st. 1 tač. c (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0afcf2c8-e6be-456c-a5d5-f58eba3f22c4&langTag=bs)
+  > noćni rad 30%
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 36 st. 2 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0afcf2c8-e6be-456c-a5d5-f58eba3f22c4&langTag=bs)
+  > Odredba stava (1) tačke a) ovog člana primjenjuje se u skladu s odgovarajućim odredbama Zakona o radu u institucijama Bosne i Hercegovine i Zakona o policijskim službenicima Bosne i Hercegovine.
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 36 st. 3 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0afcf2c8-e6be-456c-a5d5-f58eba3f22c4&langTag=bs)
+  > vrši se na osnovu podzakonskog akta koji donosi Vijeće ministara
+
+### BIH-2639 · Allowances of a police officer in the institutions of BiH moved by order to a post 80 km or more away: a right for every such officer (state Zakon o policijskim službenicima BiH čl. 90 st. 1) vs only if the officer's residence is more than 80 km from the new post (Council of Ministers' decision on accommodation, separate life and temporary assignment čl. 15 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1906. Addressee: the police body that decides on the allowance. Witness: an officer who lives 60 km from the old post on one side and 60 km from the new post on the other is moved by order to a post 120 km from the old one. The law looks at the distance between the two posts and gives the right; the decision looks at the distance from the residence to the new post and denies it. A distance of exactly 80 km between the posts, with the residence next to the old one, gives the same clash: '80 km ili više' against 'više od 80 km'. The law itself makes only two exceptions, a transfer at the officer's own request and the first assignment (čl. 90 st. 3, 4), and the decision repeats both. Priority: the decision is a bylaw under the state pay law and names čl. 64 of the police law; a lower act against a law stays a conflict while both are in force. A head who pays an allowance against the decision risks the fine of the pay law čl. 56 st. 2. Doubts: (1) the law gives the Council of Ministers power over the criteria and conditions of these allowances (police law čl. 94; pay law čl. 37 st. 1), which may be read as covering the residence condition; against that, čl. 90 states the conditions of the right itself; (2) the allowance for a separate life may presuppose living away from the family, so the clearer case is the allowance for accommodation.
+
+- **BiH (state)**, Zakon o policijskim službenicima Bosne i Hercegovine, čl. 90 st. 1 (Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs)
+  > premješten na drugo radno mjesto, koje je 80 km ili više udaljeno od njegovog trenutnog radnog mjesta, ima pravo na naknade za privremeni interni premještaj
+- **BiH (state)**, Zakon o policijskim službenicima Bosne i Hercegovine, čl. 90 st. 2 (Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs)
+  > naknada za odgovarajući smještaj
+- **BiH (state)**, Odluka o načinu i postupku ostvarivanja prava zaposlenih u institucijama Bosne i Hercegovine na troškove smještaja, naknadu za odvojeni život i naknadu za privremeno raspoređivanje, čl. 15 st. 1 (Službeni glasnik BiH 42/12, 78/12, 51/13, 68/18, 79/22, 24/23) [source](https://www.sluzbenilist.ba/page/akt/wXQ0tcXNCU4=)
+  > pod uslovom da mu je mjesto prebivališta udaljeno od njegovog trenutnog mjesta rada više od 80 km
+
 ### BIH-2640 · Person who had a disability right before 10 September 2021 and asks for a new assessment after it: the new rulebook and its List apply to every later request (FBiH Pravilnik o medicinskom vještačenju 63/21 čl. 41 st. 2, 18 st. 1) vs the earlier rulebooks and the List 32/10 stay in use 'u svim postupcima' (Lista invaliditeta 63/21 čl. 1 st. 1)
 
 Severity: medium · Kind: duty conflict · Scope: intra act
@@ -31044,7 +31115,7 @@ Who: a person with a fracture of the lower jaw who can open the mouth 20 mm. Poi
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **149** · reference to a deleted provision: **41** · repeated word: **58**
+Total: broken reference to another act: **3** · broken internal reference: **149** · reference to a deleted provision: **42** · repeated word: **58**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -31978,6 +32049,12 @@ reference to a deleted provision: 2
 
 - LINT-00260 (certain, reference to a deleted provision) čl. 39a: “čl.30.-48. ovog zakona” → čl. 48. state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine čl. 48 reads only '(brisano)'. Lean: `BihLaw.Lint.Generated.StateZakonOPlacamaINaknadamaUInstitucijamaBosneIHercegovine.lint_00260`
 - LINT-00261 (certain, reference to a deleted provision) čl. 56: “čl. 30. do 48. ovog zakona” → čl. 48. state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine čl. 48 reads only '(brisano)'. Lean: `BihLaw.Lint.Generated.StateZakonOPlacamaINaknadamaUInstitucijamaBosneIHercegovine.lint_00261`
+
+### corpus/state/zakon-o-policijskim-sluzbenicima-bosne-i-hercegovine
+
+reference to a deleted provision: 1
+
+- LINT-00270 (probable, reference to a deleted provision) čl. 128: “(član 125., stav 1.)” → čl. 125. state/zakon-o-policijskim-sluzbenicima-bosne-i-hercegovine čl. 125 was repealed by 50/08 čl. 60 tač. c (Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, in force from 1 July 2008), which reads 'Danom stupanja na snagu ovog zakona prestaju da važe: … c) član 84. stav 1., čl. 85., 86., 87., 88., 93. i 125. Zakona o policijskim službenicima ("Službeni glasnik BiH", br. 27/04, 63/04, 5/06, 33/06, 58/06 i 15/08);'; it is kept without text (meta.json 'repealed'). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateZakonOPolicijskimSluzbenicimaBosneIHercegovine.lint_00270`
 
 ### corpus/state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza
 
