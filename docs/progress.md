@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1577 · FBiH police pay law čl. 31 st. 1: U-36/11 read in full (SN BPK Goražde 9/12) and its passages recorded in the notes; it does not settle whether 'usklađen' binds the cantons to the figures of čl. 6, 7 and 9; BIH-1310, 1410, 1432, 1542, 1742 stay candidates, their explanations updated
 - 2026-12-25 · MH-1567 · FBiH foster care law (19/17) searched within itself, against 36/99, the Porodični zakon and the Kanton Sarajevo social protection law: 4 candidates (BIH-2621 to 2624), schedule fbih-zoh-25 (no overlap, no gap); the training of kinship carers dropped as an express exception; certification filed
 - 2026-12-25 · MH-1572 · Candidate search of the FBiH bylaws on civilian victims of war (6/24, 5/24, 27/24) within themselves, against the law 60/23 and the ZUP: 7 candidates, BIH-2625 to BIH-2631 (documentation/leads/mh-1572-civilian-victims-bylaws.md)
 - 2026-12-25 · MH-1570 · Kanton Sarajevo social protection law against the federal law on its basics: BIH-2125, 2126, 2127, 2128, 2132 proved once (one reading of federal čl. 19 st. 2; cross-check MH-1909); BIH-2132 narrowed to the four years; BIH-2129, 2130, 2131 left candidates with the open question named (MH-1910)

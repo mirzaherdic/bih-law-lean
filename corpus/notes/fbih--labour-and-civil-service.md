@@ -87,6 +87,21 @@ Acts: `fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-
   and, without the union's agreement, the coefficients at or above 80% of the federal ones (čl. 33 st. 2). Supplements and allowances of the
   law extend to cantonal officers, but the cantonal government sets their amount (čl. 34): do not report a different amount in a canton
   as a conflict. U-36/11 upheld čl. 31–35 as a frame of principles.
+- **Whether čl. 31 st. 1 binds the cantons to the figures of čl. 6, 7 and 9** (MH-1577; U-36/11, 17. 4. 2012, read in full, Bosnian text in Službene novine BPK
+  Goražde 9/12, pp. 1020–1023). **Not settled.** Operative part: the words of čl. 1 on the cantons and čl. 31–35 are not contrary to the FBiH Constitution. The reasoning:
+  - p. 1022: 'Zbog toga je osporenim Zakonom za kantone propisan isključivo principijelni okvir za uređivanje ovog pitanja u svakom kantonu, pojedinačno.
+    To ilustruje sadržaj člana 31. osporenog Zakona' (then čl. 31 quoted in full, with čl. 6, 7 and 9).
+  - p. 1022: 'Dakle, kantoni su obavezni u svoje propise ugraditi principe člana 4. osporenog Zakona i te propise uskladiti sa članom 3. stav 2. istog
+    Zakona'. Čl. 6, 7 and 9 are not named in this summary, and nothing says why.
+  - p. 1022, on the aim: 'u skladu sa potrebama i uočenim dosadašnjim razlikama u platama od kantona do kantona, ovu oblast ujednačeno uredi osporenim
+    Zakonom i na taj način ukloni diskriminaciju u platama policijskih službenika'.
+  - p. 1023: 'u odnosu na kantone propisala samo principijelni okvir u skladu sa procjenom zakonodavca da postoji potreba da se ova oblast uredi na
+    ujednačen način za sve policijske službenike Federacije Bosne i Hercegovine i kantona'. Of čl. 34: the cantonal government sets amount and manner.
+  - Reading: the first two passages favour 'only the elements bind'. But the Court never speaks of a rate, floor or ceiling, and upholds čl. 33 with its figures (90%, 80%)
+    under the same description. This is an inference, not a holding: a finding that rests on 'usklađen' (BIH-1310, 1410, 1432, 1542, 1742 and their twins) stays a
+    candidate on that open term; do not certify or reject it on U-36/11 alone.
+  - Later decisions on čl. 31–35: none in the operative parts of the Court's decisions MH-1152 and MH-1480 list (to October 2026), nor by a web search; the judgments
+    in `documentation/maintenance/mh-1152-not-read.tsv` stay unread.
 - **The base (čl. 8)** is an amount: the lowest agreed net hourly wage times the month's working hours. 'Obračun plaće iz člana 8.' in the
   Tuzlanski law (čl. 6) means this base. Its amount: 425 KM in 2024, 480 KM in 2025, 540 KM in 2026 (next section).
 - Citation: paragraphs by position; čl. 2, 38 (items 1, 2) and 40 have `tač.`; dash items, the unlabelled items of čl. 38 and the rows of čl. 9

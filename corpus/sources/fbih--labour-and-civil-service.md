@@ -86,6 +86,15 @@ Part of `corpus/sources/fbih.md`, which names the other parts; moved here word f
 - **Court decision**: U-36/11 (ustavnisudfbih.ba, `open_page_nw.php?l=bs&pid=240`, 17 April 2012): the words of čl. 1 on the cantons and čl. 31–35
   are not contrary to the Constitution. Read in the copy MH-864 fetched the same day; the site did not answer in this session. Of the
   Court's pages MH-864 read (its list above), only pid 232 and 240 name this law.
+  **Full text** (MH-1577, 25 December 2026): Službene novine Bosansko-podrinjskog kantona Goražde 9/12 (19. 6. 2012), item 432, pp. 1013–1023, Serbian, Croatian and
+  Bosnian, text layer, `https://www.bpkg.gov.ba/media/images/2011/07/novine-09-12.pdf` (SHA-256
+  `94b889be5c3a3b59ca3d6fea3050e63b9dee8b4be7541d0bcb93c099ef51d8f3`); the three versions agree on the passages quoted in the notes. The Court's site did not answer
+  and the Internet Archive has no copy of pid 240.
+- **Read beside it** (MH-1577, not ingested): the ZDK Government's bill for 4/24 with its explanatory note, which cites U-36/11
+  (`https://zdk.ba/downloads/send/259-22-sjednica-ix-saziva-skupstine-21-02-2024/1760-05-prijedlog-zakona-o-izmjeni-zakona-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona-skraceni-postupak`).
+  Not opened (the servers refused the connection): the Government's bill of 2017 on this law
+  (`https://parlamentfbih.gov.ba/dom_naroda/v2/userfiles/file/Materijali%20u%20proceduri_2017/Prijedlog%20zakona%20place_policijski%20sluzbenici%20bos.pdf`) and a court document of the Zeničko-dobojski kanton that a
+  search returned (`https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/153435`).
 - **Amendment check**: act lists of Službene novine FBiH 2010–2026 (`gazette_toc.py`, read for MH-864 on the same day and searched again
   here for the police), no amending or repealing act; six issues list no act (72/12, 90/18, 59/19, 61/19, 4/22, 5/22). A working group for
   amendments (12/22, 17/22) led to no act.
