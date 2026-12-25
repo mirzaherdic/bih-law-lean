@@ -2219,6 +2219,7 @@ import BihLaw.Findings.Bih1988
 import BihLaw.Findings.Bih1989
 import BihLaw.Findings.Bih1990
 import BihLaw.Findings.Bih1991
+import BihLaw.Findings.Bih1992
 import BihLaw.Findings.Bih2046
 import BihLaw.Findings.Bih2165
 import BihLaw.Findings.Bih2286

@@ -146,7 +146,8 @@ Act: `fbih/zakon-o-strajku`
   bodies to a special law. No act with 'štrajk' in its title other than this law and a trade union's rules (54/01, 57/03) is in the act lists.
 - **Leads settled (MH-1089).** Every lead of the ingest is answered in `documentation/leads/mh-1089-fbih-strike-law.md`; the police agreement of
   Kanton Sarajevo in `documentation/leads/mh-1080-ks-police-agreement-strike-safety.md` (no candidate).
-  - Candidate: čl. 5 st. 8 has the union publish an agreement that st. 1 makes depend on the employer's proposal (BIH-1992).
+  - Čl. 5 st. 8 has the union publish the agreement of st. 1, which depends on the employer's proposal. It presupposes that agreement and orders none
+    to be made (BIH-1992 rejected, MH-1438; a reading, the text has no 'ako').
   - Čl. 6 rests on the conciliation and arbitration of the Zakon o radu 43/99, repealed by 26/16 čl. 183; those of 26/16 (čl. 150–155) were ended by
     49/21 čl. 32. An outdated reference, no finding.
   - The Zakon o radu (čl. 1) and 49/21 (čl. 1 st. 1) yield to another law; this law and the Zakon o zdravstvenoj zaštiti čl. 190 have no such clause.

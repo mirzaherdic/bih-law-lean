@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1438 · BIH-1992 rejected (¬ ImpossibleDuty): čl. 5 st. 8 of the FBiH strike law presupposes the agreement the union must publish
 - 2026-12-25 · MH-1435 · BIH-1991 (acting director of the Zapadnohercegovački kanton legal aid institute vs the canton's appointments law) rejected with a Lean proof: the institute's law is silent on procedure and length, so both laws can be honoured
 - 2026-12-25 · MH-1434 · Cross-check: BIH-1569 (census of 1991 or the last one) and BIH-1570 (federal appointments law shut out) in Zapadnohercegovački kanton certified; BIH-1574 (attorneys teaching) stays a candidate: the conflict falls if čl. 36 bans only what the rulebook names
 - 2026-12-25 · MH-1427 · State rulebooks on evidence for naturalisation, citizenship records (7/14), persons of special benefit (67/09) and the Uputstvo on the central record (27/00) searched; 12 candidates (BIH-2349 to 2360)

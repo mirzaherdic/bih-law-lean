@@ -8,7 +8,7 @@ Zakon o namještenicima ("ZN": čl. 1–6), Kanton 10 Zakon o radu 10/22 ("K10":
 
 | Id | Provisions | Kind | Note |
 |---|---|---|---|
-| BIH-1992 | ZŠ čl. 5 st. 8 with st. 1 and 4, čl. 13 tač. 2, čl. 2 st. 3 | impossible_duty | the union must publish an agreement that is made only on the employer's proposal; main doubt: st. 8 may presuppose an agreement |
+| BIH-1992 | ZŠ čl. 5 st. 8 with st. 1 and 4, čl. 13 tač. 2, čl. 2 st. 3 | impossible_duty | the union must publish an agreement that is made only on the employer's proposal; main doubt: st. 8 may presuppose an agreement. Rejected in MH-1438: it does |
 
 ## Priority between the laws
 
