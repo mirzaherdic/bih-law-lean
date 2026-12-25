@@ -26507,7 +26507,7 @@ Who: a broadcaster who in gross breach of professional standards calls in a prog
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **130** · reference to a deleted provision: **35** · repeated word: **49**
+Total: broken reference to another act: **3** · broken internal reference: **134** · reference to a deleted provision: **35** · repeated word: **49**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -27139,6 +27139,15 @@ broken internal reference: 3
 repeated word: 1
 
 - LINT-00229 (probable, repeated word) čl. 44: “okoliša okoliša”. 'okoliša okoliša' in čl. 44, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiOkolisa.lint_00229`
+
+### corpus/fbih/zakon-o-zastiti-prirode
+
+broken internal reference: 4
+
+- LINT-00236 (probable, broken internal reference) čl. 158a: “člana 158. stav 3. ovog Zakona” → čl. 158 st. 3. fbih/zakon-o-zastiti-prirode čl. 158 has 2 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiPrirode.lint_00236`
+- LINT-00237 (probable, broken internal reference) čl. 214: “tačke 2. stav 1. ovog člana” → čl. 214 st. 1 tač. 2. fbih/zakon-o-zastiti-prirode čl. 214 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 2; its list has 8 indents (1, 2, 3, 4, 5, 6, 7, 8). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiPrirode.lint_00237`
+- LINT-00238 (probable, broken internal reference) čl. 214: “tačke 6. stav 1. ovog člana” → čl. 214 st. 1 tač. 6. fbih/zakon-o-zastiti-prirode čl. 214 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 6; its list has 8 indents (1, 2, 3, 4, 5, 6, 7, 8). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiPrirode.lint_00238`
+- LINT-00239 (probable, broken internal reference) čl. 232: “(čl. 125. st. 4.)” → čl. 125 st. 4. fbih/zakon-o-zastiti-prirode čl. 125 has 3 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiPrirode.lint_00239`
 
 ### corpus/fbih/zakon-o-zdravstvenom-osiguranju
 

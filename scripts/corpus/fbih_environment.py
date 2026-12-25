@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ingests the FBiH laws on the environment, air, water, hunting, veterinary matters and advocates (MH-1624).
+"""Ingests the FBiH laws on the environment, nature, air, water, hunting, veterinary matters and advocates (MH-1624, MH-1636).
 
   python3 scripts/corpus/fbih_environment.py [--offline] [--only KEY]
 
@@ -21,7 +21,7 @@ import fbih_register  # noqa: E402
 import labour_bylaws  # noqa: E402
 import procurement  # noqa: E402
 import yu_font  # noqa: E402
-from fbih_environment_notes import FISHING_TITLES, NOTES, WATER_TITLES  # noqa: E402
+from fbih_environment_notes import FISHING_TITLES, NATURE_TITLES, NOTES, WATER_TITLES  # noqa: E402
 from fbih_forests import fetch as ministry_fetch  # noqa: E402
 
 MINISTRY = "https://fmpvs.gov.ba/wp-content/uploads/"
@@ -168,6 +168,61 @@ def fishing_fix(act: dict, articles: list[dict]) -> list[str]:
     return []
 
 
+# A line that ends without punctuation and goes on with a capital, a figure or a parenthesis on the next one.
+NATURE_JOIN = {"obavjestiti": "Evropsku komisiju.", "Vlada Federacije": "BiH može odobriti", "Bosna i": "Hercegovina članica,",
+               "stručno mišljenje": "Federalnog zavoda", "ugrožena,": "Federalni ministar zabranjuje", "zaštite prirode": "(ex-situ",
+               "skladu sa ovim": "Zakonom.", "propisane ovim": "Zakonom,", "suprotne ovom": "Zakonu i", "ugovora koji je": "Bosna i",
+               "st. 3. al. 1.,": "2., 3., 4.,", "zaštitnih mjera": "(čl. 115.", "ovlaštenika prava": "(čl. 75.",
+               "dozvole ministarstva": "(čl. 76."}
+
+
+def nature(act: dict, offline: bool) -> tuple[list[str], list[str]]:
+    """The register's page, whose lines break in mid-sentence: joined before a small letter and at NATURE_JOIN."""
+    out: list[str] = []
+    found = set()
+    for line in register_page(act, offline)[0]:
+        ends = [end for end, start in NATURE_JOIN.items() if out and out[-1].endswith(end) and line.startswith(start)]
+        found.update(ends)
+        if out and (ends or re.match(r"[a-zčćžšđ](?!\) )", line)
+                    or re.match(r"\(u daljem|st\.1\.|Federalna strategija\)", line)):
+            out[-1] += " " + line
+        else:
+            out.append(line)
+    if found != set(NATURE_JOIN):
+        raise SystemExit(f"joins not found: {set(NATURE_JOIN) - found}")
+    return out, []
+
+
+def nature_fix(act: dict, articles: list[dict]) -> list[str]:
+    """Group titles printed above an article go to `section`; a category's name to `heading`; a definition's second line
+    ("Regije su: …") and the categories "(1) …" of čl. 134 stay in their paragraph."""
+    part = section = None
+    for i, a in enumerate(articles):
+        if section and a.get("part") == part:
+            a["section"] = section
+        titles = []
+        while a["paragraphs"] and a["paragraphs"][-1] in NATURE_TITLES:
+            titles.insert(0, a["paragraphs"].pop())
+        if titles:
+            part, section = articles[i + 1].get("part"), " / ".join(titles)
+            if re.match(r"[IVX]+\. [A-ZČĆŽŠĐ]{2}", a["paragraphs"][-1]):   # the chapter's title above the group's
+                chapter = a["paragraphs"].pop()
+                for later in articles[i + 1:]:
+                    if later["part"] == part:
+                        later["part"] = chapter
+                part = chapter
+        if re.match(r"Kategorija [IV]+[ab]?: ", a["paragraphs"][0]) and "\n" not in a["paragraphs"][0]:
+            a["heading"] = a["paragraphs"].pop(0)
+    by_id = {a["article"]: a["paragraphs"] for a in articles}
+    p = by_id["čl. 8"]
+    k = next(i for i, text in enumerate(p) if text.startswith("Regije su:"))
+    p[k - 1:k + 1] = ["\n".join(p[k - 1:k + 1])]
+    p = by_id["čl. 134"]
+    k = next(i for i, text in enumerate(p) if text.startswith("Zaštićene prirodne vrijednosti mogu se"))
+    p[:k] = ["\n".join(p[:k])]
+    return []
+
+
 def noise_fix(act: dict, articles: list[dict]) -> list[str]:
     a = next(a for a in articles if a["article"] == "čl. 23")   # the last item goes on in a line of its own
     if not (a["paragraphs"][-2].endswith("sa podacima:") and a["paragraphs"][-1].startswith("LeqdB(A)")):
@@ -216,6 +271,8 @@ WASTE_2017 = ("https://parlamentfbih.gov.ba/dom_naroda/v2/userfiles/file/Usvojen
               "ZAKON%20o%20izmj%20i%20dopun%20Zak%20o%20Uprav%20Otpad__bos.pdf")
 WASTE_2024 = PARLIAMENT + "Materijali%20u%20proceduri_2024/Zakon_upravljanju_%20otpadom_bos(1).pdf"
 FISHING_2025 = PARLIAMENT + "Usvojeni%20materijali_2025/B%20-%20Zakon_slatkovodno_ribarstvo.pdf"
+NATURE_2025 = PARLIAMENT + ("Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20"
+                            "prirode.pdf")
 ADOPTED = "Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf"
 HUNTING = MINISTRY + "2017/Lovstvo/Lovstvo-zakoni/"
 ACTS = {
@@ -256,6 +313,11 @@ ACTS = {
                    REGISTER.format("20251124185935", "2004/zakoni/44bos.htm"), "2004-11-20", "I OSNOVNE ODREDBE",
                    end="PREDSJEDAVAJUĆI", read=fishing, reader="fbih_register", fix=fishing_fix, layout=LINES,
                    amendments=[{"act": "10/25", "file": "10-25.pdf", "url": FISHING_2025}]),
+    "nature": law("nature", "zakon-o-zastiti-prirode", "Zakon o zaštiti prirode", "66/13, 10/25",
+                  REGISTER.format("20260415131601", "2013/zakoni/27bos.html").replace("//www.", "//"), "2013-08-28",
+                  "I. OSNOVNE ODREDBE", end="Predsjedavajući", read=nature, reader="fbih_register", fix=nature_fix,
+                  layout={"line_paragraphs": True, "list_item": re.compile(r"^(\([a-z]\) |[-–] )")},
+                  amendments=[{"act": "10/25", "file": "10-25.pdf", "url": NATURE_2025}]),
     "monuments": law("monuments", "zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika",
                      "Zakon o provedbi odluka Komisije za zaštitu nacionalnih spomenika uspostavljene prema Aneksu 8. "
                      "Općeg okvirnog sporazuma za mir u Bosni i Hercegovini", "2/02, 8/02, 27/02, 6/04, 51/07",

@@ -91,6 +91,7 @@ import BihLaw.Lint.Generated.FbihZakonOUstanovamaSocijalneZastiteFederacijeBosne
 import BihLaw.Lint.Generated.FbihZakonOVodama
 import BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod
 import BihLaw.Lint.Generated.FbihZakonOZastitiOkolisa
+import BihLaw.Lint.Generated.FbihZakonOZastitiPrirode
 import BihLaw.Lint.Generated.FbihZakonOZdravstvenomOsiguranju
 import BihLaw.Lint.Generated.RsOdlukaOIzracunavanjuKapitalaBanaka
 import BihLaw.Lint.Generated.RsOdlukaOUslovimaIPostupkuIzdavanjaDozvolaOdobrenjaISaglasno

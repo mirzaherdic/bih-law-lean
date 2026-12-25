@@ -6,7 +6,7 @@ Part of `corpus/sources/fbih.md`, which names the other parts.
 
 The laws behind the blanket provisions of the FBiH Krivični zakon čl. 303 to 314, 318 to 320, 327, 329 and 377. Recipe:
 `scripts/corpus/fbih_environment.py` (notes `fbih_environment_notes.py`; edits `scripts/corpus/amendments/fbih-zakon-o-lovstvu.json`,
-`fbih-zakon-o-upravljanju-otpadom.json`, `fbih-zakon-o-slatkovodnom-ribarstvu.json`,
+`fbih-zakon-o-upravljanju-otpadom.json`, `fbih-zakon-o-zastiti-prirode.json`, `fbih-zakon-o-slatkovodnom-ribarstvu.json`,
 `fbih-zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika.json`). Laws and amendments were looked for on 2026-12-24 in the act
 lists of Službene novine FBiH 2000 to 2026 (`gazette_toc.py --gazette fbih`, one run per year with one `--cache`; a run over many years times
 out) and, before 2008, in the Government's register. Issues without a conclusive list: 2012/072, 2018/090, 2019/059, 2019/061, 2022/004, 2022/005.
@@ -28,7 +28,7 @@ few seconds).
 | fbih | Zakon o veterinarstvu | 46/00 (2. 11. 2000) | M `2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf` (gazette pages); R 2000 compared | **Ingested** |
 | fbih | Zakon o advokaturi Federacije BiH | 1/25 (10. 1. 2025) | P `Usvojeni materijali_2025/` | **Ingested**; ends 40/02, 29/03, 18/05, 68/05, 42/11 |
 | fbih | Zakon o provedbi odluka Komisije za zaštitu nacionalnih spomenika | 2/02 (21. 1. 2002), 27/02 (28. 6. 2002), 6/04 (30. 1. 2004), 51/07 (1. 8. 2007) | R 2002, 2004, 2007 | **Ingested**, amendments applied; 8/02 (High Representative, confirmed by 27/02) not read |
-| fbih | Zakon o zaštiti prirode | 66/13 (28. 8. 2013), 10/25 (12. 2. 2025) | R `2013/zakoni/27bos.html` (`web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html`); P `Usvojeni materijali_2025/Zakon o izmjenama i dopunama Zakona o zaštiti prirode.pdf` | **Found, not ingested**: 10/25 has 84 articles to apply; MH-1636 |
+| fbih | Zakon o zaštiti prirode | 66/13 (28. 8. 2013), 10/25 (12. 2. 2025) | R `2013/zakoni/27bos.html` (`web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html`); P `Usvojeni materijali_2025/Zakon o izmjenama i dopunama Zakona o zaštiti prirode.pdf` | **Ingested** (MH-1636), 10/25 applied; ends 33/03 |
 | fbih | Zakon o lijekovima koji se upotrebljavaju u veterinarstvu | 15/98, 70/08 (5. 11. 2008) | M `2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf`, `vet-zakonlijek7008.pdf`; R 1998 | **Found, not ingested**: MH-1639 |
 | fbih | Zakon o Fondu za zaštitu okoliša FBiH | 33/03 | R `2003/zakoni/43bos.htm` | **Found, not ingested**: financing, no duty the penal provisions name |
 | fbih | Zakon o prikupljanju, proizvodnji i prometu sekundarnih sirovina i otpadnih materijala | 35/98, 109/12, 15/16 | act lists | **Lead**, not read; MH-1639 |
@@ -37,4 +37,4 @@ few seconds).
 | fbih | General protection of cultural property (SRBiH law of 1985, taken over) | – | not looked for | **Lead** |
 
 The state Zakon o komunikacijama (KZ čl. 363 st. 1) was not found on the Parliamentary Assembly's list of consolidated laws in this session;
-MH-1638. Norms: MH-1629 to MH-1635; candidate searches: MH-1640 to MH-1642.
+MH-1638. Norms: MH-1629 to MH-1635, MH-1652 (nature); candidate searches: MH-1640 to MH-1642, MH-1653 (nature).

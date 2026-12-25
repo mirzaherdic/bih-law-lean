@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1636 · Ingest: FBiH Zakon o zaštiti prirode (66/13 with 10/25 applied, 257 articles, 204 edits); 4 lint entries (LINT-00236 to 00239); leads against the Krivični zakon and the hunting law in documentation/leads/mh-1636-nature-protection.md; norms MH-1652, candidate search MH-1653
 - 2026-12-25 · MH-1634 · Norms of the FBiH Zakon o veterinarstvu (46/00): 712 on all 154 articles, every paragraph linked; new conventions for veterinary laws; 31 leads for MH-1641 (documentation/leads/mh-1634-veterinary.md); further broken words of the text joined
 - 2026-12-25 · MH-1631 · Norms of the FBiH Zakon o vodama (70/06): 922 norms on all 224 articles, every paragraph and list item linked or reviewed; linter run with the norms, nothing new; conventions in `corpus/conventions/environment.md`, notes in `corpus/notes/fbih--environment.md`; leads for MH-1640 in `documentation/leads/mh-1631-waters.md`
 - 2026-12-24 · MH-1317 · Candidate search of the FBiH law on the execution of criminal sanctions within itself, against the juvenile law 7/14 and the Krivični zakon: BIH-2266 to 2268; three schedules without a defect; the other pairs dropped with reasons

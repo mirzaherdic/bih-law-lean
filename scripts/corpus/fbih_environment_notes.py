@@ -88,6 +88,30 @@ NOTES = {
         "printed order, so that 'član 46. tač. 5.' is the fifth line after the opening words. Group titles printed above an "
         "article ('Ribički ispit') are kept as its section.",
         "10/25 čl. 1 cites '(u daljnjem tekstu: …)' where the page has '(u daljem tekstu: …)' (čl. 5); its words end with a full stop."],
+    "nature": [
+        REGISTER + "10/25 is the Parliament's PDF of the law as adopted (MH-1636).",
+        CHECKED + "none but 10/25. The law ends the old one (33/03).",
+        "The page breaks its lines in mid-sentence; they were joined before a small letter and at the places of NATURE_JOIN. Paragraphs "
+        "are not numbered and are cited by position. Checked against the paragraphs and indents 10/25 names: they agree, but for the "
+        "slips named below. čl. 28: the page runs 'Popis iz stava 6. …', which 10/25 čl. 8 calls st. 8, on in the line of st. 7, where it stays.",
+        "Group titles printed above an article are its section, the names of the categories (čl. 135 to 141) its heading. čl. 134: the "
+        "lines '(1)' to '(6)' are the indents the law and 10/25 cite as 'stav 1. alineja 1.' to '6.'.",
+        "10/25 cites these places wrongly; the change was made where its words fit: čl. 34 ('stav 2', the words 'Ako se' open "
+        "čl. 129 st. 3); čl. 38 ('dosadašnji st. 5. i 6.', čl. 144 had five paragraphs, so its st. 4 and 5 became 5 and 6 and the words "
+        "'uz saglasnost' changed are in the present st. 6); čl. 3 (čl. 8 st. 4: the old indents 5 to 16 become 13 to 24, not 25).",
+        "10/25 read with a repair: čl. 75 to 78, bands 'u iznosu od 500 KM' replaced by 'od 2000 KM …' without a doubled 'od'; čl. 40 "
+        "'u Federalnom odnosno kantonalnom ministarstvu' without a doubled 'ministarstvu' (čl. 147 st. 2); čl. 81 ('rok od tri godine "
+        "produžava se do kraja 2025. godine') written into čl. 243 st. 1 as 'do kraja 2025. godine'; čl. 54 and 58, commas around the "
+        "inserted words. 'Sedra' was put in the case each place needs, as 10/25 orders; čl. 127 st. 3 got the comma it lacked.",
+        "10/25 carried out to the letter although the result limps: čl. 196 st. 2 ends 'dozvolu Federalnog.' (the noun 'ministarstva' is "
+        "deleted); čl. 170 st. 2 'određen Zakon o eksproprijaciji (…) koji uređuje izvlaštenje nekretnina'; čl. 38 st. 2; čl. 232, "
+        "'minerale, sedre, sigovine'; čl. 239 and 244 'pet godine', '5 godine'.",
+        "References 10/25 did not adjust: čl. 232 cites čl. 40 st. 3 and 4 (now 4 and 5), čl. 99 st. 7 and 8 (now 8 and 9) and čl. 125 "
+        "st. 4 (now three paragraphs); čl. 232, 234 and 235 cite paragraphs of the old čl. 131, which 10/25 replaced; čl. 158a cites "
+        "čl. 158 st. 3, which 10/25 čl. 49 made st. 1. čl. 232 cites čl. 44 st. 5 for the duty to report a cave, which stood in st. 6 "
+        "already in 66/13. 10/25 čl. 83 and 84 (a consolidated text to be made; in force on the eighth day after publication) are not "
+        "in this text.",
+        "Kept as printed on the page: 'proctor', 'ilisirovina', 'sirovina' for 'sigovina' (čl. 130), 'void' for 'vodi', 'čl132.'."],
     "monuments": [
         REGISTER + "So are the three amending laws. The High Representative's amending law 8/02, which 27/02 confirms (čl. 6), "
         "was not read; its changes are taken from 27/02.",
@@ -101,6 +125,21 @@ NOTES = {
 }
 FISHING_TITLES = ("Privredni ribolov", "Sportsko-rekreacioni ribolov", "Sportsko-ribolovni savez Federacije BiH",
                   "Ribički ispit", "Dozvole", "VII UPRAVNI NADZOR", "Upravni nadzor", "Inspekcijski nadzor")
+NATURE_TITLES = (
+    "Opšte mjere", "Uređenje prostora i korištenje prirodnih dobara", "Ocjena prihvatljivosti za ekološku mrežu i zahvati u prirodu",
+    "Ublažavanje štetnih posljedica na prirodu nastalih zahvatima u prirodu ili korištenjem prirodnih dobara", "Pejzaži", "Ekosistemi",
+    "Držanje, uzgoj i trgovina divljim vrstama i podvrstama", "Posebna zaštita divljih vrsta/podvrsta",
+    "Strogo zaštićene divlje vrste i podvrste", "Zaštićene divlje vrste i podvrste", "Genetička raznolikost",
+    "Autohtone odomaćene vrste/podvrste", "Zaštićeni minerali, fosili i sigovine",
+    "Pronalazak minerala, fosila te sigovina i istraživanje nalazišta", "Korištenje minerala, fosila i sigovina",
+    "Zaštićene prirodne vrijednosti", "Postupak proglašavanja zaštićenih prirodnih vrijednosti",
+    "Upravljanje zaštićenim prirodnim vrijednostima", "Provođenje zaštite", "Korištenje zaštićenih prirodnih vrijednosti",
+    "Pravo prvokupa i ograničenja u pravnom prometu", "Izvlaštenje i ograničenje vlasničkog prava", "Naknada štete", "Podsticajne mjere",
+    "Koncesije", "Osnovni dokumenti zaštite prirode", "Obavljanje upravnih i stručnih poslova zaštite prirode",
+    "Obavljanje stručnih poslova zaštite prirode", "Obavještavanje javnosti", "Sudjelovanje javnosti u odlučivanju",
+    "Čuvanje i korištenje podataka", "Priznanja i nagrade za postignuća u zaštiti prirode", "Upravni nadzor",
+    "Organizacija vršenja inspekcijskog nadzora", "Ovlaštenja inspektora", "Stručni poslovi po nalogu inspekcije",
+    "Inspekcijski postupci", "Nadležnost i ovlaštenje za odlučivanje o prekršaju")
 WATER_TITLES = {
     4: "Definicije", 13: "Vodni objekti", 21: "Upravljanje vodama", 22: "Ciljevi upravljanja vodama",
     28: "Priprema prvog plana upravljanja vodama", 29: "Posebne dužnosti agencije za vode u upravljanju vodama",

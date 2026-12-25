@@ -3489,5 +3489,73 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonZenickoDobojskiZakonONabavljanjuDrzanjuINosenjuOruzjaI.lint_00235",
   "found_in": "MH-1625"
+ },
+ {
+  "id": "LINT-00236",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-zastiti-prirode",
+  "article": "čl. 158a",
+  "quote": "člana 158. stav 3. ovog Zakona",
+  "target": "čl. 158 st. 3",
+  "target_act": "fbih/zakon-o-zastiti-prirode",
+  "target_article": "čl. 158",
+  "target_paragraph": 3,
+  "evidence": "fbih/zakon-o-zastiti-prirode čl. 158 has 2 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOZastitiPrirode.lint_00236",
+  "found_in": "MH-1636"
+ },
+ {
+  "id": "LINT-00237",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-zastiti-prirode",
+  "article": "čl. 214",
+  "quote": "tačke 2. stav 1. ovog člana",
+  "target": "čl. 214 st. 1 tač. 2",
+  "target_act": "fbih/zakon-o-zastiti-prirode",
+  "target_article": "čl. 214",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "2"
+  },
+  "evidence": "fbih/zakon-o-zastiti-prirode čl. 214 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 2; its list has 8 indents (1, 2, 3, 4, 5, 6, 7, 8). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOZastitiPrirode.lint_00237",
+  "found_in": "MH-1636"
+ },
+ {
+  "id": "LINT-00238",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-zastiti-prirode",
+  "article": "čl. 214",
+  "quote": "tačke 6. stav 1. ovog člana",
+  "target": "čl. 214 st. 1 tač. 6",
+  "target_act": "fbih/zakon-o-zastiti-prirode",
+  "target_article": "čl. 214",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "6"
+  },
+  "evidence": "fbih/zakon-o-zastiti-prirode čl. 214 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 6; its list has 8 indents (1, 2, 3, 4, 5, 6, 7, 8). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOZastitiPrirode.lint_00238",
+  "found_in": "MH-1636"
+ },
+ {
+  "id": "LINT-00239",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-zastiti-prirode",
+  "article": "čl. 232",
+  "quote": "(čl. 125. st. 4.)",
+  "target": "čl. 125 st. 4",
+  "target_act": "fbih/zakon-o-zastiti-prirode",
+  "target_article": "čl. 125",
+  "target_paragraph": 4,
+  "evidence": "fbih/zakon-o-zastiti-prirode čl. 125 has 3 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOZastitiPrirode.lint_00239",
+  "found_in": "MH-1636"
  }
 ]
