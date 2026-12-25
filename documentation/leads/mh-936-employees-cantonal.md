@@ -30,7 +30,12 @@ read as leaving the head free to list others.
 **Unsko-sanski kanton, end of employment (MH-1323).** BIH-1360 is proved: a day fixed in ZN čl. 70 st. 1 (tač. 5) does not take the head's decision
 out of čl. 71 st. 4, since tač. 9 and 10 fix theirs too and are excepted by name. The reverse case is BIH-2269: on a disciplinary dismissal the
 cantonal appeal delays the head's decision and the federal one does not. Posavina čl. 49 st. 2, Kanton 10 čl. 67 st. 2 and ŽZH ZN čl. 54 st. 4 word
-the delay the same way or wider (prison too); those pairs are not recorded yet.
+the delay the same way or wider (prison too).
+
+**Disciplinary dismissal, four cantons (MH-1688).** BIH-2269 is proved, and the same pair in Posavina (BIH-3016), Kanton 10 (BIH-3017) and ŽZH
+(BIH-3018). Each cantonal law gives an appeal against the head's decision apart from the one against the penalty (USK čl. 53 and 90, Posavina čl.
+48 tač. i, 49 and 77, Kanton 10 čl. 67, 73 st. 3 and 110, ŽZH čl. 53 tač. j and 54). If the appeal against the penalty were the only remedy, no pair
+would collide. Prison over six months collides the same way in the last three, age only in ŽZH.
 
 ## Candidates (53)
 

@@ -2637,10 +2637,14 @@ import BihLaw.Findings.Bih2265
 import BihLaw.Findings.Bih2266
 import BihLaw.Findings.Bih2267
 import BihLaw.Findings.Bih2268
+import BihLaw.Findings.Bih2269
 import BihLaw.Findings.Bih2270
 import BihLaw.Findings.Bih2271
 import BihLaw.Findings.Bih2286
 import BihLaw.Findings.Bih2981
+import BihLaw.Findings.Bih3016
+import BihLaw.Findings.Bih3017
+import BihLaw.Findings.Bih3018
 
 /-!
 # BihLaw.Findings

@@ -1,0 +1,71 @@
+{
+  "id": "BIH-3017",
+  "title": "Ending the employment of an employee (namještenik) in Kanton 10 by a disciplinary dismissal while an appeal against the head's decision is pending: the appeal delays the decision (Kanton 10 Zakon o državnim službenicima i namještenicima čl. 67 st. 2, 98) vs it does not (FBiH Zakon o namještenicima čl. 71 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+      "article": "čl. 67 st. 2",
+      "quote": "Žalba odlaže izvršenje rješenja izuzev slučajeva prestanka radnog odnosa iz članka 66. stavak (1) točka b) ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+      "article": "čl. 66 st. 1 tač. l",
+      "quote": "temeljem izrečene stegovne mjere prestanka radnog odnosa u državnoj službi;"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+      "article": "čl. 98",
+      "quote": "prestanak radnog odnosa, stegovnu odgovornost, kazneni postupak, odgovornost za materijalnu štetu, medijacija i druge odgovarajuće odredbe shodno se primjenjuju i na namještenike u tijelima državne službe, ako ovim zakonom nije drukčije propisano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 71 st. 4",
+      "quote": "Izjavljena žalba odlaže izvršenje rješenja, osim u slučajevima iz člana 70. stav (1) tačke 4), 9) i 10)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 70 st. 1 tač. 10",
+      "quote": "na osnovu izrečene disciplinske kazne prestanka radnog odnosa u organu državne službe – na dan kada rješenje o disciplinskoj kazni postane konačno;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
+    }
+  ],
+  "explanation": "Found and formalized in MH-1688 (BihLaw.Findings.Bih3017.conflict); the pair of BIH-2269 in another canton. Addressee: the head of the body. Witness: the disciplinary penalty of dismissal is final; the head issues the decision ending the employment; the employee appeals against it on day 5 and the appeal is pending. The cantonal law holds the decision back: the only exception of čl. 67 st. 2 is age (čl. 66 st. 1 tač. b). The federal law lets the head carry it out: čl. 71 st. 4 names čl. 70 st. 1 tač. 10. The same holds for a prison sentence that keeps the employee away for more than six months (cantonal tač. k, federal tač. 9; collide_prison, eight months); for three to six months see BIH-1387. There are two decisions and two appeals. The first is the penalty, with an appeal to a second instance; while it is pending the penalty is not final, the federal ground is not there yet and nothing collides (no_collision_before_final). The second is the head's decision ending the employment; the collision is on the appeal against it. That the cantonal law gives this second appeal: čl. 67 st. 1 asks for the head's decision whatever the ground and st. 2 gives the appeal against it; the two appeals have different time limits, eight days against the penalty (čl. 73 st. 3) and 15 against the decision on the end of employment; čl. 110 names them side by side. Čl. 73 st. 4 (the head carries out the final disciplinary decision) is met by issuing the decision of čl. 67 and says nothing on the appeal against it; whoever reads it as letting the head act at once has the other reading. On the other reading, that the appeal against the penalty is the only remedy, nothing collides (no_collision_if_sole_remedy). Čl. 66 st. 1 tač. n (other cases by a special law) adds grounds and does not touch the effect of the appeal. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and 103/21 left čl. 1 as it was after U-27/09. Settled in MH-937 and MH-1008: it applies to the canton as long as the Constitutional Court of FBiH has not found that law itself unconstitutional (Ustav FBiH čl. IV.C.11, IV.C.12 tač. b). Main doubt: the reasons of U-27/09 (34/10), which struck 'kantona, grada i općine' from čl. 1 st. 1 of the Zakon o državnoj službi only, fit the employees law; if the Court applied them to it, this pair would fall. No such decision was found. Readings followed: the federal exception lets the head carry the decision out, so it is a permission; read as a duty, for which the federal čl. 60 st. 1 speaks (the head 'izvršava konačna rješenja donesena u disciplinskom postupku'), it collides too (collide_as_duty). The day from which employment counts as ended (federal tač. 10: the day the penalty is final) is another matter than what the head does on the decision meanwhile (taking the employee off the post and the pay list), as in BIH-1360; if the appeal fails, the end may date back. Priority: two legal orders, so specialis and posterior do not order the norms. Scope: the canton's own bodies; for local self-government and other services čl. 1 st. 2 and 112 let a special law go first.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3017",
+    "theorem": "BihLaw.Findings.Bih3017.conflict"
+  },
+  "found_in": "MH-1688",
+  "found_at": "2026-12-25"
+}

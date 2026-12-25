@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1688 · Disciplinary dismissal of employees while an appeal against the head's decision is pending, vs the FBiH Zakon o namještenicima čl. 71 st. 4: BIH-2269 (USK) proved, and the same pair recorded and proved in Posavina, Kanton 10 and ŽZH (BIH-3016 to 3018). Each cantonal law gives an appeal against that decision apart from the one against the penalty.
 - 2026-12-25 · MH-1695 · Cross-check of BIH-1809, 1810, 1811 (Ustav HNK čl. 24, 49 vs Ustav FBiH čl. V.5, V.8, the election law and the Zakon o Vladi HNK): second formalizations made blind prove all three; certified
 - 2026-12-25 · MH-2082 · Norms of the Constitution of Srednjobosanski kanton completed: 284 (25 before), every paragraph and item covered, norms_partial removed; amendments named on the provisions they wrote; leads for the search noted for MH-2083
 - 2026-12-25 · MH-2029 · Norms of the FBiH Zakon o obligacionim odnosima, čl. 898 to 1109 (480 norms: insurance, pledge, surety, assignation, bank contracts, settlement); the act is now fully extracted (2361). Candidate search of the part filed as MH-2097.

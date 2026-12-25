@@ -1,0 +1,197 @@
+{
+ "issue": "MH-1688",
+ "kind": "sweep",
+ "title": "Certify BIH-2269 (Unsko-sanski kanton employees rules vs the FBiH employees law) and compare the same federal rule, the effect of an appeal on the end of employment, with Posavina, Kanton 10 and ŽZH; only the provisions named were compared",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu",
+   "fingerprint": "7ed8073b530f11391dd6e6007bfdcd2287c5a8fe20ee0b34b9a59c6c16c8fae8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji",
+   "fingerprint": "d40e04c5d97284b167ac511d39b75cee169908c8ef183866ff655da73fe3a2af",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj",
+   "fingerprint": "ec13d70467f251449d28d7ed41ebf86c1987fe374285306a0ed240783ad74795",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "650c5dcb12f6fba7d255af93acd48d5762ba67189d55e0c5f226fe572e567893",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "0a5b2cad6c0f58b58774137cd1494afffeecb4fb43552024bf4359f4e4c10450",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60, 84 st. 1, 90",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 48, 49, 54, 72, 77",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 28, 66, 67, 73, 98, 110",
+     "ŽZH Zakon o namještenicima čl. 16, 51, 53, 54",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "By reading: the three federal exceptions (čl. 70 st. 1 tač. 4, 9, 10) set beside each cantonal rule on the delay. Posavina and Kanton 10 except age only, so disciplinary dismissal and prison over six months collide; ŽZH excepts nothing, so age collides too where both laws have the ground. One finding per canton (disciplinary dismissal), the other grounds in its explanation and module. On every other ground of čl. 70 both laws delay. Only the provisions named were compared; the rest of the acts was not searched here.",
+    "evidence": [
+     "documentation/leads/mh-936-employees-cantonal.md"
+    ],
+    "findings": [
+     "BIH-3016",
+     "BIH-3017",
+     "BIH-3018"
+    ],
+    "related": [
+     "BIH-2269",
+     "BIH-1360"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60, 84 st. 1, 90",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 48, 49, 54, 72, 77",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 28, 66, 67, 73, 98, 110",
+     "ŽZH Zakon o namještenicima čl. 16, 51, 53, 54",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "One category (the ground) with one yes/no outcome in each law, compared ground by ground by reading (semantic). No schedule was written or run. Entered for the federal law only, as in MH-1323; for the cantonal laws the entries of their own searches stand.",
+    "acts": [
+     "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60, 84 st. 1, 90",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 48, 49, 54, 72, 77",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 28, 66, 67, 73, 98, 110",
+     "ŽZH Zakon o namještenicima čl. 16, 51, 53, 54",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "The 15 days for the appeal are the same in all; the prison terms (three and six months) are BIH-1386, 1387 and 1388. Entered for the federal law only, as in MH-1323; for the cantonal laws the entries of their own searches stand.",
+    "acts": [
+     "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60, 84 st. 1, 90",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 48, 49, 54, 72, 77",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 28, 66, 67, 73, 98, 110",
+     "ŽZH Zakon o namještenicima čl. 16, 51, 53, 54",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "By reading: no joined conditions that can never hold together. Only the provisions named were compared; the rest of the acts was not searched here."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60, 84 st. 1, 90",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 48, 49, 54, 72, 77",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 28, 66, 67, 73, 98, 110",
+     "ŽZH Zakon o namještenicima čl. 16, 51, 53, 54",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "By reading: the head can hold a decision back or carry it out on every ground; no step is asked for that cannot exist yet. Only the provisions named were compared; the rest of the acts was not searched here."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the acts' definitions, as the tool finds them (15 in the cantonal laws, none in the ŽZH and federal ones)"
+    ],
+    "note": "definitions.py: 15 definitions, no pair of one term in one scope, no circle. None concerns the end of employment.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu corpus/canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji corpus/canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj corpus/canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj corpus/fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60, 84 st. 1, 90",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 48, 49, 54, 72, 77",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 28, 66, 67, 73, 98, 110",
+     "ŽZH Zakon o namještenicima čl. 16, 51, 53, 54",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "By reading: each law gives every decision on the end of employment an effect of the appeal. Only the provisions named were compared; the rest of the acts was not searched here."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60, 84 st. 1, 90",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 48, 49, 54, 72, 77",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 28, 66, 67, 73, 98, 110",
+     "ŽZH Zakon o namještenicima čl. 16, 51, 53, 54",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "All are in force together: ŽZH since 2008, Posavina 2013, Kanton 10 2014, USK 2017, the federal čl. 70 and 71 as 103/21 worded them (30. 12. 2021). None is replaced or postponed. Only the provisions named were compared; the rest of the acts was not searched here."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60, 84 st. 1, 90",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 48, 49, 54, 72, 77",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 28, 66, 67, 73, 98, 110",
+     "ŽZH Zakon o namještenicima čl. 16, 51, 53, 54",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "No duties on parts of one whole. Entered for the federal law only, as in MH-1323; for the cantonal laws the entries of their own searches stand.",
+    "acts": [
+     "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ]
+ }
+}
