@@ -124,6 +124,9 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
   from the lighter one: write it as an exception, or leave those cases out of the situation.
 - **A graver and a milder paragraph of one article** (MH-1613): read the reference. Where the KZ gives the small case its own paragraph, 'krivično djelo iz stava 1' does not mean that case
   (čl. 287 st. 1 and 3, čl. 290 st. 6), so a graver paragraph written for 'stav 1' leaves it to the milder one: reject (BIH-2249).
+- **A special offence and the graver paragraphs of the general article** (MH-1612, MH-1621): where every case of the special offence is a case of st. 1 of the general article, and the graver
+  paragraph grades 'krivično djelo iz stava 1', the special offence displaces the whole article: reject with `Settled` (BIH-2244, 2261), and prove the graver paragraph alone as the reading not
+  taken. Where that paragraph names the fact and not the offence of st. 1 ('protupravno lišenje slobode', BIH-2236), compare it on its own.
 - **Mitigation** (čl. 50, 51) lowers floors, never lifts a ceiling: prefer a sentence above a ceiling, or a fine where only prison is laid down with a
   minimum. Otherwise say that the witness has no mitigating circumstances.
 - **'Ili na drugi način'** closing a list makes the acts before it ways of the last one (čl. 179, 251, 272, 300). Where that reading is disputed, look for a witness that

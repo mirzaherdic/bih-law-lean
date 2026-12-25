@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1612 · FBiH Krivični zakon, office, labour and property offences (MH-1312 batch 2): BIH-2242, 2243, 2245, 2246 proved, BIH-2244 rejected; cross-check filed as MH-1963
 - 2026-12-25 · MH-1628 · BIH-2266 (offence in prison: disciplinary penalty vs court sentence) and BIH-2268 (treatment after the sentence) proved; BIH-2267 rejected ('shodno' leaves the appeal on interruption to čl. 59)
 - 2026-12-25 · MH-1626 · Method: a ban on using a power the same act gives is a limit on that power under four conditions (docs/method/conflicts.md); BIH-0054, BIH-0066, BIH-1329 rejected alike (not_genuine); treaties on maternity protection to be ingested in MH-1970
 - 2026-12-25 · MH-1618 · FBiH Krivični zakon, čl. 149–224 (MH-1311 batch 4): BIH-2231, 2232, 2233, 2235 proved once, BIH-2219 rejected ('od deset godina' in čl. 166a is a minimum, so the punishments are equal).

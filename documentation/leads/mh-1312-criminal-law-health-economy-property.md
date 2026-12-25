@@ -42,6 +42,11 @@ for that amount displaces the lower ones of its article, and what is left are th
 - **BIH-2239** proved. The loan need not be the gain: a loan the company cannot repay is damage in its full amount. Between 10,000 and 50,000 KM the clash turns round (also proved).
 - **BIH-2240** proved. Čl. 273 is not strictly narrower than čl. 247 st. 1 tač. c, and 'uskrati plaćanje' names no means.
 - **BIH-2241** proved, on the reading that whoever spends the tax money elsewhere withholds the payment; if only one who can pay on the due day can withhold, nothing collides.
+- **BIH-2242** proved (MH-1612), if the court finds the breach gross. The 'službene ovlasti' of čl. 383 include those of a company's responsible person, whom st. 1 names; otherwise these words would add nobody to the officials of čl. 2 st. 3.
+- **BIH-2243** proved. Not every force that injures the officer is an attack: čl. 277 names no target of the force, čl. 288 and 289 do ('silu protiv neke osobe'). On the other reading čl. 277 is special and the finding falls.
+- **BIH-2244** rejected. Čl. 284 is special to čl. 351 st. 1, and st. 3 only grades that offence, so čl. 284 displaces the article whatever the consequence (as BIH-2261).
+- **BIH-2245** proved. A 'spomenik kulture' can be a 'kulturno dobro', the general name; the public place and another's ownership stay on the side of čl. 293 only.
+- **BIH-2246** proved. The aim against the estate does not make čl. 243 special: it asks neither for deceit nor for a creditor in fact harmed.
 - **BIH-2247** proved. Čl. 252 is not special for legal persons: čl. 297 needs an aim of unlawful gain, čl. 252 does not.
 - **BIH-2248** proved, with a label false as to maker and place, so that the sense of 'porijeklo' does not matter. Main doubt: čl. 264 may protect the owner of the sign and čl. 265 the buyers (two offences).
 - **BIH-2249** rejected: 'krivično djelo iz stava 1' in čl. 290 st. 2 leaves out the small case of st. 4 (čl. 290 st. 6, 286 st. 3, 287 st. 1 and 3).
