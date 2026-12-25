@@ -3,7 +3,7 @@
   "title": "Electronic register: the entry copied 'in identical text' (FBiH rulebook on the electronic register base 31/22 čl. 38 st. 1) vs stored in Latin script (čl. 92), for an entry written in Cyrillic",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "A birth is entered in the paper register in Serbian in Cyrillic, one of the official scripts of the Federation (registers law čl. 38; the forms are printed also in that version). The registrar must copy the entry into the electronic register 'in identical text', but the data are stored in Latin script only. Doubts: (1) 'istovjetan tekst' may mean the same content, and transliteration keeps it; (2) čl. 92 may only secure the letters of European languages, as its bracket, which names Greek, suggests, and not exclude Cyrillic. Text: the rulebook is 31/22 only; the additions of 103/24 are not in the corpus and may change this; the registers law is 37/12 with 80/14. Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
   "found_in": "MH-1056",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1948",
+    "theorem": "BihLaw.Findings.Bih1948.not_genuine"
+  },
+  "rejected_reason": "Rejected in MH-1403; proved in Lean on the reading followed: BihLaw.Findings.Bih1948.not_genuine. What čl. 38 st. 1 wants identical is the data: čl. 2 st. 1 tač. al calls verification the check of 'istovjetnosti i vjerodostojnosti podataka', čl. 37 st. 4 explains a mismatch as 'različiti podaci', and čl. 89 st. 1 has extracts from the same data printed in Cyrillic and in Latin script, so the script is not part of the data. A Cyrillic entry written over in Latin letters meets čl. 38 and čl. 92, even if čl. 92 allows Latin script only. The reading is an interpretation, not a proof, and rests on 31/22 without the additions of 103/24. Reading not followed: 'istovjetan tekst' covers the script too, a genuine conflict for a Cyrillic entry (genuine_if_script_counts)."
 }

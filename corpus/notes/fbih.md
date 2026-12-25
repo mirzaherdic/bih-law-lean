@@ -131,6 +131,8 @@ Acts: `fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga`, `fbih/
   člana'; čl. 54 cites the data protection law as 80/11, čl. 52 as 89/11; čl. 85 h) describes the entity table as 'kantona'. Inspection: čl. 22
   st. 2 cites 'stava 2. ovog člana' for the training in st. 1; čl. 6 st. 2 cites čl. 5 st. 2, which since 1/21 is another paragraph (the old one
   is st. 4); čl. 9 and 17 cite laws replaced or amended since.
+- **Two registers** (MH-1403, BIH-1949 rejected). 'Registar' in the law is the municipal register (čl. 33 st. 1); the central one is the 'Jedinstveni
+  centralni registar' (JCR). A right to use data 'iz Registra' (čl. 68) is no right of access to the JCR; other bodies get the data from the municipality (čl. 6 st. 3).
 
 ## Zakon o državljanstvu Federacije BiH (MH-1404)
 

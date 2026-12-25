@@ -104238,16 +104238,20 @@
         "quote": "Podaci utvrđeni u članu 22. stav 1. tačka 2) Zakona upisuju se u matičnu knjigu državljana na Obrascu broj 2B."
       }
     ],
-    "explanation": "A man born and entered in Banja Luka lived in Sarajevo on 6. 4. 1992 and still does; the cantonal ministry recognises his Federation citizenship. By the registers law persons born and entered in Republika Srpska who acquire that citizenship are entered with the data of čl. 22 st. 1 tač. 2 (both parents, marriage); tač. 95 of the instruction puts these data on Obrazac 2B, and tač. 94 keeps the shorter set of tač. 1 on Obrazac 2. Tač. 96 sends him to Obrazac 2. An entry on one form lacks what the other rule asks for. Left open by MH-1026 until the citizenship rulebook was read: its čl. 45 st. 3 leaves the choice of Obrazac 2 or 2B to the cantonal decision and refers back to tač. 93–98, so it does not settle it. Doubts: (1) if he is also a citizen of Republika Srpska, čl. 22 st. 2 tač. 1 of the law covers him too and leads to Obrazac 2; (2) the instruction cites the former citizenship law (43/01), whose čl. 40 st. 1 answers to čl. 47 st. 1 of the law of 2016; (3) that law says such persons 'are considered' citizens, which may not be 'acquiring'. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 (points cited as čl. N); the registers law is 37/12 with 80/14. Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+    "explanation": "Who: a person born and entered in the birth register in Republika Srpska who lived in the Federation on 6. 4. 1992 and still does, and whose Federation citizenship the cantonal ministry recognises. Law: persons born and entered in Republika Srpska who acquire Federation citizenship (čl. 22 st. 2 tač. 3) are entered with the data of čl. 22 st. 1 tač. 2, among them both parents, marital status and marriage. Tač. 95 of the instruction puts these data on Obrazac 2B; tač. 94 keeps the shorter set of tač. 1, with one parent's name, on Obrazac 2. Tač. 96 sends this person to Obrazac 2. Witness: a man born in Banja Luka, resident in Sarajevo then and now, in no citizens' book of Republika Srpska; an entry on Obrazac 2 lacks what the law asks for, an entry on Obrazac 2B is not the one tač. 96 wants. A bylaw against its law is not settled. Proved in MH-1403. The printed forms agree (36/13, read at fmup.gov.ba; the forms are not in the corpus): Obrazac 2 is headed 'član 22. stav 2. tač. 1. i 3. Zakona' and 'Za lica iz člana 27. i člana 40. stav 1. Zakona o državljanstvu Federacije BiH', and has a field for 'Ime jednog roditelja' but none for the second parent or marriage; Obrazac 2B has them. Readings: (1) these persons 'acquire' the citizenship: tač. 96 and čl. 32 st. 1 tač. b of the citizenship law 34/16 both say 'sticanje', although čl. 47 st. 1 of that law has them 'considered' citizens. (2) A citizen of Republika Srpska would also fall under čl. 22 st. 2 tač. 1 of the law, whose data fit Obrazac 2; the witness is none, which is the usual case, since the rulebook 85/16 čl. 23 asks these applicants to prove that they are in no citizens' book. If tač. 1 goes first for such citizens, the clash stays for the witness (genuine_if_point_one_first). (3) If the missing data could be written under 'Napomena', nothing would clash (no_clash_if_remarks_suffice); not followed, because tač. 95 puts them on Obrazac 2B. (4) The later rulebook 85/16 čl. 45 st. 3 names 'Obrazac broj 2, odnosno … Obrazac broj 2B' for the persons of čl. 27 st. 1 and čl. 47 st. 1; read as 'the first on 2, the second on 2B' it would displace tač. 96 (settled_if_later_rulebook_assigns_2B); not followed, because it leaves the book to the cantonal decision and refers back to tač. 93 to 98. The instruction cites the former citizenship law (43/01), whose čl. 40 st. 1 answers to čl. 47 st. 1 of the law of 2016; the former law is not in the corpus, but tač. 96 describes the persons itself. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 (points cited as čl. N); the registers law is 37/12 with 80/14. Record: documentation/leads/mh-1056-register-rulebooks.md.",
     "found_in": "MH-1056",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1946",
+      "theorem": "BihLaw.Findings.Bih1946.conflict"
+    }
   },
   {
     "id": "BIH-1947",
     "title": "Yearly inspection of every municipal registry (FBiH rulebook on inspection of registers 63/12 čl. 3 st. 2) vs registries that may be left out of the year's programme (čl. 10a st. 4)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -104271,14 +104275,19 @@
     ],
     "explanation": "The yearly analysis finds no risk in the registry of a small municipality, and the cantonal inspector leaves it out of the programme for the year. čl. 10a st. 4 allows that, and st. 5 then has the registry report on 'the calendar year for which no inspection was made'. čl. 3 st. 2 obliges the inspector to inspect every registry at least twice a year and in exactly these cases still once. Doubts: (1) 'može se vršiti jednom' can be read as a permission that leaves room for none, but it is the only departure čl. 3 st. 2 allows from at least two; (2) 'pojedini subjekti' may mean that some of the registries left out are still inspected once. Text: the rulebook is 63/12 with 101/13 and 1/21, paragraphs of čl. 3 counted by position. Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
     "found_in": "MH-1056",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1947",
+      "theorem": "BihLaw.Findings.Bih1947.not_genuine"
+    },
+    "rejected_reason": "Rejected in MH-1403; proved in Lean on the reading followed: BihLaw.Findings.Bih1947.not_genuine. Čl. 3 st. 2 takes the cases of čl. 10a st. 4 out of its duty in so many words ('dužni su … osim u slučajevima iz člana 10a. stav (4)'). What follows, 'može vršiti jednom u toku godine', is a permission and sets no new minimum. Čl. 10a st. 5 confirms it: a registry left out of the programme reports on the 'kalendarskoj godini za koju nije izvršen inspekcijski nadzor'. Both provisions were inserted by 1/21 and refer to each other. The reading is an interpretation, not a proof. Reading not followed: in the excepted cases one inspection a year stays due; leaving a registry out would then be a genuine conflict (genuine_if_one_is_due)."
   },
   {
     "id": "BIH-1948",
     "title": "Electronic register: the entry copied 'in identical text' (FBiH rulebook on the electronic register base 31/22 čl. 38 st. 1) vs stored in Latin script (čl. 92), for an entry written in Cyrillic",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -104311,14 +104320,19 @@
     ],
     "explanation": "A birth is entered in the paper register in Serbian in Cyrillic, one of the official scripts of the Federation (registers law čl. 38; the forms are printed also in that version). The registrar must copy the entry into the electronic register 'in identical text', but the data are stored in Latin script only. Doubts: (1) 'istovjetan tekst' may mean the same content, and transliteration keeps it; (2) čl. 92 may only secure the letters of European languages, as its bracket, which names Greek, suggests, and not exclude Cyrillic. Text: the rulebook is 31/22 only; the additions of 103/24 are not in the corpus and may change this; the registers law is 37/12 with 80/14. Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
     "found_in": "MH-1056",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1948",
+      "theorem": "BihLaw.Findings.Bih1948.not_genuine"
+    },
+    "rejected_reason": "Rejected in MH-1403; proved in Lean on the reading followed: BihLaw.Findings.Bih1948.not_genuine. What čl. 38 st. 1 wants identical is the data: čl. 2 st. 1 tač. al calls verification the check of 'istovjetnosti i vjerodostojnosti podataka', čl. 37 st. 4 explains a mismatch as 'različiti podaci', and čl. 89 st. 1 has extracts from the same data printed in Cyrillic and in Latin script, so the script is not part of the data. A Cyrillic entry written over in Latin letters meets čl. 38 and čl. 92, even if čl. 92 allows Latin script only. The reading is an interpretation, not a proof, and rests on 31/22 without the additions of 103/24. Reading not followed: 'istovjetan tekst' covers the script too, a genuine conflict for a Cyrillic entry (genuine_if_script_counts)."
   },
   {
     "id": "BIH-1949",
     "title": "Access to the central register: only federal bodies that keep a register or records of their own (FBiH rulebook on the electronic register base 31/22 čl. 46 st. 2) vs any administrative body deciding on citizens' rights (FBiH Zakon o matičnim knjigama čl. 68 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -104342,7 +104356,12 @@
     ],
     "explanation": "A federal administrative body decides on a citizen's request that turns on the date of a marriage, but keeps no register or records of its own that need such data. The law lets administrative bodies use register data when they decide on rights and duties. The rulebook gives federal bodies access to the central register (JCR) only if they keep registers or records, and čl. 48 st. 1–3 makes the Ministry check this and obtain the Government's consent. Doubts: (1) čl. 46 may govern only standing electronic access, while the body can still get the data on request from the municipal registry (law čl. 6 st. 3); (2) 'Registar' in the law may mean the municipal register rather than the central one. Text: the rulebook is 31/22 only; the additions of 103/24 are not in the corpus and may change this; the registers law is 37/12 with 80/14. Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
     "found_in": "MH-1056",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1949",
+      "theorem": "BihLaw.Findings.Bih1949.not_genuine"
+    },
+    "rejected_reason": "Rejected in MH-1403; proved in Lean on the reading followed: BihLaw.Findings.Bih1949.not_genuine. 'Registar' in čl. 68 st. 2 of the law is the municipal register: čl. 33 st. 1 defines the word so, and st. 2 gives the central register (JCR) a name of its own. Čl. 6 st. 3 says how a body that decides on rights uses it: the municipal body gives it the data 'na osnovu podataka iz matičnih knjiga ili matičnog registra', in accordance with čl. 68. The rulebook čl. 46 st. 2 limits only a federal body's own access to the JCR by electronic card (čl. 45) and leaves that way open. The reading is an interpretation, not a proof, and rests on 31/22 without the additions of 103/24. Reading not followed: čl. 68 st. 2 gives every deciding body its own access to the central register too, a genuine conflict (genuine_if_law_covers_central_register)."
   },
   {
     "id": "BIH-1950",

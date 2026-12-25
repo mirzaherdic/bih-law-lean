@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1403 · BIH-1946 proved (citizens' book form for persons born in RS, instruction tač. 96 vs registers law čl. 22); BIH-1947, 1948, 1949 rejected with theorems (yearly inspection, script of the electronic register, access to the central register)
 - 2026-12-25 · MH-1723 · FBiH law on proceedings before the Constitutional Court (6/95, 37/03) ingested, 98 norms; candidates BIH-2289 to 2293 (who elects the vital-interest Council, votes, removal of the President, seal of the applicant, review of legality)
 - 2026-12-25 · MH-1400 · BIH-1929, 1930 (now a permission conflict), 1931 and 1935 proved once; BIH-1932, 1933, 1934 rejected with theorems (office work rulebooks: Book of the facsimile, archive receipts, return of files, electronic books, one envelope)
 - 2026-12-25 · MH-1731 · SBK law on fire protection: the whole issue 15/12 (7. 12. 2012) found and the act replaced with the published text: 165 articles, 647 norms, coverage 100%; changes of substance in čl. 37, 49, 50, 73, 78, 104. BIH-1886 reread: rejection stands. 17/12 not found. Leads updated (one dropped, three added). The issue also holds the missing amendment to the secondary school law: follow-up filed

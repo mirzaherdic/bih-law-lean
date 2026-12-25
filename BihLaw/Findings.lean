@@ -2126,6 +2126,10 @@ import BihLaw.Findings.Bih1932
 import BihLaw.Findings.Bih1933
 import BihLaw.Findings.Bih1934
 import BihLaw.Findings.Bih1935
+import BihLaw.Findings.Bih1946
+import BihLaw.Findings.Bih1947
+import BihLaw.Findings.Bih1948
+import BihLaw.Findings.Bih1949
 import BihLaw.Findings.Bih2046
 import BihLaw.Findings.Bih2165
 import BihLaw.Findings.Bih2286

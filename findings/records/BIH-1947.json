@@ -3,7 +3,7 @@
   "title": "Yearly inspection of every municipal registry (FBiH rulebook on inspection of registers 63/12 čl. 3 st. 2) vs registries that may be left out of the year's programme (čl. 10a st. 4)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "The yearly analysis finds no risk in the registry of a small municipality, and the cantonal inspector leaves it out of the programme for the year. čl. 10a st. 4 allows that, and st. 5 then has the registry report on 'the calendar year for which no inspection was made'. čl. 3 st. 2 obliges the inspector to inspect every registry at least twice a year and in exactly these cases still once. Doubts: (1) 'može se vršiti jednom' can be read as a permission that leaves room for none, but it is the only departure čl. 3 st. 2 allows from at least two; (2) 'pojedini subjekti' may mean that some of the registries left out are still inspected once. Text: the rulebook is 63/12 with 101/13 and 1/21, paragraphs of čl. 3 counted by position. Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
   "found_in": "MH-1056",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1947",
+    "theorem": "BihLaw.Findings.Bih1947.not_genuine"
+  },
+  "rejected_reason": "Rejected in MH-1403; proved in Lean on the reading followed: BihLaw.Findings.Bih1947.not_genuine. Čl. 3 st. 2 takes the cases of čl. 10a st. 4 out of its duty in so many words ('dužni su … osim u slučajevima iz člana 10a. stav (4)'). What follows, 'može vršiti jednom u toku godine', is a permission and sets no new minimum. Čl. 10a st. 5 confirms it: a registry left out of the programme reports on the 'kalendarskoj godini za koju nije izvršen inspekcijski nadzor'. Both provisions were inserted by 1/21 and refer to each other. The reading is an interpretation, not a proof. Reading not followed: in the excepted cases one inspection a year stays due; leaving a registry out would then be a genuine conflict (genuine_if_one_is_due)."
 }
