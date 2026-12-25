@@ -269,3 +269,4 @@ Every section of the source records in this directory and the files that hold it
 | ŽZH: base for police salaries 2023 to May 2026 and the police pay decree (MH-1862) | `canton-zapadnohercegovacki--police` |
 | Rulebooks on documents for the child allowance (MH-1868) | `fbih--social-protection` |
 | Foreign exchange bylaws (MH-1870) | `fbih--business` |
+| The Banking Agency's decision on exchange offices (MH-1877) | `fbih--business` |

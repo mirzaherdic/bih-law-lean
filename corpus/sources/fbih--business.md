@@ -46,14 +46,34 @@ implementing acts not ingested. Source: the Federal Ministry of Finance, `https:
 - **Ended, not ingested**: the five decisions of 58/10. Four ended by decisions in 91/26: payment and collection in foreign currency and cash; residents' cash dealings with non-residents; exchange offices (with 49/11);
   accounts abroad (with 73/22). The fifth, on taking out foreign cash and cheques (with 38/17), is still on the Ministry's page; no list shows its end by title. 100/25, whose text was not read, regulated the same subject and was ended by 92/26.
 - **Ends on 1. 1. 2027, not ingested**: the Pravilnik o načinu, rokovima i obrascima izvještavanja o kreditnim poslovima sa inostranstvom 79/10, 47/20, 82/21 (file 101073, the Ministry's unofficial consolidation).
-- **Not ingested, filed as MH-1877**: the Banking Agency's Odluka o minimalnim standardima za obavljanje mjenjačkih poslova 95/13, 103/18 (fba.ba). The Agency's decision on the control of exchange offices 95/13 was repealed by 79/24.
-- **Not found in the lists**: an act of the Securities Commission on providers of virtual currency services (law čl. 54a st. 4), or one of the Agency on reporting by exchange offices (law čl. 47 st. 2).
+- **Ingested in MH-1877** (section below): the Banking Agency's Odluka o minimalnim standardima za obavljanje mjenjačkih poslova 95/13, 103/18 (fba.ba). The Agency's decision on the control of exchange offices 95/13 was repealed by 79/24.
+- **Not found in the lists**: an act of the Securities Commission on providers of virtual currency services (law čl. 54a st. 4). The Agency's rule on reports of exchange operations (law čl. 47 st. 2) was found in MH-1877 (section below).
 - **Other sites**: fbihvlada.gov.ba and finpol.gov.ba (the Financial Police, 'Pravilnici') answer the runner only with a page that asks for a browser.
 - **The law itself**: the same page has the Ministry's unofficial consolidation of 47/10 with 35/26 (file 102937, SHA-256 `a0dc303299fd487818682e43f03296c58a4b808a633ed96ded4da88a189211eb`). Letters and digits, paragraph
   numbers left out, agree with the text built in MH-1856 in every article.
 - **Copy of a travel document (BIH-1732)**: none of the acts is a law, so none can prescribe a copy in the sense of the state Zakon o putnim ispravama čl. 2 st. 3. The Pravilnik on residents' accounts has the document shown only
   (čl. 6, 8). The Pravilnik on non-residents' accounts asks for the passport or another identity document (čl. 8 st. 1) in a certified copy (st. 5), and the Odluka o fizičkom prenosu gotovine for a copy of an identification
   document with a picture (point V st. 1). Both leave a choice of document. BIH-1732 is unchanged; the two provisions are leads of MH-1876.
+
+## The Banking Agency's decision on exchange offices (MH-1877)
+
+Read on 2026-12-25 on fba.ba ('Podzakonski akti - Banke'), PDFs with a text layer under `/images/banke_podzakonski_2/`, as adopted by the Agency's Upravni odbor; not the gazette pages. Built by
+`scripts/corpus/banking_bylaws.py --only fbih-exchange-offices`. (`curl` gets no answer from the site; `banking_bylaws.fetch` does.)
+
+| Act | Gazette | File | Status |
+|---|---|---|---|
+| Odluka o minimalnim standardima za obavljanje mjenjačkih poslova | 95/13 (29. 11. 2013) | `Odluka_o_minimalnim_standardima_obavljanja_mjenjackih_poslova_bos.pdf` | **Ingested** (32, of them čl. 30 and 31 deleted; 77 norms) |
+| Odluka o izmjenama … | 103/18 (26. 12. 2018) | `odluka_o_izmjenama_odluke_o_mjenj_posl_-26_12_18_bos.pdf` | Applied: deletes čl. 30 (daily reports to the Agency) and čl. 31 (annexes) |
+| Ispravka/dopuna | 99/13 | `Ispravka_Odluke_Mjenjacki_poslovi_bos.pdf` | Read, not ingested: only adds Prilog 1 and 2, the forms of the deleted čl. 30 |
+
+- **The Ispravka 99/13 is of this decision**, not of the Odluka o postupku kontrole obavljanja mjenjačkih poslova 95/13, as the title on the Agency's site says: its text names this decision, and 103/18 čl. 1 cites this decision as '95/13 i 99/13'.
+- **Still in force** as far as the act lists show: `gazette_toc.py --gazette fbih --from 2010 --to 2026`, up to 100/26, patterns MJENJAC, MINIMALNIM STANDARDIMA, IZVJESTAJIMA KOJE, DEVIZNIM? POSLOV (2012/072, 2018/090, 2019/059, 061, 2022/004, 005
+  not conclusive). 79/24 ended only the decision on the control procedure. The Government's rules 58/10, 49/11, from which čl. 2 takes its terms, ended with 91/26; the Uredba 91/26 neither names nor repeals this decision.
+- **Reports on exchange operations** (law čl. 47 st. 2; Uredba 91/26 čl. 36 st. 3): the Agency's Odluka o izvještajima koje banka dostavlja Agenciji … u nadzorne i statističke svrhe 89/24 (13. 11. 2024), adopted also under the law's čl. 47. Its čl. 6
+  has the **bank** report monthly, within 10 days, on its own exchange operations (M-2) and on those of the authorised exchange offices (M-1). Amended by 98/25 and 91/26 (forms renamed PP 01.00 to PP 03.00). PDFs under `/upload/docs/`:
+  `1_odluka_o_izvjestajima_necorep_bos_05_11_24_vps.pdf`, `3_odl_o_izm_i_dop_za_nadz_i_stat_izvj_16_12_25_za_uo_bos_pnE.pdf`,
+  `odluka_izmjenama_i_dopunama_odluke_o_izvjestajima_koje_banka_dostavlja_agenciji_u_nadzorne_i_statisticke_svrhe_STv.pdf`. **Not ingested, filed as MH-1882**.
+  No act was found that sets the content and deadlines of a report the authorised exchange office itself sends to the Agency (the daily one of čl. 30 st. 2 ended with 103/18).
 
 ## Banking and AML laws (MH-117)
 

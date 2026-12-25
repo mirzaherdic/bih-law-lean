@@ -63,3 +63,6 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   Odluka o … saglasnosti za izbor … članova nadzornog odbora i uprave banke 90/17: "Član 10." twice, MH-324) are two entries with that
   id, as the RS Zakon o srednjem obrazovanju does with čl. 173a; norms of the one without numbered paragraphs sit on `čl. N` with a
   condition naming it.
+
+- The Banking Agency's decision on exchange offices (MH-1877) adds the addressees `exchange dealer (mjenjač: bank or authorised exchange office)`, the decision's own term for both, and `authorised exchange office
+  (ovlašteni mjenjač)` where the text names it alone. `notice_hours_min` is the notice a buyer gives. Items printed "1." or with dashes are further norms on the paragraph, or one norm listing them with a `coverage.jsonl` record.

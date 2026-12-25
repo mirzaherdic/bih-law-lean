@@ -40,6 +40,9 @@
                       blocks written a row or formula per line (scripts/corpus/rs_capital.py); Prilog 1 and 2 as entries.
   rs-large-exposures  Одлука о великим изложеностима (106/25) with 103/26 (a scan, transcribed).
 
+  MH-1877:
+  fbih-exchange-offices  Odluka o minimalnim standardima za obavljanje mjenjačkih poslova (95/13), with 103/18 applied.
+
   MH-324:
   fbih-board-consents  Odluka o uslovima i postupku za izdavanje i odbijanje izdavanja saglasnosti za izbor odnosno
                       imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti (90/17); two
@@ -1775,6 +1778,61 @@ ACTS = {
             "The text layer types many words with Latin letters that look like Cyrillic ones ('кaдa', 'Банкa'), as the "
             "Agency's file does; kept as in the file (MH-118 did the same).",
             ABRS_TOC_323.format("the decision (106/25) and 103/26 as the only act amending it"),
+        ],
+    },
+    # MH-1877: the Agency's decision on exchange offices (Zakon o deviznom poslovanju čl. 47, 48, 50)
+    "fbih-exchange-offices": {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "slug": "odluka-o-minimalnim-standardima-za-obavljanje-mjenjackih-poslova",
+        "title": "Odluka o minimalnim standardima za obavljanje mjenjačkih poslova",
+        "gazette": "Službene novine Federacije BiH 95/13, 103/18",
+        "published": {"issue": "95/13", "date": "2013-11-29", "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-1877)"},
+        "url": FBA + "/images/banke_podzakonski_2/Odluka_o_minimalnim_standardima_obavljanja_mjenjackih_poslova_bos.pdf",
+        "read": agency_read,
+        "fix": agency_fix,
+        "join_lower": True,
+        "join_also": ["Odluka) bliže se propisuju", "58/10 i 49/11)."],
+        "start": "Na osnovu čl. 4, 9. i 25.",
+        "end": "Broj: U.O.-01V-5/13",
+        "drop": [("ODLUKU O MINIMALNIM STANDARDIMA ZA", "Član 1.")],
+        "layout": {"preamble_start": "Na osnovu"},
+        "amendments": [
+            {"act": "103/18", "file": "103-18.pdf",
+             "url": FBA + "/images/banke_podzakonski_2/odluka_o_izmjenama_odluke_o_mjenj_posl_-26_12_18_bos.pdf"},
+        ],
+        "repealed": {
+            "čl. 30": {"by": "103/18 čl. 1", "footnote": "Član 30. Odluke o minimalnim standardima za obavljanje mjenjačkih "
+                                                         "poslova (\"Službene novine Federacije BiH\", br. 95/13 i 99/13) se briše."},
+            "čl. 31": {"by": "103/18 čl. 2", "footnote": "Član 31., briše se."},
+        },
+        "also": [FBA + "/bs/odluka-o-minimalnim-standardima-obavljanja-mjenjackih-poslovabr-sluzbene-novine-fbih",
+                 FBA + "/bs/odluka-o-izmjenama-odluke-o-minimalnim-standardima-za-obavljanje-mjenjackih-poslova-brsluzbene-novine-fbih-br-10318",
+                 FBA + "/images/banke_podzakonski_2/Ispravka_Odluke_Mjenjacki_poslovi_bos.pdf"],
+        "notes": [
+            "Decision of the Upravni odbor of the Agencija za bankarstvo Federacije Bosne i Hercegovine of 19 November 2013 (broj "
+            "U.O.-01V-5/13) under the Zakon o deviznom poslovanju 47/10 čl. 47, 48 and 50, the Zakon o Agenciji za bankarstvo then in force "
+            "(9/96 … 77/12) and the Zakon o bankama then in force (39/98 …). In force on the day of publication, 29. 11. 2013 (čl. 32).",
+            FBA_SOURCE.format("PDFs /images/banke_podzakonski_2/Odluka_o_minimalnim_standardima_obavljanja_mjenjackih_poslova_bos.pdf and "
+                              "odluka_o_izmjenama_odluke_o_mjenj_posl_-26_12_18_bos.pdf"),
+            "Not an official consolidated text: the Odluka o izmjenama … of 17 December 2018 (U.O.-28-08/18; Službene novine Federacije BiH "
+            "103/18, 26. 12. 2018; in force on the eighth day after publication, its čl. 3) deleted čl. 30 (the daily reports to the Agency) and "
+            "čl. 31 (the annexes) without renumbering.",
+            "Ispravka/dopuna 99/13 (Director of the Agency, 10 December 2013) belongs to this decision, although the Agency's site titles it as "
+            "the correction of the Odluka o postupku kontrole obavljanja mjenjačkih poslova: its text adds Prilog 1 and Prilog 2, the forms of "
+            "the two daily reports of čl. 30, which 95/13 had left out, and 103/18 čl. 1 cites this decision as '95/13 i 99/13'. It changes no "
+            "article. The forms served only čl. 30 and 31, deleted by 103/18; they are not ingested.",
+            "Still in force as far as the act lists show (gazette_toc.py --gazette fbih --from 2010 --to 2026 --match MJENJAC --match 'MINIMALNIM "
+            "STANDARDIMA' --match 'IZVJESTAJIMA KOJE' --match 'DEVIZNIM? POSLOV', read 2026-12-25 up to issue 100/26; issues 2012/072, 2018/090, "
+            "2019/059, 061, 2022/004 and 005 not conclusive): 103/18 is the only amending act, and no act repeals the decision. The Agency's "
+            "page still posts it. The Zakon o deviznom poslovanju 47/10, on which it rests, is in force (amended by 35/26).",
+            "čl. 2 takes its terms from the law and from the Government's Odluka o uslovima i načinu obavljanja mjenjačkih poslova 58/10, 49/11, "
+            "which a decision in 91/26 ended; the exchange-office rules are now čl. 26 to 39 of the Uredba o provođenju pojedinih odredbi Zakona o "
+            "deviznom poslovanju 91/26. The Uredba neither names nor repeals this decision. Whether the reference passes to the Uredba is a "
+            "question of interpretation, not settled by any text read.",
+            "Kept as printed: 'blagajničko mjestu' (čl. 2), 'softwer', 'menjačkih' (čl. 13 st. 2), '- pojavi krivotvorenih novčanica …' printed as an "
+            "item of its own though it continues the item above (čl. 13 st. 2), 'novčanica koje nisu u opticaju' (čl. 19 st. 3), '(4)Potvrda' "
+            "without a space (čl. 19 st. 4).",
         ],
     },
 }
