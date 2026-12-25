@@ -3,7 +3,7 @@
   "title": "Statement of a relative of the accused who was warned and expressly gave up the right to refuse: usable (FBiH Zakon o krivičnom postupku čl. 96 st. 2) vs no judgment may rest on the statement of any person who may refuse to testify (čl. 97 st. 4)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Who: the court. Witness: the spouse of the accused is warned, expressly gives up the right to refuse, both are entered in the record, and the spouse testifies. Čl. 96 st. 2 bars the statement only where one of these three is missing, so here the court may use it. Čl. 97 st. 4 lists as its first alternative the hearing of 'osoba koja može odbiti svjedočenje' with no further condition, so the court may not. The two paragraphs have the same subject and the same sanction and neither is more special. Doubts: (1) the first 'ili' in čl. 97 st. 4 is probably a drafting slip for 'a', since otherwise the warning of st. 2 has no use and the two other alternatives are superfluous; a court will most likely read it so; (2) čl. 96 st. 2 says when the statement is barred and leaves its use otherwise to the general rules, so the permission is read by contrast. Found in MH-1298 (documentation/screening/mh-1298.json).",
   "found_in": "MH-1298",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2141",
+    "theorem": "BihLaw.Findings.Bih2141.not_genuine"
+  },
+  "rejected_reason": "The two paragraphs state one rule, proved in Lean (MH-1590): BihLaw.Findings.Bih2141.not_genuine. The first 'ili' of čl. 97 st. 4 cannot be read as a separate case: its person ('osoba koja može odbiti svjedočenje') is the person of the two other members, which it would swallow (literal_swallows); st. 1 lets the relative choose to testify and st. 2 orders a warning and its entry in the record, which would serve nothing if no such statement could be used; and čl. 96 st. 2, inserted by 9/09 čl. 30, states the same bar for the same persons with 'a' in the place of that 'ili'. So the first member names the person and the others the fault (no warning, or no record of it), and the statement of a relative who was warned and gave up the right is not barred. The literal reading would not save the finding: the permission is only read by contrast from čl. 96 st. 2, and its case is strictly narrower than a bar for every such statement, so lex specialis settles the pair (settled_if_literal). A drafting slip remains."
 }

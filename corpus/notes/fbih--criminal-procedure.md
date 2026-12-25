@@ -18,7 +18,8 @@ Acts: `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine`
   - *Appeals.* Glava XXIII Odjeljak 1 applies, and its čl. 318–320 and 325 have the appeal decided in a sitting of a panel. The provisions on the size of the
     panel (čl. 25 st. 3: three judges) and on appeals against decisions other than judgments (čl. 337) are not among those applied.
 - **The leads below were worked through in MH-1298**: candidates BIH-2141 to 2145 within the law, BIH-2146 to 2153 against other acts; every dropped lead has its
-  reason in `documentation/leads/mh-1298-criminal-procedure.md`. Zakon o prekršajima čl. 18 st. 3 gives that law precedence where the two differ.
+  reason in `documentation/leads/mh-1298-criminal-procedure.md`. MH-1590 proved BIH-2143 and 2145 and
+  rejected BIH-2141, 2142 and 2144: čl. 65 st. 2 punishes with the limit of čl. 79 st. 9, and čl. 221 only announces čl. 409. Zakon o prekršajima čl. 18 st. 3 gives that law precedence where the two differ.
 - **Leads, not findings.** čl. 389 cites čl. 298 tač. d) to f), which 9/09 čl. 108 made c) to e) (LINT-00187). čl. 149 st. 4 cites čl. 240 st. 2 (59/14) for a panel's statement ('izjavu kolegija
   tužilaštva'), but since 74/20 čl. 240 st. 2 gives that step to the chief prosecutor. čl. 450 st. 1 speaks of 'the panel
   provided in čl. 25 st. 5' (st. 6 before 9/09 čl. 141), but st. 5 names single judges; the panel is in st. 6. Glava XXVII (juveniles, čl. 361–395) was never repealed in words, though 7/14 regulates the same matter: next section.

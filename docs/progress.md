@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1590 · FBiH Zakon o krivičnom postupku within itself: BIH-2143 (suspect's silence / duty to explain a searched device) and BIH-2145 (čl. 450 st. 1, dead rule) proved; BIH-2141, 2142, 2144 rejected with proofs.
 - 2026-12-25 · MH-1584 · BIH-1779 (mandatory ban on the activity for games of chance offences) and BIH-1780 (notice for orders left on a vehicle) cross-checked and certified; first module of BIH-1779 now limits čl. 32 st. 3 to adults
 - 2026-12-25 · MH-1583 · Cross-check: BIH-1774 to BIH-1778 (cantonal bans and fines outside the limits of the FBiH misdemeanour law) proved a second time, blind, and certified
 - 2026-12-25 · MH-1585 · Cross-check: BIH-1785 (start of work of a new research institute before its entry in the Register) and BIH-1337 (statements of intent as proof of researchers), Kanton Sarajevo, both certified.

@@ -68,3 +68,4 @@ Law: Službene novine Federacije BiH 35/03 to 74/20 (ZKP), read whole, čl. 1–
 - Mandatory suspension of teachers, school heads, board members, civil servants and others on an indictment, against čl. 19: MH-1592.
 - Krivični zakon, general part: MH-1305; execution of sanctions: MH-1336; juveniles: MH-1301.
 - Certification: MH-1590 (BIH-2141 to 2145), MH-1591 (BIH-2146 to 2153).
+- Result of MH-1590: BIH-2143 and BIH-2145 proved; BIH-2141, 2142 and 2144 rejected with proofs.

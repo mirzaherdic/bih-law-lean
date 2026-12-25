@@ -3,7 +3,7 @@
   "title": "Suspect or relative who refuses to hand over a computer or telephone: may be punished under čl. 79 st. 5 (FBiH Zakon o krivičnom postupku čl. 65 st. 2) vs the measures of čl. 79 st. 5 may not be applied to the suspect, the accused or persons freed from testifying (čl. 79 st. 9)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Who: the court. Witness: in a search of the suspect's flat (čl. 65 st. 1 names the suspect first) the suspect refuses to hand over a telephone. Čl. 65 st. 2 lets the court punish 'osoba koja odbije njihovu predaju', every user of the device; čl. 79 st. 9 forbids the same measure against the suspect, the accused and those freed from testifying. Doubts: (1) čl. 65 st. 2 refers to 'odredba člana 79. stav (5)', and the reference may be read as taking over čl. 79 with its exception in st. 9, which is the likely reading; (2) the other way, čl. 65 st. 2 is the special rule for devices found in a search. The text does not say which. Found in MH-1298 (documentation/screening/mh-1298.json).",
   "found_in": "MH-1298",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2142",
+    "theorem": "BihLaw.Findings.Bih2142.not_genuine"
+  },
+  "rejected_reason": "Čl. 65 st. 2 takes the exemption of čl. 79 st. 9 over, proved in Lean (MH-1590): BihLaw.Findings.Bih2142.not_genuine, with st. 9 as an exception to the power to punish. Čl. 65 st. 2 has no penalty of its own; it sends to 'odredba člana 79. stav (5)', so what is imposed is a 'mjera iz st. 5', and st. 9 says against whom those measures cannot be used, whatever article leads to them. St. 5 is worded as widely ('Osoba koja ih odbije predati'), so 'osoba' in čl. 65 does not show a wish to reach the suspect, and st. 9 also names st. 6, the data in a computer, so devices were considered. Against other users the power remains (other_user_punishable). Only as a power of its own beside čl. 79 would čl. 65 st. 2 conflict with st. 9 (conflict_if_own_power), and no words of it say so. The suspect's duty to explain how the device is used is another pair (BIH-2143)."
 }
