@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2023 · Norms of the FBiH Zakon o parničnom postupku, part 4 (čl. 357–461): 402 norms, 1591 in all; the act is extracted in full, every paragraph and list item linked. Next: MH-2024 (search), MH-1982, MH-2040.
 - 2026-12-25 · MH-2065 · SBK decision on the commission for appeals in administrative matters (7/26): 22 norms, every paragraph linked; searched, no candidate recorded. Two leads wait for texts: fees against the Uredba 4/26 (MH-2073), entry into force before publication against the canton's Constitution (MH-2074). Whether a Government decision may name the appeal body stays open (Zakon o Vladi not online)
 - 2026-12-25 · MH-2032 · Norms of the five laws on public gatherings and public events of Kanton Sarajevo, BPK, HNK and Posavski kanton extracted: 750 norms (220, 193, 95, 145, 97), every paragraph and item linked; conventions in misdemeanours.md. Candidate search: MH-2036.
 - 2026-12-25 · MH-2063 · Norms of the Kanton Sarajevo Constitution (300) and law on the Government (80); no unread unit. Čl. 21a st. 1 of the Constitution cites čl. 17 st. 4 for the clubs, which are in st. 5

@@ -23,7 +23,7 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-prof
 
 ## Zakon o parničnom postupku (MH-1981)
 
-`corpus/fbih/zakon-o-parnicnom-postupku` (53/03, 73/05, 19/06, 98/15): 496 articles; norms: 1189 on čl. 1–356 (MH-2019, MH-2021, MH-2022; every paragraph and list item linked), then MH-2023; search: MH-2024. Conventions: `corpus/conventions/civil-procedure.md`. Sources: `corpus/sources/fbih--environment.md`.
+`corpus/fbih/zakon-o-parnicnom-postupku` (53/03, 73/05, 19/06, 98/15): 496 articles; 1591 norms (MH-2019, MH-2021, MH-2022, MH-2023; every paragraph and list item linked); search: MH-2024. Conventions: `corpus/conventions/civil-procedure.md`. Sources: `corpus/sources/fbih--environment.md`.
 
 - **Old cases**: 98/15 čl. 106 keeps the text before 98/15 for cases with a first-instance decision given before 31. 12. 2015. It is in no article of the corpus.
 - **Paragraph 1 without a number**: in čl. 25, 73, 87, 114, 124, 164, 224, 225, 244, 298, 330 and 337 the first paragraph has no "(1)"; it is st. 1, and its norms are cited on the article (`čl. 25`).
@@ -47,6 +47,18 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-prof
   - Security: čl. 282 st. 2 delivers the appeal to the 'protivnik osiguranja' also where that person is the appellant. čl. 279 st. 5 speaks of measures of the court's own motion, which čl. 268 to 278 (a proposal) do not provide for.
   - Proxies (for MH-1982): čl. 301 st. 1 is a closed list; čl. 301b and 247 st. 2 make a revision without an advocate, or a person with the judicial examination, inadmissible; čl. 306 lets an associate or trainee replace the advocate only before the first-instance court.
   - Reopening: čl. 263 st. 4 sends the appeal against a refusal to a panel of the same second-instance court; the law names no appeal route for a rejection by the single judge under čl. 261a.
+- **Seen while extracting čl. 357–461** (unchecked, for MH-2024):
+  - Exclusion: čl. 357 st. 1 tač. 2 joins 'bračni, odnosno vanbračni supružnik' and 'srodnik po tazbini' without 'ili'. A request submitted in time is measured to the end of the trial (čl. 358 st. 1), while čl. 358 st. 2 lets a remedy or the reply to it name a judge.
+    čl. 442 st. 1 speaks of the reasons for 'izuzeće' of čl. 357, which since 98/15 separates exclusion (st. 1) from recusal (st. 2).
+  - Audio records: čl. 375c st. 1 orders every recording to be transcribed within eight days, while st. 3 and 4 let the parties ask for a transcript within the same eight days; čl. 375c st. 2 lacks a word before 'mora sadržavati'.
+  - Interruption and stay: time limits stop during an interruption (čl. 380 st. 1) but not during a stay (čl. 382a st. 6), although the court may then take only urgent actions (st. 5).
+  - Costs (for MH-1982): čl. 383 st. 2 counts the advocate's fee among the costs, čl. 387 st. 2 measures it by the tariff 'ako je propisana', čl. 395 grants a party represented by the attorney general the amount of an advocate's fee, čl. 394 gives the ombudsman none. čl. 407 st. 5 has
+    the court inform the bar association of a fine or removal of an advocate or trainee, not of a fine under čl. 406. čl. 382b st. 5 lets each party bear its costs on discontinuance.
+  - Contempt: čl. 413 lists the decisions whose appeal does not stay enforcement and leaves out čl. 409 st. 1 (hindering delivery) and čl. 412. čl. 411 st. 5 applies the whole article to interpreters.
+  - Small claims: the limit of 5.000 KM is in čl. 429 and 432 (98/15). čl. 430 leaves out labour disputes, whose own limits (15 days, čl. 421, 422) are the same as those of čl. 433.
+  - Arbitration: čl. 439 st. 3 cites 'poziv iz stava 2.', where the call is in st. 1. čl. 453 forbids waiving čl. 442 st. 1 and 2, not st. 3.
+  - Collective claims: čl. 453f speaks of performances 'naložene tužbom', where the judgment orders them. čl. 453e has a second court beside the general one.
+  - Transition: čl. 460 (spent) cites čl. 217 st. 3, since 98/15 st. 4. čl. 459 keeps čl. 404 to 424 of the law of 42/98 in force until a special law; that law is not in the corpus.
 
 ## Zakon o notarima (MH-1981)
 
