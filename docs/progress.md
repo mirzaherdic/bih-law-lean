@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1318 · Cross-check: BIH-1322, BIH-1326, BIH-1327 certified; BIH-1329 proved twice but stays a candidate, decided alike with BIH-0054 and BIH-0066 (is the protection from dismissal absolute?); follow-up filed to settle that in the method
 - 2026-12-24 · MH-1314 · Cross-check: BIH-1320, 1321, 1323 (Kanton 10 labour law vs the FBiH labour law: the break, the time limit for a suit, fixed-term contracts) certified; BIH-1324 stays a candidate (the two modules differ on whether the cantonal 'smatra se' admits proof to the contrary)
 - 2026-12-24 · MH-1573 · Ingested the FBiH programme of basic and additional training of foster carers for 2026 (scan transcribed; 29 points, 75 norms; no programme for 2027 posted); leads on the frequency of additional training, the final grade of educators and the number of modules
 - 2026-12-24 · MH-1309 · BIH-1802 to 1805 proved (cantonal bars on convicted founders of schools and preschools, school board members and ZDK police bodies with no limit of time vs the FBiH Krivični zakon čl. 117, 119, 121); cross-check filed

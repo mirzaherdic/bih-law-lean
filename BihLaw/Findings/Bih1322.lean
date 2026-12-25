@@ -52,7 +52,8 @@ structure Case where
   consentReplaced : Bool
   /-- Pregnancy, maternity leave or the use of the rights of čl. 63–65 (čl. 60 st. 1). -/
   protectedStatus : Bool
-  /-- Unfit because of an injury at work or an occupational disease (čl. 71 st. 1). -/
+  /-- Still unfit because of an injury at work or an occupational disease (čl. 71 st. 1: 'za vrijeme privremene spriječenosti'; the
+  protection ends with the unfitness, clarified in MH-1318). -/
   injuryAtWork : Bool
   /-- 'promijenjena radna sposobnost' (čl. 74 st. 1). -/
   changedAbility : Bool

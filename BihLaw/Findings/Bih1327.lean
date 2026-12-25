@@ -32,8 +32,8 @@ an exception to both norms. If the same words made both laws yield, the conflict
 settled only if one yielded and the other did not. Two legal orders: *posterior* and *specialis* do not order the norms.
 
 Modelling choices.
-* Situation: a union representative and a dismissal for conduct. Workers protected by čl. 60 are left out of both norms alike (BIH-0054,
-  BIH-1329). Čl. 103 st. 1 b (other disadvantages) is not modelled.
+* Situation: a union representative and a dismissal for conduct. Workers protected by čl. 60 are left out (BIH-0054,
+  BIH-1329): an exception to the cantonal permission, written out in MH-1318 after the cross-check. Čl. 103 st. 1 b (other disadvantages) is not modelled.
 * The cantonal čl. 103 is an exception to the cantonal čl. 97: it holds while neither the consent nor a judgment is there.
 * The weight of the breach is an `OpenTerm`; the theorem takes its determination in the witness as a hypothesis.
 -/
@@ -56,6 +56,8 @@ structure Case where
   cantonalConsent : Bool
   /-- The federal ministry consented, or a judgment replaces its consent (FBiH čl. 103 st. 1 and 3). -/
   federalConsent : Bool
+  /-- Pregnancy, maternity leave or the use of the rights of čl. 63–65 (K10 čl. 60 st. 1). -/
+  protectedStatus : Bool
   /-- A special law regulates the matter otherwise (čl. 1). -/
   specialLaw : Bool
   deriving Repr
@@ -85,14 +87,15 @@ def cantonalBar : Exception Case :=
 
 /-- K10 čl. 97 st. 1 with čl. 100 and 101 (quoted above). Conduct: whether the employer dismisses the worker.
 
-Conditions encoded: a serious breach, the open term, the periods of čl. 100 (a year as 365 days), the worker heard. Exceptions: čl. 1 and
-čl. 103 st. 1. Allowed: the dismissal. -/
+Conditions encoded: a serious breach, the open term, the periods of čl. 100 (a year as 365 days), the worker heard. Exceptions: čl. 1,
+čl. 103 st. 1 and čl. 60 st. 1. Allowed: the dismissal. -/
 def cantonalDismissal : Norm Case Bool :=
   { source := k10Src "čl. 97 st. 1"
     enacted := 20220921
     scope := fun s => s.responsibleForSeriousBreach = true ∧ unreasonable.Holds s ∧ s.daysSinceLearned ≤ 60 ∧
       s.daysSinceBreach ≤ 365 ∧ s.heard = true
-    exceptions := [specialLaw (k10Src "čl. 1"), cantonalBar]
+    exceptions := [specialLaw (k10Src "čl. 1"), cantonalBar,
+      { source := k10Src "čl. 60 st. 1", holds := fun s => s.protectedStatus = true }]
     deontic := .permission fun _ dismisses => dismisses = true }
 
 /-- FBiH čl. 103 st. 1 (quoted above).
@@ -108,7 +111,7 @@ def federalBar : Norm Case Bool :=
 /-- A union representative who stole from the employer; heard; the cantonal ministry consented, the federal one was not asked. -/
 def witness : Case :=
   { unionRepresentative := true, responsibleForSeriousBreach := true, daysSinceLearned := 40, daysSinceBreach := 45, heard := true,
-    cantonalConsent := true, federalConsent := false, specialLaw := false }
+    cantonalConsent := true, federalConsent := false, protectedStatus := false, specialLaw := false }
 
 theorem collision (h : Determined [unreasonable] witness) : Collide cantonalDismissal federalBar witness := by
   refine ⟨⟨⟨rfl, h unreasonable (List.Mem.head _), by decide, by decide, rfl⟩, ?_⟩, ⟨rfl, ?_⟩, true, rfl, ?_⟩
