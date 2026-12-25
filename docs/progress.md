@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1343 · Cross-check of BIH-1410 (Kanton Sarajevo police seniority increase, 0,6% vs federal 0,5%): second module proves the conflict only on one reading of 'usklađen', which the text leaves open; stays a candidate, like its twin BIH-1310
 - 2026-12-25 · MH-1684 · Norms of the Kanton 10 weapons law (7/26): 881 norms on all 93 articles, every paragraph and list item linked; ten more leads for MH-1680.
 - 2026-12-25 · MH-1341 · Cross-check certifies BIH-1433 and BIH-1434 (Kanton 10 police pay: floor of 70 % vs federal cap of 90 %; coefficient on a temporary assignment to a higher rank); BIH-1432 (started vs full years) stays a candidate on what 'usklađen' asks, as BIH-1310 (MH-1577)
 - 2026-12-25 · MH-1339 · Cross-check: BIH-1341, 1345, 1347 certified; pay exception (45/10 čl. 69) added to Bih1341
