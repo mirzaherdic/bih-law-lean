@@ -118268,6 +118268,15 @@
         "quote": "Nastavnici, stručni saradnici i rukovodeći radnici ne mogu biti osobe koje su pravosnažno osuđene za krivično djelo koje ih čini nedostojnim za obavljanje djelatnosti osnovnog školstva"
       },
       {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o osnovnoj školi",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+        "article": "čl. 58",
+        "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-osnovnom-skolstvu.pdf",
+        "quote": "Nedostojnost za obavljanje odgojno-obrazovne djelatnosti, u skladu s općim aktom škole, ocjenjuje nastavničko vijeće"
+      },
+      {
         "jurisdiction": "fbih",
         "rank": "law",
         "act": "Krivični zakon Federacije Bosne i Hercegovine",
@@ -118293,11 +118302,32 @@
         "article": "čl. 117 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
         "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 118 st. 2 tač. b",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "zabrana sticanja određenih zvanja, poziva ili zanimanja ili unapređenja u službi"
       }
     ],
-    "explanation": "Addressee: the school hiring or keeping staff. Witness: a person sentenced to six years of prison for an offence against life and body (KZ čl. 172 st. 2 allows up to eight years) served it eleven years ago and has no later conviction. The conviction is deleted only after 15 years (KZ čl. 125 st. 1 tač. f), so the person is still a convicted one and the cantonal law bars them. Under KZ čl. 119 st. 2 a ban on acquiring a right as a consequence of a conviction ended a year ago, no security measure is left (at most ten years, čl. 76 st. 2), and čl. 121 st. 1 lets the person acquire every right. Second case: a person given a fine or a suspended sentence for such an offence last year; KZ čl. 117 st. 2 says that no legal consequence can follow either, the cantonal law bars them all the same. The bar is of the kind KZ calls a legal consequence: access to an occupation or a post (čl. 118 st. 2 tač. a, b). The Krivični zakon expects such consequences for 'određena krivična djela' (čl. 117 st. 1), so the list of offences is not the defect; the missing limit of time and of the sentence is. KZ does not only stay silent, it sets the longest time ('najduže deset godina') and leaves other laws only a shorter one. Priority: two legal orders, no clause of either orders them; within one order the cantonal rule would be the special one, but čl. 119 st. 2 speaks to exactly such special laws. Doubts: (1) the condition may be read as a requirement of repute, not a legal consequence of the conviction; (2) once the conviction is deleted the person counts as not convicted (KZ čl. 125 st. 7), so the finding needs the time before it, and for offences whose conviction is never deleted (čl. 125 st. 4: sexual abuse of a child, trafficking in children) a bar for life has reasons of its own, which is why the witness is none of them; (3) whether the federal general part binds the cantonal legislator outside criminal law (čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (4) convictions under the codes of BiH, RS or Brčko are not covered. (5) Which offences make a person unworthy is an open term, judged by the school's teachers' council under its general act; the finding holds only for an offence so judged, and where a body judges case by case the bar can be read as its decision rather than a consequence that follows 'po sili zakona' (KZ čl. 117 st. 3). KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Same shape as BIH-1792 to 1805. Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
+    "explanation": "Formalized and proved in MH-1598 (BihLaw.Findings.Bih2192.conflict for the first case, conflict_after_fine for the second, both GenuineConflict); awaits the cross-check. Addressee: the primary school that takes staff on, and its teachers' council. The finding rests on an open term: the law names no offences, and both cases hold only if the witness's offence is judged to make the person unworthy (by the teachers' council of the school ('nastavničko vijeće'), under the school's general act). First case: a teacher sentenced to six years of prison for serious bodily injury (KZ čl. 172 st. 2, one to eight years) served the sentence eleven years ago and has no later conviction. The conviction is deleted only after 15 years (KZ čl. 125 st. 1 tač. f), so the cantonal law bars them; under KZ čl. 119 st. 2 every ban from the conviction ended a year ago, no security measure is left, and čl. 121 st. 1 lets them acquire every right. Second case: a teacher fined for light bodily injury (KZ čl. 173 st. 1) a year ago; the conviction stands for three years (čl. 125 st. 1 tač. c), but KZ čl. 117 st. 2 lets no legal consequence follow a fine. A suspended sentence is treated the same way by čl. 117 st. 2. Is the bar still a legal consequence 'po sili zakona' (KZ čl. 117 st. 3) when the teachers' council judges unworthiness? The text allows both readings, as in BIH-2180. For it: the law itself shuts the person out, the body judges one element of the condition, only of a finally convicted person, and has no choice about what follows. Against it: the bar comes about only with that judgment, not on the day the sentence becomes final (čl. 119 st. 1). The first case is proved on both readings, because čl. 121 st. 1 leaves only security measures and legal consequences as limits; the second holds only on the first reading (Bih2177.no_conflict_after_fine_if_own_decision). Doubt: whoever takes unworthiness as a trait of the person weighed apart from the conviction finds a condition of the post not met, and no conflict; the text ties it to the offence. The body could also honour both laws by finding nobody unworthy once KZ ended the consequences (Bih2177.no_collision_if_judged_within_limits), but the cantonal law does not say so. The other common questions are answered as in BIH-1792: 'osuđen' is read to end with the deletion of the conviction (KZ čl. 125 st. 7), so only the time before it is claimed, and offences whose conviction is never deleted (čl. 125 st. 4: sexual abuse of a child, trafficking in children) are not the witness; the general part speaks to cantonal laws (čl. 121 st. 1, 117 st. 3, 119 st. 2, 14 st. 1). Whether the Federation may bind the canton so is a question of competence, not settled here; if the general part did not address cantonal conditions for a post, nothing would collide (Bih1792.no_conflict_if_not_addressed). Within the ten years after prison the bar is one KZ allows. Priority: two legal orders, so neither the special nor the later law prevails, and no clause orders them. Convictions under the codes of BiH, RS or Brčko are not covered. Managers are under the same words; the teaching staff is modelled. The corpus lacks two gazette pages of the cantonal law (čl. 6 to 12 but for čl. 10a, čl. 92 to 99); no claim rests on them. KZ text: 36/03 with its amending acts applied in the corpus (no official consolidation). Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
     "found_in": "MH-1306",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2192",
+      "theorem": "BihLaw.Findings.Bih2192.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "krivično djelo koje ih čini nedostojnim za obavljanje djelatnosti osnovnog školstva",
+        "article": "čl. 58",
+        "decided_by": "the teachers' council of the school ('nastavničko vijeće'), under the school's general act",
+        "why": "the law names no offences and gives no measure of unworthiness"
+      }
+    ]
   },
   {
     "id": "BIH-2193",
@@ -118317,6 +118347,15 @@
         "quote": "Za nastavnika i stručnog saradnika ne može biti izabrana osoba koja je pravosnažno osuđena za krivično djelo koje ga čini nedostojnim za obavljanje toga poziva"
       },
       {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o srednjoj školi",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+        "article": "čl. 95 st. 2",
+        "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-srednjoj-skoli.pdf",
+        "quote": "Nedostojnost za obavljanje poziva iz prethodnoga stava ovoga člana u svakom pojedinačnom slučaju procjenjuje upravni odbor škole"
+      },
+      {
         "jurisdiction": "fbih",
         "rank": "law",
         "act": "Krivični zakon Federacije Bosne i Hercegovine",
@@ -118342,11 +118381,32 @@
         "article": "čl. 117 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
         "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 118 st. 2 tač. b",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "zabrana sticanja određenih zvanja, poziva ili zanimanja ili unapređenja u službi"
       }
     ],
-    "explanation": "Addressee: the school hiring or keeping staff. Witness: a person sentenced to six years of prison for an offence against life and body (KZ čl. 172 st. 2 allows up to eight years) served it eleven years ago and has no later conviction. The conviction is deleted only after 15 years (KZ čl. 125 st. 1 tač. f), so the person is still a convicted one and the cantonal law bars them. Under KZ čl. 119 st. 2 a ban on acquiring a right as a consequence of a conviction ended a year ago, no security measure is left (at most ten years, čl. 76 st. 2), and čl. 121 st. 1 lets the person acquire every right. Second case: a person given a fine or a suspended sentence for such an offence last year; KZ čl. 117 st. 2 says that no legal consequence can follow either, the cantonal law bars them all the same. The bar is of the kind KZ calls a legal consequence: access to an occupation or a post (čl. 118 st. 2 tač. a, b). The Krivični zakon expects such consequences for 'određena krivična djela' (čl. 117 st. 1), so the list of offences is not the defect; the missing limit of time and of the sentence is. KZ does not only stay silent, it sets the longest time ('najduže deset godina') and leaves other laws only a shorter one. Priority: two legal orders, no clause of either orders them; within one order the cantonal rule would be the special one, but čl. 119 st. 2 speaks to exactly such special laws. Doubts: (1) the condition may be read as a requirement of repute, not a legal consequence of the conviction; (2) once the conviction is deleted the person counts as not convicted (KZ čl. 125 st. 7), so the finding needs the time before it, and for offences whose conviction is never deleted (čl. 125 st. 4: sexual abuse of a child, trafficking in children) a bar for life has reasons of its own, which is why the witness is none of them; (3) whether the federal general part binds the cantonal legislator outside criminal law (čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (4) convictions under the codes of BiH, RS or Brčko are not covered. (5) Which offences make a person unworthy is an open term, judged in each case by the school's governing board (čl. 95 st. 2); the finding holds only for an offence so judged, and where a body judges case by case the bar can be read as its decision rather than a consequence that follows 'po sili zakona' (KZ čl. 117 st. 3). KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Same shape as BIH-1792 to 1805. Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
+    "explanation": "Formalized and proved in MH-1598 (BihLaw.Findings.Bih2193.conflict for the first case, conflict_after_fine for the second, both GenuineConflict); awaits the cross-check. Addressee: the secondary school that takes staff on, and its governing board. The finding rests on an open term: the law names no offences, and both cases hold only if the witness's offence is judged to make the person unworthy (by the governing board of the school ('upravni odbor škole'), in each single case (čl. 95 st. 2)). First case: a teacher sentenced to six years of prison for serious bodily injury (KZ čl. 172 st. 2, one to eight years) served the sentence eleven years ago and has no later conviction. The conviction is deleted only after 15 years (KZ čl. 125 st. 1 tač. f), so the cantonal law bars them; under KZ čl. 119 st. 2 every ban from the conviction ended a year ago, no security measure is left, and čl. 121 st. 1 lets them acquire every right. Second case: a teacher fined for light bodily injury (KZ čl. 173 st. 1) a year ago; the conviction stands for three years (čl. 125 st. 1 tač. c), but KZ čl. 117 st. 2 lets no legal consequence follow a fine. A suspended sentence is treated the same way by čl. 117 st. 2. Is the bar still a legal consequence 'po sili zakona' (KZ čl. 117 st. 3) when the governing board judges unworthiness? The text allows both readings, as in BIH-2180. For it: the law itself shuts the person out, the body judges one element of the condition, only of a finally convicted person, and has no choice about what follows. Against it: the bar comes about only with that judgment, not on the day the sentence becomes final (čl. 119 st. 1) and here 'u svakom pojedinačnom slučaju', which makes this reading stronger than in BIH-2180. The first case is proved on both readings, because čl. 121 st. 1 leaves only security measures and legal consequences as limits; the second holds only on the first reading (Bih2177.no_conflict_after_fine_if_own_decision). Doubt: whoever takes unworthiness as a trait of the person weighed apart from the conviction finds a condition of the post not met, and no conflict; the text ties it to the offence. The body could also honour both laws by finding nobody unworthy once KZ ended the consequences (Bih2177.no_collision_if_judged_within_limits), but the cantonal law does not say so. The other common questions are answered as in BIH-1792: 'osuđen' is read to end with the deletion of the conviction (KZ čl. 125 st. 7), so only the time before it is claimed, and offences whose conviction is never deleted (čl. 125 st. 4: sexual abuse of a child, trafficking in children) are not the witness; the general part speaks to cantonal laws (čl. 121 st. 1, 117 st. 3, 119 st. 2, 14 st. 1). Whether the Federation may bind the canton so is a question of competence, not settled here; if the general part did not address cantonal conditions for a post, nothing would collide (Bih1792.no_conflict_if_not_addressed). Within the ten years after prison the bar is one KZ allows. Priority: two legal orders, so neither the special nor the later law prevails, and no clause orders them. Convictions under the codes of BiH, RS or Brčko are not covered. An amending act of 2012 (15/12) is not in the corpus; by an unofficial copy it changes only čl. 64. KZ text: 36/03 with its amending acts applied in the corpus (no official consolidation). Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
     "found_in": "MH-1306",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2193",
+      "theorem": "BihLaw.Findings.Bih2193.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "krivično djelo koje ga čini nedostojnim za obavljanje toga poziva",
+        "article": "čl. 95 st. 1",
+        "decided_by": "the governing board of the school ('upravni odbor škole'), in each single case (čl. 95 st. 2)",
+        "why": "the law names no offences and gives no measure of unworthiness"
+      }
+    ]
   },
   {
     "id": "BIH-2194",
@@ -118512,6 +118572,15 @@
         "quote": "које је правоснажно осуђено за неко од кривичних дјела из члана 87. став (1) овог закона"
       },
       {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о основном одгоју и образовању",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 8/21, 11/21, 22/21, 5/22, 6/22 – presuda Ustavnog suda FBiH U-31/21, 10/22, 11/22, 9/23 – presuda Ustavnog suda FBiH U-25/22, 12/23, 5/25",
+        "article": "čl. 87 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+        "quote": "осуђен на казну затвора за кривично дјело против уставног поретка, против човјечности и међународног права, против живота и тијела … осим ако је наступила рехабилитација по посебном закону"
+      },
+      {
         "jurisdiction": "fbih",
         "rank": "law",
         "act": "Krivični zakon Federacije Bosne i Hercegovine",
@@ -118537,11 +118606,24 @@
         "article": "čl. 117 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
         "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 118 st. 2 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "zabrana vršenja određenih poslova ili funkcija u organima vlasti, trgovačkim društvima ili u drugim pravnim osobama"
       }
     ],
-    "explanation": "Addressee: the school board appointing the head. Witness: a person sentenced to six years of prison for an offence against life and body (KZ čl. 172 st. 2 allows up to eight years) served it eleven years ago and has no later conviction. The conviction is deleted only after 15 years (KZ čl. 125 st. 1 tač. f), so the person is still a convicted one and the cantonal law bars them. Under KZ čl. 119 st. 2 a ban on acquiring a right as a consequence of a conviction ended a year ago, no security measure is left (at most ten years, čl. 76 st. 2), and čl. 121 st. 1 lets the person acquire every right. Second case: a person given a fine or a suspended sentence for such an offence last year; KZ čl. 117 st. 2 says that no legal consequence can follow either, the cantonal law bars them all the same. The bar is of the kind KZ calls a legal consequence: a function in a legal person (čl. 118 st. 2 tač. a). The Krivični zakon expects such consequences for 'određena krivična djela' (čl. 117 st. 1), so the list of offences is not the defect; the missing limit of time and of the sentence is. KZ does not only stay silent, it sets the longest time ('najduže deset godina') and leaves other laws only a shorter one. Priority: two legal orders, no clause of either orders them; within one order the cantonal rule would be the special one, but čl. 119 st. 2 speaks to exactly such special laws. Doubts: (1) the condition may be read as a requirement of repute, not a legal consequence of the conviction; (2) once the conviction is deleted the person counts as not convicted (KZ čl. 125 st. 7), so the finding needs the time before it, and for offences whose conviction is never deleted (čl. 125 st. 4: sexual abuse of a child, trafficking in children) a bar for life has reasons of its own, which is why the witness is none of them; (3) whether the federal general part binds the cantonal legislator outside criminal law (čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (4) convictions under the codes of BiH, RS or Brčko are not covered. (5) Another item of the article (item а) bars whoever is unsuitable for work with children under čl. 87 st. 1, and that rule asks for a prison sentence and excepts 'ako je nastupila rehabilitacija po posebnom zakonu'. This item (the sixth, printed ф or f) names only the offences ('neko od krivičnih djela iz člana 87') and repeats neither limit. If both are read into it, the bar ends with the rehabilitation of KZ čl. 121 and nothing collides; but then the item would add nothing to the other one. KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Same shape as BIH-1792 to 1805. Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
+    "explanation": "Formalized and proved in MH-1598 (BihLaw.Findings.Bih2197.conflict for the first case, conflict_after_fine for the second, both GenuineConflict); awaits the cross-check. Addressee: the school board that appoints the head of a primary school. First case: a person sentenced to six years of prison for serious bodily injury (KZ čl. 172 st. 2, one to eight years) served the sentence eleven years ago and has no later conviction. The conviction is deleted only after 15 years (KZ čl. 125 st. 1 tač. f), so the cantonal law bars them; under KZ čl. 119 st. 2 every ban from the conviction ended a year ago, no security measure is left, and čl. 121 st. 1 lets them acquire every right. Second case: a person fined for light bodily injury (KZ čl. 173 st. 1) a year ago; the conviction stands for three years (čl. 125 st. 1 tač. c), but KZ čl. 117 st. 2 lets no legal consequence follow a fine. A suspended sentence is treated the same way by čl. 117 st. 2. The question on which the finding turns: another item of the article (item а) bars whoever is unfit for work with children under čl. 87 st. 1, and that rule asks for a prison sentence and excepts the rehabilitated ('po posebnom zakonu', i.e. KZ čl. 121). Are the two limits part of the sixth item (f) too? Read as no, on its words: it refers to 'the offences' of čl. 87 st. 1, not to the persons that rule finds unfit; the sentence and the rehabilitation describe the person, not the offence; and with the limits it would bar nobody the first item does not. Against it: read so, the sixth item bars everyone the first bars after a conviction (Bih2197.item_a_within_item_f), so then the first is idle; one of the two is idle either way. If both limits are read in, nothing collides in either case (Bih2197.no_collision_if_limits_read_in), and the first item alone is no conflict and not claimed. The bar is a legal consequence: it closes a function in a legal person (KZ čl. 118 st. 2 tač. a) because of a conviction, and no body judges fitness. On the other reading, a mere condition of the post, the first case still stands, because čl. 121 st. 1 leaves only security measures and legal consequences as limits (Bih2197.head_after_prison); the second falls. The other common questions are answered as in BIH-1792: 'osuđen' is read to end with the deletion of the conviction (KZ čl. 125 st. 7), so only the time before it is claimed, and offences whose conviction is never deleted (čl. 125 st. 4: sexual abuse of a child, trafficking in children) are not the witness; the general part speaks to cantonal laws (čl. 121 st. 1, 117 st. 3, 119 st. 2, 14 st. 1). Whether the Federation may bind the canton so is a question of competence, not settled here; if the general part did not address cantonal conditions for a post, nothing would collide (Bih1792.no_conflict_if_not_addressed). Within the ten years after prison the bar is one KZ allows. Priority: two legal orders, so neither the special nor the later law prevails, and no clause orders them. Convictions under the codes of BiH, RS or Brčko are not covered. Cantonal text: the consolidated text 10/20 with its later amending acts applied in the corpus. The other cases of the sixth item (an economic offence, a protective measure, reaching pension age) are not claimed. KZ text: 36/03 with its amending acts applied in the corpus (no official consolidation). Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
     "found_in": "MH-1306",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2197",
+      "theorem": "BihLaw.Findings.Bih2197.conflict"
+    }
   },
   {
     "id": "BIH-2198",
@@ -118561,6 +118643,15 @@
         "quote": "које је правоснажно осуђено за неко од кривичних дјела из члана 105. став (1) овог закона"
       },
       {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о средњем образовању и одгоју",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25",
+        "article": "čl. 105 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+        "quote": "осуђен на казну затвора за кривично дјело против уставног поретка, против човјечности и међународног права, против живота и тијела … осим ако је наступила рехабилитација по посебном закону"
+      },
+      {
         "jurisdiction": "fbih",
         "rank": "law",
         "act": "Krivični zakon Federacije Bosne i Hercegovine",
@@ -118586,11 +118677,24 @@
         "article": "čl. 117 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
         "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 118 st. 2 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "zabrana vršenja određenih poslova ili funkcija u organima vlasti, trgovačkim društvima ili u drugim pravnim osobama"
       }
     ],
-    "explanation": "Addressee: the school board appointing the head. Witness: a person sentenced to six years of prison for an offence against life and body (KZ čl. 172 st. 2 allows up to eight years) served it eleven years ago and has no later conviction. The conviction is deleted only after 15 years (KZ čl. 125 st. 1 tač. f), so the person is still a convicted one and the cantonal law bars them. Under KZ čl. 119 st. 2 a ban on acquiring a right as a consequence of a conviction ended a year ago, no security measure is left (at most ten years, čl. 76 st. 2), and čl. 121 st. 1 lets the person acquire every right. Second case: a person given a fine or a suspended sentence for such an offence last year; KZ čl. 117 st. 2 says that no legal consequence can follow either, the cantonal law bars them all the same. The bar is of the kind KZ calls a legal consequence: a function in a legal person (čl. 118 st. 2 tač. a). The Krivični zakon expects such consequences for 'određena krivična djela' (čl. 117 st. 1), so the list of offences is not the defect; the missing limit of time and of the sentence is. KZ does not only stay silent, it sets the longest time ('najduže deset godina') and leaves other laws only a shorter one. Priority: two legal orders, no clause of either orders them; within one order the cantonal rule would be the special one, but čl. 119 st. 2 speaks to exactly such special laws. Doubts: (1) the condition may be read as a requirement of repute, not a legal consequence of the conviction; (2) once the conviction is deleted the person counts as not convicted (KZ čl. 125 st. 7), so the finding needs the time before it, and for offences whose conviction is never deleted (čl. 125 st. 4: sexual abuse of a child, trafficking in children) a bar for life has reasons of its own, which is why the witness is none of them; (3) whether the federal general part binds the cantonal legislator outside criminal law (čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (4) convictions under the codes of BiH, RS or Brčko are not covered. (5) Another item of the article (item а) bars whoever is unsuitable for work with children under čl. 105 st. 1, and that rule asks for a prison sentence and excepts 'ako je nastupila rehabilitacija po posebnom zakonu'. This item (the sixth, printed ф or f) names only the offences ('neko od krivičnih djela iz člana 105') and repeats neither limit. If both are read into it, the bar ends with the rehabilitation of KZ čl. 121 and nothing collides; but then the item would add nothing to the other one. KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Same shape as BIH-1792 to 1805. Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
+    "explanation": "Formalized and proved in MH-1598 (BihLaw.Findings.Bih2198.conflict for the first case, conflict_after_fine for the second, both GenuineConflict); awaits the cross-check. Addressee: the school board that appoints the head of a secondary school. First case: a person sentenced to six years of prison for serious bodily injury (KZ čl. 172 st. 2, one to eight years) served the sentence eleven years ago and has no later conviction. The conviction is deleted only after 15 years (KZ čl. 125 st. 1 tač. f), so the cantonal law bars them; under KZ čl. 119 st. 2 every ban from the conviction ended a year ago, no security measure is left, and čl. 121 st. 1 lets them acquire every right. Second case: a person fined for light bodily injury (KZ čl. 173 st. 1) a year ago; the conviction stands for three years (čl. 125 st. 1 tač. c), but KZ čl. 117 st. 2 lets no legal consequence follow a fine. A suspended sentence is treated the same way by čl. 117 st. 2. The question on which the finding turns: another item of the article (item а) bars whoever is unfit for work with children under čl. 105 st. 1, and that rule asks for a prison sentence and excepts the rehabilitated ('po posebnom zakonu', i.e. KZ čl. 121). Are the two limits part of the sixth item (f) too? Read as no, on its words: it refers to 'the offences' of čl. 105 st. 1, not to the persons that rule finds unfit; the sentence and the rehabilitation describe the person, not the offence; and with the limits it would bar nobody the first item does not. Against it: read so, the sixth item bars everyone the first bars after a conviction (Bih2197.item_a_within_item_f), so then the first is idle; one of the two is idle either way. If both limits are read in, nothing collides in either case (Bih2197.no_collision_if_limits_read_in), and the first item alone is no conflict and not claimed. The bar is a legal consequence: it closes a function in a legal person (KZ čl. 118 st. 2 tač. a) because of a conviction, and no body judges fitness. On the other reading, a mere condition of the post, the first case still stands, because čl. 121 st. 1 leaves only security measures and legal consequences as limits (Bih2197.head_after_prison); the second falls. The other common questions are answered as in BIH-1792: 'osuđen' is read to end with the deletion of the conviction (KZ čl. 125 st. 7), so only the time before it is claimed, and offences whose conviction is never deleted (čl. 125 st. 4: sexual abuse of a child, trafficking in children) are not the witness; the general part speaks to cantonal laws (čl. 121 st. 1, 117 st. 3, 119 st. 2, 14 st. 1). Whether the Federation may bind the canton so is a question of competence, not settled here; if the general part did not address cantonal conditions for a post, nothing would collide (Bih1792.no_conflict_if_not_addressed). Within the ten years after prison the bar is one KZ allows. Priority: two legal orders, so neither the special nor the later law prevails, and no clause orders them. Convictions under the codes of BiH, RS or Brčko are not covered. Cantonal text: the consolidated text 10/20 with its later amending acts applied in the corpus. The other cases of the sixth item (an economic offence, a protective measure, reaching pension age) are not claimed. KZ text: 36/03 with its amending acts applied in the corpus (no official consolidation). Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
     "found_in": "MH-1306",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2198",
+      "theorem": "BihLaw.Findings.Bih2198.conflict"
+    }
   },
   {
     "id": "BIH-2199",
@@ -118608,6 +118712,15 @@
         "article": "čl. 68 st. 2 tač. f",
         "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
         "quote": "koja je pravomoćno osuđena za neko od kaznenih djela iz članka 57a. stavak (1) ovog zakona"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о предшколском одгоју и образовању",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 5/22, 5/25, 18/25",
+        "article": "čl. 57a st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+        "quote": "osuđena na kaznu zatvora za kazneno djelo protiv ustavnog poretka, protiv čovječnosti i međunarodnog prava, protiv života i tijela … osim ako je nastupila rehabilitacija po posebnom zakonu"
       },
       {
         "jurisdiction": "canton:Tuzlanski",
@@ -118644,11 +118757,41 @@
         "article": "čl. 117 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
         "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 118 st. 2 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "zabrana vršenja određenih poslova ili funkcija u organima vlasti, trgovačkim društvima ili u drugim pravnim osobama"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 118 st. 2 tač. b",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "zabrana sticanja određenih zvanja, poziva ili zanimanja ili unapređenja u službi"
       }
     ],
-    "explanation": "Addressee: the preschool institution appointing its head or hiring teachers. Witness: a person sentenced to six years of prison for an offence against life and body (KZ čl. 172 st. 2 allows up to eight years) served it eleven years ago and has no later conviction. The conviction is deleted only after 15 years (KZ čl. 125 st. 1 tač. f), so the person is still a convicted one and the cantonal law bars them. Under KZ čl. 119 st. 2 a ban on acquiring a right as a consequence of a conviction ended a year ago, no security measure is left (at most ten years, čl. 76 st. 2), and čl. 121 st. 1 lets the person acquire every right. Second case: a person given a fine or a suspended sentence for such an offence last year; KZ čl. 117 st. 2 says that no legal consequence can follow either, the cantonal law bars them all the same. The bar is of the kind KZ calls a legal consequence: access to an occupation or a post (čl. 118 st. 2 tač. a, b). The Krivični zakon expects such consequences for 'određena krivična djela' (čl. 117 st. 1), so the list of offences is not the defect; the missing limit of time and of the sentence is. KZ does not only stay silent, it sets the longest time ('najduže deset godina') and leaves other laws only a shorter one. Priority: two legal orders, no clause of either orders them; within one order the cantonal rule would be the special one, but čl. 119 st. 2 speaks to exactly such special laws. Doubts: (1) the condition may be read as a requirement of repute, not a legal consequence of the conviction; (2) once the conviction is deleted the person counts as not convicted (KZ čl. 125 st. 7), so the finding needs the time before it, and for offences whose conviction is never deleted (čl. 125 st. 4: sexual abuse of a child, trafficking in children) a bar for life has reasons of its own, which is why the witness is none of them; (3) whether the federal general part binds the cantonal legislator outside criminal law (čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (4) convictions under the codes of BiH, RS or Brčko are not covered. (5) Another item of the article (item а) bars whoever is unsuitable for work with children under čl. 57a st. 1, and that rule asks for a prison sentence and excepts 'ako je nastupila rehabilitacija po posebnom zakonu'. This item (the sixth, printed ф or f) names only the offences ('neko od krivičnih djela iz člana 57a') and repeats neither limit. If both are read into it, the bar ends with the rehabilitation of KZ čl. 121 and nothing collides; but then the item would add nothing to the other one. (6) Čl. 48 st. 5 leaves open which offences make a person unworthy; čl. 57a st. 1, the later and more precise rule on suitability, excepts rehabilitation and may be read to fill it. KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Same shape as BIH-1792 to 1805. Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
+    "explanation": "Formalized and proved in MH-1598 (BihLaw.Findings.Bih2199.conflict for the first case, conflict_after_fine for the second, both GenuineConflict); awaits the cross-check. These two are about the head and rest on no open term; conflict_teacher and conflict_teacher_after_fine are about the teacher and do. Addressee: the preschool institution that appoints its head or chooses teachers. First case: a person sentenced to six years of prison for serious bodily injury (KZ čl. 172 st. 2, one to eight years) served the sentence eleven years ago and has no later conviction. The conviction is deleted only after 15 years (KZ čl. 125 st. 1 tač. f), so the cantonal law bars them; under KZ čl. 119 st. 2 every ban from the conviction ended a year ago, no security measure is left, and čl. 121 st. 1 lets them acquire every right. Second case: a person fined for light bodily injury (KZ čl. 173 st. 1) a year ago; the conviction stands for three years (čl. 125 st. 1 tač. c), but KZ čl. 117 st. 2 lets no legal consequence follow a fine. A suspended sentence is treated the same way by čl. 117 st. 2. The question on which the finding turns: another item of the article (item a) bars whoever is unfit for work with children under čl. 57a st. 1, and that rule asks for a prison sentence and excepts the rehabilitated ('po posebnom zakonu', i.e. KZ čl. 121). Are the two limits part of the sixth item (f) too? Read as no, on its words: it refers to 'the offences' of čl. 57a st. 1, not to the persons that rule finds unfit; the sentence and the rehabilitation describe the person, not the offence; and with the limits it would bar nobody the first item does not. Against it: read so, the sixth item bars everyone the first bars after a conviction (Bih2197.item_a_within_item_f), so then the first is idle; one of the two is idle either way. If both limits are read in, nothing collides in either case (Bih2197.no_collision_if_limits_read_in), and the first item alone is no conflict and not claimed. The amending act 5/22 wrote čl. 57a and both items at once. The bar is a legal consequence: it closes a function in a legal person (KZ čl. 118 st. 2 tač. a) because of a conviction, and no body judges fitness. On the other reading, a mere condition of the post, the first case still stands, because čl. 121 st. 1 leaves only security measures and legal consequences as limits (Bih2197.head_after_prison); the second falls. The teacher (čl. 48 st. 5), the weaker half: which offence makes a person unworthy is an open term, and the same two cases hold only if the institution judges the witness's offence so. Čl. 57a st. 1, later and more precise, says who is unfit for work with children and excepts the rehabilitated; an institution that fills the term with it finds nobody unworthy whom KZ has freed, and nothing collides (Bih2177.no_collision_if_judged_within_limits). Čl. 48 st. 5 does not refer to it and 5/22 left it as it was. After prison this bar is proved on both readings, a legal consequence or the institution's own decision; after a fine only on the first. The other common questions are answered as in BIH-1792: 'osuđen' is read to end with the deletion of the conviction (KZ čl. 125 st. 7), so only the time before it is claimed, and offences whose conviction is never deleted (čl. 125 st. 4: sexual abuse of a child, trafficking in children) are not the witness; the general part speaks to cantonal laws (čl. 121 st. 1, 117 st. 3, 119 st. 2, 14 st. 1). Whether the Federation may bind the canton so is a question of competence, not settled here; if the general part did not address cantonal conditions for a post, nothing would collide (Bih1792.no_conflict_if_not_addressed). Within the ten years after prison the bar is one KZ allows. Priority: two legal orders, so neither the special nor the later law prevails, and no clause orders them. Convictions under the codes of BiH, RS or Brčko are not covered. Cantonal text: the consolidated text 10/20 with its later amending acts applied in the corpus. The other cases of the sixth item (an economic offence, a protective measure, reaching pension age) are not claimed. KZ text: 36/03 with its amending acts applied in the corpus (no official consolidation). Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
     "found_in": "MH-1306",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2199",
+      "theorem": "BihLaw.Findings.Bih2199.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "кривично дјело које га чини недостојним за обављање послова и радних задатака предшколског образовања",
+        "article": "čl. 48 st. 5",
+        "decided_by": "the preschool institution that chooses the teacher, under inspection and court review; the law names no body for it",
+        "why": "the paragraph names no offences and gives no measure of unworthiness; only the bar on teachers rests on this term, not the one on the head"
+      }
+    ]
   },
   {
     "id": "BIH-2200",

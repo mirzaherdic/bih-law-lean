@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1598 · BIH-2192, 2193 (SBK teachers, on an open term), 2197, 2198, 2199 (TK heads of schools and preschools) proved vs the FBiH Krivični zakon čl. 117, 119, 121; for the TK heads nothing collides if the limits of čl. 87, 105, 57a are read into item f (proved as a control)
 - 2026-12-25 · MH-1606 · FBiH law on juveniles in criminal proceedings: BIH-2154 (dead rule), 2155 (definition defect), 2156, 2157, 2158 (conflicts) proved in Lean once; cross-check filed
 - 2026-12-25 · MH-1604 · BIH-2166, 2167 (impossible duties: single sentence for joined offences), 2168 (fines of legal persons, čl. 148 vs 136) and 2169 (dead ban on an admonition) of the FBiH Krivični zakon proved; cross-check filed
 - 2026-12-25 · MH-1601 · BIH-2179, 2188, 2191, 2195, 2209 proved (person once sentenced to prison barred from the police for good, BPK, Posavina, KS, SBK, ŽZH, vs FBiH Krivični zakon čl. 119, 121); await the cross-check. In three cantons a sentence of three months is also a security obstacle, so the witness there is a two-month sentence

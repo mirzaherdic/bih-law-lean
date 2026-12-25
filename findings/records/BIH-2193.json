@@ -16,6 +16,15 @@
       "quote": "Za nastavnika i stručnog saradnika ne može biti izabrana osoba koja je pravosnažno osuđena za krivično djelo koje ga čini nedostojnim za obavljanje toga poziva"
     },
     {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o srednjoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+      "article": "čl. 95 st. 2",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-srednjoj-skoli.pdf",
+      "quote": "Nedostojnost za obavljanje poziva iz prethodnoga stava ovoga člana u svakom pojedinačnom slučaju procjenjuje upravni odbor škole"
+    },
+    {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Krivični zakon Federacije Bosne i Hercegovine",
@@ -41,9 +50,30 @@
       "article": "čl. 117 st. 2",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
       "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 118 st. 2 tač. b",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "zabrana sticanja određenih zvanja, poziva ili zanimanja ili unapređenja u službi"
     }
   ],
-  "explanation": "Addressee: the school hiring or keeping staff. Witness: a person sentenced to six years of prison for an offence against life and body (KZ čl. 172 st. 2 allows up to eight years) served it eleven years ago and has no later conviction. The conviction is deleted only after 15 years (KZ čl. 125 st. 1 tač. f), so the person is still a convicted one and the cantonal law bars them. Under KZ čl. 119 st. 2 a ban on acquiring a right as a consequence of a conviction ended a year ago, no security measure is left (at most ten years, čl. 76 st. 2), and čl. 121 st. 1 lets the person acquire every right. Second case: a person given a fine or a suspended sentence for such an offence last year; KZ čl. 117 st. 2 says that no legal consequence can follow either, the cantonal law bars them all the same. The bar is of the kind KZ calls a legal consequence: access to an occupation or a post (čl. 118 st. 2 tač. a, b). The Krivični zakon expects such consequences for 'određena krivična djela' (čl. 117 st. 1), so the list of offences is not the defect; the missing limit of time and of the sentence is. KZ does not only stay silent, it sets the longest time ('najduže deset godina') and leaves other laws only a shorter one. Priority: two legal orders, no clause of either orders them; within one order the cantonal rule would be the special one, but čl. 119 st. 2 speaks to exactly such special laws. Doubts: (1) the condition may be read as a requirement of repute, not a legal consequence of the conviction; (2) once the conviction is deleted the person counts as not convicted (KZ čl. 125 st. 7), so the finding needs the time before it, and for offences whose conviction is never deleted (čl. 125 st. 4: sexual abuse of a child, trafficking in children) a bar for life has reasons of its own, which is why the witness is none of them; (3) whether the federal general part binds the cantonal legislator outside criminal law (čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (4) convictions under the codes of BiH, RS or Brčko are not covered. (5) Which offences make a person unworthy is an open term, judged in each case by the school's governing board (čl. 95 st. 2); the finding holds only for an offence so judged, and where a body judges case by case the bar can be read as its decision rather than a consequence that follows 'po sili zakona' (KZ čl. 117 st. 3). KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Same shape as BIH-1792 to 1805. Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
+  "explanation": "Formalized and proved in MH-1598 (BihLaw.Findings.Bih2193.conflict for the first case, conflict_after_fine for the second, both GenuineConflict); awaits the cross-check. Addressee: the secondary school that takes staff on, and its governing board. The finding rests on an open term: the law names no offences, and both cases hold only if the witness's offence is judged to make the person unworthy (by the governing board of the school ('upravni odbor škole'), in each single case (čl. 95 st. 2)). First case: a teacher sentenced to six years of prison for serious bodily injury (KZ čl. 172 st. 2, one to eight years) served the sentence eleven years ago and has no later conviction. The conviction is deleted only after 15 years (KZ čl. 125 st. 1 tač. f), so the cantonal law bars them; under KZ čl. 119 st. 2 every ban from the conviction ended a year ago, no security measure is left, and čl. 121 st. 1 lets them acquire every right. Second case: a teacher fined for light bodily injury (KZ čl. 173 st. 1) a year ago; the conviction stands for three years (čl. 125 st. 1 tač. c), but KZ čl. 117 st. 2 lets no legal consequence follow a fine. A suspended sentence is treated the same way by čl. 117 st. 2. Is the bar still a legal consequence 'po sili zakona' (KZ čl. 117 st. 3) when the governing board judges unworthiness? The text allows both readings, as in BIH-2180. For it: the law itself shuts the person out, the body judges one element of the condition, only of a finally convicted person, and has no choice about what follows. Against it: the bar comes about only with that judgment, not on the day the sentence becomes final (čl. 119 st. 1) and here 'u svakom pojedinačnom slučaju', which makes this reading stronger than in BIH-2180. The first case is proved on both readings, because čl. 121 st. 1 leaves only security measures and legal consequences as limits; the second holds only on the first reading (Bih2177.no_conflict_after_fine_if_own_decision). Doubt: whoever takes unworthiness as a trait of the person weighed apart from the conviction finds a condition of the post not met, and no conflict; the text ties it to the offence. The body could also honour both laws by finding nobody unworthy once KZ ended the consequences (Bih2177.no_collision_if_judged_within_limits), but the cantonal law does not say so. The other common questions are answered as in BIH-1792: 'osuđen' is read to end with the deletion of the conviction (KZ čl. 125 st. 7), so only the time before it is claimed, and offences whose conviction is never deleted (čl. 125 st. 4: sexual abuse of a child, trafficking in children) are not the witness; the general part speaks to cantonal laws (čl. 121 st. 1, 117 st. 3, 119 st. 2, 14 st. 1). Whether the Federation may bind the canton so is a question of competence, not settled here; if the general part did not address cantonal conditions for a post, nothing would collide (Bih1792.no_conflict_if_not_addressed). Within the ten years after prison the bar is one KZ allows. Priority: two legal orders, so neither the special nor the later law prevails, and no clause orders them. Convictions under the codes of BiH, RS or Brčko are not covered. An amending act of 2012 (15/12) is not in the corpus; by an unofficial copy it changes only čl. 64. KZ text: 36/03 with its amending acts applied in the corpus (no official consolidation). Found in MH-1306 (documentation/leads/mh-1306-listed-convictions.md).",
   "found_in": "MH-1306",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2193",
+    "theorem": "BihLaw.Findings.Bih2193.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "krivično djelo koje ga čini nedostojnim za obavljanje toga poziva",
+      "article": "čl. 95 st. 1",
+      "decided_by": "the governing board of the school ('upravni odbor škole'), in each single case (čl. 95 st. 2)",
+      "why": "the law names no offences and gives no measure of unworthiness"
+    }
+  ]
 }

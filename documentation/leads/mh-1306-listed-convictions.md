@@ -78,6 +78,11 @@ What sets some apart:
   leaves only security measures and legal consequences as limits; the case after a fine needs the bar to be a legal consequence. Where no body is named (BPK,
   USK) it is one. The shape `judgedBar` and its theorems are in `BihLaw/Findings/Bih2177.lean`.
 - **TK school heads** (BIH-2197 to 2199): another item of the same article leads to a rule that excepts rehabilitated persons; the cited item does not repeat it.
+  Decided in MH-1598 (all three proved): item f names 'the offences' of čl. 87, 105 or 57a, not the persons those rules find unfit, so their limits (a prison
+  sentence, no rehabilitation) are not part of it. With both limits read in, nothing collides (`no_collision_if_limits_read_in` in
+  `BihLaw/Findings/Bih2197.lean`, which holds the shape `headBar`); a later bar on heads that refers to the whole rule is therefore no conflict.
+- **SBK teachers** (BIH-2192, 2193, MH-1598): proved on an open term as BIH-2180. The secondary law says 'u svakom pojedinačnom slučaju', which speaks for the
+  board's own decision; the case after prison stands on both readings.
 - **Police commissioners** (BIH-2184, 2196, 2210): conviction **and** disciplinary punishment are joined by 'i'; the witness has both. A candidate is a serving officer, and
   a long sentence ends the service, so certify them on the fined officer (as MH-1307 did), not on the ten years.
 - **USK licence** (BIH-2216): taken away 'bez obzira na izrečenu krivičnu sankciju'. KZ čl. 118 st. 1 tač. c names this very measure. Proved in MH-1600 as a
