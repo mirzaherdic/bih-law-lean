@@ -347,9 +347,8 @@ Recipe: `scripts/corpus/sbk_appeals_commission.py`. Searched on 2026-12-25.
 - **Whether it is in force**: no repeal was found in the issues posted from 2013 to 15/26, and acts of the canton cite it as valid, as '5/98, 10/01 i 15/01' (čl. 30 and 53, as the basis of ministers' and Government acts; last in 15/26 of 24. 12. 2026). Issues before 2013 were not read.
 - **A lead only**: a law office's site (advokat-prnjavorac.com) shows a text of the law. It is not an official source, so nothing was taken from it and no conclusion rests on it. It gives a rule on appeals only for administrations within a ministry (čl. 24)
   and for inspectors (čl. 89), none for a ministry's own decisions. To check against 5/98 when the gazette office supplies it.
-- **Constitution of the canton** (`https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-hr.pdf`, SHA-256 `b985751c…01cc6`, Croatian): searched for 'žalb', 'priziv' and 'drugostup'; no hit. Not ingested.
+- **Constitution of the canton** (`https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-hr.pdf`, SHA-256 `b985751c…01cc6`, Croatian): searched for 'žalb', 'priziv' and 'drugostup'; no hit. Ingested in MH-2074 from the Bosnian edition (last section), where čl. 59 and 60 speak of appeals to the cantonal court only.
 - **To request from the Government's gazette office**: 5/98, 10/01, 15/01, 5/03, 14/03.
-- **Found in MH-2065, not ingested yet**: the Constitution file above also holds a consolidated text after the amendments (MH-2074). The Uredba on working bodies found then is in the next section.
 
 ## SBK: decree on working bodies and their fees (MH-2073)
 
@@ -363,3 +362,18 @@ Recipe: `scripts/corpus/sbk_working_bodies.py`. Searched on 2026-12-25.
 
 - **4/26**: the whole issue, `https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf` (SHA-256 `b02b475a…d6eb23`), 436 pages with a text layer; the decree is on 0-based pages 286 to 289.
 - **Amendment check**: the text of all eleven issues 5/26 to 15/26 was searched for the title and for '4/26'; they cite the decree, none amends it. The file of 14/26 is named only `images/NOVINE/Binder1.pdf`.
+
+## Srednjobosanski kanton: Constitution (MH-2074)
+
+Recipe: `scripts/corpus/sbk_constitution.py`. Read on 2026-12-25.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Ustav Srednjobosanskog kantona | 1/97, 5/97, 6/97, 2/98, 7/98 (correction), 8/98, 10/2000, 8/03, 2/04, 14/04 | **Ingested**, Bosnian edition, the Assembly's text with Amendments I to LXIX built in |
+
+- **Bosnian edition**: `https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf` (71 pages, SHA-256 `125cffff…a17b30`), linked from the Assembly's page `/index.php/bs/osnovni-akti/ustav`. Its text layer has the right letters.
+- **Croatian edition**: `…/ustav-sbk-hr.pdf` (72 pages, SHA-256 `b985751c…01cc6`), from `/index.php/hr/temeljni-akti/ustav`; its font gives Ţ, ţ, ĉ, Ĉ, Ċ, ċ for Ž, ž, č, Č, Đ, đ. Used only to compare čl. 34 and 97: the same.
+- **Both files** are dated November 2014 and hold the text of 1996, the amendments, the correction and the consolidated text. Neither says who made the consolidation. No Serbian edition is linked.
+- **The site is slow**: some requests got no answer for a minute and worked when repeated.
+- **Later amendments**: none. Acts in 8/26, 14/26 and 15/26 cite the Constitution up to 14/04.
+- **Not seen**: the gazette pages (issues before 2013 are not on the Government's site), so the dates of issues 1/97 and 8/03 are not known.

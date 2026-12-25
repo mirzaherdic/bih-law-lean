@@ -1,17 +1,20 @@
 # SBK: the Government's commission for second-instance administrative decisions (7/26): what was compared (MH-2065)
 
-Act: `corpus/canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno-rjesavanje` (11 articles, 22 norms). "The decision" below is this act. No candidate was recorded: what looked like a clash rested
-on two acts that were not in `corpus/` then (first section). Everything else was read and dropped, with the reason.
+Act: `corpus/canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno-rjesavanje` (11 articles, 22 norms). "The decision" below is this act. MH-2065 recorded no candidate: what looked like a clash
+rested on two acts that were not in `corpus/` then (first section; MH-2073 and MH-2074 brought them in). Everything else was read and dropped, with the reason.
 
 ## Leads that wait for a text
 
 A finding may cite only acts read in `corpus/`. Both texts below are on official sites; they were looked at to see whether an ingest is worth it, not used as evidence.
 
-**1. In force before publication (MH-2074).** Čl. 11: the decision enters into force on the day it is adopted, 21. 5. 2026; the issue is of 9. 6. 2026. The Constitution of the canton (čl. 34) lets the canton's regulations ('propisi') enter into
-force as they say, but not before they are published in the canton's gazette. For 21. 5. to 8. 6. 2026 the two do not fit. Precedent for a law: BIH-2510. The Constitution of the Federation does not help here: its čl. V.7 st. 7 speaks of 'kantonalni zakoni', and this is a Government decision.
+**1. In force before publication: settled in MH-2074, candidates BIH-2994 and BIH-2995.** The Constitution of the canton is now in `corpus/canton-srednjobosanski/ustav-srednjobosanskog-kantona`. Its čl. 34 st. 1 says 'ali ne prije nego što budu
+objavljeni u službenim novinama Kantona'. Čl. 11 of the decision puts it into force on the day it is adopted, 21. 5. 2026; the issue is of 9. 6. 2026 (BIH-2994). The Constitution of the Federation does not help: its čl. V.7 st. 7 speaks of 'kantonalni zakoni'.
 
-- Doubt: whether a decision that sets up a commission is a 'propis'. For it: it is general, gives powers over parties' appeals and ends earlier decisions.
-- Doubt: the 2003 decision had set up the same Commission, so in those days parties had a commission on either reading; what changes is its fee and composition rules.
+- **Is the decision a 'propis'?** Open. For it: it is general, gives powers over parties' appeals and ends earlier decisions. Against: the Constitution names 'zakon, drugi propis ili akt' side by side (čl. 38 st. 2, 39 st. 1). The Government's decree 4/26 of the
+  same spring (čl. 16) waits for its publication; its decisions in the gazette take effect on adoption as a rule.
+- **The canton's other acts in `corpus/`** (final articles of all 25 read, the decree 4/26 included): only the rulebook on assessing teachers, 7/21 čl. 41, has the same clause: adopted 10. 6. 2021, published 29. 7. 2021 (BIH-2995). For a rulebook the doubt is smaller: čl. 56 tač. d) calls what
+  ministers adopt to carry out laws 'propisi'. The laws and the decree all wait for publication.
+- **The Government's powers and appeals**: the Constitution has no rule on appeals against the administration. Čl. 53 lists the Government's competences without them, and čl. 52a leaves its competences to a law. So the question under "Open: is a Government decision enough?" below stays with the Zakon o Vladi.
 
 **2. The fees, against the Uredba on working bodies.** *Done in MH-2073: BIH-2991 to 2993, `mh-2073-sbk-working-bodies-fees.md`; what follows is the lead as it stood.* The decision names the Uredba (4/26) as its legal basis (čl. 4 st. 4 and čl. 10). Points to compare once it is ingested:
 

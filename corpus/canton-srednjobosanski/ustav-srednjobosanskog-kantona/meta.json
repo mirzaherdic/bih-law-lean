@@ -1,0 +1,85 @@
+{
+  "title": "Ustav Srednjobosanskog kantona",
+  "jurisdiction": "canton-srednjobosanski",
+  "rank": "constitution",
+  "gazette": "Službene novine Srednjobosanskog kantona 1/97, 5/97, 6/97, 2/98, 7/98 – ispravka, 8/98, 10/2000, 8/03, 2/04, 14/04",
+  "source_urls": [
+    "https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf",
+    "https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-hr.pdf"
+  ],
+  "fetched_at": "2026-12-25T20:28:58Z",
+  "consolidated": true,
+  "consolidation": {
+    "status": "not_stated",
+    "by": "Assembly of Srednjobosanski kanton (its own edition; who made the consolidation is not stated)",
+    "by_bs": "Skupština Srednjobosanskog kantona (njeno izdanje; ko je izradio prečišćeni tekst nije navedeno)",
+    "label": "Ustav Srednjobosanskog kantona, s ugrađenim amandmanima, zaključno s Amandmanom LXIX., i ispravkama štamparskih grešaka",
+    "evidence": "Who made that consolidation is not stated"
+  },
+  "paragraphs_by_position": true,
+  "articles": 101,
+  "notes": [
+    "Text: the Assembly's file 'Ustav Srednjobosanskog kantona' (Travnik, novembra 2014), Bosnian edition, linked from its page 'Ustav'. It prints the text of 28. 3. 1996 (1/97), the amendments, a correction, and from p. 48 the text used here, which its footnote calls 'Ustav Srednjobosanskog kantona, s ugrađenim amandmanima, zaključno s Amandmanom LXIX., i ispravkama štamparskih grešaka'.",
+    "Who made that consolidation is not stated: the file names no body, no decision and no gazette issue for it. So it is the Assembly's own edition, not a consolidated text shown to be official. The Croatian edition (ustav-sbk-hr.pdf) says only that the OSCE Mission supported its printing.",
+    "Amendments and their gazettes, from the file's footnotes: I 5/97; II and III 6/97; IV–VIII 2/98; IX 8/98; X 10/2000; XI–LXIII 8/03 (adopted 26. 6. 2003, in force on publication); LXIV 2/04; LXV–LXIX 14/04 (adopted 9. 9. 2004, in force the day after publication); the correction of čl. 41 and 90: 7/98. No gazette page was seen.",
+    "Checked against the text of 1996 and the amendments in the same file (scripts/corpus/sbk_constitution.py). Differences that no amendment names: čl. 12 'Odbrambeno-oslobodilačkog rata' for 'domovinskog rata'; čl. 69 st. 2 'ovim ustavom' for 'ovim zakonom' and the list in the nominative; 'zastupnik' for 'poslanik' and, for the head of the Government, 'premijer' (čl. 56), throughout; čl. 2, 16, 18, 22, 91 and 94: wording or commas only. Čl. 34 reads the same in 1996 and here.",
+    "Left standing by the amendments: čl. 57 still names the president and deputy president of the canton and the deputy prime minister, and čl. 94 and 95 the election of the president, though čl. 42 to 48 were deleted (2003).",
+    "Deleted articles (40, 42–48, 55, 61), which the consolidation leaves out, are empty entries under 'repealed'. Amendment IX (čl. 6 st. 2) was itself deleted by XIV. The article number 89a is Amendment LVIII's.",
+    "In force at midnight of the day it was adopted, 28. 3. 1996 (čl. 92 st. 3). The date of issue 1/97 was not read.",
+    "Amendment check (2026-12-25, MH-2074): the Assembly's acts printed in 8/26, 14/26 and 15/26 (24. 12. 2026) cite the Constitution as '1/97, 5/97, 6/97, 2/98, 7/98 – ispravka teksta, 8/98, 10/2000, 8/03, 2/04 i 14/04', so none later than 14/04. The FBiH Constitutional Court's judgment U-48/17 names the constitutions of three other cantons, not this one.",
+    "Kept as printed: 'registrovanih stranki' (čl. 28), 'svake od nadležnost' (čl. 20), 'prijelazom periodu' (čl. 94). Paragraphs are not numbered and are cited by position; čl. 89a prints its own numbers 1. to 6."
+  ],
+  "repealed": {
+    "čl. 40": {
+      "by": "Amandman XXXI, 8/03 (in force 2003)",
+      "footnote": "Član 40. briše se.",
+      "kind": "act"
+    },
+    "čl. 42": {
+      "by": "Amandman XXXIII, 8/03 (in force 2003)",
+      "footnote": "podnaslov \"1. Predsjednik i zamjenik predsjednika Kantona\", član 42., s Amandmanom V. na Ustav Srednjobosanskog kantona, članovi: 43., 44., 45., 46., član 47., s amandmanima VI. i VII. na Ustav, i član 48. brišu se.",
+      "kind": "act"
+    },
+    "čl. 43": {
+      "by": "Amandman XXXIII, 8/03 (in force 2003)",
+      "footnote": "podnaslov \"1. Predsjednik i zamjenik predsjednika Kantona\", član 42., s Amandmanom V. na Ustav Srednjobosanskog kantona, članovi: 43., 44., 45., 46., član 47., s amandmanima VI. i VII. na Ustav, i član 48. brišu se.",
+      "kind": "act"
+    },
+    "čl. 44": {
+      "by": "Amandman XXXIII, 8/03 (in force 2003)",
+      "footnote": "podnaslov \"1. Predsjednik i zamjenik predsjednika Kantona\", član 42., s Amandmanom V. na Ustav Srednjobosanskog kantona, članovi: 43., 44., 45., 46., član 47., s amandmanima VI. i VII. na Ustav, i član 48. brišu se.",
+      "kind": "act"
+    },
+    "čl. 45": {
+      "by": "Amandman XXXIII, 8/03 (in force 2003)",
+      "footnote": "podnaslov \"1. Predsjednik i zamjenik predsjednika Kantona\", član 42., s Amandmanom V. na Ustav Srednjobosanskog kantona, članovi: 43., 44., 45., 46., član 47., s amandmanima VI. i VII. na Ustav, i član 48. brišu se.",
+      "kind": "act"
+    },
+    "čl. 46": {
+      "by": "Amandman XXXIII, 8/03 (in force 2003)",
+      "footnote": "podnaslov \"1. Predsjednik i zamjenik predsjednika Kantona\", član 42., s Amandmanom V. na Ustav Srednjobosanskog kantona, članovi: 43., 44., 45., 46., član 47., s amandmanima VI. i VII. na Ustav, i član 48. brišu se.",
+      "kind": "act"
+    },
+    "čl. 47": {
+      "by": "Amandman XXXIII, 8/03 (in force 2003)",
+      "footnote": "podnaslov \"1. Predsjednik i zamjenik predsjednika Kantona\", član 42., s Amandmanom V. na Ustav Srednjobosanskog kantona, članovi: 43., 44., 45., 46., član 47., s amandmanima VI. i VII. na Ustav, i član 48. brišu se.",
+      "kind": "act"
+    },
+    "čl. 48": {
+      "by": "Amandman XXXIII, 8/03 (in force 2003)",
+      "footnote": "podnaslov \"1. Predsjednik i zamjenik predsjednika Kantona\", član 42., s Amandmanom V. na Ustav Srednjobosanskog kantona, članovi: 43., 44., 45., 46., član 47., s amandmanima VI. i VII. na Ustav, i član 48. brišu se.",
+      "kind": "act"
+    },
+    "čl. 55": {
+      "by": "Amandman XLII, 8/03 (in force 2003)",
+      "footnote": "Član 55. briše se.",
+      "kind": "act"
+    },
+    "čl. 61": {
+      "by": "Amandman XLVI, 8/03 (in force 2003)",
+      "footnote": "Član 61. briše se.",
+      "kind": "act"
+    }
+  },
+  "norms_partial": "MH-2074: only the provisions compared with the canton's decision 7/26 and rulebook 7/21, those on the Government's and the ministers' powers and the final provisions are extracted, not every article."
+}

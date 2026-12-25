@@ -303,3 +303,4 @@ Every section of the source records in this directory and the files that hold it
 | Hercegovačko-neretvanski kanton: law on catering (MH-2060) | `canton-hercegovacko-neretvanski` |
 | Law on catering (MH-2060) | `fbih--business` |
 | SBK: decree on working bodies and their fees (MH-2073) | `canton-srednjobosanski` |
+| Srednjobosanski kanton: Constitution (MH-2074) | `canton-srednjobosanski` |

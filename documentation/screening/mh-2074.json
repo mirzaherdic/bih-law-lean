@@ -1,0 +1,234 @@
+{
+ "issue": "MH-2074",
+ "kind": "sweep",
+ "title": "Srednjobosanski kanton: the Constitution's rule on the entry into force of regulations (čl. 34) against the final articles of the canton's acts, the Government's powers, and the Constitution's own deadline (čl. 97)",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/ustav-srednjobosanskog-kantona",
+   "fingerprint": "26f963340349891e3c4cac03db41ddc041e864fda4d462d46073730cf336075f",
+   "coverage": {
+    "paragraphs_unread": 159,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 95,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Every article was read for the ingest, but only 25 norms were extracted. Searched here: čl. 34, 38, 39, 41, 52a, 53, 56 and 78 for the entry into force of regulations and the Government's powers, and čl. 97. The other articles were not searched for candidates (MH-2082 extracts them, MH-2083 searches)."
+  },
+  {
+   "dir": "canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno-rjesavanje",
+   "fingerprint": "6836d1013ff58c6ff2199a3ed619f125b2640fec96241ab3f2179bac4cb1d136",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu",
+   "fingerprint": "b2d0c66832ab732468b57eacc063e8792fbce74f93f957225a214cfd197641a9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Constitution čl. 34",
+     "decision 7/26 čl. 11",
+     "rulebook 7/21 čl. 41"
+    ],
+    "note": "The final article of each of the canton's 25 other acts in corpus/ was read against čl. 34 st. 1. Two put the act into force on the day of adoption, before publication: the decision 7/26 and the rulebook 7/21. The others, the laws and the decree 4/26 (čl. 16), wait for publication.",
+    "findings": [
+     "BIH-2994",
+     "BIH-2995"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2065-sbk-appeals-commission.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Constitution čl. 41",
+     "Constitution čl. 52a",
+     "Constitution čl. 53",
+     "Constitution čl. 56",
+     "Constitution čl. 60",
+     "decision 7/26 čl. 1"
+    ],
+    "note": "The Constitution has no rule on appeals against the administration; its only 'žalba' is to the cantonal court against municipal courts (čl. 59, 60). It leaves the Government's competences to a law of the canton (čl. 52a), and its own list (čl. 53) names neither appeals nor the adoption of regulations. So it neither gives nor forbids the Government's commission; the answer lies in the Zakon o Vladi (5/03, 14/03), which has no official text online. Not a finding.",
+    "evidence": [
+     "documentation/leads/mh-2065-sbk-appeals-commission.md"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–33",
+     "čl. 35–37",
+     "čl. 40–52",
+     "čl. 54–96"
+    ],
+    "note": "The other articles, within the Constitution, against the Constitution of the Federation and against the laws of the canton.",
+    "issue": "MH-2083",
+    "acts": [
+     "canton-srednjobosanski/ustav-srednjobosanskog-kantona"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–33",
+     "čl. 35–37",
+     "čl. 40–52",
+     "čl. 54–96"
+    ],
+    "note": "No schedule written: the provisions compared state one rule each. The rest of the Constitution is left to its own search.",
+    "issue": "MH-2083",
+    "acts": [
+     "canton-srednjobosanski/ustav-srednjobosanskog-kantona"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–33",
+     "čl. 35–37",
+     "čl. 40–52",
+     "čl. 54–96"
+    ],
+    "note": "Majorities, terms and time limits of the Constitution were not put on a grid.",
+    "issue": "MH-2083",
+    "acts": [
+     "canton-srednjobosanski/ustav-srednjobosanskog-kantona"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–33",
+     "čl. 35–37",
+     "čl. 40–52",
+     "čl. 54–96"
+    ],
+    "note": "Among others the provisions that still name the president of the canton (čl. 57, 94, 95) after čl. 42 to 48 were deleted.",
+    "issue": "MH-2083",
+    "acts": [
+     "canton-srednjobosanski/ustav-srednjobosanskog-kantona"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Constitution čl. 97"
+    ],
+    "note": "St. 1 sets 19 January 2003 as the last day in an amendment adopted on 26 June 2003. St. 2 (one year from the adoption) could be met.",
+    "findings": [
+     "BIH-2996"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–33",
+     "čl. 35–37",
+     "čl. 40–52",
+     "čl. 54–96"
+    ],
+    "note": "Duties of the other articles.",
+    "issue": "MH-2083",
+    "acts": [
+     "canton-srednjobosanski/ustav-srednjobosanskog-kantona"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–33",
+     "čl. 35–37",
+     "čl. 40–52",
+     "čl. 54–96"
+    ],
+    "note": "Only short names ('u daljnjem tekstu') were seen while reading; definitions.py was not run.",
+    "issue": "MH-2083",
+    "acts": [
+     "canton-srednjobosanski/ustav-srednjobosanskog-kantona"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–33",
+     "čl. 35–37",
+     "čl. 40–52",
+     "čl. 54–96"
+    ],
+    "note": "Among others the case of an act that must take effect at once and cannot wait for the gazette: čl. 34 names no exception, which is an outcome and not a gap.",
+    "issue": "MH-2083",
+    "acts": [
+     "canton-srednjobosanski/ustav-srednjobosanskog-kantona"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Constitution čl. 34",
+     "Constitution čl. 92 st. 3"
+    ],
+    "note": "The Constitution has been in force since 28 March 1996 and čl. 34 reads the same in the text of 1996 and after Amendment LXIX, so it governs the days of both candidates (2021 and 2026). Acts published on 24 December 2026 cite no amendment after 14/04."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–33",
+     "čl. 35–37",
+     "čl. 40–52",
+     "čl. 54–96"
+    ],
+    "note": "Dates of the paragraphs the other amendments wrote.",
+    "issue": "MH-2083",
+    "acts": [
+     "canton-srednjobosanski/ustav-srednjobosanskog-kantona"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–33",
+     "čl. 35–37",
+     "čl. 40–52",
+     "čl. 54–96"
+    ],
+    "note": "Composition rules (čl. 4, 49, 68, 82, 89b) not searched.",
+    "issue": "MH-2083",
+    "acts": [
+     "canton-srednjobosanski/ustav-srednjobosanskog-kantona"
+    ]
+   }
+  ]
+ }
+}

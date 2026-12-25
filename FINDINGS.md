@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **886** (cross-checked: **886**) · Candidates: **1248** · Rejected: **612**
+Certified: **886** (cross-checked: **886**) · Candidates: **1251** · Rejected: **612**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -28834,6 +28834,28 @@ Witness: in one month the Commission holds a session, the member attends it, and
 - **Canton Srednjobosanski**, Odluka o osnivanju Komisije za drugostepeno upravno rješavanje, čl. 8 st. 2 (Službene novine Srednjobosanskog kantona 7/26) [source](https://www.sbk-ksb.gov.ba/media/documents/NOVINE%207-26.pdf)
   > Predsjednik i članovi Komisije za rad u Komisiji imaju pravo na naknadu u neto iznosu od po 100 KM za svakog člana, po urađenom predmetu.
 
+### BIH-2994 · Entry into force of the decision on the Government's commission for appeals in Srednjobosanski kanton: on the day it is adopted, 21 May 2026, nineteen days before its publication (7/26 čl. 11) vs cantonal regulations enter into force not before they are published in the canton's gazette (Constitution of the canton čl. 34 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Witness: on 1 June 2026 a party asks which decision governs the commission that hears the appeal. The Government adopted the decision on 21 May 2026 and čl. 11 puts it into force that day, which also ends the decision of 2003 (čl. 10); the issue that publishes it, 7/26, is of 9 June 2026. Under čl. 34 st. 1 of the Constitution a cantonal regulation is not in force before it is published in the canton's gazette. The clash is about the days from 21 May to 8 June 2026. Text: čl. 34 was read in the Assembly's own edition of the Constitution (2014), which does not say who made the consolidation; the article reads the same in the text of 1996 printed in that file, and no amendment touches it. Priority: the Constitution of the canton is above the bylaw, so it names the norm to apply; that makes the final article unlawful for those days without removing the clash. The Constitution of the Federation (čl. V.7 st. 7) speaks of cantonal laws only and is not used. Related: BIH-2510 (a law of Kanton 10), BIH-1824. Doubts: (1) whether the decision is a 'propis'. For it: it is general, gives power over parties' appeals and ends earlier decisions. Against: the Constitution itself names 'zakon, drugi propis ili akt' side by side (čl. 38 st. 2, 39 st. 1), so an act of the Government need not be a regulation; the decisions in the canton's gazette routinely enter into force on adoption, while the Government's decree 4/26 waited for publication. 'Propis' is not defined in the Constitution. (2) The decision of 2003 had set up the same commission, so parties had one on either reading; what changed on that day is its composition, terms and fees. (3) No earlier publication in the canton's gazette was found; one elsewhere would not meet čl. 34 st. 1, though st. 2 lets regulations be published in the Federation's gazette as well. Lead: documentation/leads/mh-2065-sbk-appeals-commission.md.
+
+- **Canton Srednjobosanski**, Odluka o osnivanju Komisije za drugostepeno upravno rješavanje, čl. 11 (Službene novine Srednjobosanskog kantona 7/26) [source](https://www.sbk-ksb.gov.ba/media/documents/NOVINE%207-26.pdf)
+  > Ova Odluka stupa na snagu danom donošenja i bit će objavljena u „Službenim novinama Srednjobosanskog kantona”.
+- **Canton Srednjobosanski**, Ustav Srednjobosanskog kantona, čl. 34 st. 1 (Službene novine Srednjobosanskog kantona 1/97, 5/97, 6/97, 2/98, 7/98 – ispravka, 8/98, 10/2000, 8/03, 2/04, 14/04) [source](https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf)
+  > Kantonalni propisi stupaju na snagu kao što je u njima utvrđeno, ali ne prije nego što budu objavljeni u službenim novinama Kantona.
+
+### BIH-2995 · Entry into force of the rulebook on assessing teachers in Srednjobosanski kanton: on the day it is adopted, 10 June 2021, forty-nine days before its publication (7/21 čl. 41) vs cantonal regulations enter into force not before they are published in the canton's gazette (Constitution of the canton čl. 34 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Witness: on 1 July 2021 a school asks whether it assesses a teacher under the new rulebook or under the one of 2013 (9/13), which čl. 40 ends when the new one enters into force. The minister adopted the rulebook on 10 June 2021 and čl. 41 puts it into force that day; the issue that publishes it, 7/21, is of 29 July 2021. Under čl. 34 st. 1 of the Constitution a cantonal regulation is not in force before it is published in the canton's gazette. The clash is about the days from 10 June to 28 July 2021. A minister's rulebook is a 'propis' in the words of the Constitution: čl. 56 tač. d) gives ministers 'donošenje propisa u cilju omogućavanja izvršavanja zakona'. Text: čl. 34 was read in the Assembly's own edition of the Constitution (2014), which does not say who made the consolidation; the article reads the same in the text of 1996 printed in that file, and no amendment touches it. Priority: the Constitution of the canton is above the bylaw, so it names the norm to apply; that makes the final article unlawful for those days without removing the clash. The Constitution of the Federation (čl. V.7 st. 7) speaks of cantonal laws only and is not used. Related: BIH-2510 (a law of Kanton 10), BIH-1824. The three amending rulebooks took effect the same way (act's meta.json: 4/22 adopted on 23. 3. 2022, published on 10. 5. 2022; 6/23 on 17. 4. 2023 and 22. 5. 2023; 2/25 on 7. 1. 2025 and 31. 1. 2025); their final articles are not in the corpus, so they are not cited as norms. Doubts: (1) all these waits are over, so the finding matters for assessments, titles and statuses decided in those days; (2) an earlier publication in the gazette was not found; notice to the schools would not meet čl. 34.
+
+- **Canton Srednjobosanski**, Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu, čl. 41 (Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25) [source](https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf)
+  > Ovaj pravilnik stupa na snagu danom donošenja i objavit će se u „Službenim novinama Srednjobosanskog kantona“.
+- **Canton Srednjobosanski**, Ustav Srednjobosanskog kantona, čl. 34 st. 1 (Službene novine Srednjobosanskog kantona 1/97, 5/97, 6/97, 2/98, 7/98 – ispravka, 8/98, 10/2000, 8/03, 2/04, 14/04) [source](https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf)
+  > Kantonalni propisi stupaju na snagu kao što je u njima utvrđeno, ali ne prije nego što budu objavljeni u službenim novinama Kantona.
+
 ### BIH-2997 · Who calls and conducts the elections for the Assembly of Kanton Sarajevo: the Assembly itself (Ustav Kantona Sarajevo čl. 17 st. 3) vs the Central Election Commission of BiH (Izborni zakon BiH čl. 1.14 st. 2, 2.9 tač. 2.a)
 
 Severity: medium · Kind: competence · Scope: entity vs state
@@ -34994,6 +35016,19 @@ Witness: a civil servant of ministry A is appointed to the Commission on the pro
   > iz sredstava organa državne službe ili službe na čiji je prijedlog lice imenovano za člana radnog tijela
 - **Canton Srednjobosanski**, Odluka o osnivanju Komisije za drugostepeno upravno rješavanje, čl. 8 st. 4 (Službene novine Srednjobosanskog kantona 7/26) [source](https://www.sbk-ksb.gov.ba/media/documents/NOVINE%207-26.pdf)
   > Naknade članovima Komisije isplaćivat će se iz sredstava kantonalnog organa državne službe iz kojeg je član Komisije.
+
+### BIH-2996 · Duty to align the Constitution of Srednjobosanski kanton with that of the Federation by 19 January 2003, set by an amendment adopted on 26 June 2003 (Constitution of the canton čl. 97 st. 1)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Čl. 97 was added by Amendment LXII. The Assembly adopted Amendments XI to LXIII on 26 June 2003, and by their closing sentence they enter into force on the day they are published in the canton's gazette (8/03). Doubts: (1) the sentence can be read as a statement of the date by which the alignment was due, carried over from an earlier draft, with the amendments themselves as the alignment; then it sets no duty for later; (2) st. 2 gives one year from the adoption of the amendments for laws and other acts, which could be met, and is not part of the finding; (3) where the date comes from was not looked for. The date of issue 8/03 was not read; it cannot be before the adoption. Text: the Assembly's own edition (2014), where Amendment LXII and the consolidated text give the same date, as does the Croatian edition.
+
+- Duty: Ustav Srednjobosanskog kantona, čl. 97 st. 1
+- Situation in its scope: any day on which čl. 97 is in force, that is from the publication of Amendments XI to LXIII in 8/03, after their adoption on 26 June 2003; the Assembly, which adopts amendments (čl. 41 tač. a), is bound to align the Constitution
+- Why it cannot be met: the last day for the alignment, 19 January 2003, had passed more than five months before the amendment that sets it was adopted, and the amendments enter into force on publication, so nothing done while the duty is in force can meet it
+
+- **Canton Srednjobosanski**, Ustav Srednjobosanskog kantona, čl. 97 st. 1 (Službene novine Srednjobosanskog kantona 1/97, 5/97, 6/97, 2/98, 7/98 – ispravka, 8/98, 10/2000, 8/03, 2/04, 14/04) [source](https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf)
+  > Ustav Srednjobosanskog kantona uskladit će se s Ustavom Federacije Bosne i Hercegovine do 19. januara 2003. godine.
 
 ### BIH-3009 · Agreements that give Kanton Sarajevo grants or free aid: the premier concludes them and only informs the Assembly (Ustav Kantona Sarajevo čl. 41 st. 3) vs the Assembly approves agreements in international cooperation (čl. 18 st. 1 tač. k, 29 st. 1 tač. e)
 

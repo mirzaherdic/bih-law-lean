@@ -319,7 +319,7 @@ Act: `canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno
 - **It is a Government decision.** The FBiH law (čl. 224 st. 1) wants the body 'određen zakonom kantona'; the cantonal law it rests on, Zakon o Vladi čl. 17 st. 1 tač. g), was not read.
 - **Norms (MH-2065)**: 22, every paragraph linked. Fees per completed case are `fee_km_per_case`. Unnumbered paragraphs are further norms on the article (`#cl-7`, `#cl-7.2`).
 - **Inspectors of the Kantonalna uprava za inspekcijske poslove** have no minister, so ZOOU čl. 126 st. 2 tač. 2 names nobody for them; where no special law does, the Commission hears the appeal.
-- **What was compared, and what waits** for the canton's Constitution (MH-2074): `documentation/leads/mh-2065-sbk-appeals-commission.md`; the fees against the decree 4/26: next section.
+- **What was compared**: `documentation/leads/mh-2065-sbk-appeals-commission.md`; its entry into force against the canton's Constitution: BIH-2994; the fees against the decree 4/26: next section.
 
 ## Uredba on working bodies and the fees for work in them (MH-2073)
 
@@ -330,3 +330,14 @@ Act: `canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-nak
 - **Pay law 12/25 čl. 38** is its basis and is not in the corpus (MH-2078): read it before settling who sets a commission's fee.
 - **Norms**: ceilings are `amount_max_km` with `interval_months`; the secretary's half is `percent_of_member_fee`. The second paragraph of čl. 11 st. (2) has no number: its norm is on st. 2.
 - **Compared** with the commission for appeals: BIH-2991 to 2993, `documentation/leads/mh-2073-sbk-working-bodies-fees.md`.
+
+## Ustav Srednjobosanskog kantona (MH-2074)
+
+Act: `canton-srednjobosanski/ustav-srednjobosanskog-kantona`
+
+- **Čl. 34 st. 1**: no cantonal regulation is in force before it is published in the canton's gazette. Compare the final article of every bylaw with it. The canton's decisions and rulebooks often say 'danom donošenja' (BIH-2994, BIH-2995). Čl. 78 says the same for municipal regulations.
+- **'Propis' is not defined.** Čl. 38 and 39 name 'zakon, drugi propis ili akt' side by side; čl. 56 tač. d) uses 'propisi' for what ministers adopt.
+- **Paragraphs are cited by position**; čl. 89a prints its own numbers, which are not the positions.
+- **The text is the Assembly's own edition of 2014**, not shown to be an official consolidated text. Before a finding rests on čl. 12, 56 or 69, read the amendments in the same file: the wording there changed without an amendment (`meta.json` notes).
+- **Deleted**: čl. 40, 42 to 48 (president of the canton), 55 and 61. Čl. 57, 94 and 95 still name the president.
+- **Norms**: 25, partial. The rest: MH-2082; the candidate search: MH-2083.
