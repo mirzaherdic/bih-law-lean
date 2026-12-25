@@ -38,6 +38,8 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Single contracts (MH-2027, the FBiH Zakon o obligacionim odnosima čl. 456-685) | `conventions/contracts.md` |
 | Rules of single contracts (MH-2027) | `conventions/contracts.md` |
 | Value keys (MH-2027) | `conventions/contracts.md` |
+| Services, travel and allotment (MH-2028, the FBiH Zakon o obligacionim odnosima čl. 686-896) | `conventions/contracts.md` |
+| Reading them (MH-2028) | `conventions/contracts.md` |
 | Criminal codes (MH-1292, the FBiH Krivični zakon) | `conventions/criminal-law.md` |
 | Offences of the special part (MH-1302, čl. 149–224) | `conventions/criminal-law.md` |
 | Property and economic offences (MH-1303, čl. 225–302) | `conventions/criminal-law.md` |

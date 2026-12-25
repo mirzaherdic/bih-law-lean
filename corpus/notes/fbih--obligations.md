@@ -4,7 +4,7 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
 
 ## Zakon o obligacionim odnosima (MH-1994, MH-2009)
 
-`corpus/fbih/zakon-o-obligacionim-odnosima`: the whole law (čl. 1-1109) without the articles listed in `meta.json` `excerpt`; norms extracted for čl. 16-261 (MH-2010), 262-453 (MH-2026) and 456-685 (MH-2027, `norms_partial`), not yet for čl. 686-1109.
+`corpus/fbih/zakon-o-obligacionim-odnosima`: the whole law (čl. 1-1109) without the articles listed in `meta.json` `excerpt`; norms extracted for čl. 16-261 (MH-2010), 262-453 (MH-2026), 456-685 (MH-2027) and 686-896 (MH-2028, `norms_partial`), not yet for čl. 898-1109.
 
 - **It is not the text of a BiH body.** The base is the ekavian text of a Serbian Government body; the texts used in BiH are ijekavian ('hartija od vrijednosti'). Quotes are
   ekavian: say so in a finding, and do not certify one that turns on a single word without the gazette.
@@ -30,6 +30,12 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
 - **Special law first**: čl. 568 leaves leases regulated by special regulations out of the whole chapter, čl. 652 lets a law on a kind of carriage derogate from čl. 648-685, čl. 458 st. 2 refers restricted commerce to special regulations.
 - **Superseded setting**: čl. 643 speaks of the occupancy right on a flat in social ownership; the norm is kept as printed. 'Ugovori u privredi' (čl. 462, 481, 482, 493, 538, 558) are defined in čl. 25.
 - **Two periods for hidden defects**: sale six months from the handover (čl. 482 st. 2), work two years from the receipt (čl. 615 st. 2), solidity of a structure ten years (čl. 644). Different contracts, not a conflict; čl. 601 draws the line between sale and work.
+- **Reading čl. 686-896** (MH-2028): no norm stands for the missing čl. 690, 713, 724, 728 and 864: čl. 725-729 (deposit with a hotel keeper) presuppose a liability no ingested article states: a gap of the sources, not of the law.
+  Čl. 718 st. 2 is kept as printed: the depositor may ask for the thing before the period 'izuzev kad rok nije ugovoren isključivo u interesu ostavodavca'. Čl. 716 st. 3 applies the rules on 'ugovor o posluzi', which this law does not regulate.
+- **Chapters that lean on others**: storage on deposit (čl. 739), commission on mandate (čl. 772), forwarding on commission or agency (čl. 829), the travel intermediary on the travel organiser (čl. 884), mediation paid without result on the contract for work (čl. 814).
+  Read the chapter pointed to before calling a rule missing or two rules contradictory.
+- **Price rules in travel and allotment**: čl. 876 (organiser, more than ten per cent gives the traveller rescission) and čl. 893 (hotel keeper to the agency, notice six months ahead) bind different parties, not a conflict. In čl. 893, st. 1 asks
+  six months' notice of a change and st. 2 lets new prices apply a month after their delivery: a lead for the candidate search, since st. 2 may only serve the exchange-rate exception of st. 1.
 
 ## Zakon o zaštiti od klevete Federacije BiH (MH-2030)
 

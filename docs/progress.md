@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2028 · 438 norms of the FBiH Zakon o obligacionim odnosima, čl. 686-896 (licence, deposit, storage, mandate, commission, agency, mediation, forwarding, control of goods, travel, allotment); čl. 898-1109 left (MH-2029)
 - 2026-12-25 · MH-2064 · Kanton Sarajevo: the Constitution and the law on the Government searched against each other, the FBiH Constitution and laws, the election law and four cantonal laws; 13 candidates (BIH-2997 to BIH-3009), all MH-2054 leads decided; certify batches MH-2086 to MH-2088, follow-up MH-2089.
 - 2026-12-25 · MH-1687 · Cross-check of BIH-1360 (USK employees, appeal against the end of employment for loss of citizenship): certified
 - 2026-12-25 · MH-1683 · Settled that 45/10 čl. 69 did not end the full pay of suspended employees (inference from 4/12 čl. 9 and practice under the parallel civil service rule; no judgment found): BIH-1380 and BIH-1382 certified, BIH-1381 confirmed; sources recorded
