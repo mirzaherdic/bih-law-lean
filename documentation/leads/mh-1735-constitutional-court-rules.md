@@ -11,7 +11,7 @@
 
 | Finding | Provisions | In short |
 |---|---|---|
-| BIH-2306 | P čl. 39 st. 3 vs ZPUS čl. 47 | Removal of the President: ruling vs judgment |
+| BIH-2306 | P čl. 39 st. 3 vs ZPUS čl. 47 | Removal of the President: ruling vs judgment. MH-1750: a ruling of 2026 quotes čl. 39 st. 3 without the removal; wait for the text of 37/24 and 98/25 |
 | BIH-2307 | P čl. 58 st. 1, 39 st. 3 vs ZPUS čl. 29 st. 2 | Appeal on immunity decided on the merits: ruling vs judgment |
 | BIH-2308 | P čl. 13 st. 1, 25 vs ZPUS čl. 18 | No hearing when the Court sees no need vs only where the law provides for it |
 | BIH-2309 | P čl. 14, 19 st. 1 vs ZPUS čl. 28 st. 2 | Secretary and advisers at the session vs only judges and the record keeper |

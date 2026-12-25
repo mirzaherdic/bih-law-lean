@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1750 · Rules of procedure of the Constitutional Court of FBiH: 26/23, 37/24, 98/25 searched again, not found; quotations in the Court's judgments of 2023 to 2026 compared with the text: čl. 58 and most quoted articles confirmed after 98/25 (BIH-2307), čl. 39 st. 3 perhaps changed (BIH-2306 not to be certified before the text is read)
 - 2026-12-25 · MH-1421 · Cross-check: BIH-1538, 1540 and 1541 certified; BIH-1539 certified, conditional on its open terms (whether membership in an election commission is a service or job the attorney may not do)
 - 2026-12-25 · MH-1420 · BIH-1547 proved (Kanton Sarajevo police agreement on 31 March 2028, the 91st day after its period), if KU čl. 74 st. 2 is no prolongation under Zakon o radu čl. 140 st. 4 (open term; no collision proved if it is)
 - 2026-12-25 · MH-1419 · Cross-check of BIH-1542 to BIH-1546 (Kanton Sarajevo police collective agreement 13/26 vs the police pay laws): BIH-1543, 1544, 1545, 1546 certified; BIH-1542 stays a candidate ('kantonalni propis' and 'usklađen' are open, as in BIH-1410)

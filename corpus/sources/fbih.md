@@ -326,4 +326,8 @@ Recipe: `scripts/corpus/fbih_constitutional_court_rules.py` (`--compare` lists t
 | 26/23 (12. 4. 2023), 37/24 (22. 5. 2024), 98/25 (24. 12. 2025) | act lists of sluzbenilist.ba only | **Not found, not applied** |
 
 - **What was tried for the three** (2026-12-25): the Court's site (times out), the Archive's list of the whole domain (its page 'Poslovnik' was never archived), web searches. The gazette's texts need a subscription.
+- **Tried again in MH-1750** (2026-12-25), not found: the Court's site (http and https, also the three `dokumenti/poslovnik.pdf`: timeouts); the Archive's newest copies (Bosnian file 11. 5. 2024, still 40/10; `include/open_page.php?pn=Poslovnik`: 404);
+  `sluzbenilist.ba/page/PdfDownload` for 26/2023, 37/2024 and 98/2025 ('Nemate prava na pdf fajl'); web searches in both scripts: only acts that cite the three. A search engine's summary may say that the Court's PDF lists 26/23 and 37/24; the copy read does not.
+- **What the judgments show.** The Court's judgments of 2023 to 2026 in the Archive (`/bs/open_page_nw.php?l=bs&pid=<n>`, those with a copy, pid 831 to 1041) were compared by program with the text here: two paragraphs are quoted with words left out: čl. 61 st. 2 (always since 2023) and čl. 39 st. 3 in U-29/25 (pid 1011),
+  without the removal of the President (BIH-2306). Thirteen copies of 2023 (pid 843 to 873) were refused and not read. The Archive refuses connections after a burst of requests: one request every six seconds works.
 - **Judgments that quote the rules in force** (the Court's site in the Archive) are listed by article in `meta.json`: the way to see what the three did not change.

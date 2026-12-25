@@ -55,6 +55,7 @@ Acts: `fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine`
 Acts: `fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine` (40/10, 18/16), in Cyrillic; 198 norms, every paragraph linked.
 
 - **Not consolidated to date.** 26/23, 37/24 and 98/25 were not found. Before resting anything on an article, look in `meta.json` for a later judgment that quotes it; say in the finding when there is none.
+- **Čl. 39 st. 3 may have changed** (MH-1750): U-29/25 (12. 2. 2026) quotes it without the removal of the President. Do not rest a conflict in force on those words (BIH-2306).
 - **Two articles are čl. 64**: 18/16 added one without renumbering. Čl. 59 cites chapter VI and means VIII.
 - **Čl. 49 st. 1 names čl. IV.A.18a and Amendment XL**, deleted by 79/22; the content is in čl. IV.A.18, where two chairs can now start a case too.
 - **The rules fill what the law leaves open** (law čl. 5 st. 2, čl. 51; rules čl. 1), so a difference from the law is a collision, not a special rule.

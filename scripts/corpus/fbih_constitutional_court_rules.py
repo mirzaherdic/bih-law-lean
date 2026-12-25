@@ -42,15 +42,21 @@ NOTES = [
     "force the day after publication (čl. 65), with the decision of 23. 2. 2016 (No. P-52/16), 18/16 (9. 3. 2016), applied. Three later decisions of the "
     "Court were NOT found and are NOT applied: 'Odluka o izmjeni Poslovnika' 26/23 (12. 4. 2023), 'Odluka o izmjeni Poslovnika' 37/24 (22. 5. 2024) and "
     "'Odluka o preciziranju Poslovnika' 98/25 (24. 12. 2025). Which articles they change is not known.",
-    "Search for the three decisions (2026-12-25): the Court's site does not answer from the runner; the Internet Archive's list of the domain has "
-    "only the texts of 2010 and 18/16 (the Bosnian file was still the text of 2010 on 11. 5. 2024), and the site's page 'Poslovnik' was never archived; web searches "
-    "found no copy; the gazette's texts need a subscription.",
-    "What the Court's later judgments quote as the text in force (their section on the relevant law, the Court's site in the Internet Archive, read 2026-12-25), word for word as in "
-    "40/10. Citing the rules as '40/10, 18/16, 26/23, 37/24 i 98/25': čl. 39 st. 1 (U-35/25, 6. 5. 2026), čl. 41 st. 1 (U-14/26, 9. 6. 2026), čl. 44 (U-27/26, 20. 8. 2026), "
-    "čl. 49 st. 2 (U-24/26, 27. 7. 2026) and st. 5 to 9 (U-27/26). Up to 37/24: also čl. 42 st. 1 item 4 (U-56/23, 27. 5. 2024), čl. 49 as a whole (U-4/25, 4. 3. 2025). "
-    "Up to 26/23: also čl. 39 st. 3, čl. 40 st. 8 and 9, čl. 53 st. 1, čl. 57, čl. 58 st. 2 and čl. 59 (U-20/23, 20. 6. 2023; U-32/23, 1. 11. 2023), čl. 41 st. 2 (U-12/23, 22. 11. 2023), čl. 60 and čl. 61 st. 1 and 2 (U-25/22, 18. 4. 2023). "
-    "U-18/24 (2. 10. 2024) relies on čl. 13 st. 1 and čl. 25 for a session without a hearing."
-    " One quotation raises a question: U-3/25 (17. 9. 2025, with 37/24) quotes the paragraph on opinions, st. 4 of čl. 39 here, under 'Član 39. stav 3.', run together with st. 1; a slip, or a sign that 37/24 changed the paragraphs of čl. 39. No other quotation read differs from the text here in substance; the other articles are unconfirmed after 18/16.",
+    "Search for the three decisions (2026-12-25, MH-1735; again in MH-1750): the Court's site does not answer from the runner (http and https, several times); the Internet Archive "
+    "has only the texts of 2010 and 18/16 (its newest copy of the Bosnian file, 11. 5. 2024, is still the text of 2010), and the site's page 'Poslovnik' (include/open_page.php) was never "
+    "archived; the gazette's issue files 26/23, 37/24 and 98/25 need a subscription ('Nemate prava na pdf fajl'); web searches found only acts that cite them.",
+    "What the Court's later judgments quote as the text in force (their section on the relevant law, the Court's site in the Internet Archive, compared by program with the text here in MH-1750; U-12/23 and U-18/24 as read by MH-1735). "
+    "The same words, differences of language or spelling aside. Citing the rules as '40/10, 18/16, 26/23, 37/24 i 98/25': čl. 39 st. 1 (U-35/25, 6. 5. 2026), čl. 40 st. 8 and 9, čl. 53 st. 1, čl. 57, čl. 58 and čl. 59 "
+    "(U-29/25, 12. 2. 2026), čl. 41 st. 1 (U-14/26, 9. 6. 2026), čl. 42 (U-20/25, 12. 2. 2026), čl. 43 (ruling of 19. 5. 2026 in U-2/25), čl. 44 (U-27/26, 20. 8. 2026), čl. 49 st. 2 (U-24/26, 27. 7. 2026) and "
+    "st. 5 to 9 (U-27/26). Up to 37/24: čl. 39 st. 4 (U-2/25, 17. 9. 2025) and čl. 49 as a whole (U-4/25, 4. 3. 2025). Up to 26/23: čl. 4 st. 1 (U-7/23, 20. 6. 2023), čl. 13 st. 1 (U-26/23, 13. 2. 2024), čl. 39 st. 3 (U-20/23, 20. 6. 2023; "
+    "U-32/23, 1. 11. 2023), čl. 41 st. 2 (U-12/23, 22. 11. 2023) and čl. 60 (U-25/22, 18. 4. 2023). U-18/24 (2. 10. 2024) relies on čl. 13 st. 1 and čl. 25 for a session without a hearing. "
+    "The other articles, čl. 6, 7, 14 and 30 among them, are quoted in no judgment read after 22. 5. 2024 and are unconfirmed after 18/16.",
+    "POSSIBLE CHANGE OF ČL. 39 ST. 3. U-29/25 (12. 2. 2026, with 98/25) quotes it as 'Rješenje donosi kada odlučuje o imunitetu, o prihvatljivosti odlučivanja …', without 'ako odlučuje o smjeni Predsjednika odnosno "
+    "Potpredsjednika Federacije' and without a mark of omission; the immunity rulings of 2023 (after 26/23) quote the same paragraph with those words. Either 37/24 or 98/25 took the removal of the President out of the "
+    "cases decided by ruling, or the Court shortened the quotation: čl. 40 st. 8, quoted beside it, still speaks of the decision on the removal. Not settled without the texts; the words are kept here as published.",
+    "Other quotations that differ: čl. 61 st. 2 is quoted without 'утврђених Уставом и законом' in every judgment read, from U-25/22 (18. 4. 2023, six days after 26/23 was published) to U-35/25 (6. 5. 2026): changed by 26/23, or shortened. "
+    "U-2/25 and U-3/25 (both 17. 9. 2025, with 37/24) quote the paragraph on opinions, st. 4 of čl. 39 here, under 'Član 39. stav 3.', run together with st. 1; U-29/25 numbers the paragraph on rulings as st. 3 under 98/25, as here, "
+    "so this is more likely a slip than a new numbering.",
     "Text: the Constitutional Court's own copies in Serbian (Cyrillic), Internet Archive's copies of 23. 11. 2018; not gazette pages. 18/16 is a scan, transcribed "
     "(scripts/corpus/transcribed/); it was found in Serbian only, so the whole act is kept in Cyrillic, as the law on the proceedings before the Court is. 40/10 was compared word "
     "by word with the Court's Bosnian copy: the same provisions; the differences are of language only ('stav' for 'stajalište', 'izuzetno' for 'iznimno', 'mijenja' for 'preinačava' "
