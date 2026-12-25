@@ -1,0 +1,168 @@
+{
+ "issue": "MH-1560",
+ "kind": "sweep",
+ "title": "FBiH law on the protection of civilian victims of war (60/23) within itself, against 36/99, the Kanton Sarajevo social protection law, the ZUP and the misdemeanour law",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-zastiti-civilnih-zrtava-rata",
+   "fingerprint": "ff0b3c3a708c08665bcff5cfd2ad91102f7d90f34448249d089a8e5684298d55",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–58",
+     "KS čl. 1–14, 26, 118–132, 169–179",
+     "36/99 čl. 1–10, 97–109"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1560-civilian-victims.md"
+    ],
+    "note": "The Law read whole, each article against the others, against the KS articles that name or reach civilian victims, 36/99 in force, the ZUP and the misdemeanour law (provisions listed in the leads file). Pairs dropped have their reasons there.",
+    "findings": [
+     "BIH-2591",
+     "BIH-2592",
+     "BIH-2593",
+     "BIH-2594",
+     "BIH-2595",
+     "BIH-2596"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 6, 11 st. 4, 13 st. 4, 14 st. 2, 34, 41 st. 1",
+     "čl. 12 st. 4 with KS čl. 6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1560-civilian-victims.md"
+    ],
+    "note": "Yes/no conditions (custody, charge, citizenship, kinship). Rights do not clash with each other on the grid, čl. 13 st. 4 and 14 st. 2 pay different persons, which no feature outcome expresses, and KS is another act. Not searched by the tool; read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 10 st. 1 tač. a, 18, 19, 23",
+     "čl. 25, 27, 35"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1560-civilian-victims.md"
+    ],
+    "note": "Percentages of damage and shares of a base: a percentage is no unit of run.py and the amounts are computed. triage.py: 7 groups, none eligible. Not searched by the tool; read by hand: the gap between the groups."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 8, 11 st. 1 tač. m, 12 st. 2, 20, 34, 53 with KS čl. 7, 173"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1560-civilian-victims.md"
+    ],
+    "note": "Dates, ages, periods and fines with one rule each, or compared with another act, which a schedule of one act cannot take. Not searched by the tool; read by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–58"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1560-civilian-victims.md"
+    ],
+    "note": "Every condition read. Čl. 34 h) has no case for step-parents beside g) but keeps one for adoptive parents; the misreference of čl. 57 to čl. 1 st. (2)–(4) of 36/99 is mechanical.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–58"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1560-civilian-victims.md"
+    ],
+    "note": "Every duty read with its time limit. Čl. 45 has the words of BIH-2140, which names it. The time limits of čl. 20, 40, 41 and 54 could be met although the law applied only from 1. 1. 2024.",
+    "related": [
+     "BIH-2140"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–58"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1560-civilian-victims.md"
+    ],
+    "note": "definitions.py: one definition (čl. 28 st. 3), no circle, no term defined twice. The notion of čl. 8, the status of čl. 10, the two family circles of čl. 11 st. 5 and 33 and the short name korisnik (čl. 43) read by hand: different terms or conditions.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-zastiti-civilnih-zrtava-rata"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–58"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1560-civilian-victims.md"
+    ],
+    "note": "Read against the domain of čl. 1 and 18, with the ZUP as the subsidiary law (čl. 5). The body for a foreigner without residence (čl. 12 st. 7) follows from ZUP čl. 21.",
+    "findings": [
+     "BIH-2597",
+     "BIH-2598"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 20, 39 st. 1, 40 st. 5, 41 st. 7, 43, 54–58",
+     "36/99 čl. 54–86 as ended by čl. 57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1560-civilian-victims.md"
+    ],
+    "note": "In force 17. 8. 2023, applied from 1. 1. 2024 (generated validity module). The cross-order pairs all govern together since 1. 1. 2024. The handover from 36/99 leaves 17 to 31 August 2023 uncovered, recorded under gap; no two norms collide across it.",
+    "replaces": [
+     "MH-1551"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-1560-civilian-victims.md"
+    ],
+    "note": "The two shares of čl. 11 st. 2 (70 % and 30 %) make up one whole exactly, and the composition of the Commission (čl. 41 st. 4: 2 + 2 + 1 of five) adds up."
+   }
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "BIH-2598",
+  "title": "Civilian victim of war with damage of the organism between two groups (for example 65 %): a right from 60 % (FBiH Zakon o zaštiti civilnih žrtava rata čl. 18), but čl. 19 and 23 have groups and amounts only for exactly 60, 70, 80, 90 and 100 %",
+  "kind": "gap",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "article": "čl. 18",
+      "quote": "Po osnovu oštećenja organizma, u visini od najmanje 60%, civilne žrtve rata ostvaruju sljedeća prava:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "article": "čl. 19 st. 1",
+      "quote": "V grupa - osobe sa invaliditetom sa 70% tjelesnog oštećenja; VI grupa - osobe sa invaliditetom sa 60% tjelesnog oštećenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "article": "čl. 23",
+      "quote": "Lična invalidnina iz člana 22. ovog zakona utvrđuje se u mjesečnom iznosu prema grupi oštećenja organizma iz člana 19. ovog zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o jedinstvenim kriterijima i pravilima postupka medicinskog vještačenja zdravstvenog stanja",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "article": "čl. 18 st. 4",
+      "quote": "Ukupni procenat utvrđuje se tako što se za osnovu uzima najveće utvrđeno oštećenje koje se uvećava u zavisnosti koliko su ostala oštećenja uticala na radnu ili životnu sposobnost."
+    }
+  ],
+  "defect": {
+    "domain": "the rights of every civilian victim of war with damage of the organism of at least 60 %",
+    "domain_norm": 1,
+    "situation": "A victim with one damage of 60 % and a second one that raises the total to 65 %: the amount of the personal disability allowance.",
+    "searched": [
+      "60/23 čl. 10, 11, 16, 18 to 27, 36, 37",
+      "the rulebook 27/24 with 53/24, whole (čl. 5 sends to the rulebook 63/21; the amendment 7/25 is not in the corpus)",
+      "the rulebook 63/21 čl. 18, 21, 22",
+      "the Lista invaliditeta čl. 1 to 12, with a word search of the rest for a rule on rounding"
+    ],
+    "not_discretion": "The percentage is found by the medical institution, but no provision lets it or the municipal body choose the group: čl. 23 ties the amount to the group and čl. 19 to the percentage. Čl. 22 ('srazmjerno stepenu oštećenja') states a principle and no amount."
+  },
+  "explanation": "Čl. 18 opens the right 'od najmanje 60%'; čl. 19 sorts by five exact percentages into six groups and čl. 23 gives an amount per group. A total of 65 % meets čl. 18 and no group. The list of disabilities gives single damages in tens, but the total for several is the highest one increased by how far the others affect the person, by up to 20 points, with no rule that the result is a multiple of ten (63/21 čl. 18 st. 3 and 4; Lista invaliditeta čl. 6). Doubts: (1) in practice totals may always be set in tens, and then the case does not occur; (2) the group may be read as reaching up to the next one ('VI grupa' from 60 to under 70 %), the natural reading in the victim's favour, which the text does not state. Low: a drafting slip with a ready reading. Candidate only: a gap has no proof predicate.",
+  "status": "candidate",
+  "found_in": "MH-1560",
+  "found_at": "2026-12-25"
+}

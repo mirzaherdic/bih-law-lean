@@ -1,0 +1,76 @@
+{
+  "id": "BIH-2595",
+  "title": "Municipal service that denies a civilian victim of war their rights: the 'nadležni općinski organ' is fined 2.000–10.000 KM (FBiH Zakon o zaštiti civilnih žrtava rata čl. 53 st. 1) vs a municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "article": "čl. 53 st. 1",
+      "quote": "Novčanom kaznom od 2.000,00 KM do 10.000,00 KM kaznit će se za prekršaj nadležni općinski organ ako:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "article": "čl. 53 st. 1 tač. a",
+      "quote": "korisniku, protivno odredbama ovog zakona, uskrati ili ograniči prava koja mu pripadaju;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "article": "čl. 12 st. 6",
+      "quote": "centar za socijalni rad ili nadležna općinska služba za upravu (u daljnjem tekstu: nadležni općinski organ)"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 10",
+      "quote": "Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 2 st. 6",
+      "quote": "Prekršaj mogu počiniti fizička i pravna lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "article": "čl. 6",
+      "quote": "Jedinica lokalne samouprave ima svojstvo pravnog lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 113 st. 2",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "The first-instance body is a centre for social work or the municipal administrative service (čl. 12 st. 6). Čl. 53 st. 1 fines that body and st. 2 separately its responsible person. Only natural and legal persons can commit a misdemeanour; a municipal service is part of the municipality, which is the legal person and cannot be liable. Witness: a municipal service, not a centre, refuses the disability allowance to a victim who meets the conditions: one law says the body shall be fined, the other that it cannot be. A centre for social work that is a legal person of its own can be fined, so nothing collides there; the fine of the responsible person is not affected, and both ranges are within čl. 22 of the misdemeanour law. Priority: 60/23 is later (2023) and special, while čl. 113 st. 2 says the misdemeanour law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts.md, 'Čl. 113'). Twin of BIH-2507 (52/22), BIH-2138 and BIH-1512; decide them alike. Doubt, as there: a service without legal personality may be no possible offender at all, so that the rule is inapplicable to it rather than in conflict.",
+  "status": "candidate",
+  "found_in": "MH-1560",
+  "found_at": "2026-12-25"
+}

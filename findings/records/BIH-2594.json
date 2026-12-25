@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2594",
+  "title": "Degree of bodily damage of a civilian victim of war in Kanton Sarajevo: found by the medical commission formed by the canton's Institute of Occupational Medicine (Zakon o socijalnoj zaštiti čl. 124) vs by the federal Institut za medicinsko vještačenje (FBiH Zakon o zaštiti civilnih žrtava rata čl. 21 with the rulebook 27/24 čl. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf",
+      "article": "čl. 124",
+      "quote": "Ljekarska komisija u postupku i na način propisan za vojne invalide svojim nalazom, ocjenom i mišljenjem utvrđuje: - stepen tjelesnog oštećenja invalida;"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf",
+      "article": "čl. 123 st. 2",
+      "quote": "Ljekarsku komisiju iz prethodnog stava formira Stručna institucija."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf",
+      "article": "čl. 26 st. 1",
+      "quote": "Javna ustanova \"Zavod za medicinu rada Kantona Sarajevo\" sa kojom je Kantonalno ministarstvo zaključilo ugovor (u daljem tekstu: Stručna institucija)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "article": "čl. 21",
+      "quote": "utvrđuju se na osnovu nalaza i mišljenja nadležne institucije iz područja medicine i medicinskog vještačenja, određene propisom federalnog ministra rada i socijalne politike"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o ocjenjivanju oštećenja organizma civilnih žrtava rata i nesposobnosti za privređivanje članova porodice civilnih žrtava rata",
+      "gazette": "Službene novine Federacije BiH 27/24, 53/24 (7/25 not included)",
+      "url": "https://api.fmrsp.gov.ba/files/632b2259-b29f-411d-bc55-87d0d8630559",
+      "article": "čl. 2",
+      "quote": "donosi Institut za medicinsko vještačenje zdravstvenog stanja (u daljnjem tekstu: Institut)."
+    }
+  ],
+  "explanation": "Who: the municipal body that needs a medical finding, and the victim whose allowance depends on it. The federal law bases the damage, the allowance for care, the orthopaedic allowance and the incapacity to earn on the finding of the institution the federal minister names; the minister's rulebook names the Institut, in both instances (27/24 čl. 2 to 4). The canton's law has the same four questions decided by a medical commission formed by the 'Stručna institucija', which its čl. 26 defines as the canton's Institute of Occupational Medicine. Witness: a first request of 2024 in a Sarajevo municipality for the personal disability allowance. The finding comes from one body or the other. Doubts for the certify session: (1) čl. 123 st. 2 speaks of the commission 'iz prethodnog stava' (help with treatment); čl. 124 says 'Ljekarska komisija' again without defining another, so it is read as the same; (2) the municipal body could obtain both findings, but only one can be the basis of the decision, and both are said to establish ('utvrđuje', 'utvrđuju se na osnovu') the same percentage; (3) the federal rulebook is read with 53/24 only: its amendment 7/25 is not in the corpus, so read it before certifying (corpus/notes/fbih.md). Priority: social policy is a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months from 17. 8. 2023 to align their rules (čl. 56). That names the norm to apply but does not settle a pair across legal orders. The canton's law was amended after that (13/25) without a change here. Texts: the gazette print of 60/23; the canton's official consolidated text 38/14 with the later amendments applied by the project.",
+  "status": "candidate",
+  "found_in": "MH-1560",
+  "found_at": "2026-12-25"
+}

@@ -1,5 +1,7 @@
 # Leads in the FBiH law on the protection of civilian victims of war, noticed in MH-1546
 
+Searched in MH-1560: `mh-1560-civilian-victims.md` says what became of each lead.
+
 Act: `corpus/fbih/zakon-o-zastiti-civilnih-zrtava-rata` (60/23), read whole. "KS" is the Kanton Sarajevo social protection law (38/14 to 13/25, MH-1529), of which only the articles that name civilian victims were read.
 **Not checked as conflicts**: each needs the reading of scope and exceptions of the candidate stage (`docs/method.md`).
 

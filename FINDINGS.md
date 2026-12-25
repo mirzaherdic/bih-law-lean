@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **847** (cross-checked: **847**) · Candidates: **908** · Rejected: **578**
+Certified: **847** (cross-checked: **847**) · Candidates: **916** · Rejected: **578**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -15707,6 +15707,57 @@ Found in MH-1890. Addressee: the institution that calculates the allowance; the 
 - **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 36 st. 1 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
   > ima pravo na naknadu osnovne plaće, srazmjerno vremenu trajanja tog rada, uvećanom za procenat
 
+### BIH-2591 · Decision granting rights to a civilian victim of war, during the review ex officio, Kanton Sarajevo: the review does not postpone its enforcement (Zakon o socijalnoj zaštiti čl. 121 st. 4) vs it does (FBiH Zakon o zaštiti civilnih žrtava rata čl. 39 st. 7)
+
+Severity: high · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the bodies that pay the allowances of a civilian victim of war, and the victim. Both laws put the same first-instance decision under the same review: ex officio, by the cantonal body (in Kanton Sarajevo the Ministry), with the file sent within eight days of the end of the time for appeal. Witness: a request filed in 2024, a municipal decision granting the personal disability allowance, no appeal, the review still open. The cantonal law has the decision enforced; the federal law has its enforcement wait. Paying and not paying in that time cannot both be done. Scope: the federal rule covers only requests filed after 17. 8. 2023 (čl. 39 st. 1) and also decisions on the status alone (st. 2); the cantonal rule covers every decision recognising rights, so for earlier requests nothing collides. Čl. 122 of the cantonal law is another thing, a review of a right after an improvement in health. The ZUP (čl. 267) does not decide: both are special rules. Doubt: 'ne odlaže' may be read as a rule on effect only, not as a duty to enforce; the two effects still exclude each other. Priority: social policy is a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months from 17. 8. 2023 to align their rules (čl. 56). That names the norm to apply but does not settle a pair across legal orders. The canton's law was amended after that (13/25) without a change here. Texts: the gazette print of 60/23; the canton's official consolidated text 38/14 with the later amendments applied by the project.
+
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 121 st. 4 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf)
+  > Revizija ne odlaže izvršenje rješenja.
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 121 st. 1 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf)
+  > Rješenje donijeto u prvom stepenu o priznavanju prava iz oblasti zaštite civilnih žrtava rata podliježe reviziji koju po službenoj dužnosti vrši Kantonalno ministarstvo.
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 39 st. 7 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Revizija odlaže izvršenje rješenja.
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 39 st. 1 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Rješenje o priznavanju prava, za podnosioce koji su zahtjev za ostvarivanje prava podnijeli nakon stupanja na snagu ovog zakona, podliježe reviziji.
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 39 st. 3 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Reviziju, po službenoj dužnosti, vrši nadležni kantonalni organ uprave.
+
+### BIH-2592 · Civilian victim of war who moved to Kanton Sarajevo from elsewhere in the Federation less than a year ago: no rights until a year of residence in the canton (Zakon o socijalnoj zaštiti čl. 7 st. 1) vs a request after six months of residence in the Federation (FBiH Zakon o zaštiti civilnih žrtava rata čl. 12 st. 1–2)
+
+Severity: high · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: a citizen of BiH, a civilian victim of war, who lived for years in another canton of the Federation and moved their residence to a municipality of Kanton Sarajevo six months ago. The federal law lets them claim the allowances of čl. 11 st. 1 items a) to e) after six months of residence anywhere in the Federation, from the municipal body where they live (čl. 38). The canton's law lets only persons with a year of residence in the canton exercise the rights it governs, which by čl. 1 include the federal rights of civilian victims. Exceptions read: čl. 7 st. 2 (residence on 30. 4. 1992 with returnee status) does not cover the witness, čl. 25 is about the permanent allowance, and čl. 120 to 129 say nothing else on residence. Twin of BIH-2125 (permanent allowance, federal law 36/99); here the federal law itself sets the time of residence and leaves items a) to e) to no cantonal rule (čl. 11 st. 2 and 3), so the doubt of that finding does not arise. Doubt: čl. 7 may be read as limited to the rights the canton itself gives ('prava po osnovu ovog zakona'), against which čl. 1 and 170 (the allowances of civilian victims among the rights financed) speak. For items f) to m), which the cantons regulate, the witness proves nothing. Second doubt: čl. 1 of the cantonal law defines 'Federalni zakon' as the law 36/99, whose provisions on civilian victims ended on 17. 8. 2023 (60/23 čl. 57); the finding reads the cantonal rule as reaching the same rights under the law that took their place, since the canton still regulates them (čl. 120 to 129, 170). Read strictly as a reference to 36/99 only, it would not reach the rights of 60/23, and nothing would collide. Priority: social policy is a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months from 17. 8. 2023 to align their rules (čl. 56). That names the norm to apply but does not settle a pair across legal orders. The canton's law was amended after that (13/25) without a change here. Texts: the gazette print of 60/23; the canton's official consolidated text 38/14 with the later amendments applied by the project.
+
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 7 st. 1 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf)
+  > Prava po osnovu ovog zakona mogu ostvariti osobe koje neposredno prije podnošenja zahtjeva imaju prebivalište najmanje godinu dana u Kantonu Sarajevo (u daljem tekstu: Kanton), ukoliko ovim zakonom nije drugačije propisano.
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 1 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf)
+  > uvjeti, način i postupak ostvarivanja prava i finansiranje civilnih žrtava rata utvrđenih Federalnim zakonom i ovim zakonom;
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 12 st. 2 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Zahtjev za ostvarivanje prava po ovom zakonu može podnijeti državljanin Bosne i Hercegovine, koji najmanje šest mjeseci ima mjesto prebivališta na području Federacije.
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 12 st. 1 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Prava utvrđena ovim zakonom ostvaruju i koriste državljani Bosne i Hercegovine, sa prebivalištem na području Federacije.
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 11 st. 2 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Prava iz stava (1) tačke a) do e) ovog člana ostvaruju se po ovom zakonu
+
+### BIH-2594 · Degree of bodily damage of a civilian victim of war in Kanton Sarajevo: found by the medical commission formed by the canton's Institute of Occupational Medicine (Zakon o socijalnoj zaštiti čl. 124) vs by the federal Institut za medicinsko vještačenje (FBiH Zakon o zaštiti civilnih žrtava rata čl. 21 with the rulebook 27/24 čl. 2)
+
+Severity: high · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the municipal body that needs a medical finding, and the victim whose allowance depends on it. The federal law bases the damage, the allowance for care, the orthopaedic allowance and the incapacity to earn on the finding of the institution the federal minister names; the minister's rulebook names the Institut, in both instances (27/24 čl. 2 to 4). The canton's law has the same four questions decided by a medical commission formed by the 'Stručna institucija', which its čl. 26 defines as the canton's Institute of Occupational Medicine. Witness: a first request of 2024 in a Sarajevo municipality for the personal disability allowance. The finding comes from one body or the other. Doubts for the certify session: (1) čl. 123 st. 2 speaks of the commission 'iz prethodnog stava' (help with treatment); čl. 124 says 'Ljekarska komisija' again without defining another, so it is read as the same; (2) the municipal body could obtain both findings, but only one can be the basis of the decision, and both are said to establish ('utvrđuje', 'utvrđuju se na osnovu') the same percentage; (3) the federal rulebook is read with 53/24 only: its amendment 7/25 is not in the corpus, so read it before certifying (corpus/notes/fbih.md). Priority: social policy is a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months from 17. 8. 2023 to align their rules (čl. 56). That names the norm to apply but does not settle a pair across legal orders. The canton's law was amended after that (13/25) without a change here. Texts: the gazette print of 60/23; the canton's official consolidated text 38/14 with the later amendments applied by the project.
+
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 124 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf)
+  > Ljekarska komisija u postupku i na način propisan za vojne invalide svojim nalazom, ocjenom i mišljenjem utvrđuje: - stepen tjelesnog oštećenja invalida;
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 123 st. 2 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf)
+  > Ljekarsku komisiju iz prethodnog stava formira Stručna institucija.
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 26 st. 1 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf)
+  > Javna ustanova "Zavod za medicinu rada Kantona Sarajevo" sa kojom je Kantonalno ministarstvo zaključilo ugovor (u daljem tekstu: Stručna institucija).
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 21 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > utvrđuju se na osnovu nalaza i mišljenja nadležne institucije iz područja medicine i medicinskog vještačenja, određene propisom federalnog ministra rada i socijalne politike
+- **Federation of BiH**, Pravilnik o ocjenjivanju oštećenja organizma civilnih žrtava rata i nesposobnosti za privređivanje članova porodice civilnih žrtava rata, čl. 2 (Službene novine Federacije BiH 27/24, 53/24 (7/25 not included)) [source](https://api.fmrsp.gov.ba/files/632b2259-b29f-411d-bc55-87d0d8630559)
+  > donosi Institut za medicinsko vještačenje zdravstvenog stanja (u daljnjem tekstu: Institut).
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -24321,6 +24372,78 @@ Who: the Federal Ministry of Labour and Social Policy, asked for the data in its
 - **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 56 st. 3 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
   > Ako se svrhe iz stava (1) ovog člana mogu postići daljnjom obradom koja ne omogućava ili više ne omogućava identifikaciju nosioca podataka, te svrhe se ostvaruju na taj način.
 
+### BIH-2593 · Foreign citizen who is a civilian victim of war, Kanton Sarajevo: no rights for non-citizens (Zakon o socijalnoj zaštiti čl. 6) vs the rights of the law where their own state gives none (FBiH Zakon o zaštiti civilnih žrtava rata čl. 12 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: a person wounded as a child in Sarajevo in 1993, whose last residence in the Federation was in a municipality of Kanton Sarajevo, now only a citizen of another state, with no such rights from that state or the state of residence. The federal law gives them its rights (čl. 12 st. 4), decided by the body of the last residence, so by a municipality of the canton (st. 7). The canton's law denies 'prava po ovom zakonu', among them by čl. 1 the federal rights of civilian victims, to everyone who is not a citizen of BiH. The exception 'ukoliko ovim zakonom nije drugačije propisano' needs a rule of the cantonal law itself; those for foreigners are in other chapters (čl. 132 st. 3, 148a, 156 st. 2) and čl. 120 to 129 have none. The general rule of federal čl. 12 st. 1 (citizens) yields to st. 4 inside the federal law. The one year of čl. 7 bars the same person (BIH-2592). Doubt: as there, 'prava po ovom zakonu' may be read as only what the canton itself gives. Second doubt: čl. 1 of the cantonal law defines 'Federalni zakon' as the law 36/99, whose provisions on civilian victims ended on 17. 8. 2023 (60/23 čl. 57); the finding reads the cantonal rule as reaching the same rights under the law that took their place, since the canton still regulates them (čl. 120 to 129, 170). Read strictly as a reference to 36/99 only, it would not reach the rights of 60/23, and nothing would collide. Priority: social policy is a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months from 17. 8. 2023 to align their rules (čl. 56). That names the norm to apply but does not settle a pair across legal orders. The canton's law was amended after that (13/25) without a change here. Texts: the gazette print of 60/23; the canton's official consolidated text 38/14 with the later amendments applied by the project.
+
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 6 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf)
+  > Prava po ovom zakonu ne mogu ostvariti osobe koje nisu državljani Bosne i Hercegovine, ukoliko ovim zakonom nije drugačije propisano.
+- **Canton Sarajevo**, Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 1 (Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf)
+  > uvjeti, način i postupak ostvarivanja prava i finansiranje civilnih žrtava rata utvrđenih Federalnim zakonom i ovim zakonom;
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 12 st. 4 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Strani državljani, koji su tjelesno oštećenje zadobili ili im je član porodice poginuo ili nestao kao civilna žrtva rata, ostvaruju prava utvrđena ovim zakonom, ako po istom osnovu ne ostvaruju prava od države čiji su državljani ili države na čijem teritoriju imaju prebivalište.
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 12 st. 7 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > O ostvarivanju prava iz stava (4) ovog člana, rješava nadležni općinski organ prema mjestu posljednjeg prebivališta stranog državljanina u Federaciji.
+
+### BIH-2595 · Municipal service that denies a civilian victim of war their rights: the 'nadležni općinski organ' is fined 2.000–10.000 KM (FBiH Zakon o zaštiti civilnih žrtava rata čl. 53 st. 1) vs a municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+The first-instance body is a centre for social work or the municipal administrative service (čl. 12 st. 6). Čl. 53 st. 1 fines that body and st. 2 separately its responsible person. Only natural and legal persons can commit a misdemeanour; a municipal service is part of the municipality, which is the legal person and cannot be liable. Witness: a municipal service, not a centre, refuses the disability allowance to a victim who meets the conditions: one law says the body shall be fined, the other that it cannot be. A centre for social work that is a legal person of its own can be fined, so nothing collides there; the fine of the responsible person is not affected, and both ranges are within čl. 22 of the misdemeanour law. Priority: 60/23 is later (2023) and special, while čl. 113 st. 2 says the misdemeanour law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts.md, 'Čl. 113'). Twin of BIH-2507 (52/22), BIH-2138 and BIH-1512; decide them alike. Doubt, as there: a service without legal personality may be no possible offender at all, so that the rule is inapplicable to it rather than in conflict.
+
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 53 st. 1 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Novčanom kaznom od 2.000,00 KM do 10.000,00 KM kaznit će se za prekršaj nadležni općinski organ ako:
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 53 st. 1 tač. a (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > korisniku, protivno odredbama ovog zakona, uskrati ili ograniči prava koja mu pripadaju;
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 12 st. 6 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > centar za socijalni rad ili nadležna općinska služba za upravu (u daljnjem tekstu: nadležni općinski organ)
+- **Federation of BiH**, Zakon o prekršajima, čl. 10 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice.
+- **Federation of BiH**, Zakon o prekršajima, čl. 2 st. 6 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Prekršaj mogu počiniti fizička i pravna lica.
+- **Federation of BiH**, Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine, čl. 6 (Službene novine Federacije BiH 49/06, 51/09) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm)
+  > Jedinica lokalne samouprave ima svojstvo pravnog lica.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-2596 · Beneficiary in custody on a charge of a war crime, with a family to maintain: no cash benefits are paid until the criminal proceedings end (FBiH Zakon o zaštiti civilnih žrtava rata čl. 13 st. 4) vs half of them is paid to the family (čl. 14 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the body that pays the monthly benefits. Čl. 13 st. 4 covers every beneficiary under criminal proceedings for the offences of st. 1 (constitutional order, war crimes), in custody or free. Čl. 14 st. 2 covers every beneficiary in custody, whatever the charge, who maintains a family. Witness: a beneficiary in custody on a war crimes charge with a dependent spouse. One provision withholds the whole benefit until the proceedings end, and st. 5 returns the withheld benefits to the beneficiary on an acquittal; the other has half paid to the family during custody and withholds only the other half. Neither refers to the other and neither case contains the other, so specialis does not order them; same law, same date. Main doubt: čl. 13 st. 4 can be read literally as forbidding payment only to the person ('osobi … ne isplaćuju se') and so leaving the family's half untouched. Against it: the family of an accused who is not in custody would then get nothing while that of one in custody gets half, and st. 5 would return the full sum a second time. If the certify session prefers the literal reading, reject. Narrow case. Text: the gazette print of 60/23, never amended.
+
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 13 st. 4 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Osobi koja je ostvarila pravo po ovom zakonu, a protiv koje je pokrenut krivični postupak zbog djela iz stava (1) ovog člana, ne isplaćuju se novčana primanja za vrijeme do okončanja tog postupka, o čemu nadležni općinski organ donosi posebno rješenje.
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 14 st. 2 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Ako se korisnik mjesečnih novčanih primanja nalazi u pritvoru, članovima porodice koje korisnik izdržava, za vrijeme trajanja pritvora, isplaćuje se polovina tih primanja.
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 13 st. 5 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Zadržana novčana primanja isplatit će se osobi iz stava (4) ovog člana ukoliko krivični postupak protiv nje bude pravomoćnom odlukom suda obustavljen
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 13 st. 1 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > krivična djela protiv čovječnosti i međunarodnog prava zbog ratnih zločina.
+
+### BIH-2597 · Persons already receiving civilian war victims' benefits, 17 to 31 August 2023: the old provisions stopped applying on 17 August (FBiH Zakon o zaštiti civilnih žrtava rata čl. 57), the new right starts on 1 September (čl. 54 st. 3), and no provision says what they receive in between
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+60/23 was published on 9. 8. 2023, entered into force on 17. 8. 2023 and applies from 1. 1. 2024 (čl. 58), but čl. 57 ends the provisions of 36/99 on the day of entry into force. For existing beneficiaries čl. 54 st. 3 sets the start of the new right back to 1. 9. 2023, so the later decision covers September to December 2023, though the law did not yet apply and no rule carried the monthly payments meanwhile. Nothing covers 17 to 31 August. For new requests filed from 17. 8. 2023 the start follows from čl. 43, for pending ones from čl. 55 with 43, so the gap is only the existing beneficiaries'. Counter-readings: (1) čl. 57 is a provision of the law and so itself applies only from 1. 1. 2024, which keeps the old provisions until then; its words 'Danom stupanja na snagu' say otherwise; (2) the old decisions, being final, kept their effect of themselves until replaced. What was paid in fact is not known here. The interval is past, but claims for it may still be made. The misreference of čl. 57 to čl. 1 st. (2) to (4) of 36/99 is a mechanical error and not part of this. Candidate only: a gap has no proof predicate.
+
+- Intended domain: the kinds, extent and conditions of the rights of civilian victims of war in the Federation
+- declared in: Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 1
+- Situation with no applicable outcome: A person who received the personal disability allowance under the law 36/99 on 16 August 2023 and still meets every condition: the allowance for 17 to 31 August 2023.
+- Provisions read: 60/23, whole: čl. 9 (victims recognised after the Second World War), 43 (start of the right from a request), 44, 54 (continuation), 55 (pending proceedings), 56, 57 and 58 do not cover the interval; 36/99: čl. 54-85 no longer apply from 17. 8. 2023 (60/23 čl. 57), čl. 97 only finances them, čl. 101-109 concern the change of 1999; Kanton Sarajevo Zakon o socijalnoj zaštiti čl. 1, 2, 120-129, 169, 170: no such allowance of its own; FBiH Zakon o upravnom postupku čl. 1-3: a law of procedure that grants no benefit
+- Why not silence or a discretion: The law governs the rights expressly and regulates the handover to it (čl. 54 to 58). No body is given a power to decide on the interval: čl. 54 st. 3 fixes the start of the right for all. There is no residual clause that keeps the old decisions or provisions in effect.
+
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 1 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Ovim zakonom utvrđuju se osnovni principi zaštite civilnih žrtava rata, pojam i status civilne žrtve rata, vrste prava, obim i uslovi pod kojima se ostvaruju ta prava
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 57 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Danom stupanja na snagu ovog zakona, prestaje primjena odredbi:
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 54 st. 3 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Svim postojećim korisnicima prava u postupku donošenja rješenja u skladu sa odredbama ovog zakona, početak trajanja prava će se utvrditi od prvog dana narednog mjeseca u kojem je zakon stupio na snagu.
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 58 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u "Službenim novinama Federacije BiH", a primjenjivat će se od 01.01.2024. godine.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -29348,6 +29471,27 @@ Who: a person with a main damage of 80 % and others that weigh for 15 more. The 
   > ukoliko je utvrđeno oštećenje organizma u procentu od 90% i 100%
 - **Federation of BiH**, Lista invaliditeta, čl. 6 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
   > najveći utvrđeni procenat invaliditeta biti uvećan do 20 procenata u zavisnosti koliko su ostala oštećenja uticala na opšte stanje organizma
+
+### BIH-2598 · Civilian victim of war with damage of the organism between two groups (for example 65 %): a right from 60 % (FBiH Zakon o zaštiti civilnih žrtava rata čl. 18), but čl. 19 and 23 have groups and amounts only for exactly 60, 70, 80, 90 and 100 %
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Čl. 18 opens the right 'od najmanje 60%'; čl. 19 sorts by five exact percentages into six groups and čl. 23 gives an amount per group. A total of 65 % meets čl. 18 and no group. The list of disabilities gives single damages in tens, but the total for several is the highest one increased by how far the others affect the person, by up to 20 points, with no rule that the result is a multiple of ten (63/21 čl. 18 st. 3 and 4; Lista invaliditeta čl. 6). Doubts: (1) in practice totals may always be set in tens, and then the case does not occur; (2) the group may be read as reaching up to the next one ('VI grupa' from 60 to under 70 %), the natural reading in the victim's favour, which the text does not state. Low: a drafting slip with a ready reading. Candidate only: a gap has no proof predicate.
+
+- Intended domain: the rights of every civilian victim of war with damage of the organism of at least 60 %
+- declared in: Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 18
+- Situation with no applicable outcome: A victim with one damage of 60 % and a second one that raises the total to 65 %: the amount of the personal disability allowance.
+- Provisions read: 60/23 čl. 10, 11, 16, 18 to 27, 36, 37; the rulebook 27/24 with 53/24, whole (čl. 5 sends to the rulebook 63/21; the amendment 7/25 is not in the corpus); the rulebook 63/21 čl. 18, 21, 22; the Lista invaliditeta čl. 1 to 12, with a word search of the rest for a rule on rounding
+- Why not silence or a discretion: The percentage is found by the medical institution, but no provision lets it or the municipal body choose the group: čl. 23 ties the amount to the group and čl. 19 to the percentage. Čl. 22 ('srazmjerno stepenu oštećenja') states a principle and no amount.
+
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 18 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Po osnovu oštećenja organizma, u visini od najmanje 60%, civilne žrtve rata ostvaruju sljedeća prava:
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 19 st. 1 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > V grupa - osobe sa invaliditetom sa 70% tjelesnog oštećenja; VI grupa - osobe sa invaliditetom sa 60% tjelesnog oštećenja.
+- **Federation of BiH**, Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine, čl. 23 (Službene novine Federacije BiH 60/23) [source](https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc)
+  > Lična invalidnina iz člana 22. ovog zakona utvrđuje se u mjesečnom iznosu prema grupi oštećenja organizma iz člana 19. ovog zakona
+- **Federation of BiH**, Pravilnik o jedinstvenim kriterijima i pravilima postupka medicinskog vještačenja zdravstvenog stanja, čl. 18 st. 4 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Ukupni procenat utvrđuje se tako što se za osnovu uzima najveće utvrđeno oštećenje koje se uvećava u zavisnosti koliko su ostala oštećenja uticala na radnu ili životnu sposobnost.
 
 ## Rejected candidates
 

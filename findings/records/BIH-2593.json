@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2593",
+  "title": "Foreign citizen who is a civilian victim of war, Kanton Sarajevo: no rights for non-citizens (Zakon o socijalnoj zaštiti čl. 6) vs the rights of the law where their own state gives none (FBiH Zakon o zaštiti civilnih žrtava rata čl. 12 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf",
+      "article": "čl. 6",
+      "quote": "Prava po ovom zakonu ne mogu ostvariti osobe koje nisu državljani Bosne i Hercegovine, ukoliko ovim zakonom nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf",
+      "article": "čl. 1",
+      "quote": "uvjeti, način i postupak ostvarivanja prava i finansiranje civilnih žrtava rata utvrđenih Federalnim zakonom i ovim zakonom;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "article": "čl. 12 st. 4",
+      "quote": "Strani državljani, koji su tjelesno oštećenje zadobili ili im je član porodice poginuo ili nestao kao civilna žrtva rata, ostvaruju prava utvrđena ovim zakonom, ako po istom osnovu ne ostvaruju prava od države čiji su državljani ili države na čijem teritoriju imaju prebivalište."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "article": "čl. 12 st. 7",
+      "quote": "O ostvarivanju prava iz stava (4) ovog člana, rješava nadležni općinski organ prema mjestu posljednjeg prebivališta stranog državljanina u Federaciji."
+    }
+  ],
+  "explanation": "Who: a person wounded as a child in Sarajevo in 1993, whose last residence in the Federation was in a municipality of Kanton Sarajevo, now only a citizen of another state, with no such rights from that state or the state of residence. The federal law gives them its rights (čl. 12 st. 4), decided by the body of the last residence, so by a municipality of the canton (st. 7). The canton's law denies 'prava po ovom zakonu', among them by čl. 1 the federal rights of civilian victims, to everyone who is not a citizen of BiH. The exception 'ukoliko ovim zakonom nije drugačije propisano' needs a rule of the cantonal law itself; those for foreigners are in other chapters (čl. 132 st. 3, 148a, 156 st. 2) and čl. 120 to 129 have none. The general rule of federal čl. 12 st. 1 (citizens) yields to st. 4 inside the federal law. The one year of čl. 7 bars the same person (BIH-2592). Doubt: as there, 'prava po ovom zakonu' may be read as only what the canton itself gives. Second doubt: čl. 1 of the cantonal law defines 'Federalni zakon' as the law 36/99, whose provisions on civilian victims ended on 17. 8. 2023 (60/23 čl. 57); the finding reads the cantonal rule as reaching the same rights under the law that took their place, since the canton still regulates them (čl. 120 to 129, 170). Read strictly as a reference to 36/99 only, it would not reach the rights of 60/23, and nothing would collide. Priority: social policy is a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months from 17. 8. 2023 to align their rules (čl. 56). That names the norm to apply but does not settle a pair across legal orders. The canton's law was amended after that (13/25) without a change here. Texts: the gazette print of 60/23; the canton's official consolidated text 38/14 with the later amendments applied by the project.",
+  "status": "candidate",
+  "found_in": "MH-1560",
+  "found_at": "2026-12-25"
+}

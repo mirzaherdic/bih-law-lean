@@ -207,7 +207,7 @@ Acts: `fbih/zakon-o-zastiti-civilnih-zrtava-rata`
   by the cantonal body, not a revision in court.
 - **Two circles of family**: 'uža porodica' (čl. 11 st. 5, for the special category's rights of st. 4) and the family members of čl. 33 (family disability allowance), which adds parents, adoptive parents, stepfather and stepmother.
 - **Groups.** Čl. 19 and 23 list the groups in Roman numerals ('I grupa - …'): each is a further norm on the paragraph.
-- **Leads, not findings**: `documentation/leads/mh-1546-civilian-victims.md`.
+- **Leads, not findings**: `documentation/leads/mh-1546-civilian-victims.md`; what became of each (candidates or dropped with the reason): `documentation/leads/mh-1560-civilian-victims.md`.
 
 ## Zakon o udruženjima i fondacijama (MH-996)
 
