@@ -168,3 +168,16 @@ Acts: `state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i
   čl. 17 st. 9 (an annual report of st. 6 and 7, which are on quarterly ones), čl. 28 st. 7 (čl. 19 st. 3).
 - **Garbled condition**: čl. 19 st. 5 ('osim ako … i ako bi se … onemogućilo') read literally lifts the restriction where publication does harm.
 - **Pairs compared and dropped**: `documentation/leads/mh-1278-freedom-of-information.md`.
+
+## Zakon o zaštiti ličnih podataka (MH-1424)
+
+Act: `state/zakon-o-zastiti-licnih-podataka` (12/25)
+
+- **Dates.** In force 8. 3. 2025, applied after 210 days, since the beginning of October 2025 (čl. 120); other laws and processing already begun are to be aligned by 8. 3. 2027 (čl. 116
+  st. 1, 2). A finding against another law says so.
+- **Partial norms.** 91 norms on the provisions compared with the FBiH register acts (`norms_partial`); MH-106 extracts the rest and then removes that note. `čl. 4 tač. dd` and the other
+  two-letter points have no citable form: their norms are on `čl. 4`.
+- **Parts.** Part Two (čl. 7–59) binds every controller, public bodies included; Part Three (čl. 60–95) only a 'nadležni organ' (čl. 4 tač. j: crime, criminal sanctions, public security), to
+  whom Part Two does not apply for those purposes (čl. 5 st. 3). In čl. 8 st. 2, 3, 11 st. 2 tač. g and 57a the basis must be a 'zakon', not a bylaw.
+- **Addressees**: `controller (kontrolor podataka)`, `controller (kontrolor podataka) or processor (obrađivač)`, `data subject (nosilac podataka)`, `legislators`. A ground of processing is a
+  `permission`, the rule that there must be one a `prohibition`.

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2347",
+  "title": "Birth report completed with the parents' data: one copy goes back to the health institution (FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 9 st. 2 tač. 1) vs the bodies to which personal data may be disclosed are set by a law (state Zakon o zaštiti ličnih podataka čl. 8 st. 1, 3)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti",
+      "gazette": "Službene novine Federacije BiH 68/12, 83/14",
+      "article": "čl. 9 st. 2 tač. 1",
+      "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20prijave%20rodjenja%20djeteta%20i%20potvrde%20o%20smrti.doc",
+      "quote": "jedan primjerak prijave rođenja djeteta dostavlja zdravstvenoj ustanovi koja je prijavu dostavila matičaru"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 8 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Obrada ličnog podatka je zakonita samo ako je ispunjen najmanje jedan od sljedećih uslova"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 8 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "subjekti kojima se lični podaci mogu otkriti i svrhe u koje se podaci mogu otkriti"
+    }
+  ],
+  "explanation": "The hospital fills in the first part of the report (the birth); the registrar then adds the second part, the data of both parents, taken from their documents (čl. 7 st. 4, čl. 8), and must send one completed copy back to the hospital. That discloses to the hospital data it did not have, also of a father who was never its patient. The rulebook gives no purpose. For processing within public tasks the state law wants a law to say to whom data may be disclosed and why; the FBiH law on registers names the users of register data (čl. 6 st. 3, čl. 64, 68: the person, family, and bodies deciding on rights and duties) and no health institution that receives the parents' data. Doubts: (1) the FBiH law on records in health care, which is not in the corpus, may make the hospital keep the parents' data; (2) čl. 79 st. 2 of the law on registers lets the ministers prescribe the procedure of the birth report, which may be seen as a basis in a law; (3) čl. 8 st. 3 speaks to the legislator; (4) the registrar could return a copy without the second part only by departing from čl. 4 st. 3 and čl. 9 st. 2 of the rulebook, where all copies are identical (čl. 5 st. 5). The state law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned provision already collides before that day is a doubt common to all candidates of this search. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md).",
+  "found_in": "MH-1424",
+  "found_at": "2026-12-25"
+}

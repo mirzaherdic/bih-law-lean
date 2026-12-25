@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1424 · State law on personal data protection (12/25, 122 articles) ingested, 91 norms on the provisions compared (the rest: MH-106); FBiH law on registers and its rulebooks searched against it: 7 candidates (BIH-2342 to 2348)
 - 2026-12-25 · MH-1436 · Cross-check: BIH-1575 certified (interview condition of čl. 5 added to the first module); BIH-1578 certified, conditional on the open term 'drugu službu ili posao'
 - 2026-12-25 · MH-1438 · BIH-1992 rejected (¬ ImpossibleDuty): čl. 5 st. 8 of the FBiH strike law presupposes the agreement the union must publish
 - 2026-12-25 · MH-1435 · BIH-1991 (acting director of the Zapadnohercegovački kanton legal aid institute vs the canton's appointments law) rejected with a Lean proof: the institute's law is silent on procedure and length, so both laws can be honoured

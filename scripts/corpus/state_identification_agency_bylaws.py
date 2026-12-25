@@ -149,7 +149,7 @@ ACTS = {
         "published": {"issue": "67/09", "date": "2009-08-25", "source": "the act list of the issue on sluzbenilist.ba ('broj 67/09 [25.8.2009.]')"},
         "notes": [
             "NO LONGER IN FORCE. The Zakon o zaštiti ličnih podataka 12/25 (published 28. 2. 2025; act page of sluzbenilist.ba, "
-            "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=, read 2026-12-25, not in corpus/), čl. 119 st. 2: 'Početkom primjene ovog zakona "
+            "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=, read 2026-12-25; in corpus/state/ since MH-1424), čl. 119 st. 2: 'Početkom primjene ovog zakona "
             "prestaju važiti podzakonski akti doneseni na osnovu zakona iz stava (1) ovog člana: … i Pravilnik o načinu čuvanja i posebnim mjerama "
             "tehničke zaštite ličnih podataka (\"Službeni glasnik BiH\", broj 67/09).' čl. 120: 'stupa na snagu osmog dana od dana objavljivanja …, a "
             "primjenjuje se nakon isteka 210 dana od dana stupanja na snagu', so the rulebook ended at the beginning of October 2025. Its norms "

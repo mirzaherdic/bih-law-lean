@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2346",
+  "title": "Birth report: the doctor enters the mother's telephone number (FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 5 st. 2) vs the kinds of data a public body processes for its tasks are set by a law (state Zakon o zaštiti ličnih podataka čl. 8 st. 1, 3)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti",
+      "gazette": "Službene novine Federacije BiH 68/12, 83/14",
+      "article": "čl. 5 st. 2",
+      "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20prijave%20rodjenja%20djeteta%20i%20potvrde%20o%20smrti.doc",
+      "quote": "koji se odnose na adresu i općinu stanovanja majke djeteta i njen telefon (rubrika 6.), ljekar upisuje na osnovu izjave majke djeteta"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 8 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Obrada ličnog podatka je zakonita samo ako je ispunjen najmanje jedan od sljedećih uslova"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 8 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Tim zakonom propisuju se: opći uslovi kojima se uređuje zakonitost obrade koju obavlja kontrolor podataka, vrste podataka koji se obrađuju"
+    }
+  ],
+  "explanation": "The rulebook makes the hospital's doctor write the mother's telephone number in the birth report, which goes to the registrar. No provision of the FBiH law on registers names a telephone number: čl. 12 st. 1 tač. 2 lists the parents' data (names, personal number, date and place of birth, citizenship, residence and address). Without the mother's consent the processing can rest only on a legal obligation or a public task (čl. 8 st. 1 tač. c, e), and for these the state law wants the kinds of data prescribed by a law; the data must also be limited to what is necessary (čl. 7 st. 1 tač. c), and a number that is not entered in any register hardly is. Doubts: (1) the number is written from the mother's own statement, so in many cases she may be taken to consent (then nothing collides); (2) čl. 79 st. 2 and 5 of the law on registers leave the form to the ministers and bind the institutions to use it, which may be seen as a sufficient basis in a law; (3) čl. 8 st. 3 speaks to the legislator, and it is a reading that processing without such a law is unlawful. The state law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned provision already collides before that day is a doubt common to all candidates of this search. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md).",
+  "found_in": "MH-1424",
+  "found_at": "2026-12-25"
+}

@@ -252,7 +252,7 @@ every line was found in the free PDF of the whole issue.
 | Uputstvo o tehničkim i operativnim pravilima pristupa sistemima Agencije | 31/25 (`OSccoiNJpfE=`) | **Ingested** (8 articles, 45 norms); every line found in the free PDF of the issue |
 | Odluka o visini naknade za pristup podacima iz evidencija Agencije | 43/10 (`PW57zSQDe5Q=`) | **Ingested** (6 articles, 14 norms); every line found in the free PDF of the issue (YU font) and in IDDEEA's copy. It repealed 82/05 |
 | Pravilnik o načinu čuvanja i posebnim mjerama tehničke zaštite ličnih podataka | 67/09 (IDDEEA's PDF, folder 4) | **Ingested** (21 articles, 66 norms), not compared with the gazette. **Repealed** by the Zakon o zaštiti ličnih podataka 12/25, čl. 119 st. 2 |
-| Zakon o zaštiti ličnih podataka | 12/25 (`aCRNh0ohz4nh78h77P7BE=`) | Not ingested (MH-104); only its final articles read, for the repeal |
+| Zakon o zaštiti ličnih podataka | 12/25 (`aCRNh0ohz4nh78h77P7BE=`) | **Ingested** in MH-1424: `state.md`, "Personal data protection law" |
 | Uputstvo o načinu razmjene podataka između Agencije i nadležnih organa | 8/13 (`LAr6nYpeBSU=`) | Not ingested; opened: four articles, applies the rulebook on access to the identity card records |
 
 - **67/09**: the PDF of the issue is not free (the address returns a web page) and the 2009 act list has no act pages.

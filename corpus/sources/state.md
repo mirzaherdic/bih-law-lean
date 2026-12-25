@@ -307,3 +307,13 @@ FBiH Krivični zakon čl. 363 st. 1 is the provision that led to it. Read on 202
 - **Announced**: the Ministry opened a consultation on a draft of further amendments on 8. 3. 2024; none was published by the check above.
 - **mkt.gov.ba** (list `Content/Read/zakoni-i-podzaknosti-akti`), rak.ba and docs.rak.ba do not answer from the runner; the Internet Archive has the first.
 - **Not ingested**: the bylaws under the law (rules of the Agency; the Council of Ministers' decision on lawful interception, 104/06).
+
+## Personal data protection law (MH-1424)
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o zaštiti ličnih podataka | 12/25 (`https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=`) | **Ingested** (122 articles), `fetch_act.py --title-below`; every line but one (a full stop for a semicolon, čl. 4 tač. i) found in the free PDF of the issue |
+| The earlier law 49/06, 76/11, 89/11 | — | Not ingested; ended by 12/25 čl. 119 st. 1 |
+| Odluka on processing that needs an impact assessment (the Agency); Odluka on states with an adequate level of protection (Council of Ministers) | 70/25; 84/26 | Found in the act lists, not ingested (MH-105) |
+
+- **Amendments**: act lists 2025–2026 (`gazette_toc.py --gazette bih --match 'LICNIH PODATAKA'`, 2026-12-25) show none. Not checked: 2025: 19, 27, 55, 61, 80; 2026: 1, 5.

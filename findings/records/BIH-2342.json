@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2342",
+  "title": "Data entered or corrected in the FBiH registers: the law on personal data protection does not apply to entry, correction and change (FBiH Zakon o matičnim knjigama čl. 69) vs it applies to all processing, and the data subject is informed when data are collected (state Zakon o zaštiti ličnih podataka čl. 5 st. 1, čl. 15 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14, 40/19 (presuda Ustavnog suda FBiH U-27/18)",
+      "article": "čl. 69",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Primjena Zakona o zaštiti ličnih podataka odnosi se samo na slučajeve izdavanja, korištenja i čuvanja ličnih podataka iz matičnih knjiga, a upis, ispravka i promjena podataka u matičnim knjigama po zahtjevu stranaka ili po službenoj dužnosti obavljaju se isključivo na način utvrđen u članu 2. stav 3. ovog zakona"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Ovaj zakon primjenjuje se na obradu ličnog podatka koja se u potpunosti obavlja automatizirano te na neautomatiziranu obradu ličnog podatka koji čini dio zbirke ličnih podataka"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 15 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Ako se lični podatak prikuplja od nosioca podataka, kontrolor podataka u trenutku prikupljanja ličnog podatka nosiocu podataka pruža sljedeće informacije"
+    }
+  ],
+  "explanation": "A person reports a marriage or asks for an entry and gives their own data to the registrar. The state law counts collecting, recording and changing data as processing (čl. 4 tač. c), binds every public body at all levels (čl. 4 tač. h, i) and makes the controller tell the person at that moment who processes the data, on what basis, for what purpose and who will receive them. The FBiH law says the data protection law applies 'samo' to issuing, using and keeping register data, and that entry, correction and change are done 'isključivo' in its own way, which has no such information duty (čl. 41 only has the entry read out). So the registrar may under one law enter the data without the information the other requires. Doubts: (1) čl. 25 st. 1 of the state law lets a special law restrict čl. 14 to 24, but only if it respects the essence of the right, is necessary and proportionate for a listed aim and, as needed, has the contents of st. 2; čl. 69 names no aim, scope or safeguard, and it excludes the whole law, not single rights; (2) 'isključivo' may be read as concerning only the procedure by which an entry is changed, with the information given beside it; the word 'samo' speaks against that; (3) čl. 69 was written for the earlier law 49/06 of the same title; it names the law without a gazette, so it is read as the law in force; (4) the information is not owed as far as the person already has it (čl. 15 st. 4). The state law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned provision already collides before that day is a doubt common to all candidates of this search. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md).",
+  "found_in": "MH-1424",
+  "found_at": "2026-12-25"
+}

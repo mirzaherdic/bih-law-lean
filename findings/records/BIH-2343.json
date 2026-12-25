@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2343",
+  "title": "Mother without documents in a maternity ward: her identity may be established by taking a fingerprint (FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 5 st. 3) vs biometric data for identification may be processed only if a law prescribes it or in listed cases (state Zakon o zaštiti ličnih podataka čl. 11 st. 1, čl. 57a st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti",
+      "gazette": "Službene novine Federacije BiH 68/12, 83/14",
+      "article": "čl. 5 st. 3",
+      "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20prijave%20rodjenja%20djeteta%20i%20potvrde%20o%20smrti.doc",
+      "quote": "zdravstvena ustanova treba zatražiti da kantonalno ministarstvo unutrašnjih poslova sa područja na kojem se nalazi zdravstvena ustanova utvrdi identitet majke putem uzimanja otiska prsta majke ili na drugi način"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 11 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "kao i obrada genetskih podataka, biometrijskih podataka u svrhu jedinstvene identifikacije lica, podataka o zdravlju ili podataka o spolnom životu ili seksualnoj orijentaciji lica je zabranjena"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 57a st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Obrada biometrijskih podataka može se provoditi samo ako je propisana zakonom ili ako je nužna za zaštitu lica, imovine, klasificiranih podataka, poslovnih tajni ili za pojedinačnu i sigurnu identifikaciju korisnika usluga"
+    }
+  ],
+  "explanation": "A woman without any document gives birth in a hospital and does not consent to a fingerprint. The rulebook, a bylaw, has the cantonal ministry establish her identity by taking it. Fingerprint data are biometric data (state law čl. 4 tač. r); processing them to identify a person is prohibited unless a ground of čl. 11 st. 2 is met (consent, or an important public interest on the basis of a proportionate law with safeguards), and čl. 57a st. 1 asks for a law (zakon). The FBiH law on registers does not mention fingerprints; its čl. 79 st. 2 lets the ministers prescribe only the procedure and the form of the birth report. The purpose is entry in a register, not the prevention of crime or a threat to public security, so Part Two of the state law applies to the ministry (čl. 5 st. 3). Doubts: (1) some cantonal police laws let the police establish the identity of a person without documents by fingerprinting (Kanton Sarajevo čl. 13, Bosansko-podrinjski kanton čl. 14); whether that power reaches a patient reported by a hospital, and whether it has the safeguards of čl. 11 st. 2 tač. g, is open; the candidate is clearest in a canton without such a rule; (2) čl. 57a st. 1 also allows what is necessary for the 'individual and secure identification of users of services', but st. 2 then asks for explicit consent; (3) the rulebook also says 'or in another way', so the authorities can comply with both by not using the fingerprint: the clash is between a permission and a prohibition; (4) a fingerprint on paper compared by eye may not be 'special technical processing'. The state law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned provision already collides before that day is a doubt common to all candidates of this search. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md).",
+  "found_in": "MH-1424",
+  "found_at": "2026-12-25"
+}

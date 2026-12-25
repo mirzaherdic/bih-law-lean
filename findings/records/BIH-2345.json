@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2345",
+  "title": "Video recordings in the register offices: kept for at least six months (FBiH Pravilnik o tehničkoj zaštiti čl. 7 st. 1 tač. 3) vs personal data kept no longer than needed for the purpose (state Zakon o zaštiti ličnih podataka čl. 7 st. 1 tač. e)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o tehničkoj zaštiti objekata i prostora za smještaj i čuvanje matičnih knjiga, spisa i matičnog registra",
+      "gazette": "Službene novine Federacije BiH 68/12, 59/13",
+      "article": "čl. 7 st. 1 tač. 3",
+      "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20tehnickoj%20zastiti%20objekata%20i%20prostora%20za%20smjestaj%20i%20pohranu%20maticnih%20knjiga%2C%20spisa%20i%20maticnog%20registra.doc",
+      "quote": "da se videozapis čuva minimalno šest mjeseci u objektima, odnosno prostorijama same lokacije ukoliko ne postoji centralni sistem"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 7 st. 1 tač. e",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "podaci moraju biti čuvani u formi koja omogućava identifikaciju nosioca podataka i to ne duže nego što je potrebno u svrhe u koje se lični podaci obrađuju"
+    }
+  ],
+  "explanation": "The cameras of a register office record every party at the counter and the staff at work. The rulebook has each recording kept for at least six months, with no exception for recordings in which nothing happened. Under the state law a recording that shows recognisable persons is personal data and may be kept only as long as the purpose needs; for video surveillance that is the protection of persons and property (čl. 57 st. 1). Where that purpose is met after some weeks, keeping it to the sixth month breaks the state law and erasing it breaks the rulebook. The candidate rests on an open term: how long is 'potrebno' is judged by the controller and, on supervision, by the Agency for the protection of personal data. Doubts: (1) the fixed period may itself be read as the regulator's judgment of what is needed; but čl. 8 st. 3 of the state law wants storage periods set by a law, and the law on registers sets none for recordings; (2) the exception of čl. 19 st. 3 tač. b (a legal obligation prescribed by a special law) concerns erasure and names a law, not a rulebook; (3) čl. 57 st. 6 of the state law asks for 12 months, but for the records of who used the system in large publicly accessible premises, not for the recordings. The state law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned provision already collides before that day is a doubt common to all candidates of this search. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md).",
+  "found_in": "MH-1424",
+  "found_at": "2026-12-25"
+}

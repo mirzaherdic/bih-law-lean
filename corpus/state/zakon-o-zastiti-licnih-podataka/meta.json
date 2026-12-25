@@ -1,0 +1,24 @@
+{
+  "title": "Zakon o zaštiti ličnih podataka",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 12/25",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE="
+  ],
+  "fetched_at": "2026-12-25T07:25:08Z",
+  "consolidated": false,
+  "articles": 122,
+  "published": {
+    "issue": "12/25",
+    "date": "2025-02-28",
+    "source": "the act list of the issue on sluzbenilist.ba ('broj 12/25 [28.2.2025.]')"
+  },
+  "norms_partial": "MH-1424 extracted only the provisions compared with the FBiH law on registers and its bylaws: scope and definitions, principles and grounds of processing, the data subject's main rights, restrictions, security, personal number, statistics, video surveillance, biometric data, fines of public bodies and the final provisions. The rest is the work of MH-106.",
+  "notes": [
+    "In force on the eighth day after publication (čl. 120), 8. 3. 2025; applies after 210 days from entry into force, so from the beginning of October 2025. Other laws and processing already begun are to be aligned within two years of entry into force (čl. 116 st. 1, 2), by 8. 3. 2027. It ended the earlier law 49/06, 76/11, 89/11 and five bylaws, among them the rulebook 67/09 (čl. 119).",
+    "Text: the act page of sluzbenilist.ba (Bosnian edition; it says 'Ovaj akt nije unešen na bosanskom jeziku' and still carries the Bosnian text), compared line by line with the free PDF of the issue (MH-1424): every line was found in it except the end of čl. 4 tač. i, where the page has a full stop and the PDF a semicolon; the page is followed.",
+    "Kept as printed: single Cyrillic letters inside Latin words ('kojа', 'primjenjujе', 'Poglavlјu', 'јe'), 'Ovaj zakona' (čl. 53 st. 2), 'Kontrolor obrade' (čl. 38 st. 1), a closing quotation mark without an opening one (čl. 4 tač. aa), no letters š, đ, ž in the list of čl. 4. Articles 57a and 57b are numbered so in the original law.",
+    "Amendments: the act lists of Službeni glasnik BiH 2025 and 2026 (gazette_toc.py --gazette bih, pattern 'LICNIH PODATAKA', read 2026-12-25) show no act that amends it. Issues that could not be checked: 2025: 19, 27, 55, 61, 80; 2026: 1, 5. Decisions under it: 70/25 (list of processing that needs an impact assessment, the Agency), 84/26 (states with an adequate level of protection, the Council of Ministers); neither is in corpus/."
+  ]
+}

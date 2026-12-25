@@ -123108,6 +123108,277 @@
     "found_at": "2026-12-25"
   },
   {
+    "id": "BIH-2342",
+    "title": "Data entered or corrected in the FBiH registers: the law on personal data protection does not apply to entry, correction and change (FBiH Zakon o matičnim knjigama čl. 69) vs it applies to all processing, and the data subject is informed when data are collected (state Zakon o zaštiti ličnih podataka čl. 5 st. 1, čl. 15 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o matičnim knjigama",
+        "gazette": "Službene novine Federacije BiH 37/12, 80/14, 40/19 (presuda Ustavnog suda FBiH U-27/18)",
+        "article": "čl. 69",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+        "quote": "Primjena Zakona o zaštiti ličnih podataka odnosi se samo na slučajeve izdavanja, korištenja i čuvanja ličnih podataka iz matičnih knjiga, a upis, ispravka i promjena podataka u matičnim knjigama po zahtjevu stranaka ili po službenoj dužnosti obavljaju se isključivo na način utvrđen u članu 2. stav 3. ovog zakona"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "article": "čl. 5 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "quote": "Ovaj zakon primjenjuje se na obradu ličnog podatka koja se u potpunosti obavlja automatizirano te na neautomatiziranu obradu ličnog podatka koji čini dio zbirke ličnih podataka"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "article": "čl. 15 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "quote": "Ako se lični podatak prikuplja od nosioca podataka, kontrolor podataka u trenutku prikupljanja ličnog podatka nosiocu podataka pruža sljedeće informacije"
+      }
+    ],
+    "explanation": "A person reports a marriage or asks for an entry and gives their own data to the registrar. The state law counts collecting, recording and changing data as processing (čl. 4 tač. c), binds every public body at all levels (čl. 4 tač. h, i) and makes the controller tell the person at that moment who processes the data, on what basis, for what purpose and who will receive them. The FBiH law says the data protection law applies 'samo' to issuing, using and keeping register data, and that entry, correction and change are done 'isključivo' in its own way, which has no such information duty (čl. 41 only has the entry read out). So the registrar may under one law enter the data without the information the other requires. Doubts: (1) čl. 25 st. 1 of the state law lets a special law restrict čl. 14 to 24, but only if it respects the essence of the right, is necessary and proportionate for a listed aim and, as needed, has the contents of st. 2; čl. 69 names no aim, scope or safeguard, and it excludes the whole law, not single rights; (2) 'isključivo' may be read as concerning only the procedure by which an entry is changed, with the information given beside it; the word 'samo' speaks against that; (3) čl. 69 was written for the earlier law 49/06 of the same title; it names the law without a gazette, so it is read as the law in force; (4) the information is not owed as far as the person already has it (čl. 15 st. 4). The state law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned provision already collides before that day is a doubt common to all candidates of this search. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md).",
+    "found_in": "MH-1424",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2343",
+    "title": "Mother without documents in a maternity ward: her identity may be established by taking a fingerprint (FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 5 st. 3) vs biometric data for identification may be processed only if a law prescribes it or in listed cases (state Zakon o zaštiti ličnih podataka čl. 11 st. 1, čl. 57a st. 1)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti",
+        "gazette": "Službene novine Federacije BiH 68/12, 83/14",
+        "article": "čl. 5 st. 3",
+        "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20prijave%20rodjenja%20djeteta%20i%20potvrde%20o%20smrti.doc",
+        "quote": "zdravstvena ustanova treba zatražiti da kantonalno ministarstvo unutrašnjih poslova sa područja na kojem se nalazi zdravstvena ustanova utvrdi identitet majke putem uzimanja otiska prsta majke ili na drugi način"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "article": "čl. 11 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "quote": "kao i obrada genetskih podataka, biometrijskih podataka u svrhu jedinstvene identifikacije lica, podataka o zdravlju ili podataka o spolnom životu ili seksualnoj orijentaciji lica je zabranjena"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "article": "čl. 57a st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "quote": "Obrada biometrijskih podataka može se provoditi samo ako je propisana zakonom ili ako je nužna za zaštitu lica, imovine, klasificiranih podataka, poslovnih tajni ili za pojedinačnu i sigurnu identifikaciju korisnika usluga"
+      }
+    ],
+    "explanation": "A woman without any document gives birth in a hospital and does not consent to a fingerprint. The rulebook, a bylaw, has the cantonal ministry establish her identity by taking it. Fingerprint data are biometric data (state law čl. 4 tač. r); processing them to identify a person is prohibited unless a ground of čl. 11 st. 2 is met (consent, or an important public interest on the basis of a proportionate law with safeguards), and čl. 57a st. 1 asks for a law (zakon). The FBiH law on registers does not mention fingerprints; its čl. 79 st. 2 lets the ministers prescribe only the procedure and the form of the birth report. The purpose is entry in a register, not the prevention of crime or a threat to public security, so Part Two of the state law applies to the ministry (čl. 5 st. 3). Doubts: (1) some cantonal police laws let the police establish the identity of a person without documents by fingerprinting (Kanton Sarajevo čl. 13, Bosansko-podrinjski kanton čl. 14); whether that power reaches a patient reported by a hospital, and whether it has the safeguards of čl. 11 st. 2 tač. g, is open; the candidate is clearest in a canton without such a rule; (2) čl. 57a st. 1 also allows what is necessary for the 'individual and secure identification of users of services', but st. 2 then asks for explicit consent; (3) the rulebook also says 'or in another way', so the authorities can comply with both by not using the fingerprint: the clash is between a permission and a prohibition; (4) a fingerprint on paper compared by eye may not be 'special technical processing'. The state law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned provision already collides before that day is a doubt common to all candidates of this search. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md).",
+    "found_in": "MH-1424",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2344",
+    "title": "Entry of registry staff to the server rooms: a municipality may choose a biometric reader (FBiH Pravilnik o tehničkoj zaštiti čl. 9 tač. 1) vs biometric data of employees for entry only if a law prescribes it or as an alternative with the employee's explicit consent (state Zakon o zaštiti ličnih podataka čl. 57b)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o tehničkoj zaštiti objekata i prostora za smještaj i čuvanje matičnih knjiga, spisa i matičnog registra",
+        "gazette": "Službene novine Federacije BiH 68/12, 59/13",
+        "article": "čl. 9 tač. 1",
+        "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20tehnickoj%20zastiti%20objekata%20i%20prostora%20za%20smjestaj%20i%20pohranu%20maticnih%20knjiga%2C%20spisa%20i%20maticnog%20registra.doc",
+        "quote": "da se prema mogućnostima na ulaznim vratima ugradi uređaj za autentifikaciju namještenika i državnih službenika (čitanje kartica, PIN kod ili biometrijski podatak)"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "article": "čl. 57b",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "quote": "Dopuštena je obrada biometrijskih podataka zaposlenika u svrhu evidentiranja radnog vremena i radi ulaska i izlaska iz službenih prostorija, ako je propisano zakonom ili ako se takva obrada provodi kao alternativa drugom rješenju za evidentiranje radnog vremena ili ulaska i izlaska iz službenih prostorija, uz uslov da je zaposlenik dao izričitu saglasnost za takvu obradu biometrijskih podataka u skladu s odredbama ovog zakona"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "article": "čl. 11 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "quote": "kao i obrada genetskih podataka, biometrijskih podataka u svrhu jedinstvene identifikacije lica, podataka o zdravlju ili podataka o spolnom životu ili seksualnoj orijentaciji lica je zabranjena"
+      }
+    ],
+    "explanation": "A municipality puts a fingerprint reader, and nothing else, on the door of the room with the register servers. A registrar does not consent. The rulebook lists a card, a PIN or biometric data as equal ways, so the municipality has chosen a way it allows; the state law allows biometric entry control only where a law prescribes it, or beside another solution and with the employee's explicit consent. A rulebook is not a law, and the FBiH law on registers has no rule on biometric entry (its čl. 58 st. 2 only asks for protection from unauthorised persons). Čl. 4 st. 2 of the rulebook calls the same devices desirable for access to the data. Doubts: (1) the rulebook only names kinds of device and may be read as leaving the conditions of their use to other law; (2) čl. 57a st. 1 allows biometric processing necessary to protect persons or property, but čl. 57b is the special rule for entry to official premises; (3) the municipality can comply with both by choosing a card or a PIN; (4) the consent condition may be read as belonging only to the second alternative of čl. 57b. The state law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned provision already collides before that day is a doubt common to all candidates of this search. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md).",
+    "found_in": "MH-1424",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2345",
+    "title": "Video recordings in the register offices: kept for at least six months (FBiH Pravilnik o tehničkoj zaštiti čl. 7 st. 1 tač. 3) vs personal data kept no longer than needed for the purpose (state Zakon o zaštiti ličnih podataka čl. 7 st. 1 tač. e)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o tehničkoj zaštiti objekata i prostora za smještaj i čuvanje matičnih knjiga, spisa i matičnog registra",
+        "gazette": "Službene novine Federacije BiH 68/12, 59/13",
+        "article": "čl. 7 st. 1 tač. 3",
+        "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20tehnickoj%20zastiti%20objekata%20i%20prostora%20za%20smjestaj%20i%20pohranu%20maticnih%20knjiga%2C%20spisa%20i%20maticnog%20registra.doc",
+        "quote": "da se videozapis čuva minimalno šest mjeseci u objektima, odnosno prostorijama same lokacije ukoliko ne postoji centralni sistem"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "article": "čl. 7 st. 1 tač. e",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "quote": "podaci moraju biti čuvani u formi koja omogućava identifikaciju nosioca podataka i to ne duže nego što je potrebno u svrhe u koje se lični podaci obrađuju"
+      }
+    ],
+    "explanation": "The cameras of a register office record every party at the counter and the staff at work. The rulebook has each recording kept for at least six months, with no exception for recordings in which nothing happened. Under the state law a recording that shows recognisable persons is personal data and may be kept only as long as the purpose needs; for video surveillance that is the protection of persons and property (čl. 57 st. 1). Where that purpose is met after some weeks, keeping it to the sixth month breaks the state law and erasing it breaks the rulebook. The candidate rests on an open term: how long is 'potrebno' is judged by the controller and, on supervision, by the Agency for the protection of personal data. Doubts: (1) the fixed period may itself be read as the regulator's judgment of what is needed; but čl. 8 st. 3 of the state law wants storage periods set by a law, and the law on registers sets none for recordings; (2) the exception of čl. 19 st. 3 tač. b (a legal obligation prescribed by a special law) concerns erasure and names a law, not a rulebook; (3) čl. 57 st. 6 of the state law asks for 12 months, but for the records of who used the system in large publicly accessible premises, not for the recordings. The state law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned provision already collides before that day is a doubt common to all candidates of this search. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md).",
+    "found_in": "MH-1424",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2346",
+    "title": "Birth report: the doctor enters the mother's telephone number (FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 5 st. 2) vs the kinds of data a public body processes for its tasks are set by a law (state Zakon o zaštiti ličnih podataka čl. 8 st. 1, 3)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti",
+        "gazette": "Službene novine Federacije BiH 68/12, 83/14",
+        "article": "čl. 5 st. 2",
+        "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20prijave%20rodjenja%20djeteta%20i%20potvrde%20o%20smrti.doc",
+        "quote": "koji se odnose na adresu i općinu stanovanja majke djeteta i njen telefon (rubrika 6.), ljekar upisuje na osnovu izjave majke djeteta"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "article": "čl. 8 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "quote": "Obrada ličnog podatka je zakonita samo ako je ispunjen najmanje jedan od sljedećih uslova"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "article": "čl. 8 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "quote": "Tim zakonom propisuju se: opći uslovi kojima se uređuje zakonitost obrade koju obavlja kontrolor podataka, vrste podataka koji se obrađuju"
+      }
+    ],
+    "explanation": "The rulebook makes the hospital's doctor write the mother's telephone number in the birth report, which goes to the registrar. No provision of the FBiH law on registers names a telephone number: čl. 12 st. 1 tač. 2 lists the parents' data (names, personal number, date and place of birth, citizenship, residence and address). Without the mother's consent the processing can rest only on a legal obligation or a public task (čl. 8 st. 1 tač. c, e), and for these the state law wants the kinds of data prescribed by a law; the data must also be limited to what is necessary (čl. 7 st. 1 tač. c), and a number that is not entered in any register hardly is. Doubts: (1) the number is written from the mother's own statement, so in many cases she may be taken to consent (then nothing collides); (2) čl. 79 st. 2 and 5 of the law on registers leave the form to the ministers and bind the institutions to use it, which may be seen as a sufficient basis in a law; (3) čl. 8 st. 3 speaks to the legislator, and it is a reading that processing without such a law is unlawful. The state law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned provision already collides before that day is a doubt common to all candidates of this search. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md).",
+    "found_in": "MH-1424",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2347",
+    "title": "Birth report completed with the parents' data: one copy goes back to the health institution (FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 9 st. 2 tač. 1) vs the bodies to which personal data may be disclosed are set by a law (state Zakon o zaštiti ličnih podataka čl. 8 st. 1, 3)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti",
+        "gazette": "Službene novine Federacije BiH 68/12, 83/14",
+        "article": "čl. 9 st. 2 tač. 1",
+        "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20prijave%20rodjenja%20djeteta%20i%20potvrde%20o%20smrti.doc",
+        "quote": "jedan primjerak prijave rođenja djeteta dostavlja zdravstvenoj ustanovi koja je prijavu dostavila matičaru"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "article": "čl. 8 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "quote": "Obrada ličnog podatka je zakonita samo ako je ispunjen najmanje jedan od sljedećih uslova"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "article": "čl. 8 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "quote": "subjekti kojima se lični podaci mogu otkriti i svrhe u koje se podaci mogu otkriti"
+      }
+    ],
+    "explanation": "The hospital fills in the first part of the report (the birth); the registrar then adds the second part, the data of both parents, taken from their documents (čl. 7 st. 4, čl. 8), and must send one completed copy back to the hospital. That discloses to the hospital data it did not have, also of a father who was never its patient. The rulebook gives no purpose. For processing within public tasks the state law wants a law to say to whom data may be disclosed and why; the FBiH law on registers names the users of register data (čl. 6 st. 3, čl. 64, 68: the person, family, and bodies deciding on rights and duties) and no health institution that receives the parents' data. Doubts: (1) the FBiH law on records in health care, which is not in the corpus, may make the hospital keep the parents' data; (2) čl. 79 st. 2 of the law on registers lets the ministers prescribe the procedure of the birth report, which may be seen as a basis in a law; (3) čl. 8 st. 3 speaks to the legislator; (4) the registrar could return a copy without the second part only by departing from čl. 4 st. 3 and čl. 9 st. 2 of the rulebook, where all copies are identical (čl. 5 st. 5). The state law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned provision already collides before that day is a doubt common to all candidates of this search. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md).",
+    "found_in": "MH-1424",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2348",
+    "title": "Register of exam candidates: the ministry enters each candidate's personal number (FBiH Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara čl. 21 st. 1 tač. 2) vs conditions for processing the personal number and the kinds of data are set by a law (state Zakon o zaštiti ličnih podataka čl. 54 st. 1, čl. 8 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+        "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+        "article": "čl. 21 st. 1",
+        "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+        "quote": "Evidencija iz člana 20. ovog pravilnika sadrži sljedeće podatke: 1) ime, ime oca ili majke i prezime kandidata; 2) jedinstveni matični broj"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "article": "čl. 54 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "quote": "Posebni uslovi za obradu jedinstvenog matičnog broja fizičkog lica ili bilo kojeg drugog identifikatora opće primjene propisuju se posebnim zakonom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "article": "čl. 8 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "quote": "Tim zakonom propisuju se: opći uslovi kojima se uređuje zakonitost obrade koju obavlja kontrolor podataka, vrste podataka koji se obrađuju"
+      }
+    ],
+    "explanation": "The rulebook makes the Federal Ministry of the Interior enter the personal number (JMB) of everyone who sat the registrar's exam in a register, which is kept permanently (čl. 20, 23). No law in the corpus provides for this: the FBiH law on registers (čl. 10) names no such register, and its st. 4 lets the minister prescribe only the procedure and content of the exam and the form of the certificate; the state law on the personal number (čl. 17) requires bodies to use the number where a law so prescribes and they issue public documents from records kept under a law. The state law on data protection wants the conditions for processing the number, and the kinds of data processed for a legal obligation or a public task, set by a law. Doubts: (1) čl. 54 st. 1 and čl. 8 st. 3 speak to the legislator, and it is a reading that processing without such a law is unlawful; (2) the power to prescribe the procedure of the exam may be seen as a sufficient basis for its register; (3) a candidate who applies may be taken to consent, though the rulebook asks for no consent. Permanent keeping is not claimed as a defect: it refers to the archive regulations, and čl. 7 st. 1 tač. e allows longer keeping for archiving in the public interest. The state law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned provision already collides before that day is a doubt common to all candidates of this search. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md).",
+    "found_in": "MH-1424",
+    "found_at": "2026-12-25"
+  },
+  {
     "id": "BIH-2349",
     "title": "Refugee or stateless person expelled before the status was recognised: the expulsion does not affect naturalisation (state evidence rulebook 7/14 čl. 7 st. 2) vs no expulsion in force among the conditions the law keeps for them (Zakon o državljanstvu BiH čl. 9 st. 1 tač. d with čl. 12 st. 1)",
     "kind": "permission_conflict",

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2348",
+  "title": "Register of exam candidates: the ministry enters each candidate's personal number (FBiH Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara čl. 21 st. 1 tač. 2) vs conditions for processing the personal number and the kinds of data are set by a law (state Zakon o zaštiti ličnih podataka čl. 54 st. 1, čl. 8 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara",
+      "gazette": "Službene novine Federacije BiH 83/14, 101/14, 32/17",
+      "article": "čl. 21 st. 1",
+      "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
+      "quote": "Evidencija iz člana 20. ovog pravilnika sadrži sljedeće podatke: 1) ime, ime oca ili majke i prezime kandidata; 2) jedinstveni matični broj"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 54 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Posebni uslovi za obradu jedinstvenog matičnog broja fizičkog lica ili bilo kojeg drugog identifikatora opće primjene propisuju se posebnim zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 8 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Tim zakonom propisuju se: opći uslovi kojima se uređuje zakonitost obrade koju obavlja kontrolor podataka, vrste podataka koji se obrađuju"
+    }
+  ],
+  "explanation": "The rulebook makes the Federal Ministry of the Interior enter the personal number (JMB) of everyone who sat the registrar's exam in a register, which is kept permanently (čl. 20, 23). No law in the corpus provides for this: the FBiH law on registers (čl. 10) names no such register, and its st. 4 lets the minister prescribe only the procedure and content of the exam and the form of the certificate; the state law on the personal number (čl. 17) requires bodies to use the number where a law so prescribes and they issue public documents from records kept under a law. The state law on data protection wants the conditions for processing the number, and the kinds of data processed for a legal obligation or a public task, set by a law. Doubts: (1) čl. 54 st. 1 and čl. 8 st. 3 speak to the legislator, and it is a reading that processing without such a law is unlawful; (2) the power to prescribe the procedure of the exam may be seen as a sufficient basis for its register; (3) a candidate who applies may be taken to consent, though the rulebook asks for no consent. Permanent keeping is not claimed as a defect: it refers to the archive regulations, and čl. 7 st. 1 tač. e allows longer keeping for archiving in the public interest. The state law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned provision already collides before that day is a doubt common to all candidates of this search. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md).",
+  "found_in": "MH-1424",
+  "found_at": "2026-12-25"
+}

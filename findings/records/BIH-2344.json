@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2344",
+  "title": "Entry of registry staff to the server rooms: a municipality may choose a biometric reader (FBiH Pravilnik o tehničkoj zaštiti čl. 9 tač. 1) vs biometric data of employees for entry only if a law prescribes it or as an alternative with the employee's explicit consent (state Zakon o zaštiti ličnih podataka čl. 57b)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o tehničkoj zaštiti objekata i prostora za smještaj i čuvanje matičnih knjiga, spisa i matičnog registra",
+      "gazette": "Službene novine Federacije BiH 68/12, 59/13",
+      "article": "čl. 9 tač. 1",
+      "url": "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20tehnickoj%20zastiti%20objekata%20i%20prostora%20za%20smjestaj%20i%20pohranu%20maticnih%20knjiga%2C%20spisa%20i%20maticnog%20registra.doc",
+      "quote": "da se prema mogućnostima na ulaznim vratima ugradi uređaj za autentifikaciju namještenika i državnih službenika (čitanje kartica, PIN kod ili biometrijski podatak)"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 57b",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Dopuštena je obrada biometrijskih podataka zaposlenika u svrhu evidentiranja radnog vremena i radi ulaska i izlaska iz službenih prostorija, ako je propisano zakonom ili ako se takva obrada provodi kao alternativa drugom rješenju za evidentiranje radnog vremena ili ulaska i izlaska iz službenih prostorija, uz uslov da je zaposlenik dao izričitu saglasnost za takvu obradu biometrijskih podataka u skladu s odredbama ovog zakona"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 11 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "kao i obrada genetskih podataka, biometrijskih podataka u svrhu jedinstvene identifikacije lica, podataka o zdravlju ili podataka o spolnom životu ili seksualnoj orijentaciji lica je zabranjena"
+    }
+  ],
+  "explanation": "A municipality puts a fingerprint reader, and nothing else, on the door of the room with the register servers. A registrar does not consent. The rulebook lists a card, a PIN or biometric data as equal ways, so the municipality has chosen a way it allows; the state law allows biometric entry control only where a law prescribes it, or beside another solution and with the employee's explicit consent. A rulebook is not a law, and the FBiH law on registers has no rule on biometric entry (its čl. 58 st. 2 only asks for protection from unauthorised persons). Čl. 4 st. 2 of the rulebook calls the same devices desirable for access to the data. Doubts: (1) the rulebook only names kinds of device and may be read as leaving the conditions of their use to other law; (2) čl. 57a st. 1 allows biometric processing necessary to protect persons or property, but čl. 57b is the special rule for entry to official premises; (3) the municipality can comply with both by choosing a card or a PIN; (4) the consent condition may be read as belonging only to the second alternative of čl. 57b. The state law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned provision already collides before that day is a doubt common to all candidates of this search. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md).",
+  "found_in": "MH-1424",
+  "found_at": "2026-12-25"
+}

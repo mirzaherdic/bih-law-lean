@@ -239,7 +239,7 @@ Acts: `state/uputstvo-o-tehnickim-i-operativnim-pravilima-pristupa-sistemima-age
 
 - **67/09 is no longer in force.** The Zakon o zaštiti ličnih podataka 12/25, čl. 119 st. 2, ended it when that law began to apply (čl. 120: after 210 days from its
   entry into force, so the beginning of October 2025). It bound every controller and processor, not only the Agency. Compare it only with acts of 2009–2025. `meta.json`
-  has no `validity` yet, because 12/25 is not in `corpus/`; whoever ingests it (MH-104) can add the end with `repealed_by`.
+  has no `validity` yet; 12/25 is in `corpus/state/` since MH-1424, so the end can be added with `repealed_by`.
 - **Text.** 67/09 rests on IDDEEA's copy alone; the other two were found line by line in the gazette's PDFs. 31/25 čl. 2 has its terms in one unnumbered paragraph
   whose list starts at a) again under j), so its twelve norms are all on `čl. 2`.
 - **Leads** (read at extraction, not searched), against the Agency's law 56/08 and the rulebook on access 35/09, 55/15:
