@@ -141,8 +141,28 @@ Recipe `scripts/corpus/fbih_veterans_laws.py`; edits and transcriptions under th
 | 11/10 (10. 3. 2010, correction), 103/21 (22. 12. 2021) | `FMBI/2024/02/`, `2023/02/`, gazette scans | transcribed, applied |
 
 - **Act lists** 2009 to 100/26 (`gazette_toc.py`; 72/12, 90/18, 59/19, 61/19, 4/22 and 5/22 list no act): no other amendment, no repeal, no Constitutional Court judgment by title. The earlier law on demobilised veterans (61/06, 27/08, 32/08) was ended by a law in 9/10.
-- **Rulebooks on the medical commissions, seen by title** (MH-1654): after 41/04 a new one in 62/23 (amended 83/23) and another in 21/24 (amended 16/25); 14/11 for the Institute's commissions under 82/09. `FMBI/2020/05/` also holds the rulebook on the revision teams of 82/09.
+- **Rulebooks on the medical commissions, seen by title** (MH-1654): after 41/04 a new one in 62/23 (amended 83/23) and another in 21/24 (amended 16/25); 14/11 for the Institute's commissions under 82/09. `FMBI/2020/05/` also holds the rulebook on the revision teams of 82/09. See the next section.
 - **Laws cited, seen by title** (MH-1655): early retirement 41/13, 90/17, 29/22, 6/26; holders of war honours 70/05, 61/06, 9/10, 29/22, 60/24.
+
+## The work of the medical commissions (41/04; 62/23, 21/24, 14/11 not found) (MH-1654)
+
+`corpus/fbih/pravilnik-o-radu-ljekarskih-komisija-u-postupku-za-ostvarivanje-prava-po-zakonu-o-pravima-branilaca-i-clanova-njihovih-porodica`, built by `scripts/corpus/fbih_medical_commissions.py`. Read on 2026-12-25. `FMBI` as in the section MH-1571; its files are read from the Wayback Machine.
+
+| Text | File | Use |
+|---|---|---|
+| 41/04 (31. 7. 2004), the Ministry's copy | `FMBI/2004/05/Pravilnik-o-radu-ljekarskih-komisija.pdf`, snapshot 20220106205930 | ingested; no gazette page seen; the forms no. 1 to 3 are not in it |
+| the same, Word file of 2020 | `FMBI/2020/05/Pravilnik-o-radu-ljekarskih-komisija.docx`, snapshot 20210521161850 (the same bytes on 20250502215853) | compared: the same words, so the text of 2004, not a consolidated one |
+| 29/11 (25. 5. 2011), 63/15 (14. 8. 2015), 22/16 (23. 3. 2016), 44/18 (6. 6. 2018), amendments of 41/04 | titles only, act lists | **not found** |
+| 62/23 (16. 8. 2023), 'Pravilnik o radu ljekarskih komisija', with 83/23 (27. 10. 2023) | titles only, act lists | **not found** |
+| 21/24 (20. 3. 2024), 'Pravilnik o radu ljekarskih komisija', with 16/25 (5. 3. 2025, 'o dopuni') | titles only, act lists | **not found** |
+| 14/11 (30. 3. 2011), rulebook on the work of the Institute's medical commissions under 82/09 | title only, act list | **not found** |
+
+- **Which one is in force** is not known from a text. By title and date the latest is 21/24 with 16/25; whether 62/23 or 21/24 ended 41/04, and what became of 14/11, is in their final articles.
+- **Where they were looked for**: the files of `FMBI` with 'pravilnik' or 'novine' in the name that the Wayback Machine lists (none of these); `mbp.ks.gov.ba/propisi` (names this rulebook with 41/04 only, no file) and the files of that site in the Wayback Machine; `imvzs.ba` (asks for a browser, not worked around; the Wayback Machine's
+  list of it did not answer on 2026-12-25; it was read in MH-1586); the gazette's issue pages (titles only); web searches.
+- **What judgments say of the amendments** (leads, not texts): `portalfo1.pravosudje.ba/vstvfo-api/vijest/download/92918` names an objection to the finding under čl. 4 of 63/15, and a rule against a percentage under 20 % for the wounded and captured under čl. 1 st. 1 of an amending rulebook (the rule the law has in čl. 3 st. 5 since 90/17);
+  `…/92928` cites čl. 8 with 41/04, 29/11, 63/15 and 22/16.
+- `FMBI/2020/05/PRAVILNIK-O-SARADNJI-U-POSTUPKU-MEDICINSKOG-VJESTACENJA-ZDRAVSTVENOG-STANJA-1.pdf` is, despite its name, an agreement of the Ministry and the Institute under 82/09 čl. 16, not a rulebook; not ingested.
 
 ## The law on federal institutions of social protection (MH-1549)
 

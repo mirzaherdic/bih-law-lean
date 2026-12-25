@@ -214,3 +214,4 @@ Every section of the source records in this directory and the files that hold it
 | Veterinary medicines and secondary raw materials (MH-1639) | `fbih--environment` |
 | ŽZH: weapons and public order (MH-1648) | `canton-zapadnohercegovacki--police` |
 | Županija Posavska: weapons and public order (MH-1648) | `canton-posavski` |
+| The work of the medical commissions (41/04; 62/23, 21/24, 14/11 not found) (MH-1654) | `fbih--social-protection` |

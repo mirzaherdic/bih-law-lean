@@ -107,6 +107,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom (MH-1547) | `notes/fbih--social-protection.md` |
 | Medical assessment 63/21 with the Lista invaliditeta, and war invalids' allowances 41/04 (MH-1571) | `notes/fbih--social-protection.md` |
 | Pravilnik o utvrđivanju procenta vojnog invaliditeta with its Lista, 41/04 (MH-1586) | `notes/fbih--social-protection.md` |
+| Pravilnik o radu ljekarskih komisija, 41/04 (MH-1654) | `notes/fbih--social-protection.md` |
 | Zakon o pravima branilaca i članova njihovih porodica, 33/04 to 6/26 (MH-1589) | `notes/fbih--social-protection.md` |
 | Demobilised veterans 54/19 to 59/26, and the control of legality 82/09 to 103/21 (MH-1609) | `notes/fbih--social-protection.md` |
 | Zakon o ustanovama socijalne zaštite Federacije BiH (MH-1549) | `notes/fbih--social-protection.md` |

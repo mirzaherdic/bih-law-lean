@@ -45,6 +45,7 @@ ORTHO = "orthopaedic allowance (ortopedski dodatak)"
 RULE_PERCENT = "Pravilnik o utvrđivanju procenta vojnog invaliditeta (41/04, fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta)"
 RULE_CARE = "Pravilnik o dodatku za njegu i pomoć od strane drugog lica vojnih invalida (41/04, fbih/pravilnik-o-dodatku-za-njegu-i-pomoc-od-strane-drugog-lica-vojnih-invalida)"
 RULE_ORTHO = "Pravilnik o ortopedskom dodatku vojnih invalida (41/04, fbih/pravilnik-o-ortopedskom-dodatku-vojnih-invalida)"
+RULE_COMM = "Pravilnik o radu ljekarskih komisija (41/04, fbih/pravilnik-o-radu-ljekarskih-komisija-u-postupku-za-ostvarivanje-prava-po-zakonu-o-pravima-branilaca-i-clanova-njihovih-porodica; later rulebooks of the same name in 62/23 and 21/24, not in corpus/)"
 PENSION = "Zakon o penzijskom i invalidskom osiguranju Federacije BiH (fbih/zakon-o-penzijskom-i-invalidskom-osiguranju)"
 PIO_STALE = "since 90/17 the peacetime military invalid is in čl. 3 st. 6, not st. 5"
 
@@ -361,7 +362,7 @@ def procedure(n):
     a("čl. 53 st. 2", "permission", "supervising body", "repeal by right of supervision a final decision that breaks the law", "within five years of the decision becoming final or of the entry into force of the Law, whichever is later", {"deadline_years": 5})
     a("čl. 54", "obligation", MIN, "supervise the carrying out of the Law and its bylaws, issue binding instructions, and directly supervise the use of the funds of the federal budget for the rights of the Law")
     a("čl. 55 st. 1", "obligation", MINISTER, "issue rules on the work of medical commissions, the percentage of military disability and its criteria, the care allowance, the orthopaedic allowance, the manner of payment, the records and the reports on funds spent",
-      "within 30 days of the entry into force of the Law", {"deadline_days": 30}, [RULE_PERCENT, RULE_CARE, RULE_ORTHO, "Pravilnik o radu ljekarskih komisija (41/04; later rulebooks of the same name in 62/23 and 21/24; not in corpus/, MH-1654)"])
+      "within 30 days of the entry into force of the Law", {"deadline_days": 30}, [RULE_PERCENT, RULE_CARE, RULE_ORTHO, RULE_COMM])
     a("čl. 55 st. 2", "obligation", MINISTER, "issue binding instructions on setting and reckoning the benefits")
     a("čl. 55a st. 1", "obligation", MIN, "set up a single register made of the list of veterans and the list of beneficiaries financed from the federal budget")
     a("čl. 55a st. 2", "definition", "single register", "holds the data of čl. 2, data on beneficiaries, and the processing of data on all veterans and their money and other receipts as members of the veteran population", refs="čl. 2")

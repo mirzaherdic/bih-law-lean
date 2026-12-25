@@ -74,6 +74,16 @@ Act: `fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta`
 - **Who assesses** is not said in the rulebook: the addressee is `body assessing military disability (not named in the rulebook)`.
 - **Leads, not findings**: `documentation/leads/mh-1586-military-disability.md`.
 
+## Pravilnik o radu ljekarskih komisija, 41/04 (MH-1654)
+
+Act: `fbih/pravilnik-o-radu-ljekarskih-komisija-u-postupku-za-ostvarivanje-prava-po-zakonu-o-pravima-branilaca-i-clanova-njihovih-porodica`
+
+- **Text of 2004, possibly ended.** 29/11, 63/15, 22/16 and 44/18 amend it, and 62/23 and 21/24 are later rulebooks of the same subject; none was found. Every norm carries the condition. Do not certify a finding on it before they are read. The text is the Ministry's undated copy.
+- **Paragraphs** are not numbered; `st. N` is the N-th by position, as the rulebook cites itself. The items "1)" to "4)" of čl. 2 are `tač.`; čl. 24 and 25 cite them as 'član 2. stav 1. tačka N', here `čl. 2 tač. N`. The list of čl. 25 is printed with bullets, so its compositions are further norms on the article.
+- **Four commissions**: first-instance, second-instance, revision, supervision (law čl. 47 st. 1 to 4). 'Ljekarska komisija' alone is any of them.
+- **Leads, not findings**, to read against the law as amended: law čl. 47 wants specialists (both members in the first instance, at least two of three elsewhere), rulebook čl. 25 speaks of 'ljekar' only; law čl. 47 st. 5 and 6 let the appointing body set the commission's 'način rada', which rulebook čl. 1 governs itself;
+  rulebook čl. 24 st. 4 names the specialised institution for the commissions of st. 1 and 2 only, law čl. 47 st. 8 also for the Federal minister's; rulebook čl. 19 st. 3 (0 %) against law čl. 3 st. 5 (not under 20 % in the control under 82/09).
+
 ## Zakon o pravima branilaca i članova njihovih porodica, 33/04 to 6/26 (MH-1589)
 
 Act: `fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica`
