@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1566 · FBiH law on federal institutions of social protection (64/22) searched within itself and against nine acts; 6 candidates (BIH-2599 to 2604); every lead of MH-1549 settled; the profit tax lead dropped as settled; certify batch filed
 - 2026-12-25 · MH-1560 · FBiH law on civilian victims of war (60/23) searched within itself, against 36/99, the Kanton Sarajevo law, the ZUP and the misdemeanour law: 8 candidates (BIH-2591 to 2598, two of them gaps); the other leads of MH-1546 dropped with their reasons
 - 2026-12-25 · MH-1559 · FBiH law on material support of persons with disabilities (13/25, 36/26) searched within itself and against 36/99, KS social protection, ZUP, misdemeanours and criminal sanctions: 8 candidates (BIH-2583 to 2590); leads of MH-1547 settled; certify batch filed
 - 2026-12-25 · MH-1890 · Council of Ministers' decisions on meals, holiday allowance, travel, accommodation and separate life, another post, rewards and sick pay in the institutions of BiH ingested (12 acts, 196 norms) and compared with the state pay law; BIH-2574 to 2582; the 2009 sick pay decision was replaced by 6/26 from 1. 10. 2025; certify MH-1903, MH-1904

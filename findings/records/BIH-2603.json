@@ -1,0 +1,36 @@
+{
+  "id": "BIH-2603",
+  "title": "Consolidation plan of a federal institution of social protection whose expenditure is above 10 % of its income but below the income: must fix how to cover an excess of expenditure that does not exist (FBiH Zakon o ustanovama socijalne zaštite Federacije čl. 69 st. 8)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 64/22",
+      "article": "čl. 69 st. 8",
+      "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+      "quote": "U slučajevima kada rashodi prelaze 10% ukupno ostvarenih prihoda, federalna ustanova socijalne zaštite dužna je u roku od 30 dana od dana sačinjavanja završnog obračuna izraditi prijedlog plana finansijskog konsolidovanja kojim će utvrditi način pokrivanja viška rashoda nad prihodima"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 64/22",
+      "article": "čl. 69 st. 7",
+      "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+      "quote": "Odluku o načinu pokrivanja rashoda koji su do 10% viši od ukupno ostvarenih prihoda donosi"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "An institution closes the year with income of 5.000.000 KM and expenditure of 4.800.000 KM: the expenditure is 96 % of the income, so it exceeds 10 % of it, and there is a surplus of 200.000 KM.",
+    "why_impossible": "The plan must fix how the excess of expenditure over income is covered. With a surplus there is no such excess, so no plan can have the content the paragraph requires."
+  },
+  "explanation": "Addressee: every federal institution of social protection. Čl. 69 st. 8 is triggered when expenditure exceeds 10 % of the total income ('prelaze 10% ukupno ostvarenih prihoda'), which any working institution reaches, also one with a surplus. What is meant is plainly expenditure more than 10 % higher than income, the continuation of st. 7 ('do 10% viši od ukupno ostvarenih prihoda'). An institution that does not adopt the plan is fined 2.000 to 10.000 KM (čl. 83 item j), and the proposal goes to the Government with two opinions (st. 9). Between 100 % and 110 % of the income st. 7 is the special rule and displaces st. 8, so the overlap of the two paragraphs is no conflict; what is left is the institution with no loss at all. Doubt: a court would probably correct the slip from the context (st. 6 and 7, the words 'viška rashoda nad prihodima' and čl. 83 item j, 'plan pokrivanja viška rashoda'), and then the paragraph does not reach the surplus and nothing is defective. St. 9 to 11 also cite the wrong paragraphs (recorded in the act's meta.json). Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
+  "status": "candidate",
+  "found_in": "MH-1566",
+  "found_at": "2026-12-25"
+}

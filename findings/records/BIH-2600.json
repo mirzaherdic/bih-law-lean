@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2600",
+  "title": "Sale of food and products from the farms and workshops of a federal institution of social protection, above the VAT threshold: exempt from paying tax and other obligations (FBiH Zakon o ustanovama socijalne zaštite Federacije čl. 18 st. 4) vs VAT is paid on supplies for consideration (state Zakon o porezu na dodatu vrijednost čl. 3, 12, 13)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 64/22",
+      "article": "čl. 18 st. 4",
+      "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+      "quote": "prihodi iz stava (3) ovoga člana izuzimaju se od obaveze plaćanja poreza kao i drugih obaveza koje nastanu obavljanjem ove djelatnosti"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 3 st. 1 tač. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "promet dobara i usluga (u daljem tekstu: promet dobara i usluga) koje poreski obveznik, u okviru obavljanja svojih djelatnosti, izvrši na teritoriji Bosne i Hercegovine uz naknadu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 12 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Poreski obveznik je svako lice koje samostalno obavlja privrednu djelatnost"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 13 st. 1 tač. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "obveznici koji vrše promet dobrima ili uslugama na koje se obračunava PDV"
+    }
+  ],
+  "explanation": "Addressee: a federal institution of social protection that carries on the supplementary economic activity of čl. 18 st. 2 (food from its own farms, products of its own workshops). Čl. 18 st. 4 takes the income of that activity out of the duty to pay tax, without naming a tax, and out of every other obligation arising from the activity. Witness: an institution sells farm food for 150.000 KM a year; that is above the 100.000 KM threshold of the VAT law (čl. 44 st. 1, čl. 57 st. 1). The VAT law makes everyone who independently carries on an economic activity, agriculture included (čl. 12 st. 2), a taxable person who pays VAT on supplies for consideration. None of its exemptions fits: čl. 24 lists services of public interest and the supplies closely linked to some of them, čl. 25 financial services and real property, and čl. 12 st. 6 leaves out only authorities, and legal persons founded for administrative tasks, when they act as authorities. VAT is regulated by a law of the state, and a federal law cannot release anyone from it: subordinate illegality, not a settled pair. Profit tax is another matter: there 64/22 is the later and special law of the same order, so that pair is settled. Doubts: (1) 'prihodi … izuzimaju se od obaveze plaćanja poreza' may be read of taxes on income only, or of taxes the Federation may levy; against that stand the general word 'poreza' and 'drugih obaveza koje nastanu obavljanjem ove djelatnosti'; (2) below the threshold, and for an institution not registered before, no VAT is owed and there is no conflict. The VAT law is read in the unofficial consolidated text of the Parliamentary Assembly (April 2025). Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
+  "status": "candidate",
+  "found_in": "MH-1566",
+  "found_at": "2026-12-25"
+}

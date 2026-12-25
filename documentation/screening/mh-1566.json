@@ -1,0 +1,300 @@
+{
+ "issue": "MH-1566",
+ "kind": "sweep",
+ "title": "Find candidates: FBiH law on federal institutions of social protection (64/22), within itself and against 36/99, the decree on institutions and the profit tax law",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine",
+   "fingerprint": "ebb57cdde234fd90726e3a2bc4b53421e03fdc16e23b8286e1b6921ce57b05a0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom",
+   "fingerprint": "46dfb3ab099b9c7754152a88dfc7aa9e715d907f23284045068ca9ad28844b68",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/uredba-sa-zakonskom-snagom-o-ustanovama",
+   "fingerprint": "4f233cf741dc17f46bffe0c03edb738b11dba295e16876a56e6e478d9a3feac1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine",
+   "fingerprint": "8eec523fc56d0531467a6784ded704ca8c4b092f1ad8b45f51d024c2438e6d43",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+   "fingerprint": "2387499b65212e495e95bbb756edd69197c2cbfd50df0b37c4d79874961cb491",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine",
+   "fingerprint": "edee6478241192b266cc84147116e0c2a34c8fd41a25eb9027fa292fd5e4e499",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+   "fingerprint": "db66b43227a8fd88927d7ecbba9bf7c470c862b5341d48e8c2bd7c750c1ca11c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-porezu-na-dodatu-vrijednost",
+   "fingerprint": "057925db565a5b29e1d6a858c18ae5b4b7a0ed88c0d0da3b19ad033149040a0d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+   "fingerprint": "a8e6bbf688d7b8b3fc2c55cd82adb61c2b94e84311e88d0d8d4a8b29a96d507b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "64/22 čl. 1–94"
+    ],
+    "acts": [
+     "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine"
+    ],
+    "note": "The act read whole, within itself. One pair: restraint of a resident with combined disorders. The other leads of MH-1549 dropped with reasons in the leads file.",
+    "findings": [
+     "BIH-2599"
+    ],
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-1566-fbih-social-institutions-search.md"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "64/22 čl. 18, 37, 80–86 and the governing bodies čl. 43–65 against the other acts",
+     "36/99 čl. 9–30, 41–52",
+     "decree on institutions čl. 1–65",
+     "12/03 čl. 1–20",
+     "juvenile law čl. 12, 31–49, 94, 112, 151, 164–168",
+     "Zakon o inspekcijama čl. 107–130",
+     "family law čl. 124, 125, 134, 137, 142, 146, 147, 153–158, 187",
+     "state VAT law čl. 1–4, 12, 13, 24, 25, 44, 57",
+     "Krivični zakon FBiH čl. 117–121"
+    ],
+    "acts": [
+     "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom",
+     "fbih/uredba-sa-zakonskom-snagom-o-ustanovama",
+     "fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine",
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+     "state/zakon-o-porezu-na-dodatu-vrijednost",
+     "fbih/krivicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "note": "64/22 against each act, with its čl. 86. Three pairs: VAT, court placements, the acting director (the decree against 12/03, which čl. 86 st. 3 both names). Profit tax is settled: 64/22 is later and special. The Zakon o porezu na dobit has no norms.jsonl, so it is not an act of this record; its čl. 1–4, 60 and 61 were read in articles.jsonl.",
+    "findings": [
+     "BIH-2600",
+     "BIH-2601",
+     "BIH-2604"
+    ],
+    "related": [
+     "BIH-2217",
+     "BIH-2271",
+     "BIH-2417",
+     "BIH-1400"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1566-fbih-social-institutions-search.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "64/22 čl. 39–42"
+    ],
+    "acts": [
+     "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Restraint sorts residents by disorder and danger, but the danger is assessed by a person ('procijeni') and čl. 39 is a condition of last resort: open terms, no fixed outcome. Read by hand; the pair is under semantic. triage.py names čl. 12, 28 and 37 for categories only: lists of recipients and refusal grounds, one outcome each.",
+    "evidence": [
+     "documentation/leads/mh-1566-fbih-social-institutions-search.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "64/22 čl. 69 st. 7, 8"
+    ],
+    "acts": [
+     "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Expenditure against a share of income: a measure compared with a measure. Read by hand, see impossible_duty.",
+    "evidence": [
+     "documentation/leads/mh-1566-fbih-social-institutions-search.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "64/22 čl. 15–17, 37, 47, 49, 55, 57, 62, 65, 83–85"
+    ],
+    "acts": [
+     "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine"
+    ],
+    "note": "triage.py finds no group to compare: ages, periods and fines each stand in one provision, about another institution, post or addressee."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "64/22 čl. 1–94"
+    ],
+    "acts": [
+     "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Every article read for conditions that cannot hold together; none. Čl. 15 st. 3 (from 55) is an exception to st. 2 (over 65), čl. 48 item h leaves a second term under čl. 45 possible as the special rule.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-1566-fbih-social-institutions-search.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "64/22 čl. 1–94"
+    ],
+    "acts": [
+     "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Every duty read for a case it cannot meet. Two: a small child's own written consent, and a plan to cover a loss where there is a surplus. The time limits of čl. 88 to 90 can be met (čl. 92 keeps the old rules).",
+    "findings": [
+     "BIH-2602",
+     "BIH-2603"
+    ],
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-1566-fbih-social-institutions-search.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "64/22 čl. 1–94"
+    ],
+    "acts": [
+     "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine"
+    ],
+    "note": "8 definitions, no circle, no term defined twice in one scope; čl. 3 read with the definitions of čl. 6 to 11 and 77.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-1566-fbih-social-institutions-search.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "64/22 čl. 1–94"
+    ],
+    "acts": [
+     "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Read against the domain of čl. 1. What the act leaves open (discharge, acting director, end of the old boards, resignation) has an outcome through čl. 86 st. 1 and 3 or čl. 49 st. 4 item a.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-1566-fbih-social-institutions-search.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "64/22 čl. 86–94"
+    ],
+    "acts": [
+     "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine"
+    ],
+    "note": "One version, in force since 20. 8. 2022, no amendment found; čl. 87 st. 3, 90 and 92 keep čl. 9 and 22, the old boards and the old bylaws for a time without a second rule for the same days. The other acts are read in the versions in corpus/, all in force beside it.",
+    "evidence": [
+     "documentation/leads/mh-1566-fbih-social-institutions-search.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "64/22 čl. 46, 47, 54, 55"
+    ],
+    "acts": [
+     "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Composition of the boards by members and professions: counts of overlapping qualities, not shares of one whole. Read by hand: five members with two lawyers (three economists) and the seats of čl. 46 st. 2 can be met together; no tool search.",
+    "evidence": [
+     "documentation/leads/mh-1566-fbih-social-institutions-search.md"
+    ]
+   }
+  ]
+ }
+}

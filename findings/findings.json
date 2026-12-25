@@ -136904,5 +136904,255 @@
     "status": "candidate",
     "found_in": "MH-1560",
     "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2599",
+    "title": "Physical restraint of a resident with both an intellectual disability and a severe mental disorder who is about to destroy valuable property: forbidden, being allowed only against a risk of physical injury (FBiH Zakon o ustanovama socijalne zaštite Federacije čl. 39 st. 2) vs allowed (čl. 42 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 39 st. 2",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "primjenjuje se samo izuzetno ukoliko je to jedino sredstvo kojim se može otkloniti neposredna opasnost koja proizlazi iz ponašanja lica, odnosno visoki stepen rizika od fizičkog povređivanja samog lica sa smetnjama u intelektualnom razvoju ili nekog drugog lica"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 42 st. 1",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "osim u situacijama kada odgovorno lice procijeni da postoji neposredna opasnost da će korisnik svojim ponašanjem ugroziti svoj ili život drugog lica ili otuđiti, uništiti ili teže oštetiti imovinu veće vrijednosti"
+      }
+    ],
+    "explanation": "Addressee: a federal institution of social protection and its staff. Čl. 39 to 41 govern the restraint of persons with an intellectual disability, čl. 42 that of persons with severe mental disorders; the institutions house persons with combined disorders (čl. 13, 14 and 16, st. 2 item d), and the law does not say which set governs them. Witness: a resident with an intellectual disability and a severe mental disorder is about to destroy costly equipment, endangering nobody. Čl. 42 st. 1 lifts the ban on restraint for that danger; čl. 39 st. 2 allows restraint only where it is the sole means against a high risk of physical injury to the resident or another person. The two sets also differ on who decides (a psychiatrist, or in an emergency a health worker in consultation with one, čl. 40; the 'odgovorno lice', čl. 42 st. 1), and the institution is fined under either (čl. 83 items f and g). Priority: one law, one date; neither group contains the other and no clause orders the two sets. Doubts: (1) 'neposredna opasnost koja proizlazi iz ponašanja lica, odnosno visoki stepen rizika od fizičkog povređivanja' is read as one condition, the second part explaining the first; if 'odnosno' means 'or', a danger to property may be enough under čl. 39 too; (2) čl. 42 st. 1 is read as allowing restraint in the excepted cases (st. 2 says how it is then applied), not only as leaving it unforbidden; (3) a stricter protective rule may be held to prevail for the resident's benefit, which the law does not say. Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1566",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2600",
+    "title": "Sale of food and products from the farms and workshops of a federal institution of social protection, above the VAT threshold: exempt from paying tax and other obligations (FBiH Zakon o ustanovama socijalne zaštite Federacije čl. 18 st. 4) vs VAT is paid on supplies for consideration (state Zakon o porezu na dodatu vrijednost čl. 3, 12, 13)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 18 st. 4",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "prihodi iz stava (3) ovoga člana izuzimaju se od obaveze plaćanja poreza kao i drugih obaveza koje nastanu obavljanjem ove djelatnosti"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o porezu na dodatu vrijednost",
+        "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+        "article": "čl. 3 st. 1 tač. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+        "quote": "promet dobara i usluga (u daljem tekstu: promet dobara i usluga) koje poreski obveznik, u okviru obavljanja svojih djelatnosti, izvrši na teritoriji Bosne i Hercegovine uz naknadu"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o porezu na dodatu vrijednost",
+        "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+        "article": "čl. 12 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+        "quote": "Poreski obveznik je svako lice koje samostalno obavlja privrednu djelatnost"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o porezu na dodatu vrijednost",
+        "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+        "article": "čl. 13 st. 1 tač. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+        "quote": "obveznici koji vrše promet dobrima ili uslugama na koje se obračunava PDV"
+      }
+    ],
+    "explanation": "Addressee: a federal institution of social protection that carries on the supplementary economic activity of čl. 18 st. 2 (food from its own farms, products of its own workshops). Čl. 18 st. 4 takes the income of that activity out of the duty to pay tax, without naming a tax, and out of every other obligation arising from the activity. Witness: an institution sells farm food for 150.000 KM a year; that is above the 100.000 KM threshold of the VAT law (čl. 44 st. 1, čl. 57 st. 1). The VAT law makes everyone who independently carries on an economic activity, agriculture included (čl. 12 st. 2), a taxable person who pays VAT on supplies for consideration. None of its exemptions fits: čl. 24 lists services of public interest and the supplies closely linked to some of them, čl. 25 financial services and real property, and čl. 12 st. 6 leaves out only authorities, and legal persons founded for administrative tasks, when they act as authorities. VAT is regulated by a law of the state, and a federal law cannot release anyone from it: subordinate illegality, not a settled pair. Profit tax is another matter: there 64/22 is the later and special law of the same order, so that pair is settled. Doubts: (1) 'prihodi … izuzimaju se od obaveze plaćanja poreza' may be read of taxes on income only, or of taxes the Federation may levy; against that stand the general word 'poreza' and 'drugih obaveza koje nastanu obavljanjem ove djelatnosti'; (2) below the threshold, and for an institution not registered before, no VAT is owed and there is no conflict. The VAT law is read in the unofficial consolidated text of the Parliamentary Assembly (April 2025). Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1566",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2601",
+    "title": "Juvenile sent by a court order to the federal institution in Sarajevo whose aggressive behaviour may endanger other residents: admission must be refused (FBiH Zakon o ustanovama socijalne zaštite Federacije čl. 37 st. 1 tač. c) vs the juvenile is admitted on the court's order (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 151 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 37 st. 1 tač. c",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "ukoliko lice za koje se traži smještaj svojim agresivnim ponašanjem ili bolešću od koje boluje može ugroziti zdravstveno stanje i bezbjednost drugih korisnika"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 151 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Prijem maloljetnika u ustanovu vrši se na osnovu naloga o izvršenju sankcije koji izdaje sud"
+      }
+    ],
+    "explanation": "Addressee: the federal institution for care, education and upbringing in Sarajevo, which carries out the court measure of sending a juvenile to an educational institution (64/22 čl. 17 st. 1 and st. 2 item b). Čl. 37 st. 1 opens with 'dužne su uskratiti prijem na smještaj' and lists three cases, the third being a person whose aggressive behaviour or illness may endanger the health and safety of other residents; it has no exception for placements by a court. Under the juvenile law admission follows the court's order; the institution reports it to the court (čl. 165 st. 2), and a juvenile who refuses is brought in by the police (čl. 167 st. 1). The law gives the institution no ground to turn the juvenile away: it can only propose a transfer, which the court decides (čl. 168). Witness: a boy who has attacked other children is sent to the institution by a final measure. It cannot both refuse and admit him. Priority: 64/22 is later; each law is special in its own way (the institution against the execution of a court measure). 64/22 čl. 86 st. 2 applies the juvenile law to 'sva pitanja koja se odnose na primjenu odredbi iz čl. 10. i 26.' and to other questions 64/22 does not regulate. Doubts: (1) if the first half of čl. 86 st. 2 is read without the condition 'koja nisu uređena ovim zakonom', the juvenile law prevails for the measure of čl. 10 and the pair is settled by an express clause; if the condition covers both halves, čl. 37 regulates refusal and stands; the text allows both; (2) 'lice za koje se traži smještaj' may be read of requests only, not of court orders, although čl. 83 item a and čl. 27 st. 2 speak of the same admission; (3) čl. 151 st. 1 is read as a duty to admit, not only as the document needed for it. The same question arises for čl. 37 st. 2 (refusal for unpaid costs) and for temporary placement under čl. 94 of the juvenile law. Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1566",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2602",
+    "title": "Written consent to the placement of a small child in a federal institution of social protection: must come from the child unless a court has found the child unable to express a will (FBiH Zakon o ustanovama socijalne zaštite Federacije čl. 27 st. 3)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 27 st. 3",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "dužne su obezbijediti pisani pristanak lica koje se upućuje na smještaj, odnosno njegovog zakonskog zastupnika ukoliko je kroz postupak sudskog odlučivanja utvrđeno da lice nije sposobno iskazati svoju volju, odnosno shvatiti posljedice svoje odluke"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 3 tač. g",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "Zakonski zastupnik korisnika je roditelj djeteta"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Porodični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+        "article": "čl. 157 st. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+        "quote": "Maloljetnik sa navršenih 14 godina stiče ograničenu poslovnu sposobnost"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Porodični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+        "article": "čl. 137 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+        "quote": "Dužnost i pravo roditelja je zastupanje djeteta"
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "A child of five with an intellectual disability and a diagnosed behavioural disorder, in social need, is placed in the institution in Pazarić by the parents (čl. 16 st. 2). No court has decided on the child's ability to express a will.",
+      "why_impossible": "The representative's consent counts only where a court has found the person unable to express a will or grasp the consequences. No court has done so for the child, whose incapacity follows from the law itself: capacity begins with majority, a limited one at 14, and until then the parents represent the child (Porodični zakon čl. 157 st. 1 and 5, čl. 137 st. 1). So the parents' signature does not meet the condition, and a child of five can give no valid written consent."
+    },
+    "explanation": "Addressee: a federal institution of social protection that admits a child. Čl. 27 st. 3 asks for the written consent of the person placed, or of the legal representative if court proceedings have established that the person cannot express a will. Children are among the residents of Pazarić and Sarajevo (čl. 16 st. 2 item e, čl. 17 st. 2), and čl. 3 item g names the parent of a child as legal representative, but čl. 27 st. 3 gives that parent a say only after a court decision that is not made for children. Juveniles sent under the juvenile criminal law are excepted (čl. 27 st. 2). Doubts: (1) the court condition may be read as meant for adults only, with the parent signing for a child under the family law; čl. 86 st. 15 applies family rules by analogy, but only 'ako ovim zakonom nije drugačije određeno', and čl. 27 st. 3 does determine it; (2) the institution could stay within the law by not admitting the child; the duty is read for the admission of a person the law makes its user, as with a document that must accompany an application; (3) whether a small child's written consent is impossible or only without legal effect is taken from the family law's rules on capacity, which speak of legal transactions. The family law is read with 31/14 and the judgment 32/19 applied in the corpus; the correction 41/05 was not found. Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1566",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2603",
+    "title": "Consolidation plan of a federal institution of social protection whose expenditure is above 10 % of its income but below the income: must fix how to cover an excess of expenditure that does not exist (FBiH Zakon o ustanovama socijalne zaštite Federacije čl. 69 st. 8)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 69 st. 8",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "U slučajevima kada rashodi prelaze 10% ukupno ostvarenih prihoda, federalna ustanova socijalne zaštite dužna je u roku od 30 dana od dana sačinjavanja završnog obračuna izraditi prijedlog plana finansijskog konsolidovanja kojim će utvrditi način pokrivanja viška rashoda nad prihodima"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 69 st. 7",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "Odluku o načinu pokrivanja rashoda koji su do 10% viši od ukupno ostvarenih prihoda donosi"
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "An institution closes the year with income of 5.000.000 KM and expenditure of 4.800.000 KM: the expenditure is 96 % of the income, so it exceeds 10 % of it, and there is a surplus of 200.000 KM.",
+      "why_impossible": "The plan must fix how the excess of expenditure over income is covered. With a surplus there is no such excess, so no plan can have the content the paragraph requires."
+    },
+    "explanation": "Addressee: every federal institution of social protection. Čl. 69 st. 8 is triggered when expenditure exceeds 10 % of the total income ('prelaze 10% ukupno ostvarenih prihoda'), which any working institution reaches, also one with a surplus. What is meant is plainly expenditure more than 10 % higher than income, the continuation of st. 7 ('do 10% viši od ukupno ostvarenih prihoda'). An institution that does not adopt the plan is fined 2.000 to 10.000 KM (čl. 83 item j), and the proposal goes to the Government with two opinions (st. 9). Between 100 % and 110 % of the income st. 7 is the special rule and displaces st. 8, so the overlap of the two paragraphs is no conflict; what is left is the institution with no loss at all. Doubt: a court would probably correct the slip from the context (st. 6 and 7, the words 'viška rashoda nad prihodima' and čl. 83 item j, 'plan pokrivanja viška rashoda'), and then the paragraph does not reach the surplus and nothing is defective. St. 9 to 11 also cite the wrong paragraphs (recorded in the act's meta.json). Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1566",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2604",
+    "title": "Acting director of a public institution for between three and six months, appointed without a competition: allowed (RBiH Uredba o ustanovama čl. 31 st. 3) vs appointments without the open competition last at most three months and cannot be repeated (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 4, čl. 3 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Uredba sa zakonskom snagom o ustanovama",
+        "gazette": "Službeni list Republike Bosne i Hercegovine 6/92, 8/93, 13/94",
+        "article": "čl. 31 st. 3",
+        "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Uredba_sa_zakonskom_snagom_o_ustanovama_sl_list_rbih_broj_6_92_8_93-2.pdf",
+        "quote": "Vršilac dužnosti direktora može rukovoditi ustanovom do imenovanja direktora, a najduže šest mjeseci od dana njegovog imenovanja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Uredba sa zakonskom snagom o ustanovama",
+        "gazette": "Službeni list Republike Bosne i Hercegovine 6/92, 8/93, 13/94",
+        "article": "čl. 31 st. 1",
+        "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Uredba_sa_zakonskom_snagom_o_ustanovama_sl_list_rbih_broj_6_92_8_93-2.pdf",
+        "quote": "upravni odbor će bez konkursa imenovati vršioca dužnosti direktora iz reda stručnih radnika zaposlenih u ustanovi"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 4 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Nominacije/imenovanja na kraći period su nominacije ili imenovanja na najviše tri mjeseca koja se ne mogu ponoviti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 3 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Konačno imenovanje se ne može provesti ukoliko nisu ispoštovani principi utvrđeni ovim članom"
+      }
+    ],
+    "explanation": "Addressee: the governing board of a public institution whose bodies the Government or an assembly may appoint, among them the five federal institutions of social protection: their law (64/22) says nothing on an acting director, and its čl. 86 st. 3 refers to both the appointments law and the decree for what it leaves open, without an order between them. Witness: the director's term ends, no director is chosen, and the board appoints an acting director from the staff without a competition for five months. The decree allows it. Under the appointments law only appointments of at most three months that cannot be repeated are outside its principles, open competition included (čl. 3 st. 2, čl. 4). The board honours both by staying within three months, so a permission meets a prohibition. Priority: the decree applies as a federal law (Constitution of FBiH IX.5. (1), as 64/22 čl. 86 says) and is earlier and special for the acting director of an institution; the appointments law is later and general for all regulated bodies. The two rules point opposite ways, and čl. 18 st. 1 of the appointments law, which reads it together with other laws unless they are contrary to it, leans to the later law without saying it repeals them. Doubts: (1) whether an acting director is a 'konačno imenovanje' at all; if not, only čl. 4 speaks of such appointments and still limits them; (2) whether the institution is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5): the Government has a legal interest in it and appoints its board, and it is not under the civil service law, unlike the bodies of the rejected BIH-1400 and BIH-1572; (3) čl. 18 st. 1 may be read as an express priority clause, which would settle the pair for the appointments law. The decree's amendments and 12/03 with 34/03 and 65/13 are read as applied in the corpus. Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1566",
+    "found_at": "2026-12-25"
   }
 ]
