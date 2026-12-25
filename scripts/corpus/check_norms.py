@@ -26,7 +26,8 @@ Prints one line per problem and exits 1 if there is any. Checks (corpus/README.m
   "3." under the group title "5.2."; `@2` for a row number printed again under the same title), or by note,
   `Prilog 1 napomena 1.1.2` (a paragraph printed over the table's width after the rows of 1.1.2); ids
   `#prilog-1`, `#prilog-1-t5.2.3`, `#prilog-1-n1.1.2`; a note under no numbered title is `Prilog napomena`, the next
-  `Prilog napomena@2`, ids `#prilog-n`, `#prilog-n@2` (MH-1571); an examination programme without a number is `Program`, `#program` (MH-1093). A table annex any norm cites needs a norm on each
+  `Prilog napomena@2`, ids `#prilog-n`, `#prilog-n@2` (MH-1571); an examination programme without a number is `Program`, `#program` (MH-1093);
+  a printed form of a rulebook is `Obrazac broj 3`, `#obrazac-broj-3` (MH-1739). A table annex any norm cites needs a norm on each
   row and note, in the annex's order.
 """
 import argparse
@@ -48,8 +49,8 @@ ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?(?:dž|lj|nj|(?P<dbl>[a-z])(?P
                      r"(?: st\. (?P<st>\d+))?(?: tač\. (?P<t>\d+|[a-z]))?")
 # Annex entries after the articles (MH-462): "Prilog 1", "Prilog 1 tač. 5.2.3", "Prilog 1 napomena 1.1.2"; an annex the act
 # calls a list: "Lista A" (diplomatic passports, MH-1024); the only annex, without a number: "Prilog", "Prilog tač. 1.3.1"
-# (its printed point: Kanton Sarajevo accessibility decree 5/00, MH-1211).
-ANNEX = re.compile(r"(?P<name>Prilog(?: (?:\d+|[IVX]+))?|Lista [A-Z]|Program)(?: (?P<kind>tač\.(?= )|napomena)(?: (?P<key>\d+(?:\.\d+)*(?:@\d+)?)|(?<=napomena)(?P<again>@\d+)?))?")
+# (its printed point: Kanton Sarajevo accessibility decree 5/00, MH-1211); a printed form of a rulebook: "Obrazac broj 3" (MH-1739).
+ANNEX = re.compile(r"(?P<name>Prilog(?: (?:\d+|[IVX]+))?|Lista [A-Z]|Program|Obrazac broj \d+)(?: (?P<kind>tač\.(?= )|napomena)(?: (?P<key>\d+(?:\.\d+)*(?:@\d+)?)|(?<=napomena)(?P<again>@\d+)?))?")
 ANNEX_ROW = re.compile(r"(\d+)\.")                                     # first cell of a table row: "3."
 ANNEX_TITLE = re.compile(r"(\d+(?:\.\d+)*)\.?\s*[^\W\d_]")             # "5.2. Ортодонски апарат", "1.4.1 Орт…", "1.3.2.1.1.Орт…"
 ANNEX_POINT = re.compile(r"(\d+(?:\.\d+)+)\.?\s")                      # a point of an annex printed as text: "1.3.1. Rampom …"
@@ -195,7 +196,7 @@ def annex_provision(paragraphs: list[str], match: re.Match) -> tuple[str | None,
 def annex_id(match: re.Match, points: bool = False) -> str:
     """The id of an annex reference; the numbers of a point are joined by "-" ("prilog-t1-3-1"), so that the second norm
     of point 1.3 ("prilog-t1-3.2") is not read as point 1.3.2."""
-    kind, _, name = match["name"].partition(" ")
+    kind, _, name = match["name"].replace("Obrazac broj", "Obrazac-broj").partition(" ")   # "#obrazac-broj-3" (MH-1739)
     base = f"{kind.lower()}-{name}" if name else kind.lower()
     if match["kind"]:
         key = match["key"] or match["again"] or ""   # "Prilog napomena@2": a note under no numbered title (MH-1571)
@@ -299,7 +300,7 @@ def check(act_dir: Path, norms_path: Path, first: str | None = None, last: str |
         match = ARTICLE.fullmatch(article)
         if not match:
             problems.append(f"{where}: article {article!r} must read 'čl. N', 'čl. N st. P' or 'čl. N st. P tač. T'"
-                            " (or name an annex: 'Prilog 1', 'Prilog 1 tač. G.R', 'Prilog 1 napomena G')")
+                            " (or name an annex: 'Prilog 1', 'Prilog 1 tač. G.R', 'Prilog 1 napomena G', 'Obrazac broj 1')")
             continue
         name = f"čl. {match['art']}"
         if name not in by_name:

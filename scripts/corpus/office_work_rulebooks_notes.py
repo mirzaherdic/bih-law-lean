@@ -18,7 +18,12 @@ FBIH_NOTES = [
     "first item of čl. 51 st. (4), 'u aktu … (npr. 03/12.05/18)', 'Document Managment System', and compounds written together "
     "('geodetskokartografske', 'stručnomedicinskog'). 'zdravstvene u stanove' (čl. 9) is read as 'ustanove'. The second sentence block of "
     "čl. 19 st. (1) and of čl. 14 st. (1) has no number and stays in its paragraph.",
-    "The forms (obrasci 1 to 18, čl. 92 st. (5)) are not ingested.",
+    "The forms (obrasci 1 to 18, čl. 92 st. (5)) are entries 'Obrazac broj N' after the articles (MH-1739), read on renderings of pp. 36–66 of "
+    "the 96/19 copy, which are images; 91/23 changes none. Table rows are joined by ' | ', '___' is a blank to fill in, empty rows are "
+    "left out. The marks ('Format A-4') name no orientation. How each page is drawn (scripts/corpus/transcribed/fbih-pravilnik-o-"
+    "kancelarijskom-poslovanju-96-19-obrasci.txt): vertically 7, 14, 15 and the second page of 13, horizontally the others. Form 15 has no "
+    "mark. Kept as printed: 'odre|ene' (form 2), 'utvrđenim u člana 9.' and '\"VL\"vlastiti' (5), 'štembilja' (16), the unclosed bracket of "
+    "form 4 item 5, 'obrazac broj 18'.",
 ]
 ZZH_NOTES = [
     "Bylaw of the canton's Minister of Justice and Administration under čl. 131 st. (4) of the Zakon o organizaciji tijela uprave u Županiji "
@@ -33,5 +38,9 @@ ZZH_NOTES = [
     "'sačinjavazapisnik' and 'članka102' (čl. 104). The last paragraph of čl. 25 has no number.",
     "Amendment check: the Ministry's list of rulebooks (24. 12. 2026) gives the act with 1/21 only; the gazette's own archive needs a "
     "login and was not read.",
-    "The forms (obrasci 1 to 16, čl. 100) are not ingested.",
+    "The forms (obrasci 1 to 16, čl. 100) are entries 'Obrazac broj N' after the articles (MH-1739), read on renderings of the gazette pp. "
+    "31–59. Table rows are joined by ' | ', '___' is a blank to fill in, empty rows are left out. The marks ('Format A-4') name no "
+    "orientation. How each page is drawn (scripts/corpus/transcribed/, '…-1-21-obrasci.txt'): vertically the second pages of 5 and 13, "
+    "horizontally the others. Kept as printed: 'podnseka', 'pravilnika..' and 'u sljedeću slobodnu novne brojeve' (form 3), 'podnistelja' "
+    "(4), 'upisuju se nadnevak' (5), 'Tijelo jed.' for the unit in column 5 (1), the unclosed quotation mark of form 1 item 1; forms 3 and 4 call the journal 'urudžbeni zapisnik'.",
 ]

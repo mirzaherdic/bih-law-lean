@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **713** (cross-checked: **713**) · Candidates: **823** · Rejected: **512**
+Certified: **713** (cross-checked: **713**) · Candidates: **829** · Rejected: **512**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -25930,6 +25930,96 @@ Found in MH-1394 (documentation/leads/mh-1394-municipal-mayors.md). Candidate on
   > verifikovanje izbornih rezultata i ponovni, odgođeni i prijevremeni izbori regulirani su Izbornim zakonom i direktno se primjenjuju na izbor načelnika
 - **BiH (state)**, Izborni zakon Bosne i Hercegovine, čl. 13.5 st. 3 (Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs)
   > Ako je rezultat isti zbog identičnih količnika, mandat se dodjeljuje žrijebanjem.
+
+### BIH-2300 · Form 13 (Book of the use of the facsimile) in the FBiH: vertical A-4 (Pravilnik o kancelarijskom poslovanju čl. 92 st. 1 tač. d) vs the mark 'Format A – 3' printed on the form (Obrazac broj 13)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: whoever prints the form on which a body of čl. 1 keeps the Book of the use of the facsimile. The article gives form 13 the size A-4, the form itself is marked A-3, and čl. 92 st. 3 allows no departure from the prescribed size. Both texts are one act: the annex with the forms is part of the rulebook, of the same rank and date, and neither is special to the other (each speaks of this one form). Of the 18 forms this is the only one whose mark names another size than čl. 92 st. 1. Doubt: the mark may be a slip, copied from form 14, the register of made facsimiles, which is A-3 in both places (čl. 61 st. 4, čl. 92 st. 1 tač. b). Record: documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 92 st. 1 tač. d (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > obrasci br. 7., 8., 9., 10., 13. i 16. u uspravnom formatu A-4
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, Obrazac broj 13 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > Format A – 3
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 92 st. 3 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > ne može se odstupiti od oblika, veličine, sadržine i kvaliteta papira, koji su njime propisani
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 92 st. 5 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > nalaze se u prilogu ovog pravilnika i čine njegov sastavni dio
+
+### BIH-2301 · Form 14 (Register of made facsimiles) in Zapadnohercegovački kanton: vertical A-4 (Pravilnik o uredskom poslovanju čl. 98 st. 1 tač. d) vs the mark 'Format A - 3' printed on the form (Obrazac broj 14)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the cantonal ministry that keeps the register of made facsimiles on form 14 (čl. 68 st. 4), or whoever prints it for the ministry. The article gives the form the size A-4, the form itself is marked A-3, and čl. 99 st. 1 allows no departure from the prescribed size. Both texts are one act: the annex with the forms is part of the rulebook, of the same rank and date, and neither is special to the other (each speaks of this one form). Related: BIH-1923, where the FBiH rulebook prescribes a horizontal A-3 book for this register; the mark on the cantonal form agrees with it, the cantonal article does not. Doubt: the mark or the article may be a slip. Record: documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md.
+
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 98 st. 1 tač. d (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, Obrazac broj 14 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Format A - 3
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 99 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > ne može se odstupiti od oblika, veličine, sadržaja i kvalitete papira, koji su propisani ovim pravilnikom
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 100 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > nalaze se u prilogu ovog pravilnika i čine njegov sastavni dio
+
+### BIH-2302 · Form 15 (Book of the use of the facsimile) in Zapadnohercegovački kanton: A-4 or A-5 (Pravilnik o uredskom poslovanju čl. 98 st. 1 tač. d, e) vs the mark 'Format A - 3' printed on the form (Obrazac broj 15)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: whoever prints the form on which the Book of the use of the facsimile is kept (čl. 70 st. 7). The form itself is marked A-3, a size neither item of čl. 98 st. 1 that names form 15 gives, and čl. 99 st. 1 allows no departure from the prescribed size. Both texts are one act: the annex with the forms is part of the rulebook, of the same rank and date, and neither is special to the other (each speaks of this one form). Related: BIH-1914, the conflict of items d) and e) with each other; whichever of the two is meant for form 15, its size is not that of the mark. Doubt: the mark may be a slip. Record: documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md.
+
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 98 st. 1 tač. d (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 98 st. 1 tač. e (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > obrasci broj 11 i 15 u vodoravnom formatu A-5
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, Obrazac broj 15 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Format A - 3
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 99 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > ne može se odstupiti od oblika, veličine, sadržaja i kvalitete papira, koji su propisani ovim pravilnikom
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 100 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > nalaze se u prilogu ovog pravilnika i čine njegov sastavni dio
+
+### BIH-2303 · Act received later on a case already in the FBiH journal: only columns 3, 4 and 5 are filled in (Pravilnik o kancelarijskom poslovanju čl. 36 st. 7) vs the number and date of the received act go in column 6 (Obrazac broj 5, instruction 6)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the authorised registry employee who enters a further act on a case already in the journal. Witness: a second letter of another body on the same case, with its own number and date in the heading. Čl. 36 st. 7 has only columns 3 (sub-number), 4 (date of receipt) and 5 (sender) filled in; st. 8 sends to the instructions of form 5, whose item 6 has the number and date of the received act entered in column 6. The form gives every sub-number its own row in columns 3 to 6, which shows that column 6 is meant for later acts too. Doubt: st. 7 can be read as the special rule for later acts, which would leave column 6 to the first act. Record: documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 36 st. 7 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > Svi naknadno primljeni akti koji se odnose na isti predmet zavode se na taj način što se popunjavaju samo kolone 3, 4, 5
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, Obrazac broj 5 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > U kolonu broj 6 upisuje se broj i datum iz zaglavlja primljenog akta, ako taj broj postoji.
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 36 st. 8 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > Djelovodnik predmeta i akata popunjava se na način objašnjen u uputi datoj u sastavu njegovog obrasca.
+
+### BIH-2304 · Act received later on a case already in the journal in Zapadnohercegovački kanton: only columns 3, 4 and 5 are filled in (Pravilnik o uredskom poslovanju čl. 13 st. 7) vs the number and date of the received act go in column 6 (Obrazac broj 3, instruction 6)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the registry employee who enters a further document on a case already in the journal. Witness: a second letter of another body on the same case, with its own number and date in the heading. Čl. 13 st. 7 has only columns 3 (sub-number), 4 (date of receipt) and 5 (sender) filled in; the instructions on form 3, part of the rulebook (čl. 100), have the number and date of the received act entered in column 6. The form gives every sub-number its own row in columns 3 to 6, which shows that column 6 is meant for later documents too. Doubt: st. 7 can be read as the special rule for later documents, which would leave column 6 to the first one. The FBiH rulebook has the same pair (čl. 36 st. 7, form 5). Record: documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md.
+
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 13 st. 7 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > popunjavaju samo kolone 3, 4, 5, u okviru istog osnovnog broja, i to redom kojim su pismena primljena
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, Obrazac broj 3 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > U kolonu broj 6 upisuje se broj i nadnevak iz zaglavlja primljenog akta, ako taj broj postoji.
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 13 st. 11 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Djelovodnik predmeta i akata vodi se na obrascu broj 3.
+
+### BIH-2305 · Receipt stamp in Zapadnohercegovački kanton: the money enclosed with a document is entered in the field 'Vrijednosti' (Pravilnik o uredskom poslovanju čl. 51 st. 5 tač. g, čl. 44 st. 1) vs the prescribed stamp without such a field (Obrazac broj 12)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the registry employee who stamps a document that came with money, an administrative fee or another value, and the head who has the stamp made. Čl. 44 st. 1 and čl. 51 st. 5 tač. g) have the amount entered in a field of the stamp, but the stamp is made by form 12 (čl. 52 st. 2), which has the fields 'Primljeno', 'Ustrojbena jedinica', 'klasifikacijska oznaka', 'Redni broj' and 'Broj priloga' and none for values, and čl. 99 st. 1 allows no departure from the content of the forms. Čl. 51 st. 5 also lists two fields for units (tač. b, e) and calls the case number »Urudžbeni broj«; form 12 has one unit field and 'Redni broj'. Doubt: the amount can be written beside the imprint, but then it is in no field of the stamp. Čl. 51 prints two paragraphs '(5)'; the first is meant. Record: documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md.
+
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 51 st. 5 tač. g (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > »Vrijednosti« – ukupan iznos upravne pristojbe, novca ili naznaku drugih vrijednosti koje su priložene pismenu
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 44 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > a iznos novca upisati u odgovarajuću rubriku prijemnog štambilja
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, Obrazac broj 12 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > PRIMLJENO: Ustrojbena jedinica | klasifikacijska oznaka | Redni broj | Broj priloga
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 52 st. 2 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > Prijamni štambilj izrađuje se prema obrascu broj 12.
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 99 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > ne može se odstupiti od oblika, veličine, sadržaja i kvalitete papira, koji su propisani ovim pravilnikom
 
 ## Rejected candidates
 

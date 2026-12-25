@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2304",
+  "title": "Act received later on a case already in the journal in Zapadnohercegovački kanton: only columns 3, 4 and 5 are filled in (Pravilnik o uredskom poslovanju čl. 13 st. 7) vs the number and date of the received act go in column 6 (Obrazac broj 3, instruction 6)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 13 st. 7",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "popunjavaju samo kolone 3, 4, 5, u okviru istog osnovnog broja, i to redom kojim su pismena primljena"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "Obrazac broj 3",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "U kolonu broj 6 upisuje se broj i nadnevak iz zaglavlja primljenog akta, ako taj broj postoji."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/21",
+      "article": "čl. 13 st. 11",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf",
+      "quote": "Djelovodnik predmeta i akata vodi se na obrascu broj 3."
+    }
+  ],
+  "explanation": "Who: the registry employee who enters a further document on a case already in the journal. Witness: a second letter of another body on the same case, with its own number and date in the heading. Čl. 13 st. 7 has only columns 3 (sub-number), 4 (date of receipt) and 5 (sender) filled in; the instructions on form 3, part of the rulebook (čl. 100), have the number and date of the received act entered in column 6. The form gives every sub-number its own row in columns 3 to 6, which shows that column 6 is meant for later documents too. Doubt: st. 7 can be read as the special rule for later documents, which would leave column 6 to the first one. The FBiH rulebook has the same pair (čl. 36 st. 7, form 5). Record: documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md.",
+  "status": "candidate",
+  "found_in": "MH-1739",
+  "found_at": "2026-12-25"
+}

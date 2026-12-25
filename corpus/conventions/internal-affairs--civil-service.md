@@ -229,6 +229,8 @@ Part of `corpus/conventions/internal-affairs.md`, which names the other parts; m
   provision names the employee whose task it is and carries 'the text names no actor (passive)'. Each classification code is a `definition` norm with its number in
   `code`, its action opening 'classification code NN (title)', so that codes compare by title. Further value keys: `form_number`, `form_count`, `code_min`,
   `code_max`, `width_cm`, `height_cm`, `copies`, `checks_per_month_min`, `deadline_working_days`, `applies_from`.
+  Printed forms (`Obrazac broj N`, MH-1739): the first norm is the format mark ('make form N … in the format A-4', `form_number`, sizes in `width_cm`, `height_cm`,
+  condition 'the mark on the form; it names no orientation'), the second the columns or fields, then one norm for each instruction and one for its place of printing.
 - State civil service law (MH-1521, the Zakon o državnoj službi u institucijama BiH 19/02 to 18/24; Bosnian) uses the MH-822 (KS) categories with the act's
   terms: `civil servant (državni službenik)` with the post or group (`(managing, rukovodeći državni službenik)`, `(secretary, sekretar)`, `(secretary with a special
   task, …)`, `(assistant minister, …)`, `(suspended)`, `(declared surplus, …)`, `(dismissed from duty)`), `institution (institucija)`, `head of institution

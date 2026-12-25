@@ -1,0 +1,356 @@
+{
+ "issue": "MH-1739",
+ "kind": "sweep",
+ "title": "Printed forms of the office work rulebooks of the FBiH (96/19) and of Zapadnohercegovački kanton (1/21), compared with the articles that regulate them; the entries of MH-1385 restated for the two acts",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "d5dd4755924891eac83c472f2d408a3c37efeb6d13583a849f2b24798a4b0925",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "249cb39c4d639bfd9b1ca1f0d9cdae528ca45c3b5e7ea539af6afd2c8c31254b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH rulebook forms 1–18",
+     "ŽZH rulebook forms 1–16"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md"
+    ],
+    "note": "Both annexes read whole and compared with the articles that regulate each form: format marks with FBiH čl. 92 st. 1 and ŽZH čl. 98 st. 1, columns, fields and instructions with the articles on the books, the stamp and the confirmations.",
+    "related": [
+     "BIH-1914",
+     "BIH-1923"
+    ],
+    "findings": [
+     "BIH-2300",
+     "BIH-2301",
+     "BIH-2302",
+     "BIH-2303",
+     "BIH-2304",
+     "BIH-2305"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH rulebook čl. 1–100 (all)",
+     "ŽZH rulebook čl. 1–109 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "Restated from MH-1385: the articles and their norms are unchanged, only the forms were added (MH-1739). Both rulebooks read whole, within themselves and against each other; the FBiH Zakon o upravnom postupku on submissions, delivery, files and time limits, and the two laws on the organisation of administration on office work, bylaws and inspection, read in the articles the leads file names, not whole. The laws on administrative fees are not in the corpus (MH-1395).",
+    "related": [
+     "BIH-1455",
+     "BIH-1910",
+     "BIH-1911",
+     "BIH-1912",
+     "BIH-1913",
+     "BIH-1915",
+     "BIH-1916",
+     "BIH-1917",
+     "BIH-1918",
+     "BIH-1919",
+     "BIH-1920",
+     "BIH-1921",
+     "BIH-1922",
+     "BIH-1923",
+     "BIH-1924",
+     "BIH-1925",
+     "BIH-1926",
+     "BIH-1927",
+     "BIH-1928",
+     "BIH-1929",
+     "BIH-1930",
+     "BIH-1931",
+     "BIH-1932",
+     "BIH-1933",
+     "BIH-1934",
+     "BIH-1935"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-1385"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "ŽZH rulebook čl. 98 st. 1"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zzh-pup-98.json"
+    ],
+    "note": "Restated from MH-1385: the articles and their norms are unchanged, only the forms were added (MH-1739). The format of each form by its number: form 15 has two formats. Form 16 has none; see gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zzh-pup-98 fbih-pkp-92"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "related": [
+     "BIH-1914"
+    ],
+    "replaces": [
+     "MH-1385"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook čl. 92 st. 1"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-pkp-92.json"
+    ],
+    "note": "Restated from MH-1385: the articles and their norms are unchanged, only the forms were added (MH-1739). The format of each form by its number: no form has two formats. Form 2, the stamp, has none; see gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zzh-pup-98 fbih-pkp-92"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-1385"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "FBiH rulebook čl. 9, 40, 45, 85",
+     "ŽZH rulebook čl. 16, 24, 53, 94"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "Restated from MH-1385: the articles and their norms are unchanged, only the forms were added (MH-1739). Codes, covers, delivery books and receipts differ between the two rulebooks, and a schedule takes one act. Compared by reading: BIH-1912, 1913, 1922, 1927, 1930, 1931, and BIH-1455.",
+    "replaces": [
+     "MH-1385"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH rulebook forms 1–18",
+     "ŽZH rulebook forms 1–16"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md"
+    ],
+    "note": "The forms sort nothing by a measure."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH rulebook čl. 1–100 (all)",
+     "ŽZH rulebook čl. 1–109 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "Restated from MH-1385: the articles and their norms are unchanged, only the forms were added (MH-1739). The numbers are outcomes (24 hours, 15 days, once a month, five copies, sizes in centimetres); no two provisions sort cases by one measure.",
+    "replaces": [
+     "MH-1385"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook forms 1–18",
+     "ŽZH rulebook forms 1–16"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md"
+    ],
+    "note": "The instructions read; no instruction whose condition cannot occur. Their references to articles (FBiH čl. 6, 9, 27, 61, 65, 66; ŽZH čl. 10, 24, 25, 46) reach the provision meant."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook čl. 1–100 (all)",
+     "ŽZH rulebook čl. 1–109 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "Restated from MH-1385: the articles and their norms are unchanged, only the forms were added (MH-1739). Every joined condition and in-text reference read; no rule whose conditions exclude each other. The references that miss are in the notes (MH-1373).",
+    "whole_act": true,
+    "replaces": [
+     "MH-1385"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook forms 1–18",
+     "ŽZH rulebook forms 1–16"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md"
+    ],
+    "note": "The instructions read; the amount to be entered in a field the stamp lacks is recorded as a conflict of duties, BIH-2305."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook čl. 1–100 (all)",
+     "ŽZH rulebook čl. 1–109 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "Restated from MH-1385: the articles and their norms are unchanged, only the forms were added (MH-1739). Every time limit and document read with what starts it. The head's duty to close the Book of the facsimile immediately before the duty ends (ŽZH čl. 73 st. 2) cannot be met when it ends without notice; whether the text means those cases is open, so it is noted in BIH-1929 and not filed.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1385"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH rulebook forms 1–18",
+     "ŽZH rulebook forms 1–16"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md"
+    ],
+    "note": "The forms define no term."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook čl. 1–100 (all)",
+     "ŽZH rulebook čl. 1–109 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "Restated from MH-1385: the articles and their norms are unchanged, only the forms were added (MH-1739). 33 definitions, no term defined twice in one act. The circle of 'pismeno', 'podnesak' and 'akt' (ŽZH čl. 5) is harmless on the ordinary meaning of 'pismeno'; the others name each other in passing. Reasons in the leads file.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovine",
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-1385"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook čl. 92 st. 1 (form 2)",
+     "ŽZH rulebook čl. 98 st. 1 (form 16)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md",
+     "documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md"
+    ],
+    "note": "No item gives these two forms a format, but the forms themselves do, read in MH-1739: FBiH form 2 is marked 7 x 3 cm, ŽZH form 16 A-5. No gap.",
+    "replaces": [
+     "MH-1385"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook čl. 1–91, 93–100",
+     "ŽZH rulebook čl. 1–97, 99–109"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "Restated from MH-1385: the articles and their norms are unchanged, only the forms were added (MH-1739). Express domains (čl. 1 of each) read against the articles: the codes have a residual group (45, 49), and where the cantonal rulebook is silent (a submission for which the body is not competent) the law on administrative procedure gives the outcome.",
+    "replaces": [
+     "MH-1385"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook forms 1–18",
+     "ŽZH rulebook forms 1–16"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md"
+    ],
+    "note": "The forms are of the same date as the rulebooks; 91/23 changes none."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH rulebook čl. 1–100 (all)",
+     "ŽZH rulebook čl. 1–109 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "Restated from MH-1385: the articles and their norms are unchanged, only the forms were added (MH-1739). The federal rulebook applies from 1. 1. 2020, its changes of 91/23 from 2. 12. 2023, the cantonal one from February 2021, 61/22 of the law since 2022: all in force together today. BIH-1911 sets two texts of the same amendment against each other. Transitional rules (FBiH čl. 98, 99; ŽZH čl. 107, 108) concern files opened earlier and repealed acts.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1385"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH rulebook forms 1–18",
+     "ŽZH rulebook forms 1–16"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md"
+    ],
+    "note": "No quotas or shares."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH rulebook čl. 1–100 (all)",
+     "ŽZH rulebook čl. 1–109 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1385-office-work-rulebooks.md"
+    ],
+    "note": "Restated from MH-1385: the articles and their norms are unchanged, only the forms were added (MH-1739). No quotas or shares of one whole.",
+    "replaces": [
+     "MH-1385"
+    ]
+   }
+  ]
+ }
+}

@@ -266,7 +266,8 @@ st. 4), Narodne novine ŽZH 1/21 of 15. 1. 2021, item 20, pp. 9–30, forms afte
   outlines were matched with 236 labelled shapes; the result is `scripts/corpus/transcribed/canton-zapadnohercegovacki-pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-1-21.txt`.
 - **Amendments**: none on the Ministry's list on 24. 12. 2026. The gazette's archive needs a login; uip-zzh.com answered 503.
 - **Replaced acts**: Uredba o uredskom poslovanju (11/09, 1/20) and the Naputak (14/09, 6/14), čl. 108; not looked for.
-- **Not ingested**: the forms (obrasci 1–16). **Norms**: 491 (MH-1373; `corpus/notes/canton-zapadnohercegovacki.md`).
+- **Forms** (obrasci 1–16, gazette pp. 31–59, PDF pp. 23–51): read on renderings (MH-1739), `scripts/corpus/transcribed/…-1-21-obrasci.txt`.
+  **Norms**: 491 of the articles (MH-1373), 101 of the forms (MH-1739; `corpus/notes/canton-zapadnohercegovacki.md`).
 
 ## ŽZH: law on institutions (MH-1199)
 

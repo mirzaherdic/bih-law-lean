@@ -290,6 +290,7 @@ Acts: `fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovi
 - **Leads**, searched in MH-1385 (`documentation/leads/mh-1385-office-work-rulebooks.md`; BIH-1910 to 1935): čl. 7 st. 6 ('vode se i u elektronskom obliku', 91/23) against čl. 39 st. 1 ('mogu se voditi elektronski'); čl. 54 st. 2 (the head who uses
   the facsimile records it at once) against čl. 56 st. 7 (that use is not separately recorded); čl. 9 st. 7 gives '03-1 Državljanstvo' as an example, while
   čl. 9 st. 3 lists citizenship under 10. The pairs with the ŽZH rulebook are in that canton's notes.
+- **Forms** (MH-1739): `Obrazac broj 1` to `18`, 104 norms; marks against čl. 92: `documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md`.
 
 ## Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina (MH-1386)
 

@@ -10,7 +10,8 @@
   Županije Zapadnohercegovačke 1/21: gazette pages the canton's Ministry of Justice and Administration posts, letters
   drawn as outlines; the text is in scripts/corpus/transcribed/.
 
-The forms (obrasci) of both rulebooks are not ingested. --offline uses the files in the acts' raw/ folders.
+The forms (obrasci) of both rulebooks, page images or outlines, are read into scripts/corpus/transcribed/*-obrasci.txt (MH-1739) and follow
+the articles as entries 'Obrazac broj 1', …. --offline uses the files in the acts' raw/ folders.
 """
 import argparse
 import datetime as dt
@@ -55,6 +56,9 @@ ZZH = {
                   "source": "the masthead of the issue's pages ('PETAK 15. SIJEČNJA 2021. … STRANICA 9 - BROJ 1')"},
 }
 TRANSCRIBED = "canton-zapadnohercegovacki-pravilnik-o-sadrzaju-i-nacinu-obavljanja-uredskog-poslovanja-1-21.txt"
+
+FBIH_FORMS = "fbih-pravilnik-o-kancelarijskom-poslovanju-96-19-obrasci.txt"
+ZZH_FORMS = TRANSCRIBED.replace(".txt", "-obrasci.txt")
 
 ARTICLE = re.compile(r"(?:Član|Članak) (\d+)\.$")
 DIVISION = re.compile(r"(?:POGLAVLJE )?[IVX]+(?: [-–] .*)?$")
@@ -144,6 +148,20 @@ def check_inserted(edits: list[dict], amending: str) -> None:
                     raise SystemExit(f"{e['by']}: not in 91/23: {piece!r}")
 
 
+def forms(name: str, count: int) -> list[dict]:
+    """The printed forms as entries after the articles: one paragraph per line of the transcription (its head says how)."""
+    out: list[dict] = []
+    for ln in (HERE / "transcribed" / name).read_text(encoding="utf8").splitlines():
+        if ln.startswith("=== "):
+            entry, _, heading = ln[4:].partition(": ")
+            out.append({"article": entry, "heading": heading, "paragraphs": []})
+        elif not ln.startswith(("#", "--- ")):
+            out[-1]["paragraphs"].append(ln)
+    if [f["article"] for f in out] != [f"Obrazac broj {i}" for i in range(1, count + 1)]:
+        raise SystemExit(f"{name}: not the forms 1 to {count}")
+    return out
+
+
 def write(act: dict, articles: list[dict], notes: list[str]) -> None:
     problems = check_sequence(articles)
     if problems:
@@ -177,11 +195,11 @@ def main() -> int:
     edits = json.loads((HERE / "amendments" / (FBIH["folder"].replace("/", "-") + ".json")).read_text(encoding="utf8"))
     check_inserted(edits, " ".join(pdf_text.pdf_lines(raws["91-23.pdf"], PROTECT)))
     log = amend.apply(articles, edits)
-    write(FBIH, articles, FBIH_NOTES + ["Edits applied: " + "; ".join(log) + "."])
+    write(FBIH, articles + forms(FBIH_FORMS, 18), FBIH_NOTES + ["Edits applied: " + "; ".join(log) + "."])
 
     fetch(ZZH, args.offline)
     lines = transcription(TRANSCRIBED)   # drops the enacting clause, its first line
-    write(ZZH, split(lines[1:]), ZZH_NOTES)
+    write(ZZH, split(lines[1:]) + forms(ZZH_FORMS, 16), ZZH_NOTES)
     return 0
 
 

@@ -251,6 +251,18 @@ class CheckNorms(unittest.TestCase):
         self.assertIn("#lista-A", problems)
         self.assertIn("Lista B is not an entry", "\n".join(self.run_check(lines[:-1] + [dict(lines[-1], article="Lista B")])))
 
+    def test_printed_form(self):   # MH-1739: "Obrazac broj 3" of the office work rulebooks; its column rows are no numbered rows
+        form = {"article": "Obrazac broj 3", "heading": "", "paragraphs": ["Format A-3", "Redni broj | Predmet", "1 | 2", "1. U kolonu broj 2"]}
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [form]))
+        rel = f"{self.tmp.name}/probni-zakon"
+        lines = self.good() + [norm("Obrazac broj 3", "obrazac-broj-3", "Format A-3"),
+                               norm("Obrazac broj 3", "obrazac-broj-3.2", "Redni broj | Predmet")]
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        self.assertEqual(self.run_check(lines), [])
+        self.assertIn("#obrazac-broj-3", "\n".join(self.run_check(lines[:-2] + [dict(lines[-2], id=f"{rel}#obrazac-3")])))
+        self.assertIn("Obrazac broj 4 is not an entry", "\n".join(self.run_check(lines[:-2] + [dict(lines[-2], article="Obrazac broj 4")])))
+
     def test_annex_without_a_number(self):   # MH-1093: "Program" of the FBiH rulebooks on the safety examination
         annex = {"article": "Program", "heading": "", "paragraphs": ["1. Ustav Federacije", "2. Zakon o radu"]}
         (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [annex]))

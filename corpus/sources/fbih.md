@@ -205,7 +205,7 @@ Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine (Federal 
 
 | Text | Where | What was used |
 |---|---|---|
-| 96/19 (20. 12. 2019) | Federal Police Administration, `http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf`, SHA-256 `0dee5ed9a9c8f913c7b0627bdbd6943c6a3f29a4b02d8869db9ab57f4de1b4bd` | The Bosnian text, 100 articles; the forms (obrasci 1–18) are not ingested. Compared: the Croatian copy, `https://szzhnz-k.ba/pdf/pravilnici/Pravilnik-o-uredskom-poslovanju-u-FBiH.pdf` |
+| 96/19 (20. 12. 2019) | Federal Police Administration, `http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf`, SHA-256 `0dee5ed9a9c8f913c7b0627bdbd6943c6a3f29a4b02d8869db9ab57f4de1b4bd` | The Bosnian text, 100 articles (text layer), and the forms 1–18 (pp. 36–66, page images, read on renderings, MH-1739: `scripts/corpus/transcribed/fbih-pravilnik-o-kancelarijskom-poslovanju-96-19-obrasci.txt`). Compared: the Croatian copy, `https://szzhnz-k.ba/pdf/pravilnici/Pravilnik-o-uredskom-poslovanju-u-FBiH.pdf` |
 | 91/23 (24. 11. 2023) | The same site, `http://fup.gov.ba/wp-content/uploads/2025/03/PRAVILNIK-O-IZMJENAMA-I-DOPUNAMA-PRAVILNIKA-O-KANCELARIJSKOM-POSLOVANJU-U-FEDERACIJI-BOSNE-I-HERCEGOVINE-BOS.pdf`, SHA-256 `aaa5289bbfc6662a7d3881f9800272d70afbfc1c377e073fcb7598bcf201a6ca` | All 12 amending articles applied; every inserted text was found in the act |
 
 - **73/19 not ingested**: its text was not found. 96/19 čl. 99 repealed it on 28. 12. 2019; 96/19 is a new rulebook, not a second publication, and it

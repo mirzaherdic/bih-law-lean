@@ -265,6 +265,7 @@ Acts: `canton-zapadnohercegovacki/pravilnik-o-sadrzaju-i-nacinu-obavljanja-ureds
 
 - **Citing.** The second '(3)' of čl. 39, the second '(5)' of čl. 51 and the unnumbered last paragraph of čl. 25 have no `st.` form: their norms sit on the article.
   In čl. 24 st. (1) the second item 'e)' (code 06) and the two-letter items (lj, nj, aa to aaa) are further norms on the paragraph, the code in `action` and `values`.
+- **Forms** (MH-1739): `Obrazac broj 1` to `16`, 101 norms; the marks against čl. 98 st. 1 and the drawn orientation: `documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md`.
 - **Leads, not findings**, inside the act: čl. 38 st. 1 (the responsible employee opens items addressed to the body) against čl. 39 st. 1 (the head opens the unopened
   mail); čl. 98 st. 1 d) and e) give form 15 two formats, and form 16 none; čl. 25 st. 2 gives '04-1 Državljanstvo' as an example, while čl. 24 st. 1 lists
   citizenship under 13; čl. 53 st. 3 has no cover colour for secret cases, st. 6 one per level.
