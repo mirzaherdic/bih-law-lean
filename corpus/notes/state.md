@@ -203,3 +203,22 @@ Act: `state/zakon-o-zastiti-licnih-podataka` (12/25)
   whom Part Two does not apply for those purposes (čl. 5 st. 3). In čl. 8 st. 2, 3, 11 st. 2 tač. g and 57a the basis must be a 'zakon', not a bylaw.
 - **Addressees**: `controller (kontrolor podataka)`, `controller (kontrolor podataka) or processor (obrađivač)`, `data subject (nosilac podataka)`, `legislators`. A ground of processing is a
   `permission`, the rule that there must be one a `prohibition`.
+
+## Poslovnik Visokog sudskog i tužilačkog vijeća BiH, čl. 32i–32z (MH-1790)
+
+Acts: `state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine`
+
+- **Excerpt**: Odjeljak J (rights, duties, removal, suspension of members) and K (conflict of interest, recusal). A reference to another article of the Poslovnik (čl. 32e, 76,
+  Poglavlje IV) has no text in `corpus/`; do not build a finding on it.
+- **Never use the Pravilnik o sukobu interesa članova 61/14**: ended in June 2021 (35/21 čl. 53). Čl. 10 st. 2 and čl. 10a st. 3 of the law send to a 'Pravilnik Vijeća'; the rules are in
+  this Poslovnik.
+- **'Zakon' is the law on the Council**, always. 'Komisija' is the special commission of čl. 6a of that law (čl. 32k st. 2), not a standing or interview commission.
+- **Versions.** Čl. 32k to 32o and 32r to 32t stand in the wording of 27/24 (in force about 27. 4. 2024), čl. 32v and 32z in that of 68/21. The čl. 32o of 35/21 was another article.
+- **Norms**: all 14 articles, every paragraph and list item. Addressees as in the law on the Council (MH-1431), and `special commission for the removal of a member of the Council (Komisija)`.
+- **Leads, not findings** (read at extraction, not searched; MH-1780 takes them):
+  - čl. 32i st. 1 tač. c gives members the right to abstain, within the limits of 'čl. 14 stav (4)' of the law; čl. 14 of the law has three paragraphs and st. 3 forbids abstaining;
+  - čl. 32j st. 5 cites 'stava (1) tačka d)', the duties are in st. 2 (LINT-00254); čl. 32l st. 2 says 'izuzeće' for 'razrješenje'; čl. 32o st. 7 publishes the decisions of st. 4 and 5, not the
+    one of st. 6 that changes a suspension;
+  - čl. 32s st. 1 tač. a, b and e with čl. 10a st. 1 of the law: which relatives, and whether a relative's application falls under tač. a or b of the law;
+  - čl. 32t st. 1 tač. a leaves out the situations that end the term; čl. 6 st. 1 tač. d of the law ends it for all of čl. 10a st. 1 tač. a, čl. 10a st. 2 only when the member applies;
+  - čl. 32u st. 4 lets the Council ask a member with a 'minimal' conflict of interest to go on; čl. 32t st. 1 excludes a member in any conflict, čl. 57a tač. e of the law punishes not asking for recusal.

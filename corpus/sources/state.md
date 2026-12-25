@@ -334,3 +334,21 @@ FBiH Krivični zakon čl. 363 st. 1 is the provision that led to it. Read on 202
 | Odluka on processing that needs an impact assessment (the Agency); Odluka on states with an adequate level of protection (Council of Ministers) | 70/25; 84/26 | Found in the act lists, not ingested (MH-105) |
 
 - **Amendments**: act lists 2025–2026 (`gazette_toc.py --gazette bih --match 'LICNIH PODATAKA'`, 2026-12-25) show none. Not checked: 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
+
+## Rules of procedure of the High Judicial and Prosecutorial Council, conflict of interest of its members (MH-1790)
+
+| Text | Where | Use |
+|---|---|---|
+| Pravilnik o sukobu interesa članova VSTV-a BiH 61/14 (5. 8. 2014) | sluzbenilist.ba `/page/akt/bz2B4QZtvrs=`; the free PDF of the issue prints the same | **Repealed, not ingested** |
+| Poslovnik VSTV-a BiH, Odjeljak J and K (čl. 32i–32z): 35/21 (11. 6. 2021), 68/21 (9. 11. 2021), 27/24 (19. 4. 2024) | `/page/akt/XO21E1tq96Y=`, `Ot5uMVggztz5k76kjn45hKSw=`, `T1oquRXW7ps=` | **Ingested** as an excerpt, `scripts/corpus/state_judicial_council_rules.py` |
+| Poslovnik, 'Prečišćeni tekst', September 2026 (55/13 to 66/26) | the Council's site vstv.pravosudje.ba, 'Propisi → Poslovnik VSTV-a BiH' (article 91980), file `https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/171229` | Compared line by line |
+
+- **61/14 is not in force.** 35/21 čl. 53 ended it (and the rulebook on the election of members) when 35/21 entered into force, eight days after 11. 6. 2021 (čl. 54). No act
+  title shows this: the act lists name only 'Poslovnik o izmjenama i dopunama Poslovnika …'. When a bylaw of a body seems never amended, read the final articles
+  of that body's later acts too.
+- **What replaced it**: čl. 32o to 32z of the Poslovnik. After the law got its own definition (čl. 10a, 63/23), 27/24 rewrote čl. 32r, 32s and 32t.
+- **The Council's consolidated text** is an old Word file whose paragraph and item numbers are Word list numbers: read it with `doc_text.py --lists`. It has all articles
+  (čl. 1 to 121) and is the way to ingest the rest of the Poslovnik. In čl. 32i to 32z it changes single words of the gazette; the gazette's words are kept here.
+- **Act lists**: 2013–2026, body VISOKO; the issues not conclusive are in `meta.json`.
+- **Seen, not ingested**: the rest of the Poslovnik; the Council's rulebook on property and interest reports 20/24 (`/page/akt/EuDaTJz30ohz4nh78h77g=`) with 57/24,
+  37/25, 14/26 (correction 20/26), 33/26 and 86/26, issued under čl. 86i of the law.
