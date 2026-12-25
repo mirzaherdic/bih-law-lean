@@ -1,6 +1,6 @@
 {
   "id": "BIH-1994",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1088",
   "found_at": "2026-12-24",
   "title": "Employer with up to 30 workers and jobs with increased risk, in trade, education, health care and the other listed activities: may do the safety work itself (FBiH Zakon o zaštiti na radu čl. 33 st. 4) vs designates one or more workers for it (čl. 34 st. 1)",
@@ -43,7 +43,30 @@
       "article": "čl. 85 st. 2 tač. 7",
       "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
       "quote": "ako ne odredi jednog ili više radnika za zaštitu na radu i ne osigura im uvjete za rad, član 34. st. (1) i (2)"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službene novine Federacije BiH 79/20",
+      "article": "čl. 33 st. 5",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+      "quote": "način i uvjete obavljanja poslova zaštite na radu kod poslodavca u zavisnosti od rizika, djelatnosti i broja radnika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu i uvjetima obavljanja poslova zaštite na radu kod poslodavca",
+      "gazette": "Službene novine Federacije BiH 34/21",
+      "url": "https://feb.ba/wp-content/uploads/2022/06/Pravilnik-o-nacinu-i-uvjetima-obavljanja-poslova-zastite-na-radu-kod-poslodavca.pdf",
+      "article": "čl. 5 st. 1",
+      "quote": "ako ima do 30 radnika, te ukoliko je internim aktom o zaštiti na radu, a na osnovu akta o procjeni rizika, utvrđeno da kod poslodavca ne postoje poslovi sa povećanim rizikom."
     }
   ],
-  "explanation": "Who: an employer in one of the activities of čl. 33 st. 4 with up to 30 workers and at least one job with increased risk. Witness: a private clinic with twelve workers whose risk assessment names the X-ray work as a job with increased risk. Čl. 33 st. 4 lets the employer carry out the safety work itself, with no condition about risk. Čl. 34 st. 1 makes every employer with such jobs designate one or more workers for it, who must have passed the professional exam (st. 4), and čl. 85 st. 2 tač. 7 fines the employer who does not. An owner who does the work alone uses the permission and breaks the duty. Priority: one law, so neither later nor higher; neither is the special rule, since čl. 33 st. 4 is narrower by activity and size and čl. 34 st. 1 by risk; no clause orders them. The rulebook 34/21 čl. 5 st. 1 adds the missing condition (no jobs with increased risk) and čl. 8 st. 1 repeats the duty: the minister reads čl. 34 as prevailing, but a bylaw does not change the law's text. Doubts for the certify session: (1) čl. 34 st. 1 may be read as a rule for the internal organisation that stands beside čl. 33, so that 'sam' means only 'without an authorised organisation' (čl. 33 st. 2); then a designated worker is still 'the employer itself' and the pair would be compatible; (2) 'poslovi zaštite na radu' and 'poslovi vezani za sprječavanje rizika na radu' are taken as the same work (čl. 35). The rulebook against the law is searched in MH-1094. Text: 79/20 as adopted (Parliament of FBiH's PDF, compared with the Government's register copy); the gazette page was not read. Found in MH-1088 (documentation/leads/mh-1088-safety-at-work.md)."
+  "explanation": "Who: an employer in one of the activities of čl. 33 st. 4 with up to 30 workers and at least one job with increased risk. Witness: a private clinic with twelve workers whose risk assessment names the X-ray work as a job with increased risk. Čl. 33 st. 4 lets the employer carry out the safety work itself, with no condition about risk. Čl. 34 st. 1 makes every employer with such jobs designate one or more workers for it, who must have passed the professional exam (st. 4), and čl. 85 st. 2 tač. 7 fines the employer who does not. An owner who does the work alone uses the permission and breaks the duty. Priority: one law, so neither later nor higher; neither is the special rule, since čl. 33 st. 4 is narrower by activity and size and čl. 34 st. 1 by risk; no clause orders them. The rulebook 34/21 čl. 5 st. 1 adds the missing condition (no jobs with increased risk) and čl. 8 st. 1 repeats the duty: the minister reads čl. 34 as prevailing, but a bylaw does not change the law's text. Doubts for the certify session: (1) čl. 34 st. 1 may be read as a rule for the internal organisation that stands beside čl. 33, so that 'sam' means only 'without an authorised organisation' (čl. 33 st. 2); then a designated worker is still 'the employer itself' and the pair would be compatible; (2) 'poslovi zaštite na radu' and 'poslovi vezani za sprječavanje rizika na radu' are taken as the same work (čl. 35). The rulebook against the law is searched in MH-1094. Text: 79/20 as adopted (Parliament of FBiH's PDF, compared with the Government's register copy); the gazette page was not read. Found in MH-1088 (documentation/leads/mh-1088-safety-at-work.md).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1994",
+    "theorem": "BihLaw.Findings.Bih1994.not_genuine"
+  },
+  "rejected_reason": "The two rules never govern the same employer, proved in Lean (MH-1439): BihLaw.Findings.Bih1994.not_genuine (never_both). The paragraph after the permission, čl. 33 st. 5, has the minister set the conditions of doing the safety work 'kod poslodavca' by risk, activity and number of workers. Activity and number are the measures of st. 4 itself, so the clause reaches st. 4, and risk is the measure it adds. Rulebook 34/21 čl. 5 st. 1 sets that condition: the employer may do the work itself only if it was established that there are no jobs with increased risk. This is a condition the law provides for, not a bylaw against the law, and it removes the permission exactly where čl. 34 st. 1 requires a designated worker. The candidate had not considered st. 5. If st. 5 did not reach st. 4, and for the time before the rulebook (7. 11. 2020 to 30. 4. 2021), the paragraphs would collide (conflict_without_condition), unless 'sam' means only 'without an authorised organisation' (no_conflict_if_in_house)."
 }

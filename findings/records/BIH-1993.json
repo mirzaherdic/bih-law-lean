@@ -52,12 +52,25 @@
       "article": "čl. 86 st. 1 tač. 9",
       "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
       "quote": "ako ne dostavi izvještaj iz odredbe člana 62. ovog zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službene novine Federacije BiH 79/20",
+      "article": "čl. 62 st. 2",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+      "quote": "Izvještaj iz stava (1) ovog člana podnosi se na obrascu čiji sadržaj i način podnošenja propisuje federalni ministar u saradnji sa federalnim ministrom zdravstva."
     }
   ],
   "defect": {
     "duty_norm": 1,
     "situation": "A worker's hearing loss from noise at work arises in March; the health institution establishes it as an occupational disease in June, and the employer learns of it then.",
-    "why_impossible": "The seven days run from the day the disease arose and ended in March. The report must hold the finding of the health institution that established the disease (rulebook 9/23 čl. 5 st. 1 tač. f), which exists only from June. Before that there is nothing to report, and after it the time limit has passed."
+    "why_impossible": "The seven days run from the day the disease arose and ended in March. By čl. 62 st. 2 the report is made on the prescribed form, which must hold the finding of the health institution that established the disease (rulebook 9/23 čl. 5 st. 1 tač. f); that finding exists only from June. Before that no such report can exist, and after it the time limit has passed."
   },
-  "explanation": "Who: the employer of a worker with an occupational disease. Čl. 62 st. 1 sets one time limit for injuries and diseases: seven days from the injury 'odnosno nastanka oboljenja'. An injury has a day; an occupational disease is caused by longer influence of the work (Zakon o penzijskom i invalidskom osiguranju čl. 50) and is known only when a health institution establishes it. The rulebook made under čl. 62 st. 2 (9/23) counts from the employer's learning that the institution established it, and its form needs that institution's finding, so it does not follow the law's starting day; as a bylaw it cannot change it. The Zakon o zdravstvenom osiguranju čl. 28 st. 3 also counts from the establishing ('odnosno utvrđivanja oboljenja'). Doubts for the certify session: (1) 'nastanak' may be read as the day the disease is established, which would make the duty possible; čl. 40 st. 2 of the same law says 'utvrđenog slučaja profesionalnog oboljenja' where it means that, and čl. 62 does not; (2) the definition in the pension law is given for that law, and is used here only to show how such diseases arise; (3) the formal version must take from the rulebook that the report cannot exist before the finding. The rulebooks against the law are searched in MH-1098. Text: 79/20 as adopted (Parliament of FBiH's PDF, compared with the Government's register copy); the gazette page was not read. Found in MH-1088 (documentation/leads/mh-1088-safety-at-work.md)."
+  "explanation": "Formalized and proved in MH-1439 (BihLaw.Findings.Bih1993.defect : ImpossibleDuty); awaits the cross-check. Who: the employer of a worker with an occupational disease. Čl. 62 st. 1 sets one time limit for injuries and diseases: seven days from the injury 'odnosno nastanka oboljenja'. An injury has a day; an occupational disease is caused by longer influence of the work (Zakon o penzijskom i invalidskom osiguranju čl. 50, a definition for that law, used only to show how such diseases arise) and is known when a health institution establishes it. By čl. 62 st. 2 the report is made on the form the minister prescribes, and that form contains the finding of the institution that established the disease (rulebook 9/23 čl. 5 st. 1 tač. f). So the duty is impossible exactly where the disease was established more than seven days after it arose (impossible_iff). The rulebook counts the employer's own steps from learning that the disease was established (čl. 6 st. 2, čl. 7); as a bylaw it cannot move the starting day the law sets, and st. 2 leaves it the content and the way of submitting only. The Zakon o zdravstvenom osiguranju čl. 28 st. 3 counts from the establishing ('odnosno utvrđivanja oboljenja'). Reading: 'nastanak' is the day the disease arose. The law uses the word for what prevention is to stop ('sprječava nastanak povreda na radu, profesionalnih oboljenja', čl. 4; 'vjerovatnoća nastanka povrede, oboljenja', čl. 3 st. 1 tač. j) and says 'utvrđenog slučaja profesionalnog oboljenja' where it means an established one (čl. 40 st. 2). Doubt: if 'nastanak' were read as the day of establishing, so that the duty makes sense, it could always be met (meetable_if_from_establishing). The result also rests on the content of the form (in_time_without_finding). Text: 79/20 as adopted (Parliament of FBiH's PDF, compared with the Government's register copy); the gazette page was not read. Found in MH-1088 (documentation/leads/mh-1088-safety-at-work.md).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1993",
+    "theorem": "BihLaw.Findings.Bih1993.defect"
+  }
 }
