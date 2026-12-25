@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2901",
+  "title": "Parent who makes their 15-year-old beg: at most 800 KM for encouraging a minor to commit an offence (ŽZH Zakon o javnom redu i miru čl. 13 tač. b) vs up to 1.500 KM for inducing to beg (čl. 12 tač. e)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-javnom-redu-i-miru-Narodne-novine-Zupanije-Zapadnohercegovacke-broj-4-09.pdf",
+      "article": "čl. 13 st. 1 tač. b",
+      "quote": "Novčanom kaznom u iznosu od 200,00 do 800,00 KM kaznit će se za prekršaj: … roditelj ili staratelj koji potiče maloljetnika ili štićenika na vršenje prekršaja propisanih ovim Zakonom"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-javnom-redu-i-miru-Narodne-novine-Zupanije-Zapadnohercegovacke-broj-4-09.pdf",
+      "article": "čl. 12 st. 1 tač. e",
+      "quote": "Novčanom kaznom u iznosu od 700,00 do 1.500,00 KM kaznit će se za prekršaj: … tko navodi na prosjačenje i skitnju"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-javnom-redu-i-miru-Narodne-novine-Zupanije-Zapadnohercegovacke-broj-4-09.pdf",
+      "article": "čl. 10 st. 1 tač. c",
+      "quote": "Novčanom kaznom u iznosu od 300,00 do 600,00 KM kaznit će se za prekršaj: … tko prosjači"
+    }
+  ],
+  "explanation": "Who: a parent or guardian. Witness: a parent persuades a son of 15 to beg in the street, and the court fines the parent 1.200 KM. Čl. 12 tač. e allows that; begging is an offence of this act (čl. 10 tač. c), so čl. 13 tač. b covers the same persuading and allows at most 800 KM. The ranges meet only from 700 to 800 KM. Neither item is narrower: čl. 13 tač. b covers every offence of the act but only parents and guardians, čl. 12 tač. e covers everyone but only begging and vagrancy, so lex specialis does not decide. The odd result is that a parent may pay less than a stranger. The son is over 14, so that he can commit a misdemeanour (FBiH Zakon o prekršajima čl. 40 st. 2). One act, so lex posterior is not used. Main objection: two misdemeanours, each with its own fine (FBiH Zakon o prekršajima čl. 24), and then nothing collides. The conflict rests on reading them as one, described twice (docs/method/conflicts.md, 'Two fine ranges for one act'): the same parent, the same persuading ('potiče', 'navodi'), the same begging. Second objection: čl. 13 may protect the minor and čl. 12 public order. The Krivični zakon FBiH čl. 219 st. 2 (forcing a child to beg) is another matter: here nobody is forced. The ranges are read as in BIH-0096: a permission to fine within one and a duty to stay within the other. Text: 4/09, transcribed from the gazette's scan; no amendment found on the Ministry's page, the gazette's own issues were not read. Found in MH-1669 (documentation/leads/mh-1669-public-order-zp-zzh.md).",
+  "found_in": "MH-1669",
+  "found_at": "2026-12-25"
+}

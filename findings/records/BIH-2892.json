@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2892",
+  "title": "Parent whose child under 14 quarrels loudly in public for want of care: fined 200–800 KM (ŽZH Zakon o javnom redu i miru čl. 13 tač. c) vs punished as if they had committed the offence themselves, that is 50 KM (FBiH Zakon o prekršajima čl. 40 st. 7 with ŽZH čl. 9 tač. a)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-javnom-redu-i-miru-Narodne-novine-Zupanije-Zapadnohercegovacke-broj-4-09.pdf",
+      "article": "čl. 13 st. 1 tač. c",
+      "quote": "Novčanom kaznom u iznosu od 200,00 do 800,00 KM kaznit će se za prekršaj: … roditelj ili staratelj maloljetnika ili štićenika koji je počinio prekršaj protiv javnog reda i mira propisan ovim Zakonom, ako je izvršenje prekršaja posljedica njihovog propuštanja dužne skrbi o maloljetniku ili štićeniku."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-javnom-redu-i-miru-Narodne-novine-Zupanije-Zapadnohercegovacke-broj-4-09.pdf",
+      "article": "čl. 9 st. 1 tač. a",
+      "quote": "Novčanom kaznom u iznosu od 50,00 KM kaznit će se za prekršaj: … tko na javnom mjestu remeti javni red i mir svađom, vikom, nepristojnim ili drskim ponašanjem"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 40 st. 7",
+      "quote": "Kada je maloljetnik koji nije navršio 14 godina počinio prekršaj zbog propuštanja dužnog nadzora roditelja, usvojitelja, odnosno staratelja, a ove osobe su bile u mogućnosti da takav nadzor vrše, roditelj, usvojitelj ili staratelj maloljetnika bit će kažnjen za prekršaj kao da ga je sam učinio."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 113 st. 2",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the parent of a child under 14. Witness: a boy of 13, left without supervision by a parent who could have watched him, shouts and quarrels in a park (čl. 9 tač. a). The cantonal law fines the parent 200 to 800 KM; for the child's offence the canton sets a fixed fine of 50 KM. No amount satisfies both. The cantonal item does not ask that the parent was able to supervise; the witness could, so this difference plays no part. The federal law has the parent punished for the child's offence as if it were their own. For minors from 14 to 18 čl. 40 st. 8 lets a law fine the parent, and nothing collides. Main objection: two misdemeanours, each with its own fine (čl. 24): the neglect and the child's act. The conflict rests on reading them as one: the same person, the same omission and the same consequence, described by both articles. Same question for other cantons: BIH-2797, BIH-2798. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Mitigation (čl. 19) could lower a minimum, so the witness has no mitigating circumstances. Text: 4/09, transcribed from the gazette's scan; no amendment found on the Ministry's page, the gazette's own issues were not read. Found in MH-1669 (documentation/leads/mh-1669-public-order-zp-zzh.md).",
+  "found_in": "MH-1669",
+  "found_at": "2026-12-25"
+}

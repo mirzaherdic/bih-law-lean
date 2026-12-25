@@ -1,0 +1,169 @@
+{
+ "issue": "MH-1669",
+ "kind": "sweep",
+ "title": "Find candidates: public order laws of Županija Posavska and Županija Zapadnohercegovačka, within themselves and against the FBiH misdemeanour law and Krivični zakon",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+   "fingerprint": "2c681bbb0cca68d77e9a2b16bf3ad594595f19fe1705e99e208ce3255a494711",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "97a961ed27d241858e4a05c952274907052693f5ea30d68c89a1e57bd5cff237",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ŽP čl. 1–16 (all)",
+     "ŽZH čl. 1–28 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1669-public-order-zp-zzh.md"
+    ],
+    "note": "Both acts read whole, each within itself, against the FBiH misdemeanour law, the KZ offences for the same conduct and the weapons law of the same canton (use of weapons in public). Dropped pairs with reasons in the leads file. Not searched: the public place on the internet (ŽP čl. 4) against the FBiH law on defamation, which is not in corpus/.",
+    "findings": [
+     "BIH-2891",
+     "BIH-2892",
+     "BIH-2893",
+     "BIH-2894",
+     "BIH-2895",
+     "BIH-2896",
+     "BIH-2897",
+     "BIH-2898",
+     "BIH-2899",
+     "BIH-2900",
+     "BIH-2901"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ŽP čl. 1–16 (all)",
+     "ŽZH čl. 1–28 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1669-public-order-zp-zzh.md"
+    ],
+    "note": "Who is fined for which item is finite, but the pairs turn on facts of the act (public place, kind of noise, weapon in a fight) and the limits stand in another act. No finite type was written. Not searched by the tool; read by hand under semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ŽP čl. 8–10",
+     "ŽZH čl. 9–18, 21"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1669-public-order-zp-zzh.md"
+    ],
+    "note": "Ranges of fines and durations of bans bound the sanction itself; their limits stand in another act, where a schedule takes one act. The single age (ŽP čl. 8 st. 5 tač. k) and the hours have no second threshold to meet. Not searched by the tool; read by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP čl. 1–16 (all)",
+     "ŽZH čl. 1–28 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1669-public-order-zp-zzh.md"
+    ],
+    "note": "Every condition and in-text reference read. The bans for offences no legal person is fined for (ŽP čl. 10 st. 2, ŽZH čl. 21) still reach owners and managers; ŽP čl. 9 st. 5 and čl. 10 st. 2 refer to each other without a circle.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP čl. 1–16 (all)",
+     "ŽZH čl. 1–28 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1669-public-order-zp-zzh.md"
+    ],
+    "note": "The duties with time limits: report of an event (72 hours, 8 days), service of a ban (24, 48 hours), alignment of municipal decisions (three months). None is impossible.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP čl. 4, 5, 14",
+     "ŽZH čl. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1669-public-order-zp-zzh.md"
+    ],
+    "note": "definitions.py: 17 definitions, no two of one term within an act. One circle, 'Oružje' in ŽP čl. 5 tač. h: harmless, the word only recurs in its own list of kinds ('vatreno oružje, …'). The definitions of ŽZH čl. 2 the script does not find were read by hand: one each.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-posavski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira corpus/canton-zapadnohercegovacki/zakon-o-javnom-redu-i-miru"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP čl. 1–16 (all)",
+     "ŽZH čl. 1–28 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1669-public-order-zp-zzh.md"
+    ],
+    "note": "The subjects named in čl. 1 of each act read against the articles. Appeals, durations and approvals left out are supplied by the FBiH laws on administrative procedure and misdemeanours.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP čl. 13, 15, 16",
+     "ŽZH čl. 26–28"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1669-public-order-zp-zzh.md"
+    ],
+    "note": "ŽP: čl. 4 replaced by 18/21, the rest of 2016; ŽZH: one version of 2009. The earlier laws ended. Both govern today beside the FBiH misdemeanour law of 2014. The weapons laws (ŽP 4/18, ŽZH 5/17) are later than the public order laws and prevail on the use of weapons in public.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽP čl. 1–16 (all)",
+     "ŽZH čl. 1–28 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1669-public-order-zp-zzh.md"
+    ],
+    "note": "No duties on parts of one whole (quotas, shares, composition)."
+   }
+  ]
+ }
+}

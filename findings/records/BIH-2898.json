@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2898",
+  "title": "Person who puts up a company's notice in public against the municipality's rules: a fixed fine of 50 KM (ŽZH Zakon o javnom redu i miru čl. 9 tač. c) vs 400–800 KM (čl. 11 tač. d)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-javnom-redu-i-miru-Narodne-novine-Zupanije-Zapadnohercegovacke-broj-4-09.pdf",
+      "article": "čl. 9 st. 1 tač. c",
+      "quote": "Novčanom kaznom u iznosu od 50,00 KM kaznit će se za prekršaj: … tko na javnom mjestu postavlja plakate, objave, oglase i osmrtnice protivno propisima jedinice lokalne samouprave"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-javnom-redu-i-miru-Narodne-novine-Zupanije-Zapadnohercegovacke-broj-4-09.pdf",
+      "article": "čl. 11 st. 1 tač. d",
+      "quote": "Novčanom kaznom u iznosu od 400,00 do 800,00 KM kaznit će se za prekršaj: … ili ističe te objave i oglase protivno propisima jedinice lokalne samouprave"
+    }
+  ],
+  "explanation": "Who: anyone who puts up notices. Witness: a person sticks a company's notice on a wall in the street where the municipality's rules forbid it. Čl. 9 tač. c punishes that with exactly 50 KM, čl. 11 tač. d with at least 400 KM. No amount satisfies both. 'Te objave i oglase' are read as the publicly displayed notices of authorities, companies and other legal persons named just before; the witness is one of them. Neither item is narrower as a whole: čl. 9 tač. c also covers posters, death notices and private notices, čl. 11 tač. d does not ask for a public place in the sense of čl. 2 tač. a. Doubt: a notice that is 'javno istaknuta' is nearly always in a public place, and then čl. 11 tač. d would be the special item for the notices of authorities and legal persons, and lex specialis would settle the pair for the higher fine; the certifying session decides this first. One act, so lex posterior is not used. Main objection: two misdemeanours, each with its own fine (FBiH Zakon o prekršajima čl. 24), and then nothing collides. The conflict rests on reading them as one, described twice (docs/method/conflicts.md, 'Two fine ranges for one act'): both punish the breach of the same municipal rule by putting up the same notice. Mitigation (čl. 19) could lower a minimum, so the witness has no mitigating circumstances. Text: 4/09, transcribed from the gazette's scan; no amendment found on the Ministry's page, the gazette's own issues were not read. Found in MH-1669 (documentation/leads/mh-1669-public-order-zp-zzh.md).",
+  "found_in": "MH-1669",
+  "found_at": "2026-12-25"
+}

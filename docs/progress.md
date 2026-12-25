@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1669 · Public order laws of Županija Posavska and Županija Zapadnohercegovačka searched within themselves and against the FBiH misdemeanour law and Krivični zakon: 11 candidates (BIH-2891 to 2901; fines of parents, mandatory ban, two fines for one act); none against the Krivični zakon; certify issues MH-2033 to MH-2035, FBiH defamation law to be ingested MH-2030
 - 2026-12-25 · MH-1998 · Norms of the five laws on public gatherings and public events of USK, ZDK and TK extracted: 679 norms (155, 108, 132, 89, 195), every paragraph and item linked; conventions in misdemeanours.md. Candidate search: MH-1999.
 - 2026-12-25 · MH-2000 · Laws on public gatherings and public events of the other seven FBiH cantons ingested (11 acts); every canton has its own law, so the republic law 41/90 fills no gap; norms in MH-2031, MH-2032
 - 2026-12-25 · MH-1668 · Weapons laws of Županija Posavska and Županija Zapadnohercegovačka searched within themselves and against FBiH law: 12 candidates (BIH-2879 to 2890: hand-in without prosecution, mandatory ban on the activity, a weapon in two categories, double fines); leads decided in documentation/leads/mh-1668-weapons-zp-zzh.md; a new ŽZH law not found adopted

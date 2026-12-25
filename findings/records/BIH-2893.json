@@ -1,0 +1,67 @@
+{
+  "id": "BIH-2893",
+  "title": "Ban on the activity of a shop owner or company punished within two years for the same kind of public order offence: must be imposed (ŽZH Zakon o javnom redu i miru čl. 21 st. 2) vs the court may impose it, on a natural person only if it finds a danger of new offences (FBiH Zakon o prekršajima čl. 32 st. 3–4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-javnom-redu-i-miru-Narodne-novine-Zupanije-Zapadnohercegovacke-broj-4-09.pdf",
+      "article": "čl. 21 st. 2",
+      "quote": "toj osobi će se obvezno izreći zaštitna mjera iz stavka (1) ovog članka"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-javnom-redu-i-miru-Narodne-novine-Zupanije-Zapadnohercegovacke-broj-4-09.pdf",
+      "article": "čl. 21 st. 1",
+      "quote": "može se izreći zaštitna mjera zabrane vršenja poziva, djelatnosti ili dužnosti u razdoblju do šest mjeseci"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 32 st. 3",
+      "quote": "Sud može okrivljenom fizičkom licu zabraniti vršenje poziva, djelatnosti ili dužnosti ako je počinilo prekršaj vršeći takav poziv, djelatnost ili dužnost i ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 32 st. 4",
+      "quote": "Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 12 st. 2",
+      "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 113 st. 2",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the misdemeanour court and a person with an independent activity or a company. Witness: a café owner is fined for serving alcohol to a minor (čl. 12 tač. f with čl. 16), was finally punished for the same a year before, and has since changed the staff and the rules, so that the court finds no danger of new offences. The cantonal law orders the ban; the federal law does not allow it without that finding, and always leaves it to the court. Shape of BIH-1600, BIH-1779 and BIH-2795. Left out: the responsible person, for whom čl. 32 st. 2 yields to the special law. The length 'do šest mjeseci' is no part of the conflict: the shortest ban of three months (čl. 32 st. 3) fills it in for natural persons. Doubt: čl. 28 st. 1 lets laws prescribe protective measures and čl. 30 speaks of measures 'za koje je propisano da će se izreći', which may show that the federal law reckons with mandatory ones. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 4/09, transcribed from the gazette's scan; no amendment found on the Ministry's page, the gazette's own issues were not read. Found in MH-1669 (documentation/leads/mh-1669-public-order-zp-zzh.md).",
+  "found_in": "MH-1669",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2894",
+  "title": "Person who uses brass knuckles in a street fight: at most 450 KM for especially insolent behaviour (ŽP Zakon o prekršajima protiv javnog reda i mira čl. 5 tač. d, čl. 8 st. 2 tač. a) vs up to 900 KM for taking part in a fight (čl. 8 st. 5 tač. a)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prekršajima protiv javnog reda i mira",
+      "gazette": "Narodne novine Županije Posavske 2/16, 18/21",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 5 st. 1 tač. d",
+      "quote": "bezobzirno ponašanje gdje počinitelj u vršenju prekršaja koristi i sredstva koja predstavljaju posebnu opasnost za napadnuti objekt ili okolinu kao što je uporaba u tuči: boksera"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prekršajima protiv javnog reda i mira",
+      "gazette": "Narodne novine Županije Posavske 2/16, 18/21",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 8 st. 2 tač. a",
+      "quote": "Novčanom kaznom od 150,00 do 450,00 KM će se kazniti za prekršaj: … tko na javnom mjestu narušava javni red i mir naročito drskim ponašanjem"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prekršajima protiv javnog reda i mira",
+      "gazette": "Narodne novine Županije Posavske 2/16, 18/21",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 8 st. 5 tač. a",
+      "quote": "Novčanom kaznom od 300,00 do 900,00 će se kazniti za prekršaj: … tko na javnom mjestu narušava javni red i mir sudjelovanjem u tuči"
+    }
+  ],
+  "explanation": "Who: a person who fights in a public place with a weapon such as brass knuckles. Witness: the court fines them 800 KM. The item on fights allows that; the act's own definition puts the use of brass knuckles in a fight under 'naročito drsko ponašanje', fined at most 450 KM. The minimum fines differ too (150 and 300 KM). Neither item is narrower: the first also covers insolence without a fight, the second also fights with bare hands, so lex specialis does not decide. One act, so lex posterior is not used. Main objection: two misdemeanours, each with its own fine (FBiH Zakon o prekršajima čl. 24), and then nothing collides. The conflict rests on reading them as one, described twice (docs/method/conflicts.md, 'Two fine ranges for one act'): the same person, the same blows, the same disturbance of public order; the definition names the fight itself. Second objection: the item on fights may be meant as the special one for every fight; the definition speaks against it, and the result would leave its words on fights without effect. The ranges are read as in BIH-0096: a permission to fine within one and a duty to stay within the other. Čl. 8 st. 5 prints no currency; KM is read from the other paragraphs. Text: 2/16 with 18/21 (čl. 4 only) applied in corpus/; no official consolidated text. Found in MH-1669 (documentation/leads/mh-1669-public-order-zp-zzh.md).",
+  "found_in": "MH-1669",
+  "found_at": "2026-12-25"
+}
