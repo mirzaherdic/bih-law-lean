@@ -266,7 +266,8 @@ Acts: `canton-zenicko-dobojski/zakon-o-lokalnoj-samoupravi`
 
 Acts: `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu`, `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu`, `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu`
 
-- **2024 and 2025 in `corpus/` for the salaries only** (`norms_partial`): the subject, the salary article and the last ones. Do not take an absent norm for an absent rule. **2026 is read whole** (MH-1854).
+- **All three are read whole** (2026: MH-1854; 2024 and 2025: MH-1863). The numbering differs: 2024 has 64 articles, 2025 and 2026 have 67; 2024 čl. 15 has no reallocation by the Government within a user.
+- **Slips**: 2025 čl. 4 and 2024 čl. 17 print a paragraph number inside the first sentence (a norm on each part); 2025 čl. 50 st. 1 cites the articles by the 2024 numbering. Leads: `documentation/leads/mh-1863-budget-execution-laws-2024-2025.md`.
 - **2026, amended by 19/26** (in force 5. 9. 2026): only čl. 9 st. 3, 39 st. 5, 44 st. 2 and 51 st. 2 differ from 24/25. The law has no conflict clause. Leads: `documentation/leads/mh-1854-cantonal-budget-execution-laws.md`.
 - **Three bases in čl. 18**: police (st. 1), education (st. 2), the authorities and other users (st. 3). The police base has no point ('bod').
 - **2024**: 4/24 put 415 KM for the whole year in place of the 379,50 KM first published.

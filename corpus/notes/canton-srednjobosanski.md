@@ -300,7 +300,8 @@ Act: `canton-srednjobosanski/zakon-o-zastiti-od-pozara-i-vatrogastvu`
 
 Acts: `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu`, `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu`, `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu`
 
-- **2024 and 2025 in `corpus/` for the salaries only** (`norms_partial`): the subject, the salary article and the last ones. Do not take an absent norm for an absent rule. **2026 is read whole** (MH-1854).
+- **All three are read whole** (2026: MH-1854; 2024 and 2025: MH-1863). 2024 states the budget positions in long paragraphs, one norm each; 2025 and 2026 in lists. The letters of the lists in čl. 30, 31 and 34 differ between 2025 and 2026.
+- **Slips printed in 2025, said in the norms**: čl. 28 st. 5, čl. 30 st. 6, čl. 31 st. 6 (7/25). Leads: `documentation/leads/mh-1863-budget-execution-laws-2024-2025.md`.
 - **Slips printed in 2026, said in the norms**: čl. 25 st. 3 and 4 cite their own number, čl. 26 st. 2 has no verb, čl. 32 st. 5 says 'na osnovu Vlade', čl. 41 st. 1 cites čl. 7 st. 5 of the debt law (45/25 has three paragraphs there).
   Leads: `documentation/leads/mh-1854-cantonal-budget-execution-laws.md`.
 - **The base of the first half-year is not in the text**: each amendment of July replaces the amount in čl. 21 st. 2. From 1 January to 30 June it was 385 KM (2024), 425 KM (2025), 480 KM (2026): `meta.json`.

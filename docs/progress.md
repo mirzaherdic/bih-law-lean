@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1863 · Budget execution laws of ZDK and SBK (2024, 2025) and Kanton 10 (2024) read whole (1,152 norms, `norms_partial` gone); 4 candidates on Kanton 10 (BIH-2510 to 2513); the earlier years named in BIH-2491 to 2498
 - 2026-12-25 · MH-1871 · Collective agreement of the ŽZH interior ministry's employees (20/24) ingested (67 articles, 331 norms) and compared with the police laws: 12 candidates (BIH-2521 to 2532); the canton's Zakon o radu is missing (MH-1884)
 - 2026-12-25 · MH-1877 · FBiH Banking Agency's decision on exchange offices ingested (95/13, 103/18 applied; 32 articles, 77 norms); its reports rule found in 89/24 čl. 6 (MH-1882), candidate search filed (MH-1883)
 - 2026-12-25 · MH-1875 · Implementing acts of the FBiH law on foreign exchange (Uredba 91/26, two rulebooks 56/10, rulebook and Odluka 92/26): 455 norms of all 104 articles, every paragraph and item read; candidate search is MH-1876

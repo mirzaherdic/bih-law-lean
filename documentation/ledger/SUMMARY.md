@@ -12,14 +12,14 @@ Acts: 728 (703 with extracted norms). Techniques: 10. Pairs: 7280.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 14 | 25 | 175 | 238 | 0 | 0 | 0 | 276 | 452 |
+| semantic | 14 | 25 | 175 | 233 | 0 | 0 | 0 | 281 | 447 |
 | finite_case | 9 | 25 | 213 | 146 | 5 | 34 | 271 | 25 | 393 |
-| threshold_grid | 15 | 25 | 231 | 146 | 43 | 87 | 172 | 9 | 417 |
-| dead_rule | 15 | 25 | 103 | 284 | 0 | 0 | 11 | 290 | 427 |
-| impossible_duty | 15 | 25 | 103 | 289 | 0 | 0 | 11 | 285 | 432 |
-| definition_defect | 13 | 0 | 123 | 73 | 0 | 0 | 69 | 450 | 209 |
-| gap | 15 | 25 | 103 | 362 | 0 | 0 | 11 | 212 | 505 |
-| temporal_scope | 14 | 25 | 103 | 365 | 0 | 0 | 37 | 184 | 507 |
+| threshold_grid | 20 | 25 | 231 | 141 | 43 | 87 | 172 | 9 | 417 |
+| dead_rule | 15 | 25 | 103 | 279 | 0 | 0 | 11 | 295 | 422 |
+| impossible_duty | 15 | 25 | 103 | 284 | 0 | 0 | 11 | 290 | 427 |
+| definition_defect | 13 | 0 | 123 | 68 | 0 | 0 | 69 | 455 | 204 |
+| gap | 15 | 25 | 103 | 357 | 0 | 0 | 11 | 217 | 500 |
+| temporal_scope | 14 | 25 | 103 | 360 | 0 | 0 | 37 | 189 | 502 |
 | joint_compliance | 9 | 25 | 230 | 128 | 0 | 37 | 298 | 1 | 392 |
 | amendment_regression | 3 | 0 | 256 | 2 | 0 | 113 | 322 | 32 | 261 |
 
@@ -36,7 +36,7 @@ Acts: 728 (703 with extracted norms). Techniques: 10. Pairs: 7280.
 | health | 17 | 8 | 75 | 163 | 4 | 22 | 84 | 157 | 263 |
 | internal-affairs | 14 | 0 | 23 | 214 | 16 | 11 | 101 | 41 | 251 |
 | labour | 9 | 24 | 54 | 72 | 0 | 7 | 12 | 32 | 159 |
-| other | 45 | 40 | 969 | 615 | 14 | 105 | 620 | 852 | 1669 |
+| other | 50 | 40 | 969 | 580 | 14 | 105 | 620 | 882 | 1639 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 98 | 138 | 0 | 7 | 29 | 48 | 236 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -48,16 +48,16 @@ Acts: 728 (703 with extracted norms). Techniques: 10. Pairs: 7280.
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 13 | 48 | 42 | 93 | 0 | 8 | 9 | 27 | 196 |
-| canton-10 | 7 | 0 | 27 | 52 | 7 | 8 | 55 | 84 | 86 |
+| canton-10 | 8 | 0 | 27 | 45 | 7 | 8 | 55 | 90 | 80 |
 | canton-bosansko-podrinjski | 3 | 0 | 31 | 51 | 5 | 5 | 45 | 60 | 85 |
 | canton-hercegovacko-neretvanski | 0 | 0 | 28 | 32 | 0 | 13 | 50 | 47 | 60 |
 | canton-posavski | 0 | 0 | 34 | 43 | 2 | 5 | 54 | 112 | 77 |
 | canton-sarajevo | 0 | 32 | 34 | 61 | 5 | 13 | 44 | 71 | 127 |
-| canton-srednjobosanski | 1 | 0 | 42 | 47 | 3 | 6 | 46 | 65 | 90 |
+| canton-srednjobosanski | 3 | 0 | 42 | 33 | 3 | 6 | 46 | 77 | 78 |
 | canton-tuzlanski | 0 | 0 | 37 | 29 | 7 | 12 | 42 | 113 | 66 |
 | canton-unsko-sanski | 0 | 0 | 29 | 156 | 1 | 10 | 45 | 29 | 185 |
 | canton-zapadnohercegovacki | 21 | 0 | 42 | 86 | 2 | 24 | 97 | 138 | 149 |
-| canton-zenicko-dobojski | 1 | 0 | 34 | 51 | 3 | 8 | 36 | 77 | 86 |
+| canton-zenicko-dobojski | 3 | 0 | 34 | 37 | 3 | 8 | 36 | 89 | 74 |
 | fbih | 49 | 88 | 585 | 459 | 12 | 75 | 321 | 421 | 1181 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
 | state | 27 | 0 | 372 | 391 | 1 | 40 | 254 | 395 | 790 |
@@ -88,7 +88,7 @@ Acts: 728 (703 with extracted norms). Techniques: 10. Pairs: 7280.
 | `canton-10/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-hercegbosanskoj-zupaniji` | searched | partial | searched | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji` | partial | not_applicable | not_applicable | stale | stale | stale | stale | stale | not_applicable | pending |
 | `canton-10/zakon-o-gradjenju` | searched | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable |
-| `canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
+| `canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-10/zakon-o-lokalnoj-samoupravi` | searched | limited | not_applicable | searched | searched | not_applicable | partial | partial | not_applicable | pending |
 | `canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-10/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | not_applicable |
@@ -184,8 +184,8 @@ Acts: 728 (703 with extracted norms). Techniques: 10. Pairs: 7280.
 | `canton-sarajevo/zakon-o-visokom-obrazovanju` | partial | unsupported | limited | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu` | searched | not_applicable | searched | searched | searched | searched | searched | searched | partial | pending |
 | `canton-srednjobosanski/zakon-o-gradjenju` | searched | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | pending |
-| `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
-| `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
+| `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu` | partial | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-komunalnim-djelatnostima` | searched | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | pending |
@@ -286,8 +286,8 @@ Acts: 728 (703 with extracted norms). Techniques: 10. Pairs: 7280.
 | `canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
-| `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
-| `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
+| `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu` | partial | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zenicko-dobojski/zakon-o-lokalnoj-samoupravi` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
@@ -816,6 +816,7 @@ Acts: 728 (703 with extracted norms). Techniques: 10. Pairs: 7280.
 - `documentation/screening/mh-1859.json (MH-1859)`
 - `documentation/screening/mh-1861.json (MH-1861)`
 - `documentation/screening/mh-1862.json (MH-1862)`
+- `documentation/screening/mh-1863.json (MH-1863)`
 - `documentation/screening/mh-1871.json (MH-1871)`
 - `documentation/screening/mh-189.json (MH-189)`
 - `documentation/screening/mh-191.json (MH-191)`
@@ -943,4 +944,4 @@ Acts: 728 (703 with extracted norms). Techniques: 10. Pairs: 7280.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1872.
+Findings named by `searched` entries (new or related): 1876.

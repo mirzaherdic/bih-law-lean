@@ -39,4 +39,4 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   - Whole cantonal laws (MH-1854; ZDK and SBK for 2026): addressees `government (Vlada Kantona)`, `minister of finance (ministar finansija)`, `Ministry of Finance (Ministarstvo finansija)`, `budget users (budžetski korisnici)` and the
     line ministries by their full names. A budget position with its transfers is a `definition` norm of `budget division N (…)` with `budget_division`; who allocates it (government, minister, programme, public call) is a `competence` or
     `obligation` norm of its own. Items 'aa)' to 'hh)' have no `tač.` form: one norm each on the paragraph, the item named in `addressee`, and a `coverage.jsonl` line where the quote is ambiguous. What an amendment changed
-    is said in `conditions` with the day it came into force.
+    is said in `conditions` with the day it came into force. A law of another year (MH-1863) takes the norms of its neighbour where the text is the same; every paragraph that differs is written anew.

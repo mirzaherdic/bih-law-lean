@@ -1,0 +1,309 @@
+{
+ "issue": "MH-1863",
+ "kind": "sweep",
+ "title": "Laws on the execution of the budget of Zeničko-dobojski and Srednjobosanski kanton for 2024 and 2025 and of Kanton 10 for 2024, read whole",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu",
+   "fingerprint": "a897a38dfe5aca5c3e58fc95b2fc28d534100ba1dd172035595c7bad851c78f8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu",
+   "fingerprint": "2636661cbc303e471d2f278afc073ab30c4bd2ef2e0dce1197047ba7a1eb2beb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu",
+   "fingerprint": "6d24fd51a9c3c8bdce2ac6e6765e021c47f92c92009e2e7072648ac0d3f74bde",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu",
+   "fingerprint": "8cd4c398e006c4d19c7a1c682b8f966bb7319c2cb160ebf2fc67865def88af8b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu",
+   "fingerprint": "2c5c1c3251e98e3511a0ad8f19f2e13057822e5e89ee08a0944567135255cba9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDK budget execution law for 2024 čl. 1–62",
+     "ZDK budget execution law for 2025 čl. 1–67",
+     "SBK budget execution law for 2024 čl. 1–58",
+     "SBK budget execution law for 2025 čl. 1–58",
+     "Kanton 10 budget execution law for 2024 čl. 1–45"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu",
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu",
+     "canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1863-budget-execution-laws-2024-2025.md"
+    ],
+    "note": "Every article of Kanton 10 read against the budgets law, the debt law 45/25 and the FBiH Constitution; the ZDK and SBK laws compared where they differ from the laws for 2026 screened in MH-1854, whose eight findings now name the earlier years. Dropped pairs with reasons in the leads file. The debt law 86/07, in force until 25. 6. 2025, is not in corpus/.",
+    "findings": [
+     "BIH-2510",
+     "BIH-2511",
+     "BIH-2512"
+    ],
+    "related": [
+     "BIH-1588",
+     "BIH-1824",
+     "BIH-2070",
+     "BIH-2491",
+     "BIH-2492",
+     "BIH-2493",
+     "BIH-2494",
+     "BIH-2495",
+     "BIH-2496",
+     "BIH-2497",
+     "BIH-2498"
+    ],
+    "replaces": [
+     "MH-1854",
+     "MH-1842"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDK budget execution law for 2024 čl. 1–62",
+     "ZDK budget execution law for 2025 čl. 1–67",
+     "SBK budget execution law for 2024 čl. 1–58",
+     "SBK budget execution law for 2025 čl. 1–58",
+     "Kanton 10 budget execution law for 2024 čl. 1–45"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu",
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu",
+     "canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1863-budget-execution-laws-2024-2025.md"
+    ],
+    "note": "triage.py finds one feature group (SBK 2025 čl. 20 st. 3): one ceiling per subcategory, no two values for one case."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZDK 2024 and 2025 čl. 9, 15, 16, 18",
+     "SBK 2024 and 2025 čl. 13, 20, 21, 24, 41, 42",
+     "Kanton 10 čl. 11, 13, 19, 23, 42"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu",
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu",
+     "canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1863-budget-execution-laws-2024-2025.md"
+    ],
+    "note": "The limits (10% reallocation and debt service, 5% short-term debt, 3% and 20% of the reserve) are shares of computed bases, which the grid does not take; the amounts of the reserve and the salary bases are for different persons, groups and periods. Compared by reading."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK budget execution law for 2024 čl. 1–62",
+     "ZDK budget execution law for 2025 čl. 1–67",
+     "SBK budget execution law for 2024 čl. 1–58",
+     "SBK budget execution law for 2025 čl. 1–58",
+     "Kanton 10 budget execution law for 2024 čl. 1–45"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu",
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu",
+     "canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1863-budget-execution-laws-2024-2025.md"
+    ],
+    "note": "Read: no rule has conditions that exclude each other; triage.py gives no lead.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDK budget execution law for 2024 čl. 1–62",
+     "ZDK budget execution law for 2025 čl. 1–67",
+     "SBK budget execution law for 2024 čl. 1–58",
+     "SBK budget execution law for 2025 čl. 1–58",
+     "Kanton 10 budget execution law for 2024 čl. 1–45"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu",
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu",
+     "canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1863-budget-execution-laws-2024-2025.md"
+    ],
+    "note": "Every time limit compared with the day of entry into force. Kanton 10 čl. 10 st. 1 asks for the plan for the first quarter 59 days before the law existed; SBK čl. 9 st. 4 makes the exception, and the first ZDK plan due is that for February.",
+    "findings": [
+     "BIH-2513"
+    ],
+    "related": [
+     "BIH-1536"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK budget execution law for 2024 čl. 1–62",
+     "ZDK budget execution law for 2025 čl. 1–67",
+     "SBK budget execution law for 2024 čl. 1–58",
+     "SBK budget execution law for 2025 čl. 1–58",
+     "Kanton 10 budget execution law for 2024 čl. 1–45"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu",
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu",
+     "canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1863-budget-execution-laws-2024-2025.md"
+    ],
+    "note": "definitions.py finds one definition in each ZDK law (gender-neutral wording), no circle and no term defined twice in one act.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu corpus/canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu corpus/canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu corpus/canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu corpus/canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK budget execution law for 2024 čl. 1–62",
+     "ZDK budget execution law for 2025 čl. 1–67",
+     "SBK budget execution law for 2024 čl. 1–58",
+     "SBK budget execution law for 2025 čl. 1–58",
+     "Kanton 10 budget execution law for 2024 čl. 1–45"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu",
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu",
+     "canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1863-budget-execution-laws-2024-2025.md"
+    ],
+    "note": "Read: the procedures name who decides. ZDK 2024 čl. 24 does not say who adopts the programmes, but čl. 46 covers that article.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDK budget execution law for 2024 čl. 1–62",
+     "ZDK budget execution law for 2025 čl. 1–67",
+     "SBK budget execution law for 2024 čl. 1–58",
+     "SBK budget execution law for 2025 čl. 1–58",
+     "Kanton 10 budget execution law for 2024 čl. 1–45"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu",
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu",
+     "canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1863-budget-execution-laws-2024-2025.md"
+    ],
+    "note": "Each law governs one fiscal year; the amendments were compared with their days. Kanton 10 čl. 45 puts the law in force before its publication.",
+    "findings": [
+     "BIH-2510"
+    ],
+    "related": [
+     "BIH-1824",
+     "BIH-2070"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDK budget execution law for 2024 čl. 1–62",
+     "ZDK budget execution law for 2025 čl. 1–67",
+     "SBK budget execution law for 2024 čl. 1–58",
+     "SBK budget execution law for 2025 čl. 1–58",
+     "Kanton 10 budget execution law for 2024 čl. 1–45"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu",
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu",
+     "canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1863-budget-execution-laws-2024-2025.md"
+    ],
+    "note": "The shares of a whole (ZDK čl. 22 st. 1; Kanton 10 čl. 31 st. 1, 2; the parts of the borrowing in ZDK 2025 čl. 9 st. 2) are exact and add up; the ceilings of SBK čl. 20 are upper bounds only."
+   }
+  ]
+ }
+}

@@ -209,6 +209,7 @@ Acts: `canton-10/zakon-o-lokalnoj-samoupravi`
 
 Acts: `canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu`
 
-- **In `corpus/` for the salaries only** (`norms_partial`): the subject, the salary article and the last ones. Do not take an absent norm for an absent rule.
+- **Read whole** (MH-1863). Čl. 12 numbers its priorities inside unnumbered paragraphs: the lead-in is cited as čl. 12, the priorities as st. 2 and 3. The articles from čl. 33 on are cited by the numbering after 8/24.
+- **In force on adoption, before publication** (čl. 45; both amending laws too). Leads: `documentation/leads/mh-1863-budget-execution-laws-2024-2025.md`.
 - **One base for all**: čl. 21 st. 2 (380 KM net) does not name the police; st. 1 pays the salaries under the police pay law too, whose čl. 8 has the Government and the union agree the base.
 - **Čl. 44** puts the law before contrary cantonal rules. **Leads**: `documentation/leads/mh-1842-cantonal-police-pay-bases.md`.

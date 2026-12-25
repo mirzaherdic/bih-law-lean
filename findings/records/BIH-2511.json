@@ -1,0 +1,67 @@
+{
+  "id": "BIH-2511",
+  "status": "candidate",
+  "found_in": "MH-1863",
+  "found_at": "2026-12-25",
+  "title": "Who may approve spending from the budget reserve of Kanton 10 in 2024: also the minister of finance, up to 12.000 KM a quarter (K10 2024 budget execution law čl. 13 st. 4) vs the Government, the prime minister and the deputy prime ministers (FBiH budgets law čl. 61 st. 1, applied to the cantons by čl. 66)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Proračuna Hercegbosanske županije za 2024. godinu",
+      "gazette": "Narodne novine Hercegbosanske županije 2/24, 8/24, 1/25",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/03/Narodne-novine-2-2.pdf",
+      "article": "čl. 13 st. 4",
+      "quote": "a ministar financija može raspolagati sredstvima Tekuće pričuve Proračuna do iznosa 12.000 KM tromjesečno."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Proračuna Hercegbosanske županije za 2024. godinu",
+      "gazette": "Narodne novine Hercegbosanske županije 2/24, 8/24, 1/25",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/03/Narodne-novine-2-2.pdf",
+      "article": "čl. 13 st. 2",
+      "quote": "Raspodjelu sredstava odobrava Vlada, predsjednik Vlade i ministar financija u skladu s kriterijima za upotrebu sredstava Tekuće pričuve Proračuna."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 61 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Korištenje sredstava tekuće rezerve iz člana 60. ovog zakona odobrava do određenih iznosa u skladu sa zakonom o izvršavanju budžeta Vlada na prijedlog Ministarstva finansija, premijer i zamjenici premijera."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 66",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Odredbe čl. od 46. do 65. ovog zakona shodno se primjenjuju kod izvršavanja budžeta kantona, gradova i općina i vanbudžetskih fondova."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Proračuna Hercegbosanske županije za 2024. godinu",
+      "gazette": "Narodne novine Hercegbosanske županije 2/24, 8/24, 1/25",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/03/Narodne-novine-2-2.pdf",
+      "article": "čl. 44",
+      "quote": "U slučaju da drugi zakoni i propisi sadrže odredbe o načinu izvršavanja proračuna i pravima i obvezama korisnika proračunskih sredstava, a koje su u suprotnosti s ovim Zakonom, primjenjivat će se odredbe ovog Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 105",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Witness: in May 2024 the minister of finance of the canton, who is not a deputy prime minister, alone approves 10.000 KM from the current reserve, the first in the quarter. Čl. 13 st. 2 and 4 of the cantonal law allow it. The FBiH list of those who approve such use has the Government, the prime minister and the deputy prime ministers; čl. 66 applies čl. 61 to the execution of cantonal budgets. The same clash as BIH-1588 (certified, Zapadnohercegovački kanton) and BIH-2491 (Srednjobosanski kanton). No amendment of čl. 61 is among those applied in corpus/, so its text of 2024 is the one cited. Priority: čl. 44 of the cantonal law puts it before other laws on the execution of the budget, čl. 105 of the budgets law puts that law before contrary laws; the laws belong to two legal orders, so neither the later nor the more special one displaces the other, and čl. 105 makes the cantonal rule unlawful where they collide without removing the clash. Doubts: (1) the federal list does not say 'only'; it is read as closed because it gives a power over public money to named holders and leaves only the amounts to the yearly law; (2) 'shodno' in čl. 66 could let a canton name other holders; (3) a minister of finance who is also a deputy prime minister is on the list. Not checked: whether the constitution of the canton, which is not in corpus/, provides for deputy prime ministers. The law governed 2024 only; no later budget execution law of the canton is in corpus/, so whether the rule goes on is not known."
+}
