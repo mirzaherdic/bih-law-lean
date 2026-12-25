@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1481 · BIH-1609, BIH-1610, BIH-1611 and BIH-1612 cross-checked and certified (accepted objections to a spatial plan: FBiH methodology decree čl. 10 vs the planning laws of Kanton 10, BPK, ZP and SBK)
 - 2026-12-25 · MH-1482 · BIH-1613, BIH-1614 and BIH-1615 cross-checked and certified (accepted remark on a spatial plan's pre-draft: FBiH methodology decree čl. 10 st. 4 vs the maker's choice in Tuzlanski, Zeničko-dobojski and Zapadnohercegovački kanton)
 - 2026-12-25 · MH-1483 · Firearm against a fleeing vessel (police officials laws): the reading of the ban is open in every act, so BIH-0687, 0712, 0743, 0761, 0806, 0854, 0891 go back to candidate like BIH-0914 and 1831; rule in docs/method/formalizing.md
 - 2026-12-25 · MH-1788 · State Zakon o zabrani diskriminacije (59/09, 66/16) ingested: 25 articles, 146 norms, full coverage; 66/16 is its only amendment (act lists 2009-2026); new legal domain 'Equality and non-discrimination' and conventions file
