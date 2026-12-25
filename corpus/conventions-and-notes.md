@@ -153,6 +153,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Tuzlanski kanton pay law of the authorities (MH-980, the Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona 2/25; Croatian) | `conventions/internal-affairs--civil-service.md` |
 | Kanton 10 / Hercegbosanska županija budget users' pay law (MH-885, the Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije 8/22 with 9/22, 1/24; Croatian) | `conventions/internal-affairs--civil-service.md` |
 | Hercegovačko-neretvanski kanton Constitution and Zakon o Vladi (MH-1326; Bosnian) | `conventions/internal-affairs--civil-service.md` |
+| Kanton Sarajevo Constitution and Zakon o Vladi (MH-2063; Bosnian) | `conventions/internal-affairs--civil-service.md` |
 | Office work rulebooks (MH-1373, FBiH 96/19 with 91/23, Bosnian; Zapadnohercegovački kanton 1/21, Croatian) | `conventions/internal-affairs--civil-service.md` |
 | State civil service law (MH-1521, the Zakon o državnoj službi u institucijama BiH 19/02 to 18/24; Bosnian) | `conventions/internal-affairs--civil-service.md` |
 | State pay law (MH-1859, the Zakon o plaćama i naknadama u institucijama BiH 50/08 to 41/26; Bosnian) | `conventions/internal-affairs--civil-service.md` |

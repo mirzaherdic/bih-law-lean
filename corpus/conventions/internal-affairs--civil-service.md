@@ -226,6 +226,11 @@ Part of `corpus/conventions/internal-affairs.md`, which names the other parts; m
   item have a norm; dashed items are further norms on the article. The points of Amendment VIII are `čl. V.A tač. 1` to `8`. The paragraph
   5/09 added to čl. 3 of the law is printed without a number: its norm stands on `čl. 3`. Value keys: `count`, `count_max`, `term_years`,
   `consecutive_terms_max`, `deadline_days`, `deadline_days_min`, `period_months_min`, `age_years_max`, `percent_max`.
+- Kanton Sarajevo Constitution and Zakon o Vladi (MH-2063; Bosnian) follow the HNK block above (MH-1326) with the canton's own terms: `prime minister of the canton
+  (premijer Kantona)`, `candidate for prime minister (kandidat za premijera)`, `chair of the Assembly (predsjedavajući Skupštine Kantona)`, `deputy chair of the Assembly (…)`,
+  `City of Sarajevo (Grad Sarajevo)`, `City Council (Gradsko vijeće)`, `city mayor (gradonačelnik)`, `municipal mayor (općinski načelnik)`. Paragraphs are cited by position. Items printed '1.' (čl. 4c,
+  4d, 4e) and the dashes of čl. 18b are further norms on the paragraph, '(item N)' in `action` or the task itself. An amendment is a condition only on the sentence it wrote; čl. 43 to 51 carry
+  'transitional provision of 1996'. Further value keys: `census_year`, `percent_min`, `percent_over`, `absence_days_over`, `entry_into_force_days`.
 - Office work rulebooks (MH-1373, FBiH 96/19 with 91/23, Bosnian; Zapadnohercegovački kanton 1/21, Croatian) use one English word for the same thing in both:
   `body applying the rulebook (organ iz člana 1.)` / `office-work keeper (obveznik vođenja uredskog poslovanja)`, `head of the body (rukovodilac organa)` / `head of
   the office-work keeper (rukovoditelj)`, `authorised registry employee (ovlašteni zaposlenik pisarnice)` / `registry employee (uposlenik pisarnice)`, `case officer

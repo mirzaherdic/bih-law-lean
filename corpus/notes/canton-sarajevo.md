@@ -133,6 +133,9 @@ Acts: `canton-sarajevo/ustav-kantona-sarajevo`, `canton-sarajevo/zakon-o-vladi-k
 - **As printed, not our slips**: '35 (četrdesetpet)' deputies in čl. 17 st. 1 (Amendment XIV changed only the figure); 'Ako jedan konstitutivni narod i Ostali nije zastupljen' (čl. 18a st. 4); čl. 21b st. 2, where
   Amendment XLVIII found no words to change. Čl. 18 to 21b, 27 and 29 mix the words of 1996 with those of 2004 and 2013.
 - **Not norms any more**: čl. 43 to 51 are transitional provisions of 1996; čl. 45, 46 and 49 speak of a President of the canton, abolished in 2004.
+- **A reference that no longer fits** (MH-2063): čl. 21a st. 1 finds the clubs of the constituent peoples in 'član 17. st. 4. i 6.', but after Amendment XLIV (6/13) st. 4 is the four-year term and those
+  clubs are in st. 5; st. 6 (the Others) fits. Amendment XLVII wrote 'st. 4. i 6.' at the same time.
+- **Norms** (MH-2063): 300 of the Constitution and 80 of the law, every paragraph and item; terms and value keys in `corpus/conventions/internal-affairs--civil-service.md`.
 - **The law**: 'stava l.' (letter l) in čl. 19 st. 2 and čl. 27 st. 2 means st. 1. The references of čl. 13 are those of the correction 37/14.
 - **Leads, not findings**, for the candidate search:
   - Constitution čl. 38 st. 6 (municipalities may introduce no other taxes or revenues unless a referendum agrees; from 1996) against st. 3 to 5 (2017: own taxes, borrowing, local fees whose rates they set).
@@ -143,6 +146,7 @@ Acts: `canton-sarajevo/ustav-kantona-sarajevo`, `canton-sarajevo/zakon-o-vladi-k
   - Law čl. 18 st. 2 (simple majority of the members who vote, more than half present) and st. 3 against Constitution čl. 27 st. 6.
   - Law čl. 27 (in a state of war or immediate danger of war the Government adopts regulations within the Assembly's competence): the Constitution čl. 28 names no such power.
   - Law čl. 8 st. 3 to 6, čl. 9 and 13 (who acts for the premier, resignation by the naming of a candidate) against Constitution čl. 27 and 27a.
+  - Law čl. 8 st. 6 (new government confirmed within 30 days of the naming of the candidate) beside čl. 10 st. 3 (60 days from the vote of no confidence): two starts, nothing on the day of the naming.
   - Law čl. 7 (12 ministers) against the law on the ministries (MH-2042).
 
 ## Law on the ministries and other administrative bodies (MH-2042)
