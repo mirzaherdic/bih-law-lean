@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1687 · Cross-check of BIH-1360 (USK employees, appeal against the end of employment for loss of citizenship): certified
 - 2026-12-25 · MH-1683 · Settled that 45/10 čl. 69 did not end the full pay of suspended employees (inference from 4/12 čl. 9 and practice under the parallel civil service rule; no judgment found): BIH-1380 and BIH-1382 certified, BIH-1381 confirmed; sources recorded
 - 2026-12-25 · MH-2073 · Srednjobosanski kanton decree on working bodies and their fees (4/26) ingested (16 articles, 55 norms) and compared with the decision on the commission for appeals: 3 candidates (BIH-2991 to 2993); pay law 12/25 filed as MH-2078
 - 2026-12-25 · MH-2060 · FBiH law on catering (32/09) and Hercegovačko-neretvanski kanton law on catering (12/17, transcribed from the gazette's scan) ingested; new legal domain 'Trade, catering and tourism'. Working hours compared with the public order laws of HNK and Kanton 10: no conflict with those. One candidate between the two catering laws, BIH-2990 (semantic; the other techniques: MH-2076). 25 norms (working hours only; the rest: MH-2075). Certification: MH-2077.
