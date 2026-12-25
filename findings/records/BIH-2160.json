@@ -3,7 +3,7 @@
   "title": "Finishing school in an educational institution past the age of 23: may be allowed (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 163 st. 3) vs stay only until 23 (čl. 164 st. 6), since čl. 163 st. 4 lifts 'člana 164. stav (4)', the rule on equal treatment, and not the age limit",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Addressee: the institution. Witness: a person in an educational institution is in the last year of school when turning 23 and asks to stay and finish. Čl. 163 st. 3 allows it; čl. 164 st. 6 ends the stay at 23. For the correctional home čl. 163 st. 4 lifts the parallel limit (čl. 169 st. 4); for the educational institution it names čl. 164 st. 4, on equal rights and duties, so as written the person loses equal treatment and keeps the age limit. Priority: one act; čl. 163 st. 3 is special by the reason (end of schooling, in any of the institutions), čl. 164 st. 6 by the institution (any reason), so neither is strictly narrower, and the express clause that was to order them names another paragraph. Doubts: (1) the number is plainly a slip for (6), and a court will read it so; the finding is about the text as written; (2) čl. 163 st. 3 without st. 4 may be read as an exception of its own for the end of schooling, which would leave st. 4 without need. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
   "found_in": "MH-1301",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2160",
+    "theorem": "BihLaw.Findings.Bih2160.not_genuine"
+  },
+  "rejected_reason": "A slip in a paragraph number, not a conflict, proved in Lean (MH-1607): BihLaw.Findings.Bih2160.not_genuine. Čl. 163 st. 4 lifts 'člana 164. stav (4)' in the case of st. 3, and the act shows that st. 6 is meant: the second provision the sentence names, čl. 169 st. 4, is the same age limit for the home, word for word, and lifting the equal rights of čl. 164 st. 4 has nothing to do with staying on to finish school. Read so, st. 4 is an exception to the age limit in every case of st. 3 (the treatment of BIH-1086). If the printed number were meant, the legislator would have kept the age limit for the educational institution, and st. 3 would let a person finish school there only up to 23: no collision either (not_genuine_if_meant). A conflict appears only if st. 3 reaches past 23 and the printed number is kept too (conflict_if_both), but only st. 4 shows that st. 3 reaches past 23. The drafting slip remains."
 }

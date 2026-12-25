@@ -3,7 +3,7 @@
   "title": "Juvenile imprisonment after the prisoner turns 23: the rest is served in a prison for adults (FBiH Krivični zakon čl. 113 st. 1, as replaced by 58/25) vs the prisoner may stay in the juvenile prison until 25 to finish school or when at most six months remain (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 177 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Addressee: the prison administration. Witness: a prisoner turns 23 in the juvenile prison with four months of the sentence left. The special law of 2014 allows staying to the end; the code's sentence, written by 58/25 čl. 22 in 2025, sends the rest to a prison for adults and names no exception. Whether the pair is settled is unclear. For the special law: it is narrower (only the end of schooling or up to six months), it applies the code only where it does not provide otherwise (čl. 11), and the code's own čl. 14 st. 2 (and čl. 10), also written by 58/25, give way to a special law. For the code: its sentence is later, and it is about juvenile imprisonment alone, so if it always yields to the law of 2014, which regulates the same places of execution (čl. 176, 177), the legislator of 2025 wrote a rule for no one; and čl. 14 st. 2 speaks of children and young adults, which a person of 23 is only by the age at the offence (čl. 10 says so expressly, čl. 14 does not). If the clause is an exception of čl. 113, the special law governs and the candidate is to be rejected. The parallel pair on conditional release (čl. 113 st. 5 against 7/14 čl. 53 st. 1) is settled: st. 5 is of 2003 and so also earlier. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
   "found_in": "MH-1301",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2164",
+    "theorem": "BihLaw.Findings.Bih2164.not_genuine"
+  },
+  "rejected_reason": "The code gives way by its own clause, proved in Lean (MH-1607): BihLaw.Findings.Bih2164.not_genuine. Krivični zakon čl. 14 st. 2 applies the general part, where čl. 113 stands, to children over 14 and young adults 'osim ako posebnim zakonom nije drukčije propisano', and čl. 10 says the same of the whole code for persons who were such 'u vrijeme učinjenja krivičnog djela', so it reaches a prisoner who has since turned 23. The special law 7/14 čl. 177 st. 2 does provide otherwise, and its čl. 11 applies the code only where it does not. 58/25 wrote the sentence of čl. 113 st. 1 and these clauses together and deleted the code's own chapter on juveniles, so the later sentence does not take the exception back; it still governs every prisoner over 23 whom čl. 177 st. 2 does not let stay (sentence_not_empty). The special rule is also strictly narrower (narrower). Without the clause the pair would be a later general rule against an earlier special one, a genuine conflict (conflict_without_clause)."
 }

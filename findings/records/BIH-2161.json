@@ -1,6 +1,6 @@
 {
   "id": "BIH-2161",
-  "title": "Disciplinary withdrawal of a juvenile's extended family visits and weekend visits home: allowed (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 156 st. 1, čl. 153 st. 1 a, d) vs disciplinary measures that restrict communication with family members are forbidden (čl. 155)",
+  "title": "Disciplinary withdrawal of a juvenile's extended right to visits: allowed (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 156 st. 1, čl. 153 st. 1 a) vs disciplinary measures that restrict communication with family members are forbidden (čl. 155)",
   "kind": "permission_conflict",
   "scope": "intra_act",
   "status": "candidate",
@@ -20,9 +20,9 @@
       "rank": "law",
       "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
       "gazette": "Službene novine Federacije BiH 7/14, 74/20",
-      "article": "čl. 153 st. 1 tač. d",
+      "article": "čl. 153 st. 1 tač. a",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
-      "quote": "posjete porodici, srodnicima ili drugim bliskim osobama za vrijeme vikenda i praznika"
+      "quote": "prošireno pravo na prijem posjeta"
     },
     {
       "jurisdiction": "fbih",
@@ -43,7 +43,11 @@
       "quote": "Pogodnosti predviđene članom 153. stav (1) tačka d) ovog zakona mogu se ograničiti samo ako bi posjeta porodici, srodnicima ili drugim bliskim osobama ugrozila fizičko i mentalno zdravlje maloljetnika ili na drugi način ometala izvršenje odgojne mjere"
     }
   ],
-  "explanation": "Addressee: the correctional home (and, through čl. 179 st. 1, the prison for juveniles). Witness: a juvenile who was granted the extended right to visits (čl. 153 st. 1 a) breaks the house rules, and the home withdraws the benefit as a disciplinary measure, so the family can visit less often. Čl. 156 st. 1 allows the withdrawal of any granted benefit; čl. 155 forbids every disciplinary measure that includes a restriction of the juvenile's communication with members of the family. The same goes for the visits home of čl. 153 st. 1 d), for which čl. 156 st. 2 adds a condition of its own (the visit would endanger health or disturb the measure). Priority: one act; čl. 155 is special by the effect (contact with the family, any disciplinary measure), čl. 156 st. 1 by the measure (any benefit, most without contact with the family), so neither is strictly narrower. Doubts: (1) the ban may protect only the ordinary rights of čl. 152 st. 1 i) and k) (post, telephone, a weekly visit), a benefit being something beyond them, and čl. 156 st. 2 shows that the legislator expected the withdrawal of visits home; (2) 'komunikacija' may mean letters and calls, not visits. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+  "explanation": "Addressee: the correctional home (and, through čl. 179 st. 1, the prison for juveniles). Witness: a juvenile who was granted the extended right to visits (čl. 153 st. 1 a), which the parents use, breaks the house rules, and the home withdraws the benefit as a disciplinary measure, so the parents can come less often. Čl. 156 st. 1 allows the withdrawal of any granted benefit; čl. 155 forbids disciplinary measures that include a restriction of the juvenile's communication with members of the family. Proved in MH-1607 (BihLaw.Findings.Bih2161.conflict, GenuineConflict) on two readings the text leaves open; the other readings are proved too. (1) What the ban is compared with: both articles speak of kinds of measures, and compared so their conditions cross (a withdrawn outing falls only under čl. 156 st. 1, a ban on letters only under čl. 155). If čl. 155 is a limit on every disciplinary decision, čl. 156 st. 1 is strictly narrower and prevails: no defect (settled_if_general_limit). For that reading: čl. 156 st. 2 shows that the legislator counted on withdrawing contact given as a benefit. Against: a ban that gives way to the only article listing the measures would add nothing to it, and st. 2 is a rule for the visits home alone. (2) Whether visits are 'komunikacija': čl. 152 st. 1 i) uses 'da komunicira' for letters and calls and puts the family's weekly visits apart in k), and a benefit goes beyond the weekly visit. If only letters and calls, or only the ordinary right, count, nothing collides (not_genuine_if_letters_only). Because the result turns on these readings, the finding should stay a candidate also after a cross-check, unless words are found that decide them (docs/method/formalizing.md, a ban against a permission). The visits home (čl. 153 st. 1 d), part of the candidate as found, are no longer claimed: čl. 156 st. 2 is a strictly narrower rule on them and prevails over čl. 155 (home_visits_settled). Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
   "found_in": "MH-1301",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2161",
+    "theorem": "BihLaw.Findings.Bih2161.conflict"
+  }
 }

@@ -30,6 +30,11 @@ difference between 7/14 and an older or general rule is **settled**, and only co
 For the certifier of BIH-2164: read first whether KZ čl. 14 st. 2 reaches čl. 113. If it does, BIH-2165's proof carries over by the express clause (posterior then points the
 other way, so `Settled` fails and the question is what a clause is worth against a later sentence on the same subject).
 
+**Certified in part 2 (MH-1607).** Proved, waiting for the cross-check: BIH-2159 (the correctional home only; for the educational institution čl. 45 st. 2 b) allows
+replacement by the centre of čl. 36) and BIH-2161 (the extended visits only; for the visits home čl. 156 st. 2 is the narrower rule). Rejected with a proof: BIH-2160 (čl. 163 st. 4 means
+čl. 164 st. 6), BIH-2163 (the duty of čl. 96 st. 4 is the officer's, the denial of čl. 93 st. 4 leaves the questioning to the prosecutor), BIH-2164 (KZ čl. 14 st. 2 and čl. 10 reach
+čl. 113 st. 1; written as an `Exception`, not as `yields`).
+
 ## Pairs dropped
 
 **7/14 against ZKP Glava XXVII.** Every row of the table in `corpus/notes/fbih--criminal-procedure.md` ("The two texts side by side"): 7/14 governs by čl. 11, čl. 72 st. 1, as the later and the special law.
