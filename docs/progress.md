@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1562 · Kanton Sarajevo kindergarten subsidy decree against the social protection law: BIH-2123 (allowance obtained, čl. 6 st. 2) and BIH-2124 (craft or company, čl. 8) proved once, on the reading of 'druge kriterije' (Law čl. 164) used for BIH-2106; cross-check filed
 - 2026-12-25 · MH-1553 · FBiH law on the unified system of contributions (42/09 to 96/21) searched within itself and against six laws; 7 candidates (BIH-2545 to BIH-2551); BIH-1750 compared, unchanged
 - 2026-12-25 · MH-1882 · FBiH Banking Agency's decision on bank reports ingested (89/24, with 98/25 and 91/26 applied; 12 articles, 59 norms, validity dates); čl. 6 holds the reports on exchange operations, for banks only; candidate search filed
 - 2026-12-25 · MH-1557 · State freedom of information law, certify batch 2: BIH-2120, 2121, 2122 (law against three rulebooks) proved, on serious harm as an open term; BIH-2115 to 2119 rejected as settled by the later law
