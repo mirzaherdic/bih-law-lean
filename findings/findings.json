@@ -103772,7 +103772,7 @@
   {
     "id": "BIH-1936",
     "title": "Child born in the Federation of one FBiH and one RS parent: consent of both parents or entry by the FBiH parent required (FBiH citizenship rulebook 85/16 čl. 15 st. 1 tač. f) vs citizenship acquired by birth in the Federation alone (FBiH Zakon o državljanstvu čl. 5 st. 1 tač. f)",
-    "kind": "permission_conflict",
+    "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
     "status": "candidate",
     "severity": "high",
@@ -103791,6 +103791,15 @@
         "rank": "bylaw",
         "act": "Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana",
         "gazette": "Službene novine Federacije BiH 85/16, 38/22, 26/25",
+        "article": "čl. 42 st. 1",
+        "url": "https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf",
+        "quote": "kada matičar na osnovu dokaza iz člana 15. stav (1) i čl. 17. do 20. ovog pravilnika, zavisno od osnova po kojem se stiče državljanstvo Federacije, utvrdi da su ispunjeni uvjeti za sticanje državljanstva Federacije"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana",
+        "gazette": "Službene novine Federacije BiH 85/16, 38/22, 26/25",
         "article": "čl. 44 st. 1",
         "url": "https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf",
         "quote": "nadležna matična služba općine i grada donosi rješenje kojim se odbija prijava (zahtjev) stranke"
@@ -103803,11 +103812,24 @@
         "article": "čl. 5 st. 1 tač. f",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
         "quote": "ako je jedan od roditelja djeteta u vrijeme rođenja dijeteta imao državljanstvo Federacije, a drugi roditelj imao državljanstvo Republike Srpske, dijete stiče državljanstvo Federacije ako je rođeno na teritoriji Federacije"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 34/16",
+        "article": "čl. 39 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+        "quote": "Državljanstvo Federacije upisuje se u matičnu knjigu rođenih bez donošenja posebnog rješenja kada se utvrdi da lice ispunjava uvjete za sticanje državljanstva Federacije prema čl. 5., 6. i 7. ovog zakona"
       }
     ],
-    "explanation": "A child is born in Zenica; the mother is a citizen of Republika Srpska, the father of the Federation. The mother reports the birth and does not agree to the child's Federation citizenship. The law gives the child that citizenship because it was born in the Federation; consent is a condition only in tač. e, for a child born abroad. The rulebook asks also for a child of tač. f for the certified consent of both parents or proof that the parent who had the child entered was a citizen of the Federation, and čl. 44 st. 1 refuses the entry when the conditions are not met 'according to the evidence' of čl. 15. Doubts: (1) čl. 15 regulates evidence, and a registrar could read the missing consent as not deciding the right; (2) the state citizenship law, whose rule on the entity citizenship of such a child is not in the corpus, may ask for consent. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+    "explanation": "A child is born in Zenica; the mother is a citizen of Republika Srpska, the father of the Federation. The mother has the child entered and does not agree to the Federation's citizenship. The law gives the child that citizenship because it was born in the Federation, and has it entered once the conditions are established (čl. 39 st. 1); consent is a condition only in tač. e, for a child born abroad. The rulebook asks also for a child of tač. f for the certified consent of both parents or proof that the parent who had the child entered was a citizen of the Federation, and čl. 44 st. 1 has the application refused when the conditions are not shown by the evidence of čl. 15. Proved in MH-1401 as a conflict of duties of the registrar (to enter, to refuse). The state citizenship law, now in the corpus, agrees with the FBiH law: under čl. 28 st. 2 a child of parents from different entities acquires the citizenship of the entity where it was born, and an agreement of the parents counts only for a birth abroad. Remaining doubt: čl. 15 regulates evidence, and a registrar could disregard the missing consent; but the consent proves none of the facts of tač. f, and the rulebook calls it needed ('potrebno'). Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
     "found_in": "MH-1056",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1936",
+      "theorem": "BihLaw.Findings.Bih1936.conflict"
+    }
   },
   {
     "id": "BIH-1937",
@@ -103828,6 +103850,15 @@
       },
       {
         "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana",
+        "gazette": "Službene novine Federacije BiH 85/16, 38/22, 26/25",
+        "article": "čl. 54 st. 4 tač. c",
+        "url": "https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf",
+        "quote": "kao dokaz da je lice umrlo u Federaciji nakon 5.5.2016. godine"
+      },
+      {
+        "jurisdiction": "fbih",
         "rank": "law",
         "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
         "gazette": "Službene novine Federacije BiH 34/16",
@@ -103836,16 +103867,20 @@
         "quote": "Zahtjev za utvrđivanje državljanstva Federacije može se podnijeti za umrlo lice čije državljanstvo nije upisano u matičnu knjigu rođenih ili knjigu državljana ako ta činjenica predstavlja osnov za ostvarivanje nekog nasljednog ili drugog prava"
       }
     ],
-    "explanation": "A son needs his mother's citizenship established for an inheritance; she was born in Sarajevo, was never entered as a citizen and died in 2015, or died in 2020 in Vienna. The law lets him file the request for any deceased person whose citizenship was not entered, if a right depends on it. The rulebook limits the provision to persons born in the Federation who died there after 5. 5. 2016 and had their last residence there, and čl. 54 st. 4 tač. c asks for proof of it. Doubts: (1) čl. 31 st. 1 leaves the closer regulation to the rulebook, which may be read as a power to narrow; (2) the date may only express that the law does not act on deaths before it entered into force, but the place of death and of residence have no such ground. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+    "explanation": "A son needs his mother's citizenship established for an inheritance. She was born in Sarajevo, was never entered as a citizen, lived in Sarajevo and died in Vienna in 2020. The law lets the request be made for any deceased person whose citizenship was not entered, if a right depends on it. The rulebook says that čl. 31 of the law relates to persons born in the Federation who died there after 5. 5. 2016 and had their last residence there; čl. 54 st. 4 tač. c asks for proof of it, and by st. 5 and 7 the request is otherwise refused. Proved in MH-1401 on that case. The doubts recorded with the candidate do not remove it: (1) čl. 31 st. 1 leaves the closer regulation to the rulebook, but a bylaw stays within its authorisation and elaborates the law (Zakon o organizaciji organa uprave u FBiH čl. 67 st. 1, 68 st. 1), and čl. 48 authorises rules on procedure, evidence and entry, not on who is covered; (2) the date may only express that the law does not act on earlier deaths, so the proof does not use it: the person died after it, and only the place of death is missing. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
     "found_in": "MH-1056",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1937",
+      "theorem": "BihLaw.Findings.Bih1937.conflict"
+    }
   },
   {
     "id": "BIH-1938",
     "title": "Child born abroad of parents with RS citizenship resident in the Federation: only births after 5. 5. 2016 (FBiH citizenship rulebook 85/16 čl. 21 st. 2) vs no limit of date (FBiH Zakon o državljanstvu čl. 26)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -103878,7 +103913,12 @@
     ],
     "explanation": "A child is born in Graz in 2014 to parents with the citizenship of Republika Srpska who live in Tuzla; in 2024 both agree that it should have the citizenship of the Federation. The law gives it on their consent and names no date of birth; the rulebook applies its evidence, and so the procedure, only to children born after 5. 5. 2016. Doubts: (1) a law does not act back, so čl. 26 may itself reach only births after its entry into force, and the rulebook would say no more than that; but the parents' consent, not the birth, is the act that brings the citizenship, and it can be given now; (2) st. 2 limits only the evidence of st. 1, so the service might decide such a request on other evidence. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
     "found_in": "MH-1056",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1938",
+      "theorem": "BihLaw.Findings.Bih1938.not_genuine"
+    },
+    "rejected_reason": "Both can be honoured in every case, proved in Lean (MH-1401): BihLaw.Findings.Bih1938.not_genuine (¬ GenuineConflict). Rulebook čl. 21 st. 2 limits 'odredba stava (1) ovog člana', the duty to enclose the listed proofs, to births after 5. 5. 2016. It does not confine čl. 26 of the law and refuses nobody; where the rulebook means to confine the law it says so (čl. 54 st. 2, 'Odredba člana 31. Zakona … odnosi se na', BIH-1937). The provisions on the request and the decision carry no date (čl. 10 st. 2, 43, 74, 77, 78): the request is decided under the law (čl. 77 st. 3) and refused only if the prescribed conditions are not met (čl. 78 st. 1), which are those of čl. 26 (st. 2). For an earlier birth the facts are proved under the ZUP (čl. 6). If st. 2 were read as closing čl. 26 to children born earlier there would be a conflict (conflict_if_closed); its words do not say so."
   },
   {
     "id": "BIH-1939",
@@ -103902,6 +103942,15 @@
         "rank": "law",
         "act": "Zakon o matičnim knjigama",
         "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+        "article": "čl. 13 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+        "quote": "Upis rođenja djeteta u matičnu knjigu rođenih obavlja matičar službe za matične knjige općine i grada u kojoj majka djeteta ima prijavljeno prebivalište"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o matičnim knjigama",
+        "gazette": "Službene novine Federacije BiH 37/12, 80/14",
         "article": "čl. 13 st. 3",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
         "quote": "upisuju se u matičnu knjigu rođenih prema prijavljenom mjestu prebivališta, a ako nemaju prijavljeno prebivalište, onda prema prijavljenom mjestu boravišta, a ako nemaju prijavljeno ni boravište niti prebivalište, dijete se upisuje u matičnu knjigu rođenih prema mjestu rođenja djeteta"
@@ -103916,16 +103965,20 @@
         "quote": "Lica koja žive na teritoriji Federacije zahtjev podnose matičnoj službi općine i grada koja vodi matičnu knjigu rođenih tih lica u skladu s propisima o matičnim knjigama."
       }
     ],
-    "explanation": "A stateless couple with a registered stay in Zenica has a child in a hospital in Sarajevo. Under the registers law the child is entered in the birth register in Zenica, and the citizenship law sends the request for citizenship to the service that keeps that register. The rulebook sends it to the service of the place of birth, Sarajevo, which does not keep the child's entry. čl. 9 st. 4 calls itself an exception from st. 2, but the law has no such exception. Doubts: (1) čl. 13 st. 3 speaks of children of foreigners and refugees; whether a stateless person is a 'drugi stranac' is likely but not said; otherwise čl. 13 st. 1 (residence of the mother, then the place of birth) applies, and the clash remains only for a mother with a registered residence; (2) the service may pass a request on to the competent one. Text: the rulebook is 85/16 with 38/22 and 26/25; the registers law is 37/12 with 80/14; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+    "explanation": "A stateless couple with a registered residence in Zenica has a child in a hospital in Sarajevo. Under the registers law the child is entered in the birth register in Zenica, and the citizenship law sends the request for citizenship to the service that keeps that register. The rulebook sends it to the service of the place of birth, Sarajevo, which does not keep the child's entry. čl. 9 st. 4 calls itself an exception, but from the rulebook's own st. 2; the laws have none for stateless parents. Proved in MH-1401 whichever paragraph of čl. 13 of the registers law covers the children of stateless persons, as both put the registered residence first. For parents with only a registered stay ('boravište') the conflict rests on čl. 13 st. 3 ('drugih stranaca'); the state aliens law 88/15 (čl. 6 tač. b) and asylum law (čl. 2 tač. b) define a stateless person as a 'stranac', while the aliens law of 2008 that the registers law names is not in the corpus. A service without competence passes a request on or directs the party (ZUP čl. 65), which mends a wrong filing but does not say which filing is right. Not read: the state rulebook 54/10 on entering births of persons under international protection, which is not in the corpus. The registers law is 37/12 with 80/14. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
     "found_in": "MH-1056",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1939",
+      "theorem": "BihLaw.Findings.Bih1939.conflict"
+    }
   },
   {
     "id": "BIH-1940",
     "title": "Stateless applicant for naturalisation must enclose proof of refugee status (FBiH citizenship rulebook 85/16 čl. 27 st. 1 tač. e), although the ground covers stateless persons who are not refugees (FBiH Zakon o državljanstvu čl. 11 st. 1)",
     "kind": "impossible_duty",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -103963,7 +104016,12 @@
       "duty_norm": 1,
       "situation": "a stateless person without refugee status, with five years' uninterrupted stay in Bosnia and Herzegovina, applies for naturalisation under čl. 11 st. 1 of the law",
       "why_impossible": "the authority issues proof of refugee status only to a person who has that status; the applicant never had it, so the proof cannot be obtained, while the law admits statelessness alone as the ground"
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih1940",
+      "theorem": "BihLaw.Findings.Bih1940.not_impossible"
+    },
+    "rejected_reason": "Every applicant can comply, proved in Lean (MH-1401): BihLaw.Findings.Bih1940.not_impossible (¬ ImpossibleDuty), on the reading that each status paper of the list is asked of its own group. The text supports that reading. Tač. d and e are the papers of the two groups named in the lead-in: the certificate of identity goes to aliens with humanitarian residence and no travel document, stateless persons among them (aliens law čl. 58 st. 2 tač. c and st. 9), the refugee card to recognised refugees (asylum law čl. 71 st. 1, 73); the FBiH instruction on registers sorts them alike (tačka 85). Asked of everyone, the two would shut out the ordinary member of both groups (cumulative_shuts_out_both). St. 3 ties each status to its group, and st. 5 has the child 'status izbjeglice ili odobren boravak'. On the cumulative reading the duty would be impossible (impossible_if_cumulative); tač. e has no 'osim ako', but the lead-in does not say that every applicant encloses every paper, and a bylaw is read in line with its law where it can be."
   },
   {
     "id": "BIH-1941",

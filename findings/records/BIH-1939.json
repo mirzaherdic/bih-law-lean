@@ -20,6 +20,15 @@
       "rank": "law",
       "act": "Zakon o matičnim knjigama",
       "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 13 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Upis rođenja djeteta u matičnu knjigu rođenih obavlja matičar službe za matične knjige općine i grada u kojoj majka djeteta ima prijavljeno prebivalište"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
       "article": "čl. 13 st. 3",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
       "quote": "upisuju se u matičnu knjigu rođenih prema prijavljenom mjestu prebivališta, a ako nemaju prijavljeno prebivalište, onda prema prijavljenom mjestu boravišta, a ako nemaju prijavljeno ni boravište niti prebivalište, dijete se upisuje u matičnu knjigu rođenih prema mjestu rođenja djeteta"
@@ -34,7 +43,11 @@
       "quote": "Lica koja žive na teritoriji Federacije zahtjev podnose matičnoj službi općine i grada koja vodi matičnu knjigu rođenih tih lica u skladu s propisima o matičnim knjigama."
     }
   ],
-  "explanation": "A stateless couple with a registered stay in Zenica has a child in a hospital in Sarajevo. Under the registers law the child is entered in the birth register in Zenica, and the citizenship law sends the request for citizenship to the service that keeps that register. The rulebook sends it to the service of the place of birth, Sarajevo, which does not keep the child's entry. čl. 9 st. 4 calls itself an exception from st. 2, but the law has no such exception. Doubts: (1) čl. 13 st. 3 speaks of children of foreigners and refugees; whether a stateless person is a 'drugi stranac' is likely but not said; otherwise čl. 13 st. 1 (residence of the mother, then the place of birth) applies, and the clash remains only for a mother with a registered residence; (2) the service may pass a request on to the competent one. Text: the rulebook is 85/16 with 38/22 and 26/25; the registers law is 37/12 with 80/14; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "explanation": "A stateless couple with a registered residence in Zenica has a child in a hospital in Sarajevo. Under the registers law the child is entered in the birth register in Zenica, and the citizenship law sends the request for citizenship to the service that keeps that register. The rulebook sends it to the service of the place of birth, Sarajevo, which does not keep the child's entry. čl. 9 st. 4 calls itself an exception, but from the rulebook's own st. 2; the laws have none for stateless parents. Proved in MH-1401 whichever paragraph of čl. 13 of the registers law covers the children of stateless persons, as both put the registered residence first. For parents with only a registered stay ('boravište') the conflict rests on čl. 13 st. 3 ('drugih stranaca'); the state aliens law 88/15 (čl. 6 tač. b) and asylum law (čl. 2 tač. b) define a stateless person as a 'stranac', while the aliens law of 2008 that the registers law names is not in the corpus. A service without competence passes a request on or directs the party (ZUP čl. 65), which mends a wrong filing but does not say which filing is right. Not read: the state rulebook 54/10 on entering births of persons under international protection, which is not in the corpus. The registers law is 37/12 with 80/14. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
   "found_in": "MH-1056",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1939",
+    "theorem": "BihLaw.Findings.Bih1939.conflict"
+  }
 }

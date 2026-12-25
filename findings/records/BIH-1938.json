@@ -3,7 +3,7 @@
   "title": "Child born abroad of parents with RS citizenship resident in the Federation: only births after 5. 5. 2016 (FBiH citizenship rulebook 85/16 čl. 21 st. 2) vs no limit of date (FBiH Zakon o državljanstvu čl. 26)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "A child is born in Graz in 2014 to parents with the citizenship of Republika Srpska who live in Tuzla; in 2024 both agree that it should have the citizenship of the Federation. The law gives it on their consent and names no date of birth; the rulebook applies its evidence, and so the procedure, only to children born after 5. 5. 2016. Doubts: (1) a law does not act back, so čl. 26 may itself reach only births after its entry into force, and the rulebook would say no more than that; but the parents' consent, not the birth, is the act that brings the citizenship, and it can be given now; (2) st. 2 limits only the evidence of st. 1, so the service might decide such a request on other evidence. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
   "found_in": "MH-1056",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1938",
+    "theorem": "BihLaw.Findings.Bih1938.not_genuine"
+  },
+  "rejected_reason": "Both can be honoured in every case, proved in Lean (MH-1401): BihLaw.Findings.Bih1938.not_genuine (¬ GenuineConflict). Rulebook čl. 21 st. 2 limits 'odredba stava (1) ovog člana', the duty to enclose the listed proofs, to births after 5. 5. 2016. It does not confine čl. 26 of the law and refuses nobody; where the rulebook means to confine the law it says so (čl. 54 st. 2, 'Odredba člana 31. Zakona … odnosi se na', BIH-1937). The provisions on the request and the decision carry no date (čl. 10 st. 2, 43, 74, 77, 78): the request is decided under the law (čl. 77 st. 3) and refused only if the prescribed conditions are not met (čl. 78 st. 1), which are those of čl. 26 (st. 2). For an earlier birth the facts are proved under the ZUP (čl. 6). If st. 2 were read as closing čl. 26 to children born earlier there would be a conflict (conflict_if_closed); its words do not say so."
 }

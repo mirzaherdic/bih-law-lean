@@ -3,7 +3,7 @@
   "title": "Stateless applicant for naturalisation must enclose proof of refugee status (FBiH citizenship rulebook 85/16 čl. 27 st. 1 tač. e), although the ground covers stateless persons who are not refugees (FBiH Zakon o državljanstvu čl. 11 st. 1)",
   "kind": "impossible_duty",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -41,5 +41,10 @@
     "duty_norm": 1,
     "situation": "a stateless person without refugee status, with five years' uninterrupted stay in Bosnia and Herzegovina, applies for naturalisation under čl. 11 st. 1 of the law",
     "why_impossible": "the authority issues proof of refugee status only to a person who has that status; the applicant never had it, so the proof cannot be obtained, while the law admits statelessness alone as the ground"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih1940",
+    "theorem": "BihLaw.Findings.Bih1940.not_impossible"
+  },
+  "rejected_reason": "Every applicant can comply, proved in Lean (MH-1401): BihLaw.Findings.Bih1940.not_impossible (¬ ImpossibleDuty), on the reading that each status paper of the list is asked of its own group. The text supports that reading. Tač. d and e are the papers of the two groups named in the lead-in: the certificate of identity goes to aliens with humanitarian residence and no travel document, stateless persons among them (aliens law čl. 58 st. 2 tač. c and st. 9), the refugee card to recognised refugees (asylum law čl. 71 st. 1, 73); the FBiH instruction on registers sorts them alike (tačka 85). Asked of everyone, the two would shut out the ordinary member of both groups (cumulative_shuts_out_both). St. 3 ties each status to its group, and st. 5 has the child 'status izbjeglice ili odobren boravak'. On the cumulative reading the duty would be impossible (impossible_if_cumulative); tač. e has no 'osim ako', but the lead-in does not say that every applicant encloses every paper, and a bylaw is read in line with its law where it can be."
 }

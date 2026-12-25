@@ -17,6 +17,15 @@
     },
     {
       "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana",
+      "gazette": "Službene novine Federacije BiH 85/16, 38/22, 26/25",
+      "article": "čl. 54 st. 4 tač. c",
+      "url": "https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf",
+      "quote": "kao dokaz da je lice umrlo u Federaciji nakon 5.5.2016. godine"
+    },
+    {
+      "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
       "gazette": "Službene novine Federacije BiH 34/16",
@@ -25,7 +34,11 @@
       "quote": "Zahtjev za utvrđivanje državljanstva Federacije može se podnijeti za umrlo lice čije državljanstvo nije upisano u matičnu knjigu rođenih ili knjigu državljana ako ta činjenica predstavlja osnov za ostvarivanje nekog nasljednog ili drugog prava"
     }
   ],
-  "explanation": "A son needs his mother's citizenship established for an inheritance; she was born in Sarajevo, was never entered as a citizen and died in 2015, or died in 2020 in Vienna. The law lets him file the request for any deceased person whose citizenship was not entered, if a right depends on it. The rulebook limits the provision to persons born in the Federation who died there after 5. 5. 2016 and had their last residence there, and čl. 54 st. 4 tač. c asks for proof of it. Doubts: (1) čl. 31 st. 1 leaves the closer regulation to the rulebook, which may be read as a power to narrow; (2) the date may only express that the law does not act on deaths before it entered into force, but the place of death and of residence have no such ground. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "explanation": "A son needs his mother's citizenship established for an inheritance. She was born in Sarajevo, was never entered as a citizen, lived in Sarajevo and died in Vienna in 2020. The law lets the request be made for any deceased person whose citizenship was not entered, if a right depends on it. The rulebook says that čl. 31 of the law relates to persons born in the Federation who died there after 5. 5. 2016 and had their last residence there; čl. 54 st. 4 tač. c asks for proof of it, and by st. 5 and 7 the request is otherwise refused. Proved in MH-1401 on that case. The doubts recorded with the candidate do not remove it: (1) čl. 31 st. 1 leaves the closer regulation to the rulebook, but a bylaw stays within its authorisation and elaborates the law (Zakon o organizaciji organa uprave u FBiH čl. 67 st. 1, 68 st. 1), and čl. 48 authorises rules on procedure, evidence and entry, not on who is covered; (2) the date may only express that the law does not act on earlier deaths, so the proof does not use it: the person died after it, and only the place of death is missing. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
   "found_in": "MH-1056",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1937",
+    "theorem": "BihLaw.Findings.Bih1937.conflict"
+  }
 }

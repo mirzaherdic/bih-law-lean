@@ -1,7 +1,7 @@
 {
   "id": "BIH-1936",
   "title": "Child born in the Federation of one FBiH and one RS parent: consent of both parents or entry by the FBiH parent required (FBiH citizenship rulebook 85/16 čl. 15 st. 1 tač. f) vs citizenship acquired by birth in the Federation alone (FBiH Zakon o državljanstvu čl. 5 st. 1 tač. f)",
-  "kind": "permission_conflict",
+  "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
   "severity": "high",
@@ -20,6 +20,15 @@
       "rank": "bylaw",
       "act": "Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana",
       "gazette": "Službene novine Federacije BiH 85/16, 38/22, 26/25",
+      "article": "čl. 42 st. 1",
+      "url": "https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf",
+      "quote": "kada matičar na osnovu dokaza iz člana 15. stav (1) i čl. 17. do 20. ovog pravilnika, zavisno od osnova po kojem se stiče državljanstvo Federacije, utvrdi da su ispunjeni uvjeti za sticanje državljanstva Federacije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana",
+      "gazette": "Službene novine Federacije BiH 85/16, 38/22, 26/25",
       "article": "čl. 44 st. 1",
       "url": "https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf",
       "quote": "nadležna matična služba općine i grada donosi rješenje kojim se odbija prijava (zahtjev) stranke"
@@ -32,9 +41,22 @@
       "article": "čl. 5 st. 1 tač. f",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
       "quote": "ako je jedan od roditelja djeteta u vrijeme rođenja dijeteta imao državljanstvo Federacije, a drugi roditelj imao državljanstvo Republike Srpske, dijete stiče državljanstvo Federacije ako je rođeno na teritoriji Federacije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 39 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "Državljanstvo Federacije upisuje se u matičnu knjigu rođenih bez donošenja posebnog rješenja kada se utvrdi da lice ispunjava uvjete za sticanje državljanstva Federacije prema čl. 5., 6. i 7. ovog zakona"
     }
   ],
-  "explanation": "A child is born in Zenica; the mother is a citizen of Republika Srpska, the father of the Federation. The mother reports the birth and does not agree to the child's Federation citizenship. The law gives the child that citizenship because it was born in the Federation; consent is a condition only in tač. e, for a child born abroad. The rulebook asks also for a child of tač. f for the certified consent of both parents or proof that the parent who had the child entered was a citizen of the Federation, and čl. 44 st. 1 refuses the entry when the conditions are not met 'according to the evidence' of čl. 15. Doubts: (1) čl. 15 regulates evidence, and a registrar could read the missing consent as not deciding the right; (2) the state citizenship law, whose rule on the entity citizenship of such a child is not in the corpus, may ask for consent. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "explanation": "A child is born in Zenica; the mother is a citizen of Republika Srpska, the father of the Federation. The mother has the child entered and does not agree to the Federation's citizenship. The law gives the child that citizenship because it was born in the Federation, and has it entered once the conditions are established (čl. 39 st. 1); consent is a condition only in tač. e, for a child born abroad. The rulebook asks also for a child of tač. f for the certified consent of both parents or proof that the parent who had the child entered was a citizen of the Federation, and čl. 44 st. 1 has the application refused when the conditions are not shown by the evidence of čl. 15. Proved in MH-1401 as a conflict of duties of the registrar (to enter, to refuse). The state citizenship law, now in the corpus, agrees with the FBiH law: under čl. 28 st. 2 a child of parents from different entities acquires the citizenship of the entity where it was born, and an agreement of the parents counts only for a birth abroad. Remaining doubt: čl. 15 regulates evidence, and a registrar could disregard the missing consent; but the consent proves none of the facts of tač. f, and the rulebook calls it needed ('potrebno'). Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
   "found_in": "MH-1056",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1936",
+    "theorem": "BihLaw.Findings.Bih1936.conflict"
+  }
 }
