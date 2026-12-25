@@ -3,7 +3,7 @@
   "title": "Death in a means of transport at an unknown place: entered in the register of the place where the body was found (FBiH Zakon o matičnim knjigama čl. 27 st. 3) vs of the place of burial (čl. 27 st. 4)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Činjenica smrti koja je nastupila u saobraćajnom sredstvu u toku prijevoza kao i smrt koja je nastupila zbog saobraćajne nezgode, upisuje se u matičnu knjigu umrlih koja se vodi za mjesto gdje se umrli sahranjuje."
     }
   ],
-  "explanation": "Formalized and proved in MH-1271 (BihLaw.Findings.Bih1737.conflict : GenuineConflict); awaits the cross-check. A passenger is found dead when the night bus from Bihać arrives in Sarajevo and is buried in Zenica. It is known that death came during the journey but not where. st. 3 points to the register of Sarajevo, where the body was found, st. 4 to that of Zenica, the place of burial. A death is entered once (čl. 51 annuls later entries). Both stand in one act, neither names the other, and their conditions cross: the place of death is often unknown without any traffic, and most deaths on a journey or in an accident come at a known place. That also holds when the two cases of st. 4 are taken one by one (unsettled_transport, unsettled_accident). Doubts: (1) 'gdje' could be answered by 'in the vehicle'; registers are kept by settlement (čl. 8 st. 1), so the settlement is meant, and under the other reading the conflict stands for an accident victim who walked off and was found dead elsewhere (conflict_if_vehicle_is_a_place). (2) st. 4 may be meant as the exception for such deaths; then nothing collides (apart_if_exception), but the text does not say so, and the FBiH instruction (51/13, tač. 113a st. 2 b and c) repeats both rules without joining them. Limits: body found and buried in the Federation, as for BIH-1736. Found with the search schedule fbih-zmk-27. Text: 37/12 with 80/14 applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
+  "explanation": "Formalized and proved in MH-1271 (BihLaw.Findings.Bih1737.conflict : GenuineConflict). A passenger is found dead when the night bus from Bihać arrives in Sarajevo and is buried in Zenica. It is known that death came during the journey but not where. st. 3 points to the register of Sarajevo, where the body was found, st. 4 to that of Zenica, the place of burial. A death is entered once (čl. 51 annuls later entries). Both stand in one act, neither names the other, and their conditions cross: the place of death is often unknown without any traffic, and most deaths on a journey or in an accident come at a known place. That also holds when the two cases of st. 4 are taken one by one (unsettled_transport, unsettled_accident). Doubts: (1) 'gdje' could be answered by 'in the vehicle'; registers are kept by settlement (čl. 8 st. 1), so the settlement is meant, and under the other reading the conflict stands for an accident victim who walked off and was found dead elsewhere (conflict_if_vehicle_is_a_place). (2) st. 4 may be meant as the exception for such deaths; then nothing collides (apart_if_exception), but the text does not say so, and the FBiH instruction (51/13, tač. 113a st. 2 b and c) repeats both rules without joining them. Limits: body found and buried in the Federation, as for BIH-1736. Found with the search schedule fbih-zmk-27. Text: 37/12 with 80/14 applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md). Cross-check (MH-1534): a second formalization, written and committed before this module was opened (BihLaw.Findings.Bih1737CrossCheck), proves the same conflict on the same readings: 'gdje' asks for the settlement, st. 4 is not worded as an exception to st. 3, and a death is entered once (čl. 51). Same conditions: place of death unknown, against death in a vehicle during transport or because of a traffic accident; same crossing of the conditions; same witness class. Differences: (1) the cross-check encodes burial outside the Federation (čl. 27 st. 5) and death abroad (čl. 54) as exceptions to both paragraphs; here the situation type leaves such cases out. The witness of each module is outside both exceptions. (2) The cross-check states as a condition of st. 3 that the body was found; here every body was found. (3) There the conduct is the list of registers with exactly one entry, here the one place of entry: the same requirement. Both show that nothing collides where the body is found and buried in one place. The controls for the readings not taken (conflict_if_vehicle_is_a_place, apart_if_exception) are only here. No error was found in either module.",
   "found_in": "MH-971",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1737",
-    "theorem": "BihLaw.Findings.Bih1737.conflict"
+    "theorem": "BihLaw.Findings.Bih1737.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1737CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1737CrossCheck.conflict",
+      "issue": "MH-1534"
+    }
   }
 }
