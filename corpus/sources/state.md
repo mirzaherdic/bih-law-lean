@@ -17,6 +17,25 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 | state Zakon o radu u institucijama BiH čl. 54 st. 1 | Odluka o uslovima i načinu prijema pripravnika VII stepena stručne spreme u radni odnos u institucije BiH (Council of Ministers) | Službeni glasnik BiH 52/05, 102/09, 9/15 | **Not freely available as a full text** (MH-257). 9/15 is free HTML (sluzbenilist.ba `akt/aP2mJe2XriE=`) and only amends 52/05 and 102/09. The 102/09 issue page lists the title and has no act link. 52/05 predates the free act pages. No other amendment of this title in the act lists that could be read, 2010–2026 (9/15 only). The amendment was not ingested on its own |
 | state Zakon o radu u institucijama BiH čl. 104 st. 2 | Odluka o načinu i postupku ostvarivanja prava na naknadu za porodiljsko odsustvo u institucijama BiH (Council of Ministers) | Službeni glasnik BiH 95/10, 10/13, 44/15, 61/18 (an earlier decision of the same title is 58/09) | **Ingested** from the free act pages (not an official consolidation): 95/10 with 10/13, 44/15 and 61/18 applied by `labour_bylaws.py` (8 edits). 95/10 is the decision that cites čl. 104 st. 2; the later amendments name it. 58/09 (17 June 2009) cites the salary law and čl. 50 st. 1 and not čl. 104; its issue page has no act link. The text was read from the Ministry of Finance and Treasury's copy (mft.gov.ba attachment, Wayback snapshot of 24 July 2022, old YU font) and is not the text taken. 95/10 does not say it repeals 58/09. No later amendment in the act lists that could be read, 2010–2026 (61/18 is the last) |
 
+## Law on the prohibition of discrimination (MH-1788)
+
+`corpus/state/zakon-o-zabrani-diskriminacije`, built by `scripts/corpus/state_discrimination.py` (edits: `scripts/corpus/amendments/state-zakon-o-zabrani-diskriminacije.json`). Read on 2026-12-25.
+
+| Text | Where | Use |
+|---|---|---|
+| Consolidated text of September 2016 (59/09, 66/16) | parlament.ba, `lawId=1100` (`DownloadDocument` URL in `meta.json`), unofficial | The text |
+| 66/16 (6. 9. 2016) | `https://www.sluzbenilist.ba/page/akt/GZufCWKyq0Y=`, free | Its wording replaces the consolidation's in the provisions it wrote |
+| 59/09 (28. 7. 2009) | act list only; `lawId=866` of parlament.ba gives the dates of adoption without a text; the issue's PDF needs a subscription | Not read |
+| A copy of 59/09 as published | a law office, `advokatvukajlovic.ba/wp-content/uploads/2019/07/ZAKON-O-ZABRANI-DISKRIMINACIJE-BIH.pdf`; č, ć and đ are lost | Comparison only: the provisions 66/16 did not touch agree letter by letter |
+
+- **The consolidation is not the gazette's wording** where 66/16 wrote a provision: it prints those in other words ('osoba', 'načelo', 'tužitelj' for 'lice', 'princip', 'tužilac').
+- **Not used**: the High Judicial and Prosecutorial Council's copy (`csd.pravosudje.ba`, article 145568), whose wording follows neither text; the OSCE's Croatian edition; the Ministry of Human
+  Rights and Refugees' site and fuzip.gov.ba, which did not give the file to the runner.
+- **Amendment check**: act lists 2009–2026 (`gazette_toc.py --gazette bih --match DISKRIMINACIJ`): 66/16 only; 24/25 (25. 4. 2025) still cites 59/09 and 66/16. Issues not conclusive are in `meta.json`.
+- **Bylaws found, not ingested**: the rulebook on collecting data on cases of discrimination (čl. 8 st. 6) 27/13 (`/page/akt/tXBohz4nh78h77fNwWnJU=`) and 51/23 (`/page/akt/D5ModUxXAFs=`), the guidelines for bringing
+  regulations into line with the law 69/24 (`/page/akt/bo6GeE3UJWs=`), internal rulebooks of the Indirect Taxation Authority 33/20 and of the Ministry 24/25.
+- **Not searched**: decisions of the Constitutional Court of BiH on this law.
+
 ## Health insurance bylaws (MH-124)
 
 | Legal order | Act | Gazette | Source | Status |

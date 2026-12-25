@@ -238,6 +238,7 @@ Every section of the source records in this directory and the files that hold it
 | Dual citizenship treaties (MH-1761) | `state--registers-and-travel` |
 | Administrative disputes law (MH-1778) | `state--courts-and-officials` |
 | Conflict of interest law (MH-1779) | `state--courts-and-officials` |
+| Law on the prohibition of discrimination (MH-1788) | `state` |
 | Rules of procedure of the High Judicial and Prosecutorial Council, conflict of interest of its members (MH-1790) | `state--courts-and-officials` |
 | Rules of procedure of the High Judicial and Prosecutorial Council, the whole act (MH-1794) | `state--courts-and-officials` |
 | Council rulebook on reports on property and interests (MH-1795) | `state--courts-and-officials` |

@@ -5,6 +5,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Block | File in `corpus/` |
 |---|---|
 | Izborni zakon BiH (MH-243) | `notes/state.md` |
+| Zakon o zabrani diskriminacije (MH-1788) | `notes/state.md` |
 | Zakon o ministarstvima i drugim organima uprave BiH (MH-479) | `notes/state.md` |
 | Zakon o osnovama sigurnosti saobraćaja na putevima u BiH (MH-870) | `notes/state.md` |
 | Zakon o zaštiti tajnih podataka (MH-899) | `notes/state.md` |

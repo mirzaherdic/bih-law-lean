@@ -16,6 +16,22 @@ The Izborni zakon BiH numbers its articles per chapter and is cited so ("član 1
 `čl. 9.12a` (suffix letters in Latin lower case), norms ids `#cl-1.5-2`, `#cl-1.1a-t9`; `part` joins the chapter and sub-chapter
 titles (`POGLAVLJE 9 - … / Potpoglavlje A - …`), and `scripts/corpus/election_law.py` builds it (MH-243).
 
+## Zakon o zabrani diskriminacije (MH-1788)
+
+Act: `state/zakon-o-zabrani-diskriminacije` (59/09, 66/16)
+
+- **Norms**: all 25 articles, every paragraph and list item; conventions in `corpus/conventions/equality.md`.
+- **Scope** (čl. 2 st. 2, 6): all public bodies of every level and all legal and natural persons, in all areas; the lists only name examples ('a naročito', 'a posebno'). The grounds of čl. 2 st. 1 are open ('svaka druga okolnost').
+- **Exceptions** (čl. 5): the first sentence exempts statutory measures with an objective and reasonable justification; tač. a to h each also need a legitimate aim and proportionality. A finding of unequal treatment has to
+  deal with both.
+- **Other laws** (čl. 24): this law applies over laws not in line with it 'u postupcima po ovom zakonu' (st. 1), so in proceedings under it, not as a general repeal; other laws were to be aligned within a year of its entry
+  into force, 5. 8. 2009 (st. 2); treaties and agreements with religious communities stay as they are (st. 3).
+- **čl. 14 of 66/16** (transitional, only in `meta.json`): cases with a first-instance decision before 66/16 entered into force go on under the earlier text.
+- **'osim suda opće mjesne nadležnosti'** (čl. 13 st. 1) means 'besides' that court, not 'except': 'i sud' follows.
+- **Leads, not findings** (read at extraction, not searched): čl. 15 st. 8 takes only st. 1 out of misdemeanour and criminal proceedings, so the reversed burden of st. 3 (reasonable accommodation) is not taken out; st. 3 asks only that
+  the person 'smatra', where st. 1 asks for probability; čl. 13 st. 3 cites 'člana 12. tačka b) i d)' without st. 1; čl. 19 st. 4 and 5 make the misdemeanour of st. 1 by failing to follow a recommendation or an order;
+  čl. 13 st. 1 speaks of courts 'u prvom i drugom stepenu' by place of residence; the time limits for revision (čl. 13 st. 4, three months) and the security measures (čl. 14) against the entity laws on civil procedure.
+
 ## Zakon o ministarstvima i drugim organima uprave BiH (MH-479)
 
 Acts: `state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine`

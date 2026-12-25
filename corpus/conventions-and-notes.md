@@ -83,6 +83,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Nature protection laws (MH-1652, the FBiH Zakon o zaštiti prirode 66/13) | `conventions/environment.md` |
 | A lead-in that fines a natural and a legal person with different amounts (MH-1652) | `conventions/environment.md` |
 | Value keys of nature protection laws (MH-1652) | `conventions/environment.md` |
+| Anti-discrimination law (MH-1788, the state Zakon o zabrani diskriminacije) | `conventions/equality.md` |
 | Family law (MH-1251, the FBiH Porodični zakon) | `conventions/family.md` |
 | Foster care law (MH-1548, the FBiH Zakon o hraniteljstvu) | `conventions/family.md` |
 | Foster care bylaws (MH-1568, 31/18 and 35/18) | `conventions/family.md` |

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1788 · State Zakon o zabrani diskriminacije (59/09, 66/16) ingested: 25 articles, 146 norms, full coverage; 66/16 is its only amendment (act lists 2009-2026); new legal domain 'Equality and non-discrimination' and conventions file
 - 2026-12-25 · MH-1795 · The High Judicial and Prosecutorial Council's rulebook on reports on property and interests (20/24, 57/24, 37/25, 14/26 corrected by 20/26, 33/26, 86/26) ingested and consolidated: 36 articles and the report form (transcribed from pictures), 253 norms, full coverage, no lint errors; candidate search filed (MH-1800)
 - 2026-12-25 · MH-1479 · BIH-1602 cross-checked and certified: first stage of realising a spatial plan, four years (FBiH planning methodology decree čl. 16 st. 8) against two (čl. 23 st. 4)
 - 2026-12-25 · MH-1474 · Cross-check: BIH-1597, BIH-1599, BIH-1600 certified (FBiH crafts law: household help in a supplementary craft; notice of resumption after a suspension under eight days; mandatory ban against the misdemeanour law)
