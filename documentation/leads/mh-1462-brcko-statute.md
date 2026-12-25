@@ -26,6 +26,9 @@ District is in the corpus.
 
 Three are of kind `competence`, which has no proof predicate: they stay candidates.
 
+Results of MH-1467: BIH-2030 proved; BIH-2031, 2032 and 2033 rejected. For BIH-2033: čl. 47 st. 3 of the income tax act comes from the amendment 5/25, not from
+the act of 2010, and serves a rule more favourable to the taxpayer.
+
 ## Dropped pairs
 
 | Pair | Result |

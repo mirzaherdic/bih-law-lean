@@ -1,7 +1,7 @@
 {
   "id": "BIH-2030",
-  "title": "Cancelling a pre-District municipal contract: the Statute requires three quarters of all elected deputies (čl. 33 st. 3) and three fifths of them (čl. 77 st. 3 with čl. 33 st. 2) for the same decision",
-  "kind": "duty_conflict",
+  "title": "Cancelling a pre-District municipal contract: the Statute allows it with three fifths of all elected deputies (čl. 77 st. 3 with čl. 33 st. 2) and requires three quarters of them for the same decision (čl. 33 st. 3)",
+  "kind": "permission_conflict",
   "scope": "intra_act",
   "status": "candidate",
   "severity": "low",
@@ -34,7 +34,11 @@
       "quote": "Skupština donosi odluke tropetinskom većinom glasova od ukupnog broja izabranih zastupnika u slučajevima kada se odluke tiču:"
     }
   ],
-  "explanation": "Candidate only, not formalized (MH-1462). Situation: the Assembly votes on cancelling a contract that one of the former municipal authorities concluded and that was submitted to the mayor in time. Čl. 33 st. 3 names decisions under čl. 77 st. 3 and asks for three quarters of all elected deputies (24 of 31); čl. 77 st. 3 lets the Assembly cancel by a decision taken under čl. 33 st. 2, three fifths of all elected deputies (19 of 31). With 19 to 23 votes one provision has the contract cancelled and the other has no valid decision. Found also by the finite-case search (scripts/discovery/schedules/brcko-statut-33.json). Each provision points at the other by number, so neither is the narrower one, and both stand in the same consolidated text. Doubts: (1) čl. 33 st. 2 lists its matters and čl. 77 st. 3 is not among them, so 'u skladu s članom 33(2)' may be a cross-reference left unchanged when čl. 33 was rewritten; the reading that the stricter čl. 33 st. 3 alone states the majority is possible. (2) The rule is transitional: contracts had to be submitted within 30 days of the mayor taking office, so few or no contracts can still be cancelled. (3) Meeting the stricter majority satisfies both texts; the collision is about whether 19 votes are enough.",
+  "explanation": "Who: the Assembly of Brčko District and the other party to a contract of the former municipal authorities. Witness: a contract submitted to the mayor in time; the mayor recommends cancelling it and 20 of the 31 elected deputies vote for it. Čl. 77 st. 3 lets the Assembly cancel by a decision taken under čl. 33 st. 2, three fifths of all elected deputies (19 votes); čl. 33 st. 3 names decisions under čl. 77 st. 3 and requires three quarters (24 votes). With 19 to 23 votes one provision has the contract cancelled and the other has no valid decision (differ_iff). Priority: one act, no clause on priority, the same conditions: čl. 33 st. 3 names two different matters, changes of the Statute 'kao i' decisions under čl. 77 st. 3, which are compared one by one; only compared whole would čl. 77 st. 3 be the narrower rule, with the three fifths prevailing (settled_if_compared_whole). The reading that čl. 33 st. 3 alone states the majority leaves the words 'u skladu s članom 33(2)' in čl. 77 st. 3 without effect, since st. 2 says nothing but a majority and its matters; that its list does not name čl. 77 suggests a cross-reference left unchanged, which explains the contradiction and does not remove it. The Assembly can meet both with 24 votes; the conflict is about whether fewer are enough, so the kind is permission_conflict. The rule is transitional (contracts had to be submitted within 30 days of the mayor taking office), so few or no contracts can still be cancelled. Proved in MH-1467. Found in MH-1462, also by the finite-case search (scripts/discovery/schedules/brcko-statut-33.json).",
   "found_in": "MH-1462",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2030",
+    "theorem": "BihLaw.Findings.Bih2030.conflict"
+  }
 }

@@ -108691,8 +108691,8 @@
   },
   {
     "id": "BIH-2030",
-    "title": "Cancelling a pre-District municipal contract: the Statute requires three quarters of all elected deputies (čl. 33 st. 3) and three fifths of them (čl. 77 st. 3 with čl. 33 st. 2) for the same decision",
-    "kind": "duty_conflict",
+    "title": "Cancelling a pre-District municipal contract: the Statute allows it with three fifths of all elected deputies (čl. 77 st. 3 with čl. 33 st. 2) and requires three quarters of them for the same decision (čl. 33 st. 3)",
+    "kind": "permission_conflict",
     "scope": "intra_act",
     "status": "candidate",
     "severity": "low",
@@ -108725,16 +108725,20 @@
         "quote": "Skupština donosi odluke tropetinskom većinom glasova od ukupnog broja izabranih zastupnika u slučajevima kada se odluke tiču:"
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-1462). Situation: the Assembly votes on cancelling a contract that one of the former municipal authorities concluded and that was submitted to the mayor in time. Čl. 33 st. 3 names decisions under čl. 77 st. 3 and asks for three quarters of all elected deputies (24 of 31); čl. 77 st. 3 lets the Assembly cancel by a decision taken under čl. 33 st. 2, three fifths of all elected deputies (19 of 31). With 19 to 23 votes one provision has the contract cancelled and the other has no valid decision. Found also by the finite-case search (scripts/discovery/schedules/brcko-statut-33.json). Each provision points at the other by number, so neither is the narrower one, and both stand in the same consolidated text. Doubts: (1) čl. 33 st. 2 lists its matters and čl. 77 st. 3 is not among them, so 'u skladu s članom 33(2)' may be a cross-reference left unchanged when čl. 33 was rewritten; the reading that the stricter čl. 33 st. 3 alone states the majority is possible. (2) The rule is transitional: contracts had to be submitted within 30 days of the mayor taking office, so few or no contracts can still be cancelled. (3) Meeting the stricter majority satisfies both texts; the collision is about whether 19 votes are enough.",
+    "explanation": "Who: the Assembly of Brčko District and the other party to a contract of the former municipal authorities. Witness: a contract submitted to the mayor in time; the mayor recommends cancelling it and 20 of the 31 elected deputies vote for it. Čl. 77 st. 3 lets the Assembly cancel by a decision taken under čl. 33 st. 2, three fifths of all elected deputies (19 votes); čl. 33 st. 3 names decisions under čl. 77 st. 3 and requires three quarters (24 votes). With 19 to 23 votes one provision has the contract cancelled and the other has no valid decision (differ_iff). Priority: one act, no clause on priority, the same conditions: čl. 33 st. 3 names two different matters, changes of the Statute 'kao i' decisions under čl. 77 st. 3, which are compared one by one; only compared whole would čl. 77 st. 3 be the narrower rule, with the three fifths prevailing (settled_if_compared_whole). The reading that čl. 33 st. 3 alone states the majority leaves the words 'u skladu s članom 33(2)' in čl. 77 st. 3 without effect, since st. 2 says nothing but a majority and its matters; that its list does not name čl. 77 suggests a cross-reference left unchanged, which explains the contradiction and does not remove it. The Assembly can meet both with 24 votes; the conflict is about whether fewer are enough, so the kind is permission_conflict. The rule is transitional (contracts had to be submitted within 30 days of the mayor taking office), so few or no contracts can still be cancelled. Proved in MH-1467. Found in MH-1462, also by the finite-case search (scripts/discovery/schedules/brcko-statut-33.json).",
     "found_in": "MH-1462",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2030",
+      "theorem": "BihLaw.Findings.Bih2030.conflict"
+    }
   },
   {
     "id": "BIH-2031",
     "title": "Outgoing mayor elected to the new Assembly: the mayor stays in office until the new mayor is elected (čl. 46 st. 1), while a deputy may hold no other public office (čl. 26 st. 1)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -108785,14 +108789,19 @@
     ],
     "explanation": "Candidate only, not formalized (MH-1462). Situation: a sitting mayor stands for the Assembly, wins a seat and wants a second term ('može biti ponovo izabran', čl. 46 st. 1). Only a member of the Assembly can be a candidate for mayor (čl. 56 st. 1), and the election is at the Assembly's first session (čl. 56 st. 2), up to two weeks after the results are certified (čl. 24 st. 1). Until then čl. 46 st. 1 keeps the mayor in office; čl. 26 st. 1 forbids a deputy any other public office and st. 2 asks for the choice within eight days. From the eighth day to the first session the person must be mayor and may not be both; keeping the seat, without which re-election is impossible, means leaving the office čl. 46 st. 1 says the mayor keeps. Čl. 57 st. 5 solves the reverse case only (a deputy elected mayor loses the seat). Doubts: (1) the mayor may resign (čl. 59 st. 1) and the deputy mayor then leads the Government until a new mayor is elected (čl. 59 st. 2), so one lawful way out exists. (2) Čl. 46 st. 1 may be read as the special rule for the handover, displacing čl. 26. (3) If a deputy takes up the function only with the oath at the first session (čl. 24 st. 1), the two offices do not overlap. (4) The window is days long, or empty when the first session is held within eight days.",
     "found_in": "MH-1462",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2031",
+      "theorem": "BihLaw.Findings.Bih2031.not_genuine"
+    },
+    "rejected_reason": "Both provisions can be honoured whichever office the person chooses, proved in Lean (MH-1467): BihLaw.Findings.Bih2031.not_genuine (both_honoured). Čl. 26 st. 2 is written for a person whom the election puts in breach of st. 1 and leaves the choice between the two offices open. Whoever chooses the seat resigns as mayor, which čl. 59 st. 1 allows without a condition; čl. 59 st. 2 has the deputy mayor lead the Government until a new mayor is elected. Čl. 46 st. 1 keeps in office a mayor who has not resigned; it does not forbid resigning. Whoever chooses the office gives up the seat. To stay mayor to the last day and still be a candidate for a second term (čl. 56 st. 1) is made hard, but no provision imposes it. This holds even if the person is a deputy already before the oath of čl. 24 st. 1, so that point need not be decided."
   },
   {
     "id": "BIH-2032",
     "title": "Public enterprises managing public property: a law may transfer that competence to them (čl. 60 st. 1), while the Public Property Office alone is responsible for managing public property (čl. 49 st. 1) and no enterprise may exercise another institution's powers",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -108825,14 +108834,19 @@
     ],
     "explanation": "Candidate only, not formalized (MH-1462). Situation: a District law gives a public enterprise the management of public property (a market, a business zone) on the inhabitants' behalf. The first sentence of čl. 60 st. 1 allows transferring competences of the public administration to enterprises that manage public property. Čl. 49 st. 1 makes the Public Property Office, a part of the public administration, exclusively responsible for managing public property, and the second sentence of čl. 60 st. 1 forbids an enterprise the powers the Statute gives another institution. For the management of public property the permission is given and taken away. Doubts: (1) the two sentences can be reconciled: the transfer covers competences set by law, not those the Statute itself assigns, and 'upravljaju … javnom imovinom' then only describes the enterprise. (2) Čl. 60 st. 1 may be the special rule for enterprises, an exception to the Office's exclusivity. (3) 'Isključivo odgovorna' may mean responsibility within the administration, or oversight, not every act of management. No District law making such a transfer was read.",
     "found_in": "MH-1462",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2032",
+      "theorem": "BihLaw.Findings.Bih2032.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-1467): BihLaw.Findings.Bih2032.not_genuine. The second sentence of čl. 60 st. 1 takes out of the permission of the first the powers the Statute itself gives another institution. If čl. 49 st. 1 gives the Public Property Office the whole management of public property, transferring it is outside the permission, which keeps its use for competences the Statute gives nobody by name (still_allows). The words 'koja … upravljaju … javnom imovinom' say which enterprises may receive competences, not which competences may be transferred. Without the second sentence čl. 49 st. 1 would be the narrower rule and prevail (settled_without_second_sentence); if 'isključivo odgovorna' means less than every act of management, nothing collides either. A District law that did transfer this management would have to be measured against čl. 49 st. 1; none was read."
   },
   {
     "id": "BIH-2033",
     "title": "Income tax misdemeanour committed under the earlier law: proceedings end under the new Income Tax Act (Zakon o porezu na dohodak čl. 47 st. 3) vs punishable acts are judged by the law in force when committed (Statut čl. 39 st. 1)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -108843,6 +108857,15 @@
         "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf",
         "article": "čl. 47 st. 3",
         "quote": "Prekršajni postupci koji su započeti prije stupanja na snagu ovog zakona, a za koje nije izrečena prekršajna sankcija, završit će se po odredbama ovog zakona."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o porezu na dohodak",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf",
+        "article": "čl. 33 st. 9",
+        "quote": "ukoliko je predmet zakupa poljoprivredno zemljište, porezni obveznik nije obavezan podnositi poreznu prijavu i izuzet je od odredbi člana 38 ovog zakona, pod uslovom da ne ostvaruje dohodak i iz drugih izvora"
       },
       {
         "jurisdiction": "brcko",
@@ -108865,7 +108888,12 @@
     ],
     "explanation": "Candidate only, not formalized (MH-1462). Situation: a taxpayer breached the income tax law then in force before the new act took effect; misdemeanour proceedings were open and unsanctioned on that day. The act's transitional rule has them ended under the new act, whatever it says of the breach; the Statute has 'krivična i druga kažnjiva djela' established and judged under the law in force when the act was committed, and allows a retroactive law only where it is more favourable to the offender. Čl. 47 st. 3 has no such limit, so where the new act is stricter the two require different law for one judgment. The Statute is the higher act; that names the norm to apply and does not remove the defect of the law. Doubts: (1) 'završit će se po odredbama ovog zakona' may mean procedure only; but the act has no rules on misdemeanour procedure, and čl. 46 only refers to the Zakon o Poreznoj upravi for the penalties. (2) Whether a misdemeanour is one of the 'druga kažnjiva djela' is read from the words, not from case law. (3) Where the new act is as favourable or more, there is no collision. (4) The rule concerns proceedings open when the act took effect and is probably spent.",
     "found_in": "MH-1462",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2033",
+      "theorem": "BihLaw.Findings.Bih2033.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-1467): BihLaw.Findings.Bih2033.not_genuine. The candidate took čl. 47 st. 3 for a rule of the act of 2010. It was added by the Zakon o dopunama 5/25 (čl. 2, 'Prelazna odredba'; read in the Assembly's register), whose only other change is čl. 33 st. 9: a lessor of farmland without other income need not file a return. That amendment is what the transitional rule is about. For such a lessor the new law is the more favourable one, because not filing is no longer a misdemeanour, and čl. 39 st. 1 of the Statute itself allows a retroactive law that is more favourable to the offender. For everybody else the rules before and after the amendment are the same, so a judgment under either honours both provisions. Without the Statute's exception the pair would collide (clash_without_exception). If 'ovog zakona' meant the entry into force of the act on 28 December 2010, no proceedings would be left: they cannot be conducted after three years (Zakon o Poreznoj upravi čl. 81; none_left_if_2010)."
   },
   {
     "id": "BIH-2034",

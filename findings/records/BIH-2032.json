@@ -3,7 +3,7 @@
   "title": "Public enterprises managing public property: a law may transfer that competence to them (čl. 60 st. 1), while the Public Property Office alone is responsible for managing public property (čl. 49 st. 1) and no enterprise may exercise another institution's powers",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Candidate only, not formalized (MH-1462). Situation: a District law gives a public enterprise the management of public property (a market, a business zone) on the inhabitants' behalf. The first sentence of čl. 60 st. 1 allows transferring competences of the public administration to enterprises that manage public property. Čl. 49 st. 1 makes the Public Property Office, a part of the public administration, exclusively responsible for managing public property, and the second sentence of čl. 60 st. 1 forbids an enterprise the powers the Statute gives another institution. For the management of public property the permission is given and taken away. Doubts: (1) the two sentences can be reconciled: the transfer covers competences set by law, not those the Statute itself assigns, and 'upravljaju … javnom imovinom' then only describes the enterprise. (2) Čl. 60 st. 1 may be the special rule for enterprises, an exception to the Office's exclusivity. (3) 'Isključivo odgovorna' may mean responsibility within the administration, or oversight, not every act of management. No District law making such a transfer was read.",
   "found_in": "MH-1462",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2032",
+    "theorem": "BihLaw.Findings.Bih2032.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1467): BihLaw.Findings.Bih2032.not_genuine. The second sentence of čl. 60 st. 1 takes out of the permission of the first the powers the Statute itself gives another institution. If čl. 49 st. 1 gives the Public Property Office the whole management of public property, transferring it is outside the permission, which keeps its use for competences the Statute gives nobody by name (still_allows). The words 'koja … upravljaju … javnom imovinom' say which enterprises may receive competences, not which competences may be transferred. Without the second sentence čl. 49 st. 1 would be the narrower rule and prevail (settled_without_second_sentence); if 'isključivo odgovorna' means less than every act of management, nothing collides either. A District law that did transfer this management would have to be measured against čl. 49 st. 1; none was read."
 }

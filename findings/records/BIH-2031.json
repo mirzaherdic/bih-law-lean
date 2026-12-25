@@ -3,7 +3,7 @@
   "title": "Outgoing mayor elected to the new Assembly: the mayor stays in office until the new mayor is elected (čl. 46 st. 1), while a deputy may hold no other public office (čl. 26 st. 1)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Candidate only, not formalized (MH-1462). Situation: a sitting mayor stands for the Assembly, wins a seat and wants a second term ('može biti ponovo izabran', čl. 46 st. 1). Only a member of the Assembly can be a candidate for mayor (čl. 56 st. 1), and the election is at the Assembly's first session (čl. 56 st. 2), up to two weeks after the results are certified (čl. 24 st. 1). Until then čl. 46 st. 1 keeps the mayor in office; čl. 26 st. 1 forbids a deputy any other public office and st. 2 asks for the choice within eight days. From the eighth day to the first session the person must be mayor and may not be both; keeping the seat, without which re-election is impossible, means leaving the office čl. 46 st. 1 says the mayor keeps. Čl. 57 st. 5 solves the reverse case only (a deputy elected mayor loses the seat). Doubts: (1) the mayor may resign (čl. 59 st. 1) and the deputy mayor then leads the Government until a new mayor is elected (čl. 59 st. 2), so one lawful way out exists. (2) Čl. 46 st. 1 may be read as the special rule for the handover, displacing čl. 26. (3) If a deputy takes up the function only with the oath at the first session (čl. 24 st. 1), the two offices do not overlap. (4) The window is days long, or empty when the first session is held within eight days.",
   "found_in": "MH-1462",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2031",
+    "theorem": "BihLaw.Findings.Bih2031.not_genuine"
+  },
+  "rejected_reason": "Both provisions can be honoured whichever office the person chooses, proved in Lean (MH-1467): BihLaw.Findings.Bih2031.not_genuine (both_honoured). Čl. 26 st. 2 is written for a person whom the election puts in breach of st. 1 and leaves the choice between the two offices open. Whoever chooses the seat resigns as mayor, which čl. 59 st. 1 allows without a condition; čl. 59 st. 2 has the deputy mayor lead the Government until a new mayor is elected. Čl. 46 st. 1 keeps in office a mayor who has not resigned; it does not forbid resigning. Whoever chooses the office gives up the seat. To stay mayor to the last day and still be a candidate for a second term (čl. 56 st. 1) is made hard, but no provision imposes it. This holds even if the person is a deputy already before the oath of čl. 24 st. 1, so that point need not be decided."
 }

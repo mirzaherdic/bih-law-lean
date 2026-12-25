@@ -3031,7 +3031,7 @@
                 {
                   "id": "BIH-2030",
                   "status": "candidate",
-                  "kind": "duty_conflict",
+                  "kind": "permission_conflict",
                   "scope": "intra_act"
                 }
               ],
@@ -3106,7 +3106,7 @@
                 {
                   "id": "BIH-2030",
                   "status": "candidate",
-                  "kind": "duty_conflict",
+                  "kind": "permission_conflict",
                   "scope": "intra_act"
                 }
               ],

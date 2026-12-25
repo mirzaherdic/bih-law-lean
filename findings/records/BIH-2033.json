@@ -3,7 +3,7 @@
   "title": "Income tax misdemeanour committed under the earlier law: proceedings end under the new Income Tax Act (Zakon o porezu na dohodak čl. 47 st. 3) vs punishable acts are judged by the law in force when committed (Statut čl. 39 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -14,6 +14,15 @@
       "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf",
       "article": "čl. 47 st. 3",
       "quote": "Prekršajni postupci koji su započeti prije stupanja na snagu ovog zakona, a za koje nije izrečena prekršajna sankcija, završit će se po odredbama ovog zakona."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf",
+      "article": "čl. 33 st. 9",
+      "quote": "ukoliko je predmet zakupa poljoprivredno zemljište, porezni obveznik nije obavezan podnositi poreznu prijavu i izuzet je od odredbi člana 38 ovog zakona, pod uslovom da ne ostvaruje dohodak i iz drugih izvora"
     },
     {
       "jurisdiction": "brcko",
@@ -36,5 +45,10 @@
   ],
   "explanation": "Candidate only, not formalized (MH-1462). Situation: a taxpayer breached the income tax law then in force before the new act took effect; misdemeanour proceedings were open and unsanctioned on that day. The act's transitional rule has them ended under the new act, whatever it says of the breach; the Statute has 'krivična i druga kažnjiva djela' established and judged under the law in force when the act was committed, and allows a retroactive law only where it is more favourable to the offender. Čl. 47 st. 3 has no such limit, so where the new act is stricter the two require different law for one judgment. The Statute is the higher act; that names the norm to apply and does not remove the defect of the law. Doubts: (1) 'završit će se po odredbama ovog zakona' may mean procedure only; but the act has no rules on misdemeanour procedure, and čl. 46 only refers to the Zakon o Poreznoj upravi for the penalties. (2) Whether a misdemeanour is one of the 'druga kažnjiva djela' is read from the words, not from case law. (3) Where the new act is as favourable or more, there is no collision. (4) The rule concerns proceedings open when the act took effect and is probably spent.",
   "found_in": "MH-1462",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2033",
+    "theorem": "BihLaw.Findings.Bih2033.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1467): BihLaw.Findings.Bih2033.not_genuine. The candidate took čl. 47 st. 3 for a rule of the act of 2010. It was added by the Zakon o dopunama 5/25 (čl. 2, 'Prelazna odredba'; read in the Assembly's register), whose only other change is čl. 33 st. 9: a lessor of farmland without other income need not file a return. That amendment is what the transitional rule is about. For such a lessor the new law is the more favourable one, because not filing is no longer a misdemeanour, and čl. 39 st. 1 of the Statute itself allows a retroactive law that is more favourable to the offender. For everybody else the rules before and after the amendment are the same, so a judgment under either honours both provisions. Without the Statute's exception the pair would collide (clash_without_exception). If 'ovog zakona' meant the entry into force of the act on 28 December 2010, no proceedings would be left: they cannot be conducted after three years (Zakon o Poreznoj upravi čl. 81; none_left_if_2010)."
 }
