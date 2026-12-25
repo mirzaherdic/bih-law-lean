@@ -1,0 +1,541 @@
+# Norms of the Covenant on Civil and Political Rights and of the European Convention with Protocols 1, 4, 7, 12 and 16, written by
+# hand after reading each article (MH-2071). Format and codes: scripts/corpus/human_rights_treaties_norms.py.
+@ medjunarodni-pakt-o-gradjanskim-i-politickim-pravima
+1.1 | p | peoples (narodi) | determine their political status and pursue their economic, social and cultural development freely (right of self-determination)
+1.2 | p | peoples (narodi) | dispose freely of their natural wealth and resources | without prejudice to obligations arising from international economic cooperation based on mutual benefit, and from international law | | #1
+1.2 | x | SP | deprive a people of its own means of subsistence | in no case | | #2
+1.3 | o | SP | promotes the realisation of the right of self-determination and respects it, in line with the Charter of the United Nations | states responsible for administering non-self-governing and trust territories included | | | 1.1; Povelja Ujedinjenih naroda
+2.1 | o | SP | respects and ensures to all persons in its territory and under its jurisdiction the rights of the Covenant, without distinction of any kind, such as race, colour, sex, language, religion, political or other opinion, national or social origin, property, birth or other status
+2.2 | o | SP | takes steps, in line with its constitutional procedure and the Covenant, to adopt the laws or other measures that give effect to the rights of the Covenant | the right is not yet given effect ('nisu još stupila na snagu')
+2.3 | o | SP | undertakes the three duties on remedies listed in points (a) to (c) | | | ^
+2.3.a | o | SP | ensures that a person whose rights or freedoms under the Covenant are violated has a remedy (printed 'pravo žalbe'), even if the violation was committed by persons acting in an official capacity | the rights or freedoms recognised in the Covenant are violated
+2.3.b | o | SP | ensures that the competent judicial, administrative or legislative authority, or another authority competent under its law, decides on the right of the person who claims a remedy, and develops the possibilities of a judicial remedy
+2.3.c | o | SP | ensures that the competent authorities enforce a remedy (printed 'povoljno riješiti svaku žalbu') | the complaint was found justified
+3 | o | SP | ensures the equal right of men and women to enjoy all civil and political rights of the Covenant
+4.1 | p | SP | takes measures derogating from its obligations under the Covenant | a public emergency threatens the life of the nation; the emergency is officially proclaimed; only to the extent strictly required by the situation; the measures are not inconsistent with its other obligations under international law; the measures do not involve discrimination solely on the ground of race, colour, sex, language, religion or social origin
+4.2 | x | SP | derogates from čl. 6, 7, 8 (st. 1 and 2), 11, 15, 16 and 18 | also in a public emergency under st. 1 | | | 4.1; 6; 7; 8.1; 8.2; 11; 15; 16; 18
+4.3 | o | SP | informs the other states parties at once, through the Secretary-General of the United Nations, of the provisions from which it derogated and of the reasons | it uses the right of derogation | | #1 | 4.1
+4.3 | o | SP | informs the other states parties, in the same way, when it ends the derogation | it used the right of derogation | | #2 | 4.1
+5.1 | x | any state, group or person | engages in an activity or performs an act aimed at destroying the rights and freedoms of the Covenant, or at limiting them more than the Covenant provides, relying on the Covenant
+5.2 | x | SP | restricts or derogates from fundamental human rights recognised or existing in the state under law, conventions, regulations or custom, on the pretext that the Covenant does not recognise them or recognises them to a lesser extent
+6.1 | d | right to life | is inherent in the human person | | | #1
+6.1 | o | SP | protects the right to life by law | | | #2
+6.1 | x | SP | arbitrarily deprives a person of life | | | #3
+6.2 | x | SP | imposes a death sentence for a crime other than the most serious crimes | the state has not abolished the death penalty | | U zemljama...najteže zločine
+6.2 | o | SP | imposes a death sentence only in line with the law in force when the act was committed, and not contrary to the Covenant or the Convention on the Prevention and Punishment of the Crime of Genocide | the state has not abolished the death penalty; for the most serious crimes | | #1 | Konvencija o sprječavanju i kažnjavanju zločina genocida
+6.2 | x | SP | carries out the death penalty without a final judgment of a competent court | | | #2
+6.3 | x | SP | uses this article to derogate in any way from an obligation under the Convention on the Prevention and Punishment of the Crime of Genocide | the deprivation of life constitutes the crime of genocide | | | 6; Konvencija o sprječavanju i kažnjavanju zločina genocida
+6.4 | p | person sentenced to death | seeks pardon or commutation of the sentence | | | #1
+6.4 | p | SP | grants amnesty, pardon or commutation of the death penalty | in all cases | | #2
+6.5 | x | SP | imposes the death penalty for crimes committed by persons under 18 | the person was under 18 when committing the crime | age_under=18 | Smrtna kazna...18 godina
+6.5 | x | SP | carries out the death penalty on pregnant women | | | ne može se izvršiti...ženama
+6.6 | x | SP | invokes this article to delay or prevent the abolition of the death penalty | | | | 6
+7 | x | SP | subjects a person to torture or to cruel, inhuman or degrading punishment or treatment | | | #1
+7 | x | SP | subjects a person to a medical or scientific experiment | the person has not freely consented | | #2
+8.1 | x | any person | holds a person in slavery, or takes part in slavery or the slave trade in any form
+8.2 | x | any person | holds a person in servitude
+8.3 | x | SP | compels a person to perform forced or compulsory labour: (a) | except the hard labour of (b) and the work and services of (c) | | Niko...obavezan rad;
+8.3 | p | SP | has a sentence to hard labour served: (b) | in states where some crimes may be punished with imprisonment with hard labour; the sentence was imposed by a competent court | | Alineja...nadležni sud;
+8.3 | d | — | not forced or compulsory labour: (c)(i) work or service, not covered by (b), normally required of a person detained under a lawful court order or conditionally released from such detention | | | svaki rad ili služba, koje...odluke;
+8.3 | d | — | not forced or compulsory labour: (c)(ii) service of a military character and, where conscientious objection is recognised, national service required by law of conscientious objectors | | | svaka služba vojnog...vojsku;
+8.3 | d | — | not forced or compulsory labour: (c)(iii) service exacted in cases of emergency or calamity threatening the life or well-being of the community | | | svaka služba koja se zahtijeva u slučaju...zajednice;
+8.3 | d | — | not forced or compulsory labour: (c)(iv) work or service that forms part of normal civil obligations | | | svaki rad ili služba koji čini...obaveza.
+9.1 | p | AP | enjoys liberty and security of person | | | #1
+9.1 | x | SP | arbitrarily arrests or detains a person | | | #2
+9.1 | x | SP | deprives a person of liberty | except on grounds and under a procedure established by law | | #3
+9.2 | o | SP | informs an arrested person of the reasons for the arrest | at the time of arrest | | Svako...o razlozima hapšenja
+9.2 | o | SP | informs an arrested person in the shortest time, in writing (as printed, 'pismenim putem': compare the authentic text), of any charge brought against them | | | u najkraćem roku...protiv njega.
+9.3 | o | SP | brings an arrested or detained person in the shortest time before a judge or another authority authorised by law to exercise judicial power | the person is arrested or detained for a criminal offence | | Svako lice...sudske funkcije
+9.3 | o | SP | tries the arrested or detained person within a reasonable time or releases them | the person is arrested or detained for a criminal offence | | Svako lice...oslobođeno.
+9.3 | d | detention of persons awaiting trial | is not mandatory (is not to be the general rule) | | | Pritvaranje...nije obavezno
+9.3 | p | SP | makes release conditional on guarantees that the person will appear at trial and at the other steps of the procedure and, where needed, for the execution of the judgment | the person awaits trial | | puštanje na slobodu...presude.
+9.4 | p | person deprived of liberty | brings proceedings before a court | the deprivation of liberty is by arrest or detention | | Svako...sudu
+9.4 | o | court (sud) | decides without delay on the lawfulness of the detention and orders release if the detention is not lawful | the person deprived of liberty has applied to it | | kako bi...zakonu.
+9.5 | p | victim of arrest or detention | claims compensation (the translation does not say 'unlawful' arrest or detention: compare the authentic text)
+10.1 | o | SP | treats a person deprived of liberty humanely and with respect for the inherent dignity of the human person
+10.2 | o | SP | separates accused persons from convicted persons and gives them separate treatment suited to their status as unconvicted persons: (a) | except in exceptional circumstances | | Okrivljena...lica;
+10.2 | o | SP | separates accused juveniles from adults and has their cases decided as soon as possible: (b) | | | Mladi okrivljeni...prije.
+10.3 | o | SP | makes reform and social rehabilitation the main aim of the treatment of prisoners in its penitentiary system | | | #1
+10.3 | o | SP | separates juvenile offenders from adults and gives them treatment suited to their age and legal status | | | #2
+11 | x | SP | imprisons a person | the only reason is that the person cannot fulfil a contractual obligation
+12.1 | p | person lawfully in the territory of a state | moves freely within the territory and chooses their residence freely
+12.2 | p | AP | leaves any country, their own included
+12.3 | x | SP | restricts the rights of st. 1 and 2 | except where the restriction is provided by law; and is necessary to protect national security, public order, public health or morals, or the rights and freedoms of others; and is consistent with the other rights of the Covenant | | | 12.1; 12.2
+12.4 | x | SP | arbitrarily deprives a person of the right to enter their own country
+13 | x | SP | expels an alien lawfully in its territory | except in pursuance of a decision reached in accordance with law | | Stranac...na osnovu zakona
+13 | o | SP | lets the alien submit reasons against the expulsion, has the case reviewed by the competent authority and lets the alien be represented before it | the alien is lawfully in the territory; except where compelling reasons of national security require otherwise | | osim ako...zastupnika.
+14.1 | o | SP | treats all persons as equal before the courts and tribunals | | | #1
+14.1 | p | AP | has the case heard fairly and publicly by a competent, independent and impartial court established by law | the court decides on a criminal charge against the person or on their civil rights and obligations | | #2
+14.1 | p | court (sud) | excludes the public from all or part of the hearing | for reasons of morals, public order or national security in a democratic society; or where the interest of the private lives of the parties so requires; or to the extent strictly necessary in the opinion of the court, where in special circumstances publicity would prejudice the interests of justice | | Može se narediti...interesima pravde
+14.1 | o | court (sud) | makes every judgment in a criminal or civil case public | except where the interest of juveniles requires otherwise; or the proceedings concern matrimonial disputes or the guardianship of children | | svaka presuda...djece.
+14.2 | o | SP | presumes a person charged with a criminal offence innocent until proved guilty according to law | the person is charged with a criminal offence
+14.3 | o | SP | secures to the person charged at least the guarantees of points (a) to (g), in full equality | the person is charged with a criminal offence | | ^
+14.3.a | o | SP | informs the accused in the shortest time and in detail, in a language they understand, of the nature and cause of the charge | the person is charged with a criminal offence
+14.3.b | p | ACC | has adequate time and facilities to prepare the defence and communicates with counsel of their own choosing
+14.3.c | o | SP | tries the accused without undue delay | the person is charged with a criminal offence
+14.3.d | p | ACC | is present at the trial and defends themselves in person or through counsel of their own choosing | | | da prisustvuje...izabralo
+14.3.d | o | SP | informs the accused of the right to have counsel | the accused has no counsel | | ako nema branioca...da ga ima
+14.3.d | o | SP | assigns counsel to the accused ex officio, free of charge if the accused cannot pay | the accused has no counsel; the interests of justice so require | | svaki put...nagradi;
+14.3.e | p | ACC | examines, or has examined, the witnesses against them and obtains the attendance and examination of defence witnesses under the same conditions as prosecution witnesses
+14.3.f | p | ACC | has the free assistance of an interpreter | the accused does not understand or speak the language of the hearing
+14.3.g | x | SP | compels the accused to testify against themselves or to confess guilt | the person is charged with a criminal offence
+14.4 | o | SP | takes account of age and of the interest of re-education in proceedings against juveniles | the person is not of age under criminal law
+14.5 | p | convicted person | has the conviction and sentence reviewed by a higher court according to law | the person was found guilty of a criminal offence
+14.6 | o | SP | compensates, according to law, the person who served the sentence | the final judgment was later reversed, or a pardon was granted; because a new or newly discovered fact shows that there was a miscarriage of justice; except where it is proved that the non-disclosure of the unknown fact in time is wholly or partly attributable to that person
+14.7 | x | SP | prosecutes or punishes a person for a criminal offence of which they were already acquitted or convicted | the acquittal or conviction is final, under the law and criminal procedure of each country
+15 | KEEP
+16 | p | AP | is recognised everywhere as a person before the law
+17.1 | x | SP | interferes arbitrarily or unlawfully with a person's private life, family, home or correspondence | | | Niko...prijepisku
+17.1 | x | SP | unlawfully attacks a person's honour or reputation | | | niti nezakonitih...ugledu.
+17.2 | p | AP | has the protection of the law against such interference or attacks | | | | 17.1
+18.1 | p | AP | holds and adopts a religion or belief of their choice and manifests it, alone or with others, in public or private, in worship, observance, practice and teaching (freedom of thought, conscience and religion)
+18.2 | x | SP | coerces a person in a way that would impair their freedom to have or adopt a religion or belief of their choice
+18.3 | x | SP | restricts the freedom to manifest religion or belief | except where the restriction is prescribed by law; and is necessary to protect public safety, order, health or morals, or the fundamental rights and freedoms of others
+18.4 | o | SP | respects the freedom of parents, and of legal guardians where applicable, to ensure the religious and moral education of their children in line with their own convictions
+19.1 | x | SP | interferes with a person because of their opinions
+19.2 | p | AP | seeks, receives and imparts information and ideas of all kinds, regardless of frontiers, orally, in writing, in print, in the form of art or by any other means of their choice (freedom of expression)
+19.3 | d | exercise of the freedom of expression | carries special duties and responsibilities | | | #1 | 19.2
+19.3 | p | SP | restricts the freedom of expression | the restriction is expressly provided by law; and is necessary for one of the reasons in points (a) and (b) | | Slijedstveno...iz razloga: | 19.2
+19.3.a | d | — | ground for restricting the freedom of expression: respect for the rights or reputation of others | the restriction is expressly provided by law; and is necessary | | | 19.2
+19.3.b | d | — | ground for restricting the freedom of expression: protection of national security, public order, public health and morals | the restriction is expressly provided by law; and is necessary | | | 19.2
+20.1 | o | SP | prohibits by law any propaganda for war
+20.2 | o | SP | prohibits by law any advocacy of national, racial or religious hatred that constitutes incitement to discrimination, hostility or violence
+21 | p | AP | assembles peacefully | | | #1
+21 | x | SP | restricts the right of peaceful assembly | except where the restriction is imposed in conformity with law; and is necessary in a democratic society in the interest of national security, public safety or public order, or to protect public health or morals or the rights and freedoms of others | | #2
+22.1 | p | AP | associates freely with others, and forms and joins trade unions to protect their interests
+22.2 | x | SP | restricts the freedom of association | except where the restriction is prescribed by law; and is necessary in a democratic society in the interest of national security, public safety or public order, or to protect public health and morals or the rights and freedoms of others | | #1 | 22.1
+22.2 | p | SP | imposes lawful restrictions on the exercise of this right by members of the armed forces and the police | | | #2 | 22.1
+22.3 | x | states parties to the 1948 ILO Convention on freedom of association and protection of the right to organise | takes legislative measures, or applies the law, in a way that would prejudice the guarantees of that convention, relying on this article | | | | 22; Konvencija Međunarodne organizacije rada o sindikalnoj slobodi i zaštiti sindikalnih prava (1948)
+23.1 | o | society and the state (društvo i država) | protects the family, the natural and fundamental unit of society
+23.2 | p | men and women of marriageable age | marry and found a family
+23.3 | x | any person | concludes a marriage | without the free and full consent of the intending spouses
+23.4 | o | SP | takes appropriate steps to ensure equality of rights and responsibilities of spouses as to marriage, during marriage and at its dissolution | | | #1
+23.4 | o | SP | makes provision for the necessary protection of children | the marriage is dissolved | | #2
+24.1 | p | child | has the protection by family, society and state that the status as a minor requires, without discrimination as to race, colour, sex, language, religion, national or social origin, property or birth
+24.2 | o | SP | has every child registered in the register of births and given a name | immediately after birth
+24.3 | p | child | acquires a nationality
+25 | p | CIT | has the rights and opportunities of points (a) to (c) | without any discrimination mentioned in čl. 2; without unreasonable restrictions | | ^ | 2
+25.a | p | CIT | takes part in the conduct of public affairs, directly or through freely chosen representatives | without any discrimination mentioned in čl. 2; without unreasonable restrictions | | | 2
+25.b | p | CIT | votes and is elected at genuine periodic elections by universal, equal and secret ballot that guarantee the free expression of the will of the electors | without any discrimination mentioned in čl. 2; without unreasonable restrictions | | | 2
+25.c | p | CIT | has access, on general terms of equality, to the public service of their country | without any discrimination mentioned in čl. 2; without unreasonable restrictions | | | 2
+26 | p | AP | is equal before the law and has the equal protection of the law without any discrimination | | | #1
+26 | o | SP | prohibits by law any discrimination and secures to all persons equal and effective protection against discrimination on any ground, such as race, colour, sex, language, religion, political or other opinion, national or social origin, property, birth or other status | | | #2
+27 | x | SP | denies persons belonging to an ethnic, religious or linguistic minority the right, together with other members of their group, to enjoy their own culture, profess and practise their own religion or use their own language | such minorities exist in the state
+28.1 | d | HRC | is established, has 18 members and performs the functions laid down in the Covenant | | count=18
+28.2 | o | states parties electing the Human Rights Committee | compose the Committee of nationals of states parties of high moral character and recognised competence in human rights, taking account of the usefulness of some persons with legal experience
+28.3 | d | MEM | are elected and serve in their personal capacity
+29.1 | d | MEM | are elected by secret ballot from a list of persons who have the qualifications of čl. 28 and are nominated for the purpose by the states parties | | | | 28
+29.2 | p | SP | nominates at most two persons for the Committee | | count_max=2 | #1
+29.2 | o | SP | nominates only its own nationals | | | #2
+29.3 | p | SP | nominates the same person again
+30.1 | o | states parties to the Covenant | hold the initial election of the Committee | | deadline_months=6, deadline_from=entry into force of the Covenant
+30.2 | o | SGU | invites the states parties in writing to submit their nominations for the Committee within three months | at least four months before each election; except an election to fill a vacancy declared under čl. 34 | notice_months_min=4 | | 34
+30.2 | p | SP | submits nominations for the Committee | invited by the Secretary-General before an election | deadline_months=3 | odrede, u roku...Komiteta.
+30.3 | o | SGU | prepares an alphabetical list of all persons nominated, naming the nominating states, and sends it to the states parties | at the latest one month before each election | notice_months_min=1
+30.4 | o | states parties to the Covenant | elect the members of the Committee at a meeting convened by the Secretary-General at the Headquarters of the United Nations | | | #1
+30.4 | d | election of the Committee | needs a quorum of two thirds of the states parties; elected are the nominees with the largest number of votes and an absolute majority of the votes of the representatives present and voting | | quorum_fraction=2/3 | #2
+31.1 | x | HRC | includes more than one national of the same state | | count_max=1
+31.2 | o | states parties electing the Human Rights Committee | take account of equitable geographical distribution and of the representation of the different forms of civilisation and of the main legal systems
+32.1 | d | MEM | are elected for a term of four years | | term_years=4 | #1
+32.1 | p | MEM | may be re-elected | they are nominated again | | #2
+32.1 | d | nine members elected at the first election | end their term after two years | | count=9, term_years=2 | Mađutim...dvije godine
+32.1 | c | chairman of the meeting of states parties (čl. 30) | chooses the names of these nine members by lot | immediately after the first election | | odmah poslije...članova. | 30
+32.2 | o | states parties to the Covenant | hold elections at the expiry of the terms under the preceding articles of this part
+33.1 | o | CHR | notifies the Secretary-General, who then declares the seat vacant | in the unanimous opinion of the other members, a member has ceased to carry out the functions for a cause other than temporary absence
+33.2 | o | CHR | notifies the Secretary-General at once, who declares the seat vacant from the date of death or the date on which the resignation takes effect (printed 'odsustvo') | a member dies or resigns
+34.1 | o | SGU | notifies the states parties of the vacancy | a vacancy is declared under čl. 33; the term of the member to be replaced does not expire within six months of the declaration | remaining_term_months_min=6 | Kada...članice ovog pakta | 33
+34.1 | p | SP | submits nominations to fill the vacancy under čl. 29 (printed 'odredbama 29.') | notified of the vacancy by the Secretary-General | deadline_months=2 | koje mogu...mjesta. | 29
+34.2 | o | SGU | prepares an alphabetical list of the persons nominated and sends it to the states parties | a vacancy is to be filled | | #1
+34.2 | d | election to fill the vacancy | is held under the relevant provisions of this part | | | #2
+34.3 | d | member elected to fill a vacancy | holds office for the rest of the term of the member whose seat became vacant | the vacancy was declared under čl. 33 | | | 33
+35 | p | MEM | receive emoluments from United Nations resources on the terms the General Assembly decides, having regard to the importance of the Committee's functions | with the approval of the General Assembly
+36 | o | SGU | provides the staff and facilities the Committee needs for the effective performance of its functions
+37.1 | o | SGU | convenes the initial meeting of the Committee at the Headquarters of the United Nations
+37.2 | o | HRC | meets at the times provided in its rules of procedure | after its initial meeting
+37.3 | o | HRC | normally meets at the Headquarters of the United Nations or at the United Nations Office at Geneva
+38 | o | MEM | make a solemn declaration in open session that they will perform their functions impartially and conscientiously | before taking up their duties
+39.1 | c | HRC | elects its officers for a term of two years | | term_years=2 | #1
+39.1 | p | officers of the Human Rights Committee | may be re-elected | | | #2
+39.2 | c | HRC | establishes its own rules of procedure, which must contain the provisions of points (a) and (b) | | | ^
+39.2.a | o | HRC | provides in its rules that twelve members form a quorum | | quorum=12
+39.2.b | o | HRC | provides in its rules that its decisions are made by a majority of the members present
+40.1 | o | SP | submits reports on the measures adopted to give effect to the rights of the Covenant and on the progress made in their enjoyment | | | ^
+40.1.a | o | SP | submits its first report | | deadline_years=1, deadline_from=entry into force of the Covenant for the state party
+40.1.b | o | SP | submits later reports | whenever the Committee so requests
+40.2 | o | SP | submits the reports to the Secretary-General | | | Svi izvještaji...Ujedinjenih naroda
+40.2 | o | SGU | sends the reports to the Committee for consideration | | | koji ih...razmatranje.
+40.2 | o | SP | indicates in the reports the factors and difficulties that affect the implementation of the Covenant | if there are any | | #2
+40.3 | p | SGU | sends to interested specialised agencies copies of the parts of the reports that may fall within their field of competence | after consultation with the Committee
+40.4 | o | HRC | studies the reports of the states parties | | | #1
+40.4 | o | HRC | sends the states parties its own reports and the general comments it considers appropriate | | | #2
+40.4 | p | HRC | sends these comments to the Economic and Social Council with copies of the reports received | | | #3
+40.5 | p | SP | submits to the Committee observations on any comment made under st. 4 | | | | 40.4
+41.1 | p | SP | declares at any time that it recognises the competence of the Committee to receive and consider communications in which a state party claims that another state party is not fulfilling its obligations under the Covenant | | | #1
+41.1 | c | HRC | receives and considers inter-state communications | the communication comes from a state party that has declared that it recognises the competence of the Committee in regard to itself | | #2
+41.1 | x | HRC | receives a communication from a state party that has not made such a declaration | | | #3
+41.1 | p | SP | draws the attention of another state party, by written communication, to its failure to give effect to the Covenant: (a) | it considers that the other state party is not giving effect to the Covenant | | Ako jedna država...pitanje.
+41.1 | o | state party that received the communication | gives the sending state a written explanation or statement clarifying the matter, with a reference, where possible and useful, to domestic procedures and remedies taken, pending or available: (a) | | deadline_months=3, deadline_from=receipt of the communication | U roku od tri mjeseca...koristiti.
+41.1 | p | either of the two states parties concerned | refers the matter to the Committee by notice to the Committee and to the other state: (b) | the matter is not settled to the satisfaction of both states within six months of the receipt of the initial communication | waiting_months=6 | Ako, u roku...državi.
+41.1 | x | HRC | deals with a matter referred to it before all available domestic remedies are invoked and exhausted, under the generally recognised principles of international law: (c) | except where the application of the remedies is unreasonably prolonged | | Komitet može rješavati...rokove.
+41.1 | o | HRC | holds closed meetings when it examines communications under this article: (d) | | | Komitet isključuje...članu.
+41.1 | o | HRC | makes its good offices available to the states parties concerned for a friendly solution based on respect for human rights and fundamental freedoms: (e) | subject to (c) | | Pod rezervom...pakt.
+41.1 | p | HRC | calls on the states parties concerned to supply any relevant information: (f) | in any matter referred to it | | U vezi sa svakim...obavještenje.
+41.1 | p | states parties concerned | are represented when the matter is considered in the Committee and make oral and written submissions: (g) | | | Zainteresirane države članice, pomenute...obliku.
+41.1 | o | HRC | submits a report: (h) | | deadline_months=12, deadline_from=receipt of the notice under (b) | Komitet mora...alineji (b):
+41.1 | o | HRC | confines its report to a brief statement of the facts and of the solution reached: (h)(i) | a solution within the terms of (e) is reached | | ako je postignuto...rješenja;
+41.1 | o | HRC | confines its report to a brief statement of the facts and attaches the written submissions and the record of the oral submissions of the states: (h)(ii) | a solution within the terms of (e) is not reached | | ako rješenje nije...izvještaj.
+41.1 | o | HRC | communicates the report to the states parties concerned | in every matter | | Za svaki predmet...članicama.
+41.2 | d | — | the provisions of this article enter into force when ten states parties have made the declaration of st. 1 | | count=10 | #1 | 41.1
+41.2 | o | SGU | holds the declarations deposited by the states parties and sends copies to the other states parties | | | #2
+41.2 | p | SP | withdraws its declaration at any time by notification to the Secretary-General | | | #3
+41.2 | d | withdrawal of a declaration | does not prejudice the consideration of a matter that is the subject of a communication already transmitted | | | Ovo povlačenje...ovog člana
+41.2 | x | HRC | receives a further communication from a state party after the Secretary-General was notified of the withdrawal of its declaration | except where the state party concerned has made a new declaration | | nikakvo drugo...izjavu.
+42.1 | p | HRC | appoints an ad hoc Conciliation Commission: (a) | a matter referred to it under čl. 41 is not resolved to the satisfaction of the states parties concerned; with their prior consent | | Ako pitanje...(u daljem tekstu: Komisija). | 41
+42.1 | o | CC | makes its good offices available to the states parties concerned for an amicable solution based on respect for the Covenant: (a) | | | Komisija stavlja...pakta;
+42.1 | d | CC | has five members appointed with the consent of the states parties concerned: (b) | | count=5 | Komisija se sastoji...članica.
+42.1 | c | HRC | elects from among its members, by secret ballot and a two-thirds majority, the members of the Commission on whom no agreement was reached: (b) | the states parties concerned do not agree on all or part of the composition of the Commission within three months | waiting_months=3, majority_fraction=2/3 | Ako zainteresirane države članice ne postignu...Komiteta.
+42.2 | d | MCC | serve in their personal capacity | | | #1
+42.2 | x | MCC | are nationals of the states parties concerned, of a state not party to the Covenant, or of a state party that has not made the declaration of čl. 41 | | | #2 | 41
+42.3 | c | CC | elects its own chairman and adopts its own rules of procedure
+42.4 | o | CC | normally meets at the Headquarters of the United Nations or at the United Nations Office at Geneva | | | #1
+42.4 | p | CC | meets at another convenient place | determined by the Commission in agreement with the Secretary-General and the states parties concerned | | #2
+42.5 | o | secretariat provided under čl. 36 | also serves the commissions appointed under this article | | | | 36
+42.6 | o | HRC | makes the information it received and collated available to the Commission | | | Podaci...Komisiji
+42.6 | p | CC | calls on the states parties concerned to supply other relevant information | | | koja može...obavještenje.
+42.7 | o | CC | submits a report to the chairman of the Committee for communication to the states parties concerned | when it has fully considered the matter | deadline_months=12, deadline_from=the matter was referred to the Commission | ^
+42.7.a | o | CC | confines its report to a brief statement of the status of its consideration | it cannot complete its consideration within twelve months | deadline_months=12
+42.7.b | o | CC | confines its report to a brief statement of the facts and of the solution reached | an amicable solution based on respect for the human rights of the Covenant is reached
+42.7.c | o | CC | sets out in its report its findings on all questions of fact and its views on the possibilities of an amicable solution, with the written submissions and the record of the oral submissions of the states | no solution within the terms of (b) is reached
+42.7.d | o | states parties concerned | notify the chairman of the Committee whether they accept the contents of the report of the Commission | the report was submitted under (c) | deadline_months=3, deadline_from=receipt of the report
+42.8 | d | — | the provisions of this article are without prejudice to the responsibilities of the Committee under čl. 41 | | | | 41
+42.9 | o | states parties concerned | share equally all the expenses of the members of the Commission, on the basis of estimates by the Secretary-General
+42.10 | p | SGU | pays the expenses of the members of the Commission before the states parties concerned reimburse them under st. 9 | if necessary | | | 42.9
+43 | p | members of the Human Rights Committee and of the ad hoc conciliation commissions of čl. 42 | enjoy the facilities, privileges and immunities of experts on mission for the United Nations under the Convention on the Privileges and Immunities of the United Nations | | | | 42; Konvencija o privilegijama i imunitetima Ujedinjenih naroda
+44 | d | — | the provisions on implementation apply without prejudice to the human rights procedures under the constituent instruments and conventions of the United Nations and the specialised agencies | | | Odredbe...specijaliziranih ustanova
+44 | p | SP | has recourse to other procedures for settling a dispute under general or special international agreements in force between the states | | | ne sprječavaju...obavezuju.
+45 | o | HRC | submits an annual report on its activities to the General Assembly of the United Nations through the Economic and Social Council | | reports_per_year=1
+46 | d | — | nothing in the Covenant is to be interpreted as impairing the provisions of the Charter of the United Nations and of the constitutions of the specialised agencies on the responsibilities of their organs in the matters of the Covenant | | | | Povelja Ujedinjenih naroda
+47 | d | — | nothing in the Covenant is to be interpreted as impairing the inherent right of all peoples to enjoy and use their natural wealth and resources fully and freely
+48.1 | p | states members of the United Nations or of a specialised agency, states parties to the Statute of the International Court of Justice, and states invited by the General Assembly | sign the Covenant
+48.2 | o | state ratifying the Covenant | deposits the instrument of ratification with the Secretary-General | the Covenant is subject to ratification
+48.3 | p | any state referred to in st. 1 | accedes to the Covenant | | | | 48.1
+48.4 | o | state acceding to the Covenant | deposits an instrument of accession with the Secretary-General
+48.5 | o | SGU | informs all states that signed or acceded to the Covenant of the deposit of each instrument of ratification or accession
+49.1 | d | — | entry into force of the Covenant: three months after the deposit of the thirty-fifth instrument of ratification or accession | | deadline_months=3, count=35, deadline_from=deposit of the thirty-fifth instrument of ratification or accession
+49.2 | d | — | entry into force of the Covenant for a state that ratifies or accedes later | the state ratifies or accedes after the deposit of the thirty-fifth instrument | deadline_months=3, deadline_from=deposit of that state's instrument of ratification or accession
+50 | d | — | the provisions of the Covenant extend to all parts of federal states, without any limitation or exception
+51.1 | p | SP | proposes an amendment and files its text with the Secretary-General | | | #1
+51.1 | o | SGU | communicates the proposed amendments to the states parties and asks whether they favour a conference of states parties to consider and vote on them | | | #2
+51.1 | o | SGU | convenes the conference under the auspices of the United Nations | at least one third of the states parties favour a conference | support_fraction_min=1/3 | #3
+51.1 | o | conference of states parties | submits an amendment it adopted to the General Assembly for approval | adopted by a majority of the states parties present and voting | | #4
+51.2 | d | — | amendments enter into force when the General Assembly has approved them and two thirds of the states parties have accepted them under their constitutional processes | | acceptance_fraction=2/3
+51.3 | d | amendments in force | bind the states parties that accepted them | | | Kad ove...prihvatile
+51.3 | d | other states parties | remain bound by the provisions of the Covenant and by any earlier amendment they accepted | they did not accept the amendment | | ostale države...prihvatile.
+52 | o | SGU | informs all states referred to in st. 1 of čl. 48 (printed 'u stavu 1. ovog člana', but čl. 52 has no paragraphs) of the matters in points (a) and (b) | irrespective of the notifications under čl. 48 st. 5 | | ^ | 48.5; 48.1
+52.a | o | SGU | informs the states of the signatures, ratifications and accessions under čl. 48 | | | | 48
+52.b | o | SGU | informs the states of the date of entry into force of the Covenant under čl. 49 and of amendments under čl. 51 | | | | 49; 51
+53.1 | d | — | the English, French, Russian, Spanish and Chinese texts of the Covenant are equally authentic; it is deposited in the archives of the United Nations
+53.2 | o | SGU | sends certified copies of the Covenant to all states referred to in čl. 48 | | | | 48
+@ konvencija-za-zastitu-ljudskih-prava-i-osnovnih-sloboda
+1 | o | HCP | secures to everyone within its jurisdiction the rights and freedoms defined in Part I of the Convention
+2.1 | o | HCP | protects everyone's right to life by law | | | #1
+2.1 | x | HCP | intentionally deprives a person of life | except in the execution of a sentence of a court after conviction for a crime for which the law provides this penalty (as printed: Protocols 6 and 13 abolish the death penalty); except in the cases of st. 2 | | #2 | 2.2
+2.2 | d | deprivation of life | not contrary to this article: a. in defence of any person from unlawful violence | it results from the use of force that is absolutely necessary | | @a | 2
+2.2 | d | deprivation of life | not contrary to this article: b. to effect a lawful arrest or to prevent the escape of a person lawfully detained | it results from the use of force that is absolutely necessary | | @b | 2
+2.2 | d | deprivation of life | not contrary to this article: c. in action taken under the law to quell a riot or insurrection | it results from the use of force that is absolutely necessary | | @c | 2
+3 | x | HCP | subjects a person to torture or to inhuman or degrading treatment or punishment
+4.1 | x | any person | holds a person in slavery or servitude
+4.2 | x | HCP | requires a person to perform forced or compulsory labour | except the work and services of st. 3 | | | 4.3
+4.3 | d | — | not forced or compulsory labour: a. work normally required of a person in detention under čl. 5 or during conditional release | | | @a | 5
+4.3 | d | — | not forced or compulsory labour: b. service of a military character or, for conscientious objectors in countries that recognise them, service instead of compulsory military service | | | @b
+4.3 | d | — | not forced or compulsory labour: c. service exacted in case of an emergency or calamity threatening the life or well-being of the community | | | @c
+4.3 | d | — | not forced or compulsory labour: d. work or service that forms part of normal civic obligations | | | @d
+5.1 | p | AP | enjoys liberty and security of person | | | #1
+5.1 | x | HCP | deprives a person of liberty | except in the cases of points a. to f.; and in accordance with a procedure prescribed by law | | Niko...postupkom:
+5.1 | p | HCP | deprives a person of liberty: a. lawful detention after conviction by a competent court | in accordance with a procedure prescribed by law | | @a
+5.1 | p | HCP | deprives a person of liberty: b. lawful arrest or detention for non-compliance with the lawful order of a court or to secure the fulfilment of an obligation prescribed by law | in accordance with a procedure prescribed by law | | @b
+5.1 | p | HCP | deprives a person of liberty: c. lawful arrest or detention to bring the person before the competent judicial authority | in accordance with a procedure prescribed by law; on reasonable suspicion of having committed an offence, or where there are valid reasons to prevent the person from committing an offence or from fleeing after having done so | | @c
+5.1 | p | HCP | deprives a person of liberty: d. detention of a minor by lawful order for educational supervision, or lawful detention to bring the minor before the competent authority | in accordance with a procedure prescribed by law | | @d
+5.1 | p | HCP | deprives a person of liberty: e. lawful detention to prevent the spread of an infectious disease, and detention of persons of unsound mind, alcoholics, drug addicts or vagrants | in accordance with a procedure prescribed by law | | @e
+5.1 | p | HCP | deprives a person of liberty: f. lawful arrest or detention to prevent unlawful entry into the country, or of a person against whom deportation or extradition proceedings are under way | in accordance with a procedure prescribed by law | | @f
+5.2 | o | HCP | informs an arrested person at once, in a language they understand, of the reasons for the arrest and of any charge against them
+5.3 | o | HCP | brings the person at once before a judge or another officer authorised by law to exercise judicial power | the person is arrested or detained under st. 1 c. | | Svako...sudsku vlast | 5.1
+5.3 | p | person arrested or detained under st. 1 c. | has a trial within a reasonable time or release pending trial | | | mora imati...suđenja. | 5.1
+5.3 | p | HCP | makes release conditional on guarantees to appear for trial | | | #2
+5.4 | p | person deprived of liberty | brings proceedings before a court | the deprivation of liberty is by arrest or detention | | Svako...sudu
+5.4 | o | court (sud) | reviews the lawfulness of the detention within a short time and orders release if it was not lawful | the person deprived of liberty has applied to it | | kako bi...oslobađanje.
+5.5 | p | victim of arrest or detention contrary to this article | claims compensation | | | | 5
+6.1 | p | AP | has a fair trial and a public hearing within a reasonable time before an independent and impartial court established by law | in the determination of their civil rights and obligations or of a criminal charge against them | | #1
+6.1 | o | court (sud) | pronounces the judgment publicly | | | Presuda se izriče javno
+6.1 | p | court (sud) | excludes the press and the public from all or part of the trial | in the interest of morals, public order or national security in a democratic society; or where the interests of juveniles or the protection of the private life of the parties so require; or to the extent strictly necessary in the opinion of the court, where in special circumstances publicity would prejudice the interests of justice | | se novinari...pravde.
+6.2 | o | HCP | presumes a person charged with a criminal offence innocent until proved guilty according to law | the person is charged with a criminal offence
+6.3 | o | HCP | informs the accused at once and in detail, in a language they understand, of the nature and cause of the accusation: a. | the person is charged with a criminal offence | | @a
+6.3 | p | ACC | has the time and facilities necessary to prepare the defence: b. | | | @b
+6.3 | p | ACC | defends themselves in person or through counsel of their own choosing: c. | | | da se brani...izabere
+6.3 | p | ACC | is given counsel free of charge: c. | the accused does not have the means to pay for counsel; the interests of justice so require | | da, ukoliko...pravde;
+6.3 | p | ACC | examines, or has examined, the prosecution witnesses and obtains the attendance and examination of defence witnesses under the same conditions as prosecution witnesses: d. | | | @d
+6.3 | p | ACC | has the free assistance of an interpreter: e. | the accused does not understand or speak the language used in court | | @e
+7 | KEEP
+8.1 | p | AP | has their private and family life, home and correspondence respected
+8.2 | x | public authority (javna vlast) | interferes with the exercise of this right | except where the interference is provided by law; and is necessary in a democratic society in the interest of national security, public safety or the economic well-being of the country, to prevent disorder or crime, to protect health and morals or the rights and freedoms of others | | | 8.1
+9.1 | p | AP | changes religion or belief and manifests it, alone or with others, in public or private, in worship, teaching, practice and observance (freedom of thought, conscience and religion)
+9.2 | x | HCP | restricts the freedom to manifest religion or beliefs | except where the restriction is provided by law; and is necessary in a democratic society in the interest of public safety, to protect public order, health or morals, or the rights and freedoms of others
+10.1 | p | AP | holds opinions and receives and imparts information and ideas without interference by public authority and regardless of frontiers (freedom of expression) | | | #1-2
+10.1 | p | HCP | requires the licensing of radio, television and cinema enterprises | | | #3
+10.2 | p | HCP | subjects the exercise of these freedoms to formalities, conditions, restrictions or penalties | provided by law; and necessary in a democratic society in the interest of national security, territorial integrity or public safety, to prevent disorder or crime, to protect health and morals or the reputation or rights of others, to prevent the disclosure of confidential information, or to maintain the authority and impartiality of the judiciary | | | 10.1
+11.1 | p | AP | assembles peacefully and associates with others, and forms and joins trade unions to protect their interests
+11.2 | x | HCP | restricts these rights | except in the manner prescribed by law; and where necessary in a democratic society in the interest of national security or public safety, to prevent disorder or crime, to protect health or morals or the rights and freedoms of others | | #1 | 11.1
+11.2 | p | HCP | imposes lawful restrictions on the exercise of these rights by members of the armed forces, of the police or of the administration of the state | | | #2 | 11.1
+12 | p | men and women of marriageable age | marry and found a family | according to the national laws governing the exercise of this right
+13 | p | person whose rights or freedoms under the Convention are violated | has an effective remedy (the translation says only 'pravni lijek', the heading 'djelotvorni pravni lijek') before a national authority | even where the violation was committed by persons acting in an official capacity
+14 | o | HCP | secures the enjoyment of the rights and freedoms of the Convention without discrimination on any ground, such as sex, race, colour, language, religion, political or other opinion, national or social origin, association with a national minority, property, birth or other status
+15.1 | p | HCP | takes measures derogating from its obligations under the Convention | in time of war or other public emergency threatening the life of the nation; only to the extent strictly required by the urgency of the situation; the measures are not inconsistent with its other obligations under international law
+15.2 | x | HCP | derogates from čl. 2, čl. 3, čl. 4 st. 1 and čl. 7 | also in time of war or public emergency; except from čl. 2 for deaths resulting from lawful acts of war | | | 15.1; 2; 3; 4.1; 7
+15.3 | o | HCP | keeps the Secretary General of the Council of Europe fully informed of the measures taken and of the reasons | it uses the right of derogation | | #1 | 15.1
+15.3 | o | HCP | informs the Secretary General of the Council of Europe when the measures have ceased to operate and the Convention is again fully applied | it used the right of derogation | | #2 | 15.1
+16 | p | HCP | restricts the political activity of aliens | čl. 10, 11 and 14 are not to be regarded as preventing it | | | 10; 11; 14
+17 | x | any state, group or person | engages in an activity or performs an act aimed at destroying the rights and freedoms of the Convention, or at limiting them more than the Convention provides, relying on the Convention
+18 | x | HCP | applies the restrictions the Convention permits for a purpose other than those for which they are prescribed
+19.1 | d | ECT | is established to ensure the observance of the obligations of the high contracting parties under the Convention and its protocols
+19.2 | d | ECT | functions on a permanent basis
+20 | d | ECT | has as many judges as there are high contracting parties
+21.1 | o | JUD | are of high moral character and have the qualifications required for high judicial office, or are recognised legal experts
+21.2 | o | candidates for judge of the Court | are under 65 on the date by which the Parliamentary Assembly requested the list of three candidates under čl. 22 | | age_under=65 | | 22
+21.3 | d | JUD | sit in their individual capacity
+21.4 | x | JUD | engage in an activity incompatible with their independence, impartiality or the demands of a full-time office | during their term of office | | Tokom...službe
+21.4 | c | ECT | decides all questions arising from the application of this paragraph | | | sva pitanja...Sud.
+22 | c | Parliamentary Assembly of the Council of Europe (Parlamentarna skupština) | elects the judges for each high contracting party, by a majority of votes, from a list of three candidates nominated by that party
+22 | c | HCP | nominates the three candidates for judge | | count=3 | liste od tri...ugovornica.
+23.1 | d | JUD | are elected for a term of nine years | | term_years=9 | #1
+23.1 | x | JUD | are re-elected | | | #2
+23.2 | d | JUD | hold office until replaced | | | #1
+23.2 | o | JUD | continue to deal with the cases they already have under consideration | they have been replaced | | #2
+23.3 | x | ECT | dismisses a judge from office | except where the other judges decide by a two-thirds majority that the judge no longer meets the required conditions | majority_fraction=2/3
+24.1 | d | registry of the Court (sekretarijat) | exists; its functions and organisation are laid down in the Rules of Court
+24.2 | d | rapporteurs (izvjestitelji) | assist the Court when it sits as a single judge, under the authority of the President of the Court | | | #1
+24.2 | d | rapporteurs (izvjestitelji) | are part of the registry of the Court | | | Oni čine...Suda
+25 | c | PLE | elects the President and one or two Vice-Presidents of the Court for three years: a. | | term_years=3 | bira predsjednika i...tri godine
+25 | p | President and Vice-Presidents of the Court | may be re-elected: a. | | | oni se mogu ponovo birati;
+25 | c | PLE | sets up Chambers for a fixed period: b. | | | @b
+25 | c | PLE | elects the Presidents of the Chambers, who may be re-elected: c. | | | @c
+25 | c | PLE | adopts the Rules of Court: d. | | | @d
+25 | c | PLE | elects the Registrar and one or more Deputy Registrars: e. | | | @e
+25 | c | PLE | makes any request under čl. 26 st. 2: f. | | | @f | 26.2
+26.1 | d | ECT | sits as a single judge, in committees of three judges, in Chambers of seven judges and in a Grand Chamber of seventeen judges | | committee_judges=3, chamber_judges=7, grand_chamber_judges=17 | #1
+26.1 | c | CHA | sets up committees for a fixed period | | | #2
+26.2 | p | COM | reduces the number of judges of the Chambers to five, by a unanimous decision and for a fixed period | at the request of the plenary Court | chamber_judges=5
+26.3 | x | SJ | examines an application against the high contracting party for which the judge was elected | when sitting as a single judge
+26.4 | o | judge elected for the high contracting party concerned | sits as an ex officio member of the Chamber or the Grand Chamber | | | #1
+26.4 | o | person chosen by the President of the Court from a list submitted in advance by that party | sits in the capacity of judge | there is no such judge or that judge cannot sit | | #2
+26.5 | d | GC | also includes the President of the Court, the Vice-Presidents, the Presidents of the Chambers and other judges under the Rules of Court | | | #1
+26.5 | x | judge of the Chamber that rendered the judgment | sits in the Grand Chamber | the case is referred to the Grand Chamber under čl. 43; except the President of the Chamber and the judge who sat for the high contracting party concerned | | #2 | 43
+27.1 | p | SJ | declares an application under čl. 34 inadmissible or strikes it out of the list of cases | where such a decision can be taken without further examination | | | 34
+27.2 | d | decision of the single judge under st. 1 | is final | | | | 27.1
+27.3 | o | SJ | forwards the application to a committee or a Chamber for further examination | the single judge does not declare it inadmissible or strike it out
+28.1 | p | T3 | declares an application under čl. 34 inadmissible or strikes it out of the list, by a unanimous vote: a. | where such a decision can be taken without further examination | | @a | 34
+28.1 | p | T3 | declares an application under čl. 34 admissible and at the same time renders a judgment on the merits, by a unanimous vote: b. | the underlying question on the interpretation or application of the Convention or its protocols is already the subject of well-established case-law of the Court | | @b | 34
+28.2 | d | decisions and judgments of the committee under st. 1 | are final | | | | 28.1
+28.3 | p | T3 | invites the judge elected for the high contracting party concerned to take the place of one of its members, at any stage | that judge is not a member of the committee; having regard to all relevant factors, including whether that party has contested the application of the procedure under st. 1 b. (the translation says 'priložila zahtjev za proceduru': compare the authentic text) | | | 28.1
+29.1 | o | CHA | decides on the admissibility and merits of individual applications under čl. 34 | no decision was taken under čl. 27 or 28 and no judgment rendered under čl. 28 | | Ukoliko...člana 34. | 27; 28; 34
+29.1 | p | CHA | takes the decision on the admissibility of an individual application separately | | | Odluka o prihvatljivosti...posebno.
+29.2 | o | CHA | decides on the admissibility and merits of inter-state applications under čl. 33 | | | Vijeće odlučuje...člana 33. | 33
+29.2 | o | CHA | takes the decision on the admissibility of an inter-state application separately | except where the Court decides otherwise in exceptional cases | | Odluka o prihvatljivosti...drugačije. | 33
+30 | p | CHA | relinquishes jurisdiction to the Grand Chamber | the case raises a serious question affecting the interpretation of the Convention or its protocols, or the resolution of a question before the Chamber may lead to a result inconsistent with an earlier decision of the Court; before the Chamber has rendered its judgment
+31 | c | GC | decides on applications under čl. 33 or 34: a. | a Chamber has relinquished jurisdiction under čl. 30 or the case was referred to it under čl. 43 | | @a | 33; 34; 30; 43
+31 | c | GC | decides on questions referred to the Court by the Committee of Ministers under čl. 46 st. 4: b. | | | @b | 46.4
+31 | c | GC | considers requests for advisory opinions under čl. 47: c. | | | @c | 47
+32.1 | c | ECT | decides on all matters concerning the interpretation and application of the Convention and its protocols referred to it under čl. 33, 34, 46 and 47 | | | | 33; 34; 46; 47
+32.2 | c | ECT | decides whether it has jurisdiction | in the event of a dispute on its jurisdiction
+33 | p | HCP | refers to the Court an alleged breach of the Convention or its protocols by another high contracting party
+34 | c | ECT | receives applications from a person, non-governmental organisation or group of individuals claiming to be the victim of a violation of the rights of the Convention or its protocols by a high contracting party | | | #1
+34 | x | HCP | hinders in any way the effective exercise of this right (printed 'stvarno rješenje ovog prava') | | | #2
+35.1 | x | ECT | deals with a matter | except after all domestic remedies are exhausted, under the generally recognised principles of international law; and within four months of the final decision | deadline_months=4, deadline_from=the final domestic decision
+35.2 | x | ECT | deals with an individual application under čl. 34 that is anonymous: a. | | | @a | 34
+35.2 | x | ECT | deals with an individual application under čl. 34 that is substantially the same as a matter already examined by the Court or already submitted to another procedure of international investigation or settlement: b. | the application contains no relevant new facts | | @b | 34
+35.3 | o | ECT | declares inadmissible an individual application under čl. 34 that is incompatible with the Convention or its protocols, manifestly ill-founded or an abuse of the right of individual application: a. | | | @a | 34
+35.3 | o | ECT | declares inadmissible an individual application under čl. 34 whose applicant has not suffered a significant disadvantage: b. | except where respect for human rights as defined in the Convention and its protocols requires an examination on the merits | | @b | 34
+35.4 | o | ECT | rejects an application it considers inadmissible under this article | | | #1
+35.4 | p | ECT | rejects such an application at any stage of the proceedings | | | #2
+36.1 | p | HCP | submits written comments and takes part in hearings | one of its nationals is an applicant; in all cases before a Chamber or the Grand Chamber
+36.2 | p | PCT | invites a high contracting party that is not a party to the proceedings, or a person concerned who is not the applicant, to submit written comments or take part in hearings | in the interest of the proper administration of justice
+36.3 | p | Council of Europe Commissioner for Human Rights | submits written comments and takes part in hearings | in all cases before a Chamber or the Grand Chamber
+37.1 | p | ECT | strikes an application out of its list of cases: a. the applicant does not intend to pursue it | at any stage of the proceedings; the circumstances lead to that conclusion | | @a
+37.1 | p | ECT | strikes an application out of its list of cases: b. the matter has been resolved | at any stage of the proceedings; the circumstances lead to that conclusion | | @b
+37.1 | p | ECT | strikes an application out of its list of cases: c. for another reason established by the Court it is no longer justified to continue the examination | at any stage of the proceedings; the circumstances lead to that conclusion | | da iz svakog...predstavke.
+37.1 | o | ECT | continues the examination of the application | respect for human rights as defined in the Convention and its protocols so requires | | Međutim...uz nju.
+37.2 | p | ECT | restores an application to its list of cases | it considers that the circumstances justify it
+38 | o | ECT | examines the case together with the representatives of the parties and, if need be, undertakes an investigation | | | Sud razmatra...istragu
+38 | o | HCP | furnishes all necessary facilities for the effective conduct of the investigation | the Court undertakes an investigation; the party is concerned | | za čije...olakšice.
+39.1 | p | ECT | places itself at the disposal of the parties concerned to secure a friendly settlement based on respect for human rights as defined in the Convention and its protocols | at any stage of the proceedings
+39.2 | d | proceedings under st. 1 | are confidential | | | | 39.1
+39.3 | o | ECT | strikes the case out of its list by a decision confined to a brief statement of the facts and of the solution reached | a friendly settlement is reached
+39.4 | o | ECT | transmits the decision to the Committee of Ministers | | | Ova Odluka...ministara
+39.4 | c | COM | supervises the execution of the terms of the friendly settlement as set out in the decision | | | koji nadgleda...odluci.
+40.1 | o | ECT | holds its hearings in public | except where the Court decides otherwise in exceptional circumstances
+40.2 | o | registry of the Court (sekretarijat) | keeps the documents deposited with the Registrar accessible to the public | except where the President of the Court decides otherwise
+41 | o | ECT | affords just satisfaction to the injured party | the Court finds a violation of the Convention or its protocols; the internal law of the high contracting party concerned allows only partial reparation; if necessary
+42 | d | judgments of Chambers | become final under čl. 44 st. 2 | | | | 44.2
+43.1 | p | party to the case before the Court | requests that the case be referred to the Grand Chamber | in exceptional cases | deadline_months=3, deadline_from=the date of the judgment of the Chamber
+43.2 | o | panel of five judges of the Grand Chamber | accepts the request | the case raises a serious question affecting the interpretation of the Convention, or a serious issue of general importance | panel_judges=5
+43.3 | o | GC | decides the case by a judgment | the panel accepts the request
+44.1 | d | judgment of the Grand Chamber | is final
+44.2 | d | judgment of a Chamber | becomes final: a. when the parties declare that they will not request referral to the Grand Chamber | | | @a
+44.2 | d | judgment of a Chamber | becomes final: b. three months after the date of the judgment | referral to the Grand Chamber has not been requested | deadline_months=3, deadline_from=the date of the judgment | @b
+44.2 | d | judgment of a Chamber | becomes final: c. when the panel of the Grand Chamber rejects the request for referral under čl. 43 | | | @c | 43
+44.3 | o | ECT | publishes the final judgment
+45.1 | o | ECT | gives reasons for judgments and for decisions declaring applications admissible or inadmissible
+45.2 | p | JUD | deliver a separate opinion | the judgment does not represent, in whole or in part, the unanimous opinion of the judges
+46.1 | o | HCP | abides by the final judgment of the Court | in any case to which it is a party
+46.2 | o | ECT | transmits the final judgment (printed 'odluka') to the Committee of Ministers | | | Konačna...ministara
+46.2 | c | COM | supervises the execution of the final judgment | | | koji nadgleda njeno izvršenje.
+46.3 | p | COM | refers the matter to the Court for a ruling on a question of interpretation | it considers that the supervision of the execution of a final judgment is hindered by a problem of interpretation of the judgment | | #1
+46.3 | d | referral decision of the Committee of Ministers | needs a majority of two thirds of the representatives entitled to sit on the Committee (printed 'imenovanih predstavnika') | | majority_fraction=2/3 | #2
+46.4 | p | COM | refers to the Court the question whether a high contracting party has fulfilled its obligation under st. 1 | it considers that the party refuses to abide by a final judgment in a case to which it is a party; after formal notice to that party; by a decision adopted by a two-thirds majority of the representatives | majority_fraction=2/3 | | 46.1
+46.5 | o | ECT | refers the case to the Committee of Ministers for consideration of the measures to be taken | the Court finds a violation of st. 1 | | #1 | 46.1
+46.5 | o | ECT | refers the case to the Committee of Ministers, which closes its examination | the Court finds no violation of st. 1 | | #2 | 46.1
+47.1 | p | ECT | gives advisory opinions on legal questions concerning the interpretation of the Convention and its protocols | at the request of the Committee of Ministers
+47.2 | x | ECT | deals in such opinions with a question on the content or scope of the rights and freedoms of Part I of the Convention (printed 'Dijelom i Konvencijom') and its protocols, or with another question that the Court or the Committee of Ministers might have to consider in proceedings under the Convention
+47.3 | d | decision of the Committee of Ministers to request an advisory opinion | needs a majority of the representatives entitled to sit on the Committee (printed 'koji učestvuju u radu Komiteta')
+48 | c | ECT | decides whether a request of the Committee of Ministers for an advisory opinion is within its competence under čl. 47 | | | | 47
+49.1 | o | ECT | gives reasons for its advisory opinions
+49.2 | p | JUD | deliver a separate opinion | the advisory opinion does not represent, in whole or in part, the unanimous opinion of the judges
+49.3 | o | ECT | communicates its advisory opinions to the Committee of Ministers
+50 | o | Council of Europe (Savjet Evrope) | bears the expenditure of the Court
+51 | p | JUD | enjoy the privileges and immunities of čl. 40 of the Statute of the Council of Europe and of the agreements made under it | during the exercise of their functions | | | Statut Savjeta Evrope čl. 40
+52 | o | HCP | furnishes an explanation of the manner in which its internal law ensures the effective implementation of the provisions of the Convention | on receipt of a request of the Secretary General of the Council of Europe
+53 | d | — | nothing in the Convention is to be construed as limiting or derogating from human rights and fundamental freedoms ensured under the laws of a high contracting party or another agreement to which it is a party
+54 | d | — | nothing in the Convention prejudices the powers of the Committee of Ministers under the Statute of the Council of Europe | | | | Statut Savjeta Evrope
+55 | x | HCP | submits, on the basis of treaties, conventions or declarations in force between the parties, a dispute on the interpretation or application of the Convention to a means of settlement other than those of the Convention | except by special agreement
+56.1 | p | any state | declares, by notification to the Secretary General of the Council of Europe, that the Convention extends to all or any of the territories for whose international relations it is responsible | at ratification or at any later time; subject to st. 4 | | | 56.4
+56.2 | d | — | the Convention extends to the territories named in the notification from the thirtieth day (printed 'poslije trideset dana') after its receipt | | deadline_days=30, deadline_from=receipt of the notification by the Secretary General of the Council of Europe
+56.3 | o | HCP | applies the Convention in such territories with due regard to local requirements
+56.4 | p | state that made a declaration under st. 1 | declares, on behalf of one or more of the territories, that the Court is competent to receive applications from individuals, non-governmental organisations or groups of individuals under čl. 34 | at any later time | | | 56.1; 34
+57.1 | p | any state | makes a reservation in respect of a particular provision of the Convention | when signing the Convention or depositing its instrument of ratification; to the extent that a law then in force in its territory is not in conformity with the provision | | #1
+57.1 | x | any state | makes a reservation of a general character | | | #2
+57.2 | o | state making a reservation | includes in the reservation a brief statement of the law concerned | | | | 57.1
+58.1 | p | HCP | denounces the Convention | only after five years from the date on which it became a party; and after six months' notice in a notification to the Secretary General of the Council of Europe | membership_years_min=5, notice_months_min=6 | Visoka strana...Savjeta Evrope
+58.1 | o | SGC | informs the other high contracting parties of the denunciation | | | koji o tome...ugovornice.
+58.2 | d | denunciation | does not release the high contracting party from its obligations in respect of an act that could breach them and was performed before the denunciation took effect
+58.3 | d | HCP | ceases to be a party to the Convention under the same conditions | it ceases to be a member of the Council of Europe
+58.4 | p | HCP | denounces the Convention in respect of a territory to which it was extended under čl. 56 | under the provisions of the preceding paragraphs | | | 58.1; 58.2; 58.3; 56
+59.1 | p | members of the Council of Europe | sign the Convention, which is subject to ratification | | | #1-2
+59.1 | o | state ratifying the Convention | deposits the ratification with the Secretary General of the Council of Europe | | | #3
+59.2 | p | European Union | accedes to the Convention
+59.3 | d | — | entry into force of the Convention: after the deposit of ten instruments of ratification | | count=10
+59.4 | d | — | entry into force of the Convention for a signatory that ratifies later: on the date of the deposit of its instrument of ratification
+59.5 | o | SGC | notifies all members of the Council of Europe of the entry into force of the Convention, of the high contracting parties that ratified it and of the later deposits of instruments of ratification
+@ protokol-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda
+1.1 | p | natural or legal person (fizičko ili pravno lice) | enjoys their possessions peacefully | | | #1
+1.1 | x | HCP | deprives a person of their possessions | except in the public interest; and subject to the conditions provided by law and by the general principles of international law | | #2
+1.2 | p | HCP | enforces the laws it deems necessary to control the use of property in the general interest or to secure the payment of taxes, other contributions or penalties | | | | 1.1
+2 | x | HCP | denies a person the right to education | | | #1
+2 | o | HCP | respects the right of parents to ensure education and teaching in line with their own religious and philosophical convictions | in the exercise of all its functions in education and teaching | | #2
+3 | o | HCP | holds free elections at reasonable intervals by secret ballot, under conditions that ensure the free expression of the opinion of the people in the choice of the legislature
+4.1 | p | HCP | communicates to the Secretary General of the Council of Europe a declaration on the extent to which the Protocol applies to the territories named in it for whose international relations it is responsible | at signature or ratification or at any later time
+4.2 | p | high contracting party that made such a declaration | communicates a new declaration modifying the terms of the earlier one or ending the application of the Protocol to a territory | | | | 4.1
+4.3 | d | — | a declaration under this article counts as made under čl. 56 st. 1 of the Convention | | | | CONV čl. 56 st. 1
+5 | d | — | čl. 1, 2, 3 and 4 of the Protocol are additional articles to the Convention, and all its provisions apply accordingly | | | | 1; 2; 3; 4; CONV
+6.1 | p | members of the Council of Europe that signed the Convention | sign the Protocol | | | Ovaj protokol...Konvencije;
+6.1 | o | state ratifying the Protocol | ratifies it at the same time as or after the ratification of the Convention | | | on se ratificira...Konvencije. | CONV
+6.1 | d | — | entry into force of the Protocol: after the deposit of ten instruments of ratification | | count=10 | On stupa...ratifikaciji.
+6.1 | d | — | entry into force of the Protocol for a signatory that ratifies later: on the date of the deposit of its instrument of ratification | | | U pogledu...ratifikaciji.
+6.2 | o | state ratifying the Protocol | deposits the instrument of ratification with the Secretary General of the Council of Europe | | | Instrumenti...Vijeća Evrope
+6.2 | o | SGC | notifies all members of the names of those that have ratified | | | koji će...ratifikaciju.
+@ protokol-broj-4-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda
+1 | x | HCP | deprives a person of liberty | the only reason is that the person cannot fulfil a contractual obligation
+2.1 | p | person lawfully in the territory of a state | moves freely within the territory and chooses their residence freely
+2.2 | p | AP | leaves any country, their own included
+2.3 | x | HCP | restricts the exercise of these rights | except where the restriction is in accordance with law; and is necessary in a democratic society in the interest of national security or public safety, to maintain public order, to prevent crime, to protect morals or the rights and freedoms of others | | | 2.1; 2.2
+2.4 | p | HCP | restricts the rights of st. 1 in particular areas | in accordance with law; and justified by the public interest in a democratic society | | | 2.1
+3.1 | x | HCP | expels a person, by an individual or a collective measure, from the territory of the state of which they are a national
+3.2 | x | HCP | deprives a person of the right to enter the territory of the state of which they are a national
+4 | x | HCP | expels aliens collectively
+5.1 | p | HCP | communicates to the Secretary General of the Council of Europe a declaration on the extent to which the Protocol applies to the territories named in it for whose international relations it is responsible | at signature or ratification or at any later time
+5.2 | p | high contracting party that made such a declaration | communicates a new declaration modifying the terms of the earlier one or ending the application of the Protocol to a territory | | | | 5.1
+5.3 | d | — | a declaration under this article counts as made under čl. 56 st. 1 of the Convention | | | | CONV čl. 56 st. 1
+5.4 | d | — | the territory of a state to which the Protocol applies by ratification or acceptance, and each territory to which it applies by a declaration under this article, are separate territories for the purposes of čl. 2 and 3 | | | | 2; 3
+5.5 | p | state that made a declaration under st. 1 or 2 | declares, on behalf of one or more of the territories, that it accepts the competence of the Court to receive applications from individuals, non-governmental organisations or groups of individuals under čl. 34 of the Convention in respect of čl. 1 to 4 of the Protocol | at any later time | | | 5.1; 5.2; 1; 2; 3; 4; CONV čl. 34
+6 | d | — | čl. 1 to 5 of the Protocol are additional articles to the Convention, and all its provisions apply accordingly | | | | 1; 2; 3; 4; 5; CONV
+7.1 | p | members of the Council of Europe that signed the Convention | sign the Protocol | | | Ovaj protokol...Konvencije;
+7.1 | o | state ratifying the Protocol | ratifies it at the same time as or after the ratification of the Convention | | | on se ratificira...Konvencije. | CONV
+7.1 | d | — | entry into force of the Protocol: after the deposit of five instruments of ratification | | count=5 | On stupa...ratifikaciji.
+7.1 | d | — | entry into force of the Protocol for a signatory that ratifies later: on the date of the deposit of its instrument of ratification | | | U odnosu...ratifikaciji.
+7.2 | o | state ratifying the Protocol | deposits the instrument of ratification with the Secretary General of the Council of Europe | | | Instrumenti...Savjeta Evrope
+7.2 | o | SGC | notifies all members of the names of those that have ratified | | | koji će...ratifikaciju.
+@ protokol-broj-7-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda
+1.1 | x | HCP | expels an alien lawfully resident in its territory | except in pursuance of a decision reached in accordance with law; except under st. 2 | | Stranac...zakonom | 1.2
+1.1 | p | ALI | submits reasons against the expulsion: a. | before the expulsion, except under st. 2 | | @a | 1.2
+1.1 | p | ALI | has the case reviewed: b. | before the expulsion, except under st. 2 | | @b | 1.2
+1.1 | p | ALI | is represented for these purposes before the competent authority or a person or persons designated by it: c. | before the expulsion, except under st. 2 | | @c | 1.2
+1.2 | p | HCP | expels an alien before the exercise of the rights of st. 1 a., b. and c. | the expulsion is necessary in the interest of public order or is based on reasons of national security | | | 1.1
+2.1 | p | convicted person | has the conviction or sentence reviewed by a higher court | the person was convicted of a criminal offence by a court; except in the cases of st. 2 | | #1 | 2.2
+2.1 | o | HCP | governs by law the exercise of this right, including the grounds on which it may be exercised | | | #2
+2.2 | p | HCP | makes exceptions to this right | for offences of a minor character, as prescribed by law; or where the person was tried in the first instance by the highest court; or was convicted following an appeal against acquittal | | | 2.1
+3 | o | HCP | compensates, according to its law or practice, the person who suffered punishment as a result of the conviction | the person was convicted of a criminal offence by a final judgment; the conviction was later reversed or the person pardoned; because a new or newly discovered fact shows conclusively that there was a miscarriage of justice; except where it is proved that the non-disclosure of the unknown fact in time is wholly or partly attributable to that person
+4.1 | x | HCP | tries or punishes a person again in criminal proceedings under the jurisdiction of the same state for an offence of which they were already finally acquitted or convicted | the acquittal or conviction was in accordance with the law and criminal procedure of that state; except a reopening under st. 2 | | | 4.2
+4.2 | p | HCP | reopens the case under its law and criminal procedure | there is evidence of new or newly discovered facts, or there was a fundamental defect in the previous proceedings that could affect the outcome | | | 4.1
+4.3 | x | HCP | derogates from this article under čl. 15 of the Convention | | | | 4; CONV čl. 15
+5 | p | spouses (supružnici) | enjoy equal rights and responsibilities of a private law character between them and in their relations with their children, as to marriage, during marriage and at its dissolution | | | #1
+5 | p | HCP | takes the measures necessary in the interest of the children | | | #2
+6.1 | p | any state | specifies the territory or territories to which the Protocol applies and the extent to which it undertakes to apply it there | at signature or when depositing its instrument of ratification, acceptance or approval
+6.2 | p | any state | extends the application of the Protocol to another territory by a declaration addressed to the Secretary General of the Council of Europe | at any later time | | #1
+6.2 | d | — | entry into force of the Protocol for such a territory: on the first day of the month after the expiry of two months | | deadline_months=2, deadline_from=receipt of the declaration by the Secretary General of the Council of Europe | #2
+6.3 | p | state that made a declaration under st. 1 or 2 | withdraws or modifies the declaration in respect of a territory named in it, by notification to the Secretary General (printed 'prethodna dva člana') | | | #1 | 6.1; 6.2
+6.3 | d | — | a withdrawal or modification takes effect on the first day of the month after the expiry of two months | | deadline_months=2, deadline_from=receipt of the notification by the Secretary General of the Council of Europe | #2
+6.4 | d | — | a declaration under this article counts as made under čl. 56 st. 1 of the Convention | | | | CONV čl. 56 st. 1
+6.5 | d | — | the territory of a state to which the Protocol applies by ratification, acceptance or approval, and each territory to which it applies by a declaration under this article, may be treated as separate territories for the purposes of čl. 1 | | | | 1
+6.6 | p | state that made a declaration under st. 1 or 2 | declares, on behalf of one or more of the territories, that it accepts the competence of the Court to receive applications from individuals, non-governmental organisations or groups of individuals under čl. 34 of the Convention in respect of čl. 1 to 5 of the Protocol | at any later time | | | 6.1; 6.2; 1; 2; 3; 4; 5; CONV čl. 34
+7 | d | — | čl. 1 to 6 of the Protocol are additional articles to the Convention, and all its provisions apply accordingly | as between the states parties | | | 1; 2; 3; 4; 5; 6; CONV
+8 | p | members of the Council of Europe that signed the Convention | sign the Protocol, which is subject to ratification, acceptance or approval | | | #1-2
+8 | x | member of the Council of Europe | ratifies, accepts or approves the Protocol | without having ratified the Convention before or at the same time | | #3 | CONV
+8 | o | state ratifying, accepting or approving the Protocol | deposits the instrument of ratification, acceptance or approval with the Secretary General of the Council of Europe | | | #4
+9.1 | d | — | entry into force of the Protocol: on the first day of the month after the expiry of two months | | deadline_months=2, count=7, deadline_from=the date on which seven members of the Council of Europe have expressed their consent to be bound | | 8
+9.2 | d | — | entry into force of the Protocol for a state that consents later: on the first day of the month after the expiry of two months | | deadline_months=2, deadline_from=deposit of the instrument of ratification, acceptance or approval
+10 | o* | SGC | notifies the members of the Council of Europe of: a. any signature; b. the deposit of any instrument of ratification, acceptance or approval; c. any date of entry into force of the Protocol under čl. 6 and 9; d. any other act, notification or declaration relating to the Protocol | | | | 6; 9
+@ protokol-broj-12-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda
+1.1 | o | SP | secures the enjoyment of every right set forth by law without discrimination on any ground, such as sex, race, colour, language, religion, political or other opinion, national or social origin, association with a national minority, property, birth or other status
+1.2 | x | any public authority (organ vlasti) | discriminates against a person on any ground, such as those of st. 1 | | | | 1.1
+2.1 | p | any state | specifies the territory or territories to which the Protocol applies | at signature or when depositing its instrument of ratification, acceptance or approval
+2.2 | p | any state | extends the application of the Protocol to another territory by a declaration addressed to the Secretary General of the Council of Europe | at any later time | | #1
+2.2 | d | — | entry into force of the Protocol for such a territory: on the first day of the month after the expiry of three months | | deadline_months=3, deadline_from=receipt of the declaration by the Secretary General of the Council of Europe | #2
+2.3 | p | state that made a declaration under st. 1 or 2 | withdraws or modifies the declaration in respect of a territory named in it, by notification to the Secretary General | | | #1 | 2.1; 2.2
+2.3 | d | — | a withdrawal or modification takes effect on the first day of the month after the expiry of three months | | deadline_months=3, deadline_from=receipt of the notification by the Secretary General of the Council of Europe | #2
+2.4 | d | — | a declaration under this article counts as made under čl. 56 st. 1 of the Convention | | | | CONV čl. 56 st. 1
+2.5 | p | state that made a declaration under st. 1 or 2 | declares, on behalf of one or more of the territories, that it accepts the competence of the Court to receive applications from individuals, non-governmental organisations or groups of individuals under čl. 34 of the Convention in respect of čl. 1 of the Protocol | at any later time | | | 2.1; 2.2; 1; CONV čl. 34
+3 | d | — | čl. 1 and 2 of the Protocol are additional articles to the Convention, and all its provisions apply accordingly | as between the states parties | | | 1; 2; CONV
+4 | p | members of the Council of Europe that signed the Convention | sign the Protocol, which is subject to ratification, acceptance or approval | | | #1-2
+4 | x | member of the Council of Europe | ratifies, accepts or approves the Protocol | without having ratified the Convention before or at the same time | | #3 | CONV
+4 | o | state ratifying, accepting or approving the Protocol | deposits the instrument of ratification, acceptance or approval with the Secretary General of the Council of Europe | | | #4
+5.1 | d | — | entry into force of the Protocol: on the first day of the month after the expiry of three months | | deadline_months=3, count=10, deadline_from=the date on which ten members of the Council of Europe have expressed their consent to be bound | | 4
+5.2 | d | — | entry into force of the Protocol for a state that consents later: on the first day of the month after the expiry of three months | | deadline_months=3, deadline_from=deposit of the instrument of ratification, acceptance or approval
+6 | o | SGC | notifies all members of the Council of Europe of the matters in points a) to d) | | | ^
+6.a | o | SGC | notifies the members of any signature
+6.b | o | SGC | notifies the members of the deposit of any instrument of ratification, acceptance or approval
+6.c | o | SGC | notifies the members of any date of entry into force of the Protocol under čl. 2 and 5 | | | | 2; 5
+6.d | o | SGC | notifies the members of any other act, notification or communication relating to the Protocol
+@ protokol-broj-16-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda
+1.1 | p | REQ | requests from the European Court of Human Rights an advisory opinion on questions of principle on the interpretation or application of the rights and freedoms of the Convention or its protocols | it is one of the highest courts or tribunals of the high contracting party specified under čl. 10 | | | 10
+1.2 | x | REQ | requests an advisory opinion | except in the context of a case pending before it
+1.3 | o | REQ | gives reasons for its request and provides the relevant legal and factual background of the pending case
+2.1 | c | panel of five judges of the Grand Chamber | decides whether to accept the request for an advisory opinion, having regard to čl. 1 | | panel_judges=5 | Vijeće od pet...član 1. | 1
+2.1 | o | panel of five judges of the Grand Chamber | gives reasons for any refusal to accept the request | | | Vijeće će navesti...zahtjev.
+2.2 | o | GC | delivers the advisory opinion | the panel accepts the request
+2.3 | o | panel of five judges and Grand Chamber | include ex officio the judge elected for the high contracting party of the requesting court or tribunal | | | #1
+2.3 | o | person chosen by the President of the Court from a list submitted in advance by that party | sits in the capacity of judge | there is no such judge or that judge cannot sit | | #2
+3 | p | Council of Europe Commissioner for Human Rights and the high contracting party of the requesting court or tribunal | submit written comments and take part in the hearing | | | #1
+3 | p | PCT | invites another high contracting party or person to submit written comments or take part in the hearing | in the interest of the proper administration of justice | | #2
+4.1 | o | ECT | gives reasons for advisory opinions
+4.2 | p | JUD | deliver a separate opinion | the advisory opinion does not represent, in whole or in part, the unanimous opinion of the judges
+4.3 | o | ECT | communicates the advisory opinion to the requesting court or tribunal and to its high contracting party
+4.4 | o | ECT | publishes the advisory opinions
+5 | d | advisory opinions | are not binding
+6 | d | — | čl. 1 to 5 of the Protocol are additional articles to the Convention, and all its provisions apply accordingly | as between the high contracting parties | | | 1; 2; 3; 4; 5; CONV
+7.1 | p | high contracting parties to the Convention | sign the Protocol and express their consent to be bound by signature without reservation as to ratification, acceptance or approval: a. | | | @a
+7.1 | p | high contracting parties to the Convention | sign the Protocol and express their consent to be bound by signature subject to ratification, acceptance or approval, followed by ratification, acceptance or approval: b. | | | @b
+7.2 | o | state ratifying, accepting or approving the Protocol | deposits the instrument of ratification, acceptance or approval with the Secretary General of the Council of Europe
+8.1 | d | — | entry into force of the Protocol: on the first day of the month after the expiry of three months | | deadline_months=3, count=10, deadline_from=the date on which ten high contracting parties have expressed their consent to be bound | | 7
+8.2 | d | — | entry into force of the Protocol for a high contracting party that consents later: on the first day of the month after the expiry of three months | | deadline_months=3, deadline_from=the date on which that party expresses its consent to be bound | | 7
+9 | x | HCP | makes a reservation under čl. 57 of the Convention in respect of the provisions of the Protocol | | | | CONV čl. 57
+10 | o | HCP | names the courts or tribunals it designates for the purposes of čl. 1 st. 1, by a declaration addressed to the Secretary General of the Council of Europe | at signature or when depositing its instrument of ratification, acceptance or approval | | #1 | 1.1
+10 | p | HCP | modifies the declaration in the same way | at any later time | | #2
+11 | o* | SGC | notifies the members of the Council of Europe and the other high contracting parties of: a. any signature; b. the deposit of any instrument of ratification, acceptance or approval; c. any date of entry into force of the Protocol under čl. 8; d. any declaration under čl. 10; e. any other act, notification or communication relating to the Protocol | | | | 8; 10

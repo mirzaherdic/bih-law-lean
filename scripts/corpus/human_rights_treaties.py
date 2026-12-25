@@ -57,7 +57,7 @@ UNREAD = "no norms yet except those one comparison needed: "
 ACTS = {
     CONVENTION: {
         "title": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda", "gazette": BY_COURT, "url": COURT, "file": "Convention_BOS.pdf",
-        "articles": 59, "partial": UNREAD + "čl. 7 (MH-2059)",
+        "articles": 59,
         "notes": [
             TREATY + DIRECT + "(MH-2059)",
             TRANSLATION + "It prints the title 'Konvencija o zaštiti ljudskih prava i osnovnih sloboda'; the BiH Constitution says 'za zaštitu'.",
@@ -103,7 +103,7 @@ ACTS = {
         "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf", "file": "unmik-iccpr-bs.pdf",
         "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: "
                    "UN Mission in Kosovo, Bosnian translation",
-        "articles": 53, "partial": UNREAD + "čl. 15 (MH-2059)",
+        "articles": 53,
         "notes": [
             TREATY + "BiH is bound by succession, notified on 1 September 1993, with a declaration under čl. 41 and no reservation (UN Treaty Collection, "
             "chapter IV-4, read 2026-12-25). Aneks I tač. 7 of its Constitution lists the Covenant among the agreements applied in BiH. (MH-2059)",

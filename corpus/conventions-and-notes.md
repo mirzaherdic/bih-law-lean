@@ -110,6 +110,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Health insurance bylaws (MH-126) | `conventions/health.md` |
 | The cantonal health care law of Kanton 10 / Hercegbosanska županija (MH-231 …) | `conventions/health.md` |
 | The FBiH rulebook on leasing the capacities of health care institutions (MH-1508, 28/12) | `conventions/health.md` |
+| General human rights treaties (MH-2071, the Covenant on Civil and Political Rights, the European Convention and Protocols 1, 4, 7, 12, 16) | `conventions/human-rights.md` |
 | Cantonal internal affairs laws (MH-152, the USK Zakon o unutrašnjim poslovima and Zakon o policijskim službenicima) | `conventions/internal-affairs.md` |
 | State police officers' law (MH-1906, 27/04 to 7/12; Bosnian) | `conventions/internal-affairs.md` |
 | Županija Posavska internal affairs laws (MH-161, the Zakon o unutarnjim poslovima 14/21 and the Zakon o policijskim službenicima 17/25, in Croatian) | `conventions/internal-affairs.md` |
