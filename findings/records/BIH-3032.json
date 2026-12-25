@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3032",
+  "title": "Full adoption in the register of personal numbers: recorded and open to transfer (state Pravilnik o sadržaju i načinu vođenja evidencija čl. 4 tač. t, 7 tač. t) vs the register holds the listed data, without adoption (state Zakon o jedinstvenom matičnom broju čl. 22 with čl. 15), and the kinds of data are set by a law (state Zakon o zaštiti ličnih podataka čl. 8 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu vođenja evidencija",
+      "gazette": "Službeni glasnik BiH 55/15",
+      "article": "čl. 4 tač. t",
+      "url": "https://www.sluzbenilist.ba/page/akt/jvBF745032c=",
+      "quote": "podaci o potpunom usvojenju"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu vođenja evidencija",
+      "gazette": "Službeni glasnik BiH 55/15",
+      "article": "čl. 7 tač. t",
+      "url": "https://www.sluzbenilist.ba/page/akt/jvBF745032c=",
+      "quote": "podaci o potpunom usvojenju"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o jedinstvenom matičnom broju",
+      "gazette": "Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15",
+      "article": "čl. 22",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs",
+      "quote": "Centralna, entitetska i lokalne evidencije sadrže lične podatke navedene u članu 15. ovog zakona, kao i dodijeljene JMB."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 8 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "vrste podataka koji se obrađuju"
+    }
+  ],
+  "explanation": "A child is fully adopted and gets a new personal number. The rulebook of the Council of Ministers has the record hold 'data on full adoption' and lists them among the data that may be transferred to a receiving authority. The number law fixes what the registers hold: the nineteen data of čl. 15 and the assigned numbers. Change of name, change of sex and earlier numbers are among them, adoption is not. The data protection law wants the kinds of data an authority processes for its tasks set by a law, proportionate to the aim. Entering the adoption meets the rulebook and goes beyond the law. Priority: a bylaw against laws. Doubts: (1) čl. 29 of the number law sends the decision on full adoption to the authority, which annuls the number and issues a new one; so the authority knows the fact and may have to document it in the case file, but čl. 29 orders no entry in the register; (2) čl. 22 could be read as the least the registers hold; it does not say 'only'; (3) čl. 21 tač. b of the law on the Agency lets the Council define the content of the registers, within the laws the source authorities apply. The data protection law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned rule already collides before that day is open. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).",
+  "found_in": "MH-1721",
+  "found_at": "2026-12-25"
+}

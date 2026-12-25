@@ -12,15 +12,15 @@ Acts: 807 (782 with extracted norms). Techniques: 10. Pairs: 8070.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 18 | 25 | 140 | 259 | 0 | 0 | 0 | 365 | 442 |
-| finite_case | 13 | 25 | 189 | 188 | 10 | 57 | 303 | 22 | 415 |
-| threshold_grid | 24 | 25 | 204 | 183 | 42 | 126 | 197 | 6 | 436 |
-| dead_rule | 19 | 25 | 74 | 286 | 0 | 0 | 11 | 392 | 404 |
-| impossible_duty | 19 | 25 | 74 | 295 | 0 | 0 | 11 | 383 | 413 |
-| definition_defect | 17 | 0 | 91 | 83 | 0 | 0 | 81 | 535 | 191 |
-| gap | 19 | 25 | 74 | 374 | 0 | 0 | 11 | 304 | 492 |
-| temporal_scope | 18 | 25 | 70 | 414 | 0 | 0 | 35 | 245 | 527 |
-| joint_compliance | 11 | 25 | 202 | 132 | 0 | 38 | 398 | 1 | 370 |
+| semantic | 18 | 25 | 135 | 264 | 0 | 0 | 0 | 365 | 442 |
+| finite_case | 13 | 25 | 184 | 188 | 10 | 57 | 308 | 22 | 410 |
+| threshold_grid | 24 | 25 | 199 | 183 | 42 | 126 | 202 | 6 | 431 |
+| dead_rule | 19 | 25 | 69 | 286 | 0 | 0 | 11 | 397 | 399 |
+| impossible_duty | 19 | 25 | 69 | 295 | 0 | 0 | 11 | 388 | 408 |
+| definition_defect | 17 | 0 | 86 | 83 | 0 | 0 | 81 | 540 | 186 |
+| gap | 19 | 25 | 69 | 374 | 0 | 0 | 11 | 309 | 487 |
+| temporal_scope | 18 | 25 | 65 | 419 | 0 | 0 | 35 | 245 | 527 |
+| joint_compliance | 11 | 25 | 197 | 132 | 0 | 38 | 403 | 1 | 365 |
 | amendment_regression | 3 | 0 | 278 | 2 | 0 | 117 | 375 | 32 | 283 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 807 (782 with extracted norms). Techniques: 10. Pairs: 8070.
 | health | 17 | 8 | 67 | 169 | 4 | 24 | 90 | 171 | 261 |
 | internal-affairs | 14 | 0 | 30 | 214 | 14 | 15 | 103 | 40 | 258 |
 | labour | 8 | 24 | 61 | 76 | 0 | 7 | 18 | 36 | 169 |
-| other | 76 | 40 | 710 | 778 | 13 | 153 | 801 | 1329 | 1604 |
+| other | 76 | 40 | 665 | 788 | 13 | 153 | 816 | 1349 | 1569 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 140 | 0 | 15 | 33 | 72 | 200 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -60,7 +60,7 @@ Acts: 807 (782 with extracted norms). Techniques: 10. Pairs: 8070.
 | canton-zenicko-dobojski | 3 | 0 | 34 | 40 | 5 | 13 | 39 | 96 | 77 |
 | fbih | 58 | 88 | 333 | 550 | 11 | 82 | 362 | 636 | 1029 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
-| state | 44 | 0 | 397 | 463 | 1 | 65 | 374 | 566 | 904 |
+| state | 44 | 0 | 352 | 473 | 1 | 65 | 389 | 586 | 869 |
 
 ## Acts with recorded analysis
 
@@ -651,6 +651,7 @@ Acts: 807 (782 with extracted norms). Techniques: 10. Pairs: 8070.
 | `state/odluka-o-stavljanju-van-snage-odluke-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-vrijeme-produzenog-radnopravnog-statusa-izabranih-lica-i-imenovanih-zvanicnika-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | unsupported | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/odluka-o-visini-dnevnica-za-sluzbena-putovanja-zaposlenim-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | pending |
 | `state/odluka-o-visini-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-prijevoz-na-posao-i-prijevoz-s-posla-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | unsupported | searched | searched | searched | searched | partial | not_applicable | pending |
+| `state/odluka-o-visini-naknade-za-pristup-podacima-iz-evidencija-agencije-za-identifikacione-dokumente` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/odluka-o-visini-novcane-naknade-zaposlenim-u-institucijama-bosne-i-hercegovine-za-ishranu-u-toku-rada` | searched | not_applicable | unsupported | searched | searched | partial | searched | partial | not_applicable | not_applicable |
 | `state/odluka-o-visini-osnovice-za-obracun-place-zaposlenim-u-institucijama-bosne-i-hercegovine-za-2024-godinu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/odluka-o-visini-osnovice-za-obracun-place-zaposlenim-u-institucijama-bosne-i-hercegovine-za-2025-godinu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
@@ -687,6 +688,7 @@ Acts: 807 (782 with extracted norms). Techniques: 10. Pairs: 8070.
 | `state/pravilnik-o-nacinu-odredjivanja-jedinstvenog-maticnog-broja-stranim-drzavljanima` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `state/pravilnik-o-nacinu-ostvarivanja-zdravstvenog-osiguranja-osoba-kojima-je-priznata-medjunarodna-zastita-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
 | `state/pravilnik-o-nacinu-preuzimanja-putnih-isprava` | partial | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/pravilnik-o-nacinu-pristupa-evidencijama-i-razmjeni-podataka` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | pending |
 | `state/pravilnik-o-nacinu-zastite-podataka-o-izdatim-putnim-ispravama-u-centralnoj-evidenciji` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-nadleznosti-i-nacinu-nabavke-obrazaca-putnih-isprava` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-obliku-sadrzaju-i-minimalnim-zastitnim-elementima-pasosa-diplomatskog-i-sluzbenog-pasosa` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -710,6 +712,7 @@ Acts: 807 (782 with extracted norms). Techniques: 10. Pairs: 8070.
 | `state/pravilnik-o-putnom-listu-za-stranca` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza` | searched | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/pravilnik-o-registru-ugovora-o-koncesijama` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `state/pravilnik-o-sadrzaju-i-nacinu-vodjenja-evidencija` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/pravilnik-o-uslovima-i-nacinu-koristenja-e-aukcije` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-uspostavljanju-i-radu-komisije-za-nabavke` | searched | partial | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini` | searched | pending | pending | partial | partial | searched | partial | partial | pending | searched |
@@ -740,6 +743,7 @@ Acts: 807 (782 with extracted norms). Techniques: 10. Pairs: 8070.
 | `state/uputstvo-o-preuzimanju-putne-isprave-putem-punomocnika-i-putem-poste` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-o-primjeni-ciljanih-i-proporcionalnih-mjera-prema-rizicnim-neprofitnim-organizacijama-s-ciljem-sprecavanja-zloupotrebe-neprofitnih-organizacija-za-finansiranje-teroristickih-aktivnosti` | searched | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/uputstvo-o-rasporedu-i-nacinu-definiranja-raspona-cifara-v-grupe-jedinstvenog-maticnog-broja` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/uputstvo-o-tehnickim-i-operativnim-pravilima-pristupa-sistemima-agencije-za-identifikacione-dokumente` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/uputstvo-o-tehnickim-uslovima-i-procedurama-za-upotrebu-mobilne-stanice-na-udaljenim-lokacijama` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-o-tehnickim-uslovima-za-zastitu-podataka-kod-nadleznih-organa-za-izdavanje-putnih-isprava` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-o-uslovima-i-nacinu-na-koji-sektorski-ugovorni-organ-dodjeljuje-ugovore-povezanom-preduzecu` | searched | pending | partial | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -747,6 +751,7 @@ Acts: 807 (782 with extracted norms). Techniques: 10. Pairs: 8070.
 | `state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-za-pripremu-modela-tenderske-dokumentacije-i-ponuda` | pending | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/ustav-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | partial | not_applicable |
+| `state/zakon-o-agenciji-za-identifikacione-dokumente-evidenciju-i-razmjenu-podataka-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/zakon-o-akcizama-u-bosni-i-hercegovini` | pending | pending | pending | pending | pending | stale | pending | pending | pending | pending |
 | `state/zakon-o-azilu` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
 | `state/zakon-o-centralnoj-banci-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
@@ -938,6 +943,7 @@ Acts: 807 (782 with extracted norms). Techniques: 10. Pairs: 8070.
 - `documentation/screening/mh-171.json (MH-171)`
 - `documentation/screening/mh-1712.json (MH-1712)`
 - `documentation/screening/mh-1719.json (MH-1719)`
+- `documentation/screening/mh-1721.json (MH-1721)`
 - `documentation/screening/mh-1723.json (MH-1723)`
 - `documentation/screening/mh-173.json (MH-173)`
 - `documentation/screening/mh-1735.json (MH-1735)`
@@ -1108,4 +1114,4 @@ Acts: 807 (782 with extracted norms). Techniques: 10. Pairs: 8070.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2357.
+Findings named by `searched` entries (new or related): 2368.

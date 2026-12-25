@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1721 · State law on the Agency for identification documents (56/08) and its four bylaws searched within themselves and against the travel documents, identity card, personal number, residence, data protection, misdemeanour and road traffic laws: 11 candidates (BIH-3027 to 3037).
 - 2026-12-25 · MH-2105 · FBiH Zakon o arhivskoj građi (45/02) ingested, 48 articles, 136 norms, no amending act found; the lead note on BIH-1889 confirmed: no provision names the form of a cantonal archive. Filed MH-2106 (candidate search), MH-2107 (decrees and cantonal archive laws)
 - 2026-12-25 · MH-1725 · Cross-check: BIH-1893 certified (certificate of identity asked of every stateless applicant for a travel document; the bylaw 25/16 čl. 34 st. 3 gives it to no one with permanent residence)
 - 2026-12-25 · MH-1724 · Cross-check of BIH-1890, BIH-1891, BIH-1892 (travel document for stateless persons, rulebook 65/16 čl. 7 against the state laws): second, blind formalizations prove all three; certified. Differences (open terms, protective measure, seizure of documents) in the explanations.

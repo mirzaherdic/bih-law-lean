@@ -93,7 +93,7 @@ Acts (all `state/`): the rulebooks and instructions on the JMB (39/02 with 2/09,
 Acts: `state/pravilnik-o-nacinu-pristupa-evidencijama-i-razmjeni-podataka` (35/09, 55/15), `state/pravilnik-o-sadrzaju-i-nacinu-vodjenja-evidencija` (55/15)
 
 - **Text.** 35/09 rests on IDDEEA's copy; how 55/15 was read and which references it left behind (čl. 11 st. 5, 13 st. 4) is in `meta.json`.
-- **What they say on čl. 9 st. 3 of the Law** (who may get data, on which grounds; read at extraction, not searched). The Law gives data to a source authority, and to a
+- **What they say on čl. 9 st. 3 of the Law** (who may get data, on which grounds; searched in MH-1721). The Law gives data to a source authority, and to a
   receiving authority expressly authorised by law or unable to do its legal duties without them; čl. 9 st. 2 names only these two, čl. 8 st. 1 tač. f also 'pravnim licima'.
   - access čl. 5 tač. b keeps the second ground, but čl. 9 st. 1 is wider: tasks within the authority's competence or 'ostvarivanje njegovih zakonitih interesa';
   - access čl. 5 tač. c and 7a: legal persons with a 'pravni interes' may get permanent access, a ground čl. 9 st. 3 does not have; čl. 8 st. 2: natural persons
@@ -103,7 +103,7 @@ Acts: `state/pravilnik-o-nacinu-pristupa-evidencijama-i-razmjeni-podataka` (35/0
   - content čl. 19, 25, 31, 53 (st. 2) and 50 st. 2: fingerprints only on an order of a court or prosecutor or in cases of a law or treaty, with a
     separate decision of the director; čl. 53 st. 1 tač. l still lists them among the data open to any receiving authority;
   - content čl. 48 st. 2: data of the central voters' register go only to the Central Election Commission.
-- **Other leads.** Access čl. 17 st. 1: in force from the consent of the Council of Ministers, before publication. Content čl. 27 tač. d, 31 st. 2: fingerprints in the register
+- **Other leads** (searched in MH-1721). Access čl. 17 st. 1: in force from the consent of the Council of Ministers, before publication. Content čl. 27 tač. d, 31 st. 2: fingerprints in the register
   of driving licences. Content čl. 14 tač. b cites the aliens and asylum law since replaced (Zakon o strancima 88/15).
 
 ## Zakon o graničnoj kontroli, Zakon o Graničnoj policiji, Zakon o prebivalištu i boravištu, Zakon o strancima (MH-878)
@@ -217,7 +217,7 @@ Acts: `state/zakon-o-agenciji-za-identifikacione-dokumente-evidenciju-i-razmjenu
 
 - **Norms**: all 26 articles, every paragraph and list item. The text is the Agency's copy, not compared with the gazette.
 - **Passive clauses**: čl. 9 st. 3 tač. g (who informs the minister) and čl. 22 st. 1 (who completes the appointment) name no one; the norms say from where the addressee is taken.
-- **Leads, not findings** (read at extraction, not searched):
+- **Leads, not findings** (searched in MH-1721: BIH-3027 to 3037 and `documentation/leads/mh-1721-identification-documents-agency.md`):
   - access: čl. 9 st. 1 has the Agency allow 'nesmetan pristup, prijenos i razmjenu podataka' between competent authorities, st. 3 transfers data only on a request that meets its rules,
     and lets the director refuse or stop a transfer; st. 3 may simply be the special rule;
   - price of travel documents: čl. 4 st. 3 (the Council of Ministers, on the Agency's proposal) agrees with čl. 28 st. 4 of the Zakon o putnim ispravama, not with its st. 5 (the Ministry of
@@ -242,7 +242,7 @@ Acts: `state/uputstvo-o-tehnickim-i-operativnim-pravilima-pristupa-sistemima-age
   has no `validity` yet; 12/25 is in `corpus/state/` since MH-1424, so the end can be added with `repealed_by`.
 - **Text.** 67/09 rests on IDDEEA's copy alone; the other two were found line by line in the gazette's PDFs. 31/25 čl. 2 has its terms in one unnumbered paragraph
   whose list starts at a) again under j), so its twelve norms are all on `čl. 2`.
-- **Leads** (read at extraction, not searched), against the Agency's law 56/08 and the rulebook on access 35/09, 55/15:
+- **Leads** (searched in MH-1721), against the Agency's law 56/08 and the rulebook on access 35/09, 55/15:
   - 31/25 čl. 2 tač. c, e, čl. 5 st. 2: users are also natural persons, for private purposes, and access may serve 'zakonitih interesa trećih lica'; čl. 9 st. 2, 3 of the Law
     name only source and receiving authorities;
   - 31/25 čl. 7 st. 4: the director may refuse or stop a transfer for breach of the technical rules; čl. 9 st. 3 tač. g of the Law allows it for an evident breach of

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3030",
+  "title": "Permanent access of a legal person with a legal interest to the identity card register: may be granted (state Pravilnik o načinu pristupa evidencijama čl. 7a st. 1) vs data used only to carry out the identity card law unless a law provides otherwise (state Zakon o ličnoj karti čl. 25 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu pristupa evidencijama i razmjeni podataka",
+      "gazette": "Službeni glasnik BiH 35/09, 55/15",
+      "article": "čl. 7a st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/6lNgztz5k76kjn45hcd5SOY0=",
+      "quote": "Pravnim licima koja imaju pravni interes na njihov zahtjev se može odobriti stalni pristup podacima."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu pristupa evidencijama i razmjeni podataka",
+      "gazette": "Službeni glasnik BiH 35/09, 55/15",
+      "article": "čl. 5 tač. c",
+      "url": "https://www.sluzbenilist.ba/page/akt/6lNgztz5k76kjn45hcd5SOY0=",
+      "quote": "Ostala pravna lica koja za to imaju pravni interes."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ličnoj karti državljana Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12",
+      "article": "čl. 25 st. 1",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf",
+      "quote": "mogu prikupljati, obrađivati, pohranjivati i koristiti lične podatke iz evidencije jedino u svrhu provođenja ovog zakona, ako zakonom nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 56/08",
+      "article": "čl. 8 st. 1 tač. f",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf",
+      "quote": "izdaje podatke o evidencijama i iz evidencija ovlaštenim institucijama i pravnim licima"
+    }
+  ],
+  "explanation": "A bank asks for permanent access to the register of identity cards, to check the documents of its clients. The rulebook lets the Agency grant it to any legal person with a legal interest. The identity card law lets the bodies that keep the registers use personal data from them only to carry out that law, unless a law (not a bylaw) provides otherwise; checking a bank's clients does not carry out that law. The personal number law says the same of its register (čl. 25 st. 1). Priority: a bylaw against a law; the clause of čl. 25 yields to laws only. Doubts, which decide the candidate: (1) čl. 8 st. 1 tač. f of the law on the Agency has it issue data 'to authorised institutions and legal persons'; if 'authorised' does not refer to the legal persons, this law provides otherwise and the clash is gone; if it does, a legal person without an authorisation in a law is not covered. Čl. 9 st. 2 and 3 of that law open access and transfer to authorities only; (2) a special law may give a kind of legal person the access; the case is one without such a law. The register of residence is not claimed: čl. 14b of the residence law allows data for a legitimate legal interest. The instruction 31/25 čl. 5 st. 2 repeats the wide ground. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).",
+  "found_in": "MH-1721",
+  "found_at": "2026-12-25"
+}

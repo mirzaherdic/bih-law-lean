@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3033",
+  "title": "Fingerprints of the holder in the register of driving licences: recorded (state Pravilnik o sadržaju i načinu vođenja evidencija čl. 27 tač. d) vs biometric data processed only if a law prescribes it or it is necessary for the listed purposes (state Zakon o zaštiti ličnih podataka čl. 57a st. 1, 11 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu vođenja evidencija",
+      "gazette": "Službeni glasnik BiH 55/15",
+      "article": "čl. 27 tač. d",
+      "url": "https://www.sluzbenilist.ba/page/akt/jvBF745032c=",
+      "quote": "podaci o otiscima prstiju"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 57a st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Obrada biometrijskih podataka može se provoditi samo ako je propisana zakonom ili ako je nužna za zaštitu lica, imovine, klasificiranih podataka, poslovnih tajni ili za pojedinačnu i sigurnu identifikaciju korisnika usluga"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 11 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "biometrijskih podataka u svrhu jedinstvene identifikacije lica, podataka o zdravlju ili podataka o spolnom životu ili seksualnoj orijentaciji lica je zabranjena"
+    }
+  ],
+  "explanation": "A driver gets a driving licence. The rulebook of the Council of Ministers has each record of the register hold data on the fingerprints, without a condition. For the passport and the identity card a law prescribes the prints; the law on the basics of road traffic safety, which governs driving licences, does not mention them (searched in the corpus for 'otis', 'biometr'). The data protection law allows biometric data only where a law (zakon) prescribes the processing or it is necessary for the purposes it lists, and forbids their use to identify a person unless a ground of čl. 11 st. 2 is met. Keeping the prints meets the rulebook and breaks the law; leaving them out does the reverse. Priority: a bylaw against a later law. Doubts: (1) 'individual and secure identification of users of services' is one of the listed purposes, but st. 2 then asks for the express consent of the person, whom the rulebook does not ask; (2) čl. 21 tač. g of the law on the Agency mentions special procedures for the exchange and protection of biometric data; it presupposes such data and does not say for which document they are taken; (3) the item may be meant only for prints already held from another document; that would be a further use of them; (4) whether the prints are in fact taken for driving licences was not checked. The data protection law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned rule already collides before that day is open. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).",
+  "found_in": "MH-1721",
+  "found_at": "2026-12-25"
+}

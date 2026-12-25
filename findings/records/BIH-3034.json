@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3034",
+  "title": "Personal number of the holder in the registers of driving licences and vehicles: recorded (state Pravilnik o sadržaju i načinu vođenja evidencija čl. 27 tač. a, 33 tač. aa) vs entered in records only where a law expressly prescribes it (state Zakon o jedinstvenom matičnom broju čl. 18 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu vođenja evidencija",
+      "gazette": "Službeni glasnik BiH 55/15",
+      "article": "čl. 27 tač. a",
+      "url": "https://www.sluzbenilist.ba/page/akt/jvBF745032c=",
+      "quote": "JMB"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o sadržaju i načinu vođenja evidencija",
+      "gazette": "Službeni glasnik BiH 55/15",
+      "article": "čl. 33 tač. aa",
+      "url": "https://www.sluzbenilist.ba/page/akt/jvBF745032c=",
+      "quote": "JMB/JIB vlasnika"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o jedinstvenom matičnom broju",
+      "gazette": "Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15",
+      "article": "čl. 18 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs",
+      "quote": "Samo ako je to zakonom izričito propisano, JMB se upisuje u … vozačku dozvolu, oružani list, evidenciju o državljanstvu, kao i druge evidencije i javne isprave građana."
+    }
+  ],
+  "explanation": "A driving licence is issued. The rulebook of the Council of Ministers has the record begin with the holder's personal number, and has the record of a vehicle hold the number of an owner who is a natural person. The number law allows the number in documents and records of citizens only where a law expressly prescribes it, and names the driving licence itself. The law on the basics of road traffic safety, which governs both registers, does not mention the personal number (searched in the corpus for 'JMB', 'matični broj'); it leaves the content of the Central Register to a rulebook (čl. 10 st. 3). A rulebook is not a law. Entering the number meets the rulebook and breaks the number law. Priority: a bylaw against a law; the later date of the bylaw does not help it. Same shape as BIH-2360. Doubts: (1) čl. 18 st. 2 leaves the way the number is processed in such records to the authority that regulates them, but only for records of st. 1, where a law prescribes the number; (2) another law not in the corpus may prescribe it, for example one of an entity on the registration of vehicles; (3) a register without the number would be hard to link to the others, which čl. 21 tač. b of the law on the Agency wants; that names no number. The register of tachograph cards (čl. 55 tač. c) is not claimed: its law, 48/10, is not in the corpus. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).",
+  "found_in": "MH-1721",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3031",
+  "title": "One's own data from the Agency's registers: a natural person pays 5 KM for each access or is refused (state Odluka o visini naknade čl. 2 st. 1, 4 st. 1) vs access to one's own personal data is free of charge (state Zakon o zaštiti ličnih podataka čl. 14 st. 5 with čl. 17)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Odluka o visini naknade za pristup podacima iz evidencija Agencije za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 43/10",
+      "article": "čl. 2 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/PW57zSQDe5Q=",
+      "quote": "Za povremeni pristup podacima iz evidencija Agencije pravna i fizička lica, u skladu sa Pravilnikom o načinu pristupa evidencijama i razmjeni podataka, plaćaju naknadu 5,00 KM po jednom pristupu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Odluka o visini naknade za pristup podacima iz evidencija Agencije za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 43/10",
+      "article": "čl. 4 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/PW57zSQDe5Q=",
+      "quote": "U slučaju neispunjenja obaveze plaćanja naknade kod povremenog pristupa, Agencija će odbiti zahtjev za prijenos podataka"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 14 st. 5",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "sva komunikacija i djelovanja iz čl. 17. do 24. ovog zakona i člana 36. ovog zakona pružaju se bez naknade."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 17 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Nosilac podataka ima pravo da dobije potvrdu od kontrolora podataka o tome da li se obrađuju njegovi lični podaci i, ako se obrađuju, pristup ličnim podacima"
+    }
+  ],
+  "explanation": "A citizen asks the Agency, for the first time, which data it keeps on them, and encloses no proof of payment. The decision of the Council of Ministers charges natural persons 5 KM for each occasional access and has the request refused if the fee is not paid; it makes no exception for one's own data. The data protection law gives everyone access to their own data and a copy without charge; a fee is allowed only for a manifestly unfounded or excessive request (čl. 14 st. 5) or a further copy (čl. 17 st. 3), and this is neither. The Agency cannot both refuse the request and answer it free of charge. Priority: the law is higher and later (12/25, the decision 43/10); it does not repeal the decision by name. Doubts: (1) the decision could be read as covering only access to other persons' data; but it charges access 'in accordance with' the rulebook on access, whose čl. 8 st. 2, on occasional access, has the Agency give natural persons data under the laws on access to information and on personal data; (2) the Agency keeps the registers for the source authorities (čl. 8 st. 5 of its law), so it could answer that they are the controllers; the decision still charges for the access given by the Agency. The data protection law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned rule already collides before that day is open. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).",
+  "found_in": "MH-1721",
+  "found_at": "2026-12-25"
+}

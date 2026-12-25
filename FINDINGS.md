@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **935** (cross-checked: **935**) · Candidates: **1211** · Rejected: **614**
+Certified: **935** (cross-checked: **935**) · Candidates: **1222** · Rejected: **614**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -29302,6 +29302,107 @@ Which legislature founds a municipal court, say one in Vitez, where the federal 
 - **Federation of BiH**, Zakon o sudovima u Federaciji Bosne i Hercegovine, čl. 22 st. 6 (Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm)
   > Općinski sudovi u Srednjobosanskom kantonu su:
 
+### BIH-3027 · Standards of the Centre for storage, personalisation and transport of identification documents: adopted by the Council of Ministers on the director's proposal (state Zakon o Agenciji za identifikacione dokumente čl. 5 st. 4) vs by the director (čl. 23 st. 3 tač. d)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+The standards by which the Centre in Banja Luka works are to be issued. Čl. 5 st. 4 gives them, 'and all other questions important for the functioning of the Centre', to the Council of Ministers on the director's proposal; čl. 23 st. 3 tač. d gives the same subject, in nearly the same words, to the director alone. Čl. 23 separates three groups of acts: those of the Council (st. 1), those of the director with the Council's consent (st. 2) and those of the director (st. 3), so st. 3 leaves the Council out on purpose. An act of the director does not meet čl. 5 st. 4 and an act of the Council does not meet čl. 23 st. 3. One law, one date, one subject, no clause on priority: the shape of the certified BIH-0266 and BIH-1083. Doubts: (1) čl. 5 st. 4 speaks of bylaws in the plural and čl. 23 of one rulebook, so two layers could be imagined, but both cover all questions of the Centre; (2) čl. 23 could be read as a rule for the first adoption only, a reading BIH-1083 rejected for a list of the same kind. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).
+
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 5 st. 4 (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > Standardi funkcioniranja Centra, kao i sva druga pitanja značajna za funkcioniranje Centra bit će propisani podzakonskim aktima koje donosi Vijeće ministara, na prijedlog direktora Agencije
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 23 st. 3 (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > Direktor Agencije donijet će, u roku od šest mjeseci od dana stupanja na snagu ovog zakona, sljedeće akte
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 23 st. 3 tač. d (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > Pravilnik o standardima funkcioniranja Centra, kao i o svim drugim pitanjima značajnim za funkcioniranje Centra
+
+### BIH-3029 · Personal data for an authority that has only a legitimate interest in them: the Agency may transfer them (state Pravilnik o načinu pristupa evidencijama čl. 9 st. 1) vs transfer only to an authority a law expressly authorises or that cannot do its legal duties without them (state Zakon o Agenciji za identifikacione dokumente čl. 9 st. 3 tač. b, c)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+An authority that is not the source of the data asks the Agency which vehicles certain persons have registered, because it has a legitimate interest in knowing it, for example in a civil dispute of its own. (Residence data are another case: čl. 14b of the residence law has its own rule.) No law authorises it expressly to have them and it can do its legal duties without them. The law lets the Agency transfer data to a receiving authority in two cases only, tač. b and tač. c; the rulebook of the director adds a third, 'the realisation of its legitimate interests', joined by 'ili'. The Agency is allowed by the bylaw what the law does not allow. Priority: a bylaw against the law it carries out; the law prevails, and the defect of the bylaw stays. Doubts: (1) the list of čl. 9 st. 3 does not say 'only'; it is read as closed because it states the rules by which the transfer is made and tač. c would be needless if a wider ground sufficed; (2) čl. 9 st. 1 of the law orders unhindered exchange between the competent authorities; read without st. 3 it would cover the case (the same doubt as in BIH-1885). The first ground of the rulebook, mere need for tasks within the authority's competence, is also wider than tač. c, but the difference is a matter of degree and is not claimed. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).
+
+- **BiH (state)**, Pravilnik o načinu pristupa evidencijama i razmjeni podataka, čl. 9 st. 1 (Službeni glasnik BiH 35/09, 55/15) [source](https://www.sluzbenilist.ba/page/akt/6lNgztz5k76kjn45hcd5SOY0=)
+  > Agencija je ovlaštena izvršiti prijenos ličnih podataka prijemnom organu, na osnovu pisanog zahtjeva ako je to potrebno radi obavljanja poslova u okviru zakonom utvrđene nadležnosti istog ili ostvarivanje njegovih zakonitih interesa.
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 9 st. 3 (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > Prijenos podataka vrši se prema zahtjevu u skladu sa sljedećim pravilima
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 9 st. 3 tač. b (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > ukoliko zahtjev podnosi prijemni organ koji je izričito zakonski ovlašten da pristupa takvim podacima ili ih prenosi
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 9 st. 3 tač. c (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > ukoliko zahtjev podnosi prijemni organ koji nije u mogućnosti izvršavati svoje zakonske obaveze bez pristupa traženim podacima
+
+### BIH-3030 · Permanent access of a legal person with a legal interest to the identity card register: may be granted (state Pravilnik o načinu pristupa evidencijama čl. 7a st. 1) vs data used only to carry out the identity card law unless a law provides otherwise (state Zakon o ličnoj karti čl. 25 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+A bank asks for permanent access to the register of identity cards, to check the documents of its clients. The rulebook lets the Agency grant it to any legal person with a legal interest. The identity card law lets the bodies that keep the registers use personal data from them only to carry out that law, unless a law (not a bylaw) provides otherwise; checking a bank's clients does not carry out that law. The personal number law says the same of its register (čl. 25 st. 1). Priority: a bylaw against a law; the clause of čl. 25 yields to laws only. Doubts, which decide the candidate: (1) čl. 8 st. 1 tač. f of the law on the Agency has it issue data 'to authorised institutions and legal persons'; if 'authorised' does not refer to the legal persons, this law provides otherwise and the clash is gone; if it does, a legal person without an authorisation in a law is not covered. Čl. 9 st. 2 and 3 of that law open access and transfer to authorities only; (2) a special law may give a kind of legal person the access; the case is one without such a law. The register of residence is not claimed: čl. 14b of the residence law allows data for a legitimate legal interest. The instruction 31/25 čl. 5 st. 2 repeats the wide ground. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).
+
+- **BiH (state)**, Pravilnik o načinu pristupa evidencijama i razmjeni podataka, čl. 7a st. 1 (Službeni glasnik BiH 35/09, 55/15) [source](https://www.sluzbenilist.ba/page/akt/6lNgztz5k76kjn45hcd5SOY0=)
+  > Pravnim licima koja imaju pravni interes na njihov zahtjev se može odobriti stalni pristup podacima.
+- **BiH (state)**, Pravilnik o načinu pristupa evidencijama i razmjeni podataka, čl. 5 tač. c (Službeni glasnik BiH 35/09, 55/15) [source](https://www.sluzbenilist.ba/page/akt/6lNgztz5k76kjn45hcd5SOY0=)
+  > Ostala pravna lica koja za to imaju pravni interes.
+- **BiH (state)**, Zakon o ličnoj karti državljana Bosne i Hercegovine, čl. 25 st. 1 (Službeni glasnik BiH 32/01, 16/02, 32/07, 53/07, 56/08, 18/12) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/2/zakon_o_licnoj_karti_drzavljana_bih_32_01_bos.pdf)
+  > mogu prikupljati, obrađivati, pohranjivati i koristiti lične podatke iz evidencije jedino u svrhu provođenja ovog zakona, ako zakonom nije drugačije propisano.
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 8 st. 1 tač. f (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > izdaje podatke o evidencijama i iz evidencija ovlaštenim institucijama i pravnim licima
+
+### BIH-3031 · One's own data from the Agency's registers: a natural person pays 5 KM for each access or is refused (state Odluka o visini naknade čl. 2 st. 1, 4 st. 1) vs access to one's own personal data is free of charge (state Zakon o zaštiti ličnih podataka čl. 14 st. 5 with čl. 17)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A citizen asks the Agency, for the first time, which data it keeps on them, and encloses no proof of payment. The decision of the Council of Ministers charges natural persons 5 KM for each occasional access and has the request refused if the fee is not paid; it makes no exception for one's own data. The data protection law gives everyone access to their own data and a copy without charge; a fee is allowed only for a manifestly unfounded or excessive request (čl. 14 st. 5) or a further copy (čl. 17 st. 3), and this is neither. The Agency cannot both refuse the request and answer it free of charge. Priority: the law is higher and later (12/25, the decision 43/10); it does not repeal the decision by name. Doubts: (1) the decision could be read as covering only access to other persons' data; but it charges access 'in accordance with' the rulebook on access, whose čl. 8 st. 2, on occasional access, has the Agency give natural persons data under the laws on access to information and on personal data; (2) the Agency keeps the registers for the source authorities (čl. 8 st. 5 of its law), so it could answer that they are the controllers; the decision still charges for the access given by the Agency. The data protection law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned rule already collides before that day is open. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).
+
+- **BiH (state)**, Odluka o visini naknade za pristup podacima iz evidencija Agencije za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 2 st. 1 (Službeni glasnik BiH 43/10) [source](https://www.sluzbenilist.ba/page/akt/PW57zSQDe5Q=)
+  > Za povremeni pristup podacima iz evidencija Agencije pravna i fizička lica, u skladu sa Pravilnikom o načinu pristupa evidencijama i razmjeni podataka, plaćaju naknadu 5,00 KM po jednom pristupu.
+- **BiH (state)**, Odluka o visini naknade za pristup podacima iz evidencija Agencije za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 4 st. 1 (Službeni glasnik BiH 43/10) [source](https://www.sluzbenilist.ba/page/akt/PW57zSQDe5Q=)
+  > U slučaju neispunjenja obaveze plaćanja naknade kod povremenog pristupa, Agencija će odbiti zahtjev za prijenos podataka
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 14 st. 5 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > sva komunikacija i djelovanja iz čl. 17. do 24. ovog zakona i člana 36. ovog zakona pružaju se bez naknade.
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 17 st. 1 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > Nosilac podataka ima pravo da dobije potvrdu od kontrolora podataka o tome da li se obrađuju njegovi lični podaci i, ako se obrađuju, pristup ličnim podacima
+
+### BIH-3032 · Full adoption in the register of personal numbers: recorded and open to transfer (state Pravilnik o sadržaju i načinu vođenja evidencija čl. 4 tač. t, 7 tač. t) vs the register holds the listed data, without adoption (state Zakon o jedinstvenom matičnom broju čl. 22 with čl. 15), and the kinds of data are set by a law (state Zakon o zaštiti ličnih podataka čl. 8 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A child is fully adopted and gets a new personal number. The rulebook of the Council of Ministers has the record hold 'data on full adoption' and lists them among the data that may be transferred to a receiving authority. The number law fixes what the registers hold: the nineteen data of čl. 15 and the assigned numbers. Change of name, change of sex and earlier numbers are among them, adoption is not. The data protection law wants the kinds of data an authority processes for its tasks set by a law, proportionate to the aim. Entering the adoption meets the rulebook and goes beyond the law. Priority: a bylaw against laws. Doubts: (1) čl. 29 of the number law sends the decision on full adoption to the authority, which annuls the number and issues a new one; so the authority knows the fact and may have to document it in the case file, but čl. 29 orders no entry in the register; (2) čl. 22 could be read as the least the registers hold; it does not say 'only'; (3) čl. 21 tač. b of the law on the Agency lets the Council define the content of the registers, within the laws the source authorities apply. The data protection law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned rule already collides before that day is open. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).
+
+- **BiH (state)**, Pravilnik o sadržaju i načinu vođenja evidencija, čl. 4 tač. t (Službeni glasnik BiH 55/15) [source](https://www.sluzbenilist.ba/page/akt/jvBF745032c=)
+  > podaci o potpunom usvojenju
+- **BiH (state)**, Pravilnik o sadržaju i načinu vođenja evidencija, čl. 7 tač. t (Službeni glasnik BiH 55/15) [source](https://www.sluzbenilist.ba/page/akt/jvBF745032c=)
+  > podaci o potpunom usvojenju
+- **BiH (state)**, Zakon o jedinstvenom matičnom broju, čl. 22 (Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs)
+  > Centralna, entitetska i lokalne evidencije sadrže lične podatke navedene u članu 15. ovog zakona, kao i dodijeljene JMB.
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 8 st. 3 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > vrste podataka koji se obrađuju
+
+### BIH-3033 · Fingerprints of the holder in the register of driving licences: recorded (state Pravilnik o sadržaju i načinu vođenja evidencija čl. 27 tač. d) vs biometric data processed only if a law prescribes it or it is necessary for the listed purposes (state Zakon o zaštiti ličnih podataka čl. 57a st. 1, 11 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A driver gets a driving licence. The rulebook of the Council of Ministers has each record of the register hold data on the fingerprints, without a condition. For the passport and the identity card a law prescribes the prints; the law on the basics of road traffic safety, which governs driving licences, does not mention them (searched in the corpus for 'otis', 'biometr'). The data protection law allows biometric data only where a law (zakon) prescribes the processing or it is necessary for the purposes it lists, and forbids their use to identify a person unless a ground of čl. 11 st. 2 is met. Keeping the prints meets the rulebook and breaks the law; leaving them out does the reverse. Priority: a bylaw against a later law. Doubts: (1) 'individual and secure identification of users of services' is one of the listed purposes, but st. 2 then asks for the express consent of the person, whom the rulebook does not ask; (2) čl. 21 tač. g of the law on the Agency mentions special procedures for the exchange and protection of biometric data; it presupposes such data and does not say for which document they are taken; (3) the item may be meant only for prints already held from another document; that would be a further use of them; (4) whether the prints are in fact taken for driving licences was not checked. The data protection law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned rule already collides before that day is open. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).
+
+- **BiH (state)**, Pravilnik o sadržaju i načinu vođenja evidencija, čl. 27 tač. d (Službeni glasnik BiH 55/15) [source](https://www.sluzbenilist.ba/page/akt/jvBF745032c=)
+  > podaci o otiscima prstiju
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 57a st. 1 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > Obrada biometrijskih podataka može se provoditi samo ako je propisana zakonom ili ako je nužna za zaštitu lica, imovine, klasificiranih podataka, poslovnih tajni ili za pojedinačnu i sigurnu identifikaciju korisnika usluga
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 11 st. 1 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > biometrijskih podataka u svrhu jedinstvene identifikacije lica, podataka o zdravlju ili podataka o spolnom životu ili seksualnoj orijentaciji lica je zabranjena
+
+### BIH-3035 · Rulebook on the content and keeping of the misdemeanour record: adopted by the Minister of Justice (state Zakon o prekršajima čl. 37 st. 6) vs by the Council of Ministers on the proposal of the Agency's director (state Zakon o Agenciji za identifikacione dokumente čl. 23 st. 1 tač. b with čl. 20 st. 1 tač. g)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+The content of the misdemeanour record is to be regulated. The law on misdemeanours gives the rulebook on it to the Minister of Justice. The law on the Agency counts the misdemeanour record among the Agency's registers and gives the rulebook on the content and keeping of the registers to the Council of Ministers (also čl. 21 tač. b). Both name the subject in the same words, 'sadržaj i način vođenja'. Priority is not settled: the rule on the Minister is special and older, from the original text of 41/07 (there st. 5; a later amendment only moved it to st. 6), the rule of 56/08 is later and general, and neither law has a clause on the other. The Council did regulate this record: rulebook 55/15 čl. 38 to 43. Doubts: (1) the Minister's rulebook could be on the record as the courts and authorities enter it, the Council's on the copy the Agency keeps; the law speaks of one record; (2) rulebook 55/15 čl. 39 takes the data 'in the measure and way prescribed by the laws on misdemeanours', so it leaves room for the Minister's; this softens the clash of the bylaws, not that of the two powers; (3) on lex specialis derogat legi generali even against a later general law the Minister's power stands. The original paragraph was read in the copy of 41/07 of the Ministry of the Interior of Kanton Sarajevo, which is not a gazette page. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).
+
+- **BiH (state)**, Zakon o prekršajima, čl. 37 st. 6 (Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs)
+  > Pravilnik o sadržaju i načinu vođenja prekršajne evidencije donosi ministar pravde Bosne i Hercegovine.
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 23 st. 1 (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > Na prijedlog direktora Agencije, Vijeće ministara donijet će, u roku od šest mjeseci od dana stupanja na snagu ovog zakona, sljedeće akte
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 23 st. 1 tač. b (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > Pravilnik o sadržaju i načinu vođenja evidencija
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 20 st. 1 tač. g (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > registru novčanih kazni i prekršajnoj evidenciji
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -35203,6 +35304,60 @@ Addressee: the premier who signs an agreement with a foreign state. Witness: an 
   > Svaki kanton može zaključivati međunarodne sporazume uz prethodnu saglasnost Parlamenta Federacije i Parlamentarne skupštine Bosne i Hercegovine, osim sporazuma one vrste za koje po zakonu Parlamentarne skupštine Bosne i Hercegovine njena saglasnost nije potrebna.
 - **Canton Srednjobosanski**, Ustav Srednjobosanskog kantona, čl. 18 tač. n (Službene novine Srednjobosanskog kantona 1/97, 5/97, 6/97, 2/98, 7/98 – ispravka, 8/98, 10/2000, 8/03, 2/04, 14/04) [source](https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf)
   > zaključivanje međunarodnih sporazuma uz prethodnu saglasnost Parlamenta Federacije BiH i Parlamentarne skupštine BiH, osim sporazuma one vrste za koje po zakonu Parlamentarne skupštine BiH njezina saglasnost nije potrebna
+
+### BIH-3028 · Rules on the exchange of data from the Agency's registers: defined by a special decision of the Council of Ministers (state Zakon o Agenciji za identifikacione dokumente čl. 21 tač. e) vs in a rulebook of the director with the Council's consent (čl. 23 st. 2 tač. b)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+The rules by which data of the Agency's registers are exchanged are to be changed. Čl. 21 tač. e has them defined by a special decision of the Council of Ministers on the director's proposal; čl. 23 st. 2 tač. b has them in a rulebook that the director adopts with the Council's consent. The shape is that of the certified BIH-1083 (adopted by the Government on a proposal, or by the Ministry with consent). One law, one date, no clause. Practice follows čl. 23: the rulebook 35/09, amended by 55/15, is the director's, and the Council's rulebook on the content of the registers (55/15), issued under čl. 21, leaves the rules of exchange out of the subjects its čl. 1 st. 1 lists. Doubts: (1) the Council's decision could set the frame and the director's rulebook the details, and then both are met; the law does not say so; (2) both bodies take part in both procedures, so the practical effect is small. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).
+
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 21 (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > Na prijedlog direktora Agencije, za sve evidencije utvrđene članom 20. ovog zakona posebnom odlukom Vijeća ministara bit će definirano sljedeće
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 21 tač. e (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > načini i pravila razmjene podataka
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 23 st. 2 (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > Uz saglasnost Vijeća ministara, direktor Agencije donijet će, u roku od šest mjeseci od dana stupanja na snagu ovog zakona, sljedeće akte
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 23 st. 2 tač. b (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > Pravilnik o načinu pristupa evidencijama i razmjeni podataka
+
+### BIH-3034 · Personal number of the holder in the registers of driving licences and vehicles: recorded (state Pravilnik o sadržaju i načinu vođenja evidencija čl. 27 tač. a, 33 tač. aa) vs entered in records only where a law expressly prescribes it (state Zakon o jedinstvenom matičnom broju čl. 18 st. 1)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+A driving licence is issued. The rulebook of the Council of Ministers has the record begin with the holder's personal number, and has the record of a vehicle hold the number of an owner who is a natural person. The number law allows the number in documents and records of citizens only where a law expressly prescribes it, and names the driving licence itself. The law on the basics of road traffic safety, which governs both registers, does not mention the personal number (searched in the corpus for 'JMB', 'matični broj'); it leaves the content of the Central Register to a rulebook (čl. 10 st. 3). A rulebook is not a law. Entering the number meets the rulebook and breaks the number law. Priority: a bylaw against a law; the later date of the bylaw does not help it. Same shape as BIH-2360. Doubts: (1) čl. 18 st. 2 leaves the way the number is processed in such records to the authority that regulates them, but only for records of st. 1, where a law prescribes the number; (2) another law not in the corpus may prescribe it, for example one of an entity on the registration of vehicles; (3) a register without the number would be hard to link to the others, which čl. 21 tač. b of the law on the Agency wants; that names no number. The register of tachograph cards (čl. 55 tač. c) is not claimed: its law, 48/10, is not in the corpus. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).
+
+- **BiH (state)**, Pravilnik o sadržaju i načinu vođenja evidencija, čl. 27 tač. a (Službeni glasnik BiH 55/15) [source](https://www.sluzbenilist.ba/page/akt/jvBF745032c=)
+  > JMB
+- **BiH (state)**, Pravilnik o sadržaju i načinu vođenja evidencija, čl. 33 tač. aa (Službeni glasnik BiH 55/15) [source](https://www.sluzbenilist.ba/page/akt/jvBF745032c=)
+  > JMB/JIB vlasnika
+- **BiH (state)**, Zakon o jedinstvenom matičnom broju, čl. 18 st. 1 (Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs)
+  > Samo ako je to zakonom izričito propisano, JMB se upisuje u … vozačku dozvolu, oružani list, evidenciju o državljanstvu, kao i druge evidencije i javne isprave građana.
+
+### BIH-3036 · Price of a travel document issued within a shorter time: set by the Ministry of Civil Affairs (state Zakon o putnim ispravama čl. 19 st. 5) vs the price of identification documents set by the Council of Ministers on the Agency's proposal (state Zakon o Agenciji za identifikacione dokumente čl. 4 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: law vs law
+
+The price of a passport issued within 72 hours is to be changed. The travel documents law gives it to the Ministry of Civil Affairs; the law on the Agency gives the price of identification documents, and travel documents are among them, to the Council of Ministers on the Agency's proposal. One price has one setter. Priority is not settled: the rule on the Ministry (33/08, 2008) is special and slightly older, that of the law on the Agency (56/08, in force since 22. 7. 2008) later and general, with no clause. The ordinary price is a different pair, certified as BIH-1725, which leaves this one out. Practice follows the Ministry: its instruction 86/14 (čl. 4) keeps the ordinary price and adds 200 KM in the country. Doubts: (1) the instruction calls the 200 KM a compensation for the additional costs of the issuing authority; if that is no price of the document, the two powers have different subjects; (2) čl. 28 st. 4 of the travel documents law, written by 60/13, gives the price to the Council while čl. 19 st. 5 was left standing by the same amendment, which touched čl. 19; this speaks for the special rule. Text of the travel documents law: 4/97 with its amendments applied in the corpus; paragraphs counted by position. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 19 st. 5 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_izmjenama_i_dopunama_zakona_o_putnim_ispravama_bih_33_08_bos.pdf)
+  > Postupak, cijenu i nadležnost organa za izdavanje putnih isprava u kraćem roku od propisanog u prethodnom stavu ovog člana propisat će Ministarstvo civilnih poslova BiH.
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 4 st. 3 (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > na prijedlog Agencije, utvrđuje cijenu identifikacionih dokumenata, drugih dokumenata i usluga iz stava (2) ovog člana.
+- **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 8 st. 2 tač. d (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
+  > putnih isprava
+
+### BIH-3037 · Content of the registers of drivers and vehicles: prescribed by a rulebook of the Agency (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 10 st. 3) vs fixed by a rulebook of the Council of Ministers (state Pravilnik o sadržaju i načinu vođenja evidencija čl. 27, 33)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+The data kept on each driver are to be prescribed. The law on road traffic, in the text of 48/10 (likewise čl. 252a st. 1), has the Agency prescribe the content of the Central Register, which is the record of all drivers and vehicles (čl. 9). The registers of driving licences and of registered vehicles that the Agency keeps have their content fixed by the Council of Ministers, in a rulebook of 2015. Between the laws the matter is settled: the rule of 48/10 is later than čl. 23 st. 1 tač. b of the law on the Agency (56/08) and special. So the Council's rulebook regulates, for these two registers, what the later law gave to the Agency: a rulebook of the Agency with other content could not be applied beside it. Priority: a bylaw against a law. Doubts, which are serious: (1) the Central Register may be another register than the two of the rulebook, built from them; then both acts can stand. The law describes it by the same content, all drivers and all vehicles; (2) the Agency proposed the Council's rulebook, and may prescribe closer details beside it. No rulebook of the Agency on the Central Register was found in the corpus. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).
+
+- **BiH (state)**, Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini, čl. 10 st. 3 (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=bb3d215f-3977-4144-b9f8-b35c4249b412&langTag=bs)
+  > Bliže odredbe o sadržaju i načinu vođenja Centralnog registra pravilnikom propisuje Agencija za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine.
+- **BiH (state)**, Pravilnik o sadržaju i načinu vođenja evidencija, čl. 27 (Službeni glasnik BiH 55/15) [source](https://www.sluzbenilist.ba/page/akt/jvBF745032c=)
+  > Evidencija vozačkih dozvola sadrži sljedeće podatke u svakom pojedinačnom zapisu
+- **BiH (state)**, Pravilnik o sadržaju i načinu vođenja evidencija, čl. 33 (Službeni glasnik BiH 55/15) [source](https://www.sluzbenilist.ba/page/akt/jvBF745032c=)
+  > sadrži sljedeće podatke u svakom pojedinačnom zapisu
 
 ## Rejected candidates
 
