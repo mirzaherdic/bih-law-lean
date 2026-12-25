@@ -177,7 +177,7 @@ Acts: `fbih/pravilnik-o-posebnom-strucnom-ispitu-za-maticara`, `fbih/pravilnik-o
 Acts: `fbih/uputstvo-o-postupku-za-priznavanje-statusa-civilne-zrtve-rata`, `fbih/pravilnik-o-radu-komisije-za-davanje-strucnog-misljenja-radi-utvrdjivanja-statusa-posebne-kategorije-civilnih-zrtava-rata`,
 `fbih/pravilnik-o-ocjenjivanju-ostecenja-organizma-civilnih-zrtava-rata-i-nesposobnosti-za-privredjivanje-clanova-porodice-civilnih-zrtava-rata`
 
-- **7/25 is missing** from the rulebook 27/24 (text of 27/24 and 53/24). Every norm of it carries the condition; do not certify a finding on it before 7/25 is read.
+- **7/25 is missing** from the rulebook 27/24 (text of 27/24 and 53/24). Every norm of it carries the condition; do not certify a finding on it before 7/25 is read. Searched again in MH-1918, not found.
 - **Points.** The instruction 6/24 has points, stored as `čl. N`: 'tačka 7. a) ovog uputstva' is `čl. 7 tač. a`. The sub-items 1) to 3) of point 7 are further norms on their letter.
 - **Terms.** 'Nadležni općinski organ' is `first-instance authority`, as in the norms of the law 60/23. 'Zakon' is 60/23. 'Pravilnik' inside 27/24 čl. 5–7 is the rulebook 63/21 (`notes/fbih--social-protection.md`, with the 41/04 rulebooks). Two words for one thing in 6/24: 'akreditovano' and 'akreditirano' udruženje.
 - **Dates.** In force 25. 1. 2024 (6/24), 27. 1. 2024 (5/24), 13. 4. 2024 (27/24), 12. 7. 2024 (53/24). No `validity`: `validity.py` has no rule for 'narednog dana od dana objavljivanja'.

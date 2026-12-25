@@ -73,6 +73,10 @@ Built by `scripts/corpus/fbih_social_institution_bylaws.py`. Read on 2026-12-24.
 | 53/24 (11. 7. 2024), its amendment, the same | `3ee88482-21e8-4bd2-b41a-93bd8af8d92e` | applied (čl. 6 and 7) |
 | 7/25 (31. 1. 2025), 'Pravilnik o izmjeni Pravilnika o ocjenjivanju oštećenja organizma civilnih žrtava rata …' | title only, act list | **not found**: not in the Ministry's list (its files are of October 2024) nor among its 1,025 posts, not on the list of the Kanton Sarajevo ministry (`mrsri.ks.gov.ba/propisi`), not by web search; sluzbenilist.ba needs a subscription. Searched again in MH-1571, not found |
 
+- **7/25 searched again (MH-1918, 2026-12-25), not found.** Read: the Ministry's JSON list of the bylaws under 60/23 (still 14 files, the newest of 25. 10. 2024) and its list of posts of the field; all twelve pages of
+  `mrsri.ks.gov.ba/propisi` (0–11), and guessed file names there (`7_25_pravilnik.pdf`, `7_25.pdf`: 404); the gazette's page of the issue (`https://sluzbenilist.ba/page/i/5fW8zNUJcd4=`: the title, the text behind a login); the
+  Tuzla canton inspectorate's list of bylaws (Wayback Machine: older acts only); the Wayback Machine's lists for `fmrsp.gov.ba` (a filtered list, cut at 300 entries), `imvzs.ba` and the files of `mrsri.ks.gov.ba` since 2025; five web searches.
+  Not conclusive: `imvzs.ba`, `fuzip.gov.ba` and `kuiptk.ba` ask for a browser (not worked around); the Wayback Machine's lists for `api.fmrsp.gov.ba` and `fbihvlada.gov.ba` did not answer. What 7/25 changes stays unknown.
 - **Act lists** 2023–2026 (`gazette_toc.py --gazette fbih`; CIVILN, ŽRTAVA RATA, OŠTEĆENJA ORGANIZMA, VJEŠTAČENJ): no other act on the three.
 - **Seen, not ingested**: the law on the Institute (`ae5b410d-2b42-4773-b537-f387bddce114`) and its amendment (`e0fdc5a5-d405-4ef6-b9a2-4010903e1b0e`); Uputstvo o načinu povrata novčanih sredstava od
   kantona of August 2021, under the law 36/99 (`685e2e2f-226e-48a7-aca1-e7c13e01b0f1`). The rulebooks 63/21 and 41/04 that 27/24 applies: next section.

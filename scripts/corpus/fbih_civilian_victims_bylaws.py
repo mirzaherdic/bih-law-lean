@@ -143,7 +143,9 @@ ACTS = [
             "ends the rulebook of the same subject 55/06.",
             "**Not the text in force since February 2025**: 'Pravilnik o izmjeni Pravilnika …', Službene novine Federacije BiH 7/25 (31. 1. "
             "2025), was found by title only. Its text is not on the Ministry's site, on the page of the Kanton Sarajevo ministry or by web search "
-            "(2026-12-24, MH-1561); which article it changes is not known. Check it before citing any article.",
+            "(2026-12-24, MH-1561); which article it changes is not known. Check it before citing any article."
+            " Searched again on 2026-12-25 (MH-1918), not found; the places are in corpus/sources/fbih-"
+            "-social-protection.md.",
             "53/24 (11. 7. 2024; no. 06-02/3-555/24 of 5. 7. 2024) replaced čl. 6 and 7 and is in force from the day after publication (its čl. 3), 12. 7. 2024.",
             TEXT,
             LISTS + "53/24 and 7/25, no other amending act.",
