@@ -226,6 +226,7 @@ Act: `canton-srednjobosanski/zakon-o-organizovanju-i-djelokrugu-kantonalnih-mini
 - The statement 'Uprava policije je kantonalna uprava u sastavu Ministarstva' in 8/26 is a court's account of Kanton Sarajevo's law, not of this canton's.
 - **Norms** (MH-1371, 234): one per area of a body's scope. The missing 17/12 may touch any provision taken from 15/12, all but čl. 4 and 12, which 11/19 wrote anew:
   read a norm on them with that doubt. čl. 5 prints 'stavljanje u promet opojnih droga i druga krivična djela' as an item of its own; the norm says how it is read.
+- **Tasks 'utvrđene zakonom'** (MH-1387): čl. 5, 12 and 16 list what other laws give the body, not a competence of their own; read so in BIH-1886, 1887 and 1888.
 - **Leads read at extraction** (MH-1371); searched in MH-1381 (`documentation/leads/mh-1381-sbk-organisation-of-administration.md`): BIH-1886 to 1889, the other leads dropped there with reasons:
   - *Appeals against a cantonal urban planning inspector.* Zakon o prostornom uređenju čl. 103 st. (3) sends them to the 'resorni ministar', while čl. 13, 14 st. (2) d) and 25 c)
     put the inspection in an independent administration outside every ministry; 35/05 čl. 126 st. 2 tač. 2 sends them to the 'kantonalni ministar čiji je inspektor' (cantonal law) or the federal inspector (federal law).

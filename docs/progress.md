@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1387 · Srednjobosanski kanton, organisation of the administration: BIH-1889 proved (Kantonalni arhiv against 35/05 čl. 47 st. 2); BIH-1886, 1887, 1888 rejected with Lean theorems (tasks 'utvrđene zakonom'). Cross-check and the ingestion of the fire protection laws filed.
 - 2026-12-25 · MH-1366 · Hercegovačko-neretvanski kanton Constitution batch: BIH-1863 proved once (kindergarten languages); BIH-1864 rejected with a theorem (ombudsman and secrecy); BIH-1861 left an unproved candidate until the FBiH law on immunity is ingested
 - 2026-12-25 · MH-1384 · FBiH law on courts (38/05 to 85/21) searched within itself and against the laws on administrative disputes, registration, misdemeanours, criminal procedure and juveniles: 2 candidates (BIH-2284, 2285); certify MH-1711; staff provisions deferred to MH-1712
 - 2026-12-25 · MH-1382 · State bylaws of 55/09 on travel documents: BIH-1877, 1878, 1881 proved (await the cross-check); BIH-1876 rejected (settled by the later instruction 79/13), BIH-1879 rejected (deciding on a seizure and taking the document are two acts). ZUP čl. 215 st. 1 is not read as replacing the appeal body of a law of the field (čl. 214 st. 3).

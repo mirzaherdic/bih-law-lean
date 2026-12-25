@@ -22,6 +22,9 @@ Not in the corpus: the canton's Constitution, the FBiH laws on fire protection a
 | BIH-1888 | ZOD čl. 5 vs FBiH register law čl. 42 st. 2, 47 st. 2 tač. 1 | duty_conflict | entries and corrections in the registers; counterpart of BIH-1808 |
 | BIH-1889 | ZOD čl. 18 st. 1 a) vs 35/05 čl. 47 st. 2 | duty_conflict | an archive among institutes, directorates and agencies; low |
 
+**Outcome (MH-1387).** BIH-1889 proved (cross-check pending); BIH-1886, 1887 and 1888 rejected with `compatible`: the lists of čl. 5, 12 and 16 give only tasks
+'utvrđene zakonom', so the law on the single field says which body has a task, as long as the words keep content on that reading.
+
 ## The leads of MH-1371
 
 | Lead | Disposition | Reason |
