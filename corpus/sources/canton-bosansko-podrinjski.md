@@ -280,3 +280,29 @@ Zakon o lokalnoj samoupravi, Službene novine BPK 8/97 (pp. 336–341), amended 
 
 A search of the site and the web found no other copy. Needed: pp. 336–341 of 8/97 and the amending law in 17/00, from the Assembly or the gazette's publisher. The text of the issues 1997 to 2026 (495 files, MH-1360) shows no other amendment, repeal or new law: programmes
 of 2008 to 2017 plan a new law or a repeal, and an act of 2012 still cites '8/97 i 17/00'. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
+
+## BPK Goražde: regulation on the fund for building land (MH-1832)
+
+**None found.** Searched on 2026-12-25 for the regulation that the Zakon o prostornom uređenju i građenju čl. 59 st. 3 announces ('Pravila i djelovanje fonda za uređenje
+građevinskog zemljišta će se urediti posebnim kantonalnim, odnosno propisom jedinice lokalne samouprave'), for BIH-2090.
+
+| Where | What was searched | Result |
+|---|---|---|
+| Službene novine BPK Goražde, the Government's archive | all 338 files of the list (51,660 pages): every issue number of 2006 to 15/26, 2005, the partial volumes 1997 to 2004 | 'fond … građevinsk(og)/građevn(og) zemljišt(a)', either order, Latin and Cyrillic, words divided at a line end joined: only čl. 59 itself, in 15/09 and in the consolidated text 7/13 |
+| Službene novine of the municipality, later City, of Goražde (`https://gorazde.ba/sluzbene-novine-grada-gorazda/`) | 200 files, 2008 to 2026 (6,260 pages) | no such fund |
+| Ministry of Urbanism, 'Zakoni i propisi' (`https://mu.bpkg.gov.ba/preuzmanja/71/zakoni-i-propisi`) | the list of titles | no such act among the bylaws on planning and building |
+
+**Pages without readable text.** Canton: 472 pages are images only; the first page of each of their 75 runs was looked at (school forms, certificates, plans and strategies, technical annexes), and the contents
+pages of the issues name no such act. City: 3/08, 3/09 and 4/09 are scans without a text layer and were not read; most pages of 17 issues in all are images (budgets, programmes), for the later ones the contents were
+checked only as far as they have a text layer. The City's list is not complete (for 2022 only 4 and 8). The canton's 2, 3, 5, 6, 7 and 13/05 have pages that cannot be read, and the volumes 1997 to 2004 hold only some pages; all are older than the law of 2009.
+
+**Where the fees go in the acts that were read** (not ingested; read in the gazettes for this question only):
+
+- Odluka o građevinskom zemljištu Općine Goražde, Službene novine Općine Goražde 1/16 (no. 1451, from p. 1329; `https://gorazde.ba/wp-content/uploads/2020/12/sln-1-16.pdf`), čl. 45: 'Sredstva naplaćena od ovih naknada općina Goražde usmjerava u skladu
+  sa programom uređenja građevinskog zemljišta' for planning documents, preparing land and building infrastructure. No fund, no share of the Canton.
+- The decision of Foča-Ustikolina on building land (7/08, pp. 522–527), čl. 30: the fees are used for compensation to former owners, development of the land and planning documents. No fund.
+- Decisions of the cantonal Government that pay these fees for veterans send the money to the municipality's account: 'u korist Proračuna Općine Goražde za posebne namjene' (5/09, p. 494), 'na žiro-račun Općine Foča-Ustikolina … vrsta prihoda
+  722 431' (1/13, PDF p. 52).
+- The revenue lines 722431 (fee for allotted land) and 722435 (rent) were found in the budgets of Foča, Pale-Prača and Goražde, in none of the Canton's.
+
+The site bpkg.gov.ba answers 406 to a request whose User-Agent is only 'Mozilla/5.0'; curl's own is served.

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1832 · No regulation on the Goražde building-land fund (ZPUG čl. 59 st. 3) in the cantonal gazette (338 files) or the posted Goražde city gazette (200 files); search recorded, BIH-2090 stays a candidate with the open reading stated
 - 2026-12-25 · MH-1498 · BIH-1642 (ramp of a USK centre for inclusive practice, at least 120 cm vs exactly 90 cm) cross-checked and certified, on the open term of decree čl. 1 st. 2; the outer-width reading collides too if the kerbs of Slika 6 bind
 - 2026-12-25 · MH-1816 · BPK decree on police pay (6/22, 16/23) ingested, 113 norms; against the police officials law and the FBiH police pay law 7 candidates (BIH-2419 to BIH-2424, BIH-2432); the collective agreement 2/26 split off (MH-1825)
 - 2026-12-25 · MH-1818 · Županija Posavska: decree on police pay (11/14 to 8/23, 76 norms) and police collective agreement in force (7/25, which replaced 10/19; 245 norms) ingested; candidates BIH-2425 to BIH-2431; schedule zp-kup-23; certify issue MH-1834
