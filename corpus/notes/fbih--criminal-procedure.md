@@ -181,3 +181,15 @@ Acts: `fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-
   - čl. 176 st. 3 keeps those who come of age in the juvenile facility 'osim ako njihova društvena reintegracija neće imati veći efekat' among adults: read literally the exception is the reverse of what is meant.
   - Likely slips, kept as printed: 16.000 'džula' a day (čl. 152 st. 1 c); that is about 4 kcal, surely kilojoules; the law on the execution of criminal sanctions, čl. 44 st. 2, has 14.500 'džula' for juveniles); '76 sati' (čl. 139 st. 5; 72?); čl. 200 st. 1 c) has a 'pravilnik', čl. 124 only a 'podzakonski akt'.
   - čl. 160–162 and 179 st. 2 refer to the Zakon o izvršenju krivičnih sankcija u FBiH, ingested meanwhile: the reasons for postponement are in its čl. 27 st. 1, which its čl. 57 st. 2 applies to interruption too; the comparison is in its own section below (MH-1310).
+
+## Zakon o imunitetu Federacije BiH (MH-1706)
+
+Acts: `fbih/zakon-o-imunitetu-federacije-bosne-i-hercegovine` (19/03)
+
+- **Two immunities.** Members of the federal and cantonal legislatures: criminal and civil liability (čl. 3 st. 1); presidents and governments, cantonal ones too: civil liability only (st. 2). Both for acts in office,
+  also after the office ends, and no general bar to prosecution (čl. 4 st. 1). The competent court decides whether an act was in office (čl. 6, 7).
+- **Ordinary procedure law** applies to these persons unless this law provides otherwise (čl. 5). It has nothing on arrest, detention or an assembly's approval.
+- **Čl. 8** ends 'prethodne proceduralne zabrane krivičnog gonjenja ili pokretanja parničnog postupka'. Read in MH-1706 as bars to a prosecution or a suit, not the approval before a detention that two cantonal
+  constitutions keep (BIH-1861, BIH-2286, proved). Whether it reaches HNK čl. 53 (approval before a prosecution) is open: BIH-2287. U 24/03 of the Constitutional Court of BiH leaves both open;
+  its para. 37 calls protection from arrest a 'proceduralni imunitet', the best argument for the wider reading.
+- Not searched for candidates within the law or against the constitutions and procedure laws.

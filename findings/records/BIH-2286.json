@@ -1,0 +1,94 @@
+{
+  "id": "BIH-2286",
+  "title": "Detention of a deputy of the Assembly of Zapadnohercegovački kanton: the police may arrest and the court may order detention on the grounds of the law alone (FBiH Zakon o krivičnom postupku čl. 153 st. 1, 146 st. 1, 148 st. 1) vs no body of the federal or cantonal authority may detain or arrest a deputy without the Assembly's approval (Ustav Županije Zapadnohercegovačke čl. 25 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 153 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Policijski organ može osobi oduzeti slobodu ako postoje osnovi sumnje da je ta osoba počinila krivično djelo i ako postoji bilo koji razlog predviđen u članu 146. ovog Zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 146 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako postoji osnovana sumnja da je određena osoba učinila krivično djelo pritvor joj se može odrediti:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 148 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Pritvor se određuje rješenjem suda, a na prijedlog tužitelja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o imunitetu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/03",
+      "article": "čl. 5",
+      "url": "https://web.archive.org/web/20230625195043/http://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/5bos.htm",
+      "quote": "Osim ako nije drugačije predviđeno ovim zakonom, krivični i parnični postupak protiv osoba navedenih u članu 3. ovog zakona vodi se prema važećem Zakonu o krivičnom i Zakonu o parničnom postupku."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "constitution",
+      "act": "Ustav Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
+      "article": "čl. 25 st. 2",
+      "url": "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624",
+      "quote": "Nijedan zastupnik neće biti pritvoren ili uhićen od strane bilo kojeg tijela federalne ili županijske vlasti bez odobrenja Skupštine."
+    }
+  ],
+  "explanation": "The pair of BIH-1861 in another canton. Addressee: the police, the prosecutor and the court that act against a deputy of the canton's Assembly. The federal law allows arrest where there are grounds for suspicion and a reason of čl. 146, and detention by the court on the prosecutor's motion, and names no approval; the canton's Constitution forbids both to every body of the federal or cantonal authority until the Assembly approves. Witness: a deputy suspected of a bribe outside the work of the Assembly is in hiding, the canton's police find the deputy, the Assembly has decided nothing. Čl. 25 st. 2 names fewer bodies than HNK čl. 34 st. 2: a municipal body or one of the state is outside. ZKP čl. 223 speaks of approvals 'za krivično gonjenje' and of the prosecutor's steps, not of arrest. The Federation's law on immunity (19/03, ingested in MH-1706; it replaced the High Representative's law of the same content, 52/02) does not reconcile the two. (a) It makes the federal side plainer: čl. 5 has criminal proceedings against members of cantonal legislatures (čl. 3 st. 1) follow the ordinary procedure law unless this law itself provides otherwise, and it provides nothing on arrest or detention; its own immunity covers acts in office only and is no general bar to prosecution (čl. 3, 4). (b) Čl. 8 ends earlier procedural bars to criminal prosecution and to starting civil proceedings. The approval for detention bars neither: without it a deputy can still be investigated, indicted and tried at liberty. (c) Even if čl. 8 were meant to reach it, a law of the Federation cannot delete a provision of a canton's constitution, which only the Assembly amends; the text still stands. That would be a cantonal provision the federal law disapproves of, across two legal orders, which the project records as a finding (docs/method/conflicts.md, 'Čl. 113'), not as a settled pair. For the other side: the Constitutional Court of BiH, U 24/03 of 22. 9. 2004, para. 37, calls the protection from arrest without an approval a 'proceduralni imunitet', and the High Representative told the Court that čl. 8 removes 'sve procesne prepreke za pokretanje postupka' (para. 25). The Court found čl. 8 in conformity with the Constitution of BiH and did not say whether it reaches approvals for detention or the cantons' constitutions. The federal Constitution itself once asked for a House's approval before a member's detention (quoted in para. 62); its present text no longer does (čl. IV.A.13). Čl. 44 of the canton's Constitution already has the narrow immunity of the federal law for the Government (civil liability, acts in office); no amendment of 1999 to 2011 touched čl. 25 st. 2 as far as the text in the corpus shows. Priority: two legal orders, no clause of either text yields. Doubts: a cantonal constitution may have no power to bind federal and judicial authorities in criminal procedure, and then its provision is the defective one; whether a court is a 'tijelo vlasti' (for the police the question does not arise). The Constitution was read on the page of the canton's Ministry of Justice, not in the gazette. Proved once in MH-1706.",
+  "open_terms": [
+    {
+      "term": "osnovi sumnje",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 153 st. 1",
+      "decided_by": "the police body, then the prosecutor (čl. 153 st. 5)",
+      "why": "whether the known facts point to the person is a judgment on the evidence of the case"
+    },
+    {
+      "term": "osnovana sumnja",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 146 st. 1",
+      "decided_by": "the judge for preliminary proceedings, under appeal to the panel",
+      "why": "čl. 21 m) calls it a higher degree of suspicion based on collected evidence; the degree is weighed in each case (needed for the court's detention only)"
+    },
+    {
+      "term": "samo ako se isti cilj ne može ostvariti drugom mjerom",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 145 st. 1",
+      "decided_by": "the judge for preliminary proceedings, under appeal to the panel",
+      "why": "whether a milder measure is enough depends on the case (needed for the court's detention only)"
+    },
+    {
+      "term": "druge okolnosti koje ukazuju na opasnost od bjekstva",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 146 st. 1 tač. a",
+      "decided_by": "the police body for an arrest, the court for detention",
+      "why": "a prognosis from the circumstances; not needed by the witness, who is in hiding ('ako se krije')"
+    },
+    {
+      "term": "osnovana bojazan … naročite okolnosti … u vanrednim okolnostima",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 146 st. 1 tač. b, c, d",
+      "decided_by": "the police body for an arrest, the court for detention",
+      "why": "a prognosis from the circumstances; not needed by the witness"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih2286",
+    "theorem": "BihLaw.Findings.Bih2286.conflict"
+  },
+  "found_in": "MH-1706",
+  "found_at": "2026-12-25"
+}

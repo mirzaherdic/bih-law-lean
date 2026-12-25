@@ -212,3 +212,21 @@ Krivični zakon Federacije Bosne i Hercegovine, built by `scripts/corpus/fbih_cr
 - **Bills, not adopted as far as found**: a draft new law (2014), a draft amending law (2016), a proposal (2022), all on parlamentfbih.gov.ba.
 - `propisi.ks.gov.ba` offers a '12-09' file that is Službeni glasnik **BiH** 12/09, another gazette. Law-firm copies were used to check the result, not as a source.
 - **Not searched**: the FBiH Constitutional Court's judgments on this law; bylaws made under it.
+
+## Law on immunity (MH-1706)
+
+Recipe: `scripts/corpus/fbih_immunity.py`.
+
+| Text | Where | Use |
+|---|---|---|
+| 19/03 (13. 5. 2003), law of the Parliament | Government register, `http://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/5bos.htm`, Internet Archive's copy of 25. 6. 2023 | The text. Croatian page `5hrv.htm`: same provisions |
+| 52/02 (28. 10. 2002), Decision 39/02 of the High Representative of 6. 10. 2002 | `https://www.ohr.int/odluka-kojom-se-proglasava-zakon-o-imunitetu-federacije-bosne-i-hercegovine/`, Internet Archive's copy of 9. 11. 2025 | Compared word by word: small differences of wording only. In force until the Parliament adopted 19/03; not ingested |
+| Constitutional Court of BiH, U 24/03 of 22. 9. 2004 | `https://www.ustavnisud.ba/uploads/odluke/_bs/U-24-03-25275.pdf` | Read whole; quotes the law and its history; čl. 6, 7, 8 in conformity |
+
+- **Access.** On 2026-12-25 `fbihvlada.gov.ba` answered scripts with a page 'One moment, please...' (status 200), so `fbih_register.py list` printed nothing
+  and no error. The Internet Archive has the old register's pages.
+- **Amendment check**: act lists of Službene novine FBiH 2002–2026 (`gazette_toc.py --gazette fbih --match IMUNITET`): 52/02, 19/03 and the rulebook below. Issues
+  2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Not ingested**: the Federal Ministry of Justice's Pravilnik o nadležnosti i načinu rada sudova prilikom rješavanja pitanja imuniteta u krivičnom i parničnom
+  postupku, 1/03 (21. 1. 2003), which names the competent courts (čl. 6 st. 2); its text was not looked for.
+- **Not read**: the gazette pages; judgments of the Constitutional Court of FBiH on immunity.

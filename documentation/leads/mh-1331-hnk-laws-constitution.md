@@ -23,6 +23,7 @@ education inspection, building and spatial planning. Their other articles were n
 
 Certified in MH-1366: BIH-1863 proved once; BIH-1864 rejected (a secret document opened to the ombudsman stays secret from the rest); BIH-1861 waits for the Federation's law on
 immunity, which is not in the corpus. BIH-1862 stays a candidate (`competence`).
+In MH-1706 the law on immunity (19/03) was ingested: BIH-1861 is proved once, and the row on čl. 53 below ('settled' by ZKP čl. 223) is reopened as candidate BIH-2287.
 
 ## The leads of the issue
 

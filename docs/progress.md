@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1706 · FBiH law on immunity (19/03) ingested, 21 norms; BIH-1861 proved, BIH-2286 (the same in Zapadnohercegovački kanton) added and proved, BIH-2287 (approval before the prosecution of ministers, HNK čl. 53) added as candidate
 - 2026-12-25 · MH-1393 · Personal number, special passports and subsequent entry (MH-1054 batch 4): BIH-1904 proved; BIH-1905 to 1909 rejected with Lean theorems (no common case, both followed, citizenship laws)
 - 2026-12-25 · MH-1392 · BIH-1899 to BIH-1903 proved once (collection and cover of special travel documents, putni list, personal number of foreigners); cross-check filed
 - 2026-12-25 · MH-1714 · Norms of the state law on the Agency for identification documents (56/08) extracted: 161 norms, every paragraph and item linked; leads in corpus/notes/state.md

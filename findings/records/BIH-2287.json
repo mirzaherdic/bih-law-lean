@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2287",
+  "title": "Prosecution of a minister of Hercegovačko-neretvanski kanton for an act in office: the prosecutor must prosecute, and earlier procedural bars to prosecution are out of force (FBiH Zakon o krivičnom postupku čl. 18; Zakon o imunitetu čl. 5, 8) vs no prosecution without the prior approval of the Assembly (Ustav HNK čl. 53)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 18",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Tužilac je dužan poduzeti krivično gonjenje ako postoje dokazi da je učinjeno krivično djelo, osim ako zakonom nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o imunitetu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/03",
+      "article": "čl. 5",
+      "url": "https://web.archive.org/web/20230625195043/http://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/5bos.htm",
+      "quote": "Osim ako nije drugačije predviđeno ovim zakonom, krivični i parnični postupak protiv osoba navedenih u članu 3. ovog zakona vodi se prema važećem Zakonu o krivičnom i Zakonu o parničnom postupku."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o imunitetu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/03",
+      "article": "čl. 8",
+      "url": "https://web.archive.org/web/20230625195043/http://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/5bos.htm",
+      "quote": "stavljaju se van snage prethodne proceduralne zabrane krivičnog gonjenja ili pokretanja parničnog postupka protiv onih osoba koje su inače imale pravo na imunitet"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "constitution",
+      "act": "Ustav Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 3/98, 4/00, 7/04",
+      "article": "čl. 53",
+      "url": "https://skupstina-hnz-k.ba/wp-content/uploads/2022/05/ustav-bs.pdf",
+      "quote": "Guverner i zamjenik guvernera, predsjednik i zamjenik predsjednika Skupštine, predsjednik i zamjenik predsjednika Vlade, ministri i njihovi zamjenici ne mogu biti krivično gonjeni niti odgovorni u građanskom postupku za bilo koju radnju učinjenu u vršenju svoje funkcije bez prethodnog odobrenja Skupštine Kantona."
+    }
+  ],
+  "explanation": "Addressee: the prosecutor who has evidence that a member of the cantonal Government committed an offence by an act in office. ZKP čl. 18 obliges the prosecutor to prosecute unless a law provides otherwise. Ustav HNK čl. 53 forbids it until the Assembly approves. MH-1331 dropped the pair as settled by ZKP čl. 223, under which the prosecutor may not open an investigation where a law or a general act based on the Constitution or a law asks for an approval. The Federation's law on immunity (19/03), not in the corpus then, puts this in doubt: čl. 8 ends 'prethodne proceduralne zabrane krivičnog gonjenja' against persons who had a right to immunity, which is just what čl. 53 is; čl. 3 st. 2 leaves members of cantonal governments an immunity from civil liability only; čl. 5 sends the proceedings to the ordinary law. Witness: evidence that a minister took a bribe for a decision of the ministry; the Assembly has given no approval. Doubts, why it is not proved here: (1) čl. 223 may still take in čl. 53, whose text stands in the canton's Constitution: the ZKP is the later law (in force 1. 8. 2003) and names no exception for bars ended before it; then the federal order itself gives way and nothing collides; (2) whether čl. 8 can end a provision of a canton's constitution, a different legal order (see BIH-1861); (3) for the president and deputy president of the Assembly the immunity of čl. 3 st. 1 for acts in office covers criminal liability too, so the witness must be a member of the Government; (4) the governor and deputy governor exist only in the old text. Civil liability is left out: čl. 3 st. 2 forbids it for acts in office altogether, so both texts can be honoured. Ustav Županije Zapadnohercegovačke has no such approval (čl. 44: civil liability only). The cantonal Constitution was read in the Assembly's retyped copy, not in the gazette.",
+  "found_in": "MH-1706",
+  "found_at": "2026-12-25"
+}

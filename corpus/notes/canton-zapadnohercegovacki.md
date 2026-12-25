@@ -156,6 +156,8 @@ Acts: `canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke`, `canton-z
 
 - **Constitution, consolidated here.** The official pages print the text of 1996 and the 52 amendments after it. The readings where an amendment
   is not exact (XXXIV, XXXV, XXXVI with XLV, XLII, LII) are in `meta.json`. Check them before a finding rests on čl. 43, 61, 63, 67 or 69.
+- **Constitution, immunity** (MH-1706). Čl. 25 st. 2 (no arrest or detention of a deputy without the Assembly's approval) collides with the federal ZKP: BIH-2286, proved, the pair of HNK's
+  BIH-1861. Čl. 44 gives the Government immunity from civil liability only, as the federal law on immunity 19/03 čl. 3 st. 2.
 - **Constitution, languages.** Čl. 10: Croatian and Bosniak are official, with the Latin script; no amendment touched it.
 - **Constitution, dead text.** The office of župan went in 2003 (Amendment XXIX), but čl. 81 still speaks of it. Čl. 83 and 78 are transitional.
   Čl. 74 names the Federation's High Judicial and Prosecutorial Council.

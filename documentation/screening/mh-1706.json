@@ -1,0 +1,157 @@
+{
+ "issue": "MH-1706",
+ "kind": "sweep",
+ "title": "FBiH law on immunity (19/03) čl. 3, 4, 5 and 8 against the approvals of an assembly in the constitutions of Hercegovačko-neretvanski and Zapadnohercegovački kanton; nothing else of the law was searched",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-imunitetu-federacije-bosne-i-hercegovine",
+   "fingerprint": "2ae0c4e5024b9f6d2c42973861ea82446156bb7eb94c54e2a3f2115dd5826f92",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o imunitetu čl. 3, 4, 5, 8",
+     "FBiH Zakon o krivičnom postupku čl. 18, 145, 146, 148, 153, 223",
+     "Ustav HNK čl. 34, 53",
+     "Ustav Županije Zapadnohercegovačke čl. 25, 44"
+    ],
+    "findings": [
+     "BIH-2286",
+     "BIH-2287"
+    ],
+    "related": [
+     "BIH-1861"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md"
+    ],
+    "note": "Read against each other. The two constitutions were searched by words (immunity, detention, arrest, prosecution, liability) for approvals; they are the only cantonal constitutions in corpus/. ŽZH čl. 25 st. 1 and 44, HNK čl. 34 st. 1: the same immunity as čl. 3, no collision. ŽZH čl. 55 st. 2 (judges) is outside this law, see BIH-1562."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 within itself and against the other laws and the federal Constitution"
+    ],
+    "issue": "MH-1719",
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md"
+    ],
+    "note": "The law was ingested here and only its bearing on the cantonal approvals was searched. MH-1719 searches it whole, with the rulebook of 1/03 if its text is found."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)"
+    ],
+    "issue": "MH-1719",
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md"
+    ],
+    "note": "The law was ingested here and only its bearing on the cantonal approvals was searched. MH-1719 searches it whole, with the rulebook of 1/03 if its text is found."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)"
+    ],
+    "issue": "MH-1719",
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md"
+    ],
+    "note": "The law was ingested here and only its bearing on the cantonal approvals was searched. MH-1719 searches it whole, with the rulebook of 1/03 if its text is found."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)"
+    ],
+    "issue": "MH-1719",
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md"
+    ],
+    "note": "The law was ingested here and only its bearing on the cantonal approvals was searched. MH-1719 searches it whole, with the rulebook of 1/03 if its text is found."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)"
+    ],
+    "issue": "MH-1719",
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md"
+    ],
+    "note": "The law was ingested here and only its bearing on the cantonal approvals was searched. MH-1719 searches it whole, with the rulebook of 1/03 if its text is found."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)"
+    ],
+    "issue": "MH-1719",
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md"
+    ],
+    "note": "The law was ingested here and only its bearing on the cantonal approvals was searched. MH-1719 searches it whole, with the rulebook of 1/03 if its text is found."
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)"
+    ],
+    "issue": "MH-1719",
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md"
+    ],
+    "note": "The law was ingested here and only its bearing on the cantonal approvals was searched. MH-1719 searches it whole, with the rulebook of 1/03 if its text is found."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)"
+    ],
+    "issue": "MH-1719",
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md"
+    ],
+    "note": "The law was ingested here and only its bearing on the cantonal approvals was searched. MH-1719 searches it whole, with the rulebook of 1/03 if its text is found."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)"
+    ],
+    "issue": "MH-1719",
+    "evidence": [
+     "documentation/leads/mh-1331-hnk-laws-constitution.md"
+    ],
+    "note": "The law was ingested here and only its bearing on the cantonal approvals was searched. MH-1719 searches it whole, with the rulebook of 1/03 if its text is found."
+   }
+  ]
+ }
+}
