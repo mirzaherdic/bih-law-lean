@@ -175,5 +175,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Veterinary laws (MH-1634, the FBiH Zakon o veterinarstvu 46/00) | `conventions/veterinary.md` |
 | Value keys besides deadlines and fines (MH-1634) | `conventions/veterinary.md` |
 | Lists (MH-1634) | `conventions/veterinary.md` |
+| Animal welfare laws (MH-1661, the state law 25/09, 9/18) | `conventions/veterinary.md` |
+| Plant protection products laws (MH-1661, the state law 49/04) | `conventions/veterinary.md` |
 | Cantonal weapons laws (MH-1644, the ZDK Zakon o nabavljanju, držanju i nošenju oružja i municije 9/13, 1/14, 13/18) | `conventions/weapons.md` |
 | USK weapons law (MH-1643, the Zakon o oružju i municiji Unsko-sanskog kantona 15/21, 16/22) | `conventions/weapons.md` |

@@ -23,6 +23,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o državnoj službi u institucijama BiH (MH-1516) | `notes/state.md` |
 | Zakon o Upravi za indirektno oporezivanje (MH-1514) | `notes/state.md` |
 | Zakon o slobodi pristupa informacijama na nivou institucija BiH (MH-1278) | `notes/state.md` |
+| Zakon o zaštiti i dobrobiti životinja, Zakon o fitofarmaceutskim sredstvima BiH (MH-1661) | `notes/state.md` |
 | Zakon o organizaciji organa uprave u FBiH (MH-513) | `notes/fbih.md` |
 | Zakon o inspekcijama FBiH (MH-530) | `notes/fbih.md` |
 | Porodični zakon FBiH (MH-1251) | `notes/fbih.md` |

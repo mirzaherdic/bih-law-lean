@@ -1,4 +1,4 @@
-# Norm conventions: veterinary matters
+# Norm conventions: veterinary matters, animal welfare and plant protection
 
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"). Read it, after the README, to extract norms
 from acts of this kind; notes on single acts are in `corpus/notes/` (index: `corpus/conventions-and-notes.md`).
@@ -19,3 +19,13 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
 - Lists (MH-1634): tasks, powers and offences one norm per item; a list of measures of which "one or more" may be ordered, of grounds, of
   conditions, of aims or of contents is one norm that names every item by its number, with a `covered` record. Regulations a minister
   "propisuje" are `competence`. "Ima pravo i obavezu" of an inspector is `obligation`.
+- Animal welfare laws (MH-1661, the state law 25/09, 9/18) add `keeper of a pet`, `keeper of a dog or cat`, `pet shop`, `slaughterhouse`, `owner of an animal
+  shelter`, `hygiene service`, `user of a hunting ground`, `keeper of animals in a zoo or at an exhibition`, `legal person carrying out animal experiments`,
+  `official veterinarian`, `Ethics Commission`, `Expert Council`. "Smatra se mučenjem životinja" is a `definition`. Value keys: `age_days_max_exclusive`,
+  `age_weeks_max_exclusive`, `age_years_max_exclusive`, `period_hours_after_birth`, `applies_from_year`.
+- Plant protection products laws (MH-1661, the state law 49/04) write "plant protection products" for "fitofarmaceutska sredstva (FFS)" and use `trader in plant
+  protection products`, `user of plant protection products`, `applicant for registration`, `registration holder`, `Commission for plant protection products`,
+  `Administration of BiH for Plant Health Protection`, `competent authorities of the entities and Brčko District`, `provider of a public service`,
+  `certification body`, `equipment holder`, `agricultural` / `phytosanitary` / `sanitary inspector`. "Na prijedlog Uprave" is a condition of the Council of Ministers'
+  power. Value keys: `registration_years_max`, `extension_years_max`, `permit_years_max`, `permit_days_max`, `deadline_months_before_min`,
+  `retention_years_min`, `deadline_date_each_year`. A mandatory fine ("mandatna kazna") is `fine_km`, with a condition saying it is collected on the spot.

@@ -326,3 +326,16 @@ Acts: `state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i
   čl. 17 st. 9 (an annual report of st. 6 and 7, which are on quarterly ones), čl. 28 st. 7 (čl. 19 st. 3).
 - **Garbled condition**: čl. 19 st. 5 ('osim ako … i ako bi se … onemogućilo') read literally lifts the restriction where publication does harm.
 - **Pairs compared and dropped**: `documentation/leads/mh-1278-freedom-of-information.md`.
+
+## Zakon o zaštiti i dobrobiti životinja, Zakon o fitofarmaceutskim sredstvima BiH (MH-1661)
+
+Acts: `state/zakon-o-zastiti-i-dobrobiti-zivotinja`, `state/zakon-o-fitofarmaceutskim-sredstvima-bosne-i-hercegovine`
+
+Norm conventions of both: `corpus/conventions/veterinary.md`; leads: `documentation/leads/mh-1661-animal-welfare-plant-protection.md`.
+
+- 25/09, 9/18: 312 norms on all 44 articles. Items `aa)` to `kk)` of čl. 4 have no `tač.` form: they are further norms on `čl. 4`. The ban on raising animals
+  for fur (čl. 4 item bb) carries the condition that it takes effect in 2028 (čl. 43 st. 5). Čl. 41 and 42 cite "stav (1)" of čl. 37 and 38, which number no
+  paragraph; `refs` name the item (`čl. 37 tač. a`).
+- 49/04: 370 norms on all 67 articles. Paragraphs are printed "1." and cited `st. 1`. Čl. 15 goes from st. 1 to st. 3, čl. 28 st. 2 from f) to j) and čl. 59 st. 2 from
+  c) to e) in the gazette. Čl. 18 letters the parts of one sentence: two norms, on the active substance (a to g) and on the product (h to j). Item i) of
+  čl. 59 st. 2 is a duty of its own, not a part of the information listed. Item e) of čl. 23 st. 2 is the power whose grounds are a) to d).
