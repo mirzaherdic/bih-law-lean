@@ -105,6 +105,12 @@ inductive Post where
   | schoolBoard
   /-- Founder of a school, a preschool institution or a playroom. -/
   | founder
+  /-- Teacher or professional associate ('učitelj', 'nastavnik', 'stručni suradnik') of a primary school (BIH-2174 on). -/
+  | primaryTeaching
+  /-- The same of a secondary school. -/
+  | secondaryTeaching
+  /-- Preschool teacher ('odgojitelj') or professional associate of a preschool institution. -/
+  | preschoolTeaching
   deriving Repr, DecidableEq
 
 /-- A person once convicted, by a final judgment under the criminal law of the Federation, who seeks a post. -/

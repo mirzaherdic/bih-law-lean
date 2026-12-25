@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1597 · BIH-2177, 2180, 2181, 2182, 2203 proved (BPK, HNK, USK: school staff barred after an offence judged to make them unfit, vs the FBiH Krivični zakon čl. 117, 119, 121), each on an open term; where an HNK school body judges unworthiness, the case after prison is proved on both readings of the bar
 - 2026-12-25 · MH-1596 · BIH-2187, 2194, 2206, 2207, 2208 (teachers and school staff barred after listed offences in Posavina, SBK and ŽZH, against the FBiH Krivični zakon) proved; shared model for listed offences in Bih2187; cross-check filed
 - 2026-12-25 · MH-1587 · FBiH rulebook on medical assessment with the Lista invaliditeta (63/21) and the war invalids' rulebooks 41/04 searched; 14 candidates (BIH-2640 to 2653); leads on the veterans' law passed to MH-1608; MH-1925 looks for the rulebooks 41/25 and 78/21
 - 2026-12-25 · MH-1593 · Cross-checked five cantonal bars on convicted persons against the FBiH Krivični zakon čl. 117, 119, 121: BIH-1792 to BIH-1796 certified; the shared module (BIH-1792) now says that offenders under a special law (čl. 14 st. 2) are outside it.

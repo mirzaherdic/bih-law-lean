@@ -70,6 +70,9 @@ What sets some apart:
 
 - **An open term judged by a school body** (HNK, SBK teachers; the K10 and Posavina preschool laws add such a body too): the bar may be that body's decision rather
   than a consequence 'po sili zakona' (KZ čl. 117 st. 3).
+  Decided in MH-1597 (BIH-2177, 2180, 2181, 2182, 2203 proved, on an open term): the case after prison stands on both readings, because KZ čl. 121 st. 1
+  leaves only security measures and legal consequences as limits; the case after a fine needs the bar to be a legal consequence. Where no body is named (BPK,
+  USK) it is one. The shape `judgedBar` and its theorems are in `BihLaw/Findings/Bih2177.lean`.
 - **TK school heads** (BIH-2197 to 2199): another item of the same article leads to a rule that excepts rehabilitated persons; the cited item does not repeat it.
 - **Police commissioners** (BIH-2184, 2196, 2210): conviction **and** disciplinary punishment are joined by 'i'; the witness has both. A candidate is a serving officer, and
   a long sentence ends the service, so certify them on the fined officer (as MH-1307 did), not on the ten years.
