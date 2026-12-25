@@ -225,3 +225,19 @@ Recipe `scripts/corpus/fbih_veterans_pensions_honours.py`; edits and the transcr
 - **Not in the gazette**: the programme is published on the website (point 29); the act lists 2018–2026 show none (MH-1568's search for HRANITELJ).
 - **Annexes** (point 26), read, not ingested: forms B-01 and B-03 to B-07 (Word; blanks) and the list of certified educators (`fceca01c-acde-41ff-bd3e-d61df73e040c`, names of persons). Form B-02, the training plan, is not on the page.
 - **Scans.** Pages of 2026 are plain JPEG images; those of 2025 need `g4.py --place --dark 0`.
+
+## Rulebooks on documents for the child allowance (MH-1868)
+
+`corpus/fbih/pravilnik-o-potrebnoj-dokumentaciji-za-ostvarivanje-prava-na-djeciji-dodatak` (71/24 with 4/25) and `…-na-djecji-dodatak-69-22`, built by `scripts/corpus/fbih_child_allowance_rulebook.py`. Read on 2026-12-24 and 25. Files `F/…` are at `https://api.fmrsp.gov.ba/files/`.
+
+| Text | Where | Use |
+|---|---|---|
+| 71/24 (11. 9. 2024), pp. 22–25, Bosnian, text layer | Kanton Sarajevo ministry, `https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/71_24.pdf` | base text |
+| 71/24, 20 pages, all three languages, OCR text layer | `F/eee242c7-568d-40b2-a35b-6752cafb1a3e` | not used: poorer text |
+| Form FBIH-DD, Bosnian | `F/217f1b90-6f22-49b2-9cbf-62ebe81194a0` | read, not ingested |
+| 4/25 (22. 1. 2025, act 70), pp. 5–6, JPEG scan | `F/83322b3e-6b6a-4d48-86f9-9aa6aa542903` (SHA-256 `0cf889add919f4407df7405395f02967e6c280bf475a3d7e8e2c130f121256b7`) | Bosnian text transcribed by hand; the other two prints say the same |
+| 69/22 (31. 8. 2022, act 1572), text layer, all three languages | the Ministry's old site, Wayback snapshot 20230516074934 (address in the recipe) | base text of the repealed act |
+| Instruction ('Uputa') to the centres for social work, 05-02/3-1981/24 of 12. 12. 2024, scan; Croatian 'Naputak' `F/b911d009-aca5-4c4d-9464-6f842c94b1dc` | `F/35ed0b53-b9d1-4898-b4a3-9e069dfec026` | points 1–23 read, **not ingested**: not in the gazette, an internal instruction |
+
+- **The list of files as JSON**: `https://api.fmrsp.gov.ba/api/posts/zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u--federaciji-bih`. The server leaves out its intermediate certificate (`fbih_civilian_victims_bylaws.fetch` adds it).
+- **Act lists** 2022–2026 on sluzbenilist.ba (`gazette_toc.py --gazette fbih`): 69/22, 71/24, 4/25, no other; 2022/004 and 2022/005 list no act.

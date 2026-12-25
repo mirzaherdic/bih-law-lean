@@ -52,4 +52,4 @@ ML čl. 113 st. 2 does not settle the first two: the Law is later than 63/14 (`d
 
 ## Not in the corpus
 
-Pravilnik o potrebnoj dokumentaciji za ostvarivanje prava na dječji dodatak (69/22): decides the main doubt of BIH-2508. Ingestion filed as an issue.
+Pravilnik o potrebnoj dokumentaciji za ostvarivanje prava na dječji dodatak: read in MH-1868 (69/22, and 71/24 with 4/25 which replaced it). It sets no time limit, so the main doubt of BIH-2508 is gone. It reads čl. 5 st. 1 and 2 as three months that end a month earlier: `documentation/leads/mh-1868-child-allowance-rulebook.md`.

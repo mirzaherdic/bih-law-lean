@@ -1,0 +1,30 @@
+{
+  "title": "Pravilnik o potrebnoj dokumentaciji za ostvarivanje prava na dječiji dodatak",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 71/24, 4/25",
+  "source_urls": [
+    "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/71_24.pdf",
+    "https://api.fmrsp.gov.ba/files/83322b3e-6b6a-4d48-86f9-9aa6aa542903",
+    "https://api.fmrsp.gov.ba/files/eee242c7-568d-40b2-a35b-6752cafb1a3e",
+    "https://api.fmrsp.gov.ba/files/217f1b90-6f22-49b2-9cbf-62ebe81194a0",
+    "https://fmrsp.gov.ba/zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u--federaciji-bih"
+  ],
+  "fetched_at": "2026-12-25T13:35:38Z",
+  "consolidated": false,
+  "articles": 31,
+  "notes": [
+    "Rulebook of the Federal Minister of Labour and Social Policy under čl. 48 of the Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine (52/22, MH-1537), as amended by 58/24, no. 05-02/3-1981/24 of 2. 9. 2024, Službene novine Federacije BiH 71/24 (11. 9. 2024); in force on the day after publication (čl. 31), 12. 9. 2024. Čl. 30 ends the rulebook of the same subject 69/22 (corpus/fbih/pravilnik-o-potrebnoj-dokumentaciji-za-ostvarivanje-prava-na-djecji-dodatak-69-22).",
+    "4/25 (22. 1. 2025, act 70; no. 05-02/3-1981/24 of 14. 1. 2025) replaced čl. 9 st. 3 and čl. 24 st. 2, put in a new čl. 15 st. 3 and replaced the former st. 3 as st. 4; in force from the day after publication (its čl. 4), 23. 1. 2025. It has no transitional rule.",
+    "Text: the Bosnian print in the gazette pages (a PDF with a Unicode text layer, pp. 22-25) posted by the Ministry for Labour, Social Policy, Displaced Persons and Refugees of Kanton Sarajevo. 4/25: the Federal Ministry's file is a scan of gazette pp. 5-6 without a text layer; its Bosnian text was transcribed by hand from the page image (scripts/corpus/transcribed/) and read beside the Croatian and Serbian prints, which say the same. No official consolidated text was found.",
+    "Act lists of Službene novine FBiH 2022-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-24, MH-1868; 2022/004 and 2022/005 list no act): 4/25, no other amending act.",
+    "Form FBIH-DD (the application, čl. 5), 'sastavni dio' of the rulebook, gazette pp. 26-28, is not in articles.jsonl; the Ministry also posts it alone (https://api.fmrsp.gov.ba/files/217f1b90-6f22-49b2-9cbf-62ebe81194a0). It was read (MH-1868) for time limits: it has the representative's statement that changes will be reported at once ('odmah'), and none for proof of continued conditions.",
+    "Kept as published: 'metodom slučajnog uzroka' for 'uzorka' (čl. 29 st. 2); 'Obavijest o mjestu prebivališta-boravišta' in čl. 8 and 9 st. 1 beside 'Obavijest o evidenciji prebivališta-boravišta' in st. 2 of both; 'člana 4. stav (1) tačka c) Zakona', though čl. 4 of the law has no numbered paragraph; 'dječiji' beside the law's 'dječji'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-pravilnik-o-potrebnoj-dokumentaciji-za-ostvarivanje-prava-na-djeciji-dodatak.json; every inserted text was found in the amending act's page): 4/25 čl. 1: replace_paragraph čl. 9; 4/25 čl. 2 st. 2: replace_paragraph čl. 15; 4/25 čl. 2 st. 1: insert_paragraph čl. 15; 4/25 čl. 3: replace_paragraph čl. 24."
+  ],
+  "published": {
+    "issue": "71/24",
+    "date": "2024-09-11",
+    "source": "act list of Službene novine FBiH 71/24 on sluzbenilist.ba (gazette_toc.py, MH-1868)"
+  }
+}

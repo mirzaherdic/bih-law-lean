@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1868 · FBiH rulebook on documents for the child allowance ingested: 71/24 with 4/25 (31 articles, 98 norms) and the repealed 69/22 (28 articles, 85 norms). None sets a time limit for proof of continued conditions, so BIH-2508 stands.
 - 2026-12-25 · MH-1854 · ZDK and SBK laws on the execution of the budget for 2026 read whole: 542 norms, 8 candidates (BIH-2491 to 2498); the laws for 2024 and 2025 are MH-1863
 - 2026-12-25 · MH-1869 · FBiH law on foreign exchange (47/10, 35/26): 298 norms of all 74 articles, every paragraph and item read; candidate search filed (MH-1873)
 - 2026-12-25 · MH-1862 · ŽZH police pay base found: the gazette's archive is open to guests for issues older than 365 days; decisions on the base 9/23, 20/24, 11/25 and the police pay decree 7/08 ingested (30 norms); gross base times coefficient, net, keeps the 90% cap for every rank from 2024 to May 2026: no candidate. Kanton 10 (490 KM) not reachable; the act lists of Službene novine KS name no agreement on the police base. Follow-ups MH-1871, MH-1872

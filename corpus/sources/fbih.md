@@ -295,7 +295,7 @@ Recipe: `scripts/corpus/administrative_fees.py --act fbih`; URLs and text fixes 
 |---|---|---|
 | Zakon o materijalnoj podršci porodicama s djecom u Federaciji BiH, 52/22 (1. 7. 2022) | the Government's register, `https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-…`, read as `https://web.archive.org/web/20230128225156id_/…`; Croatian text `https://web.archive.org/web/20230401162959id_/https://fbihvlada.gov.ba/hr/29-…` | text of the act; the Croatian one compared by numbers |
 | Zakon o izmjenama i dopunama, 58/24 (26. 7. 2024) | the same, `/bs/13-zakon-o-izmjenama-i-dopunama-…`, read as `https://web.archive.org/web/20250123011350id_/…`; the law as adopted: `https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2024/Zakon_mat_podr%C5%A1ka_bos.pdf` | applied; the two agree word for word |
-| Pravilnik o potrebnoj dokumentaciji za ostvarivanje prava na dječji dodatak, 69/22 (31. 8. 2022) | act list only (sluzbenilist.ba) | **Not ingested**; text not searched for |
+| Pravilnik o potrebnoj dokumentaciji za ostvarivanje prava na dječji dodatak, 69/22 (31. 8. 2022) | `corpus/sources/fbih--social-protection.md` | ingested with its successor 71/24 (MH-1868) |
 
 `fbihvlada.gov.ba` answered the runner on 2026-12-24 with a page that asks for a browser ('One moment, please...'), for the new and the old register alike. It was not
 worked around: use the Wayback Machine's copies (list them with its CDX API) or the Parliament's folders.

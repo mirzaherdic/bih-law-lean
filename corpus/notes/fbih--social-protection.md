@@ -170,3 +170,15 @@ Act: `fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i
 - **Wrong as printed**: point 6 cites 'tačke 5.1.' (point 5 has no sub-points); points 13.1 and 20.4 count three modules of additional training, 13.1 lists five; 13.1 names čl. 50 st. 2 of the law, the additional fields are in st. 4. The linter leaves these chains unread.
 - **Terms.** 'Federalno ministarstvo' is the law's 'Ministarstvo'; 'edukatorska' and 'edukativna grupa' are the same group. Passive duties to hold the training are read as the Ministry's (point 3).
 - **Leads, not findings**: `documentation/leads/mh-1573-fbih-foster-training-programme.md`.
+
+## Rulebooks on documents for the child allowance, 71/24 with 4/25 and 69/22 (MH-1868)
+
+Acts: `fbih/pravilnik-o-potrebnoj-dokumentaciji-za-ostvarivanje-prava-na-djeciji-dodatak`, `fbih/pravilnik-o-potrebnoj-dokumentaciji-za-ostvarivanje-prava-na-djecji-dodatak-69-22`
+
+- **Which one governs.** 71/24 from 12. 9. 2024, its čl. 9 st. 3, 15 st. 3 and 4 and 24 st. 2 as 4/25 wrote them from 23. 1. 2025; 69/22 from 1. 9. 2022 until 12. 9. 2024. The issue that asked for 69/22 did not know of 71/24.
+- **69/22 cites the law before 58/24** (čl. 4 tač. d and e, 12, 13, 15 st. 3); corpus/ holds the law with 58/24, so do not follow those references into it.
+- **No time limit** for proof of continued conditions in the rulebook in force (BIH-2508).
+- **Who supplies a document.** The articles say only 'prilaže se'. Čl. 27 st. 1 (69/22: čl. 25 st. 1) has the authority obtain everything except the application and the bank contract, so these duties are the authority's in the norms; the applicant's are the application, the
+  bank contract and what čl. 23 (69/22: čl. 22) headed 'koje pribavljaju strani državljani' asks for. A document 'ne može biti stariji od' is a `prohibition` with `document_age_months_max`.
+- **Names.** 'Obavijest o mjestu prebivališta-boravišta' and 'Obavijest o evidenciji prebivališta-boravišta' are one document, form PBA-3.
+- **Leads, not findings**: `documentation/leads/mh-1868-child-allowance-rulebook.md`.

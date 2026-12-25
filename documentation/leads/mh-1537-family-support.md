@@ -23,6 +23,6 @@ Against the Kanton Sarajevo social protection law and kindergarten Decree: `docu
 - **Čl. 46**: the special rule on pay compensation was due within three years of the entry into force (in 2025); not checked whether it was adopted.
 - **Čl. 6 st. 1** gives the rights regardless of 'imovina' and 'mjesto prebivališta', čl. 9 and 13 set residence and income: 'licima koja ispunjavaju propisane uslove' settles it.
 
-## Not ingested
+## Rulebook under čl. 48
 
-Pravilnik o potrebnoj dokumentaciji za ostvarivanje prava na dječji dodatak (69/22, made under čl. 48; it is older than 58/24, so its renewal rules may be stale).
+Ingested in MH-1868: 71/24 with 4/25, and 69/22, which it repealed. It sets no time limit for čl. 16 d) and answers the question on čl. 5: `documentation/leads/mh-1868-child-allowance-rulebook.md`.

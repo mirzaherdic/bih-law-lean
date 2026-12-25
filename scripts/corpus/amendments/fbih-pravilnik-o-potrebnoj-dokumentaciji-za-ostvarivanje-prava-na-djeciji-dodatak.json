@@ -1,0 +1,6 @@
+[
+  {"op": "replace_paragraph", "by": "4/25 čl. 1", "article": "čl. 9", "paragraph": 3, "expect": "(3) U skladu s odredbom", "text": "(3) U skladu s odredbom člana 4. stav (1) tačka c) Zakona, pod članovima porodice iz stava (1) ovoga člana smatraju se djeca i njihovi roditelji ili posvojitelji, odnosno djeca i njihovi srodnici koji su ih zakonski dužni izdržavati."},
+  {"op": "replace_paragraph", "by": "4/25 čl. 2 st. 2", "article": "čl. 15", "paragraph": 3, "expect": "(3) Bankovni račun", "text": "(4) Ukoliko dijete nije korisnik prava prema federalnim propisima o zaštiti lica s invaliditetom iz stava (3) ovoga člana, bankovni račun mora biti otvoren na ime djeteta ili zakonskog zastupnika djeteta."},
+  {"op": "insert_paragraph", "by": "4/25 čl. 2 st. 1", "article": "čl. 15", "after": 2, "text": "(3) Bankovni račun mora biti otvoren na ime djeteta ukoliko je dijete, kao osoba s invaliditetom, korisnik prava na ličnu invalidninu, dodatak za njegu i pomoć od drugog lica i ortopedski dodatak prema federalnim propisima o zaštiti lica s invaliditetom."},
+  {"op": "replace_paragraph", "by": "4/25 čl. 3", "article": "čl. 24", "paragraph": 2, "expect": "(2) Dokaz iz stava (1)", "text": "(2) Dokaz iz stava (1) ovoga člana predstavlja izjava zakonskog zastupnika djeteta ovjerena od strane nadležnog opštinskog organa uprave ili notara."}
+]

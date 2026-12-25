@@ -145,6 +145,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Bylaws on the federal institutions of social protection (MH-1565) | `notes/fbih--social-protection.md` |
 | Rulebooks on foster care: housing conditions 31/18, central register 35/18 (MH-1568) | `notes/fbih--social-protection.md` |
 | Programme of basic and additional training of foster carers for 2026 (MH-1573) | `notes/fbih--social-protection.md` |
+| Rulebooks on documents for the child allowance, 71/24 with 4/25 and 69/22 (MH-1868) | `notes/fbih--social-protection.md` |
 | Правилник о условима за избор у научно-наставна … звања (MH-484) | `notes/rs.md` |
 | Zakon o poljoprivrednom zemljištu (MH-483) | `notes/rs.md` |
 | Zakon o uređenju prostora i građenju (MH-502, MH-503) | `notes/rs.md` |
