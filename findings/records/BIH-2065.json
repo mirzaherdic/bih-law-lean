@@ -3,7 +3,7 @@
   "title": "Priority right of use for building not yet exercised, on the former owner's death: inherited together with the temporary right of use by all the legal heirs (FBiH Zakon o građevinskom zemljištu čl. 27 st. 2, čl. 23 st. 3) vs inherited only by legal heirs who are members of his household (čl. 37 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-1197. Addressee: the legal heirs of a former owner who still held the temporary right of use. Čl. 23 st. 3 gives that right to all the legal heirs, and čl. 27 st. 2 makes the priority right for building pass with it. Čl. 37 st. 1 gives the priority right only to heirs of the former owner's household. Witness: the only heir is a brother who lived elsewhere; st. 2 frees descendants, adoptees, parents and adopters from the household condition, not him. Under čl. 27 he inherits the priority right with the temporary one, under čl. 37 he does not. Doubts: (1) čl. 36 speaks of an exercised ('ostvareno') priority right and čl. 37 may continue it, so that čl. 27 governs the right not yet exercised and čl. 37 the exercised one; but čl. 37 st. 1 has no such word, and st. 2 names the exercised right apart. (2) Čl. 37 may be the special rule on who inherits, čl. 27 only saying that the two rights are not split; then the heirs of čl. 23 st. 3 and of čl. 37 differ and the rights are split after all. Time: the FBiH Zakon o stvarnim pravima (66/13, applied six months after its entry into force) ended the application of older rules that dispose of state-owned immovables differently (čl. 370 st. 1), turned rights of use into ownership (čl. 339, 347 st. 4) and prevails in a collision (čl. 371 st. 3); the case is a succession opened before then. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
   "found_in": "MH-1197",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1492): BihLaw.Findings.Bih2065.not_genuine (settled). Čl. 27 st. 2 governs the priority right only while it passes 'zajedno sa' the temporary right, so before it is exercised; čl. 37 st. 1, as worded, governs its inheritance at every stage. For inheritance čl. 27 st. 2 is strictly narrower and prevails: the brother inherits. The act confirms the division: čl. 36 st. 1, to which čl. 37 refers, speaks of the 'ostvareno' right, čl. 17 st. 2 sends the right acquired on the basis of the priority right to čl. 36 and 37, also for inheritance, and čl. 28 gives the unexercised right to the former owner's legal successors without a word on the household. Read so, the two articles never meet (apart_if_exercised_only). The limb of čl. 27 st. 2 on transfer between the living is another fact and is compared apart; compared whole, the conditions would cross (conflict_if_whole).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2065",
+    "theorem": "BihLaw.Findings.Bih2065.not_genuine"
+  }
 }

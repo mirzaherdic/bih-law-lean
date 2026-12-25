@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1492 · FBiH building land law within itself: BIH-2064, 2066, 2070 proved once; BIH-2063, 2065, 2067, 2069 rejected (specialis within the act; 2069 also posterior, the planning law); BIH-2068 and 2071 stay candidates with the doubt written
 - 2026-12-25 · MH-1496 · BIH-1652, BIH-1653, BIH-1654, BIH-1655 and BIH-1657 cross-checked and certified (accessibility: Kanton Sarajevo decree 5/00 against the FBiH decree 48/09)
 - 2026-12-25 · MH-1480 · 62 more judgments, rulings and opinions of the Constitutional Court of FBiH read in cantonal and municipal gazettes; čl. 72a of the registers law ends with U-8/16 on 7. 12. 2016; 112 numbers still unread (MH-1822)
 - 2026-12-25 · MH-1817 · USK decision on police coefficients and police collective agreement (both 13/24) ingested, 273 norms, compared with the police officials law, the FBiH police pay law, the Zakon o radu and the Zakon o štrajku: 5 candidates (BIH-2412 to 2416); certify MH-1826, follow-up MH-1827

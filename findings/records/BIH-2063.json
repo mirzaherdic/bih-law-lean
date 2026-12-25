@@ -1,9 +1,9 @@
 {
   "id": "BIH-2063",
   "title": "User of allotted, undeveloped town building land who develops the whole area himself: owes no development fee (FBiH Zakon o građevinskom zemljištu čl. 72 st. 2) vs the contract on that development is to provide that he pays the fee for the development of the whole area (čl. 72 st. 3)",
-  "kind": "duty_conflict",
+  "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-1197. Addressee: the user of land that was allotted undeveloped, and the municipality that contracts with him. St. 2 obliges him to develop the whole area himself and in that case frees him from the development fee. St. 3 has the municipality agree with that same user on the pace of the works, and says the contract 'will' provide that he pays the fee for the development of the whole area. He would then bear the works and the fee that stands for the actual costs of the same works (čl. 70 st. 1). Doubts: (1) the second sentence of st. 3 may state what is owed when the user does not perform (a sanction), or read 'plaća naknadu' as bearing the costs by doing the works; the text says neither. (2) St. 3 applies only 'kada je to potrebno', so it may be argued to be the special rule against st. 2; but it says nothing of that kind and the need concerns the pace of the works, not the fee. (3) A person whom st. 2 frees can bring no proof that the development fee was paid, which čl. 62 st. 4 wants before the building permit; read there as proof of the fees that are owed. Time: the FBiH Zakon o stvarnim pravima (66/13, applied six months after its entry into force) ended the application of older rules that dispose of state-owned immovables differently (čl. 370 st. 1), turned rights of use into ownership (čl. 339, 347 st. 4) and prevails in a collision (čl. 371 st. 3); the case is an allotment made before then. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
   "found_in": "MH-1197",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1492): BihLaw.Findings.Bih2063.not_genuine (settled). 'Ugovorom' in the second sentence of čl. 72 st. 3 is the contract of its first sentence, made with the user of st. 2 'kada je to potrebno'. So st. 3 governs the same user with one condition more, is strictly narrower and prevails; without a contract st. 2 stands and no fee is owed. Read as the sanction for a user who does not perform, the sentence does not reach a performing user at all (no_collision_if_sanction). Only if it bound every user of st. 2, with or without a contract, would the paragraphs collide (conflict_if_always).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2063",
+    "theorem": "BihLaw.Findings.Bih2063.not_genuine"
+  }
 }

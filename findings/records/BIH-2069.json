@@ -3,7 +3,7 @@
   "title": "Division of a cadastral parcel of other building land by inheritance or sale, not carried out under the planning rules: may be the legal basis for forming building parcels (FBiH Zakon o građevinskom zemljištu čl. 81) vs the shape and area of a parcel may change only on the basis of a spatial plan or parcelation plan (čl. 19, applied by čl. 78)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-1197. Addressee: the body forming building parcels, and owners who divide a parcel. As printed, čl. 81 lets a division serve as the basis for building parcels if ('ukoliko') it was not carried out in accordance with the planning rules. Čl. 19, which čl. 78 extends to other building land, allows a parcel to change only on the basis of a plan. Witness: two heirs divide a parcel outside town in a way the plan does not allow. The words very likely lost a 'ne' ('ne može biti pravni osnov … ukoliko dioba nije provedena saglasno …'), which would make the two articles agree; the two copies of 67/05 compared in MH-1195 have the same words. Doubts: (1) a court may read the evident sense. (2) If the sentence is taken as written, čl. 81 is narrower than čl. 19 (divisions by inheritance or transfer, other building land) and may prevail as special; the planning law 2/06 (čl. 50 st. 1) is later and requires a plan for every parcelation. The cantonal planning laws ask for a plan or consent too (HNK čl. 67 st. 1, SBK čl. 93, Kanton 10 čl. 95); not recorded apart. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
   "found_in": "MH-1197",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "Settled on the text as printed, proved in Lean (MH-1492): BihLaw.Findings.Bih2069.not_genuine (settled) and planning_not_genuine. Čl. 81 reaches only other building land in private ownership, divided on inheritance or transfer against the planning rules; čl. 19 with čl. 78 reaches every change of a building-land parcel, so čl. 81 is the special rule of the same act. The planning law 2/06 čl. 50 is later, of the same order and rank, and prevails where it applies; by its čl. 1 it regulates land use at the level of the Federation, so its conditions cross with those of čl. 81 (were it a rule for all land, an earlier special rule would stand against a later general one: conflict_if_general). Čl. 81 has very likely lost a 'ne'; with it the articles agree (agree_if_corrected). The defect is one of the text, recorded in corpus/notes/fbih--property-and-planning.md, not a clash of two rules.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2069",
+    "theorem": "BihLaw.Findings.Bih2069.not_genuine"
+  }
 }

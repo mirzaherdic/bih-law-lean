@@ -3,7 +3,7 @@
   "title": "Fine for a legal person that gives undeveloped town building land to another for temporary use other than farming (breach of čl. 21 st. 3): 600–7.500 KM (FBiH Zakon o građevinskom zemljištu čl. 85 st. 1 item 2) vs 300–1.500 KM (čl. 86 st. 1 item 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1197. Addressee: the court fining a legal person. Both points punish the user who gives the land to another contrary to čl. 21 st. 3, and both name legal persons. A fine of 5.000 KM is allowed by čl. 85 and above the ceiling of čl. 86; one of 400 KM is allowed by čl. 86 and below the floor of čl. 85. Two points of one act punishing the breach of the same rule by the same act of the same offender are one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act'; BIH-0096, BIH-0274). Doubts: (1) specialis: čl. 85 names legal persons only and temporary giving only, so for that conduct it may be strictly narrower than čl. 86 and settle the pair; against it, čl. 86 names the legal person expressly and cites the same čl. 21 st. 3, which would then have no use for legal persons. (2) 'daje na privremenu upotrebu' and 'prenese pravo korištenja' may be two acts; čl. 21 st. 3 knows only one, 'ustupiti na privremeno korišćenje'. The minimum of 300 KM against the misdemeanour law (63/14) is settled by its čl. 113 and not part of this finding. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
   "found_in": "MH-1197",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1492): BihLaw.Findings.Bih2067.not_genuine (settled, settled_whole). Both points punish the breach of one rule, čl. 21 st. 3, so they bound one fine, and the ranges differ (collide). But for that breach čl. 85 names legal persons only and čl. 86 natural and legal persons, so čl. 85 is strictly narrower and prevails: 600 to 7.500 KM. The words 'i pravno lice' in čl. 86 keep their use: items 1 and 3 and the rest of item 2 fine legal persons for breaches čl. 85 does not name.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2067",
+    "theorem": "BihLaw.Findings.Bih2067.not_genuine"
+  }
 }

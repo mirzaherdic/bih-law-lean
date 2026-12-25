@@ -229,7 +229,7 @@ Acts: `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine`, `fb
 - **The Law has no rule on whose revenue the fees are**: čl. 63 st. 3 fixes their use only. Leads: `documentation/leads/mh-1195-building-land.md`.
 - **Searched in MH-1197** (`documentation/leads/mh-1197-building-land.md`). The Zakon o stvarnim pravima ended its older, different rules on disposal of state-owned land (čl. 370
   st. 1) and prevails in every collision (čl. 371 st. 3), so such pairs are settled; a finding on allotment or rights of use needs a witness from before that law applied. Čl. 81 is printed
-  without a 'ne' it very likely lost (BIH-2069).
+  without a 'ne' it very likely lost (BIH-2069, rejected in MH-1492: an error of the text, not a clash of rules).
 
 ## Zakon o električnoj energiji: buildings without a building permit (MH-1453)
 

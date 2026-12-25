@@ -110633,9 +110633,9 @@
   {
     "id": "BIH-2063",
     "title": "User of allotted, undeveloped town building land who develops the whole area himself: owes no development fee (FBiH Zakon o građevinskom zemljištu čl. 72 st. 2) vs the contract on that development is to provide that he pays the fee for the development of the whole area (čl. 72 st. 3)",
-    "kind": "duty_conflict",
+    "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -110677,7 +110677,12 @@
     ],
     "explanation": "Found in MH-1197. Addressee: the user of land that was allotted undeveloped, and the municipality that contracts with him. St. 2 obliges him to develop the whole area himself and in that case frees him from the development fee. St. 3 has the municipality agree with that same user on the pace of the works, and says the contract 'will' provide that he pays the fee for the development of the whole area. He would then bear the works and the fee that stands for the actual costs of the same works (čl. 70 st. 1). Doubts: (1) the second sentence of st. 3 may state what is owed when the user does not perform (a sanction), or read 'plaća naknadu' as bearing the costs by doing the works; the text says neither. (2) St. 3 applies only 'kada je to potrebno', so it may be argued to be the special rule against st. 2; but it says nothing of that kind and the need concerns the pace of the works, not the fee. (3) A person whom st. 2 frees can bring no proof that the development fee was paid, which čl. 62 st. 4 wants before the building permit; read there as proof of the fees that are owed. Time: the FBiH Zakon o stvarnim pravima (66/13, applied six months after its entry into force) ended the application of older rules that dispose of state-owned immovables differently (čl. 370 st. 1), turned rights of use into ownership (čl. 339, 347 st. 4) and prevails in a collision (čl. 371 st. 3); the case is an allotment made before then. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
     "found_in": "MH-1197",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1492): BihLaw.Findings.Bih2063.not_genuine (settled). 'Ugovorom' in the second sentence of čl. 72 st. 3 is the contract of its first sentence, made with the user of st. 2 'kada je to potrebno'. So st. 3 governs the same user with one condition more, is strictly narrower and prevails; without a contract st. 2 stands and no fee is owed. Read as the sanction for a user who does not perform, the sentence does not reach a performing user at all (no_collision_if_sanction). Only if it bound every user of st. 2, with or without a contract, would the paragraphs collide (conflict_if_always).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2063",
+      "theorem": "BihLaw.Findings.Bih2063.not_genuine"
+    }
   },
   {
     "id": "BIH-2064",
@@ -110733,16 +110738,20 @@
         "quote": "po sili zakona prestaje državno vlasništvo na gređevinskom zemljištu koje nije privedeno namjeni u skladu sa prostornim planom"
       }
     ],
-    "explanation": "Found in MH-1197. Addressee: the owner of town building land on which nothing is built. The act knows such land: čl. 4 st. 2 counts the land of čl. 96, not yet brought to its purpose, as privately owned. Čl. 7 puts all privately owned town building land in commerce and leaves the disposal to the owner, limited by other laws only. Čl. 41 st. 1 lets the ownership pass only together with the building; where there is none, it cannot be sold, mortgaged or even inherited. Witness: an heir of a former owner whose parcel came back under čl. 96 sells it unbuilt. Neither article is narrower on its face and both are of one act. Doubts: (1) čl. 41 follows čl. 39 and 40 on the land under and around a building and may be meant for that land alone ('the land does not pass without its building'); its words name all town building land. (2) čl. 7 st. 2 speaks of limits in other laws; čl. 41 may be read as a further limit of this law, against the word 'samo'. Time: the FBiH Zakon o stvarnim pravima (66/13, applied six months after its entry into force) ended the application of older rules that dispose of state-owned immovables differently (čl. 370 st. 1), turned rights of use into ownership (čl. 339, 347 st. 4) and prevails in a collision (čl. 371 st. 3); since then an owner's freedom to dispose follows from that law, so the pair matters for legal transactions before it. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
+    "explanation": "Found in MH-1197. Addressee: the owner of town building land on which nothing is built. The act knows such land: čl. 4 st. 2 counts the land of čl. 96, not yet brought to its purpose, as privately owned. Čl. 7 puts all privately owned town building land in commerce and leaves the disposal to the owner, limited by other laws only. Čl. 41 st. 1 lets the ownership pass only together with the building; where there is none, it cannot be sold, mortgaged or even inherited. Witness: an heir of a former owner whose parcel came back under čl. 96 sells it unbuilt. Neither article is narrower on its face and both are of one act. Doubts: (1) čl. 41 follows čl. 39 and 40 on the land under and around a building and may be meant for that land alone ('the land does not pass without its building'); its words name all town building land. (2) čl. 7 st. 2 speaks of limits in other laws; čl. 41 may be read as a further limit of this law, against the word 'samo'. Time: the FBiH Zakon o stvarnim pravima (66/13, applied six months after its entry into force) ended the application of older rules that dispose of state-owned immovables differently (čl. 370 st. 1), turned rights of use into ownership (čl. 339, 347 st. 4) and prevails in a collision (čl. 371 st. 3); since then an owner's freedom to dispose follows from that law, so the pair matters for legal transactions before it. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text. Formalized in MH-1492 (BihLaw.Findings.Bih2064.conflict, GenuineConflict). The conditions cross: čl. 7 covers every disposal by a private owner, a lease included (čl. 9 names 'zakup' apart), čl. 41 also inheritance and, by its words, land in any ownership; no clause orders them, since čl. 7 st. 2 yields to other laws only. With čl. 41 confined to private land and sales compared alone, the conditions are equal and the result is the same (conflict_sale_private). What the result rests on: čl. 41 st. 1 is taken as worded, for all town building land. The other reading, čl. 41 for built land only, has real grounds: čl. 39, 40 and 41 st. 2 concern the land under and around a building; čl. 82 lets the council ban the trade in unbuilt land for a time only, which supposes that trade; and unbuilt land could otherwise not even be inherited. On that reading nothing collides over unbuilt land (no_collision_if_built_only) and čl. 41 is the special rule for built land (settled_if_built_only). The cross-check should weigh the two readings; if neither can be excluded the finding stays a candidate.",
     "found_in": "MH-1197",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2064",
+      "theorem": "BihLaw.Findings.Bih2064.conflict"
+    }
   },
   {
     "id": "BIH-2065",
     "title": "Priority right of use for building not yet exercised, on the former owner's death: inherited together with the temporary right of use by all the legal heirs (FBiH Zakon o građevinskom zemljištu čl. 27 st. 2, čl. 23 st. 3) vs inherited only by legal heirs who are members of his household (čl. 37 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -110784,7 +110793,12 @@
     ],
     "explanation": "Found in MH-1197. Addressee: the legal heirs of a former owner who still held the temporary right of use. Čl. 23 st. 3 gives that right to all the legal heirs, and čl. 27 st. 2 makes the priority right for building pass with it. Čl. 37 st. 1 gives the priority right only to heirs of the former owner's household. Witness: the only heir is a brother who lived elsewhere; st. 2 frees descendants, adoptees, parents and adopters from the household condition, not him. Under čl. 27 he inherits the priority right with the temporary one, under čl. 37 he does not. Doubts: (1) čl. 36 speaks of an exercised ('ostvareno') priority right and čl. 37 may continue it, so that čl. 27 governs the right not yet exercised and čl. 37 the exercised one; but čl. 37 st. 1 has no such word, and st. 2 names the exercised right apart. (2) Čl. 37 may be the special rule on who inherits, čl. 27 only saying that the two rights are not split; then the heirs of čl. 23 st. 3 and of čl. 37 differ and the rights are split after all. Time: the FBiH Zakon o stvarnim pravima (66/13, applied six months after its entry into force) ended the application of older rules that dispose of state-owned immovables differently (čl. 370 st. 1), turned rights of use into ownership (čl. 339, 347 st. 4) and prevails in a collision (čl. 371 st. 3); the case is a succession opened before then. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
     "found_in": "MH-1197",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1492): BihLaw.Findings.Bih2065.not_genuine (settled). Čl. 27 st. 2 governs the priority right only while it passes 'zajedno sa' the temporary right, so before it is exercised; čl. 37 st. 1, as worded, governs its inheritance at every stage. For inheritance čl. 27 st. 2 is strictly narrower and prevails: the brother inherits. The act confirms the division: čl. 36 st. 1, to which čl. 37 refers, speaks of the 'ostvareno' right, čl. 17 st. 2 sends the right acquired on the basis of the priority right to čl. 36 and 37, also for inheritance, and čl. 28 gives the unexercised right to the former owner's legal successors without a word on the household. Read so, the two articles never meet (apart_if_exercised_only). The limb of čl. 27 st. 2 on transfer between the living is another fact and is compared apart; compared whole, the conditions would cross (conflict_if_whole).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2065",
+      "theorem": "BihLaw.Findings.Bih2065.not_genuine"
+    }
   },
   {
     "id": "BIH-2066",
@@ -110840,16 +110854,20 @@
         "quote": "1. ako kao korisnik neizgrađenog gradskog građevinskog zemljišta prenese korištenje tog zemljišta na drugo lice protivno odredbi člana 18. st. 1. i 2. ovog zakona"
       }
     ],
-    "explanation": "Found in MH-1197. Addressee: a company that uses undeveloped town building land. Čl. 43 applies čl. 25 to it: it offers the land to the municipality and, when the council declines, may pass the right of use to third persons at no lower price. Čl. 18 lets it transfer the land for its permanent purpose only to the municipality, without a fee or for at most its investments, and čl. 85 st. 1 item 1 fines a transfer to another. Witness: the council declines the offer; the company passes the right to a builder who will build what the plan foresees. The conditions cross: čl. 18 covers transfers for the permanent purpose also without an offer, čl. 25 with čl. 43 every transfer after a declined offer, whatever its purpose. Doubts: (1) čl. 43 applies čl. 25 only 'shodno', which may leave out its st. 2 because of čl. 18. (2) Čl. 18 speaks of transferring the land, čl. 25 of the right of use; the company has only a right of use, and čl. 85 calls it 'korištenje', so they are one thing here. (3) If čl. 25 st. 2 is taken as special for the case of a declined offer, nothing remains. Time: the FBiH Zakon o stvarnim pravima (66/13, applied six months after its entry into force) ended the application of older rules that dispose of state-owned immovables differently (čl. 370 st. 1), turned rights of use into ownership (čl. 339, 347 st. 4) and prevails in a collision (čl. 371 st. 3); the case is a transfer before then. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
+    "explanation": "Found in MH-1197. Addressee: a company that uses undeveloped town building land. Čl. 43 applies čl. 25 to it: it offers the land to the municipality and, when the council declines, may pass the right of use to third persons at no lower price. Čl. 18 lets it transfer the land for its permanent purpose only to the municipality, without a fee or for at most its investments, and čl. 85 st. 1 item 1 fines a transfer to another. Witness: the council declines the offer; the company passes the right to a builder who will build what the plan foresees. The conditions cross: čl. 18 covers transfers for the permanent purpose also without an offer, čl. 25 with čl. 43 every transfer after a declined offer, whatever its purpose. Doubts: (1) čl. 43 applies čl. 25 only 'shodno', which may leave out its st. 2 because of čl. 18. (2) Čl. 18 speaks of transferring the land, čl. 25 of the right of use; the company has only a right of use, and čl. 85 calls it 'korištenje', so they are one thing here. (3) If čl. 25 st. 2 is taken as special for the case of a declined offer, nothing remains. Time: the FBiH Zakon o stvarnim pravima (66/13, applied six months after its entry into force) ended the application of older rules that dispose of state-owned immovables differently (čl. 370 st. 1), turned rights of use into ownership (čl. 339, 347 st. 4) and prevails in a collision (čl. 371 st. 3); the case is a transfer before then. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text. Formalized in MH-1492 (BihLaw.Findings.Bih2066.conflict, GenuineConflict). Read: čl. 43 applies čl. 25 whole, st. 2 included, since it names the article without leaving out a paragraph, and a company whose offer was declined could otherwise pass the land to nobody. The conditions cross (čl. 18: the permanent purpose, offered or not; čl. 25 st. 2 with čl. 43: after a declined offer, for any use), so specialis does not decide. Other readings, both proved as controls: 'shodno' leaves out st. 2 because of čl. 18, and nothing collides (no_collision_without_st2); or only transfers for the permanent purpose are compared, and the declined offer makes čl. 25 st. 2 the special rule (settled_if_purpose_given). The first is the weightier doubt for the cross-check, because čl. 85 st. 1 item 1 fines a transfer against čl. 18 without mentioning a declined offer.",
     "found_in": "MH-1197",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2066",
+      "theorem": "BihLaw.Findings.Bih2066.conflict"
+    }
   },
   {
     "id": "BIH-2067",
     "title": "Fine for a legal person that gives undeveloped town building land to another for temporary use other than farming (breach of čl. 21 st. 3): 600–7.500 KM (FBiH Zakon o građevinskom zemljištu čl. 85 st. 1 item 2) vs 300–1.500 KM (čl. 86 st. 1 item 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -110882,7 +110900,12 @@
     ],
     "explanation": "Found in MH-1197. Addressee: the court fining a legal person. Both points punish the user who gives the land to another contrary to čl. 21 st. 3, and both name legal persons. A fine of 5.000 KM is allowed by čl. 85 and above the ceiling of čl. 86; one of 400 KM is allowed by čl. 86 and below the floor of čl. 85. Two points of one act punishing the breach of the same rule by the same act of the same offender are one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act'; BIH-0096, BIH-0274). Doubts: (1) specialis: čl. 85 names legal persons only and temporary giving only, so for that conduct it may be strictly narrower than čl. 86 and settle the pair; against it, čl. 86 names the legal person expressly and cites the same čl. 21 st. 3, which would then have no use for legal persons. (2) 'daje na privremenu upotrebu' and 'prenese pravo korištenja' may be two acts; čl. 21 st. 3 knows only one, 'ustupiti na privremeno korišćenje'. The minimum of 300 KM against the misdemeanour law (63/14) is settled by its čl. 113 and not part of this finding. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
     "found_in": "MH-1197",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1492): BihLaw.Findings.Bih2067.not_genuine (settled, settled_whole). Both points punish the breach of one rule, čl. 21 st. 3, so they bound one fine, and the ranges differ (collide). But for that breach čl. 85 names legal persons only and čl. 86 natural and legal persons, so čl. 85 is strictly narrower and prevails: 600 to 7.500 KM. The words 'i pravno lice' in čl. 86 keep their use: items 1 and 3 and the rest of item 2 fine legal persons for breaches čl. 85 does not name.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2067",
+      "theorem": "BihLaw.Findings.Bih2067.not_genuine"
+    }
   },
   {
     "id": "BIH-2068",
@@ -110920,7 +110943,7 @@
         "quote": "Naknada za dodijeljeno gradsko građevinsko zemljište, naknada za uređenje gradskog građevinskog zemljišta utvrđuje se prema osnovama i mjerilima propisanim ovim zakonom i odlukom općinskog vijeća."
       }
     ],
-    "explanation": "Found in MH-1197. Addressee: the municipal body that sets the fee. Čl. 83 lets the council introduce the fees of čl. 63 also for other building land, item 2 for the use of built land, and st. 4 has that fee set by the ruling of čl. 73 st. 4. The judgment took the fee for use out of čl. 63 and found čl. 73–75 contrary to the FBiH Constitution, but did not name čl. 83, which stands as written. No ruling of čl. 73 st. 4 can be issued. Doubts: (1) with the fee for use gone from čl. 63, 'naknade iz člana 63' in čl. 83 st. 1 may no longer include it: the council then has nothing to introduce under items 1 and 2, the duty has no situation, and the defect is a rule left without object; the item names 'korišćenje' itself, and čl. 63 never listed a fee for other land. (2) For a decision made before the judgment the duty was possible then; the situation is a ruling to be made after it. (3) Whether a municipal decision outlived the judgment is not in corpus/. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
+    "explanation": "Found in MH-1197. Addressee: the municipal body that sets the fee. Čl. 83 lets the council introduce the fees of čl. 63 also for other building land, item 2 for the use of built land, and st. 4 has that fee set by the ruling of čl. 73 st. 4. The judgment took the fee for use out of čl. 63 and found čl. 73–75 contrary to the FBiH Constitution, but did not name čl. 83, which stands as written. No ruling of čl. 73 st. 4 can be issued. Doubts: (1) with the fee for use gone from čl. 63, 'naknade iz člana 63' in čl. 83 st. 1 may no longer include it: the council then has nothing to introduce under items 1 and 2, the duty has no situation, and the defect is a rule left without object; the item names 'korišćenje' itself, and čl. 63 never listed a fee for other land. (2) For a decision made before the judgment the duty was possible then; the situation is a ruling to be made after it. (3) Whether a municipal decision outlived the judgment is not in corpus/. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text. Read in MH-1492 and left a candidate, without a proof. The result turns on whether the duty still has a situation after the judgment. For it: the judgment did not name čl. 83, and st. 1 item 2 itself names the use of built land. Against it: čl. 83 st. 1 lets the council introduce only 'naknade iz člana 63', and čl. 63 no longer has a fee for use; read so, no new decision under item 2 is possible, and st. 4 is a rule left without object, not an impossible duty. An older municipal decision still applied after the judgment would be such a situation, but whether one outlived it, and what effect the judgment had on it, is not shown by any text in corpus/. A proof would have to assume that fact. What would settle it: a municipal decision on this fee applied after 23 November 2018, or a ruling on the effect of U-64/17 on such decisions.",
     "found_in": "MH-1197",
     "found_at": "2026-12-24",
     "defect": {
@@ -110934,7 +110957,7 @@
     "title": "Division of a cadastral parcel of other building land by inheritance or sale, not carried out under the planning rules: may be the legal basis for forming building parcels (FBiH Zakon o građevinskom zemljištu čl. 81) vs the shape and area of a parcel may change only on the basis of a spatial plan or parcelation plan (čl. 19, applied by čl. 78)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -110976,7 +110999,12 @@
     ],
     "explanation": "Found in MH-1197. Addressee: the body forming building parcels, and owners who divide a parcel. As printed, čl. 81 lets a division serve as the basis for building parcels if ('ukoliko') it was not carried out in accordance with the planning rules. Čl. 19, which čl. 78 extends to other building land, allows a parcel to change only on the basis of a plan. Witness: two heirs divide a parcel outside town in a way the plan does not allow. The words very likely lost a 'ne' ('ne može biti pravni osnov … ukoliko dioba nije provedena saglasno …'), which would make the two articles agree; the two copies of 67/05 compared in MH-1195 have the same words. Doubts: (1) a court may read the evident sense. (2) If the sentence is taken as written, čl. 81 is narrower than čl. 19 (divisions by inheritance or transfer, other building land) and may prevail as special; the planning law 2/06 (čl. 50 st. 1) is later and requires a plan for every parcelation. The cantonal planning laws ask for a plan or consent too (HNK čl. 67 st. 1, SBK čl. 93, Kanton 10 čl. 95); not recorded apart. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
     "found_in": "MH-1197",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "rejected_reason": "Settled on the text as printed, proved in Lean (MH-1492): BihLaw.Findings.Bih2069.not_genuine (settled) and planning_not_genuine. Čl. 81 reaches only other building land in private ownership, divided on inheritance or transfer against the planning rules; čl. 19 with čl. 78 reaches every change of a building-land parcel, so čl. 81 is the special rule of the same act. The planning law 2/06 čl. 50 is later, of the same order and rank, and prevails where it applies; by its čl. 1 it regulates land use at the level of the Federation, so its conditions cross with those of čl. 81 (were it a rule for all land, an earlier special rule would stand against a later general one: conflict_if_general). Čl. 81 has very likely lost a 'ne'; with it the articles agree (agree_if_corrected). The defect is one of the text, recorded in corpus/notes/fbih--property-and-planning.md, not a clash of two rules.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2069",
+      "theorem": "BihLaw.Findings.Bih2069.not_genuine"
+    }
   },
   {
     "id": "BIH-2070",
@@ -111005,9 +111033,13 @@
         "quote": "Zakoni stupaju na snagu kako je u njima utvrđeno, ali ne ranije nego što budu objavljeni u službenom glasilu Federacije"
       }
     ],
-    "explanation": "Found in MH-1197. Addressee: everyone who has to say from what day the law governs. Čl. 97 sets 16 May 2003; the Parliament's law was published in Službene novine FBiH 67/05 of 30 November 2005 (meta.json). The Constitution lets a law enter into force on the day it names, but not before publication. The day matters: čl. 39 (ownership of land under buildings), čl. 87 (revision of allotments 'do dana stupanja na snagu ovog zakona', requests within two years), čl. 92 and 93 (one year), čl. 95 (end of the older law). Counted from 16 May 2003 the periods of čl. 87 st. 3, 92 and 93 had ended before 67/05 appeared. Doubts: (1) the law had been imposed by the High Representative's Decision 147/03 of 16 May 2003 (25/03, published 12 June 2003) and applied since; the Parliament adopted it as the Decision asked, and the date may only confirm that the same text already governed. Even 25/03 was published after the day it names, and the text of the Decision is not in corpus/. (2) The higher rank of the Constitution names the rule to apply but does not make the clash disappear. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
+    "explanation": "Found in MH-1197. Addressee: everyone who has to say from what day the law governs. Čl. 97 sets 16 May 2003; the Parliament's law was published in Službene novine FBiH 67/05 of 30 November 2005 (meta.json). The Constitution lets a law enter into force on the day it names, but not before publication. The day matters: čl. 39 (ownership of land under buildings), čl. 87 (revision of allotments 'do dana stupanja na snagu ovog zakona', requests within two years), čl. 92 and 93 (one year), čl. 95 (end of the older law). Counted from 16 May 2003 the periods of čl. 87 st. 3, 92 and 93 had ended before 67/05 appeared. Doubts: (1) the law had been imposed by the High Representative's Decision 147/03 of 16 May 2003 (25/03, published 12 June 2003) and applied since; the Parliament adopted it as the Decision asked, and the date may only confirm that the same text already governed. Even 25/03 was published after the day it names, and the text of the Decision is not in corpus/. (2) The higher rank of the Constitution names the rule to apply but does not make the clash disappear. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text. Formalized in MH-1492 (BihLaw.Findings.Bih2070.conflict, GenuineConflict): no day is both 16 May 2003 and not before the publication of 30 November 2005. The ranks differ and the Constitution does not yield: 'kako je u njima utvrđeno' lets a law fix its day only from publication on. The Constitution's norm is the one to apply (constitution_prevails). Doubt (1) does not remove the collision: čl. 97 sets the day of 'ovaj zakon', and even the gazette of the imposed text (12 June 2003) came after the day named (also_before_first_publication).",
     "found_in": "MH-1197",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2070",
+      "theorem": "BihLaw.Findings.Bih2070.conflict"
+    }
   },
   {
     "id": "BIH-2071",
@@ -111045,7 +111077,7 @@
         "quote": "Gradsko građevinsko zemljište određuje općinsko vijeće i može se odrediti kao: … 3. zemljište na drugim područjima predviđenim za stambenu i drugu izgradnju (prigradska naselja ili druga veća naselja, rekreaciono-turistički centri, područja namijenjena za izgradnju kuća za odmor i oporavak i druge slične namjene)."
       }
     ],
-    "explanation": "Found in MH-1197. Addressee: the municipal council, and everyone whose land it classifies. Čl. 2 defines both terms for the whole law by the place of the land: inside towns and settlements of town character, or outside them. Čl. 12 st. 1 item 3 lets the council determine as town building land also land in other areas: recreation and tourist centres, areas for holiday homes. The class decides which decision is made and how (čl. 12–14 or čl. 76, 77), and whether the fees are owed by law (čl. 62) or only if the council introduces them (čl. 83). Doubts: (1) čl. 12 may be the rule that decides the class and čl. 2 a description; 'van zona gradskog građevinskog zemljišta' in čl. 2 st. 2 points to zones the council draws, but 'odnosno van gradova i naselja gradskog karaktera' repeats the place. (2) Čl. 1 names the town areas and 'druga područja predviđena za stambenu i drugu kompleksnu izgradnju' side by side. (3) Čl. 78 applies the rules on town land to other building land too, which leaves little practical effect. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
+    "explanation": "Found in MH-1197. Addressee: the municipal council, and everyone whose land it classifies. Čl. 2 defines both terms for the whole law by the place of the land: inside towns and settlements of town character, or outside them. Čl. 12 st. 1 item 3 lets the council determine as town building land also land in other areas: recreation and tourist centres, areas for holiday homes. The class decides which decision is made and how (čl. 12–14 or čl. 76, 77), and whether the fees are owed by law (čl. 62) or only if the council introduces them (čl. 83). Doubts: (1) čl. 12 may be the rule that decides the class and čl. 2 a description; 'van zona gradskog građevinskog zemljišta' in čl. 2 st. 2 points to zones the council draws, but 'odnosno van gradova i naselja gradskog karaktera' repeats the place. (2) Čl. 1 names the town areas and 'druga područja predviđena za stambenu i drugu kompleksnu izgradnju' side by side. (3) Čl. 78 applies the rules on town land to other building land too, which leaves little practical effect. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text. Read in MH-1492 and left a candidate, without a proof. The failure holds only on the reading in `defect.reading`, and the act itself points at least as much to the other: čl. 12 st. 1 has the council determine town building land, st. 3 repeats that land of item 3 'može se odrediti kao gradsko građevinsko zemljište' and gives its own condition, čl. 14 makes the decision fix the boundary, čl. 1 names 'druga područja' beside towns, and čl. 2 st. 2 speaks of the 'zona gradskog građevinskog zemljišta'. On that reading čl. 12 decides the class, čl. 2 describes the usual case, and land the council put into the zone is no 'other building land'. Against it stands 'odnosno van gradova i naselja gradskog karaktera' in čl. 2 st. 2, which puts the place, not the decision, first. A definition defect is not to be proved on a reading the act may not have (docs/method/cross-check.md, 'Definition defects').",
     "found_in": "MH-1197",
     "found_at": "2026-12-24",
     "defect": {

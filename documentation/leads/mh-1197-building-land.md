@@ -80,3 +80,13 @@ parcelation (HNK čl. 67, Srednja Bosna čl. 93, Kanton 10 čl. 95) clash with Z
   Srednja Bosna has an express rule on the contract in its Zakon o građenju čl. 37 st. 9, added to BIH-2078.
 - BIH-2072 rejected: čl. 66 st. 3 read so that st. 2 keeps an effect leaves the compensation of former owners payable (HNK čl. 63 counts it as preparing the land).
 - BIH-2090 stays a candidate: whether the pooled fees stay the units' revenue is open; the cantonal regulation under čl. 59 st. 3 would decide it.
+
+## F. Certification of A (MH-1492)
+
+| Finding | Result |
+|---|---|
+| BIH-2064, BIH-2066, BIH-2070 | proved once; the readings they rest on are in each `explanation` |
+| BIH-2063, BIH-2065, BIH-2067 | rejected: *lex specialis* within the act (čl. 72 st. 3; čl. 27 st. 2, the right not yet exercised; čl. 85) |
+| BIH-2069 | rejected: as printed čl. 81 is the special rule, and the later planning law prevails where it applies; the lost 'ne' is an error of the text |
+| BIH-2068 | candidate: no text shows a municipal decision on the fee for use that outlived the judgment |
+| BIH-2071 | candidate: the act may leave the class to the council's decision (čl. 12), and then the definitions agree |
