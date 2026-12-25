@@ -80,6 +80,27 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
 - The FBiH law covers misdemeanours of federal, cantonal and municipal regulations tried in the Federation. For fines of an RS or Brčko act
   read that order's own misdemeanour law; until it is in `corpus/`, the doubt stays in `explanation`.
 
+## Two penalty bands for one act
+
+FBiH Krivični zakon (KZ) čl. 54 st. 1: where one act is several offences ('više krivičnih djela'), a sentence is determined for each, within its own
+band, and nothing collides. The KZ does not say when one act is several, so ask that first. Decided in MH-1611 for the pairs of MH-1312:
+
+- **One offence described twice**: the same person, the same act on the same object (thing, loan, tax debt) and the same harm, and the two descriptions
+  differ only in what else each reaches (other persons, objects, ways of acting), or only one of them adds something (an aim, a duty). Čl. 54 has nothing
+  to join and both bands bound the one sentence: a finding if specialis does not order them (BIH-2237 to 2241).
+- **Several offences**: each description takes in a harm present in the act that the other leaves out (another victim, another protected interest).
+  Each band bounds its own sentence: reject with `not_genuine`.
+- **The chapter** of an offence hints at the protected interest and decides nothing alone: money laundering and concealment, or abuse of powers and tax evasion, stand in
+  two chapters and can be one harm.
+- **An express clause** ('a time nije učinjeno drugo krivično djelo za koje je propisana teža kazna', čl. 216 st. 2, 227, 270, 315) settles its own article only. Its absence
+  elsewhere proves neither one offence nor two; the doubt stays in `explanation`, with the control `no_collision_if_two`.
+- **Then specialis**, as under "Two fine ranges": a class ('novac ili drugu imovinu') is compared whole. Within one article the paragraph for the graver form takes the case
+  from the lighter one: write it as an exception, or leave those cases out of the situation.
+- **Mitigation** (čl. 50, 51) lowers floors, never lifts a ceiling: prefer a sentence above a ceiling, or a fine where only prison is laid down with a
+  minimum. Otherwise say that the witness has no mitigating circumstances.
+- **'Ili na drugi način'** closing a list makes the acts before it ways of the last one (čl. 179, 251, 272, 300). Where that reading is disputed, look for a witness that
+  meets both readings before resting the finding on one.
+
 ## A collective agreement against a law
 
 An agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1): it stands below the law (`rank` `bylaw`).

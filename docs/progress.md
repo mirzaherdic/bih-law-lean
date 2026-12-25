@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1611 · FBiH Krivični zakon, double descriptions of one act (MH-1312 batch 1): BIH-2237, 2238, 2239, 2240, 2241 proved; the test when one act is one offence or several (čl. 54) is in docs/method/conflicts.md for batches 2 and 3
 - 2026-12-25 · MH-1592 · Suspension or removal because of an indictment or started proceedings in cantonal education, civil service, attorney and internal affairs laws vs the FBiH Zakon o krivičnom postupku čl. 19: 17 candidates (BIH-2674 to 2690), the rest dropped with reasons, record mh-1592.json; appointment bars and the civil service law čl. 59 left to MH-1947
 - 2026-12-25 · MH-1607 · Juvenile law 7/14 (batch 2): BIH-2159 (home, 23rd birthday before six months) and BIH-2161 (withdrawn visits) proved; BIH-2160, 2163, 2164 rejected with proofs
 - 2026-12-25 · MH-1602 · BIH-2213, 2183, 2200, 2214 (convicted candidates for the police in ZDK, HNK, TK, Kanton 10) and BIH-2215 (Kanton 10 civil service after a suspended sentence) proved against the FBiH Krivični zakon čl. 117, 119, 121; await the cross-check

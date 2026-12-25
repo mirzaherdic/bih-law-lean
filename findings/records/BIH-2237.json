@@ -1,6 +1,6 @@
 {
   "id": "BIH-2237",
-  "title": "Buying a thing known to come from a criminal offence: money laundering, six months to five years (FBiH Krivični zakon čl. 272 st. 1) vs concealment, a fine or up to three years (FBiH Krivični zakon čl. 300 st. 1)",
+  "title": "Buying and hiding a thing known to come from a criminal offence: money laundering, six months to five years (FBiH Krivični zakon čl. 272 st. 1) vs concealment, a fine or up to three years (FBiH Krivični zakon čl. 300 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
   "status": "candidate",
@@ -13,7 +13,7 @@
       "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
       "article": "čl. 272 st. 1",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/19.html",
-      "quote": "Ko novac ili drugu imovinu za koje zna da su pribavljeni učinjenjem krivičnog djela direktno ili indirektno primi, zamijeni, drži, raspolaže njima"
+      "quote": "Ko novac ili drugu imovinu za koje zna da su pribavljeni učinjenjem krivičnog djela direktno ili indirektno primi, zamijeni, drži, raspolaže njima, koristi u privrednom ili drugom poslovanju, vrši konverziju ili njihov prijenos ili na drugi način prikrije ili pokuša prikriti njihovu prirodu, izvor, lokaciju, raspolaganje, kretanje, vlasništvo ili drugo pravo"
     },
     {
       "jurisdiction": "fbih",
@@ -43,7 +43,11 @@
       "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a person who buys a thing, for example a telephone, knowing that it was stolen in the Federation. The buyer 'receives' property known to come from an offence (čl. 272 st. 1) and 'buys' a thing known to come from an offence (čl. 300 st. 1). Čl. 300 allows a fine; čl. 272 demands at least six months of prison and allows five years. Neither is strictly narrower: čl. 272 reaches money, rights and mere holding or use, and needs an origin in an offence laid down by law in the Federation; čl. 300 reaches things from any offence, also one under a law of BiH or of another country, but only things. Čl. 272 was replaced by later amendments (46/16, 75/17), čl. 300 is of 2003; both are provisions of one act, so lex posterior is not used here. Doubt: the closing words of čl. 272 st. 1, 'ili na drugi način prikrije ili pokuša prikriti njihovu prirodu, izvor', may mean that every act listed before them must serve to hide the origin; an ordinary buyer would then fall under čl. 300 only, and a buyer who also hides the origin under both. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+  "explanation": "Who: a person who buys a bicycle knowing that it was stolen in the Federation, and hides it in a shed. They hide the location of property known to come from an offence (čl. 272 st. 1), and buy and hide a thing known to come from an offence (čl. 300 st. 1). Čl. 300 allows a fine; čl. 272 demands at least six months of prison and allows five years. Neither is strictly narrower: čl. 272 reaches money, rights and mere holding or use, and needs an origin in an offence laid down by law in the Federation; čl. 300 reaches things from any offence, also one under a law of BiH or of another country, but only things. Čl. 272 was replaced by later amendments (46/16, 75/17), čl. 300 is of 2003; both are provisions of one act, so lex posterior is not used here. Must every act of čl. 272 st. 1 serve to hide the property? It is read so: 'ili na drugi način prikrije' makes the acts listed before it ways of hiding, as the same words do in čl. 179, 251 and 300. A buyer who hides nothing then falls under čl. 300 only. But čl. 272 names the hiding of the property's location and čl. 300 the person who hides the thing, so whoever buys and hides it falls under both. If receipt alone is enough for čl. 272, the conflict reaches every such buyer (conflict_if_receipt_suffices). Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides (no_collision_if_two). The conflict rests on reading the act as one offence described twice: the same person, the same act, the same object and the same harm, where neither article names a harm that the other leaves out (decided in MH-1611, docs/method/conflicts.md, 'Two penalty bands for one act'). The law does not say when one act is one offence, so this is a reading. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) lowers only a minimum and does not touch the witness, which is above a maximum. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Formalized in MH-1611 (BihLaw.Findings.Bih2237.conflict). Witness: four years of prison, allowed by čl. 272 st. 1 and above the maximum of čl. 300 st. 1. Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
   "found_in": "MH-1312",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2237",
+    "theorem": "BihLaw.Findings.Bih2237.conflict"
+  }
 }

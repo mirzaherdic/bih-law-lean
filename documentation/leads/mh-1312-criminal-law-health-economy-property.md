@@ -34,6 +34,15 @@ offences. The KZ has no rule on apparent concurrence; the certifying sessions sh
 The schedules also list the pairs between other paragraphs of čl. 251 and 268 (BIH-2239) and of čl. 247 and 383 (BIH-2242) as new collisions. They are the same two findings: at each amount the paragraph
 for that amount displaces the lower ones of its article, and what is left are the pairs named in the two explanations.
 
+## Outcome of the certify sessions
+
+- **The question above**, decided in MH-1611: `docs/method/conflicts.md`, "Two penalty bands for one act".
+- **BIH-2237, 2238** proved. The acts of čl. 272 st. 1 are read as ways of hiding ('ili na drugi način prikrije'), so a buyer who hides nothing falls under čl. 300 only; one who buys and hides the thing
+  falls under both, on either reading.
+- **BIH-2239** proved. The loan need not be the gain: a loan the company cannot repay is damage in its full amount. Between 10,000 and 50,000 KM the clash turns round (also proved).
+- **BIH-2240** proved. Čl. 273 is not strictly narrower than čl. 247 st. 1 tač. c, and 'uskrati plaćanje' names no means.
+- **BIH-2241** proved, on the reading that whoever spends the tax money elsewhere withholds the payment; if only one who can pay on the due day can withhold, nothing collides.
+
 ## Leads of MH-1303 that were dropped
 
 - **čl. 240 st. 3, 4 without čl. 229 st. 4** (negligent care by a nurse with a grave or fatal outcome): no gap. Death by negligence is čl. 168 (six months to five years), grievous injury by negligence čl. 172 st. 5
