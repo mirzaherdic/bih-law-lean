@@ -33,12 +33,17 @@
       "quote": "ne može se odstupiti od oblika, veličine, sadržaja i kvalitete papira, koji su propisani ovim pravilnikom"
     }
   ],
-  "explanation": "Who: whoever prints the form on which the Book of the use of the facsimile is kept (čl. 70 st. 7). Items d) and e) of one paragraph give form 15 two formats, and čl. 99 st. 1 allows no departure from the prescribed form and size. Neither item is the more special: each lists forms the other does not. Found by the discovery schedule zzh-pup-98; proved in MH-1396. The likely cause is a misprint: item e) probably meant form 16, the receipt for files taken out of the archive (čl. 94 st. 3), which no item names; with 16 in its place nothing clashes (no_clash_if_e_means_16). The printed forms, which are not in the corpus and were looked at in the source PDF of the gazette (1/21 pp. 57 to 59), fit that: form 16 is marked 'Format A- 5' and drawn horizontally. They do not settle the format of form 15, whose title page is marked 'Format A - 3' and drawn horizontally, a third format in an annex that is part of the rulebook (čl. 100). Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-  "status": "candidate",
+  "explanation": "Who: whoever prints the form on which the Book of the use of the facsimile is kept (čl. 70 st. 7). Items d) and e) of one paragraph give form 15 two formats, and čl. 99 st. 1 allows no departure from the prescribed form and size. Neither item is the more special: each lists forms the other does not. Found by the discovery schedule zzh-pup-98; proved in MH-1396. The likely cause is a misprint: item e) probably meant form 16, the receipt for files taken out of the archive (čl. 94 st. 3), which no item names; with 16 in its place nothing clashes (no_clash_if_e_means_16). The printed forms (gazette 1/21 pp. 57 to 59; in the corpus since MH-1739 as 'Obrazac broj 15' and 'Obrazac broj 16') fit that: form 16 is marked 'Format A- 5' and drawn horizontally. They do not settle the format of form 15, whose title page is marked 'Format A - 3' and drawn horizontally, a third format in an annex that is part of the rulebook (čl. 100). Record: documentation/leads/mh-1385-office-work-rulebooks.md. Cross-check (MH-1738): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1914CrossCheck.conflict). The two agree on the forms each item lists, on the format as the conduct, on čl. 99 st. 1 making each item binding, on the witness (form 15) and on neither item being the more special (form 5 is only in d, form 11 only in e). Differences, none of which removes the conflict: (1) the second writes out that the form is one of this rulebook, which the first takes as given; (2) the second also proves that form 15 is the only form in both items (collision_only_for_form_15) and that the mark 'Format A - 3' fits neither (mark_on_form_fits_neither); (3) only the first proves that nothing clashes if item e) is read as 16. Both take that as the likely cause of the slip and not as the text in force.",
+  "status": "certified",
   "found_in": "MH-1385",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1914",
-    "theorem": "BihLaw.Findings.Bih1914.conflict"
+    "theorem": "BihLaw.Findings.Bih1914.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1914CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1914CrossCheck.conflict",
+      "issue": "MH-1738"
+    }
   }
 }

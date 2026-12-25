@@ -12,7 +12,7 @@ Zapadnohercegovačke 1/21).
   propisani ovim pravilnikom.' So each format binds whoever prints the form.
 * Čl. 70 st. 7: 'Knjiga uporabe faksimila vodi se na obrascu broj 15.'
 
-**The likely slip.** No item of čl. 98 names form 16, the receipt of čl. 94 st. 3, whose printed form (gazette 1/21 p. 59, seen in the source PDF, not in the corpus)
+**The likely slip.** No item of čl. 98 names form 16, the receipt of čl. 94 st. 3, whose printed form (gazette 1/21 p. 59, 'Obrazac broj 16' in the corpus)
 is marked 'Format A- 5'; item e) probably meant it. Corrected so, the items do not meet
 (`no_clash_if_e_means_16`). The text in force says 15, and a reader cannot correct it by reading.
 -/

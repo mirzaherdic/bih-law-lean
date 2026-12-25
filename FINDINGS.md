@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **946** (cross-checked: **946**) · Candidates: **1223** · Rejected: **616**
+Certified: **948** (cross-checked: **948**) · Candidates: **1221** · Rejected: **616**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -10051,6 +10051,17 @@ A man was born in Germany to citizens of BiH then living in Tuzla, where his bir
 - **BiH (state)**, Zakon o jedinstvenom matičnom broju, čl. 10 st. 1 (Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs)
   > Državljaninu BiH rođenom u inostranstvu JMB dodjeljuje nadležni organ u mjestu posljednjeg prebivališta u BiH roditelja.
 
+### BIH-1910 · Head of a body who uses the facsimile of the signature personally: records the use at once (FBiH Pravilnik o kancelarijskom poslovanju čl. 54 st. 2) vs that use is not separately recorded (čl. 56 st. 7)
+
+Severity: medium · Kind: duty conflict · Scope: intra act · Lean: `BihLaw.Findings.Bih1910.conflict`, cross-checked by `BihLaw.Findings.Bih1910CrossCheck.conflict` (MH-1738)
+
+Who: the head of a body who has a facsimile and uses it in person. Čl. 54 st. 2 has the head record the use at once; čl. 56 st. 7 says that this use is not separately recorded and asks only for initials on the archive copy. Witness: a minister stamps one letter with the facsimile. An entry in the Book of the facsimile meets čl. 54 st. 2 and is what čl. 56 st. 7 rules out; no entry does the reverse. Both describe the same user and the same use ('lično koristi', 'svojeručno koristi'), so neither is the more special, and both stand in one act. Čl. 56 st. 8 (several acts in one file: an official note) is a separate case and is modelled as an exception to both. Proved in MH-1396. Readings: (1) 'evidencija upotrebe faksimila' is the entry in the Book, which čl. 56 st. 3 sets up 'za potrebe vođenja evidencije o upotrebi faksimila'; čl. 54 st. 2 refers for it to čl. 55, which has no rule on recording, and that number is taken as a slip for čl. 56. (2) If 'posebno ne evidentira' only frees the head from the entry, the clash stays: st. 7 then allows what čl. 54 st. 2 forbids (genuine_if_exemption). (3) If the initials on the archive copy were themselves the record čl. 54 st. 2 wants, nothing would clash (no_clash_if_initials_are_the_record); not followed, because st. 7 sets the initials against recording ('se posebno ne evidentira …, ali'). Record: documentation/leads/mh-1385-office-work-rulebooks.md. Cross-check (MH-1738): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1910CrossCheck.conflict). The two agree on the conditions (the head of a body of čl. 1, using the facsimile in person), on the witness and, independently, on readings (1) and (2) and on taking the initials as no record, reading (3). Differences, none of which removes the conflict: (1) for several acts in one case the first makes čl. 56 st. 8 an exception to both norms, the second to čl. 56 st. 7 only. This follows from the conduct each uses: an entry in the Book, which the official note replaces, or any record of the use, of which the note is one form. Both show that nothing clashes there. (2) The second writes out that the body is one of čl. 1 and that the facsimile stands in for the signature, in both norms, because čl. 53 st. 1 and čl. 55 st. 1 give a facsimile no other use; the first takes both as given for every use. Read as a condition of čl. 54 st. 2 alone, these words would make it look like a special rule, which neither session accepts. (3) Only the second encodes 'odmah' in čl. 54 st. 2; the clash is over whether there is a record, not when. (4) Only the first formalizes reading (3), under which nothing would clash.
+
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 54 st. 2 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > on će odmah izvršiti i evidenciju upotrebe faksimila u skladu sa članom 55. ovog pravilnika
+- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 56 st. 7 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
+  > upotreba faksimila se posebno ne evidentira u skladu s odredbama ovog pravilnika, ali je rukovodilac dužan staviti svoj paraf-potpis na arhivski primjerak akta koji ostaje u organu
+
 ### BIH-2046 · Craftsman doing craft works on a building in Županija Posavska, alone or as a subcontractor (ŽP Zakon o prostornom uređenju i građenju čl. 99 st. 4), must keep a decision on entry in the court register on site (čl. 139 st. 1), but craftsmen are entered only in the Obrtni registar (FBiH Zakon o obrtu i srodnim djelatnostima čl. 2, 12) and the court register takes legal persons (FBiH Zakon o registraciji poslovnih subjekata čl. 3)
 
 Severity: medium · Kind: impossible duty · Scope: cross jurisdiction · Lean: `BihLaw.Findings.Bih2046.defect`, cross-checked by `BihLaw.Findings.Bih2046CrossCheck.defect` (MH-1476)
@@ -16329,6 +16340,19 @@ A foreigner in removal proceedings, who has no lawful residence, was given a tra
 - **BiH (state)**, Pravilnik o putnom listu za stranca, čl. 8 st. 1 (Službeni glasnik BiH 65/16) [source](https://www.sluzbenilist.ba/page/akt/Mx0TSPJXCa4=)
   > Nadležna organizaciona jedinica Službe, nakon što utvrdi identitet stranca, zakonitost njegovog boravka i istinitost navoda, izdat će strancu "Potvrdu o prijavi gubitka ili uništenja ili iz drugih razloga neupotrebljivosti putne isprave"
 
+### BIH-1914 · Form 15 (Book of the use of the facsimile) in Zapadnohercegovački kanton: vertical A-4 (Pravilnik o uredskom poslovanju čl. 98 st. 1 tač. d) vs horizontal A-5 (čl. 98 st. 1 tač. e)
+
+Severity: low · Kind: duty conflict · Scope: intra act · Lean: `BihLaw.Findings.Bih1914.conflict`, cross-checked by `BihLaw.Findings.Bih1914CrossCheck.conflict` (MH-1738)
+
+Who: whoever prints the form on which the Book of the use of the facsimile is kept (čl. 70 st. 7). Items d) and e) of one paragraph give form 15 two formats, and čl. 99 st. 1 allows no departure from the prescribed form and size. Neither item is the more special: each lists forms the other does not. Found by the discovery schedule zzh-pup-98; proved in MH-1396. The likely cause is a misprint: item e) probably meant form 16, the receipt for files taken out of the archive (čl. 94 st. 3), which no item names; with 16 in its place nothing clashes (no_clash_if_e_means_16). The printed forms (gazette 1/21 pp. 57 to 59; in the corpus since MH-1739 as 'Obrazac broj 15' and 'Obrazac broj 16') fit that: form 16 is marked 'Format A- 5' and drawn horizontally. They do not settle the format of form 15, whose title page is marked 'Format A - 3' and drawn horizontally, a third format in an annex that is part of the rulebook (čl. 100). Record: documentation/leads/mh-1385-office-work-rulebooks.md. Cross-check (MH-1738): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1914CrossCheck.conflict). The two agree on the forms each item lists, on the format as the conduct, on čl. 99 st. 1 making each item binding, on the witness (form 15) and on neither item being the more special (form 5 is only in d, form 11 only in e). Differences, none of which removes the conflict: (1) the second writes out that the form is one of this rulebook, which the first takes as given; (2) the second also proves that form 15 is the only form in both items (collision_only_for_form_15) and that the mark 'Format A - 3' fits neither (mark_on_form_fits_neither); (3) only the first proves that nothing clashes if item e) is read as 16. Both take that as the likely cause of the slip and not as the text in force.
+
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 98 st. 1 tač. d (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 98 st. 1 tač. e (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > obrasci broj 11 i 15 u vodoravnom formatu A-5
+- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 99 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
+  > ne može se odstupiti od oblika, veličine, sadržaja i kvalitete papira, koji su propisani ovim pravilnikom
+
 ## Candidates (not yet proven)
 
 ### BIH-1392 · Applying the FBiH Zakon o državnoj službi in Hercegovačko-neretvanski kanton: by a decree of the cantonal Government, 'as a cantonal law' (HNK Uredba o primjeni Zakona o državnoj službi čl. 1) vs in accordance with the laws of the canton (FBiH Zakon o državnoj službi čl. 74a)
@@ -19944,17 +19968,6 @@ A displaced adult applies for a passport. The law gives it a validity of two yea
   > Državljaninu koji ima status raseljenog lica i ima prijavljeno boravište pasoš se izdaje sa rokom važenja od dvije godine.
 - **BiH (state)**, Uputstvo o postupanju u slučajevima kada se privremeno ne mogu uzeti otisci prstiju u postupku izdavanja putnih isprava, čl. 3 (Službeni glasnik BiH 83/13) [source](https://www.sluzbenilist.ba/page/akt/Ldlg672JjZU=)
   > izdaje se putna isprava sa rokom važenja od jedne godine
-
-### BIH-1910 · Head of a body who uses the facsimile of the signature personally: records the use at once (FBiH Pravilnik o kancelarijskom poslovanju čl. 54 st. 2) vs that use is not separately recorded (čl. 56 st. 7)
-
-Severity: medium · Kind: duty conflict · Scope: intra act · Proven once: `BihLaw.Findings.Bih1910.conflict`, awaiting its cross-check
-
-Who: the head of a body who has a facsimile and uses it in person. Čl. 54 st. 2 has the head record the use at once; čl. 56 st. 7 says that this use is not separately recorded and asks only for initials on the archive copy. Witness: a minister stamps one letter with the facsimile. An entry in the Book of the facsimile meets čl. 54 st. 2 and is what čl. 56 st. 7 rules out; no entry does the reverse. Both describe the same user and the same use ('lično koristi', 'svojeručno koristi'), so neither is the more special, and both stand in one act. Čl. 56 st. 8 (several acts in one file: an official note) is a separate case and is modelled as an exception to both. Proved in MH-1396. Readings: (1) 'evidencija upotrebe faksimila' is the entry in the Book, which čl. 56 st. 3 sets up 'za potrebe vođenja evidencije o upotrebi faksimila'; čl. 54 st. 2 refers for it to čl. 55, which has no rule on recording, and that number is taken as a slip for čl. 56. (2) If 'posebno ne evidentira' only frees the head from the entry, the clash stays: st. 7 then allows what čl. 54 st. 2 forbids (genuine_if_exemption). (3) If the initials on the archive copy were themselves the record čl. 54 st. 2 wants, nothing would clash (no_clash_if_initials_are_the_record); not followed, because st. 7 sets the initials against recording ('se posebno ne evidentira …, ali'). Record: documentation/leads/mh-1385-office-work-rulebooks.md.
-
-- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 54 st. 2 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
-  > on će odmah izvršiti i evidenciju upotrebe faksimila u skladu sa članom 55. ovog pravilnika
-- **Federation of BiH**, Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine, čl. 56 st. 7 (Službene novine Federacije BiH 96/19, 91/23) [source](http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf)
-  > upotreba faksimila se posebno ne evidentira u skladu s odredbama ovog pravilnika, ali je rukovodilac dužan staviti svoj paraf-potpis na arhivski primjerak akta koji ostaje u organu
 
 ### BIH-1918 · Submission that reached the wrong body by post in Zapadnohercegovački kanton: returned to the sender (Pravilnik o uredskom poslovanju čl. 43 st. 1) vs sent on to the competent body without delay (FBiH Zakon o upravnom postupku čl. 65 st. 4)
 
@@ -31380,19 +31393,6 @@ Found in MH-1331 (documentation/leads/mh-1331-hnk-laws-constitution.md). The Con
   > rukovođenja i nadzora nad istragom, kao i radi upravljanja aktivnostima ovlaštenih službenih osoba
 - **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 45 st. 3 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
   > svi organi koji učestvuju u istrazi dužni su da o svakoj poduzetoj radnji obavijeste tužitelja i da postupe po svakom njegovom zahtjevu.
-
-### BIH-1914 · Form 15 (Book of the use of the facsimile) in Zapadnohercegovački kanton: vertical A-4 (Pravilnik o uredskom poslovanju čl. 98 st. 1 tač. d) vs horizontal A-5 (čl. 98 st. 1 tač. e)
-
-Severity: low · Kind: duty conflict · Scope: intra act · Proven once: `BihLaw.Findings.Bih1914.conflict`, awaiting its cross-check
-
-Who: whoever prints the form on which the Book of the use of the facsimile is kept (čl. 70 st. 7). Items d) and e) of one paragraph give form 15 two formats, and čl. 99 st. 1 allows no departure from the prescribed form and size. Neither item is the more special: each lists forms the other does not. Found by the discovery schedule zzh-pup-98; proved in MH-1396. The likely cause is a misprint: item e) probably meant form 16, the receipt for files taken out of the archive (čl. 94 st. 3), which no item names; with 16 in its place nothing clashes (no_clash_if_e_means_16). The printed forms, which are not in the corpus and were looked at in the source PDF of the gazette (1/21 pp. 57 to 59), fit that: form 16 is marked 'Format A- 5' and drawn horizontally. They do not settle the format of form 15, whose title page is marked 'Format A - 3' and drawn horizontally, a third format in an annex that is part of the rulebook (čl. 100). Record: documentation/leads/mh-1385-office-work-rulebooks.md.
-
-- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 98 st. 1 tač. d (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
-  > obrasci broj 5, 6, 9, 13, 14 i 15 u okomitom formatu A-4
-- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 98 st. 1 tač. e (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
-  > obrasci broj 11 i 15 u vodoravnom formatu A-5
-- **Canton Zapadnohercegovački**, Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj, čl. 99 st. 1 (Narodne novine Županije Zapadnohercegovačke 1/21) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik020_1_21.pdf)
-  > ne može se odstupiti od oblika, veličine, sadržaja i kvalitete papira, koji su propisani ovim pravilnikom
 
 ### BIH-1920 · Item addressed to another body found in the post in Zapadnohercegovački kanton: delivered to its addressee (FBiH Pravilnik o kancelarijskom poslovanju čl. 26 st. 3) vs returned to the sender where sending it on would cost considerably (Pravilnik o uredskom poslovanju čl. 43 st. 1)
 
