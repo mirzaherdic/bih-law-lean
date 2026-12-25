@@ -311,3 +311,14 @@ This section replaces what the 'Not ingested' row of the internal affairs record
 
 Amendment check (2026-12-25): the act lists 1996 to 50/26 (`gazette_toc.py --gazette ks`); 41/25 and 44/26 print municipal decisions only. Issues with an empty list and no readable PDF: 6/00, 25/01, 9/03, 21/03, 12/05, 15/06, 9/07,
 18/08, 14/09, 15/09, 17/09, 31/10, 14/13, 26/14 to 53/14, 5/15, 27/15, 36/15 to 43/15, 45/15, 46/15, 49/15, 28/16, 29/16, 20/17, 28/17, 40/17, 28/18, 43/18, 8/19, 3/21. The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1647-weapons-public-order-ks-bpk.md`. **No norms yet.**
+
+## Kanton Sarajevo: police pay base 2024 to 2026, not found (MH-1853)
+
+**No official text was reached; nothing ingested.** The collective agreement 13/26 leaves the base to an agreement of the Government and the union (čl. 24, 28). Searched on 2026-12-25.
+
+- **2024**: pages of the cantonal bodies (`mf.ks.gov.ba/node/4529`, `mup.ks.gov.ba/node/311458` and `317436`, vlada.ks.gov.ba) say that the police base rose from 330 to 385 KM. 90% of the federal base of 2024 (425 KM) is 382,50 KM. The agreement
+  itself was not found, so its period and its exact words are not known and no finding was recorded.
+- **2025**: Službene novine KS 17/25 has the agreements for schools (400 KM); it has nothing on the police.
+- **2026**: press reports only (420 KM offered, 465 KM asked by the union).
+- **Tried without a text**: the union's site sindikatpolicijeks.co.ba (only an older base of 295 KM); paragraf.ba shows a bot check, not worked around.
+- **To obtain**: the agreement on the base of police salaries of 2024 and those after it, from Službene novine KS or the ministry. Follow-up: MH-1862.

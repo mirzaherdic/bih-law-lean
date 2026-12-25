@@ -294,3 +294,14 @@ Recipe: `scripts/corpus/administrative_fees.py --act zzh`.
 - **Not ingested**: the tariff (Tarifni broj 1 to 52). 29/21 changes only the tariff.
 - **Amendment check** (24. 12. 2026): the Ministry's list names these four gazettes. The gazette's own lists need a login and were not read; `uip-zzh.com` answered 503.
 - Repealed by čl. 23, not looked for: the law of 3/98, 16/99, 13/08 and its tariff.
+
+## ŽZH: police pay base 2024 and 2025, not found (MH-1853)
+
+**No text or amount was reached; nothing ingested.** From 1. 6. 2026 the base is in the budget execution law for 2026 (MH-993). Searched on 2026-12-25.
+
+- **2025**: the Government's report on its 72nd session, 20. 5. 2025 (`http://www.vladazzh.com/detaljno.aspx?id=12670`): a new 'Odluka o utvrđivanju osnovice za izračun bruto plaće' for officials, civil servants, employees, school staff
+  'i ostalih uposlenika korisnika Proračuna', 7% more, applied from 1. 5. 2025. It gives no amount. The decision is probably the one in Narodne novine ŽZH 11/25. The report on the 64th session, 13. 3. 2025 (`id=12614`), tells of an amendment of the earlier
+  decision for secondary schools.
+- **Before it**: a decision published in 6/10 and amended in 10/14, 11/14 and 15/15, by a list of acts in an archived page of uip-zzh.com (`zakoni?id=6`). Its text was not found, so whether another amendment followed is not known.
+- **Tried without a text**: uip-zzh.com (503), mfzzh.gov.ba, vladazzh.gov.ba, mupzzh.ba. The gazette's own site needs a login. The amount before May 2025 cannot be calculated back from the 7%, since the amount after it is not known either.
+- **To obtain**: Narodne novine ŽZH 11/25 and 15/15. Follow-up: MH-1862.

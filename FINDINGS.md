@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **835** (cross-checked: **835**) · Candidates: **818** · Rejected: **566**
+Certified: **835** (cross-checked: **835**) · Candidates: **819** · Rejected: **566**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -27719,6 +27719,33 @@ Found in MH-1525. The same table as BIH-1308 (certified, ŽZH). Addressee: the b
 - **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 65 st. 2 tač. c (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
   > od 10 do 20 godina 2,66
 
+### BIH-2490 · Point for the salary of an auxiliary or unskilled worker in the Bosansko-podrinjski kanton bodies of authority in 2026: the base of 450 KM is set for them too, the point only for coefficients of 2,60 and more (BPK Zakon o izvršenju Budžeta za 2026. čl. 35 st. 2–4, as corrected in 1/26), while their coefficient is 1,85 (BPK Zakon o plaćama i naknadama u organima vlasti čl. 21) and the salary is base times point times coefficient (čl. 6 st. 1)
+
+Severity: low · Kind: gap · Scope: law vs law · No Lean proof predicate for this kind yet: candidate only
+
+Found in MH-1853. As published (13/25), čl. 35 gave all persons of its first paragraph one base (450 KM) and one point (1,0). The correction in 1/26 put four paragraphs in the place of that one: the base stays for all, and the point is now 1,0 for a coefficient over 2,90 and 1,03 for a coefficient from 2,60 to 2,90. The employees' pay grade VII (auxiliary and unskilled worker) has the coefficient 1,85, so no paragraph gives it a point, and the pay law makes the point a factor of the basic salary (čl. 6 st. 1), to be set each year by this law (čl. 5 st. 2). Doubts: (1) the salary may in practice be the floor of 50% of the average net salary (čl. 6 st. 3–4): 450 x 1,85 = 832,50 KM, so with a point of 1,0 the floor decides whenever the average is over 1.665 KM, which it was by nine of the ten monthly figures of 2026 to October (1.643 KM in February). The point then changes the pay in few months, which keeps the severity low; but the floor is itself a comparison with a product that needs the point. (2) A reader may take the missing point as 1,0, as in 13/25 and in the laws for 2024 and 2025; but the correction replaced those words. (3) The Government sets base and point when no agreement with the union is reached (čl. 5 st. 3); no such decision was found in the issues to 15/26. (4) The text comes from a 'correction of a printing error' signed for the Assembly's secretary; if it goes further than the Assembly's decision, the published point of 1,0 would still stand and there would be no gap.
+
+- Intended domain: the base and the point for the salaries of the persons paid under the law on salaries in the bodies of authority, employees (namještenici) included, which the pay law orders this law to set for each budget year
+- declared in: Zakon o izvršenju Budžeta Bosansko-podrinjskog kantona Goražde za 2026. godinu, čl. 35 st. 1
+- Situation with no applicable outcome: an auxiliary or unskilled worker (employees' pay grade VII, coefficient 1,85) in a cantonal body in 2026
+- Provisions read: BPK Zakon o izvršenju Budžeta za 2026. čl. 35 as published in 13/25 and as corrected in 1/26; the rest of the law searched for 'бод' and 'коефицијент': no other provision; BPK pay law čl. 5, 6, 20 and 21: the point only by the yearly law or decision; čl. 6 st. 3–4 is a floor; the issues 1/26 to 15/26 of the canton's gazette, searched for later amendments of the law: none; the laws for 2024 (16/23) and 2025 (1/25) čl. 35: one point of 1,0 for all, but only for their own years
+- Why not silence or a discretion: čl. 5 st. 2 of the pay law orders the point to be set by the yearly law; čl. 35 leaves nobody a choice for a coefficient under 2,60; the Government's power (čl. 5 st. 3) is for the case that no agreement with the union is reached before the law is passed
+
+- **Canton Bosansko-podrinjski**, Zakon o izvršenju Budžeta Bosansko-podrinjskog kantona Goražde za 2026. godinu, čl. 35 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 13/25, 1/26) [source](https://bpkg.gov.ba/media/images/2026/01/novine-13-25.pdf)
+  > државне службенике и намјештенике на основу Закона о платама и накнадама у органима власти Босанско-подрињског кантона Горажде
+- **Canton Bosansko-podrinjski**, Zakon o izvršenju Budžeta Bosansko-podrinjskog kantona Goražde za 2026. godinu, čl. 35 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 13/25, 1/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-1-26-6.pdf)
+  > Utvrđuje se osnovica za obračun plaće za uposlenike iz stava (1) ovog člana u visini od 450 KM.
+- **Canton Bosansko-podrinjski**, Zakon o izvršenju Budžeta Bosansko-podrinjskog kantona Goražde za 2026. godinu, čl. 35 st. 3 (Službene novine Bosansko-podrinjskog kantona Goražde 13/25, 1/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-1-26-6.pdf)
+  > Za uposlenike čiji je koeficijent veći od 2,90 utvrđuje se bod za obračun plaće u iznosu od 1.0.
+- **Canton Bosansko-podrinjski**, Zakon o izvršenju Budžeta Bosansko-podrinjskog kantona Goražde za 2026. godinu, čl. 35 st. 4 (Službene novine Bosansko-podrinjskog kantona Goražde 13/25, 1/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-1-26-6.pdf)
+  > Za uposlenike čiji je koeficijent od 2,60 do 2,90 utvrđuje se bod za obračun plaće u iznosu od 1.03.
+- **Canton Bosansko-podrinjski**, Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde, čl. 5 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24) [source](https://www.bpkg.gov.ba/media/images/2011/07/novine-12-21_compressed.pdf)
+  > Pored osnovice za obračun plaća, koristit će se i bod za obračun plaće koji se utvrđuje Zakonom o izvršavanju Budžeta za svaku budžetsku godinu ili odlukom o privremenom finansiranju i primjenjuje se od 01.01. za svaku narednu godinu.
+- **Canton Bosansko-podrinjski**, Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde, čl. 6 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24) [source](https://www.bpkg.gov.ba/media/images/2011/07/novine-12-21_compressed.pdf)
+  > Osnovna plaća utvrđuje se množenjem osnovice za plaću iz člana 5. ovog Zakona i boda za obračun plaće sa utvrđenim koeficijentom platnog razreda.
+- **Canton Bosansko-podrinjski**, Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde, čl. 21 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24) [source](https://www.bpkg.gov.ba/media/images/2011/07/novine-12-21_compressed.pdf)
+  > VII | Pomoćni radnik i nekvalificirani radnik (NK radnik) | 1,85
+
 ## Rejected candidates
 
 - BIH-0004 Mandatory interruption for a preliminary question vs the 60-day decision deadline that čl. 139a st. 3 does not stop: The conflict needs the first sentence of čl. 139a st. 3 read as not covering the decision deadline, and its words do not allow that (MH-253). 'Prekidom postupka prestaju teći svi rokovi određeni za procesne radnje' stops every time limit set for an act in the procedure; issuing and serving the decision is the authority's act in the procedure, and čl. 208 (headed 'Rok za izdavanje rješenja') sets a time limit for it, as chapter VI ('Za poduzimanje pojedinih radnji u postupku mogu biti određeni rokovi', čl. 90 st. 1) describes. So during an interruption under čl. 136 st. 1 and čl. 139a st. 1 tač. 4 the 60 days of čl. 208 st. 2 stop as well, and an authority that waits for the final resolution of the preliminary question (čl. 139 st. 1, čl. 139a st. 2 tač. 3) misses no 'propisani rok' (čl. 289 st. 1 tač. 9). The second sentence ('U vrijeme prekida ne teče rok za izdavanje rješenja iz člana 208. stav (1), odnosno iz člana 235. stav (1)') has no 'samo' and cannot narrow the universal 'svi rokovi' of the first; it repeats the rule for two deadlines. Its choice of čl. 208 st. 1, which by its own terms excludes cases where a preliminary question must be resolved, looks like a slip for st. 2 or for both paragraphs, but a redundant sentence is a drafting flaw, not a conflict. Reopen only if a court reads the first sentence as limited to parties' acts.
@@ -28292,7 +28319,7 @@ Found in MH-1525. The same table as BIH-1308 (certified, ŽZH). Addressee: the b
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **147** · reference to a deleted provision: **35** · repeated word: **54**
+Total: broken reference to another act: **3** · broken internal reference: **147** · reference to a deleted provision: **35** · repeated word: **55**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -28404,6 +28431,12 @@ broken internal reference: 2
 
 - LINT-00153 (probable, broken internal reference) čl. 46: “članka 13. stavka 3., članka 34. stavka 2. i članka 36. stavka 2. ovog Zakona” → čl. 13 st. 3. canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti čl. 13 has 2 paragraph(s) (not numbered; the act cites its paragraphs by position and they are the entries of articles.jsonl, meta.json 'paragraphs_by_position'). Lean: `BihLaw.Lint.Generated.Canton10ZakonOZnanstvenoistrazivackojDjelatnosti.lint_00153`
 - LINT-00154 (certain, broken internal reference) čl. 46: “članka 13. stavka 3., članka 34. stavka 2. i članka 36. stavka 2. ovog Zakona” → čl. 36 st. 2. canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti čl. 36 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.Canton10ZakonOZnanstvenoistrazivackojDjelatnosti.lint_00154`
+
+### corpus/canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu
+
+repeated word: 1
+
+- LINT-00259 (probable, repeated word) čl. 51: “od od”. 'od od' in čl. 51 st. 5, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOIzvrsenjuProracunaBosanskoPodr.lint_00259`
 
 ### corpus/canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju
 

@@ -1,0 +1,301 @@
+{
+ "issue": "MH-1853",
+ "kind": "sweep",
+ "title": "Pay base of the Bosansko-podrinjski kanton, 2024 to 2026, against the 90% cap and the 70% floor of the FBiH police pay law and against the canton's own pay acts",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+   "fingerprint": "9008fcec9c4e6befce21b46ff7032d29e71c5a6ba7c02dfdebc7f43d895645e6",
+   "coverage": {
+    "paragraphs_unread": 195,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Only the subject, the salary article, the conflict clause and entry into force were read for norms (norms_partial); the rest is MH-1861."
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+   "fingerprint": "f50edaaf834ace20e69bc9d254fe022b3cf9c7ea98dc17ce6489de3cb7ed7a73",
+   "coverage": {
+    "paragraphs_unread": 196,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Only the subject, the salary article, the conflict clause and entry into force were read for norms (norms_partial); the rest is MH-1861."
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu",
+   "fingerprint": "630d94e47694916dbe23e644a9c7f0cc34879b064cca97bda114dc076384d2bd",
+   "coverage": {
+    "paragraphs_unread": 195,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 8,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Only the subject, the salary article, the conflict clause and entry into force were read for norms (norms_partial); the rest is MH-1861."
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/odluka-o-privremenom-financiranju-bosansko-podrinjskog-kantona-gorazde-za-period-od-1-1-do-31-3-2025-godine",
+   "fingerprint": "9efc015ac2ea5a26819157685f77699bce1359a2c6c59f879c2c44ca95990f28",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 1,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Read whole: the counter cannot link the budget table of čl. 3, whose parts are lettered A. and B."
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-placama-i-naknadama-u-organima-vlasti-bosansko-podrinjskog-kantona-gorazde",
+   "fingerprint": "61ea920fb85da0c3004f0aa2a43578a4e8bc927162b719f3dc7ee7c244b8ca42",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+   "fingerprint": "59df7a4c42284a9e1782113db97a3cb55070d0fc44ac016d396a2443179e2e18",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove",
+   "fingerprint": "a8433a55e6e51b6d506541e773997c49a029ce581c30db5edb4cec0c8de13a76",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK laws on the execution of the budget for 2024, 2025, 2026 čl. 1, 35 and the last two",
+     "BPK decision on temporary financing 12/24 čl. 1–5",
+     "BPK pay law of the bodies of authority čl. 5, 6, 20, 21",
+     "BPK police pay decree čl. 6, 7, 8",
+     "BPK police collective agreement čl. 31, 32",
+     "FBiH police pay law čl. 6, 9, 33"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/odluka-o-privremenom-financiranju-bosansko-podrinjskog-kantona-gorazde-za-period-od-1-1-do-31-3-2025-godine",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu",
+     "canton-bosansko-podrinjski/zakon-o-placama-i-naknadama-u-organima-vlasti-bosansko-podrinjskog-kantona-gorazde",
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1853-bpk-police-pay-base.md"
+    ],
+    "note": "Each base times point against 90% of the federal base, times the coefficients against the floors, and against the canton's own pay acts: the cap is kept every year; the floor pairs are recorded already. Dropped pairs with reasons in the leads file. The floor pairs are BIH-2421 and BIH-2443."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "the other articles of the three laws on the execution of the budget"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1853-bpk-police-pay-base.md"
+    ],
+    "note": "The articles that do not concern salaries were not read for conflicts.",
+    "issue": "MH-1861"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "BPK laws on the execution of the budget for 2024, 2025, 2026 čl. 1, 35 and the last two",
+     "BPK decision on temporary financing 12/24 čl. 1–5"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/odluka-o-privremenom-financiranju-bosansko-podrinjskog-kantona-gorazde-za-period-od-1-1-do-31-3-2025-godine",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1853-bpk-police-pay-base.md"
+    ],
+    "note": "No features that sort cases beyond the group of persons, which each paragraph names."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "BPK laws on the execution of the budget for 2024, 2025, 2026 čl. 1, 35 and the last two",
+     "BPK decision on temporary financing 12/24 čl. 1–5",
+     "BPK pay law of the bodies of authority čl. 5, 6, 20, 21",
+     "BPK police pay decree čl. 6, 7, 8",
+     "BPK police collective agreement čl. 31, 32",
+     "FBiH police pay law čl. 6, 9, 33"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/odluka-o-privremenom-financiranju-bosansko-podrinjskog-kantona-gorazde-za-period-od-1-1-do-31-3-2025-godine",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu",
+     "canton-bosansko-podrinjski/zakon-o-placama-i-naknadama-u-organima-vlasti-bosansko-podrinjskog-kantona-gorazde",
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1853-bpk-police-pay-base.md"
+    ],
+    "note": "The cap and the floor compare products of a base, a point and a coefficient with shares of other amounts: computed values the grid does not take. Computed by hand; the tables are in the leads file. The two bands of the coefficient (2,60 and 2,90) meet without overlap; what lies under 2,60 is under gap."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK laws on the execution of the budget for 2024, 2025, 2026 čl. 1, 35 and the last two",
+     "BPK decision on temporary financing 12/24 čl. 1–5"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/odluka-o-privremenom-financiranju-bosansko-podrinjskog-kantona-gorazde-za-period-od-1-1-do-31-3-2025-godine",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1853-bpk-police-pay-base.md"
+    ],
+    "note": "Read: no provision of the articles named has conditions that exclude each other."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK laws on the execution of the budget for 2024, 2025, 2026 čl. 1, 35 and the last two",
+     "BPK decision on temporary financing 12/24 čl. 1–5"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/odluka-o-privremenom-financiranju-bosansko-podrinjskog-kantona-gorazde-za-period-od-1-1-do-31-3-2025-godine",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1853-bpk-police-pay-base.md"
+    ],
+    "note": "Read: no duty with a time limit or a condition that cannot be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK laws on the execution of the budget for 2024, 2025, 2026 čl. 1, 35 and the last two",
+     "BPK decision on temporary financing 12/24 čl. 1–5"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/odluka-o-privremenom-financiranju-bosansko-podrinjskog-kantona-gorazde-za-period-od-1-1-do-31-3-2025-godine",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1853-bpk-police-pay-base.md"
+    ],
+    "note": "definitions.py run on the four acts: 15 lists of kinds of spending and supervision, repeated from year to year, none in the articles named; read there: no defined term.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu corpus/canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu corpus/canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu corpus/canton-bosansko-podrinjski/odluka-o-privremenom-financiranju-bosansko-podrinjskog-kantona-gorazde-za-period-od-1-1-do-31-3-2025-godine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "BPK law on the execution of the budget for 2026 čl. 35",
+     "BPK pay law of the bodies of authority čl. 5, 6, 21"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-placama-i-naknadama-u-organima-vlasti-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1853-bpk-police-pay-base.md"
+    ],
+    "note": "The law for 2026 as corrected gives no point for a coefficient under 2,60; the pay law has one of 1,85.",
+    "findings": [
+     "BIH-2490"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK laws on the execution of the budget for 2024, 2025, 2026 čl. 1, 35 and the last two",
+     "BPK decision on temporary financing 12/24 čl. 1–5"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/odluka-o-privremenom-financiranju-bosansko-podrinjskog-kantona-gorazde-za-period-od-1-1-do-31-3-2025-godine",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1853-bpk-police-pay-base.md"
+    ],
+    "note": "Each act is for one fiscal year; 2025 is covered by the decision from 1. 1. and by the law with effect from 1. 1.; same amount."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "BPK laws on the execution of the budget for 2024, 2025, 2026 čl. 1, 35 and the last two",
+     "BPK decision on temporary financing 12/24 čl. 1–5"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu",
+     "canton-bosansko-podrinjski/odluka-o-privremenom-financiranju-bosansko-podrinjskog-kantona-gorazde-za-period-od-1-1-do-31-3-2025-godine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1853-bpk-police-pay-base.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

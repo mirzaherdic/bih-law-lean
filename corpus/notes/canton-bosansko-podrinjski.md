@@ -235,3 +235,15 @@ Acts: `canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu
 - **Text.** Page images, typed by eye; the articles that findings cite were read twice. Misprints are listed in `meta.json`. 'Rukovodilac organa' (čl. 20, 38, 39) is not defined.
 - **Annex.** `Kriteriji` (points for the surplus list, čl. 10); its three grades of work assessment are not the five of the police officials law čl. 93.
 - Compared in MH-1825: `documentation/leads/mh-1825-bpk-police-agreement.md`.
+
+## Yearly acts on the execution of the budget (MH-1853)
+
+Acts: `canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu`, `canton-bosansko-podrinjski/odluka-o-privremenom-financiranju-bosansko-podrinjskog-kantona-gorazde-za-period-od-1-1-do-31-3-2025-godine`, `canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu`, `canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu`
+
+- **What was read.** In the three laws only čl. 1, 35 and the last two articles (`norms_partial`; the rest is MH-1861); the decision of December 2024 whole.
+- **Whose base.** Čl. 35 sets the base for the persons paid under the law on salaries in the bodies of authority. The police are named only in its last paragraph, 'under the acts that regulate their pay'. Those acts (decree 6/22 čl. 6
+  st. 2, collective agreement 2/26 čl. 31) point back to this law for the base and the point. Only the decision 12/24 čl. 4 names the police beside the amount (400 KM). Do not cite čl. 35 as if it named the police.
+- **Paragraphs** carry no numbers and are cited by position; the laws write 'stav (1)' or 'stav 1.' of them.
+- **2026.** Čl. 35 as corrected in 1/26 has six paragraphs, st. 2–5 in Latin letters inside a Cyrillic text. The correction changes the content (two points in the place of one), so name it whenever the point matters.
+- **Clash clause.** Čl. 81 (2024) and 82 (2025, 2026) put the law before 'other laws and regulations'; that reaches acts of the canton, not federal laws.
+- Compared in `documentation/leads/mh-1853-bpk-police-pay-base.md`.

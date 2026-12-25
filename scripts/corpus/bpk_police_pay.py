@@ -61,7 +61,7 @@ NOTES = [
     "Legal basis in the enacting clause (left out of articles.jsonl): čl. 23 and 24 of the canton's Zakon o Vladi (8/15, not in corpus/) and čl. 141 tač. f) of its "
     "Zakon o policijskim službenicima (13/19, 7/20, 11/21). Čl. 107 st. (1) of that law leaves the coefficients to a special law; none was found (MH-1485).",
     "Čl. 31 ends the earlier Uredba o plaćama i naknadama policijskih službenika (11/07, 15/10, 13/12, 5/14, 17/16, 12/17, 5/19; not in corpus/).",
-    "The base and the point (osnovica, bod) of čl. 6 are set each year by the canton's law on the execution of the budget, which is not in corpus/.",
+    "The base and the point (osnovica, bod) of čl. 6 are set each year by the canton's law on the execution of the budget (corpus/ has those for 2024 to 2026, MH-1853).",
     "Source: the whole issues the Government posts on bpkg.gov.ba, text layer. Pages 1510, 1511 and 3369 were also read as images. The table of čl. 8 is "
     "lines of its paragraph, one per grade, the cells joined by ' | '; its header is printed in capitals.",
     "As printed: 'predhodno' (čl. 6), 'vrijedosti' (čl. 7), 'dodjeliti' (čl. 10), 'odustva', 'učinjenje' (čl. 14), 'mjestorada' (čl. 17), 'službeni' for 'službenik' (čl. 19), "

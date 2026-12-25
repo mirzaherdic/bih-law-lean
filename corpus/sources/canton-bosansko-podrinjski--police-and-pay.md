@@ -148,3 +148,18 @@ are images (only the running heads have a text layer), typed by eye from page th
 
 Amendment check (2026-12-25): the text of 3/26 to 15/26, in both scripts, was searched for 'kolektivn': no amendment, correction or repeal; 3/26 prints contract forms for cadets that refer to a collective agreement. Not covered: pages
 printed as images only; issues after 15/26.
+
+### BPK Goražde: yearly pay bases, 2024 to 2026 (MH-1853)
+
+| Act | Gazette | File on bpkg.gov.ba | Base |
+|---|---|---|---|
+| Law on the execution of the budget for 2024 | 16/23, item 1308, Croatian | `media/images/2024/01/Broj-16.pdf` (file pages 31–50) | 371 KM, point 1,0 |
+| Decision on temporary financing, 1. 1. to 31. 3. 2025 | 12/24, item 1344, Croatian | `media/images/2025/01/Broj-12-2.pdf` (1–3) | 400 KM, point 1,00; names the police |
+| Law for 2025 | 1/25, Cyrillic | `media/images/2025/02/novine-1-25.pdf` (78–98) | 400 KM, point 1,0 |
+| Law for 2026 | 13/25, Cyrillic; correction 1/26, pp. 205–206, Latin | `media/images/2026/01/novine-13-25.pdf` (41–61), `media/images/2011/07/novine-1-26-6.pdf` (205–206) | 450 KM, point 1,0 (coefficient over 2,90) or 1,03 (2,60 to 2,90) |
+
+- All files have a text layer. Latin letters that look like Cyrillic ones stand inside Cyrillic words (3 and 5 lines); `bpk_education.look_alikes` reads them.
+- **Amendments** (2026-12-25): the text of every issue from 1/23 to 15/26, in both scripts, was searched for laws on the execution of the budget ('budžeta' and 'proračuna') and for the numbers later acts cite them with: 16/23, 1/25, 13/25 and
+  '13/25 i 1/26' only. No amending law. Pages that are images were not searched.
+- **Collective acts for the police**: decree 6/22 (MH-1816) and agreement 2/26 (MH-1825). No agreement on the base with the police union was found in the issues.
+- The site answers 406 to the bare User-Agent 'Mozilla/5.0'; the project's fetcher is served.

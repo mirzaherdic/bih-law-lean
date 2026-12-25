@@ -3839,5 +3839,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.FbihPravilnikOUvjetimaZaObavljanjePrivatnePrakseGrupnePrivat.lint_00257",
   "found_in": "MH-1844"
+ },
+ {
+  "id": "LINT-00259",
+  "category": "repeated_word",
+  "act": "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu",
+  "article": "čl. 51",
+  "quote": "od od",
+  "target": "'od' twice",
+  "word": "od",
+  "paragraph": 5,
+  "offset": 926,
+  "evidence": "'od od' in čl. 51 st. 5, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOIzvrsenjuProracunaBosanskoPodr.lint_00259",
+  "found_in": "MH-1853"
  }
 ]

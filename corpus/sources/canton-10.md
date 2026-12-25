@@ -307,3 +307,16 @@ Recipe: `scripts/corpus/cantonal_local_self_government.py --act hbz`; edit list 
 - **Amendment check** (2026-12-25): 300 text layers of the free archive, 1996–2025, name no other amendment or repeal; 16 or 17 issues have none (among them 13 to 15/99 and 1 to 3/01), 2026 needs a subscription.
 
 All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
+
+## Kanton 10: police pay base 2025 and 2026, not found (MH-1853)
+
+**No official text was reached; nothing ingested.** The law for 2024 is MH-1842's. Searched on 2026-12-25.
+
+- **What is known, from press reports only** (hms.ba, tomislavcity.com, radiotg.com, jabuka.tv, pogled.ba, search results of the Government's news): 460 KM net from 1. 1. 2026; an agreement on the base between the Government and the union of the
+  interior ministry's employees ('Sindikat djelatnika MUP-a') with 490 KM from 1. 8. to 31. 12. 2026. 90% of the federal base of 2026 (540 KM) is 486 KM, so 490 KM would be above the cap of FBiH 45/10 čl. 33 st. 1.
+  A press report is not a legal text: no finding was recorded.
+- **Government's site** (vladahbz.com) and the **interior ministry's** (mupk10.gov.ba): a bot check, not worked around.
+- **Internet Archive**: the captured gazette issues of vladahbz.com end with those of 2024; none of 2025 or 2026. The news page on the agreement was never captured. The archive answered only now and then.
+- **Cantonal Court in Livno** (`https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/<id>`): `157600` (Narodne novine 1/26, collective agreement of civil servants and employees) and `181172` (11/26 of 8. 9. 2026, pp. 1542–1543, its first annex)
+  were read: neither has the police agreement or an amount for the police.
+- **To obtain**: Narodne novine Hercegbosanske županije 3/25 (item 89, amendment of the agreement for 2025), the issue with the agreement for 2025, and the one with the agreement of summer 2026 (11/26 or near it). Follow-up: MH-1862.

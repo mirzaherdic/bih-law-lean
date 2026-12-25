@@ -1,0 +1,9 @@
+[
+  {"op": "replace", "by": "1/26 ispravka", "article": "čl. 22", "paragraph": 3, "old": "25а/22", "new": "25а/22, 7/25", "words": "U članu 22. stav (3) iza broja: „25a/22“, dodaje se broj: „7/25“"},
+  {"op": "replace_paragraph", "by": "1/26 ispravka", "article": "čl. 35", "paragraph": 2, "expect": "За запосленике из става 1.", "text": "Utvrđuje se osnovica za obračun plaće za uposlenike iz stava (1) ovog člana u visini od 450 KM.", "words": "Utvrđuje se osnovica za obračun plaće za uposlenike iz stava (1) ovog člana u visini od 450 KM"},
+  {"op": "insert_paragraph", "by": "1/26 ispravka", "article": "čl. 35", "after": 2, "text": "Za uposlenike čiji je koeficijent veći od 2,90 utvrđuje se bod za obračun plaće u iznosu od 1.0.", "words": "Za uposlenike čiji je koeficijent veći od 2,90 utvrđuje se bod za obračun plaće u iznosu od 1.0"},
+  {"op": "insert_paragraph", "by": "1/26 ispravka", "article": "čl. 35", "after": 3, "text": "Za uposlenike čiji je koeficijent od 2,60 do 2,90 utvrđuje se bod za obračun plaće u iznosu od 1.03.", "words": "Za uposlenike čiji je koeficijent od 2,60 do 2,90 utvrđuje se bod za obračun plaće u iznosu od 1.03"},
+  {"op": "insert_paragraph", "by": "1/26 ispravka", "article": "čl. 35", "after": 4, "text": "Osnovica i bodovi iz stavova (2), (3) i (4) primjenjivat će se za period od 1. 1. 2026. godine do 31. 12. 2026. godine.", "words": "Osnovica i bodovi iz stavova (2), (3) i (4) primjenjivat će se za period od 1. 1. 2026. godine do 31. 12. 2026. godine"},
+  {"op": "replace", "by": "1/26 ispravka", "article": "čl. 56", "paragraph": 3, "old": "25а/22", "new": "25а/22, 7/25", "words": "U članu 56. stav (3) iza broja: „25a/22“, dodaje se broj: „7/25“"},
+  {"op": "replace", "by": "1/26 ispravka", "article": "čl. 80", "paragraph": 1, "old": "25а/22", "new": "25а/22, 7/25", "words": "U članu 80. stav (1) iza broja: „25a/22“, dodaje se broj: „7/25“"}
+]
