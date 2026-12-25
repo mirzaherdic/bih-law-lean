@@ -116967,7 +116967,7 @@
     "title": "Criminal proceedings against a company before the courts of the Federation: under the criminal procedure law of BiH (FBiH Krivični zakon čl. 126 st. 4) vs under the criminal procedure law of the Federation, which has a chapter on legal persons (Zakon o krivičnom postupku FBiH čl. 2 st. 3, čl. 1, čl. 408)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -117018,14 +117018,19 @@
     ],
     "explanation": "Who: a company charged with an offence before a municipal or cantonal court. The Krivični zakon sends the proceedings to the procedure law of the state. The Federation's own procedure law says its rules bind the municipal, cantonal and Supreme Court in criminal matters (čl. 1), allows a sanction only in proceedings brought and conducted under it (čl. 2 st. 3), and has a chapter for legal persons (čl. 396 to 408), whom it defines to include corporations and enterprises (čl. 21 item i). Proceedings cannot be conducted under both. Where a person and a company are tried together (čl. 396, the rule), one trial would follow two laws. Both laws entered into force on 1 August 2003, so neither is later; the printed text of 36/03 at the Prosecutor's Office of BiH has the same st. 4. Doubts, for the certifying session: (1) companies are only some legal persons, so čl. 126 st. 4 is narrower and may prevail as the special rule; against it, the procedure law names corporations and enterprises itself, and little would be left of its chapter; (2) čl. 408 begins 'ako drugačije nije određeno', which may yield to čl. 126 st. 4 (or may mean only the chapter itself); čl. 1 and čl. 2 st. 3 have no such words; (3) st. 4 looks like a slip taken over from the state code. The state procedure law was not compared. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine, corpus/fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
     "found_in": "MH-1305",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "rejected_reason": "Settled by lex specialis, proved in Lean (MH-1605): BihLaw.Findings.Bih2170.settled and not_genuine (against ZKP čl. 1 and čl. 2 st. 3), settled_general_clause and not_genuine_chapter (against čl. 408 and the chapter it closes). The rules do collide (collide_general, collide_chapter): one trial cannot follow both laws. But a company is only one kind of legal person (KZ čl. 2 st. 18, 19: institutions are others; ZKP čl. 21 item i names associations beside corporations and enterprises), so KZ čl. 126 st. 4 covers strictly fewer proceedings than each ZKP rule. No rule points back: both laws entered into force on 1 August 2003, no amending act changed the wording of these provisions, and the ZKP has no clause that it applies notwithstanding another law. Čl. 408 'ako drugačije nije određeno': whether it means other laws or only the chapter can stay open, the result is the same. St. 4 may be a slip taken over from the state code, but that is not a contradiction. The state procedure law is not in the corpus and was not read.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2170",
+      "theorem": "BihLaw.Findings.Bih2170.not_genuine"
+    }
   },
   {
     "id": "BIH-2171",
     "title": "Taking objects from a person not found guilty: 'oduzet će se' where public safety and morals require it (Zakon o krivičnom postupku FBiH čl. 412 st. 1) vs no criminal sanction, which forfeiture is, against a person not guilty (FBiH Krivični zakon čl. 4a, čl. 6, čl. 71)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -117076,14 +117081,27 @@
     ],
     "explanation": "Who: an accused who is acquitted because they were not guilty, for example acting in an unavoidable mistake of fact (čl. 39 st. 1), and whose objects were used in the act. The procedure law has the court take objects that the Krivični zakon says must be taken even though nobody is found guilty. In the Krivični zakon taking objects is a security measure (čl. 71 item e, čl. 78) and security measures are criminal sanctions (čl. 6), and since 42/10 no criminal sanction may be imposed on a person who is not guilty (čl. 4a). Priority: neither rule's cases contain the other's. Čl. 412 also covers proceedings that end without a decision on guilt (death, limitation), čl. 4a every sanction. Both laws entered into force on 1 August 2003; čl. 4a itself came in 2010. Doubts: (1) the taking under čl. 412 may be a preventive measure on the object and not a sanction 'against' the person; čl. 194 st. 3 and 4 of the procedure law keep the 'mjera sigurnosti oduzimanja predmeta' of a judgment apart from the decision under čl. 412; (2) an acquitted person may not be an 'učinitelj', so nothing 'must be taken' under čl. 78 and čl. 412 would not apply to them. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine, corpus/fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
     "found_in": "MH-1305",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "open_terms": [
+      {
+        "term": "ako to zahtijevaju interesi opće sigurnosti i interesi morala",
+        "article": "čl. 412 st. 1",
+        "decided_by": "the judge or the panel, under review on the owner's appeal (čl. 412 st. 2, 5)",
+        "why": "the law gives no criteria"
+      }
+    ],
+    "rejected_reason": "No genuine conflict whether or not the order of ZKP čl. 412 is a criminal sanction, proved in Lean (MH-1605): BihLaw.Findings.Bih2171.not_genuine. (1) If it is no sanction imposed on the accused, the better reading, nothing collides (no_collision_if_measure_on_object): it is a separate ruling, not part of a judgment; it is served on the owner, who has the appeal (čl. 412 st. 4, 5); it rests on public safety and morals; ZKP čl. 194 st. 3 and 4 tell it from the security measure imposed in a judgment. (2) If it is one, KZ čl. 4a is the later rule and prevails (settled, lex posterior): 42/10 inserted it (published 21 July 2010), while čl. 412 st. 1 is of 35/03, last worded by 9/09 (published 11 February 2009). Čl. 412 is not the narrower rule: it also covers an accused who was guilty but died or can no longer be prosecuted, with 'kriv' read as the KZ uses it (čl. 35, 39). Control: only if the order were a sanction and 'nije kriv' also meant everyone not found guilty by a judgment (ZKP čl. 3) would the pair be unsettled (genuine_if_sanction_and_presumption); the KZ's own use of 'kriv' and the form of the order speak against both steps.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2171",
+      "theorem": "BihLaw.Findings.Bih2171.not_genuine"
+    }
   },
   {
     "id": "BIH-2172",
     "title": "Suspended sentence not revoked a year after the probation time: the court 'će donijeti rješenje' establishing its deletion (Zakon o krivičnom postupku FBiH čl. 424) vs no deletion while a security measure lasts, new proceedings run, or at all for offences of sexual abuse of a child (FBiH Krivični zakon čl. 125 st. 4, 5 and 6)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -117143,7 +117161,12 @@
     ],
     "explanation": "Who: a person with a suspended sentence, the court that imposed it, and the body that keeps the criminal record. Witness: a suspended sentence with two years of probation and, beside it, a ban on an occupation for eight years (čl. 76 st. 2 allows up to ten, čl. 62 st. 6 has it carried out). Three years after the judgment the sentence was not revoked: čl. 424 has the court establish its deletion. Čl. 125 st. 6 forbids deletion while the security measure lasts, five more years. The same happens where proceedings for a new offence are running (st. 5), and for good where the suspended sentence was for sexual abuse of a child (st. 4, 58/25). Deletion makes the person count as not convicted (čl. 125 st. 7) and ends the legal consequences, so it matters who prevails. Priority: čl. 424 covers only suspended sentences and čl. 125 st. 4 to 6 only some cases of all convictions, so neither is the special rule; both laws entered into force on 1 August 2003 (čl. 125 in its present wording is of 42/10 and 58/25). Doubts: (1) čl. 424 speaks of a ruling that 'establishes' deletion, so a court may read it as declaring only what čl. 125 has brought about, and refuse it where st. 4 to 6 stand in the way; its own words name one condition, that the sentence was not revoked; (2) if the present čl. 125 counts as the later rule, it prevails and the pair is settled. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine, corpus/fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
     "found_in": "MH-1305",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "rejected_reason": "No genuine conflict on either reading of ZKP čl. 424, proved in Lean (MH-1605): BihLaw.Findings.Bih2172.not_genuine. (1) If čl. 424 orders deletion on its own condition alone, it collides with each bar of KZ čl. 125 (collide), but the KZ is the later rule and prevails (settled, lex posterior): čl. 424 is of 35/03, in force 1 August 2003 and never amended; 42/10 čl. 36 (published 21 July 2010) enacted čl. 125 anew as a whole and 58/25 čl. 24 (2025) wrote its st. 4. Neither rule is the narrower one (crosses). (2) If čl. 424 only has the court establish a deletion that čl. 125 has brought about, nothing collides (no_collision_if_declaratory); its words 'kojim se utvrđuje brisanje', KZ čl. 125 st. 1 item b (deletion by force of law after the same year) and ZKP čl. 423 st. 1 speak for that. Control: čl. 125 st. 6 of 36/03 already barred deletion while a security measure lasted, so from 2003 until 42/10 the two rules had one date, and on reading (1) the conflict was genuine (genuine_if_same_date); it ended when 42/10 enacted the article anew.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2172",
+      "theorem": "BihLaw.Findings.Bih2172.not_genuine"
+    }
   },
   {
     "id": "BIH-2173",

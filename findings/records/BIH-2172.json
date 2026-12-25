@@ -3,7 +3,7 @@
   "title": "Suspended sentence not revoked a year after the probation time: the court 'će donijeti rješenje' establishing its deletion (Zakon o krivičnom postupku FBiH čl. 424) vs no deletion while a security measure lasts, new proceedings run, or at all for offences of sexual abuse of a child (FBiH Krivični zakon čl. 125 st. 4, 5 and 6)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -63,5 +63,10 @@
   ],
   "explanation": "Who: a person with a suspended sentence, the court that imposed it, and the body that keeps the criminal record. Witness: a suspended sentence with two years of probation and, beside it, a ban on an occupation for eight years (čl. 76 st. 2 allows up to ten, čl. 62 st. 6 has it carried out). Three years after the judgment the sentence was not revoked: čl. 424 has the court establish its deletion. Čl. 125 st. 6 forbids deletion while the security measure lasts, five more years. The same happens where proceedings for a new offence are running (st. 5), and for good where the suspended sentence was for sexual abuse of a child (st. 4, 58/25). Deletion makes the person count as not convicted (čl. 125 st. 7) and ends the legal consequences, so it matters who prevails. Priority: čl. 424 covers only suspended sentences and čl. 125 st. 4 to 6 only some cases of all convictions, so neither is the special rule; both laws entered into force on 1 August 2003 (čl. 125 in its present wording is of 42/10 and 58/25). Doubts: (1) čl. 424 speaks of a ruling that 'establishes' deletion, so a court may read it as declaring only what čl. 125 has brought about, and refuse it where st. 4 to 6 stand in the way; its own words name one condition, that the sentence was not revoked; (2) if the present čl. 125 counts as the later rule, it prevails and the pair is settled. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine, corpus/fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
   "found_in": "MH-1305",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "No genuine conflict on either reading of ZKP čl. 424, proved in Lean (MH-1605): BihLaw.Findings.Bih2172.not_genuine. (1) If čl. 424 orders deletion on its own condition alone, it collides with each bar of KZ čl. 125 (collide), but the KZ is the later rule and prevails (settled, lex posterior): čl. 424 is of 35/03, in force 1 August 2003 and never amended; 42/10 čl. 36 (published 21 July 2010) enacted čl. 125 anew as a whole and 58/25 čl. 24 (2025) wrote its st. 4. Neither rule is the narrower one (crosses). (2) If čl. 424 only has the court establish a deletion that čl. 125 has brought about, nothing collides (no_collision_if_declaratory); its words 'kojim se utvrđuje brisanje', KZ čl. 125 st. 1 item b (deletion by force of law after the same year) and ZKP čl. 423 st. 1 speak for that. Control: čl. 125 st. 6 of 36/03 already barred deletion while a security measure lasted, so from 2003 until 42/10 the two rules had one date, and on reading (1) the conflict was genuine (genuine_if_same_date); it ended when 42/10 enacted the article anew.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2172",
+    "theorem": "BihLaw.Findings.Bih2172.not_genuine"
+  }
 }

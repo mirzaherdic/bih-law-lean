@@ -3,7 +3,7 @@
   "title": "Taking objects from a person not found guilty: 'oduzet će se' where public safety and morals require it (Zakon o krivičnom postupku FBiH čl. 412 st. 1) vs no criminal sanction, which forfeiture is, against a person not guilty (FBiH Krivični zakon čl. 4a, čl. 6, čl. 71)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -54,5 +54,18 @@
   ],
   "explanation": "Who: an accused who is acquitted because they were not guilty, for example acting in an unavoidable mistake of fact (čl. 39 st. 1), and whose objects were used in the act. The procedure law has the court take objects that the Krivični zakon says must be taken even though nobody is found guilty. In the Krivični zakon taking objects is a security measure (čl. 71 item e, čl. 78) and security measures are criminal sanctions (čl. 6), and since 42/10 no criminal sanction may be imposed on a person who is not guilty (čl. 4a). Priority: neither rule's cases contain the other's. Čl. 412 also covers proceedings that end without a decision on guilt (death, limitation), čl. 4a every sanction. Both laws entered into force on 1 August 2003; čl. 4a itself came in 2010. Doubts: (1) the taking under čl. 412 may be a preventive measure on the object and not a sanction 'against' the person; čl. 194 st. 3 and 4 of the procedure law keep the 'mjera sigurnosti oduzimanja predmeta' of a judgment apart from the decision under čl. 412; (2) an acquitted person may not be an 'učinitelj', so nothing 'must be taken' under čl. 78 and čl. 412 would not apply to them. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine, corpus/fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
   "found_in": "MH-1305",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "open_terms": [
+    {
+      "term": "ako to zahtijevaju interesi opće sigurnosti i interesi morala",
+      "article": "čl. 412 st. 1",
+      "decided_by": "the judge or the panel, under review on the owner's appeal (čl. 412 st. 2, 5)",
+      "why": "the law gives no criteria"
+    }
+  ],
+  "rejected_reason": "No genuine conflict whether or not the order of ZKP čl. 412 is a criminal sanction, proved in Lean (MH-1605): BihLaw.Findings.Bih2171.not_genuine. (1) If it is no sanction imposed on the accused, the better reading, nothing collides (no_collision_if_measure_on_object): it is a separate ruling, not part of a judgment; it is served on the owner, who has the appeal (čl. 412 st. 4, 5); it rests on public safety and morals; ZKP čl. 194 st. 3 and 4 tell it from the security measure imposed in a judgment. (2) If it is one, KZ čl. 4a is the later rule and prevails (settled, lex posterior): 42/10 inserted it (published 21 July 2010), while čl. 412 st. 1 is of 35/03, last worded by 9/09 (published 11 February 2009). Čl. 412 is not the narrower rule: it also covers an accused who was guilty but died or can no longer be prosecuted, with 'kriv' read as the KZ uses it (čl. 35, 39). Control: only if the order were a sanction and 'nije kriv' also meant everyone not found guilty by a judgment (ZKP čl. 3) would the pair be unsettled (genuine_if_sanction_and_presumption); the KZ's own use of 'kriv' and the form of the order speak against both steps.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2171",
+    "theorem": "BihLaw.Findings.Bih2171.not_genuine"
+  }
 }

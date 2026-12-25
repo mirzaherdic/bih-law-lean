@@ -17,6 +17,9 @@ through a word search (fines, security measures, suspended sentences, deletion, 
 | BIH-2172 | ZKP čl. 424 (deletion of a suspended sentence) vs KZ čl. 125 st. 4–6 |
 | BIH-2173 | čl. 18: no limitation period for the two security measures added by 58/25 (also found by the schedule `fbih-kz-18`) |
 
+Decided in MH-1605: BIH-2170 (čl. 126 st. 4 is the special rule), BIH-2171 and BIH-2172 (the KZ provisions of 42/10 and 58/25 are later than the ZKP's; on
+the other reading of the ZKP nothing collides) rejected, each with a Lean theorem.
+
 ## The leads of MH-1292
 
 - **čl. 43 st. 1 (at least 30 days) against čl. 48 st. 3 with čl. 47 st. 2 (an unpaid fine of five daily amounts becomes five days): dropped.** Čl. 48 speaks only of prison that

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1605 · FBiH Krivični zakon against the Zakon o krivičnom postupku: BIH-2170 (procedure law for companies, lex specialis), BIH-2171 (objects taken without a conviction) and BIH-2172 (deletion of a suspended sentence; both lex posterior, no collision on the other reading) rejected with Lean proofs; no cross-check needed
 - 2026-12-25 · MH-1603 · BIH-2184, 2196, 2210, 2217, 2218 proved (police commissioners of HNK, SBK, ŽZH after a fine or suspended sentence; permanent members of the FBiH Concession Commission; small founders of banks) vs the FBiH Krivični zakon čl. 117–121; the municipal members of the Commission are settled by the later special čl. 9 st. 4
 - 2026-12-25 · MH-1598 · BIH-2192, 2193 (SBK teachers, on an open term), 2197, 2198, 2199 (TK heads of schools and preschools) proved vs the FBiH Krivični zakon čl. 117, 119, 121; for the TK heads nothing collides if the limits of čl. 87, 105, 57a are read into item f (proved as a control)
 - 2026-12-25 · MH-1606 · FBiH law on juveniles in criminal proceedings: BIH-2154 (dead rule), 2155 (definition defect), 2156, 2157, 2158 (conflicts) proved in Lean once; cross-check filed

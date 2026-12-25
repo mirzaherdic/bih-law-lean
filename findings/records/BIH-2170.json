@@ -3,7 +3,7 @@
   "title": "Criminal proceedings against a company before the courts of the Federation: under the criminal procedure law of BiH (FBiH Krivični zakon čl. 126 st. 4) vs under the criminal procedure law of the Federation, which has a chapter on legal persons (Zakon o krivičnom postupku FBiH čl. 2 st. 3, čl. 1, čl. 408)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Who: a company charged with an offence before a municipal or cantonal court. The Krivični zakon sends the proceedings to the procedure law of the state. The Federation's own procedure law says its rules bind the municipal, cantonal and Supreme Court in criminal matters (čl. 1), allows a sanction only in proceedings brought and conducted under it (čl. 2 st. 3), and has a chapter for legal persons (čl. 396 to 408), whom it defines to include corporations and enterprises (čl. 21 item i). Proceedings cannot be conducted under both. Where a person and a company are tried together (čl. 396, the rule), one trial would follow two laws. Both laws entered into force on 1 August 2003, so neither is later; the printed text of 36/03 at the Prosecutor's Office of BiH has the same st. 4. Doubts, for the certifying session: (1) companies are only some legal persons, so čl. 126 st. 4 is narrower and may prevail as the special rule; against it, the procedure law names corporations and enterprises itself, and little would be left of its chapter; (2) čl. 408 begins 'ako drugačije nije određeno', which may yield to čl. 126 st. 4 (or may mean only the chapter itself); čl. 1 and čl. 2 st. 3 have no such words; (3) st. 4 looks like a slip taken over from the state code. The state procedure law was not compared. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine, corpus/fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
   "found_in": "MH-1305",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "Settled by lex specialis, proved in Lean (MH-1605): BihLaw.Findings.Bih2170.settled and not_genuine (against ZKP čl. 1 and čl. 2 st. 3), settled_general_clause and not_genuine_chapter (against čl. 408 and the chapter it closes). The rules do collide (collide_general, collide_chapter): one trial cannot follow both laws. But a company is only one kind of legal person (KZ čl. 2 st. 18, 19: institutions are others; ZKP čl. 21 item i names associations beside corporations and enterprises), so KZ čl. 126 st. 4 covers strictly fewer proceedings than each ZKP rule. No rule points back: both laws entered into force on 1 August 2003, no amending act changed the wording of these provisions, and the ZKP has no clause that it applies notwithstanding another law. Čl. 408 'ako drugačije nije određeno': whether it means other laws or only the chapter can stay open, the result is the same. St. 4 may be a slip taken over from the state code, but that is not a contradiction. The state procedure law is not in the corpus and was not read.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2170",
+    "theorem": "BihLaw.Findings.Bih2170.not_genuine"
+  }
 }
