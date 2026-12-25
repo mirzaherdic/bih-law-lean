@@ -123126,7 +123126,7 @@
     "status": "candidate",
     "found_in": "MH-1361",
     "found_at": "2026-12-25",
-    "title": "Adopted municipal budget under arbitration and under review at once: executed until the arbitral decision (FBiH Zakon o principima lokalne samouprave čl. 19 st. 4) vs not executed until the review the other organ asked for is done (čl. 20 st. 2, 21 st. 2)",
+    "title": "Adopted municipal budget under arbitration and under review at once: executed until the arbitral decision (FBiH Zakon o principima lokalne samouprave čl. 19 st. 4) vs not executed until the review for unlawfulness is done (čl. 20 st. 2)",
     "kind": "duty_conflict",
     "scope": "intra_act",
     "severity": "medium",
@@ -123157,22 +123157,17 @@
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
         "article": "čl. 20 st. 2",
         "quote": "do kada se taj akt neće izvršiti"
-      },
-      {
-        "jurisdiction": "fbih",
-        "rank": "law",
-        "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 49/06, 51/09",
-        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
-        "article": "čl. 21 st. 2",
-        "quote": "Organ koji je donio odluku preispitat će je nakon 15 dana do kada se ona ne primjenjuje."
       }
     ],
-    "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md). Addressee: the mayor, who executes the budget (čl. 15 st. 1 alineja 5). Witness: the council adopts this year's budget on 10 February and it is published at once. On 12 February the mayor asks the council to review it, because the mayor holds one appropriation to be unlawful, and also asks for arbitration, because another position endangers the working of the municipality. On 20 February neither procedure has ended: čl. 19 st. 4 has the budget executed, čl. 20 st. 2 forbids its execution. The same follows with čl. 21 st. 2 when the review was asked for because the budget is harmful. The budget is a decision of the council (čl. 13 st. 2 alineja 2, 18 st. 1), and čl. 20 and 21 speak of 'odluku ili akt' without excepting it. Search: schedule scripts/discovery/schedules/fbih-pls-19.json. Priority: one act, so no later rule. Lex specialis is the main doubt: čl. 19 speaks of the budget alone, čl. 20 and 21 of every decision; but čl. 19 st. 4 applies only where arbitration was asked for and čl. 20 only where a review was, so neither scope lies within the other. Čl. 19 and 21 are nearer to each other (both about harm), so for čl. 21 the special rule is easier to defend than for čl. 20 (unlawfulness, which the arbitral body does not judge). Second doubt: 'budžet se izvršava' may only say that the request for arbitration itself does not suspend. The laws of Županija Posavska (čl. 26 st. 4, 27 st. 2) and Zapadnohercegovački kanton (čl. 27 st. 4, 28 st. 2) copy the two rules."
+    "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md); proved, and narrowed to čl. 20, in MH-1704 (BihLaw.Findings.Bih2278.conflict, GenuineConflict). Addressee: the mayor, who executes the budget (čl. 15 st. 1 alineja 5). Witness: the council adopts this year's budget on 10 February and it is published at once. On 12 February the mayor asks the council to review it, holding one appropriation to be unlawful; on 14 February a third of the councillors ask for arbitration, holding that another position endangers the working of the municipality. On 20 February neither procedure has ended: čl. 19 st. 4 has the budget executed, čl. 20 st. 2 forbids its execution. The budget is a decision of the council (čl. 13 st. 2 alineja 2, 18 st. 1), and čl. 20 speaks of 'odluku ili akt' without excepting it. Priority: one act, so no later rule. No special rule either (crossing): čl. 19 st. 4 needs a request for arbitration, čl. 20 a request for review, and the arbitral body judges whether a position endangers the unit, not whether the budget is lawful, so čl. 19 does not stand in for čl. 20. Čl. 21 st. 2 (a decision held to be harmful) was taken out of the finding: read literally it collides too (collide_harm), but čl. 19 can be read as the act's own remedy for a harmful budget, which takes the budget out of čl. 21 (no_conflict_harm_if_special). Doubt that remains: 'budžet se izvršava' may say only that the arbitration itself does not stop the budget; then a review may stop it and nothing collides (no_collision_if_not_suspensive). The sentence is not so limited, so it is read as an order to execute. The laws of Županija Posavska (čl. 26 st. 4, 27 st. 2) and Zapadnohercegovački kanton (čl. 27 st. 4, 28 st. 2) copy the two rules.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2278",
+      "theorem": "BihLaw.Findings.Bih2278.conflict"
+    }
   },
   {
     "id": "BIH-2279",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-1361",
     "found_at": "2026-12-25",
     "title": "Budget of a municipality the council has not adopted within 90 days: proclaimed by the mayor (FBiH Zakon o principima lokalne samouprave čl. 18 st. 3) vs adopted by the municipal council (Ustav Federacije BiH čl. VI.4)",
@@ -123208,7 +123203,12 @@
         "quote": "donosi budžet grada"
       }
     ],
-    "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md). Addressee: the council and the mayor of a municipality or city. Witness: a council rejects the budget until the end of March; on 1 April the mayor proclaims a budget. Under čl. 18 st. 3 that is the municipality's budget; under the Constitution the municipal budget is the one the council adopts (for a city čl. VI.A st. 5), and čl. VI.6 gives the mayor no power over it. Priority: the Constitution is the higher act, which names the norm to apply but does not settle the pair (subordinate illegality). Doubts: (1) the Constitution says who adopts the budget, not what happens when nobody does; the law may be read as filling that silence; 'proglašava' can also be read as announcing a budget the council should have adopted; (2) the later budget law (102/13, čl. 7 st. 1, 32 st. 5 with 38, 35 st. 11) has the council adopt the budget and, after 31 March, allows only debt payments until it is adopted, and its čl. 105 prevails over contrary provisions of other laws: if čl. 18 st. 3 is contrary to it, čl. 18 st. 3 is not applied since 1. 1. 2014 and nothing is left. Settle that first; (3) no judgment of the Constitutional Court of FBiH on čl. 18 was read."
+    "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md). Addressee: the council and the mayor of a municipality or city. Witness: a council rejects the budget until the end of March; on 1 April the mayor proclaims a budget. Under čl. 18 st. 3 that is the municipality's budget; under the Constitution the municipal budget is the one the council adopts (for a city čl. VI.A st. 5), and čl. VI.6 gives the mayor no power over it. Priority: the Constitution is the higher act, which names the norm to apply but does not settle the pair (subordinate illegality). Doubts: (1) the Constitution says who adopts the budget, not what happens when nobody does; the law may be read as filling that silence; 'proglašava' can also be read as announcing a budget the council should have adopted; (2) the later budget law (102/13, čl. 7 st. 1, 32 st. 5 with 38, 35 st. 11) has the council adopt the budget and, after 31 March, allows only debt payments until it is adopted, and its čl. 105 prevails over contrary provisions of other laws: if čl. 18 st. 3 is contrary to it, čl. 18 st. 3 is not applied since 1. 1. 2014 and nothing is left. Settle that first; (3) no judgment of the Constitutional Court of FBiH on čl. 18 was read.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2279",
+      "theorem": "BihLaw.Findings.Bih2279.no_conflict"
+    },
+    "rejected_reason": "Čl. 18 st. 3 is no longer applied, proved in Lean (MH-1704): BihLaw.Findings.Bih2279.settled and no_conflict. The later FBiH Zakon o budžetima (102/13, applied since 1. 1. 2014) has the councils adopt the budgets (čl. 7 st. 1) and, where none is adopted by 31 March, bars all spending but debt until one is (čl. 35 st. 11, applied to cities and municipalities by čl. 38). A budget the mayor proclaims and executes is contrary to that (collide_budget_law), and čl. 105 has the budget law applied where another law is contrary to it. It is also the later law, and čl. 18 st. 3 is not narrower than čl. 35 st. 11. So nothing is left to collide with the Constitution, which gives the budget to the council as the budget law does. This rests on reading 'donese' as the adoption by the body čl. 7 st. 1 names (čl. 2 st. 1 tač. 1 too: the appropriation is given by the 'zakonodavno tijelo'). If a budget proclaimed by the mayor counted as 'donesen', čl. 18 st. 3 would stand (no_collision_if_proclaimed_counts) and collide with the Constitution (conflict_if_not_displaced); the words of čl. 7 st. 1 are against it."
   },
   {
     "id": "BIH-2280",
@@ -123257,7 +123257,25 @@
         "quote": "grad ima gradsko vijeće koje se sastoji od jednakog broja vijećnika iz svake općine"
       }
     ],
-    "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md). Addressee: the federal legislature that founds a city, and the municipality that asks for it. Witness: one municipality of 35,000 inhabitants, not joined with any other, asks by a decision of its council to become a city; čl. 5 st. 2 allows a federal law to found it. The Constitution forms a city for the area of two or more municipalities, and builds its council from an equal number of councillors of each of them (čl. VI.A st. 4). Priority: the Constitution is the higher act; that does not settle the pair (subordinate illegality). Doubts: (1) the conflict rests on an argument a contrario: the Constitution does not say in so many words that a single municipality may not become a city, and čl. VI.A st. 1 refers to federal law ('u skladu sa federalnim zakonom'); (2) čl. 5 can be read as using 'grad' for a second thing, a municipality with the title of a city, which keeps the rules on municipalities; then the Constitution's city is not touched. A proof needs the first reading as a hypothesis and should give the other as a control. Sarajevo and Mostar have their own rules (čl. VI.B, VI.C) and are no witness."
+    "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md). Formalized in MH-1704 (BihLaw.Findings.Bih2280) and left a candidate: the result turns on a reading of the Constitution čl. VI.A st. 1 that the text leaves open, and both readings are proved. No cross-check issue was filed, because a second proof cannot settle a reading. Addressee: the federal legislature that founds a city, and the municipality that asks for it. Witness: one municipality of 35,000 inhabitants, not joined with any other, asks by a decision of its council to become a city; čl. 5 st. 2 allows a federal law to found it if it is an urban whole (st. 1, an open term). Closed reading (conflict; conflict_historic for čl. 5 st. 4): čl. VI.A says what a city is, so one may be founded only for two or more municipalities. For it: its council has an equal number of councillors 'iz svake općine' (st. 4), its powers include those 'koje prenesu općine' (st. 1 e), and st. 4 lets only the Constitution itself provide otherwise, as it does for Sarajevo and Mostar (čl. VI.B, VI.C). Open reading (no_conflict_if_open): st. 1 says when a city is formed for several municipalities and is silent on one. For it: no word such as 'samo', the reference to federal law ('u skladu sa federalnim zakonom'), and that 49/06 can use 'grad' for a municipality with the title of a city. Priority on the closed reading: the Constitution is the higher act; that does not settle the pair (subordinate illegality). What would settle the reading: a judgment of the Constitutional Court of FBiH on čl. 5 of 49/06 or on a law founding such a city; none was read.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2280",
+      "theorem": "BihLaw.Findings.Bih2280.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "urbanu, infrastrukturnu cjelinu povezanu svakodnevnim potrebama stanovništva",
+        "article": "čl. 5 st. 1",
+        "decided_by": "the Parliament of the Federation, which founds the city by law",
+        "why": "the law gives no measure for it"
+      },
+      {
+        "term": "od posebnog historijskog i kulturnog značaja",
+        "article": "čl. 5 st. 4",
+        "decided_by": "the Parliament of the Federation, which founds the city by law",
+        "why": "the law gives no measure for it"
+      }
+    ]
   },
   {
     "id": "BIH-2281",
@@ -123315,7 +123333,11 @@
         "quote": "utvrđivanje obrazovne politike, uključujući donošenje propisa o obrazovanju i osiguranje obrazovanja;"
       }
     ],
-    "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md). Addressee: the cantons. Witness: a canton keeps the founding and financing of primary schools in a municipality whose majority is also the majority in the canton. The Constitution gives education to the canton (čl. III.4 b) and lets it decide whether to transfer powers in education, obliging it only where the majorities differ (čl. V.2); 49/06 lists the founding and financing of primary schools among the municipality's own competences (the 14th indent of čl. 8 st. 3) and obliges the canton to carry out the transfer. Priority: the Constitution is the higher act; that does not settle the pair (subordinate illegality). Doubts: (1) founding and managing schools may be read as local matters outside the 'obrazovna politika' of čl. III.4, so that nothing cantonal is transferred; (2) čl. 8 st. 1 and 2 of 49/06 leave room for competences given to another authority by the Constitution, and čl. 59 lets the transfer begin only with the funds; (3) the six months ended in March 2007; whether an unmet duty with an expired time limit still binds is a question of reading (it is read here as still binding); (4) no judgment of the Constitutional Court of FBiH on the right to local self-government (čl. IV.C.10 st. 3) was read. Related: BIH-1965, the converse side in Unsko-sanski kanton, whose doubt (2) is this pair."
+    "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md); proved in MH-1704 (BihLaw.Findings.Bih2281.conflict, GenuineConflict). Addressee: the cantons. Witness: a canton keeps the founding and financing of primary schools in a municipality whose majority is also the majority in the canton. The Constitution gives education to the canton (čl. III.4 b) and lets it decide whether to transfer powers in education; it obliges the canton only where the majorities differ (čl. V.2 st. 2), and there the two acts agree (agree_if_majorities_differ). 49/06 lists founding, running and financing primary schools among the municipality's own competences (the 14th indent of čl. 8 st. 3) and obliges the canton to carry out the transfer. Priority: the Constitution is the higher act and is the one to apply (constitution_prevails); that does not settle the pair (subordinate illegality). Readings taken: (1) founding and financing schools is a power 'u vezi sa obrazovanjem' (V.2 st. 2) and part of 'osiguranje obrazovanja' (III.4 b); if it were a local matter outside both, nothing would collide (no_conflict_if_local), which is the main doubt; (2) 'može' leaves the canton free to keep the power, because st. 2 names the one case in which it is 'dužan'; (3) čl. 8 st. 1 of 49/06 leaves matters given to another authority out of its general clause, not out of the list of st. 3, and čl. 58 st. 2 has no such words; čl. 59 sets when the transfer starts (with the funds), not whether; (4) the six months, which ended in March 2007, are the time for performing the duty, not its end; the collision stood within them too. No judgment of the Constitutional Court of FBiH on this pair was read. Related: BIH-1965, the converse side in Unsko-sanski kanton: there the canton keeps the power against 49/06, and its doubt (2) is this pair. If čl. V.2 is applied here, the canton's suspension has a ground in the Constitution.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2281",
+      "theorem": "BihLaw.Findings.Bih2281.conflict"
+    }
   },
   {
     "id": "BIH-2282",
@@ -123355,7 +123377,11 @@
         "quote": "donosi odluke o upravljanju i raspolaganju imovinom jedinice lokalne samouprave"
       }
     ],
-    "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md). Addressee: the mayor and the council of a municipality or city. Witness: the municipality owns an office building used by its services; two rooms are to be let to a cantonal ministry. Under 35/05 čl. 115 st. 2 the mayor decides on it; under 49/06 čl. 35 st. 3 the council decides on the use and management of the municipality's property. There is one decision to take, and the two organs may take it differently. Priority: laws of one order and rank. 49/06 is the later one, but on this matter the general one (all property of the unit); 35/05 is the earlier and special one (premises for the work of the administration): lex posterior generalis against lex prior specialis, so neither rule settles it. 49/06 has no clause on contrary federal laws except the duty of the Federation to align its laws (čl. 58 st. 2), and 35/05 was not amended. Doubts: (1) the council may decide in general and leave single lettings to the mayor, which honours both only if the council chooses to; (2) if the special rule is held to survive, the pair is settled for the mayor. In Zapadnohercegovački kanton see the companion finding on ZOTU čl. 103 st. 2."
+    "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md); proved in MH-1704 (BihLaw.Findings.Bih2282.conflict, GenuineConflict). Addressee: the mayor and the council of a municipality or city. Witness: the municipality owns an office building used by its services; two rooms are to be let to a cantonal ministry. Under 35/05 čl. 115 st. 2 the mayor decides on it by a special decision; under 49/06 čl. 35 st. 3 the council decides on the use and management of the municipality's property. There is one decision to take, and each law gives it to another organ. Priority: laws of one order and rank. 35/05 (in force 28. 6. 2005) is the special one (real property for the work of the administration, given to other authorities; mayor_special), 49/06 (in force 7. 9. 2006) the later, general one (all property of the unit; council_later). Lex prior specialis against lex posterior generalis: neither rule settles it. 49/06 has no clause ending contrary federal laws, only the duty of the Federation to align its laws (čl. 58 st. 2), and no amendment of 35/05 was found. 'U skladu sa zakonom i drugim propisima' stands in čl. 35 st. 1, on how property is managed, not in st. 3 on who decides. Doubts: (1) if čl. 35 st. 3 gave the council only the general rules on property, the mayor's single decision would stand beside them (no_collision_if_rules_only); its words do not say so; (2) a court may hold that the special rule survives the later general one; then the mayor decides, and BIH-2283 falls with it. Judgment U-12/22 of the Constitutional Court of FBiH, on other articles of 35/05, did not decide between council and mayor (see BIH-1451).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2282",
+      "theorem": "BihLaw.Findings.Bih2282.conflict"
+    }
   },
   {
     "id": "BIH-2283",
@@ -123395,7 +123421,11 @@
         "quote": "donosi odluke o upravljanju i raspolaganju imovinom jedinice lokalne samouprave"
       }
     ],
-    "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md). Addressee: the mayor and the council of a municipality or city in the canton. Witness: a municipality is to let two rooms of its office building to a cantonal ministry; the cantonal law has the mayor decide, 49/06 the council. The paragraph was written by 6/20 čl. 12 (in force 19. 3. 2020), so čl. 58 st. 4 of 49/06, which ended contrary provisions of cantonal laws on local self-government when it entered into force, does not reach it. The canton's own law on local self-government gives the decision on the municipality's property to the council too (3/09 čl. 19, 49 st. 3); within the canton the later and special rule of 6/20 settles that pair. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one (subordinate illegality). Doubt: the federal law 35/05 čl. 115 st. 2 has nearly the cantonal rule; if within federal law it survives against 49/06 as the special one, the federal law says the same as the canton's and nothing is left. Decide the companion finding on 35/05 čl. 115 st. 2 first."
+    "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md); proved in MH-1704 (BihLaw.Findings.Bih2283.conflict, GenuineConflict), after BIH-2282. Addressee: the mayor and the council of a municipality or city in the canton. Witness: a municipality is to let two rooms of its office building to a cantonal ministry; the cantonal law has the mayor decide, 49/06 the council. The paragraph was written by 6/20 čl. 12 (in force 19. 3. 2020), so čl. 58 st. 4 of 49/06, which ended contrary provisions of cantonal laws on local self-government when it entered into force, does not reach it. The canton's own law on local self-government gives the decision on the municipality's property to the council too (3/09 čl. 19, 49 st. 3); within the canton the later and special rule of 6/20 settles that pair. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair. Doubt: the federal law 35/05 čl. 115 st. 2 has nearly the cantonal rule (agrees_with_35_05). BIH-2282 proves that within federal law nothing settles it against 49/06, so the federal order does not clearly support the canton and the conflict stands. If 35/05 were held to survive as the special law, nothing would be left here (no_conflict_if_35_05_survives): the finding stands or falls with BIH-2282.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2283",
+      "theorem": "BihLaw.Findings.Bih2283.conflict"
+    }
   },
   {
     "id": "BIH-2284",

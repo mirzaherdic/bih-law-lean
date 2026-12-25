@@ -41,7 +41,7 @@ B čl. 105: "U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa o
 | čl. 18 st. 2: at most 90 days | čl. 35 st. 3, 10: first three months, budget by 31 March | the same day but in a leap year (day 91); settled for B |
 | čl. 18 st. 2: last year's same period less finished capital works | čl. 35 st. 4: proportionate to the same period, at most the quarterly average | read as ceilings both can be kept; read as a permission of B, settled for B. BIH-1960 rests on this pair: its explanation now says that it probably falls |
 | čl. 18 st. 2: the ceiling has one exception | čl. 35 st. 5: debt, aid and earmarked revenue outside the ceiling | settled for B |
-| čl. 18 st. 3: the mayor proclaims the budget after 90 days | čl. 7 st. 1, 32 st. 5: councils adopt; čl. 35 st. 11: after 31 March only debt until the budget is adopted | open whether a proclaimed budget is 'donesen'. If not, settled for B and čl. 18 st. 3 is not applied; if so, no collision. Matters for BIH-2279 |
+| čl. 18 st. 3: the mayor proclaims the budget after 90 days | čl. 7 st. 1, 32 st. 5: councils adopt; čl. 35 st. 11: after 31 March only debt until the budget is adopted | open whether a proclaimed budget is 'donesen'. If not, settled for B and čl. 18 st. 3 is not applied; if so, no collision. Decided in MH-1704: not 'donesen' (čl. 7 st. 1), so čl. 18 st. 3 is not applied and BIH-2279 is rejected |
 
 ## Other pairs read and dropped
 

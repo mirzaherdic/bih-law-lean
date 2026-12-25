@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1704 · BIH-2278 (narrowed to čl. 20), 2281, 2282, 2283 proved once; BIH-2279 rejected (budget law 102/13 čl. 105 displaced 49/06 čl. 18 st. 3); BIH-2280 left a candidate, both readings proved
 - 2026-12-25 · MH-1715 · Cross-check: BIH-1889 certified (Kantonalni arhiv of Srednjobosanski kanton outside the federal list of cantonal administrative organisations); the federal law on archival material read as a lead, its ingest filed
 - 2026-12-25 · MH-1712 · FBiH law on courts, staff provisions against the federal civil service law, employees law and Zakon o radu: no candidate; probation (three months against six) and staff rating are settled by the clauses for courts; cantonal service laws deferred to MH-2104
 - 2026-12-25 · MH-1711 · BIH-2284 rejected (settled: of two priority clauses of equal rank the later counts; rule added to docs/method/conflicts.md); BIH-2285 (court for a juvenile tried with an adult) proved, cross-check filed
