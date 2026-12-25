@@ -16,6 +16,15 @@
       "quote": "Vijeće mjesne zajednice biraju građani s područja mjesne zajednice koji imaju opće biračko pravo neposrednim i tajnim glasovanjem na način i postupkom utvrđenim odlukom vijeća jedinice lokalne samouprave."
     },
     {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/09, 18/11, 11/17",
+      "article": "čl. 39 st. 2",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-011.pdf",
+      "quote": "Odlukom iz prethodnog stavka utvrđuje se mjesto i vrijeme održavanja izbora, tijela za provođenje izbora, sredstva za provođenje izbora, način utvrđivanja i proglašenje rezultata izbora, kao i druga pitanja u svezi s izbornim procesom."
+    },
+    {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
@@ -25,7 +34,11 @@
       "quote": "Statutom mjesne zajednice, u skladu sa statutom jedinice lokalne samouprave i aktom o osnivanju, utvrđuju se poslovi koje obavlja mjesna zajednica, organi, kao i postupak izbora, organizacija i rad organa, način odlučivanja i druga pitanja od značaja za rad mjesne zajednice."
     }
   ],
-  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a local community's statute, in accordance with the municipality's statute and the founding act, sets how candidates for its council are proposed and how votes are counted; the municipal council has passed a decision with another procedure (čl. 39 st. 2 gives it the results and all other questions of the election). The next election follows one of the two. The cantonal law itself says in čl. 37 st. 2 that the local community's statute regulates 'tijela i postupak izbora', but 'sukladno … ovim Zakonom', so within the canton čl. 39 prevails. The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) the statute must accord with the municipality's statute, and if that statute itself refers to a decision of the council the two agree; (2) the rules on who votes, the number of members and the term (čl. 39 st. 1, 4, 7) are not claimed here.",
+  "explanation": "Found in MH-1380; formalized and proved in MH-1408 (BihLaw.Findings.Bih1969.conflict); awaits the cross-check. Witness: the municipality's statute and the founding act say nothing on a tie for the last seat; the local community's statute resolves it by lot, the municipal council's decision by a second ballot. One election follows one of the two. ŽZH čl. 39 st. 2 gives the decision the way results are established and all other questions of the election. ŽZH čl. 37 st. 2 lets the local community's statute regulate 'tijela i postupak izbora', but 'sukladno … ovim Zakonom', so within the canton čl. 39 prevails; 49/06 čl. 28 binds the statute to the municipality's statute and the founding act. No collision where both acts have the same rule, or where the municipality's statute itself sends the procedure to a decision of the council, since the local statute must accord with it (both proved). The rules on who votes, who proposes candidates, the number of members and the term (čl. 39 st. 1, 3, 4, 7) are not claimed. The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06 (contrary provisions ended on 7. 9. 2006) does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text. Priority: a federal and a cantonal law, so neither the later nor the special rule settles the pair; the federal one prevails as the higher, which makes this subordinate illegality.",
   "found_in": "MH-1380",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1969",
+    "theorem": "BihLaw.Findings.Bih1969.conflict"
+  }
 }

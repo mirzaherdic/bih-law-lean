@@ -1,6 +1,6 @@
 {
   "id": "BIH-1970",
-  "title": "Organs of a local community (mjesna zajednica) in Zapadnohercegovački kanton: its council and the president of the council, fixed by law (ŽZH Zakon o lokalnoj samoupravi čl. 38) vs set by the local community's own statute (FBiH Zakon o principima lokalne samouprave čl. 28)",
+  "title": "Organs of a local community (mjesna zajednica) in Zapadnohercegovački kanton: its council and the president of the council are obligatory by law (ŽZH Zakon o lokalnoj samoupravi čl. 38) vs set by the local community's own statute (FBiH Zakon o principima lokalne samouprave čl. 28)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -25,7 +25,11 @@
       "quote": "Statutom mjesne zajednice, u skladu sa statutom jedinice lokalne samouprave i aktom o osnivanju, utvrđuju se poslovi koje obavlja mjesna zajednica, organi, kao i postupak izbora, organizacija i rad organa"
     }
   ],
-  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a local community, in accordance with the municipality's statute, provides in its own statute for a supervisory board as a third organ. The federal law leaves the organs to the statute; the cantonal law lists two and no others. The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) the cantonal list may be read as the organs every local community must have, with room for more, but it has no such words (the Sarajevo law čl. 38 st. 2 adds 'i drugi organi'); (2) čl. 28 is a duty to regulate the organs in the statute and is read as leaving the choice to it. The same question in Unsko-sanski kanton is a separate candidate; the Posavina law leaves the organs to the statute (čl. 35 st. 2).",
+  "explanation": "Found in MH-1380; formalized and proved in MH-1408 (BihLaw.Findings.Bih1970.conflict); awaits the cross-check. Witness: the municipality's statute and the founding act leave the organs open; the local community's statute sets a council and an executive board that represents the community, and no president of the council. The federal law leaves the organs to the statute; the cantonal law requires the president. MH-1380 rested the claim on a closed list (a supervisory board as a third organ). That reading is not needed: the proof uses only that the two listed organs are obligatory, which holds also if the list leaves room for more; the closed reading gives a second collision (conflict_closed_list). BIH-1971 is the same question and is decided alike. ŽZH čl. 37 st. 2 lets the statute regulate 'tijela', but 'sukladno … ovim Zakonom', so within the canton čl. 38 stands. The Posavina law leaves the organs to the statute (čl. 35 st. 2). The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06 (contrary provisions ended on 7. 9. 2006) does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text. Priority: a federal and a cantonal law, so neither the later nor the special rule settles the pair; the federal one prevails as the higher, which makes this subordinate illegality. Doubt: 49/06 čl. 28 is read as leaving the choice of the organs to the statute; if it only asked the statute to describe organs given elsewhere, nothing would collide (no_collision_if_statute_only_describes).",
   "found_in": "MH-1380",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1970",
+    "theorem": "BihLaw.Findings.Bih1970.conflict"
+  }
 }

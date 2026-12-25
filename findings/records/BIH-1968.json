@@ -1,6 +1,6 @@
 {
   "id": "BIH-1968",
-  "title": "Entrusting municipal tasks to a local community (mjesna zajednica) in Unsko-sanski kanton: only on the mayor's proposal (USK Zakon o lokalnoj samoupravi čl. 45 st. 1) vs by a decision of the council (FBiH Zakon o principima lokalne samouprave čl. 30)",
+  "title": "Entrusting professional tasks ('stručni poslovi') of the municipality to a local community (mjesna zajednica) in Unsko-sanski kanton: only on the mayor's proposal (USK Zakon o lokalnoj samoupravi čl. 45 st. 1) vs by a decision of the council (FBiH Zakon o principima lokalne samouprave čl. 30)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -25,7 +25,11 @@
       "quote": "Odlukom vijeća jedinice lokalne samouprave može se svim ili pojedinim mjesnim zajednicama povjeriti obavljanje određenih poslova iz izvornog djelokruga lokalne samouprave, uz osiguranje za to potrebnih sredstava."
     }
   ],
-  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: the council, on a councillor's proposal and with the funds secured, wants to entrust the upkeep of a playground to a local community; the mayor does not propose it. The federal law lets the council decide; the cantonal law lets it do so only on the mayor's proposal. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) 'a na prijedlog načelnika' is read as a condition, not as a description of the usual course; (2) čl. 30 names the council and not who proposes, so the canton may be read as regulating the procedure only. The cantonal article also speaks of 'stručni poslovi', a narrower set than the federal 'poslovi'.",
+  "explanation": "Found in MH-1380; formalized and proved in MH-1408 (BihLaw.Findings.Bih1968.conflict); awaits the cross-check. Witness: on a councillor's proposal and with the funds secured, the council entrusts a local community with delivering the data for the payment of communal fees, the first example of the cantonal article; the mayor has not proposed it. The federal law lets the council decide; the cantonal law only on the mayor's proposal. The conflict is limited to the 'stručni poslovi' of the cantonal article: other tasks, such as the upkeep of a playground (the witness of MH-1380), are outside it (no_collision_other_task). 'a na prijedlog načelnika' is read as a condition: as a description of the usual course it would add nothing to the mayor's general power to propose decisions (49/06 čl. 15 st. 1 alineja 4; USK čl. 27), and then nothing would collide (no_collision_if_usual_course). The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06 (contrary provisions ended on 7. 9. 2006) does not reach it. Priority: a federal and a cantonal law, so neither the later nor the special rule settles the pair; the federal one prevails as the higher, which makes this subordinate illegality. Doubt: 49/06 čl. 30 names the council and not who proposes, so the canton may be read as regulating the procedure only; against it, the condition lets the mayor stop a decision the federal law leaves to the council.",
   "found_in": "MH-1380",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1968",
+    "theorem": "BihLaw.Findings.Bih1968.conflict"
+  }
 }

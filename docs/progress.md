@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1408 · BIH-1967 to 1971 proved once (local communities in Unsko-sanski and Zapadnohercegovački kanton vs 49/06: legal personality, entrusted tasks, election procedure, organs). BIH-1968 narrowed to 'stručni poslovi'; BIH-1970 and 1971 no longer rest on a closed list; BIH-1971 no longer cites USK čl. 47 st. 2. BIH-1964, 1965, 1972, 1973 left to a follow-up certify issue (cap of five).
 - 2026-12-25 · MH-1406 · FBiH citizenship law: BIH-1950, 1952, 1953 proved (await their cross-check); BIH-1951, 1954 rejected in Lean; the gaps BIH-1955, 1956, 1957 rejected, filled by the state citizenship law (22/16)
 - 2026-12-25 · MH-1402 · FBiH citizenship rulebook and law: BIH-1941 (extracts), BIH-1943 (entry of the end of citizenship) and BIH-1945 (residence in Brčko) proved, awaiting the cross-check; BIH-1942 (guarantee) and BIH-1944 (age of documents) rejected with theorems
 - 2026-12-25 · MH-1401 · BIH-1936, 1937, 1939 proved (FBiH citizenship rulebook 85/16 vs the citizenship law and the registers law); BIH-1938, 1940 rejected with theorems; state citizenship law čl. 28 read for BIH-1936; cross-check filed.
