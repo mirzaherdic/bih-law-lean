@@ -3,7 +3,7 @@
   "title": "Who may approve spending from the budget reserve of Zapadnohercegovački kanton: also the minister of finance, up to 50.000 KM a quarter (ŽZH budget law čl. 59 st. 1; ŽZH 2026 budget execution law čl. 15 st. 6) vs the Government, the prime minister and the deputy prime ministers (FBiH budget law čl. 61 st. 1, applied to the cantons by čl. 66)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -52,11 +52,16 @@
       "quote": "U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Found in MH-1069, formalized in MH-1110 (BihLaw.Findings.Bih1588.conflict; conflict_zp for the canton's budget law). The canton's minister of finance, who is not a deputy prime minister, alone approves a payment of 40.000 KM from the reserve, the first in the quarter. Both cantonal laws allow it. The FBiH list of those who approve such use has the Government, the prime minister and the deputy prime ministers; čl. 66 applies it to the execution of cantonal budgets. The laws belong to two legal orders, so neither the later nor the more special one displaces the other; čl. 105 of the FBiH law names it as the one to apply, which does not settle the pair but makes the cantonal rule unlawful where they collide. ZP čl. 102 and ZIP čl. 63 st. 1, which stand against each other in BIH-1582, 1584 and 1587, play no part here: the two cantonal laws agree. What the finding rests on: (1) the federal list is closed, since it gives a power over public money to named holders and leaves only the amounts to the execution law; it does not say 'only'; (2) 'shodno' does not change the list, since the canton has all the offices it names (two deputy prime ministers from among the ministers, Constitution of the canton čl. 38 st. 2). If 'shodno' lets the canton choose the holders, nothing collides (compatible_if_free_choice). A minister of finance who is also a deputy prime minister is on the list (compatible_if_deputy).",
+  "explanation": "Found in MH-1069, formalized in MH-1110 (BihLaw.Findings.Bih1588.conflict; conflict_zp for the canton's budget law). The canton's minister of finance, who is not a deputy prime minister, alone approves a payment of 40.000 KM from the reserve, the first in the quarter. Both cantonal laws allow it. The FBiH list of those who approve such use has the Government, the prime minister and the deputy prime ministers; čl. 66 applies it to the execution of cantonal budgets. The laws belong to two legal orders, so neither the later nor the more special one displaces the other; čl. 105 of the FBiH law names it as the one to apply, which does not settle the pair but makes the cantonal rule unlawful where they collide. ZP čl. 102 and ZIP čl. 63 st. 1, which stand against each other in BIH-1582, 1584 and 1587, play no part here: the two cantonal laws agree. What the finding rests on: (1) the federal list is closed, since it gives a power over public money to named holders and leaves only the amounts to the execution law; it does not say 'only'; (2) 'shodno' does not change the list, since the canton has all the offices it names (two deputy prime ministers from among the ministers, Constitution of the canton čl. 38 st. 2). If 'shodno' lets the canton choose the holders, nothing collides (compatible_if_free_choice). A minister of finance who is also a deputy prime minister is on the list (compatible_if_deputy). Cross-checked in MH-1448 (BihLaw.Findings.Bih1588CrossCheck.conflict : GenuineConflict, written and committed before the first module was opened). Both prove the conflict for a minister of finance who is not a deputy prime minister and stays within 50.000 KM in the quarter, for each of the two cantonal provisions, and both found the canton's two deputy prime ministers (Constitution of the canton čl. 38 st. 2) and show that a minister who is also a deputy is on the federal list. Differences, none of which removes the conflict: (i) the second also has as a condition that the purpose is one the reserve may serve (ZP čl. 58, ZIP čl. 15 st. 2, FBiH budget law čl. 60); the first leaves it unsaid, and its witness can be of such a purpose. (ii) The amounts of the witnesses differ (40.000 and 10.000 KM). (iii) Only the first proves what follows if 'shodno' leaves the canton free to choose the holders (compatible_if_free_choice). Both sessions, independently, read the federal list as closed and 'shodno' as changing nothing here.",
   "found_in": "MH-1069",
   "found_at": "2026-12-23",
   "lean": {
     "module": "BihLaw.Findings.Bih1588",
-    "theorem": "BihLaw.Findings.Bih1588.conflict"
+    "theorem": "BihLaw.Findings.Bih1588.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1588CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1588CrossCheck.conflict",
+      "issue": "MH-1448"
+    }
   }
 }

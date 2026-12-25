@@ -3,7 +3,7 @@
   "title": "What the Zapadnohercegovački kanton budget reserve may pay for in 2026: any case the Government decides (ŽZH budget law čl. 58 st. 1, as replaced by 8/26) vs urgent and unforeseen expenditure that arises during the year (ŽZH 2026 budget execution law čl. 15 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,12 +43,17 @@
       "quote": "U slučaju da su odredbe drugih zakona i propisa u suprotnosti s ovim Zakonom, primjenjivat će se ovaj Zakon."
     }
   ],
-  "explanation": "Found in MH-1069, formalized in MH-1110 (BihLaw.Findings.Bih1587.conflict). The canton knew of an expense in 2025 and left it out of the budget; in October 2026 the Government decides, on the Ministry's proposal, to pay it from the reserve. ZP čl. 58 st. 1 allows it ('u drugim slučajevima kada o tome odluči Vlada'). ZIP čl. 15 st. 2 has the reserve pay urgent and unforeseen expenses that arise during the budget year, and this one did not; nor is it a cost of new competence or a new user, which ZIP čl. 16 st. 1 also lets the reserve pay. Priority, decided the same way in BIH-1582, 1584 and 1587 (MH-1110): ZP čl. 102 and ZIP čl. 63 st. 1 each put their own law first where another law is contrary to it. Both reach this pair, since it concerns the execution of the budget, and they point opposite ways, so no rule settles it (unsettled). Neither rule is the narrower one (not_special). ZP's rule is the later (8/26, in force 17. 4. 2026, against 28/25, in force 23. 12. 2025; 14/26 amended ZIP čl. 15 afterwards without touching st. 2), so without čl. 63 st. 1 it would prevail (settled_without_63). The FBiH budget law čl. 60 st. 1 (6/26) has the wide wording too. What the finding rests on: čl. 15 st. 2 limits the use of the reserve. It has no 'samo', but it states the purpose of a budget item, and its three conditions would say nothing if any other expense could be paid as well. Doubts: (1) if it only names the usual use, nothing collides (compatible_if_usual_use); (2) čl. 15 st. 1 lets the Government decide on the use of the reserve, which can be read as including other cases; here it is read as naming who decides, not on what.",
+  "explanation": "Found in MH-1069, formalized in MH-1110 (BihLaw.Findings.Bih1587.conflict). The canton knew of an expense in 2025 and left it out of the budget; in October 2026 the Government decides, on the Ministry's proposal, to pay it from the reserve. ZP čl. 58 st. 1 allows it ('u drugim slučajevima kada o tome odluči Vlada'). ZIP čl. 15 st. 2 has the reserve pay urgent and unforeseen expenses that arise during the budget year, and this one did not; nor is it a cost of new competence or a new user, which ZIP čl. 16 st. 1 also lets the reserve pay. Priority, decided the same way in BIH-1582, 1584 and 1587 (MH-1110): ZP čl. 102 and ZIP čl. 63 st. 1 each put their own law first where another law is contrary to it. Both reach this pair, since it concerns the execution of the budget, and they point opposite ways, so no rule settles it (unsettled). Neither rule is the narrower one (not_special). ZP's rule is the later (8/26, in force 17. 4. 2026, against 28/25, in force 23. 12. 2025; 14/26 amended ZIP čl. 15 afterwards without touching st. 2), so without čl. 63 st. 1 it would prevail (settled_without_63). The FBiH budget law čl. 60 st. 1 (6/26) has the wide wording too. What the finding rests on: čl. 15 st. 2 limits the use of the reserve. It has no 'samo', but it states the purpose of a budget item, and its three conditions would say nothing if any other expense could be paid as well. Doubts: (1) if it only names the usual use, nothing collides (compatible_if_usual_use); (2) čl. 15 st. 1 lets the Government decide on the use of the reserve, which can be read as including other cases; here it is read as naming who decides, not on what. Cross-checked in MH-1448 (BihLaw.Findings.Bih1587CrossCheck.conflict : GenuineConflict, written and committed before the first module was opened). Both prove the conflict between the same rules, with the wording of 8/26 from 17. 4. 2026, the Government's decision, no lending, and ZIP čl. 16 st. 1 as an exception. Differences, none of which removes the conflict: (i) the first witness fails the condition that the expense arose during the year; the second is an event known when the budget was made, neither unforeseen nor arisen in the year. Each falls under the other's norms. (ii) The first has 'hitni i nepredviđeni' as an open term; the second has plain facts, both false in the witness, and proves the conflict whether or not the expense is urgent (conflict_ma_koliko_hitno). Neither theorem depends on the term. (iii) The second has the canton's own budget as a condition of ZIP; the first takes it from the situation type. (iv) The second adds a control: an urgent and unforeseen expense that arose in the year may be paid under both laws. Both sessions, independently, read ZIP čl. 15 st. 2 as a limit and st. 1 as naming who decides; the doubts above stay. Also considered: ZP čl. 44 st. 5 has the budget executed 'na temelju Zakona o izvršavanju proračuna'; it names the act that must be there and does not say which law prevails, so neither module makes it a priority clause.",
   "found_in": "MH-1069",
   "found_at": "2026-12-23",
   "lean": {
     "module": "BihLaw.Findings.Bih1587",
-    "theorem": "BihLaw.Findings.Bih1587.conflict"
+    "theorem": "BihLaw.Findings.Bih1587.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1587CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1587CrossCheck.conflict",
+      "issue": "MH-1448"
+    }
   },
   "open_terms": [
     {

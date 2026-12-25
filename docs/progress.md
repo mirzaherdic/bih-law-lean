@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1448 · Cross-check: BIH-1582, 1584, 1587, 1588 certified (Zapadnohercegovački kanton budget laws; BIH-1582 conditional on the open term 'od posebnog značaja'; exception of čl. 46 added to its cross-check)
 - 2026-12-25 · MH-1450 · Cross-checked and certified BIH-1589 (Tuzlanski kanton) and BIH-1590 (Unsko-sanski kanton): shortened procedure for amending a planning document vs FBiH law on spatial planning čl. 23 st. 5; both conditional on the open term
 - 2026-12-25 · MH-1446 · 18 Republika Srpska acts printed in Cyrillic: category, composition and one-provision threshold leads read or searched; 1 candidate (BIH-2382, gap)
 - 2026-12-25 · MH-1447 · Cross-check: BIH-1580 and BIH-1583 certified; BIH-1581 stays a candidate (from which end of an extended suspension the 15 days count is open); BIH-1586 rejected (a cantonal and a federal fine punish two misdemeanours)
