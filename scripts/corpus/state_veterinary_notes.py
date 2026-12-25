@@ -24,12 +24,13 @@ NOTES = {
     "veterinary": [
         OFFICE + "Compared word by word with the gazette pages posted by the Federal Ministry of Agriculture (fmpvs.gov.ba, "
         "vet-zak3402.pdf, Latin YU font), čl. 1 to 103: one word differed ('šema' for 'shema' in čl. 3 t. 40) and follows the "
-        "gazette. Prilog 1 was not compared.",
+        "gazette. Prilog 1 compared row by row with the same pages in MH-1663: codes, asterisks and names agree.",
         CHECKED + "none to 34/02.",
         TITLES + "The number of čl. 86 t. 12, printed 'l2)' with the letter l, is written 12). Six words hyphenated "
         "in the middle of a line were joined.",
         "Prilog 1, the lists A, B and C of diseases, is one entry: a paragraph for each row (code | Bosnian name | English name) "
-        "and for each list title. The asterisks are printed without an explanation.",
+        "and for each list title. The last paragraph is the gazette's footnote to the asterisks (page 1292), which the retyped text "
+        "leaves out; it is taken from the gazette pages (MH-1663).",
         "Effect on entity law: čl. 99 gives the entities one year to bring the FBiH Zakon o veterinarstvu 46/00 and the RS law "
         "11/95, 10/97, 52/01 into line with it; čl. 98 st. 2 keeps their bylaws in use where not contrary to it. It repeals "
         "only the laws of čl. 102 (2/92, 13/94; 14/78)."],

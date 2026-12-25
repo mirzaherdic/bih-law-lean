@@ -33,3 +33,10 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `certification body`, `equipment holder`, `agricultural` / `phytosanitary` / `sanitary inspector`. "Na prijedlog Uprave" is a condition of the Council of Ministers'
   power. Value keys: `registration_years_max`, `extension_years_max`, `permit_years_max`, `permit_days_max`, `deadline_months_before_min`,
   `retention_years_min`, `deadline_date_each_year`. A mandatory fine ("mandatna kazna") is `fine_km`, with a condition saying it is collected on the spot.
+- The state Zakon o veterinarstvu u BiH 34/02 (MH-1663) adds these addressees: `State Veterinary Office` (Ured), `Council of Ministers`,
+  `Ministry of Foreign Trade and Economic Relations`, `competent authority of the entity or Brčko District`, `national veterinary institute (NVI)`,
+  `State Veterinary Council`, `Users' Council`, `Operational Agency`, `veterinary and hygiene service`, `official veterinarian`, `authorised veterinarian`,
+  `border veterinary inspector`, `concession holder`. `animal keeper` is its "imalac životinje", `guardian` its "čuvar". "Ima pravo i dužnost" of an
+  inspector is `obligation`. An offence is a `prohibition` whose `refs` are the provision in brackets as printed; an on-the-spot fine is a `fine_km`
+  with the condition of MH-1661. Further value keys: `members_min`, `detention_hours_max`, `training_years`, `adult_animals_max`, `exhibition_days_per_year_min`,
+  `period_months` and `period_years` (how often a report is due), `count_per_year_min`.

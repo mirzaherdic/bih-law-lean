@@ -176,6 +176,10 @@ def welfare_fix(act: dict, articles: list[dict]) -> list[str]:
     return []
 
 
+# The footnote of Prilog 1 on the gazette's page 1292 (vet-zak3402.pdf), which the retyped text leaves out (MH-1663).
+ASTERISK = "* Zarazne bolesti od posebnog interesa (naročito opasne zarazne bolesti) za Bosnu i Hercegovinu"
+
+
 def diseases(act: dict) -> list[str]:
     """Prilog 1 of 34/02: rows "code | Bosnian name | English name" and the lists' titles, one paragraph each."""
     raw = (labour_bylaws.folder(act) / "raw" / "source.pdf").read_bytes()
@@ -211,7 +215,7 @@ def diseases(act: dict) -> list[str]:
             rows[-1][column] = old + ("" if not old or old.endswith("tsetse-") else " ") + text
     if any(not all(row) for row in rows):
         raise SystemExit(f"Prilog 1: empty cells in {[row for row in rows if not all(row)]}")
-    return [" | ".join(row) for row in rows]
+    return [" | ".join(row) for row in rows] + [ASTERISK]
 
 
 ARCHIVE = "https://web.archive.org/web/{}id_/http://uzzb.gov.ba:80/wp-content/uploads/2018/04/{}.pdf"
