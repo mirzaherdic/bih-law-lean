@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1522 · Cross-check: BIH-1704, 1705 and 1709 certified; 'viša sila' in BIH-1704 made an open term in both modules
 - 2026-12-25 · MH-1511 · Blind second formalizations of BIH-1695 (third appeal on an identity card) and BIH-1697, 1698, 1699 (copies of the identity card asked for by bylaws): all four prove the conflict on the same conditions; certified.
 - 2026-12-25 · MH-1513 · BIH-2091 (lease of a health institution's non-health space alone, FBiH) read again and left a candidate, not formalized: the text does not decide whether čl. 135 of the health care law covers units of non-health space only; both readings recorded.
 - 2026-12-25 · MH-1510 · BIH-1688 cross-checked and certified (two fine ranges for a company that lets a person without the right to drive use its vehicle); BIH-1689 and BIH-1690 proved a second time but left candidates, because each rests on a reading the traffic law leaves open

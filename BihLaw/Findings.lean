@@ -2033,11 +2033,14 @@ import BihLaw.Findings.Bih1702
 import BihLaw.Findings.Bih1702CrossCheck
 import BihLaw.Findings.Bih1703
 import BihLaw.Findings.Bih1704
+import BihLaw.Findings.Bih1704CrossCheck
 import BihLaw.Findings.Bih1705
+import BihLaw.Findings.Bih1705CrossCheck
 import BihLaw.Findings.Bih1706
 import BihLaw.Findings.Bih1707
 import BihLaw.Findings.Bih1708
 import BihLaw.Findings.Bih1709
+import BihLaw.Findings.Bih1709CrossCheck
 import BihLaw.Findings.Bih1710
 import BihLaw.Findings.Bih1711
 import BihLaw.Findings.Bih1712

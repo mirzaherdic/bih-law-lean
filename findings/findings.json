@@ -91363,7 +91363,7 @@
     "title": "Vessel landed outside a border crossing by force majeure: report to the nearest Border Police unit or to the local police (state Zakon o graničnoj kontroli čl. 24 st. 3) vs a fine for not reporting to the nearest Border Police unit (čl. 80 st. 2 tač. p; čl. 81 st. 1 tač. l)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -91394,20 +91394,33 @@
         "quote": "čiji kapetan ili vođa plovila u međunarodnom saobraćaju, u slučaju više sile, pristane plovilom izvan pomorskog ili riječnog graničnog prijelaza, a da se nakon pristajanja bez odgađanja nije prijavio najbližoj jedinici Granične policije (član 24. stav (3))"
       }
     ],
-    "explanation": "A captain driven ashore by force majeure reports at once to the local police only. čl. 24 st. 3 gives the choice of either body, so the duty is met; čl. 80 st. 2 tač. p fines the captain (200 to 1.500 KM) and čl. 81 st. 1 tač. l the legal person (1.000 to 15.000 KM) for not reporting to the nearest Border Police unit. Proved in MH-1262 (BihLaw.Findings.Bih1704.conflict, GenuineConflict; conflict_legal_person for čl. 81). The offence is read by its own words, as in the certified BIH-0124 and BIH-0627; the reference 'član 24. stav (3)' fixes whom it binds, so both rules have the same conditions. Doubts: (1) read by the reference alone, the offence is only a breach of čl. 24 st. 3 and nothing collides (no_collision_by_reference); a court may take that reading, which corrects the words of the offence; (2) čl. 9 st. 5 sends whoever crossed the border by force majeure to the Border Police only; čl. 24 st. 3 is read as the special rule for a vessel that landed, since its 'ili lokalnoj policiji' would otherwise say nothing. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+    "explanation": "A captain driven ashore by force majeure reports at once to the local police only. čl. 24 st. 3 gives the choice of either body, so the duty is met; čl. 80 st. 2 tač. p fines the captain (200 to 1.500 KM) and čl. 81 st. 1 tač. l the legal person (1.000 to 15.000 KM) for not reporting to the nearest Border Police unit. Proved in MH-1262 (BihLaw.Findings.Bih1704.conflict, GenuineConflict; conflict_legal_person for čl. 81). The offence is read by its own words, as in the certified BIH-0124 and BIH-0627; the reference 'član 24. stav (3)' fixes whom it binds, so both rules have the same conditions. Doubts: (1) read by the reference alone, the offence is only a breach of čl. 24 st. 3 and nothing collides (no_collision_by_reference); a court may take that reading, which corrects the words of the offence; (2) čl. 9 st. 5 sends whoever crossed the border by force majeure to the Border Police only; čl. 24 st. 3 is read as the special rule for a vessel that landed, since its 'ili lokalnoj policiji' would otherwise say nothing. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md). Cross-check (MH-1522, BihLaw.Findings.Bih1704CrossCheck.conflict, GenuineConflict), written from the claim and the articles and committed before the first module and this explanation were opened: the same conditions (a vessel of čl. 24 st. 1, in international traffic, landed outside the crossing because of force majeure), the same free choice of the body in čl. 24 st. 3, the same offence by its words, bound through its reference to the vessels of st. 3, and the same second theorem for the legal person (conflict_legalPerson); each module's witness falls under the other's norms. Differences: (1) the second encoded 'viša sila', which the act does not define, as an open term; the first had it as a plain condition set to true. The second is right under the method, and the first module was corrected in MH-1522: both theorems now assume that the event was force majeure. The term is the same in all the norms, so it decides whether the case arises, not whether the rules agree. (2) Only the first states the reading of the offence by its reference alone (doubt 1); the second did not consider it, and its own words ('nije prijavio najbližoj jedinici Granične policije') speak against it. (3) On čl. 9 st. 5 the first reads čl. 24 st. 3 as the special rule, the second reads čl. 9 st. 5 as about persons who crossed the border and not about the landing of a vessel; both leave it out.",
     "found_in": "MH-967",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1704",
-      "theorem": "BihLaw.Findings.Bih1704.conflict"
-    }
+      "theorem": "BihLaw.Findings.Bih1704.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1704CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1704CrossCheck.conflict",
+        "issue": "MH-1522"
+      }
+    },
+    "open_terms": [
+      {
+        "term": "zbog više sile",
+        "article": "čl. 24 st. 3",
+        "decided_by": "the Border Police, and the court in misdemeanour proceedings",
+        "why": "the act does not define 'viša sila'; whether an event was one and made the vessel land is a judgement on the facts"
+      }
+    ]
   },
   {
     "id": "BIH-1705",
     "title": "Foreign child under 14 crossing the border with an escort: certified power of attorney of a parent, legal representative or guardian (state Zakon o strancima čl. 17 st. 3) vs certified consent of both parents who exercise parental rights jointly (state Zakon o graničnoj kontroli čl. 45 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -91429,12 +91442,17 @@
         "quote": "Za prelazak državne granice maloljetno lice mlađe od 14 godina odnosno poslovno nesposobno lice, kada putuje u pratnji drugog lica koje mu nije roditelj ili zakonski zastupnik, mora imati ovjerenu saglasnost oba roditelja, ako zajednički ostvaruju roditeljsko pravo, ili zakonskog zastupnika."
       }
     ],
-    "explanation": "A foreign child of 12 with its own passport travels with an aunt who carries a power of attorney certified for one parent; the parents exercise parental rights jointly. The aliens law lets the child cross; the border control law requires the certified consent of both parents. Proved in MH-1262 (BihLaw.Findings.Bih1705.conflict, GenuineConflict). The aliens law (88/15; čl. 17 st. 3 not amended since) is the special one, for foreign children with their own travel document; the border control law (7/25) is later and covers every child and persons without legal capacity, and neither has a clause on the other. An earlier special law against a later general one is not settled (unsettled_specialis_posterior). A certified power of attorney is taken to be that parent's certified consent too, so the collision rests only on the second parent; where one parent exercises parental rights alone nothing collides (no_collision_single_parent). Doubts: (1) 'punomoć roditelja' is the same form in the singular and the plural; it is read in the singular, like 'zakonskog zastupnika ili staratelja' beside it, and čl. 42 st. 4 of the same law writes 'oba roditelja' where it means both; read as both parents, nothing collides (no_collision_if_both); (2) a court may let lex specialis decide for the aliens law, or lex posterior for the border control law. Text: the corpus text; čl. 17 st. 3 also read in 88/15, and 63/23 and 34/21 checked for changes, on sluzbenilist.ba. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+    "explanation": "A foreign child of 12 with its own passport travels with an aunt who carries a power of attorney certified for one parent; the parents exercise parental rights jointly. The aliens law lets the child cross; the border control law requires the certified consent of both parents. Proved in MH-1262 (BihLaw.Findings.Bih1705.conflict, GenuineConflict). The aliens law (88/15; čl. 17 st. 3 not amended since) is the special one, for foreign children with their own travel document; the border control law (7/25) is later and covers every child and persons without legal capacity, and neither has a clause on the other. An earlier special law against a later general one is not settled (unsettled_specialis_posterior). A certified power of attorney is taken to be that parent's certified consent too, so the collision rests only on the second parent; where one parent exercises parental rights alone nothing collides (no_collision_single_parent). Doubts: (1) 'punomoć roditelja' is the same form in the singular and the plural; it is read in the singular, like 'zakonskog zastupnika ili staratelja' beside it, and čl. 42 st. 4 of the same law writes 'oba roditelja' where it means both; read as both parents, nothing collides (no_collision_if_both); (2) a court may let lex specialis decide for the aliens law, or lex posterior for the border control law. Text: the corpus text; čl. 17 st. 3 also read in 88/15, and 63/23 and 34/21 checked for changes, on sluzbenilist.ba. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md). Cross-check (MH-1522, BihLaw.Findings.Bih1705CrossCheck.conflict, GenuineConflict), written from the claim and the articles and committed before the first module and this explanation were opened: the same conditions of both norms, the same reading of 'punomoć roditelja' as one parent's, of the power of attorney as a consent and of a parent as not the 'zakonski zastupnik' of čl. 45 st. 2, the same priority (earlier special law against later general law), the same control for a parent who exercises the right alone, and a witness of the same class. A further ground for the singular, found by the second: the rulebook under the aliens law speaks of an escort by 'jednog ili oba roditelja' and of the signature of the 'davaoca' of the power (Pravilnik o ulasku i boravku stranaca, Službeni glasnik BiH 25/16, 83/22, 57/24, čl. 6 st. 1, 3). Differences, none of which removes the collision: (1) the second writes two exceptions to the aliens law that the first leaves out: persons with diplomatic status (čl. 124 st. 1) and applicants for international protection (čl. 127); the witness is neither. (2) Where the parents act jointly, the first also accepts the paper of a legal representative, as the words 'ili zakonskog zastupnika' allow; the second asks for both parents only. The first is closer to the text; the witness's paper is one parent's and fails under both. (3) The second notes that čl. 15 st. 3 of the aliens law sends foreigners to the border checks of the border control law; it does not say which document a child needs, so it is no clause of priority.",
     "found_in": "MH-967",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1705",
-      "theorem": "BihLaw.Findings.Bih1705.conflict"
+      "theorem": "BihLaw.Findings.Bih1705.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1705CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1705CrossCheck.conflict",
+        "issue": "MH-1522"
+      }
     }
   },
   {
@@ -91591,7 +91609,7 @@
     "title": "Bylaw on the long-stay visa (Visa D): after the consent of the Ministry of Security and the Service (state Zakon o strancima čl. 40 st. 4) vs after their opinion (čl. 143 st. 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -91613,12 +91631,17 @@
         "quote": "MVP, nakon pribavljenog mišljenja Ministarstva i Službe, donosi podzakonski propis po članu 40. (Podzakonski propisi o tehničkim pitanjima u vezi s ulaskom stranaca) stav (4) ovog zakona"
       }
     ],
-    "explanation": "The Service gives a negative opinion on the draft and refuses consent. Under čl. 143 st. 2 the Ministry of Foreign Affairs has obtained the opinions and may adopt the bylaw; under čl. 40 st. 4 it may not without consent. Proved in MH-1262 (BihLaw.Findings.Bih1709.conflict, GenuineConflict): one act, the same bylaw, no clause on priority. Both sentences stand so since 88/15; 63/23 changed neither. Doubts: (1) čl. 143 st. 2 is a transitional article that names the bylaw by 'po članu 40. stav (4)'; read as taking over the consent too, nothing collides (no_collision_if_consent_kept), and its own words then name the wrong step; (2) čl. 143 st. 2 is read as saying what suffices for the adoption; a bylaw adopted with both consents meets both rules (no_collision_with_consents). Text: the corpus text; both sentences also read in 88/15 on sluzbenilist.ba. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+    "explanation": "The Service gives a negative opinion on the draft and refuses consent. Under čl. 143 st. 2 the Ministry of Foreign Affairs has obtained the opinions and may adopt the bylaw; under čl. 40 st. 4 it may not without consent. Proved in MH-1262 (BihLaw.Findings.Bih1709.conflict, GenuineConflict): one act, the same bylaw, no clause on priority. Both sentences stand so since 88/15; 63/23 changed neither. Doubts: (1) čl. 143 st. 2 is a transitional article that names the bylaw by 'po članu 40. stav (4)'; read as taking over the consent too, nothing collides (no_collision_if_consent_kept), and its own words then name the wrong step; (2) čl. 143 st. 2 is read as saying what suffices for the adoption; a bylaw adopted with both consents meets both rules (no_collision_with_consents). Text: the corpus text; both sentences also read in 88/15 on sluzbenilist.ba. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md). Cross-check (MH-1522, BihLaw.Findings.Bih1709CrossCheck.conflict, GenuineConflict), written from the claim and the articles and committed before the first module and this explanation were opened: the same bylaw as the only condition of both norms, the same meaning of consent and opinion, the same reading of čl. 143 st. 2 as leave to issue once the opinions are in, one act with no clause of priority, and the same witness (the Service gives a negative opinion and refuses consent). Differences, none of which removes the collision: (1) the second puts the answers of the two bodies into the conduct (issuing after these answers), each body apart, the first into the situation; the forbidden act is the same. (2) The second considers whether čl. 143 st. 2, a final provision, is a special rule for the first bylaw only, which would settle the pair for that bylaw; it rejects this, since the paragraph sets no time limit (unlike st. 1) and says nothing of a first bylaw, and proves the collision for the first and for later ones. (3) Only the first states the reading that takes over the consent through the reference to čl. 40 st. 4 (doubt 1); the words of čl. 143 st. 2 name another step.",
     "found_in": "MH-967",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1709",
-      "theorem": "BihLaw.Findings.Bih1709.conflict"
+      "theorem": "BihLaw.Findings.Bih1709.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1709CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1709CrossCheck.conflict",
+        "issue": "MH-1522"
+      }
     }
   },
   {

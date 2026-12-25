@@ -3,7 +3,7 @@
   "title": "Bylaw on the long-stay visa (Visa D): after the consent of the Ministry of Security and the Service (state Zakon o strancima čl. 40 st. 4) vs after their opinion (čl. 143 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "MVP, nakon pribavljenog mišljenja Ministarstva i Službe, donosi podzakonski propis po članu 40. (Podzakonski propisi o tehničkim pitanjima u vezi s ulaskom stranaca) stav (4) ovog zakona"
     }
   ],
-  "explanation": "The Service gives a negative opinion on the draft and refuses consent. Under čl. 143 st. 2 the Ministry of Foreign Affairs has obtained the opinions and may adopt the bylaw; under čl. 40 st. 4 it may not without consent. Proved in MH-1262 (BihLaw.Findings.Bih1709.conflict, GenuineConflict): one act, the same bylaw, no clause on priority. Both sentences stand so since 88/15; 63/23 changed neither. Doubts: (1) čl. 143 st. 2 is a transitional article that names the bylaw by 'po članu 40. stav (4)'; read as taking over the consent too, nothing collides (no_collision_if_consent_kept), and its own words then name the wrong step; (2) čl. 143 st. 2 is read as saying what suffices for the adoption; a bylaw adopted with both consents meets both rules (no_collision_with_consents). Text: the corpus text; both sentences also read in 88/15 on sluzbenilist.ba. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+  "explanation": "The Service gives a negative opinion on the draft and refuses consent. Under čl. 143 st. 2 the Ministry of Foreign Affairs has obtained the opinions and may adopt the bylaw; under čl. 40 st. 4 it may not without consent. Proved in MH-1262 (BihLaw.Findings.Bih1709.conflict, GenuineConflict): one act, the same bylaw, no clause on priority. Both sentences stand so since 88/15; 63/23 changed neither. Doubts: (1) čl. 143 st. 2 is a transitional article that names the bylaw by 'po članu 40. stav (4)'; read as taking over the consent too, nothing collides (no_collision_if_consent_kept), and its own words then name the wrong step; (2) čl. 143 st. 2 is read as saying what suffices for the adoption; a bylaw adopted with both consents meets both rules (no_collision_with_consents). Text: the corpus text; both sentences also read in 88/15 on sluzbenilist.ba. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md). Cross-check (MH-1522, BihLaw.Findings.Bih1709CrossCheck.conflict, GenuineConflict), written from the claim and the articles and committed before the first module and this explanation were opened: the same bylaw as the only condition of both norms, the same meaning of consent and opinion, the same reading of čl. 143 st. 2 as leave to issue once the opinions are in, one act with no clause of priority, and the same witness (the Service gives a negative opinion and refuses consent). Differences, none of which removes the collision: (1) the second puts the answers of the two bodies into the conduct (issuing after these answers), each body apart, the first into the situation; the forbidden act is the same. (2) The second considers whether čl. 143 st. 2, a final provision, is a special rule for the first bylaw only, which would settle the pair for that bylaw; it rejects this, since the paragraph sets no time limit (unlike st. 1) and says nothing of a first bylaw, and proves the collision for the first and for later ones. (3) Only the first states the reading that takes over the consent through the reference to čl. 40 st. 4 (doubt 1); the words of čl. 143 st. 2 name another step.",
   "found_in": "MH-967",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1709",
-    "theorem": "BihLaw.Findings.Bih1709.conflict"
+    "theorem": "BihLaw.Findings.Bih1709.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1709CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1709CrossCheck.conflict",
+      "issue": "MH-1522"
+    }
   }
 }
