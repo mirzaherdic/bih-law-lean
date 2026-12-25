@@ -1030,6 +1030,15 @@ class Answers(unittest.TestCase):
         ("fbih-kz-dijete", "čl. 203 st. 1", "čl. 210d st. 1"): "MH-1311: čl. 203 st. 4 displaces st. 1 for a child over 15; recorded against st. 4",
         ("fbih-kz-dijete", "čl. 203 st. 1", "čl. 210d st. 2"): "MH-1311: čl. 203 st. 4 displaces st. 1 for a child over 15; recorded against st. 4",
         ("fbih-kz-dijete-sila", "čl. 203 st. 5", "čl. 210c st. 1"): "MH-1311: čl. 210c st. 3 displaces st. 1 where there is force; recorded against st. 3",
+        ("fbih-kz-268", "čl. 268 st. 1", "čl. 251 st. 2"): "MH-1312: a higher amount's paragraph displaces the lower one of its article here; recorded for the paragraphs of the amount as BIH-2239",
+        ("fbih-kz-268", "čl. 268 st. 2", "čl. 251 st. 1"): "MH-1312: a higher amount's paragraph displaces the lower one of its article here; recorded for the paragraphs of the amount as BIH-2239",
+        ("fbih-kz-268", "čl. 268 st. 2", "čl. 251 st. 2"): "MH-1312: the range from 10,000 to 50,000 KM of BIH-2239, in its explanation, not one by one",
+        ("fbih-kz-268", "čl. 268 st. 2", "čl. 251 st. 3"): "MH-1312: a higher amount's paragraph displaces the lower one of its article here; recorded for the paragraphs of the amount as BIH-2239",
+        ("fbih-kz-268", "čl. 268 st. 3", "čl. 251 st. 2"): "MH-1312: a higher amount's paragraph displaces the lower one of its article here; recorded for the paragraphs of the amount as BIH-2239",
+        ("fbih-kz-383", "čl. 383 st. 2", "čl. 247 st. 1"): "MH-1312: the range from 10,000 to 50,000 KM of BIH-2242, in its explanation, not one by one",
+        ("fbih-kz-383", "čl. 383 st. 1", "čl. 247 st. 2"): "MH-1312: a higher amount's paragraph displaces the lower one of its article here; recorded for the paragraphs of the amount as BIH-2242",
+        ("fbih-kz-383", "čl. 383 st. 2", "čl. 247 st. 2"): "MH-1312: a higher amount's paragraph displaces the lower one of its article here; recorded for the paragraphs of the amount as BIH-2242",
+        ("fbih-kz-383", "čl. 383 st. 3", "čl. 247 st. 2"): "MH-1312: the range over 200,000 KM of BIH-2242, in its explanation, not one by one",
     }
 
     def test_no_new_candidates(self):

@@ -125,7 +125,8 @@ Acts: `fbih/krivicni-zakon-federacije-bosne-i-hercegovine`
     - čl. 195 st. 1 alone has a fine 'i' prison (elsewhere 'ili'). čl. 173b st. 3 names the death only after st. 1, čl. 173a st. 3 after st. 1 and 2.
     - Wording kept as published: čl. 183 st. 2 'život ili organ' (st. 1: 'tijelo'), čl. 163 st. 4 and 201 st. 1 'kaznit će kaznom' (without 'se'), čl. 199 'u Federaciji pri
       glasanju' (čl. 197: 'ili pri glasanju').
-  - **Leads of čl. 225–302 (MH-1303), not findings.** Search: MH-1312.
+  - **Leads of čl. 225–302 (MH-1303), not findings.** Searched in MH-1312: which became candidates, which were dropped and why, is in
+    `documentation/leads/mh-1312-criminal-law-health-economy-property.md`.
     - čl. 240 st. 3 and 4 (grave or fatal outcome of a negligent offence) name čl. 229 st. 3 (doctors) but not st. 4 (other health workers), while st. 1 names čl. 229
       st. 1 and 2: the negligent care of a nurse that kills falls outside čl. 240 (čl. 168, killing by negligence, may cover it).
     - čl. 272 st. 1 (receiving property known to come from an offence: six months to five years) and čl. 300 st. 1 (buying or acquiring such a thing: fine or up to three

@@ -1,0 +1,173 @@
+{
+ "issue": "MH-1312",
+ "kind": "sweep",
+ "title": "FBiH Krivični zakon (36/03 to 58/25), special part čl. 225–302: health, economy, taxes, labour relations, property, within the act and against the misdemeanour fines for the same conduct",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+   "fingerprint": "a8e6bbf688d7b8b3fc2c55cd82adb61c2b94e84311e88d0d8d4a8b29a96d507b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 225–302"
+    ],
+    "note": "Read whole and compared with each other, with čl. 2, 28, 38, 43, 47–57 and with the offences of chapters XV–XXXI on the same conduct; then with the penal provisions of 15 FBiH laws (labour, safety at work, tax administration, profit tax, contributions, contribution register, banks, accounting, companies, health care, infectious diseases, pharmacies, health insurance, job placement, pensions). 14 pairs of offences whose conditions cross and whose penalty bands differ. The misdemeanour fines give no finding: Zakon o prekršajima čl. 76 tač. 5 and Krivični zakon čl. 57 st. 2 settle how the two meet.",
+    "evidence": [
+     "documentation/leads/mh-1312-criminal-law-health-economy-property.md"
+    ],
+    "findings": [
+     "BIH-2237",
+     "BIH-2238",
+     "BIH-2239",
+     "BIH-2240",
+     "BIH-2241",
+     "BIH-2242",
+     "BIH-2243",
+     "BIH-2244",
+     "BIH-2245",
+     "BIH-2246",
+     "BIH-2247",
+     "BIH-2248",
+     "BIH-2249",
+     "BIH-2250"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 247, 251, 268, 383"
+    ],
+    "note": "The two yes/no features (which basic offence the act meets) are searched with the amounts in the schedules.",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-kz-268.json",
+     "scripts/discovery/schedules/fbih-kz-383.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-kz-268 fbih-kz-383 fbih-kz-bands"
+    ],
+    "findings": [
+     "BIH-2239",
+     "BIH-2242"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Krivični zakon čl. 225–302 except čl. 247, 251, 268"
+    ],
+    "note": "The other crossing pairs turn on facts of the offence (aim, person, consequence); no finite type was written for them. Compared by reading, see semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 247, 248, 250, 251, 255, 257 st. 1, 3, 4, 268 st. 1–3, 269, 273, 294 st. 1, 2, 383"
+    ],
+    "note": "Every paragraph whose penalty depends on an amount alone. Inside one article the higher amount is strictly narrower (settled); between čl. 251 and 268 and between čl. 247 and 383 the conditions cross.",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-kz-268.json",
+     "scripts/discovery/schedules/fbih-kz-383.json",
+     "scripts/discovery/schedules/fbih-kz-bands.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-kz-268 fbih-kz-383 fbih-kz-bands"
+    ],
+    "findings": [
+     "BIH-2239",
+     "BIH-2242"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Krivični zakon čl. 242, 246 st. 3, 252 st. 2, 254 st. 2, 257 st. 2, 258 st. 2, 266, 267, 271, 272 st. 3, 286, 287, 290, 294 st. 3, 295, 296, 301 st. 2"
+    ],
+    "note": "The amount is one alternative beside a fact, or is not a number ('mala vrijednost', 'velika vrijednost', 'znatna šteta', any gain), or a single amount with one band (čl. 266, 271). Read by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 225–302"
+    ],
+    "note": "Read for conditions that never hold together: none. čl. 271 st. 2 (cites itself) and čl. 287 st. 3 (cites items by the wrong signs) are wrong references that can still be read.",
+    "evidence": [
+     "documentation/leads/mh-1312-criminal-law-health-economy-property.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 225–302"
+    ],
+    "note": "Read: the provisions forbid conduct or bind the court to a band or to confiscation; none asks for an act that cannot be done.",
+    "evidence": [
+     "documentation/leads/mh-1312-criminal-law-health-economy-property.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 2, 225–302"
+    ],
+    "note": "The act's 13 definitions the tool finds were reread for the terms čl. 225–302 use (pravna osoba, privredno društvo, znaci za vrijednost), with the unquoted ones of čl. 2 (odgovorna osoba, dijete, grupa ljudi, isprava, pokretnina, opojna droga): no term is defined twice and no circle leaves a term used here without a meaning. čl. 225–302 define no term of their own.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1312-criminal-law-health-economy-property.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 225–302"
+    ],
+    "note": "The act names no domain it means to punish completely; what no offence covers is not punished (čl. 4). The lead on čl. 240 (negligent care by a nurse) has an outcome in čl. 168 and 172 st. 5.",
+    "evidence": [
+     "documentation/leads/mh-1312-criminal-law-health-economy-property.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 225–302"
+    ],
+    "note": "One consolidated version; the articles amended later (čl. 272 by 46/16 and 75/17, čl. 273 and 383 by 42/10, čl. 293 by 46/16) and those of 2003 are all in force and apply to an act done today (čl. 5). No transitional clause concerns them.",
+    "evidence": [
+     "documentation/leads/mh-1312-criminal-law-health-economy-property.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No duties on parts of one whole (quotas, shares, composition)."
+   }
+  ]
+ }
+}

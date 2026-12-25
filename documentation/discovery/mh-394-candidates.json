@@ -2365,6 +2365,873 @@
       }
     },
     {
+      "schedule": "fbih-kz-268",
+      "pair": [
+        "čl. 251 st. 1",
+        "čl. 251 st. 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "credit": false,
+          "rep": true
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz268",
+        "theorem": "BihLaw.Discovery.FbihKz268.settled_c251_1_c251_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 251 and 268: čl. 251 st. 1 and čl. 251 st. 2 both apply at vrijednost pribavljenog kredita, odnosno imovinske koristi = 10001 KM (credit = false, rep = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 251 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko kao zastupnik ili predstavnik pravne osobe s ciljem pribavljanja protupravne imovinske koristi toj ili drugoj pravnoj osobi, upotrebom nenaplativih akceptnih naloga, čekova za koje zna da nemaju pokriće ili na drugi način dovede nekoga u zabludu ili ga održava u zabludi i time ga navede da na štetu svoje ili tuđe imovine što učini ili ne učini, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 251 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili je prouzrokovana šteta koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-268: at vrijednost pribavljenog kredita, odnosno imovinske koristi = 10001 KM (credit = false, rep = true) both čl. 251 st. 1 and čl. 251 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 251 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-268",
+      "pair": [
+        "čl. 251 st. 1",
+        "čl. 251 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "credit": false,
+          "rep": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz268",
+        "theorem": "BihLaw.Discovery.FbihKz268.settled_c251_1_c251_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2239",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 251 and 268: čl. 251 st. 1 and čl. 251 st. 3 both apply at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = false, rep = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 251 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko kao zastupnik ili predstavnik pravne osobe s ciljem pribavljanja protupravne imovinske koristi toj ili drugoj pravnoj osobi, upotrebom nenaplativih akceptnih naloga, čekova za koje zna da nemaju pokriće ili na drugi način dovede nekoga u zabludu ili ga održava u zabludi i time ga navede da na štetu svoje ili tuđe imovine što učini ili ne učini, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 251 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili je prouzrokovana šteta koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-268: at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = false, rep = true) both čl. 251 st. 1 and čl. 251 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 251 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-268",
+      "pair": [
+        "čl. 251 st. 2",
+        "čl. 251 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "credit": false,
+          "rep": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz268",
+        "theorem": "BihLaw.Discovery.FbihKz268.settled_c251_2_c251_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 251 and 268: čl. 251 st. 2 and čl. 251 st. 3 both apply at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = false, rep = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 251 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili je prouzrokovana šteta koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 251 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili je prouzrokovana šteta koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-268: at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = false, rep = true) both čl. 251 st. 2 and čl. 251 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 251 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-268",
+      "pair": [
+        "čl. 268 st. 1",
+        "čl. 268 st. 2"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "credit": true,
+          "rep": false
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz268",
+        "theorem": "BihLaw.Discovery.FbihKz268.settled_c268_1_c268_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 251 and 268: čl. 268 st. 1 and čl. 268 st. 2 both apply at vrijednost pribavljenog kredita, odnosno imovinske koristi = 10001 KM (credit = true, rep = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 268 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s ciljem da za sebe ili drugog pribavi kredit, ulagačka sredstva, subvencije ili kakvu drugu pogodnost, davatelju kredita ili osobi nadležnoj za odobravanje pogodnosti dade neistinite ili nepotpune podatke o imovinskom stanju ili druge podatke značajne za dobijanje kredita ili druge pogodnosti, kaznit će se kaznom zatvora od šest mjeseci do tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 268 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljen kredit ili druge pogodnosti iz stava 1. ovog člana u vrijednosti koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-268: at vrijednost pribavljenog kredita, odnosno imovinske koristi = 10001 KM (credit = true, rep = false) both čl. 268 st. 1 and čl. 268 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 268 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-268",
+      "pair": [
+        "čl. 268 st. 1",
+        "čl. 268 st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "credit": true,
+          "rep": false
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz268",
+        "theorem": "BihLaw.Discovery.FbihKz268.settled_c268_1_c268_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2239",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 251 and 268: čl. 268 st. 1 and čl. 268 st. 3 both apply at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = true, rep = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 268 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s ciljem da za sebe ili drugog pribavi kredit, ulagačka sredstva, subvencije ili kakvu drugu pogodnost, davatelju kredita ili osobi nadležnoj za odobravanje pogodnosti dade neistinite ili nepotpune podatke o imovinskom stanju ili druge podatke značajne za dobijanje kredita ili druge pogodnosti, kaznit će se kaznom zatvora od šest mjeseci do tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 268 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljen kredit ili druge pogodnosti iz stava 1. ovog člana u vrijednosti koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-268: at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = true, rep = false) both čl. 268 st. 1 and čl. 268 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 268 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-268",
+      "pair": [
+        "čl. 268 st. 2",
+        "čl. 268 st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "credit": true,
+          "rep": false
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz268",
+        "theorem": "BihLaw.Discovery.FbihKz268.settled_c268_2_c268_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 251 and 268: čl. 268 st. 2 and čl. 268 st. 3 both apply at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = true, rep = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 268 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljen kredit ili druge pogodnosti iz stava 1. ovog člana u vrijednosti koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 268 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljen kredit ili druge pogodnosti iz stava 1. ovog člana u vrijednosti koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-268: at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = true, rep = false) both čl. 268 st. 2 and čl. 268 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 268 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-268",
+      "pair": [
+        "čl. 268 st. 1",
+        "čl. 251 st. 1"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "credit": true,
+          "rep": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz268",
+        "theorem": "BihLaw.Discovery.FbihKz268.genuine_c268_1_c251_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2239",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 251 and 268: čl. 268 st. 1 and čl. 251 st. 1 both apply at vrijednost pribavljenog kredita, odnosno imovinske koristi = 0 KM (credit = true, rep = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 268 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s ciljem da za sebe ili drugog pribavi kredit, ulagačka sredstva, subvencije ili kakvu drugu pogodnost, davatelju kredita ili osobi nadležnoj za odobravanje pogodnosti dade neistinite ili nepotpune podatke o imovinskom stanju ili druge podatke značajne za dobijanje kredita ili druge pogodnosti, kaznit će se kaznom zatvora od šest mjeseci do tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 251 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko kao zastupnik ili predstavnik pravne osobe s ciljem pribavljanja protupravne imovinske koristi toj ili drugoj pravnoj osobi, upotrebom nenaplativih akceptnih naloga, čekova za koje zna da nemaju pokriće ili na drugi način dovede nekoga u zabludu ili ga održava u zabludi i time ga navede da na štetu svoje ili tuđe imovine što učini ili ne učini, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-268: at vrijednost pribavljenog kredita, odnosno imovinske koristi = 0 KM (credit = true, rep = true) both čl. 268 st. 1 and čl. 251 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-268",
+      "pair": [
+        "čl. 268 st. 1",
+        "čl. 251 st. 2"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "credit": true,
+          "rep": true
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz268",
+        "theorem": "BihLaw.Discovery.FbihKz268.genuine_c268_1_c251_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 251 and 268: čl. 268 st. 1 and čl. 251 st. 2 both apply at vrijednost pribavljenog kredita, odnosno imovinske koristi = 10001 KM (credit = true, rep = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 268 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s ciljem da za sebe ili drugog pribavi kredit, ulagačka sredstva, subvencije ili kakvu drugu pogodnost, davatelju kredita ili osobi nadležnoj za odobravanje pogodnosti dade neistinite ili nepotpune podatke o imovinskom stanju ili druge podatke značajne za dobijanje kredita ili druge pogodnosti, kaznit će se kaznom zatvora od šest mjeseci do tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 251 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili je prouzrokovana šteta koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-268: at vrijednost pribavljenog kredita, odnosno imovinske koristi = 10001 KM (credit = true, rep = true) both čl. 268 st. 1 and čl. 251 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-268",
+      "pair": [
+        "čl. 268 st. 2",
+        "čl. 251 st. 1"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "credit": true,
+          "rep": true
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz268",
+        "theorem": "BihLaw.Discovery.FbihKz268.genuine_c268_2_c251_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 251 and 268: čl. 268 st. 2 and čl. 251 st. 1 both apply at vrijednost pribavljenog kredita, odnosno imovinske koristi = 10001 KM (credit = true, rep = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 268 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljen kredit ili druge pogodnosti iz stava 1. ovog člana u vrijednosti koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 251 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko kao zastupnik ili predstavnik pravne osobe s ciljem pribavljanja protupravne imovinske koristi toj ili drugoj pravnoj osobi, upotrebom nenaplativih akceptnih naloga, čekova za koje zna da nemaju pokriće ili na drugi način dovede nekoga u zabludu ili ga održava u zabludi i time ga navede da na štetu svoje ili tuđe imovine što učini ili ne učini, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-268: at vrijednost pribavljenog kredita, odnosno imovinske koristi = 10001 KM (credit = true, rep = true) both čl. 268 st. 2 and čl. 251 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-268",
+      "pair": [
+        "čl. 268 st. 2",
+        "čl. 251 st. 2"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "credit": true,
+          "rep": true
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz268",
+        "theorem": "BihLaw.Discovery.FbihKz268.genuine_c268_2_c251_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 251 and 268: čl. 268 st. 2 and čl. 251 st. 2 both apply at vrijednost pribavljenog kredita, odnosno imovinske koristi = 10001 KM (credit = true, rep = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 268 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljen kredit ili druge pogodnosti iz stava 1. ovog člana u vrijednosti koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 251 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili je prouzrokovana šteta koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-268: at vrijednost pribavljenog kredita, odnosno imovinske koristi = 10001 KM (credit = true, rep = true) both čl. 268 st. 2 and čl. 251 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-268",
+      "pair": [
+        "čl. 268 st. 1",
+        "čl. 251 st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "credit": true,
+          "rep": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz268",
+        "theorem": "BihLaw.Discovery.FbihKz268.genuine_c268_1_c251_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2239",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 251 and 268: čl. 268 st. 1 and čl. 251 st. 3 both apply at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = true, rep = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 268 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s ciljem da za sebe ili drugog pribavi kredit, ulagačka sredstva, subvencije ili kakvu drugu pogodnost, davatelju kredita ili osobi nadležnoj za odobravanje pogodnosti dade neistinite ili nepotpune podatke o imovinskom stanju ili druge podatke značajne za dobijanje kredita ili druge pogodnosti, kaznit će se kaznom zatvora od šest mjeseci do tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 251 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili je prouzrokovana šteta koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-268: at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = true, rep = true) both čl. 268 st. 1 and čl. 251 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-268",
+      "pair": [
+        "čl. 268 st. 2",
+        "čl. 251 st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "credit": true,
+          "rep": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz268",
+        "theorem": "BihLaw.Discovery.FbihKz268.genuine_c268_2_c251_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 251 and 268: čl. 268 st. 2 and čl. 251 st. 3 both apply at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = true, rep = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 268 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljen kredit ili druge pogodnosti iz stava 1. ovog člana u vrijednosti koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 251 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili je prouzrokovana šteta koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-268: at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = true, rep = true) both čl. 268 st. 2 and čl. 251 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-268",
+      "pair": [
+        "čl. 268 st. 3",
+        "čl. 251 st. 1"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "credit": true,
+          "rep": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz268",
+        "theorem": "BihLaw.Discovery.FbihKz268.genuine_c268_3_c251_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2239",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 251 and 268: čl. 268 st. 3 and čl. 251 st. 1 both apply at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = true, rep = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 268 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljen kredit ili druge pogodnosti iz stava 1. ovog člana u vrijednosti koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 251 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko kao zastupnik ili predstavnik pravne osobe s ciljem pribavljanja protupravne imovinske koristi toj ili drugoj pravnoj osobi, upotrebom nenaplativih akceptnih naloga, čekova za koje zna da nemaju pokriće ili na drugi način dovede nekoga u zabludu ili ga održava u zabludi i time ga navede da na štetu svoje ili tuđe imovine što učini ili ne učini, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-268: at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = true, rep = true) both čl. 268 st. 3 and čl. 251 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-268",
+      "pair": [
+        "čl. 268 st. 3",
+        "čl. 251 st. 2"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "credit": true,
+          "rep": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz268",
+        "theorem": "BihLaw.Discovery.FbihKz268.genuine_c268_3_c251_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 251 and 268: čl. 268 st. 3 and čl. 251 st. 2 both apply at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = true, rep = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 268 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljen kredit ili druge pogodnosti iz stava 1. ovog člana u vrijednosti koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 251 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili je prouzrokovana šteta koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-268: at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = true, rep = true) both čl. 268 st. 3 and čl. 251 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-268",
+      "pair": [
+        "čl. 268 st. 3",
+        "čl. 251 st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "credit": true,
+          "rep": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz268",
+        "theorem": "BihLaw.Discovery.FbihKz268.genuine_c268_3_c251_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2239",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 251 and 268: čl. 268 st. 3 and čl. 251 st. 3 both apply at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = true, rep = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 268 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljen kredit ili druge pogodnosti iz stava 1. ovog člana u vrijednosti koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 251 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili je prouzrokovana šteta koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-268: at vrijednost pribavljenog kredita, odnosno imovinske koristi = 50001 KM (credit = true, rep = true) both čl. 268 st. 3 and čl. 251 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-kz-332",
       "pair": [
         "čl. 332 st. 1",
@@ -2422,6 +3289,527 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-332: at imovinska šteta kod drugoga = 5001 KM (breach = true, drunk = true) both čl. 332 st. 1 and čl. 333 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. Life or property of larger extent is endangered in every situation, as both paragraphs ask. Not modelled: čl. 332 st. 3 (the negligent form names the amount only by reference to st. 1; read by hand with čl. 333 st. 2); čl. 333 st. 2 (the negligent form, read by hand with čl. 332 st. 3).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-383",
+      "pair": [
+        "čl. 247 st. 1",
+        "čl. 247 st. 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "abuse": false,
+          "company": true
+        },
+        "point": [
+          200001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz383",
+        "theorem": "BihLaw.Discovery.FbihKz383.settled_c247_1_c247_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 247 and 383: čl. 247 st. 1 and čl. 247 st. 2 both apply at pribavljena imovinska korist = 200001 KM (abuse = false, company = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 247 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Odgovorna osoba u pravnoj osobi koja s ciljem pribavljanja protupravne imovinske koristi za tu pravnu osobu:\na) stvara ili drži nedozvoljene fondove u zemlji ili izvan nje;\nb) sastavljanjem isprava neistinitog sadržaja, lažnim bilansama, procjenama ili inventurom ili drugim lažnim prikazivanjem ili prikrivanjem činjenica, neistinito prikazuje stanje i kretanje sredstava i ishoda poslovanja, pa time dovede u zabludu upravu pravne osobe pri donošenju odluka o poslovima upravljanja;\nc) uskrati plaćanje poreznih i drugih fiskalnih obaveza utvrđenih zakonom;\nd) sredstva kojima raspolaže koristi protivno njihovoj namjeni;\ne) na drugi način grubo povrijedi ovlasti raspolaganja, korištenja ili upravljanja imovinom pravne osobe, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 247 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 200.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-383: at pribavljena imovinska korist = 200001 KM (abuse = false, company = true) both čl. 247 st. 1 and čl. 247 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 247 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-383",
+      "pair": [
+        "čl. 383 st. 1",
+        "čl. 383 st. 2"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "abuse": true,
+          "company": false
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz383",
+        "theorem": "BihLaw.Discovery.FbihKz383.settled_c383_1_c383_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 247 and 383: čl. 383 st. 1 and čl. 383 st. 2 both apply at pribavljena imovinska korist = 10001 KM (abuse = true, company = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 383 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Službena ili odgovorna osoba u Federaciji koja iskorišćavanjem svog službenog položaja ili ovlašćenja, prekoračivši granice svoje službene ovlasti ili ne obavivši svoje službene dužnosti, pribavi sebi ili drugom kakvu korist, drugome nanese kakvu štetu ili teže povrijedi prava drugog, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 383 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-383: at pribavljena imovinska korist = 10001 KM (abuse = true, company = false) both čl. 383 st. 1 and čl. 383 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 383 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-383",
+      "pair": [
+        "čl. 383 st. 1",
+        "čl. 383 st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "abuse": true,
+          "company": false
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz383",
+        "theorem": "BihLaw.Discovery.FbihKz383.settled_c383_1_c383_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2242",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        },
+        {
+          "id": "BIH-2260",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        },
+        {
+          "id": "BIH-2261",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 247 and 383: čl. 383 st. 1 and čl. 383 st. 3 both apply at pribavljena imovinska korist = 50001 KM (abuse = true, company = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 383 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Službena ili odgovorna osoba u Federaciji koja iskorišćavanjem svog službenog položaja ili ovlašćenja, prekoračivši granice svoje službene ovlasti ili ne obavivši svoje službene dužnosti, pribavi sebi ili drugom kakvu korist, drugome nanese kakvu štetu ili teže povrijedi prava drugog, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 383 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-383: at pribavljena imovinska korist = 50001 KM (abuse = true, company = false) both čl. 383 st. 1 and čl. 383 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 383 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-383",
+      "pair": [
+        "čl. 383 st. 2",
+        "čl. 383 st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "abuse": true,
+          "company": false
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz383",
+        "theorem": "BihLaw.Discovery.FbihKz383.settled_c383_2_c383_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 247 and 383: čl. 383 st. 2 and čl. 383 st. 3 both apply at pribavljena imovinska korist = 50001 KM (abuse = true, company = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 383 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 383 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-383: at pribavljena imovinska korist = 50001 KM (abuse = true, company = false) both čl. 383 st. 2 and čl. 383 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 383 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-383",
+      "pair": [
+        "čl. 383 st. 2",
+        "čl. 247 st. 1"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "abuse": true,
+          "company": true
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz383",
+        "theorem": "BihLaw.Discovery.FbihKz383.genuine_c383_2_c247_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 247 and 383: čl. 383 st. 2 and čl. 247 st. 1 both apply at pribavljena imovinska korist = 10001 KM (abuse = true, company = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 383 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 247 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Odgovorna osoba u pravnoj osobi koja s ciljem pribavljanja protupravne imovinske koristi za tu pravnu osobu:\na) stvara ili drži nedozvoljene fondove u zemlji ili izvan nje;\nb) sastavljanjem isprava neistinitog sadržaja, lažnim bilansama, procjenama ili inventurom ili drugim lažnim prikazivanjem ili prikrivanjem činjenica, neistinito prikazuje stanje i kretanje sredstava i ishoda poslovanja, pa time dovede u zabludu upravu pravne osobe pri donošenju odluka o poslovima upravljanja;\nc) uskrati plaćanje poreznih i drugih fiskalnih obaveza utvrđenih zakonom;\nd) sredstva kojima raspolaže koristi protivno njihovoj namjeni;\ne) na drugi način grubo povrijedi ovlasti raspolaganja, korištenja ili upravljanja imovinom pravne osobe, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-383: at pribavljena imovinska korist = 10001 KM (abuse = true, company = true) both čl. 383 st. 2 and čl. 247 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-383",
+      "pair": [
+        "čl. 383 st. 3",
+        "čl. 247 st. 1"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "abuse": true,
+          "company": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz383",
+        "theorem": "BihLaw.Discovery.FbihKz383.genuine_c383_3_c247_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2242",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 247 and 383: čl. 383 st. 3 and čl. 247 st. 1 both apply at pribavljena imovinska korist = 50001 KM (abuse = true, company = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 383 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 247 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Odgovorna osoba u pravnoj osobi koja s ciljem pribavljanja protupravne imovinske koristi za tu pravnu osobu:\na) stvara ili drži nedozvoljene fondove u zemlji ili izvan nje;\nb) sastavljanjem isprava neistinitog sadržaja, lažnim bilansama, procjenama ili inventurom ili drugim lažnim prikazivanjem ili prikrivanjem činjenica, neistinito prikazuje stanje i kretanje sredstava i ishoda poslovanja, pa time dovede u zabludu upravu pravne osobe pri donošenju odluka o poslovima upravljanja;\nc) uskrati plaćanje poreznih i drugih fiskalnih obaveza utvrđenih zakonom;\nd) sredstva kojima raspolaže koristi protivno njihovoj namjeni;\ne) na drugi način grubo povrijedi ovlasti raspolaganja, korištenja ili upravljanja imovinom pravne osobe, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-383: at pribavljena imovinska korist = 50001 KM (abuse = true, company = true) both čl. 383 st. 3 and čl. 247 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-383",
+      "pair": [
+        "čl. 383 st. 1",
+        "čl. 247 st. 2"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "abuse": true,
+          "company": true
+        },
+        "point": [
+          200001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz383",
+        "theorem": "BihLaw.Discovery.FbihKz383.genuine_c383_1_c247_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 247 and 383: čl. 383 st. 1 and čl. 247 st. 2 both apply at pribavljena imovinska korist = 200001 KM (abuse = true, company = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 383 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Službena ili odgovorna osoba u Federaciji koja iskorišćavanjem svog službenog položaja ili ovlašćenja, prekoračivši granice svoje službene ovlasti ili ne obavivši svoje službene dužnosti, pribavi sebi ili drugom kakvu korist, drugome nanese kakvu štetu ili teže povrijedi prava drugog, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 247 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 200.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-383: at pribavljena imovinska korist = 200001 KM (abuse = true, company = true) both čl. 383 st. 1 and čl. 247 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-383",
+      "pair": [
+        "čl. 383 st. 2",
+        "čl. 247 st. 2"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "abuse": true,
+          "company": true
+        },
+        "point": [
+          200001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz383",
+        "theorem": "BihLaw.Discovery.FbihKz383.genuine_c383_2_c247_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 247 and 383: čl. 383 st. 2 and čl. 247 st. 2 both apply at pribavljena imovinska korist = 200001 KM (abuse = true, company = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 383 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 247 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 200.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-383: at pribavljena imovinska korist = 200001 KM (abuse = true, company = true) both čl. 383 st. 2 and čl. 247 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-383",
+      "pair": [
+        "čl. 383 st. 3",
+        "čl. 247 st. 2"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "abuse": true,
+          "company": true
+        },
+        "point": [
+          200001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKz383",
+        "theorem": "BihLaw.Discovery.FbihKz383.genuine_c383_3_c247_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 247 and 383: čl. 383 st. 3 and čl. 247 st. 2 both apply at pribavljena imovinska korist = 200001 KM (abuse = true, company = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 383 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 247 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 200.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-383: at pribavljena imovinska korist = 200001 KM (abuse = true, company = true) both čl. 383 st. 3 and čl. 247 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. 'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1. Not modelled: .",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }
@@ -4219,6 +5607,1201 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-387: at imovinska šteta = 10001 KM (right = false) both čl. 387 st. 1 and čl. 387 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 387 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. 'Ili' joins two different facts, a violated right and an amount of damage; each suffices alone. The act (careless breach of duty) is assumed in every situation. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 248 st. 1",
+        "čl. 248 st. 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "offence": "privatizacija"
+        },
+        "point": [
+          300001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c248_1_c248_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 248 st. 1 and čl. 248 st. 2 both apply at iznos koristi, štete ili obaveze = 300001 KM (offence = privatizacija)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 248 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko u postupku privatizacije, s ciljem da sebi ili drugoj osobi pribavi kakvu korist, drugom nanese kakvu štetu ili teže povrijedi prava drugog, smanji kupoprodajnu cijenu ili omogući kupnju znatno ispod cijene pravne osobe u privatizaciji, dajući netačne podatke ili skrivajući podatke o imovini, prihodima, teretima, rashodima i drugim pravima ili činjenicama od uticaja na utvrđivanje stvarne cijene, kaznit će se kaznom zatvora do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 248 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 300.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 300001 KM (offence = privatizacija) both čl. 248 st. 1 and čl. 248 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 248 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 248 st. 1",
+        "čl. 248 st. 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "offence": "privatizacija"
+        },
+        "point": [
+          800001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c248_1_c248_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 248 st. 1 and čl. 248 st. 3 both apply at iznos koristi, štete ili obaveze = 800001 KM (offence = privatizacija)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 248 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko u postupku privatizacije, s ciljem da sebi ili drugoj osobi pribavi kakvu korist, drugom nanese kakvu štetu ili teže povrijedi prava drugog, smanji kupoprodajnu cijenu ili omogući kupnju znatno ispod cijene pravne osobe u privatizaciji, dajući netačne podatke ili skrivajući podatke o imovini, prihodima, teretima, rashodima i drugim pravima ili činjenicama od uticaja na utvrđivanje stvarne cijene, kaznit će se kaznom zatvora do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 248 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 800.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do dvanaest godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 800001 KM (offence = privatizacija) both čl. 248 st. 1 and čl. 248 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 248 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 248 st. 2",
+        "čl. 248 st. 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "offence": "privatizacija"
+        },
+        "point": [
+          800001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c248_2_c248_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 248 st. 2 and čl. 248 st. 3 both apply at iznos koristi, štete ili obaveze = 800001 KM (offence = privatizacija)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 248 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 300.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 248 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 800.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do dvanaest godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 800001 KM (offence = privatizacija) both čl. 248 st. 2 and čl. 248 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 248 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 250 st. 1",
+        "čl. 250 st. 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "offence": "procjena"
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c250_1_c250_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 250 st. 1 and čl. 250 st. 2 both apply at iznos koristi, štete ili obaveze = 10001 KM (offence = procjena)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 250 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ovlašćeni procjenitelj koji prilikom procjene imovine pravne osobe zloupotrijebi svoju ovlast, pa time sebi ili drugom pribavi kakvu korist ili drugom nanese kakvu štetu, kaznit će se kaznom zatvora od jedne do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 250 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 10001 KM (offence = procjena) both čl. 250 st. 1 and čl. 250 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 250 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 250 st. 1",
+        "čl. 250 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "offence": "procjena"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c250_1_c250_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 250 st. 1 and čl. 250 st. 3 both apply at iznos koristi, štete ili obaveze = 50001 KM (offence = procjena)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 250 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ovlašćeni procjenitelj koji prilikom procjene imovine pravne osobe zloupotrijebi svoju ovlast, pa time sebi ili drugom pribavi kakvu korist ili drugom nanese kakvu štetu, kaznit će se kaznom zatvora od jedne do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 250 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 50001 KM (offence = procjena) both čl. 250 st. 1 and čl. 250 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 250 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 250 st. 2",
+        "čl. 250 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "offence": "procjena"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c250_2_c250_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 250 st. 2 and čl. 250 st. 3 both apply at iznos koristi, štete ili obaveze = 50001 KM (offence = procjena)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 250 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 250 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 50001 KM (offence = procjena) both čl. 250 st. 2 and čl. 250 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 250 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 255 st. 1",
+        "čl. 255 st. 2"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "offence": "burza"
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c255_1_c255_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 255 st. 1 and čl. 255 st. 2 both apply at iznos koristi, štete ili obaveze = 10001 KM (offence = burza)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 255 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko poslovne podatke burze koji nisu pristupačni svim sudionicima burze saopći nepozvanoj osobi, ili ko dođe do takvih podataka, pa njihovim korištenjem na burzi ostvari protupravnu imovinsku korist, kaznit će se kaznom zatvora od tri mjeseca do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 255 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 10001 KM (offence = burza) both čl. 255 st. 1 and čl. 255 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 255 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 255 st. 1",
+        "čl. 255 st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "offence": "burza"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c255_1_c255_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 255 st. 1 and čl. 255 st. 3 both apply at iznos koristi, štete ili obaveze = 50001 KM (offence = burza)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 255 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko poslovne podatke burze koji nisu pristupačni svim sudionicima burze saopći nepozvanoj osobi, ili ko dođe do takvih podataka, pa njihovim korištenjem na burzi ostvari protupravnu imovinsku korist, kaznit će se kaznom zatvora od tri mjeseca do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 255 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 50001 KM (offence = burza) both čl. 255 st. 1 and čl. 255 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 255 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 255 st. 2",
+        "čl. 255 st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "offence": "burza"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c255_2_c255_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 255 st. 2 and čl. 255 st. 3 both apply at iznos koristi, štete ili obaveze = 50001 KM (offence = burza)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 255 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 255 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 50001 KM (offence = burza) both čl. 255 st. 2 and čl. 255 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 255 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 257 st. 1",
+        "čl. 257 st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "offence": "kartica"
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c257_1_c257_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 257 st. 1 and čl. 257 st. 3 both apply at iznos koristi, štete ili obaveze = 10001 KM (offence = kartica)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 257 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s ciljem da je upotrijebi kao pravu izradi lažnu kreditnu karticu ili drugu karticu bezgotovinskog plaćanja, ili ko preinači takvu pravu karticu, ili ko takvu lažnu karticu upotrijebi kao pravu, kaznit će se kaznom zatvora do tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 257 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinsku korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 10001 KM (offence = kartica) both čl. 257 st. 1 and čl. 257 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 257 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 257 st. 1",
+        "čl. 257 st. 4"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "offence": "kartica"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c257_1_c257_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 257 st. 1 and čl. 257 st. 4 both apply at iznos koristi, štete ili obaveze = 50001 KM (offence = kartica)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 257 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s ciljem da je upotrijebi kao pravu izradi lažnu kreditnu karticu ili drugu karticu bezgotovinskog plaćanja, ili ko preinači takvu pravu karticu, ili ko takvu lažnu karticu upotrijebi kao pravu, kaznit će se kaznom zatvora do tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 257 st. 4",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinsku korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 50001 KM (offence = kartica) both čl. 257 st. 1 and čl. 257 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 257 st. 4 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 257 st. 3",
+        "čl. 257 st. 4"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "offence": "kartica"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c257_3_c257_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 257 st. 3 and čl. 257 st. 4 both apply at iznos koristi, štete ili obaveze = 50001 KM (offence = kartica)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 257 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinsku korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 257 st. 4",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinsku korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 50001 KM (offence = kartica) both čl. 257 st. 3 and čl. 257 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 257 st. 4 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 269 st. 1",
+        "čl. 269 st. 2"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "offence": "banka"
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c269_1_c269_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 269 st. 1 and čl. 269 st. 2 both apply at iznos koristi, štete ili obaveze = 10001 KM (offence = banka)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 269 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko se bez odobrenja ili protivno uvjetima pod kojima je odobrenje dano bavi bankarskom djelatnošću, kaznit će se kaznom zatvora od tri mjeseca do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 269 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 10001 KM (offence = banka) both čl. 269 st. 1 and čl. 269 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 269 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 269 st. 1",
+        "čl. 269 st. 3"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "offence": "banka"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c269_1_c269_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 269 st. 1 and čl. 269 st. 3 both apply at iznos koristi, štete ili obaveze = 50001 KM (offence = banka)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 269 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko se bez odobrenja ili protivno uvjetima pod kojima je odobrenje dano bavi bankarskom djelatnošću, kaznit će se kaznom zatvora od tri mjeseca do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 269 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 50001 KM (offence = banka) both čl. 269 st. 1 and čl. 269 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 269 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 269 st. 2",
+        "čl. 269 st. 3"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "offence": "banka"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c269_2_c269_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 269 st. 2 and čl. 269 st. 3 both apply at iznos koristi, štete ili obaveze = 50001 KM (offence = banka)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 269 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 269 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 50001 KM (offence = banka) both čl. 269 st. 2 and čl. 269 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 269 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 269 st. 1",
+        "čl. 269 st. 4"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "offence": "banka"
+        },
+        "point": [
+          200001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c269_1_c269_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 269 st. 1 and čl. 269 st. 4 both apply at iznos koristi, štete ili obaveze = 200001 KM (offence = banka)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 269 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko se bez odobrenja ili protivno uvjetima pod kojima je odobrenje dano bavi bankarskom djelatnošću, kaznit će se kaznom zatvora od tri mjeseca do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 269 st. 4",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 200.000 KM, učinitelj će se kazniti kaznom zatvora najmanje pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 200001 KM (offence = banka) both čl. 269 st. 1 and čl. 269 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 269 st. 4 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 269 st. 2",
+        "čl. 269 st. 4"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "offence": "banka"
+        },
+        "point": [
+          200001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c269_2_c269_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 269 st. 2 and čl. 269 st. 4 both apply at iznos koristi, štete ili obaveze = 200001 KM (offence = banka)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 269 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 269 st. 4",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 200.000 KM, učinitelj će se kazniti kaznom zatvora najmanje pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 200001 KM (offence = banka) both čl. 269 st. 2 and čl. 269 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 269 st. 4 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 269 st. 3",
+        "čl. 269 st. 4"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "offence": "banka"
+        },
+        "point": [
+          200001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c269_3_c269_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 269 st. 3 and čl. 269 st. 4 both apply at iznos koristi, štete ili obaveze = 200001 KM (offence = banka)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 269 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 269 st. 4",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 200.000 KM, učinitelj će se kazniti kaznom zatvora najmanje pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 200001 KM (offence = banka) both čl. 269 st. 3 and čl. 269 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 269 st. 4 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 273 st. 1",
+        "čl. 273 st. 2"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "offence": "porez"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c273_1_c273_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2240",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 273 st. 1 and čl. 273 st. 2 both apply at iznos koristi, štete ili obaveze = 50001 KM (offence = porez)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 273 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko za sebe ili drugog izbjegne plaćanje davanja propisanih poreznim zakonodavstvom u Federaciji ili doprinosa socijalnog osiguranja propisanih u Federaciji, ne dajući zahtjevane podatke ili dajući lažne podatke o svom stečenom oporezivom prihodu ili o drugim činjenicama koje su od uticaja na utvrđivanje iznosa takvih obaveza, a iznos obaveze čije se plaćanje izbjegava prelazi 10.000 KM, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 273 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko učini krivično djelo iz stava 1. ovog člana, a iznos obaveze čije se plaćanje izbjegava prelazi 50.000 KM, kaznit će se kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 50001 KM (offence = porez) both čl. 273 st. 1 and čl. 273 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 273 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 273 st. 1",
+        "čl. 273 st. 3"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "offence": "porez"
+        },
+        "point": [
+          200001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c273_1_c273_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 273 st. 1 and čl. 273 st. 3 both apply at iznos koristi, štete ili obaveze = 200001 KM (offence = porez)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 273 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko za sebe ili drugog izbjegne plaćanje davanja propisanih poreznim zakonodavstvom u Federaciji ili doprinosa socijalnog osiguranja propisanih u Federaciji, ne dajući zahtjevane podatke ili dajući lažne podatke o svom stečenom oporezivom prihodu ili o drugim činjenicama koje su od uticaja na utvrđivanje iznosa takvih obaveza, a iznos obaveze čije se plaćanje izbjegava prelazi 10.000 KM, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 273 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko učini krivično djelo iz stava 1. ovog člana, a iznos obaveze čije se plaćanje izbjegava prelazi 200.000 KM, kaznit će se kaznom zatvora najmanje tri godine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 200001 KM (offence = porez) both čl. 273 st. 1 and čl. 273 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 273 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 273 st. 2",
+        "čl. 273 st. 3"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "offence": "porez"
+        },
+        "point": [
+          200001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c273_2_c273_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 273 st. 2 and čl. 273 st. 3 both apply at iznos koristi, štete ili obaveze = 200001 KM (offence = porez)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 273 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko učini krivično djelo iz stava 1. ovog člana, a iznos obaveze čije se plaćanje izbjegava prelazi 50.000 KM, kaznit će se kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 273 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko učini krivično djelo iz stava 1. ovog člana, a iznos obaveze čije se plaćanje izbjegava prelazi 200.000 KM, kaznit će se kaznom zatvora najmanje tri godine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 200001 KM (offence = porez) both čl. 273 st. 2 and čl. 273 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 273 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-bands",
+      "pair": [
+        "čl. 294 st. 1",
+        "čl. 294 st. 2"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "offence": "prijevara"
+        },
+        "point": [
+          30001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzBands",
+        "theorem": "BihLaw.Discovery.FbihKzBands.settled_c294_1_c294_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: čl. 294 st. 1 and čl. 294 st. 2 both apply at iznos koristi, štete ili obaveze = 30001 KM (offence = prijevara)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 294 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist dovede koga lažnim prikazivanjem ili prikrivanjem činjenica u zabludu ili ga održava u zabludi i time ga navede da na štetu svoje ili tuđe imovine što učini ili ne učini, kaznit će se kaznom zatvora do tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 294 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako šteta prelazi 30.000 KM, a učinitelj je postupao s ciljem pribavljanja imovinske koristi takve vrijednosti, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-bands: at iznos koristi, štete ili obaveze = 30001 KM (offence = prijevara) both čl. 294 st. 1 and čl. 294 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 294 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here. Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand. Not modelled: čl. 257 st. 2 (any gain, no amount; read by hand: wider than st. 3 and 4); čl. 294 st. 3 ('mala vrijednost' has no amount in the act); čl. 246 st. 3 (the amount is one alternative beside a fact; read by hand); čl. 252 st. 2 (the amount is one alternative beside a benefit received; read by hand); čl. 267 st. 2 (the amount is one alternative beside a network or banned goods; read by hand); čl. 301 st. 2 (the amount is one alternative beside the aim of defrauding an insurer; read by hand).",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }

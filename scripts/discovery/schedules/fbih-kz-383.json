@@ -1,0 +1,168 @@
+{
+ "act_dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+ "act": "Krivični zakon Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+ "version": "36/03 with every amending act to 58/25 applied here (no official consolidated text)",
+ "id": "fbih-kz-383",
+ "module": "FbihKz383",
+ "title": "FBiH Krivični zakon čl. 247 and 383: abuse of powers by a responsible person for the company's gain, by the gain",
+ "situation": {
+  "name": "Abuse",
+  "doc": "One abuse of powers by a responsible person, by the gain obtained and whether it meets čl. 383 st. 1 and čl. 247 st. 1."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "pribavljena imovinska korist",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 383 st. 2",
+    "quote": "pribavljena imovinska korist koja prelazi 10.000 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "abuse",
+   "kind": "bool",
+   "name": "iskorištavanje položaja ili ovlašćenja uz pribavljenu korist (čl. 383 st. 1)",
+   "evidence": {
+    "article": "čl. 383 st. 1",
+    "quote": "iskorišćavanjem svog službenog položaja ili ovlašćenja"
+   }
+  },
+  {
+   "field": "company",
+   "kind": "bool",
+   "name": "povreda ovlasti s ciljem koristi za pravnu osobu (čl. 247 st. 1)",
+   "evidence": {
+    "article": "čl. 247 st. 1",
+    "quote": "s ciljem pribavljanja protupravne imovinske koristi za tu pravnu osobu"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the penalty band",
+  "values": [
+   {
+    "ctor": "m6to5",
+    "label": "kaznom zatvora od šest mjeseci do pet godina"
+   },
+   {
+    "ctor": "y1to10",
+    "label": "kaznom zatvora od jedne do deset godina"
+   },
+   {
+    "ctor": "y3",
+    "label": "kaznom zatvora najmanje tri godine"
+   },
+   {
+    "ctor": "y1to8",
+    "label": "kaznom zatvora od jedne do osam godina"
+   }
+  ]
+ },
+ "no_domain_why": "The schedule compares two offences; the act lays down no outcome for every abuse.",
+ "rules": [
+  {
+   "cite": "čl. 383 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-383-1",
+   "when": [],
+   "given": [
+    [
+     "abuse",
+     true,
+     "iskorišćavanjem svog službenog položaja ili ovlašćenja"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Službena ili odgovorna osoba u Federaciji koja iskorišćavanjem svog službenog položaja ili ovlašćenja, prekoračivši granice svoje službene ovlasti ili ne obavivši svoje službene dužnosti, pribavi sebi ili drugom kakvu korist, drugome nanese kakvu štetu ili teže povrijedi prava drugog, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 383 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-383-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "abuse",
+     true,
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 383 st. 3",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-383-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "abuse",
+     true,
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y3",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+  },
+  {
+   "cite": "čl. 247 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-247-1",
+   "when": [],
+   "given": [
+    [
+     "company",
+     true,
+     "s ciljem pribavljanja protupravne imovinske koristi za tu pravnu osobu"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Odgovorna osoba u pravnoj osobi koja s ciljem pribavljanja protupravne imovinske koristi za tu pravnu osobu:\na) stvara ili drži nedozvoljene fondove u zemlji ili izvan nje;\nb) sastavljanjem isprava neistinitog sadržaja, lažnim bilansama, procjenama ili inventurom ili drugim lažnim prikazivanjem ili prikrivanjem činjenica, neistinito prikazuje stanje i kretanje sredstava i ishoda poslovanja, pa time dovede u zabludu upravu pravne osobe pri donošenju odluka o poslovima upravljanja;\nc) uskrati plaćanje poreznih i drugih fiskalnih obaveza utvrđenih zakonom;\nd) sredstva kojima raspolaže koristi protivno njihovoj namjeni;\ne) na drugi način grubo povrijedi ovlasti raspolaganja, korištenja ili upravljanja imovinom pravne osobe, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 247 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-247-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     200000
+    ]
+   ],
+   "given": [
+    [
+     "company",
+     true,
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 200.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead.",
+  "'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

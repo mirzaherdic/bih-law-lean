@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1312 · FBiH Krivični zakon čl. 225–302 searched within the act and against the fines of 15 FBiH laws: 14 candidates (BIH-2237 to BIH-2250), three schedules; other leads of MH-1303 dropped with reasons
 - 2026-12-25 · MH-1624 · Ingested ten FBiH laws behind the Krivični zakon's blanket provisions: environment (15/21), air (72/24), water (70/06), waste (33/03 to 72/24), noise (110/12), hunting (4/06 to 81/14), freshwater fishing (64/04, 10/25), veterinary matters (46/00), advocates (1/25), national monuments (2/02 to 51/07); 4 linter entries (LINT-00210, 00211, 00228, 00229); new legal domain Environment. Nature, state animal and plant laws, communications, dangerous goods and veterinary medicines filed (MH-1636 to 1639), norms MH-1629 to 1635, searches MH-1640 to 1642.
 - 2026-12-24 · MH-1313 · FBiH Krivični zakon čl. 303–398 searched within the act and against the misdemeanour fines in corpus/: 15 candidates (BIH-2251 to 2265), the other leads of MH-1304 dropped with reasons; 3 certify batches (MH-1621 to 1623); the environment, animal, weapons and public-order laws are not in corpus/ (MH-1624, 1625)
 - 2026-12-24 · MH-1589 · FBiH law on the rights of veterans (33/04 with 56/05, 70/07, 9/10, 90/17, two laws of 29/22, 60/24 and 6/26) consolidated and ingested, 272 norms; the 41/04 rulebooks now point to it; leads noted; lint LINT-00208, 00209 (references to the deleted čl. 7); filed MH-1608 (candidates), MH-1609 (demobilised veterans, 82/09, medical commissions)

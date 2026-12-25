@@ -1,0 +1,197 @@
+{
+ "act_dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+ "act": "Krivični zakon Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+ "version": "36/03 with every amending act to 58/25 applied here (no official consolidated text)",
+ "id": "fbih-kz-268",
+ "module": "FbihKz268",
+ "title": "FBiH Krivični zakon čl. 251 and 268: false data for a loan to a legal person, by the value obtained",
+ "situation": {
+  "name": "Deception",
+  "doc": "One deception, by the value obtained through it and whether it meets the basic offence of čl. 251 st. 1 and of čl. 268 st. 1."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "vrijednost pribavljenog kredita, odnosno imovinske koristi",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 268 st. 2",
+    "quote": "u vrijednosti koja prelazi 10.000 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "credit",
+   "kind": "bool",
+   "name": "neistiniti podaci davatelju kredita radi kredita (čl. 268 st. 1)",
+   "evidence": {
+    "article": "čl. 268 st. 1",
+    "quote": "s ciljem da za sebe ili drugog pribavi kredit"
+   }
+  },
+  {
+   "field": "rep",
+   "kind": "bool",
+   "name": "prijevara zastupnika za korist pravne osobe (čl. 251 st. 1)",
+   "evidence": {
+    "article": "čl. 251 st. 1",
+    "quote": "kao zastupnik ili predstavnik pravne osobe"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the penalty band",
+  "values": [
+   {
+    "ctor": "m6to3",
+    "label": "kaznom zatvora od šest mjeseci do tri godine"
+   },
+   {
+    "ctor": "y1to5",
+    "label": "kaznom zatvora od jedne do pet godina"
+   },
+   {
+    "ctor": "y2to10",
+    "label": "kaznom zatvora od dvije do deset godina"
+   },
+   {
+    "ctor": "m6to5",
+    "label": "kaznom zatvora od šest mjeseci do pet godina"
+   },
+   {
+    "ctor": "y1to8",
+    "label": "kaznom zatvora od jedne do osam godina"
+   },
+   {
+    "ctor": "y1to10",
+    "label": "kaznom zatvora od jedne do deset godina"
+   }
+  ]
+ },
+ "no_domain_why": "The schedule compares two offences; the act lays down no outcome for every deception.",
+ "rules": [
+  {
+   "cite": "čl. 268 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-268-1",
+   "when": [],
+   "given": [
+    [
+     "credit",
+     true,
+     "s ciljem da za sebe ili drugog pribavi kredit"
+    ]
+   ],
+   "out": "m6to3",
+   "evidence": "Ko s ciljem da za sebe ili drugog pribavi kredit, ulagačka sredstva, subvencije ili kakvu drugu pogodnost, davatelju kredita ili osobi nadležnoj za odobravanje pogodnosti dade neistinite ili nepotpune podatke o imovinskom stanju ili druge podatke značajne za dobijanje kredita ili druge pogodnosti, kaznit će se kaznom zatvora od šest mjeseci do tri godine."
+  },
+  {
+   "cite": "čl. 268 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-268-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "credit",
+     true,
+     "pribavljen kredit"
+    ]
+   ],
+   "out": "y1to5",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljen kredit ili druge pogodnosti iz stava 1. ovog člana u vrijednosti koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do pet godina."
+  },
+  {
+   "cite": "čl. 268 st. 3",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-268-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "credit",
+     true,
+     "pribavljen kredit"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljen kredit ili druge pogodnosti iz stava 1. ovog člana u vrijednosti koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+  },
+  {
+   "cite": "čl. 251 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-251-1",
+   "when": [],
+   "given": [
+    [
+     "rep",
+     true,
+     "kao zastupnik ili predstavnik pravne osobe"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Ko kao zastupnik ili predstavnik pravne osobe s ciljem pribavljanja protupravne imovinske koristi toj ili drugoj pravnoj osobi, upotrebom nenaplativih akceptnih naloga, čekova za koje zna da nemaju pokriće ili na drugi način dovede nekoga u zabludu ili ga održava u zabludi i time ga navede da na štetu svoje ili tuđe imovine što učini ili ne učini, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 251 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-251-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "rep",
+     true,
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili je prouzrokovana šteta koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+  },
+  {
+   "cite": "čl. 251 st. 3",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-251-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "rep",
+     true,
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili je prouzrokovana šteta koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead.",
+  "The value of the loan obtained is read as the gain of čl. 251 st. 2 and 3; whether a loan that must be repaid is a gain in its full amount is a question for the court.",
+  "'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

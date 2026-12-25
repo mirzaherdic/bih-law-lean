@@ -1,0 +1,587 @@
+{
+ "act_dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+ "act": "Krivični zakon Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+ "version": "36/03 with every amending act to 58/25 applied here (no official consolidated text)",
+ "id": "fbih-kz-bands",
+ "module": "FbihKzBands",
+ "title": "FBiH Krivični zakon čl. 248, 250, 255, 257, 269, 273 and 294: penalty bands by the gain, damage or tax evaded",
+ "situation": {
+  "name": "Offence",
+  "doc": "One offence of these articles, by the amount its paragraphs name."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "iznos koristi, štete ili obaveze",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 250 st. 2",
+    "quote": "pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 10.000 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "offence",
+   "kind": "enum",
+   "type": "Kind",
+   "name": "krivično djelo (član)",
+   "evidence": {
+    "article": "čl. 250 st. 1",
+    "quote": "prilikom procjene imovine pravne osobe"
+   },
+   "values": [
+    {
+     "ctor": "privatizacija",
+     "name": "čl. 248",
+     "label": "u postupku privatizacije",
+     "evidence": {
+      "article": "čl. 248 st. 1",
+      "quote": "u postupku privatizacije"
+     }
+    },
+    {
+     "ctor": "procjena",
+     "name": "čl. 250",
+     "label": "prilikom procjene imovine pravne osobe",
+     "evidence": {
+      "article": "čl. 250 st. 1",
+      "quote": "prilikom procjene imovine pravne osobe"
+     }
+    },
+    {
+     "ctor": "burza",
+     "name": "čl. 255",
+     "label": "poslovne podatke burze",
+     "evidence": {
+      "article": "čl. 255 st. 1",
+      "quote": "poslovne podatke burze"
+     }
+    },
+    {
+     "ctor": "kartica",
+     "name": "čl. 257",
+     "label": "lažnu kreditnu karticu",
+     "evidence": {
+      "article": "čl. 257 st. 1",
+      "quote": "lažnu kreditnu karticu"
+     }
+    },
+    {
+     "ctor": "banka",
+     "name": "čl. 269",
+     "label": "bavi bankarskom djelatnošću",
+     "evidence": {
+      "article": "čl. 269 st. 1",
+      "quote": "bavi bankarskom djelatnošću"
+     }
+    },
+    {
+     "ctor": "porez",
+     "name": "čl. 273",
+     "label": "izbjegne plaćanje davanja propisanih poreznim zakonodavstvom",
+     "evidence": {
+      "article": "čl. 273 st. 1",
+      "quote": "izbjegne plaćanje davanja propisanih poreznim zakonodavstvom"
+     }
+    },
+    {
+     "ctor": "prijevara",
+     "name": "čl. 294",
+     "label": "lažnim prikazivanjem ili prikrivanjem činjenica",
+     "evidence": {
+      "article": "čl. 294 st. 1",
+      "quote": "lažnim prikazivanjem ili prikrivanjem činjenica"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the penalty band",
+  "values": [
+   {
+    "ctor": "y0to5",
+    "label": "kaznom zatvora do pet godina"
+   },
+   {
+    "ctor": "y1to10",
+    "label": "kaznom zatvora od jedne do deset godina"
+   },
+   {
+    "ctor": "y1to12",
+    "label": "kaznom zatvora od jedne do dvanaest godina"
+   },
+   {
+    "ctor": "y1to5",
+    "label": "kaznom zatvora od jedne do pet godina"
+   },
+   {
+    "ctor": "y1to8",
+    "label": "kaznom zatvora od jedne do osam godina"
+   },
+   {
+    "ctor": "m3to5",
+    "label": "kaznom zatvora od tri mjeseca do pet godina"
+   },
+   {
+    "ctor": "y2to10",
+    "label": "kaznom zatvora od dvije do deset godina"
+   },
+   {
+    "ctor": "y0to3",
+    "label": "kaznom zatvora do tri godine"
+   },
+   {
+    "ctor": "y5",
+    "label": "kaznom zatvora najmanje pet godina"
+   },
+   {
+    "ctor": "m6to5",
+    "label": "kaznom zatvora od šest mjeseci do pet godina"
+   },
+   {
+    "ctor": "y3",
+    "label": "kaznom zatvora najmanje tri godine"
+   }
+  ]
+ },
+ "no_domain_why": "The schedule compares the paragraphs of single offences; below 10.000 KM čl. 273 lays down no offence, which the misdemeanours of the tax laws cover.",
+ "rules": [
+  {
+   "cite": "čl. 248 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-248-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "privatizacija",
+     "u postupku privatizacije"
+    ]
+   ],
+   "out": "y0to5",
+   "evidence": "Ko u postupku privatizacije, s ciljem da sebi ili drugoj osobi pribavi kakvu korist, drugom nanese kakvu štetu ili teže povrijedi prava drugog, smanji kupoprodajnu cijenu ili omogući kupnju znatno ispod cijene pravne osobe u privatizaciji, dajući netačne podatke ili skrivajući podatke o imovini, prihodima, teretima, rashodima i drugim pravima ili činjenicama od uticaja na utvrđivanje stvarne cijene, kaznit će se kaznom zatvora do pet godina."
+  },
+  {
+   "cite": "čl. 248 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-248-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     300000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "privatizacija",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 300.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 248 st. 3",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-248-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     800000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "privatizacija",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to12",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 800.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do dvanaest godina."
+  },
+  {
+   "cite": "čl. 250 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-250-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "procjena",
+     "prilikom procjene imovine pravne osobe"
+    ]
+   ],
+   "out": "y1to5",
+   "evidence": "Ovlašćeni procjenitelj koji prilikom procjene imovine pravne osobe zloupotrijebi svoju ovlast, pa time sebi ili drugom pribavi kakvu korist ili drugom nanese kakvu štetu, kaznit će se kaznom zatvora od jedne do pet godina."
+  },
+  {
+   "cite": "čl. 250 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-250-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "procjena",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+  },
+  {
+   "cite": "čl. 250 st. 3",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-250-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "procjena",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili prouzrokovana šteta koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 255 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-255-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "burza",
+     "poslovne podatke burze"
+    ]
+   ],
+   "out": "m3to5",
+   "evidence": "Ko poslovne podatke burze koji nisu pristupačni svim sudionicima burze saopći nepozvanoj osobi, ili ko dođe do takvih podataka, pa njihovim korištenjem na burzi ostvari protupravnu imovinsku korist, kaznit će se kaznom zatvora od tri mjeseca do pet godina."
+  },
+  {
+   "cite": "čl. 255 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-255-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "burza",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+  },
+  {
+   "cite": "čl. 255 st. 3",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-255-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "burza",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+  },
+  {
+   "cite": "čl. 257 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-257-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "kartica",
+     "lažnu kreditnu karticu"
+    ]
+   ],
+   "out": "y0to3",
+   "evidence": "Ko s ciljem da je upotrijebi kao pravu izradi lažnu kreditnu karticu ili drugu karticu bezgotovinskog plaćanja, ili ko preinači takvu pravu karticu, ili ko takvu lažnu karticu upotrijebi kao pravu, kaznit će se kaznom zatvora do tri godine."
+  },
+  {
+   "cite": "čl. 257 st. 3",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-257-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "kartica",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinsku korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+  },
+  {
+   "cite": "čl. 257 st. 4",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-257-4",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "kartica",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinsku korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+  },
+  {
+   "cite": "čl. 269 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-269-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "banka",
+     "bavi bankarskom djelatnošću"
+    ]
+   ],
+   "out": "m3to5",
+   "evidence": "Ko se bez odobrenja ili protivno uvjetima pod kojima je odobrenje dano bavi bankarskom djelatnošću, kaznit će se kaznom zatvora od tri mjeseca do pet godina."
+  },
+  {
+   "cite": "čl. 269 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-269-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "banka",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 10.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do osam godina."
+  },
+  {
+   "cite": "čl. 269 st. 3",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-269-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "banka",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y2to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+  },
+  {
+   "cite": "čl. 269 st. 4",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-269-4",
+   "when": [
+    [
+     "gt",
+     "amount",
+     200000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "banka",
+     "krivičnim djelom iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y5",
+   "evidence": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 200.000 KM, učinitelj će se kazniti kaznom zatvora najmanje pet godina."
+  },
+  {
+   "cite": "čl. 273 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-273-1",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "porez",
+     "izbjegne plaćanje davanja propisanih poreznim zakonodavstvom"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Ko za sebe ili drugog izbjegne plaćanje davanja propisanih poreznim zakonodavstvom u Federaciji ili doprinosa socijalnog osiguranja propisanih u Federaciji, ne dajući zahtjevane podatke ili dajući lažne podatke o svom stečenom oporezivom prihodu ili o drugim činjenicama koje su od uticaja na utvrđivanje iznosa takvih obaveza, a iznos obaveze čije se plaćanje izbjegava prelazi 10.000 KM, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 273 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-273-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "porez",
+     "krivično djelo iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ko učini krivično djelo iz stava 1. ovog člana, a iznos obaveze čije se plaćanje izbjegava prelazi 50.000 KM, kaznit će se kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 273 st. 3",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-273-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     200000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "porez",
+     "krivično djelo iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y3",
+   "evidence": "Ko učini krivično djelo iz stava 1. ovog člana, a iznos obaveze čije se plaćanje izbjegava prelazi 200.000 KM, kaznit će se kaznom zatvora najmanje tri godine."
+  },
+  {
+   "cite": "čl. 294 st. 1",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-294-1",
+   "when": [],
+   "given": [
+    [
+     "offence",
+     "prijevara",
+     "lažnim prikazivanjem ili prikrivanjem činjenica"
+    ]
+   ],
+   "out": "y0to3",
+   "evidence": "Ko s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist dovede koga lažnim prikazivanjem ili prikrivanjem činjenica u zabludu ili ga održava u zabludi i time ga navede da na štetu svoje ili tuđe imovine što učini ili ne učini, kaznit će se kaznom zatvora do tri godine."
+  },
+  {
+   "cite": "čl. 294 st. 2",
+   "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-294-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     30000
+    ]
+   ],
+   "given": [
+    [
+     "offence",
+     "prijevara",
+     "prelazi"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Ako šteta prelazi 30.000 KM, a učinitelj je postupao s ciljem pribavljanja imovinske koristi takve vrijednosti, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead.",
+  "The amount is the gain (čl. 255, 257, 269), the gain or damage (čl. 248, 250), the tax evaded (čl. 273) or the damage (čl. 294): each article is compared only with itself here.",
+  "Čl. 257 st. 2 (any gain) and čl. 294 st. 3 (small value) name no amount and are read by hand."
+ ],
+ "outside": [
+  {
+   "article": "čl. 257 st. 2",
+   "quote": "pribavljena imovinska korist",
+   "status": "unsupported",
+   "why": "any gain, no amount; read by hand: wider than st. 3 and 4"
+  },
+  {
+   "article": "čl. 294 st. 3",
+   "quote": "Ako je šteta male vrijednosti",
+   "status": "unsupported",
+   "why": "'mala vrijednost' has no amount in the act"
+  },
+  {
+   "article": "čl. 246 st. 3",
+   "quote": "šteta koja prelazi 500.000 KM, ili postupak sanacije ili stečaja",
+   "status": "unsupported",
+   "why": "the amount is one alternative beside a fact; read by hand"
+  },
+  {
+   "article": "čl. 252 st. 2",
+   "quote": "prouzrokovana šteta koja prelazi 200.000 KM",
+   "status": "unsupported",
+   "why": "the amount is one alternative beside a benefit received; read by hand"
+  },
+  {
+   "article": "čl. 267 st. 2",
+   "quote": "pribavljena imovinska korist koja prelazi 30.000 KM",
+   "status": "unsupported",
+   "why": "the amount is one alternative beside a network or banned goods; read by hand"
+  },
+  {
+   "article": "čl. 301 st. 2",
+   "quote": "šteta koja prelazi 100.000 KM",
+   "status": "unsupported",
+   "why": "the amount is one alternative beside the aim of defrauding an insurer; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

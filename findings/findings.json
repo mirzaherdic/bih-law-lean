@@ -116399,6 +116399,755 @@
     "found_at": "2026-12-24"
   },
   {
+    "id": "BIH-2237",
+    "title": "Buying a thing known to come from a criminal offence: money laundering, six months to five years (FBiH Krivični zakon čl. 272 st. 1) vs concealment, a fine or up to three years (FBiH Krivični zakon čl. 300 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 272 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/19.html",
+        "quote": "Ko novac ili drugu imovinu za koje zna da su pribavljeni učinjenjem krivičnog djela direktno ili indirektno primi, zamijeni, drži, raspolaže njima"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 272 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/19.html",
+        "quote": "bit će kažnjen kaznom zatvora od šest mjeseci do pet godina."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 300 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko stvar za koju zna da je pribavljena krivičnim djelom ili ono što je za nju dobiveno prodajom ili zamjenom, kupi, primi u zalog ili na drugi način pribavi, prikrije ili proda, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 49 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      }
+    ],
+    "explanation": "Who: a person who buys a thing, for example a telephone, knowing that it was stolen in the Federation. The buyer 'receives' property known to come from an offence (čl. 272 st. 1) and 'buys' a thing known to come from an offence (čl. 300 st. 1). Čl. 300 allows a fine; čl. 272 demands at least six months of prison and allows five years. Neither is strictly narrower: čl. 272 reaches money, rights and mere holding or use, and needs an origin in an offence laid down by law in the Federation; čl. 300 reaches things from any offence, also one under a law of BiH or of another country, but only things. Čl. 272 was replaced by later amendments (46/16, 75/17), čl. 300 is of 2003; both are provisions of one act, so lex posterior is not used here. Doubt: the closing words of čl. 272 st. 1, 'ili na drugi način prikrije ili pokuša prikriti njihovu prirodu, izvor', may mean that every act listed before them must serve to hide the origin; an ordinary buyer would then fall under čl. 300 only, and a buyer who also hides the origin under both. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+    "found_in": "MH-1312",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2238",
+    "title": "Buying a thing without knowing, though one could have known, that it comes from an offence: money laundering by negligence, a fine or up to three years (FBiH Krivični zakon čl. 272 st. 5) vs concealment by negligence, a fine or up to six months (FBiH Krivični zakon čl. 300 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 272 st. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/19.html",
+        "quote": "učinitelj postupio iz nehata u odnosu na okolnost da su novac ili imovinska korist pribavljeni krivičnim djelom, bit će kažnjen novčanom kaznom ili kaznom zatvora do tri godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 272 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/19.html",
+        "quote": "Ko novac ili drugu imovinu za koje zna da su pribavljeni učinjenjem krivičnog djela direktno ili indirektno primi, zamijeni, drži, raspolaže njima"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 300 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko krivično djelo iz stava 1. ovog člana učini ne znajući da je stvar pribavljena krivičnim djelom, iako je to po okolnostima slučaja mogao znati, kaznit će se novčanom kaznom ili kaznom zatvora do šest mjeseci."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 300 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "kupi, primi u zalog ili na drugi način pribavi, prikrije ili proda"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 49 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      }
+    ],
+    "explanation": "Who: a person who buys a thing at a price that should have made them suspect theft. One year of prison is allowed by čl. 272 st. 5 and forbidden by čl. 300 st. 2, whose maximum is six months. The conditions cross as in the intentional forms (čl. 272: also money and holding, only offences laid down in the Federation; čl. 300: things from any offence). Doubts: whether every act of čl. 272 st. 1 must serve to hide the origin (see BIH-2237); and the two forms of negligence are worded differently: čl. 272 'iz nehata' (conscious or not, čl. 38), čl. 300 'mogao znati'. A negligent buyer who could and should have known meets both. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+    "found_in": "MH-1312",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2239",
+    "title": "Representative of a company who deceives a bank and so obtains a loan of over 50,000 KM for it: fraud in business, one to ten years (FBiH Krivični zakon čl. 251 st. 3) vs deception in obtaining a loan, two to ten years (FBiH Krivični zakon čl. 268 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 251 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko kao zastupnik ili predstavnik pravne osobe s ciljem pribavljanja protupravne imovinske koristi toj ili drugoj pravnoj osobi, upotrebom nenaplativih akceptnih naloga, čekova za koje zna da nemaju pokriće ili na drugi način dovede nekoga u zabludu"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 251 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist ili je prouzrokovana šteta koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od jedne do deset godina."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 268 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko s ciljem da za sebe ili drugog pribavi kredit, ulagačka sredstva, subvencije ili kakvu drugu pogodnost, davatelju kredita ili osobi nadležnoj za odobravanje pogodnosti dade neistinite ili nepotpune podatke"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 268 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljen kredit ili druge pogodnosti iz stava 1. ovog člana u vrijednosti koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora od dvije do deset godina."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 49 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      }
+    ],
+    "explanation": "Who: a director who shows a bank false accounts and obtains a loan of 60,000 KM for the company, which cannot repay it. A sentence of 18 months is allowed by čl. 251 st. 3 and forbidden by čl. 268 st. 3. Between 10,000 and 50,000 KM the order turns round: čl. 251 st. 2 allows up to eight years, čl. 268 st. 2 up to five. The conditions cross: čl. 251 needs a representative of a legal person, a person deceived and harm to property, but no loan; čl. 268 needs a loan or another benefit, but no representative and no harm. Found by the schedule fbih-kz-268 (BihLaw.Discovery.FbihKz268). Doubt: whether a loan that must be repaid is a 'gain' or 'damage' in its full amount; the witness is a loan the company cannot repay. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+    "found_in": "MH-1312",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2240",
+    "title": "Responsible person who by false data keeps a tax of 60,000 KM from being paid, for the company's gain: abuse of powers in business, six months to five years (FBiH Krivični zakon čl. 247 st. 1 tač. c) vs tax evasion, one to ten years (FBiH Krivični zakon čl. 273 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 247 st. 1 tač. c",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "uskrati plaćanje poreznih i drugih fiskalnih obaveza utvrđenih zakonom;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 247 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Odgovorna osoba u pravnoj osobi koja s ciljem pribavljanja protupravne imovinske koristi za tu pravnu osobu: … kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 273 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+        "quote": "Ko za sebe ili drugog izbjegne plaćanje davanja propisanih poreznim zakonodavstvom u Federaciji ili doprinosa socijalnog osiguranja propisanih u Federaciji, ne dajući zahtjevane podatke ili dajući lažne podatke"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 273 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+        "quote": "Ko učini krivično djelo iz stava 1. ovog člana, a iznos obaveze čije se plaćanje izbjegava prelazi 50.000 KM, kaznit će se kaznom zatvora od jedne do deset godina."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 49 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      }
+    ],
+    "explanation": "Who: a director who files a false return so that the company does not pay 60,000 KM of profit tax. Eight months of prison are allowed by čl. 247 st. 1 and forbidden by čl. 273 st. 2; eight years the other way round. Over 200,000 KM čl. 247 st. 2 gives one to eight years and čl. 273 st. 3 at least three. The conditions cross: čl. 247 needs a responsible person and the aim of a gain for the legal person, but neither false data nor an amount; čl. 273 reaches anyone, needs false or missing data and more than 10,000 KM. Doubt: čl. 273 may be read as the special offence of the chapter on taxes, which would leave čl. 247 tač. c for taxes openly not paid; the text of čl. 247 does not say so. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+    "found_in": "MH-1312",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2241",
+    "title": "Responsible person who spends the company's money so that its tax cannot be paid: abuse of powers in business, six months to five years (FBiH Krivični zakon čl. 247 st. 1 tač. c) vs improper allocation of funds, a fine or up to three years (FBiH Krivični zakon čl. 275)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 247 st. 1 tač. c",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "uskrati plaćanje poreznih i drugih fiskalnih obaveza utvrđenih zakonom;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 247 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Odgovorna osoba u pravnoj osobi koja s ciljem pribavljanja protupravne imovinske koristi za tu pravnu osobu: … kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 275",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "koja je odobrila izdvajanje sredstava pravne osobe u druge svrhe, a ne za plaćanje porezne obaveze pravne osobe, pa je time prouzrokovana nesposobnost pravne osobe za blagovremeno podmirenje porezne obaveze, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 49 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      }
+    ],
+    "explanation": "Who: a financial director, specially responsible for the company's taxes, who puts the money due as tax into new stock so that the company gains, and leaves it unable to pay the tax in time. Čl. 275 allows a fine; čl. 247 st. 1 demands at least six months of prison. The conditions cross: čl. 247 needs the aim of an unlawful gain for the legal person, čl. 275 does not; čl. 275 needs a person specially responsible for taxes and an inability to pay, čl. 247 does not. Doubt: 'uskrati plaćanje' may mean a refusal by one who could pay, not the use of the money elsewhere. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+    "found_in": "MH-1312",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2242",
+    "title": "Responsible person who breaks their powers over the company's property and gains it 100,000 KM: abuse of powers in business, six months to five years (FBiH Krivični zakon čl. 247 st. 1 tač. e) vs abuse of position, at least three years (FBiH Krivični zakon čl. 383 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 247 st. 1 tač. e",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "na drugi način grubo povrijedi ovlasti raspolaganja, korištenja ili upravljanja imovinom pravne osobe, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 247 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Odgovorna osoba u pravnoj osobi koja s ciljem pribavljanja protupravne imovinske koristi za tu pravnu osobu:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 383 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+        "quote": "Službena ili odgovorna osoba u Federaciji koja iskorišćavanjem svog službenog položaja ili ovlašćenja, prekoračivši granice svoje službene ovlasti ili ne obavivši svoje službene dužnosti, pribavi sebi ili drugom kakvu korist"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 383 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/32bos.html",
+        "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi 50.000 KM, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 49 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      }
+    ],
+    "explanation": "Who: a director who grossly exceeds the powers over the company's property and so obtains an unlawful gain of 100,000 KM for the company. Two years of prison are allowed by čl. 247 st. 1 and forbidden by čl. 383 st. 3, which starts at three; over 200,000 KM čl. 247 st. 2 gives one to eight years. Between 10,000 and 50,000 KM čl. 383 st. 2 gives one to ten years against the same six months to five of čl. 247 st. 1. The conditions cross: čl. 247 needs the aim of a gain for the company, but no gain obtained; čl. 383 needs a gain or harm, for anyone, and also reaches officials. Found by the schedule fbih-kz-383 (BihLaw.Discovery.FbihKz383). Doubts: čl. 383 speaks of 'službene ovlasti' and 'službene dužnosti'; if these are only those of public office, a company's director is outside st. 1 although it names the 'odgovorna osoba'. Čl. 2 st. 6 orders only the case of an official who acts as a responsible person, not this one. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+    "found_in": "MH-1312",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2243",
+    "title": "Obstructing a tax officer by an attack that slightly injures them: six months to three years (FBiH Krivični zakon čl. 277 st. 2) vs six months to five years (FBiH Krivični zakon čl. 278 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 277 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko silom ili prijetnjom upotrebe sile sprečava ili nastoji spriječiti poreznog službenika u obavljanju njegove službene dužnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 277 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ako pri učinjenju krivičnog djela iz stava 1. ovog člana učinitelj poreznog službenika uvrijedi ili zlostavi, ili ga lahko tjelesno ozlijedi, ili prijeti upotrebom oružja, kaznit će se kaznom zatvora od šest mjeseci do tri godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 278 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko napadne ili ozbiljno prijeti da će napasti poreznog službenika"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 278 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ako pri učinjenju krivičnog djela iz stava 1. ovog člana učinitelj poreznog službenika ili osobu koja poreznom službeniku pomaže lahko tjelesno ozlijedi, ili prijeti upotrebom oružja, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 49 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      }
+    ],
+    "explanation": "Who: a taxpayer who strikes a tax officer to stop an inspection and injures them slightly. The act obstructs by force (čl. 277) and is an attack (čl. 278). Four years of prison are allowed by čl. 278 st. 2 and forbidden by čl. 277 st. 2. The basic forms carry the same penalty (three months to three years), and the parallel offences against other officials the same aggravated one (čl. 358 st. 2 and čl. 359 st. 2: up to five years), so the lower maximum of čl. 277 st. 2 looks like a slip. The conditions cross: čl. 277 needs the aim of obstructing but not an attack (force against a door, an insult); čl. 278 needs an attack or a threat of one but no such aim. Doubt: if every use of force against an officer's duty that injures them is an attack, čl. 277 st. 2 is strictly narrower on the injury and settles the case by lex specialis, with the lower maximum. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+    "found_in": "MH-1312",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2244",
+    "title": "Employer's responsible person who does not obey a final judgment to reinstate a worker, with a serious breach of the worker's rights: three months to three years (FBiH Krivični zakon čl. 284) vs one to five years (FBiH Krivični zakon čl. 351 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 284",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Službena ili odgovorna osoba u pravnoj osobi ili samostalni privrednik koji ne postupi po pravomoćnoj odluci kojom je odlučeno o vraćanju radnika na rad, kaznit će se kaznom zatvora od tri mjeseca do tri godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 351 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Odgovorna osoba u organu vlasti ili pravnoj osobi ili drugim institucijama u Federaciji koja ne postupi po pravomoćnoj odluci suda u Federaciji"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 351 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ako je krivičnim djelom iz st. 1. i 2. ovog člana prouzrokovana teža povreda prava drugog ili značajna materijalna šteta, učinitelj će se kazniti kaznom zatvora od jedne do pet godina."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 49 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      }
+    ],
+    "explanation": "Who: a company's director who for years ignores a final judgment ordering a dismissed worker back to work, so that the worker loses their living. Six months of prison are allowed by čl. 284 and forbidden by čl. 351 st. 3; four years the other way round. The basic form, čl. 351 st. 1 (a fine or up to three years), is not part of this finding: there čl. 284 is the special offence for one kind of judgment. The conditions cross: čl. 284 names one kind of decision and no consequence, and also reaches a self-employed person and decisions not made by a court; čl. 351 st. 3 names any judgment and a serious consequence. Doubt: every refusal to reinstate harms the worker's rights, so čl. 284 may already include that consequence and be special to čl. 351 as a whole. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+    "found_in": "MH-1312",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2245",
+    "title": "Damaging a cultural monument that stands in a public place and belongs to another: a fine or up to one year (FBiH Krivični zakon čl. 293 st. 2) vs a fine or up to three years (FBiH Krivični zakon čl. 321 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 293 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko ošteti, izobliči, uništi ili učini neupotrebljivom tuđu stvar koja služi za vjerske svrhe, kulturno dobro koje se nalazi na javnom mjestu, posebno zaštićeni objekt prirode"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 293 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "kaznit će se novčanom kaznom ili kaznom zatvora do jedne godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 321 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko ošteti ili uništi spomenik kulture ili zaštićeni objekt prirode, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 49 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      }
+    ],
+    "explanation": "Who: a person who damages a protected monument on a square that belongs to a town. Two years of prison are allowed by čl. 321 st. 1 and forbidden by čl. 293 st. 2. The conditions cross: čl. 293 reaches cultural goods that are not monuments, but only in a public place; čl. 321 reaches monuments anywhere, also the owner's own. The same overlap exists for a protected natural object ('posebno zaštićeni objekt prirode' / 'zaštićeni objekt prirode'), where čl. 293 is narrower if 'posebno zaštićeni' is a stricter protection. Doubt: whether a 'spomenik kulture' is a 'kulturno dobro'; the act defines neither. If a monument is a special kind of cultural good, a comparison of that alternative alone still leaves the public place on one side only. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+    "found_in": "MH-1312",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2246",
+    "title": "Person who knows they cannot pay and by a deceitful sale of their property for next to nothing harms a creditor: causing bankruptcy, six months to five years (FBiH Krivični zakon čl. 243 st. 1) vs fraud on creditors, a fine or up to one year (FBiH Krivični zakon čl. 299 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 243 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko znajući za svoju prezaduženost ili nesposobnost za plaćanje, obustavljajući naplaćivanje svojih tražbina s ciljem da smanji buduću stečajnu masu, prekomjerno troši, otuđuje imovinu u bescjenje"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 243 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "umanji svoju imovinu, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 299 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "nekom drugom prijevarnom radnjom prividno ili stvarno pogorša svoje imovinsko stanje i time umanji mogućnost ili spriječi namirenje najmanje jednog od svojih povjeritelja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 299 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "kaznit će se novčanom kaznom ili kaznom zatvora do jedne godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 49 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      }
+    ],
+    "explanation": "Who: an over-indebted trader who, to shrink the future bankruptcy estate, stops collecting debts and transfers a warehouse to a relative for a token price, hiding it from the creditors. Čl. 299 allows a fine; čl. 243 st. 1 demands at least six months of prison. The conditions cross: čl. 243 needs knowledge of insolvency and the aim of a smaller estate, but no deceit; čl. 299 needs deceit and harm to a creditor, but neither insolvency nor a view to bankruptcy. Doubt: the aim against the estate may make čl. 243 the more special description of any harm to creditors in business, and leave čl. 299 for debtors outside business; the act does not draw that line. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+    "found_in": "MH-1312",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2247",
+    "title": "Representative who, for another's gain, concludes a contract they know to be harmful to the company they represent: harmful contract, three months to three years (FBiH Krivični zakon čl. 252 st. 1) vs abuse of trust, a fine or up to one year (FBiH Krivični zakon čl. 297 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 252 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko kao zastupnik ili predstavnik pravne osobe u njezinoj privrednoj aktivnosti sklopi ugovor za koji zna da je za tu pravnu osobu štetan, ili sklopi ugovor protivno ovlašćenju i time prouzrokuje štetu pravnoj osobi, kaznit će se kaznom zatvora od tri mjeseca do tri godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 297 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko s ciljem da sebi ili drugom pribavi protupravnu imovinsku korist, zastupajući interese neke osobe ili brinući se o njezinoj imovini ne ispuni svoju na zakonu zasnovanu dužnost ili zloupotrijebi zakonom ili ugovorom data mu ovlašćenja, pa ošteti osobu čije interese zastupa ili o čijoj se imovini brine, kaznit će se novčanom kaznom ili kaznom zatvora do jedne godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 49 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      }
+    ],
+    "explanation": "Who: a company's representative who sells its goods far below their price to a friend's firm so that the friend profits. Čl. 297 st. 1 allows a fine; čl. 252 st. 1 demands at least three months of prison. The one with the worse aim could be punished more mildly. The conditions cross: čl. 297 needs the aim of an unlawful gain, čl. 252 does not; čl. 252 needs a legal person and a contract, čl. 297 does not. Without a benefit received or promised and up to 200,000 KM of damage, čl. 252 st. 2 does not apply. Doubt: čl. 252 is in the chapter on business and may be read as special for legal persons, leaving čl. 297 for natural persons; čl. 297 says 'neke osobe', and čl. 2 st. 18 knows legal persons as persons. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+    "found_in": "MH-1312",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2248",
+    "title": "Selling goods under another's brand to deceive buyers about where they come from: up to one year (FBiH Krivični zakon čl. 264) vs up to three years and a fine (FBiH Krivični zakon čl. 265 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 264",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko se u cilju obmane kupca ili korisnika usluga posluži tuđom tvrtkom, žigom, zaštitnim znakom ili posebnom oznakom robe"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 264",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "kaznit će se kaznom zatvora do jedne godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 265 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko s ciljem obmane kupaca stavi u promet proizvode s oznakom u koju su uneseni podaci koji ne odgovaraju sadržaju, vrsti, porijeklu ili kakvoći proizvoda"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 265 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "kaznit će se kaznom zatvora do tri godine i novčanom kaznom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 49 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      }
+    ],
+    "explanation": "Who: a trader who sells shoes labelled with another maker's trade mark so that buyers think that maker made them. Two years of prison are allowed by čl. 265 st. 1 and forbidden by čl. 264; a fine beside prison is required by čl. 265 and not laid down by čl. 264. The conditions cross: čl. 264 needs another's mark, but no product (services, a firm's name); čl. 265 needs a product with false data on its label, but no other's mark. Doubts: 'porijeklo' may mean only the place of origin, not the maker; and čl. 264 also protects the owner of the mark, which speaks for two offences. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+    "found_in": "MH-1312",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2249",
+    "title": "Guardian who keeps an entrusted thing of small value: a fine or up to three years for a guardian (FBiH Krivični zakon čl. 290 st. 2) vs a fine or up to six months for a thing of small value (FBiH Krivični zakon čl. 290 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 290 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko s ciljem da sebi ili drugom pribavi imovinsku korist protupravno zadrži tuđu pokretninu koja mu je povjerena"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 290 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Staratelj koji učini krivično djelo iz stava 1. ovog člana, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 290 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ako je utajena stvar male vrijednosti, a učinitelj je postupao s ciljem pribavljanja imovinske koristi takve vrijednosti, kaznit će se novčanom kaznom ili kaznom zatvora do šest mjeseci."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 49 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      }
+    ],
+    "explanation": "Who: a guardian who keeps a ward's thing of small value, wanting no more than that. One year of prison is allowed by st. 2 and forbidden by st. 4. The conditions cross: st. 2 looks at the person, st. 4 at the value, and neither names the other. The usual rule that the gravest qualified form absorbs the others does not help, because one circumstance raises the penalty and the other lowers it. Both paragraphs are forms of one offence, so the objection of concurrence is weak here. Doubt: a court may hold that breach of guardianship excludes the milder form. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+    "found_in": "MH-1312",
+    "found_at": "2026-12-24"
+  },
+  {
+    "id": "BIH-2250",
+    "title": "Forging a cheque or bill of exchange to put it into circulation as genuine: forging securities, one to ten years (FBiH Krivični zakon čl. 256 st. 1) vs forging a document, three months to five years (FBiH Krivični zakon čl. 373 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 256 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko izradi lažne vrijednosne papire s ciljem da ih stavi u opticaj kao prave"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 256 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "kaznit će se kaznom zatvora od jedne do deset godina."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 373 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko izradi lažnu ispravu ili preinači pravu ispravu s ciljem da se takva isprava upotrijebi kao prava"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 373 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Ko krivično djelo iz stava 1. ovog člana učini u pogledu javne isprave, oporuke, mjenice, čeka, javne ili službene knjige ili druge knjige koja se po zakonu mora voditi, kaznit će se kaznom zatvora od tri mjeseca do pet godina."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 49 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      }
+    ],
+    "explanation": "Who: a person who makes a false bill of exchange to pass it on as payment. Six months of prison are allowed by čl. 373 st. 2, which names bills and cheques, and forbidden by čl. 256 st. 1, whose minimum is one year. The conditions cross: čl. 256 reaches shares and bonds and needs the aim of circulation; čl. 373 names the bill and the cheque and needs only the aim of use as genuine. Doubt, on which all depends: whether bills and cheques are 'vrijednosni papiri' of čl. 256; the act has no definition, and naming them in čl. 373 may show that they are not meant in čl. 256. The reading should be settled from the law on securities or obligations, which was not read here. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+    "found_in": "MH-1312",
+    "found_at": "2026-12-24"
+  },
+  {
     "id": "BIH-2251",
     "title": "FBiH Krivični zakon čl. 387: careless work in service that gravely violates another's right, three months to five years (st. 1) vs one to ten years (st. 2)",
     "kind": "permission_conflict",
