@@ -58,6 +58,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o upravljanju otpadom (MH-1632) | `notes/fbih--environment.md` |
 | Zakon o provedbi odluka Komisije za zaštitu nacionalnih spomenika (MH-1632) | `notes/fbih--environment.md` |
 | Zakon o lovstvu and Zakon o slatkovodnom ribarstvu (MH-1633) | `notes/fbih--environment.md` |
+| Zakon o zaštiti prirode (MH-1652) | `notes/fbih--environment.md` |
 | Zakon o računovodstvu i reviziji u FBiH (MH-615) | `notes/fbih--finance.md` |
 | Zakon o porezu na dohodak: čl. 27 st. 7 after 7/13 (MH-664) | `notes/fbih--finance.md` |
 | Zakon o doprinosima (MH-665) | `notes/fbih--finance.md` |

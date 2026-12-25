@@ -69,3 +69,14 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `share_percent_min_exclusive`, `share_min_exclusive` (a fraction as a string, "1/3"), `rounds_max` (of a weapon), `distance_m` and its forms, `percent_user`,
   `percent_canton`, `percent_federation`, `percent_municipality` (shares of a cost, a fee or damages), `times_per_year_min`, `period_from` / `period_to`
   (days of a year in words), `education_degree_min` (a string), `rank_min`.
+- Nature protection laws (MH-1652, the FBiH Zakon o zaštiti prirode 66/13) use these addressees besides the ministries and the Federal Minister: `Federal Institute for Nature
+  Protection (Federalni zavod za zaštitu prirode)`, `owner or user of rights (vlasnik ili korisnik prava)`, `developer or user of natural goods (nosilac zahvata, korisnik
+  prirodnih dobara)`, `management body of the protected natural value (organ upravljanja; …)`, `manager of the protected area (upravitelj zaštićenog područja)`, `owner of real
+  property (vlasnik nekretnine)` (right of pre-emption), `finder (nalazilac)`, `holder of the permit or certificate`, `customs service (carinska služba)`, `customs declarant or
+  consignee, or consignor`, `concessionaire (koncesionar)`, `injured party (oštećenik)` (damage by protected animals), `chief ranger or ranger`, `supervised person (nadzirano lice)`,
+  `competent nature protection inspector` (federal or cantonal) and `federal nature protection inspector`.
+- A lead-in that fines a natural and a legal person with different amounts (MH-1652): two norms per offence, one for each addressee, with `fine_min_km` and `fine_max_km`; the
+  quote joins the words on the fine of that person and the offence.
+- Value keys of nature protection laws (MH-1652): `trees_percent` (dead and old trees left standing), `pool_ha_min_exclusive`, `marsh_ha_min_exclusive`, `riparian_belt_m`,
+  `length_m_min_exclusive`, `depth_m_max`, `rounds_max`, `period_months_max`, `period_days_min`, `plan_years`, `ects_min`, `experience_years_min`,
+  `document_age_days_max`, `inspection_deadline_days` (the commission's own time limit, a condition of the claim), `deadline_date`.

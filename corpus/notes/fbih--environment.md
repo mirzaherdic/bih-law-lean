@@ -91,3 +91,20 @@ norm (the lead-in of the definitions, hunting law čl. 2 st. 1, a review record)
 - Entry into force is reckoned: 9. 2. 2006 and 28. 11. 2004. The days on which 8/10, 81/14 and 10/25 entered into force are not in the norms; čl. 88 of the
   hunting law, replaced by 81/14, counts from "stupanja na snagu ovoga zakona", which may mean either law.
 - The bylaws (hunting law čl. 90, fishing law čl. 60) are not in the corpus: seasons, minimum sizes and forms have no numbers here.
+
+## Zakon o zaštiti prirode (MH-1652)
+
+`corpus/fbih/zakon-o-zastiti-prirode` (66/13 with 10/25 applied by hand): 1259 norms on all 257 articles; every paragraph and list item linked or reviewed.
+
+- No paragraph is numbered; `st. P` is the P-th entry of `paragraphs`. Lists have dashes and no `tač.` form, except those printed "a)", "(a)" or "(1)" (čl. 10, 80,
+  81, 83 to 85, 88, 89, 91, 94, 95, 134, 156).
+- Čl. 8 defines its terms in st. 1, 2 and 4: st. 2 and 4 open with a rule on another matter and then run on with definitions. One norm per term; "zaštićene vrste" and the
+  four categories "(I)" to "(IV)" are in st. 4.
+- Čl. 135 to 141: headings such as "Primarni cilj" are entries of `paragraphs`, so they count as paragraphs (`no_norm` records). Kategorija IIIb is in čl. 138 st. 4 to 10,
+  Kategorija Vb in čl. 140 st. 13 and 14.
+- Čl. 232 to 235 fine a natural and a legal person in one lead-in: two norms per offence. The citations in `refs` are as printed, also where 10/25 moved the paragraph
+  (`meta.json`, notes; `documentation/leads/mh-1652-nature-protection.md`).
+- Čl. 80, 81, 83, 91 and 94 order the Government or the Ministry to lay down bans. Those of čl. 80, 81, 83 and 91 are also norms for `any person`, with the condition "as
+  a ban to be laid down by …": they bind only through the regulation, which is not in the corpus.
+- The time limits of čl. 238 to 248 run from the entry into force of 66/13, not of 10/25; čl. 239 and 244 were lengthened to five years by 10/25 without
+  a new starting day. The Federal Institute was due by the end of 2025 (čl. 243); whether it exists is not known from the corpus.

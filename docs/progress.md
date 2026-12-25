@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1652 · Norms of the FBiH Zakon o zaštiti prirode (66/13, 10/25): 1259 norms on all 257 articles, nothing unread; leads for MH-1653 in documentation/leads/mh-1652-nature-protection.md
 - 2026-12-25 · MH-1654 · FBiH rulebook on the medical commissions for veterans (41/04) ingested as the text of 2004, 28 articles, 57 norms; its amendments (29/11, 63/15, 22/16, 44/18), the later rulebooks 62/23 and 21/24 and the Institute's 14/11 are known by title only
 - 2026-12-25 · MH-1646 · Norms of the public order laws of Unsko-sanski (151), Zeničko-dobojski (95) and Tuzlanski kanton (125): 371 norms, each listed conduct with its fine; coverage complete; leads added for MH-1651
 - 2026-12-25 · MH-1637 · State laws on animal welfare (25/09, 9/18), veterinary matters (34/02), plant health (23/03) and plant protection products (49/04) ingested (308 articles); the state veterinary law does not repeal the FBiH law 46/00 (čl. 99); lint LINT-00240, 00241; filed MH-1661 to MH-1663 (norms) and MH-1664 (candidates)

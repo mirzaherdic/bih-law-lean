@@ -70,6 +70,9 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Protection of national monuments (MH-1632, 2/02 to 51/07) | `conventions/environment.md` |
 | Hunting and freshwater fishing laws (MH-1633, the FBiH Zakon o lovstvu and Zakon o slatkovodnom ribarstvu) | `conventions/environment.md` |
 | Value keys of these laws (MH-1633) | `conventions/environment.md` |
+| Nature protection laws (MH-1652, the FBiH Zakon o zaštiti prirode 66/13) | `conventions/environment.md` |
+| A lead-in that fines a natural and a legal person with different amounts (MH-1652) | `conventions/environment.md` |
+| Value keys of nature protection laws (MH-1652) | `conventions/environment.md` |
 | Family law (MH-1251, the FBiH Porodični zakon) | `conventions/family.md` |
 | Foster care law (MH-1548, the FBiH Zakon o hraniteljstvu) | `conventions/family.md` |
 | Foster care bylaws (MH-1568, 31/18 and 35/18) | `conventions/family.md` |
