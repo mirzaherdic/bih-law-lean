@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **779** (cross-checked: **779**) · Candidates: **826** · Rejected: **555**
+Certified: **779** (cross-checked: **779**) · Candidates: **828** · Rejected: **555**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -22481,6 +22481,21 @@ Found in MH-1485, comparing the two laws; the Posavski counterpart of BIH-1270 (
 - **Federation of BiH**, Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine, čl. 31 st. 1 (Službene novine Federacije BiH 45/10) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html)
   > utvrdit će se kantonalnim propisom koji će sadržavati načela iz člana 4. ovog zakona i biti usklađen sa članom 3. stav 2. i čl. 6., 7. i 9. ovog zakona.
 
+### BIH-2417 · Institution found not to meet the prescribed conditions: the supervising body sets a period to remove the defects and bans the work only if it passes in vain (RBiH Uredba o ustanovama čl. 44 st. 1, 2) vs the inspector orders a temporary ban until the conditions are met (FBiH Zakon o inspekcijama čl. 117 tač. 13)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Who: the inspector of the body that supervises an institution's lawful work, and the institution. Witness: in a regular inspection the inspector finds that an institution lacks one prescribed condition for its activity, for example equipment. The decree orders a period to remove the defect and allows the ban only when the period has passed in vain; the inspection law orders a temporary ban at once, until the condition is met. During the period the institution works under the first rule and stands still under the second. Priority: both are federal laws in rank (the decree has the force of law and stays in force under the FBiH Constitution čl. IX.5 st. 1 until the competent body decides otherwise). The inspection law is later (2014 against 1992) but the more general one: it covers every supervised person, the decree only institutions. Later general against earlier special: no conflict rule settles it surely. Doubts to decide: (1) čl. 178 st. 3 of the inspection law ends all federal laws 'u dijelu koji regulira jedinstveni postupak i procesne radnje inspekcijskog nadzora'; if čl. 44 is such a part, the conflict is settled. (2) Čl. 44 speaks of the body that supervises lawful work, which may be another body than the inspectorate; čl. 2 tač. 3 of the inspection law calls inspection a kind of administrative supervision of lawful work. If the bodies differ, both rules can be followed by their own addressee, yet the institution still may work under one and not under the other. (3) Čl. 117 tač. 1 lets the inspector order defects removed within a period and čl. 13 st. 1 asks for the milder measure; read together they may leave tač. 13 for cases where a period does not serve the purpose. The decree was read in an unofficial consolidation; its amendment 13/94 was not read.
+
+- **Federation of BiH**, Uredba sa zakonskom snagom o ustanovama, čl. 44 st. 1 (Službeni list Republike Bosne i Hercegovine 6/92, 8/93, 13/94) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Uredba_sa_zakonskom_snagom_o_ustanovama_sl_list_rbih_broj_6_92_8_93-2.pdf)
+  > Ako nadležni organ uprave u vršenju nadzora nad zakonitosti rada utvrdi da ustanova ne ispunjava propisane uslove rješenjem će odrediti rok za otklanjanje nedostataka.
+- **Federation of BiH**, Uredba sa zakonskom snagom o ustanovama, čl. 44 st. 2 (Službeni list Republike Bosne i Hercegovine 6/92, 8/93, 13/94) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Uredba_sa_zakonskom_snagom_o_ustanovama_sl_list_rbih_broj_6_92_8_93-2.pdf)
+  > Ako u određenom roku nedostaci ne budu otklonjeni, organ uprave iz stava 1. ovog člana rješenjem će zabraniti rad ustanove i o tome obavijestiti osnivača.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 117 tač. 13 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > ako inspektor u vršenju redovnog inspekcijskog nazora utvrdi da subjekt nadzora ne ispunjava uvjete za obavljanje djelatnosti, naredit će privremenu zabranu obavljanja djelatnosti do ispunjenja propisanih uvjeta;
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 2 tač. 3 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > "inspekcijski nadzor" - vrsta upravnog nadzora koja se ostvaruje neposrednim uvidom u zakonitost rada, poslovanja i postupanja pravnih i fizičkih lica koja obavljaju određenu djelatnost
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -26938,6 +26953,19 @@ Found in MH-1485, reading the pay chapter. Situation: the values of the coeffici
   > Vlada Kantona donijet će uredbe o: … plaćama, naknadama i platnoj listi (član 107).
 - **Canton Bosansko-podrinjski**, Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde, čl. 97 st. 3 (Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21) [source](https://www.bpkg.gov.ba/media/images/2011/07/novine-11-21.pdf)
   > utvrđuje nadležni organ propisom iz člana 107. ovog Zakona
+
+### BIH-2418 · Institution's small-scale or occasional economic activity without entry in the court register: allowed (RBiH Uredba o ustanovama čl. 11) vs the inspector bans the work at once and seals the premises where an activity is performed without registration (FBiH Zakon o inspekcijama čl. 117 tač. 12)
+
+Severity: low · Kind: permission conflict · Scope: law vs law
+
+Who: an institution and the inspector who inspects it. Witness: an institution for people with disabilities runs a small workshop for their training and sells its products now and then; it is entered in the court register, the workshop's activity is not. The decree allows the activity without that entry. The inspection law orders the inspector to ban the work at once and seal the premises when an activity is performed without registration (čl. 117 tač. 12), on the spot when it is performed 'bez rješenja o upisu u sudski registar nadležnog suda' (čl. 121 st. 2, first indent). Priority: both are federal laws in rank (the decree has the force of law and stays in force under the FBiH Constitution čl. IX.5 st. 1 until the competent body decides otherwise). The inspection law is later (2014 against 1992) but the more general one: it covers every supervised person, the decree only institutions. Later general against earlier special: no conflict rule settles it surely. Doubts to decide: (1) 'bez registracije' may mean only a registration that some law requires; čl. 11 then takes the case out and both hold. (2) The words may ask whether the supervised person is registered, not each activity; the institution is. (3) Čl. 121 st. 3 excuses the inspector where the ban would harm the public interest, life or health, but only for the measure of st. 2. The first two readings each settle it. The decree was read in an unofficial consolidation; its amendment 13/94 was not read.
+
+- **Federation of BiH**, Uredba sa zakonskom snagom o ustanovama, čl. 11 (Službeni list Republike Bosne i Hercegovine 6/92, 8/93, 13/94) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Uredba_sa_zakonskom_snagom_o_ustanovama_sl_list_rbih_broj_6_92_8_93-2.pdf)
+  > Ustanova može, bez upisa u sudski registar, da obavlja privrednu djelatnost i privrednu aktivnost radi zbrinjavanja poslovno nesposobnih lica i profesionalnog osposobljavanja i zapošljavanja invalidnih lica, u manjem obimu ili povremeno, ako ta djelatnost odnosno aktivnost služi ostvarivanju djelatnosti odnosno izvršavanju poslova radi kojih je ustanova osnovana.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 117 tač. 12 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > ako inspektor u vršenju inspekcijskog nadzora utvrdi da subjekt nadzora obavlja djelatnost bez registracije ili odobrenja nadležnog organa, odmah će zabraniti rad subjektu nadzora i odmah će zapečatiti poslovne prostorije ili sredstva rada;
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 121 st. 2 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Inspektor će na licu mjesta zabraniti rad subjektu nadzora i izvršiti pečaćenje poslovnih prostorija i sredstava rada subjekta nadzora ako obavlja djelatnost:
 
 ## Rejected candidates
 

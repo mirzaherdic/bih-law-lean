@@ -1,0 +1,50 @@
+{
+  "id": "BIH-2417",
+  "title": "Institution found not to meet the prescribed conditions: the supervising body sets a period to remove the defects and bans the work only if it passes in vain (RBiH Uredba o ustanovama čl. 44 st. 1, 2) vs the inspector orders a temporary ban until the conditions are met (FBiH Zakon o inspekcijama čl. 117 tač. 13)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-1489",
+  "found_at": "2026-12-25",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Uredba sa zakonskom snagom o ustanovama",
+      "gazette": "Službeni list Republike Bosne i Hercegovine 6/92, 8/93, 13/94",
+      "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Uredba_sa_zakonskom_snagom_o_ustanovama_sl_list_rbih_broj_6_92_8_93-2.pdf",
+      "article": "čl. 44 st. 1",
+      "quote": "Ako nadležni organ uprave u vršenju nadzora nad zakonitosti rada utvrdi da ustanova ne ispunjava propisane uslove rješenjem će odrediti rok za otklanjanje nedostataka."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Uredba sa zakonskom snagom o ustanovama",
+      "gazette": "Službeni list Republike Bosne i Hercegovine 6/92, 8/93, 13/94",
+      "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Uredba_sa_zakonskom_snagom_o_ustanovama_sl_list_rbih_broj_6_92_8_93-2.pdf",
+      "article": "čl. 44 st. 2",
+      "quote": "Ako u određenom roku nedostaci ne budu otklonjeni, organ uprave iz stava 1. ovog člana rješenjem će zabraniti rad ustanove i o tome obavijestiti osnivača."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 117 tač. 13",
+      "quote": "ako inspektor u vršenju redovnog inspekcijskog nazora utvrdi da subjekt nadzora ne ispunjava uvjete za obavljanje djelatnosti, naredit će privremenu zabranu obavljanja djelatnosti do ispunjenja propisanih uvjeta;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 2 tač. 3",
+      "quote": "\"inspekcijski nadzor\" - vrsta upravnog nadzora koja se ostvaruje neposrednim uvidom u zakonitost rada, poslovanja i postupanja pravnih i fizičkih lica koja obavljaju određenu djelatnost"
+    }
+  ],
+  "explanation": "Who: the inspector of the body that supervises an institution's lawful work, and the institution. Witness: in a regular inspection the inspector finds that an institution lacks one prescribed condition for its activity, for example equipment. The decree orders a period to remove the defect and allows the ban only when the period has passed in vain; the inspection law orders a temporary ban at once, until the condition is met. During the period the institution works under the first rule and stands still under the second. Priority: both are federal laws in rank (the decree has the force of law and stays in force under the FBiH Constitution čl. IX.5 st. 1 until the competent body decides otherwise). The inspection law is later (2014 against 1992) but the more general one: it covers every supervised person, the decree only institutions. Later general against earlier special: no conflict rule settles it surely. Doubts to decide: (1) čl. 178 st. 3 of the inspection law ends all federal laws 'u dijelu koji regulira jedinstveni postupak i procesne radnje inspekcijskog nadzora'; if čl. 44 is such a part, the conflict is settled. (2) Čl. 44 speaks of the body that supervises lawful work, which may be another body than the inspectorate; čl. 2 tač. 3 of the inspection law calls inspection a kind of administrative supervision of lawful work. If the bodies differ, both rules can be followed by their own addressee, yet the institution still may work under one and not under the other. (3) Čl. 117 tač. 1 lets the inspector order defects removed within a period and čl. 13 st. 1 asks for the milder measure; read together they may leave tač. 13 for cases where a period does not serve the purpose. The decree was read in an unofficial consolidation; its amendment 13/94 was not read.",
+  "explanation_bs": "Inspektor u redovnom nadzoru utvrdi da ustanova ne ispunjava jedan propisani uslov. Uredba o ustanovama (čl. 44) nalaže da se prvo odredi rok za otklanjanje nedostataka, a rad se zabranjuje tek ako rok prođe bez uspjeha. Zakon o inspekcijama (čl. 117 tač. 13) nalaže privremenu zabranu djelatnosti odmah, dok se uslovi ne ispune. Zakon o inspekcijama je kasniji, ali opći; Uredba je ranija, ali posebna. Treba provjeriti da li čl. 178 st. 3 Zakona o inspekcijama već ukida čl. 44."
+}

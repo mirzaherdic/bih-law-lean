@@ -12,15 +12,15 @@ Acts: 683 (658 with extracted norms). Techniques: 10. Pairs: 6830.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 13 | 25 | 170 | 216 | 0 | 0 | 0 | 259 | 424 |
-| finite_case | 7 | 25 | 207 | 141 | 5 | 32 | 241 | 25 | 380 |
-| threshold_grid | 8 | 25 | 225 | 119 | 42 | 86 | 169 | 9 | 377 |
-| dead_rule | 13 | 25 | 97 | 259 | 0 | 0 | 11 | 278 | 394 |
-| impossible_duty | 13 | 25 | 97 | 264 | 0 | 0 | 11 | 273 | 399 |
-| definition_defect | 12 | 0 | 117 | 52 | 0 | 0 | 63 | 439 | 181 |
+| semantic | 13 | 25 | 170 | 215 | 0 | 0 | 0 | 260 | 423 |
+| finite_case | 7 | 25 | 206 | 141 | 5 | 33 | 241 | 25 | 379 |
+| threshold_grid | 8 | 25 | 224 | 119 | 42 | 86 | 170 | 9 | 376 |
+| dead_rule | 13 | 25 | 96 | 259 | 0 | 0 | 11 | 279 | 393 |
+| impossible_duty | 13 | 25 | 96 | 264 | 0 | 0 | 11 | 274 | 398 |
+| definition_defect | 12 | 0 | 116 | 52 | 0 | 0 | 63 | 440 | 180 |
 | gap | 13 | 25 | 95 | 336 | 0 | 0 | 11 | 203 | 469 |
-| temporal_scope | 12 | 25 | 97 | 335 | 0 | 0 | 37 | 177 | 469 |
-| joint_compliance | 7 | 25 | 224 | 129 | 0 | 38 | 259 | 1 | 385 |
+| temporal_scope | 12 | 25 | 96 | 335 | 0 | 0 | 37 | 178 | 468 |
+| joint_compliance | 7 | 25 | 223 | 129 | 0 | 38 | 260 | 1 | 384 |
 | amendment_regression | 3 | 0 | 237 | 2 | 0 | 113 | 296 | 32 | 242 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 683 (658 with extracted norms). Techniques: 10. Pairs: 6830.
 | health | 17 | 8 | 75 | 163 | 4 | 22 | 84 | 157 | 263 |
 | internal-affairs | 14 | 0 | 20 | 127 | 16 | 10 | 71 | 42 | 161 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 22 | 40 | 887 | 520 | 14 | 104 | 559 | 804 | 1469 |
+| other | 22 | 40 | 880 | 519 | 14 | 105 | 561 | 809 | 1461 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 98 | 138 | 0 | 7 | 29 | 48 | 236 |
 | property | 15 | 0 | 85 | 133 | 0 | 21 | 53 | 53 | 233 |
@@ -58,7 +58,7 @@ Acts: 683 (658 with extracted norms). Techniques: 10. Pairs: 6830.
 | canton-unsko-sanski | 0 | 0 | 28 | 106 | 1 | 10 | 27 | 28 | 134 |
 | canton-zapadnohercegovacki | 21 | 0 | 40 | 56 | 2 | 24 | 80 | 137 | 117 |
 | canton-zenicko-dobojski | 0 | 0 | 31 | 37 | 3 | 8 | 30 | 71 | 68 |
-| fbih | 31 | 88 | 507 | 445 | 12 | 75 | 295 | 407 | 1071 |
+| fbih | 31 | 88 | 500 | 444 | 12 | 76 | 297 | 412 | 1063 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
 | state | 29 | 0 | 391 | 377 | 0 | 38 | 246 | 379 | 797 |
 
@@ -351,7 +351,7 @@ Acts: 683 (658 with extracted norms). Techniques: 10. Pairs: 6830.
 | `fbih/uredba-o-sumama` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina` | searched | not_applicable | not_applicable | searched | searched | partial | searched | searched | not_applicable | pending |
 | `fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju` | searched | partial | partial | searched | searched | partial | searched | searched | not_applicable | pending |
-| `fbih/uredba-sa-zakonskom-snagom-o-ustanovama` | partial | pending | pending | pending | pending | pending | partial | pending | pending | unsupported |
+| `fbih/uredba-sa-zakonskom-snagom-o-ustanovama` | searched | unsupported | not_applicable | searched | searched | searched | partial | searched | not_applicable | unsupported |
 | `fbih/ustav-federacije-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `fbih/zakon-o-apotekarskoj-djelatnosti` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -730,6 +730,7 @@ Acts: 683 (658 with extracted norms). Techniques: 10. Pairs: 6830.
 - `documentation/screening/mh-1478.json (MH-1478)`
 - `documentation/screening/mh-1485.json (MH-1485)`
 - `documentation/screening/mh-1488.json (MH-1488)`
+- `documentation/screening/mh-1489.json (MH-1489)`
 - `documentation/screening/mh-1508.json (MH-1508)`
 - `documentation/screening/mh-1528.json (MH-1528)`
 - `documentation/screening/mh-1531.json (MH-1531)`
@@ -884,4 +885,4 @@ Acts: 683 (658 with extracted norms). Techniques: 10. Pairs: 6830.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1755.
+Findings named by `searched` entries (new or related): 1757.

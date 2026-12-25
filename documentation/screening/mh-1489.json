@@ -1,0 +1,158 @@
+{
+ "issue": "MH-1489",
+ "kind": "sweep",
+ "title": "Find candidates: the RBiH decree on institutions (6/92, 8/93) within itself and against FBiH law, and by search against the laws of the cantons with no law on institutions",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/uredba-sa-zakonskom-snagom-o-ustanovama",
+   "fingerprint": "4f233cf741dc17f46bffe0c03edb738b11dba295e16876a56e6e478d9a3feac1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "UU čl. 1–65, 47a (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1489-rbih-institutions-decree.md"
+    ],
+    "note": "Every article read within the act; the FBiH acts in the articles the leads file names. The cantonal laws (seven cantons with no law on institutions in the corpus) were compared by keyword search on founding, names, register, supervision, status changes and end, not read whole. Directors, acting directors, boards, statutes and terms against the sector laws: MH-1192. Closest miss: čl. 43 st. 2 (Constitutional Court of BiH), settled by the FBiH Constitution čl. IX.5 st. 1.",
+    "findings": [
+     "BIH-2417",
+     "BIH-2418"
+    ],
+    "related": [
+     "BIH-1785",
+     "BIH-1865",
+     "BIH-1866",
+     "BIH-1867"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "UU čl. 14, 44, 52"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1489-rbih-institutions-decree.md"
+    ],
+    "note": "The grounds turn on facts and acts that follow one another, which no schedule takes. Read by hand: the eight grounds on which an institution ends against the acts that end it. Tač. 1–5: the founder's act (st. 2); tač. 6: the founder's decision (čl. 14 st. 2). A ban (čl. 44 st. 2, 3) and the founder's act (tač. 3) follow one another."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "UU čl. 1–13, 15–43, 45–51, 47a, 53–65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1489-rbih-institutions-decree.md"
+    ],
+    "note": "No second provision of the act sorts the same case by categories; the kinds of founder (čl. 2, 3) each lead to one outcome."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "UU čl. 25, 30, 32, 43, 57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1489-rbih-institutions-decree.md"
+    ],
+    "note": "The numbers are time limits, the size and the term of the board; no two provisions sort cases by one measure. 30 days (čl. 32 st. 4) and eight days (čl. 43 st. 2, 3) run from different events. The other articles have no number that sorts cases."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "UU čl. 1–65, 47a (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1489-rbih-institutions-decree.md"
+    ],
+    "note": "Every joined condition and in-text reference read. Closest miss: čl. 32 st. 4 for an individual act, where čl. 43 gives the supervising body nothing to do: the suspended act becomes enforceable after 30 days, which is an outcome.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "UU čl. 1–65, 47a (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1489-rbih-institutions-decree.md"
+    ],
+    "note": "Every duty, time limit and document read with what starts or issues it. Closest miss: čl. 43 st. 2, a duty to go to the Constitutional Court of BiH; the part contrary to the FBiH Constitution did not stay in force (čl. IX.5 st. 1), so no duty is left.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "UU čl. 1–65, 47a (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1489-rbih-institutions-decree.md"
+    ],
+    "note": "definitions.py: 1 definition (javna služba, čl. 3 st. 2), 6 abbreviations, no circle, no term defined twice.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/uredba-sa-zakonskom-snagom-o-ustanovama"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "UU čl. 1–24, 26, 28, 30, 32, 35–65, 47a",
+     "UU čl. 25, 27, 29, 31, 33, 34, beyond what MH-1192 decided"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1489-rbih-institutions-decree.md"
+    ],
+    "note": "No article says that the decree decides every case of a kind, so an unnamed case is no gap by itself. Read closest: čl. 52 st. 2 names no body for tač. 6–8; tač. 6 is the founder's (čl. 14 st. 2), tač. 8 leaves it to the law or the founding act."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "UU čl. 1–65, 47a (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1489-rbih-institutions-decree.md"
+    ],
+    "note": "One consolidated version (6/92 with 8/93); 13/94 was not found and not read. The transitional articles (čl. 53–64) are spent. Both norms of each candidate are in force today on the readings the findings state.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "UU čl. 1–65, 47a (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1489-rbih-institutions-decree.md"
+    ],
+    "note": "No quotas or shares of one whole that meet: the one-third of the board (čl. 25 st. 4) stands alone and is 'po pravilu'.",
+    "whole_act": true
+   }
+  ]
+ }
+}

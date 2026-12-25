@@ -1,0 +1,41 @@
+{
+  "id": "BIH-2418",
+  "title": "Institution's small-scale or occasional economic activity without entry in the court register: allowed (RBiH Uredba o ustanovama čl. 11) vs the inspector bans the work at once and seals the premises where an activity is performed without registration (FBiH Zakon o inspekcijama čl. 117 tač. 12)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "found_in": "MH-1489",
+  "found_at": "2026-12-25",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Uredba sa zakonskom snagom o ustanovama",
+      "gazette": "Službeni list Republike Bosne i Hercegovine 6/92, 8/93, 13/94",
+      "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Uredba_sa_zakonskom_snagom_o_ustanovama_sl_list_rbih_broj_6_92_8_93-2.pdf",
+      "article": "čl. 11",
+      "quote": "Ustanova može, bez upisa u sudski registar, da obavlja privrednu djelatnost i privrednu aktivnost radi zbrinjavanja poslovno nesposobnih lica i profesionalnog osposobljavanja i zapošljavanja invalidnih lica, u manjem obimu ili povremeno, ako ta djelatnost odnosno aktivnost služi ostvarivanju djelatnosti odnosno izvršavanju poslova radi kojih je ustanova osnovana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 117 tač. 12",
+      "quote": "ako inspektor u vršenju inspekcijskog nadzora utvrdi da subjekt nadzora obavlja djelatnost bez registracije ili odobrenja nadležnog organa, odmah će zabraniti rad subjektu nadzora i odmah će zapečatiti poslovne prostorije ili sredstva rada;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 121 st. 2",
+      "quote": "Inspektor će na licu mjesta zabraniti rad subjektu nadzora i izvršiti pečaćenje poslovnih prostorija i sredstava rada subjekta nadzora ako obavlja djelatnost:"
+    }
+  ],
+  "explanation": "Who: an institution and the inspector who inspects it. Witness: an institution for people with disabilities runs a small workshop for their training and sells its products now and then; it is entered in the court register, the workshop's activity is not. The decree allows the activity without that entry. The inspection law orders the inspector to ban the work at once and seal the premises when an activity is performed without registration (čl. 117 tač. 12), on the spot when it is performed 'bez rješenja o upisu u sudski registar nadležnog suda' (čl. 121 st. 2, first indent). Priority: both are federal laws in rank (the decree has the force of law and stays in force under the FBiH Constitution čl. IX.5 st. 1 until the competent body decides otherwise). The inspection law is later (2014 against 1992) but the more general one: it covers every supervised person, the decree only institutions. Later general against earlier special: no conflict rule settles it surely. Doubts to decide: (1) 'bez registracije' may mean only a registration that some law requires; čl. 11 then takes the case out and both hold. (2) The words may ask whether the supervised person is registered, not each activity; the institution is. (3) Čl. 121 st. 3 excuses the inspector where the ban would harm the public interest, life or health, but only for the measure of st. 2. The first two readings each settle it. The decree was read in an unofficial consolidation; its amendment 13/94 was not read.",
+  "explanation_bs": "Ustanova za osobe s invaliditetom ima malu radionicu za njihovo osposobljavanje, koja nije upisana u sudski registar. Uredba o ustanovama (čl. 11) dopušta takvu djelatnost bez upisa ako je u manjem obimu ili povremena. Zakon o inspekcijama (čl. 117 tač. 12) nalaže inspektoru da odmah zabrani rad i zapečati prostorije kad se djelatnost obavlja bez registracije. Sukoba nema ako se 'bez registracije' odnosi samo na upis koji neki zakon traži ili na subjekta, a ne na svaku djelatnost."
+}
