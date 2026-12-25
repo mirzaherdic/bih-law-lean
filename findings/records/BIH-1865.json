@@ -3,7 +3,7 @@
   "title": "Founding of an institution in Županija Posavska by a private person where no other law speaks: allowed unless a law provides otherwise (Zakon o ustanovama čl. 5) vs only if a law expressly allows it (čl. 7 st. 1 tač. 3)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: a natural or legal person who wants to found an institution, and the ministry that assesses the founding act (čl. 8) or the registering court. Witness: a private person founds a cultural institution, and no law either allows or excludes private founders for that activity. Čl. 5 allows it: silence of the laws is enough. Čl. 7 st. 1 lists who may found an institution and admits other natural and legal persons only 'ako je to zakonom izrijekom dopušteno': silence is not enough. Origin: the Kanton 10 law of the same year, otherwise nearly the same text, has 'Javnu ustanovu može osnovati' in čl. 7 st. 1, so there čl. 5 governs institutions in general and čl. 7 public ones; the Posavina text dropped 'javnu' and gave both articles the same subject. This comparison only explains the slip; it is another legal order and proves nothing about the Posavina text. Priority: same act, same day, same rank. Neither article is the more special one: both speak of every institution, and čl. 7 st. 1 tač. 3 covers the same persons as čl. 5. Doubts: (1) čl. 7 can be called the 'zakon' that provides otherwise, but čl. 5 reserves rules for 'određene djelatnosti' or 'određene ustanove', and čl. 7 is general; read so, čl. 5 would never apply to anyone; (2) čl. 7 can be read, against its words, as meaning public institutions only, as in Kanton 10; (3) the restriction in čl. 7 is read a contrario from the condition 'ako je to zakonom izrijekom dopušteno'; the list of founders without that reading would only repeat a permission. Where a special law expressly allows private founders (preschool, primary, secondary, higher education, adult education and health laws of the canton) the two articles agree. Text: corpus/canton-posavski/zakon-o-ustanovama (as published; no amending act found). Record: documentation/leads/mh-1200-institutions-laws.md.",
   "found_in": "MH-1200",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1865",
+    "theorem": "BihLaw.Findings.Bih1865.not_genuine"
+  },
+  "rejected_reason": "Rejected in MH-1369 on the reading of 'zakonom' in čl. 7 st. 1 tač. 3; proved in Lean on that reading: BihLaw.Findings.Bih1865.not_genuine. Item 3 admits another natural or legal person 'ako je to zakonom izrijekom dopušteno', and čl. 5 of the same law is an express permission by law ('Ustanovu može osnovati domaća i strana fizička i pravna osoba'). Where no special law provides otherwise, čl. 5 gives the permission item 3 asks for, and the two articles agree. The words allow this: where the law means another law it says so ('posebnim zakonom', čl. 34 st. 1; 'ovim Zakonom ili drugim zakonom', čl. 31), and item 3 does not. Both articles keep an effect: čl. 5 says who may found, čl. 7 lists the founders to whom čl. 8 and 12 refer. This is an interpretation; against it, item 3 then adds no restriction of its own, which its word 'izrijekom' suggests it was meant to. Readings not followed: (1) item 3 means a permission in another law only and excludes everyone else a contrario: a genuine conflict (genuine_if_other_law); (2) čl. 7 is itself the 'zakon' čl. 5 reserves: čl. 5 yields and the pair is settled (settled_if_art7_reserved), but čl. 5 reserves rules for 'određene djelatnosti' or 'određene ustanove' and čl. 7 is about all institutions. No court or administrative decision on the point was read."
 }

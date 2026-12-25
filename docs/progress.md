@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1369 · Certify (MH-1200 batch 1): BIH-1870, 1871 proved (name of a public institution only in the Latin script, Posavina and Kanton 10); BIH-1865, 1868, 1869 rejected (private founder; dispute against the Government's ruling annulling a statute)
 - 2026-12-25 · MH-1364 · Cross-check: BIH-1482, BIH-1483, BIH-1485, BIH-1487 (SBK interior law vs the civil service law taken over by 7/11) certified. The blind modules were built before the first ones were opened, but committed only after (a failed git add); unchanged in between
 - 2026-12-25 · MH-1357 · BIH-1854 to 1858 rejected: ZUS čl. 4 read by function (čl. 11 st. 2 opens disputes against bodies it does not name), so ZUP čl. 222 st. 5–6 and nine cantonal provisions agree with it; other readings proved as controls
 - 2026-12-25 · MH-1363 · Cross-check: BIH-1481 certified (managing civil servant of the SBK Ministry of Internal Affairs elected to a legislature or council: dormant employment vs resignation); the second module agrees on conditions and priority clauses

@@ -3,7 +3,7 @@
   "title": "Administrative dispute against the Government's ruling annulling an institution's statute or general act in Kanton 10: allowed (Zakon o ustanovama čl. 57 st. 3) vs only against acts of the bodies of čl. 4, which does not name governments (FBiH Zakon o upravnim sporovima čl. 4, 8)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Who: an institution whose statute or general act the cantonal Government annuls or repeals on the ministry's proposal (čl. 57 st. 2), and the cantonal court. Witness: the Government annuls the statute and the institution brings an administrative dispute within 30 days. The cantonal law gives it that right. The federal law allows a dispute only against an 'upravni akt' (čl. 8 st. 1), an act by which a body of čl. 4 rules on a right or duty in an administrative matter (čl. 8 st. 2); čl. 4 lists administrative bodies and institutions, the mayors, the city and municipal services and institutions with public powers, not the government of a canton; the court must reject a claim against another act (čl. 25 st. 1). Same defect as BIH-1855 to BIH-1858 on decisions of cantonal governments on founding institutions. Priority: a cantonal law of 1998 against a later federal law; court procedure is federal (Constitution čl. IV.C.3). Doubts: (1) čl. 11 st. 1 (third item) and st. 2 of the federal law presuppose that acts of parliaments can be the object of a dispute, which speaks for a wider reading of čl. 4; (2) FBiH Zakon o upravnom postupku čl. 222 st. 5-6 itself opens the dispute against a cantonal government's first-instance ruling, so a federal norm supports the cantonal one: BIH-1854 decides this one too; (3) whether annulling a general act is an administrative matter at all: the cantonal law calls the act a 'rješenje' and opens the dispute; if it is none, the federal law excludes the dispute for a second reason. Text: the cantonal act as published (no amending act found) and corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1200-institutions-laws.md. Note (MH-1357): BIH-1854 and BIH-1855 to BIH-1858 were rejected: čl. 4 is read by function, which decides doubts (1) and (2) here against a conflict (Bih1854.cantonal_not_genuine). Doubt (3), whether annulling a general act is an administrative matter, is not decided there and stays open.",
   "found_in": "MH-1200",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1869",
+    "theorem": "BihLaw.Findings.Bih1869.not_genuine"
+  },
+  "rejected_reason": "Rejected in MH-1369, consistent with BIH-1854 and BIH-1855 to BIH-1858 (MH-1357); proved in Lean: BihLaw.Findings.Bih1869.not_genuine. (1) The body: čl. 4 of the federal law is no closed list (its own čl. 11 st. 2 opens disputes against acts of bodies čl. 4 does not name), so a cantonal government that rules in an administrative matter is a 'nadležni organ' and its ruling an 'upravni akt'; the federal procedure law čl. 222 st. 5 and 6 opens the same dispute against first-instance rulings of cantonal governments. (2) The matter, left open in the candidate: what is annulled is a general act, but the ruling that annuls it is not one. It is a 'rješenje' addressed to one institution, made by applying regulations (st. 2: the act is 'u suprotnosti sa zakonom ili drugim propisom'), and it takes from that institution an act it had the right to adopt (čl. 3 st. 1, čl. 49). It is read as a ruling on a right of a legal person in an administrative matter; that is a premise of the theorem, an interpretation and not a proof. The cantonal law then only repeats federal law. Readings not followed, each a genuine conflict: čl. 4 leaves governments out (genuine_if_only_art11), and annulling a general act is no administrative matter (genuine_if_not_administrative). No court ruling on either point was read."
 }

@@ -21,6 +21,10 @@ Acts: `corpus/canton-posavski/zakon-o-ustanovama` ("ZP", čl. 1–71) and `corpu
 | BIH-1868, BIH-1869 | ZP, K10 čl. 57 st. 3 vs Zakon o upravnim sporovima čl. 4, 8, 25 | Dispute against the Government's ruling annulling a statute; as BIH-1855 to 1858 |
 | BIH-1870, BIH-1871 | ZP, K10 čl. 22 st. 1 vs Constitution čl. I.6 | Name only in the Latin script; as BIH-1140, 1538 |
 
+**Decided in MH-1369:** BIH-1870 and 1871 proved once, for publicly founded institutions. BIH-1865 rejected: čl. 5 is itself the permission 'zakonom' that čl. 7 tač. 3 asks
+for. BIH-1868 and 1869 rejected with BIH-1854 (MH-1357): the ruling that annuls a statute decides on one institution's right, so it is made in an administrative matter. The
+readings not followed are proved in the modules. The twins in Zapadnohercegovački kanton (BIH-1874, 1875; MH-1374) raise the same questions.
+
 ## 3. The leads of MH-1190
 
 | Lead | Disposition |
