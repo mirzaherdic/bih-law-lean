@@ -58,3 +58,14 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   conditions before comparing amounts. A criminal offence in such a law is a `prohibition` with the `prison_…` keys of `corpus/conventions/criminal-law.md`; a fine
   without an amount stands in `action`.
 - Protection of national monuments (MH-1632, 2/02 to 51/07): the general addressees, with `Ministry (Federal Ministry of Physical Planning)`.
+- Hunting and freshwater fishing laws (MH-1633, the FBiH Zakon o lovstvu and Zakon o slatkovodnom ribarstvu) use these addressees: hunting:
+  `hunting ground user (korisnik lovišta)`, `gamekeeper (lovočuvar)`, `hunting association union (Lovački savez)`, `bodies establishing hunting grounds`,
+  `user of a special hunting ground`; fishing: `user of the fishing area (korisnik)`, `holder of the fishing right`, `fishing guard (ribočuvar)`, `anglers
+  (ribiči)`, `Sport Fishing Union of the Federation (Savez)`, `legal persons registered for professional and scientific research …` (čl. 48); in both
+  `Federal Minister`, `Federal Ministry`, `cantonal ministry`, `cantonal minister`, `government of the canton`, `federal inspector`, `cantonal inspector`.
+  'Samo', 'ne može biti manje od' and a permit without which an act may not be done are a `prohibition` of the rest. Where the text names no actor, a
+  condition says so.
+- Value keys of these laws (MH-1633): `area_ha_min`, `area_ha_max` (also `_exclusive`, `_small_game`, `_large_game`), `altitude_m_min` / `altitude_m_max`,
+  `share_percent_min_exclusive`, `share_min_exclusive` (a fraction as a string, "1/3"), `rounds_max` (of a weapon), `distance_m` and its forms, `percent_user`,
+  `percent_canton`, `percent_federation`, `percent_municipality` (shares of a cost, a fee or damages), `times_per_year_min`, `period_from` / `period_to`
+  (days of a year in words), `education_degree_min` (a string), `rank_min`.

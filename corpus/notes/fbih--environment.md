@@ -1,4 +1,4 @@
-# Notes on single acts: Federation of BiH: environment, waste, water, air, noise
+# Notes on single acts: Federation of BiH: environment, waste, water, air, noise, hunting, fishing
 
 Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/environment.md`; sources: `corpus/sources/fbih--environment.md`.
 
@@ -74,3 +74,20 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/environmen
 
 - Čl. 8 makes the permit depend on "kriteriji 2(2), 6. i 7.(1)"; čl. 6 was deleted by 51/07 čl. 2. The condition says so and `refs` keep the reference as printed.
 - Čl. 14 "Zakonom" is the planning law of čl. 5 st. 1 (2/06). Čl. 18: published 21. 1. 2002, in force the next day.
+
+## Zakon o lovstvu and Zakon o slatkovodnom ribarstvu (MH-1633)
+
+Acts: `fbih/zakon-o-lovstvu`, `fbih/zakon-o-slatkovodnom-ribarstvu`. 535 and 386 norms on all 98 and 62 articles; every paragraph and list item has a
+norm (the lead-in of the definitions, hunting law čl. 2 st. 1, a review record).
+
+- Neither law numbers its paragraphs (10/25 numbers those of the fishing law's čl. 6 and 17), and both cite them by position: `st. P` is the P-th paragraph.
+- Lists have no `tač.` form (dashes, "1.", or, in the fishing law, no mark at all): each item is a further norm on its paragraph. Items printed "1.", and
+  the items of the fishing law's čl. 46 and 51 to 55, which other provisions cite by point, open `action` with "(tač. N)", counted in the printed order.
+  `coverage.py` does not see unmarked lines; that each has its norm was checked by comparing every line with the quotes (MH-1633).
+- Hunting law čl. 83 st. 1 prints tač. 13a after tač. 14, and čl. 85 tač. 13 without a space ("13.bespravnim").
+- Hunting law čl. 13 st. 1 has one norm per order or family, with the Latin names as printed; čl. 15 to 17 list the species by their common names, not always
+  those of čl. 13.
+- References that miss their target stay in `refs` as printed (hunting law čl. 82 tač. 9: "čl. 36 st. 11", LINT-00210).
+- Entry into force is reckoned: 9. 2. 2006 and 28. 11. 2004. The days on which 8/10, 81/14 and 10/25 entered into force are not in the norms; čl. 88 of the
+  hunting law, replaced by 81/14, counts from "stupanja na snagu ovoga zakona", which may mean either law.
+- The bylaws (hunting law čl. 90, fishing law čl. 60) are not in the corpus: seasons, minimum sizes and forms have no numbers here.

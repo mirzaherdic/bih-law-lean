@@ -68,6 +68,8 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Waste laws (MH-1632, the FBiH Zakon o upravljanju otpadom 33/03 to 72/24) | `conventions/environment.md` |
 | Fines for a repeated misdemeanour (MH-1632) | `conventions/environment.md` |
 | Protection of national monuments (MH-1632, 2/02 to 51/07) | `conventions/environment.md` |
+| Hunting and freshwater fishing laws (MH-1633, the FBiH Zakon o lovstvu and Zakon o slatkovodnom ribarstvu) | `conventions/environment.md` |
+| Value keys of these laws (MH-1633) | `conventions/environment.md` |
 | Family law (MH-1251, the FBiH Porodični zakon) | `conventions/family.md` |
 | Foster care law (MH-1548, the FBiH Zakon o hraniteljstvu) | `conventions/family.md` |
 | Foster care bylaws (MH-1568, 31/18 and 35/18) | `conventions/family.md` |
@@ -224,6 +226,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o zaštiti od buke (MH-1630) | `notes/fbih--environment.md` |
 | Zakon o upravljanju otpadom (MH-1632) | `notes/fbih--environment.md` |
 | Zakon o provedbi odluka Komisije za zaštitu nacionalnih spomenika (MH-1632) | `notes/fbih--environment.md` |
+| Zakon o lovstvu and Zakon o slatkovodnom ribarstvu (MH-1633) | `notes/fbih--environment.md` |
 | Zakon o računovodstvu i reviziji u FBiH (MH-615) | `notes/fbih--finance.md` |
 | Zakon o porezu na dohodak: čl. 27 st. 7 after 7/13 (MH-664) | `notes/fbih--finance.md` |
 | Zakon o doprinosima (MH-665) | `notes/fbih--finance.md` |
