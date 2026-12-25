@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1677 · Kanton 10 weapons law (Zakon o oružju i streljivu, Narodne novine HBŽ 7/26) ingested from the gazette pages the Cantonal Court in Livno posts, 93 articles; the court's site also has 13/00 (local self-government) and the 10/26 amendments (MH-1685, MH-1686); norms: MH-1684
 - 2026-12-25 · MH-1675 · Ingested the **weapons law of Hercegovačko-neretvanski kanton** (5/17, 84 articles) from the Ministry's scans, transcribed by hand; 5/20 applied (72 edits, new `scripts/corpus/hnk_weapons.py`). Of the ten cantons only Kanton 10's new weapons law is still to be found (MH-1677). 3 linter entries (LINT-00250 to 00252); leads in `documentation/leads/mh-1675-hnk-weapons.md`. Norms: MH-1679.
 - 2026-12-25 · MH-1665 · Norms of the Županija Posavska weapons law (4/18, 11/22, 8/25): 600 norms, all 78 articles, every paragraph and list item linked; leads for MH-1668
 - 2026-12-25 · MH-1321 · Cross-check: BIH-1365, BIH-1370, BIH-1375 certified; BIH-1380 stays a candidate (whether 45/10 čl. 69 ended the full pay of suspended employees is open; follow-up filed)

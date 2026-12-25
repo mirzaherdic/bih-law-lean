@@ -343,7 +343,7 @@ Recipe: `scripts/corpus/cantonal_weapons_order_2.py` (`ho`). The public order la
 | Act | Gazette | Status |
 |---|---|---|
 | Zakon o javnom redu i miru | 6/23 (item 217), 7/23 (ispravak, item 301) | **Ingested**, the correction applied; ended 4/07 |
-| Zakon o oružju i streljivu Hercegbosanske županije (2026) | number not found; adopted 27. 4. 2026, in force since 19. 5. 2026 by the press (hercegovina.info 255540, 266800) | Not ingested: the text as published was not found (MH-1677) |
+| Zakon o oružju i streljivu Hercegbosanske županije | 7/26 of 11. 5. 2026 (pp. 656–695; Assembly session of 27. 4. 2026, Broj: 01-02-11.2/26; in force 19. 5. 2026) | **Ingested** in MH-1677 (below), as published; 93 articles, no norms yet (MH-1684) |
 | Zakon o oružju i streljivu | 6/13, 8/13, 7/18, 6/21 | Not ingested: replaced by the law of 2026 |
 
 - vladahbz.com, mupk10.gov.ba and skupstinahbz.com answer with a challenge page; all files come from the Wayback Machine. The Ministry's files of 6/23 (page images) and 7/23 are under `mupk10.gov.ba/public/zakonski_propisi/`.
@@ -352,3 +352,17 @@ Recipe: `scripts/corpus/cantonal_weapons_order_2.py` (`ho`). The public order la
 - Amendment check (2026-12-25) of the public order law: the free issues of 2017 to 10/25, a web search and the Assembly's archived papers of 2026.
 
 The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1649-weapons-public-order.md`. **No norms yet.**
+
+## Kanton 10: weapons law (MH-1677)
+
+Zakon o oružju i streljivu Hercegbosanske županije, 7/26. Recipe: `scripts/corpus/hbz_weapons.py`. Found and read on 2026-12-25.
+
+- **A source for every Kanton 10 law.** The Cantonal Court in Livno posts the canton's laws with their gazette pages, 83 laws from 1996 to 12/26, without a subscription: list
+  `https://vstv.pravosudje.ba/vstvfo/H/10/kategorije-vijesti/117919/117920/118542`, as JSON `https://portalfo1.pravosudje.ba/vstvfo-api/news-categories//news?insId=10&categoryId=118542&rowStart=1&rowEnd=50&lang=H`
+  (then 51 to 100), files `…/vstvfo-api/vijest/download/<id>`. Some have a text layer, others are scans.
+- **Where the text is.** Article 161340 of that list, file `https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066` (40 pages, SHA-256 0e417ab0…), with a text layer. It also has the earlier law and its amendments (6/13, 8/13, 7/18, 6/21).
+- **Amendment check.** The court's list, with laws up to 12/26, names no later act on it. The newest capture of the Ministry's folder (14. 7. 2026) still holds the earlier law alone.
+- Leads: `documentation/leads/mh-1677-kanton-10-weapons.md`.
+
+**Met on the way** in the same list: 13/00 amending the local self-government law (id 160770, a scan; first page looked at), so the gap of MH-1379 above can be closed: MH-1685. Two laws of 10/26,
+without a text layer and not read, that amend the laws on internal affairs (id 166690) and on police officials (id 166605): MH-1686.

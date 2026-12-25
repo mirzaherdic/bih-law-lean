@@ -222,3 +222,4 @@ Every section of the source records in this directory and the files that hold it
 | The work of the medical commissions (41/04; 62/23, 21/24, 14/11 not found) (MH-1654) | `fbih--social-protection` |
 | Early retirement of veterans (41/13 to 6/26) and holders of war honours (70/05 to 6/26) (MH-1655) | `fbih--social-protection` |
 | Hercegovačko-neretvanski kanton: weapons law (MH-1675) | `canton-hercegovacko-neretvanski` |
+| Kanton 10: weapons law (MH-1677) | `canton-10` |

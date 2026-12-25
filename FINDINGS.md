@@ -26507,7 +26507,7 @@ Who: a broadcaster who in gross breach of professional standards calls in a prog
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **144** · reference to a deleted provision: **35** · repeated word: **52**
+Total: broken reference to another act: **3** · broken internal reference: **144** · reference to a deleted provision: **35** · repeated word: **53**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -26573,6 +26573,12 @@ repeated word: 1
 broken internal reference: 1
 
 - LINT-00152 (certain, broken internal reference) čl. 105: “članka 7. stavak (2) točka i) ovog Zakona” → čl. 7 st. 2 tač. i. canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji čl. 7 st. 2 lists 5 lettered points (a, b, c, d, e) and no point i. Lean: `BihLaw.Lint.Generated.Canton10ZakonODrzavnimSluzbenicimaINamjestenicimaUTijelimaDr.lint_00152`
+
+### corpus/canton-10/zakon-o-oruzju-i-streljivu
+
+repeated word: 1
+
+- LINT-00253 (probable, repeated word) čl. 7: “iz iz”. 'iz iz' in čl. 7 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.Canton10ZakonOOruzjuIStreljivu.lint_00253`
 
 ### corpus/canton-10/zakon-o-policijskim-sluzbenicima-kantona-10
 

@@ -3756,5 +3756,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOOruzjuIMunicijiUHercegova.lint_00252",
   "found_in": "MH-1675"
+ },
+ {
+  "id": "LINT-00253",
+  "category": "repeated_word",
+  "act": "canton-10/zakon-o-oruzju-i-streljivu",
+  "article": "čl. 7",
+  "quote": "iz iz",
+  "target": "'iz' twice",
+  "word": "iz",
+  "paragraph": 2,
+  "offset": 76,
+  "evidence": "'iz iz' in čl. 7 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonOOruzjuIStreljivu.lint_00253",
+  "found_in": "MH-1677"
  }
 ]

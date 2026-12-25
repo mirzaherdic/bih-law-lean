@@ -289,7 +289,7 @@ the same first numbers and says that only Unsko-sanski, Posavski and Zapadnoherc
 | Hercegovačko-neretvanski | 4/00 | **Gap**: the gazette's text is not free |
 | Zapadnohercegovački | 3/09, 18/11, 11/17 (ended 2/99, 9/00, 5/03, 10/04) | **Ingested**, amendments applied |
 | Sarajevo | 22/00 – prečišćeni tekst (19/97, 14/00) | **Ingested**: the official consolidated text |
-| Kanton 10 | 4/98, 13/00, 10/05 | **Gap** (MH-1379): 4/98 and 10/05 read, 13/00 (pp. 241–242) is not online and changed at least čl. 44 and 45 |
+| Kanton 10 | 4/98, 13/00, 10/05 | **Gap** (MH-1379): 4/98 and 10/05 read, 13/00 (pp. 241–242) changed at least čl. 44 and 45; found in MH-1677 on the Livno court's site, to ingest in MH-1685 |
 
 ## FBiH cantons: laws on weapons and on public order (MH-1625)
 
@@ -306,6 +306,6 @@ Lead of MH-1313: KZ FBiH čl. 371 against cantonal rules on handing weapons in. 
 | Hercegovačko-neretvanski | 5/17, 5/20 | 9/09 | **Ingested** (`canton-hercegovacko-neretvanski.md`): public order MH-1649, weapons MH-1675 |
 | Zapadnohercegovački | 5/17, 16/18, 9/19, 2/21 (a new law was drafted in April 2026) | 4/09 | **Ingested** (`canton-zapadnohercegovacki--police.md`, MH-1648) |
 | Sarajevo | 18/26 (ended 1/18, 13/18, 30/19) | 18/07, 7/08, 34/20 | **Ingested** in MH-1647 (`canton-sarajevo.md`) |
-| Kanton 10 | a new law, in force since 19. 5. 2026 (number not found; earlier 6/13, 8/13, 7/18, 6/21) | 6/23, 7/23 | Public order **ingested** in MH-1649 (`canton-10.md`); the new weapons law to find (MH-1677) |
+| Kanton 10 | 7/26 (ended 6/13, 8/13, 7/18, 6/21) | 6/23, 7/23 | **Ingested** (`canton-10.md`; public order in MH-1649, weapons in MH-1677) |
 
 The gazette numbers of the rows not ingested come from the ministries' pages and from citations: each is to be checked in the issue itself.
