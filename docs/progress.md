@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1460 · BIH-1594, BIH-1595 and BIH-1596 (Tuzlanski, Unsko-sanski and Zeničko-dobojski kanton: appeal period from the posting of an inspector's decision against an unknown investor, against ZUP čl. 92 and čl. 227 st. 2) cross-checked and certified
 - 2026-12-25 · MH-1467 · Brčko Statute certify batch: BIH-2030 proved (three fifths or three quarters to cancel an old municipal contract; now permission_conflict); BIH-2031, 2032, 2033 rejected with theorems (resignation is allowed; čl. 60 st. 1 excepts the Statute's own powers; income tax čl. 47 st. 3 comes from the amendment 5/25 and favours the taxpayer)
 - 2026-12-25 · MH-1457 · FBiH electricity law (60/23) with its general conditions and SBK communal services law (13/13) searched; 12 candidates (BIH-2384 to 2395), certify batches MH-1801 and MH-1802.
 - 2026-12-25 · MH-1465 · Merge queue: a worker reads its own script once at start, so it goes over to a new version also when the worktree it was started from is gone
