@@ -1,0 +1,82 @@
+[
+ {
+  "op": "replace",
+  "by": "77/15 čl. 1",
+  "article": "čl. 28",
+  "paragraph": 1,
+  "old": "od 1.000 KM do 5.000 KM",
+  "new": "od 20.000,00 KM do 100.000,00 KM",
+  "inserts": [
+   "20.000,00",
+   "100.000,00"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "77/15 čl. 1",
+  "article": "čl. 28",
+  "paragraph": 2,
+  "old": "od 100 KM do 1.000 KM",
+  "new": "od 5.000,00 KM do 15.000,00 KM",
+  "inserts": [
+   "5.000,00",
+   "15.000,00"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "77/15 čl. 1",
+  "article": "čl. 28",
+  "paragraph": 3,
+  "old": "od 100 KM do 500 KM",
+  "new": "od 1.000,00 KM do 5.000,00 KM",
+  "inserts": [
+   "1.000,00",
+   "5.000,00"
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "77/15 čl. 2",
+  "article": "čl. 29",
+  "expect": [
+   "(1) Novčanom kaznom od 1.000 KM do 10.000 KM"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "77/15 čl. 3",
+  "article": "čl. 30",
+  "paragraph": 1,
+  "old": "od 1.000 KM do 5.000 KM",
+  "new": "od 20.000,00 KM do 100.000,00 KM",
+  "inserts": [
+   "20.000,00",
+   "100.000,00"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "77/15 čl. 3",
+  "article": "čl. 30",
+  "paragraph": 2,
+  "old": "od 100 KM do 2.000 KM",
+  "new": "od 5.000,00 KM do 20.000,00 KM",
+  "inserts": [
+   "5.000,00",
+   "20.000,00"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "77/15 čl. 3",
+  "article": "čl. 30",
+  "paragraph": 3,
+  "old": "od 100 KM do 1.000 KM",
+  "new": "od 3.000,00 KM do 10.000,00 KM",
+  "inserts": [
+   "3.000,00",
+   "10.000,00"
+  ]
+ }
+]

@@ -32487,7 +32487,7 @@ A landfill operator finds on Monday that waste water has been leaking since Frid
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **149** · reference to a deleted provision: **42** · repeated word: **58**
+Total: broken reference to another act: **3** · broken internal reference: **150** · reference to a deleted provision: **43** · repeated word: **59**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -33131,6 +33131,12 @@ reference to a deleted provision: 1
 
 - LINT-00191 (probable, reference to a deleted provision) čl. 83b: “člana 72.a ovog zakona” → čl. 72a. fbih/zakon-o-maticnim-knjigama čl. 72a was repealed by 96/16 (Ustavni sud FBiH U-8/16), which reads 'Utvrđuje se da je članom 72.a Zakona o matičnim knjigama („Službene novine Federacije BiH“, br.: 37/12 i 80/14), povrijeđeno pravo na lokalnu samoupravu Opštine Maglaj.'; it is kept without text (meta.json 'repealed'). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOMaticnimKnjigama.lint_00191`
 
+### corpus/fbih/zakon-o-mjenici
+
+repeated word: 1
+
+- LINT-00298 (probable, repeated word) čl. 15: “imenom imenom”. 'imenom imenom' in čl. 15 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonOMjenici.lint_00298`
+
 ### corpus/fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom
 
 reference to a deleted provision: 4
@@ -33174,6 +33180,13 @@ broken internal reference: 1
 repeated word: 1
 
 - LINT-00104 (probable, repeated word) čl. 77: “u u”. 'u u' in čl. 77, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonOSumama.lint_00104`
+
+### corpus/fbih/zakon-o-trzistu-vrijednosnih-papira
+
+broken internal reference: 1 · reference to a deleted provision: 1
+
+- LINT-00299 (certain, broken internal reference) čl. 262: “člankom 51. stavak 2. ovoga Zakona” → čl. 51 st. 2. fbih/zakon-o-trzistu-vrijednosnih-papira čl. 51 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.FbihZakonOTrzistuVrijednosnihPapira.lint_00299`
+- LINT-00300 (certain, reference to a deleted provision) čl. 262: “čl. 131. i 132. ovoga Zakona” → čl. 132. fbih/zakon-o-trzistu-vrijednosnih-papira čl. 132 reads only '(brisano)'. Deleted by shown so in the consolidated text (Službene novine Federacije BiH 85/08, 109/12, 86/15, 25/17). Lean: `BihLaw.Lint.Generated.FbihZakonOTrzistuVrijednosnihPapira.lint_00300`
 
 ### corpus/fbih/zakon-o-upravljanju-otpadom
 

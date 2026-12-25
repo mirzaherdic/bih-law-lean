@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1964 · FBiH Zakon o mjenici (32/00, 28/03), Zakon o čeku (32/00, 77/15) and Zakon o tržištu vrijednosnih papira (85/08 to 25/17) ingested; linter rule for a list of another law's provisions; the law on obligations is MH-1994, certifying BIH-2250 is MH-1997
 - 2026-12-25 · MH-1658 · FBiH laws on veterinary medicines (15/98, 70/08) and on secondary raw materials (35/98 to 15/16) searched, also against the waste and veterinary laws; 8 candidates (BIH-2803 to 2810)
 - 2026-12-25 · MH-1641 · Find candidates: FBiH laws on hunting, freshwater fishing, veterinary matters and national monuments, within themselves and against the Krivični zakon: 14 candidates (BIH-2762 to BIH-2775; one is a gap), nothing against the Krivični zakon, record mh-1641.json, three certify batches filed
 - 2026-12-25 · MH-1623 · BIH-2257, 2259, 2263, 2264 proved once, BIH-2256 (pollution by waste with a death) rejected (FBiH Krivični zakon: drunk driver with damage, false certificate by an official veterinarian, business books, building sites); cross-check filed

@@ -1,0 +1,35 @@
+{
+  "title": "Zakon o čeku",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 32/00, 77/15",
+  "source_urls": [
+    "http://web.archive.org/web/20040929224442id_/http://fbihvlada.gov.ba:80/bosanski/zakoni/2000/zakoni/32%20b%20zakon%20o%20ceku.htm",
+    "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20ceku%20bos%2023%2004%2015.pdf",
+    "http://web.archive.org/web/20021230050538id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2000/zakoni/32%20h%20zakon%20o%20ceku.htm"
+  ],
+  "fetched_at": "2026-12-25T17:58:18Z",
+  "consolidated": false,
+  "articles": 33,
+  "notes": [
+    "Zakon o čeku, Službene novine Federacije BiH 32/00 (30. 8. 2000), in force on the eighth day after publication (čl. 33); it repealed the Zakon o čeku, Službeni list RBiH 2/92 (čl. 32 st. 1). Čl. 26 applies named articles of the Zakon o mjenici to the cheque.",
+    "Text: the Government of FBiH's old page of laws of 2000, Bosnian version, as the Wayback Machine kept it (the live site answers scripts with a browser check), not the gazette page. Names under the act (Predsjedatelj Doma naroda, Predsjedatelj Zastupničkog doma) are left out.",
+    "The page prints no letter with a diacritic ('Clan', 'placanje', 'odredjeno'). They were restored here word by word with a fixed table (scripts/corpus/fbih_bills_cheques_words.json: the spelling most used in the corpus, words the corpus does not have by hand; 'sadrzi potpise' in Zakon o mjenici čl. 108 st. 2 by its sense); every other letter is the page's. So č, ć, š, ž and đ are the project's reading, not the source's; a quotation that turns on one of them needs the gazette page.",
+    "Amended by 77/15 (7. 10. 2015, in force the day after publication), the Parliament's text as adopted: new fines in čl. 28 and 30, čl. 29 deleted. The amending act cites the old fines as '1.000,00', the page prints '1.000 KM'; the new ones are set as the amending act writes them. Act lists of Službene novine FBiH 1996 to 100/26 (sluzbenilist.ba, read 2026-12-25): no other amending or repealing act; the lists of 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 could not be read.",
+    "Checked against the Government's Croatian page of the same law (the same articles and numbers) and, word by word, against a law office's copy with diacritics (used only for comparison).",
+    "Misprints of the page kept, among them 'postrazivanja' (čl. 3), 'obavaljanje' (čl. 15), 'dukcije' and 'podnosoenja' (čl. 25), 'tasant' (čl. 26 tač. 9). In čl. 6 st. 2 the page says 'trasantovog imena' where that copy has 'trasatovog': kept as the page has it.",
+    "Paragraphs, items and indents the page runs into one line were set on lines of their own (22×).",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-ceku.json; every inserted text was found in the amending act's page): 77/15 čl. 1: replace čl. 28; 77/15 čl. 1: replace čl. 28; 77/15 čl. 1: replace čl. 28; 77/15 čl. 2: repeal čl. 29; 77/15 čl. 3: replace čl. 30; 77/15 čl. 3: replace čl. 30; 77/15 čl. 3: replace čl. 30."
+  ],
+  "published": {
+    "issue": "32/00",
+    "date": "2000-08-30",
+    "source": "act list of Službene novine FBiH 32/00 on sluzbenilist.ba (gazette_toc.py, MH-1964)"
+  },
+  "repealed": {
+    "čl. 29": {
+      "by": "77/15 čl. 2",
+      "footnote": "Član 29. se briše."
+    }
+  }
+}

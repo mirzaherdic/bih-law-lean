@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00299",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-trzistu-vrijednosnih-papira",
+  "article": "čl. 262",
+  "quote": "člankom 51. stavak 2. ovoga Zakona",
+  "target": "čl. 51 st. 2",
+  "target_act": "fbih/zakon-o-trzistu-vrijednosnih-papira",
+  "target_article": "čl. 51",
+  "target_paragraph": 2,
+  "evidence": "fbih/zakon-o-trzistu-vrijednosnih-papira čl. 51 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOTrzistuVrijednosnihPapira.lint_00299",
+  "found_in": "MH-1964"
+ },
+ {
+  "id": "LINT-00300",
+  "category": "ref_to_deleted",
+  "act": "fbih/zakon-o-trzistu-vrijednosnih-papira",
+  "article": "čl. 262",
+  "quote": "čl. 131. i 132. ovoga Zakona",
+  "target": "čl. 132",
+  "target_act": "fbih/zakon-o-trzistu-vrijednosnih-papira",
+  "target_article": "čl. 132",
+  "target_paragraph": null,
+  "evidence": "fbih/zakon-o-trzistu-vrijednosnih-papira čl. 132 reads only '(brisano)'. Deleted by shown so in the consolidated text (Službene novine Federacije BiH 85/08, 109/12, 86/15, 25/17).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOTrzistuVrijednosnihPapira.lint_00300",
+  "found_in": "MH-1964"
+ }
+]

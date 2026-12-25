@@ -24,7 +24,8 @@ errors, and all of them to the generated `findings/lint.json` (`documentation/fi
 - A reference is resolved only when its chain ends in an anchor: "ovog člana", "ovog zakona" (the noun must name
   the act's own kind: zakona, statuta, ustava, pravilnika, uredbe, odluke, uputstva, protokola), the exact title of
   another corpus act, or a parenthesis holding nothing but the chain ("(član 49. stav 2.)", as penal provisions
-  cite; read as this act and marked `probable`). Everything else is counted as unresolved and never reported.
+  cite; read as this act and marked `probable`; not in a list introduced by "primjenjuju se … odredbe Zakona o X:", whose
+  articles are X's, MH-1964). Everything else is counted as unresolved and never reported.
 - Anchor rules for chains with none (MH-263), each read as this act and marked `probable`; `--show rules` lists every
   chain so resolved:
   - `penal`: in an article that sets a fine, a chain that ends its clause (";", ")", "]", end of line, ", u vezi s")

@@ -631,6 +631,8 @@ class Linter:
             return self.skip(act, citing, para, ch, "citation of the draft text")
         if anchor == "paren" and offence_list(lat[:ch.start]):
             return self.skip(act, citing, para, ch, "article of the criminal code in a list of offences")
+        if anchor == "paren" and applied_provisions(lat[:ch.start]):
+            return self.skip(act, citing, para, ch, "article of another law in a list of its provisions that apply")
         if anchor == "paren":
             quote = para[ch.start - 1:para.index(")", ch.end) + 1]
         hits = []
@@ -934,6 +936,16 @@ def offence_list(before: str) -> bool:
     """Whether a parenthesis opened at the end of `before` follows an offence's title in a list of criminal offences."""
     title = OFFENCE_TITLE.search(before)
     return bool(title and OFFENCES.search(before[:title.start() + 1]))
+
+
+# "Na ček se primjenjuju sljedeće odredbe Zakona o mjenici (…):" and a list "5) o plaćanju (član 42.),": the introduction
+# names the act the articles in parentheses are of (MH-1964, FBiH Zakon o čeku čl. 26).
+APPLIED = re.compile(r"[^\n]*primjenjuj\w*[^\n:]*\bodred[^\n:]*[ \t]Zakona[ \t]+o\b[^\n]*:[ \t]*\n", re.I)
+
+
+def applied_provisions(before: str) -> bool:
+    """Whether `before` opens with the introduction of a list of another act's provisions that apply here."""
+    return bool(APPLIED.match(before))
 
 
 def deleting_edit(act: Act, art: str) -> str | None:

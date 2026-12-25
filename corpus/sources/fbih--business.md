@@ -137,3 +137,40 @@ Part 5 (MH-324, 2026-12-16): the FBiH decision on consents for supervisory and m
 - **Implementing acts seen in the lists, not ingested**: the Government's Uredba o provođenju pojedinih odredbi Zakona o deviznom poslovanju 91/26 (18. 11. 2026), which came with the end of the decision on accounts abroad 58/10, 73/22; the
   Ministry of Finance's Pravilnik o postupku otvaranja i vođenja deviznih računa i deviznih štednih uloga rezidenata u banci 56/10.
 - **Repealed predecessors, not ingested**: 35/98; Zakon o kreditnim poslovima sa inostranstvom, Službeni list RBiH 2/92, 13/94.
+
+## Bills of exchange, cheques, securities market, obligations (MH-1964)
+
+Read on 2026-12-25 to find whether a bill of exchange (mjenica) and a cheque (ček) are securities (BIH-2250). Built by `scripts/corpus/fbih_bills_cheques.py` and
+`scripts/corpus/fbih_securities_market.py`. The live `fbihvlada.gov.ba` answers scripts with a browser check, so its old pages were read in the Wayback Machine.
+
+| Act | Gazette | Source | SHA-256 | Use |
+|---|---|---|---|---|
+| Zakon o mjenici | 32/00 (30. 8. 2000) | `http://web.archive.org/web/20040929224411id_/http://fbihvlada.gov.ba:80/bosanski/zakoni/2000/zakoni/31%20b%20o%20mjenici.htm` | `c609501630f1ba6cda962bd6d2a56078e1cad594878b05d21b8bc1c4a71edf45` | **Ingested**: the base text (113 articles with 111a) |
+| | | Croatian page `http://web.archive.org/web/20021230045000id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2000/zakoni/31%20h%20o%20mjenici.htm` | `83ad5177dfb0dd518ab94b6292b776652aac7404fa068b203fa244c01ccc4b03` | compared |
+| | 28/03 (26. 6. 2003) | `http://web.archive.org/web/20041127212431id_/http://fbihvlada.gov.ba:80/bosanski/zakoni/2003/zakoni/23bos.htm` | `6bdf6596d3d33c3b0ca953142168440d383d481b831fa056d5a7d4ea318484dc` | applied: čl. 111a |
+| Zakon o čeku | 32/00 (30. 8. 2000) | `http://web.archive.org/web/20040929224442id_/http://fbihvlada.gov.ba:80/bosanski/zakoni/2000/zakoni/32%20b%20zakon%20o%20ceku.htm` | `22d53dd315dc06d90523dbde37cea7f84003e9afd8ab625a41b23b7eea6a90d3` | **Ingested**: the base text (33 articles) |
+| | | Croatian page `http://web.archive.org/web/20021230050538id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2000/zakoni/32%20h%20zakon%20o%20ceku.htm` | `58d13792d259f21b7eaaac5426ca82561c9b3557df8ff507e1693e52dd75e4b0` | compared |
+| | 77/15 (7. 10. 2015) | `https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20ceku%20bos%2023%2004%2015.pdf` (as adopted) | `032e85ce9c9b80a30561cb891e7c29b5945740edac65d7583769674e4349c759` | applied: čl. 28, 30; čl. 29 deleted |
+| Zakon o tržištu vrijednosnih papira | 85/08, 109/12, 86/15, 25/17 | the Securities Commission's unofficial consolidated text, `https://komvp.gov.ba/dokument/133` | `fe6118714652473ae9e3812a3de5e7465adf745694cf3de10e7760674e22628e` | **Ingested** (278 articles) |
+| | 109/12 (19. 12. 2012) | `https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Vrijednosni%20papiri.pdf` (as adopted; the Commission's `dokument/136` has no text layer) | `627992720dc76a2ce7cf4fd6393c332f23baa4d64d5a5dc2b74329a4c6b6d93d` | compared |
+| | 86/15 (6. 11. 2015) | `https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/trzistu_vrijednosni_papira.pdf` (as adopted); `dokument/135` | `b1badc1b5fe93b9ca857cc441a2bf309a57c2cb38bf847c4a867e53deb3fba9c` | compared |
+| | 25/17 (5. 4. 2017) | `https://komvp.gov.ba/dokument/134`; Parliament's copy `v2/userfiles/file/Usvojeni%20materijali_2017/Zakon_izm_dop_TVP%20bos.pdf` | `e7543a510b46f792bc15a514896e7fdf7153c5048af54a4e5dde89ce9e139920` | compared |
+
+- **Amendment check**: act lists of Službene novine FBiH 1996–2026 (`gazette_toc.py`, matches MJENIC, ČEKU, ČEKOVI, OBLIGACION, OBVEZN, VRIJEDNOSN, up to 100/26): only the acts above and below. Issues
+  2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **No diacritics** on the Government's pages of 2000: restored with a fixed word table (each act's notes).
+- **Not read**: the gazette pages of 32/00, 28/03 and 77/15. A free copy of the bills law elsewhere has no diacritics either.
+- **Not ingested, because they say nothing of what a security is**: Zakon o Registru vrijednosnih papira 39/98, 36/99, 33/04 (`komvp.gov.ba/dokument/141` consolidated, 142–144) and Zakon o Komisiji za
+  vrijednosne papire 39/98, 36/99, 33/04, 92/13 (authentic interpretation), 6/17 (`dokument/124` consolidated, 125–129): the register's and the Commission's organisation. **Repealed**: Zakon o vrijednosnim papirima 39/98, 36/99
+  (by čl. 271 of the market law); Zakon o mjenici and Zakon o čeku, Službeni list RBiH 2/92.
+
+**Zakon o obligacionim odnosima: not ingested here, its own issue (MH-1994).** Službeni list SFRJ 29/78, 39/85, 45/89, 57/89, taken over by Službeni list RBiH 2/92, 13/93, 13/94; amended in the Federation by 29/03 (30. 6. 2003) and 42/11
+(13. 7. 2011). What was found:
+
+- 29/03, čl. 437 st. 2 and 3 replaced: `http://web.archive.org/web/20041127212452id_/http://fbihvlada.gov.ba:80/bosanski/zakoni/2003/zakoni/25bos.htm` (`2b12e99f5d7e282c16a2b6dfa0077340ca29ee4b61d581e3784184e76905af92`).
+- 42/11, "društvenih" deleted in čl. 374 st. 1: `https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20izmjeni%20Zakona%20o%20obligacionim%20odnosima.pdf` (`902a786c85a0ab1f367d5fec86ea97807c00730ad20c703b6a7f288de1ef3d8b`).
+- The base text from a public body: a PDF of the Government of Montenegro, `https://wapi.gov.me/download/180fb1a1-08a9-4950-975b-bf1a8e654851?version=1.0` (193 pages, saved but not read: check which versions it holds), and one of
+  the Serbian Anti-Corruption Council (ekavian, with the later SRJ 31/93, which does not apply here). The texts of RBiH 2/92, 13/93 and 13/94 were not found.
+- Leads only, not official: `https://pravnapomoc.upfbih.ba/udocs/Zakon20o20obligacionim20odnosima20FBiH.pdf` (its part on securities is čl. 234 to 261); the Kanton Sarajevo government's `propisi.ks.gov.ba` file is a copyrighted author's
+  consolidation, 404 now, and cut at čl. 178 in the Wayback Machine.
+- 62/06 lists a decision approving the transfer of the competence for a law on obligations to BiH; no state law was found in the lists read.
