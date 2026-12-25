@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1570 · Kanton Sarajevo social protection law against the federal law on its basics: BIH-2125, 2126, 2127, 2128, 2132 proved once (one reading of federal čl. 19 st. 2; cross-check MH-1909); BIH-2132 narrowed to the four years; BIH-2129, 2130, 2131 left candidates with the open question named (MH-1910)
 - 2026-12-25 · MH-1566 · FBiH law on federal institutions of social protection (64/22) searched within itself and against nine acts; 6 candidates (BIH-2599 to 2604); every lead of MH-1549 settled; the profit tax lead dropped as settled; certify batch filed
 - 2026-12-25 · MH-1560 · FBiH law on civilian victims of war (60/23) searched within itself, against 36/99, the Kanton Sarajevo law, the ZUP and the misdemeanour law: 8 candidates (BIH-2591 to 2598, two of them gaps); the other leads of MH-1546 dropped with their reasons
 - 2026-12-25 · MH-1559 · FBiH law on material support of persons with disabilities (13/25, 36/26) searched within itself and against 36/99, KS social protection, ZUP, misdemeanours and criminal sanctions: 8 candidates (BIH-2583 to 2590); leads of MH-1547 settled; certify batch filed
