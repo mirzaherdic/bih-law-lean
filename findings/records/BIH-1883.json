@@ -3,7 +3,7 @@
   "title": "Fingerprints and signature of a child under twelve: not taken (state Zakon o putnim ispravama čl. 19c st. 4) vs the exemption applies only once technical conditions are met or a new booklet is introduced (Agency instruction 83/13 čl. 7 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -34,12 +34,17 @@
       "quote": "Odredba iz stava (1) primjenjuje se po sticanju tehničkih uslova, odnosno po uvođenju novog obrasca knjižice putne isprave."
     }
   ],
-  "explanation": "On 20 November 2013 a parent applies for a first passport for a child of ten. The law, since 7. 8. 2013 (60/13, with no later day of application), forbids taking fingerprints and a signature from a child under twelve. The instruction, in force 5. 11. 2013, repeats the exemption in čl. 7 st. 1 but postpones it until technical conditions are met or a new booklet is introduced; until then its general rule (čl. 2 st. 1) has the prints taken. A bylaw cannot postpone a prohibition of the law. Proved in MH-1383 (BihLaw.Findings.Bih1883.conflict) on the hypothesis that the conditions were not yet met on that day (open term). The window is closed: the price rulebook 86/14 čl. 6 st. 2 speaks of passports 'nove generacije' issued before it took effect on 12. 11. 2014, so the new booklet was in use by then and today nothing collides (no_collision_once_met). Low severity for that reason. Doubts: (1) no act read gives the day on which the booklet was introduced; the Agency's site announced it for October 2014; (2) that the general rule covers children meanwhile follows from čl. 1 and from čl. 7 being headed an exception to the rule. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052.",
+  "explanation": "On 20 November 2013 a parent applies for a first passport for a child of ten. The law, since 7. 8. 2013 (60/13, with no later day of application), forbids taking fingerprints and a signature from a child under twelve. The instruction, in force 5. 11. 2013, repeats the exemption in čl. 7 st. 1 but postpones it until technical conditions are met or a new booklet is introduced; until then its general rule (čl. 2 st. 1) has the prints taken. A bylaw cannot postpone a prohibition of the law. Proved in MH-1383 (BihLaw.Findings.Bih1883.conflict) on the hypothesis that the conditions were not yet met on that day (open term). The window is closed: the price rulebook 86/14 čl. 6 st. 2 speaks of passports 'nove generacije' issued before it took effect on 12. 11. 2014, so the new booklet was in use by then and today nothing collides (no_collision_once_met). Low severity for that reason. Doubts: (1) no act read gives the day on which the booklet was introduced; the Agency's site announced it for October 2014; (2) that the general rule covers children meanwhile follows from čl. 1 and from čl. 7 being headed an exception to the rule. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052. Cross-checked in MH-1713: a second formalization written blind proves the same conflict on the same hypothesis, and each module's witness falls under the other's norms. Differences: (1) The blind version of the second module set the conditions of čl. 7 st. 2 as facts of the situation, not yet met in the witness; after the comparison they are an open term there too, as in the first, because no act read gives the day. (2) The second also has the signature, which the law forbids and the instruction takes in the same way; the first proves only the fingerprints. (3) The first dates the situation, the second does not. The second session also read the amending act 60/13 on the Agency's site: čl. 15 has it enter into force on the eighth day, and no article puts čl. 19c st. 4 off. The finding stays one about applications between 5. 11. 2013 and the new booklet, 12. 11. 2014 at the latest.",
   "found_in": "MH-1052",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1883",
-    "theorem": "BihLaw.Findings.Bih1883.conflict"
+    "theorem": "BihLaw.Findings.Bih1883.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1883CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1883CrossCheck.conflict",
+      "issue": "MH-1713"
+    }
   },
   "open_terms": [
     {

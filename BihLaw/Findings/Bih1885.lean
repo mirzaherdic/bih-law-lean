@@ -26,7 +26,8 @@ prints itself, for which it needs no stored data.
 **The reading not taken.** ZA čl. 9 st. 1 orders 'nesmetan pristup, prijenos i razmjenu podataka' between the competent authorities. Read alone it would open every
 register to each of them (`no_collision_if_free_exchange`). St. 3 then has nothing to rule on, so st. 1 is read with it.
 
-**Not compared**: the state law on personal data, which is not in the corpus. The witness gave no consent to the new use.
+**The law on personal data** (12/25; it came into the corpus after MH-1383, and was compared in MH-1713). Čl. 8 st. 1 tač. a and čl. 11 st. 2 tač. a let the person
+consent to a further use of biometric data, an exception here. Otherwise čl. 57a st. 1 asks for a law. The law it replaced (49/06) is not in the corpus.
 
 **Priority.** A bylaw against a law: *lex superior* names the law and does not settle. 'Ako zakonom nije drugačije propisano' yields to laws only.
 -/
@@ -45,6 +46,8 @@ structure Application where
   expresslyAuthorised : Bool
   /-- it cannot do its legal duty without the stored data -/
   cannotDoWithout : Bool
+  /-- the applicant expressly consented to this use of the data -/
+  consented : Bool
   /-- the applicant has changed considerably or for good and is sent to have the data taken -/
   sentForChange : Bool
   deriving Repr
@@ -73,7 +76,10 @@ def otherwiseProvided : List (Exception Application) :=
   [{ source := cardLaw "čl. 24 st. 1", holds := fun a => a.cardAuthority = true },
    { source := agencyLaw "čl. 9 st. 3 tač. a", holds := fun a => a.cardAuthority = true },
    { source := agencyLaw "čl. 9 st. 3 tač. b", holds := fun a => a.expresslyAuthorised = true },
-   { source := agencyLaw "čl. 9 st. 3 tač. c", holds := fun a => a.cannotDoWithout = true }]
+   { source := agencyLaw "čl. 9 st. 3 tač. c", holds := fun a => a.cannotDoWithout = true },
+   { source := { jurisdiction := .state, rank := .law, act := "Zakon o zaštiti ličnih podataka", gazette := "Službeni glasnik BiH 12/25",
+                 article := "čl. 11 st. 2 tač. a" }
+     holds := fun a => a.consented = true }]
 
 /-- ZLK čl. 25 st. 1 (quoted above): the data of the identity card registers. Issuing a travel document does not carry out the ZLK. It yields to laws only. -/
 def onlyForCards (es : List (Exception Application)) : Norm Application Origin :=
@@ -94,13 +100,14 @@ def useExisting : Norm Application Origin :=
 
 /-- A woman who applied for an identity card a year ago applies for her first passport at a consulate. -/
 def witness : Application :=
-  { monthsSinceCard := 12, cardAuthority := false, expresslyAuthorised := false, cannotDoWithout := false, sentForChange := false }
+  { monthsSinceCard := 12, cardAuthority := false, expresslyAuthorised := false, cannotDoWithout := false, consented := false
+    sentForChange := false }
 
 theorem collide : Collide (onlyForCards otherwiseProvided) useExisting witness := by
   refine ⟨⟨trivial, ?_⟩, ⟨(by decide : 12 ≤ 36), ?_⟩, fun o h => h.1 h.2⟩
   · intro e he
     simp only [onlyForCards, otherwiseProvided, List.mem_cons, List.not_mem_nil, or_false] at he
-    rcases he with rfl | rfl | rfl | rfl <;> simp [witness]
+    rcases he with rfl | rfl | rfl | rfl | rfl <;> simp [witness]
   · intro e he
     simp only [useExisting, List.mem_cons, List.not_mem_nil, or_false] at he
     subst he
