@@ -45,6 +45,7 @@ Modelling choices.
   application for entry, nothing would collide (`no_collision_if_separate`).
 * Situation: the founder of a research institute as an institution ('ustanova'). Units of higher education institutions are
   left out for both norms.
+  So are institutes whose founding began under the earlier rules, by which it ends (law čl. 37 st. 4).
 * The 'potreban broj' is the canton's own, for both norms: the instruction leaves it to other rules. Researchers are counted by
   their highest degree, with an election to the matching title; titles are proved separately (tač. f, whose bracket names the proofs of employment).
 -/

@@ -36,6 +36,7 @@ Modelling choices.
   nothing would collide (`no_collision_if_only_permission`).
 * The decision is read as the law describes it, without a term or condition that puts the start of work off to the entry.
 * Situation: a newly founded institute as an institution ('ustanova') that has not yet started work; both norms are on it.
+  Institutes whose founding began under the earlier rules are left out for both norms: it ends under those rules (law čl. 37 st. 4).
 -/
 
 namespace BihLaw.Findings.Bih1785
