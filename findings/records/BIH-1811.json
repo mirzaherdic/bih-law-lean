@@ -1,7 +1,7 @@
 {
   "id": "BIH-1811",
   "title": "Deputy ministers in Hercegovačko-neretvanski kanton: appointed by the governor (Ustav HNK čl. 49 st. 1, 48 st. 2) vs 'Ministri nemaju zamjenike' (Ustav Federacije BiH čl. V.8 st. 2; Zakon o Vladi HNK čl. 7 st. 3)",
-  "kind": "duty_conflict",
+  "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
   "severity": "medium",
@@ -43,7 +43,11 @@
       "quote": "Ministri nemaju zamjenike."
     }
   ],
-  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: whoever appoints the members of the Government. The cantonal Constitution has deputy ministers appointed together with the Government and has minister and deputy come from different constituent peoples; the federal Constitution and the canton's own law say that ministers have no deputies. Witness: a new Government is formed: one text asks for deputy ministers, the others exclude the office. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Inside the canton the Constitution stands above the Zakon o Vladi. Doubt: čl. 49 may be read as saying only who appoints deputy ministers if there are any; čl. 48 st. 2 and 50 st. 2 take the office for granted. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "explanation": "Proved in MH-1334 (BihLaw.Findings.Bih1811.conflict against the federal Constitution, conflict_law against the canton's own Zakon o Vladi; GenuineConflict). Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: whoever appoints the members of the Government. The cantonal Constitution lets the governor appoint deputy ministers together with the Government; the federal Constitution and the canton's own law say that ministers have no deputies. Witness: the governor gives a minister a deputy of another constituent people, the deputy governor agrees and 20 of the 30 deputies confirm. Changed from the candidate: the kind is a permission conflict, not a duty conflict. The least čl. 49 st. 1 says is that the governor may appoint deputy ministers, and that is enough; read as a duty it collides too (collide_as_duty). Reading rejected: that čl. 49 st. 1 says only who appoints deputy ministers if some other text creates the office; then nothing collides (no_collision_if_conditional), but the article names them beside the Government itself and st. 2 has every vacant place filled. Čl. 48 st. 2 (minister and deputy of different peoples) does not collide by itself: it is met where there are no deputy ministers (no_collision_peoples). That fits the judgment of the Constitutional Court of FBiH U-48/17 of 16 May 2018 (Službene novine Federacije BiH 56/18), which found čl. 48 st. 1 and 2 in conformity with the federal Constitution; čl. 49 was not before the Court. Priority: two legal orders and neither text yields; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Inside the canton the Constitution stands above the Zakon o Vladi. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
   "found_in": "MH-1329",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1811",
+    "theorem": "BihLaw.Findings.Bih1811.conflict"
+  }
 }

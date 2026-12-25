@@ -1,6 +1,6 @@
 {
   "id": "BIH-1809",
-  "title": "Term of the deputies of the Assembly of Hercegovačko-neretvanski kanton: two years (Ustav HNK čl. 24) vs four years (Ustav Federacije BiH čl. V.5 st. 2; Izborni zakon BiH čl. 1.3a st. 2)",
+  "title": "Term of the deputies of the Assembly of Hercegovačko-neretvanski kanton: two years (Ustav HNK čl. 24) vs four years (Ustav Federacije BiH čl. V.5 st. 2; Izborni zakon BiH čl. 1.3a st. 2, 13.11)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -32,9 +32,22 @@
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
       "article": "čl. 1.3a st. 2",
       "quote": "Mandat članova predstavničkih tijela izabranih na redovnim izborima traje četiri godine i teče od dana objavljivanja rezultata izbora u Službenom glasniku BiH."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 13.11",
+      "quote": "Mandat općinskog vijeća, skupštine općine, gradskog vijeća, skupštine grada, odnosno kantonalne skupštine traje četiri (4) godine."
     }
   ],
-  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the deputies, and the authorities that call the elections. Witness: a deputy elected at regular elections, three years after the results were published: under čl. 24 the term has run out, under the federal Constitution and the state election law it runs for another year. No amendment touched čl. 24, although the canton's Amendment IX gave municipal councillors four years (čl. 70 st. 3). Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubt: none found on the overlap; elections have in fact followed the state law. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "explanation": "Proved in MH-1334 (BihLaw.Findings.Bih1809.conflict against the federal Constitution, conflict_state against the election law; GenuineConflict). Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the deputies, and the authorities that call the elections. Witness: a deputy elected at regular elections, three years after the results were published: under čl. 24 the term ran out a year ago, under the federal Constitution and the state election law it runs for another year. The terms clash in every month of the third and fourth year; in the first two nothing collides. No amendment touched čl. 24, although the canton's Amendment IX gave municipal councillors four years (čl. 70 st. 3). Added in MH-1334: Izborni zakon čl. 13.11, which gives cantonal assemblies four years by name. Readings: (1) only the state law says from when the term runs (publication of the results); the proof counts all terms from that day, and as the Assembly meets within ten days of it another start would move the end by days only; (2) grounds of early end (Izborni zakon čl. 1.10) and dissolution (Ustav HNK čl. 38 st. 4, 5) are exceptions to all the texts. Priority: two legal orders and neither text yields; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. In practice elections follow the state law. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
   "found_in": "MH-1329",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1809",
+    "theorem": "BihLaw.Findings.Bih1809.conflict"
+  }
 }

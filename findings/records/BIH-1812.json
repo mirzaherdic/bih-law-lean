@@ -3,7 +3,7 @@
   "title": "Deputy prime minister of Hercegovačko-neretvanski kanton: part of the Government (Ustav HNK čl. 48 st. 1) vs a Government of the prime minister and the ministers only (Ustav Federacije BiH čl. V.8 st. 3; Zakon o Vladi HNK čl. 6 st. 1)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "Vladu čine predsjednik i jedanaest ministara koji rukovode ministarstvima."
     }
   ],
-  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: whoever forms the Government. Witness: a Government of a president and eleven ministers who head ministries, as the Zakon o Vladi has it, has no deputy president; a Government with a deputy president who heads no ministry is outside the federal rule and the law. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Inside the canton the Constitution stands above the law. Doubt, and the first thing to settle at certification: one of the ministers may also be deputy president (in the Federation's Government deputy prime ministers hold a ministry, čl. IV.B.7 d)); on that reading all three are met and nothing collides. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: whoever forms the Government. Witness: a Government of a president and eleven ministers who head ministries, as the Zakon o Vladi has it, has no deputy president; a Government with a deputy president who heads no ministry is outside the federal rule and the law. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Inside the canton the Constitution stands above the law. Settled in MH-1334, see the reason for the rejection: one of the ministers may also be deputy president (in the Federation's Government deputy prime ministers hold a ministry, čl. IV.B.7 d)); on that reading all three are met and nothing collides. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
   "found_in": "MH-1329",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1812",
+    "theorem": "BihLaw.Findings.Bih1812.no_conflict"
+  },
+  "rejected_reason": "No collision: one of the ministers can be the deputy president. A Government of a president and eleven ministers who head ministries, one of whom, of another constituent people than the president, is also deputy president, meets Ustav HNK čl. 48 st. 1 and 2, Ustav Federacije BiH čl. V.8 st. 3 and Zakon o Vladi HNK čl. 6 st. 1 (BihLaw.Findings.Bih1812.no_conflict, no_conflict_law). None of the three acts forbids a minister to hold both; the federal Constitution takes the deputies of its own prime minister from the ministers ('koji se biraju iz reda ministara', čl. IV.B.4; 'vršenje dužnosti ministra', čl. IV.B.7 d)). The Constitutional Court of FBiH, U-48/17 of 16 May 2018 (56/18), also found čl. 48 st. 1 and 2 in conformity with the federal Constitution, without reasons on this point. The texts would collide only if the deputy president had to be a person beside the ministers (collide_if_separate), which čl. 48 st. 1 does not say."
 }

@@ -280,6 +280,8 @@ Acts: `canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona` 
   present rule without the FBiH Constitution, chapter V, beside them.
 - **Searched in MH-1329** (`documentation/leads/mh-1329-hnk-constitution-government.md`): those points against FBiH chapters V and VI, the state election law
   and the Zakon o Vladi. Decrees with the force of law follow the Constitution inside the canton (Zakon o Vladi čl. 16 st. 2), so čl. 12 st. 3 is no conflict there.
+- **Deputy president of the Government: no conflict** (MH-1334, BIH-1812 rejected). One of the ministers can hold the office, so čl. 48 st. 1 fits FBiH čl. V.8 st. 3 and the
+  Zakon o Vladi čl. 6 st. 1; U-48/17 found čl. 48 st. 1 and 2 in conformity. Čl. 49 (the governor appoints the Government and deputy ministers) was not before that Court (BIH-1810, BIH-1811).
 - **Mayor of Mostar: no conflict.** HNK čl. V.A tač. 7 (only councillors) says the same as FBiH čl. VI.C tač. 7 since Decision 44/07 (32/07); the FBiH consolidated
   text in the corpus still prints 'Svaki građanin …', see its `meta.json`.
 - **Compared with the canton's laws and with the ZKP in MH-1331** (`documentation/leads/mh-1331-hnk-laws-constitution.md`). The approval of čl. 53 before a prosecution fits the

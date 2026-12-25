@@ -97206,7 +97206,7 @@
   },
   {
     "id": "BIH-1809",
-    "title": "Term of the deputies of the Assembly of Hercegovačko-neretvanski kanton: two years (Ustav HNK čl. 24) vs four years (Ustav Federacije BiH čl. V.5 st. 2; Izborni zakon BiH čl. 1.3a st. 2)",
+    "title": "Term of the deputies of the Assembly of Hercegovačko-neretvanski kanton: two years (Ustav HNK čl. 24) vs four years (Ustav Federacije BiH čl. V.5 st. 2; Izborni zakon BiH čl. 1.3a st. 2, 13.11)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -97238,11 +97238,24 @@
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
         "article": "čl. 1.3a st. 2",
         "quote": "Mandat članova predstavničkih tijela izabranih na redovnim izborima traje četiri godine i teče od dana objavljivanja rezultata izbora u Službenom glasniku BiH."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 13.11",
+        "quote": "Mandat općinskog vijeća, skupštine općine, gradskog vijeća, skupštine grada, odnosno kantonalne skupštine traje četiri (4) godine."
       }
     ],
-    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the deputies, and the authorities that call the elections. Witness: a deputy elected at regular elections, three years after the results were published: under čl. 24 the term has run out, under the federal Constitution and the state election law it runs for another year. No amendment touched čl. 24, although the canton's Amendment IX gave municipal councillors four years (čl. 70 st. 3). Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubt: none found on the overlap; elections have in fact followed the state law. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+    "explanation": "Proved in MH-1334 (BihLaw.Findings.Bih1809.conflict against the federal Constitution, conflict_state against the election law; GenuineConflict). Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the deputies, and the authorities that call the elections. Witness: a deputy elected at regular elections, three years after the results were published: under čl. 24 the term ran out a year ago, under the federal Constitution and the state election law it runs for another year. The terms clash in every month of the third and fourth year; in the first two nothing collides. No amendment touched čl. 24, although the canton's Amendment IX gave municipal councillors four years (čl. 70 st. 3). Added in MH-1334: Izborni zakon čl. 13.11, which gives cantonal assemblies four years by name. Readings: (1) only the state law says from when the term runs (publication of the results); the proof counts all terms from that day, and as the Assembly meets within ten days of it another start would move the end by days only; (2) grounds of early end (Izborni zakon čl. 1.10) and dissolution (Ustav HNK čl. 38 st. 4, 5) are exceptions to all the texts. Priority: two legal orders and neither text yields; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. In practice elections follow the state law. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
     "found_in": "MH-1329",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1809",
+      "theorem": "BihLaw.Findings.Bih1809.conflict"
+    }
   },
   {
     "id": "BIH-1810",
@@ -97307,14 +97320,18 @@
         "quote": "Kandidat za mjesto predsjednika Vlade predlaže ministre."
       }
     ],
-    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: whoever is to choose the members of a new Government. Witness: after elections a Government is formed: under the cantonal Constitution the governor chooses it, under the federal one the chair of the Assembly names the candidate for prime minister and that candidate proposes the ministers; both then go to the Assembly for confirmation, which the two rules share. The canton's own Zakon o Vladi (2007) follows the federal rule against its own Constitution, so the pair also stands inside the canton. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Inside the canton the Constitution is above the law. Doubts: (1) the governor could in theory appoint the very persons the candidate proposed; this is read as a second choice the federal rule does not know, not as compliance; (2) whether the office of governor is still filled was not read anywhere in the corpus: the articles on it (čl. 38, 40 to 47, 50) still stand, although Amendment V (7/04) deleted čl. 42 st. 4. The governor's power to dismiss the Government (čl. 50 st. 1) has no federal provision so direct against it and is not claimed. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+    "explanation": "Proved in MH-1334 (BihLaw.Findings.Bih1810.conflict against the federal Constitution, conflict_law against the canton's own Zakon o Vladi; GenuineConflict). Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: whoever is to choose the members of a new Government. Witness: the governor, with the deputy governor's consent, appoints one Government; the chair of the Assembly, after consulting the deputies, names another person as candidate for prime minister, who proposes other ministers. Only one Government can be put to the Assembly for confirmation: the governor's under the cantonal Constitution, the candidate's under the federal one and under the canton's own law of 2007. Where both lead to the same persons nothing collides (collide_iff). The reading it rests on: the governor's appointment is a choice, not the signing of the candidate's list. Čl. 49 st. 1 ties it only to the deputy governor's consent, čl. 45 a) and 46 give it to the governor without naming any proposal, and čl. V.8 takes the Government from the candidate's list to the Assembly and names nobody between them. On the other reading (the governor formally appoints whoever was named and proposed) nothing collides (no_collision_if_formal). Not verified: whether the office of governor is still filled; the articles on it (čl. 38, 40 to 47, 50) stand, although Amendment V (7/04) deleted čl. 42 st. 4. The governor's power to dismiss the Government (čl. 50 st. 1) has no federal provision so direct against it and is not claimed. Priority: two legal orders and neither text yields; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Inside the canton the Constitution is above the law. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
     "found_in": "MH-1329",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1810",
+      "theorem": "BihLaw.Findings.Bih1810.conflict"
+    }
   },
   {
     "id": "BIH-1811",
     "title": "Deputy ministers in Hercegovačko-neretvanski kanton: appointed by the governor (Ustav HNK čl. 49 st. 1, 48 st. 2) vs 'Ministri nemaju zamjenike' (Ustav Federacije BiH čl. V.8 st. 2; Zakon o Vladi HNK čl. 7 st. 3)",
-    "kind": "duty_conflict",
+    "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
     "severity": "medium",
@@ -97356,16 +97373,20 @@
         "quote": "Ministri nemaju zamjenike."
       }
     ],
-    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: whoever appoints the members of the Government. The cantonal Constitution has deputy ministers appointed together with the Government and has minister and deputy come from different constituent peoples; the federal Constitution and the canton's own law say that ministers have no deputies. Witness: a new Government is formed: one text asks for deputy ministers, the others exclude the office. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Inside the canton the Constitution stands above the Zakon o Vladi. Doubt: čl. 49 may be read as saying only who appoints deputy ministers if there are any; čl. 48 st. 2 and 50 st. 2 take the office for granted. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+    "explanation": "Proved in MH-1334 (BihLaw.Findings.Bih1811.conflict against the federal Constitution, conflict_law against the canton's own Zakon o Vladi; GenuineConflict). Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: whoever appoints the members of the Government. The cantonal Constitution lets the governor appoint deputy ministers together with the Government; the federal Constitution and the canton's own law say that ministers have no deputies. Witness: the governor gives a minister a deputy of another constituent people, the deputy governor agrees and 20 of the 30 deputies confirm. Changed from the candidate: the kind is a permission conflict, not a duty conflict. The least čl. 49 st. 1 says is that the governor may appoint deputy ministers, and that is enough; read as a duty it collides too (collide_as_duty). Reading rejected: that čl. 49 st. 1 says only who appoints deputy ministers if some other text creates the office; then nothing collides (no_collision_if_conditional), but the article names them beside the Government itself and st. 2 has every vacant place filled. Čl. 48 st. 2 (minister and deputy of different peoples) does not collide by itself: it is met where there are no deputy ministers (no_collision_peoples). That fits the judgment of the Constitutional Court of FBiH U-48/17 of 16 May 2018 (Službene novine Federacije BiH 56/18), which found čl. 48 st. 1 and 2 in conformity with the federal Constitution; čl. 49 was not before the Court. Priority: two legal orders and neither text yields; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Inside the canton the Constitution stands above the Zakon o Vladi. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
     "found_in": "MH-1329",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1811",
+      "theorem": "BihLaw.Findings.Bih1811.conflict"
+    }
   },
   {
     "id": "BIH-1812",
     "title": "Deputy prime minister of Hercegovačko-neretvanski kanton: part of the Government (Ustav HNK čl. 48 st. 1) vs a Government of the prime minister and the ministers only (Ustav Federacije BiH čl. V.8 st. 3; Zakon o Vladi HNK čl. 6 st. 1)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -97396,9 +97417,14 @@
         "quote": "Vladu čine predsjednik i jedanaest ministara koji rukovode ministarstvima."
       }
     ],
-    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: whoever forms the Government. Witness: a Government of a president and eleven ministers who head ministries, as the Zakon o Vladi has it, has no deputy president; a Government with a deputy president who heads no ministry is outside the federal rule and the law. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Inside the canton the Constitution stands above the law. Doubt, and the first thing to settle at certification: one of the ministers may also be deputy president (in the Federation's Government deputy prime ministers hold a ministry, čl. IV.B.7 d)); on that reading all three are met and nothing collides. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: whoever forms the Government. Witness: a Government of a president and eleven ministers who head ministries, as the Zakon o Vladi has it, has no deputy president; a Government with a deputy president who heads no ministry is outside the federal rule and the law. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Inside the canton the Constitution stands above the law. Settled in MH-1334, see the reason for the rejection: one of the ministers may also be deputy president (in the Federation's Government deputy prime ministers hold a ministry, čl. IV.B.7 d)); on that reading all three are met and nothing collides. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
     "found_in": "MH-1329",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1812",
+      "theorem": "BihLaw.Findings.Bih1812.no_conflict"
+    },
+    "rejected_reason": "No collision: one of the ministers can be the deputy president. A Government of a president and eleven ministers who head ministries, one of whom, of another constituent people than the president, is also deputy president, meets Ustav HNK čl. 48 st. 1 and 2, Ustav Federacije BiH čl. V.8 st. 3 and Zakon o Vladi HNK čl. 6 st. 1 (BihLaw.Findings.Bih1812.no_conflict, no_conflict_law). None of the three acts forbids a minister to hold both; the federal Constitution takes the deputies of its own prime minister from the ministers ('koji se biraju iz reda ministara', čl. IV.B.4; 'vršenje dužnosti ministra', čl. IV.B.7 d)). The Constitutional Court of FBiH, U-48/17 of 16 May 2018 (56/18), also found čl. 48 st. 1 and 2 in conformity with the federal Constitution, without reasons on this point. The texts would collide only if the deputy president had to be a person beside the ministers (collide_if_separate), which čl. 48 st. 1 does not say."
   },
   {
     "id": "BIH-1813",

@@ -36,6 +36,8 @@ Since then the laws on the courts (MH-1368) and on the Council (MH-1431) are in 
 | BIH-1827 | Largest number of municipal councillors in Hercegovačko-neretvanski kanton: 30 (Ustav HNK čl. 69) vs up to 31 in a municipality with more than 20,000 registered voters (Izborni zakon BiH čl. 13.2 tač. 3) | permission_conflict |
 | BIH-1828 | Immigration and asylum: a matter for which Hercegovačko-neretvanski kanton and the Federation are responsible (Ustav HNK čl. 16 tač. g) vs a competence of the institutions of Bosnia and Herzegovina (Ustav BiH čl. III st. 1 tač. f) | competence |
 
+Batch 1 (MH-1334): BIH-1809, BIH-1810, BIH-1811 proved once; BIH-1812 rejected (a minister can be the deputy president); BIH-1813 rejected (MH-1152, judgment U-48/17).
+
 ## The leads of MH-1326
 
 | Lead | Disposition | Reason |

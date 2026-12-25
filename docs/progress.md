@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1334 · Hercegovačko-neretvanski kanton Constitution, term and Government: BIH-1809 (two or four years), BIH-1810 (who forms the Government), BIH-1811 (deputy ministers, now a permission conflict) proved once; BIH-1812 rejected with a proof of no conflict (a minister can be deputy president); BIH-1813 was already rejected (MH-1152)
 - 2026-12-25 · MH-1335 · Cross-check: BIH-1368, 1373, 1378, 1384 certified (Kanton 10 employees law against the FBiH employees law)
 - 2026-12-25 · MH-1689 · Norms of the Kanton 10 law on local self-government (4/98, 13/00, 10/05): 194 norms on all 52 articles, every paragraph linked; doubts (Župan or president of the Assembly in čl. 44, election of the mayor by the council, two-year term) in the conditions; leads in documentation/leads/mh-1689-canton-10-local-self-government.md for the candidate search MH-1690
 - 2026-12-25 · MH-1333 · Hercegovačko-neretvanski kanton Constitution, judges: BIH-1814, 1815, 1816, 1817 proved once (cross-check filed); BIH-1818 changed to competence, stays a candidate
