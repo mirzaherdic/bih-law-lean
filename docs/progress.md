@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1328 · Cross-check: BIH-1346, 1350, 1353, 1355, 1363 (Kanton 10 vs FBiH law on employees: internal advertisement, fixed term without advertisement, time to apply, appeal period and body) certified by a second formalization made blind
 - 2026-12-25 · MH-1324 · Cross-check: BIH-1366, 1371, 1376, 1381, 1389 certified (USK civil service law against the federal employees law)
 - 2026-12-25 · MH-1325 · Cross-check of the Posavina employees rules vs the FBiH employees law: BIH-1377, 1383, 1386, 1390 certified; BIH-1382 (pay during suspension) proved twice but stays a candidate until MH-1683 settles whether 45/10 čl. 69 ended federal čl. 67
 - 2026-12-25 · MH-1323 · BIH-1360 proved (Unsko-sanski kanton, end of an employee's employment for loss of citizenship: the appeal delays only under the federal law); the reverse case, disciplinary dismissal, recorded as BIH-2269
