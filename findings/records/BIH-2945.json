@@ -1,0 +1,67 @@
+{
+  "id": "BIH-2945",
+  "title": "Reactivating a deactivated firearm in Srednjobosanski kanton: fine of 100–500 KM (Zakon o nabavci, držanju i nošenju oružja i municije čl. 73 st. 1 tač. c with čl. 27 st. 8) vs 50–500 KM (čl. 74 st. 1 tač. e with čl. 29 st. 12)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 73 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Novčanom kaznom u iznosu od 100,00 KM do 500,00 KM kaznit će se za prekršaj fizičko lice:"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 73 st. 1 tač. c",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "ako osposobi za upotrebu vatreno oružje koje je bilo onesposobljeno [stav (8) člana 27. ovoga zakona]"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 27 st. 8",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Ne smije se osposobljavati vatreno oružje koje je onesposobljeno za upotrebu."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 74 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Novčanom kaznom u iznosu od 50,00 KM do 500,00 KM kaznit će se za prekršaj fizičko lice:"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 74 st. 1 tač. e",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "ako postupi protivno odredbama stavova (4), (5), (6), (8), (9), (11) i (12) člana 29. ovoga zakona"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 29 st. 12",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Ne smije se osposobljavati vatreno oružje koje je onesposobljeno za upotrebu."
+    }
+  ],
+  "explanation": "Who: the misdemeanour court and a natural person who makes a deactivated pistol fire again. Čl. 27 st. 8 and čl. 29 st. 12 are the same sentence, and the penal chapter punishes the breach of each with its own range. One prohibition is stated in two articles, so its breach is one misdemeanour (docs/method/conflicts.md, 'Two fine ranges for one act') and both ranges bound the one fine. If they were two misdemeanours each range would bound its own fine and nothing would collide (FBiH Zakon o prekršajima čl. 24; control `no_collision_if_two`). Witness: a fine of 60 KM without mitigation, allowed by čl. 74 and below the minimum of čl. 73. The ceilings are the same, so the witness has to be below a minimum: a mitigated fine (Zakon o prekršajima čl. 19) can go there too, and the proof must exclude it. Doubt: čl. 27 is about old and trophy weapons, so its st. 8 may be read as limited to them and be the special rule; its words have no such limit and tač. c repeats them for any firearm.",
+  "found_in": "MH-1680",
+  "found_at": "2026-12-25"
+}

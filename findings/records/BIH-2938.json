@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2938",
+  "title": "Acquiring a firearm without an approval in Srednjobosanski kanton: a fine or prison up to one year (Zakon o nabavci, držanju i nošenju oružja i municije čl. 69 st. 1) vs prison up to three years and no fine (FBiH Krivični zakon čl. 371 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 69 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Novčanom kaznom u iznosu od 500,00 KM do 5.000,00 KM ili zatvorskom kaznom u trajanju do jedne godine kaznit će se za krivično djelo lice koje bez odobrenja nabavi ili nosi vatreno oružje ako je za nabavu i nošenje tog oružja potrebna važeća isprava o oružju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine"
+    }
+  ],
+  "explanation": "Who: the criminal court and a person who buys a pistol without an approval. The purchase is also 'neovlašćeno … nabavi' under the KZ. Witness: a sentence of two years, allowed by the KZ and above the cantonal ceiling of one year; or a fine, allowed by the canton and not by the KZ. Is it one offence? The same person, act, weapon and protected interest are described twice, so the two bands bound one sentence (docs/method/conflicts.md, 'Two penalty bands for one act'); if they are two offences, each band has its own sentence and nothing collides (control `no_collision_if_two`). KZ čl. 2 st. 1 counts cantonal criminal provisions as part of the criminal legislation in the Federation, so the canton's offence is not void on that ground, and no clause in either law says which applies. Priority: different legal orders, so neither the later nor the special rule decides. Whether a canton may prescribe an offence the federal code already has is a question of competence, not claimed here. Take the witness above the ceiling: mitigation (KZ čl. 50 and 51) lets a court replace prison by a fine but never exceed the cantonal maximum. Carrying ('nosi') is not in KZ čl. 371 st. 1 and is no part of the claim. For a larger quantity the KZ prescribes one to ten years (čl. 371 st. 2), and čl. 69 makes no difference by quantity: the same question as BIH-2781.",
+  "found_in": "MH-1680",
+  "found_at": "2026-12-25"
+}

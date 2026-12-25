@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2953",
+  "title": "Lending a sports pistol in Kanton 10 to a person with a licence for the same kind of weapon: lending pistols and revolvers prohibited (Zakon o oružju i streljivu čl. 40 st. 1) vs a natural person may lend a sports weapon (čl. 40 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "article": "čl. 40 st. 1",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "quote": "Zabranjeno je davanje pištolja i revolvera na posudbu drugoj osobi."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "article": "čl. 40 st. 2",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "quote": "Fizička osoba može športsko oružje dati na posudbu osobi koja ima oružni list izdat u skladu s ovim zakonom, za istu vrstu oružja koje se daje na posudbu."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "article": "čl. 3",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "quote": "športsko oružje je vatreno, zračno, hladno i oružje s tetivom ili oprugom koje se koristi u streljaštvu ili drugim športskim disciplinama u skladu s ovim zakonom, pravilima međunarodnih športskih federacija i drugim propisima"
+    }
+  ],
+  "explanation": "Who: a sports shooter who lends a match pistol to a colleague with a licence for the same kind of weapon. Čl. 3 defines sports weapons as firearms (and others) used in shooting sports, with no limit to long ones. Čl. 40 st. 2 lets a natural person lend one to a person with a licence for the same kind; st. 1 forbids lending pistols and revolvers to anyone. The sets cross: the ban also reaches pistols for personal protection, the permission also rifles, so neither is the special rule; both stand in one article. Doubts: (1) the ban may be read as the limit on the permission (only long weapons may be lent), or the permission as the exception to the ban; each leaves the other paragraph with cases of its own, and the text has no 'osim' or 'izuzetno' that picks one; (2) st. 3 has the same form for hunting weapons inside a hunting ground, and čl. 7 st. 6 knows hunting pistols and revolvers. The same question as BIH-2890 (Županija Posavska).",
+  "found_in": "MH-1680",
+  "found_at": "2026-12-25"
+}

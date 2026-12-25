@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2948",
+  "title": "Acquiring a category C weapon in Srednjobosanski kanton: only a person who already has a weapon permit (Zakon o nabavci, držanju i nošenju oružja i municije čl. 7 tač. c) vs any natural person over 18 and any legal person (čl. 28 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 7 tač. c",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Pravo na nabavku oružja C kategorije ostvaruje lice koje već ima dozvolu za posjedovanje i nošenje oružja."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 28 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Nabavljati i držati oružje C kategorije smije fizičko lice starije od 18 godina i pravno lice, s tim da su obavezni to prijaviti nadležnoj policijskoj stanici."
+    }
+  ],
+  "explanation": "Who: a person of 30 who has no weapon and no permit and buys a category C weapon, and the police who receive the report. Čl. 28 st. 1 lets every natural person over 18 acquire it, with a duty to report only; the last sentence of čl. 7 tač. c gives the right to a person who already has a permit to hold and carry a weapon. For a first weapon one provision says yes and the other no. A legal person has no permit to carry at all, so for it čl. 7 would empty čl. 28. Doubts: (1) the sentence in čl. 7 may be read as one more condition beside those of čl. 28, both to be met; then čl. 28 st. 1 ('smije fizičko lice starije od 18 godina') says less than it seems, and 'smije … s tim da su obavezni to prijaviti' names the report as the only condition; (2) it may be read as a statement about holders that leaves others out, but then it says nothing; (3) one may be called the special rule: both are about exactly category C and acquisition, so neither is narrower in its subject. Čl. 29 st. 1 (sale only to a person with a valid document) points to čl. 7; čl. 73 st. 1 tač. d (fine only for sale to a person under 18) points to čl. 28.",
+  "found_in": "MH-1680",
+  "found_at": "2026-12-25"
+}

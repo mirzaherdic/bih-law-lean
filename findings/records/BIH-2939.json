@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2939",
+  "title": "Acquiring or selling a category B firearm without a document in Hercegovačko-neretvanski kanton: a fine or prison up to one year (Zakon o oružju i municiji čl. 65 st. 1 tač. a) vs prison up to three years and no fine (FBiH Krivični zakon čl. 371 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 5/17, 5/20",
+      "article": "čl. 65 st. 1",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951581065.pdf",
+      "quote": "Novčanom kaznom u iznosu od 500,00 do 5000,00 KM ili kaznom zatvora do jedne godine, kaznit će se fizička osoba ako:"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 5/17, 5/20",
+      "article": "čl. 65 st. 1 tač. a",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951581065.pdf",
+      "quote": "bez važeće isprave o oružju nabavlja, drži, nosi ili proda oružje ili bitne dijelove za oružje kategorije B"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine"
+    }
+  ],
+  "explanation": "Who: the criminal court and a person who buys a pistol without a document. The purchase is also 'neovlašćeno … nabavi' under the KZ. Witness: a sentence of two years, allowed by the KZ and above the cantonal ceiling of one year; or a fine, allowed by the canton and not by the KZ. Is it one offence? The same person, act, weapon and protected interest are described twice, so the two bands bound one sentence (docs/method/conflicts.md, 'Two penalty bands for one act'); if they are two offences, each band has its own sentence and nothing collides (control `no_collision_if_two`). KZ čl. 2 st. 1 counts cantonal criminal provisions as part of the criminal legislation in the Federation, so the canton's offence is not void on that ground, and no clause in either law says which applies. Priority: different legal orders, so neither the later nor the special rule decides. Whether a canton may prescribe an offence the federal code already has is a question of competence, not claimed here. Take the witness above the ceiling: mitigation (KZ čl. 50 and 51) lets a court replace prison by a fine but never exceed the cantonal maximum. Holding and carrying a category B weapon are not in KZ čl. 371 st. 1 (citizens may acquire it with an approval) and are no part of the claim.",
+  "found_in": "MH-1680",
+  "found_at": "2026-12-25"
+}

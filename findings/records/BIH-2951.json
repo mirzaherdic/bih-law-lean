@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2951",
+  "title": "Lending a sports pistol in Srednjobosanski kanton to a person with a document for the same kind of weapon: lending pistols and revolvers prohibited (Zakon o nabavci, držanju i nošenju oružja i municije čl. 35 st. 1) vs lending sports weapons allowed (čl. 35 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 35 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Zabranjeno je davanje samokresa i revolvera na poslugu drugom fizičkom i pravnom licu."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 35 st. 2",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Lovačko i sportsko oružje može se davati na poslugu drugom licu koje ima odgovarajuću ispravu za tu vrstu oružja te u slučajevima propisanim članovima 36. i 37. ovoga zakona."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 3 tač. a",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Sportsko oružje je vatreno oružje B kategorije … pištolj i revolver velikog kalibra podešeni za sportske svrhe, malokalibarska puška i malokalibarski pištolj i revolver kalibra 5,6 mm s ivičnim paljenjem"
+    }
+  ],
+  "explanation": "Who: a sports shooter who lends a small-bore match pistol to a colleague with a document for the same kind of weapon. The act defines sports weapons to include pistols and revolvers, and čl. 35 st. 2 lets sports weapons be lent to such a person; st. 1 forbids lending pistols ('samokres') and revolvers to anyone. The lender is fined 100 to 1.000 KM under čl. 71 st. 1 tač. e. The sets cross: the ban also reaches pistols for personal protection, the permission also rifles, so neither is the special rule; both stand in one article. Doubts: (1) the ban may be read as the limit on the permission (only long weapons may be lent), or the permission as the exception to the ban; each leaves the other paragraph with cases of its own, and the text has no 'osim' or 'izuzetno' that picks one; (2) čl. 36 lets shooting organisations lend weapons to members during practice and is the special rule for them: the witness is a natural person. The same question as BIH-2890 (Županija Posavska).",
+  "found_in": "MH-1680",
+  "found_at": "2026-12-25"
+}

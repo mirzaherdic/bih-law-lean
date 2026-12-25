@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2936",
+  "title": "Voluntary hand-in of a category A weapon in Kanton 10: no criminal proceedings may be started (Zakon o oružju i streljivu čl. 81 st. 4) vs the prosecutor's duty to prosecute and only a milder sentence (FBiH Zakon o krivičnom postupku čl. 18, Krivični zakon čl. 371 st. 1 and 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "article": "čl. 81 st. 4",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "quote": "Ako osoba postupi sukladno stavku (1) ovog članka, a prije poduzimanja istražnih radnji … neće se pokretati kazneni postupak."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "article": "čl. 81 st. 1",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "quote": "Osoba koja dođe u posjed oružja, bitnih dijelova i streljiva kategorije A, dužna je takvo oružje, bitne dijelove i streljivo dobrovoljno predati nadležnoj policijskoj postaji, uz prethodnu najavu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 18",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Tužilac je dužan poduzeti krivično gonjenje ako postoje dokazi da je učinjeno krivično djelo, osim ako zakonom nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko dobrovoljno preda sredstva iz stava 1. ovog člana nadležnom organu, može se blaže kazniti."
+    }
+  ],
+  "explanation": "Who: a person who bought an automatic rifle and kept it for some months, and the prosecutor. Witness: he announces it and hands it in before any investigation. Acquiring and holding it is the offence of KZ čl. 371 st. 1. The cantonal law says no criminal proceedings are started; the federal law has the prosecutor prosecute an offence for which there is evidence (ZKP čl. 18) and lets the court punish more mildly who hands the weapon in (KZ čl. 371 st. 3), which presupposes proceedings. Take a person who acquired and held the weapon, not one who found it and brought it in at once: the finder may have committed no offence. The law is new (in force 19. 5. 2026) and the rule has no time limit. Compare BIH-2776, BIH-2777 and BIH-2880. Priority: different legal orders, so neither the later nor the special rule decides. Doubts: (1) ZKP čl. 18 ends with 'osim ako zakonom nije drugačije propisano'; if 'zakon' includes a cantonal law, the prosecutor's duty yields, but čl. 371 st. 3 still gives handing in another effect: prove this reading as a control; (2) KZ čl. 2 st. 1 counts criminal provisions of cantonal laws as part of the criminal legislation in the Federation.",
+  "found_in": "MH-1680",
+  "found_at": "2026-12-25"
+}

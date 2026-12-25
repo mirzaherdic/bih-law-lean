@@ -1,0 +1,237 @@
+{
+ "issue": "MH-1680",
+ "kind": "sweep",
+ "title": "Find candidates: weapons laws of Srednjobosanski kanton, Hercegovačko-neretvanski kanton and Kanton 10, within themselves and against the FBiH Krivični zakon, criminal procedure, misdemeanour, administrative procedure and administrative disputes laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/zakon-o-nabavci-drzanju-i-nosenju-oruzja-i-municije",
+   "fingerprint": "f57ae1190b05c23f55ea80accaf3cb22f3621d86d3bb0dc623ba4e2aa2cde15f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu",
+   "fingerprint": "479c8324df54129fc4dea888df33387f974205d8db1770647c3a4d4fa195b08c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-oruzju-i-streljivu",
+   "fingerprint": "24dd936b50877f1cac2f3b0978c31725a014ff01949468aff4715c0216d78787",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "SBK weapons čl. 1–86 (all)",
+     "HNK weapons čl. 1–83 (all)",
+     "K10 weapons čl. 1–93 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1680-weapons-sbk-hnk-k10.md"
+    ],
+    "note": "Every article of the three acts read, with definitions and transitional articles; each act compared within itself, with the weapon provisions of its canton's public order law, and with the federal articles listed in the leads file. The public order laws within themselves are MH-1681. Dropped pairs with reasons in the leads file.",
+    "findings": [
+     "BIH-2935",
+     "BIH-2936",
+     "BIH-2937",
+     "BIH-2938",
+     "BIH-2939",
+     "BIH-2940",
+     "BIH-2941",
+     "BIH-2942",
+     "BIH-2943",
+     "BIH-2944",
+     "BIH-2945",
+     "BIH-2946",
+     "BIH-2947",
+     "BIH-2948",
+     "BIH-2949",
+     "BIH-2951",
+     "BIH-2952",
+     "BIH-2953",
+     "BIH-2954",
+     "BIH-2955",
+     "BIH-2956"
+    ],
+    "related": [
+     "BIH-1779",
+     "BIH-2776",
+     "BIH-2781",
+     "BIH-2783",
+     "BIH-2790",
+     "BIH-2880",
+     "BIH-2890"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "SBK čl. 7",
+     "HNK čl. 6",
+     "K10 čl. 6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1680-weapons-sbk-hnk-k10.md"
+    ],
+    "note": "The categories of weapons sort by many technical features and residual items ('ostalo vatreno oružje', 'osim onog navedenog'), and no schedule was written for them. Not searched with the tool; read by hand under semantic and dead_rule, which gave the overlaps and the empty item."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SBK čl. 1–6, 8–86",
+     "HNK čl. 1–5, 7–83",
+     "K10 čl. 1–5, 7–93"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1680-weapons-sbk-hnk-k10.md"
+    ],
+    "note": "The other categories (natural or legal person, kind of document, body) are each sorted by one provision; the points of the penal articles name different breaches, and the repeated ones were compared by reading."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "SBK čl. 3, 7",
+     "HNK čl. 4, 6",
+     "K10 čl. 3, 6, 7"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1680-weapons-sbk-hnk-k10.md"
+    ],
+    "note": "Joules, metres per second, newtons, volts, centimetres and rounds of a magazine are not units run.py takes. Read by hand: SBK at exactly 28 cm depends on whether 'do' includes the limit; HNK air weapons of 10,5 J up to 4,5 mm and string weapons of exactly 450 N are in no category, which is silence."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SBK čl. 1–2, 4–6, 8–86",
+     "HNK čl. 1–3, 5, 7–83",
+     "K10 čl. 1–2, 4–5, 8–93"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1680-weapons-sbk-hnk-k10.md"
+    ],
+    "note": "Ages, time limits and fine ranges: each number is the single condition of one rule, or the outcome (a fine range), not a threshold by which two rules sort the same case."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "SBK weapons čl. 1–86 (all)",
+     "HNK weapons čl. 1–83 (all)",
+     "K10 weapons čl. 1–93 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1680-weapons-sbk-hnk-k10.md"
+    ],
+    "note": "Every condition and in-text reference read. SBK čl. 7 c) 1 is empty beside b) 9. SBK čl. 7 b) 6 and K10 čl. 6 b) 6 looked empty and are not (leads file). HNK čl. 67 st. 1 g) and 70 st. 1 j) cite paragraphs without the duty: wrong references.",
+    "findings": [
+     "BIH-2950"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK weapons čl. 1–86 (all)",
+     "HNK weapons čl. 1–83 (all)",
+     "K10 weapons čl. 1–93 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1680-weapons-sbk-hnk-k10.md"
+    ],
+    "note": "Every duty with a time limit or a document read with what makes it possible: each can be met. HNK heirs of 18 to 20 cannot register the weapon but can sell or deactivate it in time.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK weapons čl. 1–86 (all)",
+     "HNK weapons čl. 1–83 (all)",
+     "K10 weapons čl. 1–93 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1680-weapons-sbk-hnk-k10.md"
+    ],
+    "note": "definitions.py: 67 (SBK), 43 (HNK) and 57 (K10) definitions. HNK has no circle. SBK C1 passes through 'oružje' and 'vatreno oružje', genus and species. K10 C1, C2 and C4 use the defined word in its ordinary sense inside the definition ('oružje', 'držanje oružja', 'nošenje oružja'), with čl. 6 and the documents giving the cases; C3 is a collector and the collector's permit. Read by hand: harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-nabavci-drzanju-i-nosenju-oruzja-i-municije",
+     "python3 scripts/corpus/definitions.py corpus/canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu",
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-oruzju-i-streljivu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK weapons čl. 1–86 (all)",
+     "HNK weapons čl. 1–83 (all)",
+     "K10 weapons čl. 1–93 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1680-weapons-sbk-hnk-k10.md"
+    ],
+    "note": "The express domains (čl. 1 of each act) read against the provisions, with the FBiH Zakon o upravnom postupku as subsidiary law. Missing sanctions, documents without a procedure and weapons in no category are silence, not a case of an express domain without an outcome.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK weapons čl. 1–86 (all)",
+     "HNK weapons čl. 1–83 (all)",
+     "K10 weapons čl. 1–93 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1680-weapons-sbk-hnk-k10.md"
+    ],
+    "note": "One version of each act is in corpus/, the amending laws applied. SBK čl. 79 and 81: the two years for reporting ended in the autumn of 2016, but čl. 81 st. 4 has no end (dated in the candidate). HNK čl. 72 st. 6 and K10 čl. 81 st. 4 have no time limit. The transitional rules (HNK čl. 73–75, K10 čl. 83–86) are special for old cases. K10 is in force since 19. 5. 2026.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SBK weapons čl. 1–86 (all)",
+     "HNK weapons čl. 1–83 (all)",
+     "K10 weapons čl. 1–93 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1680-weapons-sbk-hnk-k10.md"
+    ],
+    "note": "No quotas, shares or composition rules that parts of one whole must meet together.",
+    "whole_act": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2944",
+  "title": "Owner in Kanton 10 who refuses to receive a document in a weapons procedure: served by the police notice board, effective after 15 days (Zakon o oružju i streljivu čl. 82 st. 2 and 3) vs left at the home or workplace or fixed to the door, effective at once (FBiH Zakon o upravnom postupku čl. 93)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "article": "čl. 82 st. 2",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "quote": "U slučajevima kada vlasnik oružja … odbija prijem pismena i u svim drugim slučajevima u kojima nije moguće uručenje, dostavljanje pismena obavlja se putem oglasne table nadležne policijske postaje u kojoj se vodi postupak."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "article": "čl. 82 st. 3",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "quote": "Dostavljanje se smatra izvršenim poslije isteka 15 dana od dana stavljanja pismena na oglasnu tablu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 93 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "dostavljač će pismeno ostaviti u stanu ili na radnom mjestu gdje je ta osoba zaposlena ili će pismeno pribiti na vrata stana ili prostorije gdje je zaposlena."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 93 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Kad je dostavljanje pismena izvršeno na način predviđen u stavu 1. ovog člana, dostavljač će zabilježiti na dostavnici datum, sat i razlog odbijanja prijema, kao i mjesto gdje je pismeno ostavio, i time se smatra da je dostavljanje izvršeno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    }
+  ],
+  "explanation": "Who: the police station and an owner who, without a lawful reason, refuses the decision taking the weapon away. The federal law has the server leave it at the home or workplace or fix it to the door, and service is then done; the cantonal law serves it through the notice board, and service is done 15 days later. The 15 days for an appeal (čl. 82 st. 4) therefore begin on different days. The federal law binds cantonal administrative bodies (čl. 1 st. 1); only a special federal law may regulate the procedure otherwise (čl. 2). Priority: different legal orders, so čl. 82 st. 1 of the cantonal law, which applies the federal law only to what it does not regulate itself, settles nothing. The same rule as in Unsko-sanski kanton (BIH-2790). Doubt: a server could do both, but the two provisions give two dates for the one service; take the date service takes effect as the conduct. The unknown address of the same paragraph is left out: ZUP čl. 92 and 94 also use the notice board, with the same 15 days.",
+  "found_in": "MH-1680",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "BIH-2941",
+  "title": "Ban on the activity for weapons misdemeanours of craftsmen and legal persons in Srednjobosanski kanton: mandatory in every case (Zakon o nabavci, držanju i nošenju oružja i municije čl. 70 st. 3, 71 st. 4, 72 st. 2) vs the court may impose it, on a natural person only if it finds a danger of new offences (FBiH Zakon o prekršajima čl. 32 st. 3 and 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 70 st. 3",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Za prekršaj iz tačaka a) i b) stava (1) ovoga člana obrtniku se obavezno izriče sigurnosna mjera zabrana obavljanja djelatnosti."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 71 st. 4",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Za prekršaje iz stava (1) ovoga člana obrtniku se obavezno izriče sigurnosna mjera zabrana obavljanja djelatnosti."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 72 st. 2",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Za prekršaje iz stava (1) ovoga člana, uz novčanu kaznu, izriče se i sigurnosna mjera zabrana obavljanja djelatnosti i oduzimanje oružja i municije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 32 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Sud može okrivljenom fizičkom licu zabraniti vršenje poziva, djelatnosti ili dužnosti ako je počinilo prekršaj vršeći takav poziv, djelatnost ili dužnost i ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti. Zabrana kažnjenoj osobi da obavlja određene poslove može se izreći u trajanju od tri mjeseca do jedne godine, računajući od pravomoćnosti rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 32 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 12 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the misdemeanour court, a craftsman or a company that deals in weapons. Witness: a craftsman once sells ammunition to a buyer without a document (čl. 71 st. 1 tač. d); the court finds no danger of new offences. The cantonal law orders the ban ('obavezno se izriče'); the federal law lets the court leave it out and, for a natural person, does not even allow it without that danger. For a legal person (čl. 72 st. 2, 'izriče se') the federal law leaves the ban to the court. The cantonal law gives no duration. The same question as BIH-2782, BIH-2885, BIH-2886 and BIH-1779, which is certified. Priority: different legal orders; čl. 113 st. 2 names the law to apply, which docs/method/conflicts.md ('Čl. 113 of the FBiH misdemeanour law') keeps as a finding. Doubts: the measure is called 'sigurnosna mjera', the federal law's is 'zaštitna mjera' – the content is the same; čl. 32 st. 3 may not mean craftsmen, whom čl. 22 st. 4 and 6 name apart (the claim for legal persons does not need it); 'izriče se' in čl. 72 may be read as naming the measure only, 'obavezno' in čl. 70 and 71 may not.",
+  "found_in": "MH-1680",
+  "found_at": "2026-12-25"
+}

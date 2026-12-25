@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2946",
+  "title": "Craftsman or responsible person in Srednjobosanski kanton who lends a hunting or sports weapon to a person without a document: fine of 100–1.000 KM (Zakon o nabavci, držanju i nošenju oružja i municije čl. 71 st. 1 tač. e) vs 100–500 KM (čl. 75 st. 3 with st. 1 tač. j)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 71 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Novčanom kaznom u iznosu od 100,00 KM do 1.000,00 KM kaznit će se fizičko lice, odgovorno lice u pravnom licu i obrtnik za prekršaj:"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 71 st. 1 tač. e",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "ako postupi protivno odredbama člana 35. ovoga zakona"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 75 st. 3",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Za prekršaje iz stava (1) ovoga člana kaznit će se, novčanom kaznom u iznosu od 100,00 KM do 500,00 KM, odgovorno lice u pravnom licu i obrtnik."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 75 st. 1 tač. j",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "ako postupi protivno odredbama stava (2) člana 35. ovoga zakona"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 35 st. 2",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Lovačko i sportsko oružje može se davati na poslugu drugom licu koje ima odgovarajuću ispravu za tu vrstu oružja te u slučajevima propisanim članovima 36. i 37. ovoga zakona."
+    }
+  ],
+  "explanation": "Who: the misdemeanour court and a craftsman (or the responsible person of a company) who lends a hunting rifle to a customer without a document. Čl. 71 names the craftsman and the responsible person and punishes every breach of čl. 35; čl. 75 st. 3 punishes the same two for the offences of st. 1, among them the breach of čl. 35 st. 2. It is one rule, one act and one offender, so one misdemeanour (docs/method/conflicts.md, 'Two fine ranges for one act'). Witness: a fine of 700 KM, allowed by čl. 71 and above the ceiling of čl. 75 st. 3; mitigation (FBiH Zakon o prekršajima čl. 19) never goes above a ceiling. If they were two misdemeanours each range would bound its own fine and nothing would collide (čl. 24; control `no_collision_if_two`). The ban on the craftsman's activity differs too: mandatory under čl. 71 st. 4, left to the court under čl. 75 st. 4. Doubts: tač. j names one paragraph and tač. e the whole article, but the bans of čl. 35 are different facts, compared one by one, so tač. j is not the special rule for st. 2; čl. 75 st. 3 may be read as reaching the craftsman only for offences a legal person can commit, which lending is.",
+  "found_in": "MH-1680",
+  "found_at": "2026-12-25"
+}

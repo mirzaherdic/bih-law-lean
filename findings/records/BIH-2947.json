@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2947",
+  "title": "Craftsman or responsible person in Srednjobosanski kanton who sells ammunition to a buyer without a weapon document: fine of 100–1.000 KM (Zakon o nabavci, držanju i nošenju oružja i municije čl. 71 st. 1 tač. d) vs 100–500 KM (čl. 75 st. 3 with st. 1 tač. u and čl. 58 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 71 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Novčanom kaznom u iznosu od 100,00 KM do 1.000,00 KM kaznit će se fizičko lice, odgovorno lice u pravnom licu i obrtnik za prekršaj:"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 71 st. 1 tač. d",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "ako municiju za oružje B kategorije proda, pokloni ili preda fizičkom ili pravnom licu koje nema važeću ispravu o oružju"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 75 st. 3",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Za prekršaje iz stava (1) ovoga člana kaznit će se, novčanom kaznom u iznosu od 100,00 KM do 500,00 KM, odgovorno lice u pravnom licu i obrtnik."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 75 st. 1 tač. u",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "ako postupi protivno odredbama stavova (2) i (3) člana 58. ovoga zakona"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 58 st. 3",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "Pravno lice i obrtnik mogu prodati municiju samo licu koje ima važeću ispravu o oružju"
+    }
+  ],
+  "explanation": "Who: the misdemeanour court and a craftsman licensed to trade who sells pistol ammunition to a customer without a document. Both points punish that sale, and both name the craftsman and the responsible person. One act, one rule, one offender: one misdemeanour (docs/method/conflicts.md, 'Two fine ranges for one act'). Witness: a fine of 700 KM, allowed by čl. 71 and above the ceiling of čl. 75 st. 3; mitigation (FBiH Zakon o prekršajima čl. 19) never goes above a ceiling. If they were two misdemeanours each range would bound its own fine and nothing would collide (čl. 24; control `no_collision_if_two`). Specialis is the main doubt: tač. d is narrower by the ammunition (category B only), čl. 58 st. 3 narrower by the seller (dealers only, while čl. 71 reaches any natural person); the sets cross, so neither is the special rule. Tač. d cites čl. 29 st. 2 and čl. 58 st. 1 (weapons), not st. 3: a slip in the reference, its words name ammunition.",
+  "found_in": "MH-1680",
+  "found_at": "2026-12-25"
+}

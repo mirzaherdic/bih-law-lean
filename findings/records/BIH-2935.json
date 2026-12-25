@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2935",
+  "title": "Voluntary hand-in of prohibited weapons, ammunition and explosives left from the war in Hercegovačko-neretvanski kanton: no criminal proceedings (Zakon o oružju i municiji čl. 72 st. 6) vs the prosecutor's duty to prosecute and only a milder sentence (FBiH Zakon o krivičnom postupku čl. 18, Krivični zakon čl. 371 st. 1 and 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 5/17, 5/20",
+      "article": "čl. 72 st. 6",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951581065.pdf",
+      "quote": "Ako protiv lica iz stava (1) ovog člana prije dobrovoljne predaje nije pokrenut krivični postupak, odnosno prekršajni postupak zbog nedopuštenog držanja minsko-eksplozivnih sredstava i oružja, postupak se neće pokrenuti."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 5/17, 5/20",
+      "article": "čl. 72 st. 1",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951581065.pdf",
+      "quote": "Fizičko i pravno lice, koje posjeduje minsko-eksplozivna sredstva, oružje i municiju koji su zaostali iz ratnog razdoblja, a koji su Zakonom zabranjeni, može takva minsko-eksplozivna sredstva, oružje i municiju dobrovoljno prijaviti radi predaje nadležnom organu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 18",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Tužilac je dužan poduzeti krivično gonjenje ako postoje dokazi da je učinjeno krivično djelo, osim ako zakonom nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko dobrovoljno preda sredstva iz stava 1. ovog člana nadležnom organu, može se blaže kazniti."
+    }
+  ],
+  "explanation": "Who: a person who has kept an automatic rifle since the war, and the prosecutor. Witness: he hands it in to the police; no proceedings were open before. Holding a firearm citizens may not acquire is the offence of KZ čl. 371 st. 1. The cantonal law says criminal proceedings will not be started; the federal law has the prosecutor prosecute an offence for which there is evidence (ZKP čl. 18) and lets the court punish more mildly who hands the weapon in (KZ čl. 371 st. 3), which presupposes proceedings. The rule has no time limit. Compare BIH-2776, BIH-2777 and BIH-2880. Priority: different legal orders, so neither the later nor the special rule decides. Doubts: (1) ZKP čl. 18 ends with 'osim ako zakonom nije drugačije propisano'; if 'zakon' includes a cantonal law, the prosecutor's duty yields, but čl. 371 st. 3 still gives handing in another effect: prove this reading as a control; (2) KZ čl. 2 st. 1 counts criminal provisions of cantonal laws as part of the criminal legislation in the Federation.",
+  "found_in": "MH-1680",
+  "found_at": "2026-12-25"
+}

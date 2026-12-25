@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2952",
+  "title": "Lending a sports pistol in Hercegovačko-neretvanski kanton to a person with a licence for the same kind of weapon: pistols and revolvers may not be lent (Zakon o oružju i municiji čl. 37 st. 1) vs sports weapons may be lent (čl. 37 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 5/17, 5/20",
+      "article": "čl. 37 st. 1",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951581065.pdf",
+      "quote": "Pištolj i revolver se ne mogu davati na posudbu drugoj osobi."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 5/17, 5/20",
+      "article": "čl. 37 st. 2",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951581065.pdf",
+      "quote": "Lovačko i sportsko oružje mogu se dati na posudbu drugom fizičkom licu koji ima oružni list za tu vrstu oružja i u slučajevima propisanim u člancima 38. i 39. ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 5/17, 5/20",
+      "article": "čl. 4 st. 2 tač. n",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951581065.pdf",
+      "quote": "„sportsko oružje“ je vatreno oružje kategorije B, vazdušno oružje i oružje s tetivom koje se upotrebljava za sportske discipline u skladu sa posebnim propisima"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 5/17, 5/20",
+      "article": "čl. 6 st. 3 tač. a",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951581065.pdf",
+      "quote": "poluautomatsko ili repetirajuće vatreno oružje kratke cijevi"
+    }
+  ],
+  "explanation": "Who: a sports shooter who lends a match pistol to a colleague with a licence for the same kind of weapon. Sports weapons are the category B firearms used in sports disciplines, and category B includes short semi-automatic and repeating firearms, that is pistols and revolvers. Čl. 37 st. 2 lets them be lent to such a person; st. 1 forbids lending pistols and revolvers to anyone. The lender is fined 1.200 to 2.500 KM under čl. 66 st. 1 tač. n. The sets cross: the ban also reaches pistols for personal protection, the permission also rifles, so neither is the special rule; both stand in one article. Doubts: (1) the ban may be read as the limit on the permission (only long weapons may be lent), or the permission as the exception to the ban; each leaves the other paragraph with cases of its own, and the text has no 'osim' or 'izuzetno' that picks one; (2) čl. 38 is the special rule for shooting organisations: the witness is a natural person. The same question as BIH-2890 (Županija Posavska).",
+  "found_in": "MH-1680",
+  "found_at": "2026-12-25"
+}

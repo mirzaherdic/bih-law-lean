@@ -1,0 +1,36 @@
+{
+  "id": "BIH-2950",
+  "title": "Repeating long firearms of category C in Srednjobosanski kanton: 'except those in items 7 or 9' of category B, and item 9 is all repeating long firearms (Zakon o nabavci, držanju i nošenju oružja i municije čl. 7 tač. c item 1, tač. b item 9)",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 7 tač. c",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "repetirajuće dugocijevno vatreno oružje, osim onog navedenog u alinejama 7) ili 9) tačke b) ovoga člana"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 7 tač. b",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "repetirajuće dugocijevno vatreno oružje"
+    }
+  ],
+  "explanation": "Who: the police and an owner who wants to report a repeating rifle as category C. Item 1 of category C takes repeating long firearms except those in items 7 or 9 of category B. Item 9 of category B is 'repetirajuće dugocijevno vatreno oružje' with no limit, so the exception takes out everything the item names and no weapon falls under it. The effect is small: every such weapon needs an approval. Doubt: item 9 could be read as leaving out what category C keeps, which is circular, since category C keeps only what item 9 leaves; the text of item 9 has no exception.",
+  "found_in": "MH-1680",
+  "found_at": "2026-12-25",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "repetirajuće dugocijevno vatreno oružje, osim onog navedenog u alinejama 7) ili 9) tačke b) ovoga člana",
+    "why_unsatisfiable": "item 9 of tač. b is every repeating long firearm, so a repeating long firearm that is not in item 9 does not exist"
+  }
+}
