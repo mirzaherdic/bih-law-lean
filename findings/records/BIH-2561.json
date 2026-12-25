@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2561",
+  "title": "Voluntary insurance that ends for three unpaid months: the insured person must deregister within seven days of the end of insurance (FBiH rulebook on applications for entry in the unified system of contributions čl. 19 st. 1), which the law sets on the last day of the last month paid (pension insurance law čl. 21 st. 3), before anyone has established it",
+  "kind": "impossible_duty",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 19 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/ef7bb-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-js.pdf",
+      "quote": "a obveznik uplate doprinosa iz čl. 9a., 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, dužan je da popunjeni obrazac za odjavu osiguranja dostavi u roku od sedam dana od dana prestanka osnova za osiguranje osiguranika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 21 st. 1 tač. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+      "quote": "2) rješenje nadležnog zavoda o prestanku dobrovoljnog osiguranja, odnosno osiguranja ličnim sredstvima."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 21 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Dobrovoljno osiguranje prestaje kada Porezna uprava dostavi nosiocu osiguranja obavijest o neuplaćenim doprinosima za tri uzastopna mjeseca, i to zadnjeg dana posljednjeg mjeseca za koji je uplaćen doprinos."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 21 st. 4",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+      "quote": "Porezna uprava o tome obavještava nadležni zavod, koji je dužan donijeti i dostaviti Poreznoj upravi rješenje o prestanku dobrovoljnog osiguranja"
+    }
+  ],
+  "explanation": "Who: the voluntary payer of čl. 10, named in čl. 19 st. 1. After three missed payments the Tax Administration warns the person and waits 15 days (čl. 21 st. 2 to 4), then tells the institute, which decides that the insurance has ended. By the pension insurance law the end falls back to the last day of the last month paid. The seven days of čl. 19 st. 1 run from that day, and the deregistration needs the decision on the end of insurance (čl. 21 st. 1 item 2). Doubts: (1) in this case the institute sends the decision to the Tax Administration, which may deregister the person itself, so the payer's duty may be meant only for insurance ended at the person's own request; čl. 21 st. 1 and 5 do not say so; (2) 'dan prestanka osnova' may be read as the day of the decision; (3) no fine follows (law on the unified system čl. 31 st. 2). The limit fails likewise for a pension that ends when its conditions cease and is discovered later; there čl. 22 st. 3 gives a workable limit. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
+  "found_in": "MH-1555",
+  "found_at": "2026-12-25",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A voluntary payer pays for January and then nothing. In May the Tax Administration sends the warning, and in June it tells the pension institute, which decides that the insurance ended on 31 January.",
+    "why_impossible": "The seven days run from 31 January and ended on 7 February, when no contribution for three months was yet missing, no notice had been given and the decision that must be enclosed did not exist. From the day the insurance has ended in law, every deregistration is late."
+  }
+}

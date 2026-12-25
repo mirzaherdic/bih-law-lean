@@ -1,0 +1,220 @@
+{
+  "act_dir": "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa",
+  "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+  "version": "73/09 with the amendments to 86/26",
+  "id": "fbih-pjs-9",
+  "module": "FbihPjs9",
+  "title": "FBiH rulebook on applications for entry in the unified system čl. 9 st. 3–5: the tax office for an employee of an employer seated outside the Federation",
+  "situation": {
+    "name": "Filing",
+    "doc": "The application for one employee of an employer seated outside the Federation, by the employer's seat, whether it has a business unit in the Federation, the employee's residence, and whether the employee chose the federal pension institute."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "seat",
+      "kind": "enum",
+      "type": "Seat",
+      "name": "sjedište obveznika uplate doprinosa",
+      "values": [
+        {
+          "ctor": "rs",
+          "label": "Republike Srpske",
+          "evidence": {
+            "article": "čl. 9 st. 3",
+            "quote": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske, Brčko Distrikta i obveznici uplate doprinosa čije sjedište je izvan teritorije Bosne i Hercegovine, a poslovnice imaju na teritoriji Federacije, za zaposlenike sa prebivalištem u Federaciji kao i za zaposlenike koji imaju prebivalište izvan teritorije Federacije podnose prijavu prema sjedištu te poslovne jedinice u Federaciji."
+          }
+        },
+        {
+          "ctor": "brcko",
+          "label": "Brčko Distrikta",
+          "evidence": {
+            "article": "čl. 9 st. 3",
+            "quote": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske, Brčko Distrikta i obveznici uplate doprinosa čije sjedište je izvan teritorije Bosne i Hercegovine, a poslovnice imaju na teritoriji Federacije, za zaposlenike sa prebivalištem u Federaciji kao i za zaposlenike koji imaju prebivalište izvan teritorije Federacije podnose prijavu prema sjedištu te poslovne jedinice u Federaciji."
+          }
+        },
+        {
+          "ctor": "abroad",
+          "label": "izvan teritorije Bosne i Hercegovine",
+          "evidence": {
+            "article": "čl. 9 st. 3",
+            "quote": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske, Brčko Distrikta i obveznici uplate doprinosa čije sjedište je izvan teritorije Bosne i Hercegovine, a poslovnice imaju na teritoriji Federacije, za zaposlenike sa prebivalištem u Federaciji kao i za zaposlenike koji imaju prebivalište izvan teritorije Federacije podnose prijavu prema sjedištu te poslovne jedinice u Federaciji."
+          }
+        }
+      ],
+      "evidence": {
+        "article": "čl. 9 st. 3",
+        "quote": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske, Brčko Distrikta i obveznici uplate doprinosa čije sjedište je izvan teritorije Bosne i Hercegovine, a poslovnice imaju na teritoriji Federacije, za zaposlenike sa prebivalištem u Federaciji kao i za zaposlenike koji imaju prebivalište izvan teritorije Federacije podnose prijavu prema sjedištu te poslovne jedinice u Federaciji."
+      }
+    },
+    {
+      "field": "branch",
+      "kind": "bool",
+      "name": "poslovnica na teritoriji Federacije",
+      "evidence": {
+        "article": "čl. 9 st. 3",
+        "quote": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske, Brčko Distrikta i obveznici uplate doprinosa čije sjedište je izvan teritorije Bosne i Hercegovine, a poslovnice imaju na teritoriji Federacije, za zaposlenike sa prebivalištem u Federaciji kao i za zaposlenike koji imaju prebivalište izvan teritorije Federacije podnose prijavu prema sjedištu te poslovne jedinice u Federaciji."
+      }
+    },
+    {
+      "field": "residentFed",
+      "kind": "bool",
+      "name": "zaposlenik ima prebivalište u Federaciji",
+      "evidence": {
+        "article": "čl. 9 st. 4",
+        "quote": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske i Brčko Distrikta za zaposlenike koji imaju prebivalište u Federaciji podnose prijavu prema prebivalištu zaposlenika."
+      }
+    },
+    {
+      "field": "choseFed",
+      "kind": "bool",
+      "name": "zaposlenik se opredijelio za Federalni zavod PIO",
+      "evidence": {
+        "article": "čl. 9 st. 5",
+        "quote": "Obveznik uplate doprinosa sa sjedištem na teritoriji Brčko Distrikta za zaposlenike koji su se opredjelili za uplatu doprinosa i korištenje prava kod Federalnog zavoda za penzijsko i invalidsko osiguranje, prijavu iz stava 1. ovog člana, podnosi Poreznoj ispostavi Orašje."
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Office",
+    "doc": "the branch office of the Tax Administration where the application is filed",
+    "values": [
+      {
+        "ctor": "unitSeat",
+        "label": "prema sjedištu te poslovne jedinice"
+      },
+      {
+        "ctor": "residence",
+        "label": "prema prebivalištu zaposlenika"
+      },
+      {
+        "ctor": "orasje",
+        "label": "Poreznoj ispostavi Orašje"
+      }
+    ]
+  },
+  "no_domain_why": "the paragraphs do not claim every employee of an employer seated outside the Federation (one who lives and works in Republika Srpska is not entered here), so a full domain would assume what is in question; read by hand (documentation/leads/mh-1555-contributions-applications.md)",
+  "rules": [
+    {
+      "cite": "čl. 9 st. 3",
+      "norm": "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa#cl-9-3",
+      "given": [
+        [
+          "seat",
+          "rs",
+          "Republike Srpske"
+        ],
+        [
+          "branch",
+          true,
+          "a poslovnice imaju na teritoriji Federacije"
+        ]
+      ],
+      "when": [],
+      "out": "unitSeat",
+      "evidence": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske, Brčko Distrikta i obveznici uplate doprinosa čije sjedište je izvan teritorije Bosne i Hercegovine, a poslovnice imaju na teritoriji Federacije, za zaposlenike sa prebivalištem u Federaciji kao i za zaposlenike koji imaju prebivalište izvan teritorije Federacije podnose prijavu prema sjedištu te poslovne jedinice u Federaciji.",
+      "or": [
+        {
+          "given": [
+            [
+              "seat",
+              "brcko",
+              "Brčko Distrikta"
+            ],
+            [
+              "branch",
+              true,
+              "a poslovnice imaju na teritoriji Federacije"
+            ]
+          ],
+          "when": [],
+          "evidence": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske, Brčko Distrikta i obveznici uplate doprinosa čije sjedište je izvan teritorije Bosne i Hercegovine, a poslovnice imaju na teritoriji Federacije, za zaposlenike sa prebivalištem u Federaciji kao i za zaposlenike koji imaju prebivalište izvan teritorije Federacije podnose prijavu prema sjedištu te poslovne jedinice u Federaciji."
+        },
+        {
+          "given": [
+            [
+              "seat",
+              "abroad",
+              "izvan teritorije Bosne i Hercegovine"
+            ],
+            [
+              "branch",
+              true,
+              "a poslovnice imaju na teritoriji Federacije"
+            ]
+          ],
+          "when": [],
+          "evidence": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske, Brčko Distrikta i obveznici uplate doprinosa čije sjedište je izvan teritorije Bosne i Hercegovine, a poslovnice imaju na teritoriji Federacije, za zaposlenike sa prebivalištem u Federaciji kao i za zaposlenike koji imaju prebivalište izvan teritorije Federacije podnose prijavu prema sjedištu te poslovne jedinice u Federaciji."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 9 st. 4",
+      "norm": "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa#cl-9-4",
+      "given": [
+        [
+          "seat",
+          "rs",
+          "Republike Srpske"
+        ],
+        [
+          "residentFed",
+          true,
+          "za zaposlenike koji imaju prebivalište u Federaciji"
+        ]
+      ],
+      "when": [],
+      "out": "residence",
+      "evidence": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske i Brčko Distrikta za zaposlenike koji imaju prebivalište u Federaciji podnose prijavu prema prebivalištu zaposlenika.",
+      "or": [
+        {
+          "given": [
+            [
+              "seat",
+              "brcko",
+              "Brčko Distrikta"
+            ],
+            [
+              "residentFed",
+              true,
+              "za zaposlenike koji imaju prebivalište u Federaciji"
+            ]
+          ],
+          "when": [],
+          "evidence": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske i Brčko Distrikta za zaposlenike koji imaju prebivalište u Federaciji podnose prijavu prema prebivalištu zaposlenika."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 9 st. 5",
+      "norm": "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa#cl-9-5",
+      "given": [
+        [
+          "seat",
+          "brcko",
+          "Brčko Distrikta"
+        ],
+        [
+          "choseFed",
+          true,
+          "koji su se opredjelili za uplatu doprinosa"
+        ]
+      ],
+      "when": [],
+      "out": "orasje",
+      "evidence": "Obveznik uplate doprinosa sa sjedištem na teritoriji Brčko Distrikta za zaposlenike koji su se opredjelili za uplatu doprinosa i korištenje prava kod Federalnog zavoda za penzijsko i invalidsko osiguranje, prijavu iz stava 1. ovog člana, podnosi Poreznoj ispostavi Orašje."
+    }
+  ],
+  "readings": [
+    "'a poslovnice imaju na teritoriji Federacije' is read with all three seats of st. 3; read with the last one only, st. 3 would cover every employer of RS and the Brčko District.",
+    "One application is filed at one office, so the three offices exclude each other (Outcomes.exact); an employee whose residence is in the area of the Orašje office is the exception in fact.",
+    "st. 1 and 2 are left out: st. 1 has the rule of st. 3 for business units, and st. 2 (institutions of BiH) is a special rule for another employer."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

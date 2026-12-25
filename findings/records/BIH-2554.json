@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2554",
+  "title": "Registering a pensioner for health insurance: within seven days of the day set in the decision (FBiH rulebook on applications for entry in the unified system of contributions čl. 6 st. 2, naming the payer of čl. 11) vs within seven days of dispatching the decision (čl. 11 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 6 st. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/ef7bb-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-js.pdf",
+      "quote": "Obveznik uplate doprinosa iz čl. 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, podnosi prijavu za upis u Jedinstveni sistem u nadležnoj ispostavi Porezne uprave u roku od sedam dana od dana koji je određen rješenjem o utvrđivanju prava na osiguranje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 11 st. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+      "quote": "Prijava za zdravstveno osiguranje dostavlja se elektronskim putem u Bazu podataka Jedinstvenog sistema u roku od sedam dana od dana otpreme rješenja o priznavanju prava na penziju, odnosno priznavanja prava na isplatu penzije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 12 st. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/b3c72-pravilnik-38-10-bos.pdf",
+      "quote": "podnosi se u roku od sedam dana od dana pravosnažnosti rješenja o utvrđivanju prava."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 13a st. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/53cf4-pravilnik-o-izm-i-dop-pravilnika-o-podnosenju-prijava-za-upis-u-js-20-22.pdf",
+      "quote": "podnosi se u roku od sedam dana od dana pravosnažnosti rješenja o utvrđivanju prava."
+    }
+  ],
+  "explanation": "Situation: a pension is recognised from 1 June, and the federal pension institute dispatches the decision on 4 June. Under čl. 11 st. 2 it may register the pensioner until 11 June; under čl. 6 st. 2 the time ends on 8 June. 48/16 wrote čl. 6 st. 2 in 2016 and named čl. 11, 12 (and 20/22 čl. 13a) in it, but left the limits those articles set. The same clash arises for unemployed persons (čl. 12 st. 2) and parent-carers (čl. 13a st. 2), whose seven days run from finality. A permission conflict, not one of duties: filing early meets both. Doubts: (1) the finite-case search on fbih-pjs-6 finds the pairs but reports them settled, since a rule for one payer is more special than one for six; against that, čl. 6 st. 2 names each article one by one, and if the special rules always prevail its references to čl. 11, 12 and 13a have no effect; (2) 'dan koji je određen rješenjem' may be read as whatever day the special article ties to the decision, and then nothing collides. The day set far before the decision is recorded apart, as an impossible duty. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
+  "found_in": "MH-1555",
+  "found_at": "2026-12-25"
+}

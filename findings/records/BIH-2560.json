@@ -1,0 +1,63 @@
+{
+  "id": "BIH-2560",
+  "title": "Voluntary pension insurance granted more than seven days after the request: the application, with the decision enclosed, must be filed within seven days of the day the decision sets, the day of the request (FBiH rulebook on applications for entry in the unified system of contributions čl. 6 st. 2, 10 st. 2; pension insurance law čl. 21 st. 1)",
+  "kind": "impossible_duty",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 6 st. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/ef7bb-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-js.pdf",
+      "quote": "Obveznik uplate doprinosa iz čl. 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, podnosi prijavu za upis u Jedinstveni sistem u nadležnoj ispostavi Porezne uprave u roku od sedam dana od dana koji je određen rješenjem o utvrđivanju prava na osiguranje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 10 st. 2 tač. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+      "quote": "2) rješenje Federalnog zavoda za penzijsko i invalidsko osiguranje i/ili nadležnog zavoda za zdravstveno osiguranje kojim se dozvoljava osiguranje na dobrovoljnoj osnovi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 21 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Dobrovoljno osiguranje se obezbjeđuje počev od dana podnošenja zahtjeva za utvrđivanje statusa osiguranika u dobrovoljnom osiguranju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 21 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Status osiguranika u dobrovoljnom osiguranju utvrđuje nosilac osiguranja rješenjem."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 106 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "pravo na starosnu penziju osiguranik stiče od dana podnošenja zahtjeva i za tri mjeseca unazad"
+    }
+  ],
+  "explanation": "Who: a person taking voluntary pension insurance. The decision sets the start of insurance on the day of the request, because the law fixes it so (čl. 21 st. 1). The seven days of čl. 6 st. 2 run from that day, and the application must have the decision with it (čl. 10 st. 2 item 2). The institute has 30 or 60 days to decide (Zakon o upravnom postupku čl. 216 st. 1 and 2), so in the ordinary case the time has passed before the decision exists. The same limit fails for pensioners: a pension claimed late is recognised from three months before the request (čl. 106 st. 2), and the institute that registers the pensioner is one of the payers čl. 6 st. 2 names; there čl. 11 st. 2 gives a workable limit (recorded apart as a conflict). Doubts: (1) 'dan koji je određen rješenjem' may be read as a day the decision sets for filing, or as the day the decision is served; then the duty can be met; (2) a voluntary payer is not fined (law on the unified system čl. 31 st. 2), so the effect is on the start of insurance and the record; (3) the decision practice of the institute was not read. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
+  "found_in": "MH-1555",
+  "found_at": "2026-12-25",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A person asks for voluntary pension insurance on 1 June. The pension institute grants it by a decision of 25 June, with insurance from 1 June, the day of the request.",
+    "why_impossible": "The seven days run from 1 June, the day the decision sets, and end on 8 June. The application needs the decision enclosed (čl. 10 st. 2 item 2), which is issued only on 25 June, so no application filed in time can be complete."
+  }
+}

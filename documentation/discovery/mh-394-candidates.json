@@ -8695,6 +8695,583 @@
       }
     },
     {
+      "schedule": "fbih-pjs-19",
+      "pair": [
+        "čl. 19 st. 1",
+        "čl. 22 st. 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "payer": "pension"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPjs19",
+        "theorem": "BihLaw.Discovery.FbihPjs19.settled_c19_1_c22_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH rulebook on applications for entry in the unified system čl. 19 st. 1, 22, 23, 24: čl. 19 st. 1 and čl. 22 st. 3 both apply at  (payer = pension)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 19 st. 1",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Obveznik uplate doprinosa, iz člana 9. st. 1., 2., 3. i 4. ovog Pravilnika, dužan je da popunjeni obrazac za odjavu osiguranja dostavi najkasnije sa danom prestanka osnova za osiguranje osiguranika, a obveznik uplate doprinosa iz čl. 9a., 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, dužan je da popunjeni obrazac za odjavu osiguranja dostavi u roku od sedam dana od dana prestanka osnova za osiguranje osiguranika."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 22 st. 3",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Odjava osiguranja dostavlja se u roku sedam dana od dana otpreme rješenja o prestanku prava na mirovinu, odnosno prestanku prava na isplatu penzije."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pjs-19: at  (payer = pension) both čl. 19 st. 1 and čl. 22 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 22 st. 3 is strictly narrower): not a candidate. Readings taken as input: 'prestanak osnova za osiguranje' (čl. 19) and 'prestanak prava' (čl. 23) are one day: the right to have contributions paid is the ground of the insurance. The start days are compared as rules: they can fall on one day in a given case, but nothing makes them do so. A parent-carer is left to st. 3 of čl. 24, the special rule against st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pjs-19",
+      "pair": [
+        "čl. 19 st. 1",
+        "čl. 24 st. 1"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "payer": "cantonal"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPjs19",
+        "theorem": "BihLaw.Discovery.FbihPjs19.settled_c19_1_c24_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH rulebook on applications for entry in the unified system čl. 19 st. 1, 22, 23, 24: čl. 19 st. 1 and čl. 24 st. 1 both apply at  (payer = cantonal)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 19 st. 1",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Obveznik uplate doprinosa, iz člana 9. st. 1., 2., 3. i 4. ovog Pravilnika, dužan je da popunjeni obrazac za odjavu osiguranja dostavi najkasnije sa danom prestanka osnova za osiguranje osiguranika, a obveznik uplate doprinosa iz čl. 9a., 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, dužan je da popunjeni obrazac za odjavu osiguranja dostavi u roku od sedam dana od dana prestanka osnova za osiguranje osiguranika."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 24 st. 1",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Organ uprave kantona nadležan za poslove socijalne i dječje zaštite, odnosno Centar za socijalni rad kada, u skladu sa zakonom, prestane uplaćivati doprinose korisniku naknade za kojeg je obveznik uplate doprinosa, dužan je o tome obavijestiti Poreznu upravu. Odjava osiguranja za korisnika naknade dostavlja se elektronskim putem u roku od sedam dana od dana donošenja rješenja organa uprave kantona nadležnog za poslove socijalne i dječje zaštite, odnosno Centra za socijalni rad."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pjs-19: at  (payer = cantonal) both čl. 19 st. 1 and čl. 24 st. 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 24 st. 1 is strictly narrower): not a candidate. Readings taken as input: 'prestanak osnova za osiguranje' (čl. 19) and 'prestanak prava' (čl. 23) are one day: the right to have contributions paid is the ground of the insurance. The start days are compared as rules: they can fall on one day in a given case, but nothing makes them do so. A parent-carer is left to st. 3 of čl. 24, the special rule against st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pjs-19",
+      "pair": [
+        "čl. 19 st. 1",
+        "čl. 24 st. 2"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "payer": "cantonal"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPjs19",
+        "theorem": "BihLaw.Discovery.FbihPjs19.settled_c19_1_c24_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH rulebook on applications for entry in the unified system čl. 19 st. 1, 22, 23, 24: čl. 19 st. 1 and čl. 24 st. 2 both apply at  (payer = cantonal)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 19 st. 1",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Obveznik uplate doprinosa, iz člana 9. st. 1., 2., 3. i 4. ovog Pravilnika, dužan je da popunjeni obrazac za odjavu osiguranja dostavi najkasnije sa danom prestanka osnova za osiguranje osiguranika, a obveznik uplate doprinosa iz čl. 9a., 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, dužan je da popunjeni obrazac za odjavu osiguranja dostavi u roku od sedam dana od dana prestanka osnova za osiguranje osiguranika."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 24 st. 2",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Organ uprave kantona nadležan za obrazovanje kada, u skladu sa zakonom, prestane uplaćivati doprinose za učenike, odnosno studente koji nisu osigurani po drugom osnovu, a za koje je obveznik uplate doprinosa, dužan je o tome obavijestiti Poreznu upravu. Odjava osiguranja za učenike i studente dostavlja se elektronskim putem u roku od sedam dana od dana donošenja rješenja organa uprave kantona nadležnog za obrazovanje."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pjs-19: at  (payer = cantonal) both čl. 19 st. 1 and čl. 24 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 24 st. 2 is strictly narrower): not a candidate. Readings taken as input: 'prestanak osnova za osiguranje' (čl. 19) and 'prestanak prava' (čl. 23) are one day: the right to have contributions paid is the ground of the insurance. The start days are compared as rules: they can fall on one day in a given case, but nothing makes them do so. A parent-carer is left to st. 3 of čl. 24, the special rule against st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pjs-19",
+      "pair": [
+        "čl. 19 st. 1",
+        "čl. 24 st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "payer": "carer"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPjs19",
+        "theorem": "BihLaw.Discovery.FbihPjs19.settled_c19_1_c24_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH rulebook on applications for entry in the unified system čl. 19 st. 1, 22, 23, 24: čl. 19 st. 1 and čl. 24 st. 3 both apply at  (payer = carer)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 19 st. 1",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Obveznik uplate doprinosa, iz člana 9. st. 1., 2., 3. i 4. ovog Pravilnika, dužan je da popunjeni obrazac za odjavu osiguranja dostavi najkasnije sa danom prestanka osnova za osiguranje osiguranika, a obveznik uplate doprinosa iz čl. 9a., 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, dužan je da popunjeni obrazac za odjavu osiguranja dostavi u roku od sedam dana od dana prestanka osnova za osiguranje osiguranika."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 24 st. 3",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Centar za socijalni rad, odnosno općinska služba za socijalnu zaštitu, podnosi odjavu osiguranja za roditelja njegovatelja, u roku od sedam dana od dana pravosnažnosti rješenja o prestanku prava na naknadu i uplatu pripadajućih doprinosa."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pjs-19: at  (payer = carer) both čl. 19 st. 1 and čl. 24 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 24 st. 3 is strictly narrower): not a candidate. Readings taken as input: 'prestanak osnova za osiguranje' (čl. 19) and 'prestanak prava' (čl. 23) are one day: the right to have contributions paid is the ground of the insurance. The start days are compared as rules: they can fall on one day in a given case, but nothing makes them do so. A parent-carer is left to st. 3 of čl. 24, the special rule against st. 1. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pjs-6",
+      "pair": [
+        "čl. 6 st. 2",
+        "čl. 11 st. 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "payer": "pension"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPjs6",
+        "theorem": "BihLaw.Discovery.FbihPjs6.settled_c6_2_c11_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2554",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "amendment"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH rulebook on applications for entry in the unified system čl. 6 st. 2, 11, 12, 13a: čl. 6 st. 2 and čl. 11 st. 2 both apply at  (payer = pension)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 6 st. 2",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Obveznik uplate doprinosa iz čl. 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, podnosi prijavu za upis u Jedinstveni sistem u nadležnoj ispostavi Porezne uprave u roku od sedam dana od dana koji je određen rješenjem o utvrđivanju prava na osiguranje."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 11 st. 2",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Prijava za zdravstveno osiguranje dostavlja se elektronskim putem u Bazu podataka Jedinstvenog sistema u roku od sedam dana od dana otpreme rješenja o priznavanju prava na penziju, odnosno priznavanja prava na isplatu penzije."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pjs-6: at  (payer = pension) both čl. 6 st. 2 and čl. 11 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 11 st. 2 is strictly narrower): not a candidate. Readings taken as input: The start days are compared as rules: they can fall on one day in a given case (a decision dispatched on the day it sets), but nothing makes them do so. čl. 12 st. 3 (health insurance of an unemployed person, from registration with the employment service) and čl. 14 (from the day the ground arises) are left out: there a decision that sets a day is not presupposed; read by hand. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pjs-6",
+      "pair": [
+        "čl. 6 st. 2",
+        "čl. 12 st. 2"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "payer": "unemployed"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPjs6",
+        "theorem": "BihLaw.Discovery.FbihPjs6.settled_c6_2_c12_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2554",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "amendment"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH rulebook on applications for entry in the unified system čl. 6 st. 2, 11, 12, 13a: čl. 6 st. 2 and čl. 12 st. 2 both apply at  (payer = unemployed)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 6 st. 2",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Obveznik uplate doprinosa iz čl. 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, podnosi prijavu za upis u Jedinstveni sistem u nadležnoj ispostavi Porezne uprave u roku od sedam dana od dana koji je određen rješenjem o utvrđivanju prava na osiguranje."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 12 st. 2",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Prijava za nezaposleno lice za koje je nadležna služba za zapošljavanje obveznik uplate doprinosa za penzijsko i invalidsko osiguranje, podnosi se u roku od sedam dana od dana pravosnažnosti rješenja o utvrđivanju prava."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pjs-6: at  (payer = unemployed) both čl. 6 st. 2 and čl. 12 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 12 st. 2 is strictly narrower): not a candidate. Readings taken as input: The start days are compared as rules: they can fall on one day in a given case (a decision dispatched on the day it sets), but nothing makes them do so. čl. 12 st. 3 (health insurance of an unemployed person, from registration with the employment service) and čl. 14 (from the day the ground arises) are left out: there a decision that sets a day is not presupposed; read by hand. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pjs-6",
+      "pair": [
+        "čl. 6 st. 2",
+        "čl. 13a st. 2"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "payer": "carer"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPjs6",
+        "theorem": "BihLaw.Discovery.FbihPjs6.settled_c6_2_c13a_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2554",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "amendment"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH rulebook on applications for entry in the unified system čl. 6 st. 2, 11, 12, 13a: čl. 6 st. 2 and čl. 13a st. 2 both apply at  (payer = carer)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 6 st. 2",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Obveznik uplate doprinosa iz čl. 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, podnosi prijavu za upis u Jedinstveni sistem u nadležnoj ispostavi Porezne uprave u roku od sedam dana od dana koji je određen rješenjem o utvrđivanju prava na osiguranje."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 13a st. 2",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Prijava osiguranja, za lice iz stava 1. ovog člana, podnosi se u roku od sedam dana od dana pravosnažnosti rješenja o utvrđivanju prava."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pjs-6: at  (payer = carer) both čl. 6 st. 2 and čl. 13a st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 13a st. 2 is strictly narrower): not a candidate. Readings taken as input: The start days are compared as rules: they can fall on one day in a given case (a decision dispatched on the day it sets), but nothing makes them do so. čl. 12 st. 3 (health insurance of an unemployed person, from registration with the employment service) and čl. 14 (from the day the ground arises) are left out: there a decision that sets a day is not presupposed; read by hand. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pjs-9",
+      "pair": [
+        "čl. 9 st. 3",
+        "čl. 9 st. 4"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "seat": "rs",
+          "branch": true,
+          "residentFed": true,
+          "choseFed": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPjs9",
+        "theorem": "BihLaw.Discovery.FbihPjs9.genuine_c9_3_c9_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2552",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "amendment"
+        },
+        {
+          "id": "BIH-2553",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH rulebook on applications for entry in the unified system čl. 9 st. 3–5: čl. 9 st. 3 and čl. 9 st. 4 both apply at  (seat = rs, branch = true, residentFed = true, choseFed = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 9 st. 3",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske, Brčko Distrikta i obveznici uplate doprinosa čije sjedište je izvan teritorije Bosne i Hercegovine, a poslovnice imaju na teritoriji Federacije, za zaposlenike sa prebivalištem u Federaciji kao i za zaposlenike koji imaju prebivalište izvan teritorije Federacije podnose prijavu prema sjedištu te poslovne jedinice u Federaciji."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 9 st. 4",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske i Brčko Distrikta za zaposlenike koji imaju prebivalište u Federaciji podnose prijavu prema prebivalištu zaposlenika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pjs-9: at  (seat = rs, branch = true, residentFed = true, choseFed = false) both čl. 9 st. 3 and čl. 9 st. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'a poslovnice imaju na teritoriji Federacije' is read with all three seats of st. 3; read with the last one only, st. 3 would cover every employer of RS and the Brčko District. One application is filed at one office, so the three offices exclude each other (Outcomes.exact); an employee whose residence is in the area of the Orašje office is the exception in fact. st. 1 and 2 are left out: st. 1 has the rule of st. 3 for business units, and st. 2 (institutions of BiH) is a special rule for another employer. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pjs-9",
+      "pair": [
+        "čl. 9 st. 4",
+        "čl. 9 st. 5"
+      ],
+      "witness": {
+        "assignment": 11,
+        "features": {
+          "seat": "brcko",
+          "branch": false,
+          "residentFed": true,
+          "choseFed": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPjs9",
+        "theorem": "BihLaw.Discovery.FbihPjs9.genuine_c9_4_c9_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2552",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "amendment"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH rulebook on applications for entry in the unified system čl. 9 st. 3–5: čl. 9 st. 4 and čl. 9 st. 5 both apply at  (seat = brcko, branch = false, residentFed = true, choseFed = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 9 st. 4",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske i Brčko Distrikta za zaposlenike koji imaju prebivalište u Federaciji podnose prijavu prema prebivalištu zaposlenika."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 9 st. 5",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Obveznik uplate doprinosa sa sjedištem na teritoriji Brčko Distrikta za zaposlenike koji su se opredjelili za uplatu doprinosa i korištenje prava kod Federalnog zavoda za penzijsko i invalidsko osiguranje, prijavu iz stava 1. ovog člana, podnosi Poreznoj ispostavi Orašje."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pjs-9: at  (seat = brcko, branch = false, residentFed = true, choseFed = true) both čl. 9 st. 4 and čl. 9 st. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'a poslovnice imaju na teritoriji Federacije' is read with all three seats of st. 3; read with the last one only, st. 3 would cover every employer of RS and the Brčko District. One application is filed at one office, so the three offices exclude each other (Outcomes.exact); an employee whose residence is in the area of the Orašje office is the exception in fact. st. 1 and 2 are left out: st. 1 has the rule of st. 3 for business units, and st. 2 (institutions of BiH) is a special rule for another employer. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pjs-9",
+      "pair": [
+        "čl. 9 st. 3",
+        "čl. 9 st. 5"
+      ],
+      "witness": {
+        "assignment": 13,
+        "features": {
+          "seat": "brcko",
+          "branch": true,
+          "residentFed": false,
+          "choseFed": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPjs9",
+        "theorem": "BihLaw.Discovery.FbihPjs9.genuine_c9_3_c9_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2552",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "amendment"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH rulebook on applications for entry in the unified system čl. 9 st. 3–5: čl. 9 st. 3 and čl. 9 st. 5 both apply at  (seat = brcko, branch = true, residentFed = false, choseFed = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 9 st. 3",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske, Brčko Distrikta i obveznici uplate doprinosa čije sjedište je izvan teritorije Bosne i Hercegovine, a poslovnice imaju na teritoriji Federacije, za zaposlenike sa prebivalištem u Federaciji kao i za zaposlenike koji imaju prebivalište izvan teritorije Federacije podnose prijavu prema sjedištu te poslovne jedinice u Federaciji."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+            "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+            "article": "čl. 9 st. 5",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+            "quote": "Obveznik uplate doprinosa sa sjedištem na teritoriji Brčko Distrikta za zaposlenike koji su se opredjelili za uplatu doprinosa i korištenje prava kod Federalnog zavoda za penzijsko i invalidsko osiguranje, prijavu iz stava 1. ovog člana, podnosi Poreznoj ispostavi Orašje."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pjs-9: at  (seat = brcko, branch = true, residentFed = false, choseFed = true) both čl. 9 st. 3 and čl. 9 st. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'a poslovnice imaju na teritoriji Federacije' is read with all three seats of st. 3; read with the last one only, st. 3 would cover every employer of RS and the Brčko District. One application is filed at one office, so the three offices exclude each other (Outcomes.exact); an employee whose residence is in the area of the Orašje office is the exception in fact. st. 1 and 2 are left out: st. 1 has the rule of st. 3 for business units, and st. 2 (institutions of BiH) is a special rule for another employer. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-pls-19",
       "pair": [
         "čl. 19 st. 4",

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2559",
+  "title": "Insured person already registered in the unified system of Republika Srpska or the Brčko District: no personal identification number is assigned (FBiH rulebook on applications for entry in the unified system of contributions čl. 7 st. 5) vs the Tax Administration assigns one to every insured person it registers (FBiH law on the unified system čl. 10 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 7 st. 5",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+      "quote": "LIB se ne dodjeljuje osiguranicima registrovanim u Jedinstveni sistem Republike Srpske i Brčko Distrikta, već se ažuriraju postojeće evidencije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+      "article": "čl. 10 st. 4",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+      "quote": "U postupku registracije Porezna uprava svakom osiguranom licu dodjeljuje lični identifikacioni broj."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+      "article": "čl. 3 tač. 13",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+      "quote": "Lični identifikacioni broj je jedinstveni broj koji Porezna uprava dodjeljuje svakom osiguranom licu upisanom u Jedinstveni sistem;"
+    }
+  ],
+  "explanation": "Situation: a worker registered in the unified system of Republika Srpska takes a job in Sarajevo and is entered in the Federation's system for the first time. The law has the Federation's Tax Administration assign a number (LIB) to every insured person in the course of registration, without exception (čl. 10 st. 4, čl. 3 item 13); the rulebook forbids it for this worker and keeps the number of the other system. The law is the higher act and prevails. Doubts: (1) the second sentence of čl. 10 st. 4 ('samo jedan lični identifikacioni broj') may be read as one number in the whole country, so that a number from the other system already meets the law; but the law defines the number as one the Tax Administration of the Federation assigns; (2) the first digits mark the entity (rulebook čl. 7 st. 3), so the numbers do not overlap, and the effect is administrative. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
+  "found_in": "MH-1555",
+  "found_at": "2026-12-25"
+}

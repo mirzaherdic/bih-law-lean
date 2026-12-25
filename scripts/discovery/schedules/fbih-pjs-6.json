@@ -1,0 +1,182 @@
+{
+  "act_dir": "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa",
+  "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+  "version": "73/09 with the amendments to 86/26",
+  "id": "fbih-pjs-6",
+  "module": "FbihPjs6",
+  "title": "FBiH rulebook on applications for entry in the unified system čl. 6 st. 2, 11, 12, 13a: the day from which the seven days to register run",
+  "situation": {
+    "name": "Entry",
+    "doc": "The application for a person entitled by a decision, by the article of the payer čl. 6 st. 2 names (10: voluntary; 11: pensioner; 12: unemployed person, pension insurance; 13a: parent-carer)."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "payer",
+      "kind": "enum",
+      "type": "Payer",
+      "name": "obveznik iz člana",
+      "values": [
+        {
+          "ctor": "voluntary",
+          "label": "10.",
+          "evidence": {
+            "article": "čl. 6 st. 2",
+            "quote": "Obveznik uplate doprinosa iz čl. 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, podnosi prijavu za upis u Jedinstveni sistem u nadležnoj ispostavi Porezne uprave u roku od sedam dana od dana koji je određen rješenjem o utvrđivanju prava na osiguranje."
+          }
+        },
+        {
+          "ctor": "pension",
+          "label": "11.",
+          "evidence": {
+            "article": "čl. 6 st. 2",
+            "quote": "Obveznik uplate doprinosa iz čl. 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, podnosi prijavu za upis u Jedinstveni sistem u nadležnoj ispostavi Porezne uprave u roku od sedam dana od dana koji je određen rješenjem o utvrđivanju prava na osiguranje."
+          }
+        },
+        {
+          "ctor": "unemployed",
+          "label": "12.",
+          "evidence": {
+            "article": "čl. 6 st. 2",
+            "quote": "Obveznik uplate doprinosa iz čl. 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, podnosi prijavu za upis u Jedinstveni sistem u nadležnoj ispostavi Porezne uprave u roku od sedam dana od dana koji je određen rješenjem o utvrđivanju prava na osiguranje."
+          }
+        },
+        {
+          "ctor": "carer",
+          "label": "13a.",
+          "evidence": {
+            "article": "čl. 6 st. 2",
+            "quote": "Obveznik uplate doprinosa iz čl. 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, podnosi prijavu za upis u Jedinstveni sistem u nadležnoj ispostavi Porezne uprave u roku od sedam dana od dana koji je određen rješenjem o utvrđivanju prava na osiguranje."
+          }
+        }
+      ],
+      "evidence": {
+        "article": "čl. 6 st. 2",
+        "quote": "Obveznik uplate doprinosa iz čl. 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, podnosi prijavu za upis u Jedinstveni sistem u nadležnoj ispostavi Porezne uprave u roku od sedam dana od dana koji je određen rješenjem o utvrđivanju prava na osiguranje."
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Start",
+    "doc": "the day from which the seven days run",
+    "values": [
+      {
+        "ctor": "daySet",
+        "label": "od dana koji je određen rješenjem"
+      },
+      {
+        "ctor": "dispatch",
+        "label": "od dana otpreme rješenja"
+      },
+      {
+        "ctor": "finality",
+        "label": "od dana pravosnažnosti rješenja"
+      }
+    ]
+  },
+  "no_domain_why": "the question is which start applies, not whether one does; the payers with no limit of their own (čl. 10, 13) have that of čl. 6 st. 2",
+  "rules": [
+    {
+      "cite": "čl. 6 st. 2",
+      "norm": "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa#cl-6-2",
+      "given": [
+        [
+          "payer",
+          "voluntary",
+          "10."
+        ]
+      ],
+      "when": [],
+      "out": "daySet",
+      "evidence": "Obveznik uplate doprinosa iz čl. 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, podnosi prijavu za upis u Jedinstveni sistem u nadležnoj ispostavi Porezne uprave u roku od sedam dana od dana koji je određen rješenjem o utvrđivanju prava na osiguranje.",
+      "or": [
+        {
+          "given": [
+            [
+              "payer",
+              "pension",
+              "11."
+            ]
+          ],
+          "when": [],
+          "evidence": "Obveznik uplate doprinosa iz čl. 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, podnosi prijavu za upis u Jedinstveni sistem u nadležnoj ispostavi Porezne uprave u roku od sedam dana od dana koji je određen rješenjem o utvrđivanju prava na osiguranje."
+        },
+        {
+          "given": [
+            [
+              "payer",
+              "unemployed",
+              "12."
+            ]
+          ],
+          "when": [],
+          "evidence": "Obveznik uplate doprinosa iz čl. 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, podnosi prijavu za upis u Jedinstveni sistem u nadležnoj ispostavi Porezne uprave u roku od sedam dana od dana koji je određen rješenjem o utvrđivanju prava na osiguranje."
+        },
+        {
+          "given": [
+            [
+              "payer",
+              "carer",
+              "13a."
+            ]
+          ],
+          "when": [],
+          "evidence": "Obveznik uplate doprinosa iz čl. 10., 11., 12., 13., 13a. i 14. ovog Pravilnika, podnosi prijavu za upis u Jedinstveni sistem u nadležnoj ispostavi Porezne uprave u roku od sedam dana od dana koji je određen rješenjem o utvrđivanju prava na osiguranje."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 11 st. 2",
+      "norm": "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa#cl-11-2",
+      "given": [
+        [
+          "payer",
+          "pension",
+          "priznavanju prava na penziju"
+        ]
+      ],
+      "when": [],
+      "out": "dispatch",
+      "evidence": "Prijava za zdravstveno osiguranje dostavlja se elektronskim putem u Bazu podataka Jedinstvenog sistema u roku od sedam dana od dana otpreme rješenja o priznavanju prava na penziju, odnosno priznavanja prava na isplatu penzije."
+    },
+    {
+      "cite": "čl. 12 st. 2",
+      "norm": "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa#cl-12-2",
+      "given": [
+        [
+          "payer",
+          "unemployed",
+          "Prijava za nezaposleno lice"
+        ]
+      ],
+      "when": [],
+      "out": "finality",
+      "evidence": "Prijava za nezaposleno lice za koje je nadležna služba za zapošljavanje obveznik uplate doprinosa za penzijsko i invalidsko osiguranje, podnosi se u roku od sedam dana od dana pravosnažnosti rješenja o utvrđivanju prava."
+    },
+    {
+      "cite": "čl. 13a st. 2",
+      "norm": "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa#cl-13a-2",
+      "given": [
+        [
+          "payer",
+          "carer",
+          "za lice iz stava 1. ovog člana"
+        ]
+      ],
+      "when": [],
+      "out": "finality",
+      "evidence": "Prijava osiguranja, za lice iz stava 1. ovog člana, podnosi se u roku od sedam dana od dana pravosnažnosti rješenja o utvrđivanju prava."
+    }
+  ],
+  "readings": [
+    "The start days are compared as rules: they can fall on one day in a given case (a decision dispatched on the day it sets), but nothing makes them do so.",
+    "čl. 12 st. 3 (health insurance of an unemployed person, from registration with the employment service) and čl. 14 (from the day the ground arises) are left out: there a decision that sets a day is not presupposed; read by hand."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

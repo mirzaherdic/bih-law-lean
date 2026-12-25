@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2556",
+  "title": "Contribution payer that ends its business through liquidation: deregistration forms for the employees filed on the day of the final decision on the end of business (FBiH rulebook on applications for entry in the unified system of contributions čl. 20 st. 1) vs on the day the petition for liquidation is filed (čl. 20 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 20 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/ef7bb-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-js.pdf",
+      "quote": "dužan je da sa danom donošenja pravosnažnog rješenja, pravosnažne sudske odluke ili rješenja nadležnog opštinskog organa o prestanku poslovanja nadležnoj ispostavi Porezne uprave dostavi:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 20 st. 3",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/ef7bb-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-js.pdf",
+      "quote": "Obrazac iz stava 1. ovog člana obveznik uplate doprinosa podnosi sa danom podnošenja zahtjeva za pokretanje postupka likvidacije kod nadležnog suda."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 19 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/ef7bb-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-js.pdf",
+      "quote": "dužan je da popunjeni obrazac za odjavu osiguranja dostavi najkasnije sa danom prestanka osnova za osiguranje osiguranika"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+      "article": "čl. 14 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/0293a-zakon-js-bs.pdf",
+      "quote": "a odjava osiguranja za zaposlenika najkasnije sa danom prestanka rada osiguranika"
+    }
+  ],
+  "explanation": "Situation: a company files its petition for liquidation on 1 March; the court's decision that ends it becomes final in September. St. 3 has the company file 'obrazac iz stava 1.', the form JS3100 for each employee, on the day of the petition; st. 1 has it file the same form on the day of the final decision. One deregistration per employee cannot be filed on both days. Until 48/16 both limits were seven days from the event; 48/16 made both 'sa danom'. Following st. 3 also deregisters employees who still work during the liquidation, although insured status ends with the deregistration (pension insurance law čl. 16) and the ground of insurance (čl. 19 st. 1, law čl. 14 st. 1) has not ended. Doubts: (1) st. 3 may be the special rule for liquidation, which would settle the pair; against that, st. 1 names the final court decision, which is how a liquidation ends, and its case (business has ended) is not narrower or wider than the case of st. 3 (a petition filed); (2) st. 1 may cover only other ways of ending business; (3) an employee whose work ended earlier is already deregistered and is under neither paragraph. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
+  "found_in": "MH-1555",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2552",
+  "title": "Employer seated in the Brčko District, employee resident in the Federation who chose the federal pension institute: the application is filed at the tax office of the employee's residence (FBiH rulebook on applications for entry in the unified system of contributions čl. 9 st. 4) vs at the Orašje office (čl. 9 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 9 st. 4",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/751b6-pravilnik_o_izmjeni_i_dopuni_pravilnika_o_podnosenju_prijava_za_upis_i_promjene_upisa_u_js.pdf",
+      "quote": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske i Brčko Distrikta za zaposlenike koji imaju prebivalište u Federaciji podnose prijavu prema prebivalištu zaposlenika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 9 st. 5",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+      "quote": "za zaposlenike koji su se opredjelili za uplatu doprinosa i korištenje prava kod Federalnog zavoda za penzijsko i invalidsko osiguranje, prijavu iz stava 1. ovog člana, podnosi Poreznoj ispostavi Orašje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 9 st. 3",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/751b6-pravilnik_o_izmjeni_i_dopuni_pravilnika_o_podnosenju_prijava_za_upis_i_promjene_upisa_u_js.pdf",
+      "quote": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske, Brčko Distrikta i obveznici uplate doprinosa čije sjedište je izvan teritorije Bosne i Hercegovine, a poslovnice imaju na teritoriji Federacije, za zaposlenike sa prebivalištem u Federaciji kao i za zaposlenike koji imaju prebivalište izvan teritorije Federacije podnose prijavu prema sjedištu te poslovne jedinice u Federaciji."
+    }
+  ],
+  "explanation": "Situation: a firm seated in Brčko, without a business unit in the Federation, employs a worker who lives in Tuzla and has chosen the federal pension institute. St. 4 sends the one application (JS3100) to the tax office of the worker's residence, Tuzla; st. 5 sends it to the Orašje office. 25/17 inserted st. 4 and left the older paragraph on Orašje unchanged as st. 5. Neither is the special rule for the other: st. 4 also covers employers of Republika Srpska and workers who chose nothing, st. 5 also covers workers who live in the District. St. 3 adds a third office where the firm has a unit in the Federation and the worker chose the federal institute (st. 3 vs st. 5). Found by the finite-case search on fbih-pjs-9: both pairs genuine. Doubts: (1) the choice of a pension institute may be thought to concern only workers resident in the District, which would leave st. 5 to them, but st. 5 does not say so; (2) a filing at the wrong office may be passed on, so the practical harm is small. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
+  "found_in": "MH-1555",
+  "found_at": "2026-12-25"
+}

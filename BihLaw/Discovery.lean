@@ -53,6 +53,9 @@ import BihLaw.Discovery.FbihKzSloboda
 import BihLaw.Discovery.FbihNacelnici12
 import BihLaw.Discovery.FbihNaputakSume47
 import BihLaw.Discovery.FbihPbu145
+import BihLaw.Discovery.FbihPjs19
+import BihLaw.Discovery.FbihPjs6
+import BihLaw.Discovery.FbihPjs9
 import BihLaw.Discovery.FbihPkp92
 import BihLaw.Discovery.FbihPls19
 import BihLaw.Discovery.FbihPopr4

@@ -1,0 +1,259 @@
+{
+ "issue": "MH-1555",
+ "kind": "sweep",
+ "title": "FBiH rulebook on applications for entry in the unified system of contributions, within itself and against the law it carries out and the insurance laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa",
+   "fingerprint": "e162eb0f9e5cbc9965fcf96c651baf927e55ea4137d98aa8a2e24236916a72f0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "R čl. 9 st. 3–5",
+     "R čl. 6 st. 2, 11 st. 2, 12 st. 2, 13a st. 2",
+     "R čl. 19 st. 1, 22 st. 3, 24",
+     "R čl. 20 st. 1, 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1555-contributions-applications.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa"
+    ],
+    "note": "Within the rulebook (R): office, start of the time limits, liquidation.",
+    "findings": [
+     "BIH-2552",
+     "BIH-2553",
+     "BIH-2554",
+     "BIH-2555",
+     "BIH-2556"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "R čl. 7 st. 5",
+     "R čl. 11 st. 3",
+     "R čl. 17 st. 2",
+     "R čl. 22 st. 3, 24",
+     "R čl. 26 st. 2–4",
+     "Zakon o Jedinstvenom sistemu čl. 10, 12–14"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1555-contributions-applications.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa"
+    ],
+    "note": "Against the law it carries out, read whole.",
+    "findings": [
+     "BIH-2557",
+     "BIH-2558",
+     "BIH-2559",
+     "BIH-2562",
+     "BIH-2563"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "R čl. 1–37 (all, with čl. 9a, 13a and 36a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1555-contributions-applications.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa"
+    ],
+    "note": "Read whole within itself, against the law it carries out (whole) and the articles of the pension, health, contributions, employment mediation, labour and administrative procedure laws that meet it; beyond the pairs above nothing found, pairs dropped with reasons in the leads file.",
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "R čl. 9 st. 3–5",
+     "R čl. 6 st. 2, 11 st. 2, 12 st. 2, 13a st. 2",
+     "R čl. 19 st. 1, 22 st. 3, 23, 24"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-pjs-9.json",
+     "scripts/discovery/schedules/fbih-pjs-6.json",
+     "scripts/discovery/schedules/fbih-pjs-19.json",
+     "documentation/leads/mh-1555-contributions-applications.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa"
+    ],
+    "note": "Office by employer and employee: three pairs, genuine. Start of the seven days by payer: seven pairs, settled by lex specialis in the tool's reading; kept as candidates because the general rule names the special articles one by one.",
+    "findings": [
+     "BIH-2552",
+     "BIH-2553",
+     "BIH-2554",
+     "BIH-2555"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-pjs-9 fbih-pjs-6 fbih-pjs-19"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "R čl. 1–5, 7, 8, 9a, 10, 13–18, 20, 21, 25–37"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1555-contributions-applications.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa"
+    ],
+    "note": "No further list of cases with one outcome each."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "R čl. 1–37 (all, with čl. 9a, 13a and 36a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1555-contributions-applications.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa"
+    ],
+    "note": "triage.py: no threshold group; the periods are outcomes (time limits), not conditions.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "R čl. 1–37 (all, with čl. 9a, 13a and 36a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1555-contributions-applications.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa"
+    ],
+    "note": "Every condition read; transitional paragraphs that have run out (čl. 34–36) are not dead rules.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "R čl. 6 st. 2 with čl. 10 st. 2",
+     "R čl. 19 st. 1 with čl. 21",
+     "Zakon o penzijskom i invalidskom osiguranju čl. 21"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1555-contributions-applications.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa"
+    ],
+    "note": "Time limits that end before the decision to be enclosed exists.",
+    "findings": [
+     "BIH-2560",
+     "BIH-2561"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "R čl. 1–5, 7–9a, 11–18, 20, 22–37"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1555-contributions-applications.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa"
+    ],
+    "note": "Every other duty and period read; each can be met (čl. 20 st. 1 on the reading named in the leads file)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "R čl. 1–37 (all, with čl. 9a, 13a and 36a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1555-contributions-applications.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa"
+    ],
+    "note": "Two definitions (čl. 9 st. 1 business unit, čl. 17 st. 1 change of data), no circle or duplicate; both read.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "R čl. 1–37 (all, with čl. 9a, 13a and 36a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1555-contributions-applications.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa"
+    ],
+    "note": "Express domain of čl. 1 st. 2 read; the payers and cases with no limit of their own (čl. 9 st. 5, 13) have that of čl. 14 of the law.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "R čl. 1–37 (all, with čl. 9a, 13a and 36a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1555-contributions-applications.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa"
+    ],
+    "note": "One version; čl. 36a st. 2 applies from 1. 1. 2027 and is later and special against the choice of paper filing.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "R čl. 1–37 (all, with čl. 9a, 13a and 36a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1555-contributions-applications.md"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

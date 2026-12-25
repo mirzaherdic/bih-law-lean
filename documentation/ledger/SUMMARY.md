@@ -12,15 +12,15 @@ Acts: 736 (711 with extracted norms). Techniques: 10. Pairs: 7360.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 14 | 25 | 175 | 233 | 0 | 0 | 0 | 289 | 447 |
-| finite_case | 9 | 25 | 213 | 146 | 5 | 34 | 279 | 25 | 393 |
-| threshold_grid | 20 | 25 | 231 | 141 | 43 | 87 | 180 | 9 | 417 |
-| dead_rule | 15 | 25 | 103 | 279 | 0 | 0 | 11 | 303 | 422 |
-| impossible_duty | 15 | 25 | 103 | 284 | 0 | 0 | 11 | 298 | 427 |
-| definition_defect | 13 | 0 | 123 | 68 | 0 | 0 | 69 | 463 | 204 |
-| gap | 15 | 25 | 103 | 357 | 0 | 0 | 11 | 225 | 500 |
-| temporal_scope | 14 | 25 | 103 | 368 | 0 | 0 | 37 | 189 | 510 |
-| joint_compliance | 9 | 25 | 230 | 128 | 0 | 37 | 306 | 1 | 392 |
+| semantic | 14 | 25 | 174 | 233 | 0 | 0 | 0 | 290 | 446 |
+| finite_case | 9 | 25 | 212 | 146 | 5 | 34 | 279 | 26 | 392 |
+| threshold_grid | 20 | 25 | 230 | 141 | 43 | 87 | 181 | 9 | 416 |
+| dead_rule | 15 | 25 | 102 | 279 | 0 | 0 | 11 | 304 | 421 |
+| impossible_duty | 15 | 25 | 102 | 285 | 0 | 0 | 11 | 298 | 427 |
+| definition_defect | 13 | 0 | 122 | 68 | 0 | 0 | 69 | 464 | 203 |
+| gap | 15 | 25 | 102 | 357 | 0 | 0 | 11 | 226 | 499 |
+| temporal_scope | 14 | 25 | 102 | 368 | 0 | 0 | 37 | 190 | 509 |
+| joint_compliance | 9 | 25 | 229 | 128 | 0 | 37 | 307 | 1 | 391 |
 | amendment_regression | 3 | 0 | 256 | 2 | 0 | 114 | 329 | 32 | 261 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 736 (711 with extracted norms). Techniques: 10. Pairs: 7360.
 | health | 17 | 8 | 75 | 163 | 4 | 22 | 84 | 157 | 263 |
 | internal-affairs | 14 | 0 | 23 | 214 | 16 | 11 | 101 | 41 | 251 |
 | labour | 9 | 24 | 54 | 72 | 0 | 7 | 12 | 32 | 159 |
-| other | 50 | 40 | 969 | 588 | 14 | 106 | 651 | 922 | 1647 |
+| other | 50 | 40 | 960 | 589 | 14 | 106 | 653 | 928 | 1639 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 98 | 138 | 0 | 7 | 29 | 48 | 236 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -58,7 +58,7 @@ Acts: 736 (711 with extracted norms). Techniques: 10. Pairs: 7360.
 | canton-unsko-sanski | 0 | 0 | 29 | 156 | 1 | 10 | 45 | 29 | 185 |
 | canton-zapadnohercegovacki | 21 | 0 | 42 | 86 | 2 | 24 | 97 | 138 | 149 |
 | canton-zenicko-dobojski | 3 | 0 | 34 | 37 | 3 | 8 | 36 | 89 | 74 |
-| fbih | 49 | 88 | 585 | 459 | 12 | 75 | 321 | 421 | 1181 |
+| fbih | 49 | 88 | 576 | 460 | 12 | 75 | 323 | 427 | 1173 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
 | state | 27 | 0 | 372 | 399 | 1 | 41 | 285 | 435 | 798 |
 
@@ -344,6 +344,7 @@ Acts: 736 (711 with extracted norms). Techniques: 10. Pairs: 7360.
 | `fbih/pravilnik-o-obrascima-maticnih-knjiga` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `fbih/pravilnik-o-obrascima-prijave-rodjenja-djeteta-i-potvrde-o-smrti` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa` | searched | searched | not_applicable | searched | partial | searched | searched | searched | not_applicable | pending |
 | `fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja` | searched | partial | not_applicable | searched | searched | searched | searched | partial | partial | pending |
 | `fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06` | searched | partial | not_applicable | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/pravilnik-o-poreznim-prijavama` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -787,6 +788,7 @@ Acts: 736 (711 with extracted norms). Techniques: 10. Pairs: 7360.
 - `documentation/screening/mh-1539.json (MH-1539)`
 - `documentation/screening/mh-155.json (MH-155)`
 - `documentation/screening/mh-1551.json (MH-1551)`
+- `documentation/screening/mh-1555.json (MH-1555)`
 - `documentation/screening/mh-1563.json (MH-1563)`
 - `documentation/screening/mh-1569.json (MH-1569)`
 - `documentation/screening/mh-158.json (MH-158)`
@@ -953,4 +955,4 @@ Acts: 736 (711 with extracted norms). Techniques: 10. Pairs: 7360.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1882.
+Findings named by `searched` entries (new or related): 1894.

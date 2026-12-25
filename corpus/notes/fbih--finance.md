@@ -317,7 +317,7 @@ Acts: `fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstven
 - Norms (130): the tax addressees of `corpus/conventions/tax.md`, with `taxpayer (obveznik uplate doprinosa)` for the contribution payer,
   `pension institute`, `employment institute`, `extra-budgetary funds (vanbudžetski fondovi)`, `insured person (osiguranik)` and `applicant (podnosilac
   prijave)`. 'Sa danom' (on the day) is `deadline_days` 0, 'najkasnije dan prije' `deadline_days_before` 1, 'istog, a najkasnije narednog dana' `deadline_days` 1.
-- Leads from reading, none checked: (a) čl. 6 st. 1, 9 st. 6 and 19 st. 1 cite čl. 9 'st. 1., 2., 3. i 4.', written when st. 4 was the Brčko District
+- Leads from reading, checked in MH-1555 (`documentation/leads/mh-1555-contributions-applications.md`): (a) čl. 6 st. 1, 9 st. 6 and 19 st. 1 cite čl. 9 'st. 1., 2., 3. i 4.', written when st. 4 was the Brčko District
   employer whose workers chose the federal pension institute; 25/17 made it st. 5, so the time limit for its deregistration (čl. 19) is no longer
   stated. (b) Čl. 6 st. 2 lists čl. 13a but not 9a, whose time limit is its own (čl. 9a st. 3). (c) Čl. 11 st. 2, 12 st. 2 and 3, 13a st. 2 and 14 count the
   seven days from other events than čl. 6 st. 2 ('od dana koji je određen rješenjem'); likewise čl. 22 st. 3 and 24 against čl. 19 st. 1.

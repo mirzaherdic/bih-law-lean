@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2557",
+  "title": "Change of the data of an insured person who is not an employee: application on the day the change arises (FBiH rulebook on applications for entry in the unified system of contributions čl. 17 st. 2) vs within seven days of it (FBiH law on the unified system čl. 14 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 17 st. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/ef7bb-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-js.pdf",
+      "quote": "Promjena podataka u Jedinstvenom sistemu vrši se na osnovu prijave za promjenu podataka (JS3100) koja se podnosi nadležnoj ispostavi Porezne uprave sa danom nastanka promjene"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+      "article": "čl. 14 st. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/0293a-zakon-js-bs.pdf",
+      "quote": "Obveznik uplate doprinosa Poreznoj upravi podnosi prijavu iz čl. 12. i 13. ovog zakona, osim prijava za upis iz stava 1. ovog člana u roku sedam dana od dana nastanka promjene."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+      "article": "čl. 14 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/0293a-zakon-js-bs.pdf",
+      "quote": "Promjena u osiguranju zaposlenika podnosi se sa danom nastanka promjene"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+      "article": "čl. 12 tač. 4",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+      "quote": "4) prijava promjene u toku osiguranja;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o podnošenju prijava za upis i promjene upisa u Jedinstveni sistem registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 73/09, 38/10, 77/10, 9/11, 1/13, 83/14, 1/15, 48/16, 25/17, 53/19, 93/19, 105/21, 20/22, 77/23, 86/26",
+      "article": "čl. 17 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7b781-pravilnik_o_podnosenju_prijava_73_09-_bos.pdf",
+      "quote": "Promjena podataka o osiguraniku odnosi se na lične podatke i podatke u radno-pravnom statusu osiguranika"
+    }
+  ],
+  "explanation": "Situation: the surname of a pensioner changes on 1 June, and the pension institute files the change on 4 June. The law sets the same day only for changes in the insurance of an employee (čl. 14 st. 1); every other application of čl. 12 and 13, a change included, has seven days (st. 2). The rulebook's čl. 17 speaks of every insured person and asks for the application on the day of the change. 48/16 čl. 4 replaced 'u roku od sedam dana od dana' by 'sa danom' for all, while 86/15 had shortened the limit in the law for employees only. Whom it burdens: pension and employment institutes, social work centres, persons insured on their own account (fined for a late application, law čl. 31 st. 1 item 3). The law is the higher act and prevails. Doubts: (1) the law lets the Minister regulate the procedure and the 'rokove dostavljanja ličnih podataka' (čl. 16), which may be argued to cover this; but čl. 14 fixes the limit itself, and a rulebook that carries out a law cannot change it; (2) 'podatke u radno-pravnom statusu' may suggest that čl. 17 has only employees in mind, but it also names personal data and the definition of an insured person is general. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
+  "found_in": "MH-1555",
+  "found_at": "2026-12-25"
+}
