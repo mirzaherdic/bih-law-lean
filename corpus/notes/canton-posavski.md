@@ -98,7 +98,8 @@ Acts: `canton-posavski/zakon-o-pravobraniteljstvu`
   čl. 13 st. (1) and 15 st. (1), where only the words of čl. 2 are put in. Čl. 3 st. (1), 7 st. (4), 19 st. (3), 25 st. (2) and 34 st. (2) are not listed and
   still name the municipality alone. Norms on changed paragraphs carry 'wording of 11/25'.
 - **Municipal or cantonal bodies?** The councils found the offices, appoint and dismiss the attorneys (čl. 7, 19, 27); the canton pays them (čl. 36) and its pay
-  law sets the coefficients (čl. 33 st. (2)). Against FBiH 45/10 they are read as municipal bodies: BIH-1549 (coefficient) proved,
+  law sets the coefficients (čl. 33 st. (2)). Against FBiH 45/10 they are read as municipal bodies: BIH-1549 (coefficient) proved, but left a
+  candidate by its cross-check because the text leaves that reading open (MH-1426);
   BIH-1548 (budget) rejected, since a transfer honours both budgets (MH-1074; `documentation/leads/mh-1059-zp-attorney.md`, with the leads for
   MH-1073).
 - **Searched in MH-1073** (`documentation/leads/mh-1073-zp-attorney.md`): BIH-1550 (čl. 32 st. (2) against the pay law), BIH-1551 (čl. 7 st. (3) against

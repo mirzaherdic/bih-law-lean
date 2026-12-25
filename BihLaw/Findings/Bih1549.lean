@@ -24,6 +24,7 @@ Readings settled before the proof.
   The canton's civil service law (9/13 … 6/17) čl. 6 names the cantonal attorney with the cantonal officials (st. 1) and the municipal attorneys
   with the councillors and mayors (st. 2). Against: the cantonal pay law čl. 2 tač. 5 lists the offices among the 'tijela državne službe' and its
   čl. 3 pays them; the same list holds the courts and the prosecutor's office, so it says whom that law pays, not whose body each is.
+  The cross-check (MH-1426) finds this reading the better one but not settled by the text, and makes it an open term: the finding stays a candidate.
 * **An attorney is among the 'zaposleni u organima vlasti'.** The federal law regulates the pay of the 'pravobranilac' (čl. 1, 9), and its čl. 60
   st. 2 has the laws and decisions on the pay of the 'zaposleni' set the coefficients of elected officials too: the word is not confined to staff.
 * **Čl. 60 st. 1 keeps its force after U-25/17** (Constitutional Court of FBiH, 24 January 2023). The Court puts the setting of coefficients in
@@ -112,10 +113,13 @@ def LocalBody (s : Case) : Prop :=
 /-- FBiH 45/10 čl. 60 st. 1 (quoted above), for the bodies of a municipality or city.
 
 Conditions encoded: the post is in a body of the municipality or city. Allowed: a coefficient set by the council's decision, within what the
-planned funds carry (čl. 57 with čl. 3 tač. 3: 'samo do visine planiranih sredstava u budžetu'). -/
+planned funds carry (čl. 57 with čl. 3 tač. 3: 'samo do visine planiranih sredstava u budžetu').
+
+`enacted`: 111/12, which wrote the present čl. 60, in force on the eighth day after 26. 12. 2012 (corrected in MH-1426 from the entry into
+force of 45/10; between two legal orders the date decides nothing). -/
 def federal : Norm Case Coefficient :=
   { source := federalSource
-    enacted := 20100730
+    enacted := 20130103
     scope := LocalBody
     deontic := .permission fun s c => c.setBy = .localUnit ∧ 0 < c.value ∧ c.value ≤ s.affordable }
 

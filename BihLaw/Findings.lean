@@ -1807,6 +1807,7 @@ import BihLaw.Findings.Bih1546CrossCheck
 import BihLaw.Findings.Bih1547
 import BihLaw.Findings.Bih1548
 import BihLaw.Findings.Bih1549
+import BihLaw.Findings.Bih1549CrossCheck
 import BihLaw.Findings.Bih1550
 import BihLaw.Findings.Bih1551
 import BihLaw.Findings.Bih1554
