@@ -1,0 +1,51 @@
+[
+ {
+  "id": "LINT-00250",
+  "category": "broken_internal_ref",
+  "act": "canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu",
+  "article": "čl. 62",
+  "quote": "stava (5) ovog člana",
+  "target": "čl. 62 st. 5",
+  "target_act": "canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu",
+  "target_article": "čl. 62",
+  "target_paragraph": 5,
+  "evidence": "canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu čl. 62 has 4 paragraph(s) (numbered 1 to 4).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOOruzjuIMunicijiUHercegova.lint_00250",
+  "found_in": "MH-1675"
+ },
+ {
+  "id": "LINT-00251",
+  "category": "broken_internal_ref",
+  "act": "canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu",
+  "article": "čl. 68",
+  "quote": "stava (1) tački d), e), f), g), i), k), l), m), n) i q) ovog člana",
+  "target": "čl. 68 st. 1 tač. q",
+  "target_act": "canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu",
+  "target_article": "čl. 68",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "q"
+  },
+  "evidence": "canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu čl. 68 st. 1 lists 18 lettered points (a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, r, s) and no point q. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOOruzjuIMunicijiUHercegova.lint_00251",
+  "found_in": "MH-1675"
+ },
+ {
+  "id": "LINT-00252",
+  "category": "broken_internal_ref",
+  "act": "canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu",
+  "article": "čl. 74",
+  "quote": "(član 9. stav (2), član 22. stav (5), član 28. stav (7), član 36. stav (5) i član 39. stav (6))",
+  "target": "čl. 28 st. 7",
+  "target_act": "canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu",
+  "target_article": "čl. 28",
+  "target_paragraph": 7,
+  "evidence": "canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu čl. 28 has 6 paragraph(s) (numbered 1 to 6). The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOOruzjuIMunicijiUHercegova.lint_00252",
+  "found_in": "MH-1675"
+ }
+]

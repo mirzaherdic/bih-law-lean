@@ -312,7 +312,7 @@ Recipe: `scripts/corpus/cantonal_weapons_order_2.py` (`no`). Replaces what the '
 | Act | Gazette | Status |
 |---|---|---|
 | Zakon o javnom redu i miru | 9/09 (31. 12. 2009, item 460, pp. 27–33) | **Ingested**, transcribed by hand from the scan; ended 2/05 |
-| Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu | 5/17 (7. 6. 2017, item 193), 5/20 | Not ingested: 21 and 2 scanned pages to transcribe, an issue of its own (MH-1675) |
+| Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu | 5/17 (7. 6. 2017, item 193), 5/20 | **Ingested** in MH-1675 (section below) |
 
 - Files: the Ministry's list of laws (mup.hnzk.ba), scans without a text layer, one per edition of the site, under
   `https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/`:
@@ -322,3 +322,17 @@ Recipe: `scripts/corpus/cantonal_weapons_order_2.py` (`no`). Replaces what the '
 - Amendment check (2026-12-25): the Ministry's list alone; the gazette is not free online.
 
 The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1649-weapons-public-order.md`. **No norms yet.**
+
+## Hercegovačko-neretvanski kanton: weapons law (MH-1675)
+
+Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu, Službene novine HNK 5/17 (7. 6. 2017, item 193, pp. 1–21), amended by 5/20 (14. 9. 2020, item 313, pp. 3–4). **Ingested**, transcribed by hand from the scans.
+Recipe: `scripts/corpus/hnk_weapons.py`, edits in `scripts/corpus/amendments/`. It ended the law of 3/2000 and 11/2008 (not ingested).
+
+- Files: the Ministry's list of laws (mup.hnzk.ba), scans without a text layer (one JPEG per page), one per edition, under
+  `https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/`:
+  - 5/17: `20260409_11_51-asset-639113322951581065.pdf` (Bosnian, transcribed; SHA-256 a80362307a5b…), `20260409_11_31-asset-639113310680257610.pdf` (Croatian; 30eb16fb291a…)
+  - 5/20: `20260409_11_51-asset-639113322951579275.pdf` (Bosnian, transcribed; 07ab174a27c4…), `20260409_11_31-asset-639113310680254513.pdf` (Croatian; 5758c3681589…)
+- Page 4 of 5/17 (čl. 6 st. (3) h) to čl. 10 st. (2) a)) is out of focus in the Bosnian scan; it was read with the Croatian page 4, which is sharp. The penal provisions of pages 17 to 19 (čl. 66 i) to 71) were compared with the Croatian edition: the same references and amounts. The other pages were read in the Bosnian scan alone.
+- Amendment check (2026-12-25): the Ministry's list alone; the gazette is not free online.
+
+The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1675-hnk-weapons.md`. **No norms yet** (MH-1679).

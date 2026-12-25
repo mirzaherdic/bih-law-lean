@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1675 · Ingested the **weapons law of Hercegovačko-neretvanski kanton** (5/17, 84 articles) from the Ministry's scans, transcribed by hand; 5/20 applied (72 edits, new `scripts/corpus/hnk_weapons.py`). Of the ten cantons only Kanton 10's new weapons law is still to be found (MH-1677). 3 linter entries (LINT-00250 to 00252); leads in `documentation/leads/mh-1675-hnk-weapons.md`. Norms: MH-1679.
 - 2026-12-25 · MH-1665 · Norms of the Županija Posavska weapons law (4/18, 11/22, 8/25): 600 norms, all 78 articles, every paragraph and list item linked; leads for MH-1668
 - 2026-12-25 · MH-1321 · Cross-check: BIH-1365, BIH-1370, BIH-1375 certified; BIH-1380 stays a candidate (whether 45/10 čl. 69 ended the full pay of suspended employees is open; follow-up filed)
 - 2026-12-25 · MH-1322 · Cross-check of BIH-1343, 1352, 1354, 1356, 1358 (Unsko-sanski kanton civil service law vs FBiH employees law): all five certified, differences in the explanations

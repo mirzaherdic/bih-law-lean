@@ -26507,7 +26507,7 @@ Who: a broadcaster who in gross breach of professional standards calls in a prog
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **141** · reference to a deleted provision: **35** · repeated word: **52**
+Total: broken reference to another act: **3** · broken internal reference: **144** · reference to a deleted provision: **35** · repeated word: **52**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -26650,6 +26650,14 @@ broken internal reference: 2
 broken internal reference: 1
 
 - LINT-00110 (certain, broken internal reference) čl. 58: “ставом (5) овог члана” → čl. 58 st. 5. canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju čl. 58 has 4 paragraph(s) (numbered 1 to 4). Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOVisokomObrazovanju.lint_00110`
+
+### corpus/canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu
+
+broken internal reference: 3
+
+- LINT-00250 (certain, broken internal reference) čl. 62: “stava (5) ovog člana” → čl. 62 st. 5. canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu čl. 62 has 4 paragraph(s) (numbered 1 to 4). Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOOruzjuIMunicijiUHercegova.lint_00250`
+- LINT-00251 (probable, broken internal reference) čl. 68: “stava (1) tački d), e), f), g), i), k), l), m), n) i q) ovog člana” → čl. 68 st. 1 tač. q. canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu čl. 68 st. 1 lists 18 lettered points (a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, r, s) and no point q. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOOruzjuIMunicijiUHercegova.lint_00251`
+- LINT-00252 (probable, broken internal reference) čl. 74: “(član 9. stav (2), član 22. stav (5), član 28. stav (7), član 36. stav (5) i član 39. stav (6))” → čl. 28 st. 7. canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu čl. 28 has 6 paragraph(s) (numbered 1 to 6). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOOruzjuIMunicijiUHercegova.lint_00252`
 
 ### corpus/canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju
 
