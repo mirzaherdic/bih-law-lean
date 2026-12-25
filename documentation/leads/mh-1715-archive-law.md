@@ -6,7 +6,10 @@ FBiH Zakon o organizaciji organa uprave (35/05) čl. 47 st. 2. **It does not, as
 **Read** (a lead only: the law is not in `corpus/`, so no finding cites it): Zakon o arhivskoj građi Federacije Bosne i Hercegovine, whole,
 čl. 1 to 48, in the Government's old register, `https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/50_bos.htm` (fetched 2026-12-25,
 SHA-256 `923962a8f489724744215dcd71af3228979a1d9ea4c3dad414411e6972dbb6ae`). The page names no gazette; other sites file it as 45/02.
-Amendments were not searched.
+Amendments were not searched then.
+
+**Confirmed in MH-2105**, which ingested the law (`corpus/fbih/zakon-o-arhivskoj-gradji-federacije-bosne-i-hercegovine`, 45/02 of 20. 9. 2002): the table was reread against
+the text and holds. The act lists of Službene novine FBiH 2001–2026 name no amending law (six issues not conclusive). BIH-1889 is not reopened.
 
 | Provision | Says | Effect on BIH-1889 |
 |---|---|---|

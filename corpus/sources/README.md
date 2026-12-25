@@ -4,7 +4,7 @@ Every section of the source records in this directory and the files that hold it
 
 | Section | Files (`corpus/sources/…md`) |
 |---|---|
-| Administrative procedure bylaws (MH-58) | `state--courts-and-officials`, `fbih`, `rs`, `brcko`, `several` |
+| Administrative procedure bylaws (MH-58) | `state--courts-and-officials`, `fbih--administration`, `rs`, `brcko`, `several` |
 | Labour bylaws (MH-68, MH-257) | `state`, `fbih--labour-and-civil-service`, `rs`, `brcko`, `several` |
 | Tax laws (MH-73) | `state--finance`, `fbih--finance`, `rs--finance`, `brcko`, `several` |
 | Tax bylaws (MH-74) | `state--finance`, `fbih--finance`, `rs--finance`, `brcko`, `several` |
@@ -61,9 +61,9 @@ Every section of the source records in this directory and the files that hold it
 | FBiH rulebook on space, equipment and staff of health institutions (MH-495) | `fbih--health-and-pensions` |
 | FBiH framework laws for the cantonal internal affairs laws (MH-499) | `fbih` |
 | FBiH spatial planning framework law (MH-501) | `fbih--property-and-planning` |
-| FBiH Zakon o organizaciji organa uprave (MH-513) | `fbih` |
+| FBiH Zakon o organizaciji organa uprave (MH-513) | `fbih--administration` |
 | FBiH law on citizenship of the Federation (MH-517) | `fbih--criminal-law-and-registers` |
-| FBiH Zakon o inspekcijama (MH-530) | `fbih` |
+| FBiH Zakon o inspekcijama (MH-530) | `fbih--administration` |
 | Texts for education candidates BIH-0317, BIH-0318, BIH-0320 (MH-580) | `rs` |
 | RS Criminal Code, chapters for BIH-0318 (MH-584) | `rs` |
 | Medical devices rulebooks of the Agency (MH-653) | `state` |
@@ -120,7 +120,7 @@ Every section of the source records in this directory and the files that hold it
 | Bylaws on the personal number, subsequent entry and special travel documents (MH-1024) | `state--registers-and-travel` |
 | ŽZH: budget law (MH-1038) | `canton-zapadnohercegovacki` |
 | ŽZH: protection and rescue law 23/20, second search (MH-1041) | `canton-zapadnohercegovacki` |
-| Local self-government law (MH-1043) | `fbih` |
+| Local self-government law (MH-1043) | `fbih--administration` |
 | Županija Posavska: law on the attorney's office (MH-1059) | `canton-posavski` |
 | FBiH law on the Federal Attorney's Office (MH-1066) | `fbih` |
 | ŽZH: constitution, appointments law and two rulebooks (MH-1066) | `canton-zapadnohercegovacki` |
@@ -137,7 +137,7 @@ Every section of the source records in this directory and the files that hold it
 | Statute, Amendment I (MH-1153) | `brcko` |
 | FBiH rulebook on specialisations of health workers (MH-1159) | `fbih--health-and-pensions` |
 | HNK: the decree on police pay (MH-1175, MH-1179) | `canton-hercegovacko-neretvanski` |
-| Decree with the force of law on institutions, the 'Zakon o ustanovama' (MH-1185) | `fbih` |
+| Decree with the force of law on institutions, the 'Zakon o ustanovama' (MH-1185) | `fbih--administration` |
 | Zakon o ustanovama: whether the canton has a law of its own (MH-1190) | `canton-bosansko-podrinjski`, `canton-hercegovacko-neretvanski`, `canton-posavski`, `canton-sarajevo`, `canton-srednjobosanski`, `canton-tuzlanski`, `canton-unsko-sanski`, `canton-zenicko-dobojski` |
 | FBiH building land law (MH-1195) | `fbih--property-and-planning` |
 | ŽZH: law on institutions (MH-1199) | `canton-zapadnohercegovacki` |
@@ -152,7 +152,7 @@ Every section of the source records in this directory and the files that hold it
 | FBiH law on children and juveniles in criminal proceedings (MH-1297) | `fbih--criminal-law-and-registers` |
 | Execution of criminal sanctions (MH-1310) | `fbih--criminal-law-and-registers` |
 | HNK: Constitution and Government law (MH-1326) | `canton-hercegovacko-neretvanski` |
-| Office work rulebook (MH-1355) | `fbih` |
+| Office work rulebook (MH-1355) | `fbih--administration` |
 | ŽZH: office work rulebook (MH-1355) | `canton-zapadnohercegovacki` |
 | Bosansko-podrinjski kanton: local self-government law (MH-1360, MH-1379) | `canton-bosansko-podrinjski` |
 | FBiH cantons: laws on local self-government (MH-1360) | `several` |
@@ -168,8 +168,8 @@ Every section of the source records in this directory and the files that hold it
 | SBK: organisation of the administration (MH-1365) | `canton-srednjobosanski` |
 | FBiH law on courts (MH-1368) | `fbih` |
 | Agency for identification documents (MH-1383) | `state--registers-and-travel` |
-| Law on the election and recall of municipal mayors (MH-1386) | `fbih` |
-| Administrative fees law (MH-1395) | `fbih` |
+| Law on the election and recall of municipal mayors (MH-1386) | `fbih--administration` |
+| Administrative fees law (MH-1395) | `fbih--administration` |
 | ŽZH: administrative fees law (MH-1395) | `canton-zapadnohercegovacki` |
 | Citizenship of BiH and the guarantee (MH-1405) | `state--registers-and-travel` |
 | Evidence for naturalisation, citizenship records and persons of special benefit (MH-1415) | `state--registers-and-travel` |
@@ -304,3 +304,4 @@ Every section of the source records in this directory and the files that hold it
 | Law on catering (MH-2060) | `fbih--business` |
 | SBK: decree on working bodies and their fees (MH-2073) | `canton-srednjobosanski` |
 | Srednjobosanski kanton: Constitution (MH-2074) | `canton-srednjobosanski` |
+| Law on archival material (MH-2105) | `fbih--administration` |

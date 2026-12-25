@@ -1,0 +1,28 @@
+{
+  "title": "Zakon o arhivskoj građi Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 45/02",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/50_bos.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni%20registar%202002.htm"
+  ],
+  "fetched_at": "2026-12-25T22:33:51Z",
+  "consolidated": false,
+  "articles": 48,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 45/02 (20. 9. 2002). The page prints no gazette number; the issue and date are those of the Government's register of 2002 (law no. 50) and of the act list of 45/02 on sluzbenilist.ba.",
+    "Text: the Government of FBiH's old register of laws (Bosnian page), its copy of the law as published, not a gazette page.",
+    "The Croatian page (50_hrv.htm) was compared line by line. Besides the usual differences between the two languages: čl. 7 st. 2 'stvaralaca ili imalaca' (hrv. 'stvaratelja i imatelja'); čl. 7 st. 3 'podjeli i spajanju' (hrv. 'ili'); čl. 10 st. 2 'iz nadležnosti organa vlasti grada i općina' (hrv. without 'organa vlasti'); čl. 12 st. 1 'ili ga uništi' (not in the hrv.); čl. 32 st. 1 t. 5 'od stvaralaca i imalaca' (hrv. 'od imatelja'); čl. 33 'registraturne i arhivske građe' (hrv. 'registraturne građe'); čl. 34 st. 3 'iz stava 1. i 2.' (hrv. 'iz stavka 1.'). The gazette page, which would settle them, needs a subscription.",
+    "Kept as printed: 'Registratura i arhivska građa' (čl. 8 st. 1; hrv. 'Registraturna'), 'Hercegovine(u daljem tekstu' (čl. 11), '50. godina' (čl. 21 st. 1), 'ili ga uništi' (čl. 12 st. 1).",
+    "Amendment check: the act lists of Službene novine FBiH 2001-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match ARHIV, read 2026-12-25) name this law and no other law with 'arhiv' in its title, so no amending or repealing law. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 were not conclusive. A change made by a law of another title, and judgments of the Constitutional Court of FBiH, were not searched.",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'); list items are printed '1.'.",
+    "Two words the page runs together ('ArhivFederacije', čl. 35 st. 1) separated."
+  ],
+  "published": {
+    "issue": "45/02",
+    "date": "2002-09-20",
+    "source": "act list of Službene novine FBiH 45/02 on sluzbenilist.ba (gazette_toc.py, MH-2105)"
+  },
+  "paragraphs_by_position": true
+}

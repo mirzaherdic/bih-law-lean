@@ -72,6 +72,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Administrative fees law (MH-1395) | `notes/fbih.md` |
 | Zakon o materijalnoj podršci porodicama s djecom (MH-1537) | `notes/fbih.md` |
 | Zakon o ugostiteljskoj djelatnosti (MH-2075) | `notes/fbih.md` |
+| Zakon o arhivskoj građi (MH-2105) | `notes/fbih.md` |
 | Zakon o zaštiti od požara i vatrogastvu (MH-1716) | `notes/fbih--civil-protection.md` |
 | Zakon o sudovima u Federaciji BiH (MH-1368) | `notes/fbih--courts.md` |
 | Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih--courts.md` |

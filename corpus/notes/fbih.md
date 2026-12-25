@@ -362,3 +362,16 @@ Acts: `fbih/zakon-o-ugostiteljskoj-djelatnosti`
 - **Citing.** No paragraph is numbered: `st. P` is the P-th. Points printed '1.' and dashes have no `tač.` form: their norms are on the paragraph (`#cl-11-1.3` …); `refs` name such a point as `tač. N`. The norms of
   čl. 4 st. 3, 11 st. 1 and 66 st. 1 that MH-2060 wrote keep their ids, so `#cl-11-1` is point 2, `#cl-11-1.2` point 7 and `#cl-66-1` point 4.
 - **Read as printed**: čl. 17 (points 2 to 8 of čl. 16 st. 1, which has 7); čl. 50 st. 1 (holiday houses placed in point 2 of čl. 41 st. 1; they are in point 1). Leads: `documentation/leads/mh-2075-catering.md`.
+
+## Zakon o arhivskoj građi (MH-2105)
+
+Acts: `fbih/zakon-o-arhivskoj-gradji-federacije-bosne-i-hercegovine`
+
+- As published (45/02), no amendment found. Paragraphs are cited by position; items are printed '1.', so each is a further norm on its paragraph.
+- **Addressees**: `creator or holder of registry material (stvaralac i imalac registraturne građe)`, `… of archival material (… arhivske građe)`, `… of registry and archival material (…)`, `private
+  creator or holder of archival material (čl. 26)`, `Archive of the Federation (Arhiv Federacije)`, its `director`, `Government of the Federation (Vlada Federacije)`, `canton (kanton)`. Value key: `period_years_max`.
+- **Reach**: federal bodies, institutions and associations (čl. 2). Material of cantonal, city and municipal bodies is left to a law of the canton (čl. 10 st. 2), which keeps the principles of
+  the articles čl. 10 st. 3 lists; čl. 37 st. 3 and 41 reach cantonal bodies directly. No provision founds a cantonal archive or names its form (`documentation/leads/mh-1715-archive-law.md`, BIH-1889).
+- **Leads**, not searched: the responsible person's fine for the same acts is 800 to 2.000 KM in čl. 43 and 100 to 1.000 KM in čl. 44 st. 2 (whether 'odgovorna osoba stvaraoca i imaoca' and 'odgovorna osoba u pravnoj osobi' are
+  the same person when the creator is a legal person); čl. 37 st. 4 gives federal validity only to examinations before 'komisijama iz stava 2.', while the commission of a canton is named in st. 3; čl. 46 st. 1 sets 30 days for
+  the regulations, čl. 41 none; čl. 19 st. 1 (hand over after 30 years at the latest) and čl. 21 st. 1 (50 years for two ministries).

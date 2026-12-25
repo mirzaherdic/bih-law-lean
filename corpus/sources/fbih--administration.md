@@ -1,0 +1,149 @@
+# Sources: Federation of BiH: organisation of the administration, inspections, institutions, local self-government, office work, archival material, administrative procedure and fees
+
+Part of `corpus/sources/fbih.md`, which names the other parts; moved here word for word.
+
+## Administrative procedure bylaws (MH-58)
+
+| Law, provision | Bylaw (issuing body) | Found | Status |
+|---|---|---|---|
+| FBiH ZUP čl. 17a st. 4 (61/22) | Pravilnik o jedinstvenom upravnom mjestu (Federal Ministry of Justice) | Službene novine FBiH 23/24 (27. 3. 2024) | **Not freely available**: act texts and issue PDFs of Službene novine FBiH need a subscription; not on fmp.gov.ba (WordPress media and search, 2026-12-14), the old fmp.gov.ba in the Wayback Machine, or fbihvlada.gov.ba (Government acts only) |
+| FBiH ZUP čl. 295 st. 1 | Reporting instruction for federal bodies (federal minister of justice); for cantonal and municipal bodies, the head of each cantonal general-administration body | 6/10: 'Uputstvo o načinu iskazivanja podataka u godišnjim izvještajima o rješavanju upravnih stvari u upravnom postupku kantonalnih općinskih organa uprave', listed under 'Potpredsjednik Federacije BiH'; no federal one found 2008–2026 | **Not freely available** (subscription); the cantonal instructions belong to the cantonal sweeps |
+| FBiH ZUP čl. 295 st. 2–3 | Forms (obrasci) for federal bodies (federal minister) and cantonal bodies (cantonal heads), "po potrebi" | None from the Federal Ministry of Justice in the act lists 2008–2026 | Not found; may predate 2008 |
+
+## FBiH Zakon o organizaciji organa uprave (MH-513)
+
+Gap found in MH-499: the Zakon o unutrašnjim poslovima FBiH 81/14 bases federal–cantonal relations on 'čl. od 83. do 86.
+Zakona o organizaciji organa uprave u Federaciji Bosne i Hercegovine (Službene novine Federacije BiH, br. 35/05)' (čl. 65) and
+lets the federal bodies perform a canton's tasks directly 'u skladu sa čl. 85. i 86.' (čl. 67); the USK Zakon o unutrašnjim
+poslovima cites it too (čl. 22). Searched on 2026-12-17 in the act lists of Službene novine FBiH 2005–2026 (`gazette_toc.py
+--gazette fbih --match 'ORGANIZACIJI ORGANA UPRAVE' --match 'ORGANIZACIJI UPRAVE' --match 'ORGANA UPRAVE U FEDERACIJI' --match
+'ZAKON O UPRAVI'`; unchecked issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005) and in the Government's registers (old
+register 2005–2018 via `fbih_register.py list`; newer yearly registers 2019–2022 and 2024, the 2023, 2025 and 2026 pages did not
+load). The Government's site and sluzbenilist.ba each stopped answering for a while during the session and came back.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine | 35/05 (20. 6. 2005) | Government register, `/bosanski/zakoni/2005/zakoni/26bos.pdf` (Bosnian PDF with a text layer; `26hrv.pdf` Croatian, not used) | **Ingested** (MH-513), `scripts/corpus/fbih_administration.py`; no amending act in the act lists |
+| fbih | Zakon o upravi u Federaciji Bosne i Hercegovine | 28/97, 26/02 | — | Not ingested: repealed by 35/05 čl. 155 |
+| fbih | Pravilnik o obliku i sadržaju iskaznice inspektora organa uprave u FBiH (Federal Ministry of Justice) | 73/06, 15/08 | Act lists only | Not ingested: the inspector's identity card, no bearing on federal–cantonal relations |
+
+## FBiH Zakon o inspekcijama (MH-530)
+
+Gap found in MH-523: the Zakon o organizaciji organa uprave čl. 117 applies its inspection articles to inspections organised in
+special inspection administrations 'samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena'.
+Searched on 2026-12-17 in the act lists of Službene novine FBiH 2005–2026 (`gazette_toc.py --gazette fbih --match INSPEKCIJAMA`;
+unchecked issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005), in the Government's old register (2005–2018, `fbih_register.py
+list`) and in the decision search of the Constitutional Court of FBiH (ustavnisudfbih.ba: the form at `/bs/odluke/odluke_pretraga.php`
+posts to `/bs/search_results.php`; its full-text and 'Osporeni akt' queries returned nothing from the runner, but a query by decision
+number (`broj_odluke`, the option values of the form) works, and each decision's text is at `/bs/open_page_nw.php?l=bs&pid=<value>`;
+the 'Osporeni akt' list names three challenges to the inspection laws, found by querying every decision of 2014–2017). The gazette
+act lists do not show the Court's judgments under the law's title.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o inspekcijama Federacije Bosne i Hercegovine | 73/14 (10. 9. 2014) | Government register, `/bosanski/zakoni/2014/zakoni/34.htm` (Bosnian HTML; `34h.htm` Croatian, not used) | **Ingested** (MH-530), `scripts/corpus/fbih_inspections.py`; no amending act in the act lists |
+| fbih | Presuda Ustavnog suda FBiH U-1/15 (13. 12. 2016): čl. 37 and čl. 44 st. 1 and 3 not in conformity with the FBiH Constitution | 19/17; Rješenje o neizvršenju 79/18 | ustavnisudfbih.ba, `pid=492` | **Applied** (MH-530): the provisions are removed, čl. 37 recorded in `repealed` |
+| fbih | Presuda Ustavnog suda FBiH U-25/17 (24. 1. 2023): čl. 40 does not violate Tuzla's right to local self-government | 15/23 | ustavnisudfbih.ba, `pid=796` | Read: no change to the text |
+| fbih | Zakon o inspekcijama Federacije Bosne i Hercegovine, consolidated by the Federal Administration for Inspection Affairs ('73/2014 i 19/2017 – odluka US') | — | fuzip.gov.ba, `/wp-content/uploads/2022/11/Zakon_o_inspekcijama_federacije_bih_sl_novine_fbih_broj_73_2014_19_2017_odluka_us.pdf` (WordPress media search 'inspekcijama') | Not a source of text; compared word by word with the register page: agrees except for the annulled provisions |
+| fbih | Zakon o inspekcijama u Federaciji BiH | 69/05 | Government register, `2005/zakoni/40bos-OK.htm` | Not ingested: repealed by 73/14 čl. 178 st. 1 (the Court's 'Osporeni akt' list also names a challenge to 69/05, not read) |
+| fbih | Zakon o tržišnoj inspekciji Federacije BiH | 2/95 | — | Not ingested: repealed by 73/14 čl. 178 st. 2 |
+
+## Decree with the force of law on institutions, the 'Zakon o ustanovama' (MH-1185)
+
+`corpus/fbih/uredba-sa-zakonskom-snagom-o-ustanovama`, built by `scripts/corpus/fbih_institutions.py`. Probed on 2026-12-23.
+
+| Issue | Act | Copy | SHA-256 |
+|---|---|---|---|
+| 6/92 with 8/93 applied | Uredba sa zakonskom snagom o ustanovama (3. 6. 1992) | **Text used**: Federal Administration for Inspection Affairs, `https://fuzip.gov.ba/wp-content/uploads/2022/10/Uredba_sa_zakonskom_snagom_o_ustanovama_sl_list_rbih_broj_6_92_8_93-2.pdf` (machine-read print; the same file at zavidovici.ba) | `993f06e4e6c57a58e4f654908db8faeafc40289eff6fefc4b2a9f477d13ff439` |
+| 6/92, then 8/93 whole | the same, and the decree amending it (8. 4. 1993) | **Compared**: Kanton Sarajevo Ministry of Justice, `https://mp.ks.gov.ba/sites/mp.ks.gov.ba/files/2024-09/uredba_sa_zakonskom_snagom_o_ustanovama_1.pdf` (retyped; `…_2.pdf` there has the same text) | `2adb9e484791c14be79516852be68148c9c2fd8d000d2d560f045f87e3fae11d` |
+| 13/94 | Zakon o potvrđivanju uredbi sa zakonskom snagom | **not found**; named by the Historical Archive of Sarajevo's list, `http://www.arhivsa.ba/wordpress/?page_id=313` | |
+
+- **More copies of the retyped text**, no independent witness: the employment service of Kanton Sarajevo (szks.ba), zppks.ba, the Historical
+  Archive of Sarajevo (a Word file).
+- **Gazette pages**: not found. A page or scan of 6/92 would settle čl. 56 and the other places `meta.json` lists where the copies differ.
+- **Amendment check**: act lists of Službene novine FBiH 1996–2026: no act amending or repealing it. Seen there, not in `corpus/`: laws
+  on social welfare institutions (31/08, 27/12, 64/22).
+- **Cantonal laws of the same name.** The Posavina preschool law cites a Zakon o ustanovama in Narodne novine Županije Posavske 5/98 (its čl. 19
+  st. 2) and the Zapadnohercegovački one in Narodne novine ŽZH 7/98 (its čl. 8 st. 2). Neither is in `corpus/`. Check which law a canton means first.
+
+## Local self-government law (MH-1043)
+
+`corpus/fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/fbih_local_self_government.py` (edit list
+`scripts/corpus/amendments/fbih-zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine.json`). Read on 2026-12-24.
+
+| Gazette | Source | Read |
+|---|---|---|
+| 49/06 (30. 8. 2006) | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm` (Croatian `34hrv.htm`, not used) | The text. Općina Ilijaš's copy, `https://www.ilijas.ba/SlDoc/sluzba07/ZakonoprinloksamoupFBiH.pdf`: the same words; čl. 44 in two paragraphs |
+| 51/09 (5. 8. 2009), decision of the High Representative of 29. 7. 2009 | `https://www.ohr.int/odluka-kojom-se-donosi-zakon-o-dopuni-zakona-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine-2/` | Applied: čl. 60a, financing of Mostar in 2009, spent |
+
+- **ohr.int** answers 406 to a request without a full browser User-Agent; the Internet Archive has the page (14. 5. 2026).
+- **Amendment check**: act lists of Službene novine FBiH 2006–2026 (`gazette_toc.py --match "PRINCIPIMA LOKALNE"`): only 49/06; the list of 51/09 prints two decisions of the
+  High Representative without their subject. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Bill, not adopted as far as found**: a draft amending law of 2020 (čl. 20a–20c, local communities), parlamentfbih.gov.ba.
+- **Not read**: the gazette pages; the judgments of the Constitutional Court of FBiH on the law. **Norms**: extracted in MH-1354 (`corpus/notes/fbih.md`).
+- **Office work rulebooks** (for BIH-1455), not found by MH-1043: ingested by MH-1355 (`fbih.md`).
+
+## Office work rulebook (MH-1355)
+
+Pravilnik o kancelarijskom poslovanju u Federaciji Bosne i Hercegovine (Federal Minister of Justice, 35/05 čl. 153 st. 1). Recipe:
+`scripts/corpus/office_work_rulebooks.py`.
+
+| Text | Where | What was used |
+|---|---|---|
+| 96/19 (20. 12. 2019) | Federal Police Administration, `http://www.fup.gov.ba/wp-content/uploads/2020/07/Pravilnik-o-kancelarijskom-poslovanju-u-FBiH-bosanski-jezik.pdf`, SHA-256 `0dee5ed9a9c8f913c7b0627bdbd6943c6a3f29a4b02d8869db9ab57f4de1b4bd` | The Bosnian text, 100 articles (text layer), and the forms 1–18 (pp. 36–66, page images, read on renderings, MH-1739: `scripts/corpus/transcribed/fbih-pravilnik-o-kancelarijskom-poslovanju-96-19-obrasci.txt`). Compared: the Croatian copy, `https://szzhnz-k.ba/pdf/pravilnici/Pravilnik-o-uredskom-poslovanju-u-FBiH.pdf` |
+| 91/23 (24. 11. 2023) | The same site, `http://fup.gov.ba/wp-content/uploads/2025/03/PRAVILNIK-O-IZMJENAMA-I-DOPUNAMA-PRAVILNIKA-O-KANCELARIJSKOM-POSLOVANJU-U-FEDERACIJI-BOSNE-I-HERCEGOVINE-BOS.pdf`, SHA-256 `aaa5289bbfc6662a7d3881f9800272d70afbfc1c377e073fcb7598bcf201a6ca` | All 12 amending articles applied; every inserted text was found in the act |
+
+- **73/19 not ingested**: its text was not found. 96/19 čl. 99 repealed it on 28. 12. 2019; 96/19 is a new rulebook, not a second publication, and it
+  has been applied since 1. 1. 2020.
+- **Tried**: arhivfbih.gov.ba and mup.ks.gov.ba (404). The gazette pages need a subscription.
+- **Amendment check**: act lists of Službene novine FBiH 2019–2026 (`gazette_toc.py --match "KANCELARIJSKOM POSL" --match "UREDSKOM POSL"`, 24. 12. 2026): 73/19
+  (4. 10. 2019), 96/19 and 91/23 only. Issues 2019/059, 061, 2022/004, 005 not conclusive.
+- `several.md`, "Administrative procedure bylaws (MH-58)", left the legal basis open: it is 35/05 čl. 153 st. 1 (preamble of 96/19).
+- **Norms**: 499 (MH-1373; `corpus/notes/fbih.md`).
+
+## Law on the election and recall of municipal mayors (MH-1386)
+
+`corpus/fbih/zakon-o-izboru-prestanku-mandata-opozivu-i-zamjeni-nacelnika-opcina-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/fbih_mayors.py`. Read on 2026-12-24.
+
+| Gazette | Source | Read |
+|---|---|---|
+| 19/08 (16. 4. 2008) | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/6bos.htm` | The text (Bosnian). The Croatian page `6hrv.htm` was read beside it: the same content |
+
+- **Amendment check**: act lists of Službene novine FBiH 2008–2026 (`gazette_toc.py --match NACELNIK`, `"PRESTANKU MANDATA"`, `OPOZIV`): only 19/08; the other hits are decisions of the
+  Central Election Commission and appointments. The Government's registers of 2009–2018 list none. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Amendment asked for, not found**: with the law the House of Peoples obliged the Government to propose amendments within 60 days (minutes of its 12th session, 23. 4. 2008,
+  `https://parlamentfbih.gov.ba/v2/userfiles/Zapisnik_12_sjednice_bos.pdf`).
+- **Not read**: the gazette page; the repealed Zakon o direktnom izboru općinskog načelnika 20/04 (15. 4. 2004); the Constitutional Court of FBiH's judgments, for which only a web search was made.
+
+## Administrative fees law (MH-1395)
+
+Recipe: `scripts/corpus/administrative_fees.py --act fbih`; URLs and text fixes in `administrative_fees_notes.py`.
+
+| Text | Source | SHA-256 |
+|---|---|---|
+| 6/98 (9. 3. 1998), base | Tax Administration of FBiH, `pufbih.ba` ("Z10 - Takse"), retyped PDF | `f456c13c961a1cc6a529292441c11c96497b806a31d95b8beeeccb735bd26965` |
+| 6/98 and 8/00 (15. 3. 2000) | The Government's register of laws, `fbihvlada.gov.ba`, pages without diacritics | `8134dd230198e727d85511902125d723bc097fae161ca656ddea2e053a863996`, `8d787fbeebc46fa33e3cd92565e174096523fb80075d0b09b00c79078b982111` |
+| 43/13 (5. 6. 2013) | The same register, Bosnian page | `24ec4137bd637387e417d0d71b19c673059b04ee2cd88e144c14e8f0e9dd3e07` |
+| Unofficial consolidation to 98/17, compared only | Tax Administration of FBiH | `fdee8dab5586524841911d01547c44bd514cc56600dbfd11c8347a703c842b7f` |
+
+- **Not ingested**: the tariff (Tar. br. 1 to 57), which is part of the law. 45/10 (29. 7. 2010) and 98/17 (20. 12. 2017), read on the Tax Administration's site, change only the tariff.
+- **Not read as published**: the gazette pages. Open because of that: the range in čl. 7, "tar. br. 1-6" in the PDF of 6/98 but "16" in the register and the consolidation (`meta.json`).
+- **Amendment check**: act lists of Službene novine FBiH 1996–2026 (`gazette_toc.py --match "UPRAVNI[MH].(TAKS|PRISTOJB)"` and the like, 24. 12. 2026): these five laws only. Issues 2012/072, 2018/090,
+  2019/059, 061, 2022/004, 005 not conclusive.
+- **Bylaws seen in the lists, not ingested**: the rulebooks on federal fee stamps, 34/99 with 1/08 and 7/13, and the new one, 77/26 (30. 9. 2026) with 86/26 (4. 11. 2026).
+
+## Law on archival material (MH-2105)
+
+Recipe: `scripts/corpus/fbih_archives.py`.
+
+| Text | Where | Use |
+|---|---|---|
+| 45/02 (20. 9. 2002), law of the Parliament | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/50_bos.htm`, SHA-256 `923962a8f489724744215dcd71af3228979a1d9ea4c3dad414411e6972dbb6ae` | The text. The page prints no gazette number |
+| The same, Croatian | `…/50_hrv.htm` | Compared line by line; the differences that are more than language are in `meta.json` |
+| Issue and date | The register of 2002 (`…/2002/zakoni%20registar%202002.htm`, law no. 50, under 'broj 45/02 (20.09.2002.)') and the act list of 45/02 on sluzbenilist.ba | Both agree |
+
+- **Amendment check**: act lists of Službene novine FBiH 2001–2026 (`gazette_toc.py --gazette fbih --match ARHIV`): 45/02 is the only law; no amending or repealing one. Issues
+  2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive. A change made by a law of another title would not show.
+- **Seen in the lists, not ingested**: the Government's decrees on archival work in legal persons (12/03) and in administration bodies (22/03), on the archivist examination (12/03, changed by
+  41/09; new ones 91/14 and 37/20), and the Archive's examination programme (55/03, 67/05, 8/06).
+- **Not read**: the gazette page (subscription); judgments of the Constitutional Court of FBiH; the cantons' laws on archival material (čl. 10 st. 2, 47).
