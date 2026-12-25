@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1513 · BIH-2091 (lease of a health institution's non-health space alone, FBiH) read again and left a candidate, not formalized: the text does not decide whether čl. 135 of the health care law covers units of non-health space only; both readings recorded.
 - 2026-12-25 · MH-1510 · BIH-1688 cross-checked and certified (two fine ranges for a company that lets a person without the right to drive use its vehicle); BIH-1689 and BIH-1690 proved a second time but left candidates, because each rests on a reading the traffic law leaves open
 - 2026-12-25 · MH-1836 · Federal base for police salaries found: 425 KM in 2024 (agreement 8/24), 480 KM in 2025 and 540 KM in 2026 (budget execution laws 7/25, 6/26); four acts, 19 norms. The USK base of 2024 is above the 90% cap (BIH-2454, certify MH-1841); floor and cap did not collide in 2024 to 2026 (BIH-1742, 1745, 2410, 2412), the HNK decree exceeded the cap for every rank since February 2025 (BIH-1623); follow-ups MH-1842, MH-1843
 - 2026-12-25 · MH-1507 · Cross-check: BIH-1701 (register extracts with a request for a change of name) and BIH-1702 (fine for not delivering the decision on a change of name) certified; the transitional exception of names law čl. 23 st. 2 added to the first module of BIH-1701
