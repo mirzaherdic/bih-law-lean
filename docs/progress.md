@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1418 · Cross-check of BIH-1536 and BIH-1537: both proved again independently and certified
 - 2026-12-25 · MH-1735 · Rules of procedure of the Constitutional Court of FBiH (40/10, 18/16) ingested, 198 norms; candidates BIH-2306 to 2313; 26/23, 37/24, 98/25 not found (MH-1750); certify batch MH-1749
 - 2026-12-25 · MH-1414 · State law on citizenship of BiH (22/16) and guarantee rulebook (7/14) searched within themselves and against the FBiH citizenship law and rulebook: 23 candidates (BIH-2317 to 2339); the doubts of BIH-1936 and 1942 settled (MH-1401, MH-1402)
 - 2026-12-25 · MH-1413 · Laws on administrative fees of the FBiH and Zapadnohercegovački kanton searched against the procedure, Tax Administration and misdemeanour laws; 3 candidates (BIH-2314 to 2316), the MH-1395 leads settled; certify batch MH-1756; discovery endpoint 'iznosi više od' read as above
