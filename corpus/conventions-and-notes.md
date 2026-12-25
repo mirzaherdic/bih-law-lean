@@ -145,6 +145,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Medical assessment (MH-1571, 63/21 and 41/04) | `conventions/social-protection.md` |
 | Military disability (MH-1586, 41/04) | `conventions/social-protection.md` |
 | Rights of veterans (MH-1589, 33/04) | `conventions/social-protection.md` |
+| Demobilised veterans and the control of legality (MH-1609, 54/19 and 82/09) | `conventions/social-protection.md` |
 | Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for the tax laws) | `conventions/tax.md` |
 | Law on the Indirect Taxation Authority (MH-1514, state 89/05; Bosnian) | `conventions/tax.md` |
 | Road traffic law (MH-870, the state Zakon o osnovama sigurnosti saobraćaja na putevima) | `conventions/traffic-and-identity.md` |
@@ -256,6 +257,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Medical assessment 63/21 with the Lista invaliditeta, and war invalids' allowances 41/04 (MH-1571) | `notes/fbih--social-protection.md` |
 | Pravilnik o utvrđivanju procenta vojnog invaliditeta with its Lista, 41/04 (MH-1586) | `notes/fbih--social-protection.md` |
 | Zakon o pravima branilaca i članova njihovih porodica, 33/04 to 6/26 (MH-1589) | `notes/fbih--social-protection.md` |
+| Demobilised veterans 54/19 to 59/26, and the control of legality 82/09 to 103/21 (MH-1609) | `notes/fbih--social-protection.md` |
 | Zakon o ustanovama socijalne zaštite Federacije BiH (MH-1549) | `notes/fbih--social-protection.md` |
 | Bylaws on the federal institutions of social protection (MH-1565) | `notes/fbih--social-protection.md` |
 | Rulebooks on foster care: housing conditions 31/18, central register 35/18 (MH-1568) | `notes/fbih--social-protection.md` |

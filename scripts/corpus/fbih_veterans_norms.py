@@ -112,7 +112,7 @@ def basics(n):
     a("čl. 3 st. 5", "prohibition", COMM, "set the degree of disability below 20 % (group X)",
       ["pending proceedings and proceedings executing court judgments", "wounded and captured members of the armed forces, and persons from an area where a genocide recognised by the International Court in The Hague was committed, whatever the ground of disability",
        "they already had the right and the file holds medical documentation on it", "in carrying out the law on the control of legality (82/09)"], {"disability_percent_min": 20, "group": "X"},
-      'Zakon o provođenju kontrole zakonitosti korištenja prava iz oblasti branilačko-invalidske zaštite (82/09, not in corpus/)')
+      'Zakon o provođenju kontrole zakonitosti korištenja prava iz oblasti branilačko-invalidske zaštite (fbih/zakon-o-provodjenju-kontrole-zakonitosti-koristenja-prava-iz-oblasti-branilacko-invalidske-zastite)')
     a("čl. 3 st. 6", "definition", MVI, "a person on compulsory military service, a cadet of a military school or a member of the reserve on military duty who in peace, without intent and doing military duty, was wounded or injured with bodily damage of at "
       "least 20 %, or has bodily damage of at least 60 % from an illness or its worsening", "in the period 24. 12. 1996 to 1. 1. 2006",
       {"disability_percent_min": 20, "disability_percent_min_illness": 60, "period_from": "1996-12-24", "period_to": "2006-01-01"})
@@ -361,7 +361,7 @@ def procedure(n):
     a("čl. 53 st. 2", "permission", "supervising body", "repeal by right of supervision a final decision that breaks the law", "within five years of the decision becoming final or of the entry into force of the Law, whichever is later", {"deadline_years": 5})
     a("čl. 54", "obligation", MIN, "supervise the carrying out of the Law and its bylaws, issue binding instructions, and directly supervise the use of the funds of the federal budget for the rights of the Law")
     a("čl. 55 st. 1", "obligation", MINISTER, "issue rules on the work of medical commissions, the percentage of military disability and its criteria, the care allowance, the orthopaedic allowance, the manner of payment, the records and the reports on funds spent",
-      "within 30 days of the entry into force of the Law", {"deadline_days": 30}, [RULE_PERCENT, RULE_CARE, RULE_ORTHO, "Pravilnik o radu ljekarskih komisija (41/04, not in corpus/)"])
+      "within 30 days of the entry into force of the Law", {"deadline_days": 30}, [RULE_PERCENT, RULE_CARE, RULE_ORTHO, "Pravilnik o radu ljekarskih komisija (41/04; later rulebooks of the same name in 62/23 and 21/24; not in corpus/, MH-1654)"])
     a("čl. 55 st. 2", "obligation", MINISTER, "issue binding instructions on setting and reckoning the benefits")
     a("čl. 55a st. 1", "obligation", MIN, "set up a single register made of the list of veterans and the list of beneficiaries financed from the federal budget")
     a("čl. 55a st. 2", "definition", "single register", "holds the data of čl. 2, data on beneficiaries, and the processing of data on all veterans and their money and other receipts as members of the veteran population", refs="čl. 2")

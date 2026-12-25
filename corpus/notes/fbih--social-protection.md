@@ -81,10 +81,22 @@ Act: `fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica`
 - **Consolidated here**, not by an authority: quote an amended provision with its amending act. Paragraphs are not numbered and are cited by position; čl. 21a, 28 and 28a print their numbers.
 - **The base is not 910,00 KM today.** Čl. 12 st. 2 gives the amount of 15. 4. 2022; the Government's decisions under čl. 57 st. 3 adjust it. Čl. 57 st. 5 allows a coefficient on top.
 - **Čl. 3 st. 5 and 6.** Since 90/17 the peacetime military invalid is st. 6. Čl. 32 st. 3 and 35 st. 2 still name st. 5, čl. 46 and 21 st. 6 name čl. 21 st. 5 and 6 for st. 4 and 5.
-- **Deleted**: čl. 7, 8a, 19a (`repealed` in `meta.json`). The rights of demobilised veterans are in the law 54/19, not ingested.
+- **Deleted**: čl. 7, 8a, 19a (`repealed` in `meta.json`). The rights of demobilised veterans are in the law 54/19 (next section).
 - **Earlier wording.** Čl. 14 paid 100, 70 and 50 % of the base before 15. 4. 2022; čl. 20 st. 1 item 2 asked for incapacity before 15 or 25 before 60/24. A finding on earlier years needs the older text: replay the edit list up to the act wanted.
 - **6/26** was read in the Parliament's adopted text, not on the gazette page.
 - **Leads, not findings**: `documentation/leads/mh-1589-veterans-law.md`.
+
+## Demobilised veterans 54/19 to 59/26, and the control of legality 82/09 to 103/21 (MH-1609)
+
+Acts: `fbih/zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica`, `fbih/zakon-o-provodjenju-kontrole-zakonitosti-koristenja-prava-iz-oblasti-branilacko-invalidske-zastite`
+
+- **Consolidated here**, not by an authority: quote an amended provision with its amending act.
+- **59/26 applies only from 1. 1. 2027.** The text of 54/19 already holds it: čl. 4 item r), the words '2024. godine, usklađene za sva pripadajuća povećanja' in čl. 19, 21 and 26, and čl. 50a to 50j (borački dodatak). Until then those articles read 'prethodne godine'. Its norms carry the date as a condition.
+- **Sources to compare before a finding quotes them.** 29/22, 81/23 and 59/26 were read in the Parliament's adopted texts. The base text of 82/09 is the Ministry's copy; only čl. 1 and the start of čl. 2 st. 1 were seen on the gazette page.
+- **Left behind by amendments.** 54/19 čl. 27 st. 2 measures against a yearly sum in st. 1 that 81/23 deleted. 82/09 čl. 7 st. 1 names 'osnovno osiguranje', deleted from čl. 2 st. 5 by 103/21; čl. 1 c) names the earlier law on demobilised veterans, ended in 9/10, not 54/19.
+- **Amounts.** The egzistencijalna naknada is set by the Government's decisions (54/19 čl. 22 st. 4, 27 st. 3), not in the law.
+- **Cited, not in the corpus**: the laws on early retirement (41/13) and on holders of war honours (70/05) (MH-1655); the rulebooks on the medical commissions (MH-1654).
+- **Leads, not findings**: `documentation/leads/mh-1609-veterans-laws.md` (search: MH-1656).
 
 ## Zakon o ustanovama socijalne zaštite Federacije BiH (MH-1549)
 

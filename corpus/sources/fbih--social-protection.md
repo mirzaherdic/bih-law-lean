@@ -126,7 +126,23 @@ Recipe `scripts/corpus/fbih_veterans.py`, edits `scripts/corpus/amendments/fbih-
 - **Amendments.** Gazette scans of 33/04, 56/05, 70/07, 9/10, 90/17, 29/22 (two laws: 19 articles, pp. 5–6; čl. 14 alone, act 611, p. 11) and 60/24 under `FMBI/2024/02/` and `2024/09/`. Text copies of 70/07, 9/10 and 90/17 under `2007/07`, `2010/02` and `2020/04`. The others are transcribed by hand.
 - **6/26 (24. 1. 2026)** is on the act list but not on the Ministry's page of laws. Read in the text the Parliament publishes as adopted (`parlamentfbih.gov.ba`, Usvojeni materijali 2026); the gazette page was not read.
 - **Act lists** 2004 to 100/26 (`gazette_toc.py`): no other amendment, no repeal, no Constitutional Court judgment by title.
-- **Seen by title, not ingested**: the rulebook on the work of the medical commissions 41/04 with 29/11, 63/15, 22/16, 44/18; the law on demobilised veterans 54/19 with 29/22, 81/23, 60/24, 59/26; the law on the control of legality 82/09 with 103/21; the Government's yearly decisions on the base and the coefficient.
+- **Seen by title, not ingested**: the rulebook on the work of the medical commissions 41/04 with 29/11, 63/15, 22/16, 44/18; the law on demobilised veterans 54/19 with 29/22, 81/23, 60/24, 59/26 and the law on the control of legality 82/09 with 103/21 (both ingested in MH-1609, next section); the Government's yearly decisions on the base and the coefficient.
+
+## Demobilised veterans (54/19 to 59/26) and the control of legality (82/09 to 103/21) (MH-1609)
+
+Recipe `scripts/corpus/fbih_veterans_laws.py`; edits and transcriptions under the two slugs in `scripts/corpus/amendments/` and `scripts/corpus/transcribed/`. `FMBI` as above, through the Wayback Machine. `PARL` = parlamentfbih.gov.ba/v2/userfiles/file. Full addresses with snapshots: `source_urls` in each `meta.json`.
+
+| Act | Source | Status |
+|---|---|---|
+| 54/19 (31. 7. 2019) | `FMBI/2024/02/…-54-19.pdf`, gazette pages with a text layer; compared with `PARL/Usvojeni materijali_2019/` | ingested |
+| 29/22, 81/23, 59/26 | `PARL/Usvojeni materijali_2022/`, `_2023/`, `_2026/` (adopted texts) | applied; the Ministry's gazette scans of 29/22 and 81/23 are listed by the Wayback Machine but answer 404 |
+| 60/24 (2. 8. 2024) | `FMBI/2024/09/`, gazette scan | transcribed, applied |
+| 82/09 (29. 12. 2009) | `FMBI/2020/05/zakon_o_provodjenju_kontrole.pdf`, the Ministry's copy of the original text | ingested; the archived gazette scan (`2024/02/`) breaks off after 1 MiB, on its first page |
+| 11/10 (10. 3. 2010, correction), 103/21 (22. 12. 2021) | `FMBI/2024/02/`, `2023/02/`, gazette scans | transcribed, applied |
+
+- **Act lists** 2009 to 100/26 (`gazette_toc.py`; 72/12, 90/18, 59/19, 61/19, 4/22 and 5/22 list no act): no other amendment, no repeal, no Constitutional Court judgment by title. The earlier law on demobilised veterans (61/06, 27/08, 32/08) was ended by a law in 9/10.
+- **Rulebooks on the medical commissions, seen by title** (MH-1654): after 41/04 a new one in 62/23 (amended 83/23) and another in 21/24 (amended 16/25); 14/11 for the Institute's commissions under 82/09. `FMBI/2020/05/` also holds the rulebook on the revision teams of 82/09.
+- **Laws cited, seen by title** (MH-1655): early retirement 41/13, 90/17, 29/22, 6/26; holders of war honours 70/05, 61/06, 9/10, 29/22, 60/24.
 
 ## The law on federal institutions of social protection (MH-1549)
 

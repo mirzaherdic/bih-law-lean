@@ -209,7 +209,8 @@ def rulebook():
     a("čl. 40", "definition", "rules that set a different conduct of the assessment for a kind of procedure", "apply if they are not contrary to this rulebook")
     a("čl. 41 st. 1", "definition", "requests filed before the entry into force of this rulebook", "are assessed under the rules in force until then")
     a("čl. 41 st. 2", "definition", "requests filed after the entry into force of this rulebook", "are assessed under this rulebook")
-    a("čl. 41 st. 3", "definition", "procedures under the law on the control of the lawfulness of the use of rights of veterans and war invalids (82/09)", "are governed by the special laws and bylaws of that field")
+    a("čl. 41 st. 3", "definition", "procedures under the law on the control of the lawfulness of the use of rights of veterans and war invalids (82/09)", "are governed by the special laws and bylaws of that field",
+      refs="Zakon o provođenju kontrole zakonitosti korištenja prava iz oblasti branilačko-invalidske zaštite (fbih/zakon-o-provodjenju-kontrole-zakonitosti-koristenja-prava-iz-oblasti-branilacko-invalidske-zastite)")
     a("čl. 42", "definition", "Lista invaliditeta U.O. 10/21", "is part of this rulebook", refs="Lista invaliditeta (63/21)")
     a("čl. 43", "definition", RB, "the rulebook on the criteria and procedure of medical assessment 6/10 and the Lista invaliditeta 32/10 end on its entry into force")
     a("čl. 45 st. 1", "definition", "consent to this rulebook", "was given by the Federal Ministries of labour and social policy, of veterans, of health, of justice and of finance")

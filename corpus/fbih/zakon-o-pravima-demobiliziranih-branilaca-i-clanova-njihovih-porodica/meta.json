@@ -1,0 +1,34 @@
+{
+  "title": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+  "source_urls": [
+    "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2022/Zakon-izm-dop-demobilisani-branioci.pdf",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2023/Zakon_prava_demob_boraca_bos.pdf",
+    "https://web.archive.org/web/20250403102352id_/https://fmbi.gov.ba/wp-content/uploads/2024/09/Zakon-o-izmjeni-Zakona-o-dem.-br.-i-cl.-njihovih-porodica-60-24-1.pdf",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2026/Zakon_borci.pdf",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2019/ZAKON%20O%20DEMOBILISANI_BRANIOCI-BOS.pdf"
+  ],
+  "fetched_at": "2026-12-25T00:45:20Z",
+  "consolidated": false,
+  "articles": 65,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 54/19 (31. 7. 2019, Bosnian text), in force on the eighth day after publication, applied from 1. 7. 2019 (čl. 55), with the amending laws 29/22 (14. 4. 2022), 81/23 (20. 10. 2023), 60/24 (2. 8. 2024, act 1291, applied from 1. 7. 2024) and 59/26 (5. 8. 2026). MH-1609.",
+    "59/26 is in force since 6. 8. 2026 but applies only from 1. 1. 2027 (its čl. 6). The text here includes it: čl. 4 item r), the words '2024. godine, usklađene za sva pripadajuća povećanja' in čl. 19, 21 and 26, and čl. 50a to 50j. Until 31. 12. 2026 čl. 19 st. 1 to 5, 21 st. 1 and 26 st. 1 b) read 'prethodne godine' (81/23) in their place, and there is no borački dodatak.",
+    "Act lists of Službene novine FBiH 2009 to 100/26 read on 2026-12-25 (gazette_toc.py; 72/12, 90/18, 59/19, 61/19, 4/22 and 5/22 list no act): no other act amends or repeals the law, and no judgment of the Constitutional Court of the Federation on it is listed by title. An earlier law of the same title (61/06, 27/08, 32/08) was ended by a law in 9/10.",
+    "Base text: gazette pages with a text layer (the federal veterans' ministry's file, Internet Archive), compared word for word with the text the Parliament publishes as adopted; where they differ the gazette's words are kept. Hyphens lost at line ends ('liječenje-liječenje', 'branilačko-invalidsku') are restored.",
+    "29/22, 81/23 and 59/26 were read in the texts the Parliament publishes as adopted, not on their gazette pages (the ministry's scans of 29/22 and 81/23 are listed by the Internet Archive but could not be opened). 60/24 is transcribed from the gazette scan.",
+    "Changes whose directive does not fit the text to the letter: 29/22 čl. 1 adds 'stav (2)' to čl. 3, whose first paragraph carries no number; it is kept unnumbered. 29/22 čl. 5 prints a full stop after the words added inside the sentence of čl. 23 st. 2, and 59/26 čl. 2 one after the words added in čl. 19 st. 2 to 5; both are left out where the sentence goes on.",
+    "Printed in the source and kept: 'u roku od 90 od dana' (čl. 31 st. 3), '50.000.00 KM' and '20.000.00 KM' (čl. 52), 'lica iz člana 2. i 3.' (čl. 48 st. 1), 'ispunjavanju uvjete' (čl. 24). Čl. 25 st. 5 has a second, unnumbered part. Čl. 50a to 50j are printed 'Član 50.a' and cited so in the law.",
+    "References the amendments left behind: čl. 27 st. 2 still measures the need against 'iznos sredstava iz stava (1)', whose fixed yearly sum 81/23 deleted; čl. 25 st. 3 names 'lica iz člana 19.'.",
+    "The amount of the novčana egzistencijalna naknada is set by the Government's decisions (čl. 22 st. 4, čl. 27 st. 3), not here.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica.json; every inserted text was found in the amending act's page): 29/22 čl. 1: replace čl. 3; 29/22 čl. 1: insert_paragraph čl. 3; 29/22 čl. 2: replace_paragraph čl. 16; 29/22 čl. 2: insert_paragraph čl. 16; 29/22 čl. 2: replace čl. 16; 29/22 čl. 3: replace_article čl. 17; 29/22 čl. 4: insert_paragraph čl. 19; 29/22 čl. 4: insert_paragraph čl. 19; 29/22 čl. 4: insert_paragraph čl. 19; 29/22 čl. 4: insert_paragraph čl. 19; 29/22 čl. 5: replace čl. 23; 29/22 čl. 5: delete_paragraph čl. 23; 29/22 čl. 6: insert_paragraph čl. 31; 29/22 čl. 7: insert_paragraph čl. 48; 81/23 čl. 1: replace čl. 19; 81/23 čl. 1: replace čl. 19; 81/23 čl. 1: replace čl. 19; 81/23 čl. 1: replace čl. 19; 81/23 čl. 1: replace čl. 19; 81/23 čl. 1: insert_paragraph čl. 19; 81/23 čl. 2: replace čl. 21; 81/23 čl. 2: insert_paragraph čl. 21; 81/23 čl. 2: replace čl. 21; 81/23 čl. 3: insert_paragraph čl. 22; 81/23 čl. 3: insert_paragraph čl. 22; 81/23 čl. 3: insert_paragraph čl. 22; 81/23 čl. 4: replace čl. 26; 81/23 čl. 5: replace čl. 27; 81/23 čl. 5: replace čl. 27; 60/24 čl. 1: replace_paragraph čl. 22; 60/24 čl. 1: replace čl. 22; 60/24 čl. 1: replace_paragraph čl. 22; 59/26 čl. 1: replace čl. 4; 59/26 čl. 2: replace čl. 19; 59/26 čl. 2: replace čl. 19; 59/26 čl. 2: replace čl. 19; 59/26 čl. 2: replace čl. 19; 59/26 čl. 2: replace čl. 19; 59/26 čl. 3: replace čl. 21; 59/26 čl. 4: replace čl. 26; 59/26 čl. 5: insert_article čl. 50a; 59/26 čl. 5: insert_article čl. 50b; 59/26 čl. 5: insert_article čl. 50c; 59/26 čl. 5: insert_article čl. 50d; 59/26 čl. 5: insert_article čl. 50e; 59/26 čl. 5: insert_article čl. 50f; 59/26 čl. 5: insert_article čl. 50g; 59/26 čl. 5: insert_article čl. 50h; 59/26 čl. 5: insert_article čl. 50i; 59/26 čl. 5: insert_article čl. 50j."
+  ],
+  "published": {
+    "issue": "54/19",
+    "date": "2019-07-31",
+    "source": "act list of Službene novine FBiH (sluzbenilist.ba)"
+  }
+}
