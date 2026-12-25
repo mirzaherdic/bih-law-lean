@@ -3,7 +3,7 @@
   "title": "FBiH Krivični zakon: leaving a helpless family member in danger, with death or grievous harm: three months to three years (čl. 176 st. 2) vs one to eight years (čl. 221 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "A son leaves his helpless mother without care in the cold and she dies. Čl. 176 st. 2 sets three months to three years, čl. 221 st. 2 one to eight. Six months is allowed by čl. 176 and forbidden by čl. 221; five years the reverse. The conditions cross: čl. 176 covers any person in one's care, čl. 221 a family member left in a difficult position that is not itself dangerous. Doubt: čl. 221 is special by the family tie and čl. 176 by the danger; a court may take the first to decide, and the chapters differ (life and limb; family). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out, the witness having no mitigating ground. First objection, concurrence (čl. 54): if a court saw two offences, each range would bound its own sentence and nothing would collide. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
   "found_in": "MH-1311",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2234",
+    "theorem": "BihLaw.Findings.Bih2234.no_conflict"
+  },
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1615): BihLaw.Findings.Bih2234.settled, no_conflict. The ranges collide for a son who leaves his helpless mother in the cold, where she dies (collide), but every case of čl. 221 st. 2 is a case of čl. 176 st. 2: who cannot care for themselves is helpless, who has statutory family duties to them is 'inače dužan brinuti', and circumstances from which death or grievous harm came were dangerous to life or health. Čl. 221 st. 2 adds the statutory family duty and its gross breach; čl. 176 st. 2 also reaches a paid carer. So čl. 221 st. 2 prevails: one to eight years. The candidate's ground for crossing, a hard position that is not dangerous, holds for the basic forms (st. 1), not for the graver ones. If danger had to be shown apart from the harm, the conditions would cross (conflict_if_harm_without_danger); that reading is not taken. If the two were separate offences (čl. 54), nothing would collide either (no_collision_if_two)."
 }

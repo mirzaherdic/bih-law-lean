@@ -97,3 +97,17 @@ Schedules `fbih-kz-dijete` (čl. 203 st. 1, 4, 210c st. 1, 2, 210d st. 1, 2, 222
 the age of 15 in the first two is the birthday itself, or intercourse with a child over 15 that no element makes an offence: no gap in the law.
 The tool compares ranges only as equal or different; whether two ranges share a sentence was read, not searched. The other offences with an age (čl. 170, 210e, 210f, 210g st. 2,
 210j, 216) were not put on a grid: each act has one such rule, or ages that exclude each other (čl. 170: 14; čl. 210f: 15). All remaining pairs were compared by reading.
+
+## 6. Certified or rejected (MH-1615: BIH-2224 to 2227, 2234)
+
+A cross-check session of BIH-2224 to 2227 reads this section only after its own modules are committed.
+
+| Finding | Outcome |
+|---|---|
+| BIH-2224, 2225, 2226, 2227 | Proved once. None of čl. 222, 172, 173 and 219 is special to another: the conditions cross, also alternative by alternative |
+| BIH-2234 | Rejected: čl. 221 st. 2 is special to čl. 176 st. 2. The harm that came of the position shows that the circumstances were dangerous |
+
+- **'Ako je krivičnim djelom … teško tjelesno ozlijeđen' covers injuries not intended.** Čl. 288 st. 2 and 289 st. 2 use the same formula and add 's umišljajem'; čl. 35 st. 2 is the
+  objection. With intent required, čl. 222 st. 3 and 219 st. 3 would be narrower than čl. 172 st. 4 and prevail.
+- **Violence, ill-treatment and injury are three words for different facts:** čl. 362 st. 1, 277 st. 2, 358 st. 2, 172 st. 6 list them side by side.
+- **'Ili domaćinstva' in čl. 222 adds no one:** čl. 2 st. 15 already counts persons of one household as family.
