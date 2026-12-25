@@ -21,6 +21,9 @@ education inspection, building and spatial planning. Their other articles were n
 | BIH-1863 | Kindergartens in Croatian or Bosnian and Latin script (preschool law čl. 5 st. 1) vs Serbian and Cyrillic official (Ustav HNK čl. 8 st. 1, 2) | permission_conflict |
 | BIH-1864 | Official documents kept secret with no exception (ZUNP čl. 60 st. 1) vs opened to the ombudsmen (Ustav HNK čl. 14 st. 1) | duty_conflict |
 
+Certified in MH-1366: BIH-1863 proved once; BIH-1864 rejected (a secret document opened to the ombudsman stays secret from the rest); BIH-1861 waits for the Federation's law on
+immunity, which is not in the corpus. BIH-1862 stays a candidate (`competence`).
+
 ## The leads of the issue
 
 | Lead | Disposition | Reason |

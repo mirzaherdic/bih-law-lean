@@ -286,6 +286,8 @@ Acts: `canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona` 
   text in the corpus still prints 'Svaki građanin …', see its `meta.json`.
 - **Compared with the canton's laws and with the ZKP in MH-1331** (`documentation/leads/mh-1331-hnk-laws-constitution.md`). The approval of čl. 53 before a prosecution fits the
   federal ZKP čl. 223; the approval of čl. 34 st. 2 before a detention does not (BIH-1861).
+  BIH-1861 waits for the Federation's law on immunity (not in the corpus, MH-1366), which may have ended such approvals.
+- **Ombudsman and secrecy: no conflict** (BIH-1864, MH-1366). Opening a secret document to an ombudsman (čl. 14 st. 1) does not break the duty of secrecy of the interior law čl. 60 st. 1.
 - **Vital interest: only the federal procedure is left** (MH-1330). With čl. 37 st. 1 to 3 not applied (U-48/17), st. 4 and 5 (cantonal court) and čl. 38 (the governor's
   emergency regulation) have no case: they start from the commission and the procedure of those paragraphs (BIH-1821, BIH-1822, rejected).
 - **Number of councillors: no conflict** (BIH-1827, MH-1332). The ranges of Izborni zakon čl. 13.2 and 13.3 bind to limits and permit nobody every number in

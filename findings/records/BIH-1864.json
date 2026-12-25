@@ -3,7 +3,7 @@
   "title": "Official documents asked for by an ombudsman from an employee of the Ministry of Internal Affairs of Hercegovačko-neretvanski kanton: to be kept secret, with no exception (Zakon o unutrašnjim poslovima čl. 60 st. 1) vs to be opened to the ombudsman, secret ones included, with the cooperation of every official (Ustav HNK čl. 14 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Found in MH-1331 (documentation/leads/mh-1331-hnk-laws-constitution.md). Addressee: a civil servant or employee of the Ministry who handles the Ministry's answer to an ombudsman. The law has the official keep official documents and actions secret and names no exception; the Constitution has the bodies of the canton let the ombudsmen, at their request, examine all official documents, secret ones included, and secure the cooperation of any official in obtaining them. Witness: an ombudsman examining a complaint of ill-treatment asks the Ministry for the file, and the official in charge must either hand it over or keep it secret. The canton's police officials law shows the missing exception: its čl. 37 st. 1 binds police officers to secrecy 'osim kada vršenje dužnosti ili zakonske odredbe zahtijevaju drugačije', so police officers are outside this pair. Priority: the Constitution is of higher rank in the same legal order; whether the rule on ombudsmen is also the special one (this recipient) or the law is (these officials) is not clear, and certification must decide whether the pair is settled. Doubts: (1) 'drži u tajnosti' may mean secrecy towards those with no right to know, which an ombudsman is not; on that reading there is no conflict; (2) čl. 60 st. 3 leaves the details to a rulebook of the minister, which is not in the corpus and may hold the exception; (3) the Constitution binds the 'organi Kantona', and the employee through them; (4) the Constitution means the ombudsmen of the Federation (Ustav Federacije čl. II.B.1 to II.B.7, with the same power in čl. II.B.7 st. 1); whether the provision reaches the ombudsmen working today was not checked, as no act on them was read. The law was read from the Ministry's unofficial consolidation to 6/08 with the later amendments applied. The cantonal Constitution was read in the Assembly's retyped copy, not in the gazette.",
   "found_in": "MH-1331",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1864",
+    "theorem": "BihLaw.Findings.Bih1864.not_genuine"
+  },
+  "rejected_reason": "Both duties can be met, proved in Lean (MH-1366): BihLaw.Findings.Bih1864.not_genuine (compatible). To keep a document 'u tajnosti' is not to disclose it to those with no right to it; čl. 60 names no recipient who has such a right, and the Constitution names one. Čl. 14 st. 1 itself calls the documents 'tajne' although the ombudsman examines them, so their secrecy goes on, and the ombudsman is bound by it (Ustav Federacije čl. II.B.7 st. 2). The official opens the file to the ombudsman and to nobody without a right to it, and honours both. Read as secrecy from everybody, čl. 60 st. 1 would also keep files from the prosecutor and the court; only on that reading do the two collide, and then the Constitution's higher rank would not settle the pair (literal_genuine). The police secrecy findings BIH-1753 to BIH-1758 read the duty the same way. The rulebook of čl. 60 st. 3 is not in the corpus; it was not needed for the result."
 }
