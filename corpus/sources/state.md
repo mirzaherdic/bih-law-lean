@@ -287,3 +287,22 @@ every thin horizontal rectangle, line and strike-out annotation gave no stroke t
 - **Amendment check**: act lists 2002–2026 (`gazette_toc.py --gazette bih`); issues not conclusive are in `meta.json`.
 - **Wayback Machine**: it refuses connections after about ten quick downloads; wait some minutes, or build with `--offline`.
 - **Not searched**: decisions of the Constitutional Court on this law; the bylaws of the Agency and of the Council of Ministers.
+
+## Communications law (MH-1638)
+
+`corpus/state/zakon-o-komunikacijama`, built by `scripts/corpus/state_communications.py` (edits: `scripts/corpus/amendments/state-zakon-o-komunikacijama.json`).
+FBiH Krivični zakon čl. 363 st. 1 is the provision that led to it. Read on 2026-12-25; W = `https://web.archive.org/web/2020id_/http://www.mkt.gov.ba/Content/OpenAttachment?id=`.
+
+| Text | Where | Use |
+|---|---|---|
+| 31/03 (21. 10. 2003) | Federal Ministry of Culture and Sports, `https://fmks.gov.ba/wp-content/uploads/2013/06/41.pdf`, text layer, not a gazette page | The base text |
+| 31/03 | Ministry of Communications and Transport, W`04a112dc-2a46-42d7-9085-78ab2b2b94bd&lang=bs` | Compared word by word: one list label differs (čl. 2 st. 2) |
+| 75/06 (19. 9. 2006) | The same Ministry, W`ab956751-48b0-40a8-9537-3f69d452db5b&lang=bs`; its letters with diacritics come out as other signs | Applied |
+| 32/10 (22. 4. 2010), 98/12 (10. 12. 2012) | sluzbenilist.ba, `/page/akt/0LsYLohz4nh78h779L7ic=`, `/page/akt/vclwItzubYc=` (the page ids need their last `=`, else error 500) | Applied |
+
+- **No official consolidated text**: not on the Parliamentary Assembly's list of consolidated laws (all pages read). A private site has one; not used.
+- **Amendment check**: act lists 2003–2026 (`gazette_toc.py --gazette bih --match KOMUNIKACIJ`) show only 75/06, 32/10 and 98/12. The issues without a conclusive list are in
+  `meta.json`; all are older than the Agency's rule of 23. 9. 2026 (75/26, `/page/akt/JcS2pZmZe9Y=`), which cites the law with these three amendments only.
+- **Announced**: the Ministry opened a consultation on a draft of further amendments on 8. 3. 2024; none was published by the check above.
+- **mkt.gov.ba** (list `Content/Read/zakoni-i-podzaknosti-akti`), rak.ba and docs.rak.ba do not answer from the runner; the Internet Archive has the first.
+- **Not ingested**: the bylaws under the law (rules of the Agency; the Council of Ministers' decision on lawful interception, 104/06).

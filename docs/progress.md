@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1638 · Ingested the state Zakon o komunikacijama (31/03 with 75/06, 32/10, 98/12 applied; 51 articles); no linter entries; new legal domain Communications. Transport of dangerous goods: no official text of the taken-over laws (SFRJ 27/90, HRHB 2/95, SRBiH 39/89) found free, search recorded, nothing ingested. Norms MH-1659, then the candidate search.
 - 2026-12-25 · MH-1632 · Norms of the FBiH laws on waste management (33/03 to 72/24, 322 norms) and on national monuments (2/02 to 51/07, 29 norms); every paragraph linked, lists reviewed; linter run again, nothing new; leads for MH-1640 and 1641 in `documentation/leads/mh-1632-waste-and-monuments.md`
 - 2026-12-25 · MH-1643 · Norms of the USK Zakon o oružju i municiji (15/21, 16/22): 747 norms, all 93 articles, every paragraph and list item linked; leads for MH-1650 in documentation/leads/mh-1643-weapons-usk.md
 - 2026-12-25 · MH-1639 · Ingested the FBiH laws on veterinary medicines (15/98, 70/08; 66 articles) and on secondary raw materials (35/98, 109/12, 15/16; 18 articles), amendments applied, no linter entries. Norms: MH-1657; candidate search: MH-1658.
