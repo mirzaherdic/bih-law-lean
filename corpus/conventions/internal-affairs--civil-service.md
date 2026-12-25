@@ -253,6 +253,9 @@ Part of `corpus/conventions/internal-affairs.md`, which names the other parts; m
   Further value keys: `base_year`, `percent_min_of_average_net_salary`, `percent_of_base_max`, `allowance_percent` / `_max`, `fund_percent_max`, `reward_percent_max`,
   `salary_percent`, `net_salaries`, `average_net_salaries`, `salary_bases_max`, `monthly_allowances_max`, `reference_months`, `period_days_max` / `_above`,
   `employees_percent_max`, `increase_percent_per_year`, `service_years_min`, `applies_until`.
+- Bylaws on pay in the institutions of BiH (MH-1879, eight decisions of the Council of Ministers): the terms of the state pay law. The amount of the base and the days it
+  applies are `definition` norms of `salary base (osnovica)`. Further value keys: `amount_km` with `year`, `applies_from`, `applies_from_month_after` (the event), `budget_deadline_month_day`,
+  `average_net_salaries_max` with `period_years`, `service_years_max`, `deadline_event`.
 - State conflict of interest law (MH-1779, the Zakon o sprečavanju sukoba interesa u institucijama na nivou BiH 18/24; Bosnian): `public office-holder (nosilac javne
   funkcije)`, `former public office-holder (…)` for the duties after the office (čl. 13, 16 st. 5), `Commission for deciding on conflicts of interest (Komisija …)`, `member of
   the Commission`, `chair of the Commission`, `Joint Committee for Administrative Affairs of the Parliamentary Assembly (Zajednička komisija …)`, `Department of the

@@ -270,3 +270,4 @@ Every section of the source records in this directory and the files that hold it
 | Rulebooks on documents for the child allowance (MH-1868) | `fbih--social-protection` |
 | Foreign exchange bylaws (MH-1870) | `fbih--business` |
 | The Banking Agency's decision on exchange offices (MH-1877) | `fbih--business` |
+| Bylaws on pay in the institutions (MH-1879) | `state--courts-and-officials` |

@@ -8,6 +8,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/state--agriculture.md`: agriculture, animals, plants and veterinary matters.
 `corpus/notes/state--indirect-taxation.md`: the Indirect Taxation Authority's bylaws on its staff.
 `corpus/notes/state--registers-and-travel.md`: personal documents, registers, travel documents, citizenship, aliens and the Agency for identification documents.
+`corpus/notes/state--pay.md`: pay in the institutions of BiH: the pay law and the Council of Ministers' bylaws under it.
 
 ## Izborni zakon BiH (MH-243)
 
@@ -188,19 +189,6 @@ Acts: `state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine`
   servant (čl. 33 st. 3 c), 52): settled by the state pay law čl. 47 (MH-1859). Open: whether the register of čl. 62a was set up.
 - **Dead reference, not a finding** (MH-1517):
   - the system law on indirect taxation, čl. 12, keeps čl. 42 of this law applicable to the Authority's staff, but 43/09 deleted čl. 42: a dead reference, not a finding (MH-1517).
-
-## Zakon o plaćama i naknadama u institucijama BiH (MH-1859)
-
-Acts: `state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine`
-
-- **Unofficial to 30/25, with 41/26 (čl. 7 st. 4–6) applied by the project**; 35/09 (čl. 7a, ended in 2009) was not read. The base of pay itself is in yearly decisions
-  of the Council of Ministers, not in `corpus/`.
-- **Who is covered** (čl. 1, 2): all staff and officials of institutions financed from the budget of the institutions of BiH, but not judges, prosecutors and the staff the
-  judicial pay law names. čl. 47 st. 1 (severance for surplus) is for civil servants only.
-- **It ended other laws' pay provisions** (čl. 60, from 1. 7. 2008), among them čl. 12 of the system law on indirect taxation and čl. 43 st. 4 (now st. 5) of the Zakon o
-  komunikacijama, which `corpus/` still shows as in force (MH-1874).
-- **Two items f)** in čl. 26 st. 1: internal audit, and inspectors of the Personal Data Protection Agency. Cite with the words.
-- **Searched**: `documentation/leads/mh-1859-state-pay-law.md` (the severance answer, candidates, dropped pairs). Conventions: `corpus/conventions/internal-affairs--civil-service.md`.
 
 ## Zakon o Upravi za indirektno oporezivanje (MH-1514)
 

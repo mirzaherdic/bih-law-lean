@@ -94,7 +94,21 @@ Part of `corpus/sources/state.md`, which names the other parts; moved here word 
 - **Not found**: 35/09 (no free act page); čl. 7a rests on the consolidation alone.
 - **Tables** come out of the PDF as runs of cells; the recipe rebuilds the rows and checks each cell against the gazette copies.
 - **Amendment check**: act lists 2008–2026 (`gazette_toc.py --gazette bih`); issues not conclusive are in `meta.json`.
-- **Not ingested**: the bylaws of the Council of Ministers under the law (base, surplus, retirement, sick pay, meals, travel, rewards) and the judicial pay law of the state.
+- **Not ingested**: the judicial pay law of the state; of the bylaws of the Council of Ministers, those listed in the next section.
+
+## Bylaws on pay in the institutions (MH-1879)
+
+Eight decisions of the Council of Ministers in `corpus/state/`, built by `scripts/corpus/state_pay_bylaws.py` (`--offline` once the files are fetched). Read on 2026-12-25.
+
+| Text | Where | Use |
+|---|---|---|
+| Pay base 2024 to 2027 (52/24, 89/24, 48/25, 86/26) | act pages of sluzbenilist.ba, free | The text |
+| Surplus (66/09), retirement and sick pay (58/09) | mft.gov.ba, PDF copies of the adopted decisions, Wayback Machine | The text; two are in a YU font (`yu_font.py`) |
+| Allowances for boards (19/09 with 10/12) | mft.gov.ba, unofficial consolidation of 17. 12. 2021, Wayback Machine | The text; čl. 7 compared with the act page of 10/12 |
+
+- **Finding aid**: the ministry's page 'Podzakonski akti' (mft.gov.ba, snapshots of 2021 to 2026 in the Wayback Machine) lists the bylaws under the pay law with their issues and gives most texts.
+- **Not free**: the texts of 19/09, 58/09 and 66/09 on sluzbenilist.ba ask for a subscriber's login; not used.
+- **Not ingested** (texts found or listed on the ministry's page): meals, holiday allowance, travel, separate life and accommodation, work of another post, transport, rewards, jubilee awards, death and illness support, training, overtime, leave pay, the base for embassies.
 
 ## Conflict of interest law (MH-1779)
 
