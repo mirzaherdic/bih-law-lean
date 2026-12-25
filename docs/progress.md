@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1356 · BIH-1850, 1853 proved (time limits for a claim in administrative disputes, FBiH); BIH-1851, 1852, 1859 rejected with theorems; BIH-1860 (gap) stays a candidate
 - 2026-12-25 · MH-1352 · Cross-checked BIH-1470 (Kanton 10 public-sector hiring without a public notice) and BIH-1471 (re-employment offer against the order of the list): both proved a second time, certified
 - 2026-12-25 · MH-1351 · Cross-checked BIH-1453, BIH-1454 and BIH-1456 (Zapadnohercegovački kanton law on administration, inspection): all three certified; BIH-1453 now proved on both readings of 35/05 čl. 117
 - 2026-12-25 · MH-1345 · Certify: BIH-1837, 1839, 1841, 1845 proved (FBiH instruction on registers against the registers law: extract for a marriage, names law, stillborn child; state instruction on urgent travel documents against the ZUP); BIH-1843 (inspection by family) rejected, no collision once tač. 173 st. 2 is read whole. Cross-check filed.

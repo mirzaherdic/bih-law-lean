@@ -27,6 +27,9 @@
 | BIH-1859 | Zakon o izvršenju krivičnih sankcija čl. 115 st. 1 vs ZUP čl. 222 st. 7, 11 st. 1 | Neither appeal nor dispute on conditional release |
 | BIH-1860 | ZUS čl. 77, 78 | Gap: no law in application for 30 days in 2005 |
 
+**Certify batch MH-1356:** BIH-1850 and 1853 proved (cross-check to follow). BIH-1851 and 1852 rejected on the law on courts, as BIH-1787. BIH-1859 rejected: ZUP čl. 11 st. 2
+gives no appeal where there is no second instance and no law provides one. BIH-1860 stays a candidate (a gap has no proof predicate); its doubts are weighed in the finding.
+
 Already recorded: BIH-1787 (Zakon o udruženjima i fondacijama čl. 32 vs ZUS čl. 5, MH-999).
 
 ## 3. Compared and dropped

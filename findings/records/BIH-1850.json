@@ -32,9 +32,22 @@
       "article": "čl. 25 st. 1",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
       "quote": "Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je tužba neblagovremena (član 18.), prijevremena (član 10.) ili podnesena od neovlaštenog lica (član 2.);"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 2 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "drugačije uređene drugim zakonima u Federaciji, tada će odredbe ovog zakona imati prioritet nad drugim odredbama u navedenim oblastima"
     }
   ],
-  "explanation": "Who: a taxpayer whose appeal the Federal Ministry of Finance (second instance, čl. 76 st. 4) refused, and the cantonal court that receives the claim. Witness: the ruling is delivered on 1 June and the claim is lodged on 6 July, 35 calendar days later and within 30 working days. Under čl. 78 st. 2 the claim is in time and the court must take it; under čl. 18 st. 2 with čl. 25 st. 1 it is late and the court must reject it. Up to the 30th calendar day the two laws agree. Priority: same order and rank; čl. 78 is the special rule, and its period dates from 33/02 (2002), before the general law of 2005: lex specialis and lex posterior point opposite ways and neither law names the other. Doubts: (1) 40/10 čl. 41 (2010) changed st. 2, but only the court's name ('Vrhovnom sudu Federacije' became 'nadležnom sudu u Federaciji'); whoever counts the whole paragraph as law of 2010 has a rule both special and later, which settles the conflict for the 30 working days; (2) čl. 78 speaks of a 'tužba nadležnom sudu', not of an 'upravni spor'; a claim against a second-instance administrative ruling is one under čl. 8 and 9 st. 1 of the disputes law. Text: corpus/fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine (amendments applied) and corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.",
+  "explanation": "Proved in MH-1356 (BihLaw.Findings.Bih1850.conflict). Who: a taxpayer whose appeal the Federal Ministry of Finance (second instance, čl. 76 st. 4) refused, and the cantonal court that receives the claim. Witness: the ruling is delivered on Monday 1 June 2026 and the claim is lodged on Monday 6 July, 35 calendar days and 25 working days later. Under čl. 78 st. 2 the claim is in time and the court must take it; under čl. 18 st. 2 with čl. 25 st. 1 it is late and the court must reject it. The conduct is the court's: the party can meet both limits by suing early. Within 30 calendar days the two laws agree (no_collision_within_30). Priority: same order and rank. Lex specialis points to the tax administration law, and so does its own clause, čl. 2 st. 1, which the candidate had not noted: its provisions on 'prava i obaveze … poreznih obveznika' and 'žalbe na porezna rješenja' have priority over other laws of the Federation (chapter XVI, 'Žalbe', holds čl. 78). Lex posterior points to the disputes law (in force 24. 2. 2005; the tax administration law 27. 7. 2002). So the rules point both ways and nothing settles the pair, the same treatment of the clause as in BIH-0568 (certified). Dates: 40/10 čl. 41 (in force 22. 7. 2010) replaced in čl. 78 only the words 'Vrhovnom sudu Federacije' by 'nadležnom sudu u Federaciji'; a change of a name does not re-enact the time limit, as in BIH-1695. Whoever counts the paragraph as law of 2010 has a rule special, later and given priority by its own act, which settles the pair for the 30 working days (settled_if_2010). In favour of that result there is also this: st. 2 of čl. 2 has since 57/09 listed the acts the clause does not reach, among them two laws of 2014, later than the clause itself, and never the disputes law, so the legislature seems to treat the clause as reaching later laws too. That is a reading of the priority clause, not of the collision; a cross-check that takes it should not certify. The claim against a second-instance ruling is an administrative dispute under čl. 8 and 9 st. 1 of the disputes law, though čl. 78 says only 'tužba nadležnom sudu'. Text: corpus/fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine (amendments applied) and corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.",
   "found_in": "MH-1045",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1850",
+    "theorem": "BihLaw.Findings.Bih1850.conflict"
+  }
 }

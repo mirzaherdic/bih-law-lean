@@ -3,7 +3,7 @@
   "title": "Refusal or revocation of conditional release by the Federal Commission: neither appeal nor administrative dispute (Zakon o izvršenju krivičnih sankcija čl. 115 st. 1) vs an appeal must be allowed against every first-instance ruling for which the law excludes the dispute (Zakon o upravnom postupku čl. 222 st. 7, čl. 11 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -50,9 +50,23 @@
       "article": "čl. 2",
       "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
       "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 11 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Ako nema organa uprave drugog stupnja, žalba protiv prvostepenog rješenja može se izjaviti samo kad je to zakonom predviđeno."
     }
   ],
   "explanation": "Who: a prisoner whose request for conditional release the Commission appointed by the federal minister (čl. 110) refuses by a ruling (čl. 113 st. 1), or whose release it revokes (čl. 114). Čl. 115 st. 1 bars both the appeal and the administrative dispute. The procedure law gives a party an appeal against a first-instance ruling, lets a law exclude it only if rights are protected in another way (čl. 11 st. 1), and says an appeal must be allowed against all first-instance rulings for which a law excludes the dispute (čl. 222 st. 7). Witness: the Commission refuses the request and the prisoner appeals within 15 days. The right to ask again after three months (čl. 115 st. 2) is no review of the ruling. Priority: the sanctions law is special and later (čl. 115 as replaced by 42/11 čl. 22), which alone would settle for it; but čl. 2 of the procedure law binds special federal laws to its principles, and čl. 11 stands among them (part I, 'Osnovna načela'). Whether such a clause can bind a later law of equal rank is the point to decide: if not, reject as settled. This is the clash BIH-0017's rejection described (čl. 222 and a law excluding court review). Doubts: (1) čl. 222 st. 7 may speak only to the legislature (BIH-0017); čl. 11 st. 1 speaks to procedures; (2) whether conditional release is an 'upravna stvar' and the Commission a body of čl. 1 of the procedure law: the sanctions law does not mention that law; it speaks of a 'rješenje' and found it necessary to exclude the dispute, while a sentence's execution may be seen as criminal justice; (3) Zakon o upravnim sporovima čl. 60 leaves the prisoner a request for protection of constitutional rights 'ako nije osigurana druga sudska zaštita', perhaps the 'other way' of čl. 11. Text: corpus/fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine, corpus/fbih/zakon-o-upravnom-postupku. Record: documentation/leads/mh-1045-administrative-disputes.md.",
   "found_in": "MH-1045",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1859",
+    "theorem": "BihLaw.Findings.Bih1859.not_genuine"
+  },
+  "rejected_reason": "The procedure law itself gives no appeal here, proved in Lean (MH-1356): BihLaw.Findings.Bih1859.not_genuine. Its čl. 11 st. 2, which the candidate had not weighed, allows an appeal where there is no administrative body of the second instance only if a law provides one. The federal minister appoints the Commission (čl. 110 st. 1 of the sanctions law), no provision names a body above it, and čl. 224 st. 7 of the procedure law leaves that body to a federal law. The sanctions law provides no appeal; it excludes it. Čl. 222 st. 7 gives the party nothing either: like st. 3 and 4 it tells the legislatures of st. 1 and 2 how to regulate the appeal, the reading on which BIH-0017 was rejected, and a law cannot so bind a later law of equal rank. Čl. 11 st. 2 left aside, the sanctions law would prevail as the special and later rule (settled_without_st2), unless čl. 2 of the procedure law protected its principles against later laws (conflict_if_principles_bind), a question that does not arise here. That conditional release is an administrative matter at all is assumed in the candidate's favour. Whether the prisoner's protection is enough is a question of the Constitution, not of these two laws."
 }

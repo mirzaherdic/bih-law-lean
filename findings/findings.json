@@ -99556,18 +99556,31 @@
         "article": "čl. 25 st. 1",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
         "quote": "Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je tužba neblagovremena (član 18.), prijevremena (član 10.) ili podnesena od neovlaštenog lica (član 2.);"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 2 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "drugačije uređene drugim zakonima u Federaciji, tada će odredbe ovog zakona imati prioritet nad drugim odredbama u navedenim oblastima"
       }
     ],
-    "explanation": "Who: a taxpayer whose appeal the Federal Ministry of Finance (second instance, čl. 76 st. 4) refused, and the cantonal court that receives the claim. Witness: the ruling is delivered on 1 June and the claim is lodged on 6 July, 35 calendar days later and within 30 working days. Under čl. 78 st. 2 the claim is in time and the court must take it; under čl. 18 st. 2 with čl. 25 st. 1 it is late and the court must reject it. Up to the 30th calendar day the two laws agree. Priority: same order and rank; čl. 78 is the special rule, and its period dates from 33/02 (2002), before the general law of 2005: lex specialis and lex posterior point opposite ways and neither law names the other. Doubts: (1) 40/10 čl. 41 (2010) changed st. 2, but only the court's name ('Vrhovnom sudu Federacije' became 'nadležnom sudu u Federaciji'); whoever counts the whole paragraph as law of 2010 has a rule both special and later, which settles the conflict for the 30 working days; (2) čl. 78 speaks of a 'tužba nadležnom sudu', not of an 'upravni spor'; a claim against a second-instance administrative ruling is one under čl. 8 and 9 st. 1 of the disputes law. Text: corpus/fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine (amendments applied) and corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.",
+    "explanation": "Proved in MH-1356 (BihLaw.Findings.Bih1850.conflict). Who: a taxpayer whose appeal the Federal Ministry of Finance (second instance, čl. 76 st. 4) refused, and the cantonal court that receives the claim. Witness: the ruling is delivered on Monday 1 June 2026 and the claim is lodged on Monday 6 July, 35 calendar days and 25 working days later. Under čl. 78 st. 2 the claim is in time and the court must take it; under čl. 18 st. 2 with čl. 25 st. 1 it is late and the court must reject it. The conduct is the court's: the party can meet both limits by suing early. Within 30 calendar days the two laws agree (no_collision_within_30). Priority: same order and rank. Lex specialis points to the tax administration law, and so does its own clause, čl. 2 st. 1, which the candidate had not noted: its provisions on 'prava i obaveze … poreznih obveznika' and 'žalbe na porezna rješenja' have priority over other laws of the Federation (chapter XVI, 'Žalbe', holds čl. 78). Lex posterior points to the disputes law (in force 24. 2. 2005; the tax administration law 27. 7. 2002). So the rules point both ways and nothing settles the pair, the same treatment of the clause as in BIH-0568 (certified). Dates: 40/10 čl. 41 (in force 22. 7. 2010) replaced in čl. 78 only the words 'Vrhovnom sudu Federacije' by 'nadležnom sudu u Federaciji'; a change of a name does not re-enact the time limit, as in BIH-1695. Whoever counts the paragraph as law of 2010 has a rule special, later and given priority by its own act, which settles the pair for the 30 working days (settled_if_2010). In favour of that result there is also this: st. 2 of čl. 2 has since 57/09 listed the acts the clause does not reach, among them two laws of 2014, later than the clause itself, and never the disputes law, so the legislature seems to treat the clause as reaching later laws too. That is a reading of the priority clause, not of the collision; a cross-check that takes it should not certify. The claim against a second-instance ruling is an administrative dispute under čl. 8 and 9 st. 1 of the disputes law, though čl. 78 says only 'tužba nadležnom sudu'. Text: corpus/fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine (amendments applied) and corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.",
     "found_in": "MH-1045",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1850",
+      "theorem": "BihLaw.Findings.Bih1850.conflict"
+    }
   },
   {
     "id": "BIH-1851",
     "title": "Court for a dispute over a decision of the Federal Commission for Concessions: the Supreme Court of the Federation (Zakon o koncesijama čl. 20 st. 5) vs the cantonal court at the seat of the first-instance body (Zakon o upravnim sporovima čl. 5)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -99587,18 +99600,41 @@
         "article": "čl. 5",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
         "quote": "Upravne sporove rješava kantonalni sud i to prema sjedištu prvostepenog organa odnosno njegove organizacione jedinice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "article": "čl. 29 st. 2",
+        "quote": "Vrhovni sud Federacije može imati i izvorne nadležnosti, ako su utvrđene federalnim zakonima."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/17.html",
+        "article": "čl. 80 st. 3",
+        "quote": "Izuzetno, odredba stava 2. ovog člana neće se primjenjivati u slučaju propisivanja posebnih nadležnosti Vrhovnog suda ako je to predviđeno posebnim federalnim zakonom."
       }
     ],
     "explanation": "The shape of BIH-1787 in another law. Who: a bidder or concessionaire against whom the Commission decides, and the court that receives the claim. Witness: in 2026 the Commission refuses a request and the party brings an administrative dispute; čl. 20 st. 5 sends the claim to the Supreme Court, čl. 5 of the disputes law to the cantonal court at the seat of the first-instance body, without an exception, and leaves the Supreme Court only conflicts of competence and the extraordinary review (čl. 7, 41). One claim has one competent court. Priority: same order and rank; čl. 20 is special and earlier (40/02; 61/06 did not touch it), čl. 5 general and later (9/05): the two principles point opposite ways and neither law names the other. Doubts: (1) the transitional čl. 75 st. 3 of the disputes law moves to the cantonal courts every claim lodged with the Supreme Court after 31. 12. 2003, which speaks for a general takeover; (2) the FBiH law on courts is not in corpus/; (3) the Constitution lets federal laws give the Supreme Court original jurisdiction (čl. IV.C.15 st. 2), so it does not decide; (4) whether the Commission is an 'organ' of čl. 4 (an institution with public powers): čl. 20 st. 5 itself calls the case an administrative dispute. Čl. 36 of the concessions law also names the Supreme Court for disputes over breaches of that law. Text: corpus/fbih/zakon-o-koncesijama, corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md. Note (MH-1291): the FBiH law on courts is now in corpus/ and BIH-1787 was rejected on it: its čl. 29 st. 2 and čl. 80 st. 2 and 3 (st. 3 from 52/14, in force 3. 7. 2014) keep the original competences special federal laws give the Supreme Court; weigh the same here.",
     "found_in": "MH-1045",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1851",
+      "theorem": "BihLaw.Findings.Bih1851.not_genuine"
+    },
+    "rejected_reason": "Settled by the FBiH law on courts (38/05 to 85/21) like BIH-1787, proved in Lean (MH-1356): BihLaw.Findings.Bih1851.not_genuine, not_genuine_since_2014. That law is later than both provisions. Čl. 29 st. 2 lets the Supreme Court have original competence 'ako su utvrđene federalnim zakonima', and čl. 80 st. 3 (52/14, in force 3. 7. 2014) leaves the special competences special federal laws give it outside the priority of the courts law. So the disputes čl. 20 st. 5 of the concessions law gives to the Supreme Court are carved out of the general competence of the cantonal courts (čl. 28 tač. 1 d of the courts law, čl. 5 of the disputes law), and one court is competent: the Supreme Court. For claims of 12. 7. 2005 to 2. 7. 2014 the courts law decided the pair as well, for one court or the other (not_genuine with the earlier start, or not_genuine_supremacy). Only claims lodged from 26. 3. to 11. 7. 2005 had no such rule (genuine_without_courts_law), all closed cases. The reading not followed is the one named in BIH-1787: that čl. 80 st. 3 only switches off the priority of the courts law."
   },
   {
     "id": "BIH-1852",
     "title": "Court for a dispute over the federal minister's decision on an appeal against a federal forestry inspector: the Supreme Court of the Federation (old FBiH Zakon o šumama čl. 67 st. 3) vs the cantonal court at the seat of the first-instance body (Zakon o upravnim sporovima čl. 5)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -99618,11 +99654,34 @@
         "article": "čl. 5",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
         "quote": "Upravne sporove rješava kantonalni sud i to prema sjedištu prvostepenog organa odnosno njegove organizacione jedinice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "article": "čl. 29 st. 2",
+        "quote": "Vrhovni sud Federacije može imati i izvorne nadležnosti, ako su utvrđene federalnim zakonima."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "article": "čl. 80 st. 2",
+        "quote": "U slučaju da je ovaj Zakon u suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon."
       }
     ],
     "explanation": "The shape of BIH-1787 in a law that has since ceased to apply. Who: a forest user whose appeal the federal minister refused, and the court that receives the claim. Čl. 67 st. 3 sends the claim to the Supreme Court; čl. 5 of the disputes law to the cantonal court at the seat of the first-instance body, without an exception. One claim has one competent court. Time: both governed from the first day of application of the disputes law (čl. 78: 30 days after its entry into force, spring 2005) until the forest law ceased to apply after judgment U-26/08 (36/09; corpus notes), so a witness must be dated in that window, e.g. 2007. Priority: same order and rank; čl. 67 is special and earlier (20/02, not changed by 29/03 or 37/04), čl. 5 general and later: the principles point opposite ways. Doubts: as in BIH-1787, the transitional čl. 75 st. 3 speaks for a general takeover by the cantonal courts, and the FBiH law on courts is not in corpus/. Severity low: closed cases only. Text: corpus/fbih/zakon-o-sumama, corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md. Note (MH-1291): the FBiH law on courts is now in corpus/ and BIH-1787 was rejected on it: its čl. 29 st. 2 and čl. 80 st. 2 and 3 (st. 3 from 52/14, in force 3. 7. 2014) keep the original competences special federal laws give the Supreme Court; for this finding's window (2005 to 2009) weigh čl. 28 tač. 1 d, 29 st. 2 and 80 st. 2 as in force from 12. 7. 2005 (Bih1787.not_genuine, not_genuine_supremacy).",
     "found_in": "MH-1045",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1852",
+      "theorem": "BihLaw.Findings.Bih1852.not_genuine"
+    },
+    "rejected_reason": "Settled by the FBiH law on courts (38/05, in force 12. 7. 2005) like BIH-1787, proved in Lean (MH-1356). The forest law ceased to apply in 2009, so only the courts law before 52/14 matters. It is later than both provisions and decides the pair on either reading of it: if čl. 29 st. 2 ('može imati i izvorne nadležnosti, ako su utvrđene federalnim zakonima') keeps the competence the forest law gives, the Supreme Court is competent (BihLaw.Findings.Bih1852.not_genuine, not_genuine_since_2005); if čl. 28 tač. 1 d ('u svim upravnim sporovima') is contrary to the forest law, čl. 80 st. 2 applies the courts law and the cantonal court is competent (not_genuine_supremacy). Which reading is right is left open; on neither do two laws bind the court in opposite ways. Only claims lodged from 26. 3. to 11. 7. 2005 had no such rule (genuine_without_courts_law): some fifteen weeks, all cases closed, the same remainder with which BIH-1787 was rejected."
   },
   {
     "id": "BIH-1853",
@@ -99660,9 +99719,13 @@
         "quote": "Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je tužba neblagovremena (član 18.), prijevremena (član 10.) ili podnesena od neovlaštenog lica (član 2.);"
       }
     ],
-    "explanation": "Who: a party that relied on a wrong instruction on remedies, and the court that receives its claim. Witness: a ruling with no appeal is delivered on 1 March with the instruction that an appeal lies; the party appeals; the ruling rejecting the appeal is delivered on 20 April; the claim against the first ruling is lodged on 5 May. Under čl. 208 st. 7 the time runs from 20 April and the claim is in time; under čl. 18 st. 2 it ran from 1 March, and čl. 25 st. 1 orders the court to reject a late claim. Čl. 18 has no exception for a wrong instruction and the disputes law none elsewhere (čl. 19 st. 3 covers only a claim handed to the wrong body). Priority: same order and rank; čl. 208 st. 7 is the special rule (one kind of party) and earlier (2/98; not among the changes of 48/99 and 61/22), čl. 18 the general and later one (9/05): the principles point opposite ways. Doubts: (1) čl. 208 st. 7 can be read as only completing čl. 18 (when the period starts for a misled party), as the two laws of 1998 were meant to work together, and čl. 208 st. 4 says a wrong instruction may not harm the party; (2) čl. 55 of the disputes law calls in the civil procedure law, whose restoration of time may help the party; that law was not compared. Čl. 208 st. 5 (incomplete instruction: the time runs from the supplemented ruling) is the milder case: the supplemented ruling is itself the act delivered. Text: corpus/fbih/zakon-o-upravnom-postupku (municipal consolidation), corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.",
+    "explanation": "Proved in MH-1356 (BihLaw.Findings.Bih1853.conflict). Lean: the conduct is the day from which the court counts the 30 days, day 0 (delivery of the ruling) or the day the ruling rejecting the appeal was delivered; every condition of čl. 208 st. 7 is encoded, and a claim on day 65 is in time on one count and late on the other (day_65). The attacked act is the first ruling, not the one that rejects the appeal. The proof rests on čl. 208 st. 7 being a rule of its own on the start of the period; read as an exception from čl. 18 st. 2 that only completes it, nothing collides (no_collision_if_completes). That reading is not taken because čl. 18 makes no reservation for another law, while čl. 17 st. 1 and čl. 20 of the same law do, and čl. 25 has the court measure the claim by čl. 18. Dates: the procedure law 28. 1. 1998 (2/98 of 20. 1. 1998, čl. 305), the disputes law 24. 2. 2005. Who: a party that relied on a wrong instruction on remedies, and the court that receives its claim. Witness: a ruling with no appeal is delivered on 1 March with the instruction that an appeal lies; the party appeals; the ruling rejecting the appeal is delivered on 20 April; the claim against the first ruling is lodged on 5 May. Under čl. 208 st. 7 the time runs from 20 April and the claim is in time; under čl. 18 st. 2 it ran from 1 March, and čl. 25 st. 1 orders the court to reject a late claim. Čl. 18 has no exception for a wrong instruction and the disputes law none elsewhere (čl. 19 st. 3 covers only a claim handed to the wrong body). Priority: same order and rank; čl. 208 st. 7 is the special rule (one kind of party) and earlier (2/98; not among the changes of 48/99 and 61/22), čl. 18 the general and later one (9/05): the principles point opposite ways. Doubts: (1) the main one, for the cross-check to weigh: čl. 208 st. 7 can be read as only completing čl. 18 (when the period starts for a misled party), as the two laws of 1998 were meant to work together, and čl. 208 st. 4 says a wrong instruction may not harm the party; (2) čl. 55 of the disputes law calls in the civil procedure law, whose restoration of time may help the party; that law was not compared. Čl. 208 st. 5 (incomplete instruction: the time runs from the supplemented ruling) is the milder case: the supplemented ruling is itself the act delivered. Text: corpus/fbih/zakon-o-upravnom-postupku (municipal consolidation), corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.",
     "found_in": "MH-1045",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1853",
+      "theorem": "BihLaw.Findings.Bih1853.conflict"
+    }
   },
   {
     "id": "BIH-1854",
@@ -100013,7 +100076,7 @@
     "title": "Refusal or revocation of conditional release by the Federal Commission: neither appeal nor administrative dispute (Zakon o izvršenju krivičnih sankcija čl. 115 st. 1) vs an appeal must be allowed against every first-instance ruling for which the law excludes the dispute (Zakon o upravnom postupku čl. 222 st. 7, čl. 11 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -100060,11 +100123,25 @@
         "article": "čl. 2",
         "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
         "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 11 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Ako nema organa uprave drugog stupnja, žalba protiv prvostepenog rješenja može se izjaviti samo kad je to zakonom predviđeno."
       }
     ],
     "explanation": "Who: a prisoner whose request for conditional release the Commission appointed by the federal minister (čl. 110) refuses by a ruling (čl. 113 st. 1), or whose release it revokes (čl. 114). Čl. 115 st. 1 bars both the appeal and the administrative dispute. The procedure law gives a party an appeal against a first-instance ruling, lets a law exclude it only if rights are protected in another way (čl. 11 st. 1), and says an appeal must be allowed against all first-instance rulings for which a law excludes the dispute (čl. 222 st. 7). Witness: the Commission refuses the request and the prisoner appeals within 15 days. The right to ask again after three months (čl. 115 st. 2) is no review of the ruling. Priority: the sanctions law is special and later (čl. 115 as replaced by 42/11 čl. 22), which alone would settle for it; but čl. 2 of the procedure law binds special federal laws to its principles, and čl. 11 stands among them (part I, 'Osnovna načela'). Whether such a clause can bind a later law of equal rank is the point to decide: if not, reject as settled. This is the clash BIH-0017's rejection described (čl. 222 and a law excluding court review). Doubts: (1) čl. 222 st. 7 may speak only to the legislature (BIH-0017); čl. 11 st. 1 speaks to procedures; (2) whether conditional release is an 'upravna stvar' and the Commission a body of čl. 1 of the procedure law: the sanctions law does not mention that law; it speaks of a 'rješenje' and found it necessary to exclude the dispute, while a sentence's execution may be seen as criminal justice; (3) Zakon o upravnim sporovima čl. 60 leaves the prisoner a request for protection of constitutional rights 'ako nije osigurana druga sudska zaštita', perhaps the 'other way' of čl. 11. Text: corpus/fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine, corpus/fbih/zakon-o-upravnom-postupku. Record: documentation/leads/mh-1045-administrative-disputes.md.",
     "found_in": "MH-1045",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1859",
+      "theorem": "BihLaw.Findings.Bih1859.not_genuine"
+    },
+    "rejected_reason": "The procedure law itself gives no appeal here, proved in Lean (MH-1356): BihLaw.Findings.Bih1859.not_genuine. Its čl. 11 st. 2, which the candidate had not weighed, allows an appeal where there is no administrative body of the second instance only if a law provides one. The federal minister appoints the Commission (čl. 110 st. 1 of the sanctions law), no provision names a body above it, and čl. 224 st. 7 of the procedure law leaves that body to a federal law. The sanctions law provides no appeal; it excludes it. Čl. 222 st. 7 gives the party nothing either: like st. 3 and 4 it tells the legislatures of st. 1 and 2 how to regulate the appeal, the reading on which BIH-0017 was rejected, and a law cannot so bind a later law of equal rank. Čl. 11 st. 2 left aside, the sanctions law would prevail as the special and later rule (settled_without_st2), unless čl. 2 of the procedure law protected its principles against later laws (conflict_if_principles_bind), a question that does not arise here. That conditional release is an administrative matter at all is assumed in the candidate's favour. Whether the prisoner's protection is enough is a question of the Constitution, not of these two laws."
   },
   {
     "id": "BIH-1860",
@@ -100113,7 +100190,7 @@
       ],
       "not_discretion": "No norm leaves the choice of the applicable law to the court; čl. 77 and 78 fix both days, and no residual rule keeps the former law in application until the new one applies."
     },
-    "explanation": "The law was published on 16. 2. 2005 (9/05), entered into force on the eighth day after and began to apply 30 days later (čl. 78). The former law (2/98, 8/00) ceased on the day of entry into force (čl. 77). A claim lodged between the two days, e.g. on 7. 3. 2005, met no law in application: which court, which time limit, what procedure. Doubts: (1) čl. 75 st. 3 and 4 have cases before the Supreme Court continued 'prema odredbama ovog Zakona' from the entry into force, which suggests that parts of it were meant to apply at once; (2) a court would in practice have applied one of the two laws to keep the constitutional protection. Severity low: a closed window of 30 days. Text: corpus/fbih/zakon-o-upravnim-sporovima; publication date from the act list. Record: documentation/leads/mh-1045-administrative-disputes.md.",
+    "explanation": "The law was published on 16. 2. 2005 (9/05), entered into force on the eighth day after and began to apply 30 days later (čl. 78). The former law (2/98, 8/00) ceased on the day of entry into force (čl. 77). A claim lodged between the two days, e.g. on 7. 3. 2005, met no law in application: which court, which time limit, what procedure. Doubts: (1) čl. 75 st. 3 and 4 have cases before the Supreme Court continued 'prema odredbama ovog Zakona' from the entry into force, which suggests that parts of it were meant to apply at once; (2) a court would in practice have applied one of the two laws to keep the constitutional protection. Severity low: a closed window of 30 days. Text: corpus/fbih/zakon-o-upravnim-sporovima; publication date from the act list. Record: documentation/leads/mh-1045-administrative-disputes.md. Weighed in MH-1356: stays a candidate, since a gap has no proof predicate (docs/method/defects.md) and the text does not refute it. (a) A claim lodged in the 30 days and still open on 26. 3. 2005 could be decided under the new law, because čl. 75 and 76 keep only claims and remedies lodged before the entry into force apart; what no text regulates is what a court or body had to do within the 30 days themselves, e.g. on a request to postpone enforcement, for which čl. 17 st. 2 gives three days. (b) Čl. 75 st. 3 and 4 order acts to be done from the entry into force and so must have applied at once, but they concern only earlier claims. (c) The reading that the delayed application keeps the former law in application until then would close the gap, but čl. 77 ends that law 'danom stupanja na snagu'. The later law on courts (12. 7. 2005) does not reach the window.",
     "found_in": "MH-1045",
     "found_at": "2026-12-24"
   },

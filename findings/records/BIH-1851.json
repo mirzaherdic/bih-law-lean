@@ -3,7 +3,7 @@
   "title": "Court for a dispute over a decision of the Federal Commission for Concessions: the Supreme Court of the Federation (Zakon o koncesijama čl. 20 st. 5) vs the cantonal court at the seat of the first-instance body (Zakon o upravnim sporovima čl. 5)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -23,9 +23,32 @@
       "article": "čl. 5",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
       "quote": "Upravne sporove rješava kantonalni sud i to prema sjedištu prvostepenog organa odnosno njegove organizacione jedinice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "article": "čl. 29 st. 2",
+      "quote": "Vrhovni sud Federacije može imati i izvorne nadležnosti, ako su utvrđene federalnim zakonima."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/17.html",
+      "article": "čl. 80 st. 3",
+      "quote": "Izuzetno, odredba stava 2. ovog člana neće se primjenjivati u slučaju propisivanja posebnih nadležnosti Vrhovnog suda ako je to predviđeno posebnim federalnim zakonom."
     }
   ],
   "explanation": "The shape of BIH-1787 in another law. Who: a bidder or concessionaire against whom the Commission decides, and the court that receives the claim. Witness: in 2026 the Commission refuses a request and the party brings an administrative dispute; čl. 20 st. 5 sends the claim to the Supreme Court, čl. 5 of the disputes law to the cantonal court at the seat of the first-instance body, without an exception, and leaves the Supreme Court only conflicts of competence and the extraordinary review (čl. 7, 41). One claim has one competent court. Priority: same order and rank; čl. 20 is special and earlier (40/02; 61/06 did not touch it), čl. 5 general and later (9/05): the two principles point opposite ways and neither law names the other. Doubts: (1) the transitional čl. 75 st. 3 of the disputes law moves to the cantonal courts every claim lodged with the Supreme Court after 31. 12. 2003, which speaks for a general takeover; (2) the FBiH law on courts is not in corpus/; (3) the Constitution lets federal laws give the Supreme Court original jurisdiction (čl. IV.C.15 st. 2), so it does not decide; (4) whether the Commission is an 'organ' of čl. 4 (an institution with public powers): čl. 20 st. 5 itself calls the case an administrative dispute. Čl. 36 of the concessions law also names the Supreme Court for disputes over breaches of that law. Text: corpus/fbih/zakon-o-koncesijama, corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md. Note (MH-1291): the FBiH law on courts is now in corpus/ and BIH-1787 was rejected on it: its čl. 29 st. 2 and čl. 80 st. 2 and 3 (st. 3 from 52/14, in force 3. 7. 2014) keep the original competences special federal laws give the Supreme Court; weigh the same here.",
   "found_in": "MH-1045",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1851",
+    "theorem": "BihLaw.Findings.Bih1851.not_genuine"
+  },
+  "rejected_reason": "Settled by the FBiH law on courts (38/05 to 85/21) like BIH-1787, proved in Lean (MH-1356): BihLaw.Findings.Bih1851.not_genuine, not_genuine_since_2014. That law is later than both provisions. Čl. 29 st. 2 lets the Supreme Court have original competence 'ako su utvrđene federalnim zakonima', and čl. 80 st. 3 (52/14, in force 3. 7. 2014) leaves the special competences special federal laws give it outside the priority of the courts law. So the disputes čl. 20 st. 5 of the concessions law gives to the Supreme Court are carved out of the general competence of the cantonal courts (čl. 28 tač. 1 d of the courts law, čl. 5 of the disputes law), and one court is competent: the Supreme Court. For claims of 12. 7. 2005 to 2. 7. 2014 the courts law decided the pair as well, for one court or the other (not_genuine with the earlier start, or not_genuine_supremacy). Only claims lodged from 26. 3. to 11. 7. 2005 had no such rule (genuine_without_courts_law), all closed cases. The reading not followed is the one named in BIH-1787: that čl. 80 st. 3 only switches off the priority of the courts law."
 }
