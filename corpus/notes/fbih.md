@@ -328,6 +328,7 @@ Acts: `fbih/zakon-o-federalnim-upravnim-pristojbama-i-tarifi-federalnih-upravnih
   So the refusal in the office work rulebook 96/19 čl. 11 st. 7 has no basis here, nor does its čl. 20 st. 2 ("po važećim propisima o taksama") lead to one (BIH-1915).
 - **Reach**: federal bodies and legal persons with public powers (čl. 1). The cantons have fee laws of their own; the ŽZH law does refuse (that canton's notes), the others were not read.
 - Items 1 to 11 of čl. 7 and 1 to 25 of čl. 8 are one norm each, all items in its action. Penalties: čl. 17a refers to čl. 80–94 of the Zakon o Poreznoj upravi and sets no fine.
+- **Searched in MH-1413** (`documentation/leads/mh-1413-administrative-fees.md`): čl. 17a is BIH-2316 (since 44/22 the articles it cites prescribe nothing on not paying). The leads below were dropped there; the range in čl. 7 stays open.
 - **Leads, not findings**: čl. 12 st. 1 (since 43/13: five years after the end of the year) against st. 4 (in any case five years from the day the obligation arose), so that st. 4 as a rule ends first;
   čl. 13 st. 1 and čl. 14 st. 2 say the same; čl. 7 "tar. br. 1-6" or "16" is a question of the source (`meta.json`).
 

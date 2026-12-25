@@ -283760,5 +283760,202 @@
         }
       ]
     }
+  },
+  "fbih-zfup-14": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c14_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c14_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ],
+              [
+                3001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c14_1 c14_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c14_3 c14_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ]
+    },
+    "noexc": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                0
+              ],
+              "čl. 14 st. 1",
+              "čl. 14 st. 3"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 14 st. 3",
+              "čl. 14 st. 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c14_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c14_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ],
+              [
+                3001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c14_1 c14_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c14_3 c14_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

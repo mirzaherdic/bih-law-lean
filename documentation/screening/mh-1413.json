@@ -1,0 +1,229 @@
+{
+ "issue": "MH-1413",
+ "kind": "sweep",
+ "title": "Laws on administrative fees of the FBiH and of Zapadnohercegovački kanton, each within itself and against the FBiH laws on administrative procedure, the Tax Administration and misdemeanours and the office work rulebooks",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-federalnim-upravnim-pristojbama-i-tarifi-federalnih-upravnih-pristojbi",
+   "fingerprint": "6268514c8fd4c5dbbb90ffd0f2c08cd3a561bb7f0f60b35fa445ac85085696a0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-upravnim-pristojbama-s-tarifom-upravnih-pristojbi-zupanije-zapadnohercegovacke",
+   "fingerprint": "52ade5066643828f095f7d7680c3bed3b03bc7227f7e38aef8243c89c854c90c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ŽZH fees law čl. 1–24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1413-administrative-fees.md"
+    ],
+    "note": "Read whole within itself, and against the articles of the FBiH laws on administrative procedure and misdemeanours and of the ŽZH office work rulebook that the leads file lists. Pairs dropped with reasons there.",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-upravnim-pristojbama-s-tarifom-upravnih-pristojbi-zupanije-zapadnohercegovacke"
+    ],
+    "findings": [
+     "BIH-2314",
+     "BIH-2315"
+    ],
+    "related": [
+     "BIH-1916"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH fees law čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1413-administrative-fees.md"
+    ],
+    "note": "Read whole within itself, and against the articles of the FBiH laws on administrative procedure, the Tax Administration and misdemeanours and of the FBiH office work rulebook that the leads file lists. Pairs dropped with reasons there; čl. 17a is under impossible_duty. The rulebook side is BIH-1915.",
+    "acts": [
+     "fbih/zakon-o-federalnim-upravnim-pristojbama-i-tarifi-federalnih-upravnih-pristojbi"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH fees law čl. 1–22 (all)",
+     "ŽZH fees law čl. 1–24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1413-administrative-fees.md"
+    ],
+    "note": "The exemptions (F čl. 7, 8; Z čl. 9, 10) are lists with one outcome, and no provision sorts cases into different outcomes by kind; F čl. 14 is under threshold_grid."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH fees law čl. 14 st. 1, 3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zfup-14.json",
+     "documentation/leads/mh-1413-administrative-fees.md"
+    ],
+    "note": "Means of payment by the amount: no overlap, no gap, both rules reachable; without the exception of st. 3 the two collide, which is what \"Izuzetno\" removes.",
+    "acts": [
+     "fbih/zakon-o-federalnim-upravnim-pristojbama-i-tarifi-federalnih-upravnih-pristojbi"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zfup-14"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "FBiH fees law čl. 5 st. 2–4, 12",
+     "ŽZH fees law čl. 18"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1413-administrative-fees.md"
+    ],
+    "note": "Rounding, a fee compared with another fee, and limitation periods counted from two different days are computed values. Read by hand: F čl. 12 st. 4 overtakes st. 1 by its own words \"u svakom slučaju\"."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽZH fees law čl. 12 st. 3, čl. 20"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1413-administrative-fees.md"
+    ],
+    "note": "One permission under 50 KM with nothing to compare it with, and fine ranges for different acts.",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-upravnim-pristojbama-s-tarifom-upravnih-pristojbi-zupanije-zapadnohercegovacke"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH fees law čl. 1–22 (all)",
+     "ŽZH fees law čl. 1–24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1413-administrative-fees.md"
+    ],
+    "note": "Every joined condition and reference read. Z čl. 20 st. 1 b) cites čl. 12 st. (4) for the duty of st. (5), but describes the breach in full: a slip with one evident reading. F čl. 12 st. 1 is overtaken by st. 4, an exception, so it is not dead on its own conditions.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH fees law čl. 17a",
+     "FBiH Zakon o Poreznoj upravi čl. 80–94"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1413-administrative-fees.md"
+    ],
+    "note": "Every duty of the law read; čl. 17a orders a punishment that the articles it cites no longer prescribe.",
+    "acts": [
+     "fbih/zakon-o-federalnim-upravnim-pristojbama-i-tarifi-federalnih-upravnih-pristojbi"
+    ],
+    "findings": [
+     "BIH-2316"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH fees law čl. 1–24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1413-administrative-fees.md"
+    ],
+    "note": "Every duty and period read. The fee is due on receipt, and there is no receipt without the fee: paying beforehand meets both.",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-upravnim-pristojbama-s-tarifom-upravnih-pristojbi-zupanije-zapadnohercegovacke"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH fees law čl. 1–22 (all)",
+     "ŽZH fees law čl. 1–24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1413-administrative-fees.md"
+    ],
+    "note": "No term defined twice, no circle; the only definition the tool lists is the heading of Z čl. 3.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-federalnim-upravnim-pristojbama-i-tarifi-federalnih-upravnih-pristojbi",
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-upravnim-pristojbama-s-tarifom-upravnih-pristojbi-zupanije-zapadnohercegovacke"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH fees law čl. 1–22 (all)",
+     "ŽZH fees law čl. 1–24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1413-administrative-fees.md"
+    ],
+    "note": "Express domain: the payment of fees (čl. 1 of both). Z čl. 15 does not name submissions sent electronically without the fee; ZUP čl. 64, 65 (receipt) and Z čl. 16 (collection by force) give the outcome.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH fees law čl. 1–22 (all)",
+     "ŽZH fees law čl. 1–24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1413-administrative-fees.md"
+    ],
+    "note": "One version of each act; transitional articles read (F čl. 18–21, Z čl. 22, 23). The norms of the three candidates are in force together; BIH-2316 exists only since 44/22 took effect.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH fees law čl. 1–22 (all)",
+     "ŽZH fees law čl. 1–24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1413-administrative-fees.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

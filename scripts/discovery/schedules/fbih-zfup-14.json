@@ -1,0 +1,130 @@
+{
+ "act_dir": "fbih/zakon-o-federalnim-upravnim-pristojbama-i-tarifi-federalnih-upravnih-pristojbi",
+ "act": "Zakon o federalnim upravnim pristojbama i Tarifi federalnih upravnih pristojbi",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 6/98, 8/00, 45/10, 43/13, 98/17",
+ "version": "6/98 with 8/00 and 43/13 applied (corpus/, MH-1395; not an official consolidated text)",
+ "id": "fbih-zfup-14",
+ "module": "FbihZfup14",
+ "title": "FBiH Zakon o federalnim upravnim pristojbama čl. 14 st. 1 and 3: how a federal administrative fee is paid (stamps or account), by its amount",
+ "situation": {
+  "name": "Fee",
+  "doc": "One federal administrative fee to be paid, by its amount and by whether direct payment to the account is prescribed whatever the amount."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "iznos pristojbe",
+   "unit": "fening",
+   "evidence": {
+    "article": "čl. 14 st. 1",
+    "quote": "Pristojbe se plaćaju u federalnim biljezima do iznosa takse do 30 KM."
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "direct",
+   "kind": "bool",
+   "name": "propisano je da se pristojba uplaćuje direktno bez obzira na iznos",
+   "evidence": {
+    "article": "čl. 14 st. 3",
+    "quote": "ako je propisano da se pristojba uplaćuje direktno na propisani račun bez obzira na iznos pristojbe"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Means",
+  "doc": "the means of payment",
+  "values": [
+   {
+    "ctor": "stamps",
+    "label": "u federalnim biljezima"
+   },
+   {
+    "ctor": "account",
+    "label": "direktno na propisani račun"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every federal administrative fee: čl. 1 says the law governs the payment of the fees",
+  "evidence": {
+   "article": "čl. 1",
+   "quote": "Ovim zakonom uređuje se plaćanje upravnih pristojbi"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 14 st. 1",
+   "norm": "fbih/zakon-o-federalnim-upravnim-pristojbama-i-tarifi-federalnih-upravnih-pristojbi#cl-14-1",
+   "given": [],
+   "when": [
+    [
+     "le",
+     "amount",
+     3000
+    ]
+   ],
+   "out": "stamps",
+   "evidence": "Pristojbe se plaćaju u federalnim biljezima do iznosa takse do 30 KM.",
+   "unless": [
+    {
+     "field": "direct",
+     "is": true,
+     "cite": "čl. 14 st. 3",
+     "words": "Izuzetno od stava 1. ovog člana",
+     "reading": "st. 3 opens with 'Izuzetno od stava 1. ovog člana'; its second indent sends the fee to the account whatever its amount"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 14 st. 3",
+   "norm": "fbih/zakon-o-federalnim-upravnim-pristojbama-i-tarifi-federalnih-upravnih-pristojbi#cl-14-3",
+   "given": [],
+   "when": [
+    [
+     "gt",
+     "amount",
+     3000
+    ]
+   ],
+   "out": "account",
+   "evidence": "pristojba se uplaćuje direktno na propisani račun:\n- ako pristojba iznosi više od 30 KM,",
+   "or": [
+    {
+     "given": [
+      [
+       "direct",
+       true,
+       "ako je propisano da se pristojba uplaćuje direktno na propisani račun bez obzira na iznos pristojbe"
+      ]
+     ],
+     "when": [],
+     "evidence": "- ako je propisano da se pristojba uplaćuje direktno na propisani račun bez obzira na iznos pristojbe."
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "'do 30 KM' includes 30 KM, as st. 3 begins 'više od 30 KM'. Counted in fening."
+ ],
+ "outside": [
+  {
+   "article": "čl. 5 st. 2",
+   "quote": "iznos u KM do 0,50 ne uzima u obzir, a iznad 0,50 zaokružuje na 1,00 KM",
+   "status": "unsupported",
+   "why": "a computed value (rounding of a percentage of the subject's value)"
+  },
+  {
+   "article": "čl. 12 st. 4",
+   "quote": "U svakom slučaju zastarijevanje nastupa nakon isteka pet godina od dana nastanka obaveze.",
+   "status": "unsupported",
+   "why": "date arithmetic against čl. 12 st. 1; read by hand"
+  }
+ ],
+ "known": []
+}

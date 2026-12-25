@@ -358,7 +358,7 @@ def endpoint(before: str) -> str | None:
     stripped = re.sub(r"\s*\b(u )?(iznos|iznosa|iznosu) od$", "", w)
     if stripped != w and re.search(r"(veća|veće|većem|veći|više|prelazi|manja|manje|manjem|manji|niža|ispod)( od)?$", stripped):
         w = stripped
-    pats = [("ge", r"jednaka ili veća od$|jednak ili veći od$|i više od$"),
+    pats = [("ge", r"jednaka ili veća od$|jednak ili veći od$|(^|\s)i više od$"),
             ("le", r"jednaka ili manja od$|jednak ili manji od$"),
             ("gt", r"(veća|veće|većem|veći|više|prelazi)( od)?$|(^|\s)preko$"),  # MH-508: 'preko X' is above X
             ("lt", r"(manja|manje|manjem|manji|niža|ispod)( od)?$"),

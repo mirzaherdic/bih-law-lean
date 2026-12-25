@@ -12265,6 +12265,124 @@
       "known": []
     },
     {
+      "id": "fbih-zfup-14",
+      "title": "FBiH Zakon o federalnim upravnim pristojbama čl. 14 st. 1 and 3: how a federal administrative fee is paid (stamps or account), by its amount",
+      "module": "BihLaw.Discovery.FbihZfup14",
+      "rules": 2,
+      "features": [
+        {
+          "field": "direct",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 14 st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 14 st. 1",
+          "exception": "čl. 14 st. 3",
+          "when": {
+            "direct": true
+          },
+          "reading": "st. 3 opens with 'Izuzetno od stava 1. ovog člana'; its second indent sends the fee to the account whatever its amount"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 5 st. 2",
+          "status": "unsupported",
+          "why": "a computed value (rounding of a percentage of the subject's value)"
+        },
+        {
+          "article": "čl. 12 st. 4",
+          "status": "unsupported",
+          "why": "date arithmetic against čl. 12 st. 1; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 14 st. 1",
+                "čl. 14 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "direct": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "direct": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "direct": false
+                },
+                "point": [
+                  3001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 14 st. 1",
+            "čl. 14 st. 3"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "direct": true
+            },
+            "point": [
+              0
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "fbih-ziks-23",
       "title": "FBiH law on the execution of sanctions čl. 23 st. 8: who decides on an absence from house arrest, by its length",
       "module": "BihLaw.Discovery.FbihZiks23",

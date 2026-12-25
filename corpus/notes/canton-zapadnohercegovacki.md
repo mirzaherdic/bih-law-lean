@@ -286,6 +286,7 @@ Acts: `canton-zapadnohercegovacki/zakon-o-upravnim-pristojbama-s-tarifom-upravni
 - **Against the FBiH Zakon o upravnom postupku**: čl. 65 st. 1 has the body receive the submission, čl. 67 has defects put right. Its čl. 2 lets only a special *federal* law depart from it. Čl. 5 st. (2) of the fee
   law (23/25) applies chapter IV of that law to the moment of receipt, unless the fee law or a bylaw says otherwise.
 - **Reach**: cantonal bodies and legal persons with powers under a cantonal law (čl. 1). Cities and municipalities charge under their own rules (čl. 8), so čl. 15 does not reach them, though the rulebook does.
+- **Searched in MH-1413** (`documentation/leads/mh-1413-administrative-fees.md`): čl. 15 st. (4) is BIH-2314, čl. 9 st. (2) is BIH-2315. The leads below were dropped there.
 - **Leads, not findings**: čl. 20 st. (1) b) cites čl. 12 st. (4), which since 23/25 is on electronic payment (the duty is in st. (5)); čl. 17 st. (4) has refunds of fees from local units decided by the body
   that transferred the powers, though čl. 8 leaves those fees to the units.
 
