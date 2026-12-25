@@ -87,7 +87,9 @@ SICK = decision(
     RIGHT_SLUG + "naknadu-za-bolovanje-u-institucijama-bosne-i-hercegovine", f"{RIGHT}naknadu za bolovanje {BIH}", "58/09", "2009-07-27",
     MINISTRY.format("20200905062626", "08.%20naknada%20za%20bolovanje.pdf"), "Zakon o plaćama i naknadama čl. 30 st. 2, 34",
     ["Decision of the Council of Ministers, 17 June 2009 (VM broj 171/09), on sick pay; in force on the day after publication (čl. 6).",
-     COPY + " Latin YU font, decoded with yu_font.py.", CHECK.format("no amending act.")])
+     COPY + " Latin YU font, decoded with yu_font.py.",
+     "No longer in force: the decision on sick pay of 6/26 (VM broj 185/25) ended it when it started to apply, on 1 October 2025 (its čl. 6, 7; MH-1890).",
+     CHECK.format("no amending act.")])
 BODIES = decision(
     "odluka-o-kriterijima-za-utvrdjivanje-novcane-naknade-za-rad-u-upravnim-odborima-nadzornim-i-drugim-odborima-i-drugim-radnim-tijelima-iz-"
     "nadleznosti-institucija-bosne-i-hercegovine",

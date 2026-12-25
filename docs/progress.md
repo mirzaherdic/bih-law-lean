@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1890 · Council of Ministers' decisions on meals, holiday allowance, travel, accommodation and separate life, another post, rewards and sick pay in the institutions of BiH ingested (12 acts, 196 norms) and compared with the state pay law; BIH-2574 to 2582; the 2009 sick pay decision was replaced by 6/26 from 1. 10. 2025; certify MH-1903, MH-1904
 - 2026-12-25 · MH-1884 · Zakon o radu of Zapadnohercegovački kanton (11/17 with 23/25; 180 articles, 548 norms) ingested and compared with the interior ministry's collective agreement 20/24, with the civil servants, employees and budget users' pay laws: 10 candidates (BIH-2564 to 2573); BIH-2530 now also rests on the canton's own law; doubts of six others updated; search of the law itself filed (MH-1896)
 - 2026-12-25 · MH-1562 · Kanton Sarajevo kindergarten subsidy decree against the social protection law: BIH-2123 (allowance obtained, čl. 6 st. 2) and BIH-2124 (craft or company, čl. 8) proved once, on the reading of 'druge kriterije' (Law čl. 164) used for BIH-2106; cross-check filed
 - 2026-12-25 · MH-1553 · FBiH law on the unified system of contributions (42/09 to 96/21) searched within itself and against six laws; 7 candidates (BIH-2545 to BIH-2551); BIH-1750 compared, unchanged

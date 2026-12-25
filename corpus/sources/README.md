@@ -273,3 +273,4 @@ Every section of the source records in this directory and the files that hold it
 | Bylaws on pay in the institutions (MH-1879) | `state--courts-and-officials` |
 | The Banking Agency's decision on bank reports (MH-1882) | `fbih--business` |
 | ŽZH: Zakon o radu (MH-1884) | `canton-zapadnohercegovacki` |
+| Bylaws on allowances and rewards in the institutions (MH-1890) | `state--courts-and-officials` |

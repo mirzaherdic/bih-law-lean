@@ -24,6 +24,19 @@ Acts: `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-prekobr
 - **Allowances for boards and working bodies** (19/09, 10/12): the limits are average net salaries; čl. 39 st. 4, 5 of the law (88/15) has the much lower pay base. Read the decision's amounts only together with the law
   (BIH-2541, 2542). It does not cover the bodies of its čl. 7. čl. 1 has lettered items without a paragraph number, though čl. 4 to 6 cite its 'stav (1)'.
 - **Severance** (surplus 66/09, retirement 58/09): the net salaries without rewards and without the allowance for another post; the law's net salary includes the reward (BIH-2539, 2540).
-- **Sick pay** (58/09): up to 30 days the basic net salary of the month before; the report is due by the start of the payroll.
+- **Sick pay** (58/09): up to 30 days the basic net salary of the month before; the report is due by the start of the payroll. **Ended on 1. 10. 2025 by 6/26** (next section).
 - **Text**: the three decisions of 2009 are the ministry's copies of the adopted text, that of 19/09 the ministry's unofficial consolidation. None could be compared with the gazette, whose texts of 2009 need a subscription.
-- **Searched**: `documentation/leads/mh-1879-state-pay-bylaws.md`. The other bylaws under the pay law are not in `corpus/`; the list is there.
+- **Searched**: `documentation/leads/mh-1879-state-pay-bylaws.md`. The bylaws ingested later are in the next section.
+
+## Bylaws of the Council of Ministers on allowances and rewards in the institutions of BiH (MH-1890)
+
+Acts: `state/odluka-o-visini-novcane-naknade-zaposlenim-u-institucijama-bosne-i-hercegovine-za-ishranu-u-toku-rada`, `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-regres-za-godisnji-odmor-u-institucijama-bosne-i-hercegovine`, `state/odluka-o-visini-regresa-za-godisnji-odmor-u-institucijama-bosne-i-hercegovine-za-2024-godinu`, `state/odluka-o-visini-regresa-za-godisnji-odmor-u-institucijama-bosne-i-hercegovine-za-2025-godinu`, `state/odluka-o-visini-regresa-za-godisnji-odmor-u-institucijama-bosne-i-hercegovine-za-2026-godinu`, `state/odluka-o-visini-regresa-za-godisnji-odmor-u-institucijama-bosne-i-hercegovine-za-2027-godinu`, `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-zaposlenih-u-institucijama-bosne-i-hercegovine-na-naknadu-za-sluzbeno-putovanje`, `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-zaposlenih-u-institucijama-bosne-i-hercegovine-na-troskove-smjestaja-naknadu-za-odvojeni-zivot-i-naknadu-za-privremeno-rasporedjivanje`, `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-pojedinih-izabranih-i-imenovanih-lica-u-institucijama-bosne-i-hercegovine-na-troskove-smjestaja`, `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-drzavnih-sluzbenika-za-obavljanje-poslova-drugog-radnog-mjesta-u-institucijama-bosne-i-hercegovine`, `state/odluka-o-okvirnim-kriterijima-za-dodjelu-novcane-nagrade-zaposlenim-u-institucijama-bosne-i-hercegovine`, `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-vrijeme-privremene-sprijecenosti-za-rad-u-institucijama-bosne-i-hercegovine`
+
+- **Amounts tied to the pay base**: meals 2 % a day (47/25, from 1. 7. 2025), accommodation 30 to 100 % (24/23, from 1. 4. 2023). Fixed: separate life 300,00 KM. The holiday allowance is a yearly decision: 450,00 KM (2024), then the
+  base of the year (2025 to 2027).
+- **Temporary assignment of police officers** is one allowance of two parts, 300,00 KM and up to 60 % of the base: above the law's limit of one base while the base is below 750,00 KM (BIH-2578).
+- **Sick pay** (6/26): the net salary without the reward, no longer the basic net salary of čl. 34 of the law (BIH-2575, BIH-2576). Adopted on 30. 10. 2025, applied from 1. 10. 2025.
+- **Travel** (6/12, 10/18, 75/18): the per diem amounts are in other decisions, not in `corpus/`. 10/18 made čl. 10 st. 3 and 4 into st. 5 and 6; čl. 7 st. 6 and čl. 10 st. 2 still cite 'stav (3)', meaning st. 5.
+- **Consolidated by the project** (edits in `scripts/corpus/amendments/`): holiday allowance, travel, accommodation, rewards. The ministry's unofficial text of the first agrees word for word.
+- **Rewards** (31/10): the five criteria of čl. 2 are printed '(1)' to '(5)' after a lead-in and are cited as st. 1 to 5.
+- **Searched**: `documentation/leads/mh-1890-state-allowance-bylaws.md`.

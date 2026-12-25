@@ -256,6 +256,9 @@ Part of `corpus/conventions/internal-affairs.md`, which names the other parts; m
 - Bylaws on pay in the institutions of BiH (MH-1879, eight decisions of the Council of Ministers): the terms of the state pay law. The amount of the base and the days it
   applies are `definition` norms of `salary base (osnovica)`. Further value keys: `amount_km` with `year`, `applies_from`, `applies_from_month_after` (the event), `budget_deadline_month_day`,
   `average_net_salaries_max` with `period_years`, `service_years_max`, `deadline_event`.
+- Bylaws on allowances and rewards in the institutions of BiH (MH-1890, twelve decisions): the same terms. Circles of the decision on accommodation: `professional military person (profesionalno vojno lice)`,
+  `police officer (policijski službenik)`, `protected elected or appointed person (štićena osoba)`, `delegate or deputy in the Parliamentary Assembly (poslanik, delegat)`; the rank or post is in the action. Value keys: `base_percent`
+  and `base_percent_max` (share of the pay base), `amount_km`, `distance_km_over`, `net_salary_percent`, `net_pay_percent`, `days_max`, `days_over`, `full_from_hours`, `half_hours_min`, `half_hours_max`.
 - State conflict of interest law (MH-1779, the Zakon o sprečavanju sukoba interesa u institucijama na nivou BiH 18/24; Bosnian): `public office-holder (nosilac javne
   funkcije)`, `former public office-holder (…)` for the duties after the office (čl. 13, 16 st. 5), `Commission for deciding on conflicts of interest (Komisija …)`, `member of
   the Commission`, `chair of the Commission`, `Joint Committee for Administrative Affairs of the Parliamentary Assembly (Zajednička komisija …)`, `Department of the

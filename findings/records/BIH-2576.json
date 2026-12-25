@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2576",
+  "title": "Sick pay over 30 days in the institutions of BiH: 80 % of the last net salary unless the rules of the place of contributions give more (Council of Ministers' sick pay decision 6/26 čl. 2 st. 2, 3) vs always the rules of the place of contributions (state Zakon o plaćama i naknadama u institucijama BiH čl. 34 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Odluka o načinu i postupku ostvarivanja prava na naknadu za vrijeme privremene spriječenosti za rad u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 6/26",
+      "url": "https://www.sluzbenilist.ba/page/akt/yQo5HSa77mM=",
+      "article": "čl. 2 st. 2",
+      "quote": "zaposleni ima pravo na naknadu u visini 80% neto plaće isplaćene za prethodni mjesec"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Odluka o načinu i postupku ostvarivanja prava na naknadu za vrijeme privremene spriječenosti za rad u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 6/26",
+      "url": "https://www.sluzbenilist.ba/page/akt/yQo5HSa77mM=",
+      "article": "čl. 2 st. 3",
+      "quote": "utvrđeno u većem broju dana ili u većem procentu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1230",
+      "article": "čl. 34 st. 2",
+      "quote": "Za obračun naknade bolovanja za više od 30 dana primjenjuju se propisi kojima se uređuje ova oblast prema mjestu uplate doprinosa zaposlenog."
+    }
+  ],
+  "explanation": "Found in MH-1890. Addressee: the institution that calculates sick pay. Witness: an employee whose contributions are paid in the Federation of BiH falls ill in March for two months; the pay for February was 1.500 KM net with a reward of 300 KM in it. The law orders the calculation by the Federation's rules: at least 80 % of the pay paid for the month before the illness began, with nothing taken out (Zakon o zdravstvenom osiguranju čl. 46 st. 1, čl. 47 st. 1), 1.200 KM. The decision orders 80 % of the net salary without the reward, 960 KM, and its exception is not met, since the percentage and the days are the same and only the base differs. Priority: the law ranks above the decision made to carry it out. Doubts: (1) without a reward the two sums may be equal; (2) čl. 2 st. 4 leaves the refund to the entity's rules, so the difference stays with the institution; (3) the collective agreement 14/25 (čl. 27) was not read. Text: the law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project; the decision is the gazette's act page.",
+  "found_in": "MH-1890",
+  "found_at": "2026-12-25"
+}

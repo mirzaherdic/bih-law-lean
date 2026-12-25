@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00269",
+  "category": "repeated_word",
+  "act": "state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-zaposlenih-u-institucijama-bosne-i-hercegovine-na-naknadu-za-sluzbeno-putovanje",
+  "article": "čl. 7",
+  "quote": "i i",
+  "target": "'i' twice",
+  "word": "i",
+  "paragraph": 5,
+  "offset": 42,
+  "evidence": "'i i' in čl. 7 st. 5, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StateOdlukaONacinuIPostupkuOstvarivanjaPravaZaposlenihUInsti.lint_00269",
+  "found_in": "MH-1890"
+ }
+]

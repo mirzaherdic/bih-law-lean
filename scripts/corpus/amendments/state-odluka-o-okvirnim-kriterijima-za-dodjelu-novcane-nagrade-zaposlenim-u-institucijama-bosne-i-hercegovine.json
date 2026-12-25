@@ -1,0 +1,6 @@
+[
+ {"op": "replace_paragraph", "by": "4/23 čl. 1", "article": "čl. 6", "paragraph": 3, "expect": "(3) Rješenje o isplati", "text": "(3) Zbirni pregled isplaćenih novčanih nagrada zaposlenim u instituciji Bosne i Hercegovine za konkretan mjesec objavljuje se na oglasnoj tabli i službenoj web stranici institucije, i isti obavezno sadrži:\na) ime i prezime zaposlenog koji je novčano nagrađen;\nb) iznos novčane nagrade;\nc) organizaciona jedinica u kojoj zaposleni radi, i\nd) razlozi za dodjelu novčane nagrade zaposlenom."},
+ {"op": "insert_paragraph", "by": "4/23 čl. 1", "article": "čl. 6", "after": 3, "text": "(4) Podaci iz stava (3) ovog člana ne objavljuju se na web stranici institucije ukoliko se isti odnose na vojna lica, policijske službenike, zaposlene u Obavještajno-sigurnosnoj agenciji Bosne i Hercegovine, te zaposlene koji su upućeni u mirovne ili druge misije izvan Bosne i Hercegovine."},
+ {"op": "replace", "by": "32/23 čl. 1", "article": "čl. 6", "paragraph": 3, "old": " i službenoj web stranici institucije", "new": "", "inserts": []},
+ {"op": "delete_paragraph", "by": "32/23 čl. 1", "article": "čl. 6", "paragraph": 4, "expect": "(4) Podaci iz stava (3)"}
+]

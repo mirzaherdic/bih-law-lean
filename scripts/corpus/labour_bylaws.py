@@ -548,7 +548,7 @@ def build(act: dict, offline: bool) -> None:
                      f"the part of the articles up to the next division title (split_articles cannot tell it from "
                      f"the act's title in capitals).")
     if act.get("amendments"):
-        log = apply_amendments(act, articles, offline)
+        log = apply_amendments(act, articles, offline, act.get("amendment_reader"))   # e.g. YU font (MH-1890)
         notes.append(f"Amendments applied by scripts/corpus/labour_bylaws.py (amend.py, edits in scripts/corpus/"
                      f"amendments/{act['jurisdiction']}-{act['slug']}.json; every inserted text was found in the "
                      f"amending act): " + "; ".join(log) + ".")

@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **847** (cross-checked: **847**) · Candidates: **891** · Rejected: **578**
+Certified: **847** (cross-checked: **847**) · Candidates: **900** · Rejected: **578**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -15696,6 +15696,17 @@ Who: a company and the body that fines it. Situation: a tax inspection finds one
 - **Federation of BiH**, Zakon o Poreznoj upravi Federacije Bosne i Hercegovine, čl. 2 st. 1 (Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm)
   > administrativne kazne za porezne prekršaje, podzakonski akti, uručenje dokumenata, i porezna mišljenja, drugačije uređene drugim zakonima u Federaciji, tada će odredbe ovog zakona imati prioritet nad drugim odredbama u navedenim oblastima
 
+### BIH-2574 · Overtime, night, Sunday and holiday work of an employee of the institutions of BiH on official travel: no allowance (Council of Ministers' travel decision čl. 12 st. 1) vs a right to an increased basic pay for that work (state Zakon o plaćama i naknadama u institucijama BiH čl. 36 st. 1)
+
+Severity: high · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-1890. Addressee: the institution that calculates the allowance; the person hit is the employee. Witness: an employee is sent to another town on a Sunday and works there for eight hours on the institution's order. The law gives the basic pay for that time increased by 35 % (čl. 36 st. 1 d); the decision says the employee has no right to it while the travel lasts. Čl. 36 has no exception for travel; its st. 2 ties only overtime to the labour law and the law on police officers, and its st. 3 leaves to the Council of Ministers only the calculation and payment. Zakon o radu u institucijama BiH čl. 50 st. 4 l) names the same allowance as a right, and st. 6 leaves its amount to a bylaw. The rule is in the decision since 6/12 (there st. 2) and stayed in 10/18. Priority: the law ranks above the decision made to carry it out. Doubts: (1) the per diem may be seen as covering the burden of travel, but the decision defines it as an allowance for food (čl. 4 st. 1); (2) time spent only travelling may not be work; the clash needs real work on the travel; (3) čl. 40 st. 2 lets the Council of Ministers regulate the travel allowance 'i drugo', which hardly reaches a right given by another article. Professional military persons have their own rule (čl. 36 st. 4). Text: the law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project; the decision is the gazette's act page, with its amending acts applied by the project.
+
+- **BiH (state)**, Odluka o načinu i postupku ostvarivanja prava zaposlenih u institucijama Bosne i Hercegovine na naknadu za službeno putovanje, čl. 12 st. 1 (Službeni glasnik BiH 6/12, 10/18, 75/18) [source](https://www.sluzbenilist.ba/page/akt/uLVrvdPAPqE=)
+  > koji je upućen na službeni put, za vrijeme trajanja istog, nema pravo na naknadu na osnovu prekovremenog rada, rada u neradne dane, noćnog rada, rada nedjeljom i rada u dane državnog praznika
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 36 st. 1 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > ima pravo na naknadu osnovne plaće, srazmjerno vremenu trajanja tog rada, uvećanom za procenat
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -24198,6 +24209,60 @@ Found in MH-1884. BIH-2526 is the clash inside the agreement (st. 4 and 7); this
 - **Canton Zapadnohercegovački**, Zakon o radu, čl. 19 st. 1 (Narodne novine Županije Zapadnohercegovačke 11/17, 23/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-o-radu-11-17_23-25.pdf)
   > Kolektivnim ugovorom, pravilnikom o radu ili ugovorom o radu ne mogu se utvrditi nepovoljnija prava od prava utvrđenih ovim Zakonom.
 
+### BIH-2575 · Sick pay up to 30 days in the institutions of BiH: the net salary of the month before without the reward, so with the supplements (Council of Ministers' sick pay decision 6/26 čl. 2 st. 1) vs the basic net salary (state Zakon o plaćama i naknadama u institucijama BiH čl. 34 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1890. Addressee: the institution that calculates sick pay. Witness: an employee with 20 years of service, whose supplement for years of service is 10 % of the basic salary (čl. 26 st. 1 a), is ill for ten days. The law gives the basic net salary of the month before; the decision gives the net salary without the reward, which is the basic salary and the supplement, so about 10 % more. The law keeps the terms apart (čl. 5 st. 3, čl. 6) and uses 'netoplata, izuzimajući nagrade' where it means it (čl. 31, annual leave). The decision of 2009 (58/09) followed čl. 34; 6/26 replaced it from 1 October 2025. Priority: the law ranks above the decision made to carry it out. Doubts: (1) the decision is better for the employee, and a reader may take čl. 34 as a minimum, but it fixes the amount ('u visini'); (2) the decision also rests on čl. 27 of the collective agreement 14/25, which was not read (it is not in corpus/). Text: the law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project; the decision is the gazette's act page.
+
+- **BiH (state)**, Odluka o načinu i postupku ostvarivanja prava na naknadu za vrijeme privremene spriječenosti za rad u institucijama Bosne i Hercegovine, čl. 2 st. 1 (Službeni glasnik BiH 6/26) [source](https://www.sluzbenilist.ba/page/akt/yQo5HSa77mM=)
+  > do 30 dana, u visini neto plaće isplaćene za prethodni mjesec, izuzimajući novčanu nagradu (stimulaciju)
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 34 st. 1 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > do 30 dana u visini osnovne netoplaće isplaćene za prethodni mjesec
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 5 st. 3 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > Plaća u netoiznosu sastoji se od osnovne plaće, dodatka na plaću i nagrade.
+
+### BIH-2576 · Sick pay over 30 days in the institutions of BiH: 80 % of the last net salary unless the rules of the place of contributions give more (Council of Ministers' sick pay decision 6/26 čl. 2 st. 2, 3) vs always the rules of the place of contributions (state Zakon o plaćama i naknadama u institucijama BiH čl. 34 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1890. Addressee: the institution that calculates sick pay. Witness: an employee whose contributions are paid in the Federation of BiH falls ill in March for two months; the pay for February was 1.500 KM net with a reward of 300 KM in it. The law orders the calculation by the Federation's rules: at least 80 % of the pay paid for the month before the illness began, with nothing taken out (Zakon o zdravstvenom osiguranju čl. 46 st. 1, čl. 47 st. 1), 1.200 KM. The decision orders 80 % of the net salary without the reward, 960 KM, and its exception is not met, since the percentage and the days are the same and only the base differs. Priority: the law ranks above the decision made to carry it out. Doubts: (1) without a reward the two sums may be equal; (2) čl. 2 st. 4 leaves the refund to the entity's rules, so the difference stays with the institution; (3) the collective agreement 14/25 (čl. 27) was not read. Text: the law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project; the decision is the gazette's act page.
+
+- **BiH (state)**, Odluka o načinu i postupku ostvarivanja prava na naknadu za vrijeme privremene spriječenosti za rad u institucijama Bosne i Hercegovine, čl. 2 st. 2 (Službeni glasnik BiH 6/26) [source](https://www.sluzbenilist.ba/page/akt/yQo5HSa77mM=)
+  > zaposleni ima pravo na naknadu u visini 80% neto plaće isplaćene za prethodni mjesec
+- **BiH (state)**, Odluka o načinu i postupku ostvarivanja prava na naknadu za vrijeme privremene spriječenosti za rad u institucijama Bosne i Hercegovine, čl. 2 st. 3 (Službeni glasnik BiH 6/26) [source](https://www.sluzbenilist.ba/page/akt/yQo5HSa77mM=)
+  > utvrđeno u većem broju dana ili u većem procentu
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 34 st. 2 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > Za obračun naknade bolovanja za više od 30 dana primjenjuju se propisi kojima se uređuje ova oblast prema mjestu uplate doprinosa zaposlenog.
+
+### BIH-2577 · Reward fund of an institution of BiH: planned at 2,50 % of the net pay of the whole institution (Council of Ministers' decision on rewards čl. 4 st. 1) vs at most 2,50 % of the net pay of the employees who have the right to a reward (state Zakon o plaćama i naknadama u institucijama BiH čl. 27 st. 2), who do not include the head and the deputy (decision čl. 6 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1890. Addressee: the institution that plans the fund. Witness: the yearly net pay of an institution is 1.000.000 KM, of which 80.000 KM is that of the head and the deputy. The decision orders a fund of 25.000 KM; the law allows at most 2,50 % of 920.000 KM, which is 23.000 KM. The decision itself takes the head and the deputy out of the circle (čl. 6 st. 2), so its fund is above the law's limit in every institution whose head is paid from the same budget item. Čl. 4 st. 3 repeats the same base for the rewards paid. Priority: the law ranks above the decision made to carry it out. Doubts: (1) 'neto plate institucije' may be read as the pay of those entitled, since čl. 4 st. 1 refers to čl. 27 st. 2 of the law; its words name the institution; (2) from the fund the decision also pays taxes and contributions (čl. 4 st. 2), so the rewards themselves may stay under the limit, but the limit is set for the fund. Text: the law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project; the decision is the gazette's act page, with its amending acts applied by the project.
+
+- **BiH (state)**, Odluka o okvirnim kriterijima za dodjelu novčane nagrade zaposlenim u institucijama Bosne i Hercegovine, čl. 4 st. 1 (Službeni glasnik BiH 31/10, 4/23, 32/23) [source](https://www.sluzbenilist.ba/page/akt/DcK9GjXXToc=)
+  > planira se u procentu od 2,50% od iznosa neto plate institicije Bosne i Hercegovine utvrđene godišnjim budžetom
+- **BiH (state)**, Odluka o okvirnim kriterijima za dodjelu novčane nagrade zaposlenim u institucijama Bosne i Hercegovine, čl. 6 st. 2 (Službeni glasnik BiH 31/10, 4/23, 32/23) [source](https://www.sluzbenilist.ba/page/akt/DcK9GjXXToc=)
+  > Pravo na novčanu nagradu iz stava (1) ovog člana ne pripada rukovodiocu i zamjeniku rukovodioca institucije.
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 27 st. 2 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > Fond za nagrade može iznositi maksimalno do 2,50% od ukupnih godišnjih netoplaća zaposlenih koji imaju pravo na isplatu stimulacije
+
+### BIH-2578 · Monthly allowance of a police officer for temporary assignment: 300,00 KM for separate life and up to 60 % of the pay base for accommodation (Council of Ministers' decision on accommodation and separate life čl. 15 st. 1, čl. 16 st. 1) vs at most one pay base in all (state Zakon o plaćama i naknadama u institucijama BiH čl. 37 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-1890. Addressee: the institution that sets and pays the allowance. Witness: in 2026 a police officer is temporarily assigned more than 80 km from home and rents a flat for 450 KM. The decision gives 300,00 KM and up to 60 % of 690,86 KM, that is 414,51 KM, together 714,51 KM; the law stops the allowance for temporary assignment at 690,86 KM. The sum 300 + 0,6 x base is above the base whenever the base is below 750,00 KM: so in 2024 (660,00 vs 600,00), 2025 (678,90 vs 631,50) and 2026, but not in 2027 (771,30 vs 785,50). The decision makes one allowance of the two parts ('ista se sastoji od'), and the law's limit names that allowance beside those for separate life and accommodation. Priority: the law ranks above the decision made to carry it out. Doubts: (1) the accommodation part is 'do' 60 %, so an institution can stay under the limit by setting it lower, but the officer with a higher rent then gets less than čl. 15 promises; (2) the limit may be read as set for each part alone, against its words; (3) from 1 January 2027 the clash disappears unless the base falls below 750,00 KM. The shares are from 24/23, applied from 1 April 2023; čl. 10a gives two separate allowances and is outside. Text: the law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project; the decision is the gazette's act page, with its amending acts applied by the project.
+
+- **BiH (state)**, Odluka o načinu i postupku ostvarivanja prava zaposlenih u institucijama Bosne i Hercegovine na troškove smještaja, naknadu za odvojeni život i naknadu za privremeno raspoređivanje, čl. 15 st. 1 (Službeni glasnik BiH 42/12, 78/12, 51/13, 68/18, 79/22, 24/23) [source](https://www.sluzbenilist.ba/page/akt/wXQ0tcXNCU4=)
+  > ima pravo na mjesečnu naknadu za privremeno raspoređivanje, pod uslovom da mu je mjesto prebivališta udaljeno od njegovog trenutnog mjesta rada više od 80 km, i ista se sastoji od
+- **BiH (state)**, Odluka o načinu i postupku ostvarivanja prava zaposlenih u institucijama Bosne i Hercegovine na troškove smještaja, naknadu za odvojeni život i naknadu za privremeno raspoređivanje, čl. 16 st. 1 (Službeni glasnik BiH 42/12, 78/12, 51/13, 68/18, 79/22, 24/23) [source](https://www.sluzbenilist.ba/page/akt/wXQ0tcXNCU4=)
+  > naknade za smještaj u visini do 60% osnovice za obračun plate zaposlenim u institucijama Bosne i Hercegovine
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 37 st. 2 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > naknade za privremeno raspoređivanje može iznositi maksimalno do visine osnovice za obračun plaće utvrđene u skladu s članom 7. ovog zakona
+- **BiH (state)**, Odluka o visini osnovice za obračun plaće zaposlenim u institucijama Bosne i Hercegovine za 2026. godinu, čl. 2 (Službeni glasnik BiH 48/25) [source](https://www.sluzbenilist.ba/page/akt/n2oIzmVDHOg=)
+  > utvrđuje se u iznosu od 690,86 KM
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -29112,6 +29177,52 @@ Found in MH-1884. Twin of BIH-2528 (police officers). Addressee: the head of the
 - **Canton Zapadnohercegovački**, Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj, čl. 54 (Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf)
   > Na državnog službenika primjenjuju se Zakon o radu, ostali zakoni i kolektivni ugovori kojima se određuju prava i obveze iz radnih odnosa, osim ako ovim Zakonom nije drugačije utvrđeno.
 
+### BIH-2579 · Accommodation costs of a police officer who guards a protected person: the director of the Directorate for Coordination of Police Bodies may set any higher amount (Council of Ministers' decision on accommodation and separate life čl. 16 st. 2) vs at most one pay base (state Zakon o plaćama i naknadama u institucijama BiH čl. 37 st. 2)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-1890. Addressee: the director of the Directorate. Witness: the protected person stays in a building where a room costs 1.200 KM a month. The decision lets the director grant the officer that amount; the law stops an accommodation allowance at the pay base, 690,86 KM in 2026. The decision sets no upper limit of its own. Priority: the law ranks above the decision made to carry it out. Doubts: (1) čl. 37 st. 3 of the law excepts the lease of buildings where the protection of elected and appointed persons requires it; if it covers the guard's room too there is no clash, though its words and st. 4 (a list of the persons who use the right) point to the protected persons themselves; (2) the permission may be read as reaching only up to the law's limit. Text: the law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project; the decision is the gazette's act page, with its amending acts applied by the project.
+
+- **BiH (state)**, Odluka o načinu i postupku ostvarivanja prava zaposlenih u institucijama Bosne i Hercegovine na troškove smještaja, naknadu za odvojeni život i naknadu za privremeno raspoređivanje, čl. 16 st. 2 (Službeni glasnik BiH 42/12, 78/12, 51/13, 68/18, 79/22, 24/23) [source](https://www.sluzbenilist.ba/page/akt/wXQ0tcXNCU4=)
+  > može utvrditi pravo na naknadu troškova smještaja u iznosu većem od iznosa utvrđenog u stavu (1) ovog člana
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 37 st. 2 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > naknade za smještaj i naknade za privremeno raspoređivanje može iznositi maksimalno do visine osnovice za obračun plaće
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 37 st. 3 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > kada to zahtijevaju specifični uslovi vezani za osiguranje pojedinih izabranih i imenovanih lica, visina naknade za zakup objekata utvrđuje se posebnim ugovorom sa zakupodavcem
+
+### BIH-2580 · Official travel of exactly 12 hours in the institutions of BiH: a full per diem ('12 i duže sati') vs half a per diem ('od 8 do 12 sati') in one paragraph (Council of Ministers' travel decision čl. 5 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Found in MH-1890. Addressee: the institution that calculates the per diem. Witness: an employee leaves by car at 7.00 and returns at 19.00. The first half of the paragraph gives one per diem for travel of 12 hours and more, the second half a per diem for travel of 8 to 12 hours. Until 10/18 the text said 'duže od 12 sati' for the full per diem and there was no overlap; 10/18 changed the first half and left the second. Neither rule is more special, and both have the same date. Doubt: 'do 12' may be read as less than 12; the same words covered exactly 12 hours before the amendment. Text: the gazette's act pages of 6/12 and 10/18.
+
+- **BiH (state)**, Odluka o načinu i postupku ostvarivanja prava zaposlenih u institucijama Bosne i Hercegovine na naknadu za službeno putovanje, čl. 5 st. 2 (Službeni glasnik BiH 6/12, 10/18, 75/18) [source](https://www.sluzbenilist.ba/page/akt/uLVrvdPAPqE=)
+  > Za službeno putovanje koje traje 12 i duže sati obračunava se jedna dnevnica
+- **BiH (state)**, Odluka o načinu i postupku ostvarivanja prava zaposlenih u institucijama Bosne i Hercegovine na naknadu za službeno putovanje, čl. 5 st. 2 (Službeni glasnik BiH 6/12, 10/18, 75/18) [source](https://www.sluzbenilist.ba/page/akt/uLVrvdPAPqE=)
+  > za službeno putovanje koje traje od 8 do 12 sati pola dnevnice
+
+### BIH-2581 · Travel for an official task to a place up to 50 km from the place of work in the institutions of BiH: not official travel (Council of Ministers' travel decision čl. 2 st. 2) vs official travel (state Zakon o plaćama i naknadama u institucijama BiH čl. 40 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-1890. Addressee: the institution that decides on the travel allowance. Witness: an employee is sent to a town 40 km away for a ten-hour inspection and goes in their own car. The law counts every travel in BiH for an official task as official travel, and the allowance for it is one of the allowances of čl. 30 st. 1 j; Zakon o radu u institucijama BiH čl. 50 st. 5 gives the right to the costs of official travel. Under the decision the travel is not official travel, so its rules on the per diem and on the costs of transport do not apply. The decision's own čl. 2 st. 1 repeats the law's definition without the distance. Priority: the law ranks above the decision made to carry it out. Doubts: (1) čl. 40 st. 2 leaves the approval, the allowance and 'drugo' to the Council of Ministers, which may include a condition for the allowance; but the decision narrows the term, which the law itself defines; (2) the costs may be paid on another ground, and the meal allowance stays due. Text: the law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project; the decision is the gazette's act page, with its amending acts applied by the project.
+
+- **BiH (state)**, Odluka o načinu i postupku ostvarivanja prava zaposlenih u institucijama Bosne i Hercegovine na naknadu za službeno putovanje, čl. 2 st. 2 (Službeni glasnik BiH 6/12, 10/18, 75/18) [source](https://www.sluzbenilist.ba/page/akt/uLVrvdPAPqE=)
+  > pod uslovom da je mjesto na koje se zaposleni u instituciji Bosne i Hercegovine upućuje udaljeno od mjesta rada više od 50 km
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 40 st. 1 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > smatra se putovanje na teritoriji Bosne i Hercegovine, kao i putovanje u inozemstvo na koje se zaposleni upućuje da izvrši službeni zadatak
+
+### BIH-2582 · Holiday allowance of an employee of the institutions of BiH employed for the first time: 1/6 of the yearly amount for each full month of the fiscal year, so above the full amount from the seventh month (Council of Ministers' decision on the holiday allowance čl. 2 st. 3) vs at most one pay base (state Zakon o plaćama i naknadama u institucijama BiH čl. 33 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-1890. Addressee: the institution that calculates the holiday allowance. Witness: a person employed for the first time on 1 February 2026 has ten full months by the end of November. 10/6 of 690,86 KM is 1.151,43 KM, while the law stops the allowance at the base of the year, 690,86 KM; the yearly amount for 2025, 2026 and 2027 equals the base. The paragraph covers everyone employed for the first time, in whatever month, and sets no upper limit. Priority: the law ranks above the decision made to carry it out. Doubts: (1) the natural reading stops at the full amount: six months give the right to all of it, as six months of work do for annual leave; (2) the text does not say when the months are counted, and a payment before the seventh month raises no question. If the reading with a limit is held, the defect is only one of drafting. Text: the ministry's copies of 38/09 and 70/09, the gazette's act page of 87/15; the law as in the other candidates of MH-1890.
+
+- **BiH (state)**, Odluka o načinu i postupku ostvarivanja prava na regres za godišnji odmor u institucijama Bosne i Hercegovine, čl. 2 st. 3 (Službeni glasnik BiH 38/09, 70/09, 87/15) [source](https://web.archive.org/web/20200905060641id_/http://www.mft.gov.ba/bos/images/stories/odluke/regres_BS.pdf)
+  > ima pravo na regres u iznosu od 1/6 regresa utvrđenog u skladu sa članom 33. stav (2)
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 33 st. 1 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > visina regresa može iznositi maksimalno do visine utvrđene osnovice za obračun plaća u tekućoj fiskalnoj godini
+
 ## Rejected candidates
 
 - BIH-0004 Mandatory interruption for a preliminary question vs the 60-day decision deadline that čl. 139a st. 3 does not stop: The conflict needs the first sentence of čl. 139a st. 3 read as not covering the decision deadline, and its words do not allow that (MH-253). 'Prekidom postupka prestaju teći svi rokovi određeni za procesne radnje' stops every time limit set for an act in the procedure; issuing and serving the decision is the authority's act in the procedure, and čl. 208 (headed 'Rok za izdavanje rješenja') sets a time limit for it, as chapter VI ('Za poduzimanje pojedinih radnji u postupku mogu biti određeni rokovi', čl. 90 st. 1) describes. So during an interruption under čl. 136 st. 1 and čl. 139a st. 1 tač. 4 the 60 days of čl. 208 st. 2 stop as well, and an authority that waits for the final resolution of the preliminary question (čl. 139 st. 1, čl. 139a st. 2 tač. 3) misses no 'propisani rok' (čl. 289 st. 1 tač. 9). The second sentence ('U vrijeme prekida ne teče rok za izdavanje rješenja iz člana 208. stav (1), odnosno iz člana 235. stav (1)') has no 'samo' and cannot narrow the universal 'svi rokovi' of the first; it repeats the rule for two deadlines. Its choice of čl. 208 st. 1, which by its own terms excludes cases where a preliminary question must be resolved, looks like a slip for st. 2 or for both paragraphs, but a redundant sentence is a drafting flaw, not a conflict. Reopen only if a court reads the first sentence as limited to parties' acts.
@@ -29697,7 +29808,7 @@ Found in MH-1884. Twin of BIH-2528 (police officers). Addressee: the head of the
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **149** · reference to a deleted provision: **41** · repeated word: **56**
+Total: broken reference to another act: **3** · broken internal reference: **149** · reference to a deleted provision: **41** · repeated word: **57**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -30546,6 +30657,12 @@ broken internal reference: 3
 - LINT-00005 (probable, broken internal reference) čl. 7.2a: “članu 1.8, stav (6) ovog zakona” → čl. 1.8 st. 6. state/izborni-zakon-bosne-i-hercegovine čl. 1.8 has 5 paragraph(s) (numbered 1 to 5). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine.lint_00005`
 - LINT-00013 (probable, broken internal reference) čl. 3.8: “stava (2) tačke d) i e) ovog člana” → čl. 3.8 st. 2 tač. d. state/izborni-zakon-bosne-i-hercegovine čl. 3.8 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point d. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine.lint_00013`
 - LINT-00014 (probable, broken internal reference) čl. 3.8: “stava (2) tačke d) i e) ovog člana” → čl. 3.8 st. 2 tač. e. state/izborni-zakon-bosne-i-hercegovine čl. 3.8 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point e. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine.lint_00014`
+
+### corpus/state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-zaposlenih-u-institucijama-bosne-i-hercegovine-na-naknadu-za-sluzbeno-putovanje
+
+repeated word: 1
+
+- LINT-00269 (probable, repeated word) čl. 7: “i i”. 'i i' in čl. 7 st. 5, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.StateOdlukaONacinuIPostupkuOstvarivanjaPravaZaposlenihUInsti.lint_00269`
 
 ### corpus/state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine
 

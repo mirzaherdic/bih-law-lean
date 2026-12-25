@@ -108,7 +108,19 @@ Eight decisions of the Council of Ministers in `corpus/state/`, built by `script
 
 - **Finding aid**: the ministry's page 'Podzakonski akti' (mft.gov.ba, snapshots of 2021 to 2026 in the Wayback Machine) lists the bylaws under the pay law with their issues and gives most texts.
 - **Not free**: the texts of 19/09, 58/09 and 66/09 on sluzbenilist.ba ask for a subscriber's login; not used.
-- **Not ingested** (texts found or listed on the ministry's page): meals, holiday allowance, travel, separate life and accommodation, work of another post, transport, rewards, jubilee awards, death and illness support, training, overtime, leave pay, the base for embassies.
+- **Not ingested here** (texts found or listed on the ministry's page): transport, jubilee awards, death and illness support, training, overtime (MH-1891), leave pay, the base for embassies.
+
+## Bylaws on allowances and rewards in the institutions (MH-1890)
+
+Twelve decisions of the Council of Ministers in `corpus/state/`, built by `scripts/corpus/state_allowance_bylaws.py` (`--offline`, `--only TEXT`). Read on 2026-12-25.
+
+| Text | Where | Use |
+|---|---|---|
+| Meals 47/25; holiday allowance 2024 to 2027 (52/24, 21/25, 48/25, 86/26); travel 6/12, 10/18, 75/18; accommodation and separate life 42/12, 78/12, 51/13, 68/18, 79/22, 24/23; protected persons 10/10; rewards 31/10, 4/23, 32/23; sick pay 6/26 | act pages of sluzbenilist.ba, free | The text; amending acts applied by the project |
+| Holiday allowance 38/09, 70/09; another post 58/09 | mft.gov.ba, PDF copies of the adopted decisions, Wayback Machine | The text (38/09 and 70/09 in a YU font); 87/15 from its act page; the ministry's unofficial consolidation agrees |
+
+- **Replaced**: 47/25 ended the meal decision of 42/12 (28/19, 60/22); 6/26 ended the sick pay decision of 58/09 from 1. 10. 2025.
+- **Not ingested**: the per diem amounts (32/07 with 6/12, 42/12, 52/24; the ministry's page has an unofficial text to 42/12, with a table of 149 countries); the holiday allowance of 2023 and before (24/23: 450,00 KM), spent.
 
 ## Conflict of interest law (MH-1779)
 
