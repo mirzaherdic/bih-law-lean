@@ -58,6 +58,6 @@ Travel čl. 7 st. 6 and čl. 10 st. 2 cite 'stav (3)' of čl. 10, which 10/18 ma
 - **Thresholds:** 12 hours (BIH-2580), 30 days, 80 km, 50 km, 5 days, 30 June: read by hand, each side given once except 12 hours. The base from which BIH-2578 disappears (750,00 KM) is reckoned in the record.
 - **Dates:** each amending act is dated in the acts' notes; 24/23 (shares of the base), 10/18 (travel) and 6/26 (sick pay) made the differences of BIH-2578, BIH-2580, BIH-2575 and BIH-2576.
 
-**Not read** (not in `corpus/`): the collective agreement 14/25 (MH-1892), the laws on the armed forces, police officers, SIPA and OSA, the per diem amounts (32/07 and later).
+**Not read** (not in `corpus/`): the laws on the armed forces, police officers, SIPA and OSA, the per diem amounts (32/07 and later). The collective agreement 14/25 is compared in `documentation/leads/mh-1892-collective-agreement.md`.
 
 Certify: MH-1903 (BIH-2574 to 2578), MH-1904 (BIH-2579 to 2582). Remaining bylaws: MH-1891.

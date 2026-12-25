@@ -274,3 +274,4 @@ Every section of the source records in this directory and the files that hold it
 | The Banking Agency's decision on bank reports (MH-1882) | `fbih--business` |
 | ŽZH: Zakon o radu (MH-1884) | `canton-zapadnohercegovacki` |
 | Bylaws on allowances and rewards in the institutions (MH-1890) | `state--courts-and-officials` |
+| Collective agreement for the institutions of BiH (MH-1892) | `state--courts-and-officials` |

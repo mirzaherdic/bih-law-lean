@@ -40,3 +40,14 @@ Acts: `state/odluka-o-visini-novcane-naknade-zaposlenim-u-institucijama-bosne-i-
 - **Consolidated by the project** (edits in `scripts/corpus/amendments/`): holiday allowance, travel, accommodation, rewards. The ministry's unofficial text of the first agrees word for word.
 - **Rewards** (31/10): the five criteria of čl. 2 are printed '(1)' to '(5)' after a lead-in and are cited as st. 1 to 5.
 - **Searched**: `documentation/leads/mh-1890-state-allowance-bylaws.md`.
+
+## Collective agreement for employees in the institutions of BiH (MH-1892)
+
+Acts: `state/kolektivni-ugovor-za-zaposlene-u-institucijama-bosne-i-hercegovine`
+
+- **Rank**: below the law (Zakon o radu u institucijama BiH čl. 91 st. 1), so `bylaw`. Signed and in force on 26. 2. 2025 for three years, then until a new one is concluded (čl. 51 st. 2, 57).
+- **Main question for every clash**: čl. 5 st. 1 applies it to matters 'koja nisu uređena posebnim propisima'. čl. 24 to 33 still regulate what the pay law regulates, and čl. 30 sends only the other allowances to that law.
+- **Who is covered**: čl. 1 names civil servants, police officers and employees; čl. 4 st. 2 takes in anyone employed on an act of employment, 'ugovor o službi' included, so soldiers are an open question. Elected and appointed officials and judges are not.
+- **Pay base** (čl. 24): the law's floor of half the average net salary, then growth by the rise of the average salary. The law's čl. 7 st. 4 respects a base set by an agreement.
+- **Slips**: čl. 45 sends to čl. 42 and means čl. 43; čl. 7 st. 1 has no item e).
+- **Searched**: `documentation/leads/mh-1892-collective-agreement.md`. The Zakon o policijskim službenicima BiH and the Zakon o štrajku 41/16 it cites are not in `corpus/`.

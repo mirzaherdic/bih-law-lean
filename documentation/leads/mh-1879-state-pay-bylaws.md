@@ -59,6 +59,6 @@ Constitutional Court) out of the list of amendments of the law; 48/25 also leave
 - **Thresholds:** two limits (15 years, 30 days), each side given once; the upper limits of the boards decision are compared with the law by hand, since average salary and pay base are different measures.
 - **Dates:** each candidate gives the amending law and its day. 88/15 (čl. 39 st. 3 to 5, čl. 57a), 20/25 (čl. 7c) and 41/26 (čl. 7 st. 4 to 6) came after or beside the decisions.
 
-**Not read against the decisions**: the collective agreement 14/25, which the base decisions for 2026 and 2027 cite; it is not in `corpus/` (MH-1892).
+**Not read against the decisions**: the collective agreement 14/25, which the base decisions for 2026 and 2027 cite; it was ingested and compared later (`documentation/leads/mh-1892-collective-agreement.md`).
 
 Certify: MH-1889. Remaining bylaws: MH-1890 (meals, holiday allowance, travel, separate life, another post, rewards), MH-1891 (transport, jubilee, support, training, overtime, extended status).

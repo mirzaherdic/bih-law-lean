@@ -1,0 +1,152 @@
+{
+ "issue": "MH-1892",
+ "kind": "sweep",
+ "title": "Ingest the collective agreement for employees in the institutions of BiH (14/25), extract its norms and compare it with the state pay, labour and civil service laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/kolektivni-ugovor-za-zaposlene-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "087963e80028faa744987245042960a82b294f3c8d36ae68a169f6b45e66b93d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Collective agreement (14/25) čl. 1–57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1892-collective-agreement.md"
+    ],
+    "note": "The agreement read whole, within itself and with the state pay law, labour law and civil service law; the entity rules where those laws send to them. Dropped pairs with their reasons are in the leads file.",
+    "findings": [
+     "BIH-2612",
+     "BIH-2613",
+     "BIH-2614",
+     "BIH-2615",
+     "BIH-2616",
+     "BIH-2617",
+     "BIH-2618",
+     "BIH-2619",
+     "BIH-2620"
+    ],
+    "related": [
+     "BIH-2539",
+     "BIH-0045",
+     "BIH-2451"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Collective agreement (14/25) čl. 28, 45"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1892-collective-agreement.md"
+    ],
+    "note": "No table of combined cases: the hours for union work (čl. 45) and the percentages (čl. 28) are single values per category."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Collective agreement (14/25) čl. 27"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1892-collective-agreement.md"
+    ],
+    "note": "One limit, sick leave up to 30 days or over 30, with both sides given once; the other figures are single values."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Collective agreement (14/25) čl. 1–57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1892-collective-agreement.md"
+    ],
+    "note": "Every condition and reference read. čl. 45 sends to 'lica iz člana 42.', which names nobody; its list a) to d) names the persons itself, so the rule still applies: a slip.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Collective agreement (14/25) čl. 1–57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1892-collective-agreement.md"
+    ],
+    "note": "Every duty with a time limit read: answers to the union in 10 and 15 days (both met by 10), the joint commission in 30 days, bylaws in six months, the start of the police law amendment in three. Each can be kept.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Collective agreement (14/25) čl. 1–57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1892-collective-agreement.md"
+    ],
+    "note": "Three terms (institucija, poslodavac, zaposleni) are also defined in the laws, each for its own act. The tool marks 'zaposleni' for its own word in the definition; the clause names the act of employment that decides. Soldiers under a contract of service are an open question of interpretation.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/kolektivni-ugovor-za-zaposlene-u-institucijama-bosne-i-hercegovine corpus/state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine corpus/state/zakon-o-radu-u-institucijama-bosne-i-hercegovine corpus/state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Collective agreement (14/25) čl. 1–57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1892-collective-agreement.md"
+    ],
+    "note": "Read for cases left without a rule: divided votes in the joint commission are decided by the president (čl. 50 st. 6); the probation that is not appraised has a result (čl. 11 st. 5); the end of the three years is covered (čl. 51 st. 2).",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Collective agreement (14/25) čl. 24, 51, 56, 57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1892-collective-agreement.md"
+    ],
+    "note": "In force on 26. 2. 2025, for three years and then until a new agreement (čl. 51 st. 2, 57). The later amendments of the pay law (20/25, 30/25, 41/26) did not touch the provisions compared; čl. 7 st. 4 (41/26) respects a base set by an agreement."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Collective agreement (14/25) čl. 50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1892-collective-agreement.md"
+    ],
+    "note": "No body whose composition two rules set together: the joint commission has six members, three from each party, in one paragraph."
+   }
+  ]
+ }
+}

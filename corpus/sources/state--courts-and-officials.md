@@ -122,6 +122,14 @@ Twelve decisions of the Council of Ministers in `corpus/state/`, built by `scrip
 - **Replaced**: 47/25 ended the meal decision of 42/12 (28/19, 60/22); 6/26 ended the sick pay decision of 58/09 from 1. 10. 2025.
 - **Not ingested**: the per diem amounts (32/07 with 6/12, 42/12, 52/24; the ministry's page has an unofficial text to 42/12, with a table of 149 countries); the holiday allowance of 2023 and before (24/23: 450,00 KM), spent.
 
+## Collective agreement for the institutions of BiH (MH-1892)
+
+`corpus/state/kolektivni-ugovor-za-zaposlene-u-institucijama-bosne-i-hercegovine`, built by `scripts/corpus/state_collective_agreement.py` from the act page
+`https://www.sluzbenilist.ba/page/akt/QVkSHNe4JDA=` (Službeni glasnik BiH 14/25, 11. 3. 2025; free). Read on 2026-12-25.
+
+- **Amendment check**: act lists 2008–2026 (`gazette_toc.py --gazette bih --match KOLEKTIVN`) show no amendment and no earlier agreement for these employees; issues not conclusive are in `meta.json`.
+- **Seen in the act lists, not ingested**: the decision appointing its joint commission (70/25); the Zakon o štrajku zaposlenih u institucijama BiH (41/16).
+
 ## Conflict of interest law (MH-1779)
 
 `corpus/state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine`, fetched with `fetch_act.py` from the act page

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2614",
+  "title": "Work on a Sunday in the institutions of BiH: increase of 35% (state Zakon o plaćama i naknadama u institucijama BiH čl. 36 st. 1 d) vs 25% as work on a non-working day (collective agreement 14/25 čl. 28 st. 3 b)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1230",
+      "article": "čl. 36 st. 1 tač. d",
+      "quote": "rad nedjeljom i rad u dane državnih praznika 35%"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za zaposlene u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 14/25",
+      "url": "https://www.sluzbenilist.ba/page/akt/QVkSHNe4JDA=",
+      "article": "čl. 28 st. 3 tač. b",
+      "quote": "rad u neradne dane - 25%"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za zaposlene u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 14/25",
+      "url": "https://www.sluzbenilist.ba/page/akt/QVkSHNe4JDA=",
+      "article": "čl. 28 st. 3 tač. d",
+      "quote": "rad u dane državnih praznika - 35%"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za zaposlene u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 14/25",
+      "url": "https://www.sluzbenilist.ba/page/akt/QVkSHNe4JDA=",
+      "article": "čl. 17 st. 2",
+      "quote": "Sedmično radno vrijeme raspoređeno je na pet radnih dana"
+    }
+  ],
+  "explanation": "Found in MH-1892. Addressee: the head of the institution, who decides on the allowance (agreement čl. 28 st. 4). Witness: an employee with a five-day week from Monday to Friday works on a Sunday that is not a state holiday. The law names Sunday with the holidays: 35%. The agreement repeats the law's list but leaves Sunday out of the item with 35%, so a Sunday is only a non-working day: 25%. Two different fixed percentages of the same basic salary. Priority: a collective agreement is concluded 'u skladu sa zakonom i drugim propisima' (Zakon o radu u institucijama BiH čl. 91 st. 1), so it stands below the law; a lower act against a law stays a conflict while both are in force. Doubts: (1) the agreement applies to matters 'koja nisu uređena posebnim propisima' (čl. 5 st. 1), which may be read as yielding to the law wherever the law has a rule; against that, it regulates these very matters itself and sends only the other allowances to the pay law (čl. 30); (2) the omission may be a slip of drafting, since the rest of the list is the law's; (3) if the agreement's percentages are read as minimums, paying 35% meets both, though neither text says 'at least' (fixed figures were read as colliding in BIH-1543 and BIH-1546). Text of the agreement: act page of the gazette's site.",
+  "found_in": "MH-1892",
+  "found_at": "2026-12-25"
+}

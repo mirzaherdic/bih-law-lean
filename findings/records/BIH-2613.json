@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2613",
+  "title": "Sick pay over 30 days of an employee of the institutions of BiH insured in FBiH: at least 80% of the salary paid for the previous month (state pay law čl. 34 st. 2 with FBiH Zakon o zdravstvenom osiguranju čl. 46, 47) vs 80% of the basic net salary (collective agreement 14/25 čl. 27 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1230",
+      "article": "čl. 34 st. 2",
+      "quote": "Za obračun naknade bolovanja za više od 30 dana primjenjuju se propisi kojima se uređuje ova oblast prema mjestu uplate doprinosa zaposlenog."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "article": "čl. 46 st. 1",
+      "quote": "Naknada plaće utvrđuje se od osnovice za naknadu koju čini plaća isplaćena osiguraniku za mjesec koji prethodi mjesecu u kojem nastupi slučaj na osnovu kojeg se stiče pravo na naknadu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "article": "čl. 47 st. 1",
+      "quote": "Naknada plaće određuje se u visini od najmanje 80% osnovice za naknadu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za zaposlene u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 14/25",
+      "url": "https://www.sluzbenilist.ba/page/akt/QVkSHNe4JDA=",
+      "article": "čl. 27 st. 2",
+      "quote": "Za vrijeme privremene spriječenosti za rad (bolovanje) preko 30 dana, zaposleni ima pravo na naknadu u visini 80% osnovne neto plaće isplaćene za prethodni mjesec."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za zaposlene u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 14/25",
+      "url": "https://www.sluzbenilist.ba/page/akt/QVkSHNe4JDA=",
+      "article": "čl. 27 st. 3",
+      "quote": "zaposleni ima pravo na naknadu u procentu definisanom propisom koji uređuje ovu oblast prema mjestu uplate doprinosa zaposlenog"
+    }
+  ],
+  "explanation": "Found in MH-1892. Addressee: the institution that calculates the sick pay. Witness: an employee whose contributions are paid in FBiH, with a supplement for years of service, is ill for 45 days with an ordinary illness. For the time over 30 days the pay law applies the rules of the place of the contributions: at least 80% of the salary paid for the previous month, supplement included. The agreement gives 80% of the basic net salary only. Its st. 3 takes over the entity's percentage where it is higher, not its wider base, and here the percentage is the same, so st. 3 does not help. The same employee thus gets two different sums. In RS (Zakon o obaveznom zdravstvenom osiguranju čl. 83) and Brčko (salary without supplements) the comparison comes out differently, so the witness is limited to FBiH. The Council of Ministers' sick pay decision 6/26 čl. 2 st. 2, applied from 1. 10. 2025, carries out this provision and gives 80% of the net salary without the reward, so with the supplements: while it is in force the employee is paid more than the agreement gives, and the difference from the entity rule is only the reward. The agreement's own text did not change. BIH-2576 is that decision's own clash with čl. 34 st. 2. Priority: a collective agreement is concluded 'u skladu sa zakonom i drugim propisima' (Zakon o radu u institucijama BiH čl. 91 st. 1), so it stands below the law; a lower act against a law stays a conflict while both are in force. Doubts: (1) the agreement applies to matters 'koja nisu uređena posebnim propisima' (čl. 5 st. 1), which may be read as yielding to the law wherever the law has a rule; against that, it regulates these very matters itself and sends only the other allowances to the pay law (čl. 30); (2) 'plaća isplaćena' may be read as the basic salary in the cantonal rules on the base, which were not compared; (3) st. 3 may be read by its purpose as securing everything the entity rules give; (4) st. 2 may be read as a floor, to which the wider entity base is added. Text of the agreement: act page of the gazette's site.",
+  "found_in": "MH-1892",
+  "found_at": "2026-12-25"
+}

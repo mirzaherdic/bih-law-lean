@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1892 · Collective agreement for employees in the institutions of BiH (14/25) ingested with 200 norms and compared with the state pay, labour and civil service laws: nine candidates, BIH-2612 to 2620 (severance, sick pay, Sunday, overtime, probation, lawsuit, insurance period, surplus); certify MH-1913, MH-1914; police and strike laws MH-1906
 - 2026-12-25 · MH-1577 · FBiH police pay law čl. 31 st. 1: U-36/11 read in full (SN BPK Goražde 9/12) and its passages recorded in the notes; it does not settle whether 'usklađen' binds the cantons to the figures of čl. 6, 7 and 9; BIH-1310, 1410, 1432, 1542, 1742 stay candidates, their explanations updated
 - 2026-12-25 · MH-1567 · FBiH foster care law (19/17) searched within itself, against 36/99, the Porodični zakon and the Kanton Sarajevo social protection law: 4 candidates (BIH-2621 to 2624), schedule fbih-zoh-25 (no overlap, no gap); the training of kinship carers dropped as an express exception; certification filed
 - 2026-12-25 · MH-1572 · Candidate search of the FBiH bylaws on civilian victims of war (6/24, 5/24, 27/24) within themselves, against the law 60/23 and the ZUP: 7 candidates, BIH-2625 to BIH-2631 (documentation/leads/mh-1572-civilian-victims-bylaws.md)
