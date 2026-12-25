@@ -3,7 +3,7 @@
   "title": "Notice to the vehicle owner that a misdemeanour order becomes final in ten days (FBiH Zakon o prekršajima čl. 58 st. 3): applies to orders delivered under 'član 56. stav (2) tačka 3)', a way of delivery that 19/25 removed",
   "kind": "dead_rule",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,7 @@
       "quote": "Prekršajni nalog može se uručiti okrivljenom osobnim uručenjem ili uručenjem putem pošte."
     }
   ],
-  "explanation": "Proved in MH-1286 (BihLaw.Findings.Bih1780.defect : DeadRule); awaits the cross-check. Since 19/25 čl. 56 st. 2 has no items and knows two ways of delivery, in person and by post. The third, leaving the order on the vehicle, is gone, and with it every case čl. 58 st. 3 covers. LINT-00164 records the reference that leads nowhere; this finding is that the rule itself has lost its cases. Reading: the reference works anew for each order and takes čl. 56 as it reads when the order is delivered (as in BIH-0431). It cannot be read as naming one of the two ways left: st. 2 names both in one sentence, and neither concerns a vehicle; read so, the rule would live (live_if_post). Doubt: an order left on a vehicle before 19/25 entered into force meets the condition (live_under_first_text); none can since. That the former tačka 3 was an order left on the vehicle is taken from the corpus notes on U-18/22 and 19/25; the articles in corpus/ hold only the present text. Text: 63/14 with 19/25 from the Government's register. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+  "explanation": "Proved in MH-1286 (BihLaw.Findings.Bih1780.defect : DeadRule). Since 19/25 čl. 56 st. 2 has no items and knows two ways of delivery, in person and by post. The third, leaving the order on the vehicle, is gone, and with it every case čl. 58 st. 3 covers. LINT-00164 records the reference that leads nowhere; this finding is that the rule itself has lost its cases. Reading: the reference works anew for each order and takes čl. 56 as it reads when the order is delivered (as in BIH-0431). It cannot be read as naming one of the two ways left: st. 2 names both in one sentence, and neither concerns a vehicle; read so, the rule would live (live_if_post). Doubt: an order left on a vehicle before 19/25 entered into force meets the condition (live_under_first_text); none can since. The articles in corpus/ hold only the present text; the former tačka 3 ('pričvršćivanjem ili ostavljanjem prekršajnog naloga na sigurnom i vidljivom mjestu na motornom vozilu ako je prekršaj koji je počinjen vezan uz nepropisno parkiranje motornog vozila') was read in MH-1584 on the Government's page of 63/14, in the Internet Archive's copy. Text: 63/14 with 19/25 from the Government's register. Found in MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md). Cross-check (MH-1584, BihLaw.Findings.Bih1780CrossCheck, written before the first module was opened): both modules prove the dead rule from the same condition, delivery in accordance with point 3 of čl. 56 st. 2, read in the present text, which has no points. Both prove that the rule had cases under the text of 63/14. Differences: (a) the first also writes the vehicle whose owner is notified as a condition; the second does not, and the rule is dead without it. (b) The second also proves the rule dead if the two ways of the present st. 2 are counted as points 1 and 2 (dead_if_counted); the first shows that it would live only if the reference were read as delivery by post. (c) The second checked the amending law for a transitional rule: 19/25 has five articles and none, so nothing carries the old point 3 on. Čl. 18 st. 2, which since 19/25 applies the criminal procedure law's chapter on service of documents, gives no delivery under čl. 56 st. 2 tač. 3. No difference changes the result.",
   "found_in": "MH-988",
   "found_at": "2026-12-24",
   "defect": {
@@ -35,6 +35,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih1780",
-    "theorem": "BihLaw.Findings.Bih1780.defect"
+    "theorem": "BihLaw.Findings.Bih1780.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1780CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1780CrossCheck.defect",
+      "issue": "MH-1584"
+    }
   }
 }

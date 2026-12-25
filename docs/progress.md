@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1584 · BIH-1779 (mandatory ban on the activity for games of chance offences) and BIH-1780 (notice for orders left on a vehicle) cross-checked and certified; first module of BIH-1779 now limits čl. 32 st. 3 to adults
 - 2026-12-25 · MH-1583 · Cross-check: BIH-1774 to BIH-1778 (cantonal bans and fines outside the limits of the FBiH misdemeanour law) proved a second time, blind, and certified
 - 2026-12-25 · MH-1585 · Cross-check: BIH-1785 (start of work of a new research institute before its entry in the Register) and BIH-1337 (statements of intent as proof of researchers), Kanton Sarajevo, both certified.
 - 2026-12-25 · MH-1582 · Cross-check of BIH-1767, BIH-1768, BIH-1769 and BIH-1770 (bans on running adult education programmes in Srednjobosanski, Tuzlanski and Unsko-sanski kanton against the six months of čl. 32 st. 4 of the FBiH misdemeanour law): all four certified; the witness of the first BIH-1768 module corrected

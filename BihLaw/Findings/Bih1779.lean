@@ -50,6 +50,8 @@ structure Sentencing where
   fined : Bool
   /-- Committed 'vršeći takav poziv, djelatnost ili dužnost' (ZP čl. 32 st. 3). -/
   whilePerforming : Bool
+  /-- At least 18 (ZP čl. 40 st. 1); plays no part for a legal person. -/
+  adult : Bool
   deriving Repr
 
 /-- What the court does about the ban. -/
@@ -106,22 +108,23 @@ def courtMayLegal : Norm Sentencing Decision :=
     overrides := clause
     deontic := .permission fun s d => d = .noBan ∨ (suitable.Holds s ∧ ∃ m, d = .ban m ∧ 0 < m ∧ m ≤ 6) }
 
-/-- ZP čl. 32 st. 3 (quoted above). Conditions: a natural person who committed the offence while performing the activity. Allowed: no ban; or,
-if the court makes the forecast, a ban of three months to a year. -/
+/-- ZP čl. 32 st. 3 (quoted above). Conditions: an adult natural person who committed the offence while performing the activity (čl. 40 st. 1 lists
+the articles that apply to minors, and čl. 32 is not among them; condition added in the cross-check, MH-1584). Allowed: no ban; or, if the court
+makes the forecast, a ban of three months to a year. -/
 def courtMayNatural : Norm Sentencing Decision :=
   { source := misdemeanourSource "čl. 32 st. 3"
     enacted := 20140814
-    scope := fun s => s.legalPerson = false ∧ s.whilePerforming = true
+    scope := fun s => s.legalPerson = false ∧ s.whilePerforming = true ∧ s.adult = true
     overrides := clause
     deontic := .permission fun s d => d = .noBan ∨ (forecast.Holds s ∧ ∃ m, d = .ban m ∧ 3 ≤ m ∧ m ≤ 12) }
 
 /-- A company fined for not publishing the report on the draw (ZIS čl. 129 st. 1 tač. 6). -/
 def company : Sentencing :=
-  { legalPerson := true, offenceOf129 := true, offenceOf132 := false, fined := true, whilePerforming := true }
+  { legalPerson := true, offenceOf129 := true, offenceOf132 := false, fined := true, whilePerforming := true, adult := true }
 
 /-- A natural person fined for running games of chance (ZIS čl. 132 st. 1). -/
 def organiser : Sentencing :=
-  { legalPerson := false, offenceOf129 := false, offenceOf132 := true, fined := true, whilePerforming := true }
+  { legalPerson := false, offenceOf129 := false, offenceOf132 := true, fined := true, whilePerforming := true, adult := true }
 
 /-- The clause points to the ZP and *lex posterior* to the ZIS, so neither norm is settled over the other. -/
 theorem unsettled_legal : ¬ Settled courtMayLegal mandatoryLegal ∧ ¬ Settled mandatoryLegal courtMayLegal :=
@@ -143,7 +146,7 @@ theorem conflict : GenuineConflict courtMayLegal mandatoryLegal :=
 /-- The same for a natural person fined for running games of chance: ZP čl. 32 st. 3 against ZIS čl. 132 st. 2. -/
 theorem conflict_natural : GenuineConflict courtMayNatural mandatoryNatural :=
   ⟨organiser,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩, Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩, Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩,
       .noBan, Or.inl rfl, fun ⟨_, h, _⟩ => Decision.noConfusion h⟩,
     unsettled_natural⟩
 
