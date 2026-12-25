@@ -114,3 +114,13 @@ Acts: `fbih/pravilnik-o-stambenim-i-materijalnim-uslovima-za-obavljanje-hranitel
 - **35/18 čl. 5 and 7**: numbered groups '1.' with lettered items, so a citation is 'čl. 5 tačka 4. podtačka e)'; norms are on the article.
 - **Entry into force** by our count: 3. 5. 2018 and 17. 5. 2018, after the law began to apply (23. 3. 2018).
 - **Leads, not findings**: `documentation/leads/mh-1568-fbih-foster-care-bylaws.md`.
+
+## Programme of basic and additional training of foster carers for 2026 (MH-1573)
+
+Act: `fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu`
+
+- **A yearly act.** Applied from 25. 2. 2026 (posted on the Ministry's website; not in the gazette) to 28. 2. 2027 (point 28.1). A programme for another year is another act: ingest it beside this one and check whether a finding on this one still holds.
+- **Citing.** Points, not articles: 'čl. 14 st. 3' is tačka 14.3, 'čl. 4 st. 3 tač. a' is tačka 4.3 alineja a). Points 1 to 3, 5 to 10, 13, 17 to 19, 26 and 29 have one paragraph: cite `čl. 13`.
+- **Wrong as printed**: point 6 cites 'tačke 5.1.' (point 5 has no sub-points); points 13.1 and 20.4 count three modules of additional training, 13.1 lists five; 13.1 names čl. 50 st. 2 of the law, the additional fields are in st. 4. The linter leaves these chains unread.
+- **Terms.** 'Federalno ministarstvo' is the law's 'Ministarstvo'; 'edukatorska' and 'edukativna grupa' are the same group. Passive duties to hold the training are read as the Ministry's (point 3).
+- **Leads, not findings**: `documentation/leads/mh-1573-fbih-foster-training-programme.md`.

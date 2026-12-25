@@ -199,4 +199,5 @@ Every section of the source records in this directory and the files that hold it
 | Foster care bylaws (MH-1568) | `fbih--social-protection` |
 | Own provisions of 14/09 amending the law on the basics of social protection (MH-1569) | `fbih--social-protection` |
 | Medical assessment (63/21) and war invalids' allowances (41/04) (MH-1571) | `fbih--social-protection` |
+| Programme of training of foster carers for 2026 (MH-1573) | `fbih--social-protection` |
 | The percentage of military disability and its List (41/04) (MH-1586) | `fbih--social-protection` |

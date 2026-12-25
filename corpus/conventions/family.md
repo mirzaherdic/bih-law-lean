@@ -23,3 +23,5 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `trainings_per_year_min`, `reports_per_year_min`, `notice_days_min`, `applies_after_months`.
 - Foster care bylaws (MH-1568, 31/18 and 35/18) use the addressees of MH-1548. A condition of the dwelling is an `obligation` of the foster carer ('have a dwelling …'), a limit per room a `prohibition`. A record's content is one `obligation` of the
   Ministry with a `covered` record. Other value keys: `lease_years_min`, `fence_height_cm_min`, `bed_height_cm_min`, `meals_per_day_min`, `count_max_preschool`, `count_max_school_age`, `area_m2_per_child_min`, `cot_child_age_max`.
+- Training programme of foster carers (MH-1573) uses the addressees of MH-1548 with `educator (edukator)`, `trainee (polaznik edukacije)`, `person supervising the training (lice za nadzor)`. Aims, modules and annexes are one norm per point with a `covered` record. Other value keys:
+  `count_modules`, `unit_minutes`, `pause_days_min`, `period_days_max`, `attendance_percent_min`, `grade_under`, `trainings_per_year_min`, `applies_until` (a date).

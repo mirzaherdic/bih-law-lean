@@ -144,7 +144,21 @@ Built by `scripts/corpus/fbih_medical_assessment.py` (the List's table by `fbih_
 
 - **How they were found.** By guessing the file name `<number>_<year>.pdf` in the folder where the Ministry keeps `9_18.pdf`; the page `mrsri.ks.gov.ba/propisi` has no link whose text names foster care. Try the pattern for other federal acts on social protection.
 - **The Federal Ministry's page** `https://fmrsp.gov.ba/zakon-o-hraniteljstvu-u-federaciji-bih--podzakonski-akti` does not list the two rulebooks. It lists (files at `https://api.fmrsp.gov.ba/files/<id>`; certificate: MH-1547 above):
-  the application form A-01 of čl. 58 st. 2 (`1ea2549f-b9e9-469a-a30c-e0df8a50eccb`, Word); forms A-02 to A-05 for the interviews, the expert assessment and its revision, all also in one PDF, 'Uputstvo o popunjavanju obrazaca …' (`8cebca28-ed65-4600-94a8-c07f01201f46`); training forms B-01 to B-07;
+  the application form A-01 of čl. 58 st. 2 (`1ea2549f-b9e9-469a-a30c-e0df8a50eccb`, Word); forms A-02 to A-05 for the interviews, the expert assessment and its revision, all also in one PDF, 'Uputstvo o popunjavanju obrazaca …' (`8cebca28-ed65-4600-94a8-c07f01201f46`); training forms B-01 and B-03 to B-07 (no B-02, MH-1573);
   the training programme of čl. 58 st. 4 for 2025 (`ded75ac1-d362-475b-abd6-18ecd85733f3`) and 2026 (`c5a6a56b-f073-4b32-879c-90398e71ac7b`), scans of 12 and 24 pages.
-- **Not ingested.** The forms: blanks to fill in, with no rule in articles. The programme: a yearly act, to be transcribed by hand; it has an issue of its own (MH-1573). Pages 1–3 of the 2026 one were read.
+- **Not ingested.** The forms: blanks to fill in, with no rule in articles. The programme: a yearly act, to be transcribed by hand; ingested in MH-1573 (below).
 - **Not found**: the form for the foster carer's reports (čl. 36 st. 4, čl. 58 st. 3), neither on that page nor in the act lists.
+
+## Programme of training of foster carers for 2026 (MH-1573)
+
+`corpus/fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu`, built by `scripts/corpus/fbih_foster_training_programme.py`. Read on 2026-12-24.
+
+| Text | File at `https://api.fmrsp.gov.ba/files/` | Use |
+|---|---|---|
+| Programme for 2026, broj 05-31/11-671/26 of 20. 2. 2026, scan of 24 pages (the same 12 twice), listed 25. 2. 2026 | `c5a6a56b-f073-4b32-879c-90398e71ac7b` (SHA-256 `daf300978fe7be5068ab202a7b2d112c1ed5b0b0ffc0191a87fbda379ddf1dfa`) | transcribed by hand from pages 1–12; pages 13–24 compared with them by a script, line by line |
+| Programme for 2025, broj 05-31/11-1270/25 of 9. 5. 2025, scan of 12 pages, listed 23. 5. 2025 (number and date as cited in the 2026 one, point 28.2) | `ded75ac1-d362-475b-abd6-18ecd85733f3` | pages 6–8 read for comparison (points 12.2 to 20.4); not ingested |
+
+- **The list of files as JSON**: `https://api.fmrsp.gov.ba/api/posts/zakon-o-hraniteljstvu-u-federaciji-bih--podzakonski-akti`, with the day each was posted. Look there for the programme for 2027 (due by 1. 3. 2027); on 2026-12-24 it was not posted.
+- **Not in the gazette**: the programme is published on the website (point 29); the act lists 2018–2026 show none (MH-1568's search for HRANITELJ).
+- **Annexes** (point 26), read, not ingested: forms B-01 and B-03 to B-07 (Word; blanks) and the list of certified educators (`fceca01c-acde-41ff-bd3e-d61df73e040c`, names of persons). Form B-02, the training plan, is not on the page.
+- **Scans.** Pages of 2026 are plain JPEG images; those of 2025 need `g4.py --place --dark 0`.

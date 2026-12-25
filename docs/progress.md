@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1573 · Ingested the FBiH programme of basic and additional training of foster carers for 2026 (scan transcribed; 29 points, 75 norms; no programme for 2027 posted); leads on the frequency of additional training, the final grade of educators and the number of modules
 - 2026-12-24 · MH-1309 · BIH-1802 to 1805 proved (cantonal bars on convicted founders of schools and preschools, school board members and ZDK police bodies with no limit of time vs the FBiH Krivični zakon čl. 117, 119, 121); cross-check filed
 - 2026-12-24 · MH-1578 · Norms of the FBiH bylaws on federal institutions of social protection: 107 (95/22), 33 (50/24), 759 (96/23, one per row of the staffing tables); every paragraph and item read; candidate search filed
 - 2026-12-24 · MH-1308 · BIH-1797 to 1801 proved (police boards, independent boards, police heads and entry into service in Kanton Sarajevo, Tuzla and Una-Sana vs the FBiH Krivični zakon čl. 117, 119, 121); BIH-1799 narrowed to fines and suspended sentences
