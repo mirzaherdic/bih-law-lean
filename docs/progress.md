@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1484 · Certify batch on police pay in four cantons against the FBiH police pay law: BIH-2047 (Tuzlanski) and BIH-2048 (Posavski) proved on the open term 'usklađen' (BIH-2047 also on 'radni staž'), BIH-2049 (Unsko-sanski, who sets night, weekend and holiday compensation) proved, BIH-2050 (Srednjobosanski, weekends) proved if the canton's pay law čl. 35 did not end the older paragraph; cross-check filed
 - 2026-12-25 · MH-1808 · Norms of the state laws on VAT, excise, indirect tax procedure, enforced collection and the indirect taxation system (1,802 norms, every provision read); last word of excise čl. 34 st. 2 restored
 - 2026-12-25 · MH-1804 · Poslovnik of the High Judicial and Prosecutorial Council: 434 norms of čl. 68–121 (legal associates, disciplinary procedure, incompatibility and immunity, end of the term); the act is now fully extracted (1,180 norms), leads in its notes for MH-1805
 - 2026-12-25 · MH-1481 · BIH-1609, BIH-1610, BIH-1611 and BIH-1612 cross-checked and certified (accepted objections to a spatial plan: FBiH methodology decree čl. 10 vs the planning laws of Kanton 10, BPK, ZP and SBK)
