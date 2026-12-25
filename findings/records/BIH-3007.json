@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3007",
+  "title": "Election of the municipal mayor in Kanton Sarajevo: by the municipal council (Zakon o lokalnoj samoupravi čl. 28 st. 1) vs by the voters in direct and secret elections (Ustav Kantona Sarajevo čl. 37 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi",
+      "gazette": "Službene novine Kantona Sarajevo 22/00 – prečišćeni tekst (19/97, 14/00)",
+      "article": "čl. 28 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/b657e1d509a6da8e5172cf95d010e7e4.pdf",
+      "quote": "Općinskog načelnika bira Općinsko vijeće većinom glasova izabranih općinskih vijećnika, na način i po postupku utvrđenom poslovnikom vijeća, u skladu sa statutom općine."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "constitution",
+      "act": "Ustav Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+      "article": "čl. 37 st. 3",
+      "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+      "quote": "Općinske vijećnike i općinskog načelnika biraju, demokratskim putem, birači na neposrednim i tajnim izborima na cijelom području općine, na način utvrđen zakonom."
+    }
+  ],
+  "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). BIH-1973 compares the same čl. 28 st. 1 with the federal Constitution (čl. VI.3 st. 3); this pair stays inside the canton's own law, as BIH-1863 does beside BIH-1140. Addressee: the municipal council and the voters when a mayor is to be elected. Witness: the mayor's term of four years ends (čl. 37 st. 2): the law has the council elect the next one, the Constitution the voters. One office has one election. The council's power stands also in čl. 29 tač. 5 and 33 st. 1 of the law. Priority: the Constitution is of higher rank in the same legal order and its wording (Amendment XXXVII, 28/04) is later than the law (consolidated text 22/00); that names the norm to apply. No provision of the amendments of 2004 was found that ends the law's rule, and čl. 52 of the Constitution (31/17) orders the Assembly to bring the laws on local self-government into line, which presupposes that they still stand. Doubts: (1) certification must decide whether a later constitution ended the earlier contrary law, which would settle the pair (docs/method/conflicts.md); (2) 'na način utvrđen zakonom' in čl. 37 st. 3 leaves the manner of the direct election to law, not who elects; (3) mayors are in fact elected by the voters, so the defect is a text left standing. Text: čl. 37 was read in the Assembly's retyped copy, not on a gazette page.",
+  "found_in": "MH-2064",
+  "found_at": "2026-12-25"
+}

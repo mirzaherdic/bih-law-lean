@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3006",
+  "title": "Seat of the national minorities in the Assembly of Kanton Sarajevo: one guaranteed (Ustav Kantona Sarajevo čl. 17 st. 2) vs all seats of a cantonal assembly allotted to lists by proportional representation (Izborni zakon BiH čl. 13.1, 13.5 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "constitution",
+      "act": "Ustav Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+      "article": "čl. 17 st. 2",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/Ustav%2520Kantona%2520Sarajevo%2520za%2520amandmanima.pdf",
+      "quote": "Pripadnicima nacionalnih manjina u Kantonu garantuje se jedno poslaničko mjesto u Skupštini, koje se popunjava u skladu sa izbornim propisima."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 13.1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Mandati za kantonalne skupštine, općinska vijeća, odnosno skupštine općina i gradska vijeća, odnosno skupštine grada, dodjeljuju se po sistemu proporcionalne zastupljenosti, u skladu s odredbom člana 13.5 ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 13.5 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Raspodjela mandata za kantonalnu skupštinu i općinsko vijeće, odnosno skupštinu općine vrše se u skladu sa članom 9.5 ovog zakona."
+    }
+  ],
+  "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: the commission that allots the 35 seats of the Assembly (čl. 17 st. 1; Izborni zakon čl. 13.3 tač. 3 allows at most 35). Witness: an election in which no member of a national minority wins a seat by the quotients. The state law allots all seats to the lists; the canton's Constitution has one of them held by a member of a minority. Doubts: (1) st. 2 fills the seat 'u skladu sa izbornim propisima', and those have no such seat for cantonal assemblies (the election law reserves seats for minorities only in municipal and city councils, čl. 13.14): the guarantee can then be read as empty until the election law provides for it, a defect of another kind, and not as a collision; the word 'garantuje' speaks against that; (2) a cantonal election regulation does not exist in the corpus. Both rules are met when a list wins a seat for a member of a minority. Priority: different legal orders; the state law prevails in application and the guarantee of the Constitution stays unmet. Text: Amendment XLIV (6/13), read on the gazette page.",
+  "found_in": "MH-2064",
+  "found_at": "2026-12-25"
+}

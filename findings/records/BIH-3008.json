@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3008",
+  "title": "Script of the records of primary and secondary schools in Kanton Sarajevo: kept in the Latin script (Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi čl. 56 st. 1) vs Latin and Cyrillic are the official scripts (Ustav Kantona Sarajevo čl. 5a st. 1; Ustav Federacije BiH čl. I.6)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 56 st. 1",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "Evidencija se vodi na bosanskom jeziku ili hrvatskom jeziku ili srpskom jeziku, latiničnim pismom u skladu sa ovim zakonom."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "constitution",
+      "act": "Ustav Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+      "article": "čl. 5a st. 1",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/amandmani_l-lvii_za_web.pdf",
+      "quote": "Službeni jezici u Kantonu su: bosanski jezik, hrvatski jezik i srpski jezik, a službena pisma su latinica i ćirilica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "article": "čl. I.6 st. 1",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Službena pisma su latinica i ćirilica."
+    }
+  ],
+  "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). The pattern of BIH-1863, BIH-1870, BIH-1871 and BIH-1875 (Latin script only). Addressee: a public school of the canton that keeps the records of the law. Witness: a school that teaches in Serbian and in Cyrillic (čl. 7 st. 2 of the same law uses both scripts in teaching) keeps its register in Cyrillic: in an official script of the canton, not in the script čl. 56 st. 1 admits. The federal Constitution has the same rule on scripts (čl. I.6). The canton's law on preschool education leaves the choice open ('latiničnim ili ćiriličnim pismom', čl. 53f st. 1). Doubts: (1) čl. 5a says which scripts are official and not in so many words that every record may be kept in each: the permission is a reading, as in BIH-1863; (2) the records are kept in the information system EMIS (čl. 56 st. 2, 3), and one script there may be a technical rule; (3) lex specialis does not reach across ranks: the Constitution is the higher norm, which names the norm to apply and leaves the law unlawful to that extent. The Constitution's rule is of Amendment LIII (31/17), read on the gazette page; the law is of 2024.",
+  "found_in": "MH-2064",
+  "found_at": "2026-12-25"
+}

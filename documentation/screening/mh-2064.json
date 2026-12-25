@@ -1,0 +1,174 @@
+{
+ "issue": "MH-2064",
+ "kind": "sweep",
+ "title": "Kanton Sarajevo: find candidates in the Constitution and the law on the Government, within themselves, against each other, the FBiH Constitution and laws, the state election law and the canton's laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/ustav-kantona-sarajevo",
+   "fingerprint": "fa773603a54b939377fe2da519831f7241b775dd4aa11dcee1bda054b4f32d7d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-vladi-kantona-sarajevo",
+   "fingerprint": "a0777839c7ac94a668fbcc877259dce21e88b086f3a31b0d2d47d8ff8014d2c9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Ustav KS čl. 1–52 (all)",
+     "ZV čl. 1–38 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2064-ks-constitution-government.md"
+    ],
+    "note": "Every article of both acts read and compared within each act, with each other and with the provisions listed in the leads file. Of the canton's laws on internal affairs, police officials, civil service, pay and schools only the provisions the leads file names were compared, found by keyword.",
+    "findings": [
+     "BIH-2997",
+     "BIH-2998",
+     "BIH-2999",
+     "BIH-3000",
+     "BIH-3001",
+     "BIH-3002",
+     "BIH-3003",
+     "BIH-3004",
+     "BIH-3005",
+     "BIH-3006",
+     "BIH-3007",
+     "BIH-3008",
+     "BIH-3009"
+    ],
+    "related": [
+     "BIH-1819",
+     "BIH-1863",
+     "BIH-1973",
+     "BIH-2294"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Ustav KS čl. 1–52 (all)",
+     "ZV čl. 1–38 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2064-ks-constitution-government.md"
+    ],
+    "note": "The categories (office, body, level of government) each name one competent body or outcome; no two provisions of one act sort the same cases by several features."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Ustav KS čl. 1–52 (all)",
+     "ZV čl. 1–38 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2064-ks-constitution-government.md"
+    ],
+    "note": "The numbers (seats, majorities, days, 20 %) are single conditions or outcomes; inside each act no two provisions sort the same cases by an amount. The pairs across acts (three or four leaders, quotas or proportional lists) are compared by hand, see semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav KS čl. 1–52 (all)",
+     "ZV čl. 1–38 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2064-ks-constitution-government.md"
+    ],
+    "note": "Every joined condition and in-text reference read. With 35 deputies the 51 % attendance of Ustav KS čl. 21 st. 2 is always met when a majority of all deputies votes for: superfluous, not impossible. Čl. 45, 46 and 49 are spent; the reference of čl. 21a st. 1 to st. 4 is mechanical.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav KS čl. 1–52 (all)",
+     "ZV čl. 1–38 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2064-ks-constitution-government.md"
+    ],
+    "note": "Every time limit read with what starts it (Ustav KS čl. 21a st. 3, 42 st. 3, 52; ZV čl. 8, 9, 10, 13, 33, 34). ZV čl. 8 st. 6 (30 days from the naming) and čl. 10 st. 3 (60 days from the vote) can both be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the acts' definitions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2064-ks-constitution-government.md"
+    ],
+    "note": "definitions.py: 1 definition (Teritorij Kantona, čl. 4), 5 aliases, no circle, no pair of one term in one scope.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/ustav-kantona-sarajevo corpus/canton-sarajevo/zakon-o-vladi-kantona-sarajevo"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav KS čl. 16–30b",
+     "ZV čl. 7–18"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2064-ks-constitution-government.md"
+    ],
+    "note": "Offices and procedures read against their outcomes: vacant or prevented premier and minister, no confidence, resignation, a deadlock over a vital interest. Each has an outcome in the texts; the minority seat with no election rule to fill it is recorded as BIH-3006."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav KS čl. 43–52",
+     "ZV čl. 33–38"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2064-ks-constitution-government.md"
+    ],
+    "note": "The norms of every candidate are in force together today. The FBiH Constitution was read with Decision 44/07 and Amendments CX to CXXXI; none changes a paragraph the candidates cite except the reference in čl. V.7b st. 3 (CXXVI), which none cites."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Ustav KS čl. 4b st. 1, 3",
+     "Ustav KS čl. 11a, 27 st. 1, 32 st. 3, 37 st. 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2064-ks-constitution-government.md"
+    ],
+    "note": "Čl. 4b: equal numbers from four municipalities, 15 to 31 seats, 20 % for each of three peoples and two seats for the Others. Reckoned by hand they can be met together (16 seats, at least 14 bound); no schedule was run. The other shares follow the census of 1991, whose numbers are not in the corpus."
+   }
+  ]
+ }
+}

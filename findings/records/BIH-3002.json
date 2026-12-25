@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3002",
+  "title": "Distribution of public revenue among the municipalities of Kanton Sarajevo: in proportion to what is collected in each and by criteria of a cantonal regulation (Ustav Kantona Sarajevo čl. 38 st. 6) vs by the federal formula of population, area, pupils and development (FBiH Zakon o pripadnosti javnih prihoda čl. 24 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "constitution",
+      "act": "Ustav Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+      "article": "čl. 38 st. 6",
+      "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+      "quote": "Ostvareni prihodi na području Kantona se raspoređuju Kantonu i općinama srazmjerno nivou njihovog ostvarivanja na pojedinim općinama, te prema drugim kriterijumima utvrđenim propisom Kantona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+      "article": "čl. 24 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/11.html",
+      "quote": "Ukupni prihodi iz člana 12. ovog zakona, koji pripadaju jedinicama lokalne samouprave, u Kantonu Sarajevo raspodjeljuju se jedinicama lokalne samouprave prema sljedećoj formuli koja se zasniva na sljedećim omjerima:"
+    }
+  ],
+  "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: the bodies that distribute the municipalities' share of the revenue from the single account (čl. 6 tač. c, čl. 12) in this canton. Witness: two municipalities of the canton have the same area, number of pupils and level of development, one has twice the inhabitants of the other, and the same amount is collected in each; the federal formula (68 % by population, 5 % by area, 20 % by pupils, 7 % by development) gives the larger one more, the canton's rule, with no other criterion adopted, gives both the same. Doubts: (1) 'te prema drugim kriterijumima utvrđenim propisom Kantona' lets the canton add criteria, and it could copy the federal ones; the first criterion, proportion to what is collected, still stays in the text and is no part of the federal formula; (2) 'Ostvareni prihodi na području Kantona' can be read as the canton's own revenue only, without the shares from the single account; the text sets no such limit; (3) čl. 25 of the federal law ended earlier 'propisi i drugi akti' on the distribution of revenue; whether that reaches a provision of a canton's constitution is a matter for certification; (4) čl. 60 st. 2 of 49/06 leaves the way of financing to the canton's constitution and laws, but the later 35/14 set the formula for this canton in so many words. Priority: two legal orders, neither yields by its own words. Text: these words of the canton's Constitution stand in the Assembly's retyped copy (text of 1996 and Amendments XIV to XLII), not on a gazette page seen by the project.",
+  "found_in": "MH-2064",
+  "found_at": "2026-12-25"
+}

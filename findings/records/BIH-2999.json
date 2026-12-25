@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2999",
+  "title": "Vote on an act of the Assembly of Kanton Sarajevo that concerns a vital interest: a majority also in the club of the Others (Ustav Kantona Sarajevo čl. 21a st. 2, 21b st. 1, 2) vs a majority in each constituent people's club only (Ustav Federacije BiH čl. V.7a tač. 2, V.7b st. 1, 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "constitution",
+      "act": "Ustav Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+      "article": "čl. 21b st. 1",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/Ustav%2520Kantona%2520Sarajevo%2520za%2520amandmanima.pdf",
+      "quote": "za usvajanje takvog zakona, propisa ili akta potrebna je većina glasova unutar svakog kluba konstitutivnih naroda i kluba Ostalih zastupljenih u Skupštini."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "constitution",
+      "act": "Ustav Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+      "article": "čl. 21b st. 2",
+      "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+      "quote": "Ako se većina iz prethodnog stava ne može postići, pitanje se proslijeđuje Ustavnom sudu Federacije Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "article": "čl. V.7b st. 1",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "za usvajanje takvog zakona, propisa ili akta, potrebna je većina glasova unutar svakog kluba konstitutivnih naroda zastupljenih u zakonodavnom organu kantona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "article": "čl. V.7b st. 2",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Ako se većina iz stava 1. ovog člana ne može postići, pitanje se prosljeđuje Ustavnom sudu Federacije Bosne i Hercegovine koji donosi konačnu odluku o tome da li se dati zakon, propis ili akt odnosi na vitalni interes konstitutivnog naroda."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "constitution",
+      "act": "Ustav Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+      "article": "čl. 21a st. 2",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/Ustav%2520Kantona%2520Sarajevo%2520za%2520amandmanima.pdf",
+      "quote": "za usvajanje takvog zakona potrebna je većina glasova unutar svakog od klubova konstitutivnih naroda i kluba Ostalih zastupljenih u Skupštini."
+    }
+  ],
+  "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: the Assembly after the procedure has been opened. Witness: a bill declared a matter of vital interest gets a majority in the clubs of all three constituent peoples and none in the club of the Others. Under the federal text the majority of čl. V.7b st. 1 is reached, so the matter does not go to the Constitutional Court and the act passes (its other majority being met); under the canton's text the majority is not reached and the matter must go to the Court (čl. 21b st. 2). Doubts: (1) the federal text says what majority is 'potrebna', and a canton might ask for more; against that stands st. 2, which sends to the Court only acts that miss the majority of st. 1, and the Court decides only on the vital interest of a constituent people; (2) čl. V.7a tač. 1 defines the clubs of the cantons as those of čl. V.7 st. 2, the constituent peoples. Priority: two legal orders; the federal Constitution is higher and the cantons' constitutions must conform to it (čl. V.4), which names the norm to apply and does not remove the collision. Text: the words 'i kluba Ostalih' are of Amendments XLVII and XLVIII (6/13), read on the gazette page; the frame of čl. 21a and 21b is of Amendment XXVI (28/04), read in the retyped copy.",
+  "found_in": "MH-2064",
+  "found_at": "2026-12-25"
+}

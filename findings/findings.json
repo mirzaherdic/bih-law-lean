@@ -155889,5 +155889,552 @@
     "explanation": "Witness: a civil servant of ministry A is appointed to the Commission on the proposal of the head of ministry B. The decree has the fee paid from B's funds, the decision from A's. The fee is paid once. The Commission was set up by a decision of the Government, so čl. 11 st. 1 b) applies and not a), which is for bodies set up by the Government's rules of procedure. The decree lets the prime minister or the heads of bodies propose members (čl. 4 st. 4) and does not say that a head may propose only the body's own staff. Doubts: (1) usually a head proposes people of the same body, and then both texts name one payer; (2) čl. 11 st. 1 b) speaks of bodies set up 'na prijedlog premijera … ili na prijedlog rukovodioca resornog kantonalnog organa'; the text of the decision does not say on whose proposal it was made; (3) where the prime minister proposed the member, it is unclear which body's funds are meant. Priority is open. Both are bylaws of the same Government. The decision is later (in force 21 May 2026; the decree 19 March 2026) and about one commission, which speaks for it. Against it: the decree is the general rule for such founding acts, and says that they must hold a clause on the fee 'u skladu sa ovom Uredbom' (čl. 6) and be brought into line with it (čl. 14, for acts that existed then). Its list of commissions it does not reach (čl. 13 st. 2) leaves this one out. The scope 'law_vs_bylaw' is used as for other pairs of bylaws. **Do not certify before the canton's pay law (12/25) is in corpus/**: the decree rests on its čl. 38, which was not read as evidence here and may say who sets the amount for a single commission. Record: documentation/leads/mh-2073-sbk-working-bodies-fees.md.",
     "found_in": "MH-2073",
     "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2997",
+    "title": "Who calls and conducts the elections for the Assembly of Kanton Sarajevo: the Assembly itself (Ustav Kantona Sarajevo čl. 17 st. 3) vs the Central Election Commission of BiH (Izborni zakon BiH čl. 1.14 st. 2, 2.9 tač. 2.a)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 17 st. 3",
+        "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+        "quote": "Izbor poslanika u Skupštini provodi se sukladno izbornim propisima, s tim što izbore raspisuje i provodi Skupština."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 1.14 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Centralna izborna komisija BiH raspisuje izbore u skladu s ovim zakonom, obavještava sve nadležne organe na svim nivoima vlasti i javnost o datumu održavanja izbora najmanje 150 dana prije održavanja izbora"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 2.9",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "donosi odluku o održavanju neposrednih izbora u Bosni i Hercegovini, propisanih ovim zakonom;"
+      }
+    ],
+    "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: the Assembly and the Commission before each election of the Assembly. Witness: the term of the Assembly ends and an election is due. The canton's Constitution has the Assembly call and conduct it; the state law has the Commission call the elections at every level (čl. 1.14 st. 1, 'na svim nivoima vlasti') and carry them out through the election commissions. The same holds for early elections (čl. 14.3 st. 1 and 5). One election has one act that calls it. Recorded as competence because the question is which body may act. Doubts: (1) the sentence opens with 'sukladno izbornim propisima', which can be read as leaving everything to the election law; but 's tim što' adds a rule of its own to it, and Amendment XLIV (6/13) changed the first half ('sukladno federalnim izbornim' to 'sukladno izbornim') and left the second; (2) both bodies could call the same date, but then one of the two acts has no effect. Priority: different legal orders; the state law prevails in application, the text of the Constitution stands. Text: these words of the canton's Constitution stand in the Assembly's retyped copy (text of 1996 and Amendments XIV to XLII), not on a gazette page seen by the project.",
+    "found_in": "MH-2064",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2998",
+    "title": "Leadership of the Assembly of Kanton Sarajevo: a chair and three deputies, one of them proposed by the club of the Others (Ustav Kantona Sarajevo čl. 18a st. 1, 2, 5) vs three candidates, one from each constituent people's club (Ustav Federacije BiH čl. V.7 st. 3, 5)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 18a st. 1",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/Ustav%2520Kantona%2520Sarajevo%2520za%2520amandmanima.pdf",
+        "quote": "Skupština ima predsjedavajućeg i tri zamjenika predsjedavajućeg, koji se biraju iz reda konstitutivnih naroda i Ostalih."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 18a st. 5",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/Ustav%2520Kantona%2520Sarajevo%2520za%2520amandmanima.pdf",
+        "quote": "Četiri kandidata koje potvrdi Skupština odlučuju između sebe ko će biti predsjedavajući Skupštine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.7 st. 5",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Tri kandidata koja potvrdi skupština kantona odlučuju između sebe ko će biti predsjedavajući."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.7 st. 3",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Svaki klub delegata predlaže jednog kandidata iz reda svojih članova za izbor na mjesto predsjedavajućeg ili zamjenika predsjedavajućeg, koje potvrđuje zakonodavni organ kantona."
+      }
+    ],
+    "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). The counterpart of BIH-1819 (Hercegovačko-neretvanski kanton, two offices) with one office more. Addressee: the Assembly and its confirmed candidates at the constitution of the Assembly. Witness: an Assembly with deputies of all three constituent peoples and a club of the Others: under the federal text three confirmed candidates decide among themselves who presides, under the canton's four do, and the candidate of the Others can become chair. The clubs of the federal text are those of the constituent peoples (čl. V.7 st. 2). The number matters further on: the chair names the candidate for premier after consulting the deputies (čl. V.8 st. 2), and two of the leaders can start the vital interest procedure (čl. V.7a tač. 2). Where the Others have no deputy the two agree in number (čl. 18a st. 4). Doubts: (1) the federal text can be read as a minimum that a canton may widen in favour of the Others; it does say 'Tri kandidata'; (2) čl. V.7 st. 3 says 'Svaki klub delegata', which a reader could extend to a club of the Others, but st. 5 then still says three. Priority: two legal orders; the federal Constitution is higher and the cantons' constitutions must conform to it (čl. V.4), which names the norm to apply and does not remove the collision. Text: the numbers and the words on the Others are of Amendment XLV (6/13), read on the gazette page; the rest of the article is of Amendment XXII (28/04), read in the retyped copy.",
+    "found_in": "MH-2064",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2999",
+    "title": "Vote on an act of the Assembly of Kanton Sarajevo that concerns a vital interest: a majority also in the club of the Others (Ustav Kantona Sarajevo čl. 21a st. 2, 21b st. 1, 2) vs a majority in each constituent people's club only (Ustav Federacije BiH čl. V.7a tač. 2, V.7b st. 1, 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 21b st. 1",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/Ustav%2520Kantona%2520Sarajevo%2520za%2520amandmanima.pdf",
+        "quote": "za usvajanje takvog zakona, propisa ili akta potrebna je većina glasova unutar svakog kluba konstitutivnih naroda i kluba Ostalih zastupljenih u Skupštini."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 21b st. 2",
+        "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+        "quote": "Ako se većina iz prethodnog stava ne može postići, pitanje se proslijeđuje Ustavnom sudu Federacije Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.7b st. 1",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "za usvajanje takvog zakona, propisa ili akta, potrebna je većina glasova unutar svakog kluba konstitutivnih naroda zastupljenih u zakonodavnom organu kantona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.7b st. 2",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Ako se većina iz stava 1. ovog člana ne može postići, pitanje se prosljeđuje Ustavnom sudu Federacije Bosne i Hercegovine koji donosi konačnu odluku o tome da li se dati zakon, propis ili akt odnosi na vitalni interes konstitutivnog naroda."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 21a st. 2",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/Ustav%2520Kantona%2520Sarajevo%2520za%2520amandmanima.pdf",
+        "quote": "za usvajanje takvog zakona potrebna je većina glasova unutar svakog od klubova konstitutivnih naroda i kluba Ostalih zastupljenih u Skupštini."
+      }
+    ],
+    "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: the Assembly after the procedure has been opened. Witness: a bill declared a matter of vital interest gets a majority in the clubs of all three constituent peoples and none in the club of the Others. Under the federal text the majority of čl. V.7b st. 1 is reached, so the matter does not go to the Constitutional Court and the act passes (its other majority being met); under the canton's text the majority is not reached and the matter must go to the Court (čl. 21b st. 2). Doubts: (1) the federal text says what majority is 'potrebna', and a canton might ask for more; against that stands st. 2, which sends to the Court only acts that miss the majority of st. 1, and the Court decides only on the vital interest of a constituent people; (2) čl. V.7a tač. 1 defines the clubs of the cantons as those of čl. V.7 st. 2, the constituent peoples. Priority: two legal orders; the federal Constitution is higher and the cantons' constitutions must conform to it (čl. V.4), which names the norm to apply and does not remove the collision. Text: the words 'i kluba Ostalih' are of Amendments XLVII and XLVIII (6/13), read on the gazette page; the frame of čl. 21a and 21b is of Amendment XXVI (28/04), read in the retyped copy.",
+    "found_in": "MH-2064",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-3000",
+    "title": "Who can declare an act of the Assembly of Kanton Sarajevo a matter of vital interest: two thirds of a constituent people's club 'i kluba Ostalih' (Ustav Kantona Sarajevo čl. 21a st. 4, 21b st. 1) vs two thirds of one constituent people's club (Ustav Federacije BiH čl. V.7a tač. 4, V.7b st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 21a st. 4",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/Ustav%2520Kantona%2520Sarajevo%2520za%2520amandmanima.pdf",
+        "quote": "dvotrećinska većina odgovarajućeg kluba jednog od konstitutivnih naroda i kluba Ostalih Skupštine može proglasiti da je riječ o pitanju sa liste vitalnih nacionalnih interesa."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 21b st. 1",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/Ustav%2520Kantona%2520Sarajevo%2520za%2520amandmanima.pdf",
+        "quote": "U slučaju da dvotrećinska većina jednog od klubova konstitutivnih naroda i kluba Ostalih u Skupštini odluči da se neki zakon, propis ili akt odnosi na vitalni nacionalni interes"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.7a tač. 4",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "dvotrećinska većina odgovarajućeg kluba jednog od konstitutivnih naroda datog zakonodavnog organa može proglasiti da je riječ o pitanju sa liste vitalnih nacionalnih interesa."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.7b st. 1",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "U slučaju da dvotrećinska većina jednog od klubova konstitutivnih naroda u skupštini kantona odluči da se neki zakon, propis ili akt odnosi na vitalni nacionalni interes"
+      }
+    ],
+    "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: the Assembly, which must or must not vote by clubs once a club has declared a vital interest. The canton's words allow two readings and each collides. Reading A ('i' lists who may declare: any people's club, and the club of the Others too). Witness: two thirds of the club of the Others alone declare a vital interest; the canton's text asks for the majorities by club, the federal one does not open the procedure. Reading B ('i' joins: a people's club together with the club of the Others). Witness: two thirds of the Croat club alone declare it; the federal text asks for the majorities by club, the canton's does not. Reading A fits the purpose of Amendments XLVII and XLVIII, which put the Others beside the peoples throughout; reading B is closer to the grammar. The certifying session has to choose one and state it. Separate from the finding on the vote itself (čl. 21b st. 1, second half): that one concerns the majority needed after the procedure is open. Doubts: under reading A a canton may be thought free to give the Others more than the federal text does; the list and the Court's task in čl. V.7b st. 2 are however tied to 'vitalni interes konstitutivnog naroda'. The two texts agree when a people's club and the club of the Others both reach two thirds. Priority: two legal orders; the federal Constitution is higher and the cantons' constitutions must conform to it (čl. V.4), which names the norm to apply and does not remove the collision. Text: the words 'i kluba Ostalih' are of Amendments XLVII and XLVIII (6/13), read on the gazette page; the frame is of Amendment XXVI (28/04), read in the retyped copy.",
+    "found_in": "MH-2064",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-3001",
+    "title": "New municipal taxes and other revenue in Kanton Sarajevo: municipalities may introduce none without a referendum (Ustav Kantona Sarajevo čl. 38 st. 6) vs the municipal council adopts regulations on taxation and otherwise secures the financing it needs (Ustav Federacije BiH čl. VI.4 tač. b; FBiH Zakon o principima lokalne samouprave čl. 13 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 38 st. 6",
+        "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+        "quote": "Općine ne mogu uvoditi nikakve druge poreze ili druge izvore prihoda, izuzev ako se radi o projektima za čije finansiranje se građani na području općine izjasne posebno, putem referenduma."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. VI.4 tač. b",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "usvaja općinski budžet i donosi propise o oporezivanju i na druge načine osigurava potrebno finansiranje koje nisu osigurali kantonalna ili federalna vlast"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+        "article": "čl. 13 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+        "quote": "donosi propise o porezima, taksama, naknadama i doprinosima jedinice lokalne samouprave u skladu sa zakonom;"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 38 st. 3",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/amandmani_l-lvii_za_web.pdf",
+        "quote": "Općina i Grad ostvaruju prihode oporezivanjem, zaduživanjem i na drugi način, u skladu sa zakonom."
+      }
+    ],
+    "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: a municipal council of the canton. Witness: the money the canton and the Federation provide does not cover the municipality's budget; the council adopts a regulation introducing a municipal charge the law allows and the canton's law on revenues does not name, without a referendum. The federal Constitution gives the council that power, the canton's forbids it. Inside the canton's Constitution st. 6 (1996) stands beside st. 3 to 5 (Amendment LV, 31/17), which let municipalities raise revenue by taxation, borrowing and local fees whose rates they set. That pair is not claimed: 'druge' can mean taxes and sources other than those of st. 3 to 5, and st. 3 to 5 are later. Doubts: (1) with that reading st. 6 forbids only what no cantonal law names (st. 4), and čl. 13 and 36 of the federal law act 'u skladu sa zakonom'; the federal Constitution has no such words in čl. VI.4 b); (2) čl. VI.2 st. 2 has the municipality's statute conform to the canton's constitution, which speaks for some power of the canton over municipalities; (3) čl. 60 st. 2 of the federal law leaves the financing of the municipalities in this canton to its constitution and laws, so the pair should rest on čl. VI.4 b). Priority: two legal orders; the federal Constitution is higher and the cantons' constitutions must conform to it (čl. V.4), which names the norm to apply and does not remove the collision. Text: these words of the canton's Constitution stand in the Assembly's retyped copy (text of 1996 and Amendments XIV to XLII), not on a gazette page seen by the project. St. 3 was read on the gazette page.",
+    "found_in": "MH-2064",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-3002",
+    "title": "Distribution of public revenue among the municipalities of Kanton Sarajevo: in proportion to what is collected in each and by criteria of a cantonal regulation (Ustav Kantona Sarajevo čl. 38 st. 6) vs by the federal formula of population, area, pupils and development (FBiH Zakon o pripadnosti javnih prihoda čl. 24 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 38 st. 6",
+        "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+        "quote": "Ostvareni prihodi na području Kantona se raspoređuju Kantonu i općinama srazmjerno nivou njihovog ostvarivanja na pojedinim općinama, te prema drugim kriterijumima utvrđenim propisom Kantona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+        "article": "čl. 24 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/11.html",
+        "quote": "Ukupni prihodi iz člana 12. ovog zakona, koji pripadaju jedinicama lokalne samouprave, u Kantonu Sarajevo raspodjeljuju se jedinicama lokalne samouprave prema sljedećoj formuli koja se zasniva na sljedećim omjerima:"
+      }
+    ],
+    "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: the bodies that distribute the municipalities' share of the revenue from the single account (čl. 6 tač. c, čl. 12) in this canton. Witness: two municipalities of the canton have the same area, number of pupils and level of development, one has twice the inhabitants of the other, and the same amount is collected in each; the federal formula (68 % by population, 5 % by area, 20 % by pupils, 7 % by development) gives the larger one more, the canton's rule, with no other criterion adopted, gives both the same. Doubts: (1) 'te prema drugim kriterijumima utvrđenim propisom Kantona' lets the canton add criteria, and it could copy the federal ones; the first criterion, proportion to what is collected, still stays in the text and is no part of the federal formula; (2) 'Ostvareni prihodi na području Kantona' can be read as the canton's own revenue only, without the shares from the single account; the text sets no such limit; (3) čl. 25 of the federal law ended earlier 'propisi i drugi akti' on the distribution of revenue; whether that reaches a provision of a canton's constitution is a matter for certification; (4) čl. 60 st. 2 of 49/06 leaves the way of financing to the canton's constitution and laws, but the later 35/14 set the formula for this canton in so many words. Priority: two legal orders, neither yields by its own words. Text: these words of the canton's Constitution stand in the Assembly's retyped copy (text of 1996 and Amendments XIV to XLII), not on a gazette page seen by the project.",
+    "found_in": "MH-2064",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-3003",
+    "title": "Shared competences exercised by Kanton Sarajevo when there is no agreement with the Federation: 'cjelovito i samostalno' (Ustav Kantona Sarajevo čl. 14 st. 2) vs the Federation may set policy and pass laws on each of them, binding in the whole Federation (Ustav Federacije BiH čl. III.3 st. 3)",
+    "kind": "competence",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 14 st. 2",
+        "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+        "quote": "Nadležnosti iz člana 13. ovog Ustava Kanton vrši u obimu dogovorenom sa federalnim vlastima. U slučaju da takav dogovor ne postoji te nadležnosti će Kanton vršiti cjelovito i samostalno."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. III.3 st. 3",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Federlna vlast ima pravo utvrđivati politiku i donositi zakone koji se tiču svake od ovih nadležnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. III.3 st. 2",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "U pogledu ovih nadležnosti kantoni i federalna vlast dogovaraju se na trajnoj osnovi."
+      }
+    ],
+    "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: the canton's Assembly and Government in the matters of čl. 13 (human rights, health, environment, communications and transport, social policy, citizenship and residence of foreigners, tourism, natural resources), which are those of čl. III.2 of the federal Constitution. Witness: there is no agreement on health; the Parliament of the Federation has passed a law on it. Under čl. 14 st. 2 the whole of the competence is the canton's and is exercised independently; under čl. III.3 st. 3 the Federation may regulate it with no agreement. Doubts: (1) čl. 14 st. 1 has the canton carry out its competences also 'primjenom propisa Bosne i Hercegovine i Federacije', so st. 2 may concern only what federal laws leave open; (2) 'cjelovito' may mean that the canton performs all the tasks, not that it alone regulates. Recorded as competence: the question is which level may regulate. Priority: two legal orders; the federal Constitution is higher and the cantons' constitutions must conform to it (čl. V.4), which names the norm to apply and does not remove the collision. Text: these words of the canton's Constitution stand in the Assembly's retyped copy (text of 1996 and Amendments XIV to XLII), not on a gazette page seen by the project.",
+    "found_in": "MH-2064",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-3004",
+    "title": "Regulations within the Assembly's competence in a state of war in Kanton Sarajevo: the Government may adopt them, the budget and tax laws included (Zakon o Vladi čl. 27 st. 1) vs the budget and laws on taxation are the Assembly's (Ustav Kantona Sarajevo čl. 18 st. 1 tač. h, 16; Ustav Federacije BiH čl. V.6 tač. c)",
+    "kind": "competence",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o Vladi Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 36/14 – novi prečišćeni tekst, 37/14 (ispravka) (7/96, 10/96, 20/98, 4/01, 16/03, 24/03 – prečišćeni tekst, 38/13)",
+        "article": "čl. 27 st. 1",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_vladi_kantona_sarajevo.pdf",
+        "quote": "Izuzetno za vrijeme trajanja ratnog stanja ili neposredne ratne opasnosti kada postoji objektivna nemogućnost da se sazove Skupština Kantona, Vlada može donositi i propise iz nadležnosti Skupštine Kantona."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 18 st. 1 tač. h",
+        "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+        "quote": "usvaja budžet Kantona i donosi zakone o oporezivanju i na drugi način osigurava potrebno finansiranje;"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 16",
+        "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+        "quote": "Zakonodavnu vlast u Kantonu vrši Skupština Kantona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.6 tač. c",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "usvaja budžet kantona i donosi zakone o oporezivanju i na druge načine osigurava potrebno finansiranje."
+      }
+    ],
+    "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: the Government in a state of war or immediate danger of war when the Assembly cannot be convened. Witness: in such a state the Government adopts the canton's budget for the year. The law allows it ('i propise iz nadležnosti Skupštine'; čl. 21 st. 1 of the Constitution calls the Assembly's laws, regulations and general and individual acts 'propisi'); the Constitution gives the budget to the Assembly and the Government only its preparation (čl. 28 st. 1 tač. c). Why the budget and not every regulation: čl. 18 tač. b) excepts from the Assembly's power the regulations which the Constitution 'ili zakonom' are given to the Government, so for those the law stays within the Constitution; tač. h) and tač. a) (the Constitution itself, two thirds) have no such exception. Doubts: (1) emergency power may be read as implied by necessity; the Constitution names a state of war only for the use of the police (čl. 29 st. 1 tač. h); (2) st. 3 of čl. 27 sends the acts to the Assembly for confirmation, so the Assembly has the last word, but they apply before it; (3) the federal Constitution could be read as naming the usual body only. Priority: the Constitution is of higher rank in the same legal order, which names the norm to apply and leaves the law unlawful to that extent. Recorded as competence: which body may act. Text: čl. 16 and 18 were read in the Assembly's retyped copy, not on a gazette page; the law was read on gazette pages.",
+    "found_in": "MH-2064",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-3005",
+    "title": "Seats of the Gradsko vijeće of the City of Sarajevo: at least 20 % for each constituent people and two for the Others whatever the election results (Ustav Kantona Sarajevo čl. 4b st. 3) vs allotted to the lists by proportional representation (Izborni zakon BiH čl. 13.10 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 4b st. 3",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/amandmani_l-lvii_za_web.pdf",
+        "quote": "Bošnjacima, Hrvatima i Srbima, kao konstitutivnim narodima, pojedinačno se garantuje minimum od 20% mjesta u Gradskom vijeću, a pripadnicima Ostalih najmanje dva mjesta, bez obzira na izborne rezultate."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.10 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandati za gradsko vijeće, odnosno skupštinu grada dodjeljuju se kandidatskim listama po sistemu proporcionalne zastupljenosti političkih stranaka, koalicija, listi nezavisnih kandidata ili grupa članova, kao što je utvrđeno u članu 13.5 ovog zakona. Raspodjela mandata među kandidatima sa iste liste vrši se prema redoslijedu na listi kandidata za ove izbore."
+      }
+    ],
+    "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: the municipal councils that elect the city councillors and the commission that allots the seats. Witness: the four municipal councils of the City (čl. 4a) vote and the candidates who win by the quotients and by their order on the lists include no Croat. The state law gives the seats to exactly those candidates; the canton's Constitution has at least a fifth of the seats held by Croats 'bez obzira na izborne rezultate'. Both can be met when the lists happen to give the quotas. Doubts: (1) čl. 4b st. 2 has the election procedure laid down by the City's Statute 'u skladu sa zakonom', which could subject st. 3 to the election law; st. 3 has no such words and says the opposite; (2) the federal Constitution (čl. VI.B tač. 2, 3) wants the composition of the City's bodies to reflect its multi-ethnic character and leaves the organisation to the canton's Constitution, but does not touch the state law on elections; (3) whether another provision of the election law regulates the City of Sarajevo by exception: none was found in chapter 13; for Mostar chapter 19 does. Čl. 13.14 reserves seats in a city council for the national minorities only, a part of the Others, and none for a constituent people. Within čl. 4b the rules can be met together: with four councillors from each municipality there are 16 seats, three times four for the peoples and two for the Others make 14. Priority: different legal orders, neither yields. Text: Amendment LI (31/17), read on the gazette page.",
+    "found_in": "MH-2064",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-3006",
+    "title": "Seat of the national minorities in the Assembly of Kanton Sarajevo: one guaranteed (Ustav Kantona Sarajevo čl. 17 st. 2) vs all seats of a cantonal assembly allotted to lists by proportional representation (Izborni zakon BiH čl. 13.1, 13.5 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 17 st. 2",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/Ustav%2520Kantona%2520Sarajevo%2520za%2520amandmanima.pdf",
+        "quote": "Pripadnicima nacionalnih manjina u Kantonu garantuje se jedno poslaničko mjesto u Skupštini, koje se popunjava u skladu sa izbornim propisima."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandati za kantonalne skupštine, općinska vijeća, odnosno skupštine općina i gradska vijeća, odnosno skupštine grada, dodjeljuju se po sistemu proporcionalne zastupljenosti, u skladu s odredbom člana 13.5 ovog zakona."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.5 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Raspodjela mandata za kantonalnu skupštinu i općinsko vijeće, odnosno skupštinu općine vrše se u skladu sa članom 9.5 ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: the commission that allots the 35 seats of the Assembly (čl. 17 st. 1; Izborni zakon čl. 13.3 tač. 3 allows at most 35). Witness: an election in which no member of a national minority wins a seat by the quotients. The state law allots all seats to the lists; the canton's Constitution has one of them held by a member of a minority. Doubts: (1) st. 2 fills the seat 'u skladu sa izbornim propisima', and those have no such seat for cantonal assemblies (the election law reserves seats for minorities only in municipal and city councils, čl. 13.14): the guarantee can then be read as empty until the election law provides for it, a defect of another kind, and not as a collision; the word 'garantuje' speaks against that; (2) a cantonal election regulation does not exist in the corpus. Both rules are met when a list wins a seat for a member of a minority. Priority: different legal orders; the state law prevails in application and the guarantee of the Constitution stays unmet. Text: Amendment XLIV (6/13), read on the gazette page.",
+    "found_in": "MH-2064",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-3007",
+    "title": "Election of the municipal mayor in Kanton Sarajevo: by the municipal council (Zakon o lokalnoj samoupravi čl. 28 st. 1) vs by the voters in direct and secret elections (Ustav Kantona Sarajevo čl. 37 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o lokalnoj samoupravi",
+        "gazette": "Službene novine Kantona Sarajevo 22/00 – prečišćeni tekst (19/97, 14/00)",
+        "article": "čl. 28 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/b657e1d509a6da8e5172cf95d010e7e4.pdf",
+        "quote": "Općinskog načelnika bira Općinsko vijeće većinom glasova izabranih općinskih vijećnika, na način i po postupku utvrđenom poslovnikom vijeća, u skladu sa statutom općine."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 37 st. 3",
+        "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+        "quote": "Općinske vijećnike i općinskog načelnika biraju, demokratskim putem, birači na neposrednim i tajnim izborima na cijelom području općine, na način utvrđen zakonom."
+      }
+    ],
+    "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). BIH-1973 compares the same čl. 28 st. 1 with the federal Constitution (čl. VI.3 st. 3); this pair stays inside the canton's own law, as BIH-1863 does beside BIH-1140. Addressee: the municipal council and the voters when a mayor is to be elected. Witness: the mayor's term of four years ends (čl. 37 st. 2): the law has the council elect the next one, the Constitution the voters. One office has one election. The council's power stands also in čl. 29 tač. 5 and 33 st. 1 of the law. Priority: the Constitution is of higher rank in the same legal order and its wording (Amendment XXXVII, 28/04) is later than the law (consolidated text 22/00); that names the norm to apply. No provision of the amendments of 2004 was found that ends the law's rule, and čl. 52 of the Constitution (31/17) orders the Assembly to bring the laws on local self-government into line, which presupposes that they still stand. Doubts: (1) certification must decide whether a later constitution ended the earlier contrary law, which would settle the pair (docs/method/conflicts.md); (2) 'na način utvrđen zakonom' in čl. 37 st. 3 leaves the manner of the direct election to law, not who elects; (3) mayors are in fact elected by the voters, so the defect is a text left standing. Text: čl. 37 was read in the Assembly's retyped copy, not on a gazette page.",
+    "found_in": "MH-2064",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-3008",
+    "title": "Script of the records of primary and secondary schools in Kanton Sarajevo: kept in the Latin script (Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi čl. 56 st. 1) vs Latin and Cyrillic are the official scripts (Ustav Kantona Sarajevo čl. 5a st. 1; Ustav Federacije BiH čl. I.6)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 27/24",
+        "article": "čl. 56 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+        "quote": "Evidencija se vodi na bosanskom jeziku ili hrvatskom jeziku ili srpskom jeziku, latiničnim pismom u skladu sa ovim zakonom."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 5a st. 1",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/amandmani_l-lvii_za_web.pdf",
+        "quote": "Službeni jezici u Kantonu su: bosanski jezik, hrvatski jezik i srpski jezik, a službena pisma su latinica i ćirilica."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. I.6 st. 1",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Službena pisma su latinica i ćirilica."
+      }
+    ],
+    "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). The pattern of BIH-1863, BIH-1870, BIH-1871 and BIH-1875 (Latin script only). Addressee: a public school of the canton that keeps the records of the law. Witness: a school that teaches in Serbian and in Cyrillic (čl. 7 st. 2 of the same law uses both scripts in teaching) keeps its register in Cyrillic: in an official script of the canton, not in the script čl. 56 st. 1 admits. The federal Constitution has the same rule on scripts (čl. I.6). The canton's law on preschool education leaves the choice open ('latiničnim ili ćiriličnim pismom', čl. 53f st. 1). Doubts: (1) čl. 5a says which scripts are official and not in so many words that every record may be kept in each: the permission is a reading, as in BIH-1863; (2) the records are kept in the information system EMIS (čl. 56 st. 2, 3), and one script there may be a technical rule; (3) lex specialis does not reach across ranks: the Constitution is the higher norm, which names the norm to apply and leaves the law unlawful to that extent. The Constitution's rule is of Amendment LIII (31/17), read on the gazette page; the law is of 2024.",
+    "found_in": "MH-2064",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-3009",
+    "title": "Agreements that give Kanton Sarajevo grants or free aid: the premier concludes them and only informs the Assembly (Ustav Kantona Sarajevo čl. 41 st. 3) vs the Assembly approves agreements in international cooperation (čl. 18 st. 1 tač. k, 29 st. 1 tač. e)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 41 st. 3",
+        "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+        "quote": "Sporazumi ili drugi akti međunarodnog karaktera kojima se pruža bespovratna ili besplatna pomoć Kantonu za vršenje njegovih funkcija ne podliježu verifikaciji iz prethodnog stava, ali je Premijer Kantona dužan o njima redovno obavještavati Skupštinu."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 29 st. 1 tač. e",
+        "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+        "quote": "ugovore iz oblasti međunarodne saradnje, mora pribaviti saglasnost Skupštine, odnosno Parlamenta Federacije Bosne i Hercegovine i Parlamentarne skupštine Bosne i Hercegovine, u skladu sa Ustavom Federacije Bosne i Hercegovine;"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "constitution",
+        "act": "Ustav Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+        "article": "čl. 18 st. 1 tač. k",
+        "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+        "quote": "odobrava zaključivanje ugovora i sporazuma u oblasti međunarodnih odnosa i međunarodne suradnje;"
+      }
+    ],
+    "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: the premier. Witness: a foreign city offers the canton a grant for a hospital and the premier signs the agreement without asking the Assembly, then reports it. Čl. 41 st. 3 frees such agreements from the Assembly's verification and asks only for a report; čl. 29 st. 1 tač. e) says consent 'mora' be obtained for contracts in international cooperation and makes no exception, and čl. 18 tač. k) has the Assembly approve their conclusion. Doubts, serious ones: (1) st. 3 lifts only 'verifikacija iz prethodnog stava', which comes after signature (st. 2), while čl. 29 asks for consent before it, so the premier can meet both by obtaining the consent: then nothing collides; the report would however have little purpose if the Assembly had already consented; (2) čl. 41 st. 3 is the special rule for grants (1996), čl. 29 tač. e) the general and later one (Amendment XXXII, 28/04), and čl. 41 was amended at the same time (XL) and keeps st. 3: lex specialis may settle the pair. The consent of the two Parliaments (Ustav Federacije BiH čl. V.2 st. 3) is not lifted by čl. 41 st. 3, which speaks only of the Assembly: silence, no pair. Text: these words of the canton's Constitution stand in the Assembly's retyped copy (text of 1996 and Amendments XIV to XLII), not on a gazette page seen by the project.",
+    "found_in": "MH-2064",
+    "found_at": "2026-12-25"
   }
 ]

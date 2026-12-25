@@ -137,7 +137,7 @@ Acts: `canton-sarajevo/ustav-kantona-sarajevo`, `canton-sarajevo/zakon-o-vladi-k
   clubs are in st. 5; st. 6 (the Others) fits. Amendment XLVII wrote 'st. 4. i 6.' at the same time.
 - **Norms** (MH-2063): 300 of the Constitution and 80 of the law, every paragraph and item; terms and value keys in `corpus/conventions/internal-affairs--civil-service.md`.
 - **The law**: 'stava l.' (letter l) in čl. 19 st. 2 and čl. 27 st. 2 means st. 1. The references of čl. 13 are those of the correction 37/14.
-- **Leads, not findings**, for the candidate search:
+- **Leads** (decided in MH-2064, `documentation/leads/mh-2064-ks-constitution-government.md`; BIH-2997 to BIH-3009):
   - Constitution čl. 38 st. 6 (municipalities may introduce no other taxes or revenues unless a referendum agrees; from 1996) against st. 3 to 5 (2017: own taxes, borrowing, local fees whose rates they set).
   - Constitution čl. 17 st. 3 (the Assembly calls and conducts the elections) against the Izborni zakon BiH; čl. 17 st. 1, figure and word.
   - Constitution čl. 21 st. 2 (majority of all elected deputies for every regulation) against čl. 19 st. 2, 27 st. 4 and 21b st. 5 ('većinom glasova', 'prostom većinom glasova').

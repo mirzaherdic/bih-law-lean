@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3001",
+  "title": "New municipal taxes and other revenue in Kanton Sarajevo: municipalities may introduce none without a referendum (Ustav Kantona Sarajevo čl. 38 st. 6) vs the municipal council adopts regulations on taxation and otherwise secures the financing it needs (Ustav Federacije BiH čl. VI.4 tač. b; FBiH Zakon o principima lokalne samouprave čl. 13 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "constitution",
+      "act": "Ustav Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+      "article": "čl. 38 st. 6",
+      "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+      "quote": "Općine ne mogu uvoditi nikakve druge poreze ili druge izvore prihoda, izuzev ako se radi o projektima za čije finansiranje se građani na području općine izjasne posebno, putem referenduma."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "article": "čl. VI.4 tač. b",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "usvaja općinski budžet i donosi propise o oporezivanju i na druge načine osigurava potrebno finansiranje koje nisu osigurali kantonalna ili federalna vlast"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "article": "čl. 13 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "quote": "donosi propise o porezima, taksama, naknadama i doprinosima jedinice lokalne samouprave u skladu sa zakonom;"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "constitution",
+      "act": "Ustav Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+      "article": "čl. 38 st. 3",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/amandmani_l-lvii_za_web.pdf",
+      "quote": "Općina i Grad ostvaruju prihode oporezivanjem, zaduživanjem i na drugi način, u skladu sa zakonom."
+    }
+  ],
+  "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: a municipal council of the canton. Witness: the money the canton and the Federation provide does not cover the municipality's budget; the council adopts a regulation introducing a municipal charge the law allows and the canton's law on revenues does not name, without a referendum. The federal Constitution gives the council that power, the canton's forbids it. Inside the canton's Constitution st. 6 (1996) stands beside st. 3 to 5 (Amendment LV, 31/17), which let municipalities raise revenue by taxation, borrowing and local fees whose rates they set. That pair is not claimed: 'druge' can mean taxes and sources other than those of st. 3 to 5, and st. 3 to 5 are later. Doubts: (1) with that reading st. 6 forbids only what no cantonal law names (st. 4), and čl. 13 and 36 of the federal law act 'u skladu sa zakonom'; the federal Constitution has no such words in čl. VI.4 b); (2) čl. VI.2 st. 2 has the municipality's statute conform to the canton's constitution, which speaks for some power of the canton over municipalities; (3) čl. 60 st. 2 of the federal law leaves the financing of the municipalities in this canton to its constitution and laws, so the pair should rest on čl. VI.4 b). Priority: two legal orders; the federal Constitution is higher and the cantons' constitutions must conform to it (čl. V.4), which names the norm to apply and does not remove the collision. Text: these words of the canton's Constitution stand in the Assembly's retyped copy (text of 1996 and Amendments XIV to XLII), not on a gazette page seen by the project. St. 3 was read on the gazette page.",
+  "found_in": "MH-2064",
+  "found_at": "2026-12-25"
+}
