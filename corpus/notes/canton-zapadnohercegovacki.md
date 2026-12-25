@@ -320,3 +320,15 @@ Acts: `canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu
 - **Until when**: 24 months from 11. 9. 2024 and at most 90 days more, so to about 10. 12. 2026. Look for an extension or a new agreement before citing it for a later day.
 - **Two norms for one paragraph** with two rules (`#cl-35-4` and `.2`: overtime to 16 hours, and above).
 - **Leads**: `documentation/leads/mh-1871-zzh-police-agreement.md`.
+
+## Zakon o radu (MH-1884)
+
+Act: `canton-zapadnohercegovacki/zakon-o-radu`
+
+- **A canton's own labour law**, close to the federal one (26/16) and to that of Kanton 10. The canton's police officials law (čl. 97), civil servants law (čl. 54) and employees law (čl. 2) apply it, or 'županijski propisi o radu', where they have no rule.
+- **Deleted by 23/25**: čl. 122–135 (representativeness) and 148–153 (peaceful settlement). Čl. 170 still ends them when special laws are adopted, čl. 173 still cites čl. 128 and 129, čl. 154 the conciliation 'of this law': the norms say so.
+- **Inserted**: čl. 20a (public sector admission by a decree of the Government), 137a (who concludes agreements), 162a (students' occasional work); 23/25 gives the decree of čl. 20a 90 days in its own čl. 14, not in the law.
+- **Wrong references, kept as printed**: čl. 155 st. 1 and 3 cite čl. 156 st. 2 (the economic and social council) for the lawful organising of a strike, which is in čl. 154 st. 2; čl. 167 st. 1 item 52 cites čl. 78 st. (4), the rule is in st. (3).
+- **Differs from the federal law**, seen while reading and not yet searched: up to 45 days between contracts are no interruption (čl. 23 g; 60 there); the lowest hourly wage is set by the canton's Government (čl. 78 st. 1; there the lowest salary, by the Federation's). Breaks, daily rest, leave, notice and severance (čl. 44–53, 105, 111) have the same measures.
+- **The law's čl. 19 st. 3** (the most favourable right applies) speaks of 'ovim Zakonom', so it does not settle a clash of an agreement with another law. It dates from 23/25 (29. 10. 2025). The text of 11/17 said the opposite: a right that the law, a federal law or an agreement regulates differently is governed by 'odredbe ovog zakona', and an agreement applies only to what the law leaves open. Look at the date of the facts before citing čl. 19.
+- **Comparison with the interior ministry's agreement**: `documentation/leads/mh-1884-zzh-labour-law-police-agreement.md`.

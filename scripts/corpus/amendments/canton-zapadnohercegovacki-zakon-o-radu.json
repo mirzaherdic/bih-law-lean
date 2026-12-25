@@ -1,0 +1,298 @@
+[
+ {
+  "op": "replace_article",
+  "by": "23/25 čl. 1",
+  "article": "čl. 19",
+  "paragraphs": [
+   "(1) Kolektivnim ugovorom, pravilnikom o radu ili ugovorom o radu ne mogu se utvrditi nepovoljnija prava od prava utvrđenih ovim Zakonom.",
+   "(2) Kolektivnim ugovorom, pravilnikom o radu ili ugovorom o radu mogu se utvrditi povoljnija prava od prava utvrđenih ovim Zakonom.",
+   "(3) Ako je neko pravo iz radnog odnosa različito uređeno ovim Zakonom, kolektivnim ugovorom, pravilnikom o radu ili ugovorom o radu, primjenjuje se za radnika najpovoljnije pravo, osim ako to ovim Zakonom nije izričito zabranjeno."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "23/25 čl. 2",
+  "after": "čl. 20",
+  "article": {
+   "article": "čl. 20a",
+   "heading": "(Način i postupak zasnivanja radnog odnosa)",
+   "paragraphs": [
+    "(1) Radni odnos zasniva se zaključivanjem ugovora o radu, a nakon provođenja procedure prijema propisane pravilnikom o radu poslodavca.",
+    "(2) U zavodima, agencijama, ravnateljstvima i pravnim osobama sa javnim ovlaštenjima na teritoriju Županije, kao i u javnim ustanovama i javnim poduzećima čiji je osnivač Županija, grad ili općina, te u gospodarskim društvima u kojima Županija, grad ili općina sudjeluju sa više od 50% ukupnog kapitala, prijem u radni odnos vrši se nakon provedene procedure obveznog javnog oglašavanja za prijem u radni odnos.",
+    "(3) Vlada Županije će donijeti uredbu kojom će propisati postupak prijema u radni odnos u zavodima, agencijama, ravnateljstvima i pravnim osobama s javnim ovlaštenjima na teritoriju Županije, grada ili općine, u javnim ustanovama i javnim poduzećima čiji su osnivači Županija, grad ili općina, te u gospodarskim društvima u kojima Županija, grad ili općina sudjeluju sa više od 50% ukupnog kapitala."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "23/25 čl. 3",
+  "article": "čl. 28",
+  "paragraphs": [
+   "Poslodavac je dužan radniku, uz pisani dokaz, dostaviti fotokopije prijava na obvezno osiguranje odmah na početku rada, kao i svake promjene osiguranja koja se tiče radnika."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "23/25 čl. 3",
+  "article": "čl. 28",
+  "field": "heading",
+  "text": "(Dostava radniku fotokopije prijave na obvezno osiguranje)"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "23/25 čl. 4",
+  "article": "čl. 47",
+  "after": 1,
+  "text": "(2) Izuzetno godišnji odmor može trajati i dulje od 30 radnih dana, ukoliko je to uređeno kolektivnim ugovorom, a prema prirodi posla i uvjetima rada."
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 4 st. (2)",
+  "article": "čl. 47",
+  "paragraph": 3,
+  "old": "(2) ",
+  "new": "(3) "
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "23/25 čl. 5 st. (1)",
+  "article": "čl. 75",
+  "paragraph": 2,
+  "expect": "(2) Plaća za obavljeni rad",
+  "text": "(2) Plaća za obavljeni rad i vrijeme provedeno na radu sastoji se od:\na) osnovne plaće;\nb) dijela plaće za radni učinak ukoliko je isti ostvaren i\nc) uvećane plaće iz članka 76. ovog Zakona."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "23/25 čl. 5 st. (2)",
+  "article": "čl. 75",
+  "paragraph": 4,
+  "expect": "(4) Radni učinak",
+  "text": "(4) Radni učinak definira poslodavac, sukladno općim propisima, kolektivnim ugovorom ili pravilnikom o radu."
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 6",
+  "article": "čl. 94",
+  "old": "c) kad radnik navrši 65 godina života i 20 godina staža osiguranja, ako se poslodavac i radnik drukčije ne dogovore;",
+  "new": "c) kad radnik navrši 65 godina života i 15 godina staža osiguranja (u skladu sa propisima o mirovinskom i invalidskom osiguranju), ako se poslodavac i radnik drugačije ne dogovore;"
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 6",
+  "article": "čl. 94",
+  "old": "d) kada radnik navrši 40 godina staža osiguranja, bez obzira na godine života, ako se poslodavac i radnik drukčije ne dogovore;",
+  "new": "d) kad radnik navrši 40 godina staža osiguranja (u skladu sa propisima o mirovinskom i invalidskom osiguranju), bez obzira na godine života, ako se poslodavac i radnik drugačije ne dogovore;"
+ },
+ {
+  "op": "repeal",
+  "by": "23/25 čl. 7",
+  "article": "čl. 122",
+  "through": "čl. 135"
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 8",
+  "article": "čl. 137",
+  "paragraph": 4,
+  "old": "kod poslodavca i poslodavac.",
+  "new": "kod poslodavca i poslodavac, a gdje se kao vlasnik pojavljuje Županija, grad ili općina, potrebno je prethodno pribaviti njihovu suglasnost."
+ },
+ {
+  "op": "insert_article",
+  "by": "23/25 čl. 9",
+  "after": "čl. 137",
+  "article": {
+   "article": "čl. 137a",
+   "heading": "(Stranke potpisnice kolektivnih ugovora)",
+   "paragraphs": [
+    "(1) Granski kolektivni ugovor za područja djelatnosti koja se financiraju iz proračuna ili izvanproračunskih fondova, zaključuju Vlada Županije, odnosno nadležna ministarstva s jedne strane i reprezentativni sindikati tih područja djelatnosti s druge strane.",
+    "(2) Granske kolektivne ugovore za javna poduzeća i javne ustanove čiji je osnivač Županija, grad ili općina, zaključuju reprezentativni sindikati i osnivači.",
+    "(3) Granske kolektivne ugovore za gospodarska društva u kojima Županija, grad ili općina sudjeluju sa više od 50% ukupnog kapitala, pored reprezentativnog sindikata, zaključuju predstavnici nositelja državnog kapitala uz sudjelovanje reprezentativnog udruženja poslodavaca, osim ako nije drugačije uređeno sporazumom Vlade Županije, gradonačelnika ili načelnika općine sa reprezentativnim udruženjem poslodavaca.",
+    "(4) U postupku pregovaranja radi zaključivanja kolektivnih ugovora iz stavka (1), (2) i (3) ovog članka, reprezentativni sindikat dužan je surađivati sa drugim sindikatima sa manjim brojem članova, radi izražavanja interesa zaposlenih koji su učlanjeni u taj sindikat."
+   ]
+  }
+ },
+ {
+  "op": "repeal",
+  "by": "23/25 čl. 10",
+  "article": "čl. 148",
+  "through": "čl. 153"
+ },
+ {
+  "op": "insert_article",
+  "by": "23/25 čl. 11",
+  "after": "čl. 162",
+  "article": {
+   "article": "čl. 162a",
+   "heading": "(Zaključivanje ugovora o obavljanju privremenih i povremenih poslova sa studentom, odnosno sa osobom upisanom na akreditiranu visokoškolsku ustanovu)",
+   "paragraphs": [
+    "(1) Izuzetno od članka 162. ovog Zakona, za obavljanje privremenih i povremenih poslova može se zaključiti ugovor o obavljanju privremenih i povremenih poslova i sa studentom, odnosno sa osobom upisanom na akreditiranu visokoškolsku ustanovu koja studij pohađa redovito, izvanredno, učenjem na daljinu ili kombiniranjem ova tri načina studiranja na način utvrđen statutom visokoškolske ustanove, u skladu sa propisima kojima se uređuje visoko obrazovanje u Županiji.",
+    "(2) Ugovor iz stavka (1) ovog članka može se zaključiti isključivo za poslove koji nisu poslovi sa povećanim rizikom u skladu sa propisima iz oblasti zaštite na radu, te za poslove za koje se kod poslodavca zaključuje ugovor o radu na određeno vrijeme (sezonski i pomoćni poslovi), sa punim ili nepunim radnim vremenom.",
+    "(3) Ugovor iz stavka (1) ovog članka osoba može zaključiti najviše dva puta u tijeku jedne kalendarske godine, na razdoblje koje može ukupno trajati najduže 180 dana u tijeku kalendarske godine.",
+    "(4) Osoba koja zaključuje ugovor iz stavka (1) ovog članka, dužna je dostaviti poslodavcu odgovarajući dokaz (potvrdu ili uvjerenje) o svom statusu, izdat od strane akreditirane visokoškolske ustanove kod koje studij pohađa redovno, izvanredno, učenjem na daljinu ili kombiniranjem ova tri modela studiranja.",
+    "(5) Osoba iz stavka (1) ovog članka ne može biti mlađa od 18 niti starija od 26 godina života.",
+    "(6) Osobi iz stavka (1) ovog članka, koja obavlja privremene i povremene poslove, osigurava se odmor u tijeku rada pod istim uvjetima kao i za radnike u radnom odnosu i druga prava, u skladu sa propisima o mirovinskom i invalidskom osiguranju."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (3)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n71. ako ne isplati plaću u roku utvrđenom u članku 79. stavak (1) ovog zakona.",
+  "new": "\n72. postupi suprotno odredbi članka 162a. ovog Zakona."
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n70. ",
+  "new": "\n71. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n69. ",
+  "new": "\n70. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n68. ",
+  "new": "\n69. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n67. ",
+  "new": "\n68. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n66. ",
+  "new": "\n67. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n65. ",
+  "new": "\n66. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n64. ",
+  "new": "\n65. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n63. ",
+  "new": "\n64. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n62. ",
+  "new": "\n63. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n61. ",
+  "new": "\n62. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n60. ",
+  "new": "\n61. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n59. ",
+  "new": "\n60. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n58. ",
+  "new": "\n59. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n57. ",
+  "new": "\n58. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n56. ",
+  "new": "\n57. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n55. ",
+  "new": "\n56. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n54. ",
+  "new": "\n55. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (2)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n53. ",
+  "new": "\n54. "
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 12 st. (1)",
+  "article": "čl. 167",
+  "paragraph": 1,
+  "old": "\n54. ne uruči",
+  "new": "\n53. iz neopravdanih razloga ne isplati plaću u roku utvrđenom u članku 79. stavku (1) ovog Zakona, sa svim pripadajućim doprinosima,\n54. ne uruči"
+ }
+]

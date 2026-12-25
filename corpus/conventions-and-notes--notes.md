@@ -264,6 +264,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o oružju i streljivu (MH-1666) | `notes/canton-zapadnohercegovacki.md` |
 | Salary base decisions and the police pay decree (MH-1862) | `notes/canton-zapadnohercegovacki.md` |
 | Police collective agreement (MH-1871) | `notes/canton-zapadnohercegovacki.md` |
+| Zakon o radu (MH-1884) | `notes/canton-zapadnohercegovacki.md` |
 | Spatial planning and construction laws (MH-217) | `notes/canton-zapadnohercegovacki--spatial-planning.md` |
 | Health care laws (MH-177) | `notes/canton-zenicko-dobojski.md` |
 | Zakon o prostornom uređenju i građenju (MH-181) | `notes/canton-zenicko-dobojski.md` |

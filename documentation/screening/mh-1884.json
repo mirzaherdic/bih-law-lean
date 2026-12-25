@@ -1,0 +1,399 @@
+{
+ "issue": "MH-1884",
+ "kind": "sweep",
+ "title": "Ingest the ŽZH Zakon o radu and compare the interior ministry's collective agreement with it and with the canton's civil servants, employees and budget users' pay laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-radu",
+   "fingerprint": "e949026ce27259a4171856443a662a9db6dbad4ebda17f0619969950c0277054",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+   "fingerprint": "3656645e97b9afc60735c21c83c6458cb04dbed5776ee8c7675f3e26ea7a2c92",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "735cd69aa925dd744ff6bcf12b7be6efb67a90d037203a4d3ae375f00058c45f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "650c5dcb12f6fba7d255af93acd48d5762ba67189d55e0c5f226fe572e567893",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke",
+   "fingerprint": "7deea8116c01188f194bee893c14c6b6bf17338f59693f23991ac4759be75ac0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ŽZH Zakon o radu čl. 1–177",
+     "ŽZH police agreement čl. 1–67 against it",
+     "ŽZH civil servants law čl. 1, 5, 6, 18, 19, 23, 35, 39–60, 68 against the agreement",
+     "ŽZH employees law čl. 1, 2, 5, 6, 19–50 against the agreement",
+     "ŽZH pay law of budget users čl. 1–8, 11–18, 20, 22–45, 55–60 against the agreement",
+     "FBiH Zakon o radu čl. 1, 19, 47, 50, 53, 76, 105, 111, 141 against the agreement"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-radu",
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke",
+     "fbih/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "The agreement read against the canton's labour law and, for civil servants and employees, against their laws. Ten pairs; BIH-2530 now also rests on the canton's own law. The rest read and not added, with reasons in the leads file.",
+    "findings": [
+     "BIH-2564",
+     "BIH-2565",
+     "BIH-2566",
+     "BIH-2567",
+     "BIH-2568",
+     "BIH-2569",
+     "BIH-2570",
+     "BIH-2571",
+     "BIH-2572",
+     "BIH-2573"
+    ],
+    "related": [
+     "BIH-2431",
+     "BIH-2524",
+     "BIH-2525",
+     "BIH-2526",
+     "BIH-2527",
+     "BIH-2528",
+     "BIH-2529",
+     "BIH-2530",
+     "BIH-2531",
+     "BIH-2532"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ŽZH Zakon o radu čl. 1–177"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "The labour law within itself and against the FBiH labour, strike, representativeness and labour disputes laws and the canton's civil service laws was not searched.",
+    "issue": "MH-1896"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽZH police agreement čl. 28"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "The agreement has no table by categories (MH-1871); the pay grades of the pay law were searched in MH-947."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ŽZH Zakon o radu čl. 1–177"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "Tables and lists of cases of the labour law.",
+    "issue": "MH-1896"
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ŽZH police agreement čl. 11, 35, 37, 39",
+     "ŽZH pay law of budget users čl. 27, 37, 40"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "One amount against a table by years (six salaries; three, six and ten in čl. 37): two sources with a computed value each, which run.py does not take. Read by hand; the first row collides and is under semantic. The table itself was searched in MH-947 (zzh-zpkp-37)."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ŽZH Zakon o radu čl. 1–177"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "Notice periods, severance, leave and fines of the labour law.",
+    "issue": "MH-1896"
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH police agreement čl. 1–67 against it",
+     "ŽZH civil servants law čl. 1, 5, 6, 18, 19, 23, 35, 39–60, 68 against the agreement",
+     "ŽZH employees law čl. 1, 2, 5, 6, 19–50 against the agreement",
+     "ŽZH pay law of budget users čl. 1–8, 11–18, 20, 22–45, 55–60 against the agreement"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "No rule of the agreement for civil servants and employees that can never apply."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ŽZH Zakon o radu čl. 1–177"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "Čl. 170 and 173 cite articles deleted by 23/25 and are transitional; the rest was not searched.",
+    "issue": "MH-1896"
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH police agreement čl. 1–67 against it",
+     "ŽZH civil servants law čl. 1, 5, 6, 18, 19, 23, 35, 39–60, 68 against the agreement",
+     "ŽZH employees law čl. 1, 2, 5, 6, 19–50 against the agreement",
+     "ŽZH pay law of budget users čl. 1–8, 11–18, 20, 22–45, 55–60 against the agreement"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "No duty that cannot be met."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ŽZH Zakon o radu čl. 1–177"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "Duties of the labour law, among them the conciliation of čl. 154 st. 3 after čl. 148 to 153 were deleted.",
+    "issue": "MH-1896"
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH Zakon o radu čl. 77",
+     "ŽZH police agreement čl. 1–67",
+     "ŽZH civil servants law čl. 5a, 15, 16, 23, 36, 62a",
+     "ŽZH pay law of budget users čl. 2, 35, 41"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-radu",
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "14 definitions, one of them in the labour law ('rad jednake vrijednosti', čl. 77 st. 2) and none in the agreement; no term twice, no circle.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-radu corpus/canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj corpus/canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj corpus/canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke corpus/canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH police agreement čl. 1–67 against it",
+     "ŽZH civil servants law čl. 1, 5, 6, 18, 19, 23, 35, 39–60, 68 against the agreement",
+     "ŽZH employees law čl. 1, 2, 5, 6, 19–50 against the agreement",
+     "ŽZH pay law of budget users čl. 1–8, 11–18, 20, 22–45, 55–60 against the agreement"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "What the agreement leaves out for civil servants and employees goes to their laws and the labour law (its čl. 3 st. (3); ZDS čl. 54; ZN čl. 2)."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ŽZH Zakon o radu čl. 1–177"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "The labour law's own domain.",
+    "issue": "MH-1896"
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH Zakon o radu čl. 1–177",
+     "ŽZH police agreement čl. 1–67 against it",
+     "ŽZH civil servants law čl. 1, 5, 6, 18, 19, 23, 35, 39–60, 68 against the agreement",
+     "ŽZH employees law čl. 1, 2, 5, 6, 19–50 against the agreement",
+     "ŽZH pay law of budget users čl. 1–8, 11–18, 20, 22–45, 55–60 against the agreement"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-radu",
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "The agreement ends by about 10. 12. 2026; the pay law applies from 1. 6. 2026 and ended the pay provisions of the two civil service laws; 23/25 (in force 29. 10. 2025) turned čl. 19 round, from the law's own rule to the most favourable right, and raised the ceiling of čl. 47; the findings say what held before. The dates limit five of the ten findings and make none."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ŽZH Zakon o radu čl. 1–177"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "The transitional provisions of 11/17 and 23/25 (čl. 168 to 177; 23/25 čl. 14).",
+    "issue": "MH-1896"
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽZH Zakon o radu čl. 1–177",
+     "ŽZH police agreement čl. 1–67 against it",
+     "ŽZH civil servants law čl. 1, 5, 6, 18, 19, 23, 35, 39–60, 68 against the agreement",
+     "ŽZH employees law čl. 1, 2, 5, 6, 19–50 against the agreement",
+     "ŽZH pay law of budget users čl. 1–8, 11–18, 20, 22–45, 55–60 against the agreement",
+     "FBiH Zakon o radu čl. 1, 19, 47, 50, 53, 76, 105, 111, 141 against the agreement"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-radu",
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke",
+     "fbih/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "No several duties on parts of one whole in the pairs compared."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ŽZH Zakon o radu čl. 1–177"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1884-zzh-labour-law-police-agreement.md"
+    ],
+    "note": "Not looked for in the labour law.",
+    "issue": "MH-1896"
+   }
+  ]
+ }
+}

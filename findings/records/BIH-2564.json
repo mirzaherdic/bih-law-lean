@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2564",
+  "title": "Overtime worked at night by a civil servant or employee of the ŽZH interior ministry from 1 June 2026: only the higher of the two supplements (ŽZH police collective agreement 20/24 čl. 33 st. 2) vs both, as the compensations do not exclude each other (ŽZH pay law of budget users čl. 27 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 33 st. 2",
+      "quote": "Gore navedeni dodaci međusobno se isključuju i primjenjuje se onaj koji je najpovoljniji za djelatnika osim naknade pod točkom j)."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 33 st. 1",
+      "quote": "40% za rad noću između od 22.00 do 06.00 sati"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama korisnika Proračuna Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 14/26",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1411_nas-zakon-o-placama-14-26.pdf",
+      "article": "čl. 27 st. 2",
+      "quote": "Naknade iz stavka (1) ovoga članka se međusobno ne isključuju, osim naknade za pripravnost za rad."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama korisnika Proračuna Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 14/26",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1411_nas-zakon-o-placama-14-26.pdf",
+      "article": "čl. 27 st. 1",
+      "quote": "U slučaju prekovremenog rada, rada u neradne dane, noćnog rada i rada u dane državnih praznika, blagdana i za vrijeme pripravnosti za rad, državni službenik i namještenik ima pravo na naknadu osnovne plaće"
+    }
+  ],
+  "explanation": "Found in MH-1884. Addressee: the ministry, which calculates the pay. Witness: an employee of the ministry works two hours of overtime from 22 to 24 on a working day in July 2026: by the agreement 40% for the night or 40% for overtime, never both; by the law one compensation for overtime and one for night work. The same holds for overtime on a Sunday or a holiday. Here the agreement gives less than the law, so its most favourable clause does not support it either. Priority: the agreement regulates rights 'sukladno zakonu i drugim propisima' (ŽZH Zakon o radu čl. 140 st. 1), so it stands below the law. The pay law is also later. The agreement's čl. 64 st. (3) tells the parties to bring it into line with a new pay law and changes nothing by itself. Its own čl. 3 st. (3) (the most favourable right) stands in the lower act and does not settle it, and čl. 19 of the Zakon o radu lets an agreement give more than 'ovaj Zakon' only, that is the Zakon o radu itself. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. The pay law applies from 1. 6. 2026 (čl. 60), so this pair concerns the months from June 2026 to the end of the agreement. Doubts: (1) the law leaves the percentages to a decree of the Government (čl. 27 st. 5), which was not found; until it is adopted the earlier rules apply (čl. 59), and these may have excluded the supplements too; (2) the pay law does not bind police officers (čl. 1 st. 2); for them the police pay law 14/26 čl. 17 has no such rule.",
+  "found_in": "MH-1884",
+  "found_at": "2026-12-25"
+}

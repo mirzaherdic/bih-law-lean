@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2570",
+  "title": "Probation of a civil servant or employee of the ŽZH interior ministry who was absent with good reason: prolonged by the days of absence (ŽZH police collective agreement 20/24 čl. 8 st. 2) vs six months in all (ŽZH Zakon o državnim službenicima čl. 35 st. 1) and three months (ŽZH Zakon o namještenicima čl. 28 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 8 st. 2",
+      "quote": "trajanje probnog rada se produžuje na onoliko dana koliko je bio opravdano odsutan."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+      "article": "čl. 35 st. 1",
+      "quote": "i ukupno traje šest mjeseci, osim ako ovim Zakonom nije drugačije utvrđeno."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+      "article": "čl. 54",
+      "quote": "Na državnog službenika primjenjuju se Zakon o radu, ostali zakoni i kolektivni ugovori kojima se određuju prava i obveze iz radnih odnosa, osim ako ovim Zakonom nije drugačije utvrđeno."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o namještenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 6/21 – pročišćeni tekst (16/08, 14/13, 6/20)",
+      "url": "https://uip-zzh.com/files/zakoni/23/6-21b.pdf",
+      "article": "čl. 28 st. 1",
+      "quote": "Namještenici koji se primaju u radni odnos putem javnog natječaja podliježu obvezi probnog rada koji traje tri mjeseca."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o namještenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 6/21 – pročišćeni tekst (16/08, 14/13, 6/20)",
+      "url": "https://uip-zzh.com/files/zakoni/23/6-21b.pdf",
+      "article": "čl. 2",
+      "quote": "Na radno-pravni status namještenika u tijelima državne službe koji nije uređen ovim zakonom primjenjuju se županijski propisi o radu i kolektivni ugovori."
+    }
+  ],
+  "explanation": "Found in MH-1884. Twin of BIH-2529 (police officers). Addressee: the head of the body (the minister), who confirms the appointment or ends the employment on the assessment at the end of probation. Witness: an employee who starts on 1 March 2025 and is ill for 20 days in April: by the law probation ends at the end of May and the assessment is due, by the agreement it goes on for 20 days, in which the employment can still end for a bad assessment. Both laws prolong probation for one reason only, a bad assessment, at the servant's request (čl. 35 st. 4; čl. 28 st. 5). Priority: the agreement regulates rights 'sukladno zakonu i drugim propisima' (ŽZH Zakon o radu čl. 140 st. 1), so it stands below the law. Čl. 54 of the civil servants law lets collective agreements in only 'osim ako ovim Zakonom nije drugačije utvrđeno', and čl. 2 of the employees law only for what that law does not regulate. That names the law's rule as the one to apply; read as in MH-1070 (docs/method/conflicts.md), the lower rule stays a finding. Its own čl. 3 st. (3) (the most favourable right) stands in the lower act and does not settle it, and čl. 19 of the Zakon o radu lets an agreement give more than 'ovaj Zakon' only, that is the Zakon o radu itself, and only since 29. 10. 2025 (23/25 čl. 1); until 28. 10. 2025 its čl. 19 st. 1 said that where that law, a law of the Federation or an agreement regulated a right differently, the canton's Zakon o radu applied. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. The Zakon o radu (čl. 21) has a maximum of six months and nothing on absence, so for a worker under that law alone an agreement of three months could be prolonged. Doubts: (1) the laws may be silent on absence, a matter they do not regulate, for which they let agreements in; (2) probation is a measure of work done, and a time without work may not run; 'ukupno traje' speaks for calendar time.",
+  "found_in": "MH-1884",
+  "found_at": "2026-12-25"
+}

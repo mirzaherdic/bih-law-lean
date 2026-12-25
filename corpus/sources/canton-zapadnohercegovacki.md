@@ -305,3 +305,13 @@ Recipe: `scripts/corpus/administrative_fees.py --act zzh`.
 - **Before it**: a decision published in 6/10 and amended in 10/14, 11/14 and 15/15, by a list of acts in an archived page of uip-zzh.com (`zakoni?id=6`). Its text was not found, so whether another amendment followed is not known.
 - **Tried without a text**: uip-zzh.com (503), mfzzh.gov.ba, vladazzh.gov.ba, mupzzh.ba. The gazette's own site needs a login. The amount before May 2025 cannot be calculated back from the 7%, since the amount after it is not known either.
 - **To obtain**: Narodne novine ŽZH 11/25 and 15/15. Follow-up: MH-1862.
+
+## ŽZH: Zakon o radu (MH-1884)
+
+Recipe: `scripts/corpus/zzh_labour.py` (both files with their SHA-256; edits in `scripts/corpus/amendments/canton-zapadnohercegovacki-zakon-o-radu.json`). Searched on 2026-12-25. Both texts are openly posted; the gazette's archive was not used.
+
+- **11/17** (10. 8. 2017): the labour ministry's gazette pages with a text layer (`mzrss-zzh.com`, page `/index.php/propisi1`, 'sektor rada').
+- **23/25** (21. 10. 2025): the Ministry of Justice's file with both gazettes (`mpiuzzh.gov.ba/Zakoni.aspx`, `zakon-o-radu-11-17_23-25.pdf`), a scan with recognised text; the amending law is on pp. 25–27.
+- **Amendments between**: none; 23/25 names the law with 11/17 only. **After 23/25**: the two ministries' lists name no later one; the gazette's issues of 2026 were not read.
+- **Other places**: `uip-zzh.com` posts 23/25 on its own but answered 503. The Assembly's bill of the amending law (`Documents/2025/7029/`) is a scan without text.
+- **Print**: a stray closing quotation mark at the end of čl. 165 st. 5; the title of part VI lacks 'POGLAVLJE'; čl. 168 ends with a comma.
