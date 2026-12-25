@@ -1,0 +1,53 @@
+{
+  "id": "BIH-2299",
+  "title": "Municipal mayor suddenly unable to act who has authorised no one: no provision says who stands in (FBiH law 19/08 čl. 7)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/08",
+      "article": "čl. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/6bos.htm",
+      "quote": "Ovim Zakonom uređuje se izbor, prestanak mandata, opoziv i zamjena načelnika općina u Federaciji Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/08",
+      "article": "čl. 7 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/6bos.htm",
+      "quote": "Načelnika za vrijeme privremene odsutnosti ili spriječenosti zamjenjuje dužnosnik ili djelatnik općinskih organa uprave, kojeg on ovlasti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/08",
+      "article": "čl. 7 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/6bos.htm",
+      "quote": "Dužnost načelnika u slučaju prestanka mandata u smislu člana 5. ovog Zakona i u slučaju opoziva u smislu člana 6. ovog Zakona, do ponovnog izbora načelnika, vrši osoba izabrana od općinskog vijeća"
+    }
+  ],
+  "defect": {
+    "domain": "the replacement of municipal mayors in the Federation, which čl. 1 says the act governs ('uređuje se … zamjena načelnika općina')",
+    "domain_norm": 1,
+    "situation": "A mayor is unconscious in hospital after an accident and has authorised nobody. The term goes on (none of the grounds of Izborni zakon čl. 1.10 has occurred), so čl. 7 st. 2 does not apply; čl. 7 st. 1 gives the replacement to the person 'kojeg on ovlasti', and there is none.",
+    "searched": [
+      "19/08 whole (13 articles)",
+      "the Izborni zakon BiH čl. 1.10, 2.9, 13.7 and chapter 14",
+      "49/06 čl. 12 to 16 and a search of the law for absence, incapacity and replacement: nothing",
+      "35/05 (organisation of administrative bodies): searched for replacement, deputy, absence and incapacity, and čl. 62 read: nothing on who replaces the mayor",
+      "the FBiH Constitution čl. VI.3 to VI.6"
+    ],
+    "not_discretion": "The choice of the person is the mayor's own, and the situation is one where the mayor cannot make it; no other body is given the choice. Čl. 7 st. 2 lets the council choose only after the term has ended or the mayor is recalled. 19/08 does not order the mayor to authorise someone in advance."
+  },
+  "explanation": "Found in MH-1394 (documentation/leads/mh-1394-municipal-mayors.md). Candidate only (gap is a candidate-only kind). While it lasts, no one can sign the municipality's rulings, payments or contracts for the mayor. In Kanton Sarajevo the older cantonal law fills it (čl. 33 st. 2: the person named by the municipal statute), and so does Kanton 10 (čl. 21 st. 5: the chair of the council, BIH-2274); the Unsko-sanski, Posavina and Zapadnohercegovački laws send the question back to 19/08 (čl. 26, 22, 23). Doubts: (1) a municipal statute may name a person for this case, which 19/08 does not forbid; no statute was read; (2) 'kojeg on ovlasti' may be read as expecting a standing authorisation given on taking office, so that the case arises only from the mayor's omission; (3) an existing authorisation of a head of service for single matters may cover part of the work.",
+  "status": "candidate",
+  "found_in": "MH-1394",
+  "found_at": "2026-12-25"
+}

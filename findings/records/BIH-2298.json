@@ -1,0 +1,60 @@
+{
+  "id": "BIH-2298",
+  "title": "Tie for the highest number of votes between two candidates for municipal mayor (FBiH law 19/08 čl. 4 st. 2): neither that law nor the Izborni zakon BiH says who is elected",
+  "kind": "gap",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/08",
+      "article": "čl. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/6bos.htm",
+      "quote": "Ovim Zakonom uređuje se izbor, prestanak mandata, opoziv i zamjena načelnika općina u Federaciji Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/08",
+      "article": "čl. 4 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/6bos.htm",
+      "quote": "Za načelnika je izabran onaj kandidat koji je dobio najveći broj glasova."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/08",
+      "article": "čl. 9",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/6bos.htm",
+      "quote": "verifikovanje izbornih rezultata i ponovni, odgođeni i prijevremeni izbori regulirani su Izbornim zakonom i direktno se primjenjuju na izbor načelnika"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 13.5 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Ako je rezultat isti zbog identičnih količnika, mandat se dodjeljuje žrijebanjem."
+    }
+  ],
+  "defect": {
+    "domain": "the election of municipal mayors in the Federation, which čl. 1 says the act governs ('uređuje se izbor … načelnika općina')",
+    "domain_norm": 1,
+    "situation": "After the counts and recounts are final, the two leading candidates for mayor of a municipality have exactly the same number of valid votes. Čl. 4 st. 2 elects 'onaj kandidat koji je dobio najveći broj glasova'; two candidates share the highest number, and the municipality has one mayor.",
+    "searched": [
+      "19/08 whole (13 articles)",
+      "the Izborni zakon BiH, by words for lot, equal and identical votes (žrijeb, isti broj glasova, identični količnici): čl. 9.8 st. 1, 9.12g st. 3, 9.15, 9.17, 10.7 st. 1, 11.7 st. 1, 13.5 st. 3, 13.14 st. 15, each for its own allocation; čl. 13.7 (mayors), 2.9, 5.29, 5.30 (results and recounts) and chapter 14 (repeat, postponed and early elections) read",
+      "the FBiH Constitution čl. VI.3 and VI.5; 49/06 čl. 12 to 15"
+    ],
+    "not_discretion": "No body is given the choice between two candidates with equal votes. The Commission establishes and confirms the results (Izborni zakon čl. 2.9, 5.29) and adopts regulations for carrying out the law, which is no power to pick the winner. Each rule on lots is tied to its own allocation: čl. 13.5 st. 3 to equal quotients in the division of council seats, čl. 13.14 st. 15 to minority lists. A repeat or postponed election needs an annulment or a vote not held."
+  },
+  "explanation": "Found in MH-1394 (documentation/leads/mh-1394-municipal-mayors.md). Candidate only (gap is a candidate-only kind). The same defect for mayors as BIH-0533 for the Presidency of BiH and the President of RS; that finding does not search mayors or this law. In a small municipality an exact tie is less remote than in those elections. Doubts: (1) the Commission's regulations on results are not in the corpus and were not read; (2) a reader may apply čl. 13.5 st. 3 by analogy; (3) the statute of a municipality could settle it (Izborni zakon čl. 13.7 names the statute), which was not checked for any municipality.",
+  "status": "candidate",
+  "found_in": "MH-1394",
+  "found_at": "2026-12-25"
+}

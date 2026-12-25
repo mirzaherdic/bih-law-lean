@@ -283552,5 +283552,213 @@
         }
       ]
     }
+  },
+  "fbih-nacelnici-12": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                5
+              ],
+              "čl. 12 st. 1 row 1",
+              "čl. 12 st. 1 row 2"
+            ],
+            [
+              [
+                5
+              ],
+              "čl. 12 st. 1 row 2",
+              "čl. 12 st. 1 row 1"
+            ],
+            [
+              [
+                15
+              ],
+              "čl. 12 st. 1 row 2",
+              "čl. 12 st. 1 row 3"
+            ],
+            [
+              [
+                15
+              ],
+              "čl. 12 st. 1 row 3",
+              "čl. 12 st. 1 row 2"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c12_1_r1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c12_1_r2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c12_1_r3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                15
+              ]
+            ]
+          }
+        ],
+        "c12_1_r4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c12_1_r1 c12_1_r2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c12_1_r1 c12_1_r3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c12_1_r1 c12_1_r4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c12_1_r2 c12_1_r1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c12_1_r2 c12_1_r3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c12_1_r2 c12_1_r4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c12_1_r3 c12_1_r1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                15
+              ]
+            ]
+          }
+        ],
+        "c12_1_r3 c12_1_r2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ],
+        "c12_1_r3 c12_1_r4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                15
+              ]
+            ]
+          }
+        ],
+        "c12_1_r4 c12_1_r1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          }
+        ],
+        "c12_1_r4 c12_1_r2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          }
+        ],
+        "c12_1_r4 c12_1_r3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

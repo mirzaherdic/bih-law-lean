@@ -1,0 +1,175 @@
+{
+ "issue": "MH-1394",
+ "kind": "sweep",
+ "title": "Find candidates: the FBiH law on municipal mayors (19/08) within itself and against the Izborni zakon BiH, the FBiH Constitution, the pay law 45/10 and the cantonal laws on local self-government",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-izboru-prestanku-mandata-opozivu-i-zamjeni-nacelnika-opcina-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "a2a1015540a77703983d24a913c06ea36e5526d8cbe5951fc8dd1e813877d822",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–13"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1394-municipal-mayors.md"
+    ],
+    "note": "Every article read, within the act and against the provisions the leads file lists of the Izborni zakon BiH, the FBiH Constitution, 45/10, 49/06, 35/05 and the Kanton Sarajevo, Unsko-sanski, Posavina and Zapadnohercegovački laws. The pay law's čl. 11 does not reach mayors. The dropped pairs are in the leads file with their reasons.",
+    "findings": [
+     "BIH-2294",
+     "BIH-2295",
+     "BIH-2297"
+    ],
+    "related": [
+     "BIH-1973",
+     "BIH-2272",
+     "BIH-2273",
+     "BIH-2274"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–13"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1394-municipal-mayors.md"
+    ],
+    "note": "The cases the act sorts (temporary absence, end of the term, recall; who starts a recall) are each decided by one provision, so no two rules sort one category. The tool takes one act; the comparison with other acts was made by reading (semantic).",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 12"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1394-municipal-mayors.md",
+     "scripts/discovery/schedules/fbih-nacelnici-12.json"
+    ],
+    "note": "Months of full pay by years of service: collisions at exactly five and exactly 15 years, no gap. Reread: 'do' is read with its end included, which the last line ('preko 25') supports.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-nacelnici-12"
+    ],
+    "findings": [
+     "BIH-2296"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–11, 13"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1394-municipal-mayors.md"
+    ],
+    "note": "The other numbers (čl. 4 st. 3, 6 st. 1, 3, 8, 10, 11) stand once each for their case. The 60 days of čl. 8 against the periods of Izborni zakon čl. 14.3 are two acts, read by hand (semantic)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–13"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1394-municipal-mayors.md"
+    ],
+    "note": "Every condition and in-text reference read. Čl. 10 st. 1 names a day of application the act does not set, which leaves that limit empty but the 60 days standing; čl. 11 excepts from čl. 6 and does not empty it.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–13"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1394-municipal-mayors.md"
+    ],
+    "note": "Every time limit read with what starts it. Čl. 6 st. 2, 3 can be met. Čl. 8 can be met taken alone; that it cannot be met together with Izborni zakon čl. 14.3 st. 3 when the Commission learns late is recorded as a duty conflict (BIH-2295). Čl. 10 st. 1 is spent.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the definitions of the act"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1394-municipal-mayors.md"
+    ],
+    "note": "definitions.py finds no definition (two abbreviations only), no circle and no pair of one term.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-izboru-prestanku-mandata-opozivu-i-zamjeni-nacelnika-opcina-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1 (domain) with čl. 2–12"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1394-municipal-mayors.md"
+    ],
+    "note": "The express domain of čl. 1 (election, end of the term, recall, replacement) read against the act and the acts it refers to. Two situations have no outcome: a tie, and a mayor unable to act who authorised no one. The body that holds the recall vote is not named, but the outcome is given (leads file).",
+    "findings": [
+     "BIH-2298",
+     "BIH-2299"
+    ],
+    "related": [
+     "BIH-0533"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 10, 13",
+     "49/06 čl. 58",
+     "45/10 čl. 69, 70",
+     "Izborni zakon čl. 14.3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1394-municipal-mayors.md"
+    ],
+    "note": "19/08 is in force since 17. 4. 2008 and no amendment or repeal was found (meta.json). It ended only 20/04, not the cantonal provisions; 49/06 čl. 58 st. 4 ended only provisions contrary to 49/06; 45/10 čl. 69 does not name 19/08. The norms of every candidate are in force together today, as far as the amendment checks go."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–13"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1394-municipal-mayors.md"
+    ],
+    "note": "No quotas or shares on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

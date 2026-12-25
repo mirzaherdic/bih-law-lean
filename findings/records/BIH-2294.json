@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2294",
+  "title": "Dismissal of the municipal mayor in Kanton Sarajevo: by two thirds of the elected councillors (KS Zakon o lokalnoj samoupravi čl. 28 st. 2) vs only by the vote of the citizens (FBiH law 19/08 čl. 6 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi",
+      "gazette": "Službene novine Kantona Sarajevo 22/00 – prečišćeni tekst (19/97, 14/00)",
+      "article": "čl. 28 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/b657e1d509a6da8e5172cf95d010e7e4.pdf",
+      "quote": "Općinski načelnik biće smijenjen ako se za njegovu smjenu izjasni dvotrećinska većina izabranih općinskih vijećnika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/08",
+      "article": "čl. 6 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/6bos.htm",
+      "quote": "Ako općinsko vijeće donese odluku o prihvaćanju inicijative opoziva načelnika, provodi se postupak u kojem građani odlučuju direktnim tajnim glasanjem. Mandat načelnika prestaje ukoliko natpolovična većina građana koji su glasali donese odluku o opozivu načelnika."
+    }
+  ],
+  "explanation": "Found in MH-1394 (documentation/leads/mh-1394-municipal-mayors.md). Witness: two thirds of the elected councillors vote to remove the mayor. Under the cantonal law the mayor is thereby dismissed; under 19/08 the council's decision only opens the procedure in which the citizens decide by direct secret vote, and the mayor stays in office unless a majority of those voting recalls them. The mayor cannot be both out of office and in it until the vote. The council's power to dismiss stands also in čl. 29 item 5. The same defect as BIH-2273 (Kanton 10). The cantonal law is the official consolidated text 22/00 of a law of 1997; no later amendment or repeal was found (MH-1360). Čl. 58 st. 4 of 49/06 ended only provisions contrary to 49/06, which does not say how a mayor is dismissed. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) 'smjena' could be read as another institution than 'opoziv', but 19/08 regulates the end of the term and the recall of mayors (čl. 1) and names only the cases of čl. 5 (Izborni zakon čl. 1.10) and čl. 6, neither a dismissal by the council; (2) the rule belongs to the election by the council (čl. 28 st. 1, BIH-1973) and is a text left standing with it.",
+  "status": "candidate",
+  "found_in": "MH-1394",
+  "found_at": "2026-12-25"
+}

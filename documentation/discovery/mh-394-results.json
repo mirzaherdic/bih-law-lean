@@ -7842,6 +7842,114 @@
       "known": []
     },
     {
+      "id": "fbih-nacelnici-12",
+      "title": "FBiH law on municipal mayors (19/08) čl. 12: months of full pay after the mayor's office ends, by years of service (radni staž)",
+      "module": "BihLaw.Discovery.FbihNacelnici12",
+      "rules": 4,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 12 st. 1",
+          "status": "unsupported",
+          "why": "the event that ends the right early; it bears on every line alike and sorts no case, so it is not a condition of the grid. Each line's second period (9, 6 or 3 months at 50%) completes 12 months and follows from the first, so it is not a second outcome"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 12 st. 1 row 1",
+                "čl. 12 st. 1 row 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  6
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2296",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 12 st. 1 row 2",
+                "čl. 12 st. 1 row 3"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  16
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2296",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-naputak-sume-47",
       "title": "FBiH Naputak 44/10 points 42 and 47: the payment period of the charge for the generally beneficial functions of forests, by whether the payer is a resident natural person carrying on an independent activity as main occupation",
       "module": "BihLaw.Discovery.FbihNaputakSume47",
