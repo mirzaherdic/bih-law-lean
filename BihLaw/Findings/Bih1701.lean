@@ -41,6 +41,7 @@ Modelling choices.
   norms alike. The citizenship certificate and the extracts of tač. 2 raise the same question where a register in the Federation has the fact.
 * Čl. 14 st. 3 ('Izuzetno') has its own list for adapting the spelling of a name in a foreign extract: an exception here. That
   list asks for the extract too, and is not modelled.
+* Čl. 23 st. 2 (procedures begun under the earlier law) is the second exception; added in the cross-check (MH-1507).
 -/
 
 namespace BihLaw.Findings.Bih1701
@@ -62,6 +63,8 @@ structure Request where
   federationRegister : Bool
   /-- only the spelling of a name in a foreign extract is to be adapted (ZLI čl. 14 st. 3) -/
   spellingOfForeignExtract : Bool
+  /-- the procedure was begun under the earlier law on names (ZLI čl. 23) -/
+  begunUnderEarlierLaw : Bool
   deriving Repr
 
 /-- Facts from the register of births are needed to decide the request. For a change of name čl. 14 st. 2 tač. 1 says so. -/
@@ -87,12 +90,14 @@ def zmkSrc (article : String) : Source :=
     gazette := "Službene novine Federacije BiH 37/12, 80/14", article }
 
 /-- ZLI čl. 14 st. 2 tač. 1 (quoted above). Conditions encoded: a request for a change of name; the name is entered in a register
-in the Federation (čl. 1). Exception: čl. 14 st. 3. Compliant: the body requires the extract of the applicant. -/
+in the Federation (čl. 1). Exceptions: čl. 14 st. 3; čl. 23 st. 2. Compliant: the body requires the extract of the applicant. -/
 def enclosure : Norm Request Handling :=
   { source := zliSrc "čl. 14 st. 2 tač. 1"
     enacted := 20120202
     scope := fun r => r.matter = .nameChange ∧ r.federationRegister = true
-    exceptions := [{ source := zliSrc "čl. 14 st. 3", holds := fun r => r.spellingOfForeignExtract = true }]
+    exceptions :=
+      [{ source := zliSrc "čl. 14 st. 3", holds := fun r => r.spellingOfForeignExtract = true },
+       { source := zliSrc "čl. 23 st. 2", holds := fun r => r.begunUnderEarlierLaw = true }]
     deontic := .duty fun _ h => h.requiresOfApplicant = true }
 
 /-- ZMK čl. 6 st. 3 (quoted above). Conditions encoded: a body decides on a citizen's request (every situation); facts from the
@@ -106,8 +111,8 @@ def exOfficio : Norm Request Handling :=
 
 /-- The names law governs strictly fewer requests: a request for another right that needs birth data is only under the ZMK. -/
 theorem more_specific : MoreSpecific enclosure exOfficio := by
-  refine ⟨?_, ⟨.other true, true, false⟩, ⟨rfl, rfl⟩, fun h => Matter.noConfusion h.1⟩
-  intro ⟨m, _, _⟩ ⟨hm, hf⟩
+  refine ⟨?_, ⟨.other true, true, false, false⟩, ⟨rfl, rfl⟩, fun h => Matter.noConfusion h.1⟩
+  intro ⟨m, _, _, _⟩ ⟨hm, hf⟩
   cases hm
   exact ⟨trivial, hf⟩
 
@@ -117,15 +122,14 @@ theorem unsettled : ¬ Settled enclosure exOfficio ∧ ¬ Settled exOfficio encl
 
 /-- An ordinary change of surname; the birth is entered in Tuzla. -/
 def witness : Request :=
-  { matter := .nameChange, federationRegister := true, spellingOfForeignExtract := false }
+  { matter := .nameChange, federationRegister := true, spellingOfForeignExtract := false,
+    begunUnderEarlierLaw := false }
 
 theorem enclosure_applies : enclosure.applies witness := by
   refine ⟨⟨rfl, rfl⟩, ?_⟩
   intro e he
-  simp only [enclosure, List.mem_singleton] at he
-  subst he
-  intro h
-  exact Bool.noConfusion h
+  simp only [enclosure, List.mem_cons, List.not_mem_nil, or_false] at he
+  rcases he with he | he <;> subst he <;> intro h <;> exact Bool.noConfusion h
 
 /-- The witness in words: a person born and entered in Tuzla asks the cantonal ministry for a new surname and encloses no extract
 from the register of births. The names law makes the extract an enclosure the applicant must supply; the registers law makes the
