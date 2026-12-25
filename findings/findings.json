@@ -119455,5 +119455,76 @@
       }
     ],
     "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md). Addressee: the mayor and the council of a municipality or city in the canton. Witness: a municipality is to let two rooms of its office building to a cantonal ministry; the cantonal law has the mayor decide, 49/06 the council. The paragraph was written by 6/20 čl. 12 (in force 19. 3. 2020), so čl. 58 st. 4 of 49/06, which ended contrary provisions of cantonal laws on local self-government when it entered into force, does not reach it. The canton's own law on local self-government gives the decision on the municipality's property to the council too (3/09 čl. 19, 49 st. 3); within the canton the later and special rule of 6/20 settles that pair. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one (subordinate illegality). Doubt: the federal law 35/05 čl. 115 st. 2 has nearly the cantonal rule; if within federal law it survives against 49/06 as the special one, the federal law says the same as the canton's and nothing is left. Decide the companion finding on 35/05 čl. 115 st. 2 first."
+  },
+  {
+    "id": "BIH-2284",
+    "title": "Interpreter for an accused in misdemeanour proceedings who does not understand the language of the court: at the party's cost, as in every proceeding but criminal ones (FBiH courts law čl. 10 st. 2) vs free of charge (FBiH Zakon o prekršajima čl. 5 tač. 6)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "article": "čl. 10 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "quote": "stranci, na njen zahtjev, osigurati prijevod na ročištu ili prijevod odluke suda na jezik kojim se stranka služi u postupku i to u krivičnom postupku na trošak suda, a u svim ostalim postupcima na trošak stranke"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 5 tač. 6",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "dobiju besplatnu pomoć prevodioca ako ne razumiju jezik koji se upotrebljava u sudu"
+      }
+    ],
+    "explanation": "Who: a person accused of a misdemeanour who does not understand the language used in court, and the municipal court that hears the case. Witness: a foreign driver asks for a court decision on a misdemeanour order, asks for an interpreter at the hearing and is found responsible; the court decides who pays the interpreter. The courts law divides all proceedings in two: translation is at the court's cost 'u krivičnom postupku' and at the party's cost 'u svim ostalim postupcima' (čl. 10 st. 2). Misdemeanour proceedings are not criminal proceedings in this law, which lists 'krivični' and 'prekršajni predmeti' apart (čl. 27 tač. 1 and 3). The Zakon o prekršajima gives the accused free help of an interpreter (čl. 5 tač. 6; čl. 69 st. 7 binds the court to it at the hearing), and through čl. 18 st. 2 the rule of the criminal procedure law that translation costs are not charged (čl. 199 st. 5) applies as well. The court cannot both charge the accused and leave the help free. Priority: same order and rank. The Zakon o prekršajima is later (63/14 against 38/05) and special for the accused, and its čl. 113 st. 2 says that it applies where other laws in the Federation are contrary to it. But the courts law says the same of itself: 'U slučaju da je ovaj Zakon u suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon' (čl. 80 st. 2), with one exception, for special competences of the Supreme Court (st. 3), added by 52/14 a month before 63/14 was published. The two express clauses point opposite ways. Doubts: (1) of two clauses of equal rank the later may be held to prevail (čl. 113 st. 2), and lex posterior and lex specialis both point the same way: then the pair is settled for the Zakon o prekršajima, which is the likely result in practice; (2) čl. 10 st. 2 can be read as a general rule on languages between the official ones, for a party who understands the court but uses another language, and čl. 5 tač. 6 as the guarantee for one who does not understand: but its words 'jezik kojim se stranka služi' make no such difference; (3) 'krivični postupak' could be read in the wide sense of the European Convention, which covers misdemeanours (not decided here). Text: corpus/fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine and corpus/fbih/zakon-o-prekrsajima (amendments applied, no official consolidated text). Record: documentation/leads/mh-1384-courts-law.md.",
+    "found_in": "MH-1384",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2285",
+    "title": "First-instance court for a juvenile tried together with an adult: the municipal court, as in all criminal proceedings against minors (FBiH courts law čl. 27 tač. 1) vs the second-instance court (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 15 st. 2 with čl. 79 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "article": "čl. 27 tač. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "quote": "da u prvom stepenu sudi: … u svim krivičnim postupcima protiv maloljetnika"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 15 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Sud drugog stepena je nadležan odlučivati o žalbama protiv odluka prvostepenih sudova, a u slučajevima iz člana 79. stav (2) ovog zakona sudi u prvom stepenu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 79 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "postupak prema maloljetniku može se spojiti sa postupkom protiv punoljetne osobe"
+      }
+    ],
+    "explanation": "Who: a juvenile charged with an offence committed together with an adult, and the municipal and cantonal courts. Witness: a 17-year-old and an adult are charged with one aggravated murder, an offence punishable by at least ten years or long-term imprisonment (Krivični zakon FBiH čl. 166 st. 2); after the preparatory proceedings the judge for juveniles joins the two proceedings on the prosecutor's motion (čl. 79 st. 2). The courts law gives the municipal court the trial at first instance 'u svim krivičnim postupcima protiv maloljetnika' (čl. 27 tač. 1 a), fourth indent), with no reservation for other laws, although the first indent of the same item has one ('ako posebnim zakonom nije određena nadležnost drugog suda'). The law on juveniles says that in the cases of čl. 79 st. 2 the second-instance court tries at first instance (čl. 15 st. 2); above the municipal court that is the cantonal court (courts law čl. 28 tač. 2 a). The juvenile's part of the joined case has one first-instance court. For the adult the laws agree: čl. 28 tač. 1 a) gives the cantonal court offences over ten years. A juvenile tried alone goes to the municipal court under both. Priority: same order and rank. The law on juveniles (7/14, applied since February 2015) is later and special, and its čl. 13 says that the courts it names conduct the proceedings; but čl. 80 st. 2 of the courts law makes that law apply where another law in the Federation is contrary to it, and st. 3, added by 52/14 after 7/14 was published, exempts only special competences of the Supreme Court, not of the cantonal courts. The rules point opposite ways, as in BIH-1600. Doubts: (1) a clause of an earlier law may be held not to bind the later legislator, and then the law on juveniles prevails; (2) čl. 79 st. 3 speaks of 'sudija nadležnog suda, odnosno vijeće', which may leave the competence to other laws, with čl. 15 st. 2 meant only for adults' offences over ten years: in the witness the offence is one of these; (3) a joined proceeding could be said to be no longer 'protiv maloljetnika' alone, but čl. 79 st. 1 and 6 still speak of the proceedings against the juvenile; (4) čl. 32 st. 1 and 6 of the criminal procedure law also send joined cases to the higher court, but only for several offences. Text: corpus/fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine and corpus/fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku (amendments applied, no official consolidated text). Record: documentation/leads/mh-1384-courts-law.md.",
+    "found_in": "MH-1384",
+    "found_at": "2026-12-25"
   }
 ]

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2285",
+  "title": "First-instance court for a juvenile tried together with an adult: the municipal court, as in all criminal proceedings against minors (FBiH courts law čl. 27 tač. 1) vs the second-instance court (FBiH Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku čl. 15 st. 2 with čl. 79 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "article": "čl. 27 tač. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "quote": "da u prvom stepenu sudi: … u svim krivičnim postupcima protiv maloljetnika"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+      "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+      "article": "čl. 15 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+      "quote": "Sud drugog stepena je nadležan odlučivati o žalbama protiv odluka prvostepenih sudova, a u slučajevima iz člana 79. stav (2) ovog zakona sudi u prvom stepenu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+      "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+      "article": "čl. 79 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+      "quote": "postupak prema maloljetniku može se spojiti sa postupkom protiv punoljetne osobe"
+    }
+  ],
+  "explanation": "Who: a juvenile charged with an offence committed together with an adult, and the municipal and cantonal courts. Witness: a 17-year-old and an adult are charged with one aggravated murder, an offence punishable by at least ten years or long-term imprisonment (Krivični zakon FBiH čl. 166 st. 2); after the preparatory proceedings the judge for juveniles joins the two proceedings on the prosecutor's motion (čl. 79 st. 2). The courts law gives the municipal court the trial at first instance 'u svim krivičnim postupcima protiv maloljetnika' (čl. 27 tač. 1 a), fourth indent), with no reservation for other laws, although the first indent of the same item has one ('ako posebnim zakonom nije određena nadležnost drugog suda'). The law on juveniles says that in the cases of čl. 79 st. 2 the second-instance court tries at first instance (čl. 15 st. 2); above the municipal court that is the cantonal court (courts law čl. 28 tač. 2 a). The juvenile's part of the joined case has one first-instance court. For the adult the laws agree: čl. 28 tač. 1 a) gives the cantonal court offences over ten years. A juvenile tried alone goes to the municipal court under both. Priority: same order and rank. The law on juveniles (7/14, applied since February 2015) is later and special, and its čl. 13 says that the courts it names conduct the proceedings; but čl. 80 st. 2 of the courts law makes that law apply where another law in the Federation is contrary to it, and st. 3, added by 52/14 after 7/14 was published, exempts only special competences of the Supreme Court, not of the cantonal courts. The rules point opposite ways, as in BIH-1600. Doubts: (1) a clause of an earlier law may be held not to bind the later legislator, and then the law on juveniles prevails; (2) čl. 79 st. 3 speaks of 'sudija nadležnog suda, odnosno vijeće', which may leave the competence to other laws, with čl. 15 st. 2 meant only for adults' offences over ten years: in the witness the offence is one of these; (3) a joined proceeding could be said to be no longer 'protiv maloljetnika' alone, but čl. 79 st. 1 and 6 still speak of the proceedings against the juvenile; (4) čl. 32 st. 1 and 6 of the criminal procedure law also send joined cases to the higher court, but only for several offences. Text: corpus/fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine and corpus/fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku (amendments applied, no official consolidated text). Record: documentation/leads/mh-1384-courts-law.md.",
+  "found_in": "MH-1384",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,190 @@
+{
+ "issue": "MH-1384",
+ "kind": "sweep",
+ "title": "FBiH law on courts (38/05 to 85/21) within itself and against the laws on administrative disputes, registration, misdemeanours, criminal procedure and juveniles",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "149f0f848e671be7dc3736d121b9f7da653c02f80885e483db08bad7dbec409e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–81, 23a, 46a, 78a"
+    ],
+    "note": "Every article read, within the law and against the laws on administrative disputes (whole), misdemeanours, registration, criminal procedure and juveniles, the associations law čl. 32 and the decree on institutions čl. 47 (articles read, settled and dropped pairs: leads file).",
+    "evidence": [
+     "documentation/leads/mh-1384-courts-law.md"
+    ],
+    "findings": [
+     "BIH-2284",
+     "BIH-2285"
+    ],
+    "related": [
+     "BIH-1787",
+     "BIH-1851",
+     "BIH-1852",
+     "BIH-1866",
+     "BIH-1867",
+     "BIH-1987",
+     "BIH-1988"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 32–34, 37, 42–52 against the civil service law, the employees law and the Zakon o radu"
+    ],
+    "note": "Outside the acts of this issue; first lead: the trial period of čl. 49.",
+    "evidence": [
+     "documentation/leads/mh-1384-courts-law.md"
+    ],
+    "issue": "MH-1712"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 11, 12, 37–41, 60, 61, 64, 65, 67, 69, 71, 73 against the law on the High Judicial and Prosecutorial Council"
+    ],
+    "note": "That law's own candidate search takes the laws on courts.",
+    "evidence": [
+     "documentation/leads/mh-1384-courts-law.md"
+    ],
+    "issue": "MH-1437"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 23, 23a, 24, 27, 28, 29"
+    ],
+    "note": "Kinds of case sorted among the courts, in items lettered under numbers and in indents, which the schedule tool cannot cite. Read by hand: the one overlap (minors, over ten years) is excepted by čl. 28 tač. 1 a) itself.",
+    "evidence": [
+     "documentation/leads/mh-1384-courts-law.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles"
+    ],
+    "note": "Organs and competences each sorted by one provision.",
+    "evidence": [
+     "documentation/leads/mh-1384-courts-law.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 27 tač. 1, 28 tač. 1"
+    ],
+    "note": "Ten-year line between the municipal and the cantonal court: a schedule was written and refused, because items '1) … a)' and indents cannot be cited. Read by hand: 'do 10 godina' and 'više od 10 godina' meet without gap or overlap.",
+    "evidence": [
+     "documentation/leads/mh-1384-courts-law.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles"
+    ],
+    "note": "The other numbers (seven judges in čl. 32, years of experience in čl. 32, 44, 46a, two thirds in čl. 35, 30 days in čl. 69, 10 % in čl. 71) stand once each for their case.",
+    "evidence": [
+     "documentation/leads/mh-1384-courts-law.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–81, 23a, 46a, 78a"
+    ],
+    "note": "Read: no condition contradicts itself. Čl. 74–78a and, through čl. 79, the rules on lay judges are spent in time, not empty in their words; čl. 76 st. 1 carries a stale reference (mechanical).",
+    "evidence": [
+     "documentation/leads/mh-1384-courts-law.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–81, 23a, 46a, 78a"
+    ],
+    "note": "Every duty read with what starts its time limit: 15 days for files (čl. 74, 76), 31 March (čl. 63), 30 days (čl. 69), 90 days (čl. 62, 80 st. 4) can be met.",
+    "evidence": [
+     "documentation/leads/mh-1384-courts-law.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 18, 42 st. 2, 55"
+    ],
+    "note": "The tool lists two definitions, no term defined twice and one circle: 'službena tajna' in čl. 55 uses its own name in a list of what counts as one (data so marked by law or acts), which fixes a meaning. 'Službenici suda' (čl. 42 st. 2) is defined once.",
+    "evidence": [
+     "documentation/leads/mh-1384-courts-law.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1, 16–29"
+    ],
+    "note": "The express domain of čl. 1 (organisation and competence) read against čl. 16–29: every municipality named has one court, every kind of case a first-instance court; courts not yet at work are bridged by the transfer of local jurisdiction (leads file).",
+    "evidence": [
+     "documentation/leads/mh-1384-courts-law.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 74–81",
+     "the entry into force of 9/05, 7/14, 63/14"
+    ],
+    "note": "The law is in force since 12. 7. 2005, later than 9/05, earlier than 7/14 (applied since February 2015) and 63/14 (14. 8. 2014); čl. 80 st. 3 since 3. 7. 2014. The norms of both candidates govern together today; the order decides what čl. 80 st. 2 settles (leads file).",
+    "evidence": [
+     "documentation/leads/mh-1384-courts-law.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–81, 23a, 46a, 78a"
+    ],
+    "note": "No quotas or shares on parts of one whole.",
+    "evidence": [
+     "documentation/leads/mh-1384-courts-law.md"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}
