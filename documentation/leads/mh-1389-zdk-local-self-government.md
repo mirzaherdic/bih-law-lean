@@ -69,3 +69,8 @@ governs nothing since then: its pair with 49/06 is settled by an express clause 
 
 - **Finite cases.** Schedule `zdk-ls-18`: the majority by the subject of the decision, čl. 18. The one overlap is st. 1 with st. 2, settled by lex specialis; no gap.
 - **The rest.** Read over the whole law: `documentation/screening/mh-1389.json`.
+
+## Certification (MH-1412)
+
+- BIH-1974 proved, with 'shodno' read as in BIH-1962 and 1963 (MH-1407); it rests on the open term 'iz opravdanih razloga' (čl. 43 st. 4).
+- BIH-1975 rejected: the secretary the council elects is not one of the 'općinski službenici' of the Constitution čl. VI.6. The same rule of Kanton Sarajevo (čl. 24 st. 4, 29 item 5) was therefore not added as a candidate.

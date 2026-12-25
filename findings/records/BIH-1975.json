@@ -3,7 +3,7 @@
   "title": "Appointment and dismissal of the secretary of a municipal council in Zeničko-dobojski kanton: by the council (ZDK Zakon o lokalnoj samoupravi čl. 17 st. 4, 22 item 4) vs by the mayor, who appoints and dismisses the municipal officials (Ustav Federacije BiH čl. VI.6 tač. a)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1389 (documentation/leads/mh-1389-zdk-local-self-government.md). Witness: the post of secretary of a municipal council in the canton is to be filled. The cantonal law has the council elect the secretary on the councillors' proposal, and dismiss them; the Constitution makes the mayor competent to appoint and dismiss the municipal officials. The post is filled by one act of one organ. The reading this rests on: the secretary, who does the work professionally and is not a councillor by the text, is a 'općinski službenik'. Inside the cantonal law the pair is settled: čl. 23 st. 2 item 2 (the mayor appoints all officials) is general and čl. 17 st. 4 special; that does not reach the Constitution. Čl. 58 st. 4 of 49/06 did not end the provision: 49/06 does not mention the secretary (its čl. 13 st. 2 names only the chair and the deputy, in an open list). Text of the cantonal law: 13/98 with 8/00 and 2/05 applied in this project; no official consolidated text. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) the secretary may be an official of the council itself and not one of the 'općinski službenici' of čl. VI.6, whom the mayor leads; the civil service law (29/03, čl. 5 st. 3) exempts councillors and the mayor and does not mention the secretary; (2) the Constitution gives a competence and does not say 'only'; it is read as exclusive because one post has one appointing organ; (3) čl. VI.5 st. 1 lets the council adopt its own rules of procedure, which may be read to cover its secretary.",
   "found_in": "MH-1389",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1975",
+    "theorem": "BihLaw.Findings.Bih1975.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-1412): BihLaw.Findings.Bih1975.not_genuine, on the reading that the secretary of the municipal council is not one of the 'općinski službenici' of čl. VI.6 tač. a, whom the mayor appoints. The Constitution does not define the word. Reasons for the reading: čl. VI.6 lists the powers of the executive and its officials (carrying out policy, cooperation with the ombudsmen), while the council is a separate organ with its own rules of procedure (čl. VI.3 st. 1, VI.5 st. 1); the cantonal law itself has the mayor appoint 'sve općinske službenike i namještenike' and lead the municipal services (čl. 23 st. 2 items 2, 4) and the council elect ('bira') its secretary to a 'dužnost' (čl. 17 st. 4), in the words used for its chair; an official under the civil service law is 'postavljeno rješenjem na radno mjesto' (29/03 čl. 1 st. 2), not elected; the state Izborni zakon čl. 2.12 st. 4 names the 'sekretar općinskog vijeća' beside the 'osobe profesionalno zaposlene u općinskim organima uprave'. Against it: the word is general, and the civil service law of Bosansko-podrinjski kanton (čl. 75a st. 2) has the mayor start the recruitment of the councils' secretaries; that law binds another canton and does not interpret the Constitution. The mayor's competence is read as exclusive, so on the wider reading the conflict would stand (conflict_if_official): reopen the finding if a judgment of the Constitutional Court of the Federation reads the word so. No judgment was read. The law of Kanton Sarajevo (22/00, čl. 24 st. 4, 29 item 5) has the same rule; that pair fails for the same reason and was not added as a candidate."
 }
