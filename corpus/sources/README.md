@@ -32,7 +32,7 @@ Every section of the source records in this directory and the files that hold it
 | Tuzlanski kanton: internal affairs laws (MH-170) | `canton-tuzlanski` |
 | Tuzlanski kanton: spatial planning and construction (MH-172) | `canton-tuzlanski` |
 | ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski` |
-| BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759) | `canton-bosansko-podrinjski` |
+| BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759) | `canton-bosansko-podrinjski`, `canton-bosansko-podrinjski--police-and-pay` |
 | SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, police pay, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773, MH-977) | `canton-srednjobosanski`, `canton-srednjobosanski--education` |
 | HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski`, `canton-hercegovacko-neretvanski--education` |
 | ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki`, `canton-zapadnohercegovacki--education`, `canton-zapadnohercegovacki--health-and-planning`, `canton-zapadnohercegovacki--police` |
@@ -100,7 +100,7 @@ Every section of the source records in this directory and the files that hold it
 | Tuzlanski kanton: legalisation law: the amending laws (MH-902) | `canton-tuzlanski` |
 | Tuzlanski kanton: civil service law (MH-932) | `canton-tuzlanski` |
 | Unsko-sanski kanton: civil service law (MH-933) | `canton-unsko-sanski` |
-| BPK Goražde: civil service law (MH-934) | `canton-bosansko-podrinjski` |
+| BPK Goražde: civil service law (MH-934) | `canton-bosansko-podrinjski--police-and-pay` |
 | Županija Posavska: civil service law (MH-934) | `canton-posavski` |
 | ZDK, SBK, HNK: the acts applying the FBiH civil service law (MH-935) | `canton-hercegovacko-neretvanski`, `canton-srednjobosanski`, `canton-zenicko-dobojski` |
 | FBiH Zakon o prekršajima (MH-939) | `fbih--criminal-law-and-registers` |
@@ -109,7 +109,7 @@ Every section of the source records in this directory and the files that hold it
 | Bylaws on registers (MH-972) | `fbih--criminal-law-and-registers` |
 | Bylaws on travel documents and the unique personal number (MH-972) | `state--registers-and-travel` |
 | Tuzlanski kanton: pay law of the authorities (MH-980) | `canton-tuzlanski` |
-| BPK Goražde: pay law of the authorities (MH-986) | `canton-bosansko-podrinjski` |
+| BPK Goražde: pay law of the authorities (MH-986) | `canton-bosansko-podrinjski--police-and-pay` |
 | Županija Posavska: pay law of the authorities (MH-986) | `canton-posavski` |
 | ŽZH: inspections law (MH-992) | `canton-zapadnohercegovacki` |
 | ŽZH: elected officials' rights and 2026 budget execution laws (MH-993) | `canton-zapadnohercegovacki` |
@@ -183,6 +183,7 @@ Every section of the source records in this directory and the files that hold it
 | Misdemeanour law (MH-1466) | `state--courts-and-officials` |
 | FBiH law on the survey and cadastre of land (MH-1470, MH-1477) | `fbih--property-and-planning` |
 | Službeni list SRBiH 1984–1990: scanned issues on sistory.si (MH-1471) | `fbih` |
+| Police pay decrees and collective agreements (MH-1485) | `canton-bosansko-podrinjski--police-and-pay`, `canton-posavski`, `canton-unsko-sanski` |
 | FBiH rulebook on leasing the capacities of health care institutions (MH-1505) | `fbih--health-and-pensions` |
 | The law on the Indirect Taxation Authority (MH-1512) | `state--finance` |
 | Civil service law (MH-1516) | `state--courts-and-officials` |
@@ -214,7 +215,7 @@ Every section of the source records in this directory and the files that hold it
 | Communications law (MH-1638) | `state` |
 | Transport of dangerous goods: search (MH-1638) | `fbih--environment` |
 | Veterinary medicines and secondary raw materials (MH-1639) | `fbih--environment` |
-| BPK Goražde: weapons and public order laws (MH-1647) | `canton-bosansko-podrinjski` |
+| BPK Goražde: weapons and public order laws (MH-1647) | `canton-bosansko-podrinjski--police-and-pay` |
 | Kanton Sarajevo: weapons and public order laws (MH-1647) | `canton-sarajevo` |
 | ŽZH: weapons and public order (MH-1648) | `canton-zapadnohercegovacki--police` |
 | Županija Posavska: weapons and public order (MH-1648) | `canton-posavski` |

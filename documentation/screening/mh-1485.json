@@ -1,0 +1,260 @@
+{
+ "issue": "MH-1485",
+ "kind": "sweep",
+ "title": "Find candidates: the police pay chapters of the Unsko-sanski, Posavski and Bosansko-podrinjski police officials laws against the FBiH police pay law (45/10)",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+   "fingerprint": "7d505f2aeb9a5a8031580c8c4739aac89734a510ac5cb4314d6dc5c620d8afa1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+   "fingerprint": "ea06ce528afaedbe08218113fb6b1f213bc5f16389c55e405740681b8b74c428",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+   "fingerprint": "a139613a6a154e133bdb69d0713ccc73fa23e87eecddf4bc7e0458854a92cce8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH police pay law čl. 1–35",
+     "USK police law čl. 64a, 67, 84–100, 115, 127",
+     "ZP police law čl. 76, 93–107, 111, 122",
+     "BPK police law čl. 71, 72, 96–110, 141"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1485-usk-zp-bpk-police-pay-fbih.md"
+    ],
+    "note": "The pay chapters compared with the federal frame. Found: USK pay of a post of a higher rank, ZP floor against the cap, and within the BPK law who sets the coefficients. No floor in USK and BPK is silence, as BIH-1411. Reasons in the leads file. The decrees and collective agreements of the three cantons are not in corpus/ (MH-1816, MH-1817, MH-1818).",
+    "findings": [
+     "BIH-2409",
+     "BIH-2410",
+     "BIH-2411"
+    ],
+    "related": [
+     "BIH-1270",
+     "BIH-1271",
+     "BIH-1411",
+     "BIH-1434",
+     "BIH-1742",
+     "BIH-2048",
+     "BIH-2049"
+    ],
+    "replaces": [
+     "MH-1180"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH police pay law čl. 1–35",
+     "USK police law čl. 64a, 67, 84–100, 115, 127",
+     "ZP police law čl. 76, 93–107, 111, 122",
+     "BPK police law čl. 71, 72, 96–110, 141"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1485-usk-zp-bpk-police-pay-fbih.md"
+    ],
+    "note": "The rules turn on amounts and on which body or act sets them; the ranks are the same list in all laws. No features sort the cases differently."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "FBiH police pay law čl. 6 st. 3–4, 7 st. 3, 33",
+     "ZP police law čl. 93, 94",
+     "USK police law čl. 86, 92",
+     "BPK police law čl. 98, 104"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1485-usk-zp-bpk-police-pay-fbih.md"
+    ],
+    "note": "Floor and cap are shares of two different measures (the average net salary, the federal salary), seniority a percentage times years: the grid takes neither. Compared by hand; the collision is BIH-2410."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 1–35",
+     "USK police law čl. 64a, 67, 84–100, 115, 127",
+     "ZP police law čl. 76, 93–107, 111, 122",
+     "BPK police law čl. 71, 72, 96–110, 141"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1485-usk-zp-bpk-police-pay-fbih.md"
+    ],
+    "note": "Read whether a condition of these provisions can never hold: none."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 1–35",
+     "USK police law čl. 64a, 67, 84–100, 115, 127",
+     "ZP police law čl. 76, 93–107, 111, 122",
+     "BPK police law čl. 71, 72, 96–110, 141"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1485-usk-zp-bpk-police-pay-fbih.md"
+    ],
+    "note": "Read whether any of these duties cannot be met: the canton can keep each by its own numbers; floor and cap together are BIH-2410 (two norms), not one impossible duty."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 2, 20",
+     "definitions of the USK, ZP and BPK police laws"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1485-usk-zp-bpk-police-pay-fbih.md"
+    ],
+    "note": "definitions.py: 18 definitions, none of the cantonal ones on pay; no pair of one term in one legal order. The circle in federal čl. 2 is names mentioned, harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine corpus/canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona corpus/canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 1–35",
+     "USK police law čl. 64a, 67, 84–100, 115, 127",
+     "ZP police law čl. 76, 93–107, 111, 122",
+     "BPK police law čl. 71, 72, 96–110, 141"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1485-usk-zp-bpk-police-pay-fbih.md"
+    ],
+    "note": "Read whether pay, supplements or allowances of an officer are left without a rule: matters without a number are left to a bylaw or a special law (BPK čl. 107), a failure to implement and not a gap."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 1–35",
+     "USK police law čl. 64a, 67, 84–100, 115, 127",
+     "ZP police law čl. 76, 93–107, 111, 122",
+     "BPK police law čl. 71, 72, 96–110, 141",
+     "USK police law čl. 137, 139",
+     "ZP police law čl. 139, 140",
+     "BPK police law čl. 146, 148"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1485-usk-zp-bpk-police-pay-fbih.md"
+    ],
+    "note": "All four laws are in force; USK čl. 64a (8/24) and the ZP law (17/25) are later than the federal law of 2010. No clause orders the federal and the cantonal rule."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH police pay law čl. 1–35",
+     "USK police law čl. 64a, 67, 84–100, 115, 127",
+     "ZP police law čl. 76, 93–107, 111, 122",
+     "BPK police law čl. 71, 72, 96–110, 141"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1485-usk-zp-bpk-police-pay-fbih.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

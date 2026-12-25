@@ -147,3 +147,11 @@ Recipe: `scripts/corpus/cantonal_weapons_order.py`. Files: gazette archive, `htt
 This section replaces the two 'Not ingested' rows of the internal affairs record above; the 8/02 law named there is no longer in force.
 
 Amendment check (2026-12-24): the readable issues to 28/26; nothing later. The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1625-weapons-public-order.md`. **No norms yet.**
+
+## Police pay decrees and collective agreements (MH-1485)
+
+Found on 25 December 2026 by a search of the extracted text of the gazette (the issues MH-150 mapped, to 28/26) for pay, base, coefficient or collective agreement next to
+'policijskih službenika'. The canton has no police pay law there. Not ingested: MH-1817. Leads: `documentation/leads/mh-1485-usk-zp-bpk-police-pay-fbih.md`.
+
+- Odluka o utvrđivanju platnih razreda i koeficijenata činova za policijske službenike (Government), Službeni glasnik USK 13/24 (id 651), applied from 1. 4. 2024; it ended the decision 4/14, 14/14, 15/15.
+- Kolektivni ugovor između Vlade, Sindikata policije USK i Sindikata policijskih službenika MUP-a USK, 13/24 (id 651); an earlier one in 28/20 (id 523).

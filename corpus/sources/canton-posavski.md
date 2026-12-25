@@ -208,3 +208,11 @@ Recipe: `scripts/corpus/zzh_zp_weapons_order.py` (layout functions of `zp_educat
 Searched: the chronological registers 2000–2009, 2015 and 2018–2025 and every issue of 2016, 2017 and 2026 (to 15/26). Issues
 of 2010–2014 have no register read here; a law of 2016 or 2018 cannot be amended there. In 2026 the weapons law is cited as
 '4/18, 11/22 i 8/25' (2/26, 3/26, 4/26, 6/26).
+
+## Police pay decrees and collective agreements (MH-1485)
+
+Found on 25 December 2026 by a search of the extracted text of the gazette (the issues MH-161 read, to 15/26) for pay, base, coefficient or collective agreement next to
+'policijskih službenika'. The canton has no police pay law there. Not ingested: MH-1818. Leads: `documentation/leads/mh-1485-usk-zp-bpk-police-pay-fbih.md`.
+
+- Uredba o plaćama, dodacima i naknadama policijskih službenika Županije Posavske, Narodne novine ŽP 11/14, 7/15, 8/15, 16/19, 4/22, 8/23 (so cited in 9/26); an earlier one in 2/08.
+- Kolektivni ugovor za policijske službenike u Ministarstvu unutarnjih poslova Županije Posavske, 10/19.

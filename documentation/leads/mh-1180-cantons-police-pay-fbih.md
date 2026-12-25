@@ -47,5 +47,5 @@ That a cantonal **law** sets the rates itself is no conflict: čl. 31 st. 1 has 
 
 ## Not searched here
 
-The rest of the pay chapters of Unsko-sanski, Posavski and Bosansko-podrinjski against the federal frame (floor, cap, coefficients) was never compared: MH-1485.
+The rest of the pay chapters of Unsko-sanski, Posavski and Bosansko-podrinjski against the federal frame (floor, cap, coefficients) was compared in MH-1485 (`mh-1485-usk-zp-bpk-police-pay-fbih.md`; BIH-2409 to 2411).
 Certify batch: MH-1484.

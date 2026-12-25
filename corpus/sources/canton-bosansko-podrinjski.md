@@ -2,6 +2,9 @@
 
 Records of the sources of particular acts of Bosansko-podrinjski kanton Goražde (`canton-bosansko-podrinjski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it.
 
+Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`corpus/sources/canton-bosansko-podrinjski--police-and-pay.md`: BPK Goražde: internal affairs laws, police and authorities' pay, civil service, weapons and public order.
+
 ## BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759)
 
 ### BPK Goražde: health care laws (MH-186)
@@ -156,54 +159,6 @@ Quirks:
 - 12/19 prints its new texts mostly without a closing quotation mark, and its čl. 13 announces a replacement of čl. 37 but
   words a substitution (applied as such).
 
-### BPK Goražde: internal affairs laws (MH-188)
-
-Roadmap phase 5, Bosansko-podrinjski kanton Goražde, internal affairs. Recipe: `scripts/corpus/bpk_internal_affairs.py` (the
-layout functions of `zdk_education.py` and `usk_education.py`); edit list
-`scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde.json`.
-Searched on 2026-12-20.
-
-| Act | Gazette | Status |
-|---|---|---|
-| Zakon o unutrašnjim poslovima Bosansko-podrinjskog kantona Goražde (Assembly, 5th regular session, 24. 6. 2015) | 6/15 (item 327, Bosnian, pp. 1019–1046) | **Ingested**; no amending act; 413 norms |
-| Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde (Assembly, 7th regular session, 31. 10. 2019) | 13/19 (item 607, Bosnian, pp. 1785–1841), Ispravka štamparske greške 7/20 (Bosnian, Secretary of the Assembly, 15. 6. 2020), Ispravka štamparske greške 2/21 (Cyrillic, 26. 2. 2021), Zakon o izmjenama i dopunama 11/21 (item 869, Cyrillic, 21st regular session, 15. 11. 2021) | **Ingested**, 7/20 and 11/21 applied (85 edits); 900 norms |
-| Zakon o unutrašnjim poslovima BPK 9/10 and the law of 2002 (2/02, 8/02, 10/02, 3/03) | various | Not ingested: repealed by 6/15 čl. 85 (9/10) and by 9/10 |
-| Zakon o policijskim službenicima Kantona 12/06, 13/07, 8/08, 17/08, 7/09, 10/18 | various | Not ingested: repealed by 13/19 čl. 146 (the Ministry's page still links 12/06 … 7/09 as the law) |
-| Zakon o nabavljanju, držanju i nošenju oružja i municije (10/17, 13/19, 16/23; a draft of a new law, June 2026), Zakon o javnom okupljanju (5/03, 11/15) | various | Not ingested: weapons and public assembly, outside 'internal affairs and police officials' (as for Unsko-sanski, Posavski, Tuzlanski and Zeničko-dobojski) |
-| The Government's and the minister's bylaws under both laws (the Government's plan of bylaws, 2/20; Uredba o dodjeljivanju i oduzimanju činova 4/23, amended 15/23; Pravilnik o disciplinskom postupku 12/20; Poslovnik o radu Policijskog odbora, corrected 7/20) | various | Not ingested (bylaws) |
-
-Files: the issues as the Government's archive links them (`https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/`):
-`https://www.bpkg.gov.ba/media/images/2011/07/novine-06-151.pdf` (6/15), `…/novine-13-19.pdf` (13/19), `…/novine-07-20.pdf`
-(7/20, the correction on page 222 of the file), `…/novine-02-21-1.pdf` (2/21, page 302) and `…/novine-11-21.pdf` (11/21). The
-Assembly's list of laws (`https://bpkg.gov.ba/skupstina/3145/zakoni/`) links the interior law as
-`/media/images/2011/05/Zakon-o-unutrašnjim-poslovima-BPK-Službene-novine-06-15.pdf` and no police officials law; the Ministry
-of Internal Affairs' 'Zakoni i propisi' (`https://mup.bpkg.gov.ba/ministarstvo/819/zakoni-i-propisi`) links 6/15
-(`/media/images/2011/07/novine-06-151.pdf`) and, as the police officials law, only the issues of the repealed law of 2006
-(12/06, 13/07, 8/08, 7/09).
-
-How the current versions were found: the text of every issue in the archive (downloaded for MH-186; the issues of 2005–2026 to
-15/26) searched for every citation of the two laws with their gazette numbers (Latin and Cyrillic) and for law headings and
-corrections ('ISPRAVK', 'ИСПРАВК'). The interior law is cited as '6/15' alone in every later act (the last in Cyrillic in
-3/26); the police officials law as '13/19, 7/20, 2/21 i 11/21' from 2022 (the last in 4/26). The chronological law headings of
-2019–2026 show no other act on either law; 7/20 and 2/21 are corrections printed under 'ISPRAVKE' with no item number, found by
-the citations and then read in the issue.
-
-Quirks:
-- The issues of 2015–2021 print each act once, in one language: 6/15, 13/19 and 7/20 in Bosnian, 2/21 and 11/21 in Cyrillic
-  (2/21 sets Latin look-alike letters inside Cyrillic words, 'Зaкoну'). The words 11/21 inserts or substitutes are kept in
-  Cyrillic as printed; item labels are written in the list's Latin letters (`meta.json` notes).
-- Two columns per page; the running header ('Broj 13 – strana 1786' and the date) is printed on one or two lines, and the
-  first page's masthead block (issue number, date, 'GORAŽDE', the subscription price) is read after the first column's text:
-  both dropped by the recipe.
-- The gazette divides words at a line end irregularly ('Up-rave', 'kant-ona', 'policijsk-im'): 638 hyphens dropped in the
-  interior law and 1 295 in the police law (most because the act prints the joined word inside a line, the others read and
-  listed), compounds kept ('Bosansko-podrinjskog', 'Bonn-Petersburgu'). One hyphen is printed inside a line (the title of
-  POGLAVLJE IX, 'UP-RAVE'); 'EU-' / 'ROPOL' (13/19 čl. 36) is joined after the word check.
-- Items labelled with a letter with a diacritic or a digraph ('ž)', 'š)', 'nj)': 6/15 čl. 8, 22, 49) and the rows of the
-  table of fines (13/19 čl. 124 st. (2)) are joined to the line before by the layout step and are put back on lines of their
-  own; three line breaks inside citations are rejoined (13/19 čl. 59, 75, 112).
-- 6/15 prints the heading of čl. 81 as '81.' (no 'Član'); 13/19 prints the titles of čl. 40 and 42 without a closing
-  parenthesis, and cuts čl. 46 st. (1) tač. d) and čl. 57 st. (1) tač. b) off mid-word (what 2/21 and 7/20 correct).
 ### BPK Goražde: spatial planning and construction (MH-190)
 
 Roadmap phase 5, Bosansko-podrinjski kanton Goražde, spatial planning and construction. Recipe:
@@ -280,54 +235,12 @@ Quirks: the site answers a request with the bare agent 'Mozilla/5.0' with 406; t
 (`fetch_act.USER_AGENT`) is served. 8/97 types 'o' for the digit 0 and 'dj' for 'đ'. The scan's punched holes and pencil
 marks touch the text only in čl. 6 ('o[…] ugovorima').
 
-## BPK Goražde: civil service law (MH-934)
-
-Found by the web search of MH-863, which named 3/18 only. Recipe: `scripts/corpus/bpk_civil_service.py` (with the issue-reading functions of
-`bpk_education.py`); edit list `scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde.json`
-(31 edits). Whole issues from the Government's archive (`bpkg.gov.ba`), text layer; SHA-256 in the recipes.
-
-| Act | Gazette | Source | Status |
-|---|---|---|---|
-| Закон о државној служби у Босанско-подрињском кантону Горажде (Assembly, 31. 1. 2018, Broj 01-02-64/18) | 3/18 (6. 2. 2018, item 114; promulgation item 113) | `media/images/2011/07/novine-3-18.pdf`, pp. 1–31; Serbian edition only | **Ingested** (MH-934) |
-| Zakon o izmjenama i dopuni (Assembly, 28. 5. 2020, Broj 01-02-323/20) | 6/20 (3. 6. 2020, item 407) | `media/images/2020/06/novine-6-20.pdf`, pp. 34–35 of the file; Serbian | **Applied** |
-| Zakon o izmjenama i dopunama (Assembly, 17. 5. 2024, Broj 01-02-294/24; applied from 1. 1. 2025) | 5/24 (21. 5. 2024, item 534) | `media/images/2024/05/novine-05-24.pdf`, pp. 1–3; Bosnian, Latin | **Applied** |
-| Presuda Ustavnog suda FBiH U-14/20 (1. 7. 2021) | 7/21 (12. 7. 2021) | `media/images/2011/07/novine-7-21.pdf`, pp. 1 ff. | **Read**: the disputed provisions are constitutional |
-| The Assembly's Latin copy of the text adopted on 31. 1. 2018 | — | `media/images/2011/05/ZAKON-O-DRŽAVNOJ-SLUŽBI-31.-REDOVNA-SJEDNICA.pdf` | Witness for divided words; compared word by word |
-| Zakon o preuzimanju Zakona o državnoj službi u FBiH (12/11, 13/12) | 12/11, 13/12 | — | Not ingested: repealed by 3/18 čl. 79 |
-
-Amendment check (2026-12-22): the text of every issue of Službene novine BPK Goražde in the Government's archive from
-1/17 to 15/26 (133 issues, all with a text layer) was searched, transliterated to Latin, for every amending law,
-correction, authentic interpretation, consolidated text or judgment on the law and for the gazette numbers later acts
-cite it with. Found: 6/20 and 5/24, applied here, and the judgment U-14/20 (7/21). Later acts cite it as '3/18' to
-9/20, '3/18 i 6/20' from 10/20 on and '3/18, 6/20 i 5/24' from 6/24 to 13/26; one citation '15/24' (12/26) is a
-misprint (the archive's 2024 volume ends with 12/24). The work programmes for 2019, 2021 and 2025 (9/19, 2/21, 1/25)
-plan amending laws; none was published after 5/24. Not checked: issues after 15/26. Quirk: 6/20 mixes Latin look-alike
-letters into its Cyrillic; a plain search for 'ДРЖАВНОЈ' misses its text (the table of contents has it).
-
 ## Zakon o ustanovama: whether the canton has a law of its own (MH-1190)
 
 None found, and none cited. Searched on 2026-12-23.
 
 - The higher education law čl. 15 names the 'Закон о установама („Службени лист РБиХ“ број: 06/92, 08/93 и 13/94)': the RBiH decree applies here.
 - The Assembly's page of laws (`https://bpkg.gov.ba/skupstina/3145/zakoni/`, about 60 laws and bills) names no law on institutions; it is not a complete register, and the gazette's issues were not searched.
-
-## BPK Goražde: pay law of the authorities (MH-986)
-
-The special law the civil service law refers to (MH-934). Recipe: `scripts/corpus/canton_pay.py` (with the issue-reading functions of
-`bpk_education.py`); edit list `scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-placama-i-naknadama-u-organima-vlasti-bosansko-podrinjskog-kantona-gorazde.json`
-(7 edits). Whole issues from the Government's archive (`bpkg.gov.ba`), text layer, Latin; SHA-256 in the act's `meta.json`.
-
-| Act | Gazette | Source | Status |
-|---|---|---|---|
-| Zakon o plaćama i naknadama u organima vlasti BPK Goražde (Assembly, 28. 12. 2021, Broj 01-02-932/21) | 12/21 (31. 12. 2021, item 960; promulgation item 959), pp. 2293–2309 | `media/images/2011/07/novine-12-21_compressed.pdf` | **Ingested** (MH-986) |
-| Zakon o izmjenama i dopunama (18. 10. 2023, Broj 01-02-693/23) | 13/23 (28. 10. 2023, item 1067) | `media/images/2023/11/Broj-13.pdf` | **Applied** (čl. 9, 13, 25, 27, 49) |
-| Zakon o izmjenama i dopunama (17. 5. 2024, Broj 01-02-295/24; applied from 1. 1. 2025) | 5/24 (21. 5. 2024, item 536) | `media/images/2024/05/novine-05-24.pdf` | **Applied** (čl. 11, 20) |
-| Zakon o naknadama plaća poslanika i plaćama funkcionera (9/07 … 5/20) and the pay decrees 11/07 … 5/19 | 9/07 … 5/20 | the archive | Not ingested: their pay provisions ended by čl. 51 |
-| Odluka o uvjetima i načinu ostvarivanja prava (2/22, 1/24, 6/24 …) | various | the archive | Not ingested (bylaw) |
-
-Amendment check (2026-12-23): the archive's list of issues is unchanged since 2026-12-22 (to 15/26). The text of the 72 files from 12/21 to
-15/26, transliterated, was searched for amending laws, corrections, consolidated texts, interpretations, repeals and judgments: 13/23 and
-5/24 only. Not checked: issues after 15/26.
 
 ## BPK Goražde: decree on architectural barriers (MH-1216)
 
@@ -367,16 +280,3 @@ Zakon o lokalnoj samoupravi, Službene novine BPK 8/97 (pp. 336–341), amended 
 
 A search of the site and the web found no other copy. Needed: pp. 336–341 of 8/97 and the amending law in 17/00, from the Assembly or the gazette's publisher. The text of the issues 1997 to 2026 (495 files, MH-1360) shows no other amendment, repeal or new law: programmes
 of 2008 to 2017 plan a new law or a repeal, and an act of 2012 still cites '8/97 i 17/00'. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
-
-## BPK Goražde: weapons and public order laws (MH-1647)
-
-Recipe: `scripts/corpus/cantonal_weapons_order.py` (sources and readers: `cantonal_weapons_order_ks_bpk.py`, with the SHA-256 of each file). Files: the canton's gazette archive on bpkg.gov.ba, whole issues with a text layer.
-
-| Act | Gazette | Status |
-|---|---|---|
-| Zakon o nabavljanju, držanju i nošenju oružja i municije | 10/17 (18. 10. 2017, item 769, Cyrillic), 13/19 (item 609), 11/21 (item 871, Cyrillic), 16/23 (item 1312, Croatian) | **Ingested**, the three amending laws applied; 645 norms (MH-1671); ended 9/13, 8/15, 8/16. A draft of a new law (June 2026) is not published to 15/26 |
-| Zakon o prekršajima protiv javnog reda i mira | 11/14 (1. 8. 2014, item 471, Cyrillic) | **Ingested**; ended the Zakon o javnom redu i miru 10/00, 8/08, 9/08 (ispravka), so those are not the law in force |
-
-This section replaces what the 'Not ingested' row of the internal affairs record above says of weapons.
-
-Amendment check (2026-12-25): the text of the issues to 15/26. The work programmes of 2020 to 2023 plan an amendment of 11/14: not found published. Not searched: 4/16, 7/16 (mostly scans). The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1647-weapons-public-order-ks-bpk.md`. Norms: the weapons law (MH-1671); the public order law is MH-1672.

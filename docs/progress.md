@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1485 · Police pay chapters of the Unsko-sanski, Posavski and Bosansko-podrinjski police officials laws compared with the FBiH police pay law: 3 candidates (BIH-2409 to 2411); the cantons' pay decrees and collective agreements found and filed (MH-1816 to 1818), certify batch MH-1819
 - 2026-12-25 · MH-1486 · Specialisations of health workers, MH-1178 batch 1: BIH-2051, 2054, 2055 proved; BIH-2052, 2053 rejected with a proof that both norms can be honoured; Kanton 10 čl. 88 st. 1 stays dropped
 - 2026-12-25 · MH-1478 · State Zakon o prekršajima searched within itself and against all state fines, protective measures and limitation periods: 13 candidates (BIH-2396 to 2408), among them fines of four older laws outside čl. 19, the VAT rulebook's fine for natural persons and institutions of BiH as offenders; indirect tax laws deferred (MH-1808, MH-1809)
 - 2026-12-25 · MH-1484 · Certify batch on police pay in four cantons against the FBiH police pay law: BIH-2047 (Tuzlanski) and BIH-2048 (Posavski) proved on the open term 'usklađen' (BIH-2047 also on 'radni staž'), BIH-2049 (Unsko-sanski, who sets night, weekend and holiday compensation) proved, BIH-2050 (Srednjobosanski, weekends) proved if the canton's pay law čl. 35 did not end the older paragraph; cross-check filed
