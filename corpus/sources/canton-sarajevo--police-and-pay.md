@@ -234,3 +234,9 @@ the Wayback Machine's file lists of these sites, and web searches. `sluzbenilist
 
 **Act lists.** Those of 2018–2025 were read for POLICIJ (`gazette_toc.py --gazette ks`): no other agreement and no amendment of 14/20, 42/20 or 4/24. The lists
 gave nothing for issues 28/18, 43/18, 8/19 and 3/21.
+
+## Kanton Sarajevo: base for police salaries, 2024 to 2026 (MH-1842)
+
+- **Not found.** The laws on the execution of the budget (Službene novine KS 13/25 čl. 18: 400 KM; 52/25 čl. 18: 420 KM; scans, read as images, not ingested) set the base only for users under the authorities' pay law; st. 3
+  leaves the others, the police among them, to agreements with their unions. The contents lists of Službene novine KS for 2023 to 2026 name no agreement on the police base. Follow-up: MH-1853, then MH-1862.
+- **Tried on 2026-12-25**: `mf.ks.gov.ba`, `mup.ks.gov.ba`, `mpu.ks.gov.ba`, `skupstina.ks.gov.ba` (all answer); the Internet Archive (offline, 503).

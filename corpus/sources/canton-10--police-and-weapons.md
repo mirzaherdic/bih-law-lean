@@ -88,3 +88,18 @@ Recipe: `scripts/corpus/hbz_internal_affairs.py` with `hbz_internal_affairs_amen
 - **The base.** vladahbz.com now answers with a challenge page; the issue 11/23 came from the Wayback Machine, the same file as in MH-233 (SHA-256).
 - **The court's list against `corpus/`** (2026-12-25). The 22 Kanton 10 acts then in `corpus/` were compared with it: of the 20 laws only these two lacked an amendment the list names. The two decrees
   (accessibility; admission to public-sector employment) are not on it, since it has laws only. It is the amendment check for 2026, whose issues need a subscription.
+
+## Kanton 10: base for police salaries, 2024 to 2026 (MH-1842)
+
+Recipe: `scripts/corpus/hbz_budget_execution.py`. On 2026-12-25 `vladahbz.com` answered with a bot check, which was not worked around, and the Internet Archive was offline (503). The issues were read from the copies earlier issues
+had downloaded from the Government's free archive (to 10/25).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Budget execution law for 2024 (380 KM, point 1,00) | 2/24 (27. 2. 2024, item 88) | **Ingested** |
+| Its amendments | 8/24, 1/25 | **Applied**; the base is not touched |
+| Budget execution law for 2025 | 1/25 | **Read**, not ingested: čl. 21 names no amount and refers to the police pay law čl. 8 |
+| Agreement with the police union on the base for 2025 | only its amendment, 3/25 (item 89) | **Not found**: the agreement itself is not in the free issues |
+| Amendments of the police pay law | 9/25 | **Read**: no change to the base |
+| Agreements of the school unions, 460 KM | 10/25 | Read; not the police |
+| Anything of 2026 | the issues of 2026 need a subscription | **Not found**; follow-up: MH-1853, then MH-1862 |

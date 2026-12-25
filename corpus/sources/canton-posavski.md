@@ -234,3 +234,16 @@ Searched (2026-12-25): the text of the issues 2018 to 15/26 for both acts. For 2
 for 170 KM); not ingested. Not checked: issues after 15/26. The Government's
 bylaw on coefficients, pay and allowances that 17/25 čl. 102 and 136 e) order by 28. 12. 2026 is not in the issues of 2026 to 15/26; 13/26 appoints a commission to
 draft the minister's rulebook on the supplement (čl. 95). Rulebooks of the minister under čl. 137 did appear (6/26, 10/26, 11/26); they are not on pay.
+
+## Županija Posavska: base for salaries, 2023 to 2026 (MH-1842)
+
+Recipe: `scripts/corpus/zp_pay_base.py`. Files: issues in the Government's gazette archive (Proton Drive share, `scripts/corpus/proton_drive.py`); names, pages and hashes in `meta.json`.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Conclusion on the base, 152 KM from 1. 7. 2023 | 10/23 (27. 7. 2023) | **Ingested** |
+| 160 KM from 1. 7. 2024 | 11/24 | **Applied** |
+| 170 KM from 1. 1. 2025 | 2/25 | **Applied** |
+| 185 KM from 1. 1. 2026 | 4/26 | **Applied**, the current amount |
+
+- **Amendment check**: issues of 2023 to 15/26; no other conclusion on the base.

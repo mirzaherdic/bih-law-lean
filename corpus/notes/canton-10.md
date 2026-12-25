@@ -204,3 +204,11 @@ Acts: `canton-10/zakon-o-lokalnoj-samoupravi`
 - **Doubts said in `conditions`**, not settled: the election, replacement and dismissal of the mayor (čl. 4 st. 4, 21 st. 2, 4, 5, 22 item 2, 45 indent 2) and the two-year term (čl. 14 st. 2) beside 19/08 and the FBiH Constitution čl. VI.3; the 2/3 majority for the budget (čl. 18 st. 2),
   the 20% of signatures (čl. 28 st. 4), the structure of the services by statute (čl. 24a st. 1) and temporary financing (čl. 36 st. 4) beside 49/06 čl. 18, 45 st. 3 and 15 st. 1 indent 7; the Župan and the Predsjedatelj Skupštine in čl. 44; the citation in čl. 45 st. 1.
 - **Leads, not findings**: `documentation/leads/mh-1689-canton-10-local-self-government.md`. Searched in MH-1690: BIH-2272 to 2277, the rest in `documentation/leads/mh-1690-canton-10-local-self-government.md`.
+
+## Law on the execution of the budget for 2024 (MH-1842)
+
+Acts: `canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu`
+
+- **In `corpus/` for the salaries only** (`norms_partial`): the subject, the salary article and the last ones. Do not take an absent norm for an absent rule.
+- **One base for all**: čl. 21 st. 2 (380 KM net) does not name the police; st. 1 pays the salaries under the police pay law too, whose čl. 8 has the Government and the union agree the base.
+- **Čl. 44** puts the law before contrary cantonal rules. **Leads**: `documentation/leads/mh-1842-cantonal-police-pay-bases.md`.

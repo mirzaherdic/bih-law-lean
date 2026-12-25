@@ -1,0 +1,53 @@
+[
+ {
+  "op": "replace",
+  "by": "4/24 čl. 1",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "u iznosu od 379,50 KM",
+  "new": "u iznosu od 415,00 KM, u periodu od 01.01. do 31.12.2024. godine",
+  "note": "st. (1) of the amending article: the words replaced"
+ },
+ {
+  "op": "replace",
+  "by": "4/24 čl. 1",
+  "article": "čl. 18",
+  "paragraph": 3,
+  "old": "u iznosu od 379,50 KM",
+  "new": "u iznosu od 415,00 KM, u periodu od 01.01. do 31.12.2024. godine",
+  "note": "st. (2) of the amending article: the words replaced in st. (3)"
+ },
+ {
+  "op": "insert_article",
+  "by": "4/24 čl. 2",
+  "after": "čl. 23",
+  "article": {
+   "article": "čl. 23a",
+   "heading": "(Sredstva Ureda za borbu protiv korupcije)",
+   "paragraphs": [
+    "Sredstva utvrđena u razdjelu 11, budžetska organizacija 02, potrošačka jedinica 0001 Budžeta – Ured za borbu protiv korupcije – Pozicija “Nabavka opreme”, koristit će se prema programu utroška, koji donosi Vlada Kantona."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "4/24 čl. 3",
+  "article": "čl. 46",
+  "paragraph": 1,
+  "old": "člana 23., 24.,",
+  "new": "člana 23., 23a., 24.,",
+  "note": "'iza riječi “člana 23.,”, dodaju se riječi “23a.,”'"
+ },
+ {
+  "op": "insert_article",
+  "by": "12/24 čl. 1",
+  "after": "čl. 30",
+  "article": {
+   "article": "čl. 30a",
+   "heading": "(Sredstva Kantonalnog zavoda za urbanizam i prostorno uređenje)",
+   "paragraphs": [
+    "Sredstva utvrđena u razdjelu 19, budžetska organizacija 02, potrošačka jedinica 0001 – Kantonalni zavod za urbanizam i prostorno uređenje – Pozicije “Nabavka opreme” i ”Rekonstrukcija i investiciono održavanje” – budžetska sredstva, koristit će se prema programima utroška, koje donosi Vlada Kantona."
+   ]
+  }
+ }
+]

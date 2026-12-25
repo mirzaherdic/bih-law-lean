@@ -34,3 +34,5 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
     `applicant for external debt (…)`. Items that are conditions or criteria are `definition` norms of the condition; a ground of refusal is a `permission` with the ground in
     `conditions`. Dash items have no `tač.`: one norm each on the paragraph. An annex of text with tables inside its paragraphs is cited by its name alone (`Prilog 2`),
     a norm per paragraph and table row; premium matrices use `percent_term_under_5_years`, `percent_term_5_to_10_years`, … . 'Active on 15 July' is `reference_date`.
+- Yearly laws on the execution of the budget (MH-1836, MH-1842; the Federation and the cantons): where only the salaries were needed, `norms_partial` names the articles read. In the cantonal laws the base is a
+  `definition` norm of `base for the calculation of salary (osnovica za obračun plaće)` with `amount_km`, `point`, `applies_from`, `applies_to`; an amount an amendment replaced is named in `conditions` and `meta.json`, never a norm of its own.

@@ -301,3 +301,19 @@ Recipe: `scripts/corpus/sbk_fire_protection.py`; norms: `sbk_fire_protection_nor
   2012; that of `sbk-ksb.gov.ba` could not be read again (timeout, then offline). A copy at `fts.ba` (`Zakon-o-zaštiti-od-požara-SBK.pdf`) answers with a script page; not needed.
 - No amending law: the texts of the 225 issues of 2013 to 13/26 were searched for the title. The acts that cite the law cite 15/12 alone.
 - The public debate of November 2017 on the Government's site was on the federal law's amendment, not on this law.
+
+## Srednjobosanski kanton: laws on the execution of the budget, 2024 to 2026 (MH-1842)
+
+Recipe: `scripts/corpus/sbk_budget_execution.py`. Files: whole issues on `https://www.sbk-ksb.gov.ba/` (each `source_urls` entry). The site answered on 2026-12-25.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Budget execution law for 2024 (385 KM) | 1/24 (16. 1. 2024) | **Ingested** |
+| Amendments: 410 KM from 1. 7. 2024 | 8/24 (item 867; the file is named `Binder1-sl Novine - B-H-S.pdf`, its masthead reads 'Broj 8') | **Applied** |
+| Budget execution law for 2025 (425 KM) | 1/25 (6. 1. 2025) | **Ingested** |
+| Amendments; the second: 460 KM from 1. 7. 2025 | 7/25 (item 784), 9/25 (item 910) | **Applied** |
+| Budget execution law for 2026 (480 KM) | 1/26 (5. 1. 2026) | **Ingested** |
+| Correction of čl. 21 st. 7; amendments: 500 KM from 1. 7. 2026 | 2/26, 9/26 (item 723) | **Applied** |
+
+- **Amendment check**: later acts cite the laws as '1/24 i 8/24', '1/25, 7/25 i 9/25' and '1/26, 2/26-ispravka i 9/26'.
+- No agreement with the police union on the base was found; police pay law čl. 8 st. 1 has this law set the base.

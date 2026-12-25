@@ -1,0 +1,132 @@
+[
+ {
+  "op": "replace",
+  "by": "2/26",
+  "article": "čl. 21",
+  "paragraph": 7,
+  "old": "iz stava (4) ovog člana",
+  "new": "iz stava (6) ovog člana",
+  "note": "the correction of 14. 1. 2026"
+ },
+ {
+  "op": "replace",
+  "by": "9/26 čl. 1",
+  "article": "čl. 13",
+  "paragraph": 1,
+  "old": "1.540.000, 00 KM",
+  "new": "1.421.500,00 KM",
+  "note": "the law prints '1.540.000, 00'"
+ },
+ {
+  "op": "replace",
+  "by": "9/26 čl. 1",
+  "article": "čl. 13",
+  "paragraph": 2,
+  "old": "363.000,00 KM",
+  "new": "209.800, 00 KM"
+ },
+ {
+  "op": "replace",
+  "by": "9/26 čl. 1",
+  "article": "čl. 13",
+  "paragraph": 3,
+  "old": "297.000,00 KM",
+  "new": "150.950,00 KM"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "9/26 čl. 2",
+  "article": "čl. 21",
+  "paragraph": 2,
+  "expect": "(2) Za obračunavanje",
+  "text": "(2) Za obračunavanje plata budžetskih korisnika kojima se plate uređuju Zakonom o platama i naknadama u organima vlasti Srednjobosanskog kantona i Zakonom o platama i naknadama policijskih službenika Srednjobosanskog kantona utvrđuje se osnovica u iznosu od 500,00 KM i bod za obračun plate u visini 1,0 a primjenjuje se od 1. jula 2026. godine.",
+  "note": "'mijenja se i glasi'"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "9/26 čl. 3",
+  "article": "čl. 25",
+  "paragraph": 1,
+  "expect": "(1) Sredstva",
+  "text": "(1) Sredstva na 10. razdjelu Budžeta Srednjobosanskog kantona utvrđena za budžetsku poziciju „Tekući transferi neprofitnim organizacijama“ koriste se i raspoređuju u skladu sa zakonskim propisima i drugim aktima koji uređuju tu oblast, na osnovu odluke Administrativne komisije Skupštine Kantona.",
+  "note": "'mijenja se i glasi'"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "9/26 čl. 3",
+  "article": "čl. 25",
+  "paragraph": 2,
+  "expect": "(2) Sredstva iz stava (1)"
+ },
+ {
+  "op": "replace",
+  "by": "9/26 čl. 3",
+  "article": "čl. 25",
+  "paragraph": 2,
+  "old": "(3) ",
+  "new": "(2) ",
+  "note": "'dosadašnji stav (3) postaje stav (2)'"
+ },
+ {
+  "op": "replace",
+  "by": "9/26 čl. 3",
+  "article": "čl. 25",
+  "paragraph": 3,
+  "old": "(4) ",
+  "new": "(3) ",
+  "note": "'dosadašnji stav (4) postaje stav (3)'"
+ },
+ {
+  "op": "replace",
+  "by": "9/26 čl. 3",
+  "article": "čl. 25",
+  "paragraph": 4,
+  "old": "(5) ",
+  "new": "(4) ",
+  "note": "'dosadašnji stav (5) postaje stav (4)'"
+ },
+ {
+  "op": "replace",
+  "by": "9/26 čl. 4",
+  "article": "čl. 26",
+  "paragraph": 1,
+  "old": "Agencije za privatizaciju Srednjobosanskog kantona",
+  "new": "Agencije za privatizaciju i javno-privatno partnerstvo",
+  "note": "'mijenja se naziv institucije'; in the case the sentence needs",
+  "inflected": true
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "9/26 čl. 5",
+  "article": "čl. 27",
+  "after": 3,
+  "text": "(4) Sredstva utvrđena za isti razdjel Budžeta, budžetsku poziciju „Drugi tekući rashodi-isplata primjerene naknade zbog povrede prava na suđenje u razumnom roku“ koriste se na osnovu rješenja nadležnog suda ili tužilaštva, a izdvajaju se na osnovu Odluke Vlade, na prijedlog resornog ministarstva."
+ },
+ {
+  "op": "replace",
+  "by": "9/26 čl. 6",
+  "article": "čl. 31",
+  "paragraph": 1,
+  "old": "Podmilačje - Bistrica i obnovu",
+  "new": "Podmilačje - Bistrica, izgradnja sportskog centra u Višnjici, općina Kiseljak i obnovu",
+  "note": "'iza riječi: „Bistrica“ dodaje se zarez i riječi'"
+ },
+ {
+  "op": "replace",
+  "by": "9/26 čl. 6",
+  "article": "čl. 31",
+  "paragraph": 1,
+  "old": "gg) „Kapitalni transferi neprofitnim organizacijama za kulturu“.",
+  "new": "gg) „Kapitalni transferi neprofitnim organizacijama za kulturu“.\nhh) Tekući transferi neprofitnim organizacijama za obrazovne institucije od javnog interesa za Srednjobosanski kanton.",
+  "note": "'iza tačke gg) dodaje se tačka hh)'"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "9/26 čl. 6",
+  "article": "čl. 31",
+  "paragraph": 9,
+  "expect": "(9) Sredstva",
+  "text": "(9) Sredstva utvrđena za stav (1) tačke e), f), g), h), i), j), k), l), m), n), p), r), t), u), v), z), aa), bb), ee), ff), gg) i hh) ovog člana izdvajaju se i raspoređuju odlukama Vlade Srednjobosanskog kantona, na prijedlog resornog ministarstva.",
+  "note": "'mijenja se i glasi'"
+ }
+]

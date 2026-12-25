@@ -31,7 +31,7 @@ Every section of the source records in this directory and the files that hold it
 | Tuzlanski kanton: health care laws (MH-168) | `canton-tuzlanski--health` |
 | Tuzlanski kanton: internal affairs laws (MH-170) | `canton-tuzlanski` |
 | Tuzlanski kanton: spatial planning and construction (MH-172) | `canton-tuzlanski` |
-| ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski` |
+| ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski`, `canton-zenicko-dobojski--police-and-pay` |
 | BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759) | `canton-bosansko-podrinjski`, `canton-bosansko-podrinjski--police-and-pay` |
 | SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, police pay, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773, MH-977) | `canton-srednjobosanski`, `canton-srednjobosanski--education` |
 | HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski`, `canton-hercegovacko-neretvanski--education` |
@@ -251,6 +251,12 @@ Every section of the source records in this directory and the files that hold it
 | Unsko-sanski kanton: rulebook on the permanent police supplement and agreements on the police pay base (MH-1827) | `canton-unsko-sanski` |
 | BPK Goražde: regulation on the fund for building land (MH-1832) | `canton-bosansko-podrinjski` |
 | FBiH: base for police salaries, 2024 to 2026 (MH-1836) | `fbih--labour-and-civil-service` |
+| Kanton 10: base for police salaries, 2024 to 2026 (MH-1842) | `canton-10--police-and-weapons` |
+| Kanton Sarajevo: base for police salaries, 2024 to 2026 (MH-1842) | `canton-sarajevo--police-and-pay` |
+| Srednjobosanski kanton: laws on the execution of the budget, 2024 to 2026 (MH-1842) | `canton-srednjobosanski` |
+| Zeničko-dobojski kanton: laws on the execution of the budget, 2024 to 2026 (MH-1842) | `canton-zenicko-dobojski--police-and-pay` |
+| ŽZH: base for police salaries, 2024 to 2026 (MH-1842) | `canton-zapadnohercegovacki--police` |
+| Županija Posavska: base for salaries, 2023 to 2026 (MH-1842) | `canton-posavski` |
 | FBiH rulebook on the conditions for private practice (MH-1844) | `fbih--health-and-pensions` |
 | The Authority's disciplinary rulebook (MH-1848) | `state--finance` |
 | Kanton 10: police pay base 2025 and 2026, not found (MH-1853) | `canton-10` |

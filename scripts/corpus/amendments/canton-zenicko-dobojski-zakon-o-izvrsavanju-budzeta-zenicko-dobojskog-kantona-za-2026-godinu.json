@@ -1,0 +1,46 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "19/26 čl. 1",
+  "article": "čl. 9",
+  "paragraph": 3,
+  "expect": "(3) Obaveze iz osnova",
+  "text": "(3) Obaveze iz osnova tekućih otplata duga Zeničko-dobojskog kantona u 2026. godini po osnovu vanjskog i unutrašnjeg duga utvrđene Budžetom prema otplatnim planovima kreditora iznose ukupno 19.254.335,00 KM.",
+  "note": "'mijenja se i glasi'"
+ },
+ {
+  "op": "replace",
+  "by": "19/26 čl. 2",
+  "article": "čl. 39",
+  "paragraph": 5,
+  "old": "“Kapitalni transferi drugim nivoima vlasti – za zdravstvo”, ",
+  "new": "“Kapitalni transferi drugim nivoima vlasti – za zdravstvo”, “Nabavka zemljišta, šuma i višegodišnjih zasada”, „Nabavka građevina”, ",
+  "note": "'iza riječi … dodaju se riječi'; the quotation marks as in 19/26"
+ },
+ {
+  "op": "replace",
+  "by": "19/26 čl. 3",
+  "article": "čl. 44",
+  "paragraph": 2,
+  "old": "“Pomoć pri rješavanju stambenog pitanja”",
+  "new": "“Transfer za podsticaj zapošljavanja branilaca i članova njihovih porodica”",
+  "note": "st. (1) of the amending article"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "19/26 čl. 3",
+  "article": "čl. 44",
+  "paragraph": 3,
+  "expect": "(3) Izuzetno, od odredbi",
+  "note": "'stav (3) se briše'"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "19/26 čl. 4",
+  "article": "čl. 51",
+  "paragraph": 2,
+  "expect": "(2) Sredstva",
+  "text": "(2) Sredstva utvrđena u razdjelu 14, budžetska organizacija 01, potrošačka jedinica 0001 – Kantonalna uprava civilne zaštite–Pozicije: “Tekući transferi i drugi tekući rashodi–budžetska sredstva”, “Nabavka stalnih sredstava u obliku prava – budžetska sredstva”, “Rekonstrukcija i investiciono održavanje” – budžetska sredstva, “Nabavka opreme” – budžetska sredstva, “Kapitalni transferi drugim nivoima vlasti” – budžetska sredstva” i “Tekući transfer neprofitnim organizacijama - budžetska sredstva”, koristit će se prema programima utroška, odnosno prema aktima koje donosi Vlada Kantona.",
+  "note": "'mijenja se i glasi'"
+ }
+]

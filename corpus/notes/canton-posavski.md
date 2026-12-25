@@ -169,3 +169,11 @@ Acts: `canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzben
 - **Silent text.** Where no actor is named the norm gives the Ministry as payer, or the minister and the police director, and says so in `conditions`.
 - **Agreement čl. 23 st. (1)**: a dash list, one norm per line on the paragraph (`#cl-23-1.2` to `.10`). Čl. 31 st. (5) 'uvećani za 0,5 za svaki platni razred' is read as 0,5 added in every grade.
 - **Candidate search**: `documentation/leads/mh-1818-zp-police-pay-decree-agreement.md`.
+
+## Conclusion on the base for salaries (MH-1842)
+
+Acts: `canton-posavski/zakljucak-o-visini-osnovice-za-obracun-placa-uposlenika-korisnika-proracuna-zupanije-posavske`
+
+- **The text shows only the current amount** (185 KM from 1. 1. 2026); the earlier ones and their dates are in `meta.json`. Points II and III are those of 2023.
+- **The base looks low because the coefficients are high** (police pay decree čl. 3: 5,5 to 15): never compare it with another canton's base alone.
+- **Leads**: `documentation/leads/mh-1842-cantonal-police-pay-bases.md`.

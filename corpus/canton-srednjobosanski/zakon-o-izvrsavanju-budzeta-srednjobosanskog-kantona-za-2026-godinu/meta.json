@@ -1,0 +1,29 @@
+{
+  "title": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+  "jurisdiction": "canton-srednjobosanski",
+  "rank": "law",
+  "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+  "source_urls": [
+    "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+    "https://www.sbk-ksb.gov.ba/media/documents/novine%202-26.pdf",
+    "https://www.sbk-ksb.gov.ba/images/NOVINE/NOVINE%209-26_compressed.pdf"
+  ],
+  "fetched_at": "2026-12-25T12:18:15Z",
+  "consolidated": false,
+  "articles": 58,
+  "notes": [
+    "Published in 1/26 (promulgated by the Ukaz 01-02-1445/25 of 17. 12. 2025); in force on 6. 1. 2026, applied to the fiscal year 2026 (čl. 58). The correction 2/26 (Ispravak štamparske greške, Broj 03-02-09-1/26 of 14. 1. 2026: čl. 21 st. (7) cites st. (6), not (4)) and 9/26 (item 723, in force on 30. 7. 2026) are applied.",
+    "Čl. 21 st. (2) sets the base for the salaries under the canton's Zakon o plaćama i naknadama u organima vlasti and under its Zakon o plaćama i naknadama policijskih službenika, both by name: 480,00 KM (point 1,0) as published; 500,00 KM 'a primjenjuje se od 1. jula 2026. godine' after 9/26 čl. 2, which replaced the whole paragraph, so the text here no longer shows the 480,00 KM of 1. 1. to 30. 6. 2026. The coefficients of the police are in the police pay law.",
+    "9/26 čl. 4 replaces the name 'Agencija za privatizaciju u Srednjobosanskom kantonu' in čl. 26 st. (1), which prints 'Agencije za privatizaciju Srednjobosanskog kantona'; the new name is put in the same case. After 9/26 čl. 25 st. (3) and (4) keep their references to st. (3) and (4), now one number too high. The file joins the lines of 'kazneno' / '- popravnim' (čl. 27).",
+    "Not an official consolidated text: the law as published, with the later acts applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-srednjobosanski-zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu.json, each inserted text checked against the act's issue. The gazette prints each act in Bosnian, Croatian and Serbian; the Bosnian edition is read. The Ukaz, the enacting clause and the signature are left out.",
+    "Lines the layout step left apart, joined (15): 'rihoda i rashoda, B.' / 'Račun kapitalnih pri'; 'nije do 31. decembra' / '2026. godine, a u sl'; 'stava (4) tačaka a),' / 'b) i c) ovog člana i'; 'a vlasti i fondovima' / '- za sufinansiranje '; 'a vlasti i fondovima' / '– centrima za socija'; 'a vlasti i fondovima' / '– za nabavku opreme '; 'rene i druge usluge)' / '– za stručno usavrša'; ' h), i), j), m), r),' / 'bb) i ee) ff) i gg) '; 'p), t), u), v), z) i' / 'aa) ovog člana koris'; 'vova (1), (4), (5) i' / '(6) ovoga člana izdv'; 'f), g), j), m), n) i' / 'p) ovog člana korist'; 'a vlasti i fondovima' / '– za nabavku opreme '; 'a vlasti i fondovima' / '- za nabavku vatroga'; ' udjelima iz stavova' / '(1) i (2) ovog člana'; ' članova 102. i 103.' / 'Zakona o budžetima u'.",
+    "Amendment check (2026-12-25, MH-1842): the text of the issues of 2024 to 2026 posted on the Government's site was searched for laws on the execution of the budget and for the numbers later acts cite the law with: '1/26', '1/26 i 2/26 – ispravka teksta', then '1/26, 2/26 – ispravka teksta i 9/26'.",
+    "Edits applied: 2/26: replace čl. 21; 9/26 čl. 1: replace čl. 13; 9/26 čl. 1: replace čl. 13; 9/26 čl. 1: replace čl. 13; 9/26 čl. 2: replace_paragraph čl. 21; 9/26 čl. 3: replace_paragraph čl. 25; 9/26 čl. 3: delete_paragraph čl. 25; 9/26 čl. 3: replace čl. 25; 9/26 čl. 3: replace čl. 25; 9/26 čl. 3: replace čl. 25; 9/26 čl. 4: replace čl. 26; 9/26 čl. 5: insert_paragraph čl. 27; 9/26 čl. 6: replace čl. 31; 9/26 čl. 6: replace čl. 31; 9/26 čl. 6: replace_paragraph čl. 31."
+  ],
+  "published": {
+    "issue": "1/26",
+    "date": "2026-01-05",
+    "source": "the issue's masthead ('Broj 1, 5. siječnja 2026. (the Croatian edition opens the issue)')"
+  },
+  "norms_partial": "Ingested for the base of police salaries (MH-1842): only the article on the subject of the law, the article on salaries and the last articles (conflict with other acts, where the law has one, and entry into force) are extracted. The whole text was not read for norms."
+}

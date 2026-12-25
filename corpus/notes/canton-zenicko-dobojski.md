@@ -261,3 +261,13 @@ Acts: `canton-zenicko-dobojski/zakon-o-lokalnoj-samoupravi`
 - **Passive measures.** Čl. 52 to 56 do not name who imposes the confiscation or the ban: `court (sud)`, said in the condition.
 - **Dates.** 13/18 was published on 27. 9. 2018; its day of entry into force was not read for this law, so the norms give the day of publication. Čl. 59 st. (1) (30. 6. 2014) is spent.
 - **Leads** for MH-1650: `documentation/leads/mh-1625-weapons-public-order.md`, "Noticed while extracting the ZDK norms".
+
+## Laws on the execution of the budget, 2024 to 2026 (MH-1842)
+
+Acts: `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu`, `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu`, `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu`
+
+- **In `corpus/` for the salaries only** (`norms_partial`): the subject, the salary article and the last ones. Do not take an absent norm for an absent rule.
+- **Three bases in čl. 18**: police (st. 1), education (st. 2), the authorities and other users (st. 3). The police base has no point ('bod').
+- **2024**: 4/24 put 415 KM for the whole year in place of the 379,50 KM first published.
+- **Citing**: the 2026 law numbers the last three paragraphs of čl. 18 '(1)', '(2)', '(3)' again; their norms cite 'čl. 18' and name the place in `conditions`.
+- **Leads**: `documentation/leads/mh-1842-cantonal-police-pay-bases.md`.

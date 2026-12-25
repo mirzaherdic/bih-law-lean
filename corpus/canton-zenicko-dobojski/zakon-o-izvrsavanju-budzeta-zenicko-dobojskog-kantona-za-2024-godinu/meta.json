@@ -1,0 +1,32 @@
+{
+  "title": "Zakon o izvršavanju Budžeta Zeničko-dobojskog kantona za 2024. godinu",
+  "jurisdiction": "canton-zenicko-dobojski",
+  "rank": "law",
+  "gazette": "Službene novine Zeničko-dobojskog kantona 21/23, 4/24, 12/24",
+  "source_urls": [
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7723",
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7731",
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7749"
+  ],
+  "fetched_at": "2026-12-25T12:13:20Z",
+  "consolidated": false,
+  "articles": 64,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Zeničko-dobojski kanton adopted it and published it in 21/23 (Godina XXVIII - Broj 21 ZENICA, petak, 29.12.2023.god.), item 772; the later acts were applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-zenicko-dobojski-zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu.json, each edit checked against the amending act's text in its issue (every inserted text found word for word).",
+    "Source: the whole issues of Službene novine Zeničko-dobojskog kantona that the Government of the canton posts on zdk.ba ('Preuzimanja → Službene novine', https://zdk.ba/preuzimanja/sluzbene-novine: one PDF per issue and language edition, Bosnian and Croatian, from 1996; the files under /component/advlisting/?view=download&format=raw&fileId=N). The Bosnian edition is read; the Croatian edition of each issue used here carries the same text of the act. The Government's list of laws on zdk.ba ('Propisi → Zakoni i drugi propisi', and the Ministry of Education's 'Zakoni') posts only older versions (Zakon o visokom obrazovanju 6/09, Zakon o osnovnoj školi of 2004) and the secondary law 9/17.",
+    "Čl. 62: in force on the day after publication (30. 12. 2023), applied from 01. 01. 2024. 4/24 entered into force on 24. 2. 2024, 12/24 on 4. 7. 2024.",
+    "Čl. 18 st. (1) sets the base of the salaries of the canton's police officers, by name, under čl. 8 of the canton's police pay law: 415,00 KM for the whole of 2024. The law as published had 379,50 KM; 4/24 čl. 1 replaced the amount 'u periodu od 01.01. do 31.12.2024. godine', that is with effect from the start of the year. The coefficients are in čl. 9 of that law (MH-750).",
+    "Kept as printed: čl. 18 has two titles, 'visine toplog obroka' in both; 'člana 42., 43., i 45.' (čl. 46). The inserted čl. 30a (12/24) is not added to the list of čl. 46 st. (1) by that law.",
+    "Text as extracted (scripts/corpus/zdk_education.py): the issue's text layer; running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out.",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end: 14: 'odinu (u daljnjem tekstu:' / 'Budžet) i njegovo izvršav'; 'ntona (u daljnjem tekstu:' / 'Ministarstvo finansija) i'; 'aruju obavljanjem osnovne' / 'djelatnosti (vlastiti pri'; 'sne i Hercegovine“, broj:' / '39/14 i 59/22).'; 'ne Federacije BiH“, broj:' / '86/07, 24/09, 44/10 i 30/'; 'včanih sredstava, koji je' / 'deponiran u Centralnoj iz'; 'ne Federacije BiH”, broj:' / '104/22).'; 'dobojskog kantona”, broj:' / '6/12 i 17/12).'; čl. 6: 'automatizovanog sistema' / 'JRT.'; čl. 6: 'prilivom sredstava na' / 'JRT.'; čl. 32: 'će transfere neprofitnim organizacijama:' / '“Tekući transfer'; čl. 35: 'će transfere neprofitnim organizacijama:' / '“Tekući transfer'; čl. 36: 'kulturu i sport – Pozicije:' / '“Kapitalni transferi'; čl. 37: 'vodoprivredu – Pozicije:' / '”Tekući transferi'.",
+    "Hyphens at line ends: the gazette divides words at a line end and also breaks compounds after their hyphen. Kept as the hyphen of a compound (1): Zeničko-dobojskog; dropped as a word division (1): Federa-cije. A hyphen is kept where the act prints the compound with its hyphen inside a line too, dropped where it prints the joined word inside a line; the others were read on the page (lists in the recipe).",
+    "Amendment check (2026-12-25, MH-1842): the text of every issue of 2023 to 2026 on the site (to 29/26, the last one posted) was searched for laws and corrections that name the law. They hold the amending laws 4/24 and 12/24 and no other. Not checked: issues after 29/26.",
+    "Edits applied: 4/24 čl. 1: replace čl. 18; 4/24 čl. 1: replace čl. 18; 4/24 čl. 2: insert_article čl. 23a; 4/24 čl. 3: replace čl. 46; 12/24 čl. 1: insert_article čl. 30a."
+  ],
+  "published": {
+    "issue": "21/23",
+    "date": "2023-12-29",
+    "source": "the issue's masthead ('Godina XXVIII - Broj 21 ZENICA, petak, 29.12.2023.god.')"
+  },
+  "norms_partial": "Ingested for the base of police salaries (MH-1842): only the article on the subject of the law, the article on salaries and the last articles (conflict with other acts, where the law has one, and entry into force) are extracted. The whole text was not read for norms."
+}

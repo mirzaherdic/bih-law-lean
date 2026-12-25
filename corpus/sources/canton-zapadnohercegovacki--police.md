@@ -186,3 +186,9 @@ recipe (`https://mupzzh.gov.ba/wp-content/uploads/`).
 communiqués of the 2nd and 3rd sessions of the new term (`id=8087`, `id=8092`, the last of 23. 12. 2026). When it is adopted,
 5/17 is to be replaced. MH-1666 (25. 12. 2026): the Assembly added to its 26th session (10. 6. 2026) and adopted a
 conclusion accepting the report on the public debate on the draft (communiqué `id=7077`); no adopted law was found there, in the later communiqués or on the Ministry's site. The laws on public events and peaceful assembly (17/24) do not touch 4/09.
+
+## ŽZH: base for police salaries, 2024 to 2026 (MH-1842)
+
+- **2026**: in `corpus/` already: budget execution law for 2026 (28/25, 14/26) čl. 29 st. 2: 680 KM **gross**, point 1,00, from 1. 6. 2026, the police named.
+- **2024 and 2025: not found.** A decision is cited to Narodne novine Županije Zapadnohercegovačke 11/25; the text was not found. Tried on 2026-12-25: `uip-zzh.com` (503), `vladazzh.gov.ba` and `mfzzh.gov.ba` (answer; the
+  budget PDFs carry no base), the gazette (needs a login), the Internet Archive (offline, 503). Follow-up: MH-1853, then MH-1862.

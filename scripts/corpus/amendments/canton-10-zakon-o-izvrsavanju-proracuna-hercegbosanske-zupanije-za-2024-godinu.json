@@ -1,0 +1,154 @@
+[
+ {
+  "op": "delete_paragraph",
+  "by": "8/24 čl. 1",
+  "article": "čl. 27",
+  "paragraph": 5,
+  "expect": "(5) Sredstva",
+  "note": "'stavak 5. se briše'"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/24 čl. 2",
+  "article": "čl. 28",
+  "after": 6,
+  "text": "(7) Sredstva na poziciji „ Kapitalne potpore drugim razinama vlasti - Dječji vrtić Kupres“ koristit će se sukladno Odluci Vlade, na prijedlog resornog ministarstva."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/24 čl. 2",
+  "article": "čl. 28",
+  "after": 7,
+  "text": "(8) Sredstva na poziciji „Transfer za kulturu - KIC za obnovu Doma kulture Šujica“ koristit će se sukladno Odluci Vlade, na prijedlog resornog ministarstva."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/24 čl. 2",
+  "article": "čl. 28",
+  "after": 8,
+  "text": "(9) Sredstva na poziciji „Isplate stipendija - deficitarna zanimanja“ koristit će se na temelju pravilnika kojega donosi resorni ministar."
+ },
+ {
+  "op": "replace_article",
+  "by": "8/24 čl. 3",
+  "article": "čl. 32",
+  "expect": "(1) Sredstva",
+  "note": "'članak 32. se mijenja i glasi'; the title it gives is the one the article has",
+  "paragraphs": [
+   "(1) Sredstva utvrđena u razdjelu 20. Proračuna, pozicije: „Potpore za obitelji poginulih branitelja, ratne vojne invalide, nositelje ratnih odličja, razvojačene branitelje i članove njihovih obitelji i braniteljske udruge“, „Potpore udrugama proisteklim iz Domovinskog rata“ i „Kapitalne potpore pojedincima braniteljima, stambeno zbrinjavanje“, koristit će se po programima Uprave za pitanja branitelja i stradalnika Domovinskog rata Hrvatskog vijeća obrane Hercegbosanske županije, na koje suglasnost odlukom daje Vlada.",
+   "(2) Sredstva na poziciji: „Novčana egzistencijalna naknada razvojačenim braniteljima“, koristit će se po programu Uprave za pitanja branitelja i stradalnika Domovinskog rata Hrvatskog vijeća obrane Hercegbosanske županije, na koji suglasnost odlukom daje Vlada."
+  ]
+ },
+ {
+  "op": "renumber_article",
+  "by": "8/24 čl. 4",
+  "article": "čl. 44",
+  "to": "čl. 45"
+ },
+ {
+  "op": "renumber_article",
+  "by": "8/24 čl. 4",
+  "article": "čl. 43",
+  "to": "čl. 44"
+ },
+ {
+  "op": "renumber_article",
+  "by": "8/24 čl. 4",
+  "article": "čl. 42",
+  "to": "čl. 43"
+ },
+ {
+  "op": "renumber_article",
+  "by": "8/24 čl. 4",
+  "article": "čl. 41",
+  "to": "čl. 42"
+ },
+ {
+  "op": "renumber_article",
+  "by": "8/24 čl. 4",
+  "article": "čl. 40",
+  "to": "čl. 41"
+ },
+ {
+  "op": "renumber_article",
+  "by": "8/24 čl. 4",
+  "article": "čl. 39",
+  "to": "čl. 40"
+ },
+ {
+  "op": "renumber_article",
+  "by": "8/24 čl. 4",
+  "article": "čl. 38",
+  "to": "čl. 39"
+ },
+ {
+  "op": "renumber_article",
+  "by": "8/24 čl. 4",
+  "article": "čl. 37",
+  "to": "čl. 38"
+ },
+ {
+  "op": "renumber_article",
+  "by": "8/24 čl. 4",
+  "article": "čl. 36",
+  "to": "čl. 37"
+ },
+ {
+  "op": "renumber_article",
+  "by": "8/24 čl. 4",
+  "article": "čl. 35",
+  "to": "čl. 36"
+ },
+ {
+  "op": "renumber_article",
+  "by": "8/24 čl. 4",
+  "article": "čl. 34",
+  "to": "čl. 35"
+ },
+ {
+  "op": "renumber_article",
+  "by": "8/24 čl. 4",
+  "article": "čl. 33",
+  "to": "čl. 34"
+ },
+ {
+  "op": "insert_article",
+  "by": "8/24 čl. 4",
+  "after": "čl. 32",
+  "article": {
+   "article": "čl. 33",
+   "paragraphs": [
+    "Sredstva utvrđena u razdjelu 21. Proračuna, pozicija „Tekući transferi općinama“, koristit će se sukladno Odluci Vlade na prijedlog Uprave za geodetske i imovinsko pravne odnose Hercegbosanske županije."
+   ]
+  },
+  "added": "Sredstva utvrđena u razdjelu 21. Proračuna, pozicija „Tekući transferi općinama“, koristit će se sukladno Odluci Vlade na prijedlog Uprave za geodetske i imovinsko pravne odnose Hercegbosanske županije",
+  "note": "8/24 closes the quotation before the full stop"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/24 čl. 5",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "expect": "(1) Proračunski",
+  "text": "(1) Proračunski korisnici obvezni su Vladi predložiti programe utroška sredstava iz članaka 25. - 35. ovog Zakona, ukoliko ovim Zakonom nije drukčije određeno.",
+  "note": "'stavak 1. se mijenja i glasi'; printed without the number"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "1/25 čl. 1",
+  "article": "čl. 17",
+  "paragraph": 2,
+  "expect": "(2) Raspodjela",
+  "text": "(2) Raspodjela prihoda iz stavka 1. ovog članka, između korisnika prihoda u Hercegbosanskoj županiji vrštit će se sukladno Zakonu o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine („Službene novine Federacije BiH“, broj: 22/06, 43/08, 22/09, 35/14, 94/15 i 17/22), Zakonu o pripadnosti javnih prihoda Hercegbosanske županije (“Narodne novine HBŽ”, broj: 13/98, 03/02 i 02/04) i Pravilniku o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji BiH (“Službene novine Federacije BiH”, broj: 54/20, 55/20-isp, 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23 i 23/24).",
+  "note": "'se mijenja i glasi'"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "1/25 čl. 2",
+  "article": "čl. 31",
+  "paragraph": 1,
+  "expect": "(1) Sredstva",
+  "text": "(1) Sredstva utvrđena u razdjelu 19. Proračuna, pozicija „Transfer civilnim žrtvama rata“, koristitće se po programu resornog ministarstva na koji suglasnost odlukom daje Vlada, a sukladno Zakonu o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite obitelji sa djecom Federacije BiH (“Službene novine Federacije BiH”, broj: 36/99, 54/04, 39/06, 14/09, 7/14, 45/16, 40/18 i 16/23) od kojih 70% sredstava za tu namjenu osigurava Vlada FBiH, a 30% Vlada HBŽ.",
+  "note": "'se mijenja i glasi'"
+ }
+]

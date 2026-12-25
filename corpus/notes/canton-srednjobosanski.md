@@ -295,3 +295,12 @@ Act: `canton-srednjobosanski/zakon-o-zastiti-od-pozara-i-vatrogastvu`
 - The deadlines of čl. 159 and 160 run from the entry into force of the federal law (2009), so they had passed when this law was published.
 - Doubtful references, printed so in 15/12: čl. 23 st. (2) and čl. 46 st. (1) cite čl. 21 st. (4), which only refers on to the federal law's čl. 22 st. (4); čl. 39
   cites čl. 48 of the Zakon o građenju 11/05, since replaced by 10/14. Čl. 88 st. (2) cites 'člana 29. ovoga zakona', the categories of buildings.
+
+## Laws on the execution of the budget, 2024 to 2026 (MH-1842)
+
+Acts: `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu`, `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu`, `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu`
+
+- **In `corpus/` for the salaries only** (`norms_partial`): the subject, the salary article and the last ones. Do not take an absent norm for an absent rule.
+- **The base of the first half-year is not in the text**: each amendment of July replaces the amount in čl. 21 st. 2. From 1 January to 30 June it was 385 KM (2024), 425 KM (2025), 480 KM (2026): `meta.json`.
+- **Conflict clause**: čl. 57 puts the law before other laws and rules on the rights of budget users; it is a cantonal law, so this does not reach federal law.
+- **Leads**: `documentation/leads/mh-1842-cantonal-police-pay-bases.md`.

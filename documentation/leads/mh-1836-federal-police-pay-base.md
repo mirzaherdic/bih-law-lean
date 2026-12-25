@@ -67,7 +67,7 @@ to December 2026, over each window of three published months (the last month two
 
 Above 1 is above the cap; a value under 1,3 goes under it on the wide reading of 'plaća' when the federal post has the full supplement of 30% (PPL čl. 10 st. 1). Before 5/25 the coefficients were others: not computed.
 
-Tuzlanski kanton: its law sets the base at 90% of the federal one (čl. 6), exactly the cap for equal coefficients. No amount is in `corpus/` for the other cantons: MH-1842. The Bosansko-podrinjski pay decree (čl. 6 st. 2)
+Tuzlanski kanton: its law sets the base at 90% of the federal one (čl. 6), exactly the cap for equal coefficients. The other cantons: `mh-1842-cantonal-police-pay-bases.md`. The Bosansko-podrinjski pay decree (čl. 6 st. 2)
 sends to the canton's law on the execution of the budget, which is the place to look.
 
 ## Read and not added
@@ -94,4 +94,4 @@ sends to the canton's law on the execution of the budget, which is the place to 
 | Consent and agreement for 2026 (8/26) | in the act list only; no page of the register found in the Internet Archive |
 | Federal police collective agreement (13/25) and its annex (19/26) | in the act lists only |
 
-Certify: MH-1841. Other cantons: MH-1842. Budget laws: MH-1843.
+Certify: MH-1841. Other cantons: MH-1842 (done; BIH-2470 to 2475). Budget laws: MH-1843.
