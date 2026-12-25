@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2889",
+  "title": "Natural person who breaks the rules on carrying weapons in Županija Zapadnohercegovačka: fine of 100–2.000 KM (Zakon o oružju i streljivu čl. 82 st. 1 tač. i with st. 2) vs 50–1.000 KM (čl. 84 st. 1 tač. c)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+      "article": "čl. 82 st. 1 tač. i",
+      "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+      "quote": "postupi protivno odredbama članka 38. stavak (1) i članak 39."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+      "article": "čl. 82 st. 2",
+      "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+      "quote": "Za prekršaje iz stavka (1) ovog članka kaznit će se odgovorna osoba u pravnoj osobi i obrtnik iz članka 73. stavak (1) ovoga Zakona i fizička osoba novčanom kaznom u iznosu od 100,00 do 2.000, 00 KM."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+      "article": "čl. 84 st. 1",
+      "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+      "quote": "Novčanom kaznom od 50,00 KM do 1.000,00 KM kaznit će se za prekršaj fizička osoba ako:"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+      "article": "čl. 84 st. 1 tač. c",
+      "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+      "quote": "postupi protivno odredbama članka 39. stavak (1), (2), (3), (4), (5), (7) i (8)"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+      "article": "čl. 39 st. 4",
+      "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+      "quote": "Fizička osoba iz stavka (3) ovog članka ne smije nositi oružje kada je pod utjecajem alkohola, opojnih droga ili drugih omamljujućih sredstava, odnosno kada je u takvom stanju da nije u mogućnosti shvatiti značenje svog postupanja, odnosno vladati svojom voljom."
+    }
+  ],
+  "explanation": "Who: the misdemeanour court and an owner with a licence to carry who carries a pistol while drunk (čl. 39 st. 4). Čl. 82 st. 2 fines a natural person for the misdemeanours of st. 1, among them any breach of čl. 39; čl. 84 fines a natural person for the breach of the same paragraphs. One act of one person against one rule is one misdemeanour, and both ranges bound the one fine. Witness: a fine of 1.500 KM, allowed by čl. 82 and above the ceiling of čl. 84. All the paragraphs čl. 84 lists are affected (carrying without a licence to carry, at gatherings, visibly, outside a case). If they were two misdemeanours each range would bound its own fine and nothing would collide (FBiH Zakon o prekršajima čl. 24; control `no_collision_if_two`). Read as two duties only, the ranges share amounts and nothing collides; that doubt is the one weighed in BIH-0096. Doubts: (1) čl. 84 is titled for natural persons and may be meant as the special rule for them; but čl. 82 st. 2 names 'fizička osoba' expressly, beside the responsible person and the craftsman; (2) čl. 82 tač. i) also reaches čl. 38 st. 1 and čl. 39 st. 6, which are different facts, compared one by one (docs/method/conflicts.md); compared whole, čl. 84 tač. c) would be narrower and prevail. Prove both. Left out: carrying with no document at all, which čl. 80 st. 1 tač. a) fines as the narrower case. A mitigated fine (Zakon o prekršajima čl. 19) can go below a minimum, never above a ceiling: take the witness above the ceiling. A new cantonal weapons law was in public debate in April 2026 and was not found adopted on 25. 12. 2026: check again before certifying.",
+  "found_in": "MH-1668",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2885",
+  "title": "Ban on the activity for misdemeanours of dealers, repairers and craftsmen under the weapons law of Županija Posavska: 'izreći će se' for six months in every case (Zakon o oružju i streljivu čl. 63 st. 4) vs the court may impose it, on a natural person only if it finds a danger of new offences (FBiH Zakon o prekršajima čl. 32 st. 3 and 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Posavske 4/18, 11/22, 8/25",
+      "article": "čl. 63 st. 4",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "uz novčanu kaznu izreći će se i zaštitna mjera zabrane obavljanja djelatnosti od 6 mjeseci."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 32 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Sud može okrivljenom fizičkom licu zabraniti vršenje poziva, djelatnosti ili dužnosti ako je počinilo prekršaj vršeći takav poziv, djelatnost ili dužnost i ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti. Zabrana kažnjenoj osobi da obavlja određene poslove može se izreći u trajanju od tri mjeseca do jedne godine, računajući od pravomoćnosti rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 32 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 12 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the misdemeanour court, a company or a craftsman that trades in or repairs weapons. Witness: a company that trades in weapons keeps no record of what it bought and sold (čl. 63 st. 1 tač. w); the court finds no danger of new offences. The cantonal law orders the ban, the federal law lets the court leave it out. For a craftsman (tač. x, a natural person) the ban is then not even allowed. The length differs too: the cantonal law fixes six months, the federal law lets the court choose up to six months for a legal person and three months to one year for a natural person. The same question as BIH-2782 (Zeničko-dobojski kanton) and BIH-1779, which is certified. Priority: different legal orders; čl. 113 st. 2 names the law to apply, which docs/method/conflicts.md ('Čl. 113 of the FBiH misdemeanour law') keeps as a finding. Doubts: 'izreći će se' may be read as naming the measure and leaving the conditions to the federal law; čl. 32 st. 3 may not mean craftsmen, whom čl. 22 st. 4 and 6 name apart (the claim for legal persons does not need it).",
+  "found_in": "MH-1668",
+  "found_at": "2026-12-25"
+}

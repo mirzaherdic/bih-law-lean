@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2879",
+  "title": "Voluntary hand-in of a prohibited (category A) weapon in Županija Posavska: the police station 'neće postupati u skladu sa odredbama Kaznenog zakona' (Zakon o oružju i streljivu čl. 65 st. 4) vs its duty to report the offence and inform the prosecutor (FBiH Zakon o krivičnom postupku čl. 228 st. 1 and čl. 233 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Posavske 4/18, 11/22, 8/25",
+      "article": "čl. 65 st. 4",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "Ako protiv osobe iz stavka (1) ovog članka, prije dobrovoljne predaje oružja, bitnih dijelova i streljiva kategorije A, nije zaprimljena prijava … nadležna policijska stanica neće postupati u skladu sa odredbama Kaznenog zakona Federacije Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 228 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Službene i odgovorne osobe u svim organima vlasti u Federaciji, javnim preduzećima i ustanovama i drugim pravnim licima dužne su da prijave krivična djela o kojima su obaviještene ili za koja saznaju na koji drugi način."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 233 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako postoje osnovi sumnje da je izvršeno krivično djelo za koje je zakonom propisana kazna zatvora do pet godina, ovlaštena službena osoba je dužna obavijestiti tužitelja o svim raspoloživim informacijama, radnjama i mjerama koje je preduzela najkasnije sedam dana od dana saznanja o postojanju osnovane sumnje da je krivično djelo učinjeno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko dobrovoljno preda sredstva iz stava 1. ovog člana nadležnom organu, može se blaže kazniti."
+    }
+  ],
+  "explanation": "Who: the police station that takes over the weapon. Witness: a man against whom no report was received hands in an automatic rifle he has held for years without authority, and says so. The station thereby learns of the offence of KZ čl. 371 st. 1 (prison up to three years). The federal law obliges officials of every authority to report it and an authorised officer to inform the prosecutor within seven days at the latest; the cantonal law tells the station not to act under the KZ in this case, and st. 5 orders the opposite where the weapon is not handed in. KZ čl. 371 st. 3 leaves it to the court to punish more mildly. The same rule, nearly word for word, as in BIH-2778 (Unsko-sanski kanton): keep the readings together. Priority: different legal orders, so neither the later nor the special rule decides. Doubts: (1) the words speak of the Kazneni zakon, not of the law on criminal procedure: read narrowly, the station may still report and nothing collides; but a police station applies the KZ only by reporting and investigating its offences, so on that reading st. 4 would forbid nothing; (2) the prosecutor is not bound by st. 4. The rule has no time limit. Čl. 64 st. 2 (category B, 'neće odgovarati za nelegalno posjedovanje') is no part of the claim: the KZ does not punish holding weapons that citizens may acquire, so it lifts only the canton's own misdemeanour.",
+  "found_in": "MH-1668",
+  "found_at": "2026-12-25"
+}

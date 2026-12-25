@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1668 · Weapons laws of Županija Posavska and Županija Zapadnohercegovačka searched within themselves and against FBiH law: 12 candidates (BIH-2879 to 2890: hand-in without prosecution, mandatory ban on the activity, a weapon in two categories, double fines); leads decided in documentation/leads/mh-1668-weapons-zp-zzh.md; a new ŽZH law not found adopted
 - 2026-12-25 · MH-1653 · Searched the FBiH Zakon o zaštiti prirode (66/13, 10/25) within itself and against the Krivični zakon čl. 303–320 and the hunting and freshwater fishing laws: 19 candidates (BIH-2825 to 2843), among them wild plants and habitats fined twice in čl. 232 and 234 and hunting and fishing fines made disjoint by 10/25; certify batches filed; findings_store.py add scans the branches once per batch
 - 2026-12-25 · MH-1981 · FBiH Zakon o parničnom postupku (53/03 with 73/05, 19/06, 98/15 applied: 496 articles) and Zakon o notarima (45/02 without the provisions of U-15/10, 30/16: 135 articles) ingested, no linter entry; extraction MH-2019 to 2023, candidate searches MH-2024, 2025
 - 2026-12-25 · MH-1994 · FBiH Zakon o obligacionim odnosima ingested as an excerpt: 397 articles of the general part (čl. 1-453), complete for securities (čl. 234-261), from a Serbian Government body's copy of the SFRJ law with 29/03 applied; articles SRJ 31/93 or the RBiH acts reworded are left out and listed; new legal domain 'Contracts and obligations'. Filed MH-2009 (second part), MH-2010 (norms)

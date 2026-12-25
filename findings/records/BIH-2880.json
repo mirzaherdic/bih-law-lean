@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2880",
+  "title": "Report of prohibited weapons in Županija Zapadnohercegovačka: no court proceedings against the person who reported them (Zakon o oružju i streljivu čl. 90 st. 3) vs the prosecutor's duty to prosecute and only a milder sentence (FBiH Zakon o krivičnom postupku čl. 18, Krivični zakon čl. 371 st. 1 and 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+      "article": "čl. 90 st. 3",
+      "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+      "quote": "Protiv osoba iz stavka (1) ovog članka neće se voditi sudski postupak."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+      "article": "čl. 90 st. 1",
+      "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+      "quote": "Fizičke i pravne osobe koje posjeduju oružje i streljivo čija je nabava, držanje i nošenje prema odredbama ovog Zakona zabranjeno dužne su to oružje i streljivo prijaviti Policijskoj upravi, prema mjestu prebivališta odnosno sjedišta, najkasnije u roku od pet godina od dana stupanja na snagu ovog Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 18",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Tužilac je dužan poduzeti krivično gonjenje ako postoje dokazi da je učinjeno krivično djelo, osim ako zakonom nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko dobrovoljno preda sredstva iz stava 1. ovog člana nadležnom organu, može se blaže kazniti."
+    }
+  ],
+  "explanation": "Who: a person who held a category A weapon and reported it, and the prosecutor. Witness: in March 2022 a man reports to the police an automatic rifle he has held for years without authority; the police take it over. Holding it is the offence of KZ čl. 371 st. 1. The cantonal law says no court proceedings are conducted against him; the federal law has the prosecutor prosecute an offence for which there is evidence (ZKP čl. 18), and gives handing in another effect: the court may punish more mildly (KZ čl. 371 st. 3), which presupposes proceedings. Compare BIH-2776 and BIH-2777. Priority: different legal orders, so neither the later nor the special rule decides. Time: the law is in force since 18. 4. 2017 and the five years for reporting ended in April 2022, so nobody can report under st. 1 any more; but st. 3 itself has no end, and prosecution of an offence punished with up to three years becomes time-barred only after five years (KZ čl. 15 st. 1 tač. e), for a larger quantity (čl. 371 st. 2) after fifteen (tač. c). The rule thus still protects those who reported in time: date the witness inside the five years. Doubts: (1) ZKP čl. 18 ends with 'osim ako zakonom nije drugačije propisano'; if 'zakon' includes a cantonal law, the prosecutor's duty yields, but čl. 371 st. 3 still gives another effect: prove this reading as a control; (2) 'sudski postupak' could mean misdemeanour proceedings only, but the paragraph concerns weapons whose holding is a criminal offence and makes no such limit; (3) KZ čl. 2 st. 1 counts criminal provisions of cantonal laws as part of the criminal legislation in the Federation. Čl. 89 st. 5 says the same for weapons that may be held; there it meets KZ čl. 371 only if the person also acquired the weapon without authority, and st. 1 leaves out weapons that come from an offence. A new cantonal weapons law was in public debate in April 2026 and was not found adopted on 25. 12. 2026: check again before certifying.",
+  "found_in": "MH-1668",
+  "found_at": "2026-12-25"
+}

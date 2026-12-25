@@ -1,0 +1,201 @@
+{
+ "issue": "MH-1668",
+ "kind": "sweep",
+ "title": "Find candidates: weapons laws of Županija Posavska and Županija Zapadnohercegovačka, within themselves and against the FBiH Krivični zakon, criminal procedure, misdemeanour, administrative procedure and administrative disputes laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-posavski/zakon-o-oruzju-i-streljivu",
+   "fingerprint": "1f35ec37477d9822ff02f3dffd4ca394f82993d02013d414f5c30e254d6991ed",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-oruzju-i-streljivu",
+   "fingerprint": "478ef9236b1b8976f531b73a5deb7c7f6d2187ceccba17d2dcb2b148d27a4be1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ŽP weapons čl. 1–73 (all)",
+     "ŽZH weapons čl. 1–94 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1668-weapons-zp-zzh.md"
+    ],
+    "note": "Every article of both acts read, with definitions and transitional articles; each act compared within itself, with the offences with weapons in its canton's public order law, and with the federal articles listed in the leads file. The public order laws within themselves are MH-1669. Dropped pairs with reasons in the leads file.",
+    "findings": [
+     "BIH-2879",
+     "BIH-2880",
+     "BIH-2881",
+     "BIH-2882",
+     "BIH-2883",
+     "BIH-2884",
+     "BIH-2885",
+     "BIH-2886",
+     "BIH-2887",
+     "BIH-2888",
+     "BIH-2889",
+     "BIH-2890"
+    ],
+    "related": [
+     "BIH-1779",
+     "BIH-2778",
+     "BIH-2782",
+     "BIH-2783",
+     "BIH-0096"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ŽP čl. 7",
+     "ŽZH čl. 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1668-weapons-zp-zzh.md"
+    ],
+    "note": "The categories of weapons sort by many technical features and residual items ('ostalo vatreno oružje', 'osim onog navedenog'), and no schedule was written for them. Not searched with the tool; read by hand under semantic, which gave the ŽP item listed in two categories."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽP čl. 1–6, 8–73",
+     "ŽZH čl. 1–8, 10–94"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1668-weapons-zp-zzh.md"
+    ],
+    "note": "The other categories (natural or legal person, kind of document, body) are each sorted by one provision; the points of the penal articles name different breaches, and the repeated ones were compared by reading."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ŽP čl. 5, 7, 8",
+     "ŽZH čl. 5, 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1668-weapons-zp-zzh.md"
+    ],
+    "note": "Joules, metres per second, newtons, volts, millimetres and rounds of a magazine are not units run.py takes. Read by hand: a ŽP stun gun of exactly 10.000 volts is in neither class ('ispod', 'preko'), which is silence."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽP čl. 1–4, 6, 9–73",
+     "ŽZH čl. 1–4, 6–8, 10–94"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1668-weapons-zp-zzh.md"
+    ],
+    "note": "Ages, time limits and fine ranges: each number is the single condition of one rule, or the outcome (a fine range), not a threshold by which two rules sort the same case."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP weapons čl. 1–73 (all)",
+     "ŽZH weapons čl. 1–94 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1668-weapons-zp-zzh.md"
+    ],
+    "note": "Every condition and in-text reference read. ŽP čl. 7 b) 6 and 26 st. 5 looked empty and are not (leads file). References to provisions that do not exist are lint or in the notes on the acts.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP weapons čl. 1–73 (all)",
+     "ŽZH weapons čl. 1–94 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1668-weapons-zp-zzh.md"
+    ],
+    "note": "Every duty with a time limit or a document read with what makes it possible: each can be met. ŽP čl. 12 st. 8 names the wrong record, but the check can be made.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP weapons čl. 1–73 (all)",
+     "ŽZH weapons čl. 1–94 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1668-weapons-zp-zzh.md"
+    ],
+    "note": "definitions.py: 69 (ŽP) and 39 (ŽZH) definitions, no pair of one term in one scope. ŽZH has no circle. The one ŽP group of circles passes through 'oružje', genus and species, or the ordinary word used inside a definition; the class no_meaning? comes from a negated mention ('oružje koje nije vatreno oružje'), not from a definition by its own negation. Read by hand: harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-posavski/zakon-o-oruzju-i-streljivu",
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-oruzju-i-streljivu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP weapons čl. 1–73 (all)",
+     "ŽZH weapons čl. 1–94 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1668-weapons-zp-zzh.md"
+    ],
+    "note": "The express domains (ŽP čl. 1, ŽZH čl. 1) read against the provisions, with the FBiH Zakon o upravnom postupku as subsidiary law (ŽP čl. 70, ŽZH čl. 4). Missing sanctions, measures that skip items and the 10.000 volt case are silence, not a case of an express domain without an outcome.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP weapons čl. 1–73 (all)",
+     "ŽZH weapons čl. 1–94 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1668-weapons-zp-zzh.md"
+    ],
+    "note": "One version of each act is in corpus/, the amending laws applied. ŽZH čl. 89 and 90: the five years for reporting ran out in April 2022, but čl. 90 st. 3 has no end and still protects who reported in time (dated in the candidate). ŽP čl. 65 st. 4 has no time limit. The start of the year in ŽP čl. 64 st. 1 and 66 is open (notes) and no finding rests on it. A new ŽZH law was not found adopted.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽP weapons čl. 1–73 (all)",
+     "ŽZH weapons čl. 1–94 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1668-weapons-zp-zzh.md"
+    ],
+    "note": "No quotas, shares or composition rules that parts of one whole must meet together.",
+    "whole_act": true
+   }
+  ]
+ }
+}

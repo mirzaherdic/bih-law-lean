@@ -1,0 +1,67 @@
+{
+  "id": "BIH-2882",
+  "title": "Acquiring, holding or carrying a category B weapon without a document in Županija Posavska: fine of 1.500–5.000 KM (Zakon o oružju i streljivu čl. 60 st. 1 tač. a with čl. 8 st. 3) vs 800–2.000 KM (čl. 61 st. 1 tač. a with čl. 6 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Posavske 4/18, 11/22, 8/25",
+      "article": "čl. 60 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "Novčanom kaznom od 1500,00 do 5.000,00 KM kaznit će se za prekršaj:"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Posavske 4/18, 11/22, 8/25",
+      "article": "čl. 60 st. 1 tač. a",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "tko bez odobrenja nabavi, drži ili nosi oružje kategorije B, dijelove za vatreno oružje ili streljivo, kad je za nabavljanje tog oružja, dijelova za oružje i streljivo potrebno odobrenje (članak 8. Stavak (3))"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Posavske 4/18, 11/22, 8/25",
+      "article": "čl. 61 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "Novčanom kaznom od 800,00 do 2.000,00 KM kaznit će se fizička osoba za prekršaj:"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Posavske 4/18, 11/22, 8/25",
+      "article": "čl. 61 st. 1 tač. a",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "Tko postupi protivno odredbama članka 6.ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Posavske 4/18, 11/22, 8/25",
+      "article": "čl. 6 st. 5",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "Zabranjeno je nabavljanje, posjedovanje, držanje ili nošenje oružja i bitnih dijelova kategorije B bez odgovarajuće isprave o oružju."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Posavske 4/18, 11/22, 8/25",
+      "article": "čl. 8 st. 3",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "Zabranjeno je nabavljanje, držanje ili nošenje oružja kategorije B bez odgovarajuće isprave o oružju."
+    }
+  ],
+  "explanation": "Who: the misdemeanour court and a natural person who buys and keeps a pistol without any document. Čl. 6 st. 5 and čl. 8 st. 3 state one prohibition in nearly the same words, and the penal chapter punishes the breach of each with its own range. One prohibition stated in two articles is one rule and its breach one misdemeanour (docs/method/conflicts.md, 'Two fine ranges for one act'), so both ranges bound the one fine. Witness: a fine of 3.000 KM, allowed by čl. 60 and above the ceiling of čl. 61. 11/22 rewrote čl. 6 and tač. a of čl. 61, and left čl. 60; within one consolidated act that is no lex posterior. If they were two misdemeanours each range would bound its own fine and nothing would collide (FBiH Zakon o prekršajima čl. 24; control `no_collision_if_two`). Read as two duties only, the ranges share amounts and nothing collides; that doubt is the one weighed in BIH-0096. Specialis is the main doubt: tač. a of čl. 60 says 'bez odobrenja', čl. 6 st. 5 'bez odgovarajuće isprave o oružju', and an approval is only one of the documents (čl. 9), so tač. a may be the narrower and prevail; against that, tač. a cites the whole of čl. 8 st. 3, whose words are those of čl. 6 st. 5, and it is wider by ammunition. That čl. 61 tač. a covers all of čl. 6 does not make it the general rule: its bans are different facts, compared one by one. Čl. 62 st. 1 tač. c (400–1.000 KM, holding or carrying 'bez isprave o oružju') is left out: it cites čl. 21 st. 3, the duty to have the document with one. A mitigated fine (Zakon o prekršajima čl. 19) can go below a minimum, never above a ceiling: take the witness above the ceiling. KZ čl. 371 st. 1 also reaches acquiring without authority; a conviction there ends the misdemeanour proceedings (Zakon o prekršajima čl. 76 tač. 5).",
+  "found_in": "MH-1668",
+  "found_at": "2026-12-25"
+}

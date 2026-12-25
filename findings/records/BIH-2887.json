@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2887",
+  "title": "Legal person that breaks the rules on lending weapons in Županija Zapadnohercegovačka: fine of 1.000–5.000 KM (Zakon o oružju i streljivu čl. 81 st. 1 tač. b) vs 500–4.000 KM (čl. 82 st. 1 tač. m)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+      "article": "čl. 81 st. 1",
+      "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+      "quote": "Novčanom kaznom u iznosu od 1.000,00 KM do 5.000,00 KM kaznit će se pravna osoba za prekršaj:"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+      "article": "čl. 81 st. 1 tač. b",
+      "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+      "quote": "ako postupi suprotno odredbama članka 45. ovoga Zakona"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+      "article": "čl. 82 st. 1",
+      "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+      "quote": "Novčanom kaznom od 500,00 KM do 4.000,00 KM kaznit će se za prekršaj pravna osoba ako:"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+      "article": "čl. 82 st. 1 tač. m",
+      "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+      "quote": "postupi protivno odredbama članka 45."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+      "article": "čl. 45 st. 4",
+      "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+      "quote": "Organizacija koja gospodari lovištem može, radi odstrela divljači, članovima domaćih i inozemnih lovačkih organizacija dati na poslugu lovačko oružje i streljivo najduže osam dana i to samo za lov u određenom lovištu, o čemu je obvezna odmah, a najkasnije u roku od 48 sati obavijestiti Policijsku upravu prema mjestu sjedišta."
+    }
+  ],
+  "explanation": "Who: the misdemeanour court and an organisation that manages a hunting ground, lends a rifle to a visiting hunter and does not notify the police within 48 hours. Both points punish a legal person for acting contrary to čl. 45, in words that mean the same: one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act'). Witness: a fine of 4.500 KM, allowed by čl. 81 and above the ceiling of čl. 82 (or 700 KM the other way, below the minimum of čl. 81). Neither point is narrower, both stand in the text of 5/17. The measures differ too: čl. 81 st. 4 makes a ban on the activity obligatory for a dealer, čl. 82 does not. For the responsible person and natural persons both articles give 100–2.000 KM and nothing collides. If they were two misdemeanours each range would bound its own fine and nothing would collide (FBiH Zakon o prekršajima čl. 24; control `no_collision_if_two`). Read as two duties only, the ranges share amounts and nothing collides; that doubt is the one weighed in BIH-0096. A mitigated fine (Zakon o prekršajima čl. 19) can go below a minimum, never above a ceiling: take the witness above the ceiling. A new cantonal weapons law was in public debate in April 2026 and was not found adopted on 25. 12. 2026: check again before certifying.",
+  "found_in": "MH-1668",
+  "found_at": "2026-12-25"
+}

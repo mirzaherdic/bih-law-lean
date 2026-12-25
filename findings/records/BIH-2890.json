@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2890",
+  "title": "Lending a sports pistol in Županija Posavska to a person with a licence for the same kind of weapon: lending pistols and revolvers prohibited (Zakon o oružju i streljivu čl. 33 st. 1) vs lending sports weapons allowed (čl. 33 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Posavske 4/18, 11/22, 8/25",
+      "article": "čl. 33 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "Zabranjeno je davanje pištolja i revolvera na poslugu drugoj osobi."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Posavske 4/18, 11/22, 8/25",
+      "article": "čl. 33 st. 2",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "Lovačko i športsko oružje mogu se davati uz oružni list na poslugu osobi koja ima oružni list za istu vrstu oružja koje se daje na poslugu."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Posavske 4/18, 11/22, 8/25",
+      "article": "čl. 5 tač. a",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "„sportsko oružje” je dugo vatreno oružje glatkih cijevi do kalibra 12, užlijebljenih cijevi do kalibra 12,7 mm, odnosno 0,50 inča, kratko vatreno oružje do kalibra 11,43 mm, odnosno 0,45 inča, pištolji i revolveri velikog kalibra podešeni za sportske svrhe, malokalibarske puške i malokalibarski pištolji i revolveri kalibra 5,6 mm"
+    }
+  ],
+  "explanation": "Who: a sports shooter who lends a small-bore match pistol to a club colleague with a licence for the same kind of weapon. The act defines sports weapons to include pistols and revolvers, and čl. 33 st. 2 lets sports weapons be lent to such a person; st. 1 forbids lending pistols and revolvers to anyone. The lender is fined 1.500 to 5.000 KM under čl. 60 st. 1 tač. c, which repeats both paragraphs. The sets cross: st. 1 also reaches pistols for personal protection, st. 2 also rifles, so neither is the special rule; both stand in one article. Doubts: (1) st. 1 may be read as the limit on st. 2 (only long hunting and sports weapons may be lent), or st. 2 as the exception to st. 1 (pistols for personal protection may not); each leaves the other paragraph with cases of its own, and the text has no 'osim' or 'izuzetno' that picks one; (2) the definition of sports weapons came with 11/22, čl. 33 st. 1 and 2 are from 4/18, which explains the clash and does not settle it; (3) čl. 35 st. 1 lets shooting clubs give weapons to members during practice and is the special rule for clubs: the witness is a natural person. docs/method/conflicts.md, 'A ban on using a power the same act gives', does not settle it: no other ban of the act shows that such bans reach the permission. Kanton 10 has the same question (documentation/leads/mh-1677-kanton-10-weapons.md).",
+  "found_in": "MH-1668",
+  "found_at": "2026-12-25"
+}
