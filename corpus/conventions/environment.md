@@ -31,3 +31,20 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `inhabitants_min_exclusive` / `inhabitants_max`, `power_mw_min_exclusive` / `power_mw_max`, shares of a charge `…_share_percent`, `rate_percent`,
   `inactivity_years` (non-use that ends a right), `deadline_year` (a calendar year), `deadline_years_before`, `meetings_per_year_min`, `member_count`, `term_years`.
 - Lists printed "1." have no `tač.` form: one norm per item on the paragraph, in the printed order (`.2` is item 2 only where the lead-in has no norm of its own).
+- Air protection laws (MH-1630, the FBiH Zakon o zaštiti zraka 72/24) use these addressees besides `operator`, `inspector`, `legal person`, `responsible
+  person` and the ministries: `Federal Hydrometeorological Institute (Federalni hidrometeorološki zavod)`, `canton`, `competent cantonal authority`,
+  `municipality or city (jedinica lokalne samouprave)`, `authorised legal person`, `legal person measuring emission from stationary sources`, `reference
+  laboratory`, `natural person running a craft (obrtnik)`, `court` (protective measures). A term the act defines is the addressee of its
+  `definition`, the act's word in parentheses. A passive sentence that names no body is addressed to `competent authority`.
+- Value keys of air laws (MH-1630): `sulphur_percent_max` and `sulphur_percent_max_exclusive` (share of mass), `moisture_percent_max_exclusive`,
+  `heating_value_kj_kg_min_exclusive`, `power_kw_max`, `inhabitants_min_exclusive`, `interval_years`, `interval_years_max`, `count_per_year`,
+  `count_per_month`, `plan_years_min`, `period_years` (how long a permit runs), `deadline_day_of_month`, `deadline_date_annual` (`07-31`),
+  `ban_min_days`, `ban_max_months`, `applies_from`.
+- Noise laws (MH-1630, the FBiH Zakon o zaštiti od buke 110/12): the main addressee is `owner of the noise source (vlasnik izvora buke)`, as the act defines
+  it (whoever is responsible for the noise). Limits are `leq_day_dba_max`, `leq_night_dba_max`, `l1_dba_max` (exceeded 1% of the time) or, where day and
+  night are not told apart, `leq_dba_max`; corrections of a measured level `leq_correction_dba`, `lamax_correction_dba`. Day and night are
+  `day_from_hour`, `day_to_hour`, `night_from_hour`, `night_to_hour`; measuring rules `measurement_minutes_min`, `height_m_min`, `height_m_max`,
+  `distance_m`, `distance_m_min`; an excess that starts a duty `excess_dba_min_exclusive`.
+- Limits printed in tables that are not entries of `articles.jsonl` (MH-1630): one `prohibition` per row on the provision that makes the table binding,
+  "(Tabela 1, A1) …" at the start of `action`, the numbers from the transcription in `meta.json`, and as `quote` the words that refer to the
+  tables. The quote does not show the numbers: whoever cites one checks it against the source picture.

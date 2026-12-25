@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1630 · Norms of the FBiH laws on air (72/24: 399) and noise (110/12: 144, the limits of its tables included, compared with the source pictures); every paragraph and item read; no lint entry; leads in documentation/leads/mh-1630-air-and-noise.md for the candidate search MH-1640
 - 2026-12-25 · MH-1644 · Norms of the Zeničko-dobojski weapons law (9/13, 1/14, 13/18): 485 norms, all 76 articles, every paragraph and item linked; conventions for weapons laws; leads for MH-1650
 - 2026-12-25 · MH-1636 · Ingest: FBiH Zakon o zaštiti prirode (66/13 with 10/25 applied, 257 articles, 204 edits); 4 lint entries (LINT-00236 to 00239); leads against the Krivični zakon and the hunting law in documentation/leads/mh-1636-nature-protection.md; norms MH-1652, candidate search MH-1653
 - 2026-12-25 · MH-1634 · Norms of the FBiH Zakon o veterinarstvu (46/00): 712 on all 154 articles, every paragraph linked; new conventions for veterinary laws; 31 leads for MH-1641 (documentation/leads/mh-1634-veterinary.md); further broken words of the text joined

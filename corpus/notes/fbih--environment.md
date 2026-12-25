@@ -33,3 +33,25 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/environmen
   watercourse Lištica, not with the reservoir Majdej beside it.
 - Čl. 158 st. 2, 160, 162: the agencies are federal public institutions; the uredba sa zakonskom snagom o ustanovama applies where this Law is silent (čl. 153 st. 1).
 - The bylaws of čl. 219 and 220 and the cantonal laws on waters are not in the corpus.
+
+## Zakon o zaštiti zraka (MH-1630)
+
+`corpus/fbih/zakon-o-zastiti-zraka` (72/24): 399 norms on all 83 articles; every paragraph and list item linked or reviewed.
+
+- Čl. 3 prints its 50 definitions with dashes: one norm each, on `čl. 3`.
+- The limit values themselves are not in the law: čl. 5, 33 and 34 leave them to bylaws, which are not in the corpus. Until they are adopted, the
+  bylaws under the old law (33/03, 4/10) apply (čl. 80).
+- Čl. 49 tač. h (single-use containers) applies from two years after the entry into force; čl. 81 st. 1 says 'u periodu od dvije godine nakon', read so.
+- Čl. 32 st. 4 has a second sentence on a line of its own (the cantons regulate the content of the study): norm `#cl-32-4.2`.
+- Čl. 55 st. 3 joins its two grounds for revoking the permit with 'i'; the norm lists both and says so.
+- Čl. 74 st. 2 tač. f fines an operator without the permit of čl. 56 'te' for not acting on the short-term plan: one norm, as printed.
+
+## Zakon o zaštiti od buke (MH-1630)
+
+`corpus/fbih/zakon-o-zastiti-od-buke` (110/12): 144 norms on all 33 articles; every paragraph linked or reviewed.
+
+- No paragraph is numbered; the act cites them by position ('stav 1. ovog člana'), and so do the norms. Lists have dashes and no `tač.` form.
+- The limits of Tables 1 to 3 (32 rows) and the corrections of Table 4 are norms on `čl. 4 st. 2`. The transcription in `meta.json` was
+  compared in MH-1630 with the pictures of the Government's register: no difference.
+- Table 1 is titled 'od vanjskih izvora', but some of its rows are for sources in the building; the conditions of the norms keep both.
+- The time limits of čl. 8, 13 and 14 run from 29. 12. 2012: the noise maps and čl. 13 st. 3 and 14 st. 2 to 2015, čl. 14 st. 1 to 2017, čl. 13 st. 2 to 2022.

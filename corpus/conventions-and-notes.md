@@ -61,6 +61,10 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Penal provisions (MH-1629) | `conventions/environment.md` |
 | Water laws (MH-1631, the FBiH Zakon o vodama 70/06) | `conventions/environment.md` |
 | Water laws, value keys (MH-1631) | `conventions/environment.md` |
+| Air protection laws (MH-1630, the FBiH Zakon o zaštiti zraka 72/24) | `conventions/environment.md` |
+| Value keys of air laws (MH-1630) | `conventions/environment.md` |
+| Noise laws (MH-1630, the FBiH Zakon o zaštiti od buke 110/12) | `conventions/environment.md` |
+| Limits printed in tables that are not entries of articles.jsonl (MH-1630) | `conventions/environment.md` |
 | Family law (MH-1251, the FBiH Porodični zakon) | `conventions/family.md` |
 | Foster care law (MH-1548, the FBiH Zakon o hraniteljstvu) | `conventions/family.md` |
 | Foster care bylaws (MH-1568, 31/18 and 35/18) | `conventions/family.md` |
@@ -212,6 +216,8 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku FBiH (MH-1297) | `notes/fbih--criminal-procedure.md` |
 | Zakon o zaštiti okoliša (MH-1629) | `notes/fbih--environment.md` |
 | Zakon o vodama (MH-1631) | `notes/fbih--environment.md` |
+| Zakon o zaštiti zraka (MH-1630) | `notes/fbih--environment.md` |
+| Zakon o zaštiti od buke (MH-1630) | `notes/fbih--environment.md` |
 | Zakon o računovodstvu i reviziji u FBiH (MH-615) | `notes/fbih--finance.md` |
 | Zakon o porezu na dohodak: čl. 27 st. 7 after 7/13 (MH-664) | `notes/fbih--finance.md` |
 | Zakon o doprinosima (MH-665) | `notes/fbih--finance.md` |
