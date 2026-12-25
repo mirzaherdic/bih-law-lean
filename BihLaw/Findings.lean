@@ -1722,11 +1722,15 @@ import BihLaw.Findings.Bih1480
 import BihLaw.Findings.Bih1481
 import BihLaw.Findings.Bih1481CrossCheck
 import BihLaw.Findings.Bih1482
+import BihLaw.Findings.Bih1482CrossCheck
 import BihLaw.Findings.Bih1483
+import BihLaw.Findings.Bih1483CrossCheck
 import BihLaw.Findings.Bih1484
 import BihLaw.Findings.Bih1485
+import BihLaw.Findings.Bih1485CrossCheck
 import BihLaw.Findings.Bih1486
 import BihLaw.Findings.Bih1487
+import BihLaw.Findings.Bih1487CrossCheck
 import BihLaw.Findings.Bih1490
 import BihLaw.Findings.Bih1490CrossCheck
 import BihLaw.Findings.Bih1491
