@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1667 · Norms of the public order laws of Županija Posavska (2/16, 18/21; 132) and Županija Zapadnohercegovačka (4/09; 127), 259 norms, every paragraph and item linked; čl. 10 st. 5 of the ŽP law split from st. 4; leads for MH-1669
 - 2026-12-25 · MH-1647 · Weapons and public order laws of Kanton Sarajevo and Bosansko-podrinjski kanton ingested (4 acts, 215 articles, 13 edits); 7/08 found for the KS public order law, and 11/14 as the BPK one in force instead of 10/00, 8/08; 3 lint entries; extraction filed as MH-1670 to MH-1672, candidate searches as MH-1673 and MH-1674
 - 2026-12-25 · MH-1645 · Norms of the Tuzlanski kanton weapons law (Zakon o oružju i municiji 3/25, 10/26): 703 norms on all 90 articles in force, every paragraph and list item linked or reviewed; notes, conventions and leads (documentation/leads/mh-1645-weapons-tk.md) for MH-1650
 - 2026-12-25 · MH-1661 · Norms of the state laws on animal welfare (25/09, 9/18; 312) and plant protection products (49/04; 370), every paragraph and item read; leads for MH-1664

@@ -133,6 +133,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) | `conventions/misdemeanours.md` |
 | State misdemeanour law (MH-1475, state/zakon-o-prekrsajima) | `conventions/misdemeanours.md` |
 | Cantonal public order laws (MH-1646, the Zakon o javnom redu i miru of USK, ZDK and TK) | `conventions/misdemeanours.md` |
+| Public order laws of Županija Posavska and Županija Zapadnohercegovačka (MH-1667) | `conventions/misdemeanours.md` |
 | Pension and disability insurance laws (MH-131) | `conventions/pensions.md` |
 | Pension and disability insurance bylaws (MH-132: the four RS bylaws in corpus/; no FBiH one is ingested) | `conventions/pensions.md` |
 | Property and inheritance laws (MH-137) | `conventions/property.md` |

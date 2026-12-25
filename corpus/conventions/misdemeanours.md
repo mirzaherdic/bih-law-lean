@@ -33,3 +33,8 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   Value keys: `fine_min_km`, `fine_max_km`, `fine_km` (a fixed fine), `deadline_days_before` and `deadline_hours_before` (before the event), `start_hour` / `end_hour`
   (ZDK item 26 prints 24), `age_under`, `age_from`, `age_years_max`, `ban_min_months`, `ban_max_months`, `ban_max_years`, `period_years`, `days_after_publication`.
   Citing: TK čl. 2 prints its three terms as paragraphs '1.' to '3.': all on `čl. 2`, `(item N)` in `action`. USK čl. 8 st. 5 letters its items a), b), a), b): on the paragraph.
+- Public order laws of Županija Posavska and Županija Zapadnohercegovačka (MH-1667): the conventions of MH-1646, with these differences. The list of conducts is itself the penal article, so each item norm has its
+  own unit (ŽP `čl. 8 st. 3 tač. a`, ŽZH `čl. 10 tač. h`), carries the fine of the list's opening words and needs no norm per range; the quote holds the conduct only. ŽP items `lj)` have no `tač.` form: on
+  the paragraph, `(item lj)` in `action`. ŽZH čl. 9 to 13 number no paragraph, though the law cites them as 'stavka (1)': `refs` name them without `st.`. Articles that fine legal persons (ŽP čl. 9, ŽZH čl. 14 to 18)
+  have one norm per item and kind of offender, ŽZH also for `person carrying on an independent business activity (osoba koja obavlja samostalnu poslovnu djelatnost)`. ŽP čl. 8 st. 5 prints its range without a currency
+  ('od 300,00 do 900,00'); it is read as KM, as in the other paragraphs.

@@ -94,6 +94,8 @@ ACTS = {
             {"join": "(3) i (4) ovog članka mogu", "reason": "čl. 10 st. 5: a citation of paragraphs carried to the next line"},
             {"join": "ODREDBE", "reason": "the title of Poglavlje III, printed over two lines"},
         ],
+        # split_articles reads "5. (5)" as a line of st. 4; it opens st. 5 (MH-1667)
+        "own_paragraph": {"čl. 10": "5. (5) Zaštitne mjere"},
     },
     (ZZH, WEAPONS): {
         "title": "Zakon o oružju i streljivu", "base": "5/17", "amendments": ["16/18", "9/19", "2/21"],
@@ -222,6 +224,16 @@ def check_numbering(articles: list[dict], irregular: dict[str, str]) -> None:
             raise SystemExit(f"{a['article']}: paragraphs numbered {printed}")
 
 
+def split_own_paragraphs(articles: list[dict], openings: dict[str, str]) -> None:
+    """Makes a paragraph of its own of the line that `openings` names, joined to the paragraph before it."""
+    for name, opening in openings.items():
+        article = next(a for a in articles if a["article"] == name)
+        text = "\x00".join(article["paragraphs"])
+        if text.count("\n" + opening) != 1:
+            raise SystemExit(f"{name}: {opening!r} is not one line inside a paragraph")
+        article["paragraphs"] = text.replace("\n" + opening, "\x00" + opening).split("\x00")
+
+
 def build_zp(slug: str, offline: bool, dump: bool) -> None:
     act = ACTS[ZP, slug]
     folder = ROOT / "corpus" / ZP / slug
@@ -229,6 +241,7 @@ def build_zp(slug: str, offline: bool, dump: bool) -> None:
     lines = zp.apply_splits(zp.cut(lines, act["start"], act["skip"]), act["splits"])
     text = "\n".join(lines)
     articles = split_articles(lines, numbered_paragraphs=act.get("numbered_paragraphs", False))
+    split_own_paragraphs(articles, act.get("own_paragraph", {}))
     if dump:
         show(articles)
         return

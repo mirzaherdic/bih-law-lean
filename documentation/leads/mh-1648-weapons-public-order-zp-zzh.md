@@ -50,3 +50,19 @@ A new ŽZH weapons law was in public debate in April 2026 (`corpus/sources/canto
   and weapons čl. 84 st. (1) c) (50 to 1.000 KM).
 - **Fireworks.** ŽP čl. 6 st. 2 asks notice 72 hours before to the Ministry; čl. 8 st. 3 i) and st. 5 l) fine nearly the same conduct at two ranges. ŽZH čl. 8 st. (2) asks a request eight days before, čl. 9 d) and 11 e), f) fine it.
 - **Hours of minors.** ŽZH čl. 13 a) fines the parent of a child found outside from 23 to 5; ŽP čl. 8 st. 5 k) only for a misdemeanour of a child under 14 from 23 to 6, beside st. 4 e).
+
+## Noticed while extracting the public order norms (MH-1667)
+
+Not checked as conflicts; for the candidate search MH-1669.
+
+- **A ban for a misdemeanour the legal person is not fined for.** ŽP čl. 10 st. 2 allows the ban on the catering activity for čl. 8 st. 5 a), d) and h), ŽZH čl. 21 for čl. 11 a) and 12 a), but ŽP čl. 9 and ŽZH čl. 14 to 18 fine no legal person
+  for these items. Counter-reading: the measure is for the owner or manager who commits the act as a natural person; and it may be imposed without a punishment (ŽP čl. 10 st. 5, ŽZH čl. 22).
+- **Lower fines for business than for anyone.** ŽZH čl. 15: 200 to 400 KM for a person with an independent activity, 200 to 600 KM for a responsible person, for conduct that costs any person 400 to 800 KM (čl. 11 b), e), f)); čl. 16 the same way for čl. 11 g)
+  and 12 f) (700 to 1.500 KM). ŽP čl. 9 st. 1: responsible person 150 to 450 KM, any person 200 to 600 KM (čl. 8 st. 3). Which range applies to a manager who acts personally?
+- **Setting off pyrotechnic articles, ŽP.** Čl. 8 st. 3 i) (200 to 600 KM, 'pali … bez odobrenja nadležnog tijela') and st. 5 l) (300 to 900 KM, 'protivno propisima … pali rakete ili sličan eksplozivan materijal').
+- **Fireworks: announcement or approval.** ŽP čl. 6 asks only a report, čl. 8 st. 3 i) an approval that no article provides for. ŽZH čl. 8 st. (2) speaks of an application and čl. 11 e) of 'najave i odobrenja', but no paragraph says who grants the approval or
+  by when; st. (4) only lets the police forbid the event.
+- **Disobeying a police order, ŽZH.** Čl. 12 a) (any person, 700 to 1.500 KM) and čl. 18 (order to stop the noise of čl. 10 h): person running the shop 500 to 800 KM). Čl. 16 also fines čl. 10 h) itself: two misdemeanours for one event.
+- **Repeat offenders, ŽZH.** Čl. 21 st. (1) and čl. 22: the ban 'može se izreći'; st. (2): 'obvezno'. Rule and exception, but compare the FBiH misdemeanour law on protective measures.
+- **ŽP čl. 6 st. 7 and čl. 7 st. 7** speak of an appeal without naming the body or the time limit; ŽZH čl. 7 st. (6) and 8 st. (5) name the cantonal Ministry, for a decision of a municipal body as well: compare the FBiH law on administrative procedure.
+- **ŽP čl. 8 st. 5** gives its fines without a currency.
