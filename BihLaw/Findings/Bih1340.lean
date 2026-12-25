@@ -10,6 +10,9 @@ TK Zakon o državnoj službi:
 * čl. 109 st. 2: 'Даном ступања на снагу Закона о државној служби у Тузланском кантону (… 7/17) на подручју Кантона се престаје
   примјењивати Закон о намјештеницима у органима државне службе у Федерацији Босне и Херцеговине (… 49/05).' In force 18. 5. 2017.
 * čl. 2 st. 1: the bodies are those 'Кантона, града и општина на подручју Кантона'.
+* čl. 101: 'Сви поступци заснивања радног односа, престанка радног односа и рјешавања права, обавеза и одговорности … државних
+  службеника и намјештеника, започети прије ступања на снагу Закона … 7/17), окончаће се по одредбама закона по којима су започети.'
+  (Added in the cross-check, MH-1320.)
 
 FBiH Zakon o namještenicima (ZN):
 * čl. 1: 'Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine …,
@@ -57,6 +60,8 @@ structure Decision where
   regulatedByZn : Bool
   /-- The day of the decision, `YYYYMMDD`. -/
   day : Nat
+  /-- The proceedings began before 18. 5. 2017 (TK čl. 101). -/
+  begunBefore : Bool
   deriving DecidableEq, Repr
 
 /-- Whether the head applies ZN to the decision. -/
@@ -64,14 +69,19 @@ structure Handling where
   appliesZn : Bool
   deriving DecidableEq, Repr
 
+/-- TK čl. 101: proceedings begun before 7/17 end under the law under which they began. -/
+def begunEarlier : Exception Decision :=
+  { source := tkSource "čl. 101", holds := fun d => d.begunBefore = true }
+
 /-- TK čl. 109 st. 2 (quoted above).
 
 Conditions encoded: a body on the canton's territory; from the entry into force of 7/17 (18. 5. 2017); the matter is one ZN would
-govern (an employee, a question it regulates). Compliant: ZN is not applied. -/
+govern (an employee, a question it regulates); exception čl. 101. Compliant: ZN is not applied. -/
 def cantonal : Norm Decision Handling :=
   { source := tkSource "čl. 109 st. 2"
     enacted := 20170518
     scope := fun d => d.inCanton = true ∧ d.onEmployee = true ∧ d.regulatedByZn = true ∧ 20170518 ≤ d.day
+    exceptions := [begunEarlier]
     deontic := .duty fun _ h => h.appliesZn = false }
 
 /-- ZN čl. 1 with čl. 2 and 15 st. 1 (quoted above).
@@ -84,22 +94,28 @@ def federal : Norm Decision Handling :=
     scope := fun d => d.inCanton = true ∧ d.onEmployee = true ∧ d.regulatedByZn = true ∧ 20050816 ≤ d.day
     deontic := .duty fun _ h => h.appliesZn = true }
 
-/-- Every decision both laws reach since 18. 5. 2017 is a collision. -/
-theorem collide (d : Decision) (h : cantonal.scope d) : Collide cantonal federal d := by
-  refine ⟨Norm.applies_of_no_exceptions rfl h, Norm.applies_of_no_exceptions rfl
+/-- Every decision both laws reach since 18. 5. 2017, in proceedings begun since then, is a collision. -/
+theorem collide (d : Decision) (h : cantonal.scope d) (hb : d.begunBefore = false) : Collide cantonal federal d := by
+  refine ⟨⟨h, by simp [cantonal, begunEarlier, hb]⟩, Norm.applies_of_no_exceptions rfl
     ⟨h.1, h.2.1, h.2.2.1, Nat.le_trans (by decide) h.2.2.2⟩, ?_⟩
   intro c ⟨h₁, h₂⟩
   exact Bool.noConfusion (h₁.symm.trans h₂)
 
-/-- Witness: on 1. 9. 2024 the head of a cantonal body decides on an employee's rights, a question ZN regulates. -/
-def witness : Decision := { inCanton := true, onEmployee := true, regulatedByZn := true, day := 20240901 }
+/-- Witness: on 1. 9. 2024 the head of a cantonal body decides on an employee's rights, a question ZN regulates,
+in proceedings begun that year. -/
+def witness : Decision :=
+  { inCanton := true, onEmployee := true, regulatedByZn := true, day := 20240901, begunBefore := false }
 
 /-- In the witness čl. 109 st. 2 tells the head to leave ZN aside and ZN čl. 1 with čl. 15 st. 1 to decide by it. -/
 theorem conflict : GenuineConflict cantonal federal :=
-  ⟨witness, collide witness ⟨rfl, rfl, rfl, by decide⟩, unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
+  ⟨witness, collide witness ⟨rfl, rfl, rfl, by decide⟩ rfl, unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- Control: before 18. 5. 2017 only ZN speaks. -/
 theorem no_collision_before (d : Decision) (h : d.day < 20170518) : ¬ Collide cantonal federal d :=
   fun hc => Nat.not_le_of_lt h hc.1.1.2.2.2
+
+/-- Control: proceedings begun before 18. 5. 2017 stay under ZN by the cantonal law too (čl. 101). -/
+theorem no_collision_begun_before (d : Decision) (h : d.begunBefore = true) : ¬ Collide cantonal federal d :=
+  not_collide_of_defeated_left ⟨begunEarlier, List.Mem.head _, h⟩
 
 end BihLaw.Findings.Bih1340
