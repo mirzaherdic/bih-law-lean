@@ -1,7 +1,7 @@
 {
   "id": "BIH-2039",
-  "title": "Costs of adult secondary education: borne by the participants, employers or others (Zakon o obrazovanju odraslih čl. 57 st. 3) vs secondary education is free (Statut čl. 15 st. 1)",
-  "kind": "duty_conflict",
+  "title": "Costs of adult secondary education: the participants may be made to bear them (Zakon o obrazovanju odraslih čl. 57 st. 3) vs secondary education is free (Statut čl. 15 st. 1)",
+  "kind": "permission_conflict",
   "scope": "law_vs_law",
   "status": "candidate",
   "severity": "low",
@@ -43,7 +43,11 @@
       "quote": "Osnovno obrazovanje je obavezno i besplatno. Srednjoškolsko obrazovanje je besplatno"
     }
   ],
-  "explanation": "Candidate only, not formalized (MH-1462). Situation: an adult without a secondary school diploma, employed and not sent by the employment service, enrols in a public school's formal programme for acquiring secondary education (čl. 9 st. 2 tač. b). It is one of the 'ostalih vidova' of čl. 57 st. 3, since st. 1 covers only primary education and st. 2 only persons sent by the service, so the participant can be made to bear the costs; the Statute says secondary education is free and the right to education belongs to every person equally. Doubts: (1) the Statute may mean regular schooling only; its words set no age. (2) St. 3 lists alternative bearers ('ili'), so it does not always charge the participant; it leaves out the budget, though, so somebody pays where the Statute says nobody owes a price for the pupil. (3) BIH-0378 (rejected) concerned this article within the act; this one concerns the Statute.",
+  "explanation": "Who: adults who acquire secondary education in a school founded by the Brčko District, and those schools. Witness: an employed adult of 30 with only primary education, not sent by the employment service, enrols in a District school's programme for acquiring secondary education (čl. 9 st. 2 tač. b). Čl. 57 st. 3 names the participants first among those who bear the costs, and čl. 51 st. 2 tač. c has the contract state the tuition; the Statute says secondary education is free. Priority: the Statute is higher, which does not settle the pair. Proved in MH-1468 as a permission_conflict (the candidate was a duty_conflict): čl. 57 st. 3 lists alternative bearers, so nobody must charge the learner, as BIH-0378 found within the act. An employer may pay, or the budget (čl. 58 st. 2 'mogu se osigurati'), and then both are honoured; what collides is that the law lets the school charge the learner. Exceptions encoded: persons sent by the employment service (čl. 57 st. 2) and persons under 18 (st. 4). Reading: the Statute's 'srednjoškolsko obrazovanje' is taken as written, for whoever acquires it: čl. 15 names 'svako lice' and no age or way of attending, and the school law calls what adults acquire 'srednje obrazovanje' (čl. 12 st. 2, 3). If the Statute meant the regular schooling of the young only, nothing would collide (no_collision_regularOnly). The Statute is applied to District schools only, because čl. 15 st. 2 allows private ones. Found in MH-1462 (documentation/leads/mh-1462-brcko-statute.md).",
   "found_in": "MH-1462",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2039",
+    "theorem": "BihLaw.Findings.Bih2039.conflict"
+  }
 }

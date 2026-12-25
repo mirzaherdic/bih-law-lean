@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1468 · Brčko education laws against the Statute: BIH-2034 (foreign and stateless pupils pay) and BIH-2039 (adults may be charged for secondary education, now a permission conflict) proved; BIH-2035, 2036 (temporary contracts are not employment) and BIH-2037 (internal advertisement for serving staff) rejected with theorems.
 - 2026-12-25 · MH-1794 · Ingested the whole Poslovnik of the High Judicial and Prosecutorial Council (55/13 to 66/26; 200 articles, no longer an excerpt) and extracted čl. 1–67 (637 new norms, 746 in all, full coverage of that range); the Council's consolidated text has a wrong word in čl. 10 st. 2 (gazette kept); rest of the norms MH-1804, candidate search MH-1805
 - 2026-12-25 · MH-1460 · BIH-1594, BIH-1595 and BIH-1596 (Tuzlanski, Unsko-sanski and Zeničko-dobojski kanton: appeal period from the posting of an inspector's decision against an unknown investor, against ZUP čl. 92 and čl. 227 st. 2) cross-checked and certified
 - 2026-12-25 · MH-1467 · Brčko Statute certify batch: BIH-2030 proved (three fifths or three quarters to cancel an old municipal contract; now permission_conflict); BIH-2031, 2032, 2033 rejected with theorems (resignation is allowed; čl. 60 st. 1 excepts the Statute's own powers; income tax čl. 47 st. 3 comes from the amendment 5/25 and favours the taxpayer)

@@ -108946,16 +108946,20 @@
         "quote": "Osnovno obrazovanje je obavezno i besplatno. Srednjoškolsko obrazovanje je besplatno"
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-1462). Situation: a stateless child, or a foreign child whose State has no agreement on schooling with BiH, attends a public secondary school in Brčko District. The law makes the pupil pay the costs of education; the Statute gives 'svako lice u Distriktu' the equal right to education without discrimination and says that primary and secondary education are free, with no limit to citizens. The pupil cannot both owe the costs and have free schooling. Čl. 61 stands in the part on enrolling in secondary school, so it may concern secondary schools only; the Statute makes both levels free, so the collision holds on either reading. Doubts: (1) 'ili drugim aktima nije drugačije utvrđeno' may be read as yielding to the Statute itself, which would remove the collision; the words name international treaties, agreements 'ili drugim aktima', which reads more naturally as acts of the same kind on the pupil's status. (2) 'Besplatno' may be read as addressed to residents only, against the words 'Svako lice u Distriktu'. (3) Related to BIH-0352, which sets čl. 61 against the state framework law; this one rests on the Statute alone and also covers secondary education.",
+    "explanation": "Who: foreign and stateless pupils of schools founded by the Brčko District, and those schools. Witness: a stateless pupil attends a District secondary school and no treaty or agreement covers the pupil. Čl. 61 has the pupil pay the costs of education; the Statute makes secondary education free and gives 'svako lice u Distriktu' the equal right to education, without a condition of citizenship. The pupil cannot be charged and not charged. Priority: the Statute is higher and is the norm to apply (statute_prevails), which does not settle the pair. Proved in MH-1468. Readings: (1) čl. 61 stands in the chapter on enrolling in secondary school, so it may reach secondary pupils only; that question left BIH-0352 (the same article against the state framework law) a candidate. Here the conflict is proved on both readings (conflict, conflict_general), since the Statute makes both levels free. (2) 'međunarodnim ugovorima, sporazumima ili drugim aktima' is read as acts of the kind listed, as in čl. 16 of the law. If the Statute were such an act, čl. 61 would yield to it, but would then charge nobody in the District's schools. (3) The Statute is applied to District schools only, because čl. 15 st. 2 allows private ones. Čl. 10 st. 2 of the same law also calls secondary education in District schools free of any fees for attending. Found in MH-1462 (documentation/leads/mh-1462-brcko-statute.md).",
     "found_in": "MH-1462",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2034",
+      "theorem": "BihLaw.Findings.Bih2034.conflict"
+    }
   },
   {
     "id": "BIH-2035",
     "title": "Filling a vacant teaching post: contract for temporary work with the Government's consent and without a competition (Zakon o obrazovanju u osnovnim i srednjim školama čl. 117a, 117b) vs every District public employee is chosen by open competition and a binding decision of an independent commission (Statut čl. 20 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -109004,16 +109008,21 @@
         "quote": "izraz “javni zaposlenik” odnosi se na sve zaposlenike čija se plaća isplaćuje iz budžeta Distrikta … kao i na direktore, članove rukovodećih organa i zaposlene u drugim institucijama Distrikta koje su osnovane zakonom"
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-1462). Situation: a teaching post in a public school falls vacant and the school engages a teacher on a contract for temporary and occasional work, with the Government's consent, until the competition is finished. The law allows this for vacant posts ('upražnjenih pozicija') without a public notice or a selection commission; the Statute has every public employee chosen by open competition with public notice in the District and BiH and a binding decision of an independent commission, and lists the persons exempted, teachers not among them. Doubts: (1) such a contract may not create employment, and pay under it may not be a 'plaća' in the sense of čl. 20 st. 4; the definition also covers 'zaposlene u drugim institucijama Distrikta koje su osnovane zakonom', and 'uključuje … savjetnike, konsultante'. (2) The engagement is a stopgap: the department must publish the competition within three months. The Statute has no exception for it. (3) Čl. 20 st. 3 leaves the regulation of employment to District law, which may be read as room for such an exception.",
+    "explanation": "Rejected in MH-1468 (see rejected_reason); the candidate of MH-1462 read: Situation: a teaching post in a public school falls vacant and the school engages a teacher on a contract for temporary and occasional work, with the Government's consent, until the competition is finished. The law allows this for vacant posts ('upražnjenih pozicija') without a public notice or a selection commission; the Statute has every public employee chosen by open competition with public notice in the District and BiH and a binding decision of an independent commission, and lists the persons exempted, teachers not among them. Doubts: (1) such a contract may not create employment, and pay under it may not be a 'plaća' in the sense of čl. 20 st. 4; the definition also covers 'zaposlene u drugim institucijama Distrikta koje su osnovane zakonom', and 'uključuje … savjetnike, konsultante'. (2) The engagement is a stopgap: the department must publish the competition within three months. The Statute has no exception for it. (3) Čl. 20 st. 3 leaves the regulation of employment to District law, which may be read as room for such an exception.",
     "found_in": "MH-1462",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2035",
+      "theorem": "BihLaw.Findings.Bih2035.not_genuine"
+    },
+    "rejected_reason": "No engagement falls under both provisions, proved in Lean (MH-1468) on the meaning 'javni zaposlenik' has in the text: BihLaw.Findings.Bih2035.not_genuine. The Statute's rule is for a 'javni zaposlenik', by čl. 20 st. 4 'zaposlenike čija se plaća isplaćuje iz budžeta Distrikta' and 'zaposlene' in institutions founded by law. The person on a contract for temporary and occasional work is engaged, not employed: the District's Zakon o radu puts that contract in the chapter 'RADNI ODNOS I RAD VAN RADNOG ODNOSA' (čl. 40), pays 'iznos naknade za izvršeni posao' instead of a 'plata' (čl. 40 st. 2, čl. 6 st. 1 tač. d) and sets the person apart from workers 'u radnom odnosu' (čl. 40 st. 3). The school law says the same: čl. 117a st. 1 takes these persons out of čl. 113, under which teachers 'zasnivaju radni odnos u školi na osnovu javnog konkursa', as persons engaged 'po drugom osnovu'. The post itself is still filled by public competition, which the department must announce within three months, so both provisions are honoured. They would collide only if everyone paid for work in the institution were a public employee (clash_if_anyPaidWork); 'savjetnike, konsultante' in čl. 20 st. 4 are examples of 'zaposlenike', so do not show that. Not a finding here: čl. 40 st. 1 of the Zakon o radu keeps such contracts for work that is not done under an employment contract and lasts at most 90 working days a year, which the education law departs from as the special law (Zakon o radu čl. 1). Decided alike with BIH-2036."
   },
   {
     "id": "BIH-2036",
     "title": "Filling a vacant preschool post: contract for temporary work with the Government's consent and without a competition (Zakon o predškolskom vaspitanju i obrazovanju čl. 33b, 33c) vs every District public employee is chosen by open competition and a binding decision of an independent commission (Statut čl. 20 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -109062,16 +109071,21 @@
         "quote": "izraz “javni zaposlenik” odnosi se na sve zaposlenike čija se plaća isplaćuje iz budžeta Distrikta … kao i na direktore, članove rukovodećih organa i zaposlene u drugim institucijama Distrikta koje su osnovane zakonom"
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-1462). Situation: a preschool teacher's post in a public preschool falls vacant and a person is engaged on a contract for temporary and occasional work with the Government's consent, without a public notice or a commission, until the competition is finished. The same shape as the school law's čl. 117a and 117b, in another act. Doubts: (1) such a contract may not create employment or pay a 'plaća' (Statut čl. 20 st. 4). (2) It is a stopgap; the department must publish the competition within three months. The Statute has no exception for it. (3) Čl. 20 st. 3 leaves the regulation of employment to District law. (4) It concerns public preschools only; a private one does not employ public employees.",
+    "explanation": "Rejected in MH-1468 (see rejected_reason); the candidate of MH-1462 read: Situation: a preschool teacher's post in a public preschool falls vacant and a person is engaged on a contract for temporary and occasional work with the Government's consent, without a public notice or a commission, until the competition is finished. The same shape as the school law's čl. 117a and 117b, in another act. Doubts: (1) such a contract may not create employment or pay a 'plaća' (Statut čl. 20 st. 4). (2) It is a stopgap; the department must publish the competition within three months. The Statute has no exception for it. (3) Čl. 20 st. 3 leaves the regulation of employment to District law. (4) It concerns public preschools only; a private one does not employ public employees.",
     "found_in": "MH-1462",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2036",
+      "theorem": "BihLaw.Findings.Bih2036.not_genuine"
+    },
+    "rejected_reason": "No engagement falls under both provisions, proved in Lean (MH-1468) on the meaning 'javni zaposlenik' has in the text: BihLaw.Findings.Bih2036.not_genuine. The Statute's rule is for a 'javni zaposlenik', by čl. 20 st. 4 'zaposlenike čija se plaća isplaćuje iz budžeta Distrikta' and 'zaposlene' in institutions founded by law. The person on a contract for temporary and occasional work is engaged, not employed: the District's Zakon o radu puts that contract in the chapter 'RADNI ODNOS I RAD VAN RADNOG ODNOSA' (čl. 40), pays 'iznos naknade za izvršeni posao' instead of a 'plata' (čl. 40 st. 2, čl. 6 st. 1 tač. d) and sets the person apart from workers 'u radnom odnosu' (čl. 40 st. 3). The preschool law speaks of 'angažovanje' too (čl. 33b, 33c). The post itself is still filled by public competition, which the department must announce within three months, so both provisions are honoured. They would collide only if everyone paid for work in the institution were a public employee (clash_if_anyPaidWork); 'savjetnike, konsultante' in čl. 20 st. 4 are examples of 'zaposlenike', so do not show that. Not a finding here: čl. 40 st. 1 of the Zakon o radu keeps such contracts for work that is not done under an employment contract and lasts at most 90 working days a year, which the education law departs from as the special law (Zakon o radu čl. 1). Decided alike with BIH-2035."
   },
   {
     "id": "BIH-2037",
     "title": "Vacant school post filled by an internal advertisement before any public competition (Zakon o obrazovanju u osnovnim i srednjim školama čl. 117 st. 3) vs open competition with public notice in the District and in BiH for every public employee (Statut čl. 20 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -109093,9 +109107,14 @@
         "quote": "Svaki javni zaposlenik Distrikta … biraju se na osnovu otvorenog konkursa uz javni oglas za upražnjeno radno mjesto koji se objavljuje kako u Distriktu tako i na teritoriji Bosne i Hercegovine, nakon čega će nezavisna komisija za izbor donijeti obavezujuću odluku o kandidatima"
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-1462). Situation: a school post is vacant while other employees are surplus, and it is filled by an internal advertisement. The Statute has every public employee chosen for the vacant post ('za upražnjeno radno mjesto') by an open competition with public notice in the District and in BiH; an internal advertisement is neither open nor public outside the service. Doubts: (1) the strongest: a surplus employee was already chosen by open competition for the first post, and čl. 20 st. 2 may govern entry into the public service only, not a transfer within it. (2) The rule refers to the Zakon o državnoj službi, which is not in the corpus and was not read.",
+    "explanation": "Rejected in MH-1468 (see rejected_reason); the candidate of MH-1462 read: Situation: a school post is vacant while other employees are surplus, and it is filled by an internal advertisement. The Statute has every public employee chosen for the vacant post ('za upražnjeno radno mjesto') by an open competition with public notice in the District and in BiH; an internal advertisement is neither open nor public outside the service. Doubts: (1) the strongest: a surplus employee was already chosen by open competition for the first post, and čl. 20 st. 2 may govern entry into the public service only, not a transfer within it. (2) The rule refers to the Zakon o državnoj službi, which is not in the corpus and was not read.",
     "found_in": "MH-1462",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2037",
+      "theorem": "BihLaw.Findings.Bih2037.not_genuine"
+    },
+    "rejected_reason": "No filling of a post falls under both provisions, proved in Lean (MH-1468) on the reading the text points to: BihLaw.Findings.Bih2037.not_genuine. The subject of Statut čl. 20 st. 2 is the employee ('Svaki javni zaposlenik … biraju se'), and st. 1 and 3 are about employing persons ('zapošljavanje', 'neće zaposliti'), so st. 2 says how one becomes a public employee. The internal advertisement of čl. 117 st. 3 is for the case of surplus staff ('u slučaju prekobrojnosti') and moves persons who are employees already; those who enter are chosen by public competition (čl. 113 st. 1, čl. 117 st. 2). The provisions would collide only if the Statute asked for an open competition at every filling of a post (clash_if_everyFilling). The Zakon o državnoj službi, to which čl. 117 st. 3 refers, is not in the corpus and was not read: that the advertisement is for serving employees is taken from 'internog' and 'u slučaju prekobrojnosti'. If that law opened it to outsiders, the pair would have to be looked at again."
   },
   {
     "id": "BIH-2038",
@@ -109157,8 +109176,8 @@
   },
   {
     "id": "BIH-2039",
-    "title": "Costs of adult secondary education: borne by the participants, employers or others (Zakon o obrazovanju odraslih čl. 57 st. 3) vs secondary education is free (Statut čl. 15 st. 1)",
-    "kind": "duty_conflict",
+    "title": "Costs of adult secondary education: the participants may be made to bear them (Zakon o obrazovanju odraslih čl. 57 st. 3) vs secondary education is free (Statut čl. 15 st. 1)",
+    "kind": "permission_conflict",
     "scope": "law_vs_law",
     "status": "candidate",
     "severity": "low",
@@ -109200,9 +109219,13 @@
         "quote": "Osnovno obrazovanje je obavezno i besplatno. Srednjoškolsko obrazovanje je besplatno"
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-1462). Situation: an adult without a secondary school diploma, employed and not sent by the employment service, enrols in a public school's formal programme for acquiring secondary education (čl. 9 st. 2 tač. b). It is one of the 'ostalih vidova' of čl. 57 st. 3, since st. 1 covers only primary education and st. 2 only persons sent by the service, so the participant can be made to bear the costs; the Statute says secondary education is free and the right to education belongs to every person equally. Doubts: (1) the Statute may mean regular schooling only; its words set no age. (2) St. 3 lists alternative bearers ('ili'), so it does not always charge the participant; it leaves out the budget, though, so somebody pays where the Statute says nobody owes a price for the pupil. (3) BIH-0378 (rejected) concerned this article within the act; this one concerns the Statute.",
+    "explanation": "Who: adults who acquire secondary education in a school founded by the Brčko District, and those schools. Witness: an employed adult of 30 with only primary education, not sent by the employment service, enrols in a District school's programme for acquiring secondary education (čl. 9 st. 2 tač. b). Čl. 57 st. 3 names the participants first among those who bear the costs, and čl. 51 st. 2 tač. c has the contract state the tuition; the Statute says secondary education is free. Priority: the Statute is higher, which does not settle the pair. Proved in MH-1468 as a permission_conflict (the candidate was a duty_conflict): čl. 57 st. 3 lists alternative bearers, so nobody must charge the learner, as BIH-0378 found within the act. An employer may pay, or the budget (čl. 58 st. 2 'mogu se osigurati'), and then both are honoured; what collides is that the law lets the school charge the learner. Exceptions encoded: persons sent by the employment service (čl. 57 st. 2) and persons under 18 (st. 4). Reading: the Statute's 'srednjoškolsko obrazovanje' is taken as written, for whoever acquires it: čl. 15 names 'svako lice' and no age or way of attending, and the school law calls what adults acquire 'srednje obrazovanje' (čl. 12 st. 2, 3). If the Statute meant the regular schooling of the young only, nothing would collide (no_collision_regularOnly). The Statute is applied to District schools only, because čl. 15 st. 2 allows private ones. Found in MH-1462 (documentation/leads/mh-1462-brcko-statute.md).",
     "found_in": "MH-1462",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2039",
+      "theorem": "BihLaw.Findings.Bih2039.conflict"
+    }
   },
   {
     "id": "BIH-2040",

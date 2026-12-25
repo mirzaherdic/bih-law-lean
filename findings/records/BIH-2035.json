@@ -3,7 +3,7 @@
   "title": "Filling a vacant teaching post: contract for temporary work with the Government's consent and without a competition (Zakon o obrazovanju u osnovnim i srednjim školama čl. 117a, 117b) vs every District public employee is chosen by open competition and a binding decision of an independent commission (Statut čl. 20 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -52,7 +52,12 @@
       "quote": "izraz “javni zaposlenik” odnosi se na sve zaposlenike čija se plaća isplaćuje iz budžeta Distrikta … kao i na direktore, članove rukovodećih organa i zaposlene u drugim institucijama Distrikta koje su osnovane zakonom"
     }
   ],
-  "explanation": "Candidate only, not formalized (MH-1462). Situation: a teaching post in a public school falls vacant and the school engages a teacher on a contract for temporary and occasional work, with the Government's consent, until the competition is finished. The law allows this for vacant posts ('upražnjenih pozicija') without a public notice or a selection commission; the Statute has every public employee chosen by open competition with public notice in the District and BiH and a binding decision of an independent commission, and lists the persons exempted, teachers not among them. Doubts: (1) such a contract may not create employment, and pay under it may not be a 'plaća' in the sense of čl. 20 st. 4; the definition also covers 'zaposlene u drugim institucijama Distrikta koje su osnovane zakonom', and 'uključuje … savjetnike, konsultante'. (2) The engagement is a stopgap: the department must publish the competition within three months. The Statute has no exception for it. (3) Čl. 20 st. 3 leaves the regulation of employment to District law, which may be read as room for such an exception.",
+  "explanation": "Rejected in MH-1468 (see rejected_reason); the candidate of MH-1462 read: Situation: a teaching post in a public school falls vacant and the school engages a teacher on a contract for temporary and occasional work, with the Government's consent, until the competition is finished. The law allows this for vacant posts ('upražnjenih pozicija') without a public notice or a selection commission; the Statute has every public employee chosen by open competition with public notice in the District and BiH and a binding decision of an independent commission, and lists the persons exempted, teachers not among them. Doubts: (1) such a contract may not create employment, and pay under it may not be a 'plaća' in the sense of čl. 20 st. 4; the definition also covers 'zaposlene u drugim institucijama Distrikta koje su osnovane zakonom', and 'uključuje … savjetnike, konsultante'. (2) The engagement is a stopgap: the department must publish the competition within three months. The Statute has no exception for it. (3) Čl. 20 st. 3 leaves the regulation of employment to District law, which may be read as room for such an exception.",
   "found_in": "MH-1462",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2035",
+    "theorem": "BihLaw.Findings.Bih2035.not_genuine"
+  },
+  "rejected_reason": "No engagement falls under both provisions, proved in Lean (MH-1468) on the meaning 'javni zaposlenik' has in the text: BihLaw.Findings.Bih2035.not_genuine. The Statute's rule is for a 'javni zaposlenik', by čl. 20 st. 4 'zaposlenike čija se plaća isplaćuje iz budžeta Distrikta' and 'zaposlene' in institutions founded by law. The person on a contract for temporary and occasional work is engaged, not employed: the District's Zakon o radu puts that contract in the chapter 'RADNI ODNOS I RAD VAN RADNOG ODNOSA' (čl. 40), pays 'iznos naknade za izvršeni posao' instead of a 'plata' (čl. 40 st. 2, čl. 6 st. 1 tač. d) and sets the person apart from workers 'u radnom odnosu' (čl. 40 st. 3). The school law says the same: čl. 117a st. 1 takes these persons out of čl. 113, under which teachers 'zasnivaju radni odnos u školi na osnovu javnog konkursa', as persons engaged 'po drugom osnovu'. The post itself is still filled by public competition, which the department must announce within three months, so both provisions are honoured. They would collide only if everyone paid for work in the institution were a public employee (clash_if_anyPaidWork); 'savjetnike, konsultante' in čl. 20 st. 4 are examples of 'zaposlenike', so do not show that. Not a finding here: čl. 40 st. 1 of the Zakon o radu keeps such contracts for work that is not done under an employment contract and lasts at most 90 working days a year, which the education law departs from as the special law (Zakon o radu čl. 1). Decided alike with BIH-2036."
 }

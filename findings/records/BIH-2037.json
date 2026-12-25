@@ -3,7 +3,7 @@
   "title": "Vacant school post filled by an internal advertisement before any public competition (Zakon o obrazovanju u osnovnim i srednjim školama čl. 117 st. 3) vs open competition with public notice in the District and in BiH for every public employee (Statut čl. 20 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,12 @@
       "quote": "Svaki javni zaposlenik Distrikta … biraju se na osnovu otvorenog konkursa uz javni oglas za upražnjeno radno mjesto koji se objavljuje kako u Distriktu tako i na teritoriji Bosne i Hercegovine, nakon čega će nezavisna komisija za izbor donijeti obavezujuću odluku o kandidatima"
     }
   ],
-  "explanation": "Candidate only, not formalized (MH-1462). Situation: a school post is vacant while other employees are surplus, and it is filled by an internal advertisement. The Statute has every public employee chosen for the vacant post ('za upražnjeno radno mjesto') by an open competition with public notice in the District and in BiH; an internal advertisement is neither open nor public outside the service. Doubts: (1) the strongest: a surplus employee was already chosen by open competition for the first post, and čl. 20 st. 2 may govern entry into the public service only, not a transfer within it. (2) The rule refers to the Zakon o državnoj službi, which is not in the corpus and was not read.",
+  "explanation": "Rejected in MH-1468 (see rejected_reason); the candidate of MH-1462 read: Situation: a school post is vacant while other employees are surplus, and it is filled by an internal advertisement. The Statute has every public employee chosen for the vacant post ('za upražnjeno radno mjesto') by an open competition with public notice in the District and in BiH; an internal advertisement is neither open nor public outside the service. Doubts: (1) the strongest: a surplus employee was already chosen by open competition for the first post, and čl. 20 st. 2 may govern entry into the public service only, not a transfer within it. (2) The rule refers to the Zakon o državnoj službi, which is not in the corpus and was not read.",
   "found_in": "MH-1462",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2037",
+    "theorem": "BihLaw.Findings.Bih2037.not_genuine"
+  },
+  "rejected_reason": "No filling of a post falls under both provisions, proved in Lean (MH-1468) on the reading the text points to: BihLaw.Findings.Bih2037.not_genuine. The subject of Statut čl. 20 st. 2 is the employee ('Svaki javni zaposlenik … biraju se'), and st. 1 and 3 are about employing persons ('zapošljavanje', 'neće zaposliti'), so st. 2 says how one becomes a public employee. The internal advertisement of čl. 117 st. 3 is for the case of surplus staff ('u slučaju prekobrojnosti') and moves persons who are employees already; those who enter are chosen by public competition (čl. 113 st. 1, čl. 117 st. 2). The provisions would collide only if the Statute asked for an open competition at every filling of a post (clash_if_everyFilling). The Zakon o državnoj službi, to which čl. 117 st. 3 refers, is not in the corpus and was not read: that the advertisement is for serving employees is taken from 'internog' and 'u slučaju prekobrojnosti'. If that law opened it to outsiders, the pair would have to be looked at again."
 }
