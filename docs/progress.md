@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1503 · BIH-0389 (USK Cantonal Hospital rulebook) and BIH-0415 (FBiH Pravilnik 5/20), positive opinions for health care institutions, proved as permission_conflict on the shape of BIH-1673, awaiting cross-check; čl. 100 st. 1 of the health care law read as not letting the canton add the opinion as a condition
 - 2026-12-25 · MH-1502 · BIH-1672 and BIH-1673 (public health institute's and chamber's opinions on founding a pharmacy, FBiH rulebook 44/12 against the health care law) cross-checked and certified.
 - 2026-12-25 · MH-1504 · Cross-check: BIH-1674 (records in a pharmacy depot), BIH-1677 (doctor as owner of a pharmacy selling medical devices) and BIH-1678 (retail trade in unregistered medical devices) certified; the blind second formalizations prove all three.
 - 2026-12-25 · MH-1500 · BIH-1664 cross-checked and certified (FBiH pay law čl. 5 st. 3 vs čl. 59 st. 2: the salary base a canton sets without an agreement)
