@@ -48,3 +48,13 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
 - Limits printed in tables that are not entries of `articles.jsonl` (MH-1630): one `prohibition` per row on the provision that makes the table binding,
   "(Tabela 1, A1) …" at the start of `action`, the numbers from the transcription in `meta.json`, and as `quote` the words that refer to the
   tables. The quote does not show the numbers: whoever cites one checks it against the source picture.
+- Waste laws (MH-1632, the FBiH Zakon o upravljanju otpadom 33/03 to 72/24) add the addressees `waste producer` (proizvođač otpada), `producer` (proizvođač, where the
+  provision speaks of the maker of a product), `producer and importer of products`, `waste holder` (vlasnik otpada), `seller`, `carrier` (prijevoznik), `depositor`
+  (odlagač), `system operator` (operater sistema), `operator for waste collection`, `owner of the landfill`, `Environmental Protection Fund of the Federation`,
+  `cantonal legislature` ("kantonalnim propisom"), and `body adopting implementing regulations` where "provedbenim propisom" names nobody (čl. 58 says who).
+  Value keys: `storage_years_max`, `storage_before_treatment_years_max_exclusive`, `storage_before_disposal_years_max_exclusive`, `use_years_min_exclusive`,
+  `quantity_kg_max`, `plan_years`, `permit_months_max`, `cantons_min`, `times_per_year`, `times_per_year_min`, `deadline_date_annual`.
+- Fines for a repeated misdemeanour (MH-1632): a second norm on the same item with the higher range and the condition `repeated misdemeanour (ponovljeni prekršaj)`; read the
+  conditions before comparing amounts. A criminal offence in such a law is a `prohibition` with the `prison_…` keys of `corpus/conventions/criminal-law.md`; a fine
+  without an amount stands in `action`.
+- Protection of national monuments (MH-1632, 2/02 to 51/07): the general addressees, with `Ministry (Federal Ministry of Physical Planning)`.

@@ -55,3 +55,22 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/environmen
   compared in MH-1630 with the pictures of the Government's register: no difference.
 - Table 1 is titled 'od vanjskih izvora', but some of its rows are for sources in the building; the conditions of the norms keep both.
 - The time limits of čl. 8, 13 and 14 run from 29. 12. 2012: the noise maps and čl. 13 st. 3 and 14 st. 2 to 2015, čl. 14 st. 1 to 2017, čl. 13 st. 2 to 2022.
+
+## Zakon o upravljanju otpadom (MH-1632)
+
+`corpus/fbih/zakon-o-upravljanju-otpadom` (33/03, 72/09, 92/17, 72/24): 322 norms on all 64 articles; every paragraph linked, 28 lists with a `covered` record.
+
+- Lists are printed with dashes, so no item has a `tač.` form: its norm is a further norm on the paragraph and quotes the item. Čl. 4 has one norm per term,
+  "deponija" two (what it includes, what it excludes).
+- "Proizvođač" is defined as whoever produces waste (čl. 4), but čl. 16 to 18 use it for the maker of a product; the addressee follows the provision.
+- Čl. 58 joins paragraphs of four laws. St. 3 to 5 (92/17), 9 (72/24) and 10 to 12 (72/09) count "stupanje na snagu ovog zakona" from an amending law; `deadline_from` says so.
+- References as printed: čl. 8 st. 4 cites "stav 4. ovog člana", itself (st. 1 is meant); čl. 37 st. 6 cites st. 3, where the case of st. 4 fits better.
+- Čl. 60: published 19. 7. 2003, so in force on 27. 7. 2003 (`applies_from`). The bylaws are not in the corpus.
+- Leads for the candidate searches (MH-1640, MH-1641): `documentation/leads/mh-1632-waste-and-monuments.md`.
+
+## Zakon o provedbi odluka Komisije za zaštitu nacionalnih spomenika (MH-1632)
+
+`corpus/fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika` (2/02 to 51/07): 29 norms on the 17 articles in force (čl. 6 is deleted).
+
+- Čl. 8 makes the permit depend on "kriteriji 2(2), 6. i 7.(1)"; čl. 6 was deleted by 51/07 čl. 2. The condition says so and `refs` keep the reference as printed.
+- Čl. 14 "Zakonom" is the planning law of čl. 5 st. 1 (2/06). Čl. 18: published 21. 1. 2002, in force the next day.
