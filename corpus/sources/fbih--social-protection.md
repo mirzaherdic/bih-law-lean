@@ -50,14 +50,35 @@ Built by `scripts/corpus/fbih_social_institution_bylaws.py`. Read on 2026-12-24.
 | Uredba on proving the conditions for appointment, 95/22 (30. 11. 2022) | `fbihvlada.gov.ba`, Bosnian and Croatian page, as kept by the Wayback Machine (addresses in `meta.json`) | whole, without forms 01–03 (images cut off after the heading) |
 | Pravilnik on minimum standards, 96/23 (13. 12. 2023) | `https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f` (SHA-256 `767dee87bdb2943e4723fdf3ecf05edac50dc804e6936bb2c74437ec7bb14dfa`), gazette pages with a text layer | whole, Bosnian |
 | Uredba on the boards' pay, 50/24 (3. 7. 2024) | `fbihvlada.gov.ba`, both pages, Wayback Machine | whole, without the form of the extract from the minutes (image) |
-| Pravilnik on records of users, 38/23 (24. 5. 2023) | **not found** | – |
-| Pravilnik on professional supervision, 87/26 (6. 11. 2026) | **not found** | – |
+| Pravilnik on records of users, 38/23 (24. 5. 2023) | **not found** (again in MH-1579, next section) | – |
+| Pravilnik on professional supervision, 87/26 (6. 11. 2026) | **not found** (again in MH-1579, next section) | – |
 
 - **Access.** The Government's site answers scripts with a browser check, which was not worked around. The Wayback Machine is offline for moments at a time; the script retries.
 - **Searched for 38/23 and 87/26**: the Ministry's page on the bylaws under this law (`https://fmrsp.gov.ba/zakon-o-ustanovama-socijalne-zastite-u-federaciji-bih--podzakonski-akti`, which lists only 96/23), its documents, notices,
   open calls and drafts; the Wayback Machine's list of Government pages; a web search. Not conclusive: the Wayback Machine's list of the Ministry's pages (offline) and `fuzip.gov.ba` (no usable answer).
 - **Act lists** 2022–2026 (`gazette_toc.py --gazette fbih`): no amendment, correction or repeal of the five by title; 2022/004 and 005 gave no usable list (before the law).
 - **Seen there by title, not read**: Odluka o utvrđivanju visine novčane naknade za rad predsjedniku i članovima Nadzornog odbora u ustanovama socijalne zaštite FBiH, 90/25 (21. 11. 2025). It may change what 50/24 čl. 6 gives.
+
+## Still not found: 38/23, 87/26 and 90/25 on the federal institutions (MH-1579)
+
+Searched again on 2026-12-25; **no text of the three was read**, so nothing was ingested. Titles as in the gazette's act lists (`gazette_toc.py --gazette fbih`):
+
+| Act | What is known without its text |
+|---|---|
+| 38/23 (24. 5. 2023), Pravilnik o sadržaju i načinu vođenja evidencija o korisnicima na smještaju u ustanovama socijalne zaštite Federacije Bosne i Hercegovine | A **lead**: the Drin institution's page `https://drin.ba/pravilnici/` (Wayback snapshot 20260310191840) links `http://drin.ba/wp-content/uploads/2026/02/PRAVILNIK-o-sadrzaju-i-nacinu-vodenja-evidencije-o-korisnicima-na-smjestaju-kopija.pdf`. Not known whether it is this rulebook or Drin's own of nearly the same name. The Wayback Machine has no copy of the file; the site answers scripts with a browser check, which was not worked around. In a browser it may simply open |
+| 87/26 (6. 11. 2026), Pravilnik o vršenju stručnog nadzora nad ustanovama socijalne zaštite Federacije Bosne i Hercegovine | The Ministry's post of 3. 11. 2026 (`https://api.fmrsp.gov.ba/api/posts/delic-jasnija-pravila-strucnog-nadzora-za-bolju-brigu-o-korisnicima-federalnih-ustanova`) summarises it and attaches no file. A press text, not a source for norms |
+| 90/25 (21. 11. 2025), Odluka o utvrđivanju visine novčane naknade za rad predsjedniku i članovima Nadzornog odbora u ustanovama socijalne zaštite Federacije Bosne i Hercegovine | Item 47 of the agenda of the Government's 61st session, 17. 11. 2025 (`https://fbihvlada.gov.ba/bs/dnevni-red-61-sjednice-vlade-fbih-21400`, snapshot 20260511021512). The session's communiqué (`…/bs/61-sjednica-vlade-federacije-bih`, 20260815185137) does not mention it. The amount was not seen anywhere |
+
+Where they were looked for:
+
+- **The Ministry**: all 1,025 posts of `https://api.fmrsp.gov.ba/api/posts?pageSize=50&pageNumber=N` and the 780 files of its 220 document, register and rulebook posts (`…/api/posts/<slug>`; the list itself shows no attachments). The server is often unreachable for seconds ('No route to host'): retry. The Wayback Machine's list of `fmrsp.gov.ba` (41,682 addresses).
+- **The Government** (`fbihvlada.gov.ba`, only through the Wayback Machine): its list of addresses with 'nadzorn', 'socijaln' or 'strucn'; the register of decisions of 2025, last kept on 24. 11. 2025 (20251124164133), before 90/25 was entered. A search engine shows that the present page lists the decision: a later snapshot
+  should name its page (`…/bs/<number>-odluka-o-utvrdivanju-visine-…`).
+- **The inspectorate** (`fuzip.gov.ba`): asks for a browser; the Wayback Machine's list (20,150 addresses) has the law 64/22 and none of these.
+- **The five institutions**: Pazarić, `https://www.ustanovapazaric.ba` (all 137 documents of its WordPress library: 96/23 and its own rulebooks) and the older `zavodpazaric.ba` (Wayback list); Drin, above (Wayback lists); Bakovići, `zavod-bakovici.ba` (no connection; Wayback list, no document after 2022); Ljubuški, `https://dom-ljubuski.ba` (only its
+  admission papers were seen; the Wayback list did not answer); Sarajevo, `zavod-sarajevo.com.ba` (no connection; Wayback list, 83 addresses, none).
+- **Kanton Sarajevo**: `NN_YY.pdf` and three like patterns on `mrsri.ks.gov.ba` and `kuip.ks.gov.ba` (404 for nearly all; three addresses on mrsri never answered). Web searches: press reports only.
+- **Not conclusive**: Ljubuški's and Sarajevo's present sites, Bakovići's present site, and everything behind a browser check.
 
 ## Bylaws on civilian victims of war (MH-1561)
 

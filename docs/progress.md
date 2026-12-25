@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1579 · FBiH 38/23, 87/26 and 90/25 on the federal institutions of social protection searched again and not found; places searched and a lead for 38/23 (drin.ba) recorded in corpus/sources/fbih--social-protection.md
 - 2026-12-25 · MH-1918 · Amendment 7/25 to the FBiH rulebook on damage to the organism of civilian victims of war (27/24) searched again and not found on a free official site; the search is recorded (corpus/sources/fbih--social-protection.md), the act and its norms are unchanged, BIH-2594 and BIH-2631 reread: both already say that 7/25 must be read first
 - 2026-12-25 · MH-1575 · Repayment and reporting under the FBiH law 14/09 on social protection: BIH-2139 proved once (closed list of čl. 25; cross-check MH-1921), BIH-2140 rejected (¬ ImpossibleDuty: a duty to report presupposes knowledge)
 - 2026-12-25 · MH-1576 · Kanton Sarajevo social protection law, certify batch of MH-1563: BIH-2133, 2134 (dead rules), 2136 (foreign children and kindergarten costs), 2137, 2138 (fines of a 'subjekt', read once for both) proved; BIH-2135 rejected (čl. 167 st. 2 admits the late request); cross-check filed

@@ -140,7 +140,8 @@ Acts: `fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-
 
 - **Reach.** Decrees 95/22 (appointment) and 50/24 (boards' pay) and rulebook 96/23 (minimum standards) are for the federal institutions of the law 64/22 only, not cantonal or municipal ones.
 - **Not in the corpus**: the rulebooks on records of users (38/23) and on professional supervision (87/26), and the decision 90/25 on the Supervisory Board's pay. Do not report as missing what they may hold; read 90/25 before a finding
-  rests on the amounts of 50/24 čl. 6.
+  rests on the amounts of 50/24 čl. 6. Searched again in MH-1579, not found; where, and a lead for 38/23:
+  `corpus/sources/fbih--social-protection.md`. The Ministry's press text on 87/26 is not the rulebook: do not cite it.
 - **Wrong references as printed** are listed in each `meta.json` (50/24 čl. 6; 96/23 čl. 12, 19, 90, 100, 101; 95/22 čl. 14): check there first. The linter reports only 96/23 čl. 19.
 - **Tables** of 96/23 (čl. 78–97) are lines with ' | ' between cells; a cell for several rows stands in the first row only.
 - **Leads, not findings**: `documentation/leads/mh-1565-fbih-social-institution-bylaws.md`.
