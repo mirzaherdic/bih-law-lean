@@ -8,7 +8,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/fbih--labour-and-civil-service.md`: labour, safety at work, civil service and pay.
 `corpus/sources/fbih--property-and-planning.md`: property, land, cadastre, spatial planning, crafts.
 `corpus/sources/fbih--forests-and-veterinary.md`: forests, forest charges, veterinary charges.
-`corpus/sources/fbih--environment.md`: environment, air, water, waste, noise, hunting, fishing, veterinary law, advocates, national monuments.
+`corpus/sources/fbih--environment.md`: environment, air, water, waste, noise, hunting, fishing, veterinary law, advocates, civil procedure, notaries, national monuments.
 `corpus/sources/fbih--business.md`: banking, companies, procurement and concessions.
 `corpus/sources/fbih--criminal-law-and-registers.md`: criminal law and procedure, misdemeanours, family, names, registers, citizenship.
 `corpus/sources/fbih--social-protection.md`: support of persons with disabilities, foster care (the law on the basics of social protection: `fbih--health-and-pensions.md`).

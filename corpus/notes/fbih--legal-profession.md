@@ -1,4 +1,4 @@
-# Notes on single acts: Federation of BiH: legal profession
+# Notes on single acts: Federation of BiH: legal profession, civil procedure, notaries
 
 Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-profession.md`; sources: `corpus/sources/fbih--environment.md` (MH-1624).
 
@@ -18,5 +18,25 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-prof
   st. 7, 116 and 118; the norms name the term where a period runs from it.
 - The bylaws of čl. 125 and the Statute, Code and Tariff are not in the corpus. The law leaves to them, among others, the minor breaches (čl. 111 st. 4)
   and the period for deciding on an appeal against a temporary ban (čl. 48 st. 2).
-- **Candidate search done** (MH-1642): BIH-2749 to 2761; dropped pairs in `documentation/leads/mh-1642-legal-profession-search.md`. The laws on civil procedure and notaries are still
-  to be compared (MH-1981, MH-1982).
+- **Candidate search done** (MH-1642): BIH-2749 to 2761; dropped pairs in `documentation/leads/mh-1642-legal-profession-search.md`. The laws on civil procedure and
+  notaries (below) are still to be compared (MH-1982).
+
+## Zakon o parničnom postupku (MH-1981)
+
+`corpus/fbih/zakon-o-parnicnom-postupku` (53/03, 73/05, 19/06, 98/15): 496 articles; norms: MH-2019, 2021, 2022, 2023; search: MH-2024. Sources: `corpus/sources/fbih--environment.md`.
+
+- **Old cases**: 98/15 čl. 106 keeps the text before 98/15 for cases with a first-instance decision given before 31. 12. 2015. It is in no article of the corpus.
+- **Paragraph 1 without a number**: in čl. 25, 73, 87, 114, 124, 164, 224, 225, 244, 298, 330 and 337 the first paragraph has no "(1)"; it is st. 1.
+- **References 98/15 left wrong** (read while ingesting; the linter does not see them; to be weighed in the candidate search):
+  čl. 209 st. 2 tač. 4 cites 'član 3. stav 3. ZPP', and čl. 3 has two paragraphs; čl. 237 st. 5, 241 st. 2 and 247 st. 4, 5 speak of the revision 'iz stava 3.' of čl. 237
+  where the party must name the legal question, which is the revision of st. 4 (st. 3 is the Supreme Court's own leave); čl. 460 (spent) cites čl. 217 st. 3, now st. 4.
+- 'Osoba'/'lice', 'dopuštena'/'dozvoljena', 'neblagovremen'/'nepravovremen' name one thing: 98/15 has its own vocabulary.
+
+## Zakon o notarima (MH-1981)
+
+`corpus/fbih/zakon-o-notarima` (45/02, with U-15/10 of 30/16): 135 articles; norms: MH-2020; search: MH-2025.
+
+- **Čl. 27 and 73 have no text and čl. 6 st. 2 reads '(ne primjenjuje se)'**: the Constitutional Court found them unconstitutional. The number and seats of notaries and the
+  list of transactions that need a notarial deed therefore have no rule in this law; laws that ask for a deed on their own terms are not touched by it.
+- Paragraphs have no numbers (except čl. 48) and are counted by position.
+- **Possible wrong reference**: čl. 95 st. 2 and čl. 97 st. 1 send the check of identity to čl. 83 (calling witnesses); čl. 82 regulates it.

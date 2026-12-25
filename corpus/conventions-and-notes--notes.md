@@ -122,6 +122,8 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Rulebooks under the Zakon o zaštiti na radu (MH-1087) | `notes/fbih--labour-and-civil-service.md` |
 | Rulebooks on jobs with increased risk and on injury reports (MH-1092) | `notes/fbih--labour-and-civil-service.md` |
 | Zakon o advokaturi Federacije Bosne i Hercegovine (MH-1635) | `notes/fbih--legal-profession.md` |
+| Zakon o parničnom postupku (MH-1981) | `notes/fbih--legal-profession.md` |
+| Zakon o notarima (MH-1981) | `notes/fbih--legal-profession.md` |
 | Zakon o obligacionim odnosima (MH-1994) | `notes/fbih--obligations.md` |
 | Zakon o prostornom planiranju i korištenju zemljišta na nivou FBiH (MH-501) | `notes/fbih--property-and-planning.md` |
 | Zakon o šumama and Uredba o šumama (MH-699) | `notes/fbih--property-and-planning.md` |

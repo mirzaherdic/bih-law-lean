@@ -1,0 +1,40 @@
+{
+  "title": "Zakon o notarima",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 45/02, 30/16 (presuda Ustavnog suda FBiH)",
+  "source_urls": [
+    "https://web.archive.org/web/20191229050758id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/49_bos.htm"
+  ],
+  "fetched_at": "2026-12-25T18:28:10Z",
+  "consolidated": false,
+  "articles": 135,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 45/02 (20. 9. 2002); in force on the eighth day after publication (28. 9. 2002), applied after 18 months from its entry into force (čl. 135). It repealed the Zakon o javnom bilježništvu 49/99 (čl. 134).",
+    "The act lists of Službene novine FBiH 2002–2026 on sluzbenilist.ba (gazette_toc.py --match PARNI --match NOTAR, read 25. 12. 2026) list 45/02 and no act amending this law; the other hits are rulebooks (61/02, 23/15, 59/15, 59/16, 57/17) and rulings of the Constitutional Court. Issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive.",
+    "Not an official consolidated text: 45/02 without the provisions the Constitutional Court of the Federation found contrary to the Constitution in its judgment U-15/10 of 2. 12. 2015 (Službene novine Federacije BiH 30/16 of 20. 4. 2016): words of čl. 6 st. 1, čl. 6 st. 2, čl. 27 (seat and number of notaries) and čl. 73 (transactions that need a notarial deed). Under čl. IV.C.12 b) of the Constitution of the Federation such provisions no longer apply unless changed as the Court orders or a transitional ruling extends them, for at most six months; no changed text was published. čl. 6 st. 2 reads '(ne primjenjuje se)', čl. 27 and 73 are kept without text.",
+    "The judgment itself was not found on an official site. Its operative words are taken from the Court's later judgment U-22/16 (32/19), which quotes them (amending_acts.jsonl), and the explanations of the Government's bills of 2018 and 2020 name the same provisions. Later rulings in U-15/10 (59/16, 8/17, 29/18, from the act lists) were not read: they may bear on how long the provisions could be applied. The bills of 2018 and 2020 to bring the law into line were not adopted as far as the act lists show.",
+    "The wording before the judgment is in the source page (raw/, rebuilt by the recipe). A finding that needs it should keep the changed articles as an excerpt act (corpus/README.md, MH-1495). Other laws still require notarial deeds on their own terms; čl. 73 st. 3 left that to them.",
+    "Text: the Government of FBiH's old register of laws (2002/zakoni/49_bos.htm, Bosnian), read in the Internet Archive's copy, not the gazette pages. The register's Croatian page (49_hrv.htm) has the same 135 articles and the same numbers in each; only its čl. 48 does not number the two paragraphs, as the Bosnian page does.",
+    "The law numbers no paragraph except in čl. 48 and cites them by position ('stava 1. ovog člana').",
+    "Kept as printed: missing full stops (čl. 1, 5, 80) and misspellings such as 'sačino', 'slačaju', 'sužba', 'činjnice', 'dsciplinske'; a stray ')' at the start of čl. 106 st. 1; 'članka 42. stavak 1.' in čl. 6.",
+    "Lines the register's page breaks inside a sentence joined (1×): ' notara, prestanak službe' / 'i udaljenje notara iz slu'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-notarima.json; every inserted text was found in the amending act's page): 30/16 (Ustavni sud FBiH U-15/10): replace čl. 6; 30/16 (Ustavni sud FBiH U-15/10): not_applied čl. 6; 30/16 (Ustavni sud FBiH U-15/10): repeal čl. 27; 30/16 (Ustavni sud FBiH U-15/10): repeal čl. 73."
+  ],
+  "published": {
+    "issue": "45/02",
+    "date": "2002-09-20",
+    "source": "act list of Službene novine FBiH 45/02 on sluzbenilist.ba (gazette_toc.py, MH-1981)"
+  },
+  "repealed": {
+    "čl. 27": {
+      "by": "30/16 (Ustavni sud FBiH U-15/10)",
+      "footnote": "članak 6. stavak 1., u dijelu koji glasi: “kao i osoba koja ispunjava pretpostavke iz stavka 2. ovoga članka“ i stavak 2. istog članka, te čl. 27. i 73. Zakona o notarima („Službene novine Federacije BiH“, broj: 45/02), nisu sukladni s Ustavom Federacije Bosne i Hercegovine"
+    },
+    "čl. 73": {
+      "by": "30/16 (Ustavni sud FBiH U-15/10)",
+      "footnote": "članak 6. stavak 1., u dijelu koji glasi: “kao i osoba koja ispunjava pretpostavke iz stavka 2. ovoga članka“ i stavak 2. istog članka, te čl. 27. i 73. Zakona o notarima („Službene novine Federacije BiH“, broj: 45/02), nisu sukladni s Ustavom Federacije Bosne i Hercegovine"
+    }
+  },
+  "paragraphs_by_position": true
+}

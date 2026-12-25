@@ -1,0 +1,6 @@
+[
+  {"op": "replace", "by": "30/16 (Ustavni sud FBiH U-15/10)", "article": "čl. 6", "paragraph": 1, "old": ", kao i lice koje ispunjava pretpostavke iz stava 2. ovog člana", "new": ""},
+  {"op": "not_applied", "by": "30/16 (Ustavni sud FBiH U-15/10)", "article": "čl. 6", "paragraph": 2, "expect": "Nakon isteka prelaznog perioda"},
+  {"op": "repeal", "by": "30/16 (Ustavni sud FBiH U-15/10)", "article": "čl. 27", "expect": ["Na prijedlog rukovodioca"]},
+  {"op": "repeal", "by": "30/16 (Ustavni sud FBiH U-15/10)", "article": "čl. 73", "expect": ["Pravni poslovi koji za svoju pravnu valjanost"]}
+]

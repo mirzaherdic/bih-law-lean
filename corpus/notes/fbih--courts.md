@@ -46,7 +46,7 @@ Acts: `fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine`
   The law names no city (čl. 31, 33, 40) and no proceedings for the protection of local self-government (čl. IV.C.10 st. 3); čl. 5 leads to the rules of procedure and the procedural laws.
 - **Appeal on immunity** (Zakon o imunitetu čl. 6 st. 3, 7 st. 2): the parties are the court that gave the ruling and all parties to that proceeding (čl. 49 st. 1); it is urgent (čl. 50); the Court may invite them to a
   session (čl. 49 st. 2). No time limit: 37/03 čl. 10 deleted čl. 48 with its 30 days. In criminal cases three days (Zakon o krivičnom postupku čl. 335 st. 2, through Zakon o imunitetu čl. 5);
-  in civil cases it depends on the Zakon o parničnom postupku, not in the corpus.
+  in civil cases it depends on the Zakon o parničnom postupku (in the corpus since MH-1981, not compared with this law).
 - **Searched for candidates in MH-1723** (`documentation/leads/mh-1723-constitutional-court-procedure.md`): BIH-2289 to BIH-2293.
 - Čl. 51 still names the rules of procedure of 34/98; those in force are of 40/10 (next section).
 

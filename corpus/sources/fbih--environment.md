@@ -1,4 +1,4 @@
-# Sources: Federation of BiH: environment, water, hunting, fishing, veterinary matters, advocates, monuments
+# Sources: Federation of BiH: environment, water, hunting, fishing, veterinary matters, advocates, civil procedure, notaries, monuments
 
 Part of `corpus/sources/fbih.md`, which names the other parts.
 
@@ -81,3 +81,33 @@ finding may cite these laws**. What follows about them is what the named documen
   21/14 covers the Ministry of Defence and the Armed Forces only. Issues without a conclusive
   list: `meta.json` of `corpus/state/zakon-o-komunikacijama`.
 - **What would settle it**: gazette pages of Sl. list SFRJ 27/90 and 45/90, of Narodne novine HRHB 2/95 and of Sl. list SRBiH 39/89 and 36/90 (a library or the official gazettes' paid archives).
+
+## Civil procedure and notaries (MH-1981)
+
+`corpus/fbih/zakon-o-parnicnom-postupku` and `corpus/fbih/zakon-o-notarima`, built by `scripts/corpus/fbih_civil_procedure_notaries.py` (notes
+`fbih_civil_procedure_notaries_notes.py`; edits `scripts/corpus/amendments/fbih-zakon-o-parnicnom-postupku.json`, `…/fbih-zakon-o-notarima.json`).
+Read on 2026-12-25. The Government's site answered every request with a bot check, so its register pages were read in the Internet Archive's copies.
+
+| Gazette | Source | SHA-256 |
+|---|---|---|
+| 53/03 (28. 10. 2003) | Attorney's Office of Kanton Sarajevo, `https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf` (retyped) | `6e317852a55787bdc58f9cee53dfea3fbbebb842750779d36426e73b1481c6d3` |
+| 73/05 (28. 12. 2005) | `https://web.archive.org/web/20230128141959id_/https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/44bos.htm` | `97d1e03773ee15570a555db2a391309f566f1bf57a4e26da3de5333e0f78b097` |
+| 19/06 (19. 4. 2006) | `https://web.archive.org/web/20230321010225id_/https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/15bos.htm` | `2a7f17a48a3d96efad7f2d7830a59fb792c23c528e66b6e5187e069c1423d89a` |
+| 98/15 (23. 12. 2015) | `https://web.archive.org/web/20200119190817id_/` + register page `2015/zakoni/26.html` | `fa1458dafbee093dffb549fa720a1b985843abda7e478a65e23b4491b09f9b1a` |
+| 45/02 (20. 9. 2002), notaries | `https://web.archive.org/web/20191229050758id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/49_bos.htm` | `4bd5377cf9c16052c858f475a479260029d7574fb9f67e946a05a705ce10bc64` |
+
+- **Compared, 53/03**: the register's PDF (`2003/zakoni/64%20zakon%20bos.pdf`, archive copy of 18. 1. 2021, SHA-256 `4f2ec309f1a145a44aa9e4f8ea36a0209284df226459b95b9ae4ba880def91ef`; its text layer lost
+  the diacritics), word by word: punctuation, hyphens at line ends and a few forms of words differ (listed in `meta.json`).
+- **Compared, 98/15**: the Attorney's Office's copy and the text the Parliament adopted
+  (`https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20parnicnom%20postupku.pdf`): only punctuation and spacing.
+- **Compared, the result**: the consolidation of the Kantonalni sud u Livnu (Croatian, unofficial,
+  `https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/94602`): the same 496 articles, paragraphs, items and numbers.
+- **Compared, 45/02**: the register's Croatian page (`49_hrv.htm`): the same articles and numbers.
+- **Constitutional Court of FBiH, U-15/10** (2. 12. 2015, 30/16 of 20. 4. 2016), notaries čl. 6, 27, 73: its page was not found; the operative words are those
+  its judgment U-22/16 quotes (`pid=592`, Internet Archive), and the Government's bills of 2018 and 2020 on the notaries law name the same provisions
+  (both on parlamentfbih.gov.ba, not adopted as far as the act lists show).
+- **Constitutional Court of BiH**: its list of decisions on FBiH acts has U-8/12 (čl. 384 of the civil procedure law compatible); nothing annulled.
+- **Amendment check**: act lists of Službene novine FBiH 2002–2026 (`gazette_toc.py --match PARNI --match NOTAR`): the issues above only. Issues 2012/072,
+  2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Not read**: the gazette pages; U-15/10 itself and the later rulings in it (59/16, 8/17, 29/18); the bylaws on notaries (61/02, 23/15, 59/15, 59/16, 57/17); the Zakon o vanparničnom
+  postupku and the Zakon o izvršnom postupku.
