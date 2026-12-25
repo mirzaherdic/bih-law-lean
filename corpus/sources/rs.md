@@ -183,11 +183,16 @@ Notes for later sessions:
 
 | Act | Gazette | Status |
 |---|---|---|
-| Zakon o državljanstvu Republike Srpske | 59/14 | **Ingested** (46 articles, 159 norms) from the National Assembly's adopted text; no free gazette page found |
-| Pravilnik o načinu pribavljanja dokaza u postupku za sticanje državljanstva RS prirođenjem i olakšanim prirođenjem | 86/14 | Not ingested, not opened: found by title in the act list |
-| Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva RS | 86/14 | Not ingested, not opened: found by title in the act list |
+| Zakon o državljanstvu Republike Srpske | 59/14 | **Ingested** (46 articles, 159 norms) from the National Assembly's adopted text, compared with the gazette pages (MH-1767) |
+| Pravilnik o načinu pribavljanja dokaza u postupku za sticanje državljanstva RS prirođenjem i olakšanim prirođenjem | 86/14 | **Ingested** (13 articles and the form, 43 norms) from the gazette pages 3–5 (MH-1767) |
+| Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva RS | 86/14 | **Ingested** (10 articles, 13 norms) from the gazette page 5 (MH-1767) |
 
-- **Check**: the UNHCR's English translation of 59/14 (Refworld, by the Wayback Machine) has the same 46 articles; it differs in čl. 7, 8, 13 and 36 (`meta.json`).
-  In čl. 13 st. 1 the adopted text asks emigrants to meet čl. 11, the translation names its points b and f, from which the earlier law and the state law free them:
-  read the gazette page before a finding rests on it.
-- **Do not use**: the PDF on vladars.net is the repealed law of 1999 (35/99).
+- **Gazette page of 59/14** (MH-1767): the ministry's `muls/Documents/Zakon o državljanstvu Republike Srpske.pdf`, text layer, by the Wayback Machine. The adopted text agrees with it but for commas and
+  small word forms (`meta.json`). čl. 13 st. 1 reads the same: emigrants must meet čl. 11 whole. The UNHCR's English translation (Refworld), which names only its points b and f there, is wrong.
+- **Rulebooks 86/14** (MH-1767): `scripts/corpus/rs_citizenship_bylaws.py`. The ministry's files under `muls/PAO/PublishingImages/Pages/Splash/`, by the Wayback Machine, are 'Microsoft: Print To PDF' copies with
+  the Cyrillic drawn as outlines: transcribed by hand, then every glyph checked against the outlines. The file whose name shortens 'држављ' has pages 3–5 whole; the one with the full name lacks page 5.
+  Refworld's two entries hold a cover page only. No later amendment in the act lists 2014–2026.
+- **Finding the ministry's files**: it keeps gazette pages in `/Ministarstva/muls/Documents/` and, since 2023, in the `Splash/` folder above (Cyrillic names, several dozen acts on administration, registers and
+  citizenship). A CDX search by a Cyrillic word of the name finds nothing, as the names are percent-encoded: list the prefix `…/Ministarstva/muls` and decode it.
+- **Same folder, not needed so far**: the state guarantee rulebook 7/14 (a scan) and the dual citizenship treaties with Croatia, Sweden and Yugoslavia.
+- **Do not use**: `muls/media/Aktuelnosti/Documents/zakon o drzavljanstvu RS 1.pdf` on vladars.net is the repealed law of 1999 (35/99).

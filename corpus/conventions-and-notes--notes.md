@@ -139,6 +139,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o sportu Republike Srpske (MH-433) | `notes/rs.md` |
 | Dates that stay unknown (MH-358): Одлука о израчунавању капитала банака, Одлука о великим изложеностима | `notes/rs.md` |
 | Zakon o državljanstvu Republike Srpske (MH-1761) | `notes/rs.md` |
+| RS rulebooks on evidence for naturalisation and on citizenship records (MH-1767) | `notes/rs.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |
 | Preschool, adult education, recognition, education inspection and research laws (MH-827) | `notes/canton-10.md` |
 | Internal affairs laws (MH-233) | `notes/canton-10.md` |

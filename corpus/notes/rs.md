@@ -126,7 +126,7 @@ Dates that stay unknown (MH-358):
 Act: `rs/zakon-o-drzavljanstvu-republike-srpske`
 
 - Items follow the Cyrillic alphabet (a, b, v, g, d, đ, e, ž …). The norm checker does not take `tač. đ` and `tač. ž`: their norms stand on the paragraph, the action begins "(tač. đ)".
-- čl. 13 st. 1 may be printed differently in the gazette (`corpus/sources/rs.md`, "Citizenship law"). čl. 17 cites the state law by its old numbers (čl. 30 tač. 3 is now čl. 31 st. 3, čl. 13 now čl. 15).
+- čl. 13 st. 1 is printed the same in the gazette (MH-1767); the few places where the gazette differs in commas or word forms are in `meta.json`. čl. 17 cites the state law by its old numbers (čl. 30 tač. 3 is now čl. 31 st. 3, čl. 13 now čl. 15).
 - **Leads** (read at extraction, not searched), RL this law, SL the state citizenship law 22/16:
   - RL čl. 13 (emigrants meet čl. 11) vs SL čl. 13 st. 1 (free from residence and giving up citizenship); čl. 13 and its spouse rule vs SL čl. 13 st. 2;
   - RL čl. 11 st. 1 g (expulsion ever imposed) vs SL čl. 9 st. 1 d (still in force); tač. b (residence in RS for three years) vs SL čl. 9 (in BiH); čl. 12 v vs SL čl. 10 c;
@@ -134,3 +134,22 @@ Act: `rs/zakon-o-drzavljanstvu-republike-srpske`
   - RL čl. 20 vs SL čl. 21 (residents of the Federation and Brčko, military obligations; twins of BIH-2326 to 2328); čl. 27 vs SL čl. 24; čl. 30 st. 4 vs SL čl. 30 st. 1 (twin of BIH-2336);
   - RL čl. 31 st. 1 (the ministry decides on every ground) vs SL čl. 31 st. 1 (renunciation, withdrawal, agreements: Ministry of Civil Affairs; twin of BIH-2325); čl. 33 (60 days) vs SL čl. 32 st. 2 (two months; twin of BIH-2323);
   - within RL: čl. 8, 9 (no rule for a birth in the Federation or Brčko), čl. 16 and 12, čl. 28 and 14, čl. 37–39 vs SL čl. 39, 42.
+
+## RS rulebooks on evidence for naturalisation and on citizenship records (MH-1767)
+
+Acts: `rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavljanstva-republike-srpske` (RE), `rs/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-republike-srpske` (RR)
+
+- Twins of the state rulebooks on evidence, on the guarantee (7/14) and on records: RE čl. 2–7 follow the first, RE čl. 8–12 the second. Refs to the RS law use its Latin letters (т. д is tač. d, ђ is tač. đ).
+- RE čl. 9 st. 3, 10 and 11 st. 1, 2 name no authority or only 'надлежни орган': the addressee is `competent authority (nadležni organ)`. The form's clauses are norms on `Prilog 1`.
+- RR čl. 3 lists its items in Cyrillic letters, which have no `tač.` form: two norms on čl. 3.
+- **Leads** (read at extraction, not searched), RL the RS law 59/14, SL the state law 22/16, SG the state guarantee rulebook 7/14, SE the state evidence rulebook:
+  - RE čl. 4 (proof of no conviction from the country of origin only) vs RL čl. 11 st. 1 d (no conviction in Republika Srpska);
+  - RE čl. 3 st. 2 (citizens of Srbija, Hrvatska and Crna Gora bring no proof of language) vs RL čl. 11 st. 1 v, SL čl. 9 (condition for everyone);
+  - RE čl. 2 (permanent or temporary residence) vs RL čl. 11 st. 1 b, 12 st. 1 v (permanent);
+  - RE čl. 11 st. 2 (the competent authority frees from the guarantee) vs st. 3 (the Ministry of Civil Affairs rules on it), as in SG čl. 5 st. 2, 3; RE čl. 10 st. 2 ('may' revoke) vs st. 3 (refused once the conditions for revoking are met);
+  - RE čl. 8 st. 1 (guarantee for returned emigrants, čl. 13) and čl. 11 st. 1 (none only for čl. 16 and treaty states) vs SG čl. 5 st. 1 and SL čl. 13 st. 1; vs RL čl. 40 (emigrants stripped of the citizenship of the SFRJ keep the former citizenship); persons of special interest (RL čl. 17) are in neither list;
+  - RE čl. 10 st. 1 (two years, from no named day) vs čl. 12 st. 1 tač. 5 (from the consent);
+  - RE čl. 9 st. 1 (guarantee within 60 days) next to RL čl. 32 st. 1 (the application decided within 60 days), the guarantee being a preliminary question (čl. 8 st. 3);
+  - RE Prilog 1 (no appeal, administrative dispute within 30 days) vs RL čl. 32 st. 2 and the law on administrative disputes;
+  - RE čl. 6 (any certificate of employment) vs SE čl. 6 (for an indefinite time); RE čl. 4 (proof of no pending proceedings also in BiH) vs SE čl. 4 (country of origin);
+  - RR čl. 2 (no record of persons who regained citizenship under RL čl. 28 or got it under čl. 17), RR čl. 3 b (withdrawal of citizenship of BiH, not of Republika Srpska) vs RL čl. 19, 26, 34 st. 2.

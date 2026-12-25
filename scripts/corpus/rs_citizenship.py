@@ -24,16 +24,18 @@ FOLDER = ROOT / "corpus" / "rs" / "zakon-o-drzavljanstvu-republike-srpske"
 URL = "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_drzavljanstvu_RS_0.zip"
 # Word splits or runs together these words of the source; nothing else is changed.
 TYPING = [("RepublikeSrpske", "Republike Srpske"), ("Srpskedonosi", "Srpske donosi")]
+# The gazette pages of 59/14 as the ministry posted them (text layer, Cyrillic); read as a check, not the source of the text (MH-1767).
+GAZETTE = "https://web.archive.org/web/20230322120526id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/muls/Documents/Zakon%20o%20dr%C5%BEavljanstvu%20Republike%20Srpske.pdf"
 NOTES = [
-    "Text: the National Assembly's adopted text (No 01-551/14, 10 April 2014), in Latin; not compared with the gazette page (Službeni glasnik "
-    "RS 59/14 of 11 July 2014 needs a login, and no official site was found that posts it). Labels '(1)', '(2)', '(3)' in čl. 11, 13, 15, 16, 24 and 27 "
+    "Text: the National Assembly's adopted text (No 01-551/14, 10 April 2014), in Latin. Labels '(1)', '(2)', '(3)' in čl. 11, 13, 15, 16, 24 and 27 "
     "and '1.' above čl. 6 are Word list numbers. Two words run together are separated (čl. 6 tač. b, čl. 31 st. 1). (MH-1761)",
-    "Check: an English translation headed 'RS Official Gazette – No. 59, 11 July 2014' (UNHCR Refworld, refworld.org/pdfid/3dea26eb4.pdf, read in the "
-    "Wayback Machine) has the same 46 articles, paragraphs, items and numbers, with these differences. čl. 13 st. 1: the adopted text asks for 'ispunjavanje "
-    "uslova iz člana 11.', the translation names 'Article 11 paragraph (2) sub-paragraphs b) and f)', which in čl. 11 are the residence and the end of the former "
-    "citizenship; the earlier law (čl. 13, Government's copy on vladars.net) freed emigrants from exactly those two, as the state law čl. 13 does. So the gazette may print čl. 13 st. 1 differently: read it before a "
-    "finding rests on which conditions of čl. 11 an emigrant must meet. čl. 7 st. 1: the translation leaves out birth abroad. čl. 8 st. 1 tač. a: it says 'found' for 'rođeno'. čl. 36 st. 2: it cites čl. 35 st. 5, "
-    "where the adopted text has čl. 32 st. 5, which fits.",
+    "Check: compared word by word with the gazette pages of 59/14 of 11 July 2014 (the second URL, the Ministry of Administration and Local Self-Government's copy, Wayback Machine; "
+    "MH-1767). All 46 articles agree, čl. 13 st. 1 included ('уз испуњавање услова из члана 11. овог закона'). The gazette differs only in form, and the text here keeps the "
+    "Assembly's: čl. 1 'уређују' for 'uređuje', čl. 11 st. 2 'прирођењем неће се' for 'se neće', čl. 36 st. 3 'посједују' for 'posjeduje', čl. 38 'која су се … настанила' for "
+    "'koja su … nastanili', čl. 44 'и члана 34.' for 'i 34.', and no comma in one or more places of čl. 10, 11, 16, 22, 23, 24, 30, 31 and 39. Quote these places from the gazette.",
+    "The gazette prints before the law that the Council for the protection of vital interests of the Constitutional Court of Republika Srpska found no violation of the vital national interest of the Bosniak "
+    "people in it (UV-2/14, 25 June 2014, Službeni glasnik RS 57/14). The UNHCR's English translation (Refworld, refworld.org/pdfid/3dea26eb4.pdf) names in čl. 13 st. 1 only "
+    "'Article 11 paragraph (2) sub-paragraphs b) and f)': the gazette does not, so do not rely on the translation.",
     "Kept as published: list items follow the Cyrillic alphabet written in Latin (a, b, v, g, d, đ, e, ž, z, i, j, k); čl. 8 st. 1 speaks of a parent who 'has' the "
     "citizenship; čl. 10 st. 3; čl. 13 st. 1 tač. b cites 'tačka 1.' for tač. a; čl. 17 cites 'član 30. tačka 3.' of the state law (now čl. 31 st. 3) and its čl. 13 (now čl. "
     "15); čl. 37 cites 'član 1. stav 7. tačka c)' of the BiH Constitution (čl. I tač. 7 c).",
@@ -65,7 +67,7 @@ def main() -> int:
     old = json.loads(meta_file.read_text(encoding="utf8")) if meta_file.exists() else {}
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     meta = {"title": "Zakon o državljanstvu Republike Srpske", "jurisdiction": "rs", "rank": "law",
-            "gazette": "Službeni glasnik Republike Srpske 59/14", "source_urls": [URL],
+            "gazette": "Službeni glasnik Republike Srpske 59/14", "source_urls": [URL, GAZETTE],
             "fetched_at": old.get("fetched_at", now) if args.offline else now, "consolidated": False,
             "articles": fetch_act.count_articles(articles),
             "published": {"issue": "59/14", "date": "2014-07-11", "source": "the issue list of online.slglasnik.org (gazette_toc.py --gazette rs, MH-1761)"},

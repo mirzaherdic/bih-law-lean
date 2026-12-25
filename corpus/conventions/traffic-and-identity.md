@@ -108,3 +108,5 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
 - RS citizenship law and the dual citizenship treaties (MH-1761) add: `citizen of Republika Srpska`, `foreigner married to a citizen of Republika Srpska`, `contracting states`, `dual citizen`,
   `this Agreement`, `Commission`. Value keys: `emancipation_age_from`, `reference_date`, `stay_days_over`, `min_stay_years_spouse`, `expulsion_years`, `removal_years`, `notice_months`,
   `interval_months`, `count_max`.
+  The two RS rulebooks 86/14 (MH-1767) use the same words and those of MH-1405 and MH-1415, with `ministry (Ministarstvo uprave i lokalne samouprave)`, `record of issued guarantees` and, for the
+  form's clause on revocation and remedy, norms on `Prilog 1`.
