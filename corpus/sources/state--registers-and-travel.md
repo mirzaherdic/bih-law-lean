@@ -259,3 +259,19 @@ every line was found in the free PDF of the whole issue.
 - **Amendments**: act lists 2005–2026 (`gazette_toc.py --gazette bih`, patterns in `meta.json`, 2026-12-25) show no act that amends or repeals 31/25 or 43/10.
   Issues that could not be checked: 2007: 17, 25, and from 2013 on those listed in the section above.
 - **PDF downloads** of whole issues can take minutes when several run at once; `--offline` uses the originals already in `raw/`.
+
+## Dual citizenship treaties (MH-1761)
+
+`scripts/corpus/dual_citizenship_treaties.py` (`--offline` uses `raw/`). The treaties the FBiH rulebook 85/16 čl. 30 names. Full URLs in each `meta.json`.
+
+| Treaty | Međunarodni ugovori | Status |
+|---|---|---|
+| SR Yugoslavia (now Serbia), signed 29 October 2002 | 4/03 | **Ingested** (14 articles, 36 norms) |
+| Sweden, signed 20 December 2004 | 2/06 | **Ingested** (5 articles, 13 norms); in force 1 July 2006 (SÖ 2006:5) |
+| Croatia, signed 29 March 2007 | 10/11 | **Ingested** (12 articles, 24 norms) |
+
+- **Source**: the act pages have only the ratification decision; the treaty is in the free PDF of the whole issue (`PdfDownload?…NivoIzdavanja_FK=7`), whose text layer
+  is in the old Latin YU font. The act page of 10/11 leaves out the enacting sentence, so that decision is from the PDF.
+- **Entry into force** of the treaties with Yugoslavia and Croatia was not found.
+- **Amendments**: act lists 2001–2026 (`gazette_toc.py --gazette mu --match DRZAVLJANST`, 2026-12-25) show none; issues not checked are in `meta.json`.
+  The European Convention on Nationality (Međunarodni ugovori 2/08) is not in the corpus.

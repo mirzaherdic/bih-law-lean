@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1761 · RS citizenship law (59/14, 159 norms) and the dual citizenship treaties with Yugoslavia/Serbia, Sweden and Croatia (73 norms) ingested; BIH-2325, 2328, 2330, 2331, 2338 reread and kept; 2 candidates added (BIH-2340, 2341: emigrants and spouses tied to RS)
 - 2026-12-25 · MH-1422 · BIH-1978, 1979, 1980, 1981 proved (FBiH rulebook on the registrars' exam vs the registers and procedure laws); BIH-1981 now rests on ZUP čl. 11 st. 2, BIH-1979 mainly on ZUP čl. 158 st. 4
 - 2026-12-25 · MH-1423 · BIH-1976 proved (daily copy of the FBiH register data in the server's building); BIH-1977, 1982, 1984 rejected with theorems (two steps, two acts, a slip of 36/13)
 - 2026-12-25 · MH-1425 · Cross-check of BIH-1555 (Kanton Sarajevo police agreement čl. 20 st. 5–6 vs police law čl. 77): the second module proves the same collision under the same conditions; stays a candidate, because one open reading of čl. 93 (the law lets the agreement protect groups čl. 77 does not mention) leaves no conflict

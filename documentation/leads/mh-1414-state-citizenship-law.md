@@ -3,7 +3,8 @@
 Read whole: the state law ("SL", official consolidated text), the guarantee rulebook ("GR"), the FBiH citizenship law 34/16 ("CL"), the FBiH citizenship rulebook 85/16 with
 38/22 and 26/25 ("CR"), the state instruction 30/16 on later entry ("IN"). Of the state laws on aliens, asylum, residence, the personal number, travel documents and
 identity cards only the provisions on citizenship, statelessness and naturalisation (`show.py search`), and residence čl. 4, aliens čl. 65, 93, 106. FBiH Zakon o matičnim
-knjigama ("ML"): čl. 22, 63. **Not in the corpus, so not compared:** the RS citizenship law, the rules of the Brčko Distrikt, the dual citizenship treaties, the law on defence.
+knjigama ("ML"): čl. 22, 63. **Not in the corpus, so not compared:** the rules of the Brčko Distrikt, the law on defence. The RS
+citizenship law ("RL", 59/14) and the three dual citizenship treaties came with MH-1761, which read them only for the findings named in the last section but one.
 
 ## Candidates added
 
@@ -74,12 +75,18 @@ knjigama ("ML"): čl. 22, 63. **Not in the corpus, so not compared:** the RS cit
 | IN čl. 1, 4 (decision for persons of before 1998) vs SL čl. 39 st. 2 (none) | SL čl. 39 st. 2 concerns čl. 6 to 8, IN the earlier law |
 | Law on personal numbers čl. 24, 35; aliens law čl. 45 st. 2, 93, 106 g; asylum law čl. 52; residence law čl. 4 vs SL | consequences of acquiring or losing citizenship; nothing contrary |
 
-## Waiting for the RS citizenship law
+## Decided with the RS citizenship law and the treaties (MH-1761)
 
-- SL čl. 13 (emigrants returned to BiH) vs CL čl. 12 st. 1, 3 (emigrated from and returned to the Federation): one who left Banja Luka and returned to Sarajevo.
-- SL čl. 10 (spouse of a citizen of BiH) vs CL čl. 9 (of the Federation): the spouse of an RS citizen, both living in Sarajevo.
+| Question | Result |
+|---|---|
+| SL čl. 13 vs CL čl. 12 st. 1, 3: left Banja Luka, returned to Sarajevo | RL čl. 13 asks for a return to RS: no way through either entity, **BIH-2340** |
+| SL čl. 10 vs CL čl. 9: spouse of an RS citizen, both living in Sarajevo | RL čl. 12 st. 1 v asks for permanent residence in RS: **BIH-2341** |
+| BIH-2325: does a treaty name the body that decides | none does; stays |
+| BIH-2328, 2330: a way through RS | RL čl. 20 releases only RS citizens living in RS; RL čl. 11, 12 ask for residence in RS; both stay |
+| BIH-2331: children under the treaties | only the one with Yugoslavia (čl. 4); the case (Sweden) stays |
+| BIH-2338: RL on a child born in Brčko | no rule (čl. 8, 9); stays |
 
-Whether these persons have a way through the other entity is not known without that law; if not, both are conflicts.
+RL within itself and against SL is not searched; leads in `corpus/notes/rs.md`.
 
 ## Tools
 

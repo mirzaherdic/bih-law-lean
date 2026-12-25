@@ -31,6 +31,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Pravilnik o ulasku i boravku stranaca (MH-1722) | `notes/state--registers-and-travel.md` |
 | Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka BiH (MH-1714) | `notes/state--registers-and-travel.md` |
 | Access to the Agency's systems, its fee, technical protection of personal data (MH-1733) | `notes/state--registers-and-travel.md` |
+| Dual citizenship treaties (MH-1761) | `notes/state--registers-and-travel.md` |
 | Zakon o organizaciji organa uprave u FBiH (MH-513) | `notes/fbih.md` |
 | Zakon o inspekcijama FBiH (MH-530) | `notes/fbih.md` |
 | Porodični zakon FBiH (MH-1251) | `notes/fbih.md` |
@@ -136,6 +137,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o legalizaciji bespravno izgrađenih objekata (MH-503) | `notes/rs.md` |
 | Zakon o sportu Republike Srpske (MH-433) | `notes/rs.md` |
 | Dates that stay unknown (MH-358): Одлука о израчунавању капитала банака, Одлука о великим изложеностима | `notes/rs.md` |
+| Zakon o državljanstvu Republike Srpske (MH-1761) | `notes/rs.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |
 | Preschool, adult education, recognition, education inspection and research laws (MH-827) | `notes/canton-10.md` |
 | Internal affairs laws (MH-233) | `notes/canton-10.md` |

@@ -1,0 +1,197 @@
+{
+ "issue": "MH-1761",
+ "kind": "sweep",
+ "title": "Two pairs of the state and FBiH citizenship laws that waited for the RS citizenship law (59/14)",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-drzavljanstvu-republike-srpske",
+   "fingerprint": "46475a4c26fe3da09f07acdbd3a9e13837f783da3376eb989389f1e6de12882a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+   "fingerprint": "0b3c399b8877c095136d1de62e47986ef0f44fca4c10688336b5cd5dbefff703",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine",
+   "fingerprint": "72f2cc55ccd3365081502ea5701fd6c0b151e44c08aa05293e807b365597a279",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "State citizenship law čl. 10, 13",
+     "FBiH citizenship law čl. 9, 12",
+     "RS citizenship law čl. 12, 13, 14"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1414-state-citizenship-law.md"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske",
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-2340",
+     "BIH-2341"
+    ],
+    "note": "The state law against the FBiH law, with the RS law read for a way through the other entity: it has none for either person. Only these two pairs were searched."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske",
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1765",
+    "note": "The RS law within itself and against the state law: leads in corpus/notes/rs.md, not searched."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske"
+    ],
+    "issue": "MH-1765",
+    "note": "The RS law was ingested and read in this issue for named questions only; the search within it and against the state law is MH-1765. The state and FBiH laws were screened in MH-1414."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske"
+    ],
+    "issue": "MH-1765",
+    "note": "The RS law was ingested and read in this issue for named questions only; the search within it and against the state law is MH-1765. The state and FBiH laws were screened in MH-1414."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske"
+    ],
+    "issue": "MH-1765",
+    "note": "The RS law was ingested and read in this issue for named questions only; the search within it and against the state law is MH-1765. The state and FBiH laws were screened in MH-1414."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske"
+    ],
+    "issue": "MH-1765",
+    "note": "The RS law was ingested and read in this issue for named questions only; the search within it and against the state law is MH-1765. The state and FBiH laws were screened in MH-1414."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske"
+    ],
+    "issue": "MH-1765",
+    "note": "The RS law was ingested and read in this issue for named questions only; the search within it and against the state law is MH-1765. The state and FBiH laws were screened in MH-1414."
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "State citizenship law čl. 28, 30",
+     "RS citizenship law čl. 8, 9, 29, 30"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1414-state-citizenship-law.md"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske",
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine"
+    ],
+    "related": [
+     "BIH-2338"
+    ],
+    "note": "Read for one situation, a child born in the Brčko Distrikt of parents with different entity citizenships: the RS law has no rule either, so BIH-2338 stays."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske"
+    ],
+    "issue": "MH-1765",
+    "note": "Other gaps of the RS law: not searched."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske"
+    ],
+    "issue": "MH-1765",
+    "note": "The RS law was ingested and read in this issue for named questions only; the search within it and against the state law is MH-1765. The state and FBiH laws were screened in MH-1414."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske"
+    ],
+    "issue": "MH-1765",
+    "note": "The RS law was ingested and read in this issue for named questions only; the search within it and against the state law is MH-1765. The state and FBiH laws were screened in MH-1414."
+   }
+  ]
+ }
+}

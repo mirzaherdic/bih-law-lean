@@ -176,3 +176,18 @@ Notes for later sessions:
 - The 29/12 gazette pages draw the annexes in TrueType subsets whose /ToUnicode tables give glyph names ('/g617') instead of letters. The fonts' /Differences name the glyphs by Times New Roman glyph id: g570–g633 = А–я, g556–g569 = U+0401–U+040E, g634–g648 = U+0451–U+045F. `rs_education_witnesses.glyph_names_fixed` rebuilds the tables, checked on words such as ЗАНИМАЊЕ, ГЕОЛОГИЈА, ЖЕЉЕЗНИЧКОГ. Other RS gazette pages of 2010–2013 may need the same reader.
 - The profiles rulebook that Zakon o srednjem obrazovanju i vaspitanju 41/18 čl. 104 st. 12 calls for, for technical and vocational schools, was not found: not on the Ministry's page (capture of 7 August 2025) and not in the act lists 2017–2026. The rulebook on profiles 'наставника, стручних сарадника и васпитача' (77/09, 86/10, 25/14, 76/15) and those for the gymnasium (34/15, 83/15; 120/20) are other acts.
 - The Assembly's list of adopted laws has no page for some laws: 117/11 of this act, and 92/25 of the Criminal Code. Check the gazette act lists (`gazette_toc.py`) before trusting the list.
+
+## Citizenship law (MH-1761)
+
+`scripts/corpus/rs_citizenship.py` (`--offline` uses `raw/`). Full URLs and checks in the act's `meta.json`.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o državljanstvu Republike Srpske | 59/14 | **Ingested** (46 articles, 159 norms) from the National Assembly's adopted text; no free gazette page found |
+| Pravilnik o načinu pribavljanja dokaza u postupku za sticanje državljanstva RS prirođenjem i olakšanim prirođenjem | 86/14 | Not ingested, not opened: found by title in the act list |
+| Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva RS | 86/14 | Not ingested, not opened: found by title in the act list |
+
+- **Check**: the UNHCR's English translation of 59/14 (Refworld, by the Wayback Machine) has the same 46 articles; it differs in čl. 7, 8, 13 and 36 (`meta.json`).
+  In čl. 13 st. 1 the adopted text asks emigrants to meet čl. 11, the translation names its points b and f, from which the earlier law and the state law free them:
+  read the gazette page before a finding rests on it.
+- **Do not use**: the PDF on vladars.net is the repealed law of 1999 (35/99).

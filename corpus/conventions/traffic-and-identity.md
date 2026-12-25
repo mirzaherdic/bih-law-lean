@@ -104,3 +104,7 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   (pravno lice)`; `controller (kontrolor)`, `processor (obrađivač)`, `person carrying out processing (izvršilac)`, `administrator of the data collection (administrator zbirke
   ličnih podataka)`, `Agency for Personal Data Protection (…)`. Value keys: `fee_km`, `deadline_day_of_month`, `interval_months`, `min_retention_years`, `password_min_characters`,
   `password_change_max_months`, `inactivity_max_minutes`, `failed_attempts`.
+
+- RS citizenship law and the dual citizenship treaties (MH-1761) add: `citizen of Republika Srpska`, `foreigner married to a citizen of Republika Srpska`, `contracting states`, `dual citizen`,
+  `this Agreement`, `Commission`. Value keys: `emancipation_age_from`, `reference_date`, `stay_days_over`, `min_stay_years_spouse`, `expulsion_years`, `removal_years`, `notice_months`,
+  `interval_months`, `count_max`.

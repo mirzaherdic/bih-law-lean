@@ -120,3 +120,17 @@ Dates that stay unknown (MH-358):
 - RS Одлука о великим изложеностима (106/25) `applies_from`: čl. 22 st. 1 ties application to 'примјена члана 292а.
   Закона о банкама Републике Српске', which sets a nine-month alignment period from the amending law 45/25's entry into
   force, not a day; the publication day of 45/25 is not on record from the act list.
+
+## Zakon o državljanstvu Republike Srpske (MH-1761)
+
+Act: `rs/zakon-o-drzavljanstvu-republike-srpske`
+
+- Items follow the Cyrillic alphabet (a, b, v, g, d, đ, e, ž …). The norm checker does not take `tač. đ` and `tač. ž`: their norms stand on the paragraph, the action begins "(tač. đ)".
+- čl. 13 st. 1 may be printed differently in the gazette (`corpus/sources/rs.md`, "Citizenship law"). čl. 17 cites the state law by its old numbers (čl. 30 tač. 3 is now čl. 31 st. 3, čl. 13 now čl. 15).
+- **Leads** (read at extraction, not searched), RL this law, SL the state citizenship law 22/16:
+  - RL čl. 13 (emigrants meet čl. 11) vs SL čl. 13 st. 1 (free from residence and giving up citizenship); čl. 13 and its spouse rule vs SL čl. 13 st. 2;
+  - RL čl. 11 st. 1 g (expulsion ever imposed) vs SL čl. 9 st. 1 d (still in force); tač. b (residence in RS for three years) vs SL čl. 9 (in BiH); čl. 12 v vs SL čl. 10 c;
+  - RL čl. 8 st. 2, 3, 9 st. 1, 2 (children of Federation citizens) vs SL čl. 28 st. 1; čl. 8 st. 1 b 2, 10 vs SL čl. 28 st. 2 (twins of BIH-2332 to 2335); čl. 15 vs SL čl. 11;
+  - RL čl. 20 vs SL čl. 21 (residents of the Federation and Brčko, military obligations; twins of BIH-2326 to 2328); čl. 27 vs SL čl. 24; čl. 30 st. 4 vs SL čl. 30 st. 1 (twin of BIH-2336);
+  - RL čl. 31 st. 1 (the ministry decides on every ground) vs SL čl. 31 st. 1 (renunciation, withdrawal, agreements: Ministry of Civil Affairs; twin of BIH-2325); čl. 33 (60 days) vs SL čl. 32 st. 2 (two months; twin of BIH-2323);
+  - within RL: čl. 8, 9 (no rule for a birth in the Federation or Brčko), čl. 16 and 12, čl. 28 and 14, čl. 37–39 vs SL čl. 39, 42.

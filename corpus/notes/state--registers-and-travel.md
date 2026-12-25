@@ -249,3 +249,12 @@ Acts: `state/uputstvo-o-tehnickim-i-operativnim-pravilima-pristupa-sistemima-age
   - 31/25 čl. 3 st. 3 keeps records of access for 10 years, čl. 9 st. 3 tač. f of the Law records of requests for 10 years from the request;
   - 43/10 čl. 2 st. 2 has only 'pravna lica' pay for permanent access: it does not say whether authorities pay. Čl. 3 st. 1 asks for proof of an 'administrativna taksa' for what
     čl. 2 calls a 'naknada'; čl. 3 st. 2 speaks of a 'poseban ugovor', čl. 4 st. 2 of a 'poseban sporazum'.
+
+## Dual citizenship treaties (MH-1761)
+
+Acts: `state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije`, `state/sporazum-o-dvojnom-drzavljanstvu-izmedju-kraljevine-svedske-i-bosne-i-hercegovine`,
+`state/ugovor-izmedju-bosne-i-hercegovine-i-republike-hrvatske-o-dvojnom-drzavljanstvu`
+
+- Paragraphs are not numbered: `st. N` is the N-th. Entry `odluka` is the Presidency's ratification decision.
+- None names the body that decides (BIH-2325). Only the treaty with Yugoslavia (čl. 4) has a rule on children (BIH-2331).
+- **Lead** (not searched): the conditions of the treaty with Yugoslavia čl. 1, 4 against the FBiH rulebook 85/16 čl. 31.
