@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1392 · BIH-1899 to BIH-1903 proved once (collection and cover of special travel documents, putni list, personal number of foreigners); cross-check filed
 - 2026-12-25 · MH-1714 · Norms of the state law on the Agency for identification documents (56/08) extracted: 161 norms, every paragraph and item linked; leads in corpus/notes/state.md
 - 2026-12-25 · MH-1391 · BIH-1894, 1895, 1896, 1897, 1898 proved (candidate, awaiting cross-check): refugees' travel document through an authorised person, in the last three months of the card, once proceedings on the status have started and after a seizure; appeal body for refugees and stateless persons. Asylum law čl. 78 st. 2 read as a right, čl. 75 'može izdati' as naming who issues
 - 2026-12-25 · MH-1390 · BIH-1890, 1891, 1892, 1893 proved: stateless persons' travel document refused with the court's consent, once cancellation of residence has started and by the time left of the residence; certificate of identity some applicants never get

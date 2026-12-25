@@ -25,7 +25,11 @@
       "quote": "Putnu ispravu podnosilac zahtjeva preuzima lično ili putem punomoćnika u Ministarstvu."
     }
   ],
-  "explanation": "A refugee living far from Sarajevo asks for the document by post. The law offers collection by post for every travel document; the rulebook has it collected at the Ministry, in person or by proxy. The application form for the same document (64/16 čl. 3 st. 3 tač. l) lists collection 'putem pošte', as the law does. Doubts: (1) čl. 10 may be read as naming the usual ways, not all of them; (2) the law leaves the manner to an instruction of the Ministry of Civil Affairs, which issued this rulebook. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "explanation": "A refugee living far from Sarajevo asks for the document by post. The law offers collection by post for every travel document; the rulebook has it collected at the Ministry, in person or by proxy. The application form for the same document (64/16 čl. 3 st. 3 tač. l) lists collection 'putem pošte', as the law does, so a refugee is offered what čl. 10 then refuses. The conflict rests on reading čl. 10 st. 1 as closed: it takes two of the law's three ways and fixes the place, and the rulebook for stateless persons of the same day needs an express exception to add a proxy to such a sentence. If st. 1 only named the usual ways there would be no conflict (no_clash_if_not_closed). The instruction of 2013 (79/13), which offers all three ways, and the form are earlier than the rulebook and do not displace it. The law leaves the manner of collection to a bylaw, not the choice; the asylum law čl. 75 itself refers to the Zakon o putnim ispravama for this document. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392.",
   "found_in": "MH-1054",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1900",
+    "theorem": "BihLaw.Findings.Bih1900.conflict"
+  }
 }

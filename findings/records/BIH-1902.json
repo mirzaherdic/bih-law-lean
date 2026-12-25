@@ -34,7 +34,11 @@
       "quote": "Nadležna organizaciona jedinica Službe, nakon što utvrdi identitet stranca, zakonitost njegovog boravka i istinitost navoda, izdat će strancu \"Potvrdu o prijavi gubitka ili uništenja ili iz drugih razloga neupotrebljivosti putne isprave\""
     }
   ],
-  "explanation": "A foreigner in removal proceedings, who has no lawful residence, was given a travel certificate (putni list) and reports its loss to the Service. The law has the body that receives the report issue a certificate of the report, without conditions. The rulebook has the Service issue it only after establishing, among other things, that the residence is lawful, which it cannot establish here, so no certificate follows. Doubts: (1) the headings and texts of čl. 7 and 8 mix the loss of the travel certificate with that of a foreign passport, and the condition may be meant only for the second, whose certificate replaces the passport during a lawful stay (čl. 8 st. 2); (2) 'nakon što utvrdi zakonitost' may be read as checking the status, not as a condition. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "explanation": "A foreigner in removal proceedings, who has no lawful residence, was given a travel certificate (putni list) and reports its loss to the Service. The law has the body that receives the report issue a certificate of the report, without conditions. The rulebook has the Service issue it only after establishing, among other things, that the residence is lawful, which it cannot establish here, so no certificate follows. The conflict rests on readings the text leaves room to dispute: (1) 'nakon što utvrdi identitet stranca, zakonitost njegovog boravka i istinitost navoda' states conditions: one verb governs all three, and nobody would read the certificate as due when the statements are found untrue. Read as a mere check of the status (the aliens law čl. 8 st. 9 uses 'utvrđivanje zakonitosti boravka' neutrally) there is no conflict (no_clash_if_only_checked). (2) The condition covers the loss of the putni list, as the headings of čl. 7 and 8 and čl. 7 st. 1 say, although čl. 8 st. 2 describes a use that fits a foreign passport; if it were meant for foreign passports only, the norms would not meet (no_clash_if_foreign_passports_only). (3) The rulebook's certificate is the certificate of the law, not a second one. The rulebook's forms (Obrazac 2 and 3) are not in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392.",
   "found_in": "MH-1054",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1902",
+    "theorem": "BihLaw.Findings.Bih1902.conflict"
+  }
 }

@@ -1,6 +1,6 @@
 {
   "id": "BIH-1901",
-  "title": "Cover of a refugee's travel document: 'BOSNA I HERCEGOVINA' first and the mark of an electronic document (state travel documents law čl. 7a) vs 'PUTNA ISPRAVA' first, the state's name last and no mark (rulebook 65/16 čl. 2)",
+  "title": "Order of the words on the cover of a refugee's travel document: 'BOSNA I HERCEGOVINA' first (state travel documents law čl. 7a) vs 'PUTNA ISPRAVA' first and the state's name last (rulebook 65/16 čl. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
@@ -25,7 +25,11 @@
       "quote": "Prednja strana korica sadrži riječi slijedećim redoslijedom:\n1) \"PUTNA ISPRAVA\"\n2) \"(Konvencija od 28.jula 1951) \"\n3) \"BOSNA I HERCEGOVINA\"."
     }
   ],
-  "explanation": "Both provisions fix the order of the words on the front cover of the same document, and the orders differ: the law puts the state's name first, the rulebook last. The law also requires the mark of an electronic travel document (tač. d), which the rulebook leaves out although the document has a chip (čl. 4 st. 2). One cover cannot follow both orders. The rulebook for stateless persons of the same day follows the law's order (čl. 2 st. 2). Doubt: the asylum law čl. 81 st. 2 later empowered the ministry to prescribe the document's form, which an authority may read as leaving the order to the rulebook; it does not repeal čl. 7a. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "explanation": "Both provisions fix the order of the words on the front cover of the same document, and the orders differ: the law puts the state's name first, the rulebook last. One cover cannot follow both. The law also requires the mark of an electronic travel document (tač. d), which the rulebook does not mention; since the rulebook orders only the words, that silence is no conflict (mark_is_compatible). The rulebook for stateless persons of the same day follows the law's order (čl. 2 st. 2). The asylum law čl. 81 st. 2 and the travel documents law čl. 8a st. 2 empower the ministry to prescribe the document's form and content, but not to depart from the order the law fixes; the asylum law čl. 75 calls the document one prescribed by the Zakon o putnim ispravama. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392.",
   "found_in": "MH-1054",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1901",
+    "theorem": "BihLaw.Findings.Bih1901.conflict"
+  }
 }
