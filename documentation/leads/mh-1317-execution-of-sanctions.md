@@ -12,6 +12,8 @@ Record: `documentation/screening/mh-1317.json`. The comparison table of ZIKS and
 | BIH-2267 | ZIKS čl. 57 st. 2 with čl. 29 st. 1 (three days, president of the cantonal court) vs čl. 59 st. 1 (eight days, second-instance court) | duty conflict |
 | BIH-2268 | ZIKS čl. 228 st. 1, 183 st. 2 (fined for stopping treatment after the sentence) vs KZ čl. 75 st. 2, 74 st. 3 (the measure ends with the sentence) | permission conflict |
 
+Formalized in MH-1628: BIH-2266 and BIH-2268 proved once, BIH-2267 rejected ('shodno').
+
 BIH-2266: KZ čl. 56 had a st. 3 in 36/03 with the rule of ZIKS čl. 95; 42/10 čl. 26 deleted it. Read in the Internet Archive's copy of the Government register's page of 36/03 (2003/zakoni/47bos.htm); the
 page itself answered with a waiting page on 2026-12-24.
 

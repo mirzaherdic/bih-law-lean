@@ -2602,6 +2602,9 @@ import BihLaw.Findings.Bih2252
 import BihLaw.Findings.Bih2258
 import BihLaw.Findings.Bih2260
 import BihLaw.Findings.Bih2261
+import BihLaw.Findings.Bih2266
+import BihLaw.Findings.Bih2267
+import BihLaw.Findings.Bih2268
 import BihLaw.Findings.Bih2286
 
 /-!

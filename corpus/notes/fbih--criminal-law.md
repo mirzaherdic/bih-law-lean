@@ -76,7 +76,7 @@ Acts: `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovin
   - čl. 95 punishes an offence committed in prison (fine or up to a year) as a disciplinary breach, while KZ čl. 56 has the court sentence for an offence committed while serving.
   - čl. 112 st. 1 obliges the director to propose release 30 days before two thirds; KZ čl. 45 allows it after a half, exceptionally a third. A duty to propose, not a condition: read with čl. 109 st. 1 there is no conflict.
   - Interruption (MH-1315): čl. 57 st. 2 applies čl. 28 and 29 'shodno' (decision in 5 days; appeal in 3 days to the president of the cantonal court), while čl. 58 and 59 give the interruption periods
-    of its own (request forwarded in 15 days, no starting day; appeal in 8 days to the second-instance court). The special rule may settle it.
+    of its own (request forwarded in 15 days, no starting day; appeal in 8 days to the second-instance court). For the appeal čl. 59 settles it (BIH-2267, rejected in MH-1628).
   - čl. 77 st. 3 allows an administrative dispute against 'rješenje iz stava 2', yet st. 2 names the director's decision and the appeal to the Federal Ministry (MH-1315).
   - čl. 44 st. 2 gives food in 'džula' (12.500 and 14.500 a day): joules as printed, kilojoules seem meant. Value keys `energy_dzula_per_day…` (MH-1315).
   - čl. 79 st. 1 fixes the annual rest (18 to 30 working days) and st. 3 leaves its 'visina' to the house rules (MH-1315).
