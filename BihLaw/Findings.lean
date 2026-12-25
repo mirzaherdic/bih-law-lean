@@ -2012,9 +2012,14 @@ import BihLaw.Findings.Bih1832
 import BihLaw.Findings.Bih1834
 import BihLaw.Findings.Bih1835
 import BihLaw.Findings.Bih1836
+import BihLaw.Findings.Bih1837
 import BihLaw.Findings.Bih1838
+import BihLaw.Findings.Bih1839
 import BihLaw.Findings.Bih1840
+import BihLaw.Findings.Bih1841
 import BihLaw.Findings.Bih1842
+import BihLaw.Findings.Bih1843
+import BihLaw.Findings.Bih1845
 import BihLaw.Findings.Bih1846
 import BihLaw.Findings.Bih1847
 import BihLaw.Findings.Bih1848

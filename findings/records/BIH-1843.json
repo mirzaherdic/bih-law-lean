@@ -3,7 +3,7 @@
   "title": "Family member's inspection of a relative's register entry: allowed (FBiH Zakon o matičnim knjigama čl. 67 st. 1, 64 st. 1) vs inspection only of data on the person who asks (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 173 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "izdaju se na usmeni ili pisani zahtjev lica na koje se odnose podaci, njegovog punomoćnika ili člana njegovem uže i šire porodice, usvojitelja ili staratelja"
     }
   ],
-  "explanation": "A grandson asks to see his grandmother's entry in the register of births. The law allows inspection to the persons of čl. 64 st. 1, among them members of the close and wider family; the instruction allows inspection only of data on the person who asks. Tač. 173 st. 1 names the same circle of persons as the law, so st. 2 takes back what st. 1 gives. Doubts: law čl. 67 st. 2 has the inspection follow the data protection law, which could narrow it; and st. 2 may be read as limiting inspection to the entry asked about, with 'druga lica' meaning those outside the family; tač. 174 (a copy of data on another person only on proof of a direct legal interest) shows inspection of others' data is thinkable. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "explanation": "Rejected in MH-1345 (see rejected_reason). The case considered: a grandson asks to see his grandmother's entry in the register of births. The law allows inspection to the persons of čl. 64 st. 1, among them the close and wider family, in accordance with the data protection law. The data protection law and the FBiH law on freedom of information are not in the corpus and were not read; what they allow is a parameter of the theorems. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
   "found_in": "MH-1026",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1843",
+    "theorem": "BihLaw.Findings.Bih1843.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1345): BihLaw.Findings.Bih1843.not_genuine. The candidate left out the second half of tač. 173 st. 2: after the data on the person who asks, 'druga lica uvid u knjige i spise mogu vršiti u skladu sa Zakonom o zaštiti ličnih podataka i Zakonom o slobodi pristupa informacijama'. Set against 'lice koje traži uvid', the others are those who ask for data that are not about them, the family included; law čl. 67 st. 2 makes the family's inspection follow the data protection law too, so the instruction does not forbid what the law allows. The rest of the instruction supports this: tač. 173 st. 1 with 151 st. 2 gives the right to the same circle, tač. 174 has a rule for copying data that 'se ne odnose na lice koje vrši uvid', tač. 172 has inspection follow čl. 67, and otherwise a stranger could inspect on terms under which a grandchild could not. The rejection rests on this reading: did the family see only its own data, the pair would be a conflict (conflict_if_own_data_only); likewise if the freedom of information law were a further condition on the family's right and a request failed it (conflict_if_second_law_is_a_condition)."
 }
