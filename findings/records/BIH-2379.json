@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2379",
+  "title": "Worker of an authorised organisation past 65 years with 15 of insurance, or with 40 years of insurance, whose contract goes on by agreement: may not do the licensed work (FBiH rulebooks 23/21 čl. 12 st. 2, 24/21 čl. 9) vs employer and worker may agree that the contract does not end (Zakon o radu čl. 94)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima koje moraju ispunjavati ovlaštene organizacije za obavljanje stručnih poslova iz oblasti zaštite na radu",
+      "gazette": "Službene novine Federacije BiH 23/21",
+      "article": "čl. 12 st. 2",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20uvjetima20koje20moraju20ispunjavati20ovlaC5A1tene20organizacije20za20obavljanje20struC48Dnih20poslova20iz20oblasti20zaC5A1tite20na20radu.pdf",
+      "quote": "Poslove iz člana 4. ovog pravilnika ne može obavljati lice koje je u skladu sa propisima iz oblasti radnih odnosa i penzijskog i invalidskog osiguranja ispunilo uvjete za prestanak radnog odnosa, odnosno uvjete za sticanje prava iz penzijsko-invalidskog osiguranja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku skraćivanja radnog vremena na poslovima sa povećanim rizikom",
+      "gazette": "Službene novine Federacije BiH 24/21",
+      "article": "čl. 9",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20postupku20skraC487ivanja20radnog20vremena20na20poslovima20sa20poveC487anim20rizikom.pdf",
+      "quote": "Poslove iz člana 4. ovog pravilnika ne može obavljati lice koje je u skladu sa propisima iz oblasti radnih odnosa i penzijskog i invalidskog osiguranja ispunilo uvjete za prestanak radnog odnosa, odnosno uvjete za sticanje prava iz penzijsko-invalidskog osiguranja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 94 st. 1 tač. c",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "kad radnik navrši 65 godina života i 15 godina staža osiguranja (u skladu sa propisima o penzijskom i invalidskom osiguranju), ako se poslodavac i radnik drugačije ne dogovore;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 94 st. 1 tač. d",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "kad radnik navrši 40 godina staža osiguranja (u skladu sa propisima o penzijskom i invalidskom osiguranju), bez obzira na godine života, ako se poslodavac i radnik drugačije ne dogovore;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 40",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Pravo na starosnu penziju ima osiguranik kada navrši 65 godina života i najmanje 15 godina staža osiguranja, odnosno najmanje 20 godina penzijskog staža ili kada navrši 40 godina staža osiguranja bez obzira na godine života."
+    }
+  ],
+  "explanation": "Who: an authorised organisation and its worker. Witness: an engineer who tests work equipment turns 65 with 30 years of insurance, and the two agree that the contract goes on. The Zakon o radu lets them: the contract ends at that point only 'ako se poslodavac i radnik drugačije ne dogovore'. The same facts are the conditions for an old-age pension (pension law čl. 40), and whoever has met them may not do the work of čl. 4 of the rulebook. The contract may go on, but the work it was made for may not. Priority: the counterpart is of higher rank, which names the norm to apply but does not settle the pair (subordinate illegality); no clause orders them. Doubts: (1) the agreement saves the contract, not a particular job: the parties can change it to other work, and the conflict is with the permission to go on under the same contract; (2) 'uvjete za prestanak radnog odnosa' alone could be read as not met where the parties agree, but the second alternative, 'odnosno uvjete za sticanje prava', is met whatever they agree; (3) Zakon o zaštiti na radu čl. 66 st. 3 and 72 st. 3 (2020, later and special) let the minister prescribe staff conditions; whether that covers taking away what another law allows is for the certify session. The pension law does not bar the work either: a pensioner may be insured again (čl. 84, 117). Text: both rulebooks from facsimiles of the gazette pages on a site that is not the gazette's. Found in MH-1445 (documentation/leads/mh-1445-authorised-organisations-conditions.md).",
+  "status": "candidate",
+  "found_in": "MH-1445",
+  "found_at": "2026-12-25"
+}

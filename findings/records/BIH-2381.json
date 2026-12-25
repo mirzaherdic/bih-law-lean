@@ -1,0 +1,76 @@
+{
+  "id": "BIH-2381",
+  "title": "Persons with a right from disability insurance who can work (compensation for an injury at work, changed working capacity): may not do the licensed work of an authorised organisation (FBiH rulebooks 23/21 čl. 12 st. 2, 24/21 čl. 9) vs no discrimination by disability in the conditions for a job (Zakon o radu čl. 8, 10)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima koje moraju ispunjavati ovlaštene organizacije za obavljanje stručnih poslova iz oblasti zaštite na radu",
+      "gazette": "Službene novine Federacije BiH 23/21",
+      "article": "čl. 12 st. 2",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20uvjetima20koje20moraju20ispunjavati20ovlaC5A1tene20organizacije20za20obavljanje20struC48Dnih20poslova20iz20oblasti20zaC5A1tite20na20radu.pdf",
+      "quote": "Poslove iz člana 4. ovog pravilnika ne može obavljati lice koje je u skladu sa propisima iz oblasti radnih odnosa i penzijskog i invalidskog osiguranja ispunilo uvjete za prestanak radnog odnosa, odnosno uvjete za sticanje prava iz penzijsko-invalidskog osiguranja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku skraćivanja radnog vremena na poslovima sa povećanim rizikom",
+      "gazette": "Službene novine Federacije BiH 24/21",
+      "article": "čl. 9",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20postupku20skraC487ivanja20radnog20vremena20na20poslovima20sa20poveC487anim20rizikom.pdf",
+      "quote": "Poslove iz člana 4. ovog pravilnika ne može obavljati lice koje je u skladu sa propisima iz oblasti radnih odnosa i penzijskog i invalidskog osiguranja ispunilo uvjete za prestanak radnog odnosa, odnosno uvjete za sticanje prava iz penzijsko-invalidskog osiguranja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 8 st. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Zabranjena je diskriminacija radnika kao i lica koje traži zaposlenje, s obzirom na spol, spolno opredjeljenje, bračno stanje, porodične obaveze, starost, invalidnost"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 10 st. 1 tač. a",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Diskriminacija iz člana 8. ovog zakona zabranjena je u odnosu na : … uvjete za zapošljavanje i izbor kandidata za obavljanje određenog posla"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 11 st. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Ne smatraju se diskriminacijom pravljenje razlike, isključenje ili davanje prvenstva u odnosu na određeni posao kada je priroda posla takva ili se posao obavlja pod takvim uvjetima da karakteristike povezane sa nekim od osnova iz člana 8. ovog zakona predstavljaju stvarni i odlučujući uvjet obavljanja posla, te da je svrha koja se time želi postići opravdana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 4 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Prava iz penzijskog i invalidskog osiguranja su: … prava osiguranika sa promijenjenom radnom sposobnošću, … pravo po osnovu fizičke onesposobljenosti, … pravo na porodičnu penziju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 67 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Pravo na novčanu naknadu zbog fizičke onesposobljenosti stiče osiguranik čija je fizička onesposobljenost u iznosu od najmanje 30% nastala kao rezultat povrede na radu ili bolesti uzrokovane radom."
+    }
+  ],
+  "explanation": "Who: an authorised organisation and a professional who is able to work but has a right from pension and disability insurance. The rulebooks bar whoever meets 'uvjete za sticanje prava iz penzijsko-invalidskog osiguranja', not only the conditions for a pension. The pension law lists five such rights (čl. 4 st. 1), and three of them do not suppose that the person cannot work. Witness: a chemist whose injury at work left a physical impairment of 30 % gets a money compensation 'bez obzira da li je na taj način prouzrokovana invalidnost ili ne' (čl. 67 st. 1, 2) and works on. Under the rulebooks the chemist may not take the measurements. The Zakon o radu forbids a worse position because of disability or state of health in the conditions for employment and the choice of candidates. The other two rights lead to the same result: a worker with changed working capacity, who has a right to be moved to a suitable job (čl. 52, 53), and a widow or widower who meets the conditions for a family pension. Priority: the counterpart is of higher rank, which names the norm to apply but does not settle the pair (subordinate illegality); no clause orders them. Doubts: (1) 'odnosno' after 'uvjete za prestanak radnog odnosa' may mean only the rights that end employment, the old-age and disability pensions; on that narrow reading there is no conflict here, and the certify session has to settle it first; (2) čl. 11 st. 1 of the Zakon o radu ('stvarni i odlučujući uvjet') is an open term; the rulebooks test no ability to do the work. Text: both rulebooks from facsimiles of the gazette pages on a site that is not the gazette's. Found in MH-1445 (documentation/leads/mh-1445-authorised-organisations-conditions.md).",
+  "status": "candidate",
+  "found_in": "MH-1445",
+  "found_at": "2026-12-25"
+}

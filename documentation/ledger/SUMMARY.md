@@ -12,7 +12,7 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 13 | 30 | 164 | 215 | 0 | 0 | 0 | 256 | 422 |
+| semantic | 13 | 30 | 164 | 216 | 0 | 0 | 0 | 255 | 423 |
 | finite_case | 8 | 30 | 213 | 130 | 5 | 33 | 234 | 25 | 381 |
 | threshold_grid | 9 | 30 | 219 | 118 | 42 | 86 | 165 | 9 | 376 |
 | dead_rule | 13 | 30 | 91 | 259 | 0 | 0 | 11 | 274 | 393 |
@@ -36,7 +36,7 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 | health | 17 | 8 | 85 | 161 | 4 | 22 | 76 | 157 | 271 |
 | internal-affairs | 14 | 0 | 20 | 128 | 16 | 12 | 69 | 41 | 162 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 22 | 40 | 888 | 506 | 14 | 104 | 550 | 786 | 1456 |
+| other | 22 | 40 | 888 | 507 | 14 | 104 | 550 | 785 | 1457 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 100 | 138 | 0 | 7 | 27 | 48 | 238 |
 | property | 18 | 0 | 87 | 134 | 0 | 20 | 48 | 53 | 239 |
@@ -58,7 +58,7 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 | canton-unsko-sanski | 0 | 0 | 28 | 106 | 1 | 11 | 26 | 28 | 134 |
 | canton-zapadnohercegovacki | 21 | 0 | 40 | 56 | 2 | 24 | 80 | 137 | 117 |
 | canton-zenicko-dobojski | 0 | 0 | 31 | 37 | 3 | 8 | 30 | 71 | 68 |
-| fbih | 34 | 88 | 525 | 438 | 12 | 75 | 290 | 398 | 1085 |
+| fbih | 34 | 88 | 525 | 439 | 12 | 75 | 290 | 397 | 1086 |
 | rs | 0 | 32 | 330 | 475 | 0 | 42 | 86 | 125 | 837 |
 | state | 29 | 40 | 311 | 374 | 0 | 37 | 244 | 375 | 754 |
 
@@ -338,7 +338,7 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 | `fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige` | partial | unsupported | limited | partial | partial | partial | partial | partial | not_applicable | pending |
 | `fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
-| `fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine` | searched | searched | limited | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | pending |
@@ -716,6 +716,7 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 - `documentation/screening/mh-1424.json (MH-1424)`
 - `documentation/screening/mh-1427.json (MH-1427)`
 - `documentation/screening/mh-1437.json (MH-1437)`
+- `documentation/screening/mh-1445.json (MH-1445)`
 - `documentation/screening/mh-1462.json (MH-1462)`
 - `documentation/screening/mh-1469.json (MH-1469)`
 - `documentation/screening/mh-1473.json (MH-1473)`
@@ -873,4 +874,4 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1718.
+Findings named by `searched` entries (new or related): 1723.

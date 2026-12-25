@@ -1,0 +1,190 @@
+{
+ "issue": "MH-1445",
+ "kind": "sweep",
+ "title": "Find candidates: seat, pension and Republika Srpska insurance conditions in the FBiH rulebooks 23/21 and 24/21 against the constitutions, the labour law and the pension law",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+   "fingerprint": "8ec89b1b1e2a9e75fb2cfa55805dd34905148354a44461d61282480972025192",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom",
+   "fingerprint": "542c9a3202c704016d58c6a7454d69130711bef3999e5702663dc7f46b462e24",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1445-authorised-organisations-conditions.md"
+    ],
+    "note": "Read against Ustav BiH čl. I st. 4, II st. 4; Ustav FBiH čl. II.A.2; Zakon o radu čl. 8–11, 27, 36, 86, 94; the pension law čl. 4, 40, 67, 84, 117; Zakon o zaštiti na radu čl. 64–66, 72. The two rulebooks have the same words, so each finding cites both. Dropped pairs have their reasons in the leads file.",
+    "acts": [
+     "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu"
+    ],
+    "findings": [
+     "BIH-2377",
+     "BIH-2378",
+     "BIH-2379",
+     "BIH-2380",
+     "BIH-2381"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "24/21 čl. 6, 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1445-authorised-organisations-conditions.md"
+    ],
+    "note": "Read against Ustav BiH čl. I st. 4, II st. 4; Ustav FBiH čl. II.A.2; Zakon o radu čl. 8–11, 27, 36, 86, 94; the pension law čl. 4, 40, 67, 84, 117; Zakon o zaštiti na radu čl. 64–66, 72. The two rulebooks have the same words, so each finding cites both. Dropped pairs have their reasons in the leads file.",
+    "acts": [
+     "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom"
+    ],
+    "findings": [
+     "BIH-2377",
+     "BIH-2378",
+     "BIH-2379",
+     "BIH-2380",
+     "BIH-2381"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "the conditions of 23/21 čl. 6, 12 st. 2 and 24/21 čl. 6, 9 against the state Zakon o zabrani diskriminacije"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1445-authorised-organisations-conditions.md"
+    ],
+    "note": "The state law is not in the corpus (ingest: MH-1788). With it: Ustav BiH čl. II st. 4, whose treaties are only named in the corpus.",
+    "issue": "MH-1789"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1445-authorised-organisations-conditions.md"
+    ],
+    "note": "Three grounds of exclusion with one outcome; no cases with different outcomes to compare."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1445-authorised-organisations-conditions.md"
+    ],
+    "note": "No amount, age or period in the provisions themselves: they refer to the conditions of the labour and pension laws."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1445-authorised-organisations-conditions.md"
+    ],
+    "note": "Each condition can hold, also for persons engaged by contract or part time."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1445-authorised-organisations-conditions.md"
+    ],
+    "note": "A prohibition and a condition for a licence; the organisation can choose other staff."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1445-authorised-organisations-conditions.md"
+    ],
+    "note": "definitions.py lists no definition in either rulebook (čl. 2 of each refers to the law) and no circle.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu corpus/fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1445-authorised-organisations-conditions.md"
+    ],
+    "note": "Whoever is outside the conditions gets no licence or may not do the work, which is an outcome."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1445-authorised-organisations-conditions.md"
+    ],
+    "note": "Both rulebooks in force since March 2021, under the law of 2020; the counterparts are read as in force now. All govern together."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1445-authorised-organisations-conditions.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}
