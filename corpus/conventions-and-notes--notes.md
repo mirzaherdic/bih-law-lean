@@ -112,6 +112,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Pravilnik o radu ljekarskih komisija, 41/04 (MH-1654) | `notes/fbih--social-protection.md` |
 | Zakon o pravima branilaca i članova njihovih porodica, 33/04 to 6/26 (MH-1589) | `notes/fbih--social-protection.md` |
 | Demobilised veterans 54/19 to 59/26, and the control of legality 82/09 to 103/21 (MH-1609) | `notes/fbih--social-protection.md` |
+| Early retirement of veterans (41/13) and holders of war honours (70/05) (MH-1655) | `notes/fbih--social-protection.md` |
 | Zakon o ustanovama socijalne zaštite Federacije BiH (MH-1549) | `notes/fbih--social-protection.md` |
 | Bylaws on the federal institutions of social protection (MH-1565) | `notes/fbih--social-protection.md` |
 | Rulebooks on foster care: housing conditions 31/18, central register 35/18 (MH-1568) | `notes/fbih--social-protection.md` |

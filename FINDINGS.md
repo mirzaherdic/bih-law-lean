@@ -26507,7 +26507,7 @@ Who: a broadcaster who in gross breach of professional standards calls in a prog
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **139** · reference to a deleted provision: **35** · repeated word: **51**
+Total: broken reference to another act: **3** · broken internal reference: **140** · reference to a deleted provision: **35** · repeated word: **51**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -27126,6 +27126,12 @@ broken internal reference: 2
 
 - LINT-00163 (probable, broken internal reference) čl. 55: “članu 56. stav (3) ovog zakona” → čl. 56 st. 3. fbih/zakon-o-prekrsajima čl. 56 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOPrekrsajima.lint_00163`
 - LINT-00164 (probable, broken internal reference) čl. 58: “članom 56. stav (2) tačka 3) ovog zakona” → čl. 56 st. 2 tač. 3. fbih/zakon-o-prekrsajima čl. 56 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 3. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOPrekrsajima.lint_00164`
+
+### corpus/fbih/zakon-o-prijevremenom-povoljnijem-penzionisanju-branilaca-odbrambeno-oslobodilackog-rata
+
+broken internal reference: 1
+
+- LINT-00249 (probable, broken internal reference) čl. 10: “člana 1. stav (2) ovog zakona” → čl. 1 st. 2. fbih/zakon-o-prijevremenom-povoljnijem-penzionisanju-branilaca-odbrambeno-oslobodilackog-rata čl. 1 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOPrijevremenomPovoljnijemPenzionisanjuBranilacaOdbr.lint_00249`
 
 ### corpus/fbih/zakon-o-sumama
 

@@ -3662,5 +3662,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOPrekrsajimaProtivJavnogRedaIMira.lint_00246",
   "found_in": "MH-1647"
+ },
+ {
+  "id": "LINT-00249",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-prijevremenom-povoljnijem-penzionisanju-branilaca-odbrambeno-oslobodilackog-rata",
+  "article": "čl. 10",
+  "quote": "člana 1. stav (2) ovog zakona",
+  "target": "čl. 1 st. 2",
+  "target_act": "fbih/zakon-o-prijevremenom-povoljnijem-penzionisanju-branilaca-odbrambeno-oslobodilackog-rata",
+  "target_article": "čl. 1",
+  "target_paragraph": 2,
+  "evidence": "fbih/zakon-o-prijevremenom-povoljnijem-penzionisanju-branilaca-odbrambeno-oslobodilackog-rata čl. 1 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOPrijevremenomPovoljnijemPenzionisanjuBranilacaOdbr.lint_00249",
+  "found_in": "MH-1655"
  }
 ]

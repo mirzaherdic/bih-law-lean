@@ -105,8 +105,20 @@ Acts: `fbih/zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodic
 - **Sources to compare before a finding quotes them.** 29/22, 81/23 and 59/26 were read in the Parliament's adopted texts. The base text of 82/09 is the Ministry's copy; only čl. 1 and the start of čl. 2 st. 1 were seen on the gazette page.
 - **Left behind by amendments.** 54/19 čl. 27 st. 2 measures against a yearly sum in st. 1 that 81/23 deleted. 82/09 čl. 7 st. 1 names 'osnovno osiguranje', deleted from čl. 2 st. 5 by 103/21; čl. 1 c) names the earlier law on demobilised veterans, ended in 9/10, not 54/19.
 - **Amounts.** The egzistencijalna naknada is set by the Government's decisions (54/19 čl. 22 st. 4, 27 st. 3), not in the law.
-- **Cited, not in the corpus**: the laws on early retirement (41/13) and on holders of war honours (70/05) (MH-1655); the rulebooks on the medical commissions (MH-1654).
+- **Cited, not in the corpus**: the rulebooks on the medical commissions (MH-1654).
 - **Leads, not findings**: `documentation/leads/mh-1609-veterans-laws.md` (search: MH-1656).
+
+## Early retirement of veterans (41/13) and holders of war honours (70/05) (MH-1655)
+
+Acts: `fbih/zakon-o-prijevremenom-povoljnijem-penzionisanju-branilaca-odbrambeno-oslobodilackog-rata`, `fbih/zakon-o-posebnim-pravima-dobitnika-ratnih-priznanja-i-odlikovanja-i-clanova-njihovih-porodica`
+
+- **Consolidated here**, not by an authority: quote an amended provision with its amending act.
+- **6/26 applies from 1. 1. 2026** in both laws: the lowest pension is that of December 2024 with all increases due, no longer that of the month. For earlier facts replay the edit lists without it.
+- **Sources to compare before a finding quotes them.** The gazette page of 41/13 was not read (Parliament's adopted text; its differences from the Government's register are in `meta.json`), nor those of 61/06 and 9/10 for the honours law (Government's register), nor of 6/26.
+- **Paragraphs of 70/05 are cited by position** (`paragraphs_by_position`); only čl. 13 has printed numbers.
+- **References that miss as printed.** 41/13 čl. 10 st. 2 and 3 (čl. 1 for čl. 3), čl. 11 st. 5 and 6 (čl. 2 of 90/17), čl. 6 st. 5 (st. 3 for st. 6 of 70/05 čl. 5); 70/05 čl. 6 st. 4. The 'podračun' of čl. 126 of the pension law belongs to the earlier pension law, not to the one in the corpus.
+- **Amounts in force** of the supplement are in the Government's decisions (70/05 čl. 5 st. 3 and 4, čl. 14a), not in the law.
+- **Leads, not findings**: `documentation/leads/mh-1655-veterans-pensions-honours.md` (search: MH-1682).
 
 ## Zakon o ustanovama socijalne zaštite Federacije BiH (MH-1549)
 

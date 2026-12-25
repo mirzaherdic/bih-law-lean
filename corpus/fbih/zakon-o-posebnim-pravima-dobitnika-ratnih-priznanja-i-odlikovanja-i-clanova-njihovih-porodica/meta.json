@@ -1,0 +1,44 @@
+{
+  "title": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+  "source_urls": [
+    "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+    "https://web.archive.org/web/20150326172523id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/40bos.htm",
+    "https://web.archive.org/web/20230620193435id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/12bos.htm",
+    "https://web.archive.org/web/20240715184343id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-izmjeni-Zakona-o-posebnim-pravima-dobitnika-ratnih-priznanja-i-odlikovanja-i-clanova-njihovih-porodica-Sl.-nov.-90-17.pdf",
+    "https://web.archive.org/web/20240715004757id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-izmjenama-i-dopunama-Zakona-o-posebnim-pravima-dobitnika-ratnih-priznanja-i-odlikovanja-i-clanova-njihovih-porodica-Sl.-nov.-29-22.pdf",
+    "https://web.archive.org/web/20250403103207id_/https://fmbi.gov.ba/wp-content/uploads/2024/09/Zakon-o-izmjeni-Zakona-o-posebnim-pravima-dobitnika-ratnih-priznanja-i-odlikovanja-i-cl.-njihovih-porodica-60-24.pdf",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2026/Zakon%20PRIZNANJA%20DOBITNIKA%20RATA%20-%20BOS.pdf",
+    "https://web.archive.org/web/20240714202630id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-posebnim-pravima-dobitnika-ratnih-priznanja-i-odlikovanja-i-clanova-njihovih-porodica-Sl.-nov.-70-05.pdf"
+  ],
+  "fetched_at": "2026-12-25T01:44:16Z",
+  "consolidated": false,
+  "articles": 25,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 70/05 (15. 12. 2005, Bosnian text), in force on the eighth day after publication, applied from 1. 1. 2006 (čl. 23), with the amending laws 61/06 (16. 10. 2006), 9/10 (26. 2. 2010), 90/17 (22. 11. 2017), 29/22 (14. 4. 2022, act 610), 60/24 (2. 8. 2024, act 1292, applied from 1. 7. 2024) and 6/26 (24. 1. 2026, applied from 1. 1. 2026). MH-1655.",
+    "Act lists of Službene novine FBiH 2005 to 100/26 read on 2026-12-25 (gazette_toc.py; 72/12, 90/18, 59/19, 61/19, 4/22 and 5/22 list no act): no other act amends or repeals the law, and no judgment of the Constitutional Court of the Federation on it is listed by title.",
+    "Base text: the Government's old register of laws (Internet Archive), corrected to the gazette page (the federal veterans' ministry's file, text layer in a YU font), which has the whole Bosnian text. The recipe compares the two letter by letter on every run. The honours of čl. 2 and čl. 5 stand in two columns in part of the list; the columns are divided here by ' | '.",
+    "61/06 and 9/10 were read in the old register, not on their gazette pages: the ministry's file named 9/10 for this law holds the pages with the change of the law 33/04. 90/17 and 29/22 were read on their gazette pages; 60/24 is transcribed from the gazette scan (pp. 3-4); 6/26 was read in the text the Parliament publishes as adopted.",
+    "Paragraphs are not numbered in the law and are cited by position. 29/22 and 60/24 print '(2)' to '(5)' before the new paragraphs of čl. 5, whose others carry no number; those labels are left out. Čl. 13, replaced by 29/22, keeps its numbers; 6/26 prints the new st. 1 without '(1)', which is kept.",
+    "9/10 čl. 2, 'U članu 6. briše se stav 1.', deleted the paragraph that gave the families of killed, dead and missing holders, and of holders who die later, the monthly supplement. Only the rules on single members are left (st. 1 to 5). 61/06 st. 5, now st. 4, still names 'lica iz stava 2. ovog člana' for the spouse, who is in st. 1.",
+    "9/10 čl. 1 inserted čl. 5a, the income census; 90/17 deleted it. It is kept empty.",
+    "Until 31. 12. 2025 čl. 13 st. 1 gave a 'puna starosna penzija' and no lowest amount (29/22). The base of čl. 5 st. 2 (730,00 KM) is adjusted by decisions of the Government (čl. 5 st. 3 and 4), and čl. 14a applies a coefficient: the amounts in force are in those decisions, not here.",
+    "Kept as printed: 'janurara' (čl. 23), 'ostvarivanjm' (čl. 18), 'Fedracije' was in čl. 13 before 29/22, 'Medalja pobjeda' (čl. 5; čl. 2 has 'pobjede'), 'hrvatskoga trolista', 'oslobodilačkoga rata' (čl. 5).",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-posebnim-pravima-dobitnika-ratnih-priznanja-i-odlikovanja-i-clanova-njihovih-porodica.json; every inserted text was found in the amending act's page): 61/06 čl. 1: insert_paragraph čl. 6; 9/10 čl. 1: insert_article čl. 5a; 9/10 čl. 2: delete_paragraph čl. 6; 9/10 čl. 3: replace_paragraph čl. 5; 9/10 čl. 4: insert_article čl. 14a; 90/17 čl. 1: repeal čl. 5a; 29/22 čl. 1: replace čl. 1; 29/22 čl. 2: replace_paragraph čl. 5; 29/22 čl. 2: insert_paragraph čl. 5; 29/22 čl. 2: insert_paragraph čl. 5; 29/22 čl. 2: insert_paragraph čl. 5; 29/22 čl. 3: replace_article čl. 13; 60/24 čl. 1: replace_paragraph čl. 5; 60/24 čl. 1: replace_paragraph čl. 5; 60/24 čl. 1: replace_paragraph čl. 5; 6/26 čl. 1: replace_paragraph čl. 13."
+  ],
+  "published": {
+    "issue": "70/05",
+    "date": "2005-12-15",
+    "source": "the gazette page itself (Broj 70 - Strana 6172, 15.12.2005.) and the act list"
+  },
+  "repealed": {
+    "čl. 5a": {
+      "by": "90/17 čl. 1",
+      "kind": "act",
+      "footnote": "član 5a. briše se."
+    }
+  },
+  "paragraphs_by_position": true
+}

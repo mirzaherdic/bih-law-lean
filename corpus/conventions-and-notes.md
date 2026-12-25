@@ -160,6 +160,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Military disability (MH-1586, 41/04) | `conventions/social-protection.md` |
 | Rights of veterans (MH-1589, 33/04) | `conventions/social-protection.md` |
 | Demobilised veterans and the control of legality (MH-1609, 54/19 and 82/09) | `conventions/social-protection.md` |
+| Early retirement of veterans and holders of war honours (MH-1655, 41/13 and 70/05) | `conventions/social-protection.md` |
 | Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for the tax laws) | `conventions/tax.md` |
 | Law on the Indirect Taxation Authority (MH-1514, state 89/05; Bosnian) | `conventions/tax.md` |
 | Road traffic law (MH-870, the state Zakon o osnovama sigurnosti saobraćaja na putevima) | `conventions/traffic-and-identity.md` |

@@ -36,7 +36,7 @@ INCOME = "income limit: 50 % of the minimum pension paid in the Federation for D
 MEANS = "within the means (u skladu sa mogućnostima)"
 VET = "Zakon o pravima branilaca i članova njihovih porodica (fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica)"
 PENSION = "Zakon o penzijskom i invalidskom osiguranju Federacije BiH (fbih/zakon-o-penzijskom-i-invalidskom-osiguranju)"
-EARLY = "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata (41/13, not in corpus/, MH-1655)"
+EARLY = "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata (41/13, fbih/zakon-o-prijevremenom-povoljnijem-penzionisanju-branilaca-odbrambeno-oslobodilackog-rata)"
 INST = "Institute for Medical Assessment of Health (Institut za medicinsko vještačenje zdravstvenog stanja)"
 PIO = "Federal pension institute (Federalni zavod PIO/MIO)"
 TEAM = "revision team for control (revizorski tim za kontrolu)"
@@ -252,7 +252,7 @@ def control(n):
     a = n.add
     OB, PE, DE, PR, CO = "obligation", "permission", "definition", "prohibition", "competence"
     REV = "revision (revizija)"
-    laws = {"a": f"the law on the rights of veterans (33/04, 56/05, 70/07): {VET}", "b": "the law on the special rights of holders of war honours (70/05, 61/06; not in corpus/, MH-1655)",
+    laws = {"a": f"the law on the rights of veterans (33/04, 56/05, 70/07): {VET}", "b": "the law on the special rights of holders of war honours (70/05, 61/06; fbih/zakon-o-posebnim-pravima-dobitnika-ratnih-priznanja-i-odlikovanja-i-clanova-njihovih-porodica)",
             "c": "the earlier law on demobilised veterans (61/06, 27/08, 32/08; ended by a law in 9/10)", "d": "the law on the early retirement of veterans (41/13; since 103/21, in place of three decrees on pensions of military insured persons)"}
     for item, text in laws.items():
         a(f"1-t{item}", DE, "this Law", f"governs the conditions, manner and procedure of the control of legality (revizija) of rights used under {text}", refs=VET if item == "a" else EARLY if item == "d" else ())

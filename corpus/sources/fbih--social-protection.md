@@ -142,7 +142,7 @@ Recipe `scripts/corpus/fbih_veterans_laws.py`; edits and transcriptions under th
 
 - **Act lists** 2009 to 100/26 (`gazette_toc.py`; 72/12, 90/18, 59/19, 61/19, 4/22 and 5/22 list no act): no other amendment, no repeal, no Constitutional Court judgment by title. The earlier law on demobilised veterans (61/06, 27/08, 32/08) was ended by a law in 9/10.
 - **Rulebooks on the medical commissions, seen by title** (MH-1654): after 41/04 a new one in 62/23 (amended 83/23) and another in 21/24 (amended 16/25); 14/11 for the Institute's commissions under 82/09. `FMBI/2020/05/` also holds the rulebook on the revision teams of 82/09. See the next section.
-- **Laws cited, seen by title** (MH-1655): early retirement 41/13, 90/17, 29/22, 6/26; holders of war honours 70/05, 61/06, 9/10, 29/22, 60/24.
+- **Laws cited**: early retirement (41/13) and holders of war honours (70/05), ingested in MH-1655, the section after the next.
 
 ## The work of the medical commissions (41/04; 62/23, 21/24, 14/11 not found) (MH-1654)
 
@@ -163,6 +163,23 @@ Recipe `scripts/corpus/fbih_veterans_laws.py`; edits and transcriptions under th
 - **What judgments say of the amendments** (leads, not texts): `portalfo1.pravosudje.ba/vstvfo-api/vijest/download/92918` names an objection to the finding under čl. 4 of 63/15, and a rule against a percentage under 20 % for the wounded and captured under čl. 1 st. 1 of an amending rulebook (the rule the law has in čl. 3 st. 5 since 90/17);
   `…/92928` cites čl. 8 with 41/04, 29/11, 63/15 and 22/16.
 - `FMBI/2020/05/PRAVILNIK-O-SARADNJI-U-POSTUPKU-MEDICINSKOG-VJESTACENJA-ZDRAVSTVENOG-STANJA-1.pdf` is, despite its name, an agreement of the Ministry and the Institute under 82/09 čl. 16, not a rulebook; not ingested.
+
+## Early retirement of veterans (41/13 to 6/26) and holders of war honours (70/05 to 6/26) (MH-1655)
+
+Recipe `scripts/corpus/fbih_veterans_pensions_honours.py`; edits and the transcription under the two slugs in `scripts/corpus/amendments/` and `scripts/corpus/transcribed/`. `FMBI` and `PARL` as above; `REG` = the Government's old register, `fbihvlada.gov.ba/bosanski/zakoni/`, through the Wayback Machine. Full addresses with snapshots: `source_urls` in each `meta.json`.
+
+| Act | Source | Status |
+|---|---|---|
+| 41/13 (29. 5. 2013) | `parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/`, the adopted text; compared with `REG/2013/zakoni/11bos.html` | ingested; the Ministry's gazette file answers 404 in the Wayback Machine |
+| 90/17, 6/26 of 41/13 | `PARL/Usvojeni materijali_2017/`, `_2026/` | applied |
+| 29/22 of 41/13 | `FMBI/2024/02/`, gazette page | applied |
+| 70/05 (15. 12. 2005) | `REG/2005/zakoni/40bos.htm`, equal letter by letter to the gazette page `FMBI/2024/02/…-70-05.pdf` after the corrections in the recipe | ingested |
+| 61/06, 9/10 of 70/05 | `REG/2006/zakoni/40bos.htm`, `REG/2010/zakoni/12bos.htm` | applied; the Ministry's file named 9/10 holds the change of 33/04 |
+| 90/17, 29/22, 60/24 of 70/05 | `FMBI/2024/02/`, `2024/09/`, gazette pages (60/24 a scan, transcribed) | applied |
+| 6/26 of 70/05 | `PARL/Usvojeni materijali_2026/` | applied |
+
+- **Act lists** 2005 to 100/26 (`gazette_toc.py`; 72/12, 90/18, 59/19, 61/19, 4/22 and 5/22 list no act): no other amendment, no repeal, no Constitutional Court judgment by title.
+- **Seen by title, not ingested**: under 41/13 the decrees on the certificates 49/13, 56/13 and 70/13 and the payment coefficient 100/14; under 70/05 the rulebook on certificates of police honours 80/11 and the Government's yearly decisions on the base and the coefficient (latest 22/26, 78/26). The earlier pension law 42/11, 37/12 ended in 2013.
 
 ## The law on federal institutions of social protection (MH-1549)
 
