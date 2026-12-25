@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1707 · Cross-check: BIH-1870 and BIH-1871 (Latin-only names of institutions in Županija Posavska and Kanton 10 vs Ustav FBiH čl. I.6) proved a second time, blind; both certified
 - 2026-12-25 · MH-1705 · Cross-check of BIH-1863 (language and script of kindergartens in Hercegovačko-neretvanski kanton against the canton's Constitution): a blind second module proves the conflict; certified
 - 2026-12-25 · MH-1703 · Cross-checked BIH-1850 and BIH-1853: both certified; end of the 30-day period on a non-working day added to the first module of BIH-1850
 - 2026-12-25 · MH-1700 · BIH-1835, 1836, 1840 and 1842 (FBiH instruction on keeping registers against the law on registers) certified after the blind cross-check. Two dropped conditions were added to first modules: tač. 47 covers only the mistakes of čl. 46 (BIH-1835); a name is for the registry service only if miscopied from an authority's act, a religious register or one of births (BIH-1842, čl. 47 st. 4).
