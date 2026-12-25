@@ -97946,9 +97946,21 @@
         "quote": "Kantonalni zakoni stupaju na snagu kao što je u njima utvrđeno, ali ne prije nego što budu objavljeni."
       }
     ],
-    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Assembly setting the day a law enters into force. 'Po pravilu' leaves room for exceptions; the federal rule has none. Witness: a cantonal law that says it enters into force on the day it is adopted and is published five days later: allowed by čl. 32 as an exception, forbidden by čl. V.7 st. 7. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) the permission is read from the words 'po pravilu'; they set no condition for the exception; (2) čl. 32 speaks of all 'propisi' and the federal rule of 'zakoni' only, so the overlap is laws; for other regulations of the canton no federal provision was found; (3) 'objavljeni' in the federal text does not name the gazette, so publication in another way would meet it. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md); proved once in MH-1332. Addressee: the Assembly setting the day a law enters into force. 'Po pravilu' leaves room for exceptions; the federal rule has none. Witness: a cantonal law that sets the day of its adoption for its entry into force and is published five days later: allowed by čl. 32 as a case outside the rule, forbidden by čl. V.7 st. 7. The text names no case that falls outside the rule, so 'po pravilu' is an open term and the theorem rests on it; in the cases of the rule the two agree (theorem rule_compatible). Overlap: laws only, as čl. 32 speaks of all 'propisi' and the federal rule of 'zakoni' (other_regulations_free). The laws of the canton in the corpus all wait for publication; two decrees of its Government enter into force 'danom donošenja' (the decree on the application of the civil service law, čl. 4, and the police pay decree, čl. 6), so the exception is used, though not for laws. 'Objavljeni' in the federal text does not name the gazette: any publication meets it. Priority: two legal orders; the cantonal Constitution must conform to the federal one (Ustav FBiH čl. V.4; Ustav HNK čl. 9 a)), which names the norm to apply but does not make čl. 32 give way in words, so the collision stays. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
     "found_in": "MH-1329",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1824",
+      "theorem": "BihLaw.Findings.Bih1824.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "po pravilu",
+        "article": "čl. 32 st. 1",
+        "decided_by": "the body that adopts the regulation (for a law, the Assembly of the canton), under constitutional review",
+        "why": "the text names no case in which a regulation may enter into force before publication"
+      }
+    ]
   },
   {
     "id": "BIH-1825",
@@ -97977,9 +97989,21 @@
         "quote": "Općinski propisi stupaju na snagu kao što je u njima propisano ali ne prije nego što budu objavljeni."
       }
     ],
-    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the municipal councils of the canton. Witness: a decision of a municipal council on a local tax that enters into force on adoption and is published a week later: allowed as an exception under čl. 73, forbidden by čl. VI.5 st. 3. The texts are otherwise the same; only 'u pravilu' was added. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) the permission is read from 'u pravilu', without a stated condition; (2) the federal text does not name the gazette, so another form of publication would meet it. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md); proved once in MH-1332. Addressee: the municipal councils of the canton. Witness: a decision of a municipal council on a local tax that sets the day of its adoption for its entry into force and is published a week later: allowed under čl. 73 as a case outside the rule, forbidden by čl. VI.5 st. 3. The texts differ in the words 'u pravilu' and in the gazette, which only the cantonal one names. The text names no case that falls outside the rule, so 'u pravilu' is an open term and the theorem rests on it; in the cases of the rule the two agree (theorem rule_compatible). The federal text does not name the gazette: any publication meets it. Priority: two legal orders. Čl. 66 st. 2 of the cantonal Constitution wants municipal regulations to conform to the federal Constitution, to the cantonal one and to cantonal legislation; it is read as stating the hierarchy, not as making čl. 73 give way. A reader who takes it as such a clause would find the pair settled for the federal rule. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
     "found_in": "MH-1329",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1825",
+      "theorem": "BihLaw.Findings.Bih1825.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "u pravilu",
+        "article": "čl. 73",
+        "decided_by": "the municipal council that adopts the regulation, under constitutional review",
+        "why": "the text names no case in which a regulation may enter into force before publication"
+      }
+    ]
   },
   {
     "id": "BIH-1826",
@@ -98035,16 +98059,20 @@
         "quote": "Kantonalni poslanici bit će birani sa vrha liste te stranke prema broju dobivenih glasova. Zamjene za poslanike vrše se od osoba koje slijede na ostatku liste."
       }
     ],
-    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). The twin of BIH-1565 (Zapadnohercegovački kanton). Addressee: the election authority that allots a list's seats. Witness: a list wins two seats and its tenth candidate has 25 % of the list's votes, no other candidate 20 %: the constitutions seat candidates 1 and 2, the election law candidates 10 and 1. Priority: different legal orders; the state law regulates the seats of cantonal assemblies in detail, and the units of the entities must comply with the decisions of the State's institutions (Ustav BiH čl. III st. 3 tač. b), which names the norm to apply. Doubts: (1) 'prema broju dobivenih glasova' is read as the votes of the party, which fix how many are taken from the top; read as the votes of the candidates it would come close to the election law; (2) čl. 1.1 of the election law speaks of 'principi' for elections below the State; (3) čl. 25 has the deputies elected 'u skladu sa Ustavom i Zakonom', which may leave the detail to the election law. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md); proved once in MH-1332. The twin of BIH-1565 (Zapadnohercegovački kanton), whose model of the list and of the election law it uses. Addressee: the election authority that allots a list's seats. Witness: a list with 1,000 votes wins two seats; its tenth candidate has 250 votes, no other candidate 200: the constitutions seat candidates 1 and 2, the election law candidates 10 and 1. Readings of 'prema broju dobivenih glasova': as the votes of the party, which fix how many are taken from the top (theorem conflict); as the candidates' own votes, the two agree among those over 20 % but still collide on the seats left, which the law gives by the order of the list (conflict_votes_reading). Replacements (st. 3, čl. 13.6 st. 1) collide too: when the seated candidate of a list leaves and another one is over 20 %, the Constitution calls the first left on the list, the law the one over 20 % (replacement_conflict). Čl. 25 ('u skladu sa Ustavom i Zakonom') speaks of the voters' election and names the Constitution beside the law; it is not read as making čl. 26 give way. Priority: different legal orders; the state law regulates the seats of cantonal assemblies in its chapter 13, and the units of the entities must comply with the decisions of the State's institutions (Ustav BiH čl. III st. 3 tač. b), which names the norm to apply. That čl. 1.1 speaks of 'principi' for elections below the State does not take chapter 13 away. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
     "found_in": "MH-1329",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1826",
+      "theorem": "BihLaw.Findings.Bih1826.conflict"
+    }
   },
   {
     "id": "BIH-1827",
     "title": "Largest number of municipal councillors in Hercegovačko-neretvanski kanton: 30 (Ustav HNK čl. 69) vs up to 31 in a municipality with more than 20,000 registered voters (Izborni zakon BiH čl. 13.2 tač. 3)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -98068,7 +98096,12 @@
     ],
     "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: a municipal council that fixes the number of councillors in its statute. Witness: a municipality with more than 20,000 registered voters fixes 31 councillors: inside the range of the state law, above the ceiling of the cantonal Constitution. Any number from 25 to 30 honours both, so the pair is one of permission and ban. Priority: different legal orders. Doubts: (1) the state range may be read as an outer frame inside which a cantonal rule may be stricter; then nothing collides; (2) whether a municipality of the canton other than Mostar has more than 20,000 registered voters is not in the corpus; the city of Mostar has its own rule (35 councillors, čl. 19.2 of the election law, and čl. V.A tač. 4 of the cantonal Constitution) and is no witness. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
     "found_in": "MH-1329",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1827",
+      "theorem": "BihLaw.Findings.Bih1827.not_genuine"
+    },
+    "rejected_reason": "Proved in Lean (MH-1332): BihLaw.Findings.Bih1827.not_genuine (and compatible). The state range does not permit every number in it. Čl. 13.2 says what the number of councillors is ('je sljedeći: između … i …'): a duty to stay inside limits, without a word of choice ('može') and without saying who fixes the number. Čl. 13.3 has the same words for cantonal assemblies, whose number the canton fixes (30 deputies, Ustav HNK čl. 22); read as a permission of every number it would collide with every such rule. So both provisions are duties, and 25 to 30 councillors meet both above 20,000 registered voters; in the smaller classes the ceiling of 30 is not reached. Only on the reading as a permission would 31 be allowed and forbidden (collides_if_permission)."
   },
   {
     "id": "BIH-1828",

@@ -25,7 +25,19 @@
       "quote": "Općinski propisi stupaju na snagu kao što je u njima propisano ali ne prije nego što budu objavljeni."
     }
   ],
-  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the municipal councils of the canton. Witness: a decision of a municipal council on a local tax that enters into force on adoption and is published a week later: allowed as an exception under čl. 73, forbidden by čl. VI.5 st. 3. The texts are otherwise the same; only 'u pravilu' was added. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) the permission is read from 'u pravilu', without a stated condition; (2) the federal text does not name the gazette, so another form of publication would meet it. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md); proved once in MH-1332. Addressee: the municipal councils of the canton. Witness: a decision of a municipal council on a local tax that sets the day of its adoption for its entry into force and is published a week later: allowed under čl. 73 as a case outside the rule, forbidden by čl. VI.5 st. 3. The texts differ in the words 'u pravilu' and in the gazette, which only the cantonal one names. The text names no case that falls outside the rule, so 'u pravilu' is an open term and the theorem rests on it; in the cases of the rule the two agree (theorem rule_compatible). The federal text does not name the gazette: any publication meets it. Priority: two legal orders. Čl. 66 st. 2 of the cantonal Constitution wants municipal regulations to conform to the federal Constitution, to the cantonal one and to cantonal legislation; it is read as stating the hierarchy, not as making čl. 73 give way. A reader who takes it as such a clause would find the pair settled for the federal rule. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
   "found_in": "MH-1329",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1825",
+    "theorem": "BihLaw.Findings.Bih1825.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "u pravilu",
+      "article": "čl. 73",
+      "decided_by": "the municipal council that adopts the regulation, under constitutional review",
+      "why": "the text names no case in which a regulation may enter into force before publication"
+    }
+  ]
 }

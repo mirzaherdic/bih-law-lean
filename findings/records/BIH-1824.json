@@ -25,7 +25,19 @@
       "quote": "Kantonalni zakoni stupaju na snagu kao što je u njima utvrđeno, ali ne prije nego što budu objavljeni."
     }
   ],
-  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Assembly setting the day a law enters into force. 'Po pravilu' leaves room for exceptions; the federal rule has none. Witness: a cantonal law that says it enters into force on the day it is adopted and is published five days later: allowed by čl. 32 as an exception, forbidden by čl. V.7 st. 7. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) the permission is read from the words 'po pravilu'; they set no condition for the exception; (2) čl. 32 speaks of all 'propisi' and the federal rule of 'zakoni' only, so the overlap is laws; for other regulations of the canton no federal provision was found; (3) 'objavljeni' in the federal text does not name the gazette, so publication in another way would meet it. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md); proved once in MH-1332. Addressee: the Assembly setting the day a law enters into force. 'Po pravilu' leaves room for exceptions; the federal rule has none. Witness: a cantonal law that sets the day of its adoption for its entry into force and is published five days later: allowed by čl. 32 as a case outside the rule, forbidden by čl. V.7 st. 7. The text names no case that falls outside the rule, so 'po pravilu' is an open term and the theorem rests on it; in the cases of the rule the two agree (theorem rule_compatible). Overlap: laws only, as čl. 32 speaks of all 'propisi' and the federal rule of 'zakoni' (other_regulations_free). The laws of the canton in the corpus all wait for publication; two decrees of its Government enter into force 'danom donošenja' (the decree on the application of the civil service law, čl. 4, and the police pay decree, čl. 6), so the exception is used, though not for laws. 'Objavljeni' in the federal text does not name the gazette: any publication meets it. Priority: two legal orders; the cantonal Constitution must conform to the federal one (Ustav FBiH čl. V.4; Ustav HNK čl. 9 a)), which names the norm to apply but does not make čl. 32 give way in words, so the collision stays. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
   "found_in": "MH-1329",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1824",
+    "theorem": "BihLaw.Findings.Bih1824.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "po pravilu",
+      "article": "čl. 32 st. 1",
+      "decided_by": "the body that adopts the regulation (for a law, the Assembly of the canton), under constitutional review",
+      "why": "the text names no case in which a regulation may enter into force before publication"
+    }
+  ]
 }

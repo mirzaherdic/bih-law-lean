@@ -3,7 +3,7 @@
   "title": "Largest number of municipal councillors in Hercegovačko-neretvanski kanton: 30 (Ustav HNK čl. 69) vs up to 31 in a municipality with more than 20,000 registered voters (Izborni zakon BiH čl. 13.2 tač. 3)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: a municipal council that fixes the number of councillors in its statute. Witness: a municipality with more than 20,000 registered voters fixes 31 councillors: inside the range of the state law, above the ceiling of the cantonal Constitution. Any number from 25 to 30 honours both, so the pair is one of permission and ban. Priority: different legal orders. Doubts: (1) the state range may be read as an outer frame inside which a cantonal rule may be stricter; then nothing collides; (2) whether a municipality of the canton other than Mostar has more than 20,000 registered voters is not in the corpus; the city of Mostar has its own rule (35 councillors, čl. 19.2 of the election law, and čl. V.A tač. 4 of the cantonal Constitution) and is no witness. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
   "found_in": "MH-1329",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1827",
+    "theorem": "BihLaw.Findings.Bih1827.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-1332): BihLaw.Findings.Bih1827.not_genuine (and compatible). The state range does not permit every number in it. Čl. 13.2 says what the number of councillors is ('je sljedeći: između … i …'): a duty to stay inside limits, without a word of choice ('može') and without saying who fixes the number. Čl. 13.3 has the same words for cantonal assemblies, whose number the canton fixes (30 deputies, Ustav HNK čl. 22); read as a permission of every number it would collide with every such rule. So both provisions are duties, and 25 to 30 councillors meet both above 20,000 registered voters; in the smaller classes the ceiling of 30 is not reached. Only on the reading as a permission would 31 be allowed and forbidden (collides_if_permission)."
 }

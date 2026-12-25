@@ -1963,6 +1963,10 @@ import BihLaw.Findings.Bih1804
 import BihLaw.Findings.Bih1805
 import BihLaw.Findings.Bih1806
 import BihLaw.Findings.Bih1808
+import BihLaw.Findings.Bih1824
+import BihLaw.Findings.Bih1825
+import BihLaw.Findings.Bih1826
+import BihLaw.Findings.Bih1827
 import BihLaw.Findings.Bih2046
 import BihLaw.Findings.Bih2165
 

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1332 · Hercegovačko-neretvanski kanton, Constitution, publication and elections: BIH-1824, 1825 (open terms 'po pravilu', 'u pravilu') and BIH-1826 proved once; BIH-1827 rejected (the state range of councillors is a limit, not a permission of every number in it)
 - 2026-12-25 · MH-1670 · Norms of the Kanton Sarajevo weapons law (18/26): 729, all 92 articles, every paragraph and item covered; conventions, note, leads for MH-1673
 - 2026-12-25 · MH-1679 · Norms of the Hercegovačko-neretvanski weapons law (5/17, 5/20): 589 norms, all 84 articles, every paragraph and list item linked; leads for MH-1680
 - 2026-12-25 · MH-1685 · Ingested the Kanton 10 law on local self-government (Narodne novine HBŽ 4/98 with 13/00 and 10/05 applied, 16 edits, 52 articles) from the gazette pages posted by the Cantonal Court in Livno; the gap of MH-1379 is closed; no mechanical errors; norm extraction filed
