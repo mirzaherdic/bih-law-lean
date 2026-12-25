@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1710 · Cross-check: BIH-1873 (acting director of a municipal kindergarten in Zapadnohercegovački kanton, a year against six months) and BIH-1875 (name of an institution there in Cyrillic) certified; the canton's appointments law examined for BIH-1873, it does not remove the conflict
 - 2026-12-25 · MH-2083 · Constitution of Srednjobosanski kanton searched whole; 8 candidates (BIH-3019 to 3026), certify batches MH-2101, MH-2102
 - 2026-12-25 · MH-1708 · Cross-check: BIH-1866 and BIH-1867 (court register of institutions in Županija Posavska and Kanton 10: cantonal vs municipal court) certified; no new follow-up
 - 2026-12-25 · MH-1707 · Cross-check: BIH-1870 and BIH-1871 (Latin-only names of institutions in Županija Posavska and Kanton 10 vs Ustav FBiH čl. I.6) proved a second time, blind; both certified
