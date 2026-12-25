@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2629",
+  "title": "Accredited association that no longer meets a condition: the Ministry may end the accreditation at once by a decision (Uputstvo 6/24 point 23) vs a final decision that gave a party a right may be annulled, revoked or changed only in the cases a law provides (FBiH Zakon o upravnom postupku čl. 12)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uputstvo o postupku za priznavanje statusa civilne žrtve rata",
+      "gazette": "Službene novine Federacije BiH 6/24",
+      "article": "čl. 23",
+      "url": "https://api.fmrsp.gov.ba/files/9ca1768a-8aa4-4790-91ea-664cda233cb8",
+      "quote": "Ukoliko se u toku reakreditacije utvrdi da akreditirano udruženje dalje ne ispunjava jedan ili više uslova za akreditaciju, može se, na osnovu zapisnika komisije, naložiti otklanjanje nedostataka sa odgovarajućim rokom ili odmah rješenjem utvrditi prestanak akreditacije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uputstvo o postupku za priznavanje statusa civilne žrtve rata",
+      "gazette": "Službene novine Federacije BiH 6/24",
+      "article": "čl. 25",
+      "url": "https://api.fmrsp.gov.ba/files/9ca1768a-8aa4-4790-91ea-664cda233cb8",
+      "quote": "Ministarstvo će, na prijedlog komisije, donijeti rješenje kojim se udruženju utvrđuje prestanak akreditacije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 12",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Rješenje protiv kojeg se ne može izjaviti redovno pravno sredstvo (žalba) u upravnom postupku (konačno u upravnom postupku), a kojim je stranka stekla neko pravo, odnosno kojim su stranci određene neke obaveze, može se poništiti, ukinuti ili izmijeniti samo u slučajevima koji su ovim ili drugim zakonom predviđeni."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 40 st. 5",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "federalni ministar će podzakonskim aktom bliže regulisati pitanja koja se odnose na provedbu postupka priznavanja statusa civilne žrtve rata, potrebnu dokumentaciju, vrednovanje dokumentacije u postupku, postupak akreditacije i obaveze akreditovanih udruženja"
+    }
+  ],
+  "explanation": "Who: an association accredited to issue certificates to civilian victims of war, and the Federal Ministry. Accreditation is given by a decision of the minister under the rules of administrative procedure (points 14 and 15); no body above a federal ministry hears an appeal unless a law names one (ZUP čl. 11 st. 2), so the decision is final. The instruction lets the Ministry end it at once when a condition is no longer met, or after a period for repair (point 25). The procedure law lets a final decision that gave a right be annulled, revoked or changed only in cases that it or another law provides, and its own list (čl. 246 to 265) has no case for a condition that fell away. The law 60/23 leaves the accreditation procedure to the minister and does not mention its end. Witness: an association whose list of projects no longer covers the last three years (point 18 f) loses its accreditation although no law gives that ground. A bylaw against a law is not settled. Doubts: (1) 'utvrditi prestanak' may only declare that a conditional right ended by itself, which is not revoking the decision; (2) the accreditation may have been given for a period, or under the condition that the requirements last (points 20, 21 and 27); (3) čl. 40 st. 5 of the law may be ground enough ('postupak akreditacije'); (4) whether accreditation gives the association a right at all. The bar on appeal in point 26 is no part of this finding: it states what already follows from ZUP čl. 11 st. 2 (as BIH-1859). Record: documentation/leads/mh-1572-civilian-victims-bylaws.md.",
+  "found_in": "MH-1572",
+  "found_at": "2026-12-25"
+}

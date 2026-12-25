@@ -182,7 +182,7 @@ Acts: `fbih/uputstvo-o-postupku-za-priznavanje-statusa-civilne-zrtve-rata`, `fbi
 - **Terms.** 'Nadležni općinski organ' is `first-instance authority`, as in the norms of the law 60/23. 'Zakon' is 60/23. 'Pravilnik' inside 27/24 čl. 5–7 is the rulebook 63/21 (`notes/fbih--social-protection.md`, with the 41/04 rulebooks). Two words for one thing in 6/24: 'akreditovano' and 'akreditirano' udruženje.
 - **Dates.** In force 25. 1. 2024 (6/24), 27. 1. 2024 (5/24), 13. 4. 2024 (27/24), 12. 7. 2024 (53/24). No `validity`: `validity.py` has no rule for 'narednog dana od dana objavljivanja'.
 - **Forms** Z1, SM and Z-U are parts of the acts but not in `articles.jsonl` (`meta.json` notes).
-- **Leads, not findings**: `documentation/leads/mh-1561-civilian-victims-bylaws.md`.
+- **Leads, not findings**: `documentation/leads/mh-1561-civilian-victims-bylaws.md`; searched in MH-1572 (BIH-2625 to BIH-2631, `documentation/leads/mh-1572-civilian-victims-bylaws.md`).
 
 ## Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (MH-1536)
 

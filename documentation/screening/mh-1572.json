@@ -1,0 +1,197 @@
+{
+ "issue": "MH-1572",
+ "kind": "sweep",
+ "title": "FBiH bylaws on civilian victims of war (6/24, 5/24, 27/24) within themselves, against each other, the law 60/23 and the ZUP",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-radu-komisije-za-davanje-strucnog-misljenja-radi-utvrdjivanja-statusa-posebne-kategorije-civilnih-zrtava-rata",
+   "fingerprint": "31b32b244c5d8afe654d285908097e0a9ff5d8842b6b4d75db5654d830ad4a46",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/uputstvo-o-postupku-za-priznavanje-statusa-civilne-zrtve-rata",
+   "fingerprint": "037dffe1a1a6a7f6f4c42bcb1ff002eff3f55dff9f9bd5881c13ca4848e838f4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-ocjenjivanju-ostecenja-organizma-civilnih-zrtava-rata-i-nesposobnosti-za-privredjivanje-clanova-porodice-civilnih-zrtava-rata",
+   "fingerprint": "7e892dadc947c0b066be9263f55dc95da9db771431022e31ef0cfd5d6cefffc4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "6/24 points 1–31",
+     "5/24 čl. 1–19",
+     "27/24 čl. 1–11 (with 53/24, without 7/25)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1572-civilian-victims-bylaws.md"
+    ],
+    "note": "The three acts read whole within themselves, against each other, the law 60/23, the ZUP provisions, 63/21 and the 41/04 rulebooks named in the leads file; dropped pairs have their reasons there. 7/25, amending 27/24, is missing.",
+    "findings": [
+     "BIH-2625",
+     "BIH-2626",
+     "BIH-2627",
+     "BIH-2628",
+     "BIH-2629",
+     "BIH-2630"
+    ],
+    "related": [
+     "BIH-1150"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "5/24 čl. 5, 6",
+     "6/24 points 7, 8"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1572-civilian-victims-bylaws.md"
+    ],
+    "note": "Which papers go with which applicant (judgment or none, abandoned or not): the outcome is a bundle of papers with a minimum or an exclusive list, which no schedule outcome takes. Not searched by the tool; read by hand (one candidate, listed under semantic)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "5/24 čl. 8, 10 st. 2, 13, 14",
+     "6/24 points 7 a), 10, 18, 20 b), 21"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1572-civilian-victims-bylaws.md"
+    ],
+    "note": "Time limits for one act each, a percentage, a majority of the full number (computed) and extensions added to a time limit (computed). triage.py: 3 groups, none eligible. Not searched by the tool; read by hand (the time limits: one candidate, listed under semantic)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "27/24 čl. 1–11"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1572-civilian-victims-bylaws.md"
+    ],
+    "note": "No amount, count, share or period in the act.",
+    "acts": [
+     "fbih/pravilnik-o-ocjenjivanju-ostecenja-organizma-civilnih-zrtava-rata-i-nesposobnosti-za-privredjivanje-clanova-porodice-civilnih-zrtava-rata"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "6/24 points 1–31",
+     "5/24 čl. 1–19",
+     "27/24 čl. 1–11 (with 53/24, without 7/25)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1572-civilian-victims-bylaws.md"
+    ],
+    "note": "Every condition read. 5/24 čl. 14 st. 2 would be empty only if st. 3 covered the full five members; it is read for fewer.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "6/24 points 1–31",
+     "5/24 čl. 1–19",
+     "27/24 čl. 1–11 (with 53/24, without 7/25)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1572-civilian-victims-bylaws.md"
+    ],
+    "note": "Every duty read with its time and papers. 6/24 point 8 (complete file before the opinion that point 7 lists) means the evidence the file can already hold; the 60 days of the ZUP against the opinion are recorded as a duty conflict.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "6/24 points 1–31",
+     "5/24 čl. 1–19",
+     "27/24 čl. 1–11 (with 53/24, without 7/25)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1572-civilian-victims-bylaws.md"
+    ],
+    "note": "definitions.py: one definition (5/24 čl. 9 st. 3), the same words as čl. 28 st. 3 of the law; no circle, no term defined twice in one scope. The short names of the bodies read by hand: one meaning per act.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-radu-komisije-za-davanje-strucnog-misljenja-radi-utvrdjivanja-statusa-posebne-kategorije-civilnih-zrtava-rata corpus/fbih/uputstvo-o-postupku-za-priznavanje-statusa-civilne-zrtve-rata corpus/fbih/pravilnik-o-ocjenjivanju-ostecenja-organizma-civilnih-zrtava-rata-i-nesposobnosti-za-privredjivanje-clanova-porodice-civilnih-zrtava-rata corpus/fbih/zakon-o-zastiti-civilnih-zrtava-rata"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "6/24 points 1–31",
+     "5/24 čl. 1–19",
+     "27/24 čl. 1–11 (with 53/24, without 7/25)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1572-civilian-victims-bylaws.md"
+    ],
+    "note": "Read against the domains of point 1, čl. 1 and čl. 1, with the law 60/23 and the ZUP as the subsidiary rules. The degree of the care allowance for a victim of group III or IV is missing in 41/04, which 27/24 čl. 6 applies; 7/25 may have changed it.",
+    "findings": [
+     "BIH-2631"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "6/24 points 27, 29–31",
+     "5/24 čl. 19",
+     "27/24 čl. 9–11",
+     "law 60/23 čl. 55, 58"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1572-civilian-victims-bylaws.md"
+    ],
+    "note": "In force 25. 1. 2024, 27. 1. 2024, 13. 4. 2024 (53/24: 12. 7. 2024), all after the law applied (1. 1. 2024). Every candidate pair governs together since the later date. No validity data (no rule for these clauses), none needed.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-1572-civilian-victims-bylaws.md"
+    ],
+    "note": "No shares or quotas of one whole; the three members of 5/24 čl. 14 st. 3 are a quorum of the five of čl. 41 st. 4 of the law."
+   }
+  ]
+ }
+}

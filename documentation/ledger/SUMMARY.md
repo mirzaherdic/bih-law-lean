@@ -12,15 +12,15 @@ Acts: 750 (725 with extracted norms). Techniques: 10. Pairs: 7500.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 14 | 25 | 170 | 235 | 0 | 0 | 0 | 306 | 444 |
-| finite_case | 9 | 25 | 210 | 149 | 5 | 35 | 291 | 26 | 393 |
-| threshold_grid | 20 | 25 | 228 | 143 | 43 | 101 | 181 | 9 | 416 |
-| dead_rule | 15 | 25 | 100 | 279 | 0 | 0 | 11 | 320 | 419 |
-| impossible_duty | 15 | 25 | 100 | 286 | 0 | 0 | 11 | 313 | 426 |
-| definition_defect | 13 | 0 | 119 | 81 | 0 | 0 | 69 | 468 | 213 |
-| gap | 15 | 25 | 100 | 357 | 0 | 0 | 11 | 242 | 497 |
-| temporal_scope | 14 | 25 | 99 | 382 | 0 | 0 | 37 | 193 | 520 |
-| joint_compliance | 8 | 25 | 226 | 130 | 0 | 37 | 323 | 1 | 389 |
+| semantic | 14 | 25 | 167 | 235 | 0 | 0 | 0 | 309 | 441 |
+| finite_case | 9 | 25 | 207 | 152 | 5 | 35 | 291 | 26 | 393 |
+| threshold_grid | 20 | 25 | 225 | 145 | 43 | 102 | 181 | 9 | 415 |
+| dead_rule | 15 | 25 | 97 | 279 | 0 | 0 | 11 | 323 | 416 |
+| impossible_duty | 15 | 25 | 97 | 286 | 0 | 0 | 11 | 316 | 423 |
+| definition_defect | 13 | 0 | 116 | 81 | 0 | 0 | 69 | 471 | 210 |
+| gap | 15 | 25 | 97 | 357 | 0 | 0 | 11 | 245 | 494 |
+| temporal_scope | 14 | 25 | 96 | 382 | 0 | 0 | 37 | 196 | 517 |
+| joint_compliance | 8 | 25 | 223 | 130 | 0 | 37 | 326 | 1 | 386 |
 | amendment_regression | 3 | 0 | 262 | 2 | 0 | 114 | 337 | 32 | 267 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 750 (725 with extracted norms). Techniques: 10. Pairs: 7500.
 | health | 17 | 8 | 75 | 165 | 4 | 23 | 87 | 161 | 265 |
 | internal-affairs | 14 | 0 | 23 | 214 | 16 | 11 | 101 | 41 | 251 |
 | labour | 9 | 24 | 60 | 76 | 0 | 7 | 12 | 32 | 169 |
-| other | 49 | 40 | 928 | 619 | 14 | 120 | 686 | 994 | 1636 |
+| other | 49 | 40 | 901 | 624 | 14 | 121 | 689 | 1012 | 1614 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 98 | 138 | 0 | 7 | 29 | 48 | 236 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -58,7 +58,7 @@ Acts: 750 (725 with extracted norms). Techniques: 10. Pairs: 7500.
 | canton-unsko-sanski | 0 | 0 | 29 | 156 | 1 | 10 | 45 | 29 | 185 |
 | canton-zapadnohercegovacki | 20 | 0 | 48 | 90 | 2 | 24 | 98 | 138 | 158 |
 | canton-zenicko-dobojski | 3 | 0 | 34 | 37 | 3 | 8 | 36 | 89 | 74 |
-| fbih | 49 | 88 | 550 | 468 | 12 | 78 | 326 | 449 | 1155 |
+| fbih | 49 | 88 | 523 | 473 | 12 | 79 | 329 | 467 | 1133 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
 | state | 27 | 0 | 375 | 424 | 1 | 53 | 317 | 483 | 826 |
 
@@ -344,6 +344,7 @@ Acts: 750 (725 with extracted norms). Techniques: 10. Pairs: 7500.
 | `fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-obrascima-maticnih-knjiga` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `fbih/pravilnik-o-obrascima-prijave-rodjenja-djeteta-i-potvrde-o-smrti` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
+| `fbih/pravilnik-o-ocjenjivanju-ostecenja-organizma-civilnih-zrtava-rata-i-nesposobnosti-za-privredjivanje-clanova-porodice-civilnih-zrtava-rata` | searched | partial | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa` | searched | searched | not_applicable | searched | partial | searched | searched | searched | not_applicable | pending |
 | `fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja` | searched | partial | not_applicable | searched | searched | searched | searched | partial | partial | pending |
@@ -360,6 +361,7 @@ Acts: 750 (725 with extracted norms). Techniques: 10. Pairs: 7500.
 | `fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit` | partial | partial | partial | partial | partial | partial | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-procedurama-prinudne-naplate-poreznih-obaveza` | searched | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
+| `fbih/pravilnik-o-radu-komisije-za-davanje-strucnog-misljenja-radi-utvrdjivanja-statusa-posebne-kategorije-civilnih-zrtava-rata` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika` | partial | partial | unsupported | partial | partial | partial | partial | partial | not_applicable | pending |
 | `fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `fbih/pravilnik-o-sadrzaju-zahtjeva-i-postupku-stvaranja-vanjskog-duga` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | partial | not_applicable |
@@ -376,6 +378,7 @@ Acts: 750 (725 with extracted norms). Techniques: 10. Pairs: 7500.
 | `fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine` | searched | searched | limited | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/sporazum-o-osnovici-za-obracun-placa-policijskih-sluzbenika-2024` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | pending |
+| `fbih/uputstvo-o-postupku-za-priznavanje-statusa-civilne-zrtve-rata` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata` | searched | unsupported | unsupported | searched | searched | partial | searched | partial | not_applicable | pending |
 | `fbih/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-federaciji-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka` | searched | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | unsupported |
@@ -812,6 +815,7 @@ Acts: 750 (725 with extracted norms). Techniques: 10. Pairs: 7500.
 - `documentation/screening/mh-1563.json (MH-1563)`
 - `documentation/screening/mh-1566.json (MH-1566)`
 - `documentation/screening/mh-1569.json (MH-1569)`
+- `documentation/screening/mh-1572.json (MH-1572)`
 - `documentation/screening/mh-158.json (MH-158)`
 - `documentation/screening/mh-160.json (MH-160)`
 - `documentation/screening/mh-162.json (MH-162)`
@@ -978,4 +982,4 @@ Acts: 750 (725 with extracted norms). Techniques: 10. Pairs: 7500.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1942.
+Findings named by `searched` entries (new or related): 1949.
