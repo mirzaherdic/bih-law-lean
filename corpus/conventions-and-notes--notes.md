@@ -71,6 +71,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina (MH-1386) | `notes/fbih.md` |
 | Administrative fees law (MH-1395) | `notes/fbih.md` |
 | Zakon o materijalnoj podršci porodicama s djecom (MH-1537) | `notes/fbih.md` |
+| Zakon o ugostiteljskoj djelatnosti (MH-2075) | `notes/fbih.md` |
 | Zakon o zaštiti od požara i vatrogastvu (MH-1716) | `notes/fbih--civil-protection.md` |
 | Zakon o sudovima u Federaciji BiH (MH-1368) | `notes/fbih--courts.md` |
 | Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih--courts.md` |
@@ -207,6 +208,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | The decree on police pay (MH-1179) | `notes/canton-hercegovacko-neretvanski.md` |
 | Constitution and Government law (MH-1326) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o oružju i municiji (MH-1679) | `notes/canton-hercegovacko-neretvanski.md` |
+| Zakon o ugostiteljskoj djelatnosti (MH-2075) | `notes/canton-hercegovacko-neretvanski.md` |
 | Health bylaws (MH-522) | `notes/canton-posavski.md` |
 | Zakon o prostornom uređenju i građenju Županije Posavske (MH-163) | `notes/canton-posavski.md` |
 | Zakon o državnim službenicima i namještenicima (MH-934) | `notes/canton-posavski.md` |

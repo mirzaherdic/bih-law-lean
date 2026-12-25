@@ -13,6 +13,10 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Aliens (MH-966, the state Zakon o strancima) | `conventions/border-and-residence.md` |
 | Residence (MH-878, the state Zakon o prebivalištu i boravištu) | `conventions/border-and-residence.md` |
 | Residence of foreigners bylaw (MH-1722, the state Pravilnik o ulasku i boravku stranaca) | `conventions/border-and-residence.md` |
+| Catering laws (MH-2075, the FBiH Zakon o ugostiteljskoj djelatnosti 32/09 and that of Hercegovačko-neretvanski kanton 12/17) | `conventions/catering.md` |
+| Duties and fines in catering laws (MH-2075) | `conventions/catering.md` |
+| Rulings in catering laws (MH-2075) | `conventions/catering.md` |
+| Value keys of catering laws (MH-2075) | `conventions/catering.md` |
 | Civil procedure (MH-2019, the FBiH Zakon o parničnom postupku) | `conventions/civil-procedure.md` |
 | Evidence, judgments and appeals (MH-2021, čl. 122–235 of the same law) | `conventions/civil-procedure.md` |
 | Revision, reopening, security measures, representatives, submissions and delivery (MH-2022, čl. 236–356 of the same law) | `conventions/civil-procedure.md` |

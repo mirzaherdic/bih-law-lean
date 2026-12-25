@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2075 · Norms of the FBiH (32/09, 267 norms) and Hercegovačko-neretvanski kanton (12/17, 327 norms) laws on catering, all articles; leads for MH-2076 in documentation/leads/mh-2075-catering.md
 - 2026-12-25 · MH-2074 · Constitution of Srednjobosanski kanton ingested (101 article entries, the Assembly's edition with Amendments I to LXIX; 25 norms). Its čl. 34 (no regulation in force before publication) against the canton's final articles: BIH-2994 (decision 7/26) and BIH-2995 (rulebook 7/21); a deadline already past in its čl. 97: BIH-2996. Filed: MH-2081 (certify), MH-2082 (the other norms), MH-2083 (candidate search).
 - 2026-12-25 · MH-2089 · Kanton Sarajevo laws on internal affairs, police officials, civil service and pay read whole against the canton's Constitution: 3 candidates (BIH-3013 to BIH-3015); certify batch MH-2092
 - 2026-12-25 · MH-2068 · Norms of the FBiH Zakon o tržištu vrijednosnih papira, part 2 (čl. 133–272): 612 norms (1148 in all), every paragraph and list item linked; norms_partial removed. Leads and references that do not fit are in corpus/notes/fbih--obligations.md for the candidate search (MH-2070).

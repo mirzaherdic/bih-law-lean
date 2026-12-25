@@ -309,3 +309,14 @@ Acts: `canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-
 - **Letters of the protective measures.** Čl. 68 st. (2) and 70 st. (2) use the letters from before 5/20. The norms list the items as the letters read today; čl. 68 st. (2) also names 'q)', which does not exist.
 - **Read with care.** Čl. 6 st. (3) h) to čl. 10 st. (2) a) come from the blurred page 4 of 5/17 (`meta.json`). Čl. 68 st. (1) n) and o) print 'onesposobi' without 'ne'; read as failing to do any of the acts of čl. 44 st. (3).
 - **Leads** for MH-1680: `documentation/leads/mh-1675-hnk-weapons.md` and `mh-1649-weapons-public-order.md`, "Noticed while extracting the HNK weapons norms".
+
+## Zakon o ugostiteljskoj djelatnosti (MH-2075)
+
+Acts: `canton-hercegovacko-neretvanski/zakon-o-ugostiteljskoj-djelatnosti`
+
+327 norms for all 77 articles (12/17), every paragraph and list item linked. Conventions: `corpus/conventions/catering.md`.
+
+- **References.** Čl. 5 st. (5) prints 'stava 3.' for the regulation of st. (4): `refs` name both. Čl. 64 st. (1) names no point of čl. 10 in its items: `refs` add the duty each repeats. Čl. 66 and 67 cite 'član 43. stav 1.', an article
+  without numbered paragraphs: `refs` read `čl. 43 tač. c`.
+- **Past dates.** The temporary rulings of čl. 32, 37 and 45 st. (4) end on 31 December 2019 (`latest_date`) unless an act of the Government extends the term; none is in the corpus.
+- Leads: `documentation/leads/mh-2075-catering.md`.

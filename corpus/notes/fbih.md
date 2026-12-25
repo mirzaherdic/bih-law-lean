@@ -352,3 +352,13 @@ Acts: `fbih/zakon-o-materijalnoj-podrsci-porodicama-s-djecom`
   `definition` per item. Fined acts (čl. 43, 44) are `prohibition` with the fine.
 - **Value keys**: `percent` / `percent_max` (of the lowest pay in the Federation, 'najniža plata'), `divisor`, `count_items`, `applies_after_months`.
 - **Searched in MH-1539** (`documentation/leads/mh-1539-family-support.md`): BIH-2506 to BIH-2509; the other leads of `mh-1537-family-support.md` were dismissed there.
+
+## Zakon o ugostiteljskoj djelatnosti (MH-2075)
+
+Acts: `fbih/zakon-o-ugostiteljskoj-djelatnosti`
+
+267 norms for all 76 articles (32/09), every paragraph linked. Conventions: `corpus/conventions/catering.md`.
+
+- **Citing.** No paragraph is numbered: `st. P` is the P-th. Points printed '1.' and dashes have no `tač.` form: their norms are on the paragraph (`#cl-11-1.3` …); `refs` name such a point as `tač. N`. The norms of
+  čl. 4 st. 3, 11 st. 1 and 66 st. 1 that MH-2060 wrote keep their ids, so `#cl-11-1` is point 2, `#cl-11-1.2` point 7 and `#cl-66-1` point 4.
+- **Read as printed**: čl. 17 (points 2 to 8 of čl. 16 st. 1, which has 7); čl. 50 st. 1 (holiday houses placed in point 2 of čl. 41 st. 1; they are in point 1). Leads: `documentation/leads/mh-2075-catering.md`.

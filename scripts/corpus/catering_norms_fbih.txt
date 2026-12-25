@@ -1,0 +1,345 @@
+# Norms of the FBiH law on catering (32/09), written by hand after reading each article (MH-2075).
+# Format and addressee codes: scripts/corpus/catering_norms.py. '=' keeps a line MH-2060 wrote.
+# čl. 1
+1 | d | LAW | govern the conditions for carrying on catering, the founding and closing of a catering shop (ugostiteljska radnja), business premises, the classification and categorisation of catering establishments, and catering services in a household, a rural household and on a vessel
+# čl. 2
+2.1 | d | catering (ugostiteljska djelatnost) | mean preparing food and providing food services, preparing and serving drinks and beverages, and providing accommodation services
+2.2 | d | catering (ugostiteljska djelatnost) | include preparing food for consumption elsewhere, with or without serving (in a means of transport, at an event and the like), and supplying that food (catering)
+# čl. 3
+3.1 | p | legal or natural person | carry on catering (defines 'ugostitelj', the caterer) | registered for catering; meets the conditions of this Law and its implementing regulations
+3.2 | p | public institution managing national parks and nature parks; catering education institution; pupils' and students' home | carry on catering in its own business premises | under the conditions of this Law
+3.3 | p | U | carry on other activities that serve catering and are usually carried on with it (sale of newspapers and tobacco products, billiards, bowling, tennis and the like) | in accordance with special regulations
+3.4 | p | legal or natural person that is not a caterer | provide certain catering services | under the conditions of this Law and its implementing regulations
+# čl. 4
+4.1 | p | legal or natural person | organise accommodation and food services in closed-type establishments (rest home, canteen and the like) for its own workers, pensioners and the close family members of its workers and pensioners | under the conditions of this Law and other regulations
+4.2 | d | close family members (članovi uže porodice) | mean spouses, children born in or out of wedlock, stepchildren and adopted children, parents and adoptive parents | for the purposes of st. 1
+4.3 | o | legal or natural person | obtain a ruling (rješenje) of the competent body that the prescribed conditions are met | provides the catering services of st. 1 in a closed-type establishment | | Pravno i fizičko lice...propisanih ovim Zakonom i drugim propisima
+4.3 | o | NO | enter the ruling in the Register of closed-type establishments (Upisnik objekata zatvorenog tipa) | | | koji to rješenje upisuje u Upisnik objekata zatvorenog tipa
+= fbih/zakon-o-ugostiteljskoj-djelatnosti#cl-4-3
+4.4 | c | MIN | prescribe the minimum technical and other conditions for the services of st. 1
+4.5 | c | NO | establish by ruling that the conditions of the regulation under st. 4 are met
+4.6 | c | MIN | prescribe the content and form of the application form and the way of keeping the Register of st. 3
+# čl. 5
+5 | d | this Law | not apply to food and accommodation services in the establishments of institutions of social assistance, health, upbringing, education and similar institutions, the army and the police | the services are provided by their own workers exclusively to their own workers, members and users
+# čl. 6
+6 | d | catering (ugostiteljska djelatnost) | not include preparing and serving hot and cold beverages, non-alcoholic drinks and simple dishes that a legal or natural person organises for its workers and members | in its own business premises
+# čl. 7
+7.1 | o | U | carry on catering in business premises or an area intended, arranged and equipped for catering services
+7.2 | p | U | carry on catering in business premises or an area where another activity is carried on | the conditions of this Law, its implementing regulations and other regulations for catering are met
+# čl. 8
+8.1 | o | U | meet the minimum conditions for the type (minimalni uvjeti: arrangement and equipment of the establishment, services) and the other conditions of this Law and its implementing regulations | carries on catering in a catering establishment
+8.2 | o | U | ensure that the establishment also meets the conditions on design, construction and maintenance of the building, safety at work, fire protection, noise protection, environmental protection and the others laid down by special regulations
+8.3 | o | person carrying on catering or providing catering services | meet the health conditions of special regulations for work in catering
+8.4 | o | employee in a catering establishment (waiters, bartenders and other staff) | have completed at least the third level of vocational education (treći stepen stručne spreme) | | qualification_level_min=3
+8.5 | c | MIN | prescribe the minimum conditions a catering establishment of st. 1 must meet
+# čl. 9
+9.1 | c | NO | establish, at the caterer's request, whether the minimum conditions for the type are met | the establishment is of a type that is not categorised
+9.2 | o | NO | establish by ruling that the conditions of st. 1 are met, within 15 days | a proper application was received | deadline_days=15; deadline_from=receipt of a proper application
+9.3 | o | NO | enter the ruling of st. 2 in the Register of minimum conditions of catering establishments (Upisnik o minimalnim uvjetima), which it keeps
+9.4 | o | U | bear the costs of the proceedings of st. 1
+9.5 | p | party | appeal against the ruling of st. 2 to the Federal Ministry of Environment and Tourism | | deadline_days=15; deadline_from=service of the ruling
+9.6 | p | U | begin work in the establishment without the ruling | the competent body did not issue the ruling within the term of st. 2 after inspecting the establishment of a legal person; the caterer has obtained the act under which the building may be used or put into operation under a special regulation | | Ako nadležni organ nakon...rad u ugostiteljskom objektu može otpočeti
+9.6 | o | U | notify the competent body in writing beforehand | begins work because no ruling was issued in time | | o čemu je ugostitelj dužan prethodno pisanim putem izvijestiti nadležni organ
+# čl. 10
+10.1 | p | U | operate all year round or seasonally
+10.2 | p | U | operate also occasionally (during manifestations, fairs, special events and the like)
+# čl. 11
+11.1#1 | o | U | display visibly at the entrance the prescribed mark of the type established by the competent body's ruling and of the category established by the Ministry's ruling
+= fbih/zakon-o-ugostiteljskoj-djelatnosti#cl-11-1
+11.1#3 | o | U | lay down house rules (kućni red) in an accommodation establishment, display them at the reception and an extract in every room and apartment | the establishment provides accommodation
+11.1#4 | o | U | set norms (normativi) for the food used for each dish, drink and beverage, provide services in the quantity and quality of the norms, and show the norms to a guest on request
+11.1#5 | o | U | display the prices of the services visibly and accessibly to guests, keep to the displayed and certified prices, and make price lists available to guests in sufficient copies; | | | vidno istaknuti cijene...pridržavati se istaknutih i ovjerenih cijena
+11.1#5 | o | U | state the amount of the residence tax (boravišna taksa) in the price lists | provides accommodation services | | a kod pružanja usluga smještaja u cjenicima istaknuti i iznos boravišne takse
+11.1#6 | o | U | issue the guest a bill for every service, stating the name of the establishment, tax ID number, bill number, date and time of issue, and the type, quantity and price of the services | | | izdati gostu račun...količinu i cijenu pruženih usluga
+11.1#6 | o | U | state the amount of the residence tax in the bill | provides accommodation services | | a kod pružanja usluga smještaja - u računu navesti i iznos boravišne takse
+= fbih/zakon-o-ugostiteljskoj-djelatnosti#cl-11-1.2
+11.1#8 | o | U | submit the norms to the competent body for certification; they may be applied from the day after certification | | days_after_certification=1
+11.1#9 | o | U | submit the price lists to the competent body for certification; they may be applied from the day after certification | | days_after_certification=1
+11.1#10 | o | U | keep a guest book (knjiga gostiju) | the establishment provides accommodation
+11.1#11 | o | U | keep a complaints book (knjiga žalbi) in the prescribed way in every catering establishment | | | voditi knjigu žalbi na propisan način u svakom ugostiteljskom objektu
+11.1#11 | o | U | deliver a complaint to the competent tourism and catering inspection within three days | a complaint was made | deadline_days=3 | u roku od tri dana izjavljeni prigovor dostaviti nadležnoj turističko-ugostiteljskoj inspekciji
+11.1#11 | o | U | answer a complaint within 15 days | a complaint was made | deadline_days=15; deadline_from=day the complaint was made | u roku od 15 dana od dana izjavljenog prigovora odgovoriti na njega
+11.1#12 | o | U | keep business books in accordance with the regulations in force
+11.1#13 | o | U | serve alcoholic and non-alcoholic drinks only from the original packaging, in accordance with the norm, bearing a declaration with the producer or importer and the net quantity
+11.1#14 | o | U | have in the business premises at the time of an inspection the operating permit or the ruling on entry in the court register, and the ruling on the classification, minimum conditions and categorisation of the establishment
+= fbih/zakon-o-ugostiteljskoj-djelatnosti#cl-11-2
+11.3 | o | U | apply the business customs of catering
+11.4 | c | MIN | prescribe the form, content and way of keeping the guest book and the complaints book
+# čl. 12
+12 | x | U | use, in advertising services and in commercial messages, a mark of a type not established by the competent body's ruling or of a category not established by the Ministry's ruling
+# čl. 13
+13.1 | x | any person | serve alcoholic drinks to a person under 18 in a catering establishment, or allow such a person to consume them | the text names no actor (passive) | age_under=18
+13.2 | o | U | display in a visible place a notice that serving alcoholic drinks to persons under 18, or their consuming them, is forbidden | alcoholic drinks are served in the establishment | age_under=18
+# čl. 14
+14 | p | natural person | obtain approval to found a catering shop for only one catering establishment in the territory of the Federation | | count_max=1
+# čl. 15
+15 | c | NO | issue the ruling approving the founding of a catering shop, by which the shop is founded
+# čl. 16
+*16.1 | o | NO | issue the ruling approving the founding of a catering shop to a person who meets every condition of items 1 to 7 | citizen of Bosnia and Herzegovina (item 1); has legal capacity (item 2); has at least the third level of vocational education (item 3); meets the prescribed health conditions (item 4); no final judgment, misdemeanour ruling or administrative act bans the person from catering (item 5); has no employment and no catering shop already founded (item 6); has business premises with proof of ownership or a lease, a use permit and the prescribed minimum conditions (item 7) | qualification_level_min=3
+16.2 | p | NO | issue the ruling of st. 1 to a person without the third level of vocational education (st. 1 item 3) | the person employs someone who meets that condition
+# čl. 17
+17 | p | foreign national (strani državljanin) | carry on catering | has a work permit; meets the conditions of čl. 16 st. 1 items 2 to 8 (as printed; the paragraph has seven items); reciprocity applies
+# čl. 18
+18.1 | o | NO | issue the ruling approving the founding of a catering shop within 15 days | the conditions of čl. 16 are met | deadline_days=15; deadline_from=submission of the application | Nadležni organ...člana 16. ovog Zakona
+18.1 | o | NO | refuse the application by ruling | the conditions of čl. 16 are not met | | u suprotnom rješenjem će odbiti zahtjev
+18.2 | p | party | appeal against the ruling of st. 1 to the Ministry | | deadline_days=15; deadline_from=service of the ruling
+18.3 | p | U | begin work in the establishment without the ruling | the competent body did not issue the ruling within 15 days of receiving a proper application; the caterer has obtained the act under which the building may be used or put into operation under a special regulation | period_days=15 | Ako nadležni organ...rad u ugostiteljskom objektu može početi
+18.3 | o | U | notify the competent body in writing beforehand | begins work because no ruling was issued in time | | o čemu je ugostitelj dužan prethodno pisanim putem obavijestiti nadležni organ
+# čl. 19
+*19 | d | ruling approving the founding of a catering shop | contain the applicant's name, personal number and address of residence, the shop's name, the place, street and number of the establishment, the type of service, the area of the establishment or space, and whether services are provided all year or seasonally
+# čl. 20
+20.1 | o | NO | keep the register of catering shops (registar ugostiteljskih radnji)
+20.2 | c | MIN | prescribe the form, content and way of keeping the register
+20.3 | o | NO | enter the ruling approving the founding of a catering shop in the register | the ruling is final (pravomoćno)
+20.4 | d | rights and duties of the caterer under this Law and other regulations | begin to run on the day of entry in the register
+20.5 | o | U | begin carrying on catering within six months | | deadline_months=6; deadline_from=entry in the register
+20.6 | x | U | transfer the ruling approving the founding of a catering shop to another person
+# čl. 21
+21.1 | p | U | begin the work of the catering shop on the day of its entry in the register
+21.2 | o | NO | notify the competent unit of the Tax Administration, the competent tourism and catering inspection and other bodies that supervise or keep records in catering of the entry, by delivering the final ruling
+# čl. 22
+22.1 | d | ruling approving the founding of a catering shop | cease to be valid by deregistration (odjava) or by operation of law
+22.2 | o | U | deregister the carrying on of catering in writing with the competent body before ceasing work
+22.3 | d | end of catering by deregistration | be fixed as the day named in the deregistration | | | Prestanak obavljanja...navedenim u odjavi
+22.3 | x | U | deregister the carrying on of catering retroactively | | | obavljanje ugostiteljske djelatnosti ne može odjaviti unatrag
+22.4 | d | end of catering by deregistration | be fixed as the day the application for deregistration was submitted | the deregistration names no date
+# čl. 23
+23#1 | d | RF | cease to be valid by operation of law | the caterer does not begin catering within six months of entry in the register | period_months=6
+23#2 | d | RF | cease to be valid by operation of law, for as long as the ban lasts | a final act imposed on the caterer the protective measure of a ban on catering
+23#3 | d | RF | cease to be valid by operation of law | the caterer ceases to meet a condition of čl. 16
+23#4 | d | RF | cease to be valid by operation of law on the day the caterer begins to serve the sentence | a final judgment sentences the caterer to imprisonment of more than six months | imprisonment_over_months=6
+23#5 | d | RF | cease to be valid by operation of law | inspection found that the conditions of this Law, its implementing regulations or other regulations are not met; the defects were not removed in the term set
+23#6 | d | RF | cease to be valid by operation of law | it is later established that the ruling rests on untrue data or forged evidence
+# čl. 24
+24 | p | members of the common household of a deceased caterer | continue the activity through an employed worker for six months | the caterer has died; the worker meets the conditions of čl. 16 | period_months=6
+# čl. 25
+25.1 | o | NO | issue a ruling that the ruling under čl. 22 or 23 has ceased to be valid
+25.2 | o | NO | delete the catering shop from the register | the ruling of st. 1 is final
+25.3 | o | NO | notify the competent unit of the Tax Administration, the competent tourism and catering inspection and other bodies that supervise or keep records in catering of the deletion, by delivering the final ruling
+# čl. 26
+*26.1 | d | catering establishments (ugostiteljski objekti) | be, by the services provided, accommodation establishments (smještajni objekti: accommodation, food, drinks, beverages and sweets), catering establishments (ugostiteljski objekti: food, drinks, beverages and sweets) and catering facilities (catering objekti: food and drinks prepared for consumption elsewhere, with or without serving)
+*26.2 | d | groups of establishments of st. 1 | be hotels, and camps and other types of accommodation (accommodation establishments); restaurants and bars (catering establishments); preparation kitchens for dishes, sweets, drinks and beverages, and canteens (catering facilities)
+26.3 | d | establishments of the groups of st. 2 | be classified into types by the way of serving and the prevailing services
+26.4 | d | certain types of catering establishment | may be of the club type (klub), in which services are provided only to a certain group of guests (club members)
+26.5 | c | MIN | prescribe the types within the groups of st. 2, the services each type must provide, and the types that may be of the club type
+# čl. 27
+27.1 | p | U | give the establishment the name of one type of catering establishment | | count_max=1
+27.2 | p | U | give the establishment the name of two types | by way of exception from st. 1; the conditions of this Law, its implementing regulations and other regulations are met for each type | count_max=2
+27.3 | p | U | change the name of the type of the establishment | the conditions for the other type are met; the competent body has issued the corresponding ruling
+# čl. 28
+28 | x | U | carry on catering in an establishment of čl. 26 st. 1 before obtaining the competent body's ruling that it meets the minimum conditions of its type (not categorised) or the Ministry's ruling that it meets the minimum conditions and those of its category | except in the cases of čl. 9 st. 6, čl. 18 st. 3, čl. 32 st. 6 and čl. 46 st. 2
+# čl. 29
+29 | x | U | operate an establishment as a certain type and category | the establishment has ceased to meet the conditions prescribed for that type and category
+# čl. 30
+30.1 | o | accommodation establishments (hotels, camps and other types) | be categorised according to arrangement, equipment, devices, services, maintenance and other elements | the text names no actor (passive)
+30.2 | d | mark of the category of an accommodation establishment | be a star (zvjezdica)
+30.3 | c | MIN | prescribe the types of accommodation establishment that are categorised, the categories and their conditions, the marks of types and categories, the way of marking and the way of categorising
+# čl. 31
+31.1 | d | establishment for food (ugostiteljski objekt za prehranu) | not be categorised
+31.2 | p | U | have an establishment of the type restaurant in the group restaurants categorised at the caterer's request | by way of exception from st. 1
+31.3 | d | mark of the category of a restaurant | be a bronze, silver or golden chef's hat (kuharska kapa)
+31.4 | c | MIN | prescribe the criteria and procedure for categorising restaurants
+# čl. 32
+32.1 | o | FM | establish by ruling, at the caterer's request, that the minimum conditions and those of the category are met, within 30 days | an accommodation establishment of a category of four or five stars | deadline_days=30; deadline_from=receipt of a proper application; stars_min=4; stars_max=5
+32.2 | o | FM | establish by ruling, at the caterer's request, that the conditions for the category are met, within 30 days | an establishment for food of the group restaurants of the category golden chef's hat | deadline_days=30; deadline_from=receipt of a proper application
+32.3 | o | FM | enter the ruling of st. 1 and 2 in the Register of classification and categorisation of accommodation establishments, which it keeps
+32.4 | o | U | bear the costs of the proceedings of st. 1 and 2
+32.5 | c | MIN | issue the regulation on the form, content and way of keeping the Register of st. 3 and that of čl. 9 st. 3
+32.6 | p | U | begin work in the establishment without the ruling | the Ministry issued neither the ruling of st. 1 or 2 in the term nor a ruling refusing the application; the caterer has obtained the act under which the building may be used or put into operation under a special regulation | | Ako Ministarstvo...ugostitelj može započeti raditi u ugostiteljskom objektu
+32.6 | o | U | notify the Ministry in writing beforehand | begins work because no ruling was issued in time | | o čemu je dužan prethodno pisanim putem obavijestiti Ministarstvo
+# čl. 33
+33.1 | o | FM | repeat the categorisation of accommodation establishments of its own motion every five years | the category is four or five stars | period_years=5; stars_min=4; stars_max=5
+33.2 | o | competent ministry (nadležno ministarstvo) | repeat the categorisation of its own motion | the competent inspection body found that the accommodation establishment does not meet the conditions of its category
+33.3 | o | FM | issue a ruling on the categorisation of st. 1, which is entered in the Register of čl. 32 st. 3
+33.4 | o | FM | watch over the term of st. 1 of its own motion
+33.5 | o | FM | establish by ruling a new type or category, or that the ruling on type and category has ceased to be valid | the accommodation establishment no longer meets the conditions of its type and category; the text names no actor (passive)
+33.6 | o | U | bear the costs of the proceedings | in the case of st. 5
+# čl. 34
+*34 | o | U | state in the application for the ruling of čl. 32 the firm and seat, proof of registration for catering, the type of establishment, the services, whether it operates all year or seasonally, the proposed category, and the size and equipment of the establishment
+# čl. 35
+*35 | o | FM | issue the ruling of čl. 32 st. 1 and 2 to the caterer | the caterer is registered for catering (item 1); has business premises with proof of ownership or a lease and a use permit (item 2); the establishment meets the conditions of its type or category (item 3); the other conditions of this Law and its implementing regulations are met (item 4)
+# čl. 36
+36.1#1 | d | RC | cease to be valid | the caterer does not begin work in the establishment within six months of the ruling becoming final | period_months=6
+36.1#2 | d | RC | cease to be valid | the caterer or the establishment is found to have ceased to meet a condition of čl. 35
+36.1#3 | d | RC | cease to be valid by deregistration in writing with the Ministry before work ends; on the day the application was submitted if no date is named | | | odjavom obavljanja...danom podnošenja zahtjeva
+36.1#3 | x | U | deregister the carrying on of catering retroactively | | | prestanak obavljanja ugostiteljske djelatnosti ne može odjaviti unatrag
+36.2 | o | FM | issue a ruling that the ruling of st. 1 has ceased to be valid
+36.3 | o | FM | enter the ruling of st. 2 in the Register of čl. 32 st. 3
+# čl. 37
+37 | x | party | appeal against the ruling on categorisation issued by the Ministry at first instance | | | Protiv rješenja...nije dopuštena žalba
+37 | p | party | bring an administrative dispute against the ruling on categorisation issued by the Ministry at first instance | | deadline_days=30; deadline_from=service of the ruling | se protiv tog rješenja može pokrenuti upravni spor...dostavljanja rješenja
+# čl. 38
+38.1 | p | U | provide certain catering services in a mobile facility (pokretni objekat), which is not a catering establishment under čl. 26 | it meets the minimum conditions
+38.2 | d | mobile facility of st. 1 | mean a facility that can be moved from one place to another under its own power or by towing
+38.3 | c | MIN | prescribe the minimum conditions for the facilities of st. 1 and the types and way of providing catering services in them
+38.4 | c | NO | establish that the conditions of the regulation under st. 3 are met
+38.5 | c | NO | determine the areas where services may be provided in the facilities of st. 1
+# čl. 39
+39.1 | p | U | provide catering services from a kiosk, under a tent and the like | the technical conditions are met
+39.2 | c | MIN | prescribe the conditions for the catering services of st. 1 | | | Ministar propisuje uvjete za pružanje ugostiteljskih usluga iz stava 1. ovog člana
+39.2 | c | representative body of the unit of local self-government (predstavnički organ jedinice lokalne samouprave) | determine the areas where the facilities may be located, at least 100 metres from an existing catering establishment in a building | in accordance with the regulatory or urban plan; the distance does not apply where a fair is held | distance_m_min=100 | predstavnički organ jedinice...održavanju manifestacije sajma
+39.3 | c | MIN | determine which dishes, drinks and beverages may be served in the facilities of st. 1
+39.4 | c | NO | establish that the conditions of the regulation under st. 2 are met
+# čl. 40
+40.1 | d | camping (kampovanje) | mean staying under a tent, in a camping hut, caravan or other suitable equipment for accommodation in the open
+40.2 | p | any person | camp only in a camp (kamp)
+40.3 | x | any person | put up tents, camping huts, caravans or other camping equipment outside a camp | for the purpose of camping
+# čl. 41
+41.1#1 | p | HH | rent rooms, apartments and holiday houses to guests | under the conditions of this Law, its implementing regulations and other regulations; is the owner; no more than 10 rooms or 20 beds | rooms_max=10; beds_max=20
+41.1#2 | p | HH | organise a camp on its own land | under the conditions of this Law, its implementing regulations and other regulations; no more than 20 accommodation units or 60 guests at a time | accommodation_units_max=20; guests_max=60
+41.2 | p | HH | provide breakfast, half board or full board | only to guests to whom it lets rooms, apartments, holiday houses or places in the camp
+# čl. 42
+42.1 | o | HH | ensure that the establishments of čl. 41 meet the minimum conditions for the type and the conditions for the category | provides catering services in a household
+42.2 | c | MIN | prescribe the minimum conditions for the type, the categories and their conditions, the marks of categories, the way of marking and the procedure for categorising the establishments of st. 1
+42.3 | c | NO | establish, at the request of the natural person in a household, whether the minimum conditions for the type and the conditions for the category are met for the establishments of čl. 41 st. 1
+# čl. 43
+43.1#1 | o | HH | display visibly at the entrance or nearby a sign with the mark of the type established by the competent body's ruling and of the category established by the Ministry's ruling
+43.1#2 | o | HH | display visibly at the entrance or nearby the names and prices of the services and the amount of the residence tax
+43.1#3 | o | HH | set norms for the food used for each dish, drink and beverage, provide services in the quantity and quality of the norms, and show the norms to a guest on request
+43.1#4 | o | HH | display the prices of the services and the amount of the residence tax visibly in the prescribed and usual way, and keep to the displayed prices
+43.1#5 | o | HH | issue the guest a bill for every service, stating the name of the establishment, tax ID number, bill number, date and time of issue, the type, quantity and price of the services and, for accommodation, the amount of the residence tax
+43.1#6 | o | HH | keep a guest book
+43.1#7 | o | HH | submit the norms and price lists to the competent body for certification at least seven days before applying them | | deadline_days_before=7
+43.2 | c | MIN | prescribe the form and content of the form and the way of keeping the guest book of st. 1 item 6
+# čl. 44
+44.1 | p | members of the household (članovi domaćinstva) | help the natural person in a household in providing the services of čl. 41
+44.2 | o | members of the household (članovi domaćinstva) | meet the health conditions of special regulations for work in catering | they help under st. 1
+# čl. 45
+45.1 | o | HH | obtain a ruling of the competent body approving the services | provides the services of čl. 41
+*45.2 | o | NO | issue the ruling of st. 1 to the natural person in a household | citizen of Bosnia and Herzegovina (item 1); has legal capacity (item 2); owns the establishment or the land for the camp (item 3); meets the prescribed health conditions (item 4); the establishment meets the minimum conditions and those of the category (item 5); no final judgment or misdemeanour ruling imposed a security or protective measure banning services in a household (item 6)
+# čl. 46
+46.1 | o | NO | issue the ruling of čl. 45 st. 1 within 15 days | the conditions of čl. 45 st. 2 are met; a proper application was submitted | deadline_days=15; deadline_from=submission of a proper application
+46.2 | p | HH | begin providing services without the ruling | the competent body issued neither the ruling of st. 1 in the term nor a ruling refusing the application; the person has obtained the act under which the building may be used or put into operation under a special regulation | | Ako nadležni organ...može započeti sa pružanjem usluga
+46.2 | o | HH | notify the competent body in writing beforehand | begins services because no ruling was issued in time | | o čemu je dužno prethodno pisanim putem obavijestiti nadležni organ
+# čl. 47
+*47 | d | ruling approving services to a natural person in a household | contain the applicant's name, personal number and address of residence, the place, street and number of the establishment, the type of service and number of guests, the type and category of the establishment, and whether services are provided all year or seasonally
+# čl. 48
+48.1 | o | NO | enter the ruling of čl. 47 in the Register of catering services in a household (Upisnik), which it keeps
+48.2 | c | MIN | prescribe the form, content and way of keeping the Register of st. 1
+# čl. 49
+49.1#1 | d | RH | cease to be valid on the day named in the deregistration or the day it was submitted to the competent body | the natural person in a household deregisters | | danom odjave...nadležnom organu
+49.1#1 | x | HH | deregister the carrying on of catering retroactively | | | prestanak obavljanja ugostiteljske djelatnosti ne može odjaviti unatrag
+49.1#2 | d | RH | cease to be valid | the person does not begin providing services within six months of entry in the register | period_months=6
+49.1#3 | d | RH | cease to be valid | the person or the establishment is found to have ceased to meet a condition of čl. 45 st. 2
+49.1#4 | d | RH | cease to be valid | inspection found that the conditions of this Law, its implementing regulations or other regulations are not met; the defects were not removed in the term set
+49.1#5 | d | RH | cease to be valid | the competent body later establishes that the ruling rests on untrue data or forged evidence
+49.2 | o | NO | issue a ruling that the ruling of čl. 45 st. 1 has ceased to be valid and enter it in the Register of čl. 48 st. 1
+# čl. 50
+50.1 | p | RHM | provide the services of čl. 41 st. 1 item 1, except renting holiday houses (the text places them in item 2, as printed) | the household is organised as a tourist rural holding (turistička seoska privreda)
+50.2 | p | RHM | prepare and serve hot and cold dishes, drinks and beverages | predominantly of the household's own production; no more than 50 persons (excursionists) at a time | guests_max=50
+50.3 | p | RHM | offer tastings of wine or brandy and serve home-made cold cuts of the household's own production in an arranged part of a dwelling or farm building or in the open, for no more than 50 persons at a time | | guests_max=50 | U seoskom domaćinstvu mogu...(izletnika) istodobno
+50.3 | p | RHM | sell folk handicrafts and organise activities on the heritage, way of life and traditional culture of rural areas | | | mogu se prodavati...kulture seoskih područja
+50.4 | c | MIN | prescribe the minimum conditions, the conditions for the category and the way of categorising the establishments in which the services of this article are provided
+50.5 | d | čl. 42 to 49 of this Law | apply, as appropriate, to services in a rural household
+50.6 | c | MIN | prescribe what counts as predominantly own production and which products need not be of own production under st. 2 | after obtaining the opinion of the Federal Minister of Agriculture, Water Management and Forestry
+# čl. 51
+51.1 | p | caterer who is a natural person (ugostitelj - fizičko lice) | provide food, drinks and beverages on the caterer's own vessel (plovni objekat) | under the conditions of this Law, its implementing regulations and other regulations; no more than 20 guests at a time | guests_max=20
+51.2 | c | MIN | prescribe the minimum conditions the establishments of st. 1 must meet and how they are established
+51.3 | d | čl. 42 to 49 of this Law | apply, as appropriate, to the services of st. 1
+# čl. 52
+52 | o | NO | deliver the rulings on catering in a household, a rural household and on a vessel to the competent unit of the Tax Administration, the competent tourism and catering inspection and other bodies that supervise or keep records in catering
+# čl. 53
+53.1 | c | FM | carry out administrative supervision (upravni nadzor) of the application of this Law and its implementing regulations
+53.2 | c | FUIP | carry out inspection of the implementation of this Law and its implementing regulations, and of the individual acts, conditions and way of work of the supervised legal and natural persons | within its competence
+# čl. 54
+54 | c | Federal Administration for Inspection Affairs (Federalna uprava za inspekcijske poslove); cantonal administrative body competent for inspection (kantonalni organ uprave nadležan za inspekcijske poslove) | carry out inspection of the implementation of this Law and its implementing regulations, and of the individual acts, conditions and way of work of the supervised providers of catering services | within their competences; in accordance with special regulations of the Government of the Federation and the cantonal governments, on the proposal of the ministries concerned
+# čl. 55
+55 | c | FUIP | perform also other tasks placed in its competence by law and other regulations
+# čl. 56
+56 | c | INS | inspect the premises where catering is carried on, business books, contracts, documents, records and other business documentation of the caterer, and take other actions in line with the aim of the inspection
+# čl. 57
+57.1 | o | U | allow the inspector to carry out the inspection unhindered | the caterer's premises, devices and equipment or objects of work and business are subject to inspection
+57.2 | o | U | provide the inspector on request with the data, information and materials needed for the inspector's work, in the reasonable term the inspector sets
+57.3 | o | INS | carry out the inspection in a way that does not disturb regular work and business
+# čl. 58
+58.1 | o | INS | order by ruling that the irregularities be removed within 15 days | the inspector finds that the caterer does not act in accordance with čl. 11 | deadline_days=15
+58.2 | o | INS | issue a misdemeanour order on the spot or file a request for misdemeanour proceedings | the irregularities of st. 1 were not removed within 15 days | period_days=15
+58.3 | d | appeal against the ruling of st. 1 | not suspend its enforcement
+# čl. 59
+*59.1 | o | INS | ban by ruling the carrying on of catering by the subject of inspection who carries it on unlawfully | catering is carried on without registration or outside it, or without the competent body's ruling approving catering, or without the competent body's ruling that the space, devices and equipment meet the prescribed conditions
+59.2 | o | INS | issue the ruling of st. 1 without delay, with the established facts decisive for it
+59.3 | d | appeal against the ruling of st. 1 | not suspend its enforcement
+59.4 | o | INS | close, by sealing or in another suitable way, the premises in which the banned subject carries on catering | the subject's work has been banned | | Subjektu nadzora...obavlja ugostiteljsku djelatnost
+59.4 | p | INS | seize temporarily the equipment, devices, means of work and means of transport used for the unlawful activity, until the final decision | the subject's work has been banned | | može privremeno oduzeti...konačne odluke
+59.5 | o | INS | notify at once the body before which the proceedings are started of the temporary seizure of objects | with the request for misdemeanour proceedings or the report of a criminal offence
+59.6 | o | inspection bodies of which the inspection is part (inspekcijski organi) | secure the conditions for maintaining and keeping the temporarily seized objects
+59.7 | o | enforcement debtor (izvršenik-stranka) | bear the costs of forced execution and of the damage it causes
+# čl. 60
+60.1 | o | INS | issue, without delay and within eight days at the latest, a ruling that sets the caterer a term to adapt the services to the law | the business premises, devices and equipment have ceased to meet the prescribed conditions under the permit issued | deadline_days=8; deadline_from=day of the inspection | Ako su poslovni prostor...odlučnim za donošenje rješenja
+60.1 | o | INS | set the caterer a term of no less than 30 days | issues the ruling on adapting the services | deadline_days_min=30 | kojim će odrediti rok...skladu sa zakonom
+60.2 | o | INS | ban the activity by ruling | the defects of st. 1 are not removed in the term set
+60.3 | d | appeal against the rulings of st. 1 and 2 | not suspend their enforcement
+60.4 | o | INS | issue a conclusion (zaključak) on the forced execution of the ruling by sealing the establishment | the caterer continues catering after the ban; the ruling on the ban has become enforceable
+60.5 | o | enforcement debtor (izvršenik-stranka) | bear the costs of forced execution and of the damage it causes
+# čl. 61
+61 | o | INS | notify the competent administrative body without delay and within eight days at the latest | the inspector finds irregularities or breaches of regulations whose supervision is outside the inspector's competence | deadline_days=8
+# čl. 62
+62.1 | p | party | appeal against the ruling of a cantonal inspector to the competent cantonal body | | deadline_days=8; deadline_from=service of the ruling
+62.2 | p | party | appeal against the first-instance ruling of a federal inspector to the Ministry | | deadline_days=8; deadline_from=service of the ruling
+# čl. 63
+63.1#1 | x | PL | carry on catering contrary to čl. 3
+63.1#2 | x | PL | not provide catering services in accordance with čl. 11
+63.1#3 | x | PL | have an establishment that does not meet the conditions on arrangement and equipment, services, design, construction and maintenance of the building, safety at work, fire, noise and environmental protection, health conditions for work in catering, or the other conditions of this Law and its implementing regulations
+63.1#4 | x | PL | begin catering in an establishment of čl. 26 st. 1 before the competent body's ruling on the minimum conditions (type not categorised) or the Ministry's ruling on the minimum conditions and those of the category | except in the cases of čl. 9 st. 6, čl. 18 st. 3, čl. 32 st. 6 and čl. 46 st. 2
+63.2 | x | OL | have the misdemeanours of st. 1 committed | the legal person commits the misdemeanour
+63.3 | x | FL | commit the misdemeanours of st. 1
+# čl. 64
+64.1#1 | x | PL | provide accommodation and food services to persons who are not its workers or pensioners or the close family members of its workers and pensioners
+64.1#2 | x | PL | provide catering services in an establishment that does not meet the conditions of this Law and other regulations | a closed-type establishment (čl. 4 st. 1 and 4)
+64.1#3 | x | PL | provide catering services in a closed-type establishment without the competent body's ruling
+64.1#4 | x | PL | use in advertising services and in commercial messages a mark of a type not established by the competent body's ruling or of a category not established by the Ministry's ruling
+64.2 | x | OL | have the misdemeanours of st. 1 committed | the legal person commits the misdemeanour
+64.3 | x | FL | commit the misdemeanours of st. 1
+# čl. 65
+65.1#1 | x | PL | not set the norms for food, drinks and beverages, not provide services in the quantity and quality of the norms, or not show the norm to a guest on request
+65.1#2 | x | PL | not display the prices visibly and accessibly to guests, not keep to the displayed and certified prices, not state the residence tax in the price lists for accommodation, or not have price lists available to guests in sufficient copies
+65.1#3 | x | PL | not issue the guest a bill with the prescribed content for every service or, for accommodation, not state the residence tax in it
+65.1#4 | x | PL | not submit the norms to the competent body for certification or apply them before the set time
+65.1#5 | x | PL | not submit the price lists to the competent body for certification or apply them before the set time
+65.1#6 | x | PL | not keep a guest book | the establishment provides accommodation
+65.1#7 | x | PL | not keep a complaints book in the prescribed way in every establishment, not deliver a complaint to the competent tourism and catering inspection in the prescribed term, and not answer a complaint in the prescribed term
+65.1#8 | x | PL | not keep business books in accordance with the regulations in force
+65.1#9 | x | PL | serve alcoholic drinks to a guest under 18 | | age_under=18
+65.1#10 | x | PL | not provide a service in a mobile facility in the prescribed way, not meet the prescribed conditions, or provide it in an area the competent body has not determined
+65.1#11 | x | PL | not provide services from a kiosk, under a tent and the like in the prescribed way, or not meet the prescribed conditions
+65.2 | x | OL | have the misdemeanours of st. 1 committed | the legal person commits the misdemeanour
+65.3 | x | FL | commit the misdemeanours of st. 1
+# čl. 66
+66.1#1 | x | PL | not display visibly at the entrance the prescribed mark of the type established by the competent body's ruling and of the category established by the Ministry's ruling
+66.1#2 | x | PL | not display visibly at the entrance a notice of the working hours, or display one that does not accord with the prescribed working hours
+66.1#3 | x | PL | not lay down house rules and display them at the reception, or not display an extract in every room and apartment | the establishment provides accommodation
+= fbih/zakon-o-ugostiteljskoj-djelatnosti#cl-66-1
+= fbih/zakon-o-ugostiteljskoj-djelatnosti#cl-66-2
+= fbih/zakon-o-ugostiteljskoj-djelatnosti#cl-66-3
+# čl. 67
+67#1 | x | HH | rent to guests rooms, apartments and holiday houses of more than 10 rooms or 20 beds, or organise on its own land a camp for more than 20 accommodation units or 60 guests at a time | | rooms_max=10; beds_max=20; accommodation_units_max=20; guests_max=60
+67#2 | x | HH | provide breakfast, half board or full board contrary to čl. 41 st. 2
+67#3 | x | HH | provide services in an establishment that does not meet the minimum conditions and those of the category
+67#4 | x | HH | not set the norms for food, drinks and beverages, not provide services according to them, and not show the norm to a guest on request | provides food and drink services
+67#5 | x | HH | not display the prices of the services and the residence tax visibly in the prescribed and usual way, or not keep to the displayed prices
+67#6 | x | HH | not issue the guest a bill with the prescribed content for every service or, for accommodation, not state the residence tax in it
+67#7 | x | HH | not keep a guest book
+67#8 | x | HH | not submit the norms and price lists to the competent body for certification, or not submit them in the set term
+67#9 | x | HH | use the work of persons who are not members of the household
+67#10 | x | HH | have members of the household who do not meet the prescribed health conditions for work in catering
+67#11 | x | HH | provide the services of čl. 41 and 50 without meeting the prescribed minimum conditions or those of the category, or without the competent body's approval
+67#12 | x | HH | provide accommodation, food, drinks or beverages without being a member of a rural household; provide accommodation contrary to čl. 50 st. 1; serve dishes and drinks not predominantly of own production; provide food services; or offer tastings of wine or brandy or home-made cold cuts not of own production
+# čl. 68
+68 | x | HH | not display visibly the mark of the prescribed type established by the competent body's ruling and of the category established by the Ministry's ruling | | | vidno ne istakne...rješenjem Ministarstva
+# čl. 69
+69.1 | x | any person | camp outside a camp, or put up a tent, camping hut, caravan or other camping equipment outside a camp for the purpose of camping
+69.2 | p | court (sud) or body conducting the misdemeanour proceedings | impose the protective measure of seizing the objects with which the misdemeanour was committed | for the misdemeanours of st. 1; the text names no actor (passive)
+# čl. 70
+70 | o | court (sud) or body conducting the misdemeanour proceedings | impose, with the fine, the protective measure of a ban on catering of up to six months, on natural and legal persons | the misdemeanours of čl. 65, 67 and 68 are repeated within one year of the first misdemeanour ruling becoming final; the text names no actor (passive) | ban_max_months=6; period_years=1
+# čl. 71
+71 | o | legal or natural person allowed to carry on catering under earlier regulations | bring its business into line with this Law within one year | | deadline_years=1; deadline_from=entry into force of this Law
+# čl. 72
+72 | o | MIN | issue the regulations authorised by this Law within six months | | deadline_months=6; deadline_from=entry into force of this Law
+# čl. 73
+73 | d | regulations in force (važeći propisi) | apply until the regulations authorised by this Law are issued
+# čl. 74
+74 | o | authority | complete proceedings started before this Law entered into force under the regulations that applied until that day
+# čl. 75
+75 | d | provisions of the Zakon o turističko-ugostiteljskoj djelatnosti (19/96, 28/03) that govern catering | cease to be valid on the day this Law enters into force | | | | Zakon o turističko-ugostiteljskoj djelatnosti (Službene novine Federacije BiH 19/96, 28/03)
+# čl. 76
+76 | d | this Law | enter into force on the eighth day after publication in Službene novine Federacije BiH | | days_after_publication=8
