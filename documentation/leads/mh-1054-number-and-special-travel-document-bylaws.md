@@ -96,7 +96,7 @@ Short names: refugee = 65/16 on the travel document for refugees; stateless = 65
 
 ## Not compared
 
-Not in the corpus: the state citizenship law, the conventions of 1951 and 1954, the Agency's law (56/08) and the bylaw under aliens law čl. 104 (BIH-1893 may turn on it).
+Not in the corpus: the state citizenship law, the conventions of 1951 and 1954, the Agency's law (56/08) and the bylaw under aliens law čl. 104 (BIH-1893 may turn on it). The bylaw was ingested in MH-1722 and gives the certificate to no one else; BIH-1893 was certified in MH-1725.
 Not compared: Republika Srpska's registers law (BIH-1908, 1909) and the criminal procedure code.
 
 ## Decided in MH-1393

@@ -19,8 +19,8 @@ Formalized in MH-1390.
   document about identity, the duty can be met (`met_on_wide_reading`): the ZUP čl. 162 st. 1 has bodies certify what is in their records, and
   the identity card would do.
 * Čl. 104 st. 1 leaves to a bylaw the 'forma, izgled, sadržaj, rok važenja, postupanje prilikom izdavanja potvrde o identitetu', not who receives
-  it. That bylaw is **not in the corpus**. If it gives the certificate to all stateless persons, the duty can be met; the cross-check has to
-  read it first.
+  it. That bylaw, the rulebook on entry and residence (25/16, 83/22, 57/24; read in the cross-check, MH-1725), names the same persons as the
+  law in čl. 34 st. 3: temporary residence under čl. 58 st. 2, no valid travel document.
 * A certificate from an earlier residence is counted in favour of the duty: its copy would do. The rulebook does not say it must be valid.
 
 **The witness exists in law.** Residence on a ground other than čl. 58 st. 2 needs a passport (čl. 49 st. 1 tač. b, 79 st. 1 tač. b). A foreigner

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1725 · Cross-check: BIH-1893 certified (certificate of identity asked of every stateless applicant for a travel document; the bylaw 25/16 čl. 34 st. 3 gives it to no one with permanent residence)
 - 2026-12-25 · MH-1724 · Cross-check of BIH-1890, BIH-1891, BIH-1892 (travel document for stateless persons, rulebook 65/16 čl. 7 against the state laws): second, blind formalizations prove all three; certified. Differences (open terms, protective measure, seizure of documents) in the explanations.
 - 2026-12-25 · MH-1717 · Cross-check: BIH-1861 and BIH-2286 certified (detention of deputies of the HNK and ZHK Assemblies without the Assembly's approval); sentence thresholds of ZKP čl. 146 st. 1 c), d) added to the first module
 - 2026-12-25 · MH-1709 · Cross-check of the state travel document law against its bylaws: BIH-1877, BIH-1878 and BIH-1881 certified
