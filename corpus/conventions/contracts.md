@@ -32,3 +32,12 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   čl. 361 st. 1 then gives it). One paragraph with two periods (life and other insurance, čl. 380) gives one norm for each. Suspension, interruption and running anew are `definition`s of `limitation (zastarevanje)`.
   A ban on changing limitation by contract is a `prohibition` of the parties, 'sud se ne može obazirati' one of the court.
 - Refs (MH-2026): `refs` also names the article a rule points to by its subject ('pravila koja važe za uračunavanje ispunjenja', čl. 343: čl. 312, 313), where only one place of the act fits.
+- Single contracts (MH-2027, the FBiH Zakon o obligacionim odnosima čl. 456-685) adds these addressees: sale: `seller (prodavac)`, `buyer (kupac)`, `manufacturer`, `seller or manufacturer (prodavac, odnosno
+  proizvođač)`, `contracting party faithful to the contract` ('ugovoru verna strana'); sales order: `agent under a sales order (nalogoprimac)` / `principal under a sales order (nalogodavac)`; loan: `lender (zajmodavac)` /
+  `borrower (zajmoprimac)`; lease: `lessor (zakupodavac)` / `lessee (zakupac)`, `acquirer of the leased thing (pribavilac)` / `transferor of the leased thing (prenosilac)`; work: `contractor for work (poslenik)` / `customer (naručilac)`;
+  construction: `building contractor (izvođač)` / `customer (naručilac)`, `designer (projektant)`; carriage: `carrier (prevozilac)`, `consignor (pošiljalac)`, `consignee (primalac)`, `passenger (putnik)`, `authorised person (ovlašćeno lice)`
+  (who may dispose of the consignment).
+- Rules of single contracts (MH-2027): who bears a risk is a `definition` with the risk (or its bearer) as addressee; 'snosi troškove' an `obligation`; 'nije dužan' a `definition`; a right of pledge a `definition`. 'Inače gubi pravo' after a duty is a
+  condition of the duty ('otherwise it loses …'), not a norm of its own. What a contract or document must contain, listed in one sentence without items (čl. 544, 655), is one `obligation` of the parties with the list in `action`. A period for ordinary contracts and
+  another 'kod ugovora u privredi' give one norm each, the second with the condition `the contract is one in the economy (u privredi)`.
+- Value keys (MH-2027): `percent_above` (a change of price counts only above it), `share_min` (a fraction as a string, `1/8`), `count_min` / `count_max` of instalments, `deadline_months_min` (a period not shorter than).

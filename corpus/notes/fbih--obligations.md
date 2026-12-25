@@ -4,7 +4,7 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
 
 ## Zakon o obligacionim odnosima (MH-1994, MH-2009)
 
-`corpus/fbih/zakon-o-obligacionim-odnosima`: the whole law (čl. 1-1109) without the articles listed in `meta.json` `excerpt`; norms extracted for čl. 16-261 (MH-2010) and 262-453 (MH-2026, `norms_partial`), not yet for čl. 454-1109.
+`corpus/fbih/zakon-o-obligacionim-odnosima`: the whole law (čl. 1-1109) without the articles listed in `meta.json` `excerpt`; norms extracted for čl. 16-261 (MH-2010), 262-453 (MH-2026) and 456-685 (MH-2027, `norms_partial`), not yet for čl. 686-1109.
 
 - **It is not the text of a BiH body.** The base is the ekavian text of a Serbian Government body; the texts used in BiH are ijekavian ('hartija od vrijednosti'). Quotes are
   ekavian: say so in a finding, and do not certify one that turns on a single word without the gazette.
@@ -25,6 +25,11 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
   payer or the creditor bears the expense of the receipt. Čl. 437 st. 3 (29/03) calls the assignee 'primalac', the rest of the law 'prijemnik'.
 - **Limitation without its general period**: čl. 371 is missing, so no norm gives the general period. Čl. 376 st. 1 and 2 (three and five years for damage), 377, 379 (ten years) are there.
 - **Default interest**: čl. 277 is missing; čl. 278 and 279 presuppose the interest but say neither when it is owed nor at what rate. Čl. 289, 319, 395, 396, 399 and 452 are missing too: no norm stands for them.
+- **Reading čl. 456-685** (MH-2027): no norm stands for the missing čl. 454, 455, 540, 542, 551, 552 and 557: that the form of the sale of immovables or the definition of the loan has no norm is a gap of the sources. The title of
+  Odsek 5 (čl. 541) is missing too, so čl. 541 (risk on the buyer from the handover) is a rule for one kind of sale the text does not name; do not compare it with čl. 456 before the gazette is read.
+- **Special law first**: čl. 568 leaves leases regulated by special regulations out of the whole chapter, čl. 652 lets a law on a kind of carriage derogate from čl. 648-685, čl. 458 st. 2 refers restricted commerce to special regulations.
+- **Superseded setting**: čl. 643 speaks of the occupancy right on a flat in social ownership; the norm is kept as printed. 'Ugovori u privredi' (čl. 462, 481, 482, 493, 538, 558) are defined in čl. 25.
+- **Two periods for hidden defects**: sale six months from the handover (čl. 482 st. 2), work two years from the receipt (čl. 615 st. 2), solidity of a structure ten years (čl. 644). Different contracts, not a conflict; čl. 601 draws the line between sale and work.
 
 ## Zakon o zaštiti od klevete Federacije BiH (MH-2030)
 
