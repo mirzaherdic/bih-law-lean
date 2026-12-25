@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ingests the general part of the FBiH law on obligations (Zakon o obligacionim odnosima, čl. 1-453; MH-1994).
+"""Ingests the FBiH law on obligations (Zakon o obligacionim odnosima; čl. 1-453 MH-1994, čl. 454-1109 MH-2009).
 
   python3 scripts/corpus/fbih_obligations.py [--offline] [--compare FILE.pdf]
 
@@ -26,11 +26,15 @@ import labour_bylaws  # noqa: E402
 import procurement  # noqa: E402
 from fbih_obligations_notes import EXCERPT_NOTE, NOTES  # noqa: E402
 
-LAST = 453   # the general part; the second part starts with čl. 454
+LAST = 1109
 LEFT_OUT = [[1, 15], [17, 22], [49, 49], [51, 51], [55, 55], [75, 75], [80, 80], [84, 84], [95, 95], [97, 98], [103, 104],
             [118, 120], [140, 140], [142, 144], [155, 155], [170, 171], [174, 174], [180, 180], [184, 184], [210, 210],
             [220, 220], [233, 233], [277, 277], [289, 289], [319, 319], [371, 371], [395, 396], [399, 399], [452, 452],
-            [LAST + 1, 1109]]
+            [454, 455], [540, 540],
+            [542, 542], [551, 552], [557, 557], [690, 690], [713, 713], [724, 724], [728, 728], [864, 864], [897, 897],
+            [967, 967], [983, 983], [1088, 1088], [1099, 1105], [1107, 1107]]
+# titles of divisions that 31/93 reworded or may have: the number alone is kept
+TITLE_LEFT_OUT = {"Deo prvi - OPŠTI DEO": "Deo prvi", "Odsek 5 Prodaja sa zadržavanjem prava svojine": "Odsek 5"}
 WAYBACK = "http://web.archive.org/web/20041127212452id_/http://fbihvlada.gov.ba:80/bosanski/zakoni/2003/zakoni/25bos.htm"
 ACT = {
     "slug": "zakon-o-obligacionim-odnosima", "title": "Zakon o obligacionim odnosima", "jurisdiction": "fbih",
@@ -46,10 +50,11 @@ ACT = {
 GLYPHS = str.maketrans("ĈĉĊŢţ", "ČčđŽž")   # the PDF's fonts map these letters wrongly; it has no capital Đ
 ARTICLE = re.compile(r"Član (\d+)\*?$")
 RANGE = re.compile(r"Čl\. (\d+)-(\d+)$")
-LEVELS = [re.compile(r"Deo \w+$"), re.compile(r"Glava [IVX]+$"), re.compile(r"Odeljak \d+$"), re.compile(r"Odsek \d+ \S")]
+LEVELS = [re.compile(r"Deo \w+$"), re.compile(r"Glava [IVXL]+$"), re.compile(r"Odeljak \d+$"), re.compile(r"Odsek \d+ \S")]
 SECTION = re.compile(r"[IVX]+ [A-ZČĆŠŽĐ]")
 SUBSECTION = re.compile(r"\d\. [A-ZČĆŠŽĐ]")   # "1. Kapara", under "IX Kapara i odustanica"
-TITLE_WITH_STOP = {"Vraćanje i naknada u slučaju poništenja ugovora ograničeno poslovno sposobnog lica."}   # čl. 114
+TITLE_WITH_STOP = {"Vraćanje i naknada u slučaju poništenja ugovora ograničeno poslovno sposobnog lica.",   # čl. 114
+                   "Rokovi u slučaju opravke, zamene i sl."}   # čl. 483
 USJ = "(Prestao da važi na osnovu odluke USJ)"
 
 
@@ -60,7 +65,8 @@ def left_out(number: int) -> bool:
 def split(lines: list[str]) -> list[dict]:
     """The articles 1-LAST with their divisions; a line that fits no rule of the layout stops the build."""
     lines = lines[lines.index("Deo prvi"):]
-    lines = lines[:lines.index("Deo drugi")]
+    # what follows čl. 1109: the final articles of SFRJ 39/85 and SRJ 31/93
+    lines = lines[:next(n for n, line in enumerate(lines) if line.startswith("Samostalni članovi"))]
     articles: list[dict] = []
     levels, section, heading = [""] * 4, "", ""
     current: list[str] | None = None
@@ -135,8 +141,9 @@ def main() -> int:
     args = parser.parse_args()
     lines = [line.translate(GLYPHS) for line in labour_bylaws.text_lines(ACT, labour_bylaws.source(ACT, args.offline))]
     articles = [a for a in split(lines) if not left_out(int(a["article"][4:]))]
-    for a in articles:   # 31/93 may have shortened the title of the first part (see the notes): its number alone is kept
-        a["part"] = a["part"].replace("Deo prvi - OPŠTI DEO", "Deo prvi", 1)
+    for a in articles:
+        for title, number in TITLE_LEFT_OUT.items():
+            a["part"] = a["part"].replace(title, number, 1)
     usj = next(a for a in articles if a["article"] == "čl. 24")
     if usj["paragraphs"] != [USJ]:
         raise SystemExit("čl. 24 is not printed as expected")

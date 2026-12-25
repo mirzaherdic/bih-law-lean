@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2009 · FBiH Zakon o obligacionim odnosima, second part (čl. 454 to 1109) ingested: 632 more articles (1,029 in all), 24 left out because SRJ 31/93 or the RBiH acts reworded them or the copies disagree; RBiH 13/94 read: it only confirms the decrees 2/92 and 13/93.
 - 2026-12-25 · MH-1682 · FBiH laws on the early retirement of veterans (41/13) and on holders of war honours (70/05) searched: 8 candidates (BIH-2973 to 2980), 8 leads rejected (BIH-2981 to 2988)
 - 2026-12-25 · MH-1681 · Public order laws of Srednjobosanski kanton, Hercegovačko-neretvanski kanton and Kanton 10 searched: 16 candidates (BIH-2957 to 2972); certify batches MH-2055 to MH-2057; open points MH-2058 (appeal body SBK), MH-2059 (milder law, treaties), MH-2060 (catering hours)
 - 2026-12-25 · MH-2042 · Kanton Sarajevo Zakon o ministarstvima i drugim organima uprave (40/22, 31 articles) ingested. It names no body for appeals against a ministry, but its residual clause (čl. 7) gives them to the Ministry of Justice and Administration: public order law čl. 6 is no gap (documentation/leads/mh-1674-public-order-ks-bpk.md). Linter: a parenthesis before 'Ustava' is that constitution's article. Filed MH-2052 (norms), MH-2053 (candidates), MH-2054 (Constitution and Government law)

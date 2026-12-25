@@ -190,7 +190,13 @@ Read on 2026-12-25; built by `scripts/corpus/fbih_obligations.py`. No text of th
 - **Not this law**: the PDF of the Government of Montenegro (`https://wapi.gov.me/download/180fb1a1-08a9-4950-975b-bf1a8e654851?version=1.0`) is Montenegro's own law of 2008 (47/08); the one on `md.rks-gov.net` is Kosovo's of 2012.
 - **Serbia's legal information system** (`pravno-informacioni-sistem.rs/eli/rep/slsfrj/skupstina/zakon/1978/29/1/reg`) has the law with its gazette history, but only through JavaScript, and it stopped answering after some scripted
   requests; not tried further. Its search listing names SRJ 31/93 and RS 18/2020 too. `ujn.gov.rs` has a DOCX behind a browser check.
-- **Not found**: a scan of Službeni list SFRJ 29/78 (HathiTrust and Google Books: search only) and the texts of Službeni list RBiH 2/92, 13/93, 13/94.
+- **Not found**: a scan of Službeni list SFRJ 29/78 (HathiTrust and Google Books: search only) and the texts of the decrees on this law in Službeni list RBiH 2/92 and 13/93.
+- **Second part (MH-2009)**: čl. 454-1109 come from the same base PDF. Scans of pages of Službeni list RBiH are on the site of a private institute, `www.ipi.ba` (gazette pages, used as evidence only; `/wp-content/uploads/2018/01/`), with a rough text layer:
+  `1994-Zakon-o-potvrdivanju-uredbi-sa-zakonskom-snagom-SLBiH-13_94.pdf` (`fb3738705e4cc0935659ef4003c09f2607ddc0f05414d0932ad29ca864a4e4de`; 13/94 of 9. 6. 1994: čl. 1 tač. 16 and 277 confirm the decrees 2/92 and 13/93 on this law, nothing more),
+  `1992-Uredba-sa-zakonskom-snagom-o-preuzimanju-i-primjenjivanju-sa-veznih-SLBiH-2_92.pdf` (`311260a05d0a218876a34eeb31d0b522c6515c5bebcdb05e491716e3153c7cec`; the first 4 pages of 2/92: the general decree on
+  the federal laws taken over, not the decree on this law) and `1993-Uredba-sa-zakonskom-snagom-o-standardizaciji-SLBiH-13_93.pdf` (`d79d19934cb77e257293c9c14106b6b38bc6309cd122e0ff289ae9dc65df520d`; no hit for the law's name in its text layer).
+- **A third text for comparison**: the Croatian law on obligations of 2005, `https://narodne-novine.nn.hr/clanci/sluzbeni/2005_03_35_707.html`, keeps many provisions of the SFRJ law and settled most of the
+  words in which the copies differ (`meta.json` notes). Not a law of BiH; no wording taken from it.
 - **Amendment check**: the act lists of Službene novine FBiH 1996 to 100/26, read for MH-1964, show only 29/03 and 42/11; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
 
 ## Law on protection against defamation (MH-2030)
