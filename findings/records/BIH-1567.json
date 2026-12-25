@@ -3,7 +3,7 @@
   "title": "Election of city councillors by the municipal councils in Zapadnohercegovački kanton: by the majority of votes in each municipal council (Ustav Županije Zapadnohercegovačke čl. 62 st. 2) vs seats allotted to lists by proportional representation (Izborni zakon BiH čl. 13.10 st. 2)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Mandati za gradsko vijeće, odnosno skupštinu grada dodjeljuju se kandidatskim listama po sistemu proporcionalne zastupljenosti političkih stranaka, koalicija, listi nezavisnih kandidata ili grupa članova, kao što je utvrđeno u članu 13.5 ovog zakona."
     }
   ],
-  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md); proved once in MH-1084. Addressee: a municipal council that elects councillors of a city made up of several municipalities. Under the cantonal provision each councillor is elected by the majority of the council; under the state law the seats go to lists in proportion to their votes (čl. 13.10 st. 2, 13.5 st. 1, 9.5). Witness: a council of 25 fills five seats, 15 members vote for one list and 10 for the other: the quotients give three seats and two, while the second list has no majority and gets none under čl. 62 st. 2. No such city exists in the texts read: a city can be formed by two or more municipalities (Zakon o lokalnoj samoupravi ŽZH čl. 7 st. 2; Ustav FBiH čl. VI.A st. 1), but no act in the corpus shows one in this canton, so the clash is one of the texts and dormant until one is formed; hence the low severity. Reading: 'većinom glasova' as what each elected councillor needs; read as a vote that confirms the result of the lists, both can be met (no_collision_if_confirmation). Priority: different legal orders, neither yields. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md); proved once in MH-1084. Addressee: a municipal council that elects councillors of a city made up of several municipalities. Under the cantonal provision each councillor is elected by the majority of the council; under the state law the seats go to lists in proportion to their votes (čl. 13.10 st. 2, 13.5 st. 1, 9.5). Witness: a council of 25 fills five seats, 15 members vote for one list and 10 for the other: the quotients give three seats and two, while the second list has no majority and gets none under čl. 62 st. 2. No such city exists in the texts read: a city can be formed by two or more municipalities (Zakon o lokalnoj samoupravi ŽZH čl. 7 st. 2; Ustav FBiH čl. VI.A st. 1), but no act in the corpus shows one in this canton, so the clash is one of the texts and dormant until one is formed; hence the low severity. Reading: 'većinom glasova' as what each elected councillor needs; read as a vote that confirms the result of the lists, both can be met (no_collision_if_confirmation). Priority: different legal orders, neither yields. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text). Cross-checked in MH-1432 (BihLaw.Findings.Bih1567CrossCheck.conflict): proved again on the same case (15 votes to 10, five seats). Both sessions, independently, read 'većinom glasova vijećnika' as what each elected councillor needs; the reading as a vote that only confirms the result of the lists stays the one on which nothing would collide, and the text ('biraju … većinom glasova') does not suggest it. Differences, none of which removes the conflict: (1) the first module asks for a majority of all members of the council, the cross-check for a majority of the votes cast, the weaker demand: the pair collides on both; (2) the 3 % threshold of čl. 9.5 st. 3 is a condition of the norm in the first module and part of the duty in the cross-check (a list below it gets nothing): the same rule for two lists above it; (3) the cross-check requires at least one seat to fill, which the first module's witness meets. The cross-check adds a control: where all vote for one list nothing collides (no_conflict_unanimous). That no such city is known in the canton stays as said above; it bears on the severity and not on the conflict of the texts. Certified in MH-1432.",
   "found_in": "MH-1075",
   "found_at": "2026-12-23",
   "lean": {
     "module": "BihLaw.Findings.Bih1567",
-    "theorem": "BihLaw.Findings.Bih1567.conflict"
+    "theorem": "BihLaw.Findings.Bih1567.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1567CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1567CrossCheck.conflict",
+      "issue": "MH-1432"
+    }
   }
 }

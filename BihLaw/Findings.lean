@@ -1823,10 +1823,15 @@ import BihLaw.Findings.Bih1560CrossCheck
 import BihLaw.Findings.Bih1561
 import BihLaw.Findings.Bih1561CrossCheck
 import BihLaw.Findings.Bih1563
+import BihLaw.Findings.Bih1563CrossCheck
 import BihLaw.Findings.Bih1564
+import BihLaw.Findings.Bih1564CrossCheck
 import BihLaw.Findings.Bih1565
+import BihLaw.Findings.Bih1565CrossCheck
 import BihLaw.Findings.Bih1566
+import BihLaw.Findings.Bih1566CrossCheck
 import BihLaw.Findings.Bih1567
+import BihLaw.Findings.Bih1567CrossCheck
 import BihLaw.Findings.Bih1569
 import BihLaw.Findings.Bih1570
 import BihLaw.Findings.Bih1571
