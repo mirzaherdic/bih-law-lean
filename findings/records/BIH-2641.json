@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2641",
+  "title": "Re-assessment of a person with disability whose benefit dates from before 10 September 2021: the percentage is set by unified rules 'za sva lica sa invaliditetom' and the current List (FBiH law 13/25 čl. 32 st. 1–2) vs the earlier rulebooks and the List 32/10 stay in use for them (Lista invaliditeta 63/21 čl. 1 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "article": "čl. 32 st. 1",
+      "url": "https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00",
+      "quote": "Procenat invaliditeta, u smislu člana 16. ovog zakona, utvrđuje se na osnovu jedinstvenih pravila, kriterija i procedura, za sva lica sa invaliditetom bez obzira na uzrok nastanka invaliditeta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "article": "čl. 32 st. 2",
+      "url": "https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00",
+      "quote": "Ocjenu o procentu invaliditeta iz stava (1) ovog člana, donosi Institut na osnovu Pravilnika o jedinstvenim kriterijima i pravilima postupka za medicinsko vještačenje i Liste invaliditeta, koja je njegov sastavni dio."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "čl. 1 st. 1",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "Za lica korisnike prava u Federaciji Bosne i Hercegovine koji su svoja prava stekli do dana stupanja na snagu ove Liste invaliditeta u svim postupcima u primjeni ostaju svi pravilnici koji su bili na snazi do donošenja ove Liste invaliditeta"
+    }
+  ],
+  "explanation": "Who: the Institute and a person who gained the disability benefit under the earlier law (36/99) before 10 September 2021 and is assessed again under the law 13/25, for example after two years or a worsening (čl. 35). The law wants one set of rules for all persons with disabilities and names the List that is part of the rulebook on unified criteria. The List itself keeps the List 32/10 and the rulebook 73/10 for this person 'u svim postupcima'. The two lists are different acts, and only one can give the percentage on which the 90 % threshold of čl. 16 is judged. A bylaw against a later law is not settled. Doubts: (1) the law refers to the List as it stands, so its čl. 1 may come along with the reference, and čl. 1 then sends back to the older list by the law's own will; against it stands 'jedinstvenih … za sva lica'; (2) 'bez obzira na uzrok' may show that st. 1 only removes differences by cause; (3) the text of the List 32/10 is not in the corpus, so no percentage is compared. **Not read: the rulebooks 78/21 and 41/25 on assessing the damage to the organism of persons with disabilities, known by title only; 41/25 is later than the law and may settle the point.** Read them before certifying. Record: documentation/leads/mh-1587-medical-assessment.md.",
+  "found_in": "MH-1587",
+  "found_at": "2026-12-25"
+}

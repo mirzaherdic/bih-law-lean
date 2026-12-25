@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2643",
+  "title": "Appeal against a decision on a disability benefit that disputes the Institute's assessment: the decision is due within 30 days (FBiH Zakon o upravnom postupku čl. 244 st. 1) vs it needs a new finding of the Institute (law 13/25 čl. 30 st. 1), for which the rulebook gives up to 60 days (Pravilnik o medicinskom vještačenju 63/21 čl. 27 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 244 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Rješenje o žalbi mora se donijeti i dostaviti stranci što prije, a najkasnije u roku od 30 dana računajući od dana predaje žalbe, ako posebnim propisom nije određen kraći rok."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o jedinstvenim kriterijima i pravilima postupka medicinskog vještačenja zdravstvenog stanja",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "čl. 27 st. 2",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "Postupak medicinskog vještačenja u drugostepenom postupku traje u pravilu najduže 60 dana od dana prijema žalbe."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "article": "čl. 30 st. 1",
+      "url": "https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00",
+      "quote": "U drugostepenom postupku po žalbi, Ministarstvo će pribaviti nalaz, ocjenu i mišljenje Instituta, ako je predmet žalbe ocjena Instituta."
+    }
+  ],
+  "explanation": "Who: the Federal Ministry of Labour and Social Policy, the Institute and the person who appeals. The Ministry must decide and serve the decision within 30 days of the appeal; a special regulation can only shorten that. Where the appeal is about the assessment it must first obtain a second-instance finding, and the Institute may lawfully take 60 days. Witness: an appeal handed in on 1 March and with the Institute on 5 March, a finding given lawfully on 25 April: the Ministry had to decide by 31 March and could not. The law 13/25 applies the ZUP wherever it has no rule of its own (čl. 6) and sets no time for the appeal. Shape of BIH-2627 and BIH-1150. The same holds for civilian victims of war (law 60/23 čl. 5; rulebook 27/24 čl. 4), not claimed here because the amendment 7/25 to 27/24 is missing. A bylaw against a law is not settled. Doubts: (1) 'u pravilu najduže 60 dana' lets the Institute be faster, so both can be kept when it is; the clash is on the days the rulebook allows and the ZUP does not; (2) the time of the rulebook binds the Institute, that of the ZUP the Ministry; (3) the time of the finding could be thought not to run against the body, but the ZUP has no such rule for appeals. Record: documentation/leads/mh-1587-medical-assessment.md.",
+  "found_in": "MH-1587",
+  "found_at": "2026-12-25"
+}

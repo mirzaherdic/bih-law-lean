@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2647",
+  "title": "Compensated cirrhosis of the liver without clinical signs, Child-Pugh A: 30–50 % as a medium damage (FBiH Lista invaliditeta 63/21, point 183 b) vs 60 % as a severe one (point 183 c)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "Prilog tač. 183",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "Bilo koja jetrena bolest sa stepenom fibroze jetre METAVIR IV (ciroza bez kliničkih manifestacija ciroze)"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "Prilog tač. 183",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "c) Teško oštećenje funkcije jetre (Ciroza jetra kompenzovana Child-Pugh A ili MELD<12) | 60%"
+    }
+  ],
+  "explanation": "Who: a person with cirrhosis found by biopsy or an equivalent method (METAVIR IV), without clinical manifestations, whose laboratory values give Child-Pugh class A. Item b) names exactly this state, 'ciroza bez kliničkih manifestacija', and gives 30–50 %. Item c) gives 60 % for compensated cirrhosis of class A or a MELD score under 12, with no further condition; varices and other signs lead to item e). Cirrhosis without clinical signs is compensated, so the person fits both, and 60 % is outside 30–50 %. Same act and day. Doubts: (1) b) might be the special case of c); but c) also takes in a compensated cirrhosis by MELD alone, and b) a cirrhosis without signs whose laboratory class is not A, so neither contains the other for certain; if b) is contained in c), the pair is settled; (2) the words 'compensated' and 'Child-Pugh A' are medical terms not defined in the List: that the two states overlap is general medical knowledge, not a text in the corpus, and must be stated as an assumption in the proof. Record: documentation/leads/mh-1587-medical-assessment.md.",
+  "found_in": "MH-1587",
+  "found_at": "2026-12-25"
+}

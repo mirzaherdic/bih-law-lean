@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2644",
+  "title": "Adult with epilepsy whose assessment gives a disability benefit: a check-up may be set only for a child up to 18 (FBiH law 13/25 čl. 33 st. 1) vs the condition of adults must be reviewed five years after the last assessment (Lista invaliditeta 63/21, point 81)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "article": "čl. 33 st. 1",
+      "url": "https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00",
+      "quote": "Mogućnost kontrolnog pregleda se utvrđuje djetetu do navršene 18. godine života."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "Prilog tač. 81",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "Kod odraslih osoba zavisno od tipa epileptičnih napada i učestalosti istih potrebno je napraviti reviziju funkcionalnog stanja nakon 5. godina od posljednje ocjene."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "čl. 4 st. 2",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "može se utvrditi kontrolni pregled, samo ako je to posebnim propisom određeno"
+    }
+  ],
+  "explanation": "Who: the Institute and an adult with uncontrolled generalised seizures (point 81 e: 100 %), who has the benefit under the law 13/25. If a check-up is set, the decision becomes temporary and payment stops on its date (čl. 33 st. 2). The law gives the possibility of a check-up for a child up to 18 only; for an adult the assessment is lasting (čl. 32 st. 3). The List, which the Institute must apply (čl. 32 st. 2), requires the state of an adult with epilepsy to be reviewed after five years. The List's own rule (čl. 4) also makes the percentage permanent and allows a check-up only where a special regulation provides it. A bylaw against a later law is not settled. Doubts: (1) čl. 33 st. 1 is read a contrario; read as a rule for children that leaves adults open, there is no clash; (2) 'revizija funkcionalnog stanja' may be a new assessment on the person's request (law čl. 35) and not a 'kontrolni pregled'; the sentence before it uses 'kontrolne preglede' for children, so the words differ. **The rulebook 41/25 (title only) was not read** and may regulate check-ups. Record: documentation/leads/mh-1587-medical-assessment.md.",
+  "found_in": "MH-1587",
+  "found_at": "2026-12-25"
+}

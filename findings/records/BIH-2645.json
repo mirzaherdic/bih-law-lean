@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2645",
+  "title": "Loss of sight in one eye while the other sees 0,6: 30 % by the point on the loss of sight in one eye (FBiH Lista invaliditeta 63/21, point 89) vs 40 % by the table of visual acuity (point 90)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "Prilog tač. 89",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "Gubitak vida na jednom oku, VO na tom oku manja od 0,05, a na drugom oku veća od 0,5 | 30%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "Prilog tač. 90",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "0,6-0,7 | ø | 10% | 10% | 20% | 20% | 20% | 30% | 30% | 40%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "Prilog tač. 90",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "Oštrina vida: BOLJE OKO \\ SLABIJE OKO | 0,5 | 0,4 | 0,3 | 0,2 | 0,1 | 0,08 | 0,05 | 0,02 | 0,00 (T.O. u %)"
+    }
+  ],
+  "explanation": "Who: a person blind in one eye (0,00) whose better eye reaches 0,6 or 0,7 with correction. Point 89 covers every such person: the lost eye is under 0,05 and the other over 0,5, so 30 %. The table printed under point 90 gives 40 % in the row 0,6–0,7 and the column 0,00. A second cell clashes too: the better eye at 0,8–1,0 and the other at 0,02 is 20 % in the table, 30 % by point 89. One damage gets one percentage. Same act and day. Priority is unclear: point 89 is one case inside the table's whole range, each cell of the table is one case inside point 89. Doubts: (1) if the cells are compared one by one, the narrower cell prevails and the pair is settled, but then point 89 keeps only the cells where it says the same as the table; (2) if the table serves only point 90 (damage of both eyes), nothing clashes, yet it has cells for a better eye of 0,8–1,0, and its heading speaks of damage to sight in general. Record: documentation/leads/mh-1587-medical-assessment.md.",
+  "found_in": "MH-1587",
+  "found_at": "2026-12-25"
+}

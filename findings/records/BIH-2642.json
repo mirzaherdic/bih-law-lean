@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2642",
+  "title": "First application for the status of war invalid after 10 September 2021: the percentage is set by the rulebook 41/04 and its Lista procenta vojnog invaliditeta (FBiH Pravilnik o utvrđivanju procenta vojnog invaliditeta čl. 2) vs the Lista invaliditeta applies to first applicants 'u bilo kojoj oblasti invaliditeta' (Lista invaliditeta 63/21 čl. 1 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o utvrđivanju procenta vojnog invaliditeta",
+      "gazette": "Službene novine Federacije BiH 41/04 (17/13, 34/18 not included)",
+      "article": "čl. 2",
+      "url": "https://web.archive.org/web/20220106210037id_/https://fmbi.gov.ba/wp-content/uploads/2004/05/Pravilnik-o-utvrdjivanju-procenta-invaliditeta-i-Lista-procenta.pdf",
+      "quote": "Procenat vojnog invaliditeta utvrđuje se na osnovu odredaba ovog pravilnika i Liste procenta vojnog invaliditeta"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "čl. 1 st. 3",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "Za lica koja prvi put podnose zahtjev za ostvarivanje prava u bilo kojoj oblasti invaliditeta primjenjuje se ova Lista invaliditeta."
+    }
+  ],
+  "explanation": "Who: whoever assesses a veteran who applies for the first time. The lists give different figures for the same damage: one hand amputated is 70 % in the military List (point 36) and 60 % in the List 63/21 (point 2 a), one lost eye 50 % (point 156) and 40 % (point 88). The groups of the veterans' law, and with them the amount, go by the percentage. List 63/21 čl. 1 st. 1 names the military rulebook among those that stay for earlier beneficiaries, so st. 3 clearly means veterans too (rulebook 63/21 čl. 1, 'boračko-invalidske zaštite'). Both are bylaws: the later one is general, the earlier one special, so the two rules of priority point opposite ways. The rulebook 41/04 rests on the veterans' law čl. 55 and was made by the Minister; the List was made by the Institute's Management Board with that ministry's consent. The scope 'law_vs_bylaw' is used as for other pairs of bylaws; both norms have the rank of a bylaw. **Do not certify yet: the amendments 17/13 and 34/18 of the rulebook 41/04 were not found, and the text is the Ministry's copy, not the gazette page.** Doubts: (1) the later List may be meant to replace the older one for new cases by its own words, which would settle the pair; (2) a board of the Institute may lack the power to displace a minister's rulebook. Record: documentation/leads/mh-1587-medical-assessment.md.",
+  "found_in": "MH-1587",
+  "found_at": "2026-12-25"
+}

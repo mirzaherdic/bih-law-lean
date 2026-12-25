@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2651",
+  "title": "Stiff knee whose extension falls short by exactly 60 degrees: 40 % for '30-60 stepeni' vs 50 % for '60-90 stepeni' (FBiH Lista invaliditeta 63/21, note after point 46)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "Prilog napomena@8",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "Nepovoljan položaj ukočenosti koljena je ako ekstenzija zaostaje 30-60 stepeni kada se utvrđuje procenat od 40%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "Prilog napomena@8",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "kada ekstenzija zaostaje 60-90 stepeni kada se utvrđuje procenat 50%"
+    }
+  ],
+  "explanation": "Who: a person with an ankylosis of one knee in an unfavourable position (point 42 e, 40–60 %). The note fixes the figure inside that range by the angle: 40 % from 30 to 60 degrees, 50 % from 60 to 90. At 60 degrees both apply. Boundary shared by two bands of one point, as in BIH-0272 and BIH-0639. Same act and day, no priority rule. At 30 degrees nothing clashes (30–40 % and 40 % meet), and at 90 the last band says 'više od 90'. Doubt: angles are measured roughly, so the physician has room in fact, not in the text. Record: documentation/leads/mh-1587-medical-assessment.md.",
+  "found_in": "MH-1587",
+  "found_at": "2026-12-25"
+}

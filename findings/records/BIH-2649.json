@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2649",
+  "title": "Badly healed fracture of the thigh bone with the leg shortened by exactly 7 cm: 30–40 % for '4-7 cm' vs 50–60 % for '7 cm i više' (FBiH Lista invaliditeta 63/21, point 47 b and c)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "Prilog tač. 47",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "b) Sa skraćenjem noge 4-7 cm (ako postoji kontraktura susjednih zglobova i deformitet kosti procenat se uvećava za 10-20%) | 30-40%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "Prilog tač. 47",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "c) Skraćenje noge 7 cm i više (ako postoji uz skraćenje noge deformitet kosti ili kontraktura susjednih zglobova procenat se uvećava za 10-30%) | 50-60%"
+    }
+  ],
+  "explanation": "Who: a person whose leg is 7 cm shorter after a fracture of the thigh bone, without contracture or deformity (with them the increases could make the ranges meet). Item b) reaches 7 cm, item c) begins at 7 cm; 40 % is the most in b), 50 % the least in c). Boundary shared by two bands of one point, as in BIH-0272 and BIH-0639. Same act and day, no priority rule. The military List (41/04, points 110 and 111) shows the clean form: 'preko 3 do 6 cm', 'preko 6 cm'. Doubt: '4-7' may be meant as 'under 7', since c) says 'i više'. Record: documentation/leads/mh-1587-medical-assessment.md.",
+  "found_in": "MH-1587",
+  "found_at": "2026-12-25"
+}

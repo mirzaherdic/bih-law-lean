@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **874** (cross-checked: **874**) · Candidates: **919** · Rejected: **583**
+Certified: **874** (cross-checked: **874**) · Candidates: **933** · Rejected: **583**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -16296,6 +16296,17 @@ Who: a person who survived sexual violence in the war and asks for the status of
 - **Federation of BiH**, Pravilnik o radu Komisije za davanje stručnog mišljenja radi utvrđivanja statusa posebne kategorije civilnih žrtava rata, čl. 5 st. 1 tač. g (Službene novine Federacije BiH 5/24) [source](https://api.fmrsp.gov.ba/files/f1b2825c-3189-44e0-9726-18ace93579f5)
   > kopiju izjave o preživljenom seksualnom zlostavljanju i silovanju datu akreditovanom udruženju prilikom dobijanja uvjerenja iz tačke f) ovog stava
 
+### BIH-2642 · First application for the status of war invalid after 10 September 2021: the percentage is set by the rulebook 41/04 and its Lista procenta vojnog invaliditeta (FBiH Pravilnik o utvrđivanju procenta vojnog invaliditeta čl. 2) vs the Lista invaliditeta applies to first applicants 'u bilo kojoj oblasti invaliditeta' (Lista invaliditeta 63/21 čl. 1 st. 3)
+
+Severity: high · Kind: duty conflict · Scope: law vs bylaw
+
+Who: whoever assesses a veteran who applies for the first time. The lists give different figures for the same damage: one hand amputated is 70 % in the military List (point 36) and 60 % in the List 63/21 (point 2 a), one lost eye 50 % (point 156) and 40 % (point 88). The groups of the veterans' law, and with them the amount, go by the percentage. List 63/21 čl. 1 st. 1 names the military rulebook among those that stay for earlier beneficiaries, so st. 3 clearly means veterans too (rulebook 63/21 čl. 1, 'boračko-invalidske zaštite'). Both are bylaws: the later one is general, the earlier one special, so the two rules of priority point opposite ways. The rulebook 41/04 rests on the veterans' law čl. 55 and was made by the Minister; the List was made by the Institute's Management Board with that ministry's consent. The scope 'law_vs_bylaw' is used as for other pairs of bylaws; both norms have the rank of a bylaw. **Do not certify yet: the amendments 17/13 and 34/18 of the rulebook 41/04 were not found, and the text is the Ministry's copy, not the gazette page.** Doubts: (1) the later List may be meant to replace the older one for new cases by its own words, which would settle the pair; (2) a board of the Institute may lack the power to displace a minister's rulebook. Record: documentation/leads/mh-1587-medical-assessment.md.
+
+- **Federation of BiH**, Pravilnik o utvrđivanju procenta vojnog invaliditeta, čl. 2 (Službene novine Federacije BiH 41/04 (17/13, 34/18 not included)) [source](https://web.archive.org/web/20220106210037id_/https://fmbi.gov.ba/wp-content/uploads/2004/05/Pravilnik-o-utvrdjivanju-procenta-invaliditeta-i-Lista-procenta.pdf)
+  > Procenat vojnog invaliditeta utvrđuje se na osnovu odredaba ovog pravilnika i Liste procenta vojnog invaliditeta
+- **Federation of BiH**, Lista invaliditeta, čl. 1 st. 3 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Za lica koja prvi put podnose zahtjev za ostvarivanje prava u bilo kojoj oblasti invaliditeta primjenjuje se ova Lista invaliditeta.
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -24969,6 +24980,106 @@ Who: a foster carer who keeps living in their own home and looks after, say, an 
 - **Federation of BiH**, Pravilnik o stambenim i materijalnim uslovima za obavljanje hraniteljstva u Federaciji Bosne i Hercegovine, čl. 3 st. 4 (Službene novine Federacije BiH 31/18) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/31_18.pdf)
   > Stambeni prostor koji hranitelj koristi za stanovanje i prostor za smještaj hranjenika moraju predstavljati jednu građevinsku cjelinu sa zajedničkim ulazom.
 
+### BIH-2640 · Person who had a disability right before 10 September 2021 and asks for a new assessment after it: the new rulebook and its List apply to every later request (FBiH Pravilnik o medicinskom vještačenju 63/21 čl. 41 st. 2, 18 st. 1) vs the earlier rulebooks and the List 32/10 stay in use 'u svim postupcima' (Lista invaliditeta 63/21 čl. 1 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the Institute's physician and a beneficiary whose right dates from before 10 September 2021 (30 days after 11 August 2021), for example a person assessed under the List 32/10 who asks for a new assessment in 2022 because the condition got worse. The rulebook goes by the date of the request: a request filed after its entry into force is assessed under the rulebook, so by the List U.O. 10/21 (čl. 41 st. 2, 18 st. 1). The List goes by the person: for whoever had acquired rights, all earlier rulebooks stay in use in all procedures, the List 32/10 named among them. One percentage has to be given, by one list. Rulebook čl. 43 even ends the List 32/10 that List čl. 1 keeps in use. Same body, same day, same rank, and the List is part of the rulebook (čl. 6 st. 3, 42). Neither rule is the narrower one: čl. 41 st. 2 also covers first applicants, List čl. 1 st. 1 also requests filed earlier. Doubts: (1) čl. 1 may be read as the special rule for earlier beneficiaries, with čl. 41 st. 2 left for the rest (List čl. 1 st. 3); then the pair is settled; (2) čl. 41 st. 2 may mean the rules of procedure only, but 'odredbe ovog Pravilnika' has no such limit. The reverse case, a first request filed before that day (čl. 41 st. 1 against List čl. 1 st. 3), is weaker and not claimed. Record: documentation/leads/mh-1587-medical-assessment.md.
+
+- **Federation of BiH**, Pravilnik o jedinstvenim kriterijima i pravilima postupka medicinskog vještačenja zdravstvenog stanja, čl. 41 st. 2 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Na zahtjeve podnesene nakon stupanja na snagu ovog Pravilnika primjenjivati će se odredbe ovog Pravilnika.
+- **Federation of BiH**, Pravilnik o jedinstvenim kriterijima i pravilima postupka medicinskog vještačenja zdravstvenog stanja, čl. 18 st. 1 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Ocjena nakon medicinskog vještačenja, kada se prava ostvaruju na osnovu stepena tjelesnog oštećenja, izražava se u procentima prema Listi invaliditeta broj U.O. 10/21 od 20.05.2021. godine koja čini sastavni dio ovog Pravilnika.
+- **Federation of BiH**, Lista invaliditeta, čl. 1 st. 1 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Za lica korisnike prava u Federaciji Bosne i Hercegovine koji su svoja prava stekli do dana stupanja na snagu ove Liste invaliditeta u svim postupcima u primjeni ostaju svi pravilnici koji su bili na snazi do donošenja ove Liste invaliditeta
+
+### BIH-2641 · Re-assessment of a person with disability whose benefit dates from before 10 September 2021: the percentage is set by unified rules 'za sva lica sa invaliditetom' and the current List (FBiH law 13/25 čl. 32 st. 1–2) vs the earlier rulebooks and the List 32/10 stay in use for them (Lista invaliditeta 63/21 čl. 1 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Who: the Institute and a person who gained the disability benefit under the earlier law (36/99) before 10 September 2021 and is assessed again under the law 13/25, for example after two years or a worsening (čl. 35). The law wants one set of rules for all persons with disabilities and names the List that is part of the rulebook on unified criteria. The List itself keeps the List 32/10 and the rulebook 73/10 for this person 'u svim postupcima'. The two lists are different acts, and only one can give the percentage on which the 90 % threshold of čl. 16 is judged. A bylaw against a later law is not settled. Doubts: (1) the law refers to the List as it stands, so its čl. 1 may come along with the reference, and čl. 1 then sends back to the older list by the law's own will; against it stands 'jedinstvenih … za sva lica'; (2) 'bez obzira na uzrok' may show that st. 1 only removes differences by cause; (3) the text of the List 32/10 is not in the corpus, so no percentage is compared. **Not read: the rulebooks 78/21 and 41/25 on assessing the damage to the organism of persons with disabilities, known by title only; 41/25 is later than the law and may settle the point.** Read them before certifying. Record: documentation/leads/mh-1587-medical-assessment.md.
+
+- **Federation of BiH**, Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine, čl. 32 st. 1 (Službene novine Federacije BiH 13/25, 36/26) [source](https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00)
+  > Procenat invaliditeta, u smislu člana 16. ovog zakona, utvrđuje se na osnovu jedinstvenih pravila, kriterija i procedura, za sva lica sa invaliditetom bez obzira na uzrok nastanka invaliditeta.
+- **Federation of BiH**, Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine, čl. 32 st. 2 (Službene novine Federacije BiH 13/25, 36/26) [source](https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00)
+  > Ocjenu o procentu invaliditeta iz stava (1) ovog člana, donosi Institut na osnovu Pravilnika o jedinstvenim kriterijima i pravilima postupka za medicinsko vještačenje i Liste invaliditeta, koja je njegov sastavni dio.
+- **Federation of BiH**, Lista invaliditeta, čl. 1 st. 1 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Za lica korisnike prava u Federaciji Bosne i Hercegovine koji su svoja prava stekli do dana stupanja na snagu ove Liste invaliditeta u svim postupcima u primjeni ostaju svi pravilnici koji su bili na snazi do donošenja ove Liste invaliditeta
+
+### BIH-2643 · Appeal against a decision on a disability benefit that disputes the Institute's assessment: the decision is due within 30 days (FBiH Zakon o upravnom postupku čl. 244 st. 1) vs it needs a new finding of the Institute (law 13/25 čl. 30 st. 1), for which the rulebook gives up to 60 days (Pravilnik o medicinskom vještačenju 63/21 čl. 27 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Who: the Federal Ministry of Labour and Social Policy, the Institute and the person who appeals. The Ministry must decide and serve the decision within 30 days of the appeal; a special regulation can only shorten that. Where the appeal is about the assessment it must first obtain a second-instance finding, and the Institute may lawfully take 60 days. Witness: an appeal handed in on 1 March and with the Institute on 5 March, a finding given lawfully on 25 April: the Ministry had to decide by 31 March and could not. The law 13/25 applies the ZUP wherever it has no rule of its own (čl. 6) and sets no time for the appeal. Shape of BIH-2627 and BIH-1150. The same holds for civilian victims of war (law 60/23 čl. 5; rulebook 27/24 čl. 4), not claimed here because the amendment 7/25 to 27/24 is missing. A bylaw against a law is not settled. Doubts: (1) 'u pravilu najduže 60 dana' lets the Institute be faster, so both can be kept when it is; the clash is on the days the rulebook allows and the ZUP does not; (2) the time of the rulebook binds the Institute, that of the ZUP the Ministry; (3) the time of the finding could be thought not to run against the body, but the ZUP has no such rule for appeals. Record: documentation/leads/mh-1587-medical-assessment.md.
+
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 244 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Rješenje o žalbi mora se donijeti i dostaviti stranci što prije, a najkasnije u roku od 30 dana računajući od dana predaje žalbe, ako posebnim propisom nije određen kraći rok.
+- **Federation of BiH**, Pravilnik o jedinstvenim kriterijima i pravilima postupka medicinskog vještačenja zdravstvenog stanja, čl. 27 st. 2 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Postupak medicinskog vještačenja u drugostepenom postupku traje u pravilu najduže 60 dana od dana prijema žalbe.
+- **Federation of BiH**, Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine, čl. 30 st. 1 (Službene novine Federacije BiH 13/25, 36/26) [source](https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00)
+  > U drugostepenom postupku po žalbi, Ministarstvo će pribaviti nalaz, ocjenu i mišljenje Instituta, ako je predmet žalbe ocjena Instituta.
+
+### BIH-2644 · Adult with epilepsy whose assessment gives a disability benefit: a check-up may be set only for a child up to 18 (FBiH law 13/25 čl. 33 st. 1) vs the condition of adults must be reviewed five years after the last assessment (Lista invaliditeta 63/21, point 81)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Who: the Institute and an adult with uncontrolled generalised seizures (point 81 e: 100 %), who has the benefit under the law 13/25. If a check-up is set, the decision becomes temporary and payment stops on its date (čl. 33 st. 2). The law gives the possibility of a check-up for a child up to 18 only; for an adult the assessment is lasting (čl. 32 st. 3). The List, which the Institute must apply (čl. 32 st. 2), requires the state of an adult with epilepsy to be reviewed after five years. The List's own rule (čl. 4) also makes the percentage permanent and allows a check-up only where a special regulation provides it. A bylaw against a later law is not settled. Doubts: (1) čl. 33 st. 1 is read a contrario; read as a rule for children that leaves adults open, there is no clash; (2) 'revizija funkcionalnog stanja' may be a new assessment on the person's request (law čl. 35) and not a 'kontrolni pregled'; the sentence before it uses 'kontrolne preglede' for children, so the words differ. **The rulebook 41/25 (title only) was not read** and may regulate check-ups. Record: documentation/leads/mh-1587-medical-assessment.md.
+
+- **Federation of BiH**, Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine, čl. 33 st. 1 (Službene novine Federacije BiH 13/25, 36/26) [source](https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00)
+  > Mogućnost kontrolnog pregleda se utvrđuje djetetu do navršene 18. godine života.
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 81 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Kod odraslih osoba zavisno od tipa epileptičnih napada i učestalosti istih potrebno je napraviti reviziju funkcionalnog stanja nakon 5. godina od posljednje ocjene.
+- **Federation of BiH**, Lista invaliditeta, čl. 4 st. 2 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > može se utvrditi kontrolni pregled, samo ako je to posebnim propisom određeno
+
+### BIH-2645 · Loss of sight in one eye while the other sees 0,6: 30 % by the point on the loss of sight in one eye (FBiH Lista invaliditeta 63/21, point 89) vs 40 % by the table of visual acuity (point 90)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: a person blind in one eye (0,00) whose better eye reaches 0,6 or 0,7 with correction. Point 89 covers every such person: the lost eye is under 0,05 and the other over 0,5, so 30 %. The table printed under point 90 gives 40 % in the row 0,6–0,7 and the column 0,00. A second cell clashes too: the better eye at 0,8–1,0 and the other at 0,02 is 20 % in the table, 30 % by point 89. One damage gets one percentage. Same act and day. Priority is unclear: point 89 is one case inside the table's whole range, each cell of the table is one case inside point 89. Doubts: (1) if the cells are compared one by one, the narrower cell prevails and the pair is settled, but then point 89 keeps only the cells where it says the same as the table; (2) if the table serves only point 90 (damage of both eyes), nothing clashes, yet it has cells for a better eye of 0,8–1,0, and its heading speaks of damage to sight in general. Record: documentation/leads/mh-1587-medical-assessment.md.
+
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 89 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Gubitak vida na jednom oku, VO na tom oku manja od 0,05, a na drugom oku veća od 0,5 | 30%
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 90 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > 0,6-0,7 | ø | 10% | 10% | 20% | 20% | 20% | 30% | 30% | 40%
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 90 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Oštrina vida: BOLJE OKO \ SLABIJE OKO | 0,5 | 0,4 | 0,3 | 0,2 | 0,1 | 0,08 | 0,05 | 0,02 | 0,00 (T.O. u %)
+
+### BIH-2646 · Hip whose movement is reduced by more than half in all directions: more than 50 % by the words of the point vs at most 50 % by the range printed beside it (FBiH Lista invaliditeta 63/21, point 49 c)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the Institute's physician and a person whose hip moves less than half of the normal range in every direction, without ankylosis. Item c) says in words that a percentage of more than 50 is set, and the column beside it gives 30 to 50 % for the whole item. No figure is both over 50 and at most 50. The words before it fit the range (30 % for a third, 40 % for a half); only the last case leaves it. Ankylosis has items of its own: d) 40 % and e) 50–70 %. Same item, so no rule of priority of time or rank. Doubts: (1) the sentence on the worst case may be the special rule and the range a summary; then it is settled, but the range is the item's own outcome, not a rule for other cases; (2) 'više od 50%' may be a slip for '50%'. Practical weight: 50 or 60 % decides rights such as those of civilian victims of war (law 60/23 čl. 18, from 60 %). Record: documentation/leads/mh-1587-medical-assessment.md.
+
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 49 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Kod smanjene pokretljivosti zgloba kuka u svim smjerovima više od jedne polovine utvrđuje se procenat više od 50%.
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 49 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > c)Teško ograničenje pokreta kod ograničenja kretnji zgloba kuka … utvrđuje se procenat više od 50%. | 30-50%
+
+### BIH-2647 · Compensated cirrhosis of the liver without clinical signs, Child-Pugh A: 30–50 % as a medium damage (FBiH Lista invaliditeta 63/21, point 183 b) vs 60 % as a severe one (point 183 c)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: a person with cirrhosis found by biopsy or an equivalent method (METAVIR IV), without clinical manifestations, whose laboratory values give Child-Pugh class A. Item b) names exactly this state, 'ciroza bez kliničkih manifestacija', and gives 30–50 %. Item c) gives 60 % for compensated cirrhosis of class A or a MELD score under 12, with no further condition; varices and other signs lead to item e). Cirrhosis without clinical signs is compensated, so the person fits both, and 60 % is outside 30–50 %. Same act and day. Doubts: (1) b) might be the special case of c); but c) also takes in a compensated cirrhosis by MELD alone, and b) a cirrhosis without signs whose laboratory class is not A, so neither contains the other for certain; if b) is contained in c), the pair is settled; (2) the words 'compensated' and 'Child-Pugh A' are medical terms not defined in the List: that the two states overlap is general medical knowledge, not a text in the corpus, and must be stated as an assumption in the proof. Record: documentation/leads/mh-1587-medical-assessment.md.
+
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 183 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Bilo koja jetrena bolest sa stepenom fibroze jetre METAVIR IV (ciroza bez kliničkih manifestacija ciroze)
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 183 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > c) Teško oštećenje funkcije jetre (Ciroza jetra kompenzovana Child-Pugh A ili MELD<12) | 60%
+
+### BIH-2648 · Injury of the skull with loss of cognitive function and dementia, MMSE score 22: 20–30 % as an injury of the skull (FBiH Lista invaliditeta 63/21, point 80 a) vs 40 % as a dementia after damage to the brain (point 204)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: a person with a brain injury, mild neurasthenic complaints and a dementia confirmed by CT or MR, who scores 22 on the MMSE. Point 80 takes injuries of the skull with damage to cognitive functions and sorts them by the score; point 204 takes dementias 'nakon vaskularnih ili drugih oštećenja mozga', also by the score. At 22 the first gives at most 30 %, the second 40 %. The scales part again at the other end: a score of 5 is 70–90 % in point 80 c) and 100 % in point 210. Same act and day; each point has a condition the other lacks (injury and neurasthenic complaints; dementia with atrophy on the scan), so neither is special. Doubts: (1) they may be two damages of one person, joined under čl. 6 (the greater raised by up to 20); but the same cognitive loss would then be counted twice; (2) the physician may choose the point by the leading diagnosis, which the List does not say. A score of 14 has no band in point 80 ('15-21', 'manja od 14'); analogy (čl. 7) can fill it, so no gap is claimed. Record: documentation/leads/mh-1587-medical-assessment.md.
+
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 80 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > a) blagi oblik ( neznatno i lako oštećenje kognitivnih funkcija MMSE 22-25, lake neurastenične tegobe ) | 20-30%
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 204 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Demencije i trajni poremećaji ličnosti nakon vaskularnih ili drugih oštećenja mozga
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 204 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > ocjena na MMSE 21-22 | 40%
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -29950,6 +30061,61 @@ Who: the centre for social work that keeps the data on a carer or a person in ca
   > Centar je obavezan sve promjene unijeti u Bazu podataka i o tim promjenama dužan je obavijestiti kantonalno ministarstvo nadležno za oblast socijalne i dječije zaštite i Ministarstvo u roku osam dana od dana nastale promjene.
 - **Federation of BiH**, Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine, čl. 26 st. 2 (Službene novine Federacije BiH 19/17) [source](https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html)
   > hranitelj, odnosno potencijalni hranitelj dužan je najkasnije u roku pet dana od nastanka, odnosno saznanja za promjenu okolnosti obavijestiti nadležni centar
+
+### BIH-2649 · Badly healed fracture of the thigh bone with the leg shortened by exactly 7 cm: 30–40 % for '4-7 cm' vs 50–60 % for '7 cm i više' (FBiH Lista invaliditeta 63/21, point 47 b and c)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: a person whose leg is 7 cm shorter after a fracture of the thigh bone, without contracture or deformity (with them the increases could make the ranges meet). Item b) reaches 7 cm, item c) begins at 7 cm; 40 % is the most in b), 50 % the least in c). Boundary shared by two bands of one point, as in BIH-0272 and BIH-0639. Same act and day, no priority rule. The military List (41/04, points 110 and 111) shows the clean form: 'preko 3 do 6 cm', 'preko 6 cm'. Doubt: '4-7' may be meant as 'under 7', since c) says 'i više'. Record: documentation/leads/mh-1587-medical-assessment.md.
+
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 47 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > b) Sa skraćenjem noge 4-7 cm (ako postoji kontraktura susjednih zglobova i deformitet kosti procenat se uvećava za 10-20%) | 30-40%
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 47 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > c) Skraćenje noge 7 cm i više (ako postoji uz skraćenje noge deformitet kosti ili kontraktura susjednih zglobova procenat se uvećava za 10-30%) | 50-60%
+
+### BIH-2650 · Badly healed fracture of the lower leg with a shortening of exactly 7 cm: 40 % for '4 - 7 cm' vs 50–60 % for '7 - 12 cm' (FBiH Lista invaliditeta 63/21, point 39 b)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: a person with a badly healed fracture of one lower leg that is 7 cm shorter. Both indents of item b) name 7 cm; the first gives 40 %, the second at least 50 %. Boundary shared by two bands of one point, as in BIH-0272 and BIH-0639. Same act and day, no priority rule. Same defect as point 47. Doubt: the higher band may be read as beginning above 7 cm; the text does not say which band keeps the common value. Record: documentation/leads/mh-1587-medical-assessment.md.
+
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 39 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > - sa skraćenjem od 4 - 7 cm | 40%
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 39 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > - sa skraćenjem od 7 - 12 cm ( ako je potkoljenica afunkcionalna cijeni se u visini 60% ) | 50-60%
+
+### BIH-2651 · Stiff knee whose extension falls short by exactly 60 degrees: 40 % for '30-60 stepeni' vs 50 % for '60-90 stepeni' (FBiH Lista invaliditeta 63/21, note after point 46)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: a person with an ankylosis of one knee in an unfavourable position (point 42 e, 40–60 %). The note fixes the figure inside that range by the angle: 40 % from 30 to 60 degrees, 50 % from 60 to 90. At 60 degrees both apply. Boundary shared by two bands of one point, as in BIH-0272 and BIH-0639. Same act and day, no priority rule. At 30 degrees nothing clashes (30–40 % and 40 % meet), and at 90 the last band says 'više od 90'. Doubt: angles are measured roughly, so the physician has room in fact, not in the text. Record: documentation/leads/mh-1587-medical-assessment.md.
+
+- **Federation of BiH**, Lista invaliditeta, Prilog napomena@8 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Nepovoljan položaj ukočenosti koljena je ako ekstenzija zaostaje 30-60 stepeni kada se utvrđuje procenat od 40%
+- **Federation of BiH**, Lista invaliditeta, Prilog napomena@8 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > kada ekstenzija zaostaje 60-90 stepeni kada se utvrđuje procenat 50%
+
+### BIH-2652 · Loss of hearing of exactly 70 % by Fowler: 40 % for '70-90%' vs 30 % for '60-70%' (FBiH Lista invaliditeta 63/21, point 115 e and f)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: a person whose total loss of hearing is 70 % by Fowler. Both items name 70. The point shares every other limit too: 60 % (30 or 20 %), 90 % (60 or 40 %, items d and e) and 95 % (70 or 60 %, items c and d). Boundary shared by two bands of one point, as in BIH-0272 and BIH-0639. Same act and day, no priority rule. The military List (41/04, point 174 a) avoids it at this place: 'preko 70 a do 90%'. Doubt: at 90 and 95 the items also differ in words ('obostrano teško', 'potpuni gubitak'), so only 70 and 60 are free of it. Record: documentation/leads/mh-1587-medical-assessment.md.
+
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 115 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > e) Ukupan gubitak sluha po Fowleru 70-90% | 40%
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 115 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > f) Ukupan gubitak sluha po Fowleru 60-70% | 30%
+
+### BIH-2653 · Badly healed fracture of the lower jaw with the mouth opening exactly 20 mm: 20–30 % for '30 i 20 mm' vs 40–50 % for '20 i 10 mm' (FBiH Lista invaliditeta 63/21, points 84 and 85)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: a person with a fracture of the lower jaw who can open the mouth 20 mm. Point 84 gives at most 30 %, point 85 at least 40 %. Boundary shared by two bands of one point, as in BIH-0272 and BIH-0639. Same act and day, no priority rule. The military List (41/04, point 153) has the same bands with 'između'. Doubt: '30 i 20 mm' is short for 'between 30 and 20 mm', and a strict 'between' would leave 20 mm in neither band, a gap that analogy (čl. 7) fills. Record: documentation/leads/mh-1587-medical-assessment.md.
+
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 84 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Prijelom donje vilice sa ograničenjem otvaranja usta 30 i 20 mm | 20-30%
+- **Federation of BiH**, Lista invaliditeta, Prilog tač. 85 (Službene novine Federacije BiH 63/21) [source](https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40)
+  > Prijelom donje vilice sa ograničenjem otvaranja usta 20 i 10 mm | 40-50%
 
 ## Rejected candidates
 

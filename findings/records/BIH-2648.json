@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2648",
+  "title": "Injury of the skull with loss of cognitive function and dementia, MMSE score 22: 20–30 % as an injury of the skull (FBiH Lista invaliditeta 63/21, point 80 a) vs 40 % as a dementia after damage to the brain (point 204)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "Prilog tač. 80",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "a) blagi oblik ( neznatno i lako oštećenje kognitivnih funkcija MMSE 22-25, lake neurastenične tegobe ) | 20-30%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "Prilog tač. 204",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "Demencije i trajni poremećaji ličnosti nakon vaskularnih ili drugih oštećenja mozga"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "Prilog tač. 204",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "ocjena na MMSE 21-22 | 40%"
+    }
+  ],
+  "explanation": "Who: a person with a brain injury, mild neurasthenic complaints and a dementia confirmed by CT or MR, who scores 22 on the MMSE. Point 80 takes injuries of the skull with damage to cognitive functions and sorts them by the score; point 204 takes dementias 'nakon vaskularnih ili drugih oštećenja mozga', also by the score. At 22 the first gives at most 30 %, the second 40 %. The scales part again at the other end: a score of 5 is 70–90 % in point 80 c) and 100 % in point 210. Same act and day; each point has a condition the other lacks (injury and neurasthenic complaints; dementia with atrophy on the scan), so neither is special. Doubts: (1) they may be two damages of one person, joined under čl. 6 (the greater raised by up to 20); but the same cognitive loss would then be counted twice; (2) the physician may choose the point by the leading diagnosis, which the List does not say. A score of 14 has no band in point 80 ('15-21', 'manja od 14'); analogy (čl. 7) can fill it, so no gap is claimed. Record: documentation/leads/mh-1587-medical-assessment.md.",
+  "found_in": "MH-1587",
+  "found_at": "2026-12-25"
+}

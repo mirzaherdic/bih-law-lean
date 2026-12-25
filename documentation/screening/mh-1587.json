@@ -1,0 +1,248 @@
+{
+ "issue": "MH-1587",
+ "kind": "sweep",
+ "title": "FBiH rulebook on medical assessment with the Lista invaliditeta (63/21) and the war invalids' rulebooks (41/04), within themselves, against each other, the laws 13/25 and 60/23, the rulebook 27/24 and the ZUP",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-jedinstvenim-kriterijima-i-pravilima-postupka-medicinskog-vjestacenja-zdravstvenog-stanja",
+   "fingerprint": "6a8415934d3a92a0f8c52f9d2a1140f4a922e9e2b8934005ab0e4ead909749bd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/lista-invaliditeta",
+   "fingerprint": "717a3e539ee9564fe03f00ce0274f86c30adfd10c23deb5db1612255156b7886",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-dodatku-za-njegu-i-pomoc-od-strane-drugog-lica-vojnih-invalida",
+   "fingerprint": "437449ef00d44145952c58612bca9339b8820a1030b0daf5e2b181baf6f5a936",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-ortopedskom-dodatku-vojnih-invalida",
+   "fingerprint": "54c84f670e7707ddfeaf39dade2c2786fdc38723446ec76014e321fdf67f4b1f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta",
+   "fingerprint": "1f471283900d31cf32d5b76a569468118ba1b9c4a899f415394db10893e74551",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "63/21 čl. 1–43, 45",
+     "List čl. 1–14, Prilog tač. 1–252 and notes",
+     "care rulebook 41/04 čl. 1–7",
+     "orthopaedic rulebook 41/04 čl. 1–4 (without 15/13)",
+     "military rulebook 41/04 čl. 1–19, Prilog tač. 1–308 and notes (without 17/13, 34/18)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1587-medical-assessment.md"
+    ],
+    "note": "All five acts read whole, both lists point by point, against each other, the law 13/25 (whole), 60/23 čl. 5–30, 27/24 (whole) and the ZUP articles named in the leads file; every lead of MH-1571 and MH-1586 settled there or passed on to MH-1608, which searches the veterans' law. Missing texts: 17/13, 34/18, 15/13, 7/25, 78/21, 41/25.",
+    "findings": [
+     "BIH-2640",
+     "BIH-2641",
+     "BIH-2642",
+     "BIH-2643",
+     "BIH-2644",
+     "BIH-2645",
+     "BIH-2646",
+     "BIH-2647",
+     "BIH-2648",
+     "BIH-2649",
+     "BIH-2650",
+     "BIH-2651",
+     "BIH-2652",
+     "BIH-2653"
+    ],
+    "related": [
+     "BIH-2589",
+     "BIH-2594",
+     "BIH-2627"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "orthopaedic rulebook čl. 1",
+     "care rulebook čl. 2–4",
+     "63/21 čl. 9, 19–22"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1587-medical-assessment.md"
+    ],
+    "note": "Kinds of damage sorted into degrees and kinds of procedure: the cases are medical descriptions that overlap by their meaning (loss of function, amputation), which no feature decides. Not searched by the tool; read by hand.",
+    "acts": [
+     "fbih/pravilnik-o-jedinstvenim-kriterijima-i-pravilima-postupka-medicinskog-vjestacenja-zdravstvenog-stanja",
+     "fbih/pravilnik-o-dodatku-za-njegu-i-pomoc-od-strane-drugog-lica-vojnih-invalida",
+     "fbih/pravilnik-o-ortopedskom-dodatku-vojnih-invalida"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-1587-medical-assessment.md"
+    ],
+    "note": "The two lists sort by medical findings and measures, not by yes/no features or a small set of categories; the measures are under threshold_grid.",
+    "acts": [
+     "fbih/lista-invaliditeta",
+     "fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "List Prilog tač. 39, 47, 80, 84, 85, 89, 90, 115, 147, 198–200, 203–210, 213, 221 and napomena@8",
+     "List čl. 6",
+     "military rulebook čl. 4–9, Prilog",
+     "orthopaedic rulebook čl. 1",
+     "63/21 čl. 24, 25, 27, 31, 36"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1587-medical-assessment.md"
+    ],
+    "note": "triage.py: 5 eligible groups (List and military List Prilog: percent, period; orthopaedic čl. 1: percent). run.py takes no annex entry ('Prilog tač. N') as a citation and no measure in cm, mm, degrees, points of a test or per cent; čl. 6 is a computed value; the times of 63/21 are one act each. Not searched by the tool. Bands compared by hand, limit by limit: the shared limits are candidates listed under semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "63/21 čl. 1–43, 45",
+     "List čl. 1–14, Prilog tač. 1–252 and notes",
+     "care rulebook 41/04 čl. 1–7",
+     "orthopaedic rulebook 41/04 čl. 1–4 (without 15/13)",
+     "military rulebook 41/04 čl. 1–19, Prilog tač. 1–308 and notes (without 17/13, 34/18)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1587-medical-assessment.md"
+    ],
+    "note": "Every condition read. Chopart with 100 % (orthopaedic čl. 1) is met through the raise of the military rulebook čl. 5; the empty cell 0,00 / 0,02 of point 90 is no rule.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "63/21 čl. 1–43, 45",
+     "List čl. 1–14, Prilog tač. 1–252 and notes",
+     "care rulebook 41/04 čl. 1–7",
+     "orthopaedic rulebook 41/04 čl. 1–4 (without 15/13)",
+     "military rulebook 41/04 čl. 1–19, Prilog tač. 1–308 and notes (without 17/13, 34/18)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1587-medical-assessment.md"
+    ],
+    "note": "Every duty read with its time and papers. 13/25 čl. 31 st. 3 (a final finding with the request) can be met by a first-instance finding without objection; point 79 on 90 % is taken over by point 78. The times of the appeal are recorded as a duty conflict.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "63/21 čl. 1–43, 45",
+     "List čl. 1–14, Prilog tač. 1–252 and notes",
+     "care rulebook 41/04 čl. 1–7",
+     "orthopaedic rulebook 41/04 čl. 1–4 (without 15/13)",
+     "military rulebook 41/04 čl. 1–19, Prilog tač. 1–308 and notes (without 17/13, 34/18)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1587-medical-assessment.md"
+    ],
+    "note": "definitions.py: 4 definitions, no circle; the one term defined twice (bataljak neprikladan za protezu, points 41 and 51) has the same text. List čl. 3 and the military List's sight under 0,05 are used in one meaning.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-jedinstvenim-kriterijima-i-pravilima-postupka-medicinskog-vjestacenja-zdravstvenog-stanja corpus/fbih/lista-invaliditeta corpus/fbih/pravilnik-o-dodatku-za-njegu-i-pomoc-od-strane-drugog-lica-vojnih-invalida corpus/fbih/pravilnik-o-ortopedskom-dodatku-vojnih-invalida corpus/fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "63/21 čl. 1–43, 45",
+     "List čl. 1–14, Prilog tač. 1–252 and notes",
+     "care rulebook 41/04 čl. 1–7",
+     "orthopaedic rulebook 41/04 čl. 1–4 (without 15/13)",
+     "military rulebook 41/04 čl. 1–19, Prilog tač. 1–308 and notes (without 17/13, 34/18)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1587-medical-assessment.md"
+    ],
+    "note": "Read against the domains of 63/21 čl. 1, List čl. 2 and the care, orthopaedic and military rulebooks čl. 1. Damages and values the lists leave out are covered by analogy (List čl. 7, military rulebook čl. 15); disagreement of two physicians by ZUP čl. 188, 189. The gaps already recorded on these acts (BIH-2590, 2598, 2631) lie in the laws that use them.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "63/21 čl. 41, 43, 45",
+     "List čl. 1, 14",
+     "care rulebook čl. 5–7",
+     "orthopaedic rulebook čl. 2–4",
+     "military rulebook čl. 17–19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1587-medical-assessment.md"
+    ],
+    "note": "63/21 and the List in force 10. 9. 2021, the 41/04 rulebooks 1. 8. 2004, 13/25 1. 3. 2025. The transitional rules of 63/21 and of the List collide with each other, with 13/25 and with the military rulebook. The other candidates govern together since the later date.",
+    "findings": [
+     "BIH-2640",
+     "BIH-2641",
+     "BIH-2642"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-1587-medical-assessment.md"
+    ],
+    "note": "No shares or quotas of one whole: percentages of damage are not parts of a sum (63/21 čl. 18 st. 3, military rulebook čl. 4)."
+   }
+  ]
+ }
+}

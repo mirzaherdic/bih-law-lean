@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2653",
+  "title": "Badly healed fracture of the lower jaw with the mouth opening exactly 20 mm: 20–30 % for '30 i 20 mm' vs 40–50 % for '20 i 10 mm' (FBiH Lista invaliditeta 63/21, points 84 and 85)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "Prilog tač. 84",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "Prijelom donje vilice sa ograničenjem otvaranja usta 30 i 20 mm | 20-30%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "Prilog tač. 85",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "Prijelom donje vilice sa ograničenjem otvaranja usta 20 i 10 mm | 40-50%"
+    }
+  ],
+  "explanation": "Who: a person with a fracture of the lower jaw who can open the mouth 20 mm. Point 84 gives at most 30 %, point 85 at least 40 %. Boundary shared by two bands of one point, as in BIH-0272 and BIH-0639. Same act and day, no priority rule. The military List (41/04, point 153) has the same bands with 'između'. Doubt: '30 i 20 mm' is short for 'between 30 and 20 mm', and a strict 'between' would leave 20 mm in neither band, a gap that analogy (čl. 7) fills. Record: documentation/leads/mh-1587-medical-assessment.md.",
+  "found_in": "MH-1587",
+  "found_at": "2026-12-25"
+}

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1587 · FBiH rulebook on medical assessment with the Lista invaliditeta (63/21) and the war invalids' rulebooks 41/04 searched; 14 candidates (BIH-2640 to 2653); leads on the veterans' law passed to MH-1608; MH-1925 looks for the rulebooks 41/25 and 78/21
 - 2026-12-25 · MH-1593 · Cross-checked five cantonal bars on convicted persons against the FBiH Krivični zakon čl. 117, 119, 121: BIH-1792 to BIH-1796 certified; the shared module (BIH-1792) now says that offenders under a special law (čl. 14 st. 2) are outside it.
 - 2026-12-25 · MH-1588 · Cross-check of BIH-1788, 1789, 1790, 1791 (associations law 45/02 against the Kanton Sarajevo law on student organisation and the election law): all four certified; BIH-1791 on the reading that a minority association is one of the 'drugi učesnici' of Izborni zakon čl. 7.1a
 - 2026-12-25 · MH-1590 · FBiH Zakon o krivičnom postupku within itself: BIH-2143 (suspect's silence / duty to explain a searched device) and BIH-2145 (čl. 450 st. 1, dead rule) proved; BIH-2141, 2142, 2144 rejected with proofs.
