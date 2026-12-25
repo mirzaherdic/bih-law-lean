@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1500 · BIH-1664 cross-checked and certified (FBiH pay law čl. 5 st. 3 vs čl. 59 st. 2: the salary base a canton sets without an agreement)
 - 2026-12-25 · MH-1499 · BIH-1658 to BIH-1662 (Srednjobosanski kanton, assessing teachers and preschool staff) cross-checked and certified; the rulebook's čl. 4 conditions added to the first module of BIH-1660
 - 2026-12-25 · MH-1501 · Cross-check: BIH-1663, 1667, 1669 certified; BIH-1668 stays a candidate (whether 'teške' in čl. 37 of the FBiH pay law also covers 'invalidnosti' is left open by the text)
 - 2026-12-25 · MH-1827 · USK rulebook on the permanent police supplement (14/14, 11/24) and four agreements on the police pay base (15/24, 10/25, 31/25, 21/26) ingested, 43 norms, compared with the police pay provisions: 1 candidate (BIH-2440, supplement 30% vs 35%); certify MH-1837, federal base MH-1836
