@@ -3,7 +3,7 @@
   "title": "Administrative dispute against a first-instance ruling of a government, a cantonal assembly or a municipal council: open at once (Zakon o upravnom postupku čl. 222 st. 5–6) vs only against acts of the bodies of čl. 4, which names none of them (Zakon o upravnim sporovima čl. 4, 8)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -59,9 +59,23 @@
       "article": "čl. 25 st. 1",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
       "quote": "Nadležni sud rješenjem će odbaciti tužbu ako utvrdi: … da je akt koji se tužbom osporava nije upravni akt (član 8.);"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 11 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "U stvarima iz tač. 2) i 3) stava 1. ovog člana može se voditi upravni spor kad je nadležni organ pri donošenju upravnog akta prekoračio granice svoje nadležnosti ili upravni akt nije donio neposredno na osnovu ustavnih ovlaštenja."
     }
   ],
-  "explanation": "Who: a party about whose right a municipal council or a government rules in the first instance, and the court. Witness: a municipal council rules on a party's right in an administrative matter. The procedure law excludes an appeal (čl. 222 st. 5) and opens an administrative dispute at once (st. 6). The disputes law allows a dispute only against an 'upravni akt' (čl. 8 st. 1), which is an act of a body of čl. 4 (čl. 8 st. 2); čl. 4 lists administrative bodies and institutions, the mayors, the city and municipal services and institutions with public powers, not councils, assemblies or governments; the court must reject a claim against an act that is no 'upravni akt' (čl. 25 st. 1). Priority: same order and rank; čl. 222 st. 6 is the earlier rule (2/98) and the special one for these rulings, čl. 4 and 8 the later general ones (9/05). If čl. 222 st. 6 is not special, lex posterior settles for the disputes law. Doubts: (1) čl. 11 st. 1 (third item) excludes only what parliaments decide directly on constitutional powers, and st. 2 opens the dispute where they exceeded them; that would be needless if their acts were never 'upravni akti', and speaks for a wider reading of čl. 4; (2) čl. 60 of the disputes law helps only for constitutional rights and again only against a 'nadležni organ'. Related: BIH-0017. Later federal laws that open the dispute against council rulings themselves (Zakon o građevinskom zemljištu 67/05 čl. 24, 48) are special and later, so for their cases nothing is open. Text: corpus/fbih/zakon-o-upravnom-postupku, corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.",
+  "explanation": "Who: a party about whose right a municipal council or a government rules in the first instance, and the court. Witness: a municipal council rules on a party's right in an administrative matter. The procedure law excludes an appeal (čl. 222 st. 5) and opens an administrative dispute at once (st. 6). The disputes law allows a dispute only against an 'upravni akt' (čl. 8 st. 1), which is an act of a body of čl. 4 (čl. 8 st. 2); čl. 4 lists administrative bodies and institutions, the mayors, the city and municipal services and institutions with public powers, not councils, assemblies or governments; the court must reject a claim against an act that is no 'upravni akt' (čl. 25 st. 1). Priority: same order and rank; čl. 222 st. 6 is the earlier rule (2/98) and the special one for these rulings, čl. 4 and 8 the later general ones (9/05). If čl. 222 st. 6 is not special, lex posterior settles for the disputes law. Doubts, decided in MH-1357 (rejected_reason): (1) čl. 11 st. 1 (third item) excludes only what parliaments decide directly on constitutional powers, and st. 2 opens the dispute where they exceeded them; that would be needless if their acts were never 'upravni akti', and speaks for a wider reading of čl. 4; (2) čl. 60 of the disputes law helps only for constitutional rights and again only against a 'nadležni organ'. Related: BIH-0017. Later federal laws that open the dispute against council rulings themselves (Zakon o građevinskom zemljištu 67/05 čl. 24, 48) are special and later, so for their cases nothing is open. Text: corpus/fbih/zakon-o-upravnom-postupku, corpus/fbih/zakon-o-upravnim-sporovima. Record: documentation/leads/mh-1045-administrative-disputes.md.",
   "found_in": "MH-1045",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "Rejected in MH-1357 on the reading of čl. 4; proved in Lean on that reading: BihLaw.Findings.Bih1854.not_genuine. Čl. 4 is not a closed list. Čl. 11 st. 1 (third item) excludes the dispute only where the houses of the Parliament, the president or the cantonal legislature decide directly on constitutional powers, and st. 2 opens it where they do not; it calls them 'nadležni organ' and their act 'upravni akt', though čl. 4 names none of them. Read as closed, čl. 8 would forbid every dispute čl. 11 st. 2 opens (closed_contradicts_art11). Čl. 4 is therefore read by function: a body is an 'organ' when it rules in an administrative matter in the exercise of public powers, and what is excluded stands in čl. 11, which names neither governments nor councils. The rule then agrees with the procedure law čl. 222 st. 5 and 6 and with čl. 9 st. 2 of the disputes law (a dispute against a first-instance act without an appeal), and with the later federal Zakon o građevinskom zemljištu (67/05) čl. 24 and 48, which takes disputes against council rulings for granted. How far this goes: for parliaments and cantonal assemblies the text of čl. 11 decides. For governments and councils it is an interpretation. Whoever adds to čl. 4 only the bodies of čl. 11 has a genuine conflict for them, since the special rule is the earlier one and the general rule the later one (genuine_if_only_art11; closed list: genuine_if_closed). Against that reading: it would leave rulings of a government or council without a court while those of a parliament have one, and would end čl. 222 st. 6 for them without a word (čl. 77 repeals only the former law on administrative disputes). For it: čl. 1 and 4 name only administrative bodies, municipal services and institutions with public powers, and čl. 27 st. 6 and 71 set governments and councils apart from the bodies whose acts are disputed. No court ruling on the point was read.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1854",
+    "theorem": "BihLaw.Findings.Bih1854.not_genuine"
+  }
 }

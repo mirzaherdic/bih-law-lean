@@ -2041,6 +2041,11 @@ import BihLaw.Findings.Bih1850
 import BihLaw.Findings.Bih1851
 import BihLaw.Findings.Bih1852
 import BihLaw.Findings.Bih1853
+import BihLaw.Findings.Bih1854
+import BihLaw.Findings.Bih1855
+import BihLaw.Findings.Bih1856
+import BihLaw.Findings.Bih1857
+import BihLaw.Findings.Bih1858
 import BihLaw.Findings.Bih1859
 import BihLaw.Findings.Bih2046
 import BihLaw.Findings.Bih2165
