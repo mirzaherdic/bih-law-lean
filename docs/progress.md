@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1634 · Norms of the FBiH Zakon o veterinarstvu (46/00): 712 on all 154 articles, every paragraph linked; new conventions for veterinary laws; 31 leads for MH-1641 (documentation/leads/mh-1634-veterinary.md); further broken words of the text joined
 - 2026-12-25 · MH-1631 · Norms of the FBiH Zakon o vodama (70/06): 922 norms on all 224 articles, every paragraph and list item linked or reviewed; linter run with the norms, nothing new; conventions in `corpus/conventions/environment.md`, notes in `corpus/notes/fbih--environment.md`; leads for MH-1640 in `documentation/leads/mh-1631-waters.md`
 - 2026-12-24 · MH-1317 · Candidate search of the FBiH law on the execution of criminal sanctions within itself, against the juvenile law 7/14 and the Krivični zakon: BIH-2266 to 2268; three schedules without a defect; the other pairs dropped with reasons
 - 2026-12-25 · MH-1635 · Norms of the FBiH Zakon o advokaturi (1/25): 582 norms on all 130 articles, every paragraph and list item linked; linter run again; conventions corpus/conventions/legal-profession.md, notes corpus/notes/fbih--legal-profession.md; 23 leads for MH-1642 in documentation/leads/mh-1635-legal-profession.md

@@ -290,3 +290,21 @@ Acts: `fbih/zakon-o-premjeru-i-katastru-zemljista`
 - **Fines** (čl. 92–94): one prohibition per item; the amounts, those of 26/90, are neither in `values` nor in the quotes of čl. 92 and 93.
 - **Paragraphs** by position; in čl. 26 and 60 the paragraphs of 61/22 are numbered, so the older ones are cited by the article alone.
 - **Bodies** are named as in the text (1978); no act read says who took over which task. Leads: `documentation/leads/mh-1473-land-cadastre.md`.
+
+## Zakon o veterinarstvu (MH-1634)
+
+`corpus/fbih/zakon-o-veterinarstvu` (46/00): 712 norms on all 154 articles; every paragraph linked. Norm conventions: `corpus/conventions/veterinary.md`.
+
+- The act numbers no paragraph; `st. P` is the P-th entry of `paragraphs`. Three articles are split otherwise than the act counts them. Čl. 2: the law
+  has one paragraph with items 1 to 22, but the sentence under item 11 and items 12 to 22 are `st. 2`. Čl. 8: the entries are the OIE list with the
+  lead-in of the list of special diseases (`st. 1`), that list in two halves (`st. 2`, `st. 3`) and the Government's power (`st. 4`). Čl. 80: `st. 2`
+  joins two sentences, on the Federation and on the canton, that the law probably prints as two paragraphs, so čl. 82 st. 3, which cites st. 2 to 7 of
+  čl. 80, counts further than the text does.
+- Items are printed "1.", so they have no `tač.` form: norms sit on the paragraph, one per item or one naming all of them.
+- Printed references that cannot be meant are kept in the quote and named in `conditions` ("reference as printed: …"): čl. 44 st. 4 and 107 st. 3
+  ("stava 2. ovog zakona"), čl. 68 st. 1 (cites itself, čl. 67 st. 1 is meant), čl. 73 st. 2 (cites čl. 73, čl. 72 is meant), čl. 82 st. 3.
+- The provision in brackets after an offence is in `refs` as printed; where it seems to be the wrong one, see `documentation/leads/mh-1634-veterinary.md`.
+- "5.Veterinarske ustanove", the title over čl. 95, is printed on the last line of čl. 94 st. 2. Item 21 of čl. 95 stands on the line of item 20.
+- MH-1634 joined further words the gazette's setting breaks ("med i cine", "Mon i toring", "min i mum"); nothing but spaces and hyphens changed.
+- "Privredni prijestup" (čl. 142, 146) is an offence of the time of the act; the Zakon o prekršajima and the Krivični zakon do not name it.
+- The state Zakon o veterinarstvu u Bosni i Hercegovini (34/02) is not in the corpus (MH-1637), nor are the laws on veterinary medicines (MH-1639).

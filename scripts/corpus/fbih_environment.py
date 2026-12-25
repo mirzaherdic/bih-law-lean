@@ -49,7 +49,12 @@ labour_bylaws.fetch, labour_bylaws.text_lines = fetch, text_lines
 BROKEN = [(r"\b([Oo])r( - | )gan", r"\1rgan"), (r"\bpe( - | )riod", "period"), (r"\b([Pp])ro gram", r"\1rogram"),
           (r"\b([Ss])ta tus", r"\1tatus"), (r"\b([Dd])a tum", r"\1atum"), (r"\bderi vat", "derivat"), (r"\bstu pa\b", "stupa"),
           (r"\bten - der", "tender"), (r"\bra da\b", "rada"), (r"\bnor ma", "norma"), (r"\bra - dio\b", "radio"),
-          (r"\bsprje- čavanje", "sprječavanje"), (r"hidromor- foloških", "hidromorfoloških"), (r"\bop er a tor\b", "operator")]
+          (r"\bsprje- čavanje", "sprječavanje"), (r"hidromor- foloških", "hidromorfoloških"), (r"\bop er a tor\b", "operator"),
+          (r"\bmed i( - | )cin(e|a)\b", r"medicin\2"), (r"\b([Mm])on ?i ?tor ?ing\b", r"\1onitoring"), (r"\bmin i mum\b", "minimum"),
+          (r"\bpre ven tive\b", "preventive"), (r"\bme tab o lite\b", "metabolite"), (r"\bhor mone\b", "hormone"),
+          (r"\bpes ti cide\b", "pesticide"), (r"\bnorma tive\b", "normative"), (r"\bmas ti tis-testa\b", "mastitis-testa"),
+          (r"\bfarmakološ- kim\b", "farmakološkim"), (r"\bRa bies\b", "Rabies"), (r"\bNenj cas tle\b", "Nenjcastle"),
+          (r"\(Of fice In - ter na tional des epi zo oties\)", "(Office International des epizooties)")]
 # A line that ends here goes on in the next one ...
 OPEN_END = re.compile(r"(\b(st|čl|tač|br|stav|stava|član|člana|članu|članom|tačka|od|do)\.?|tekstu:|kW -)$")
 # ... and so does one followed by the rest of a reference ("čl. 51., 52.," / "53. i 54. ovoga zakona"), not by a list item.

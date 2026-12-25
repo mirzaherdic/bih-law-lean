@@ -1,0 +1,21 @@
+# Norm conventions: veterinary matters
+
+Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"). Read it, after the README, to extract norms
+from acts of this kind; notes on single acts are in `corpus/notes/` (index: `corpus/conventions-and-notes.md`).
+
+- Veterinary laws (MH-1634, the FBiH Zakon o veterinarstvu 46/00) use these addressees, with the act's own term in parentheses:
+  `animal keeper` (držalac životinje), `dog keeper`, `user of the facility` (whoever runs a farm, slaughterhouse, feed or rendering facility),
+  `holder of carcasses, confiscated products or by-products`, `consignor`, `consignee`, `carrier`, `importer`, `exporter`,
+  `veterinary organisation` (station, clinic and pharmacy together), `veterinary station`, `veterinary clinic`, `veterinary pharmacy`,
+  `veterinary institution`, `veterinary service of a legal person`, `independent veterinary practice` (as an organisation) and `veterinarian in
+  independent practice` (duties of the person), `veterinarian`, `veterinary worker`, `Veterinary Chamber`, `Veterinary Institute of the Federation`,
+  `Veterinary Faculty`, `Federal Minister`, `Federal Ministry`, `cantonal minister`, `cantonal ministry`, `federal` / `federal border` /
+  `cantonal` / `municipal veterinary inspector`, `competent veterinary inspector` (whichever is competent). A passive duty of a facility or an
+  animal is addressed to whoever runs or keeps it.
+- Value keys besides deadlines and fines (MH-1634): `diameter_km_min` (an infected area), `distance_km_min` (from the focus of infection),
+  `threshold_livestock_units_min_exclusive`, `threshold_poultry_rabbit_livestock_units_min_exclusive`, `weight_kg_max`, `permit_years`,
+  `deadline_hours_before` (`deadline_from` begins with "before"), `work_experience_years_min`, `absence_working_days_min_exclusive`,
+  `imprisonment_months_min_exclusive`, `measure_years`, `measure_years_max`, `period_days_max`, `in_force_days`.
+- Lists (MH-1634): tasks, powers and offences one norm per item; a list of measures of which "one or more" may be ordered, of grounds, of
+  conditions, of aims or of contents is one norm that names every item by its number, with a `covered` record. Regulations a minister
+  "propisuje" are `competence`. "Ima pravo i obavezu" of an inspector is `obligation`.

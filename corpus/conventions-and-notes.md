@@ -159,6 +159,9 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Bylaws on the personal number, subsequent entry and special travel documents (MH-1024, thirteen state acts) | `conventions/traffic-and-identity.md` |
 | State citizenship law and guarantee rulebook (MH-1405) | `conventions/traffic-and-identity.md` |
 | State rulebooks on evidence, records and persons of special benefit (MH-1415) | `conventions/traffic-and-identity.md` |
+| Veterinary laws (MH-1634, the FBiH Zakon o veterinarstvu 46/00) | `conventions/veterinary.md` |
+| Value keys besides deadlines and fines (MH-1634) | `conventions/veterinary.md` |
+| Lists (MH-1634) | `conventions/veterinary.md` |
 | Izborni zakon BiH (MH-243) | `notes/state.md` |
 | Zakon o ministarstvima i drugim organima uprave BiH (MH-479) | `notes/state.md` |
 | Zakon o osnovama sigurnosti saobraćaja na putevima u BiH (MH-870) | `notes/state.md` |
@@ -251,6 +254,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Opšti uslovi za isporuku i snabdijevanje električnom energijom: norms (MH-1458) | `notes/fbih--property-and-planning.md` |
 | Zakon o premjeru i katastru nekretnina (MH-1469) | `notes/fbih--property-and-planning.md` |
 | Zakon o premjeru i katastru zemljišta (MH-1473) | `notes/fbih--property-and-planning.md` |
+| Zakon o veterinarstvu (MH-1634) | `notes/fbih--property-and-planning.md` |
 | Own provisions of 14/09 on social protection (MH-1569) | `notes/fbih--social-protection.md` |
 | Zakon o hraniteljstvu (MH-1548) | `notes/fbih--social-protection.md` |
 | Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom (MH-1547) | `notes/fbih--social-protection.md` |
