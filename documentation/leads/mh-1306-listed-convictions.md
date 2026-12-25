@@ -77,6 +77,15 @@ What sets some apart:
 - **Prison bars for police candidates** are rated low: the age limits for candidates make the witness rare.
 - **HNK police law čl. 127** (extraordinary ranks, 'da nije kažnjavan') is a transitional rule; it is only named in BIH-2183.
 
+## Certified so far
+
+- **MH-1596** (BIH-2187, 2194, 2206, 2207, 2208): all proved. `BihLaw/Findings/Bih2187.lean` holds what the bars after listed offences share: the kinds of
+  offences, `listedBar`, `listed_genuine_after_prison`, `listed_genuine_without_prison` (fine or suspended sentence).
+- Choose the sanction the offence allows: an offence with a least measure below one year (KZ čl. 219) allows a suspended sentence but no fine (čl. 51 st. 1
+  tač. e); čl. 149 allows neither. Light bodily injury (čl. 173 st. 1) allows a fine.
+- **A school body that judges the unworthiness** (Posavina preschool law čl. 50 st. 2): an open term in the main theorem, with the bar by itself as a second
+  theorem. The case after prison stands on every reading.
+
 ## Dropped: cantonal laws
 
 | Provision | Reason |

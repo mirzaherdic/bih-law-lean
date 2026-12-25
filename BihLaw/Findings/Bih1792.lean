@@ -98,6 +98,10 @@ inductive Post where
   | policeEntry
   /-- Promotion of a police officer to a higher rank. -/
   | policePromotion
+  /-- Preschool teacher or professional associate of a preschool institution (BIH-2187, 2194, 2208). -/
+  | preschoolTeacherOrAssociate
+  /-- Any employee of a primary or secondary school (BIH-2206, 2207). -/
+  | schoolEmployee
   | schoolBoard
   /-- Founder of a school, a preschool institution or a playroom. -/
   | founder
