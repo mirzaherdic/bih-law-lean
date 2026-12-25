@@ -194,5 +194,6 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | ŽP weapons law (MH-1665, the Zakon o oružju i streljivu of Županija Posavska 4/18, 11/22, 8/25; Croatian) | `conventions/weapons.md` |
 | USK weapons law (MH-1643, the Zakon o oružju i municiji Unsko-sanskog kantona 15/21, 16/22) | `conventions/weapons.md` |
 | TK weapons law (MH-1645, the Zakon o oružju i municiji of Tuzlanski kanton 3/25, 10/26; Croatian with Cyrillic insertions) | `conventions/weapons.md` |
+| SBK weapons law (MH-1676, the Zakon o nabavci, držanju i nošenju oružja i municije 12/14, 9/15, 10/22) | `conventions/weapons.md` |
 | BPK weapons law (MH-1671, the Zakon o nabavljanju, držanju i nošenju oružja i municije of Bosansko-podrinjski kanton 10/17 to 16/23, Cyrillic) | `conventions/weapons.md` |
 | ŽZH weapons law (MH-1666, the Zakon o oružju i streljivu 5/17, 16/18, 9/19, 2/21; Croatian) | `conventions/weapons.md` |

@@ -28,6 +28,28 @@ voluntarily 'može se blaže kazniti'.
   čl. 73 st. (2) still names the 'snajper'.
 - SBK čl. 76 st. (1): weapons may be taken although the person is found not guilty; the police station decides. Compare the FBiH misdemeanour law and the protection of property.
 
+## Noticed while extracting the SBK weapons norms (MH-1676)
+
+All in the SBK weapons law, for MH-1680. Not checked as conflicts.
+
+- **Who may acquire category C.** Čl. 7 c), last sentence: only who 'već ima dozvolu za posjedovanje i nošenje oružja'. Čl. 28 st. (1): every natural person over 18 and every legal person, with a report. 10/22 wrote the first and
+  left the second.
+- **The same weapon in categories B and C.** Čl. 7 b) 12) and c) 2): long weapons with smooth and rifled barrels for single fire. Čl. 7 b) 3) (up to 28 cm) and c) 4) (at least 28 cm): exactly 28 cm. B needs an approval, C a report.
+- **Empty or missing categories.** Čl. 7 c) 1) covers repeating long firearms other than those of b) 9), but b) 9) covers all of them. B 5) excepts a) 9) (converted weapons), not a) 7) with the short semi-automatic firearms, so those
+  are in A and B. B 6) covers weapons 'navedeno u alineji 7) tačke a)' (more than 11 rounds) that hold no more than three. Čl. 5 st. (1): a deactivated weapon is no weapon; čl. 7 c) 6): it is category C.
+- **Duty or discretion.** Čl. 11 st. (1): the station 'izdat će' the approval if the conditions are met; čl. 17 st. (1): it 'može izdati' it.
+- **Refusal without reasons.** Čl. 17 st. (5), with the appeal of čl. 20: compare the FBiH law on administrative procedure on the reasons of a decision (and the judgment named above).
+- **Crime and misdemeanour for the same act.** Čl. 69 st. (1): carrying a firearm without an approval; čl. 74 st. (1) f) with čl. 30 st. (8): carrying category B without a licence for holding and carrying, a fine of 50 to 500 KM.
+  Čl. 69 may cover only who has no document at all.
+- **Two fines for reactivating a weapon.** Čl. 27 st. (8) and 29 st. (12) have the same words; čl. 73 st. (1) c) fines the first with 100 to 500 KM, čl. 74 st. (1) e) the second with 50 to 500 KM.
+- **Hunting weapon for protecting property.** Čl. 12 st. (2) accepts it as a reason (herds, crops); čl. 34 st. (3) bans its use outside hunting grounds and civilian ranges, with no exception.
+- **Transport.** Čl. 3 e) 4) lists changes of residence, the owner's death, hunting and competitions; čl. 30 st. (9) lets who has a document for holding only transport it for repair, alteration, deactivation or the range only.
+- **Offences that miss the duty.** Čl. 74 st. (1) a) and 75 st. (1) a) fine not informing the competent police station, čl. 15 asks a notice to the nearest police authority. Čl. 75 st. (1) t) fines not informing the police station, čl.
+  56 asks a notice to the Ministry. Čl. 74 st. (1) d) fines a duty that 10/22 deleted. Čl. 74 st. (1) o) fines not handing over the weapon, a duty čl. 45 does not state.
+- **Bans with no penalty found in the law.** Čl. 34 st. (2), (3) and (4) (use in public, hunting and sports weapons outside their places) are in none of čl. 69 to 75; st. (7) only for legal persons (čl. 75 st. (1) i)).
+- **Documents outside the list.** Čl. 3 c) defines a permit to carry, a collector's permit and a certificate for handling weapons that čl. 9 st. (1) does not list, and no article says how they are issued.
+- **Ban on the activity without duration.** Čl. 70 st. (3), 71 st. (4) and 72 st. (2); čl. 75 st. (4) allows six to twelve months, and a permanent ban for a multiple repeat offender. Compare the FBiH misdemeanour law.
+
 ## Public order
 
 - **The same conduct in KZ čl. 362.** SBK čl. 8 b), c); HNK čl. 5 st. (3) a) and (4) a): fights, rough insults, especially insolent conduct. KZ asks that the peace of citizens is endangered.

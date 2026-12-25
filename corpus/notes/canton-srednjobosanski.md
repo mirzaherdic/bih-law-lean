@@ -261,3 +261,15 @@ Act: `canton-srednjobosanski/zakon-o-komunalnim-djelatnostima` (13/13). Conventi
 - **Leads for MH-1457, not searched here.** čl. 18 st. (1) names the activities of čl. 3 st. (1) without items l) and m). čl. 5 st. (4) binds the municipality too, but čl. 54 fines only the
   provider. čl. 53 st. (1) item e) fines the provider for čl. 39 and 40, whose duties lie on the cemetery manager. čl. 55 st. (1) item b) fines the provider for čl. 32, whose duties lie on
   the owner or user of the building.
+
+## Zakon o nabavci, držanju i nošenju oružja i municije (MH-1676)
+
+Act: `canton-srednjobosanski/zakon-o-nabavci-drzanju-i-nosenju-oruzja-i-municije` (12/14 with 9/15 and 10/22). 562 norms for all 86 articles with text (čl. 4 is deleted), every paragraph and list item linked. Conventions:
+`corpus/conventions/weapons.md`.
+
+- **Form.** Points '1)' under the letters of čl. 3 and 7 are norms on the letter (`tač. a`, `.2`, …). Items 'aa)' to 'dd)' of čl. 75 st. (1) have no `tač.` form: norms on the paragraph, the item named in `action`. The first
+  paragraph of čl. 65 has no number: `čl. 65`. The last sentence of čl. 7 stands after the list of item c): its norm is on `čl. 7 tač. c`.
+- **References that miss, said in the norms.** Čl. 27 st. (9) and (10) cite čl. 7 st. (2) and čl. 69 st. (1) cites čl. 7 st. (3), as before 10/22; `refs` names the present category. Čl. 74 st. (1) d) cites čl. 26 st. (5), gone since
+  10/22. Čl. 34 st. (6) cites čl. 12 for the conditions of čl. 11. Čl. 50 st. (5) cites st. (2) for the handing over of st. (4). Čl. 71 st. (1) d) cites čl. 58 st. (1), the sale of ammunition is in st. (3).
+- **Passive wording.** Čl. 69 to 75 do not name who imposes the measures: `court (sud)`. Where the text is passive on issue or seizure, the norm names the competent police station (the Ministry in čl. 53, 57 and 59) and says so.
+- **Leads** for MH-1680: `documentation/leads/mh-1649-weapons-public-order.md`, "Noticed while extracting the SBK weapons norms".

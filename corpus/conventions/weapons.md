@@ -58,6 +58,13 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   - Value keys beside those above: `prison_min_months`, `ban_months`, `age_under`, `age_until`, `absence_months_over`, `count_over`, `rounds_over` / `_under_centre_fire`, `magazine_over`, `voltage_v_above` / `_under`,
     `document_age_days_max` / `_months_max`, `membership_months_min`, `retention_years`, `period_days` / `_months` / `_years` with `period_from`, `deadline_hours`, `times_per_year`, `validity` ("permanent").
 
+- SBK weapons law (MH-1676, the Zakon o nabavci, držanju i nošenju oružja i municije 12/14, 9/15, 10/22) follows the MH-1644 rules and addressees, with `Ministry (Ministarstvo unutrašnjih poslova)`, `commander of the police station
+  (komandir policijske stanice)`, `authorised arms dealer (ovlašteni trgovac oružjem)`, `organisation managing a hunting ground (organizacija koja gospodari lovištem)`, `heir (nasljednik)`, `supervision commission (komisija za nadzor)`.
+  - Numbered points under a letter (čl. 3, 7) have no form of their own: one norm each on `tač. a`, `.2`, `.3`, …, as in the USK law; in čl. 7 the action opens with `category A item 1):`.
+  - 'Zaštitna mjera' and 'sigurnosna mjera' that is obligatory is an `obligation` of the court, one that 'može se izreći' a `permission`.
+  - Value keys beside those above: `calibre_mm_min`, `smooth_bore_gauge`, `rifled_calibre_mm_max`, `short_calibre_mm_max`, `small_bore_calibre_mm`, `blade_length_cm_max`, `centre_fire_rounds_under`, `total_length_cm_min` / `_under`,
+    `made_before_year`, `market_from_date`, `certificate_age_months_max`, `absence_months_over`, `waiting_months_min`, `deadline_days_before`, `period_months_max`, `ban_min_months`, `in_force_days`, `applies_after_months`.
+
 - BPK weapons law (MH-1671, the Zakon o nabavljanju, držanju i nošenju oružja i municije of Bosansko-podrinjski kanton 10/17 to 16/23, Cyrillic) follows the MH-1644 rules, with `competent police department (nadležna policijska uprava)` (čl. 9),
   the unit of the Police Administration that decides on approvals, documents and seizure. Further addressees: `natural person, legal person or entrepreneur (…)`, `legal person or entrepreneur (pravno lice i poduzetnik)`,
   `authorised weapons repairer (ovlašteni serviser oružja)`, `broker (posrednik)`, `founder of a civilian shooting range (…)`, `commission of čl. 19 (…)`, `commission of čl. 17 st. 1 item a) (…)`, `authorised persons of the supervising commission (…)`,

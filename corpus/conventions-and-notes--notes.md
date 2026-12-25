@@ -186,6 +186,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Law on the organisation of the cantonal administration (MH-1365) | `notes/canton-srednjobosanski.md` |
 | Zakon o komunalnim djelatnostima (MH-1453) | `notes/canton-srednjobosanski.md` |
 | Zakon o komunalnim djelatnostima: reading of the norms (MH-1455) | `notes/canton-srednjobosanski.md` |
+| Zakon o nabavci, držanju i nošenju oružja i municije (MH-1676) | `notes/canton-srednjobosanski.md` |
 | Zakon o zdravstvenoj zaštiti Tuzlanskog kantona (MH-168) | `notes/canton-tuzlanski.md` |
 | Zakon o prostornom uređenju i građenju (MH-172) | `notes/canton-tuzlanski.md` |
 | Health institutions and the health insurance institute (MH-731) | `notes/canton-tuzlanski.md` |
