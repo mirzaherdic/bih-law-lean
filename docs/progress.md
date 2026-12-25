@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1402 · FBiH citizenship rulebook and law: BIH-1941 (extracts), BIH-1943 (entry of the end of citizenship) and BIH-1945 (residence in Brčko) proved, awaiting the cross-check; BIH-1942 (guarantee) and BIH-1944 (age of documents) rejected with theorems
 - 2026-12-25 · MH-1401 · BIH-1936, 1937, 1939 proved (FBiH citizenship rulebook 85/16 vs the citizenship law and the registers law); BIH-1938, 1940 rejected with theorems; state citizenship law čl. 28 read for BIH-1936; cross-check filed.
 - 2026-12-25 · MH-1739 · Printed forms of the FBiH (1–18) and ŽZH (1–16) office work rulebooks ingested with 205 norms; format marks compared with FBiH čl. 92 and ŽZH čl. 98; candidates BIH-2300 to 2305
 - 2026-12-25 · MH-1403 · BIH-1946 proved (citizens' book form for persons born in RS, instruction tač. 96 vs registers law čl. 22); BIH-1947, 1948, 1949 rejected with theorems (yearly inspection, script of the electronic register, access to the central register)

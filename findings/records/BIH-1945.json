@@ -41,14 +41,27 @@
       "article": "čl. 65 st. 2 tač. c",
       "url": "https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf",
       "quote": "dokaz o prebivalištu u Federaciji"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/01, 56/08, 58/15",
+      "article": "čl. 4 st. 4",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf",
+      "quote": "Državljani mogu prijaviti samo jedno prebivalište na teritoriji Bosne i Hercegovine."
     }
   ],
-  "explanation": "A woman born and entered in Brčko lives in Tuzla and has never chosen an entity citizenship. čl. 28 st. 5 gives her the citizenship of the Federation on request because she resides there. čl. 34 st. 1 names the requests of st. 5 beside those of st. 1 and 2 and has one list of enclosures for all three, with a certificate of residence in Brčko, which fits only the persons of st. 1 and 2. The rulebook asks her instead for proof of residence in the Federation (čl. 65 st. 2 tač. c) and leaves out the certificate for Brčko. Doubts: (1) the list may be read as applying to each group as far as it fits, as the rulebook does; (2) that a person has one residence at a time rests on the state law on residence, which was not compared here. Text: the citizenship law is 34/16 (no amending act found); the rulebook is 85/16 with 38/22 and 26/25. Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "explanation": "Formalized and proved in MH-1402 (BihLaw.Findings.Bih1945.defect : ImpossibleDuty); awaits the cross-check. A woman born and entered in Brčko has always lived in Tuzla and has never chosen an entity citizenship. čl. 28 st. 5 gives her the citizenship of the Federation on request because she resides there. čl. 34 st. 1 names the requests of st. 5 beside those of st. 1 and 2 and has one list of enclosures for all three, with a certificate of residence in Brčko, which fits only the persons of st. 1 and 2. A citizen can register only one residence (state Zakon o prebivalištu i boravištu državljana čl. 4 st. 4), so none can be issued to her. The proof lets a certificate also state a former residence, the reading most favourable to the law; the witness never had one in Brčko. The rulebook asks her instead for proof of residence in the Federation (čl. 65 st. 2 tač. c) and leaves out the certificate for Brčko. Decision on the doubt: read as asking each group for proof of the residence its own paragraph requires, as the rulebook does, the duty can be met (meetable_if_distributed); the text is read as written, because it names st. 5 expressly, joins the list by 'i' and marks alternatives elsewhere in the same sentence ('ili') but none for residence, and a bylaw cannot change what the law lists. The finding rests on this reading. In practice the rulebook's reading spares the applicant. Text: the citizenship law is 34/16 (no amending act found); the rulebook is 85/16 with 38/22 and 26/25; the residence law is 32/01 with 56/08 and 58/15. Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
   "found_in": "MH-1056",
   "found_at": "2026-12-24",
   "defect": {
     "duty_norm": 2,
-    "situation": "a person with residence in Tuzla, entered as a citizen of Bosnia and Herzegovina in the registers of Brčko and without an entity citizenship, asks for the citizenship of the Federation under čl. 28 st. 5",
-    "why_impossible": "čl. 28 st. 5 applies only to a person whose residence is in the Federation, and a person has one residence, so no certificate of residence in Brčko can be issued to them, yet čl. 34 st. 1 requires it with every request of čl. 28 st. 5"
+    "situation": "a person whose residence has always been in Tuzla, entered as a citizen of Bosnia and Herzegovina in the registers of Brčko and without an entity citizenship, asks for the citizenship of the Federation under čl. 28 st. 5",
+    "why_impossible": "čl. 28 st. 5 applies only to a person whose residence is in the Federation, and a citizen can register only one residence in Bosnia and Herzegovina (state residence law čl. 4 st. 4), so no certificate of residence in Brčko can be issued to them, yet čl. 34 st. 1 requires it with every request of čl. 28 st. 5"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih1945",
+    "theorem": "BihLaw.Findings.Bih1945.defect"
   }
 }
