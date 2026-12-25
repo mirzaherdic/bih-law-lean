@@ -25,7 +25,12 @@
     }
   ],
   "explanation": "Who: the head of a body in the canton who uses the facsimile in person. The cantonal rulebook has every such use recorded, and treats the record as the head's consent; the federal čl. 56 st. 7 says it is not separately recorded. Witness: a mayor stamps a letter with the facsimile. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) the federal rulebook contradicts itself on the point (čl. 54 st. 2 asks for the record: separate candidate of this issue); if čl. 54 st. 2 prevails there, nothing is left here; (2) 'posebno ne evidentira' can be read as only saying that no record is required. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1385",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1932",
+    "theorem": "BihLaw.Findings.Bih1932.not_genuine"
+  },
+  "rejected_reason": "Both rules can be followed, proved in Lean on the reading taken (MH-1400): BihLaw.Findings.Bih1932.not_genuine (both_honoured). The federal čl. 56 st. 7 says that the head's own use is not separately recorded 'u skladu s odredbama ovog pravilnika': it takes that use out of the recording the federal rulebook prescribes and does not say that a record another regulation wants is forbidden or may be left out. The same rulebook, čl. 54 st. 2, even has the head record such a use at once. What čl. 56 st. 7 orders is the head's initials on the archive copy, which the cantonal čl. 70 st. 5 wants too. An entry in the Book and that signature meet both. The reading is an interpretation, not a proof. Readings not followed: the entry is forbidden (genuine_if_forbidden), or the head is free not to record against any other rule (genuine_if_free); both would be genuine conflicts. The contradiction inside the federal rulebook (čl. 54 st. 2 against čl. 56 st. 7) is BIH-1910 and is not touched."
 }

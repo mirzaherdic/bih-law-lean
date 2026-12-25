@@ -103547,15 +103547,19 @@
         "quote": "Neposredno prije prestanka obavljanja dužnosti rukovoditelj zaključuje Knjigu uporabe faksimila, faksimil se uništava o čemu se sačinjava zapisnik"
       }
     ],
-    "explanation": "Who: the head of a body whose term ends. The federal rulebook has a commission close the Book after the term, the cantonal one has the head close it just before. Witness: a minister of the canton whose term ends on a known day. The Book is closed once; a book the head has closed leaves the commission nothing to close. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) a commission could confirm the closing afterwards and so arguably meet both; (2) where the duty ends without notice (death, removal), the cantonal duty of the head cannot be met: noted here and not filed apart, since the text does not show whether it means those cases. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+    "explanation": "Who: the head of a body whose term ends. The federal rulebook has a commission close the Book after the term, the cantonal one has the head close it just before. Witness: a minister of the canton whose term ends on a known day. The Book is closed once; a book the head has closed leaves the commission nothing to close. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Proved in MH-1400 for every head whose term and duty end together (collide_iff). Closing is read as one act: both rulebooks use the same word for the same Book, whose printed form has the same columns in both (federal form 13, cantonal form 15), and after the term there are no new entries to close. If the Book could be closed twice, by the head before and by the commission after, both would be met (no_collision_if_closed_twice); neither text provides for a second closing or for a confirmation of the first. The cantonal commission of čl. 73 st. 3 destroys the facsimile and does not close the Book. Left out: a duty that ends without notice (death, removal), where the head cannot meet the cantonal rule at all. The printed forms are not yet in the corpus (MH-1739); they were read in that issue's transcription of the source PDFs. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
     "status": "candidate",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1929",
+      "theorem": "BihLaw.Findings.Bih1929.conflict"
+    }
   },
   {
     "id": "BIH-1930",
     "title": "Late documents for an archived file in Zapadnohercegovački kanton: the file is taken out without a receipt (FBiH Pravilnik o kancelarijskom poslovanju čl. 85 st. 4) vs only against a receipt (Pravilnik o uredskom poslovanju čl. 94 st. 2)",
-    "kind": "duty_conflict",
+    "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
     "severity": "low",
     "norms": [
@@ -103578,10 +103582,14 @@
         "quote": "Predmeti odloženi u pismohrani izdaju se iz pismohrane samo uz izdavanje priznanice"
       }
     ],
-    "explanation": "Who: the registry employee who handles archived files. When documents arrive after a file was archived, the federal rulebook has the file taken out without a receipt, joined and put back; the cantonal one lets no file out of the archive without one and has no such exception. Witness: a return slip arrives a week after the file was archived in a municipality. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Inside the federal rulebook st. 4 is the special rule to st. 2. Doubts: (1) 'izdaje se bez reversa' can be read as 'no receipt is needed', and then a receipt meets both; (2) if the registry itself joins the document, the file may not be 'issued' at all in the cantonal sense. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+    "explanation": "Who: the registry employee who handles archived files. When documents arrive after a file was archived, the federal rulebook has the file taken out without a receipt, joined and put back; the cantonal one lets no file out of the archive without one and has no such exception. Witness: a return slip arrives a week after the file was archived in a municipality. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Inside the federal rulebook st. 4 is the special rule to st. 2. Proved in MH-1400 for every archived file issued for late documents (collide_iff). 'Izdaje se bez reversa' is read in its weaker sense, that no receipt is needed; the federal rule then allows what the cantonal 'samo uz izdavanje priznanice' forbids, so the kind was changed to permission_conflict. If the words rule the receipt out, the rules are opposite duties and collide too (conflict_if_receipt_ruled_out). An employee who makes out a receipt anyway meets the cantonal rule, and on the weaker reading both. Limit: if the documents are added inside the archive and the file is not issued, neither rule applies (no_collision_if_not_issued); the federal text itself says that the file is issued and returned to the archive. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
     "status": "candidate",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1930",
+      "theorem": "BihLaw.Findings.Bih1930.conflict"
+    }
   },
   {
     "id": "BIH-1931",
@@ -103609,10 +103617,14 @@
         "quote": "koja se nakon izdavanja ulaže na mjesto gdje bi se trebao nalaziti izdani predmet"
       }
     ],
-    "explanation": "Who: the registry employee who issues an archived file against a signed receipt (federal 'revers', cantonal 'priznanica'). The one signed receipt goes into a separate folder under the federal rulebook and into the gap left by the file under the cantonal one. Witness: a file issued to a case officer of a cantonal ministry. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubt: a receipt made out in two copies could meet both; neither rulebook provides for a second copy while the file is out (the cantonal one only for a copy left in the file after its return). Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+    "explanation": "Who: the registry employee who issues an archived file against a signed receipt (federal 'revers', cantonal 'priznanica'). The one signed receipt goes into a separate folder under the federal rulebook and into the gap left by the file under the cantonal one. Witness: a file issued to a case officer of a cantonal ministry. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Proved in MH-1400 for every file issued against a receipt (collide_iff); a file issued for late documents has no receipt under the federal čl. 85 st. 4 (BIH-1930) and is an exception. Reading: there is one receipt, signed by the employee and given back when the file returns. If it were made out in two copies, both rules would be met (no_collision_if_two_copies); neither rulebook nor its printed form (federal form 18, cantonal form 16) provides for a second copy while the file is out, and the cantonal one names a copy only for the file after its return. The printed forms are not yet in the corpus (MH-1739); they were read in that issue's transcription of the source PDFs. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
     "status": "candidate",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1931",
+      "theorem": "BihLaw.Findings.Bih1931.conflict"
+    }
   },
   {
     "id": "BIH-1932",
@@ -103641,9 +103653,14 @@
       }
     ],
     "explanation": "Who: the head of a body in the canton who uses the facsimile in person. The cantonal rulebook has every such use recorded, and treats the record as the head's consent; the federal čl. 56 st. 7 says it is not separately recorded. Witness: a mayor stamps a letter with the facsimile. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) the federal rulebook contradicts itself on the point (čl. 54 st. 2 asks for the record: separate candidate of this issue); if čl. 54 st. 2 prevails there, nothing is left here; (2) 'posebno ne evidentira' can be read as only saying that no record is required. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1932",
+      "theorem": "BihLaw.Findings.Bih1932.not_genuine"
+    },
+    "rejected_reason": "Both rules can be followed, proved in Lean on the reading taken (MH-1400): BihLaw.Findings.Bih1932.not_genuine (both_honoured). The federal čl. 56 st. 7 says that the head's own use is not separately recorded 'u skladu s odredbama ovog pravilnika': it takes that use out of the recording the federal rulebook prescribes and does not say that a record another regulation wants is forbidden or may be left out. The same rulebook, čl. 54 st. 2, even has the head record such a use at once. What čl. 56 st. 7 orders is the head's initials on the archive copy, which the cantonal čl. 70 st. 5 wants too. An entry in the Book and that signature meet both. The reading is an interpretation, not a proof. Readings not followed: the entry is forbidden (genuine_if_forbidden), or the head is free not to record against any other rule (genuine_if_free); both would be genuine conflicts. The contradiction inside the federal rulebook (čl. 54 st. 2 against čl. 56 st. 7) is BIH-1910 and is not touched."
   },
   {
     "id": "BIH-1933",
@@ -103672,9 +103689,14 @@
       }
     ],
     "explanation": "Who: bodies of the canton, its cities and municipalities. Since 91/23 (in force 2. 12. 2023) the federal rulebook has the books kept also in electronic form; the cantonal one of 2021 leaves it to the body. Witness: a municipality that keeps its registers on paper only. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) 'vode se i' can be read as 'may also be kept', which the federal čl. 39 st. 1 itself supports (separate candidate of this issue); on that reading nothing collides; (2) the permission to keep paper books only is read from 'mogu'. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1933",
+      "theorem": "BihLaw.Findings.Bih1933.not_genuine"
+    },
+    "rejected_reason": "Rejected in MH-1400 on the reading of čl. 7 st. 6 followed for BIH-1911 (MH-1396); proved in Lean on it: BihLaw.Findings.Bih1933.not_genuine. 'Vode se i u elektronskom obliku' admits the electronic form beside the bound book of st. 1. The federal rulebook itself says 'mogu se voditi elektronski' (čl. 39 st. 1, also from 91/23) and treats electronic keeping as something a body may or may not do (čl. 39 st. 2 'U slučaju elektronskog vođenja', čl. 76 st. 2 'Ukoliko organi … vrše elektronsko kancelarijsko poslovanje'). Both rulebooks then leave the choice to the body, on the same technical condition. The reading is an interpretation, not a proof. Reading not followed: every body must keep the books electronically too; that would be a genuine conflict with the cantonal choice (genuine_if_mandatory)."
   },
   {
     "id": "BIH-1934",
@@ -103703,9 +103725,14 @@
       }
     ],
     "explanation": "Who: a registry that dispatches post. The two sentences are the same but for the verb: a duty in the federal rulebook, a choice in the cantonal one. Witness: a cantonal ministry sends two decisions to one company on one day in two envelopes. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: one envelope meets both, so the conflict is only in the freedom to send separately, which is read from 'mogu'; the practical weight is the cost of postage. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1934",
+      "theorem": "BihLaw.Findings.Bih1934.not_genuine"
+    },
+    "rejected_reason": "What the cantonal rule allows in words, one common envelope, is what the federal rule orders; proved in Lean on that reading (MH-1400): BihLaw.Findings.Bih1934.not_genuine. A registry that uses one envelope meets both. The cantonal sentence does not name separate envelopes as a choice the registry keeps; it only does not order the common one, and a stricter rule of another regulation does not contradict that. BIH-1927 differs, because there the cantonal rule names the alternative the federal one excludes. The reading is an interpretation, not a proof. Reading not followed: 'mogu' also guarantees the freedom to send the files separately; that would be a genuine conflict (genuine_if_free_choice), with little weight in practice."
   },
   {
     "id": "BIH-1935",
@@ -103733,10 +103760,14 @@
         "quote": "Uposlenik obrađivač predmeta dužan je predmet nakon obrade vratiti pisarnici putem interne dostavne knjige."
       }
     ],
-    "explanation": "Who: a case officer in a body of the canton. Since 91/23 the federal rulebook lets finished files go back through the electronic system; the cantonal one knows only the internal delivery book. Witness: a cantonal body with a document management system, whose officer returns an electronic file through the system and makes no entry in the book. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) 'odnosno' can be read as assigning the system to electronic files and the book to paper ones, and then the pair meets only for electronic files; (2) an internal delivery book kept electronically could be part of the system and meet both, though the cantonal čl. 22 allows electronic keeping only for the basic books. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+    "explanation": "Who: a case officer in a body of the canton. Since 91/23 the federal rulebook lets finished files go back through the electronic system; the cantonal one knows only the internal delivery book. Witness: a cantonal body with a document management system, whose officer returns an electronic file through the system and makes no entry in the book. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Proved in MH-1400 for every body that has the system (collide_iff). An officer who uses the book, alone or together with the system, meets both rulebooks; the conflict is in the way the federal one opens and the cantonal one does not. If 'odnosno' gives the system to electronic files and the book to paper ones, the pair still collides for electronic files, and the witness is one (conflict_if_divided_by_form). The cantonal rule covers electronic files: its 'predmet' is made of 'pismena' and 'dokumenti', which may be electronic (čl. 5 tač. f, g, i; čl. 22 st. 3). If the trace of the return in the system counted as an entry in the internal delivery book, nothing would collide (no_collision_if_system_is_the_book); against that, the cantonal rulebook counts this book among the auxiliary ones (čl. 10 st. 3) and allows electronic keeping only for the basic ones (čl. 22), and its printed form 5 has the registry employee sign the return. The printed forms are not yet in the corpus (MH-1739); they were read in that issue's transcription of the source PDFs. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
     "status": "candidate",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1935",
+      "theorem": "BihLaw.Findings.Bih1935.conflict"
+    }
   },
   {
     "id": "BIH-1936",

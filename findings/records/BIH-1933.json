@@ -25,7 +25,12 @@
     }
   ],
   "explanation": "Who: bodies of the canton, its cities and municipalities. Since 91/23 (in force 2. 12. 2023) the federal rulebook has the books kept also in electronic form; the cantonal one of 2021 leaves it to the body. Witness: a municipality that keeps its registers on paper only. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) 'vode se i' can be read as 'may also be kept', which the federal čl. 39 st. 1 itself supports (separate candidate of this issue); on that reading nothing collides; (2) the permission to keep paper books only is read from 'mogu'. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1385",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1933",
+    "theorem": "BihLaw.Findings.Bih1933.not_genuine"
+  },
+  "rejected_reason": "Rejected in MH-1400 on the reading of čl. 7 st. 6 followed for BIH-1911 (MH-1396); proved in Lean on it: BihLaw.Findings.Bih1933.not_genuine. 'Vode se i u elektronskom obliku' admits the electronic form beside the bound book of st. 1. The federal rulebook itself says 'mogu se voditi elektronski' (čl. 39 st. 1, also from 91/23) and treats electronic keeping as something a body may or may not do (čl. 39 st. 2 'U slučaju elektronskog vođenja', čl. 76 st. 2 'Ukoliko organi … vrše elektronsko kancelarijsko poslovanje'). Both rulebooks then leave the choice to the body, on the same technical condition. The reading is an interpretation, not a proof. Reading not followed: every body must keep the books electronically too; that would be a genuine conflict with the cantonal choice (genuine_if_mandatory)."
 }

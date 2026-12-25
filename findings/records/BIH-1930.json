@@ -1,7 +1,7 @@
 {
   "id": "BIH-1930",
   "title": "Late documents for an archived file in Zapadnohercegovački kanton: the file is taken out without a receipt (FBiH Pravilnik o kancelarijskom poslovanju čl. 85 st. 4) vs only against a receipt (Pravilnik o uredskom poslovanju čl. 94 st. 2)",
-  "kind": "duty_conflict",
+  "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
   "severity": "low",
   "norms": [
@@ -24,8 +24,12 @@
       "quote": "Predmeti odloženi u pismohrani izdaju se iz pismohrane samo uz izdavanje priznanice"
     }
   ],
-  "explanation": "Who: the registry employee who handles archived files. When documents arrive after a file was archived, the federal rulebook has the file taken out without a receipt, joined and put back; the cantonal one lets no file out of the archive without one and has no such exception. Witness: a return slip arrives a week after the file was archived in a municipality. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Inside the federal rulebook st. 4 is the special rule to st. 2. Doubts: (1) 'izdaje se bez reversa' can be read as 'no receipt is needed', and then a receipt meets both; (2) if the registry itself joins the document, the file may not be 'issued' at all in the cantonal sense. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "explanation": "Who: the registry employee who handles archived files. When documents arrive after a file was archived, the federal rulebook has the file taken out without a receipt, joined and put back; the cantonal one lets no file out of the archive without one and has no such exception. Witness: a return slip arrives a week after the file was archived in a municipality. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Inside the federal rulebook st. 4 is the special rule to st. 2. Proved in MH-1400 for every archived file issued for late documents (collide_iff). 'Izdaje se bez reversa' is read in its weaker sense, that no receipt is needed; the federal rule then allows what the cantonal 'samo uz izdavanje priznanice' forbids, so the kind was changed to permission_conflict. If the words rule the receipt out, the rules are opposite duties and collide too (conflict_if_receipt_ruled_out). An employee who makes out a receipt anyway meets the cantonal rule, and on the weaker reading both. Limit: if the documents are added inside the archive and the file is not issued, neither rule applies (no_collision_if_not_issued); the federal text itself says that the file is issued and returned to the archive. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
   "status": "candidate",
   "found_in": "MH-1385",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1930",
+    "theorem": "BihLaw.Findings.Bih1930.conflict"
+  }
 }
