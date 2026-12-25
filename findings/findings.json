@@ -102705,10 +102705,14 @@
         "quote": "upotreba faksimila se posebno ne evidentira u skladu s odredbama ovog pravilnika, ali je rukovodilac dužan staviti svoj paraf-potpis na arhivski primjerak akta koji ostaje u organu"
       }
     ],
-    "explanation": "Who: the head of a body who owns a facsimile and uses it in person. Čl. 54 st. 2 has the head record the use at once; čl. 56 st. 7 says that this use is not separately recorded and asks only for initials on the archive copy. Witness: a minister stamps one letter with the facsimile. An entry in the Book of the facsimile meets čl. 54 and is what čl. 56 st. 7 rules out; no entry does the reverse. Both speak of the same user and the same act, so neither is the more special, and both are of 96/19. Čl. 56 st. 8 (several acts in one file: an official note) is a separate case. Doubts: (1) čl. 54 st. 2 refers to čl. 55, which regulates the use, while the recording is in čl. 56; (2) 'posebno ne evidentira' can be read as only saying that no entry is required, and then čl. 54 st. 2 still requires one; (3) the initials could be taken for the 'evidencija' of čl. 54 st. 2. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+    "explanation": "Who: the head of a body who has a facsimile and uses it in person. Čl. 54 st. 2 has the head record the use at once; čl. 56 st. 7 says that this use is not separately recorded and asks only for initials on the archive copy. Witness: a minister stamps one letter with the facsimile. An entry in the Book of the facsimile meets čl. 54 st. 2 and is what čl. 56 st. 7 rules out; no entry does the reverse. Both describe the same user and the same use ('lično koristi', 'svojeručno koristi'), so neither is the more special, and both stand in one act. Čl. 56 st. 8 (several acts in one file: an official note) is a separate case and is modelled as an exception to both. Proved in MH-1396. Readings: (1) 'evidencija upotrebe faksimila' is the entry in the Book, which čl. 56 st. 3 sets up 'za potrebe vođenja evidencije o upotrebi faksimila'; čl. 54 st. 2 refers for it to čl. 55, which has no rule on recording, and that number is taken as a slip for čl. 56. (2) If 'posebno ne evidentira' only frees the head from the entry, the clash stays: st. 7 then allows what čl. 54 st. 2 forbids (genuine_if_exemption). (3) If the initials on the archive copy were themselves the record čl. 54 st. 2 wants, nothing would clash (no_clash_if_initials_are_the_record); not followed, because st. 7 sets the initials against recording ('se posebno ne evidentira …, ali'). Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
     "status": "candidate",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1910",
+      "theorem": "BihLaw.Findings.Bih1910.conflict"
+    }
   },
   {
     "id": "BIH-1911",
@@ -102737,9 +102741,14 @@
       }
     ],
     "explanation": "Who: every body that applies the rulebook. Čl. 7 st. 6, inserted by 91/23, says that the books and forms are kept also in electronic form; čl. 39 st. 1, whose present text is also from 91/23, leaves electronic keeping to the body ('mogu') and ties it to technical conditions. Witness: a municipality without a document management system keeps the registers on paper only: čl. 39 allows it, čl. 7 st. 6 does not. Priority: both texts come from the same amendment, so later law does not decide, and both concern the same books. Doubts: (1) 'vode se i' can be read as 'may also be kept', an equal status of the two forms, and čl. 2 st. 1 ('uključujući elektronsko') and čl. 76 st. 2 ('ukoliko … vrše elektronsko kancelarijsko poslovanje') support that; (2) the permission not to keep them electronically is read from 'mogu'. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1911",
+      "theorem": "BihLaw.Findings.Bih1911.not_genuine"
+    },
+    "rejected_reason": "Rejected in MH-1396; proved in Lean on the reading followed: BihLaw.Findings.Bih1911.not_genuine. Čl. 7 st. 6 ('vode se i u elektronskom obliku, s tim da …') is read as admitting the electronic form beside the bound book of st. 1, on the conditions 'ovog pravilnika', which are those of čl. 39 st. 1. The same rulebook treats electronic keeping as something a body may or may not do: čl. 39 st. 2 'U slučaju elektronskog vođenja', čl. 76 st. 2 'Ukoliko organi … vrše elektronsko kancelarijsko poslovanje'. Čl. 7 st. 6 and čl. 39 st. 1 then say the same. The reading is an interpretation, not a proof. Reading not followed: st. 6 obliges every body to keep the books electronically too; a body without the technical conditions could then not comply with both, a genuine conflict (genuine_if_mandatory)."
   },
   {
     "id": "BIH-1912",
@@ -102777,9 +102786,14 @@
       }
     ],
     "explanation": "Who: a body that files requests on citizenship. Čl. 9 st. 3 puts all files on citizenship in group 10 (civil status and records) and st. 1 makes the codes compulsory; st. 7 offers 'Državljanstvo' as the first subgroup of group 03 (internal affairs). Witness: a ministry of internal affairs that sets up subgroups after the example files a request for release from citizenship under 03-1; st. 3 wants 10. A file has one code (čl. 4 tač. k). Doubts: (1) st. 7 is an example ('bi mogle biti') and not a rule on contents, so it may simply be a slip, and then st. 3 governs; (2) st. 3, the list itself, can be held to be the special rule. The cantonal rulebook repeats the slip in its own numbers. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1912",
+      "theorem": "BihLaw.Findings.Bih1912.not_genuine"
+    },
+    "rejected_reason": "Rejected in MH-1396; proved in Lean on the reading followed: BihLaw.Findings.Bih1912.not_genuine. A subgroup is set 'u okviru klasifikacione oznake grupe' (čl. 9 st. 6, 7): it divides files that are already in its group and moves none in from another. The group follows from the content of the file (st. 3, 4) and, for mixed matter, from its larger part (st. 5), so a file on citizenship has code 10, and a subgroup 03-1 can hold only internal-affairs files that also touch citizenship. St. 7 gives the subgroup as a possible example ('bi mogle biti') of how numbers are written; it is ill chosen, but orders nothing. The reading is an interpretation, not a proof. Reading not followed: the example lets a body file every citizenship case under 03-1, a genuine conflict (genuine_if_example_reclassifies)."
   },
   {
     "id": "BIH-1913",
@@ -102817,9 +102831,14 @@
       }
     ],
     "explanation": "Who: an office-work keeper that files requests on citizenship. Čl. 24 st. 1 puts all files on citizenship in group 13 (civil status and records) and čl. 23 st. 1 makes the codes compulsory; čl. 25 st. 2 offers 'Državljanstvo' as the subgroup 04-1 of internal affairs, its only example. Witness: the cantonal ministry of internal affairs follows the example and files a request on citizenship under 04-1; čl. 24 wants 13. A file has one code (čl. 5 tač. l). Doubts: čl. 25 st. 2 is an example ('bi mogle biti') taken over from the federal rulebook čl. 9 st. 7 and may be a slip, in which case čl. 24 governs. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1913",
+      "theorem": "BihLaw.Findings.Bih1913.not_genuine"
+    },
+    "rejected_reason": "Rejected in MH-1396 for the reasons of BIH-1912, the same provision in the federal rulebook; proved in Lean on the reading followed: BihLaw.Findings.Bih1913.not_genuine. A subgroup is set for files 'koji, u okviru klasifikacijske oznake skupine, čine istu vrstu' (čl. 25 st. 2): it divides files already in group 04. A file on citizenship is in group 13 (čl. 24 st. 1; for mixed matter čl. 23 st. 3), and the example ('bi mogle biti') does not move it. The reading is an interpretation, not a proof. Reading not followed: the example lets every citizenship case be filed under 04-1, a genuine conflict (genuine_if_example_reclassifies)."
   },
   {
     "id": "BIH-1914",
@@ -102856,10 +102875,14 @@
         "quote": "ne može se odstupiti od oblika, veličine, sadržaja i kvalitete papira, koji su propisani ovim pravilnikom"
       }
     ],
-    "explanation": "Who: whoever prints the form on which the Book of the use of the facsimile is kept (čl. 70 st. 7). Items d) and e) of one paragraph give form 15 two formats, and čl. 99 st. 1 allows no departure from the prescribed form and size. Found by the discovery schedule zzh-pup-98 (genuine: same rank, same date, neither special). Doubts: item e) is probably meant for form 16, the receipt for files taken out of the archive (čl. 94 st. 3), which no item names and whose federal counterpart, form 18, is horizontal A-5; the annex with the printed forms is not in the corpus and may show which format was meant. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+    "explanation": "Who: whoever prints the form on which the Book of the use of the facsimile is kept (čl. 70 st. 7). Items d) and e) of one paragraph give form 15 two formats, and čl. 99 st. 1 allows no departure from the prescribed form and size. Neither item is the more special: each lists forms the other does not. Found by the discovery schedule zzh-pup-98; proved in MH-1396. The likely cause is a misprint: item e) probably meant form 16, the receipt for files taken out of the archive (čl. 94 st. 3), which no item names; with 16 in its place nothing clashes (no_clash_if_e_means_16). The printed forms, which are not in the corpus and were looked at in the source PDF of the gazette (1/21 pp. 57 to 59), fit that: form 16 is marked 'Format A- 5' and drawn horizontally. They do not settle the format of form 15, whose title page is marked 'Format A - 3' and drawn horizontally, a third format in an annex that is part of the rulebook (čl. 100). Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
     "status": "candidate",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1914",
+      "theorem": "BihLaw.Findings.Bih1914.conflict"
+    }
   },
   {
     "id": "BIH-1915",

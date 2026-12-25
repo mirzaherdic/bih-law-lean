@@ -34,7 +34,12 @@
     }
   ],
   "explanation": "Who: an office-work keeper that files requests on citizenship. Čl. 24 st. 1 puts all files on citizenship in group 13 (civil status and records) and čl. 23 st. 1 makes the codes compulsory; čl. 25 st. 2 offers 'Državljanstvo' as the subgroup 04-1 of internal affairs, its only example. Witness: the cantonal ministry of internal affairs follows the example and files a request on citizenship under 04-1; čl. 24 wants 13. A file has one code (čl. 5 tač. l). Doubts: čl. 25 st. 2 is an example ('bi mogle biti') taken over from the federal rulebook čl. 9 st. 7 and may be a slip, in which case čl. 24 governs. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1385",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1913",
+    "theorem": "BihLaw.Findings.Bih1913.not_genuine"
+  },
+  "rejected_reason": "Rejected in MH-1396 for the reasons of BIH-1912, the same provision in the federal rulebook; proved in Lean on the reading followed: BihLaw.Findings.Bih1913.not_genuine. A subgroup is set for files 'koji, u okviru klasifikacijske oznake skupine, čine istu vrstu' (čl. 25 st. 2): it divides files already in group 04. A file on citizenship is in group 13 (čl. 24 st. 1; for mixed matter čl. 23 st. 3), and the example ('bi mogle biti') does not move it. The reading is an interpretation, not a proof. Reading not followed: the example lets every citizenship case be filed under 04-1, a genuine conflict (genuine_if_example_reclassifies)."
 }

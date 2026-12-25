@@ -24,8 +24,12 @@
       "quote": "upotreba faksimila se posebno ne evidentira u skladu s odredbama ovog pravilnika, ali je rukovodilac dužan staviti svoj paraf-potpis na arhivski primjerak akta koji ostaje u organu"
     }
   ],
-  "explanation": "Who: the head of a body who owns a facsimile and uses it in person. Čl. 54 st. 2 has the head record the use at once; čl. 56 st. 7 says that this use is not separately recorded and asks only for initials on the archive copy. Witness: a minister stamps one letter with the facsimile. An entry in the Book of the facsimile meets čl. 54 and is what čl. 56 st. 7 rules out; no entry does the reverse. Both speak of the same user and the same act, so neither is the more special, and both are of 96/19. Čl. 56 st. 8 (several acts in one file: an official note) is a separate case. Doubts: (1) čl. 54 st. 2 refers to čl. 55, which regulates the use, while the recording is in čl. 56; (2) 'posebno ne evidentira' can be read as only saying that no entry is required, and then čl. 54 st. 2 still requires one; (3) the initials could be taken for the 'evidencija' of čl. 54 st. 2. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "explanation": "Who: the head of a body who has a facsimile and uses it in person. Čl. 54 st. 2 has the head record the use at once; čl. 56 st. 7 says that this use is not separately recorded and asks only for initials on the archive copy. Witness: a minister stamps one letter with the facsimile. An entry in the Book of the facsimile meets čl. 54 st. 2 and is what čl. 56 st. 7 rules out; no entry does the reverse. Both describe the same user and the same use ('lično koristi', 'svojeručno koristi'), so neither is the more special, and both stand in one act. Čl. 56 st. 8 (several acts in one file: an official note) is a separate case and is modelled as an exception to both. Proved in MH-1396. Readings: (1) 'evidencija upotrebe faksimila' is the entry in the Book, which čl. 56 st. 3 sets up 'za potrebe vođenja evidencije o upotrebi faksimila'; čl. 54 st. 2 refers for it to čl. 55, which has no rule on recording, and that number is taken as a slip for čl. 56. (2) If 'posebno ne evidentira' only frees the head from the entry, the clash stays: st. 7 then allows what čl. 54 st. 2 forbids (genuine_if_exemption). (3) If the initials on the archive copy were themselves the record čl. 54 st. 2 wants, nothing would clash (no_clash_if_initials_are_the_record); not followed, because st. 7 sets the initials against recording ('se posebno ne evidentira …, ali'). Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
   "status": "candidate",
   "found_in": "MH-1385",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1910",
+    "theorem": "BihLaw.Findings.Bih1910.conflict"
+  }
 }

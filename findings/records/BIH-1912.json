@@ -34,7 +34,12 @@
     }
   ],
   "explanation": "Who: a body that files requests on citizenship. Čl. 9 st. 3 puts all files on citizenship in group 10 (civil status and records) and st. 1 makes the codes compulsory; st. 7 offers 'Državljanstvo' as the first subgroup of group 03 (internal affairs). Witness: a ministry of internal affairs that sets up subgroups after the example files a request for release from citizenship under 03-1; st. 3 wants 10. A file has one code (čl. 4 tač. k). Doubts: (1) st. 7 is an example ('bi mogle biti') and not a rule on contents, so it may simply be a slip, and then st. 3 governs; (2) st. 3, the list itself, can be held to be the special rule. The cantonal rulebook repeats the slip in its own numbers. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1385",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1912",
+    "theorem": "BihLaw.Findings.Bih1912.not_genuine"
+  },
+  "rejected_reason": "Rejected in MH-1396; proved in Lean on the reading followed: BihLaw.Findings.Bih1912.not_genuine. A subgroup is set 'u okviru klasifikacione oznake grupe' (čl. 9 st. 6, 7): it divides files that are already in its group and moves none in from another. The group follows from the content of the file (st. 3, 4) and, for mixed matter, from its larger part (st. 5), so a file on citizenship has code 10, and a subgroup 03-1 can hold only internal-affairs files that also touch citizenship. St. 7 gives the subgroup as a possible example ('bi mogle biti') of how numbers are written; it is ill chosen, but orders nothing. The reading is an interpretation, not a proof. Reading not followed: the example lets a body file every citizenship case under 03-1, a genuine conflict (genuine_if_example_reclassifies)."
 }
