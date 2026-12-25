@@ -224,6 +224,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Social protection law (MH-1529) | `notes/canton-sarajevo.md` |
 | Weapons law (MH-1670) | `notes/canton-sarajevo.md` |
 | Public order law (MH-1672) | `notes/canton-sarajevo.md` |
+| Law on the ministries and other administrative bodies (MH-2042) | `notes/canton-sarajevo.md` |
 | Police officials law (MH-197) | `notes/canton-srednjobosanski.md` |
 | Zakon o prostornom uređenju and Zakon o građenju (MH-199) | `notes/canton-srednjobosanski.md` |
 | Preschool, adult education and recognition laws (MH-767) | `notes/canton-srednjobosanski.md` |

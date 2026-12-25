@@ -123,3 +123,12 @@ Act: `canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira` (18/07, 7/0
 - **Norms**: 130, every article. The fine of čl. 8 st. (5) is printed '500,00 do 1.500,00' without 'KM'; read as KM, as in the other paragraphs. Items f) of st. (2) and l) of st. (3) come from 7/08, item m) of st. (5) from 34/20.
 - **Read from the context**: čl. 7 st. (5) and (6) do not say who refuses or forbids; the norms name the mayor, who gives the approval (st. (2)), with the condition that the text names no actor.
 - Leads: `documentation/leads/mh-1647-weapons-public-order-ks-bpk.md`.
+
+## Law on the ministries and other administrative bodies (MH-2042)
+
+Act: `canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sarajevo` (40/22, as published)
+
+- **Appeals.** It names no body for appeals against a ministry's decisions. Čl. 7, last clause: the Ministry of Justice and Administration does the administrative tasks that fall in no other body's scope. What follows for the public
+  order law čl. 6: `documentation/leads/mh-1674-public-order-ks-bpk.md`, "Appeal against the Ministry's own ban".
+- **Lead, not a finding**: fire protection inspection is in čl. 12 st. 1 (Ministry of Interior) and čl. 21 st. 1 (Civil Protection Administration).
+- **No norms yet** (MH-2052); candidate search: MH-2053.

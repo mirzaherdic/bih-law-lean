@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2042 · Kanton Sarajevo Zakon o ministarstvima i drugim organima uprave (40/22, 31 articles) ingested. It names no body for appeals against a ministry, but its residual clause (čl. 7) gives them to the Ministry of Justice and Administration: public order law čl. 6 is no gap (documentation/leads/mh-1674-public-order-ks-bpk.md). Linter: a parenthesis before 'Ustava' is that constitution's article. Filed MH-2052 (norms), MH-2053 (candidates), MH-2054 (Constitution and Government law)
 - 2026-12-25 · MH-2021 · Norms of the FBiH Zakon o parničnom postupku, part 2 (čl. 122–235: evidence, decisions, appeal): 369 norms, 711 in all; every paragraph and list item linked; five oddities noted for the search (MH-2024)
 - 2026-12-25 · MH-2031 · Norms of the six laws on public gatherings and public events of Kanton 10, Srednjobosanski and Zapadnohercegovački kanton extracted: 742 norms (144, 110; 135, 100; 146, 107), every paragraph and item linked; conventions in misdemeanours.md. Candidate search: MH-2036.
 - 2026-12-25 · MH-2010 · Norms of the FBiH Zakon o obligacionim odnosima, čl. 16 to 261 (contracts, damage, securities): 496 norms on 212 articles, no unread unit there; conventions in corpus/conventions/contracts.md; čl. 262 to 453 filed as a follow-up

@@ -132,6 +132,11 @@ class ParserTest(unittest.TestCase):
         self.assertEqual(parse("- pregledu (članak 40. stavak (5)); Zakona o policijskim službenicima (broj: 6/06)")[0][0],
                          "other")
 
+    def test_parenthesis_followed_by_a_constitution_is_that_constitution(self):
+        # KS Zakon o ministarstvima i drugim organima uprave 40/22 čl. 5 (MH-2042)
+        self.assertEqual(parse("u skladu s Amandmanom XIX (član 11a.) Ustava Kantona Sarajevo, kao i")[0][0], "other")
+        self.assertEqual(parse("ne izda rješenje (član 11.). Ustavni sud")[0][0], "paren")
+
     def test_list_item_after_reference_is_not_a_number(self):
         self.assertEqual(parse("(član 74. stav 3.),\n51. uskrati radniku")[0][1], [{"art": ["74"], "par": ["3"]}])
 

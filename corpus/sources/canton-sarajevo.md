@@ -322,3 +322,19 @@ Amendment check (2026-12-25): the act lists 1996 to 50/26 (`gazette_toc.py --gaz
 - **2026**: press reports only (420 KM offered, 465 KM asked by the union).
 - **Tried without a text**: the union's site sindikatpolicijeks.co.ba (only an older base of 295 KM); paragraf.ba shows a bot check, not worked around.
 - **To obtain**: the agreement on the base of police salaries of 2024 and those after it, from Službene novine KS or the ministry. Follow-up: MH-1862.
+
+## Kanton Sarajevo: law on the ministries and other administrative bodies (MH-2042)
+
+Recipe: `scripts/corpus/ks_administration.py`. File: the Ministry of Justice and Administration's list (`https://mpu.ks.gov.ba/propisi`, first page), gazette pages with a text layer.
+
+| Act | Gazette (Službene novine KS) | Status |
+|---|---|---|
+| Zakon o ministarstvima i drugim organima uprave Kantona Sarajevo | 40/22 (6. 10. 2022) | **Ingested**, as published. Ended the law of the same title 36/21 |
+| Zakon o organizaciji i djelokrugu organa uprave i upravnih organizacija | 7/08 to 14/21 | Followed by 36/21. The Ministry of Interior's list still shows it: not the law in force |
+| Zakon o Vladi Kantona Sarajevo | 36/14 (novi prečišćeni tekst), 37/14 | Read for a rule on appeals, none found; **not ingested** (MH-2054) |
+| Ustav Kantona Sarajevo | 1/96 to 31/17 | Searched for 'žalb', 'drugostepen' and the Government's powers, no rule on appeals against ministries; **not ingested** (MH-2054) |
+
+Search for cantonal rules on second-instance bodies (2026-12-25): the act lists 1996 to 50/26 (`gazette_toc.py --gazette ks`; titles with 'drugostepen', 'drugog stepena', 'žalb', 'organima uprave', 'djelokrug', 'ministarstvima'). Only municipal boards, disciplinary
+commissions and the Assembly's board for complaints from the public ('Odbor za žalbe javnosti') came up. Every issue of 2022 to 2026 was readable; the unreadable older ones are listed under MH-1647 above.
+
+Linter: no entry ('(član 11a.) Ustava Kantona Sarajevo' in čl. 5 is the Constitution's article; rule added in `scripts/lint/refs.py`).

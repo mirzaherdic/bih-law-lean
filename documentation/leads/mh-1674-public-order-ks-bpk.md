@@ -71,10 +71,36 @@ letting rooms and čl. 210, using it and čl. 210g; inducing a child to beg and 
 | Fireworks reported and not banned, without 'odobrenje' (KS čl. 6, 8 st. 3 i); BPK čl. 5, 7 st. 3 i)) | The rules on events are the special ones, as in MH-1651. |
 | Ban served 24 hours before the event, 48 hours to appeal, 24 to decide, no suspension (BPK čl. 5 st. 5 to 7) | The appeal can come too late for the event, but the commissioner can always decide in 24 hours of getting it. No impossible duty; no provision read here promises a decision before the event. |
 | Appeals about contributions (BPK čl. 6 st. 7, 8, 10): three days; the ban of st. 9 not named | FBiH law on administrative procedure čl. 227 st. 1: 15 days 'ako zakonom nije drugačije određeno'. For the ban of st. 9 that general rule and čl. 223 st. 3 apply. |
-| Appeals without a body or time limit (KS čl. 6 st. 8, čl. 7 st. 7) | Mayor: čl. 223 st. 3. Police administration: čl. 224. Where the Ministry itself decides (KS čl. 6 st. 3, 7), see below. |
+| Appeals without a body or time limit (KS čl. 6 st. 8, čl. 7 st. 7) | Mayor: čl. 223 st. 3. Police administration: čl. 224. Where the Ministry itself decides (KS čl. 6 st. 3, 7): "Appeal against the Ministry's own ban" below. |
 | Fines of KS and BPK beside those of the FBiH laws on games of chance and on infectious diseases | Laws of two bodies: two misdemeanours. |
 
 ## Not decided
 
-**KS čl. 6 st. 3, 7 and 8**: for an event in two or more municipalities the Ministry itself bans, and st. 8 speaks of an appeal without naming who decides it. The FBiH law on administrative procedure (čl. 222 st. 4, 224 st. 1) leaves that to cantonal law. The KS internal
-affairs law and the FBiH law on the organisation of administrative bodies were searched for appeals and have no such rule; the KS law on the organisation of the administration is not in `corpus/`. So a gap is neither found nor excluded (MH-2042).
+Nothing left: the one open question is answered in the next section.
+
+## Appeal against the Ministry's own ban (decided in MH-2042)
+
+**The question.** KS čl. 6 st. 3, 7 and 8: for an event in two or more municipalities the Ministry of Interior itself bans, and st. 8 speaks of an appeal without naming who decides it. The FBiH law on administrative procedure (ZUP) leaves that to
+cantonal law: čl. 222 st. 4 (the cantonal law of the field also names the body that decides the appeal) and čl. 224 st. 1 ('rješava nadležni organ kantona određen zakonom kantona').
+
+**No cantonal text read names a body.** The law in force on the administration, Zakon o ministarstvima i drugim organima uprave (40/22, in `corpus/` since MH-2042), does not mention appeals or second-instance bodies, nor does the internal affairs law for such bans.
+The Government law (36/14, 37/14) and the Constitution of the canton were read or searched at their source and name none; they are not in `corpus/` yet (MH-2054).
+
+The law on public gatherings (32/09, 11/11) helps only below the Ministry: where the police authority bans a public event held for income, the minister decides the appeal (čl. 17, 29, 31). It names nobody above the Ministry.
+
+**But a residual rule gives the case to a body, so čl. 6 is not recorded as a `gap`** (`docs/method/defects.md`: 'a matter a residual or subsidiary rule covers'):
+
+- 40/22 čl. 7, last clause: the Ministry of Justice and Administration also does 'druge upravne poslove koji ne spadaju u djelokrug drugog organa uprave Kantona'.
+- Deciding appeals is such a task: the FBiH law on the organisation of administrative bodies counts supervision among the administrative tasks (čl. 10 st. 1 item 2, čl. 15), and for decisions in administrative matters it is done by deciding in the second
+  instance (čl. 16).
+- ZUP čl. 19 st. 5 points the same way: where neither the rules nor the nature of the matter show the competent body, it is the one for administration ('organ uprave koji je nadležan za poslove uprave u … kantonu').
+
+**The reading and its doubt.** This is an inference; no text says that the Ministry of Justice and Administration hears appeals against another ministry.
+
+- Against it: 40/22 čl. 12 gives the Ministry of Interior all administrative tasks of internal affairs, so one can say that nothing is left over. Then the Ministry would decide on an appeal against itself, which fails the two instances ZUP čl. 222 st. 3 asks for.
+- ZUP čl. 19 st. 5 refers to st. 1 to 4 of its article, which speak of the first instance; for appeals it is support, not the rule.
+- Where the canton did name a body for appeals against a ministry, it chose the Government: textbooks law čl. 14 st. 6 and čl. 27 st. 7, higher education law čl. 50 st. 6. The adult education law čl. 27 st. 5 excludes the appeal instead. The public order law
+  does neither, so nothing carries the Government over to it.
+- If the residual clause is rejected, the organizer has an appeal nobody is named to decide. A direct lawsuit is open only where no appeal is allowed (ZUP čl. 222 st. 6). In that case čl. 6 would be a gap; only the legislator or a court can settle it.
+
+**The other bans of čl. 6**: above a police directorate there always is a body in the same Ministry (ZUP čl. 224 st. 2 and 3; 40/22 čl. 12 st. 2), so no such question arises.
