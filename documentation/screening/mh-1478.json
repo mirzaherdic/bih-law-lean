@@ -1,0 +1,199 @@
+{
+ "issue": "MH-1478",
+ "kind": "sweep",
+ "title": "Find candidates: state Zakon o prekršajima (41/07 to 65/20) within itself, and state fines, protective measures and limitation periods against its limits",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/zakon-o-prekrsajima",
+   "fingerprint": "66a57c8c49f8e303acc01f91ee5f98d1e997c2107a5867ae34e354a52a38eb12",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZP čl. 1–49, 15a–15d (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1478-state-misdemeanour-law.md"
+    ],
+    "note": "Every article read and compared within the act. Outside it: every fine of the state acts by query over norms.jsonl and by text search, every protective measure and limitation period by text search, each hit read in its article; the other acts not read whole. Dropped pairs in the leads file.",
+    "findings": [
+     "BIH-2396",
+     "BIH-2397",
+     "BIH-2398",
+     "BIH-2399",
+     "BIH-2400",
+     "BIH-2401",
+     "BIH-2402",
+     "BIH-2403",
+     "BIH-2404",
+     "BIH-2405",
+     "BIH-2406",
+     "BIH-2407",
+     "BIH-2408"
+    ],
+    "related": [
+     "BIH-1776",
+     "BIH-2395"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZP čl. 19, 20, 22 against the excise law, the VAT law and the laws on indirect tax procedure, enforced collection and the indirect taxation system"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1478-state-misdemeanour-law.md"
+    ],
+    "note": "These five state acts have no norms.jsonl; seen there and not analysed: a limitation period of five years (procedure čl. 113 st. 1) and fines of 300 KM for legal persons.",
+    "issue": "MH-1809"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZP čl. 19 against the Zakon o komunikacijama čl. 46 st. 3 tač. d"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1478-state-misdemeanour-law.md"
+    ],
+    "note": "Whether the fines of the Regulatory Agency for Communications are misdemeanours has to be decided with the rest of that law.",
+    "issue": "MH-1660"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZP čl. 1–49, 15a–15d (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1478-state-misdemeanour-law.md"
+    ],
+    "note": "The categories (natural, responsible or legal person, independent business; law or other regulation; order or request) each have one rule or a named special one; no second provision sorts the same case."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZP čl. 22 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1478-state-misdemeanour-law.md",
+     "scripts/discovery/schedules/state-prekrsaji-22.json"
+    ],
+    "note": "The fine prescribed at 3.000 KM: every amount has one limitation period; no overlap, no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only state-prekrsaji-22"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZP čl. 19 st. 2–6",
+     "ZP čl. 22 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1478-state-misdemeanour-law.md"
+    ],
+    "note": "These limits bind the amounts and periods other acts set; a schedule takes the provisions of one act. Compared by query and read (see semantic)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZP čl. 1–49, 15a–15d (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1478-state-misdemeanour-law.md"
+    ],
+    "note": "Every condition and in-text reference read. Čl. 24 (public announcement) can apply when another law adds the measure (čl. 20 st. 3).",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZP čl. 1–49, 15a–15d (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1478-state-misdemeanour-law.md"
+    ],
+    "note": "Every duty with a time limit or prescribed content read. The date of delivery in the order (čl. 28 st. 1 tač. e) can be met by personal delivery, as decided for the FBiH law (BIH-1781).",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the act's definitions (čl. 3, 15c)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1478-state-misdemeanour-law.md"
+    ],
+    "note": "9 definitions, no pair of one term; the one circle is the word 'sud' inside its own definition, which names the kind of court.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-prekrsajima"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZP čl. 1–49, 15a–15d (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1478-state-misdemeanour-law.md"
+    ],
+    "note": "Read against the domain of čl. 1 and 15a: čl. 22 gives every fine a period (also by the schedule), čl. 34 covers every case without an order, čl. 8 sends the rest to the entity or Brčko law. Čl. 23 gives a limitation period for protective measures only; no provision relies on one for fines and čl. 40 st. 2 deletes the debt after five years.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZP čl. 15d, 19, 22, 48, 49",
+     "36/14 čl. 4, 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1478-state-misdemeanour-law.md"
+    ],
+    "note": "The dates of the limits read against each other act: the lowest fines of čl. 19 st. 2 and the exclusion of čl. 15d date from 36/14 (20. 5. 2014), so fines lawful until then fall outside. Later special laws settled, dropped in the leads file.",
+    "findings": [
+     "BIH-2399",
+     "BIH-2400",
+     "BIH-2403",
+     "BIH-2404"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZP čl. 1–49, 15a–15d (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1478-state-misdemeanour-law.md"
+    ],
+    "note": "No quotas, shares or composition rules that parts of one whole must meet together."
+   }
+  ]
+ }
+}

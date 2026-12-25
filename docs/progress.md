@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1478 · State Zakon o prekršajima searched within itself and against all state fines, protective measures and limitation periods: 13 candidates (BIH-2396 to 2408), among them fines of four older laws outside čl. 19, the VAT rulebook's fine for natural persons and institutions of BiH as offenders; indirect tax laws deferred (MH-1808, MH-1809)
 - 2026-12-25 · MH-1484 · Certify batch on police pay in four cantons against the FBiH police pay law: BIH-2047 (Tuzlanski) and BIH-2048 (Posavski) proved on the open term 'usklađen' (BIH-2047 also on 'radni staž'), BIH-2049 (Unsko-sanski, who sets night, weekend and holiday compensation) proved, BIH-2050 (Srednjobosanski, weekends) proved if the canton's pay law čl. 35 did not end the older paragraph; cross-check filed
 - 2026-12-25 · MH-1808 · Norms of the state laws on VAT, excise, indirect tax procedure, enforced collection and the indirect taxation system (1,802 norms, every provision read); last word of excise čl. 34 st. 2 restored
 - 2026-12-25 · MH-1804 · Poslovnik of the High Judicial and Prosecutorial Council: 434 norms of čl. 68–121 (legal associates, disciplinary procedure, incompatibility and immunity, end of the term); the act is now fully extracted (1,180 norms), leads in its notes for MH-1805

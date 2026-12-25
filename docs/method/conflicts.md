@@ -48,6 +48,15 @@ zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon
 - **The limits of čl. 22 st. 4 and 5 are worded for the legislator** ('ne može se propisati') but meet the power to fine (MH-1285): st. 2 here tells whoever
   applies the laws to apply this one, and čl. 19 keeps even a mitigated fine at the least statutory amount. Prove the other reading as a control (BIH-1776).
 
+## The limits of the state misdemeanour law
+
+The state Zakon o prekršajima (41/07 to 65/20) limits the fines of state acts (čl. 19), protective measures (čl. 20) and limitation (čl. 22), but has no clause like čl. 113 st. 2 above. Used in MH-1478:
+
+- **A state law earlier than the limit**: a candidate (`law_vs_law`): later general law against earlier special law. **A later one**: settled, special and later.
+- **Date each limit**: the lowest fines of čl. 19 st. 2 (500 KM for a legal person, before 200) and čl. 15d are from 36/14 (20. 5. 2014); čl. 19 st. 3 to 6, 20 and 22 from 41/07.
+- **A bylaw outside the limits**: a candidate (`law_vs_bylaw`).
+- Whether čl. 19, worded for the legislator, reaches the power to fine without such a clause is open (BIH-2396 to 2400).
+
 ## Two fine ranges for one act
 
 FBiH Zakon o prekršajima čl. 24: where one act is several misdemeanours ("više prekršaja"), a fine is fixed for each and a single one imposed

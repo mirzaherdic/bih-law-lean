@@ -1,0 +1,93 @@
+{
+  "act_dir": "state/zakon-o-prekrsajima",
+  "act": "Zakon o prekršajima",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+  "version": "unofficial consolidated text (Parliamentary Assembly, March 2021); čl. 22 is as in 41/07",
+  "id": "state-prekrsaji-22",
+  "module": "StatePrekrsaji22",
+  "title": "State Zakon o prekršajima čl. 22 st. 1: limitation period for prosecuting a misdemeanour",
+  "situation": {
+    "name": "StateMisdemeanour",
+    "doc": "A misdemeanour laid down by a law or other regulation of BiH, by the fine prescribed for it, where no law has set a longer period under st. 2."
+  },
+  "measures": [
+    {
+      "field": "fine",
+      "name": "propisana novčana kazna",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 22 st. 1 tač. a",
+        "quote": "za prekršaje za koje je propisana novčana kazna u iznosu do 3.000,00 KM"
+      }
+    }
+  ],
+  "features": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Period",
+    "doc": "the time after which prosecution can no longer be undertaken",
+    "values": [
+      {
+        "ctor": "jedna",
+        "label": "jedna godina"
+      },
+      {
+        "ctor": "dvije",
+        "label": "dvije godine"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every misdemeanour laid down by a law or other regulation of BiH, whatever the fine",
+    "evidence": {
+      "article": "čl. 22 st. 1",
+      "quote": "Za prekršaj propisan zakonom ili drugim propisom Bosne i Hercegovine prekršajno gonjenje ne može se preduzeti kada od izvršenja prekršaja protekne:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 22 st. 1 tač. a",
+      "norm": "state/zakon-o-prekrsajima#cl-22-1-ta",
+      "when": [
+        [
+          "le",
+          "fine",
+          3000
+        ]
+      ],
+      "out": "jedna",
+      "evidence": "za prekršaje za koje je propisana novčana kazna u iznosu do 3.000,00 KM kad protekne jedna godina od dana kada je prekršaj izvršen"
+    },
+    {
+      "cite": "čl. 22 st. 1 tač. b",
+      "norm": "state/zakon-o-prekrsajima#cl-22-1-tb",
+      "when": [
+        [
+          "gt",
+          "fine",
+          3000
+        ]
+      ],
+      "out": "dvije",
+      "evidence": "za prekršaje za koje je propisana novčana kazna u iznosu većem od 3.000,00 KM kad proteknu dvije godine od dana kada je prekršaj izvršen"
+    }
+  ],
+  "readings": [
+    "Amounts in whole KM; 'do 3.000,00 KM' inclusive, 'većem od 3.000,00 KM' strict.",
+    "For a fine prescribed as a range the measure is read as its upper end; the article does not say which end counts. Every amount has a period either way.",
+    "The time runs from the day of the misdemeanour; interruption and the double period (čl. 25 st. 3) are not modelled."
+  ],
+  "outside": [
+    {
+      "article": "čl. 22 st. 2",
+      "quote": "Zakonom se mogu za određene prekršaje u oblasti poreza, carina, finansija, rada i zaštite na radu odrediti duži rokovi od rokova iz stava (1) ovog člana, ali ne duži od tri godine.",
+      "status": "unsupported",
+      "why": "a limit on the period another law may set, not a period for a misdemeanour; compared with the other state laws by reading"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

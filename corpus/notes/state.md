@@ -141,6 +141,8 @@ Acts: `state/zakon-o-prekrsajima`
 - **Differs from the FBiH law** (63/14, 19/25), which governs other misdemeanours, so a difference is not a conflict in itself: identity document held
   72 hours (čl. 6 st. 4; FBiH 24); limitation one and two years, by law up to three in some fields (čl. 22; FBiH two, three and five);
   order left on a parked vehicle still allowed (čl. 29 st. 2).
+- **Compared with the other state acts** in MH-1478 (`documentation/leads/mh-1478-state-misdemeanour-law.md`): lowest fines and čl. 15a–15d date from 36/14; under 41/07 the lowest fine for a
+  legal person was 200 KM.
 
 ## Zakon o komunikacijama (MH-1659)
 

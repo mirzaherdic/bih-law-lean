@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2400",
+  "title": "Lowest fine for a concessionaire under the state concessions law: 300 and 400 KM (Zakon o koncesijama BiH čl. 33 st. 3 and 4) vs no less than 500 KM may be prescribed for a legal person (state Zakon o prekršajima čl. 19 st. 2, as replaced by 36/14)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o koncesijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/02, 56/04",
+      "article": "čl. 33 st. 3",
+      "url": "https://web.archive.org/web/20070904154235id_/http://www.koncesijebih.ba:80/home/index.php?option=com_content&task=view&id=17&Itemid=30",
+      "quote": "Novčanom kaznom u iznosu od 300 KM do 3.000 KM kaznit će se koncesionar po čijem naređenju, zahtjevu ili uputstvu su izvršene radnje iz stava 2."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o koncesijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/02, 56/04",
+      "article": "čl. 33 st. 4",
+      "url": "https://web.archive.org/web/20070904154235id_/http://www.koncesijebih.ba:80/home/index.php?option=com_content&task=view&id=17&Itemid=30",
+      "quote": "Novčanom kaznom u iznosu od 400 KM do 4.000 KM kaznit će se koncesionar, koji:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o koncesijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/02, 56/04",
+      "article": "čl. 1 st. 2",
+      "url": "https://web.archive.org/web/20070904154235id_/http://www.koncesijebih.ba:80/home/index.php?option=com_content&task=view&id=17&Itemid=30",
+      "quote": "Ovim zakonom utvrđuju se uvjeti pod kojima se domaćim i stranim pravnim licima mogu dodjeljivati koncesije"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 19 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Fizičkom licu može se propisati novčana kazna u najmanjem iznosu od 30,00 KM, odgovornom licu u pravnom licu u najmanjem iznosu od 50,00 KM, a pravnom licu u najmanjem iznosu od 500,00 KM."
+    }
+  ],
+  "explanation": "Who: the body fining a concessionaire, which is a legal person (čl. 1 st. 2, čl. 2; čl. 3 calls it a business entity established under the laws of BiH). Witness: a concessionaire breaks a provision of the law (čl. 33 st. 4 tač. a) and is fined 400 KM. The concessions law allows it; čl. 19 st. 2 lets no fine below 500 KM be prescribed for a legal person. The two agree from 500 KM up. Until 36/14 the lowest fine for a legal person was 200 KM (41/07), so the clash dates from 20. 5. 2014. Priority: one legal order, one rank. The Zakon o prekršajima is later (36/14), the other law (32/02) is special: later and general against earlier and special, which no rule settles (docs/method/conflicts.md, `law_vs_law`). The state law has no clause like čl. 113 st. 2 of the FBiH law that puts it above contrary laws, and no transitional rule that aligns older fines. Doubts: (1) čl. 19 is worded for whoever lays the fine down (\"može se propisati\"); it reaches the court and the authorised body only if an older range outside it can no longer be applied (for the FBiH law decided so in MH-1285, but on čl. 113 st. 2 and čl. 19 of that law, which have no counterpart here); (2) čl. 3 defines the concessionaire as a \"poslovni subjekt\", which is read as a legal person with čl. 1 st. 2 and čl. 2. Text: corpus/state, unofficial consolidated text of the Zakon o prekršajima (Parliamentary Assembly, March 2021). Found in MH-1478 (documentation/leads/mh-1478-state-misdemeanour-law.md).",
+  "found_in": "MH-1478",
+  "found_at": "2026-12-25"
+}

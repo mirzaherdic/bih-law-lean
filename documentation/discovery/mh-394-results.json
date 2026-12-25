@@ -25660,6 +25660,35 @@
       "known": []
     },
     {
+      "id": "state-prekrsaji-22",
+      "title": "State Zakon o prekršajima čl. 22 st. 1: limitation period for prosecuting a misdemeanour",
+      "module": "BihLaw.Discovery.StatePrekrsaji22",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 22 st. 2",
+          "status": "unsupported",
+          "why": "a limit on the period another law may set, not a period for a misdemeanour; compared with the other state laws by reading"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "tk-pou-57a",
       "title": "TK Zakon o predškolskom odgoju i obrazovanju čl. 57a st. 2–3: an employee of a preschool institution finally sentenced to serve a prison term, by the length of the term",
       "module": "BihLaw.Discovery.TkPou57a",

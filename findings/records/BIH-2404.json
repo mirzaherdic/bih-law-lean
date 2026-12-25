@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2404",
+  "title": "Competent institution of BiH that does not carry out a judgment or does not send the file to the Court: fined 1.500 to 5.000 KM for a misdemeanour (Zakon o upravnim sporovima BiH čl. 83 st. 1) vs Bosnia and Herzegovina cannot be liable for a misdemeanour (state Zakon o prekršajima čl. 15d st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 19/02, 88/07, 83/08, 74/10",
+      "article": "čl. 83 st. 1",
+      "url": "https://web.archive.org/web/20220120183850id_/http://www.mpr.gov.ba/biblioteka/zakoni/bs/Zakon%20o%20upravnom%20sporu%2019-02.pdf",
+      "quote": "Novčanom kaznom od 1.500 do 5.000 KM kaznit će se za prekršaj nadležna institucija:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 19/02, 88/07, 83/08, 74/10",
+      "article": "čl. 4",
+      "url": "https://web.archive.org/web/20220120183850id_/http://www.mpr.gov.ba/biblioteka/zakoni/bs/Zakon%20o%20upravnom%20sporu%2019-02.pdf",
+      "quote": "Institucije Bosne i Hercegovine, u smislu ovog zakona, su: ministarstva Bosne i Hercegovine i njihova tijela"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 15d st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Bosna i Hercegovina, Federacija Bosne i Hercegovine, Republika Srpska, Brčko Distrikt Bosne i Hercegovine i kanton ne mogu prekršajno odgovarati."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 15d st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Isključenje odgovornosti Bosne i Hercegovine, Federacije Bosne i Hercegovine, Republike Srpske, Brčko Distrikta Bosne i Hercegovine, kantona i jedinica lokalne samouprave prema st. (1) i (2) ovog člana ne isključuje mogućnost prekršajne odgovornosti odgovornog lica za taj prekršaj u organima iz st. (1) i (2) ovog člana."
+    }
+  ],
+  "explanation": "Who: the court deciding on the misdemeanour of a ministry of BiH. Witness: a ministry does not send the Court the files of the case (čl. 83 st. 1 tač. 2). The law on administrative disputes says the competent institution shall be fined, and its čl. 4 names the ministries of BiH first; čl. 15d says BiH cannot be liable, and st. 3 leaves only the responsible person \"u organima iz st. (1)\". The fine of the responsible person (čl. 83 st. 2) is not affected; nor are institutions that are legal persons of their own. Priority: one legal order, one rank. The Zakon o prekršajima is later (čl. 15d inserted by 36/14, in force 20. 5. 2014), the other law (čl. 83 in the wording of 19/02) is special: later and general against earlier and special, which no rule settles (docs/method/conflicts.md, `law_vs_law`). The state law has no clause like čl. 113 st. 2 of the FBiH law that puts it above contrary laws, and no transitional rule that aligns older fines. Doubts: (1) čl. 15d names Bosna i Hercegovina, not its institutions; (2) čl. 15a st. 3 equates subjects without legal capacity that act on their own in legal transactions with legal persons, which may be argued for a ministry that is a party to an administrative dispute. Text: corpus/state, unofficial consolidated text of the Zakon o prekršajima (Parliamentary Assembly, March 2021). Found in MH-1478 (documentation/leads/mh-1478-state-misdemeanour-law.md).",
+  "found_in": "MH-1478",
+  "found_at": "2026-12-25"
+}

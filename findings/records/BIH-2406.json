@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2406",
+  "title": "On-the-spot fine under the state law on plant protection products: collected at once in full (Zakon o fitofarmaceutskim sredstvima BiH čl. 61) vs eight days to pay half of it or to ask for a court decision (state Zakon o prekršajima čl. 30 st. 2, čl. 32 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o fitofarmaceutskim sredstvima Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 49/04",
+      "article": "čl. 61 st. 1",
+      "url": "https://web.archive.org/web/20191113051436id_/http://uzzb.gov.ba:80/wp-content/uploads/2018/04/Zakon-o-fitofarmaceutskim-sredstvima-BiH.pdf",
+      "quote": "Mandatnom kaznom od 3.000 KM, koja se naplaćuje odmah na licu mjesta, kažnjava se za prekršaj pravna osoba:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o fitofarmaceutskim sredstvima Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 49/04",
+      "article": "čl. 61 st. 2",
+      "url": "https://web.archive.org/web/20191113051436id_/http://uzzb.gov.ba:80/wp-content/uploads/2018/04/Zakon-o-fitofarmaceutskim-sredstvima-BiH.pdf",
+      "quote": "Novčanom kaznom od 2.000 KM, koja se naplaćuje odmah na licu mjesta, kažnjava se za prekršaj iz prethodnog stava pojedinac, koji učini radnju u vezi sa samostalnim obavljanjem djelatnosti."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 30 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Ako lice prihvati odgovornost za prekršaj i u roku od osam dana od dana prijema prekršajnog naloga plati polovinu od punog iznosa izrečene novčane kazne utvrđene prekršajnim nalogom, oslobađa se plaćanja druge polovine izrečene novčane kazne."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 32 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Ako okrivljeni zahtijeva sudsko odlučivanje, sankcije određene u prekršajnom nalogu smatrat će se ništavnim."
+    }
+  ],
+  "explanation": "Who: the inspector and the seller fined. Witness: a sole trader sells products without the prescribed labels (čl. 61 st. 1 tač. a) and is fined 2.000 KM. The law on plant protection products has the fine collected at once, on the spot. Under the Zakon o prekršajima a fixed fine is imposed by a misdemeanour order (čl. 27 st. 2); within eight days 1.000 KM is enough, and a request for a court decision makes the fine void. Priority: one legal order, one rank. The Zakon o prekršajima is later (41/07; čl. 30 st. 2 from 81/15), the other law (49/04, never amended) is special: later and general against earlier and special, which no rule settles (docs/method/conflicts.md, `law_vs_law`). The state law has no clause like čl. 113 st. 2 of the FBiH law that puts it above contrary laws, and no transitional rule that aligns older fines. Doubts: (1) \"naplaćuje se odmah\" may be read as describing the kind of fine, with the procedure left to the misdemeanour law of the day; (2) paying at once of one's own will honours both. Same shape as the finding on čl. 94 and 96 of the veterinary law; čl. 63 of this law (individuals) says only \"na licu mjesta\" and is left out. Text: corpus/state, unofficial consolidated text of the Zakon o prekršajima (Parliamentary Assembly, March 2021). Found in MH-1478 (documentation/leads/mh-1478-state-misdemeanour-law.md).",
+  "found_in": "MH-1478",
+  "found_at": "2026-12-25"
+}

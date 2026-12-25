@@ -195,6 +195,7 @@ import BihLaw.Discovery.SbkZg59
 import BihLaw.Discovery.SbkZpnps19
 import BihLaw.Discovery.SbkZps101
 import BihLaw.Discovery.SbkZvo131
+import BihLaw.Discovery.StatePrekrsaji22
 import BihLaw.Discovery.TkPou57a
 import BihLaw.Discovery.TkZds53
 import BihLaw.Discovery.TkZoo141

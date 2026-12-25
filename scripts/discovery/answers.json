@@ -287301,5 +287301,63 @@
         }
       ]
     }
+  },
+  "state-prekrsaji-22": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c22_1_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c22_1_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c22_1_a c22_1_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c22_1_b c22_1_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

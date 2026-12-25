@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2407",
+  "title": "Veterinary offence for which the lowest fine is enough: the inspector starts the proceedings with the competent court (Zakon o veterinarstvu u BiH čl. 93 st. 4) vs a request to the court is allowed only where a misdemeanour order cannot be issued (state Zakon o prekršajima čl. 26 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 93 st. 4",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Postupak za utvrđivanje prekršaja i izricanja novčanih kazni propisanih ovim zakonom pokreće nadležni veterinarski inspektor kod nadležnog suda prema teritorijalnoj pripadnosti."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 26 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Zahtjev za pokretanje prekršajnog postupka može se podnijeti samo u slučajevima kada ne postoje uvjeti za izdavanje prekršajnog naloga određeni u članu 27. ovog Zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 27 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Ovlašteni organ izdat će prekršajni nalog ukoliko ustanovi da je prekršaj iz njegove nadležnosti utvrđen na jedan od sljedećih načina:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 27 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Prekršajni nalog se može izdati samo u slučajevima kada odgovarajući zakon ili drugi propis određuje fiksnu novčanu kaznu, kada novčana kazna može biti izračunata korištenjem matematičke formule, ili kada ovlašteni organ odluči da izrekne minimalnu novčanu kaznu"
+    }
+  ],
+  "explanation": "Who: the veterinary inspector. Witness: during an inspection the inspector sees that a legal person does not keep the prescribed records (čl. 93 st. 1 tač. 2) and decides that the lowest fine, 4.350 KM, is enough. The veterinary law has the inspector start proceedings at the competent court; the Zakon o prekršajima has the inspector issue an order (čl. 27 st. 1 tač. a, st. 2) and forbids the request to the court (čl. 26 st. 2, \"samo\"). The BIH-2395 shape, within one legal order. Priority: one legal order, one rank. The Zakon o prekršajima is later (41/07), the other law (34/02, never amended) is special: later and general against earlier and special, which no rule settles (docs/method/conflicts.md, `law_vs_law`). The state law has no clause like čl. 113 st. 2 of the FBiH law that puts it above contrary laws, and no transitional rule that aligns older fines. Doubts: (1) čl. 93 st. 4 may only say who starts proceedings and which court has jurisdiction, leaving the form to the procedural law; (2) the order depends on the inspector choosing the lowest fine, so one who asks for more keeps both laws. Text: corpus/state, unofficial consolidated text of the Zakon o prekršajima (Parliamentary Assembly, March 2021). Found in MH-1478 (documentation/leads/mh-1478-state-misdemeanour-law.md).",
+  "found_in": "MH-1478",
+  "found_at": "2026-12-25"
+}

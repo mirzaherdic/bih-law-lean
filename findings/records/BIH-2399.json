@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2399",
+  "title": "Lowest fine for a legal person under the state animal welfare law: 200 KM (Zakon o zaštiti i dobrobiti životinja čl. 42 st. 1), and 30 KM for a legal person that keeps an animal (čl. 41) vs no less than 500 KM may be prescribed for a legal person (state Zakon o prekršajima čl. 19 st. 2, as replaced by 36/14)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 42 st. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Novčanom kaznom u iznosu od 200,00 KM do 200.000,00 KM kaznit će se za prekršaj pravno lice ako:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 41",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Novčanom kaznom u iznosu od 30,00 KM do 10.000,00 KM kaznit će se za prekršaj imalac životinje ako:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 2",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "imalac ili vlasnik životinje je fizičko ili pravno lice koje je vlasnik životinje"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 19 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Fizičkom licu može se propisati novčana kazna u najmanjem iznosu od 30,00 KM, odgovornom licu u pravnom licu u najmanjem iznosu od 50,00 KM, a pravnom licu u najmanjem iznosu od 500,00 KM."
+    }
+  ],
+  "explanation": "Who: the authorised body or the court fining a legal person. Witness: a shop that is a legal person sells pets contrary to čl. 9 (čl. 42 st. 1 tač. d) and is fined 200 KM, the least amount a misdemeanour order may impose (čl. 27 st. 2 of the Zakon o prekršajima). Under čl. 19 st. 2 no fine below 500 KM may be prescribed for a legal person. The two agree from 500 KM up. How it arose: when the animal welfare law was adopted (25/09), čl. 19 st. 2 set the lowest fine for a legal person at 200 KM (41/07); 36/14 čl. 5 raised it to 500 KM and left the other laws as they were. 9/18 changed only čl. 9 and 43 of the animal welfare law. Read in 41/07 and 36/14 (parlament.ba lawId=621). Priority: one legal order, one rank. The Zakon o prekršajima is later (čl. 19 st. 2 in the wording of 36/14, in force 20. 5. 2014), the other law (25/09) is special: later and general against earlier and special, which no rule settles (docs/method/conflicts.md, `law_vs_law`). The state law has no clause like čl. 113 st. 2 of the FBiH law that puts it above contrary laws, and no transitional rule that aligns older fines. Doubts: (1) čl. 19 is worded for whoever lays the fine down (\"može se propisati\"); it reaches the court and the authorised body only if an older range outside it can no longer be applied (for the FBiH law decided so in MH-1285, but on čl. 113 st. 2 and čl. 19 of that law, which have no counterpart here); (2) if the date of 41/07 and not that of 36/14 counted for čl. 19 st. 2, the animal welfare law would be both later and special, and the pair settled. Text: corpus/state, unofficial consolidated text of the Zakon o prekršajima (Parliamentary Assembly, March 2021). Found in MH-1478 (documentation/leads/mh-1478-state-misdemeanour-law.md).",
+  "found_in": "MH-1478",
+  "found_at": "2026-12-25"
+}
