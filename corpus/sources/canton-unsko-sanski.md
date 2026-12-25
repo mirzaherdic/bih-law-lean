@@ -202,4 +202,4 @@ Recipe: `scripts/corpus/cantonal_gatherings.py` (the readers of `cantonal_weapon
 | Zakon o javnim priredbama Unsko-sanskog kantona | 4/24 (item 122) | **Ingested**, as published |
 | Zakon o javnom okupljanju | 8/10 | Not ingested: ended by the two laws of 4/24 (čl. 34 and čl. 26) |
 
-This section replaces the 'Not ingested' row of the internal affairs record above on 4/24. Amendment check (2026-12-25): the text of the archive's issues 5/24 to 29/26 (ids 643 to 739; ids 669 to 672 are older scans without a text layer); nothing amends them. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-1998).
+This section replaces the 'Not ingested' row of the internal affairs record above on 4/24. Amendment check (2026-12-25): the text of the archive's issues 5/24 to 29/26 (ids 643 to 739; ids 669 to 672 are older scans without a text layer); nothing amends them. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". Norms: 155 (assembly) and 108 (events), MH-1998; conventions: `corpus/conventions/misdemeanours.md`.

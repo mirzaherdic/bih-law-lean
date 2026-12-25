@@ -163,6 +163,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Cantonal public order laws that fine the conduct in the list itself (MH-1672, the Zakon o prekršajima protiv javnog reda i mira of Kanton Sarajevo and Bosansko-podrinjski kanton) | `conventions/misdemeanours.md` |
 | Public order laws of Županija Posavska and Županija Zapadnohercegovačka (MH-1667) | `conventions/misdemeanours.md` |
 | Public order laws of Srednjobosanski kanton, Kanton 10 and Hercegovačko-neretvanski kanton (MH-1678) | `conventions/misdemeanours.md` |
+| Cantonal laws on public gatherings and public events (MH-1998 …) | `conventions/misdemeanours.md` |
 | Pension and disability insurance laws (MH-131) | `conventions/pensions.md` |
 | Pension and disability insurance bylaws (MH-132: the four RS bylaws in corpus/; no FBiH one is ingested) | `conventions/pensions.md` |
 | Plant health laws (MH-1662, the state Zakon o zaštiti zdravlja bilja 23/03) | `conventions/plant-health.md` |

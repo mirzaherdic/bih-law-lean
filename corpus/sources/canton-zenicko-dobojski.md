@@ -316,4 +316,4 @@ Recipe: `scripts/corpus/cantonal_gatherings.py` (the readers of `cantonal_weapon
 | Zakon o javnim priredbama | 18/23 (item 629) | **Ingested**, as published |
 | Zakon o javnom okupljanju | 10/16 (9. 9. 2016, item 438) | Not ingested: ended by 18/23 item 628, čl. 33. Its čl. 46 ended the application of the republic law (`several.md`) |
 
-How found: the registers of 2007 to 2012 and 2015 to 2025 (those of 2004, 2005, 2013 and 2014 have no text layer). Amendment check (2026-12-25): the registers of 2023 to 2025 and the text of the issues of 2023 to 29/26; nothing amends them. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-1998).
+How found: the registers of 2007 to 2012 and 2015 to 2025 (those of 2004, 2005, 2013 and 2014 have no text layer). Amendment check (2026-12-25): the registers of 2023 to 2025 and the text of the issues of 2023 to 29/26; nothing amends them. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". Norms: 132 (assembly) and 89 (events), MH-1998; conventions: `corpus/conventions/misdemeanours.md`.

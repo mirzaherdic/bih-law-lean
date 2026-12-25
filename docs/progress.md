@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1998 · Norms of the five laws on public gatherings and public events of USK, ZDK and TK extracted: 679 norms (155, 108, 132, 89, 195), every paragraph and item linked; conventions in misdemeanours.md. Candidate search: MH-1999.
 - 2026-12-25 · MH-2000 · Laws on public gatherings and public events of the other seven FBiH cantons ingested (11 acts); every canton has its own law, so the republic law 41/90 fills no gap; norms in MH-2031, MH-2032
 - 2026-12-25 · MH-1668 · Weapons laws of Županija Posavska and Županija Zapadnohercegovačka searched within themselves and against FBiH law: 12 candidates (BIH-2879 to 2890: hand-in without prosecution, mandatory ban on the activity, a weapon in two categories, double fines); leads decided in documentation/leads/mh-1668-weapons-zp-zzh.md; a new ŽZH law not found adopted
 - 2026-12-25 · MH-1653 · Searched the FBiH Zakon o zaštiti prirode (66/13, 10/25) within itself and against the Krivični zakon čl. 303–320 and the hunting and freshwater fishing laws: 19 candidates (BIH-2825 to 2843), among them wild plants and habitats fined twice in čl. 232 and 234 and hunting and fishing fines made disjoint by 10/25; certify batches filed; findings_store.py add scans the branches once per batch
