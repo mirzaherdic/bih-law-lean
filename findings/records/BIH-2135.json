@@ -48,7 +48,12 @@
     "why_impossible": "the father's right arises on the mother's death (čl. 159 st. 2), some 150 days after the birth, while čl. 167 st. 1 has the request for it filed within 60 days of the birth; no request made after the right arises is in time"
   },
   "explanation": "Čl. 167 st. 1 covers all the rights of čl. 148 to 161 and counts the time limit from the birth. Several of them arise, or can arise, after the 60 days: the father's right under čl. 159 st. 2 (death of the mother, her leaving the child, her taking up work, 'i u drugim opravdanim slučajevima'), the mother's 45 days of aid after the child's death (čl. 159 st. 1), and the pay for half-time work until the child is three (čl. 153), which follows the year of leave (čl. 151). The witness is the father, since he needs a request of his own. The aid runs for up to a year after the birth (čl. 156 st. 3), so the case lies within it. The shape of the certified BIH-0143. Consequence and main doubt: st. 2 lets the late request count from the first day of the month in which it is filed, so the right is not lost, and st. 1 may be read not as a duty but only as the condition for payment from the birth; then the finding falls. Other doubts: (2) whether the father takes over the mother's request instead of making his own: the law says nothing of it, and where it wants a right without a request it says so (čl. 153 st. 2, 'bez podnošenja zahtjeva'); (3) a request filed in advance, for a right that does not yet exist, is not counted as compliance. Text: the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. Found in MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1563",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2135",
+    "theorem": "BihLaw.Findings.Bih2135.not_defect"
+  },
+  "rejected_reason": "Proved in Lean (MH-1576): BihLaw.Findings.Bih2135.not_defect (¬ ImpossibleDuty), with čl. 167 st. 2 read together with st. 1. St. 2 admits a request made after the 60 days and says what it brings: the right runs from the first day of the month of the request. No provision refuses a late request or fines it (čl. 173 and 175 do not name it). So the article asks for a request, and the 60 days decide only from when the right runs. A father whose right arises on the mother's death files then, and if he files in the month in which his right arises he loses nothing. The duty would be impossible only with st. 1 read alone (impossible_if_alone). Unlike BIH-0143, where no provision admitted the late decision and a fine stood behind the time limit."
 }

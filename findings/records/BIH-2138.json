@@ -58,10 +58,32 @@
       "article": "čl. 113 st. 2",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
       "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 3 st. 1",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "obavljaju ustanove socijalne zaštite ili općinska služba za upravu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 4",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "mogu obavljati i humanitarne organizacije, udruženja građana, vjerske zajednice i organizacije koje oni osnivaju, građanin pojedinac i strana fizička ili pravna lica"
     }
   ],
-  "explanation": "Municipalities decide at first instance on the rights of families with children (čl. 4 st. 2, čl. 131). Čl. 173 st. 1 fines the 'ustanova odnosno subjekt' that denies a beneficiary's rights contrary to the law, and since 28/18 st. 2 fines for that misdemeanour 'i' (also) the responsible person in the municipal administrative service. The misdemeanour of st. 1 can then be one of the municipality: it is the 'subjekt' in whose service that person works. Read so, the municipality shall be fined; the federal law says it cannot be liable. Witness: a municipal service refuses the 'dodatak na djecu' to a family of čl. 136. The twin of BIH-1512 (Zapadnohercegovački kanton). Priority: by čl. 113 st. 2 the federal law applies; across legal orders that does not settle the pair (docs/method/conflicts.md, 'Čl. 113'). Main doubt: 'subjekt' is not defined; it may mean only providers of social protection other than institutions, with st. 2 fining the municipal official alone (the federal law allows that: čl. 6 st. 2, where the legal person cannot be prosecuted). Then nothing collides. The fine for the official is not affected. Text: the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. Found in MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).",
+  "explanation": "Municipalities decide at first instance on the rights of families with children (čl. 4 st. 2, čl. 131). Čl. 173 st. 1 fines the 'ustanova odnosno subjekt' that denies a beneficiary's rights contrary to the law, and since 28/18 st. 2 fines for that misdemeanour 'i' (also) the responsible person in the municipal administrative service. The misdemeanour of st. 1 can then be one of the municipality: it is the 'subjekt' in whose service that person works. Read so, the municipality shall be fined; the federal law says it cannot be liable. Witness: a municipal service refuses the 'dodatak na djecu' to a family of čl. 136. The twin of BIH-1512 (Zapadnohercegovački kanton). Priority: by čl. 113 st. 2 the federal law applies; across legal orders that does not settle the pair (docs/method/conflicts.md, 'Čl. 113'). Main doubt: 'subjekt' is not defined; it may mean only providers of social protection other than institutions, with st. 2 fining the municipal official alone (the federal law allows that: čl. 6 st. 2, where the legal person cannot be prosecuted). Then nothing collides. The fine for the official is not affected. Text: the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. Proved in Lean in MH-1576 (Bih2138.conflict). 'Subjekt' was read once for BIH-2137 and BIH-2138: whoever, besides institutions, carries out the activity. The federal law 36/99, which fills the gaps of the cantonal law (čl. 2), names them: the municipal administrative service (čl. 3 st. 1) and, among others, humanitarian organizations, associations and the 'građanin pojedinac' (čl. 4); and čl. 173 st. 2 fines the responsible person in the municipal service for the misdemeanour of st. 1. A wider reading (whoever does what a point describes) gives the same result (conflict_any_offender). Against it: a penal provision is read strictly, and the word was in the law (38/14) before 28/18 added the municipal official. The conflict stands also if 'subjekt' means legal persons only (conflict_legal_persons); it falls if only the providers of čl. 4 of the federal law are meant (no_collision_if_private). Found in MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).",
   "status": "candidate",
   "found_in": "MH-1563",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2138",
+    "theorem": "BihLaw.Findings.Bih2138.conflict"
+  }
 }

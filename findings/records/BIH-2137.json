@@ -49,10 +49,23 @@
       "article": "čl. 113 st. 2",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
       "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 4",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "mogu obavljati i humanitarne organizacije, udruženja građana, vjerske zajednice i organizacije koje oni osnivaju, građanin pojedinac i strana fizička ili pravna lica"
     }
   ],
-  "explanation": "Who: the court fining a person who takes in and looks after old people at home for pay, with no institution founded and no finding that the conditions are met, and who is not a craftsman. Čl. 173 st. 1 tač. 9 fines the 'ustanova odnosno subjekt' for starting work before that finding; whoever starts without founding an institution is no 'ustanova', so 'subjekt' must take in others, and the federal law on the basics of social protection (36/99, čl. 4) counts the 'građanin pojedinac' among those who may carry out the activity. The range goes to 15.000 KM, but čl. 22 st. 5 of the federal law allows at most 10.000 KM for a natural person. Witness: a fine of 12.000 KM. A fine of 2.000 to 10.000 KM honours both; the clash is above. 28/18 čl. 27 raised the range from 1.000–2.000 KM, which was within the limits. Priority: by čl. 113 st. 2 the federal law applies; across legal orders that shows the cantonal range to be unlawful for natural persons and does not settle the pair (docs/method/conflicts.md, 'Čl. 113'; BIH-1778). Main doubt: the law nowhere defines 'subjekt'; if it means only legal persons, or if a natural person can be fined only as the responsible person of st. 2, nothing collides. A craftsman is outside the finding (čl. 22 st. 6: up to 20.000 KM); for legal and responsible persons čl. 173 and, for natural persons, čl. 175 stay within the limits. Text: the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. Found in MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).",
+  "explanation": "Who: the court fining a person who takes in and looks after old people at home for pay, with no institution founded and no finding that the conditions are met, and who is not a craftsman. Čl. 173 st. 1 tač. 9 fines the 'ustanova odnosno subjekt' for starting work before that finding; whoever starts without founding an institution is no 'ustanova', so 'subjekt' must take in others, and the federal law on the basics of social protection (36/99, čl. 4) counts the 'građanin pojedinac' among those who may carry out the activity. The range goes to 15.000 KM, but čl. 22 st. 5 of the federal law allows at most 10.000 KM for a natural person. Witness: a fine of 12.000 KM. A fine of 2.000 to 10.000 KM honours both; the clash is above. 28/18 čl. 27 raised the range from 1.000–2.000 KM, which was within the limits. Priority: by čl. 113 st. 2 the federal law applies; across legal orders that shows the cantonal range to be unlawful for natural persons and does not settle the pair (docs/method/conflicts.md, 'Čl. 113'; BIH-1778). Main doubt: the law nowhere defines 'subjekt'; if it means only legal persons, or if a natural person can be fined only as the responsible person of st. 2, nothing collides. A craftsman is outside the finding (čl. 22 st. 6: up to 20.000 KM); for legal and responsible persons čl. 173 and, for natural persons, čl. 175 stay within the limits. Text: the consolidated text 38/14 with the amendments to 13/25 applied in the corpus, not an official consolidated text of today's version. Proved in Lean in MH-1576 (Bih2137.conflict). 'Subjekt' was read once for BIH-2137 and BIH-2138: whoever, besides institutions, carries out the activity. The federal law 36/99, which fills the gaps of the cantonal law (čl. 2), names them: the municipal administrative service (čl. 3 st. 1) and, among others, humanitarian organizations, associations and the 'građanin pojedinac' (čl. 4); and čl. 173 st. 2 fines the responsible person in the municipal service for the misdemeanour of st. 1. A wider reading (whoever does what a point describes) gives the same result (conflict_any_offender). Against it: a penal provision is read strictly, and the word was in the law (38/14) before 28/18 added the municipal official. If 'subjekt' means legal persons only, nothing collides (no_conflict_if_legal_persons). Found in MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).",
   "status": "candidate",
   "found_in": "MH-1563",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2137",
+    "theorem": "BihLaw.Findings.Bih2137.conflict"
+  }
 }

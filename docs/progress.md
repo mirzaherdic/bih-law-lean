@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1576 · Kanton Sarajevo social protection law, certify batch of MH-1563: BIH-2133, 2134 (dead rules), 2136 (foreign children and kindergarten costs), 2137, 2138 (fines of a 'subjekt', read once for both) proved; BIH-2135 rejected (čl. 167 st. 2 admits the late request); cross-check filed
 - 2026-12-25 · MH-1574 · FBiH rulebooks on foster care (31/18, 35/18) searched within themselves and against the law 19/17: 2 candidates (BIH-2632 care in the home of the person in care, BIH-2633 changes learned of late); the bedroom, lease and register leads of MH-1568 dropped with reasons; the state data law filed as MH-1912
 - 2026-12-25 · MH-1892 · Collective agreement for employees in the institutions of BiH (14/25) ingested with 200 norms and compared with the state pay, labour and civil service laws: nine candidates, BIH-2612 to 2620 (severance, sick pay, Sunday, overtime, probation, lawsuit, insurance period, surplus); certify MH-1913, MH-1914; police and strike laws MH-1906
 - 2026-12-25 · MH-1577 · FBiH police pay law čl. 31 st. 1: U-36/11 read in full (SN BPK Goražde 9/12) and its passages recorded in the notes; it does not settle whether 'usklađen' binds the cantons to the figures of čl. 6, 7 and 9; BIH-1310, 1410, 1432, 1542, 1742 stay candidates, their explanations updated
