@@ -1,0 +1,26 @@
+{
+  "title": "Zakon o oružju i municiji Unsko-sanskog kantona",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "law",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 15/21, 16/22",
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=542",
+    "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=580"
+  ],
+  "fetched_at": "2026-12-25T00:06:27Z",
+  "consolidated": false,
+  "articles": 93,
+  "published": {
+    "issue": "15/21",
+    "date": "2021-06-07",
+    "source": "the issue's masthead ('Ponedjeljak, 7. juni 2021. Godina XXV - Broj 15')"
+  },
+  "notes": [
+    "No consolidated text: the law as published in 15/21 (item 463; in force the day after publication, čl. 93) with the Zakon o izmjenama i dopuni 16/22 (item 742; in force the day after publication) applied. Each edit is in scripts/corpus/amendments/ and was checked against the amending act: every inserted text was found word for word in it, except where the edit's note says otherwise.",
+    "Source: the canton's gazette archive (www.sluzbeniglasnikusk.com, whole issues with a text layer). Amendment check (2026-12-24): the text of the archive's readable issues to 28/26 was searched for the law's title. Not searched: the files without a text layer (mostly ids 311 to 374). Later issues cite the law as '15/21, 16/22'; no later amendment was found. It ended the law 11/07, 11/08 (čl. 92).",
+    "As printed: 16/22 deletes items without renumbering the others, so čl. 2 a) has no 18), čl. 6 c) no 10), čl. 76 st. (1) no c), čl. 78 st. (1) no e), and čl. 78 st. (2) still names e). The definition of 'ručno borbeno oružje' stands without a number after čl. 2 a) 22). 16/22 changes the fines of čl. 74 to 76 but not those of čl. 77 and 78.",
+    "The issue draws 'č', 'ž' and 'đ' as other letters in some fonts; they are corrected as in usk_education.py.",
+    "Text as extracted (scripts/corpus/cantonal_weapons_order.py, with the readers of the canton's earlier recipes): the issue's text layer, running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines rejoined where the layout broke a paragraph at a column or page end (17): 'sprava o oružju, trgovina' / 'oružjem, bitnim dijelovim'; 'm sa ivičnim paljenjem sa' / 'olučenim (užlijebljenim) '; ' borbeno oružje za blizak' / 'kontakt. Oružje na daljin'; 'nje i posjedovanje oružja' / 'na osnovu oružnog lista i'; 'avnom postupku („Službene' / 'novine Federacije Bosne i'; 'glom iz člana 6. stav (1)' / 'tačka a) kategorije A pod'; 'nosno sjedišta podnosioca' / 'zahtjeva (- u daljem teks'; 'žjem koju izdaje sportska' / 'streljačka, odnosno druga'; 'lovočuvara, čuvara šuma i' / 'drugih radnika koji nepos'; 'a će izdati muzeju, kao i' / 'pravnom i fizičkom licu k'; 'na 9., odnosno člana 16.,' / '18. i 19. ovog zakona.'; 'na čuvanje iz stava (1) i' / '(2) ovog zakona utvrdit ć'; 'skoj stanici u roku od 30' / 'dana od dana obavještavan'; 'ne dijelove oružja ili ko' / 'onesposobljava oružje bez'; 'uženi ne proglasi krivim,' / 'odnosno ako ne dođe do po'; 'du sa ovim zakonom, dužno' / 'je svoje poslovanje uskla'; 'og parlamenta i Vijeća od' / '17. maja 2017. godine o i'.",
+    "Edits applied: 16/22 čl. 1: replace čl. 2; 16/22 čl. 2: replace čl. 6; 16/22 čl. 3: replace čl. 24; 16/22 čl. 3: replace čl. 24; 16/22 čl. 4: replace_paragraph čl. 32; 16/22 čl. 5: replace_paragraph čl. 52; 16/22 čl. 5: delete_paragraph čl. 52; 16/22 čl. 5: delete_paragraph čl. 52; 16/22 čl. 6: set_title čl. 74; 16/22 čl. 6: replace čl. 74; 16/22 čl. 6: replace čl. 74; 16/22 čl. 7: set_title čl. 75; 16/22 čl. 7: replace čl. 75; 16/22 čl. 7: replace čl. 75; 16/22 čl. 8: set_title čl. 76; 16/22 čl. 8: replace čl. 76; 16/22 čl. 8: replace čl. 76; 16/22 čl. 8: replace čl. 76; 16/22 čl. 9: replace čl. 78; 16/22 čl. 10: replace čl. 81; 16/22 čl. 10: insert_paragraph čl. 81."
+  ]
+}

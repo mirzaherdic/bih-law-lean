@@ -1,0 +1,27 @@
+{
+  "title": "Zakon o javnom redu i miru",
+  "jurisdiction": "canton-zenicko-dobojski",
+  "rank": "law",
+  "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+  "source_urls": [
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7429",
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7607"
+  ],
+  "fetched_at": "2026-12-25T00:06:32Z",
+  "consolidated": false,
+  "articles": 17,
+  "published": {
+    "issue": "12/16",
+    "date": "2016-12-05",
+    "source": "the issue's masthead ('Godina XXI - Broj 12 ZENICA, ponedjeljak, 05.12.2016.god.')"
+  },
+  "paragraphs_by_position": true,
+  "notes": [
+    "Not an official consolidated text as a whole: the base is the consolidated text (prečišćeni tekst) that the Assembly's Legislative Commission established, published in 12/16 (item 534) and covering 8/00, 15/03, 11/07, 8/08 and 4/16; the amending laws 6/17 (item 156) and 10/21 (item 252; in force the day after publication) are applied. Each edit is in scripts/corpus/amendments/ and was checked against the amending act: every inserted text was found word for word in it, except where the edit's note says otherwise.",
+    "Source: the canton's gazette on zdk.ba (whole issues, Bosnian edition, text layer). Amendment check (2026-12-24): the text of the issues to 29/26 was searched for the law's title. No amendment after 10/21 was found.",
+    "The law numbers no paragraphs and cites them by position. As printed: čl. 6 reads '18. i 22., 27. i 28.' after 6/17 čl. 3, which adds the words after '22.' and leaves the 'i' before it; 'i si.)' in čl. 3 item 20.",
+    "Text as extracted (scripts/corpus/cantonal_weapons_order.py, with the readers of the canton's earlier recipes): the issue's text layer, running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines rejoined where the layout broke a paragraph at a column or page end (1): 'ovnih, stambenih i drugih' / 'objekata, ugrožava sigurn'. Line-end hyphens, compound (listed): Zeničko-dobojskog; divided (listed): biosko-pske, djela-tnost.",
+    "Edits applied: 6/17 čl. 1: replace čl. 3; 6/17 čl. 2: insert_article čl. 5a; 6/17 čl. 3: replace čl. 6; 10/21 čl. 1: replace čl. 3; 10/21 čl. 2: replace čl. 6; 10/21 čl. 3: insert_article čl. 7a; 10/21 čl. 4: insert_paragraph čl. 10; 10/21 čl. 4: replace čl. 10; 10/21 čl. 5: insert_article čl. 11a."
+  ]
+}

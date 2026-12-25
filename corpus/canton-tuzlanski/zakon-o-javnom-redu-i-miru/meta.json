@@ -1,0 +1,30 @@
+{
+  "title": "Zakon o javnom redu i miru",
+  "jurisdiction": "canton-tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+  "source_urls": [
+    "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+    "https://web.archive.org/web/20240808021555id_/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2001/sl_novine_11-2001.pdf",
+    "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%2011%2007.pdf",
+    "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TKa%2014%2011.pdf",
+    "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%205%2021.pdf"
+  ],
+  "fetched_at": "2026-12-25T00:06:25Z",
+  "consolidated": false,
+  "articles": 18,
+  "published": {
+    "issue": "9/01",
+    "date": "2001-08-06",
+    "source": "the issue's masthead ('GODINA 8 • TUZLA, PONEDJELJAK 6. AVGUST/KOLOVOZ 2001. GODINE • IZDANJE NA BOSANSKOM I HRVATSKOM JEZIKU • BROJ 9')"
+  },
+  "paragraphs_by_position": true,
+  "notes": [
+    "No consolidated text: the law as published in 9/01 (item 282) with the Ispravka 11/01 (čl. 7 st. 3) and the amending laws 11/07 (item 352), 14/11 (item 491) and 5/21 (item 298, Croatian edition) applied. Each edit is in scripts/corpus/amendments/ and was checked against the amending act: every inserted text was found word for word in it, except where the edit's note says otherwise.",
+    "Source: the cantonal Ministry of Interior (muptk.ba) posts each act as a PDF of the gazette pages that print it. Službene novine Tuzlanskog kantona prints each issue in one of the three official languages in turn: inserted text keeps the language and script of the issue that printed it, so one article may mix them. 11/01 is read from an archived copy of the Assembly's file. 9/01, 11/01 and 11/07 are set in a YU font and were decoded; 5/21 was read by glyph id. Amendment check: the Ministry's page lists these issues and MH-741 read the contents of 9/26 to 14/26; no other amendment was found; the Assembly's registers of 2001 to 2025 list the same acts. Not checked: issues after 14/26.",
+    "Decisions: 14/11 čl. 3 prints a second paragraph after the closing quotation mark of the new čl. 7, read as its st. 2. 5/21 čl. 1 adds '/grad', '/gradski' and '/gradonačelnik' 'u odgovarajućim padežima': the case forms are ours (marked 'inflected'). 5/21 čl. 2 deletes 'za prekršaje' in čl. 3 st. 2: both occurrences.",
+    "The law numbers no paragraphs and cites them by position. As printed: items 28, 30 and 33 of čl. 3 end with a full stop though items follow; čl. 12 still names the 'sud za prekršaje'.",
+    "Text as extracted (scripts/corpus/cantonal_weapons_order.py, with the readers of the canton's earlier recipes): the issue's text layer, running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines rejoined where the layout broke a paragraph at a column or page end (4): ', bioskopske, pozorišne i' / 'koncertne sale, izložbene'; 'ti i pravnih lica, ako su' / 'oni u skladu sa propisima'; '3. stav 1. tački od 1. do' / '10. i tačke 14. ovog Zako'; 'ke od 2. do 7. i od 9. do' / '11. ovog Zakona, novčanom'. Line-end hyphens, divided (joined word inside a line): uznem-irenosti; divided (listed): istak-nute, podra-zumijevaju, učestv-ovanjem.",
+    "Edits applied: 11/01 ispravka: replace čl. 7; 11/07 čl. 1: replace čl. 7; 11/07 čl. 1: replace čl. 7; 11/07 čl. 1: replace čl. 7; 11/07 čl. 1: replace čl. 7; 11/07 čl. 1: delete_paragraph čl. 7; 11/07 čl. 2: replace čl. 8; 11/07 čl. 2: replace čl. 8; 11/07 čl. 2: replace čl. 8; 11/07 čl. 3: replace čl. 9; 11/07 čl. 3: replace čl. 9; 11/07 čl. 4: replace čl. 11; 14/11 čl. 1: replace čl. 3; 14/11 čl. 1: replace čl. 3; 14/11 čl. 1: replace čl. 3; 14/11 čl. 1: replace čl. 3; 14/11 čl. 2: replace čl. 4; 14/11 čl. 3: replace_article čl. 7; 5/21 čl. 1: replace čl. 3; 5/21 čl. 1: replace čl. 6; 5/21 čl. 1: replace čl. 14; 5/21 čl. 1: replace čl. 6; 5/21 čl. 1: replace čl. 6; 5/21 čl. 2: replace čl. 3; 5/21 čl. 2: replace čl. 3; 5/21 čl. 3: replace čl. 7; 5/21 čl. 4: insert_article čl. 8a; 5/21 čl. 5: insert_paragraph čl. 11; 5/21 čl. 5: replace čl. 11; 5/21 čl. 6: insert_article čl. 13a."
+  ]
+}

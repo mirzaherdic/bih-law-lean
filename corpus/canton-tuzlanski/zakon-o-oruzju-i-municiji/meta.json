@@ -1,0 +1,33 @@
+{
+  "title": "Zakon o oružju i municiji",
+  "jurisdiction": "canton-tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
+  "source_urls": [
+    "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
+    "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-oruzje-mun/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20oruzju%20i%20municiji%20TK%20Sluzbene%20novine%2010%2026.pdf"
+  ],
+  "fetched_at": "2026-12-25T00:06:22Z",
+  "consolidated": false,
+  "articles": 91,
+  "published": {
+    "issue": "3/25",
+    "date": "2025-02-17",
+    "source": "the issue's masthead ('GODINA 32 • TUZLA, PONEDJELJAK, 17. VELJAČE 2025. GODINE • IZDANJE NA HRVATSKOM JEZIKU • BROJ 3')"
+  },
+  "repealed": {
+    "čl. 27": {
+      "by": "10/26 čl. 8",
+      "footnote": "Члан 27. брише се."
+    }
+  },
+  "notes": [
+    "No consolidated text: the law as published in 3/25 (item 169, Croatian edition; in force on the thirtieth day after publication, čl. 91) with the Zakon o izmjenama i dopunama 10/26 (item 693, Serbian edition, Cyrillic; in force on the eighth day after publication) applied. Each edit is in scripts/corpus/amendments/ and was checked against the amending act: every inserted text was found word for word in it, except where the edit's note says otherwise.",
+    "Source: the cantonal Ministry of Interior (muptk.ba) posts each act as a PDF of the gazette pages that print it. Službene novine Tuzlanskog kantona prints each issue in one of the three official languages in turn: inserted text keeps the language and script of the issue that printed it, so one article may mix them. Amendment check: MH-741 read the contents of 9/26 to 14/26 (the latest issue posted on 2026-12-21), and the Ministry's page lists 3/25 and 10/26 only. Not checked: issues after 14/26.",
+    "10/26 has two provisions of its own that are not part of this text: čl. 13 (the new čl. 13 st. (2) does not apply to persons who met the health condition before 10/26 came into force) and čl. 14 (the three years of čl. 47 st. (3) run from the day 10/26 came into force for earlier cases).",
+    "It ended the law 17/15, 5/16, 17/17, 8/20, 19/21 and 19/22 (čl. 90).",
+    "As printed: čl. 4 st. (2) had an unnumbered second sentence, which went with the paragraph 10/26 replaced; čl. 74 to 78 end some items with ',' or '.'.",
+    "Text as extracted (scripts/corpus/cantonal_weapons_order.py, with the readers of the canton's earlier recipes): the issue's text layer, running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines rejoined where the layout broke a paragraph at a column or page end (22): 'og parlamenta i Vijeća od' / '17. svibnja 2017. godine '; 'kako bi ispaljivao sačmu,' / 'zrno ili projektil djelov'; ' kojom se oružju povećava' / 'preciznost.'; 'Bosne i Hercegovine“, br.' / '53/09, 54/10 i 47/14).'; 'ntona (u daljnjem tekstu:' / 'Uprava policije) u roku o'; 'ćuje ispaljivanje više od' / '21 naboja bez ponovnog pu'; ' oružjem mora posjedovati' / 'certifikat obrazovne ili '; 'ka (1) i obveza iz stavka' / '(2) ovog članka obvezno s'; 'ijskoj upravi dragovoljno' / 'predati oružje, isprave o'; ' kao i dijelovi iz stavka' / '(3) ovog članka uništavaj'; 'dana nastale promjene, tu' / 'promjenu prijaviti nadlež'; 'e zdravstveno sposobna za' / 'držanje i nošenje oružja.'; 'unjavati uvjete iz stavka' / '(2) ovog članka.'; 'unjavati uvjete iz stavka' / '(2) ovog članka.'; 'jem s oružjem i municijom' / 'i pregled propisanih evid'; 'ansakcija za kupovinu ili' / 'prodaju vatrenog oružja, '; 'sti evidencije iz stavaka' / '(2), (3) i (4) ovog člank'; '1) ovog članka obvezno se' / 'izriče i sigurnosna mjera'; 'jesti nadležnu policijsku' / 'upravu o izvršenoj zamjen'; 'no preda oružje iz stavka' / '(1) ovog članka, a prije '; 'ja zahtjeva za provođenje' / 'obuke u rukovanju oružjem'; ' temelju Zakona iz stavka' / '(1) ovog članka primjenji'. Line-end hyphens, compound (listed): kriminalističko-obavještajni, obavještajno-sigurnosne, sportsko-rekreativnom.",
+    "Edits applied: 10/26 čl. 1: replace_paragraph čl. 4; 10/26 čl. 1: replace čl. 4; 10/26 čl. 2: replace čl. 7; 10/26 čl. 2: replace čl. 7; 10/26 čl. 3: replace čl. 10; 10/26 čl. 3: delete_paragraph čl. 10; 10/26 čl. 3: delete_paragraph čl. 10; 10/26 čl. 3: delete_paragraph čl. 10; 10/26 čl. 4: replace_paragraph čl. 11; 10/26 čl. 4: replace čl. 11; 10/26 čl. 4: replace čl. 11; 10/26 čl. 4: insert_paragraph čl. 11; 10/26 čl. 4: insert_paragraph čl. 11; 10/26 čl. 4: insert_paragraph čl. 11; 10/26 čl. 4: replace čl. 11; 10/26 čl. 5: replace_paragraph čl. 13; 10/26 čl. 6: replace_paragraph čl. 15; 10/26 čl. 7: replace čl. 25; 10/26 čl. 7: replace čl. 25; 10/26 čl. 8: repeal čl. 27; 10/26 čl. 9: insert_paragraph čl. 47; 10/26 čl. 10: replace čl. 75; 10/26 čl. 11: replace čl. 76; 10/26 čl. 11: replace čl. 76; 10/26 čl. 12: replace čl. 83."
+  ]
+}

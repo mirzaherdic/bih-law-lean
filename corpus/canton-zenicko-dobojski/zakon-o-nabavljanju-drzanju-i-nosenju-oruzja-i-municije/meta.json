@@ -1,0 +1,27 @@
+{
+  "title": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+  "jurisdiction": "canton-zenicko-dobojski",
+  "rank": "law",
+  "gazette": "Službene novine Zeničko-dobojskog kantona 9/13 – prečišćeni tekst, 1/14, 13/18",
+  "source_urls": [
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7325",
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7475"
+  ],
+  "fetched_at": "2026-12-25T00:06:43Z",
+  "consolidated": false,
+  "articles": 76,
+  "published": {
+    "issue": "9/13",
+    "date": "2013-08-15",
+    "source": "the issue's masthead ('Godina XVIII - Broj 9 ZENICA, četvrtak, 15.08.2013.')"
+  },
+  "notes": [
+    "Not an official consolidated text as a whole: the base is the consolidated text (prečišćeni tekst) that the Assembly's Legislative Commission established, published in 9/13 (item 266) and covering 19/09, 4/11 and 6/13; the amending laws 1/14 (item 4; applies from 7. 1. 2014) and 13/18 (item 345) are applied. Each edit is in scripts/corpus/amendments/ and was checked against the amending act: every inserted text was found word for word in it, except where the edit's note says otherwise.",
+    "Source: the canton's gazette on zdk.ba (whole issues, Bosnian edition, text layer). Amendment check (2026-12-24): the text of the issues to 29/26 was searched for the law's title. No amendment after 13/18 was found; the Government planned a new law in its programmes of 2021 to 2024, not found published.",
+    "Decisions on 13/18: its čl. 2 quotes the added words with a closing full stop, which is left out where the item's own comma follows; its čl. 11 and 12 delete 'i municije' without saying how often, read as every occurrence in the items named. Čl. 42 st. (3) still refers to čl. 11a st. (4), which 13/18 replaced.",
+    "As printed: čl. 12 st. (6) ends with a line of its own; čl. 6a lists the categories under unlettered lines.",
+    "Text as extracted (scripts/corpus/cantonal_weapons_order.py, with the readers of the canton's earlier recipes): the issue's text layer, running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines rejoined where the layout broke a paragraph at a column or page end (10): ' susjedski odnosi, sukobi' / 's okolinom, agresivno i e'; ' odobrenja iz stava (1) i' / '(2) ovog člana, može se p'; 'ave oružje iz stava (1) i' / '(2) ovog člana, dužna su,'; ' ispunjava opće i posebne' / 'uslove propisane članom 8'; 'dužno u roku od osam dana' / 'obavijestiti nadležnu pol'; 'ni su voditi evidenciju o' / 'popravljenom i prepravlje'; ' propisanih u stavu (1) i' / '(2) ovog člana, policijsk'; 'dbama člana 27. stav (1),' / '(3), (4) i (5) ovog zakon'; 'bama člana 36. stav (1) i' / '(3) ovog zakona,'; 'avu, načinu rada, osposo-' / 'bljavanja i ocjene osposo'. Line-end hyphens, divided (joined word inside a line): Hercego-vine, doka-zuje, katego-rije, lova-čkog, muni-ciju, naba-vljanje, nabav-ljanja, obras-cima, organiza-cija, osposo-bljavanja, osposob-ljavanje, poda-taka, podrazu-mijeva, poprav-ljenom, predviđe-nim, sači-njava, slučaje-vima, ustano-va, zako-na; compound (listed): Zeničko-dobojskog, sportsko-rekreativnom; divided (listed): discipli-nskim, pore-mećaji, posjedo-vanje, prekomje-rno, sadrža-nih, snaj-perima, zapo-slenike.",
+    "Edits applied: 1/14 čl. 1: replace čl. 59; 13/18 čl. 1: replace čl. 6; 13/18 čl. 2: replace čl. 6a; 13/18 čl. 2: replace čl. 6a; 13/18 čl. 2: replace čl. 6a; 13/18 čl. 3: replace čl. 6b; 13/18 čl. 3: replace čl. 6b; 13/18 čl. 3: replace čl. 6b; 13/18 čl. 4: replace čl. 9c; 13/18 čl. 5: replace čl. 11; 13/18 čl. 6: replace_article čl. 11a; 13/18 čl. 6: set_title čl. 11a; 13/18 čl. 7: replace čl. 13; 13/18 čl. 8: delete_paragraph čl. 16; 13/18 čl. 8: replace čl. 16; 13/18 čl. 8: replace čl. 16; 13/18 čl. 8: replace čl. 16; 13/18 čl. 8: replace čl. 16; 13/18 čl. 8: replace čl. 16; 13/18 čl. 8: replace čl. 16; 13/18 čl. 8: replace čl. 16; 13/18 čl. 8: replace čl. 16; 13/18 čl. 8: replace čl. 16; 13/18 čl. 9: replace čl. 31; 13/18 čl. 9: replace čl. 31; 13/18 čl. 10: insert_article čl. 39a; 13/18 čl. 10: insert_article čl. 39b; 13/18 čl. 10: insert_article čl. 39c; 13/18 čl. 10: insert_article čl. 39d; 13/18 čl. 10: insert_article čl. 39e; 13/18 čl. 10: set_title čl. 39a; 13/18 čl. 11: replace čl. 42; 13/18 čl. 12: replace čl. 56; 13/18 čl. 12: insert_paragraph čl. 56; 13/18 čl. 12: replace čl. 56; 13/18 čl. 12: replace čl. 56."
+  ]
+}

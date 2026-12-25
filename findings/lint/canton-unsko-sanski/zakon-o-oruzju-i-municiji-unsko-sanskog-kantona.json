@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00230",
+  "category": "broken_internal_ref",
+  "act": "canton-unsko-sanski/zakon-o-oruzju-i-municiji-unsko-sanskog-kantona",
+  "article": "čl. 82",
+  "quote": "(član 52. stav (4))",
+  "target": "čl. 52 st. 4",
+  "target_act": "canton-unsko-sanski/zakon-o-oruzju-i-municiji-unsko-sanskog-kantona",
+  "target_article": "čl. 52",
+  "target_paragraph": 4,
+  "evidence": "canton-unsko-sanski/zakon-o-oruzju-i-municiji-unsko-sanskog-kantona čl. 52 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiZakonOOruzjuIMunicijiUnskoSanskogKantona.lint_00230",
+  "found_in": "MH-1625"
+ },
+ {
+  "id": "LINT-00231",
+  "category": "repeated_word",
+  "act": "canton-unsko-sanski/zakon-o-oruzju-i-municiji-unsko-sanskog-kantona",
+  "article": "čl. 67",
+  "quote": "prema prema",
+  "target": "'prema' twice",
+  "word": "prema",
+  "paragraph": 2,
+  "offset": 113,
+  "evidence": "'prema prema' in čl. 67 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiZakonOOruzjuIMunicijiUnskoSanskogKantona.lint_00231",
+  "found_in": "MH-1625"
+ }
+]

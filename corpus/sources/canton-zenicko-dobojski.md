@@ -368,3 +368,16 @@ Files (`https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=<id
 
 Amendment check (2026-12-24): the lists of the Assembly's laws in the registers of 1999 to 2005 (scans: fileId 6919, 6937, 6951, 6966, 6993, 7024, 7052) hold 8/00 and 2/05 and nothing else on this law. The text of the issues of 2006 to 2026 was searched in
 MH-1360: no repeal or new law; 4/16 still cites 'kantonalni Zakon iz 1998'. Not checked: the register of 1998 (its file is cut short) and the issues of 2006 (scans, no register for that year). All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)". **Norms**: extracted in MH-1388 (`corpus/notes/canton-zenicko-dobojski.md`).
+
+## Zeničko-dobojski kanton: weapons and public order laws (MH-1625)
+
+Recipe: `scripts/corpus/cantonal_weapons_order.py`. Files: `https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=<id>` (Bosnian edition, text layer).
+
+| Act | Gazette (fileId) | Status |
+|---|---|---|
+| Zakon o nabavljanju, držanju i nošenju oružja i municije | 9/13 – prečišćeni tekst (7325; 15. 8. 2013), 1/14 (7341), 13/18 (7475; 27. 9. 2018) | **Ingested**, both amending laws applied |
+| Zakon o javnom redu i miru | 12/16 – prečišćeni tekst (7405; 5. 12. 2016), 6/17 (7429), 10/21 (7607; 5. 7. 2021) | **Ingested**, both amending laws applied |
+
+This section replaces what the 'Not ingested' row of the internal affairs record above says of weapons and public order.
+
+Amendment check (2026-12-24): the issues to 29/26. A new weapons law stands in the programmes of 2021 to 2024: not found published. The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1625-weapons-public-order.md`. **No norms yet.**

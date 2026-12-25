@@ -26019,7 +26019,7 @@ Addressee: the police body hiring candidates. Witness: a person sentenced to six
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **124** · reference to a deleted provision: **33** · repeated word: **45**
+Total: broken reference to another act: **3** · broken internal reference: **129** · reference to a deleted provision: **33** · repeated word: **46**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -26339,6 +26339,13 @@ broken internal reference: 1
 
 - LINT-00072 (certain, broken internal reference) čl. 66: “članu 52. stav (2) ovog zakona” → čl. 52 st. 2. canton-unsko-sanski/zakon-o-obrazovanju-odraslih čl. 52 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOObrazovanjuOdraslih.lint_00072`
 
+### corpus/canton-unsko-sanski/zakon-o-oruzju-i-municiji-unsko-sanskog-kantona
+
+broken internal reference: 1 · repeated word: 1
+
+- LINT-00230 (probable, broken internal reference) čl. 82: “(član 52. stav (4))” → čl. 52 st. 4. canton-unsko-sanski/zakon-o-oruzju-i-municiji-unsko-sanskog-kantona čl. 52 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOOruzjuIMunicijiUnskoSanskogKantona.lint_00230`
+- LINT-00231 (probable, repeated word) čl. 67: “prema prema”. 'prema prema' in čl. 67 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOOruzjuIMunicijiUnskoSanskogKantona.lint_00231`
+
 ### corpus/canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona
 
 broken internal reference: 2
@@ -26393,6 +26400,15 @@ repeated word: 1
 broken internal reference: 1
 
 - LINT-00177 (probable, broken internal reference) čl. 9: “članka 7. stavka 1. točka 4. ovog Zakona” → čl. 7 st. 1 tač. 4. canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc čl. 7 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 4; its list has 6 lettered points (a, b, c, d, e, f). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOZupanijskomZavoduZaPravnuPomo.lint_00177`
+
+### corpus/canton-zenicko-dobojski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije
+
+broken internal reference: 4
+
+- LINT-00232 (certain, broken internal reference) čl. 54: “člana 27. stav (1), (3), (4) i (5) ovog zakona” → čl. 27 st. 5. canton-zenicko-dobojski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije čl. 27 has 4 paragraph(s) (numbered 1 to 4). Lean: `BihLaw.Lint.Generated.CantonZenickoDobojskiZakonONabavljanjuDrzanjuINosenjuOruzjaI.lint_00232`
+- LINT-00233 (probable, broken internal reference) čl. 55: “(član 10. stav (8) i član 16. stav (7))” → čl. 16 st. 7. canton-zenicko-dobojski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije čl. 16 has 6 paragraph(s) (numbered 1 to 6). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZenickoDobojskiZakonONabavljanjuDrzanjuINosenjuOruzjaI.lint_00233`
+- LINT-00234 (probable, broken internal reference) čl. 56: “člana 27. stav (5) ovog zakona” → čl. 27 st. 5. canton-zenicko-dobojski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije čl. 27 has 4 paragraph(s) (numbered 1 to 4). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZenickoDobojskiZakonONabavljanjuDrzanjuINosenjuOruzjaI.lint_00234`
+- LINT-00235 (probable, broken internal reference) čl. 58: “(član 9c. stav (3))” → čl. 9c st. 3. canton-zenicko-dobojski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije čl. 9c has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZenickoDobojskiZakonONabavljanjuDrzanjuINosenjuOruzjaI.lint_00235`
 
 ### corpus/canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih
 

@@ -1,0 +1,293 @@
+[
+ {
+  "op": "replace",
+  "by": "11/01 ispravka",
+  "article": "čl. 7",
+  "paragraph": 3,
+  "expect": "Novčanu kaznu iz tačke 7. pret",
+  "old": "7. prethodnog stava",
+  "new": "1. stava 1"
+ },
+ {
+  "op": "replace",
+  "by": "11/07 čl. 1",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "expect": "Učinilac će se kazniti:",
+  "old": "2. za prekršaj iz člana 3. stav 1. tačke od 2. do 7. i od 9. do 11. ovog Zakona, novčanom kaznom od 100 do 1.000 KM ili kaznom zatvora do 60 dana;",
+  "new": "2. za prekršaj iz člana 3. stav 1. tačke od 2. do 7. i od 9. do 11. ovog Zakona, novčanom kaznom od 100 do 1.000 KM;",
+  "added": "KM"
+ },
+ {
+  "op": "replace",
+  "by": "11/07 čl. 1",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "expect": "Učinilac će se kazniti:",
+  "old": "5. za prekršaj iz člana 3. stav 1. tačke 19., 27. i 28. ovog Zakona, novčanom kaznom od 100 do 1.000 KM ili kaznom zatvora do 60 dana;",
+  "new": "5. za prekršaj iz člana 3. stav 1. tačke 19., 27. i 28. ovog Zakona, novčanom kaznom od 100 do 1.000 KM;",
+  "added": "KM"
+ },
+ {
+  "op": "replace",
+  "by": "11/07 čl. 1",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "expect": "Učinilac će se kazniti:",
+  "old": "3. za prekršaj iz člana 3. stav 1. tačke 8., 12., 13., 14., 15., 18., 25. i 26. ovog Zakona, novčanom kaznom od 100 do 1.000 KM ili kaznom zatvora do 30 dana;",
+  "new": "3. za prekršaj iz člana 3. stav 1. tačke 8., 12., 13., 14., 15., 18., 25. i 26. ovog Zakona, novčanom kaznom od 100 do 1.000 KM;",
+  "added": "KM"
+ },
+ {
+  "op": "replace",
+  "by": "11/07 čl. 1",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "expect": "Učinilac će se kazniti:",
+  "old": "4. za prekršaje iz člana 3. stav 1. tačke 16. i 17. ovog Zakona, kaznom zatvora do 60 dana;",
+  "new": "4. za prekršaje iz člana 3. stav 1. tačke 16. i 17. ovog Zakona, novčanom kaznom od 100 do 1000 KM;",
+  "added": "novčanom kaznom od 100 do 1000 KM"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "11/07 čl. 1",
+  "article": "čl. 7",
+  "paragraph": 3,
+  "expect": "Novčanu kaznu iz tačke 1. stav"
+ },
+ {
+  "op": "replace",
+  "by": "11/07 čl. 2",
+  "article": "čl. 8",
+  "paragraph": 2,
+  "expect": "Za prekršaj iz prethodnog stav",
+  "old": " ili kaznom zatvora do 60 dana",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "11/07 čl. 2",
+  "article": "čl. 8",
+  "paragraph": 3,
+  "expect": "Vlasnik samostalnog ugostitelj",
+  "old": " ili kaznom zatvora do 60 dana",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "11/07 čl. 2",
+  "article": "čl. 8",
+  "paragraph": 4,
+  "expect": "Za prekršaj iz prethodnog stav",
+  "old": " ili kaznom zatvora do 60 dana",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "11/07 čl. 3",
+  "article": "čl. 9",
+  "paragraph": 5,
+  "expect": "Imaocu radnje ili licu kome je",
+  "old": "zabrana vršenja samostalne djelatnosti",
+  "new": "zabrana vršenja poziva, djelatnosti ili dužnosti",
+  "added": "zabrana vršenja poziva, djelatnosti ili dužnosti"
+ },
+ {
+  "op": "replace",
+  "by": "11/07 čl. 3",
+  "article": "čl. 9",
+  "paragraph": 7,
+  "expect": "Imalac radnje koji postupi pro",
+  "old": " ili kaznom zatvora do 60 dana",
+  "new": "",
+  "count": 2
+ },
+ {
+  "op": "replace",
+  "by": "11/07 čl. 4",
+  "article": "čl. 11",
+  "paragraph": 2,
+  "expect": "Licu koje je učinilo prekršaj",
+  "old": "obavezno liječenje alkoholičara i narkomana",
+  "new": "vanbolničko liječenje od zavisnosti",
+  "added": "vanbolničko liječenje od zavisnosti"
+ },
+ {
+  "op": "replace",
+  "by": "14/11 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "expect": "Prekršaj javnog reda i mira či",
+  "old": "14. ko na javnom mjestu koristi i posjeduje opojnu drogu i psihotropne supstance;",
+  "new": "14. ko na javnom mjestu uživa opojnu drogu i psihotropne supstance;",
+  "added": "ko na javnom mjestu uživa opojnu drogu i psihotropne supstance;"
+ },
+ {
+  "op": "replace",
+  "by": "14/11 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "expect": "Prekršaj javnog reda i mira či",
+  "old": "18. ko igra hazardnu ili drugu sličnu igru, tako da igra gubi društveno zabavni karakter ili ko za to iznajmi, odnosno ustupi prostorije;",
+  "new": "18. ko igra hazardnu ili drugu sličnu igru za novac ili drugu korist tako da igra gubi društveno zabavni karakter ili ko ustupi ili iznajmi u tu svrhu prostorije, osim u slučajevima igranja hazardne ili druge slične igre koja se odvija u za to namijenjenim prostorijama koje su registrovane za tu vrstu djelatnosti, ili ko omogućava licu mlađem od 18 godina da igra hazardnu ili drugu sličnu igru ili da se kladi u objektima koji su registrovani za tu vrstu djelatnosti.",
+  "added": "ko igra hazardnu ili drugu sličnu igru za novac ili drugu korist tako da igra gubi društveno zabavni karakter ili ko ustupi ili iznajmi u tu svrhu prostorije, osim u slučajevima igranja hazardne ili druge slične igre koja se odvija u za to namijenjenim prostorijama koje su registrovane za tu vrstu djelatnosti, ili ko omogućava licu mlađem od 18 godina da igra hazardnu ili drugu sličnu igru ili da se kladi u objektima koji su registrovani za tu vrstu djelatnosti."
+ },
+ {
+  "op": "replace",
+  "by": "14/11 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "expect": "Prekršaj javnog reda i mira či",
+  "old": "24. ko na javnom mjestu ustupa",
+  "new": "24. ko na javnom mjestu posjeduje, ustupa"
+ },
+ {
+  "op": "replace",
+  "by": "14/11 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "expect": "Prekršaj javnog reda i mira či",
+  "old": "30. ko na javnom mjestu izvodi psa bez povoca i brnjice.",
+  "new": "30. ko na javnom mjestu izvodi psa bez povoca i brnjice.\n31. ko na javnom mjestu vrši fiziološke potrebe ili izloži intimne dijelove tijela pogledu drugih;\n32. ko neovlašteno upotrijebi oružje i time ugrozi sigurnost ljudi ili imovine ili izazove osjećanje uznemirenosti građana;\n33. ko stavi ili drži ispred zgrade ili ograde, odnosno na zgradi ili ogradi, uređaj ili predmet koji može ugroziti prolaznika ili mu nanijeti štetu ili ko takve predmete stavi ili izbaci na put.",
+  "words": "31. ko na javnom mjestu vrši fiziološke potrebe ili izloži intimne dijelove tijela pogledu drugih;\n32. ko neovlašteno upotrijebi oružje i time ugrozi sigurnost ljudi ili imovine ili izazove osjećanje uznemirenosti građana;\n33. ko stavi ili drži ispred zgrade ili ograde, odnosno na zgradi ili ogradi, uređaj ili predmet koji može ugroziti prolaznika ili mu nanijeti štetu ili ko takve predmete stavi ili izbaci na put."
+ },
+ {
+  "op": "replace",
+  "by": "14/11 čl. 2",
+  "article": "čl. 4",
+  "old": "i tačke 14. ovog Zakona",
+  "new": "i tačke 14, 31 i 32. ovog Zakona",
+  "added": "31 i 32",
+  "note": "14/11: 'iza broja “14” dodaje se zarez i brojevi: “31 i 32”'; the full stop after 14 stays after the last number."
+ },
+ {
+  "op": "replace_article",
+  "by": "14/11 čl. 3",
+  "article": "čl. 7",
+  "paragraphs": [
+   "Učinilac će biti kažnjen:\n1. za prekršaj iz člana 3. stav 1. tačke 1. i 30. ovog zakona, novčanom kaznom od 100,00 KM,\n2. za prekršaje iz člana 3. stav 1. tačke od 20. do 24. i tačke 29., 31. i 33. ovog zakona, novčanom kaznom od 100,00 do 1.000,00 KM,\n3. za prekršaj iz člana 3. stav 1. od tačke 2. do 19., od tačke 25. do 28. i tačke 32. ovog zakona, novčanom kaznom od 150,00 do 1.500,00 KM.",
+   "Za prekršaj javnog reda i mira iz člana 3. stav 1. koji je učinio maloljetnik, kaznit će se roditelj, usvojilac, odnosno staralac, ako je izvršenje prekršaja posljedica njihovog propuštanja dužnog staranja o maloljetniku, a u mogućnosti su da takav nadzor vrše."
+  ],
+  "note": "14/11 prints the second paragraph after the closing quotation mark of the new čl. 7; it is read as its st. 2, which the old article also had, since it is no provision of the amending law's own."
+ },
+ {
+  "op": "replace",
+  "by": "5/21 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "expect": "Prekršaj javnog reda i mira či",
+  "old": "11. ko ukloni, pocijepa ili na drugi način ošteti javno istaknute objave, odnosno oglase organa vlasti i pravnih lica, ako su oni u skladu sa propisima općine, odnosno spriječi isticanje ili ističe te javne objave ili oglase suprotno propisima općine;",
+  "new": "11. ko ukloni, pocijepa ili na drugi način ošteti javno istaknute objave, odnosno oglase organa vlasti i pravnih lica, ako su oni u skladu sa propisima općine/grada, odnosno spriječi isticanje ili ističe te javne objave ili oglase suprotno propisima općine/grada;",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "5/21 čl. 1",
+  "article": "čl. 6",
+  "paragraph": 6,
+  "expect": "Žalba na rješenje iz prethodno",
+  "old": "Žalba na rješenje iz prethodnog stava može se izjaviti općinskom organu određenom statutom općine, odnosno organu određenom propisom općinskog vijeća u roku od 15 (petnaest) dana od dana dostavljanja rješenja.",
+  "new": "Žalba na rješenje iz prethodnog stava može se izjaviti općinskom/gradskom organu određenom statutom općine/grada, odnosno organu određenom propisom općinskog/gradskog vijeća u roku od 15 (petnaest) dana od dana dostavljanja rješenja.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "5/21 čl. 1",
+  "article": "čl. 14",
+  "old": "Općinsko vijeće",
+  "new": "Općinsko/gradsko vijeće",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "5/21 čl. 1",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "expect": "Pravna lica mogu prikupljati d",
+  "old": "načelnika općine",
+  "new": "načelnika općine/gradonačelnika",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "5/21 čl. 1",
+  "article": "čl. 6",
+  "paragraph": 4,
+  "expect": "Zahtjev za izdavanje odobrenja",
+  "old": "načelnik općine",
+  "new": "načelnik općine/gradonačelnik",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "5/21 čl. 2",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "expect": "Prekršaj javnog reda i mira či",
+  "old": "33. ko stavi ili drži ispred zgrade ili ograde, odnosno na zgradi ili ogradi, uređaj ili predmet koji može ugroziti prolaznika ili mu nanijeti štetu ili ko takve predmete stavi ili izbaci na put.",
+  "new": "33. ko stavi ili drži ispred zgrade ili ograde, odnosno na zgradi ili ogradi, uređaj ili predmet koji može ugroziti prolaznika ili mu nanijeti štetu ili ko takve predmete stavi ili izbaci na put.\n34. ko ne postupi po naredbi nadležnog organa kojom se propisuju mjere za zaštitu stanovništva od zaraznih bolesti.",
+  "words": "34. ko ne postupi po naredbi nadležnog organa kojom se propisuju mjere za zaštitu stanovništva od zaraznih bolesti."
+ },
+ {
+  "op": "replace",
+  "by": "5/21 čl. 2",
+  "article": "čl. 3",
+  "paragraph": 2,
+  "expect": "Prekršioce javnog reda i mira",
+  "old": " za prekršaje",
+  "new": "",
+  "count": 2,
+  "note": "5/21: 'u stavku 2. riječi „za prekršaje“ brišu se'; both occurrences are deleted."
+ },
+ {
+  "op": "replace",
+  "by": "5/21 čl. 3",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "expect": "Učinilac će biti kažnjen:",
+  "old": "3. za prekršaj iz člana 3. stav 1. od tačke 2. do 19., od tačke 25. do 28. i tačke 32. ovog zakona, novčanom kaznom od 150,00 do 1.500,00 KM.",
+  "new": "3. za prekršaj iz člana 3. stav 1. od tačke 2. do 19., od tačke 25. do 28. i tačke 32. ovog zakona, novčanom kaznom od 150,00 do 1.500,00 KM.\n4. za prekršaj iz članka 3. stavak 1. točka 34., novčanom kaznom od 100,00 do 500,00 KM.",
+  "words": "4. za prekršaj iz članka 3. stavak 1. točka 34., novčanom kaznom od 100,00 do 500,00 KM."
+ },
+ {
+  "op": "insert_article",
+  "by": "5/21 čl. 4",
+  "article": {
+   "article": "čl. 8a",
+   "paragraphs": [
+    "Novčanom kaznom od 500,00 KM do 2.000,00 KM kaznit će se za prekršaj pravna osoba koja ne postupi po naredbi nadležnog organa kojom se propisuju mjere za zaštitu stanovništva od zaraznih bolesti (članak 3. stavak 1. točka 34.).",
+    "Za prekršaj iz prethodnog stavka kaznit će se odgovorna osoba u pravnoj osobi novčanom kaznom od 200,00 do 1.000,00 KM.",
+    "Novčanom kaznom od 200,00 do 1.000,00 KM kaznit će se imatelj radnje ili osoba kojoj je povjereno vođenje radnje, koja ne postupi po naredbi nadležnog organa kojom se propisuju mjere za zaštitu stanovništva od zaraznih bolesti (članak 3. stavak 1. točka 34.)."
+   ]
+  },
+  "after": "čl. 8"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/21 čl. 5",
+  "article": "čl. 11",
+  "after": 2,
+  "text": "Svim pravnim osobama ili imateljima radnji, njihovim odgovornim osobama ili osobi kojoj je povjereno vođenje radnje, za prekršaj iz članka 3. stavak 1. točka 34. ovog zakona može se izreći zaštitna mjera zabrane vršenja djelatnosti u periodu do šest mjeseci.",
+  "renumber": "Dosadašnji stavak 3. postaje stavak 4."
+ },
+ {
+  "op": "replace",
+  "by": "5/21 čl. 5",
+  "article": "čl. 11",
+  "paragraph": 4,
+  "expect": "Zaštitne mjere po odredbama st",
+  "old": "1. i 2.",
+  "new": "1., 2. i 3."
+ },
+ {
+  "op": "insert_article",
+  "by": "5/21 čl. 6",
+  "article": {
+   "article": "čl. 13a",
+   "paragraphs": [
+    "Službenici policije vrše kontrolu provođenja naredbi iz članka 3. stavak 1. točke 5. i 34. te članka 8a. ovog zakona i poduzimaju mjere i radnje iz svoje nadležnosti, samo ukoliko je to izričito navedeno u naredbi."
+   ]
+  },
+  "after": "čl. 13"
+ }
+]

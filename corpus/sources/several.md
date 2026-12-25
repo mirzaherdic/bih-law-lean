@@ -290,3 +290,22 @@ the same first numbers and says that only Unsko-sanski, Posavski and Zapadnoherc
 | Zapadnohercegovački | 3/09, 18/11, 11/17 (ended 2/99, 9/00, 5/03, 10/04) | **Ingested**, amendments applied |
 | Sarajevo | 22/00 – prečišćeni tekst (19/97, 14/00) | **Ingested**: the official consolidated text |
 | Kanton 10 | 4/98, 13/00, 10/05 | **Gap** (MH-1379): 4/98 and 10/05 read, 13/00 (pp. 241–242) is not online and changed at least čl. 44 and 45 |
+
+## FBiH cantons: laws on weapons and on public order (MH-1625)
+
+Lead of MH-1313: KZ FBiH čl. 371 against cantonal rules on handing weapons in. Searched on 2026-12-24.
+
+| Canton | Weapons | Public order | Status |
+|---|---|---|---|
+| Unsko-sanski | 15/21, 16/22 | 15/10 | **Ingested** (`canton-unsko-sanski.md`) |
+| Zeničko-dobojski | 9/13 – prečišćeni tekst, 1/14, 13/18 | 12/16 – prečišćeni tekst, 6/17, 10/21 | **Ingested** (`canton-zenicko-dobojski.md`) |
+| Tuzlanski | 3/25, 10/26 | 9/01, 11/01, 11/07, 14/11, 5/21 | **Ingested** (`canton-tuzlanski.md`) |
+| Posavski | 4/18, 11/22, 8/25 (earlier 7/09, 7/10, 9/14) | 5/00 and an amendment of 2021 (number not read) | To ingest (MH-1648); files on the Ministry's Proton Drive share |
+| Bosansko-podrinjski | 10/17, 13/19, 11/21, 16/23 (a new law was drafted in June 2026) | 10/00, 8/08 (other amendments to check) | To ingest (MH-1647); mup.bpkg.gov.ba, `/media/uploads_mup/2017/08/novine-10-17.pdf` |
+| Srednjobosanski | Zakon o nabavci, držanju i nošenju oružja i municije, amended (01-02-326/14) | Zakon o prekršajima protiv javnog reda i mira | To find and ingest (MH-1649): gazette numbers missing; the Ministry's site is behind a challenge page |
+| Hercegovačko-neretvanski | 5/17, 5/20 | 9/09 | To ingest (MH-1649); mup.hnzk.ba, both editions (perhaps scans) |
+| Zapadnohercegovački | 5/17, 16/18, 9/19, 2/21 | 4/09 | To ingest (MH-1648); mupzzh.gov.ba/wp-content/uploads/ |
+| Sarajevo | 18/26 (ended 1/18, 13/18, 30/19) | 18/07, 34/20 | To ingest (MH-1647); the Ministry's file `Zakon o nabavljanju, držanju i nošenju oružja i municije.pdf` |
+| Kanton 10 | not looked up | not looked up | To find (MH-1649); the gazette is scanned |
+
+The gazette numbers of the rows not ingested come from the ministries' pages and from citations: each is to be checked in the issue itself.

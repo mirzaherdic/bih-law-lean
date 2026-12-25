@@ -201,3 +201,7 @@ Every section of the source records in this directory and the files that hold it
 | Medical assessment (63/21) and war invalids' allowances (41/04) (MH-1571) | `fbih--social-protection` |
 | Programme of training of foster carers for 2026 (MH-1573) | `fbih--social-protection` |
 | The percentage of military disability and its List (41/04) (MH-1586) | `fbih--social-protection` |
+| FBiH cantons: laws on weapons and on public order (MH-1625) | `several` |
+| Tuzlanski kanton: weapons and public order laws (MH-1625) | `canton-tuzlanski` |
+| Unsko-sanski kanton: weapons and public order laws (MH-1625) | `canton-unsko-sanski` |
+| Zeničko-dobojski kanton: weapons and public order laws (MH-1625) | `canton-zenicko-dobojski` |

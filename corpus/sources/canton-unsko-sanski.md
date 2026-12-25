@@ -134,3 +134,16 @@ Recipe: `scripts/corpus/cantonal_local_self_government.py`. All ten cantons: `se
 Amendment check (2026-12-24): the text of the archive's 697 readable files (to 28/26) was searched for the law; nothing after 8/11 amends, corrects or ends it, and it is
 cited as '8/11' alone (to 28/23). The Assembly's work programmes of 2013 to 2022 plan an amendment 'po donošenju federalnog zakona': not found published. Not searched: about 60
 files without a text layer (mostly ids 311 to 374). **Norms**: extracted in MH-1375 (`corpus/notes/canton-unsko-sanski.md`).
+
+## Unsko-sanski kanton: weapons and public order laws (MH-1625)
+
+Recipe: `scripts/corpus/cantonal_weapons_order.py`. Files: gazette archive, `https://www.sluzbeniglasnikusk.com/do.php?form=download&id=<id>` (text layer).
+
+| Act | Gazette | Id | Status |
+|---|---|---|---|
+| Zakon o oružju i municiji Unsko-sanskog kantona | 15/21 (7. 6. 2021, item 463), 16/22 (30. 5. 2022, item 742) | 542, 580 | **Ingested**, 16/22 applied; ended 11/07, 11/08 |
+| Zakon o javnom redu i miru | 15/10 (30. 9. 2010, item 399) | 153 | **Ingested**, as published; ended 8/02 (id 301). The issue id 523 cites it as '12/10', wrongly |
+
+This section replaces the two 'Not ingested' rows of the internal affairs record above; the 8/02 law named there is no longer in force.
+
+Amendment check (2026-12-24): the readable issues to 28/26; nothing later. The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1625-weapons-public-order.md`. **No norms yet.**

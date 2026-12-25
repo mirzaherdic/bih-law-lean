@@ -1,0 +1,351 @@
+[
+ {
+  "op": "replace",
+  "by": "1/14 čl. 1",
+  "article": "čl. 59",
+  "paragraph": 1,
+  "expect": "(1) Lica koja danom stupanja n",
+  "old": "u roku od četiri godine od dana stupanja na snagu ovog zakona",
+  "new": "do 30.06.2014. godine"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 1",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "expect": "(1) Pojedini izrazi upotrijebl",
+  "old": "ili tehnička svojstva.",
+  "new": "ili tehnička svojstva,\noo) airsoft i paintball naprave su puške i pištolji, odnosno sportski rekviziti namijenjeni izbacivanju plastičnih, gumenih ili želatinoznih projektila na isti način kao i vazdušno oružje, s tim da mogu imati veći kalibar od navedenog i mogu raditi u automatskom režimu i da je energija projektila manja od energije navedene za pojam vazdušnog oružja.",
+  "words": "oo) airsoft i paintball naprave su puške i pištolji, odnosno sportski rekviziti namijenjeni izbacivanju plastičnih, gumenih ili želatinoznih projektila na isti način kao i vazdušno oružje, s tim da mogu imati veći kalibar od navedenog i mogu raditi u automatskom režimu i da je energija projektila manja od energije navedene za pojam vazdušnog oružja."
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 2",
+  "article": "čl. 6a",
+  "old": "4) oružje za uspavljivanje životinja.",
+  "new": "4) oružje za uspavljivanje životinja,\n5) vazdušno oružje čija je kinetička energija 10,5J ili veća ili je brzina projektila 200m/s ili veća i kalibra većeg od 4,5mm,\n6) oružje sa tetivom čija je sila zatezanja tetive veća od 450 N, odnosno čija je natezna težina veća od 101 libre.",
+  "words": "5) vazdušno oružje čija je kinetička energija 10,5J ili veća ili je brzina projektila 200m/s ili veća i kalibra većeg od 4,5mm,\n6) oružje sa tetivom čija je sila zatezanja tetive veća od 450 N, odnosno čija je natezna težina veća od 101 libre."
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 2",
+  "article": "čl. 6a",
+  "old": "Kategorija D:\n1) vazdušno oružje,",
+  "new": "Kategorija D:\n1) vazdušno oružje čija je kinetička energija manja od 10,5J ili je brzina projektila manja od 200m/s i kalibra 4.5 mm i manjeg,",
+  "note": "The quoted words end with a full stop in 13/18; here the item's own comma follows them."
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 2",
+  "article": "čl. 6a",
+  "old": "4) oružje s tetivom,",
+  "new": "4) oružje s tetivom čija je sila zatezanja tetive manja od 450 N, odnosno čija je natezna težina manja od 101 libre,",
+  "note": "The quoted words end with a full stop in 13/18; here the item's own comma follows them."
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 3",
+  "article": "čl. 6b",
+  "paragraph": 1,
+  "expect": "(1) Oružje iz člana 6a. ovog z",
+  "old": "\n2) vazdušno oružje,\n3) oružje s tetivom,\n4) električni paralizatori, i\n5) sprejevi",
+  "new": "\n2) električni paralizatori, i\n3) sprejevi",
+  "renumber": "dosadašnje alineje 4) i 5) postaju alineje 2) i 3)"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 3",
+  "article": "čl. 6b",
+  "paragraph": 1,
+  "expect": "(1) Oružje iz člana 6a. ovog z",
+  "old": "alineja 2) i 3) ovog stava.",
+  "new": "alineja 2) i 3) ovog stava,\n2) vazdušno oružje čija je kinetička energija manja od 10,5J ili je brzina projektila manja od 200m/s i kalibra 4.5 mm i manjeg i\n3) oružje s tetivom čija je sila zatezanja tetive manja od 450 N, odnosno čija je natezna težina manja od 101 libre.",
+  "words": "2) vazdušno oružje čija je kinetička energija manja od 10,5J ili je brzina projektila manja od 200m/s i kalibra 4.5 mm i manjeg i\n3) oružje s tetivom čija je sila zatezanja tetive manja od 450 N, odnosno čija je natezna težina manja od 101 libre."
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 3",
+  "article": "čl. 6b",
+  "paragraph": 4,
+  "expect": "(4) Zabranjeno je držanje ili",
+  "old": "vazdušnog oružja, oružja s tetivom, ",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 4",
+  "article": "čl. 9c",
+  "paragraph": 1,
+  "expect": "(1) Ispunjavanje uslova iz čla",
+  "old": "certifikatom o završenoj obuci.",
+  "new": "certifikatom o završenoj obuci,\n5) za lica koja su imala registrovano vatreno oružje, potvrdom/uvjerenjem nadležne policijske stanice kod koje je imao registrovano oružje.",
+  "words": "5) za lica koja su imala registrovano vatreno oružje, potvrdom/uvjerenjem nadležne policijske stanice kod koje je imao registrovano oružje."
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 5",
+  "article": "čl. 11",
+  "paragraph": 1,
+  "expect": "(1) Nadležna policijska stanic",
+  "old": "odgovorno lice i ",
+  "new": ""
+ },
+ {
+  "op": "replace_article",
+  "by": "13/18 čl. 6",
+  "article": "čl. 11a",
+  "paragraphs": [
+   "(1) Municija za oružje iz kategorije B može se nabavljati na osnovu oružnog lista i odobrenja za držanje oružja.",
+   "(2) Municija za oružje iz kategorije C i vazdušno oružje iz kategorije D može se nabavljati na osnovu potvrde o prijavi.",
+   "(3) Municija za lovačko i sportsko oružje može se nabavljati na osnovu odobrenja za držanje oružja, odnosno na osnovu dokaza o upisu u sudski registar.",
+   "(4) Municija se može nabavljati samo za vrstu oružja za koju lice ima važeću ispravu o oružju, izuzev streljačkih organizacija koje mogu nabavljati različitu municiju za svoje potrebe i potrebe obuke."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "13/18 čl. 6",
+  "article": "čl. 11a",
+  "field": "heading",
+  "text": "(Nabavljanje municije)"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 7",
+  "article": "čl. 13",
+  "paragraph": 1,
+  "expect": "(1) Protiv rješenja nadležne p",
+  "old": "iz člana 10., 11. i 11a. ovog",
+  "new": "iz člana 10. i 11. ovog",
+  "added": "10.",
+  "note": "13/18: \"iza broja 10. briše se zarez i dodaje veznik 'i', a riječi 'i 11a.' se brišu\"."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/18 čl. 8",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "expect": "(1) Vazdušno oružje, dijelovi"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 8",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "expect": "(2) Fizička i pravna lica mogu",
+  "old": "sprejeve za omamljivanje.",
+  "new": "sprejeve za omamljivanje iz kategorije D.",
+  "added": "iz kategorije D."
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 8",
+  "article": "čl. 16",
+  "paragraph": 2,
+  "expect": "(3) Fizička i pravna lica koja",
+  "old": "(1) i (2) ovog člana, dužna su, osim oružja s tetivom, isto",
+  "new": "(1) ovog člana, dužna su isto"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 8",
+  "article": "čl. 16",
+  "paragraph": 5,
+  "expect": "(6) Za prijavljeno oružje iz s",
+  "old": "(1) i (2)",
+  "new": "(1)"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 8",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "expect": "(2) Fizička i pravna lica mogu",
+  "old": "(2) Fizička i pravna l",
+  "new": "(1) Fizička i pravna l",
+  "renumber": "Dosadašnji stavovi \"(2), (3), (4), (5), (6) i (7)\" postaju stavovi \"(1), (2), (3), (4), (5) i (6)\""
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 8",
+  "article": "čl. 16",
+  "paragraph": 2,
+  "expect": "(3) Fizička i pravna lica koja",
+  "old": "(3) Fizička i pravna l",
+  "new": "(2) Fizička i pravna l"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 8",
+  "article": "čl. 16",
+  "paragraph": 3,
+  "expect": "(4) Električni paralizatori i",
+  "old": "(4) Električni paraliz",
+  "new": "(3) Električni paraliz"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 8",
+  "article": "čl. 16",
+  "paragraph": 4,
+  "expect": "(5) Oružje za uspavljivanje ži",
+  "old": "(5) Oružje za uspavlji",
+  "new": "(4) Oružje za uspavlji"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 8",
+  "article": "čl. 16",
+  "paragraph": 5,
+  "expect": "(6) Za prijavljeno oružje iz s",
+  "old": "(6) Za prijavljeno oru",
+  "new": "(5) Za prijavljeno oru"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 8",
+  "article": "čl. 16",
+  "paragraph": 6,
+  "expect": "(7) Zamijenjene tehnički ispra",
+  "old": "(7) Zamijenjene tehnič",
+  "new": "(6) Zamijenjene tehnič"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 9",
+  "article": "čl. 31",
+  "paragraph": 1,
+  "expect": "(1) Organizacija koja gazduje",
+  "old": "lovištem može, radi",
+  "new": "lovištem kao i njihovi članovi mogu, radi"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 9",
+  "article": "čl. 31",
+  "paragraph": 4,
+  "expect": "(4) Oružje i municiju, koje su",
+  "old": "od organizacija iz",
+  "new": "od organizacija ili članova iz"
+ },
+ {
+  "op": "insert_article",
+  "by": "13/18 čl. 10",
+  "article": {
+   "article": "čl. 39a",
+   "heading": "(Uvjeti za osnivanje civilnih strelišta)",
+   "paragraphs": [
+    "(1) Civilna strelišta za obavljanje sportske i druge djelatnosti mogu osnovati pravna lica i obrtnici koji prije upisa u sudski registar, odnosno registar radnji, za to dobiju odobrenje nadležne policijske stanice i nadležnog organa iz oblasti prostornog planiranja i urbanizma kojim se odobrava lokacija civilnog strelišta.",
+    "(2) Odobrenje iz stava (1) ovog člana nadležna policijska stanica će izdati ako:\na) su ispunjeni prostorni i tehnički uvjeti za smještaj i čuvanje, kojima se obezbjeđuje da oružje i municija ne dođu u posjed neovlaštenih lica i ne ugroze bezbjednost ljudi i objekata.\nb) lice koje neposredno rukuje oružjem u pravnom licu, odnosno obrtnik ispunjava uvjete iz člana 8. stav (2) i (3) ovog zakona i\nc) pravno lice i obrtnik ima pravo vlasništva ili pravo korištenja objekta (otvorenog i/ili zatvorenog) i poslovnog prostora koji će biti u funkciji civilnog strelišta.",
+    "(3) Dokazivanje prostornih i tehničkih uvjeta se vrši odgovarajućom upotrebnom dozvolom za strelište koju izdaje nadležni organ iz oblasti prostornog planiranja i urbanizma.",
+    "(4) Pravna lica i obrtnici iz stava (1) ovog člana obavezni su da, u roku od osam dana od dana upisa u sudski registar, odnosno registar radnji, obavijeste nadležnu policijsku stanicu o upisu u registar.",
+    "(5) Odredbe ovog zakona ne primjenjuju se na lovačka strelišta koja se upotrebljavaju za gađanje i isprobavanje lovačkog oružja svojih članova prema propisima o lovstvu."
+   ]
+  },
+  "after": "čl. 39"
+ },
+ {
+  "op": "insert_article",
+  "by": "13/18 čl. 10",
+  "article": {
+   "article": "čl. 39b",
+   "heading": "(Utvrđivanje uvjeta za osnivanje civilnih strelišta)",
+   "paragraphs": [
+    "(1) Postojanje uvjeta iz člana 39a. ovog zakona utvrđuje komisija iz člana 40. stav (6) ovog zakona.",
+    "(2) Izvještaj o utvrđenom stanju komisija dostavlja rukovodiocu policijske stanice koji donosi rješenje o odobrenju.",
+    "(3) Protiv rješenja iz stava (2) ovog člana može se izjaviti žalba policijskom komesaru u roku od 15 dana od dana prijema rješenja."
+   ]
+  },
+  "after": "čl. 39a"
+ },
+ {
+  "op": "insert_article",
+  "by": "13/18 čl. 10",
+  "article": {
+   "article": "čl. 39c",
+   "heading": "(Upotreba oružja na civilnom strelištu)",
+   "paragraphs": [
+    "Pravno lice i obrtnik, odnosno osobe koje rukuju oružjem i municijom i upravljaju civilnim strelištem, dužni su poduzeti mjere i radnje na održavanju reda na civilnom strelištu i to da:\na) vatreno oružje na civilnom strelištu može koristiti fizičko lice kojem je izdata odgovarajuća isprava o oružju,\nb) fizičko lice koje ne ispunjava uvjete iz tačke a) ovog člana, gađanje može izvoditi samo pod nadzorom ovlaštenog lica osnivača civilnog strelišta i isključivo s oružjem i municijom koja je vlasništvo osnivača civilnog strelišta.\nc) članovi sportskih streljačkih organizacija, uz predočavanje odgovarajućeg dokaza o članstvu, mogu na civilnom strelištu koristiti vatreno oružje i municiju koji su vlasništvo sportskih streljačkih organizacija, kao i oružje i municiju koji su vlasništvo osnivača civilnog strelišta.\nd) zabrani pristup i izvođenje licima iz tačke a), b) i c) ovog člana, ako njihovo ponašanje ukazuje da su pod dejstvom alkohola, opojnih droga ili drugih omamljujućih sredstava, odnosno da su u takvom stanju da nisu u mogućnosti shvatiti značenje svog postupanja, odnosno vladati svojom voljom."
+   ]
+  },
+  "after": "čl. 39b"
+ },
+ {
+  "op": "insert_article",
+  "by": "13/18 čl. 10",
+  "article": {
+   "article": "čl. 39d",
+   "heading": "(Nabavka oružja i municije za potrebe civilnog strelišta)",
+   "paragraphs": [
+    "Pravna lica i obrtnici iz člana 39a. ovog Zakona mogu nabavljati oružje i municiju radi gađanja na civilnom strelištu na način propisan ovim Zakonom."
+   ]
+  },
+  "after": "čl. 39c"
+ },
+ {
+  "op": "insert_article",
+  "by": "13/18 čl. 10",
+  "article": {
+   "article": "čl. 39e",
+   "heading": "(Primjena odredaba ovog zakona)",
+   "paragraphs": [
+    "Pravna lica i obrtnici iz člana 39a. ovog zakona, dužni su u roku od devet mjeseci od dana stupanja na snagu ovog zakona uskladiti svoj rad sa odredbama ovog zakona."
+   ]
+  },
+  "after": "čl. 39d"
+ },
+ {
+  "op": "set_title",
+  "by": "13/18 čl. 10",
+  "article": "čl. 39a",
+  "through": "čl. 39e",
+  "field": "part",
+  "text": "DIO ČETVRTI A - CIVILNA STRELIŠTA"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 11",
+  "article": "čl. 42",
+  "paragraph": 2,
+  "expect": "(2) Pravno i fizičko lice iz č",
+  "old": " i municije",
+  "new": "",
+  "count": 3,
+  "note": "13/18 deletes the words 'i municije' in items a) and b) without saying how often; every occurrence in the two items is deleted."
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 12",
+  "article": "čl. 56",
+  "paragraph": 1,
+  "expect": "(1) Novčanom kaznom od 3.000,0",
+  "old": "b) u propisanom roku ne podnese pismeni zahtjev nadležnoj policijskoj stanici za registraciju oružja i municije (član 20. stav (1)), koje u propisanom roku ne vrati odobrenje za nabavljanje oružja i municije (član 20. stav (2)), odnosno ne vodi evidenciju o nabavljenom oružju i municiji (član 18. stav (5)),",
+  "new": "b) u propisanom roku ne podnese pismeni zahtjev nadležnoj policijskoj stanici za registraciju oružja (član 20. stav (1)), koje u propisanom roku ne vrati odobrenje za nabavljanje oružja (član 20. stav (2)), odnosno ne vodi evidenciju o nabavljenom oružju i municiji (član 18. stav (5)),",
+  "note": "13/18 deletes the words 'i municije' in item b); both occurrences are deleted ('oružju i municiji' stays)."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/18 čl. 12",
+  "article": "čl. 56",
+  "after": 2,
+  "text": "(3) Novčanom kaznom od 1.000,00 KM do 5.000,00 KM kaznit će se za prekršaj pravno lice i obrtnik koji:\na) osnuje civilno strelište bez odobrenja nadležne policijske stanice i nadležnog organa iz oblasti prostornog planiranja i urbanizma kojom se odobrava lokacija civilnog strelišta (član 39a.),\nb) postupi protivno odredbama člana 39c. ovog zakona,\nc) u propisanom roku ne uskladi svoj rad u skladu sa odredbama ovog zakona (član 39e.),\nd) u propisanom roku ne obavijesti nadležnu policijsku stanicu o upisu u sudski registar, odnosno registar radnji (član 39a. stav (4)),",
+  "renumber": "Dosadašnji stavovi (3) i (4) postaju stavovi (4) i (5)"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 12",
+  "article": "čl. 56",
+  "paragraph": 4,
+  "expect": "(3) Za prekršaje iz stava (1)",
+  "old": "(3) Za prekršaje iz ",
+  "new": "(4) Za prekršaje iz "
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 12",
+  "article": "čl. 56",
+  "paragraph": 5,
+  "expect": "(4) Pored novčane kazne, za pr",
+  "old": "(4) Pored novčane ka",
+  "new": "(5) Pored novčane ka"
+ }
+]

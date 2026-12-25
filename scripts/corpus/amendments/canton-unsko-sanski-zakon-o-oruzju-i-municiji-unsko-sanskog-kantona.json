@@ -1,0 +1,181 @@
+[
+ {
+  "op": "replace",
+  "by": "16/22 čl. 1",
+  "article": "čl. 2",
+  "old": "\n18) „airsoft i paintball naprave” su puške i pištolji, odnosno sportski rekviziti namijenjeni izbacivanju plastičnih, gumenih ili želatinoznih projektila na isti način kao i vazdušno oružje, s tim da mogu imati veći kalibar od vazdušnog oružja i mogu raditi u automatskom režimu i da je energija projektila manja od energije vazdušnog oružja;",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 2",
+  "article": "čl. 6",
+  "old": "\n10) airsoft i paintball naprave;",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 3",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "expect": "(1) Oružni list i odobrenje za",
+  "old": "pet",
+  "new": "deset",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 3",
+  "article": "čl. 24",
+  "paragraph": 8,
+  "expect": "(8) Nakon izdavanja isprava iz",
+  "old": "pet",
+  "new": "deset",
+  "word": true
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "16/22 čl. 4",
+  "article": "čl. 32",
+  "paragraph": 6,
+  "expect": "(6) Fizičko i pravno lice koje",
+  "text": "(6) Fizičko i pravno lice koje posjeduje registrovano lovačko ili sportsko oružje, može nabaviti optički nišan za to oružje bez odobrenja za nabavljanje i nema obavezu prijavljivanja nadležnoj policijskoj stanici.",
+  "added": "Fizičko i pravno lice koje posjeduje registrovano lovačko ili sportsko oružje, može nabaviti optički nišan za to oružje bez odobrenja za nabavljanje i nema obavezu prijavljivanja nadležnoj policijskoj stanici",
+  "note": "The full stop stands after the closing quotation mark in 16/22."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "16/22 čl. 5",
+  "article": "čl. 52",
+  "paragraph": 2,
+  "expect": "(2) Ako vlasnik oružja ne post",
+  "text": "(2) Nakon protoka vremenskog roka od šest mjeseci, ako vlasnik ne proda oružje, pravo raspolaganja nad istim ima Ministarstvo unutrašnjih poslova.",
+  "added": "Nakon protoka vremenskog roka od šest mjeseci, ako vlasnik ne proda oružje, pravo raspolaganja nad istim ima Ministarstvo unutrašnjih poslova",
+  "note": "The full stop stands after the closing quotation mark in 16/22."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "16/22 čl. 5",
+  "article": "čl. 52",
+  "paragraph": 4,
+  "expect": "(4) Pravilnik o imenovanju i s"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "16/22 čl. 5",
+  "article": "čl. 52",
+  "paragraph": 3,
+  "expect": "(3) Na kraju svake kalendarske"
+ },
+ {
+  "op": "set_title",
+  "by": "16/22 čl. 6",
+  "article": "čl. 74",
+  "field": "heading",
+  "text": "(Novčana kazna od 200,00 KM do 500,00 KM i zaštitna mjera za prekršaj fizičkog lica)"
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 6",
+  "article": "čl. 74",
+  "paragraph": 1,
+  "expect": "(1) Novčanom kaznom od 1000,00",
+  "old": "Novčanom kaznom od 1000,00 KM do 1.500,00 KM kaznit",
+  "new": "Novčanom kaznom od 200,00 KM do 500,00 KM kaznit",
+  "note": "16/22 quotes the words it replaces as 'od 1000,00 do 1.500,00 KM'"
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 6",
+  "article": "čl. 74",
+  "paragraph": 2,
+  "expect": "(2) Za prekršaje iz stava (1)",
+  "old": "obavezno se izriče",
+  "new": "može se izreći"
+ },
+ {
+  "op": "set_title",
+  "by": "16/22 čl. 7",
+  "article": "čl. 75",
+  "field": "heading",
+  "text": "(Novčana kazna od 150,00 KM do 400,00 KM i zaštitna mjera za prekršaj fizičkog lica)"
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 7",
+  "article": "čl. 75",
+  "paragraph": 1,
+  "expect": "(1) Novčanom kaznom od 500,00",
+  "old": "Novčanom kaznom od 500,00 KM do 1000,00 KM kaznit",
+  "new": "Novčanom kaznom od 150,00 KM do 400,00 KM kaznit",
+  "note": "16/22 quotes the words it replaces as 'od 500,00 KM do 1.000,00 KM'"
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 7",
+  "article": "čl. 75",
+  "paragraph": 2,
+  "expect": "(2) Za prekršaje iz stava (1)",
+  "old": "obavezno se izriče",
+  "new": "može se izreći"
+ },
+ {
+  "op": "set_title",
+  "by": "16/22 čl. 8",
+  "article": "čl. 76",
+  "field": "heading",
+  "text": "(Novčana kazna od 50,00 KM do 300,00 KM i zaštitna mjera za prekršaj fizičkog lica)"
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 8",
+  "article": "čl. 76",
+  "paragraph": 1,
+  "expect": "(1) Novčanom kaznom od 200,00",
+  "old": "Novčanom kaznom od 200,00 KM do 500,00 KM kaznit",
+  "new": "Novčanom kaznom od 50,00 KM do 300,00 KM kaznit"
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 8",
+  "article": "čl. 76",
+  "paragraph": 1,
+  "expect": "(1) Novčanom kaznom od 50,00 K",
+  "old": "\nc) u propisanom roku ne prijavi nabavljanje ili prodaju optičkog nišana (član 32.stav (6));",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 8",
+  "article": "čl. 76",
+  "paragraph": 2,
+  "expect": "(2) Za prekršaj iz stava (1) t",
+  "old": "izriče se",
+  "new": "može se izreći"
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 9",
+  "article": "čl. 78",
+  "paragraph": 1,
+  "expect": "(1) Novčanom kaznom od 1.000,0",
+  "old": "\ne) u propisanom roku ne prijavi nabavljanje ili prodaju optičkog nišana (član 32. stav (6));",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 10",
+  "article": "čl. 81",
+  "paragraph": 3,
+  "expect": "(3) Lice iz stava (1) ovog čla",
+  "old": "u roku od 12 mjeseci dana stupanja na snagu ovog zakona",
+  "new": "do dana 30.06.2023. godine"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "16/22 čl. 10",
+  "article": "čl. 81",
+  "after": 9,
+  "text": "(10) Odredbe ovog člana na odgovarajući način primjenjuju se i na oružje kategorije C."
+ }
+]

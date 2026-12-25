@@ -332,3 +332,16 @@ Quirks:
 The canton has **no law on local self-government in force** (checked 2026-12-24). The law 6/98 (Službene novine Tuzlansko-podrinjskog kantona), amended by 13/99 and
 7/02, was ended by the Zakon o prestanku važenja Zakona o lokalnoj samoupravi, Službene novine TK 13/07 (item 398, p. 1151). The gazette's registers to 2022 list no new law; the association of municipalities says that the canton applies the FBiH law
 49/06 directly. Nothing to ingest. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
+
+## Tuzlanski kanton: weapons and public order laws (MH-1625)
+
+Recipe: `scripts/corpus/cantonal_weapons_order.py`. Files: the Ministry of Interior (muptk.ba, `media/dokumenti-Zakoni/`), one PDF per issue; 11/01 from the Wayback Machine (the Assembly's site answers with a proof-of-work page).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o oružju i municiji | 3/25 (17. 2. 2025, item 169), 10/26 (10. 7. 2026, item 693) | **Ingested**, 10/26 applied; ended 17/15 to 19/22 |
+| Zakon o javnom redu i miru | 9/01 (6. 8. 2001, item 282), 11/01 (ispravka), 11/07 (item 352), 14/11 (item 491), 5/21 (item 298) | **Ingested**, all applied |
+
+This section replaces what the 'Not ingested' row of the internal affairs record above says of weapons and public order.
+
+Amendment check: the registers of 2001 to 2025 and the issues to 14/26 (MH-741). The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1625-weapons-public-order.md`. **No norms yet.**

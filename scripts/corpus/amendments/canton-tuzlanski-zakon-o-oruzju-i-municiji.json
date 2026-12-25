@@ -1,0 +1,210 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 1",
+  "article": "čl. 4",
+  "paragraph": 2,
+  "expect": "(2) Odredbe ovog zakona primje",
+  "text": "(2) Одредбе овог закона примјењују се и на стране држављане са сталним боравком на подручју Тузланског кантона.",
+  "note": "The unnumbered sentence printed under st. (2) ('Privremeni boravak duži od jedne godine podrazumijeva …') belongs to it and goes with it."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 1",
+  "article": "čl. 4",
+  "paragraph": 4,
+  "expect": "(4) Prenošenje oružja i munici",
+  "old": "br. 53/09, 54/10 i 47/14",
+  "new": "број: 7/25"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 2",
+  "article": "čl. 7",
+  "old": "200 m/s ili veća i kalibra",
+  "new": "200 m/s ili veća или kalibra"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 2",
+  "article": "čl. 7",
+  "old": "8) električni paralizatori preko 10.000 volti.",
+  "new": "8) električni paralizatori preko 10.000 volti.\n9) оружје за узбуњивање и сигнализацију;\n10) гасно/плинско оружје;\n11) репродукција оружја.",
+  "words": "9) оружје за узбуњивање и сигнализацију;\n10) гасно/плинско оружје;\n11) репродукција оружја."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 3",
+  "article": "čl. 10",
+  "paragraph": 2,
+  "expect": "(2) Opći uvjeti za izdavanje o",
+  "old": "a) da je državljanin Bosne i Hercegovine ili stranac sa stalnim boravkom ili privremenim boravkom na području Tuzlanskog kantona dužim od jedne godine;",
+  "new": "а) да је држављанин Босне и Херцеговине или странац са сталним боравком на подручју Тузланског кантона."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "10/26 čl. 3",
+  "article": "čl. 10",
+  "paragraph": 8,
+  "expect": "(8) Ako osoba nabavlja oružje"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "10/26 čl. 3",
+  "article": "čl. 10",
+  "paragraph": 7,
+  "expect": "(7) Nadležna policijska uprava"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "10/26 čl. 3",
+  "article": "čl. 10",
+  "paragraph": 6,
+  "expect": "(6) Ukoliko osoba koja ima važ"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 4",
+  "article": "čl. 11",
+  "paragraph": 1,
+  "expect": "(1) Uvjet iz članka 10. stavak",
+  "text": "(1) Услове из члана 10. став (2) тачке а) и б) утврђује надлежна полицијска управа по службеној дужности."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 4",
+  "article": "čl. 11",
+  "paragraph": 4,
+  "expect": "(4) Fizička osoba ima opravdan",
+  "old": ", članskom knjižicom",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 4",
+  "article": "čl. 11",
+  "paragraph": 5,
+  "expect": "(5) Fizička osoba ima opravdan",
+  "old": " i članskom knjižicom",
+  "new": ""
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 4",
+  "article": "čl. 11",
+  "after": 8,
+  "text": "(9) Подносилац захтјева који посједује оружни лист за држање и ношење оружја у случају подношења новог захтјева за набављање другог оружја или захтјева за замјену оружног листа, опште услове из члана 10. став (2) овог закона доказује предочавањем оружног листа.",
+  "renumber": "Досадашњи став (9) постаје став (12)"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 4",
+  "article": "čl. 11",
+  "after": 9,
+  "text": "(10) Изузетно од става (9) овог члана, подносилац захтјева за набављање ловачког и спортског оружја дужан је општи услов, који се односи на оправдан разлог за набављање и посједовање ловачког и спортског оружја, доказати увјерењем о чланству у ловачкој или спортској организацији."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 4",
+  "article": "čl. 11",
+  "after": 10,
+  "text": "(11) Надлежна полицијска Управа дужна је поступити по захтјеву из става (9) овог члана најкасније у року од 30 дана."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 4",
+  "article": "čl. 11",
+  "paragraph": 12,
+  "expect": "(9) Lovačke i sportske strelja",
+  "old": "(9) Lovačke",
+  "new": "(12) Lovačke"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 5",
+  "article": "čl. 13",
+  "paragraph": 2,
+  "expect": "(2) Uvjerenje iz stavka (1) ov",
+  "text": "(2) Увјерење из става (1) овог члана издаје надлежна здравствена установа која испуњава услове из става (4) овог члана, а које не смије бити старије од шест мјесеци од дана издавања са роком важења од 10 година."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 6",
+  "article": "čl. 15",
+  "paragraph": 3,
+  "expect": "(3) Vlasnik lovačkog oružja du",
+  "text": "(3) Власник ловачког оружја с олученом (ужлијебљеном) цијеви дужан је сваке године подвргнути се обавези провјере прецизности ватреног оружја."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 7",
+  "article": "čl. 25",
+  "paragraph": 3,
+  "expect": "(3) Nakon izdavanja oružnog li",
+  "old": "pet",
+  "new": "десет",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 7",
+  "article": "čl. 25",
+  "paragraph": 4,
+  "expect": "(4) Prilikom provođenja postup",
+  "old": ", dokaz o ispravnosti oružja i uvjerenje",
+  "new": " i uvjerenje",
+  "note": "10/26 deletes 'доказ о исправности оружја'; the comma before the words goes with them."
+ },
+ {
+  "op": "repeal",
+  "by": "10/26 čl. 8",
+  "article": "čl. 27",
+  "expect": [
+   "(1) Nakon izdavanja dozvole"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 9",
+  "article": "čl. 47",
+  "after": 3,
+  "text": "(4) Изузетно, уколико је оставински поступак прекинут због покренутог парничног или управног поступка, рок из става (3) овог члана престаје да тече до правоснажно окончаног поступка."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 10",
+  "article": "čl. 75",
+  "paragraph": 1,
+  "expect": "(1) Novčanom kaznom od 500,00",
+  "old": "\nl) prije datuma isteka važnosti isprave o oružju ne podnese zahtjev za zamjenu isprave o oružju (članak 83. stavak (7)).",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 11",
+  "article": "čl. 76",
+  "paragraph": 1,
+  "expect": "(1) Novčanom kaznom od 200,00",
+  "old": "provjere pravilnog rukovanja i uporabe vatrenog oružja",
+  "new": "provjere прецизности vatrenog oružja"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 11",
+  "article": "čl. 76",
+  "paragraph": 1,
+  "expect": "(1) Novčanom kaznom od 200,00",
+  "old": "o) u propisanom roku ne odjavi oružje koje je prodao ili poklonio (članak 46. stavak (8)).",
+  "new": "o) u propisanom roku ne odjavi oružje koje je prodao ili poklonio (članak 46. stavak (8)).\nп) прије датума истека важности исправе о оружју не поднесе захтјев за замјену исправе о оружју (члан 83. став (7)).",
+  "words": "п) прије датума истека важности исправе о оружју не поднесе захтјев за замјену исправе о оружју (члан 83. став (7))."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 12",
+  "article": "čl. 83",
+  "paragraph": 4,
+  "expect": "(4) Osobe koje u trenutku stup",
+  "old": "najkasnije 90 dana od dana stupanja na snagu ovog zakona",
+  "new": "најкасније до 31.12.2028. године"
+ }
+]
