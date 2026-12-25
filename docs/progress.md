@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1779 · State law on conflict of interest in the institutions of BiH (18/24) ingested: 41 articles, 238 norms, full coverage, no lint errors; it replaced the law 13/02 to 41/16 and has no amendment on the act lists to 2026.
 - 2026-12-25 · MH-1443 · Certify batch, FBiH rulebooks on authorised organisations and periodic inspections (23/21) vs the law on safety at work: BIH-2015, 2016, 2017, 2020 proved once, BIH-2019 rejected; cross-check filed
 - 2026-12-25 · MH-1767 · Ingested the RS rulebooks on evidence for naturalisation (13 articles and the form of the guarantee, 43 norms) and on citizenship records (10 articles, 13 norms), Službeni glasnik RS 86/14, from the ministry's gazette pages (Wayback Machine; Cyrillic drawn as outlines, transcribed and checked glyph by glyph, scripts/corpus/rs_citizenship_bylaws.py); no later amendment in the act lists. Compared the RS citizenship law with the gazette pages of 59/14: only commas and word forms differ, čl. 13 st. 1 is the same, the UNHCR translation is wrong there. Search filed: MH-1774
 - 2026-12-25 · MH-1437 · State law on the High Judicial and Prosecutorial Council searched within itself and against the entity constitutions, two cantonal constitutions, the Brčko Statute and the FBiH law on courts; 16 candidates (BIH-2361 to BIH-2376), certify issues MH-1783, MH-1784; state laws on administrative disputes and conflict of interest not in the corpus (MH-1778, 1779, search MH-1780)

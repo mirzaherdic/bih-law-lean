@@ -245,3 +245,12 @@ Part of `corpus/conventions/internal-affairs.md`, which names the other parts; m
   keys: `media_count`, `members_total`, `education_degree_min`, `lookback_years`, `competition_ban_years`, `count_per_year`, `interval_months_min`,
   `absence_months_above`, `negative_marks_consecutive`, `period_years_max`, `paid_leave_working_days`, `leave_working_days_min` / `_max`, `insurance_years_alone`,
   `salary_percent_min` / `_max`, `report_interval_months`, `newspapers_min`, `coefficient`.
+- State conflict of interest law (MH-1779, the Zakon o sprečavanju sukoba interesa u institucijama na nivou BiH 18/24; Bosnian): `public office-holder (nosilac javne
+  funkcije)`, `former public office-holder (…)` for the duties after the office (čl. 13, 16 st. 5), `Commission for deciding on conflicts of interest (Komisija …)`, `member of
+  the Commission`, `chair of the Commission`, `Joint Committee for Administrative Affairs of the Parliamentary Assembly (Zajednička komisija …)`, `Department of the
+  Commission in the Agency (Odsjek Komisije)`, `Agency for the Prevention of Corruption (…)`, `institution at the level of BiH`. Every list has a norm for its lead-in and one
+  per item. The fines of čl. 35 are the Commission's duty to impose them, the breached provisions in `conditions` and `refs`; the breached rule itself carries no fine.
+  `compliance_days` with `compliance_from` is a time limit the Commission sets for someone else, `deadline_days` the addressee's own. Further value keys: `ban_years`,
+  `gift_max_km`, `gift_over_km`, `gifts_year_same_giver_max_km`, `movables_over_km`, `ownership_km_min`, `income_per_year_over_km`, `public_support_per_year_over_km`,
+  `contract_value_per_year_over_km`, `capital_percent_below`, `budget_funding_per_year_over_km` (`budget_funding_sport_…`), `offices_max`, `report_after_years`,
+  `deadline_month_day`, `quorum`, `lookback_years`, `months_below`, `opposition_votes_min`.

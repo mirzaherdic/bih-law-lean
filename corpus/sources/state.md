@@ -308,6 +308,23 @@ FBiH Krivični zakon čl. 363 st. 1 is the provision that led to it. Read on 202
 - **mkt.gov.ba** (list `Content/Read/zakoni-i-podzaknosti-akti`), rak.ba and docs.rak.ba do not answer from the runner; the Internet Archive has the first.
 - **Not ingested**: the bylaws under the law (rules of the Agency; the Council of Ministers' decision on lawful interception, 104/06).
 
+## Conflict of interest law (MH-1779)
+
+`corpus/state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine`, fetched with `fetch_act.py` from the act page
+`https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=` (Službeni glasnik BiH 18/24, 15. 3. 2024). Read on 2026-12-25.
+
+- **Which law is in force.** 18/24, applied since its six months' delay ended in September 2024. It ended the Zakon o sukobu interesa u institucijama vlasti
+  BiH: 13/02 (High Representative), 16/02 (Assembly), 14/03 (correction), 12/04, 63/08, 18/12, 87/13, 41/16. That law is not in `corpus/`; the Prosecutor's
+  Office of BiH posts 13/02 (`tuzilastvobih.gov.ba/files/docs/zakon_o_sukobu_interesa_13_02_-_bos.pdf`) and the Assembly a text of it
+  (`parlament.ba/data/dokumenti/pdf/vazniji propisi/`); neither was read.
+- **Amendment check**: act lists 2024–2026 (`gazette_toc.py --gazette bih --match SUKOB`) show no amendment; issues not conclusive are in `meta.json`.
+  A scan of many years is quick when each year runs as its own process with a shared `--cache`.
+- **Seen in the act lists, not ingested**: the Commission's rules of procedure 51/14 and the Central Election Commission's instruction 16/03 and rules 65/09,
+  all under the earlier law; the Council's rulebook on conflicts of interest of its members 61/14 (Pravilnik o sukobu interesa članova Visokog sudskog i
+  tužilačkog vijeća BiH), useful for the comparison with the Council law; the decision appointing the members of the Commission 73/24.
+- **Not found**: bylaws of the new Commission. The law has them published on the Commission's website (čl. 39), and the act lists name none.
+- **Not searched**: decisions of the Constitutional Court on this law.
+
 ## Personal data protection law (MH-1424)
 
 | Act | Gazette | Status |

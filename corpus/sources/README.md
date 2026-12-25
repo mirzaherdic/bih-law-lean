@@ -236,3 +236,4 @@ Every section of the source records in this directory and the files that hold it
 | Rules of procedure of the Constitutional Court of FBiH (MH-1735) | `fbih` |
 | Citizenship law (MH-1761) | `rs` |
 | Dual citizenship treaties (MH-1761) | `state--registers-and-travel` |
+| Conflict of interest law (MH-1779) | `state` |

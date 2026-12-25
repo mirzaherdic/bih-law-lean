@@ -169,6 +169,28 @@ Acts: `state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i
 - **Garbled condition**: čl. 19 st. 5 ('osim ako … i ako bi se … onemogućilo') read literally lifts the restriction where publication does harm.
 - **Pairs compared and dropped**: `documentation/leads/mh-1278-freedom-of-information.md`.
 
+## Zakon o sprečavanju sukoba interesa u institucijama na nivou BiH (MH-1779)
+
+Acts: `state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine`
+
+- **Text.** 18/24 as published, no amendment found. It replaced the Zakon o sukobu interesa u institucijama vlasti BiH (13/02 to 41/16): an act that cites
+  that law cites a replaced one. The bylaws of the earlier law stay in force until new ones are issued (čl. 38 st. 2).
+- **Who is covered** (čl. 4 tač. a): elected or appointed persons and heads in institutions at the level of BiH, their chiefs of cabinet and advisers. The law names
+  neither judges nor members of the High Judicial and Prosecutorial Council; whether they are 'imenovano lice' is a reading, to be settled before comparing
+  it with the Council law.
+- **Close relative and connected person** differ (čl. 4 tač. c, d): the report (čl. 16) and čl. 12 take the close relative, čl. 5, 9 and 14 the connected person.
+- **Leads, not findings** (read at extraction, not searched):
+  - čl. 35 st. 3 fines breaches of čl. 9 st. 2, 15 st. 4, 5 and 7, 16 st. 1, 4 and 5 with exactly 1,000 KM; st. 5 fines breaches of čl. 9, 15 and 16 as a whole with 5,000 to
+    15,000 KM;
+  - čl. 18 st. 5 bars a public office-holder from the Commission, čl. 32 st. 1 treats its member 'kao nosilac javne funkcije';
+  - čl. 15 st. 2 lets a gift up to 300 KM be kept, čl. 4 tač. h counts money as a gift, čl. 15 st. 6 bans money in any amount (st. 6 read as the special rule);
+  - čl. 15 st. 5 is the institution's duty, but čl. 35 st. 3 fines its breach without saying whom; čl. 35 st. 4 fines a breach of čl. 17 st. 4, which sets no duty of a
+    named person;
+  - čl. 31 st. 5 (advisory opinion in 8 days) and čl. 23 st. 8 (answers to inquiries of an office-holder in 15 days);
+  - čl. 26 st. 1 ends a member's duty early only by death or dismissal, st. 4 also by force of law;
+  - čl. 11 st. 1 and 2: an association financed from a budget below the threshold is neither banned nor within the exception;
+  - čl. 34 st. 2 (the claim suspends the decision) with the state law on administrative disputes.
+
 ## Zakon o zaštiti ličnih podataka (MH-1424)
 
 Act: `state/zakon-o-zastiti-licnih-podataka` (12/25)
