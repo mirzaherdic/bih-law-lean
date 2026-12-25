@@ -374,9 +374,9 @@ Recipe: `scripts/corpus/cantonal_weapons_order.py` (sources and readers: `canton
 
 | Act | Gazette | Status |
 |---|---|---|
-| Zakon o nabavljanju, držanju i nošenju oružja i municije | 10/17 (18. 10. 2017, item 769, Cyrillic), 13/19 (item 609), 11/21 (item 871, Cyrillic), 16/23 (item 1312, Croatian) | **Ingested**, the three amending laws applied; ended 9/13, 8/15, 8/16. A draft of a new law (June 2026) is not published to 15/26 |
+| Zakon o nabavljanju, držanju i nošenju oružja i municije | 10/17 (18. 10. 2017, item 769, Cyrillic), 13/19 (item 609), 11/21 (item 871, Cyrillic), 16/23 (item 1312, Croatian) | **Ingested**, the three amending laws applied; 645 norms (MH-1671); ended 9/13, 8/15, 8/16. A draft of a new law (June 2026) is not published to 15/26 |
 | Zakon o prekršajima protiv javnog reda i mira | 11/14 (1. 8. 2014, item 471, Cyrillic) | **Ingested**; ended the Zakon o javnom redu i miru 10/00, 8/08, 9/08 (ispravka), so those are not the law in force |
 
 This section replaces what the 'Not ingested' row of the internal affairs record above says of weapons.
 
-Amendment check (2026-12-25): the text of the issues to 15/26. The work programmes of 2020 to 2023 plan an amendment of 11/14: not found published. Not searched: 4/16, 7/16 (mostly scans). The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1647-weapons-public-order-ks-bpk.md`. **No norms yet.**
+Amendment check (2026-12-25): the text of the issues to 15/26. The work programmes of 2020 to 2023 plan an amendment of 11/14: not found published. Not searched: 4/16, 7/16 (mostly scans). The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1647-weapons-public-order-ks-bpk.md`. Norms: the weapons law (MH-1671); the public order law is MH-1672.

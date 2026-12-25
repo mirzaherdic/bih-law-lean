@@ -1,6 +1,7 @@
 # Leads in the weapons and public order laws of Kanton Sarajevo and Bosansko-podrinjski kanton, noticed in MH-1647
 
 Acts: the laws on weapons and on public order of Kanton Sarajevo (KS) and Bosansko-podrinjski kanton Goražde (BPK), ingested in MH-1647. Read while ingesting, the penal and final provisions closely.
+**More leads on the BPK weapons law**, from its full reading: `mh-1671-weapons-bpk.md`.
 **Not checked as conflicts**: each needs the reading of scope and exceptions of the candidate stage (`docs/method.md`). KZ = Krivični zakon FBiH. The same questions for three other cantons:
 `mh-1625-weapons-public-order.md`; decide them alike.
 

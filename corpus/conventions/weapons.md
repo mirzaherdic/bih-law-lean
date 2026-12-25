@@ -48,6 +48,14 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   - Value keys beside those above: `prison_min_months`, `ban_months`, `age_under`, `age_until`, `absence_months_over`, `count_over`, `rounds_over` / `_under_centre_fire`, `magazine_over`, `voltage_v_above` / `_under`,
     `document_age_days_max` / `_months_max`, `membership_months_min`, `retention_years`, `period_days` / `_months` / `_years` with `period_from`, `deadline_hours`, `times_per_year`, `validity` ("permanent").
 
+- BPK weapons law (MH-1671, the Zakon o nabavljanju, držanju i nošenju oružja i municije of Bosansko-podrinjski kanton 10/17 to 16/23, Cyrillic) follows the MH-1644 rules, with `competent police department (nadležna policijska uprava)` (čl. 9),
+  the unit of the Police Administration that decides on approvals, documents and seizure. Further addressees: `natural person, legal person or entrepreneur (…)`, `legal person or entrepreneur (pravno lice i poduzetnik)`,
+  `authorised weapons repairer (ovlašteni serviser oružja)`, `broker (posrednik)`, `founder of a civilian shooting range (…)`, `commission of čl. 19 (…)`, `commission of čl. 17 st. 1 item a) (…)`, `authorised persons of the supervising commission (…)`,
+  `heir (nasljednik)`, `person concerned` (appeals and administrative disputes), `responsible person in the legal person, and entrepreneur (…)`.
+  - Cyrillic items have no `tač.` form: one norm per item on the paragraph, `action` opening with `(item a)`, the letter in Latin (ц is c, х is h, ј is j); `refs` still writes `čl. 10 st. 4 tač. a`. Čl. 5 and 6 number their items
+    under a letter: `item b) 20): …`, `category A item 3): …`. A penal paragraph opens with a `definition` that holds the range of the fine; each item repeats it in `values`.
+  - Value keys beside those above: `rounds_over`, `voltage_v_max`, `document_age_months_max`, `count_min` / `_max`, `prison_min_months`, `ban_months`, `retention` and `validity` (words: "permanent", "unlimited", "indefinite"), `storage_years_over`, `days_after_publication`.
+
 - ŽZH weapons law (MH-1666, the Zakon o oružju i streljivu 5/17, 16/18, 9/19, 2/21; Croatian) uses these addressees: `competent police department (nadležna policijska uprava)`, the local unit that decides,
   and `Police Administration (Uprava policije)`, which hears the appeals (keep the two apart), `Ministry (Ministarstvo unutarnjih poslova)`, `minister (ministar unutarnjih poslova)`,
   `police commissioner (policijski komesar)`, `commission for the assessment of conditions (povjerenstvo iz čl. 12 st. 5)`, `examination commission (Povjerenstvo iz čl. 13 tač. b)`, `weapons inspector (…)`,

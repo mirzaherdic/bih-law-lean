@@ -145,6 +145,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o državnoj službi (MH-934) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o plaćama i naknadama u organima vlasti (MH-986) | `notes/canton-bosansko-podrinjski.md` |
 | Decree on architectural barriers (MH-1216) | `notes/canton-bosansko-podrinjski.md` |
+| Zakon o nabavljanju, držanju i nošenju oružja i municije (MH-1671) | `notes/canton-bosansko-podrinjski.md` |
 | Public order law (MH-1672) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o gradnji (MH-208) | `notes/canton-hercegovacko-neretvanski.md` |
 | Internal affairs law (MH-206) | `notes/canton-hercegovacko-neretvanski.md` |

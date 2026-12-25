@@ -189,6 +189,20 @@ Acts: `canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-ot
   quotes from this text; where a measure or word differs, `action` says what is printed here. The text is the Ministry's copy, not the gazette page.
 - Comparison and what would reopen it: `documentation/leads/mh-1216-bpk-accessibility.md`.
 
+## Zakon o nabavljanju, držanju i nošenju oružja i municije (MH-1671)
+
+Acts: `canton-bosansko-podrinjski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije`
+
+- 645 norms on all 91 articles, every paragraph linked. The items are lettered in Cyrillic, so they are norms on their paragraph, the item named in `action`. Conventions: `corpus/conventions/weapons.md`.
+- **Dates.** 10/17 was published on 18. 10. 2017 and entered into force on 26. 10. 2017 (čl. 91, the eighth day, reckoned). So the terms of čl. 78, 79 and 80 (six months), 68 and 82 (nine months), 83 (one year, legalisation) and 81 st. 2
+  (seven years, 26. 10. 2024) are over, as is the amnesty of čl. 84 st. 2 (1. 1. 2025). The norms keep the terms as printed.
+- **Citing.** Čl. 54 opens with an unnumbered paragraph, `čl. 54`; its '(1)' cites that paragraph as 'stav (1)'. Čl. 35 st. 2 is printed '(2) (2)'. Čl. 84 is in Croatian, the rest in Serbian.
+- **Wrong references kept as printed**, said in `conditions`: čl. 19 st. 4 ('stava (5) tačka a) ovog člana', meant čl. 10); čl. 49 st. 9 ('stavom (1) ovog Zakona'); čl. 6 category B item 9) (cites item 6); item 7) covers repeating weapons);
+  čl. 76 st. 1 item c) cites čl. 21 st. 1 and 2 (entrusting is in čl. 41); čl. 75 st. 1 item n) cites čl. 69 st. 8 (the duty is in st. 7); čl. 74 st. 1 item e) and 76 st. 1 item e) punish a late report of ammunition that čl. 24 does not ask for.
+- **Readings.** 'Isto je dužno' in čl. 11 st. 4 and 7 is the association or organisation, as čl. 77 st. 1 item a) shows. 'Koji su … dužni' in čl. 60 st. 1 items a) and b) is read as the buyers. 'Ko' in čl. 76 st. 1 items b), m) and z) is read with the
+  article's heading (legal persons and entrepreneurs). 'Nije obavezna obrazlagati' (čl. 20 st. 5, 50 st. 2) is a `permission`. 'Mogu se baviti' and 'može samo' for an activity that needs an approval or registration are a `prohibition` with the exception in the action.
+- **Leads**: `documentation/leads/mh-1671-weapons-bpk.md` (for MH-1673).
+
 ## Public order law (MH-1672)
 
 Act: `canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira` (11/14, Cyrillic)
