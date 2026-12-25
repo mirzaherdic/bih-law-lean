@@ -19,6 +19,8 @@ the clause settles a pair, as čl. 113 ZP does (`docs/method/conflicts.md`); aga
 | BIH-2284 | ZS čl. 10 st. 2 vs ZP čl. 5 tač. 6 | duty_conflict | interpreter in misdemeanour proceedings at the party's cost or free; two priority clauses against each other |
 | BIH-2285 | ZS čl. 27 tač. 1 a), fourth indent vs 7/14 čl. 15 st. 2, 79 st. 2 | duty_conflict | juvenile tried together with an adult: municipal or second-instance court |
 
+Decided in MH-1711: BIH-2284 rejected (settled for the ZP: of two priority clauses the later counts, `docs/method/conflicts.md`, "Two laws that each claim priority"); BIH-2285 proved.
+
 ## The leads of the issue
 
 | Lead | Disposition | Reason |

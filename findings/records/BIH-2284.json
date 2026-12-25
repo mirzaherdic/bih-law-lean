@@ -3,7 +3,7 @@
   "title": "Interpreter for an accused in misdemeanour proceedings who does not understand the language of the court: at the party's cost, as in every proceeding but criminal ones (FBiH courts law čl. 10 st. 2) vs free of charge (FBiH Zakon o prekršajima čl. 5 tač. 6)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -23,9 +23,32 @@
       "article": "čl. 5 tač. 6",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
       "quote": "dobiju besplatnu pomoć prevodioca ako ne razumiju jezik koji se upotrebljava u sudu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "article": "čl. 80 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "quote": "U slučaju da je ovaj Zakon u suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
     }
   ],
   "explanation": "Who: a person accused of a misdemeanour who does not understand the language used in court, and the municipal court that hears the case. Witness: a foreign driver asks for a court decision on a misdemeanour order, asks for an interpreter at the hearing and is found responsible; the court decides who pays the interpreter. The courts law divides all proceedings in two: translation is at the court's cost 'u krivičnom postupku' and at the party's cost 'u svim ostalim postupcima' (čl. 10 st. 2). Misdemeanour proceedings are not criminal proceedings in this law, which lists 'krivični' and 'prekršajni predmeti' apart (čl. 27 tač. 1 and 3). The Zakon o prekršajima gives the accused free help of an interpreter (čl. 5 tač. 6; čl. 69 st. 7 binds the court to it at the hearing), and through čl. 18 st. 2 the rule of the criminal procedure law that translation costs are not charged (čl. 199 st. 5) applies as well. The court cannot both charge the accused and leave the help free. Priority: same order and rank. The Zakon o prekršajima is later (63/14 against 38/05) and special for the accused, and its čl. 113 st. 2 says that it applies where other laws in the Federation are contrary to it. But the courts law says the same of itself: 'U slučaju da je ovaj Zakon u suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon' (čl. 80 st. 2), with one exception, for special competences of the Supreme Court (st. 3), added by 52/14 a month before 63/14 was published. The two express clauses point opposite ways. Doubts: (1) of two clauses of equal rank the later may be held to prevail (čl. 113 st. 2), and lex posterior and lex specialis both point the same way: then the pair is settled for the Zakon o prekršajima, which is the likely result in practice; (2) čl. 10 st. 2 can be read as a general rule on languages between the official ones, for a party who understands the court but uses another language, and čl. 5 tač. 6 as the guarantee for one who does not understand: but its words 'jezik kojim se stranka služi' make no such difference; (3) 'krivični postupak' could be read in the wide sense of the European Convention, which covers misdemeanours (not decided here). Text: corpus/fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine and corpus/fbih/zakon-o-prekrsajima (amendments applied, no official consolidated text). Record: documentation/leads/mh-1384-courts-law.md.",
   "found_in": "MH-1384",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2284",
+    "theorem": "BihLaw.Findings.Bih2284.not_genuine"
+  },
+  "rejected_reason": "Settled for the Zakon o prekršajima, proved in Lean (MH-1711): BihLaw.Findings.Bih2284.settled_for_misdemeanour_law, not_genuine. The interpreter is free for an accused who does not understand the language of the court. The two articles do collide (collision), and each law says that it applies where other laws of the Federation are contrary to it (courts law čl. 80 st. 2, Zakon o prekršajima čl. 113 st. 2). Between two such clauses of one order and rank only the later counts: it speaks of the other laws it found in force, the courts law with its clause among them, and would otherwise say nothing against that law. This is lex posterior applied to the clauses, an inference and not a rule the text states (docs/method/conflicts.md, 'Two laws that each claim priority'). The clause of the courts law is of 2005; 52/14, in force 3. 7. 2014, only added an exception to it, also before 63/14 (in force 14. 8. 2014). The Zakon o prekršajima is the later law too, and čl. 10 st. 2 of the courts law is not strictly narrower (it also governs civil cases), so no other rule points to the courts law. With both clauses left aside the result is the same (settled_without_clauses). Reading not taken: both clauses at full strength, which cancel each other out (genuine_if_clauses_cancel)."
 }

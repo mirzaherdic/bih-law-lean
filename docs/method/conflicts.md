@@ -74,8 +74,23 @@ zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon
 - **A federal decree or rulebook outside the limits**: a candidate (`law_vs_bylaw`); a higher rank never settles.
 - **A federal law earlier than 63/14**: settled. The clause is later, of the same order and rank, and aimed at exactly this case.
 - **A federal law later than 63/14**: a candidate (`law_vs_law`). The later and special law and the clause point opposite ways (BIH-1600).
+- **A federal law with a priority clause of its own** (MH-1711): the next section. An earlier one, as the law on courts (38/05 čl. 80 st. 2), gives way to 63/14 (BIH-2284).
 - **The limits of čl. 22 st. 4 and 5 are worded for the legislator** ('ne može se propisati') but meet the power to fine (MH-1285): st. 2 here tells whoever
   applies the laws to apply this one, and čl. 19 keeps even a mitigated fine at the least statutory amount. Prove the other reading as a control (BIH-1776).
+
+## Two laws that each claim priority
+
+Two laws of one legal order and rank, each with a clause that it applies where other laws are contrary to it. Decided in MH-1711 (BIH-2284):
+
+- **Between these two laws only the later clause counts.** It speaks of the other laws it found in force, the earlier law with its clause among them; if the
+  earlier clause withstood it, the later one would say nothing against that law. This is *lex posterior* applied to the clauses, an inference and no clause: say so.
+  Leave the later law out of the earlier norm's `overrides`, with the reason in the doc comment, and prove the other reading (both clauses at full strength) as a control.
+- **Date the clause, not the last amendment of the act**: a clause enacted again or replaced has the date of that amendment; one that an amendment left alone, or only gave an exception, keeps its own.
+- **Then the other rules.** The later law is later and has the clause. If the earlier norm is not strictly narrower, the pair is settled: reject with `Settled`. If it is, *specialis* points
+  back and the finding stays.
+- **Only a clause on contrary laws counts.** An order to align other laws, or an article that says which bodies act, is none. Where only the earlier law has a clause, nothing changes: a later law
+  without one stays a finding (BIH-1600).
+- BIH-1987 and BIH-1988 were proved before this rule, with both clauses at full strength; their cross-check applies it.
 
 ## The limits of the state misdemeanour law
 

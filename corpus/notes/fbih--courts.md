@@ -20,7 +20,7 @@ Act: `fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine`
 - **Addressees.** `municipal court (općinski sud)`, `cantonal court (kantonalni sud)`, `Supreme Court of the Federation (Vrhovni sud Federacije)`, `court (sud)` for all, `Municipal Court in <seat> (Općinski
   sud)`, `president of the court (predsjednik suda)`, `High Judicial and Prosecutorial Council (…)`, `ministry of justice (Federal or cantonal; …)`. Value keys: `count_courts`,
   `count_judges`, `experience_years_min`, `penalty_years_max`, `penalty_years_over`, `quorum_fraction_min`, `reduction_percent_max`, `wait_days`.
-- **Searched in MH-1384** (`documentation/leads/mh-1384-courts-law.md`): BIH-2284, 2285; the leads below are decided there. Čl. 24 against the laws that give the register of institutions to another court: cantonal laws on institutions čl. 66 st. 2 (BIH-1866, 1867) and the decree on institutions
+- **Searched in MH-1384** (`documentation/leads/mh-1384-courts-law.md`): BIH-2284 (rejected: the later clause of Zakon o prekršajima čl. 113 st. 2 counts, not čl. 80 st. 2; MH-1711), 2285; the leads below are decided there. Čl. 24 against the laws that give the register of institutions to another court: cantonal laws on institutions čl. 66 st. 2 (BIH-1866, 1867) and the decree on institutions
   čl. 47 st. 1 ('viši sud'). Čl. 37 st. 2 cites the criteria of čl. 41 (evaluation of judges) where čl. 42 has those on staff. Čl. 76 st. 1 cites čl. 27 tač. 4 g), since 22/06 tač. 5 g). Čl. 28 tač. 1 d) (all administrative
   disputes) beside Zakon o udruženjima i fondacijama čl. 32. Čl. 27 tač. 1 (all proceedings against minors), čl. 9 and 79 (lay judges) beside the criminal procedure laws.
 
