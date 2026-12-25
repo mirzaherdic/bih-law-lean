@@ -344,6 +344,18 @@ Acts: `state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i
 - **Garbled condition**: čl. 19 st. 5 ('osim ako … i ako bi se … onemogućilo') read literally lifts the restriction where publication does harm.
 - **Pairs compared and dropped**: `documentation/leads/mh-1278-freedom-of-information.md`.
 
+## Pravilnik o ulasku i boravku stranaca (MH-1722)
+
+Acts: `state/pravilnik-o-ulasku-i-boravku-stranaca`
+
+- **Norms**: all 102 articles, every paragraph and list item. The forms are not in the corpus.
+- **Who receives the potvrda o identitetu**: čl. 34 st. 3 (25/16, not amended): 'Strancu koji ne posjeduje važeću putnu ispravu, a kojem je odobren privremeni boravak iz humanitarnih
+  razloga iz člana 58. stava (2) Zakona izdaje se potvrda o identitetu u koju se unosi dozvola boravka. Potvrda o identitetu je numerisana, bijele boje, veličine (125+0,75) mm x
+  (88+0,75) mm, sastoji se od osam strana i služi kao identifikacioni dokument na teritoriji BiH i ne može se koristiti za prelazak državne granice.' Form: Obrazac 16 (st. 4).
+  The law's own rule is čl. 58 st. 9. Both name only residence under čl. 58 st. 2; residence under st. 3 (criminal proceedings), which čl. 34 st. 1 and st. 2 tač. e also cover, is in neither.
+- **References that do not fit**, kept as printed: čl. 20 st. 9 (čl. 17 for the way the visa sticker is entered; čl. 16 fits).
+- **Read beside the law at extraction, not searched**: the leads are in MH-1729.
+
 ## Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka BiH (MH-1714)
 
 Acts: `state/zakon-o-agenciji-za-identifikacione-dokumente-evidenciju-i-razmjenu-podataka-bosne-i-hercegovine`

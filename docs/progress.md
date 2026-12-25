@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1722 · State bylaw on the entry and residence of foreigners (25/16, 83/22, 57/24) ingested: 102 articles, 677 norms. The certificate of identity goes to foreigners with humanitarian residence under čl. 58 st. 2 of the law (čl. 34 st. 3, quoted in corpus/notes/state.md). Candidate search filed as MH-1729.
 - 2026-12-25 · MH-1706 · FBiH law on immunity (19/03) ingested, 21 norms; BIH-1861 proved, BIH-2286 (the same in Zapadnohercegovački kanton) added and proved, BIH-2287 (approval before the prosecution of ministers, HNK čl. 53) added as candidate
 - 2026-12-25 · MH-1393 · Personal number, special passports and subsequent entry (MH-1054 batch 4): BIH-1904 proved; BIH-1905 to 1909 rejected with Lean theorems (no common case, both followed, citizenship laws)
 - 2026-12-25 · MH-1392 · BIH-1899 to BIH-1903 proved once (collection and cover of special travel documents, putni list, personal number of foreigners); cross-check filed

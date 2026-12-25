@@ -136,7 +136,7 @@ full URLs in each `meta.json`). Every act the issue asked for was found.
   Border Police law has none.
 - **parlament.ba** sends large files slowly and cuts them off: compare the size with `Content-Length` and repeat (the aliens law is
   936,037 bytes). granpol.gov.ba (Border Police) did not answer from the runner on 2026-12-22.
-- **Not ingested**: the Zakon o Službi za poslove sa strancima 54/05, 36/08; bylaws under the aliens law (e.g. 57/24), under the
+- **Not ingested**: the Zakon o Službi za poslove sa strancima 54/05, 36/08; bylaws under the aliens law other than the one of MH-1722 below, under the
   border control law (21/26 temporary crossing points, 35/26 standards of crossing points) and on residence (39/02, 2/09, 10/26).
 
 ## Citizenship of BiH and the guarantee (MH-1405)
@@ -194,6 +194,23 @@ every line was found in the free PDF of the whole issue.
 - **Amendments**: act lists 2000–2026 (`gazette_toc.py --gazette bih --match DRZAVLJA --match NATURALIZ --match "CENTRALN.*EVIDENC"`, 2026-12-24) show no act that
   amends or repeals it. The instructions on the central record of travel documents (6/01, 21/03) and the decision on fees for data 'iz centralne evidencije podataka
   državljana' (82/05) have other subjects by their titles; their texts were not read. Issues not checked: those the section on citizenship (MH-1405) lists.
+
+## Bylaw on the entry and residence of foreigners (MH-1722)
+
+`scripts/corpus/state_aliens_residence.py`; amendments in `scripts/corpus/amendments/state-pravilnik-o-ulasku-i-boravku-stranaca.json` (65 edits).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Pravilnik o ulasku i boravku stranaca | 25/16 (`CzpjWXFhAes=`), 83/22 (`gtFZgztz5k76kjn45hjWtguQ=`), 57/24 (`qDfTYFSXSjE=`) | **Ingested** (102 articles, 677 norms) from the act pages `https://www.sluzbenilist.ba/page/akt/<id>` |
+| Earlier versions | 81/08, 28/10, 27/13 | Not ingested: replaced by 25/16 |
+
+- **Text**: every line of the three act pages was compared with the free PDF of the whole issue. The page of 57/24 writes some letters with combining marks (the recipe normalises
+  to NFC); a broken word, the title of čl. 71b and three division titles of 25/16 were corrected from the PDFs. The forms (Obrazac 1–25) are left out and were not read.
+- **Amendments**: act lists 2008–2026 (`gazette_toc.py`, 2026-12-25) show no other act that amends or repeals it. Issues not checked: 2013: 16; 2014: 91; 2015: 15, 47, 49, 64, 66;
+  2016: 27, 50, 73; 2017: 31, 61, 63, 65; 2018: 73; 2019: 18, 31, 47, 49, 51, 57, 58, 67, 71; 2020: 3, 5, 9, 11, 19, 37, 42, 50; 2021: 37, 55, 72;
+  2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
+- **Other bylaws on foreigners seen in the lists, not ingested** (titles only read): supervision and removal of foreigners (28/16, 57/24); protection of foreign victims of trafficking
+  (79/16); duties of carriers (23/18); biometric data of foreigners, central database on foreigners, official records on foreigners (three acts in 46/25; earlier 51/16, 55/16, 19/17).
 
 ## Agency for identification documents (MH-1383)
 

@@ -32,3 +32,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   person (raseljeno lice)`, `authority in the pre-war residence`, `authority in the earlier temporary residence`, `responsible person in
   the competent authority`. `prebivalište` is 'permanent residence', `boravište` 'temporary residence', `prebivalište prije sukoba`
   'pre-war residence'.
+- Residence of foreigners bylaw (MH-1722, the state Pravilnik o ulasku i boravku stranaca) adds to the names of the aliens law:
+  `applicant for the certificate of registration of work (podnosilac zahtjeva)`, `person issuing the invitation letter (izdavalac pozivnog
+  pisma)`, `organisational unit of the Service for Foreigners' Affairs (organizaciona jedinica Službe)`, `authority that annulled or
+  revoked the visa`, `authority issuing the identity card for foreigners (nadležni organ)`, `legal and natural persons providing
+  accommodation`, `inspector for foreigners (inspektor za strance)`. A document an application must carry is an obligation of the applicant.
+  Value keys: `document_age_days_max`, `document_age_months_max`, `absence_months_total_max`, `absence_months_once_max`,
+  `presence_days_min`, `reference_period_days`, `reference_period_years`, `bih_employees_per_foreigner_min`, `average_salary_multiple_min`,
+  `amount_month_km`, `age_years_min`, `age_years_max`, `residence_years_min`, `retention_years`.

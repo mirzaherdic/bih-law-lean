@@ -1,0 +1,29 @@
+{
+  "title": "Pravilnik o ulasku i boravku stranaca",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=25&NivoIzdavanja_FK=1&GodinaIzdanja=2016",
+    "https://www.sluzbenilist.ba/page/akt/gtFZgztz5k76kjn45hjWtguQ=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=83&NivoIzdavanja_FK=1&GodinaIzdanja=2022",
+    "https://www.sluzbenilist.ba/page/akt/qDfTYFSXSjE=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=57&NivoIzdavanja_FK=1&GodinaIzdanja=2024"
+  ],
+  "fetched_at": "2026-12-25T05:28:47Z",
+  "consolidated": false,
+  "articles": 102,
+  "published": {
+    "issue": "25/16",
+    "date": "2016-04-08",
+    "source": "the gazette's act list (sluzbenilist.ba, read with gazette_toc.py)"
+  },
+  "notes": [
+    "Issued by the Ministry of Security of BiH under čl. 142 st. 1 tač. a, b, c, čl. 40 st. 6 and čl. 104 st. 1 of the Zakon o strancima (corpus/state/zakon-o-strancima); 30. 3. 2016 (Broj 06-02-1-7800/15). In force on the eighth day after publication (čl. 97). It replaces the rulebook of the same title of 27/13 (čl. 96). Amended by 83/22 (Broj 06-02-2-7016/22) and 57/24 (Broj 06-02-1-7707-18/23), each in force on the eighth day after publication: not an official consolidated text, the amendments are applied by scripts/corpus/state_aliens_residence.py from scripts/corpus/amendments/. (MH-1722)",
+    "Source: the act pages of sluzbenilist.ba (free HTML), whose header says 'Ovaj akt nije unešen na bosanskom jeziku' though the text is the Bosnian one. Every line was looked up, whitespace, dashes and quotation marks removed, in the free PDF of the whole issue. The page of 57/24 cuts the title of čl. 71b, that of 25/16 misprints three division titles: taken from the PDF. The forms (Obrazac 1 to 25, replaced by 57/24 čl. 37) are left out.",
+    "How amendments were read: 83/22 changed čl. 73, which 57/24 čl. 27 then replaced whole. 57/24 čl. 15 replaces the words 'Efektivna veza … uže porodice' by words that end with a colon, which takes the place of the printed one (čl. 35 st. 2). 57/24 čl. 18 adds a paragraph (2) to čl. 40, whose first paragraph carries no number. 57/24 čl. 19 and 24 delete čl. 41 tač. f and čl. 63 tač. e without relettering, so čl. 63 goes from d) to f). 57/24 čl. 31 closes no quotation mark after the text it adds to čl. 79 st. 2; the words are taken to the end.",
+    "Kept as printed: čl. 20 st. 9 cites čl. 17 for the way a visa sticker is entered (it is in čl. 16); čl. 75 st. 4 and čl. 77 st. 3 cite 'člana (5)' and 'članom (4)'; čl. 62 st. 2 'stave (1)'.",
+    "Amendments: the act lists of Službeni glasnik BiH 2008–2026 (gazette_toc.py --gazette bih, 2026-12-25) list no other act that amends or repeals this one; issues whose page lists no act and whose PDF was not conclusive are not covered (corpus/sources/state--registers-and-travel.md, MH-1722)."
+  ]
+}

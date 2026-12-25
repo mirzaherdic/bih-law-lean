@@ -227,3 +227,4 @@ Every section of the source records in this directory and the files that hold it
 | Kanton 10: internal affairs laws, amendments of 10/26 (MH-1686) | `canton-10--police-and-weapons` |
 | Law on immunity (MH-1706) | `fbih--criminal-law-and-registers` |
 | FBiH law on fire protection and firefighting (MH-1716) | `fbih--civil-protection` |
+| Bylaw on the entry and residence of foreigners (MH-1722) | `state--registers-and-travel` |
