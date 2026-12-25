@@ -36,10 +36,20 @@ Acts: `state/odluka-o-visini-novcane-naknade-zaposlenim-u-institucijama-bosne-i-
   base of the year (2025 to 2027).
 - **Temporary assignment of police officers** is one allowance of two parts, 300,00 KM and up to 60 % of the base: above the law's limit of one base while the base is below 750,00 KM (BIH-2578).
 - **Sick pay** (6/26): the net salary without the reward, no longer the basic net salary of čl. 34 of the law (BIH-2575, BIH-2576). Adopted on 30. 10. 2025, applied from 1. 10. 2025.
-- **Travel** (6/12, 10/18, 75/18): the per diem amounts are in other decisions, not in `corpus/`. 10/18 made čl. 10 st. 3 and 4 into st. 5 and 6; čl. 7 st. 6 and čl. 10 st. 2 still cite 'stav (3)', meaning st. 5.
+- **Travel** (6/12, 10/18, 75/18): the per diem amounts are in another decision (next section). 10/18 made čl. 10 st. 3 and 4 into st. 5 and 6; čl. 7 st. 6 and čl. 10 st. 2 still cite 'stav (3)', meaning st. 5.
 - **Consolidated by the project** (edits in `scripts/corpus/amendments/`): holiday allowance, travel, accommodation, rewards. The ministry's unofficial text of the first agrees word for word.
 - **Rewards** (31/10): the five criteria of čl. 2 are printed '(1)' to '(5)' after a lead-in and are cited as st. 1 to 5.
 - **Searched**: `documentation/leads/mh-1890-state-allowance-bylaws.md`.
+
+## Odluka o visini dnevnica za službena putovanja (MH-1916)
+
+Acts: `state/odluka-o-visini-dnevnica-za-sluzbena-putovanja-zaposlenim-u-institucijama-bosne-i-hercegovine`
+
+- **In BiH**: 40,00 KM since 4. 7. 2024 (52/24); 25,00 KM from 1. 1. 2012 (6/12); 50,00 KM before; the collective agreement 14/25 čl. 26 has the same 40,00 KM. **Abroad**: the list of 42/12, 149 rows, from 1. 5. 2012; 81 KM for states not listed. When a per diem is due, halved or cut is in the travel decision (čl. 5).
+- **The list** is čl. 2 st. 2, one line per row, 'number name | amount'. `norms.jsonl` has one norm for each amount, naming its rows; the USA (rows 116, 117) and 'all other states' (149) have their own. Paragraphs are printed '1)', '2)' and cited as st. 1, 2.
+- **USA**: New York and Washington only (BIH-2634).
+- **Text**: the ministry's unofficial consolidation to 42/12; čl. 2 st. 2 from 42/12's own page; 52/24 applied by the project. 32/07 itself needs a subscription.
+- **Searched**: `documentation/leads/mh-1916-state-per-diems.md`.
 
 ## Allowances: transport, jubilee, support, training, overtime, leave pay, extended status (MH-1891)
 

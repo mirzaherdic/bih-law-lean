@@ -120,7 +120,21 @@ Twelve decisions of the Council of Ministers in `corpus/state/`, built by `scrip
 | Holiday allowance 38/09, 70/09; another post 58/09 | mft.gov.ba, PDF copies of the adopted decisions, Wayback Machine | The text (38/09 and 70/09 in a YU font); 87/15 from its act page; the ministry's unofficial consolidation agrees |
 
 - **Replaced**: 47/25 ended the meal decision of 42/12 (28/19, 60/22); 6/26 ended the sick pay decision of 58/09 from 1. 10. 2025.
-- **Not ingested**: the per diem amounts (32/07 with 6/12, 42/12, 52/24; the ministry's page has an unofficial text to 42/12, with a table of 149 countries); the holiday allowance of 2023 and before (24/23: 450,00 KM), spent.
+- **Not ingested**: the holiday allowance of 2023 and before (24/23: 450,00 KM), spent.
+
+## Per diem amounts for official travel in the institutions (MH-1916)
+
+`corpus/state/odluka-o-visini-dnevnica-za-sluzbena-putovanja-zaposlenim-u-institucijama-bosne-i-hercegovine`, built by `scripts/corpus/state_allowance_bylaws.py --only visini-dnevnica`. Read on 2026-12-25.
+
+| Text | Where | Use |
+|---|---|---|
+| 32/07 with 6/12 and 42/12 | mft.gov.ba, 'Neslužbeni prečišćeni tekst', PDF, Wayback Machine | The text, without čl. 2 st. 2 |
+| 42/12 | act page of sluzbenilist.ba, free | čl. 2 st. 2 with the list of 149 rows; the recipe compares it with the ministry's list, row by row |
+| 6/12, 52/24 | act pages of sluzbenilist.ba, free | 6/12 is in the ministry's text; 52/24 applied by the project |
+
+- **PDF quirk**: `pdf_text.py` takes the amounts of rows 39 and 104, at the head of a page, for page numbers; the recipe protects them.
+- **Amendment check**: act lists 2007 to 2026 (`gazette_toc.py --gazette bih --match DNEVNIC`): no other amending act; 2007 issues 17 and 25 not conclusive.
+- **Seen, not ingested**: the travel costs and per diems of the members of the Council for General Education, 90/11.
 
 ## Allowance bylaws under the state pay law (MH-1891)
 

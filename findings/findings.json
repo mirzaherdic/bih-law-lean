@@ -138984,6 +138984,48 @@
     "found_at": "2026-12-25"
   },
   {
+    "id": "BIH-2634",
+    "title": "Official travel to the USA outside New York and Washington: the list of per diems (32/07 with 42/12, čl. 2 st. 2) has amounts for the two cities only, and its last row is for 'all other states'",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Odluka o visini dnevnica za službena putovanja zaposlenim u institucijama Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 32/07, 6/12, 42/12, 52/24",
+        "url": "https://web.archive.org/web/20240920001351id_/https://mft.gov.ba/Content/OpenAttachment?id=d18b7a24-4350-4e73-b8a2-99d03592b0f6&lang=bs",
+        "article": "čl. 2 st. 1",
+        "quote": "Visina pune dnevnice za službena putovanja u inostranstvu koja se obavljaju po nalogu ovlaštenih predstavnika institucija Bosne i Hercegovine - budžetskih korisnika utvrđuje se u zavisnosti od procijenjenih odnosnih troškova u zemlji gdje se službeno putovanje obavlja"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Odluka o visini dnevnica za službena putovanja zaposlenim u institucijama Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 32/07, 6/12, 42/12, 52/24",
+        "url": "https://www.sluzbenilist.ba/page/akt/C6Ajrgztz5k76kjn45hyery8=",
+        "article": "čl. 2 st. 2",
+        "quote": "116. SAD (NJUJORK) | 117 … 117. SAD (VAŠINGTON) | 113 … 149. SVE DRUGE DRŽAVE | 81"
+      }
+    ],
+    "defect": {
+      "domain": "Visina pune dnevnice za službena putovanja u inostranstvu",
+      "domain_norm": 1,
+      "situation": "an employee of an institution of BiH is sent on official travel to Chicago (USA) for two days",
+      "searched": [
+        "The decision on per diems (32/07, 6/12, 42/12, 52/24), whole: rows 116 and 117 are the only ones for the USA; no row 'SAD' alone and no rule for a city that is not named",
+        "Travel decision (6/12, 10/18, 75/18), whole: čl. 5 st. 3 sends to the per diem 'utvrđene za zemlju u koju se službeno putuje', čl. 4 st. 3 to an amount for each foreign state; neither chooses between two amounts for one state",
+        "Zakon o plaćama i naknadama u institucijama BiH čl. 30, 40; Zakon o radu u institucijama BiH čl. 50 st. 5, 6: a right to the allowance, its amount left to the Council of Ministers"
+      ],
+      "not_discretion": "čl. 2 st. 2 fixes the amounts and lets no institution choose one; the residual row covers 'other' states, and the USA is a state the list names"
+    },
+    "explanation": "Who: employees of the institutions of BiH sent to the USA, but not to New York or Washington. The travel decision counts the per diem from the amount set for the country of travel (čl. 5 st. 3). For the USA the list has two amounts, each with a city in brackets: 117 KM for New York and 113 KM for Washington. In the other rows the brackets repeat the name of the state or territory in another form, never a city, so these two rows read as limited to the city. The last row, 81 KM, is for 'all other states', and the USA is not another state. For Chicago the list therefore gives no amount, though the decision sets the per diem for all official travel abroad and the travel decision gives a right to it. Doubts: (1) the last row can be read as 'everything not named above', which gives 81 KM; (2) the row of the capital can be read as the row of the country, which gives 113 KM; both are sensible, and they differ by 32 KM a day, which is why the gap matters; (3) an institution may have a practice or an instruction that was not read. Text: čl. 2 st. 1 from the Ministry of Finance and Treasury's unofficial consolidated text; čl. 2 st. 2 from the act page of 42/12, which wrote it.",
+    "found_in": "MH-1916",
+    "found_at": "2026-12-25"
+  },
+  {
     "id": "BIH-2640",
     "title": "Person who had a disability right before 10 September 2021 and asks for a new assessment after it: the new rulebook and its List apply to every later request (FBiH Pravilnik o medicinskom vještačenju 63/21 čl. 41 st. 2, 18 st. 1) vs the earlier rulebooks and the List 32/10 stay in use 'u svim postupcima' (Lista invaliditeta 63/21 čl. 1 st. 1)",
     "kind": "duty_conflict",

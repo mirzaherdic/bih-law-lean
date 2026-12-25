@@ -1,0 +1,140 @@
+{
+ "issue": "MH-1916",
+ "kind": "sweep",
+ "title": "Ingest the Council of Ministers' decision on per diem amounts for official travel in the institutions of BiH and compare it with the travel decision and the state pay law",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/odluka-o-visini-dnevnica-za-sluzbena-putovanja-zaposlenim-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "1cdf43249f5e9062be7060f95ba7f545d8ed0ff4967e8bb23e962fec4b921cb3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Per diem decision (32/07, 6/12, 42/12, 52/24) čl. 1–6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1916-state-per-diems.md"
+    ],
+    "note": "The decision read whole, within itself and with the travel decision (whole) and the provisions of the pay law and the labour law of the institutions it carries out. Dropped pairs with their reasons are in the leads file. The travel decision's 50 km (BIH-2581) was known before.",
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Per diem decision (32/07, 6/12, 42/12, 52/24) čl. 1–6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1916-state-per-diems.md"
+    ],
+    "note": "One amount for each country; no conditions combine into cases.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Per diem decision (32/07, 6/12, 42/12, 52/24) čl. 1–6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1916-state-per-diems.md"
+    ],
+    "note": "Fixed amounts, no limit or step; the steps by hours are in the travel decision (BIH-2580, MH-1890).",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Per diem decision (32/07, 6/12, 42/12, 52/24) čl. 1–6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1916-state-per-diems.md"
+    ],
+    "note": "Every row and reference read. Rows with old names of states (Zaire, Kampuchea) still name a state.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Per diem decision (32/07, 6/12, 42/12, 52/24) čl. 1–6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1916-state-per-diems.md"
+    ],
+    "note": "Duties to pay and to carry out, with no time limit or document.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Per diem decision (32/07, 6/12, 42/12, 52/24) čl. 1–6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1916-state-per-diems.md"
+    ],
+    "note": "No definition in the decision (definitions.py); the per diem is defined in the travel decision čl. 4 st. 1.",
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "Per diem decision (32/07, 6/12, 42/12, 52/24) čl. 1–6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1916-state-per-diems.md"
+    ],
+    "note": "The domain is all official travel abroad (čl. 2 st. 1). The last row takes the states not named; the USA is named by two cities only.",
+    "findings": [
+     "BIH-2634"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Per diem decision (32/07, 6/12, 42/12, 52/24) čl. 1–6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1916-state-per-diems.md"
+    ],
+    "note": "The three amending acts dated; each amount replaced the one before it. The travel decision (applied from 1 January 2012) and the list of 42/12 (from 1 May 2012) govern together since then.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Per diem decision (32/07, 6/12, 42/12, 52/24) čl. 1–6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1916-state-per-diems.md"
+    ],
+    "note": "No whole whose parts several rules set.",
+    "whole_act": true
+   }
+  ]
+ }
+}

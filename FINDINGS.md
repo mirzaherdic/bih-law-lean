@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **874** (cross-checked: **874**) · Candidates: **953** · Rejected: **583**
+Certified: **874** (cross-checked: **874**) · Candidates: **954** · Rejected: **583**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -30387,6 +30387,23 @@ Who: the centre for social work that keeps the data on a carer or a person in ca
   > Centar je obavezan sve promjene unijeti u Bazu podataka i o tim promjenama dužan je obavijestiti kantonalno ministarstvo nadležno za oblast socijalne i dječije zaštite i Ministarstvo u roku osam dana od dana nastale promjene.
 - **Federation of BiH**, Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine, čl. 26 st. 2 (Službene novine Federacije BiH 19/17) [source](https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html)
   > hranitelj, odnosno potencijalni hranitelj dužan je najkasnije u roku pet dana od nastanka, odnosno saznanja za promjenu okolnosti obavijestiti nadležni centar
+
+### BIH-2634 · Official travel to the USA outside New York and Washington: the list of per diems (32/07 with 42/12, čl. 2 st. 2) has amounts for the two cities only, and its last row is for 'all other states'
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: employees of the institutions of BiH sent to the USA, but not to New York or Washington. The travel decision counts the per diem from the amount set for the country of travel (čl. 5 st. 3). For the USA the list has two amounts, each with a city in brackets: 117 KM for New York and 113 KM for Washington. In the other rows the brackets repeat the name of the state or territory in another form, never a city, so these two rows read as limited to the city. The last row, 81 KM, is for 'all other states', and the USA is not another state. For Chicago the list therefore gives no amount, though the decision sets the per diem for all official travel abroad and the travel decision gives a right to it. Doubts: (1) the last row can be read as 'everything not named above', which gives 81 KM; (2) the row of the capital can be read as the row of the country, which gives 113 KM; both are sensible, and they differ by 32 KM a day, which is why the gap matters; (3) an institution may have a practice or an instruction that was not read. Text: čl. 2 st. 1 from the Ministry of Finance and Treasury's unofficial consolidated text; čl. 2 st. 2 from the act page of 42/12, which wrote it.
+
+- Intended domain: Visina pune dnevnice za službena putovanja u inostranstvu
+- declared in: Odluka o visini dnevnica za službena putovanja zaposlenim u institucijama Bosne i Hercegovine, čl. 2 st. 1
+- Situation with no applicable outcome: an employee of an institution of BiH is sent on official travel to Chicago (USA) for two days
+- Provisions read: The decision on per diems (32/07, 6/12, 42/12, 52/24), whole: rows 116 and 117 are the only ones for the USA; no row 'SAD' alone and no rule for a city that is not named; Travel decision (6/12, 10/18, 75/18), whole: čl. 5 st. 3 sends to the per diem 'utvrđene za zemlju u koju se službeno putuje', čl. 4 st. 3 to an amount for each foreign state; neither chooses between two amounts for one state; Zakon o plaćama i naknadama u institucijama BiH čl. 30, 40; Zakon o radu u institucijama BiH čl. 50 st. 5, 6: a right to the allowance, its amount left to the Council of Ministers
+- Why not silence or a discretion: čl. 2 st. 2 fixes the amounts and lets no institution choose one; the residual row covers 'other' states, and the USA is a state the list names
+
+- **BiH (state)**, Odluka o visini dnevnica za službena putovanja zaposlenim u institucijama Bosne i Hercegovine, čl. 2 st. 1 (Službeni glasnik BiH 32/07, 6/12, 42/12, 52/24) [source](https://web.archive.org/web/20240920001351id_/https://mft.gov.ba/Content/OpenAttachment?id=d18b7a24-4350-4e73-b8a2-99d03592b0f6&lang=bs)
+  > Visina pune dnevnice za službena putovanja u inostranstvu koja se obavljaju po nalogu ovlaštenih predstavnika institucija Bosne i Hercegovine - budžetskih korisnika utvrđuje se u zavisnosti od procijenjenih odnosnih troškova u zemlji gdje se službeno putovanje obavlja
+- **BiH (state)**, Odluka o visini dnevnica za službena putovanja zaposlenim u institucijama Bosne i Hercegovine, čl. 2 st. 2 (Službeni glasnik BiH 32/07, 6/12, 42/12, 52/24) [source](https://www.sluzbenilist.ba/page/akt/C6Ajrgztz5k76kjn45hyery8=)
+  > 116. SAD (NJUJORK) | 117 … 117. SAD (VAŠINGTON) | 113 … 149. SVE DRUGE DRŽAVE | 81
 
 ### BIH-2649 · Badly healed fracture of the thigh bone with the leg shortened by exactly 7 cm: 30–40 % for '4-7 cm' vs 50–60 % for '7 cm i više' (FBiH Lista invaliditeta 63/21, point 47 b and c)
 

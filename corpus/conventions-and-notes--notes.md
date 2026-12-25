@@ -29,6 +29,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o plaćama i naknadama u institucijama BiH (MH-1859) | `notes/state--pay.md` |
 | Bylaws of the Council of Ministers on pay in the institutions of BiH (MH-1879) | `notes/state--pay.md` |
 | Bylaws of the Council of Ministers on allowances and rewards in the institutions of BiH (MH-1890) | `notes/state--pay.md` |
+| Odluka o visini dnevnica za službena putovanja (MH-1916) | `notes/state--pay.md` |
 | Allowances: transport, jubilee, support, training, overtime, leave pay, extended status (MH-1891) | `notes/state--pay.md` |
 | Collective agreement for employees in the institutions of BiH (MH-1892) | `notes/state--pay.md` |
 | Zakon o ličnoj karti državljana BiH (MH-870) | `notes/state--registers-and-travel.md` |

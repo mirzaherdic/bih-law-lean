@@ -1,21 +1,25 @@
 #!/usr/bin/env python3
-"""Ingests the Council of Ministers' decisions on allowances and rewards in the institutions of Bosnia and Herzegovina (MH-1890).
+"""Ingests the Council of Ministers' decisions on allowances and rewards in the institutions of Bosnia and Herzegovina (MH-1890, MH-1916).
 
   python3 scripts/corpus/state_allowance_bylaws.py [--offline] [--only TEXT]
 
 Twelve decisions under the Zakon o plaćama i naknadama u institucijama BiH: meals (47/25), the holiday allowance (38/09 with
 70/09 and 87/15) and its amount for 2024 to 2027, travel (6/12 with 10/18 and 75/18), accommodation and separate life (42/12
 with five amending acts), accommodation of protected persons (10/10), another post (58/09), rewards (31/10 with 4/23 and 32/23)
-and sick pay (6/26, which ended the decision of 2009 in state_pay_bylaws.py). Texts: free act pages of sluzbenilist.ba; the
+and sick pay (6/26, which ended the decision of 2009 in state_pay_bylaws.py). With MH-1916 also the per diem amounts (32/07
+with 6/12, 42/12 and 52/24), from the ministry's unofficial consolidation to 42/12, its table compared with 42/12's own page. Texts: free act pages of sluzbenilist.ba; the
 Ministry of Finance and Treasury's copies, read from the Wayback Machine, for the acts of 2009. The amending acts are applied
 from scripts/corpus/amendments/. The build is labour_bylaws.py's. Python 3 standard library and the vendored pypdf.
 """
 import argparse
+import json
+import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import labour_bylaws  # noqa: E402
+import pdf_text  # noqa: E402
 import state_pay_bylaws as pay  # noqa: E402
 import yu_font  # noqa: E402
 
@@ -122,13 +126,91 @@ SICK = decision(
     f"{RIGHT}naknadu za vrijeme privremene spriječenosti za rad {BIH}", "6/26", "2026-01-27", GAZETTE + "yQo5HSa77mM=", "30 st. 2, 34",
     ["Decision of the Council of Ministers, 30 October 2025 (VM broj 185/25), on sick pay; in force on adoption, applied from 1 October 2025 (čl. 7). It ended "
      "the decision of 58/09 (čl. 6).", PAGE], "no amending act.")
+ROW = re.compile(r"^(\d{1,3}[.:]?)(?: (\D.*?))?(?: (\d{2,3}))?$")   # "4: ARGENTINA 92", or the row's number alone
+LIST_TITLE = "Spisak zemalja sa utvrđenim iznosom dnevnice po zemljama"
+
+
+def table_rows(lines: list[str]) -> list[str]:
+    """The rows of the list of countries, '1. ALBANIJA | 117', from a source that prints a row on one line or on several."""
+    rows, cells = [], []
+    for line in lines:
+        cells.append(line)
+        match = ROW.match(" ".join(cells))
+        if match and match[2] and match[3]:
+            rows.append(f"{match[1]} {match[2]} | {match[3]}")
+            cells = []
+    if cells or [int(re.match(r"\d+", row)[0]) for row in rows] != list(range(1, 150)):
+        raise SystemExit(f"list of countries: {len(rows)} rows read, left over {cells}")
+    return rows
+
+
+def per_diem_table(lines: list[str]) -> tuple[int, int, list[str]]:
+    """(first line of the header, line after the last row, rows)."""
+    start = lines.index("Redni")
+    first = next(i for i in range(start, len(lines)) if lines[i].startswith("1."))
+    end = next(i for i in range(first, len(lines)) if lines[i].startswith("Član "))
+    return start, end, table_rows(lines[first:end])
+
+
+def read_per_diem(raw: bytes) -> list[str]:
+    """state_pay_bylaws.read without the ministry's table: 42/12, which wrote it, is read from the gazette page."""
+    lines = pay.read(raw)
+    start = lines.index("Redni")
+    end = next(i for i in range(start, len(lines)) if lines[i].startswith("Član "))
+    return lines[:start] + lines[end:]
+
+
+def per_diem_amendment(raw: bytes) -> list[str]:
+    """The act page's lines; the table of 42/12 with one line per row."""
+    lines = labour_bylaws.text_lines({}, raw)
+    if "Redni" not in lines:
+        return lines
+    start, end, rows = per_diem_table(lines)
+    return [*lines[:start], "Redni broj | Naziv zemlje | Iznos dnevnice KM", *rows, *lines[end:]]
+
+
+def check_per_diem() -> None:
+    """The ministry's table must be that of 42/12, row by row; meta.json gets the consolidation's status."""
+    folder = labour_bylaws.folder(PER_DIEM)
+    raw = next(path for path in (folder / "raw").iterdir() if path.read_bytes()[:4] == b"%PDF").read_bytes()
+    # rows 39 and 104 stand at the head of a page, where pdf_lines takes their amounts for page numbers
+    pages = pdf_text.paragraphs(pdf_text.drop_running(pdf_text.page_lines(raw), re.compile(r"^\d{3}$")))
+    copy = per_diem_table([" ".join(line.split()) for line in pages if line.strip()])[2]
+    gazette = per_diem_table(labour_bylaws.text_lines({}, (folder / "raw" / "42-12.html").read_bytes()))[2]
+    if [labour_bylaws.squeeze(row) for row in copy] != [labour_bylaws.squeeze(row) for row in gazette]:
+        raise SystemExit("list of countries: " + "; ".join(f"{a!r} / {b!r}" for a, b in zip(copy, gazette) if a != b))
+    meta = json.loads((folder / "meta.json").read_text(encoding="utf8"))
+    meta["consolidation"] = {"status": "unofficial", "by": "Ministry of Finance and Treasury of BiH", "by_bs": "Ministarstvo finansija i trezora BiH",
+                             "label": "Neslužbeni prečišćeni tekst", "evidence": "Text: 'Neslužbeni prečišćeni tekst"}
+    (folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+
+
+PER_DIEM = decision(
+    "odluka-o-visini-dnevnica-za-sluzbena-putovanja-zaposlenim-u-institucijama-bosne-i-hercegovine",
+    f"Odluka o visini dnevnica za službena putovanja zaposlenim {BIH}", "32/07, 6/12, 42/12, 52/24", "2007-04-30",
+    ATTACHMENT.format("20240920001351", "d18b7a24-4350-4e73-b8a2-99d03592b0f6"), "40",
+    ["Decision of the Council of Ministers, 28 March 2007 (VM broj 29/07), on the amounts of the per diem for official travel; in force on the eighth day "
+     "after publication, applied from 1 April 2007 (čl. 6). It was adopted under čl. 50 of the Zakon o radu " + BIH + ", before the Zakon o plaćama i "
+     "naknadama; its amending acts name the same article.",
+     "Text: 'Neslužbeni prečišćeni tekst (“Službeni glasnik BiH”, br. 32/07, 06/12 i 42/12)' of the Ministry of Finance and Treasury, read from the "
+     "Wayback Machine. The text of 32/07 itself needs a subscription and was not compared.",
+     "čl. 2 st. 2 is taken from the act page of 42/12, which wrote it; the ministry's text leaves out 'čini sastavni dio ove Odluke'. The 149 rows of the "
+     "two tables agree. The rows are written 'number name | amount'. 52/24 was applied by the project.",
+     "The per diem in BiH: 50,00 KM at first, 25,00 KM from 1 January 2012 (6/12, adopted on 21 December 2011), 40,00 KM from 4 July 2024 (52/24, in force on "
+     "adoption). The list of countries is that of 42/12, applied from 1 May 2012; the list of 32/07 before it was not read.",
+     "Kept as printed: 'Sužbeni glasnik' (preamble); 'zamalja' (čl. 2 st. 2); in the list '4:', '41' without a stop, 'BURUND1 REPUBLIKA' and the opening "
+     "brackets before NIZOZEMSKA, PANAMA and PARAGVAJ; the bracket not closed after 'VM broj 390/98' (čl. 5)."],
+    "6/12 (VM broj 240/11), 42/12 (VM broj 44/12) and 52/24 (VM broj 126/24) are the only amending acts; 2007 was read too (MH-1916), its issues 17 and "
+    "25 are not covered.", reader=read_per_diem, amendment_reader=per_diem_amendment, consolidated=True,
+    amendments=[amending("6/12", "fPbidpQa8Vo="), amending("42/12", "C6Ajrgztz5k76kjn45hyery8="), amending("52/24", "eKgztz5k76kjn45hospPr378=")])
+PER_DIEM["published"]["source"] = PER_DIEM["published"]["source"].replace("MH-1890", "MH-1916")
 ACTS = [
     MEALS, REGRES,
     amount(2024, "52/24", "2024-07-30", "8LZBenlfH38=", "450,00", "128/24", "4 July 2024"),
     amount(2025, "21/25", "2025-04-11", "gztz5k76kjn45hKWtaBdP8Og=", "631,50", "269/24", "19 December 2024"),
     amount(2026, "48/25", "2025-08-08", "YEgeXoy9mcM=", "690,86", "104/25", "24 July 2025"),
     amount(2027, "86/26", "2026-12-01", "zdh7HPeL2vk=", "785,50", "191/26", "28 October 2026"),
-    TRAVEL, SEPARATE, PROTECTED, POST, REWARDS, SICK,
+    TRAVEL, SEPARATE, PROTECTED, POST, REWARDS, SICK, PER_DIEM,
 ]
 
 
@@ -140,6 +222,8 @@ def main() -> int:
     for act in ACTS:
         if args.only in act["slug"]:
             labour_bylaws.build(act, args.offline)
+            if act is PER_DIEM:
+                check_per_diem()
     return 0
 
 
