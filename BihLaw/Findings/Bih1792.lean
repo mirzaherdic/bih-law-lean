@@ -57,6 +57,8 @@ Modelling choices.
 * The security measure and the running consequence are the two exceptions of čl. 121 st. 1 ('osim onih …').
 * Within the ten years the bar after prison stands and nothing collides (`no_collision_within_ten_years`).
 * Convictions under the codes of BiH, RS and Brčko are outside the situation type, as is a court admonition for the word 'osuđivan'.
+* So are offenders for whom a special law provides otherwise (KZ čl. 14 st. 2: children over 14 and younger adults); found in the cross-check
+  MH-1593, whose modules write this as an exception of the federal norm. The witnesses are adults.
 
 **Priority.** Two legal orders: neither the special nor the later law prevails, and no clause of either yields.
 -/

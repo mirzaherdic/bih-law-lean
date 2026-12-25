@@ -2172,10 +2172,15 @@ import BihLaw.Findings.Bih1790CrossCheck
 import BihLaw.Findings.Bih1791
 import BihLaw.Findings.Bih1791CrossCheck
 import BihLaw.Findings.Bih1792
+import BihLaw.Findings.Bih1792CrossCheck
 import BihLaw.Findings.Bih1793
+import BihLaw.Findings.Bih1793CrossCheck
 import BihLaw.Findings.Bih1794
+import BihLaw.Findings.Bih1794CrossCheck
 import BihLaw.Findings.Bih1795
+import BihLaw.Findings.Bih1795CrossCheck
 import BihLaw.Findings.Bih1796
+import BihLaw.Findings.Bih1796CrossCheck
 import BihLaw.Findings.Bih1797
 import BihLaw.Findings.Bih1798
 import BihLaw.Findings.Bih1799
