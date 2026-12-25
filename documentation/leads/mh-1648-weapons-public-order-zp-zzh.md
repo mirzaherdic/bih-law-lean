@@ -37,6 +37,24 @@ reading of scope and exceptions of the candidate stage (`docs/method.md`). KZ = 
 
 A new ŽZH weapons law was in public debate in April 2026 (`corpus/sources/canton-zapadnohercegovacki--police.md`): check whether it is adopted before certifying anything on 5/17.
 
+## Noticed while extracting the ŽZH norms (MH-1666)
+
+Weapons law 5/17 as amended; not checked as conflicts.
+
+- **One breach, two ranges of fines for a legal person.** Čl. 45 (lending): čl. 81 st. (1) b) 1.000 to 5.000 KM, čl. 82 st. (1) m) 500 to 4.000 KM. Čl. 75 st. (2) (record of old and trophy weapons): čl. 82 st. (1) p) 500 to
+  4.000 KM, čl. 83 st. (1) j) 1.000 to 15.000 KM.
+- **One breach, two ranges for a natural person.** Čl. 39: čl. 84 st. (1) c) 50 to 1.000 KM, čl. 82 st. (1) i) with st. (2) 100 to 2.000 KM. Čl. 43 st. (1), (2): čl. 84 st. (1) d) 50 to 1.000 KM, čl. 80 st. (1) a) with st. (2)
+  100 to 2.000 KM; counter-reading: čl. 80 punishes handing the weapon to a person without a document, čl. 84 any breach.
+- **The extension of a weapon licence.** Čl. 27 st. (2) asks for the request within 30 days before the licence expires; čl. 53 st. (1) makes the owner hand the weapon over when that period is missed; čl. 28 st. (1) refuses only when
+  30 days have passed after the expiry.
+- **Same refusal, different remedy.** Čl. 64a st. (3) to (5) (approval to acquire weapon parts) and čl. 72 st. (3) to (5) (approval to acquire weapons for trade) are worded alike; the court is open in the first and closed in the second.
+- **Appeal 'against the approval'.** Čl. 62 st. (5), 66 st. (5) and 71 st. (5) speak only of the approval; no remedy is named for its refusal.
+- **Children and category D weapons.** Čl. 34 st. (4): only persons over 18 may acquire, hold and carry them; čl. 44 st. (7): children over 11 may use weapons with a string (category D) under a trainer.
+- **Wrong references.** Čl. 82 st. (1) j) cites čl. 40 for reactivating a weapon: the ban is in čl. 33 st. (4). Čl. 85 st. (5) sends seized weapons to čl. 54 (reasons for seizure), not čl. 58. Čl. 58 st. (5) cites st. (2), the handing
+  to the dealer is in st. (4).
+- **Čl. 74 st. (2) e)**: records of 'snajperi', a word the act does not define; čl. 35 speaks of optical sights.
+- **Čl. 12 st. (1) c)**: misdemeanours with violence count for five years, those of this Law with a protective measure without a limit of time.
+
 ## Public order
 
 - **Public place on the internet.** ŽP čl. 4 st. 1 (18/21) makes social networks and forums a public place, so insults there are misdemeanours (čl. 8 st. 1, st. 2 a), st. 5 i)): compare freedom of expression and the FBiH law

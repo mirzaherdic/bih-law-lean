@@ -285,3 +285,14 @@ Acts: `canton-zapadnohercegovacki/zakon-o-upravnim-pristojbama-s-tarifom-upravni
 - **Reach**: cantonal bodies and legal persons with powers under a cantonal law (čl. 1). Cities and municipalities charge under their own rules (čl. 8), so čl. 15 does not reach them, though the rulebook does.
 - **Leads, not findings**: čl. 20 st. (1) b) cites čl. 12 st. (4), which since 23/25 is on electronic payment (the duty is in st. (5)); čl. 17 st. (4) has refunds of fees from local units decided by the body
   that transferred the powers, though čl. 8 leaves those fees to the units.
+
+## Zakon o oružju i streljivu (MH-1666)
+
+Acts: `canton-zapadnohercegovacki/zakon-o-oruzju-i-streljivu`
+
+562 norms for all 97 articles (5/17 with 16/18, 9/19, 2/21), every paragraph and list item linked, no review record. Conventions: `corpus/conventions/weapons.md`.
+
+- **Citing.** The two-letter items have no `tač.` form in norms: aa) to rr) of čl. 5 are `#cl-5.2` to `.19`, lj) and nj) of čl. 82 st. 1 are `#cl-82-1.2` and `.3`, the item named in `action`. The unnumbered first paragraph of čl. 23 is `#cl-23`.
+- **Čl. 13 has no numbered paragraph**, though the act cites 'članak 13. stavak (1)': `refs` name `čl. 13 tač. a` to `c`.
+- **'Ovog Zakona' in čl. 35 st. (2) and 88 st. (5)** is the wording of 16/18 and 2/21 (in force 13. 9. 2018 and 20. 2. 2021): the year may run from there. The five years of čl. 88 st. (1), 89 and 90 run from 18. 4. 2017.
+- **Leads** for MH-1668: `documentation/leads/mh-1648-weapons-public-order-zp-zzh.md`, "Noticed while extracting the ŽZH norms".

@@ -47,3 +47,13 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
     (cold weapons: carrying apart).
   - Value keys beside those above: `prison_min_months`, `ban_months`, `age_under`, `age_until`, `absence_months_over`, `count_over`, `rounds_over` / `_under_centre_fire`, `magazine_over`, `voltage_v_above` / `_under`,
     `document_age_days_max` / `_months_max`, `membership_months_min`, `retention_years`, `period_days` / `_months` / `_years` with `period_from`, `deadline_hours`, `times_per_year`, `validity` ("permanent").
+
+- ŽZH weapons law (MH-1666, the Zakon o oružju i streljivu 5/17, 16/18, 9/19, 2/21; Croatian) uses these addressees: `competent police department (nadležna policijska uprava)`, the local unit that decides,
+  and `Police Administration (Uprava policije)`, which hears the appeals (keep the two apart), `Ministry (Ministarstvo unutarnjih poslova)`, `minister (ministar unutarnjih poslova)`,
+  `police commissioner (policijski komesar)`, `commission for the assessment of conditions (povjerenstvo iz čl. 12 st. 5)`, `examination commission (Povjerenstvo iz čl. 13 tač. b)`, `weapons inspector (…)`,
+  `applicant (podnositelj zahtjeva)`, `weapon owner (vlasnik oružja)`, `authorised arms dealer (ovlašteni trgovac oružjem)`, `legal person or craftsman (pravna osoba i obrtnik)`, `heir (nasljednik)`,
+  `person concerned by the decision`, `court (sud)`, `any person`, `this Law`.
+  - Terms, offences and conditions for an approval as in the ZDK and USK laws above. All offences are misdemeanours; the paragraph that fines the responsible person, the craftsman and the natural person is one norm naming all three.
+  - 'Mogu se baviti pravne osobe i obrtnici koji … dobiju odobrenje' is a `prohibition` of the activity without the approval. 'Žalba nije dopuštena' and 'ne može se voditi upravni spor' are a `prohibition`, 'može
+    se pokrenuti upravni spor' a `permission`, 'žalba ne odgađa izvršenje' a `definition` of this Law.
+  - Further value keys: `deadline_day_of_month` (a monthly report), `deadline_days_before`, `powder_g_max`, `rounds_over`, `made_before_year`, `period_months_max`, `period_from`, `in_force_days_after_publication`.

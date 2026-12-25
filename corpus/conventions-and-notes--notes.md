@@ -212,6 +212,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o lokalnoj samoupravi (MH-1377) | `notes/canton-zapadnohercegovacki.md` |
 | Pravilnik o uredskom poslovanju (MH-1373) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o upravnim pristojbama (MH-1395) | `notes/canton-zapadnohercegovacki.md` |
+| Zakon o oružju i streljivu (MH-1666) | `notes/canton-zapadnohercegovacki.md` |
 | Spatial planning and construction laws (MH-217) | `notes/canton-zapadnohercegovacki--spatial-planning.md` |
 | Health care laws (MH-177) | `notes/canton-zenicko-dobojski.md` |
 | Zakon o prostornom uređenju i građenju (MH-181) | `notes/canton-zenicko-dobojski.md` |

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1666 · Norms of the ŽZH weapons law (5/17, 16/18, 9/19, 2/21): 562 norms for all 97 articles, every paragraph and item linked; the new law is still a draft; leads added for MH-1668
 - 2026-12-25 · MH-1657 · Norms of the FBiH laws on veterinary medicines (15/98, 70/08; 186) and on secondary raw materials (35/98, 109/12, 15/16; 40), all paragraphs linked; leads for MH-1658
 - 2026-12-25 · MH-1659 · Norms of the state Zakon o komunikacijama (31/03, 75/06, 32/10, 98/12): 357 norms on all 51 articles, every paragraph and item read; conventions for communications laws; candidate search is MH-1660
 - 2026-12-25 · MH-1662 · Norms of the state Zakon o zaštiti zdravlja bilja (23/03): 465 norms, all 94 articles, every paragraph and list item; new conventions file plant-health.md; leads noted for MH-1664
