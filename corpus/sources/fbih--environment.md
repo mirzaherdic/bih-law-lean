@@ -31,8 +31,8 @@ few seconds).
 | fbih | Zakon o zaštiti prirode | 66/13 (28. 8. 2013), 10/25 (12. 2. 2025) | R `2013/zakoni/27bos.html` (`web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html`); P `Usvojeni materijali_2025/Zakon o izmjenama i dopunama Zakona o zaštiti prirode.pdf` | **Ingested** (MH-1636), 10/25 applied; ends 33/03 |
 | fbih | Zakon o lijekovima koji se upotrebljavaju u veterinarstvu | 15/98, 70/08 (5. 11. 2008) | M `2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf`, `vet-zakonlijek7008.pdf`; R 1998 | **Ingested** in MH-1639, next section |
 | fbih | Zakon o Fondu za zaštitu okoliša FBiH | 33/03 | R `2003/zakoni/43bos.htm` | **Found, not ingested**: financing, no duty the penal provisions name |
+| fbih | Animal protection; plant health; pesticides | – | no FBiH law in the act lists (49/12 names a commission for a plant health bill). State laws: dobrobit životinja 25/09, veterinarstvo 34/02, zaštita zdravlja bilja 23/03, fitofarmaceutska sredstva 49/04 (M has copies of the first three) | **State laws, ingested** by MH-1637: `corpus/sources/state--agriculture.md` |
 | fbih | Zakon o prikupljanju, proizvodnji i prometu sekundarnih sirovina i otpadnih materijala | 35/98, 109/12, 15/16 | next section | **Ingested** in MH-1639 |
-| fbih | Animal protection; plant health; pesticides | – | no FBiH law in the act lists (49/12 names a commission for a plant health bill). State laws: dobrobit životinja 25/09, veterinarstvo 34/02, zaštita zdravlja bilja 23/03, fitofarmaceutska sredstva 49/04 (M has copies of the first three) | **State laws, not ingested**: MH-1637; numbers to be checked there |
 | fbih | Transport of dangerous goods | – | no FBiH law in the act lists; a bill was withdrawn in 2023 | **Not ingested**: no official text of the taken-over laws found; next section |
 | fbih | General protection of cultural property (SRBiH law of 1985, taken over) | – | not looked for | **Lead** |
 

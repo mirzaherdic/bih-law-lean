@@ -208,6 +208,7 @@ Every section of the source records in this directory and the files that hold it
 | Tuzlanski kanton: weapons and public order laws (MH-1625) | `canton-tuzlanski` |
 | Unsko-sanski kanton: weapons and public order laws (MH-1625) | `canton-unsko-sanski` |
 | Zeničko-dobojski kanton: weapons and public order laws (MH-1625) | `canton-zenicko-dobojski` |
+| Animal welfare, veterinary, plant health and plant protection products (MH-1637) | `state--agriculture` |
 | Communications law (MH-1638) | `state` |
 | Transport of dangerous goods: search (MH-1638) | `fbih--environment` |
 | Veterinary medicines and secondary raw materials (MH-1639) | `fbih--environment` |

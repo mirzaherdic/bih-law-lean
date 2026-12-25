@@ -43,7 +43,11 @@ NOTES = {
         GAZETTE + "Compared word by word with the Government register's copy, typed without diacritics: the same text, but for "
         "small words and typing slips.",
         CHECKED + "none to 46/00, and no FBiH law that repeals it. The state Zakon o veterinarstvu u Bosni i Hercegovini (34/02) "
-        "came later; it is not in the corpus yet, so its effect on this law has not been read.",
+        "came later (state/zakon-o-veterinarstvu-u-bosni-i-hercegovini, MH-1637) and does not repeal this law: its čl. 102 ends "
+        "only the laws 2/92, 13/94 and 14/78. Its čl. 99 names 46/00 and gives the entities one year from its entry into force to "
+        "bring it into line, and čl. 98 st. 2 keeps the bylaws made under 46/00 in use where not contrary to it. No FBiH act that did so "
+        "was found, so 46/00 stands as published beside the state law; where the two differ is a question for the candidate "
+        "search, not settled here.",
         "Items whose number has no full stop in the gazette ('3 u slučaju', čl. 2, 91, 99, 143, 144) were given one.",
         "Section 4 of part V numbers its headings a) to c) and then a) to e) again; two headings are both numbered as printed."],
     "waste": [

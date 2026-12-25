@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00241",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-zastiti-zdravlja-bilja",
+  "article": "čl. 84",
+  "quote": "članu 55. stav 3.",
+  "target": "čl. 55 st. 3",
+  "target_act": "state/zakon-o-zastiti-zdravlja-bilja",
+  "target_article": "čl. 55",
+  "target_paragraph": 3,
+  "evidence": "state/zakon-o-zastiti-zdravlja-bilja čl. 55 has 1 paragraph(s) (a single paragraph, unnumbered). The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StateZakonOZastitiZdravljaBilja.lint_00241",
+  "found_in": "MH-1637"
+ }
+]

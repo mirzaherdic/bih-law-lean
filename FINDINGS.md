@@ -26507,7 +26507,7 @@ Who: a broadcaster who in gross breach of professional standards calls in a prog
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **136** · reference to a deleted provision: **35** · repeated word: **49**
+Total: broken reference to another act: **3** · broken internal reference: **138** · reference to a deleted provision: **35** · repeated word: **49**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -27362,3 +27362,15 @@ broken internal reference: 2
 repeated word: 1
 
 - LINT-00159 (certain, repeated word) čl. 119: “o o”. 'o o' in čl. 119 st. 8, the same word twice in a row. Checked: the act page of Službeni glasnik BiH 88/15 on sluzbenilist.ba prints 'i rješenje o o izuzetnom produženju nadzora' (MH-878). Lean: `BihLaw.Lint.Generated.StateZakonOStrancima.lint_00159`
+
+### corpus/state/zakon-o-veterinarstvu-u-bosni-i-hercegovini
+
+broken internal reference: 1
+
+- LINT-00240 (probable, broken internal reference) čl. 93: “članom 53. stav 3.” → čl. 53 st. 3. state/zakon-o-veterinarstvu-u-bosni-i-hercegovini čl. 53 has 1 paragraph(s) (a single paragraph, unnumbered). The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is. Lean: `BihLaw.Lint.Generated.StateZakonOVeterinarstvuUBosniIHercegovini.lint_00240`
+
+### corpus/state/zakon-o-zastiti-zdravlja-bilja
+
+broken internal reference: 1
+
+- LINT-00241 (probable, broken internal reference) čl. 84: “članu 55. stav 3.” → čl. 55 st. 3. state/zakon-o-zastiti-zdravlja-bilja čl. 55 has 1 paragraph(s) (a single paragraph, unnumbered). The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is. Lean: `BihLaw.Lint.Generated.StateZakonOZastitiZdravljaBilja.lint_00241`
