@@ -2228,10 +2228,14 @@ import BihLaw.Findings.Bih1826
 import BihLaw.Findings.Bih1826CrossCheck
 import BihLaw.Findings.Bih1827
 import BihLaw.Findings.Bih1829
+import BihLaw.Findings.Bih1829CrossCheck
 import BihLaw.Findings.Bih1830
+import BihLaw.Findings.Bih1830CrossCheck
 import BihLaw.Findings.Bih1831
 import BihLaw.Findings.Bih1832
+import BihLaw.Findings.Bih1832CrossCheck
 import BihLaw.Findings.Bih1834
+import BihLaw.Findings.Bih1834CrossCheck
 import BihLaw.Findings.Bih1835
 import BihLaw.Findings.Bih1836
 import BihLaw.Findings.Bih1837
