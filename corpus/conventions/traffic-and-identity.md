@@ -92,3 +92,10 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   the request (organ koji podnosi zahtjev)`, `director of the Agency`, `deputy director of the Agency`. `evidencija` is 'register', `centralna evidencija` 'central register'.
   A task, document or register of the Agency is one `competence` per list item; each ground on which data are transferred is a `permission` of the authority that asks.
   Value keys: `retention_years`, `min_experience_years`, `term_years`, `imprisonment_months_exceeding`, `in_force_days`.
+
+- State rulebooks on the registers of the Agency for identification documents (MH-1720) add: `source authority (izvorni organ)`, `receiving authority
+  (prijemni organ)`, `director of the Agency`, `legal person with permanent access (pravno lice)`, `administrator (nadležni administrator)`, `employee with
+  access to the registers (zaposlenik)`, `Central Election Commission of BiH`, and each register itself for its purpose, links and content (`register of driving
+  licences (evidencija o vozačkim dozvolama)`, …). `stalni pristup` is 'permanent access', `povremeni pristup` 'occasional access', `the Law` in an action the
+  Agency's law (56/08). The data a register holds, and those that may be transferred (a `permission` of the Agency), are one norm per article whose action names each
+  datum, with a `covered` record. Value key: `change_interval_months`.

@@ -13,6 +13,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Travel document price and shorter time limit (MH-972) | `notes/state.md` |
 | Travel document bylaws of 2009–2014 (MH-1023) | `notes/state.md` |
 | Bylaws on the personal number, subsequent entry and special travel documents (MH-1024) | `notes/state.md` |
+| Rulebooks on the registers of the Agency for identification documents (MH-1720) | `notes/state.md` |
 | Zakon o graničnoj kontroli, Zakon o Graničnoj policiji, Zakon o prebivalištu i boravištu, Zakon o strancima (MH-878) | `notes/state.md` |
 | Zakon o zaštiti tajnih podataka (MH-899) | `notes/state.md` |
 | Zakon o državljanstvu BiH and the guarantee rulebook (MH-1405) | `notes/state.md` |

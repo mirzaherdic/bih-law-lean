@@ -125,6 +125,24 @@ Acts (all `state/`): the rulebooks and instructions on the JMB (39/02 with 2/09,
 - Personal number, čl. 3 refers to čl. 14 of the law, which has since been deleted. Official passports, čl. 3 st. 1 cites the travel documents law as
   '99/99' (9/99).
 
+## Rulebooks on the registers of the Agency for identification documents (MH-1720)
+
+Acts: `state/pravilnik-o-nacinu-pristupa-evidencijama-i-razmjeni-podataka` (35/09, 55/15), `state/pravilnik-o-sadrzaju-i-nacinu-vodjenja-evidencija` (55/15)
+
+- **Text.** 35/09 rests on IDDEEA's copy; how 55/15 was read and which references it left behind (čl. 11 st. 5, 13 st. 4) is in `meta.json`.
+- **What they say on čl. 9 st. 3 of the Law** (who may get data, on which grounds; read at extraction, not searched). The Law gives data to a source authority, and to a
+  receiving authority expressly authorised by law or unable to do its legal duties without them; čl. 9 st. 2 names only these two, čl. 8 st. 1 tač. f also 'pravnim licima'.
+  - access čl. 5 tač. b keeps the second ground, but čl. 9 st. 1 is wider: tasks within the authority's competence or 'ostvarivanje njegovih zakonitih interesa';
+  - access čl. 5 tač. c and 7a: legal persons with a 'pravni interes' may get permanent access, a ground čl. 9 st. 3 does not have; čl. 8 st. 2: natural persons
+    under the laws on access to information and personal data;
+  - access čl. 10 st. 1 tests a request by 'uslova iz člana 8. Zakona', not čl. 9; the director refuses with no ground stated and no word of the
+    minister of civil affairs, who decides finally under čl. 9 st. 3 tač. g of the Law when a transfer is refused for an evident breach;
+  - content čl. 19, 25, 31, 53 (st. 2) and 50 st. 2: fingerprints only on an order of a court or prosecutor or in cases of a law or treaty, with a
+    separate decision of the director; čl. 53 st. 1 tač. l still lists them among the data open to any receiving authority;
+  - content čl. 48 st. 2: data of the central voters' register go only to the Central Election Commission.
+- **Other leads.** Access čl. 17 st. 1: in force from the consent of the Council of Ministers, before publication. Content čl. 27 tač. d, 31 st. 2: fingerprints in the register
+  of driving licences. Content čl. 14 tač. b cites the aliens and asylum law since replaced (Zakon o strancima 88/15).
+
 ## Zakon o graničnoj kontroli, Zakon o Graničnoj policiji, Zakon o prebivalištu i boravištu, Zakon o strancima (MH-878)
 
 Acts: `state/zakon-o-granicnoj-kontroli`, `state/zakon-o-granicnoj-policiji-bosne-i-hercegovine`,

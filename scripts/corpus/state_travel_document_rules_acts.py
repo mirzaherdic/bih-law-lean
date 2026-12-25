@@ -41,7 +41,7 @@ ACTS = {
         "issue": "45/09", "articles": 5, "by": AGENCY, "under": "čl. 27", "signed": "21. 5. 2009, Broj 15/01-02-2-1966/09",
         "copy": PI + "5/Pravilnik_o_nacinu_dostavljanja_podataka_i_razmjene_podataka_o_izdatim_putnim_ispravama_izmedju_cr_i_no_45-09_bos.pdf",
         "notes": ["čl. 4 calls the act 'ovog Uputstva' though it is a Pravilnik; kept as printed. The two rulebooks it refers to (on access to the "
-                  "registers and data exchange, čl. 3; on the content and keeping of the registers, čl. 4) are not in corpus/."]},
+                  "registers and data exchange, čl. 3; on the content and keeping of the registers, čl. 4, since replaced by 55/15) are in corpus/ (MH-1720)."]},
     PROTECTION: {
         "title": "Pravilnik o načinu zaštite podataka o izdatim putnim ispravama u centralnoj evidenciji",
         "issue": "45/09", "articles": 5, "by": AGENCY, "under": "čl. 8a st. 5", "signed": "21. 5. 2009, Broj 15/01-02-2-1967/09",

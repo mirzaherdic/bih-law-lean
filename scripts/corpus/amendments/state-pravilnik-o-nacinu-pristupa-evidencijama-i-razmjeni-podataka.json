@@ -1,0 +1,349 @@
+[
+ {
+  "op": "replace",
+  "by": "55/15 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 2,
+  "old": "c) \"jpg\" podrazumijeva Joint Photographic Experts Group, je komprimirani format slike s gubicima izveden iz bitmape. Najčešće korišten format u normalnom radu sa slikama.\n",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 2,
+  "old": "d) \"wsq\" podrazumijeva Wavelet-packet Scalar Quantization Format podataka koji se koristi za zapisivanje podataka o otiscima papilarnih linija na prstima ruke.\n",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 2,
+  "old": "\ng) \"MKR\" podrazumijeva matičnu knjigu rođenih.\nh) \"MKD\" podrazumijeva matičnu knjigu državljana BiH.",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 2,
+  "old": "\ne) \"web-servis\"",
+  "new": "\nc) \"web-servis\"",
+  "inserts": [
+   "postaju c) i d)"
+  ],
+  "renumber": "Dosadašnje tačke e) i f) postaju c) i d)."
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 2,
+  "old": "\nf) \"JMB\" podrazumijeva jedinstveni matični broj građanina.",
+  "new": "\nd) \"JMB\" podrazumijeva jedinstveni matični broj građanina.\ne) kvalifikovana potvrda je skup podataka u elektronskoj formi koji predstavlja elektronski identitet u raznim elektronskim interakcijama, te sigurnu i povjerljivu komunikaciju internetom i sadrži podatke iz člana 6. Zakona o elektronskom potpisu (\"Službeni glasnik BiH\", broj 91/06), a koji je izdao ovjerilac koji zadovoljava odredbe člana 8. Zakona o elektronskom potpisu.\nf) elektronski medij za predstavljanje – autentifikaciju korisnika, predstavlja svaki uređaj ili smart karticu koja ima ugrađeno integrisano elektronsko kolo na kojem su pohranjeni elektronski ključevi a koristi se za pristup ovlaštenih službenih osoba Agencije za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine (u daljem tekstu: Agencija) i nadležnih izvornih i prijemnih organa u cilju unosa, obrade i prenosa - razmjene podataka iz evidencija koje vodi Agencija što zahtjeva visok stepen sigurnosne zaštite i autentifikacije.",
+  "inserts": [
+   "postaju c) i d)",
+   "e) kvalifikovana potvrda je skup podataka u elektronskoj formi koji predstavlja elektronski identitet u raznim elektronskim interakcijama, te sigurnu i povjerljivu komunikaciju internetom i sadrži podatke iz člana 6. Zakona o elektronskom potpisu (\"Službeni glasnik BiH\", broj 91/06), a koji je izdao ovjerilac koji zadovoljava odredbe člana 8. Zakona o elektronskom potpisu.",
+   "f) elektronski medij za predstavljanje – autentifikaciju korisnika, predstavlja svaki uređaj ili smart karticu koja ima ugrađeno integrisano elektronsko kolo na kojem su pohranjeni elektronski ključevi a koristi se za pristup ovlaštenih službenih osoba Agencije za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine (u daljem tekstu: Agencija) i nadležnih izvornih i prijemnih organa u cilju unosa, obrade i prenosa - razmjene podataka iz evidencija koje vodi Agencija što zahtjeva visok stepen sigurnosne zaštite i autentifikacije."
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/15 čl. 2",
+  "article": "čl. 4",
+  "after": 0,
+  "text": "(1) Stalni pristup podacima podrazumijeva pravo na stalno pristupanje određenim podacima Agencije.",
+  "inserts": [
+   "Stalni pristup podacima podrazumijeva pravo na stalno pristupanje određenim podacima Agencije."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 2",
+  "article": "čl. 4",
+  "paragraph": 2,
+  "old": "Stalni pristup podacima podrazumijeva ispunjenje",
+  "new": "(2) Stalni pristup podacima podrazumijeva ispunjenje",
+  "inserts": [
+   "stav (1) postaje stav (2)"
+  ],
+  "renumber": "Dosadašnji stav (1) postaje stav (2)."
+ },
+ {
+  "op": "replace_article",
+  "by": "55/15 čl. 3",
+  "article": "čl. 5",
+  "expect": "(1) Povremeni pristup",
+  "paragraphs": [
+   "Stalni pristup podacima mogu imati:\na) Izvorni organi\nb) Zakonodavni, izvršni i sudski organi (u daljem tekstu: prijemni organi) koji nisu u mogućnosti izvršavati svoje zakonske obaveze bez pristupa podacima Agencije\nc) Ostala pravna lica koja za to imaju pravni interes."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "55/15 čl. 3",
+  "article": "čl. 5",
+  "field": "heading",
+  "text": "(Pravo na stalni pristup podacima)"
+ },
+ {
+  "op": "set_title",
+  "by": "55/15 čl. 4",
+  "article": "čl. 6",
+  "field": "heading",
+  "text": "(Stalni pristup izvornih organa)",
+  "inserts": [
+   "Stalni"
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "55/15 čl. 5",
+  "article": "čl. 7",
+  "field": "heading",
+  "text": "(Stalni pristup prijemnih organa)",
+  "inserts": [
+   "Stalni"
+  ]
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "55/15 čl. 5",
+  "article": "čl. 7",
+  "paragraph": 2,
+  "expect": "(2) Prijemni organi su"
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 5",
+  "article": "čl. 7",
+  "paragraph": 2,
+  "old": "(3) ",
+  "new": "(2) ",
+  "inserts": [
+   "postaju stavovi (2), (3) i (4)"
+  ],
+  "renumber": "Dosadašnji stavovi (3), (4) i (5) postaju stavovi (2), (3) i (4)."
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 5",
+  "article": "čl. 7",
+  "paragraph": 3,
+  "old": "(4) ",
+  "new": "(3) ",
+  "inserts": [
+   "postaju stavovi (2), (3) i (4)"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 5",
+  "article": "čl. 7",
+  "paragraph": 4,
+  "old": "(5) ",
+  "new": "(4) ",
+  "inserts": [
+   "postaju stavovi (2), (3) i (4)"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "55/15 čl. 6",
+  "after": "čl. 7",
+  "article": {
+   "article": "čl. 7a",
+   "heading": "(Stalni pristup pravnih lica)",
+   "paragraphs": [
+    "(1) Pravnim licima koja imaju pravni interes na njihov zahtjev se može odobriti stalni pristup podacima.",
+    "(2) Pravno lice kome se odobri stalni pristup je dužno da se pridržava tehničkih mjera zaštite koje definiše Agencija za svaku pojedinačnu lokaciju pristupa i za svaku pojedinačnu evidenciju.",
+    "(3) Pravno lice iz stava (2) je dužno postupati sa podacima u skladu sa propisima i dokumentovati svaki pristup.",
+    "(4) Nakon odobrenog stalnog pristupa podacima pravnom licu Agencija će sa pravnim licem sklopiti sporazum koje će definisati sva pitanja pristupa i zaštite ličnih podataka.",
+    "(5) U sporazumu iz prethodnog stava posebno će biti definisana obaveza pravnog lica da obezbijedi uslove pristupa u skladu sa članom 5. Zakona o zaštiti ličnih podataka."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "55/15 čl. 7",
+  "article": "čl. 8",
+  "expect": "(1) Agencija je dužna",
+  "paragraphs": [
+   "(1) Povremeni pristup podacima podrazumijeva da podnosilac zahtjeva u određenim vremenskim intervalima može zatražiti određene podatke od Agencije.",
+   "(2) Agencija je dužna da omogući pristup podacima fizičkim licima u skladu sa Zakonom o slobodi pristupa informacijama u Bosni i Hercegovini (\"Službeni glasnik BiH\", broj 28/00, 45/06, 102/09 i 62/11) i Zakonom o zaštiti ličnih podataka (\"Službeni glasnik BiH\", broj 49/06, 76/11 i 89/11).",
+   "(3) Agencija na pismeni zahtjev donosi rješenje o pristupu podacima.",
+   "(4) Podaci se dostavljaju u zahtijevanoj papirnoj formi ili elektronskoj formi na odgovarajućem mediju (CD, DVD) ili kao dodatak elektronske pošte.",
+   "(5) U ove podatke spadaju i statistički podaci."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "55/15 čl. 7",
+  "article": "čl. 8",
+  "field": "heading",
+  "text": "(Povremeni pristup podacima)"
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 8",
+  "article": "čl. 9",
+  "paragraph": 1,
+  "old": "zakonodavnom, izvršnom i sudskom organu na bilo kojem nivou vlasti u Bosni i Hercegovini",
+  "new": "prijemnom organu"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "55/15 čl. 8",
+  "article": "čl. 9",
+  "paragraph": 2,
+  "expect": "(2) Uz zahtjev",
+  "text": "(2) Uz zahtjev za pristup podacima prijemni organ, pravno ili fizičko lice, obavezno je priložiti valjane dokaze iz kojih se može utvrditi pravni osnov za korištenje podataka, cilj i vrijeme korištenja podataka, te dokumentaciju kojom dokazuje da ima uspostavljene mehanizme zaštite podataka."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "55/15 čl. 8",
+  "article": "čl. 9",
+  "paragraph": 3,
+  "expect": "(3) Sadržaj",
+  "text": "(3) Sadržaj zahtjeva za prenos podataka mijenja se, prikazan je na Obrascu broj 1. koji čini sastavni dio ovog Pravilnika."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/15 čl. 8",
+  "article": "čl. 9",
+  "after": 3,
+  "text": "(4) Ovlašteno lice iz prijemnog organa ili pravnog lica, kao i fizičko lice, na obrascu iz stava (3) ovog člana, dužno je popuniti i dostaviti podatke propisane članom 9. stav (3) tačka e) Zakona o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka BiH."
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 9",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "old": " (zavisno da li je podnosilac zahtjeva za prijenos podataka zakonodavni, izvršni i sudski organ na bilo kojem nivou vlasti u Bosni i Hercegovini ili drugo pravno lice)",
+  "new": ""
+ },
+ {
+  "op": "insert_article",
+  "by": "55/15 čl. 10",
+  "after": "čl. 10",
+  "article": {
+   "article": "čl. 11",
+   "heading": "(Prenos podataka u inostranstvo)",
+   "paragraphs": [
+    "(1) Agencija može izvršiti prenos podataka u inostranstvo.",
+    "(2) Prenos ličnih podataka vrši se isključivo na način propisan Zakonom o zaštiti ličnih podataka u Bosni i Hercegovini.",
+    "(3) Prenos podataka u inostranstvo vrši se na zahtjev nadležnog organa u Bosni i Hercegovini određenog međunarodnim ugovorom ili sporazumom koji je Bosna i Hercegovina zaključila, kao i važećim propisima u Bosni i Hercegovini koji se odnose na pružanje međunarodne pravne pomoći i saradnje u građansko-pravnim i krivično-pravnim stvarima, a odluka se dostavlja navedenim organima.",
+    "(4) Prenos podataka u inostranstvo se može odobriti i u drugim slučajevima kad su ispunjeni uslovi predviđeni članom 17. i 18. Zakona o zaštitli ličnih podataka.",
+    "(5) Prenos podataka vrši se na način propisan članom 5. stav (1), a o zahtjevu odlučuje na osnovu člana 10. ovog Pravilnika."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 11",
+  "article": "čl. 13",
+  "paragraph": 1,
+  "old": "u slučaju otklanjanja kvarova.",
+  "new": "u slučaju otklanjanja kvarova. Evidencijama mogu pristupiti zaposlenici i administratori koji posjeduju svoje korisničko ime i šifru (username/password), odnosno drugi elektronski medij ili smart karticu na kojoj je pohranjena kvalifikovana potvrda.",
+  "inserts": [
+   "Evidencijama mogu pristupiti zaposlenici i administratori koji posjeduju svoje korisničko ime i šifru (username/password), odnosno drugi elektronski medij ili smart karticu na kojoj je pohranjena kvalifikovana potvrda."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 11",
+  "article": "čl. 13",
+  "paragraph": 1,
+  "old": "d) Nakon dobijenog ovlaštenja zaposlenik je odgovoran za zakonitu upotrebu šifre i čuvanje tajnosti iste od neovlaštenog pristupa drugim osobama. Zaposlenik je obavezan da jednom mjesečno vrši zamjenu šifre (password-a).",
+  "new": "d) Nakon dobijenog ovlaštenja zaposlenik je odgovoran za zakonitu upotrebu šifre, odnosno elektronskog medija ili smart kartice, kao i čuvanje tajnosti istih od neovlaštenog pristupa drugim osobama. Zaposlenik je obavezan da jednom mjesečno vrši zamjenu šifre (password-a)."
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 11",
+  "article": "čl. 13",
+  "paragraph": 1,
+  "old": "koji pristupa radnim stanicama za obradu i pristup podacima mora",
+  "new": "koji pristupa evidencijama mora",
+  "inserts": [
+   "evidencijama"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 11",
+  "article": "čl. 13",
+  "paragraph": 1,
+  "old": "šifru (username/password).\nf)",
+  "new": "šifru (username/password), odnosno elektronski medij ili smart karticu.\nf)",
+  "inserts": [
+   "odnosno elektronski medij ili smart karticu."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 11",
+  "article": "čl. 13",
+  "paragraph": 1,
+  "old": "f) Zaposlenik kome nije dodijeljeno korisničko ime i šifra, a radi na poslovima obrade i pristupa podacima, ne može pristupati nijednom računaru za obradu podataka.",
+  "new": "f) Zaposlenik kome nije dodijeljeno korisničko ime i šifra, odnosno elektronski medij ili smart kartica ne može pristupati evidencijama.",
+  "inserts": [
+   "Zaposlenik kome nije dodijeljeno korisničko ime i šifra, odnosno elektronski medij ili smart kartica ne može pristupati evidencijama."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 11",
+  "article": "čl. 13",
+  "paragraph": 1,
+  "old": "g) Zabranjeno je pristupanje ili rad na radnim stanicama za obradu i pristup podacima pod tuđim korisničkim imenom.",
+  "new": "g) Zabranjeno je pristupanje evidencijama pod tuđim korisničkim imenom.",
+  "inserts": [
+   "Zabranjeno je pristupanje evidencijama pod tuđim korisničkim imenom."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 11",
+  "article": "čl. 13",
+  "paragraph": 1,
+  "old": "i) Na svim radnim stanicama zabranjeno je korištenje flopy disc drive i CD ROM- a,",
+  "new": "i) Na svim radnim stanicama za obradu i pristup podacima zabranjeno je korištenje prenosivih medija,",
+  "inserts": [
+   "za obradu i pristup podacima",
+   "prenosivih medija"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 12",
+  "article": "čl. 14",
+  "paragraph": 1,
+  "old": "posebnu",
+  "new": "elektronsku"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "55/15 čl. 12",
+  "article": "čl. 14",
+  "paragraph": 2,
+  "expect": "(2) O povremenim",
+  "text": "(2) O povremenim pristupima podacima Agencija vodi elektronsku evidenciju u skladu sa propisima koji regulišu obavljanje kancelarijskog poslovanja u institucijama Bosne i Hercegovine."
+ },
+ {
+  "op": "replace",
+  "by": "55/15 čl. 13",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": "zakonodavni, izvršni i sudski organi na bilo kojem nivou vlasti u Bosni i Hercegovini",
+  "new": "prijemni organi"
+ },
+ {
+  "op": "replace_article",
+  "by": "55/15 čl. 14",
+  "article": "čl. 16",
+  "expect": "Naknada za prijenos",
+  "paragraphs": [
+   "Naknada za prenos i razmjenu podataka pravnim i fizičkim licima bit će određena u skladu s Odlukom o visini naknade za pristup podacima iz evidencije Agencije koju donosi Vijeće ministara Bosne i Hercegovine."
+  ]
+ }
+]

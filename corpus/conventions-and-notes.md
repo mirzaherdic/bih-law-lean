@@ -190,6 +190,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | State citizenship law and guarantee rulebook (MH-1405) | `conventions/traffic-and-identity.md` |
 | State rulebooks on evidence, records and persons of special benefit (MH-1415) | `conventions/traffic-and-identity.md` |
 | Agency for identification documents (MH-1714, the state law 56/08) | `conventions/traffic-and-identity.md` |
+| State rulebooks on the registers of the Agency for identification documents (MH-1720) | `conventions/traffic-and-identity.md` |
 | Veterinary laws (MH-1634, the FBiH Zakon o veterinarstvu 46/00) | `conventions/veterinary.md` |
 | Value keys besides deadlines and fines (MH-1634) | `conventions/veterinary.md` |
 | Lists (MH-1634) | `conventions/veterinary.md` |

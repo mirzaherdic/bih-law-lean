@@ -217,8 +217,28 @@ every line was found in the free PDF of the whole issue.
 | Jurisdiction | Act | Gazette | Source | Status |
 |---|---|---|---|---|
 | state | Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine | 56/08 | IDDEEA's PDF, linked from `https://www.iddeea.gov.ba/bs/zakonodavsvo/` (not from its page of laws): `wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf` | **Ingested** (26 articles, 161 norms) |
-| state | Pravilnik o načinu pristupa evidencijama i razmjeni podataka (the Agency's director; čl. 23 st. 2 tač. b) | 35/09, amended 55/15 | IDDEEA's PDFs (`…/WEB/POCETNA/Razmjena%20podataka/`) | Not ingested; 35/09 opened |
-| state | Pravilnik o sadržaju i načinu vođenja evidencija (Council of Ministers; čl. 21, 23 st. 1 tač. b) | 55/15 amends it | found by a web search only | Not ingested, not opened |
+| state | Its two rulebooks on the registers (čl. 23 st. 1 tač. b and st. 2 tač. b) | 35/09, 55/15 | see MH-1720 below | **Ingested** (MH-1720) |
 
 - **Amendments**: the act lists 2008–2026 (`gazette_toc.py --gazette bih --match "AGENCIJI ZA IDENTIFIKACION"`) show none; the issues that were not
   conclusive are in the act's `meta.json`. One year per process, eight at a time with one `--cache`, reads the lists in a few minutes.
+
+## Rulebooks on the registers of the Agency for identification documents (MH-1720)
+
+`scripts/corpus/state_identification_agency_bylaws.py`. IDDEEA's files are linked from `https://www.iddeea.gov.ba/bs/podzakonski-akti/`, under
+`…/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Evidencija%20sigurnost%20i%20razmjena%20podataka/` (folders 1 to 4; full URLs in each `meta.json`).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Pravilnik o načinu pristupa evidencijama i razmjeni podataka | 35/09 (IDDEEA's PDF), 55/15 (`6lNgztz5k76kjn45hcd5SOY0=`) | **Ingested** (18 articles, 91 norms), 55/15 applied |
+| Pravilnik o sadržaju i načinu vođenja evidencija | 55/15 (`jvBF745032c=`) | **Ingested** (62 articles, 88 norms). A new act, not an amendment: čl. 61 repealed the one of 35/09 |
+| Pravilnik o sadržaju i načinu vođenja evidencija | 35/09 | Not ingested: repealed; title only in the act list |
+| Uputstvo o tehničkim i operativnim pravilima pristupa sistemima Agencije | 31/25 (`OSccoiNJpfE=`) | Not ingested; opened to see whether it amends the rulebook on access: it does not, its preamble cites it as '35/09 i 55/15' |
+| Odluka o visini naknade za pristup podacima iz evidencija Agencije | 43/10 (IDDEEA's PDF, folder 1) | Not ingested, not opened; the rulebook on access, čl. 16, relies on it |
+| Pravilnik o načinu čuvanja i posebnim mjerama tehničke zaštite ličnih podataka | 67/09 (IDDEEA's PDF, folder 4) | Not ingested, not opened |
+
+- **35/09**: the PDF of the issue is not free (the address returns a web page) and the 2009 act list has no act pages; the text rests on IDDEEA's copy alone.
+- **55/15**: IDDEEA's PDFs are cuts of the gazette pages whose text layer lacks č, ć, ž, š, đ for `pdf_text.py`; the free PDF of the whole issue has them.
+- **Amendments**: the act lists 2008–2026 (`gazette_toc.py --gazette bih`, patterns in `meta.json`, 2026-12-25) show none after 55/15. Issues that could
+  not be checked: 2013: 16; 2014: 91; 2015: 15, 47, 49, 64, 66; 2016: 27, 50, 73; 2017: 31, 61, 63, 65; 2018: 73; 2019: 18, 31, 47, 49, 51, 57, 58, 67, 71;
+  2020: 3, 5, 9, 11, 19, 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76;
+  2025: 19, 27, 55, 61, 80; 2026: 1, 5.
