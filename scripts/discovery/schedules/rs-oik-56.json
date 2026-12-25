@@ -1,0 +1,108 @@
+{
+  "act_dir": "rs/odluka-o-izracunavanju-kapitala-banaka",
+  "act": "Одлука о израчунавању капитала банака",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+  "version": "6/24 with 70/26 applied in corpus/",
+  "id": "rs-oik-56",
+  "module": "RsOik56",
+  "title": "RS Odluka o izračunavanju kapitala banaka čl. 56 st. 2 and 5: the risk weight of an exposure to a public-sector entity, by initial maturity and whether the central government of its state is rated",
+  "situation": {
+    "name": "PublicSectorExposure",
+    "doc": "An exposure to an unrated public-sector entity other than the Guarantee Fund of st. 3, by its initial maturity in months and whether the central government of the entity's state is rated."
+  },
+  "measures": [
+    {
+      "field": "maturity",
+      "name": "иницијални рок доспијећа",
+      "unit": "mjesec",
+      "evidence": {
+        "article": "čl. 56 st. 5",
+        "quote": "са иницијалним роком доспијећа од три мјесеца или мање"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "govRated",
+      "kind": "bool",
+      "name": "централној влади државе сједишта додијељен је рејтинг",
+      "evidence": {
+        "article": "čl. 56 st. 2",
+        "quote": "у државама чијим централним владама није додијељен рејтинг"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "RiskWeight",
+    "doc": "the risk weight of the exposure",
+    "values": [
+      {
+        "ctor": "p100",
+        "label": "100%"
+      },
+      {
+        "ctor": "p20",
+        "label": "20%"
+      }
+    ]
+  },
+  "no_domain_why": "an exposure of more than three months to a borrower in a state with a rated central government takes its weight from the table left outside, so a gap search over these two rules alone would report cases the article covers",
+  "rules": [
+    {
+      "cite": "čl. 56 st. 2",
+      "norm": "rs/odluka-o-izracunavanju-kapitala-banaka#cl-56-2",
+      "given": [
+        [
+          "govRated",
+          false,
+          "у државама чијим централним владама није додијељен рејтинг"
+        ]
+      ],
+      "when": [],
+      "out": "p100",
+      "evidence": "Пондер ризика за изложености према субјектима јавног сектора који имају сједиште у државама чијим централним владама није додијељен рејтинг износи 100%."
+    },
+    {
+      "cite": "čl. 56 st. 5",
+      "norm": "rs/odluka-o-izracunavanju-kapitala-banaka#cl-56-5",
+      "given": [],
+      "when": [
+        [
+          "le",
+          "maturity",
+          3
+        ]
+      ],
+      "out": "p20",
+      "evidence": "За изложености према субјектима јавног сектора са иницијалним роком доспијећа од три мјесеца или мање пондер ризика је 20%."
+    }
+  ],
+  "readings": [
+    "The grid compares two conditions, and neither includes the other. The articles settle it: st. 1 (unrated entity, rated government), st. 2 (unrated government) and st. 4 (rated entity) together divide every exposure of the article, so st. 5 covers nothing that is not also under one of them. Unless st. 5 prevails it never applies; it is the special rule for short terms (MH-1446). A reading, not proved in Lean."
+  ],
+  "outside": [
+    {
+      "article": "čl. 56 st. 1",
+      "quote": "додјељује се у складу са Табелом 2. пондер ризика",
+      "status": "unsupported",
+      "why": "the weight is read from a table by the credit quality step of the central government; it meets st. 5 as st. 2 does and is settled in the same way"
+    },
+    {
+      "article": "čl. 56 st. 3",
+      "quote": "Изузетно од ст. 1. и 2. овог члана",
+      "status": "not a case",
+      "why": "an express exception from st. 1 and 2 for the Guarantee Fund, for initial maturity over three months, which st. 5 does not reach"
+    },
+    {
+      "article": "čl. 56 st. 4",
+      "quote": "третирају се у складу са чланом 60. ове одлуке",
+      "status": "unsupported",
+      "why": "the weight of a rated entity is given by reference to another article; its second sentence excludes the short-term treatment of čl. 59 and 60, not that of st. 5"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

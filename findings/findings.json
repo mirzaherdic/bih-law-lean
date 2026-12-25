@@ -124994,5 +124994,74 @@
     "status": "candidate",
     "found_in": "MH-1445",
     "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2382",
+    "title": "Family medicine teams in Jezero, Kupres, Istočna Ilidža, Vukosavlje, Donji Žabar, Pelagićevo, Osmaci and Istočni Mostar: no number of insured persons per team (Pravilnik o osnovama standarda i normativa čl. 10 st. 1)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о основама стандарда и норматива здравствене заштите из обавезног здравственог осигурања",
+        "gazette": "Službeni glasnik Republike Srpske 48/24",
+        "article": "čl. 9 st. 1",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/11/Pravilnik_o_osnovama_standarda_i_normativa_zdravstvene_zastite_iz_obaveznog_zdravstvenog_osiguranja.pdf",
+        "quote": "Стандардима и нормативима обезбјеђује се примарна здравствена заштита за сва осигурана лица, односно становништво обављањем сљедећих дјелатности:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о основама стандарда и норматива здравствене заштите из обавезног здравственог осигурања",
+        "gazette": "Službeni glasnik Republike Srpske 48/24",
+        "article": "čl. 10 st. 1",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/11/Pravilnik_o_osnovama_standarda_i_normativa_zdravstvene_zastite_iz_obaveznog_zdravstvenog_osiguranja.pdf",
+        "quote": "Дјелатност породичне медицине обезбјеђује један радни тим:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о основама стандарда и норматива здравствене заштите из обавезног здравственог осигурања",
+        "gazette": "Službeni glasnik Republike Srpske 48/24",
+        "article": "čl. 10 st. 1 tač. 7",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/11/Pravilnik_o_osnovama_standarda_i_normativa_zdravstvene_zastite_iz_obaveznog_zdravstvenog_osiguranja.pdf",
+        "quote": "на 800 осигураних лица у развијеним, неразвијеним и изразито неразвијеним јединицама локалне самоуправе (Станари, Костајница, Љубиње, Источни Стари Град, Калиновик, Оштра Лука и Сребреница)"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о основама стандарда и норматива здравствене заштите из обавезног здравственог осигурања",
+        "gazette": "Službeni glasnik Republike Srpske 48/24",
+        "article": "čl. 10 st. 1 tač. 8",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/11/Pravilnik_o_osnovama_standarda_i_normativa_zdravstvene_zastite_iz_obaveznog_zdravstvenog_osiguranja.pdf",
+        "quote": "на 600 осигураних лица у неразвијеним и изразито неразвијеним јединицама локалне самоуправе (Хан Пијесак, Берковићи, Источни Дрвар, Ново Горажде, Трново и Чајниче)"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o obaveznom zdravstvenom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+        "article": "čl. 45 st. 6",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat%20Zakon%20o%20obaveznom%20zdravstvenom%20osiguranju_la.zip",
+        "quote": "Pravilnikom iz stava 4. ovog člana propisuju se standardi i normativi koji čine zdravstveni standard u Republici, a koji se pod jednakim uslovima obezbjeđuje svim osiguranim licima i koji je osnov za planiranje zdravstvene zaštite iz obaveznog zdravstvenog osiguranja, za utvrđivanje cijena zdravstvenih usluga i za ugovaranje finansiranja zdravstvene zaštite sa zdravstvenim ustanovama."
+      }
+    ],
+    "explanation": "Family medicine is provided by one team per 2.000 down to 600 insured persons, and each of the eight items names its towns and municipalities in brackets (čl. 10 st. 1). Eight municipalities stand in none of them: Istočna Ilidža, Kupres, Jezero, Vukosavlje, Donji Žabar, Pelagićevo, Osmaci and Istočni Mostar. That they are municipalities of Republika Srpska is shown by the Fund's rulebook on temporary incapacity for work (82/26) čl. 12 st. 2, which allots every one of them to a branch of the Fund. For an insured person of Jezero the standard of the first level of care, which čl. 4 defines by the number of insured persons per team, is therefore not fixed, though čl. 9 st. 1 secures it for all insured persons and the law wants it on equal terms for all (čl. 45 st. 6). Doubts: (1) the lists may be examples of the groups of development; but the same words ('неразвијеним и изразито неразвијеним') stand in several items with different numbers, so the group alone does not pick the item; (2) the small municipalities may be served with a neighbouring one by its health centre, but no provision says that they then count with it; (3) the annexes are not in the corpus, and čl. 10 refers to none. Text: 48/24 as published, no amendment found. Found in MH-1446 (documentation/leads/mh-1446-rs-cyrillic-acts.md).",
+    "found_in": "MH-1446",
+    "found_at": "2026-12-25",
+    "defect": {
+      "domain": "primary health care secured by standards and norms for all insured persons, family medicine first (čl. 9 st. 1 tač. 1)",
+      "domain_norm": 1,
+      "situation": "an insured person who lives in the municipality of Jezero: how many insured persons one family medicine team serves there",
+      "searched": [
+        "Pravilnik o osnovama standarda i normativa čl. 1 to 42 (all): čl. 10 st. 1 tač. 1 to 8 name the towns and municipalities; no item for the others and no residual rule",
+        "Zakon o obaveznom zdravstvenom osiguranju čl. 45: the rulebook sets the standards; no number of its own",
+        "not read: annexes 1 to 20 of the rulebook (not in the corpus; čl. 10 refers to none) and the Fund's yearly rulebook on contracts with providers (čl. 45 st. 3)"
+      ],
+      "not_discretion": "the number is fixed by the rulebook for each named unit; no provision lets a body set it for the units left out, and čl. 2 makes the standards the basis of prices and contracts"
+    }
   }
 ]

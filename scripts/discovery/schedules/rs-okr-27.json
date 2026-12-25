@@ -1,0 +1,201 @@
+{
+  "act_dir": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka",
+  "act": "Одлука о управљању кредитним ризиком и утврђивању очекиваних кредитних губитака",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 50/26",
+  "version": "50/26 as published (no amendment in the corpus)",
+  "id": "rs-okr-27",
+  "module": "RsOkr27",
+  "title": "RS Odluka o upravljanju kreditnim rizikom čl. 27 st. 1 Table 3: the least expected credit loss rate of trade receivables, factoring, leasing and other receivables, by days past due",
+  "situation": {
+    "name": "PastDueReceivable",
+    "doc": "A trade receivable, a factoring or financial leasing receivable or another receivable of a bank that is past due in a material amount, by its days past due."
+  },
+  "measures": [
+    {
+      "field": "days",
+      "name": "дани кашњења",
+      "unit": "dan",
+      "evidence": {
+        "article": "čl. 27 st. 1",
+        "quote": "2. | дo 30 дaнa | 2%"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "LeastRate",
+    "doc": "the least expected credit loss rate",
+    "values": [
+      {
+        "ctor": "p2",
+        "label": "2%"
+      },
+      {
+        "ctor": "p5",
+        "label": "5%"
+      },
+      {
+        "ctor": "p10",
+        "label": "10%"
+      },
+      {
+        "ctor": "p15",
+        "label": "15%"
+      },
+      {
+        "ctor": "p50",
+        "label": "50%"
+      },
+      {
+        "ctor": "p75",
+        "label": "75%"
+      },
+      {
+        "ctor": "p100",
+        "label": "100%"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every receivable of the article that is past due: st. 1 obliges the bank to set at least the rate of Table 3",
+    "evidence": {
+      "article": "čl. 27 st. 1",
+      "quote": "(1) Бaнкa je дужнa дa стoпe oчeкивaних крeдитних губитaкa зa пoтрaживaњa oд купaцa, пoтрaживaњa пo oснoву факторинга и финансијског лизингa, те осталих потраживања утврди нajмaњe у изнoсимa кaкo je нaвeдeнo у Тaбeли 3 из овог члана."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 27 st. 1 row 2",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-27-1",
+      "when": [
+        [
+          "le",
+          "days",
+          30
+        ]
+      ],
+      "out": "p2",
+      "evidence": "2. | дo 30 дaнa | 2%"
+    },
+    {
+      "cite": "čl. 27 st. 1 row 3",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-27-1",
+      "when": [
+        [
+          "ge",
+          "days",
+          31
+        ],
+        [
+          "le",
+          "days",
+          60
+        ]
+      ],
+      "out": "p5",
+      "evidence": "3. | oд 31 дo 60 дaнa | 5%"
+    },
+    {
+      "cite": "čl. 27 st. 1 row 4",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-27-1",
+      "when": [
+        [
+          "ge",
+          "days",
+          61
+        ],
+        [
+          "le",
+          "days",
+          90
+        ]
+      ],
+      "out": "p10",
+      "evidence": "4. | oд 61 дo 90 дaнa | 10%"
+    },
+    {
+      "cite": "čl. 27 st. 1 row 5",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-27-1",
+      "when": [
+        [
+          "ge",
+          "days",
+          91
+        ],
+        [
+          "le",
+          "days",
+          120
+        ]
+      ],
+      "out": "p15",
+      "evidence": "5. | oд 91 дo 120 дaнa | 15%"
+    },
+    {
+      "cite": "čl. 27 st. 1 row 6",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-27-1",
+      "when": [
+        [
+          "ge",
+          "days",
+          121
+        ],
+        [
+          "le",
+          "days",
+          180
+        ]
+      ],
+      "out": "p50",
+      "evidence": "6. | oд 121 дo 180 дaнa | 50%"
+    },
+    {
+      "cite": "čl. 27 st. 1 row 7",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-27-1",
+      "when": [
+        [
+          "ge",
+          "days",
+          181
+        ],
+        [
+          "le",
+          "days",
+          365
+        ]
+      ],
+      "out": "p75",
+      "evidence": "7. | од 181 до 365 дана | 75%"
+    },
+    {
+      "cite": "čl. 27 st. 1 row 8",
+      "norm": "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka#cl-27-1",
+      "when": [
+        [
+          "gt",
+          "days",
+          365
+        ]
+      ],
+      "out": "p100",
+      "evidence": "8. | прeкo 365 дaнa | 100%"
+    }
+  ],
+  "readings": [
+    "Rows are counted without the header. Row 1 (no delay in a material amount, 0,5%) has no count and is left out; the situation is a receivable that is past due.",
+    "Whole days: the bands meet."
+  ],
+  "outside": [
+    {
+      "article": "čl. 27 st. 3",
+      "quote": "дужна је примијенити тако утврђен већи износ",
+      "status": "not a case",
+      "why": "a higher amount found by the bank's own methodology prevails; the rates of st. 1 are minima"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

@@ -10,7 +10,7 @@ article text, and `scripts/discovery/run.py` validates every schedule against `c
 |---|---|
 | `scripts/bulk/triage.py` | leads per act: threshold-shaped clauses grouped by article and measure kind, categories, permissions next to duties, sets, exceptions, composition rules, definitions, bound-order dead-rule leads; ranked by domain impact |
 | `scripts/bulk/batch.py` | the batch runner: `run`, `check` (CI), `record` (a draft applicable-analysis record) |
-| `scripts/bulk/category_screen.py` | MH-538: classes the triage's category (`finite_case`) and composition (`joint_compliance`) leads: `single`, `delegated`, `open`, `sanction`, or `pair` (another rule of the article on the same category value or body, to read); leads only |
+| `scripts/bulk/category_screen.py` | MH-538: classes the triage's category (`finite_case`) and composition (`joint_compliance`) leads: `single`, `delegated`, `open`, `sanction`, or `pair` (another rule of the article on the same category value or body, to read); leads only. MH-1446: Cyrillic acts too, and act directories instead of a batch (`category_screen.py corpus/rs/ACT … --summary`) |
 | `scripts/bulk/reading_leads.py` | MH-532: per act, the provisions to read for the reading techniques: express domain clauses with the parts and headings (`gap`), transitional and final provisions and dates (`temporal_scope`), time limits counted from an entry into force, marked where an amending act wrote them (`impossible_duty`), exclusive 'i' leads and references into paragraphs an amendment moved (`dead_rule`); leads only |
 | `documentation/bulk/<id>/batch.json` | a batch's scope and budget, by hand |
 | `documentation/bulk/<id>/steps/` | step outputs (generated) |

@@ -58,5 +58,37 @@ class CategoryScreen(unittest.TestCase):
         self.assertEqual(len(self.rows), sum(len(v) for v in LEADS.values()))
 
 
+class Cyrillic(unittest.TestCase):
+    """MH-1446: an act printed in Cyrillic, given as a directory and triaged now."""
+    ARTICLES = [
+        {"article": "čl. 1", "paragraphs": ["(1) За ученике категорије А школа је дужна осигурати превоз.",
+                                            "(2) За ученике категорије А школа може одбити превоз."]},
+        {"article": "čl. 2", "paragraphs": ["(1) Школски одбор има пет чланова.",
+                                            "(2) Најмање два члана одбора именују се из реда родитеља."]},
+        {"article": "čl. 3", "heading": "Прекршајне одредбе",
+         "paragraphs": ["Школа одговара ако не осигура превоз за ученике категорије Б."]},
+    ]
+    NORMS = [("čl. 1 st. 1", "obligation"), ("čl. 1 st. 2", "permission"), ("čl. 2 st. 1", "definition"),
+             ("čl. 2 st. 2", "obligation"), ("čl. 3", "prohibition")]
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        self.dir = self.root / "corpus/rs/fiktivni-zakon"
+        self.dir.mkdir(parents=True)
+        (self.dir / "meta.json").write_text(json.dumps({"title": "Фиктивни закон", "jurisdiction": "rs", "rank": "law"}), encoding="utf8")
+        (self.dir / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in self.ARTICLES), encoding="utf8")
+        (self.dir / "norms.jsonl").write_text("".join(json.dumps({"article": a, "modality": m}, ensure_ascii=False) + "\n"
+                                                      for a, m in self.NORMS), encoding="utf8")
+
+    def test_act_directory(self):
+        rows = {(r["technique"], r["provision"]): r for r in S.screen_acts(["corpus/rs/fiktivni-zakon"], self.root)}
+        self.assertEqual(rows[("finite_case", "čl. 1 st. 1")]["class"], "pair")
+        self.assertEqual(rows[("finite_case", "čl. 1 st. 1")]["with"], ["čl. 1 st. 2"])
+        self.assertEqual(rows[("finite_case", "čl. 3")]["class"], "sanction")  # by its heading alone
+        self.assertEqual(rows[("joint_compliance", "čl. 2 st. 1")]["class"], "pair")
+
+
 if __name__ == "__main__":
     unittest.main()

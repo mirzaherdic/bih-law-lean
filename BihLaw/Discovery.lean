@@ -170,10 +170,13 @@ import BihLaw.Discovery.PnpMsPrijava
 import BihLaw.Discovery.Pppnip24
 import BihLaw.Discovery.PpvmsUvoz
 import BihLaw.Discovery.RsOdb32
+import BihLaw.Discovery.RsOik56
 import BihLaw.Discovery.RsOik60
+import BihLaw.Discovery.RsOik61
 import BihLaw.Discovery.RsOkr19
 import BihLaw.Discovery.RsOkr26T1
 import BihLaw.Discovery.RsOkr26T2
+import BihLaw.Discovery.RsOkr27
 import BihLaw.Discovery.RsOvi6
 import BihLaw.Discovery.RsPkng13
 import BihLaw.Discovery.RsPkng3

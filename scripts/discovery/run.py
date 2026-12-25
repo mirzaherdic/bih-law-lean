@@ -511,6 +511,10 @@ def range_re(unit: str) -> re.Pattern:
 POSTFIX_ENDPOINT = re.compile(r"(?:\s+[a-zčćšđž]+){0,3}?\s+i\s+(više|duže|starij\w*|manje|kraće|mlađ\w*)\b", re.I)
 
 
+# MH-1446: the alternative just after the unit word ('od tri mjeseca ili manje', 'rok … tri mjeseca ili kraći'): at most three.
+POSTFIX_OR = re.compile(r"\s+ili\s+(više|duž[iaeu]|manje|krać[iaeu])\b(?!\s+od\b)", re.I)
+
+
 def counted_endpoint(before: str) -> str | None:
     """The endpoint the words just before a count give (MH-525): 'najmanje', 'najkraće', 'ne manje od' (ge); 'najviše', 'najduže', 'ne više
     od', 'do' (le); 'više od', 'duže od', 'stariji od', 'preko', 'nakon' (gt); 'manje od', 'kraće od', 'mlađi od',
@@ -571,10 +575,16 @@ def unit_endpoint(before: str, unit: str) -> str | None:
 
 def endpoint_at(text: str, pos: int, unit: str) -> str | None:
     """The endpoint of the amount at `pos`: the words before it (KM as before; counted units by `counted_endpoint`),
-    or for a count with none before it, an 'i više' / 'i manje' just after its unit word (MH-525)."""
+    or for a count with none before it, an 'i više' / 'i manje' just after its unit word (MH-525). An 'ili manje' /
+    'ili kraći' / 'ili više' just after the unit word also completes a bare 'od' ('od tri mjeseca ili manje', MH-1446)."""
     if unit in UNIT_FACTOR:
         return endpoint(text[:pos][-60:])
     got = counted_endpoint(text[:pos][-60:])
+    if not EPOCH_UNIT.match(unit) and (got is None or got == "ge" and re.search(r"(?<!najmanje )\bod\s+$", text[:pos], re.I)):
+        m = count_re(unit).match(text, pos)
+        alt = POSTFIX_OR.match(text, m.end()) if m and not m.group(2) else None
+        if alt:
+            return "le" if re.match(r"manje|krać", alt.group(1), re.I) else "ge"
     if got is None and not EPOCH_UNIT.match(unit):
         m = count_re(unit).match(text, pos)
         post = POSTFIX_ENDPOINT.match(text, m.end()) if m else None

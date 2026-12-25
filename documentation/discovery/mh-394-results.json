@@ -23845,6 +23845,94 @@
       "known": []
     },
     {
+      "id": "rs-oik-56",
+      "title": "RS Odluka o izračunavanju kapitala banaka čl. 56 st. 2 and 5: the risk weight of an exposure to a public-sector entity, by initial maturity and whether the central government of its state is rated",
+      "module": "BihLaw.Discovery.RsOik56",
+      "rules": 2,
+      "features": [
+        {
+          "field": "govRated",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 56 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 56 st. 1",
+          "status": "unsupported",
+          "why": "the weight is read from a table by the credit quality step of the central government; it meets st. 5 as st. 2 does and is settled in the same way"
+        },
+        {
+          "article": "čl. 56 st. 3",
+          "status": "not a case",
+          "why": "an express exception from st. 1 and 2 for the Guarantee Fund, for initial maturity over three months, which st. 5 does not reach"
+        },
+        {
+          "article": "čl. 56 st. 4",
+          "status": "unsupported",
+          "why": "the weight of a rated entity is given by reference to another article; its second sentence excludes the short-term treatment of čl. 59 and 60, not that of st. 5"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 56 st. 2",
+                "čl. 56 st. 5"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "govRated": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "govRated": false
+                },
+                "point": [
+                  4
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "govRated": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "rs-oik-60",
       "title": "RS Odluka o izračunavanju kapitala banaka čl. 60 st. 1–2: the risk weight table for a rated exposure to an institution, by residual maturity",
       "module": "BihLaw.Discovery.RsOik60",
@@ -23868,6 +23956,84 @@
           "gap_points": [],
           "unreachable": [],
           "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-oik-61",
+      "title": "RS Odluka o izračunavanju kapitala banaka čl. 61 st. 2 and 3: the risk weight of an exposure to an unrated institution, by original effective maturity and whether the central government of its state is rated",
+      "module": "BihLaw.Discovery.RsOik61",
+      "rules": 2,
+      "features": [
+        {
+          "field": "govRated",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 61 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 61 st. 1",
+          "status": "unsupported",
+          "why": "the weight is read from a table by the credit quality step of the central government; it meets st. 3 as st. 2 does and is settled in the same way"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 61 st. 2",
+                "čl. 61 st. 3"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "govRated": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "govRated": false
+                },
+                "point": [
+                  4
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "govRated": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
         }
       ],
       "removed_by_exceptions": [],
@@ -24133,6 +24299,35 @@
           "article": "čl. 26 st. 6",
           "status": "not a case",
           "why": "an express exception from st. 1 (100 % after an unpaid guarantee protest); it also meets the minima of st. 1"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-okr-27",
+      "title": "RS Odluka o upravljanju kreditnim rizikom čl. 27 st. 1 Table 3: the least expected credit loss rate of trade receivables, factoring, leasing and other receivables, by days past due",
+      "module": "BihLaw.Discovery.RsOkr27",
+      "rules": 7,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 27 st. 3",
+          "status": "not a case",
+          "why": "a higher amount found by the bank's own methodology prevails; the rates of st. 1 are minima"
         }
       ],
       "variants": [

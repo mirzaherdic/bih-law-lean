@@ -6,6 +6,7 @@ it writes leads and reason classes, never a finding, a schedule or a search.
     python3 scripts/bulk/category_screen.py documentation/bulk/mh-509            # writes steps/category-screen.jsonl
     python3 scripts/bulk/category_screen.py documentation/bulk/mh-509 --summary  # counts per class
     python3 scripts/bulk/category_screen.py documentation/bulk/mh-509 --text pair  # the leads of one class, quoted
+    python3 scripts/bulk/category_screen.py corpus/rs/ACT … [--summary|--text pair]  # acts triaged now, on stdout only
 
 Each lead (one provision the triage marked, `steps/triage.jsonl`) gets one class, the first that holds:
 
@@ -23,6 +24,8 @@ Each lead (one provision the triage marked, `steps/triage.jsonl`) gets one class
 Composition leads (the number or share of members of one body) are classed the same way, with `pair` when another
 provision of the article (or a referred one) fixes a number or share for the same body.
 
+Cyrillic text and headings are read in Latin letters (`scripts/cyrillic.py`), as the triage reads them (MH-1446).
+
 The patterns over-match and miss: a class is a reason to read or not, never a search. A record entry built on these
 classes covers the provisions it names, as `unsupported` with the class's reason, or as read.
 """
@@ -38,9 +41,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts/bulk"))
 sys.path.insert(0, str(ROOT / "scripts/ledger"))
-sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.append(str(ROOT / "scripts"))  # last: scripts/queue.py must not hide the standard module
 
-from triage import units, CATEGORY, COMPOSITION, read_jsonl  # noqa: E402
+from cyrillic import read  # noqa: E402
+from triage import act_id, units, CATEGORY, COMPOSITION, read_jsonl, triage  # noqa: E402
 
 VERSION = 1
 SANCTION = re.compile(r"kazn[aeiou]m?\b|kazniće se|kaznit će se|kaznice se|prekršaj|novčan\w* kazn", re.I)
@@ -69,7 +73,7 @@ def screen_act(act: str, leads: dict, root: Path = ROOT) -> list[dict]:
     d = root / "corpus" / act
     arts = read_jsonl(d / "articles.jsonl")
     norms = read_jsonl(d / "norms.jsonl")
-    heading = {a["article"]: f"{a.get('part', '')} {a.get('section', '')} {a.get('heading', '')}" for a in arts}
+    heading = {a["article"]: read(f"{a.get('part', '')} {a.get('section', '')} {a.get('heading', '')}") for a in arts}
     modality: dict[str, set] = defaultdict(set)
     for n in norms:
         modality[n["article"]].add(n["modality"])
@@ -126,14 +130,27 @@ def screen(directory: Path, root: Path = ROOT) -> list[dict]:
     return rows
 
 
+def screen_acts(acts: list[str], root: Path = ROOT) -> list[dict]:
+    """The leads of acts triaged now, for work that has no batch."""
+    rows = []
+    for a in acts:
+        act = act_id(a, root)
+        rows += screen_act(act, triage(act, root, sched={})["leads"], root)
+    return rows
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("batch", type=Path)
+    ap.add_argument("paths", nargs="+", metavar="BATCH|ACT_DIR", help="one batch directory, or act directories")
     ap.add_argument("--summary", action="store_true")
     ap.add_argument("--text", metavar="CLASS")
     args = ap.parse_args(argv)
-    directory = args.batch if args.batch.is_absolute() else ROOT / args.batch
-    rows = screen(directory)
+    first = Path(args.paths[0])
+    directory = first if first.is_absolute() else ROOT / first
+    batch = (directory / "steps/triage.jsonl").exists()
+    if batch and len(args.paths) > 1:
+        ap.error("one batch, or act directories, not both")
+    rows = screen(directory) if batch else screen_acts(args.paths)
     if args.summary:
         c = Counter((r["technique"], r["class"]) for r in rows)
         for k in sorted(c):
@@ -143,6 +160,10 @@ def main(argv: list[str] | None = None) -> int:
         for r in rows:
             if r["class"] == args.text:
                 print(json.dumps(r, ensure_ascii=False))
+        return 0
+    if not batch:
+        for r in rows:
+            print(json.dumps(r, ensure_ascii=False, sort_keys=True))
         return 0
     out = directory / "steps/category-screen.jsonl"
     body = "".join(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n" for r in rows)

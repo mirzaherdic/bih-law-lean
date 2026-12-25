@@ -758,6 +758,13 @@ class CountedUnits(unittest.TestCase):
         self.assertEqual([(v, run.endpoint_at(q, p, "godina")) for v, p in run.counted_amounts(q, "godina")],
                          [(15, "ge"), (20, "lt")])
 
+    def test_alternative_after_the_count(self):
+        """MH-1446: 'od tri mjeseca ili manje', 'tri mjeseca ili kraći' are at most three; other words before stay as read."""
+        for q, op in {"rok od tri mjeseca ili manje": "le", "rok dospijeća tri mjeseca ili kraći": "le",
+                      "rok od tri mjeseca ili duži": "ge", "rok od tri mjeseca": "ge", "duži od tri mjeseca ili kraći": "gt",
+                      "najviše tri mjeseca ili manje": "le", "od tri mjeseca ili manje od pet radnika": "ge"}.items():
+            self.assertEqual([(v, run.endpoint_at(q, p, "mjesec")) for v, p in run.counted_amounts(q, "mjesec")], [(3, op)], q)
+
     def test_fictional_controls(self):
         q = "Radnik ne može raditi više od deset časova sedmično."
         self.assertEqual(self.atom("gt", 10, "sat", q), [])
@@ -1020,6 +1027,8 @@ class Answers(unittest.TestCase):
         ("rs-okr-19", "čl. 19 st. 1 tač. 1", "čl. 21 st. 1 tač. 1"): "MH-1100: as the pair above, at level 3; the reasoning of BIH-0110 (rejected) on the RS text",
         ("rs-posn-16", "čl. 16 st. 5", "čl. 16 st. 9"): "MH-1100: 'do osamnaest' ends where 'od 18 i više' starts, an artefact of the endpoint of 'do'; and both staffing ratios can be met",
         ("rs-pous-26", "čl. 26 st. 1 tač. 3", "čl. 26 st. 1 tač. 4"): "MH-1100: recorded as BIH-0302, which also cites the law (another act), so it is matched as related, not as a duplicate",
+        ("rs-oik-56", "čl. 56 st. 2", "čl. 56 st. 5"): "MH-1446: st. 1, 2 and 4 together divide every exposure of the article, so st. 5 never applies unless it prevails: it is the special rule for short terms",
+        ("rs-oik-61", "čl. 61 st. 2", "čl. 61 st. 3"): "MH-1446: st. 1 and 2 together divide every exposure of the article, so st. 3 never applies unless it prevails: it is the special rule for short terms",
         ("bpk-zvo-75", "čl. 75 st. 1 tač. a", "čl. 75 st. 5"): "MH-764: st. 5 extends 'период на који је изабран' and so presupposes the first period; genuine to the grid only because st. 5 covers assistants at both kinds of institution",
         ("bpk-zvo-75", "čl. 75 st. 3 tač. a", "čl. 75 st. 5"): "MH-764: st. 5 extends 'период на који је изабран' and so presupposes the first period; genuine to the grid only because st. 5 covers assistants at both kinds of institution",
         ("bih-zospi-26", "čl. 26 st. 2 tač. a", "čl. 26 st. 5"): "MH-1278: cannot meet: information the user has already received is held by an institution",

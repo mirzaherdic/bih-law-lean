@@ -13,14 +13,14 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 13 | 30 | 164 | 216 | 0 | 0 | 0 | 255 | 423 |
-| finite_case | 8 | 30 | 213 | 130 | 5 | 33 | 234 | 25 | 381 |
-| threshold_grid | 9 | 30 | 219 | 118 | 42 | 86 | 165 | 9 | 376 |
+| finite_case | 8 | 30 | 201 | 139 | 5 | 33 | 237 | 25 | 378 |
+| threshold_grid | 9 | 30 | 219 | 116 | 42 | 86 | 167 | 9 | 374 |
 | dead_rule | 13 | 30 | 91 | 259 | 0 | 0 | 11 | 274 | 393 |
 | impossible_duty | 13 | 30 | 91 | 264 | 0 | 0 | 11 | 269 | 398 |
 | definition_defect | 12 | 0 | 116 | 52 | 0 | 0 | 63 | 435 | 180 |
 | gap | 13 | 30 | 89 | 336 | 0 | 0 | 11 | 199 | 468 |
 | temporal_scope | 12 | 30 | 91 | 331 | 0 | 0 | 37 | 177 | 464 |
-| joint_compliance | 8 | 30 | 233 | 129 | 0 | 35 | 242 | 1 | 400 |
+| joint_compliance | 8 | 30 | 218 | 129 | 0 | 37 | 255 | 1 | 385 |
 | amendment_regression | 3 | 0 | 233 | 2 | 0 | 113 | 295 | 32 | 238 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -28,20 +28,20 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 | Domain | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | administrative-procedure | 9 | 8 | 10 | 18 | 0 | 4 | 11 | 10 | 45 |
-| banking | 0 | 0 | 32 | 129 | 0 | 5 | 19 | 25 | 161 |
+| banking | 0 | 0 | 29 | 129 | 0 | 5 | 22 | 25 | 158 |
 | company | 0 | 40 | 9 | 0 | 1 | 1 | 2 | 7 | 49 |
 | constitutions | 1 | 24 | 21 | 34 | 0 | 6 | 10 | 24 | 80 |
-| education | 10 | 0 | 125 | 280 | 12 | 55 | 145 | 393 | 415 |
+| education | 10 | 0 | 121 | 283 | 12 | 55 | 146 | 393 | 414 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
-| health | 17 | 8 | 85 | 161 | 4 | 22 | 76 | 157 | 271 |
+| health | 17 | 8 | 75 | 163 | 4 | 22 | 84 | 157 | 263 |
 | internal-affairs | 14 | 0 | 20 | 128 | 16 | 12 | 69 | 41 | 162 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 22 | 40 | 888 | 507 | 14 | 104 | 550 | 785 | 1457 |
+| other | 22 | 40 | 884 | 510 | 14 | 104 | 551 | 785 | 1456 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
-| procurement | 0 | 0 | 100 | 138 | 0 | 7 | 27 | 48 | 238 |
-| property | 18 | 0 | 87 | 134 | 0 | 20 | 48 | 53 | 239 |
-| spatial-planning | 0 | 0 | 10 | 36 | 0 | 5 | 76 | 33 | 46 |
-| taxes | 2 | 96 | 71 | 154 | 0 | 14 | 15 | 58 | 323 |
+| procurement | 0 | 0 | 98 | 138 | 0 | 7 | 29 | 48 | 236 |
+| property | 18 | 0 | 85 | 133 | 0 | 21 | 50 | 53 | 236 |
+| spatial-planning | 0 | 0 | 10 | 35 | 0 | 6 | 76 | 33 | 45 |
+| taxes | 2 | 96 | 69 | 155 | 0 | 14 | 16 | 58 | 322 |
 
 ## By legal order
 
@@ -59,7 +59,7 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 | canton-zapadnohercegovacki | 21 | 0 | 40 | 56 | 2 | 24 | 80 | 137 | 117 |
 | canton-zenicko-dobojski | 0 | 0 | 31 | 37 | 3 | 8 | 30 | 71 | 68 |
 | fbih | 34 | 88 | 525 | 439 | 12 | 75 | 290 | 397 | 1086 |
-| rs | 0 | 32 | 330 | 475 | 0 | 42 | 86 | 125 | 837 |
+| rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
 | state | 29 | 40 | 311 | 374 | 0 | 37 | 244 | 375 | 754 |
 
 ## Acts with recorded analysis
@@ -408,21 +408,21 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 | `fbih/zakon-o-zdravstvenoj-zastiti` | partial | partial | pending | partial | partial | searched | partial | partial | partial | searched |
 | `fbih/zakon-o-zdravstvenom-osiguranju` | partial | pending | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | searched |
-| `rs/odluka-o-izracunavanju-kapitala-banaka` | partial | pending | partial | partial | partial | not_applicable | partial | not_applicable | pending | unsupported |
+| `rs/odluka-o-izracunavanju-kapitala-banaka` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | unsupported |
 | `rs/odluka-o-nacinu-provodjenja-nadzora-banaka-i-preduzimanju-mjera-nadzora` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/odluka-o-poslovanju-banaka-sa-licima-u-posebnom-odnosu-sa-bankom` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
-| `rs/odluka-o-sistemu-upravljanja-u-banci` | partial | pending | partial | partial | partial | not_applicable | partial | not_applicable | pending | unsupported |
-| `rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka` | searched | partial | partial | partial | partial | not_applicable | partial | not_applicable | pending | not_applicable |
+| `rs/odluka-o-sistemu-upravljanja-u-banci` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | partial | unsupported |
+| `rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka` | searched | partial | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | not_applicable |
 | `rs/odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
-| `rs/odluka-o-uslovima-i-postupku-izdavanja-dozvola-odobrenja-i-saglasnosti-bankama-koje-obavljaju-djelatnost-u-republici-srpskoj` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | pending | searched |
-| `rs/odluka-o-velikim-izlozenostima` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | pending | searched |
+| `rs/odluka-o-uslovima-i-postupku-izdavanja-dozvola-odobrenja-i-saglasnosti-bankama-koje-obavljaju-djelatnost-u-republici-srpskoj` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | partial | searched |
+| `rs/odluka-o-velikim-izlozenostima` | partial | partial | not_applicable | partial | partial | not_applicable | partial | not_applicable | not_applicable | searched |
 | `rs/odluka-o-visini-naknade-za-vodjenje-upisnika-testamenata` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-40-casovnoj-radnoj-sedmici-u-srednjoj-skoli` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/pravilnik-o-amortizaciji-stalnih-sredstava-u-poreske-svrhe` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-finansiranju-komisija-za-izlaganje-na-javni-uvid-podataka-o-nepokretnostima-i-utvrdjivanje-prava-na-nepokretnostima` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-formi-i-sadrzaju-obrazaca-i-poreskih-prijava-poreza-na-dobit` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/pravilnik-o-katastarskom-klasiranju-i-bonitiranju-zemljista` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
-| `rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije` | partial | pending | partial | partial | partial | not_applicable | partial | not_applicable | pending | not_applicable |
+| `rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije` | partial | not_applicable | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | not_applicable |
 | `rs/pravilnik-o-listi-profesionalnih-bolesti` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-listi-tjelesnih-ostecenja` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-nacinu-obrazovanja-ucenika-u-dualnom-sistemu-obrazovanja-i-prakticnoj-nastavi-kod-poslodavca` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -430,21 +430,21 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 | `rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-katastra-vodova` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-sistema-masovne-procjene-vrijednosti-nepokretnosti-i-sadrzaju-i-nacinu-vodjenja-registra-procijenjenih-vrijednosti-nepokretnosti` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
 | `rs/pravilnik-o-nacinu-utvrdjivanja-trzisne-vrijednosti-transakcija-izmedju-povezanih-lica` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
-| `rs/pravilnik-o-normativima-i-standardima-za-finansiranje-srednjih-skola` | partial | pending | partial | partial | partial | not_applicable | partial | not_applicable | pending | searched |
+| `rs/pravilnik-o-normativima-i-standardima-za-finansiranje-srednjih-skola` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | searched |
 | `rs/pravilnik-o-obliku-i-sadrzaju-poreskih-prijava-i-poreske-kartice` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
-| `rs/pravilnik-o-ocjenjivanju-ucenika-u-nastavi-i-polaganju-ispita-u-srednjoj-skoli` | partial | pending | partial | partial | partial | not_applicable | partial | not_applicable | pending | not_applicable |
-| `rs/pravilnik-o-osnovama-standarda-i-normativa-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja` | partial | pending | partial | partial | partial | not_applicable | partial | not_applicable | pending | not_applicable |
+| `rs/pravilnik-o-ocjenjivanju-ucenika-u-nastavi-i-polaganju-ispita-u-srednjoj-skoli` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | partial | not_applicable |
+| `rs/pravilnik-o-osnovama-standarda-i-normativa-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | not_applicable |
 | `rs/pravilnik-o-poslovima-na-koje-ne-moze-biti-rasporedjen-mladji-radnik` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
 | `rs/pravilnik-o-postupku-javnog-konkursa-za-raspolaganje-nepokretnostima-u-svojini-republike-srpske-i-jedinica-lokalne-samouprave` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
-| `rs/pravilnik-o-postupku-nacinu-obracuna-i-ostvarivanja-prava-na-oslobadjanje-i-prava-na-odbitak-od-poreske-osnovice-poreza-na-dohodak` | searched | pending | partial | partial | partial | not_applicable | partial | not_applicable | pending | unsupported |
+| `rs/pravilnik-o-postupku-nacinu-obracuna-i-ostvarivanja-prava-na-oslobadjanje-i-prava-na-odbitak-od-poreske-osnovice-poreza-na-dohodak` | searched | partial | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | unsupported |
 | `rs/pravilnik-o-postupku-obavljanja-kontrole-izvrsavanja-zakljucenih-ugovora-i-postupku-zastite-prava-osiguranih-lica` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-postupku-odobravanja-lijecenja-izvan-republike-srpske-i-nacinu-ostvarivanja-zdravstvene-zastite-u-inostranstvu` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
-| `rs/pravilnik-o-postupku-ostvarivanja-prava-na-zdravstvenu-zastitu-u-republici-srpskoj` | partial | pending | partial | partial | partial | not_applicable | partial | not_applicable | pending | unsupported |
+| `rs/pravilnik-o-postupku-ostvarivanja-prava-na-zdravstvenu-zastitu-u-republici-srpskoj` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | unsupported |
 | `rs/pravilnik-o-postupku-sprovodjenja-strucno-pedagoskog-nadzora-u-srednjoj-skoli` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
-| `rs/pravilnik-o-postupku-stavljanja-promjeni-statusa-ili-brisanju-lijekova-sa-liste-lijekova-i-programa-lijekova` | partial | pending | partial | partial | partial | not_applicable | partial | not_applicable | pending | unsupported |
+| `rs/pravilnik-o-postupku-stavljanja-promjeni-statusa-ili-brisanju-lijekova-sa-liste-lijekova-i-programa-lijekova` | partial | not_applicable | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | unsupported |
 | `rs/pravilnik-o-postupku-ustupanja-ugovora-o-koncesiji-i-promjeni-vlasnicke-strukture-koncesionara` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
-| `rs/pravilnik-o-postupku-utvrdjivanja-privremene-sprijecenosti-za-rad` | partial | pending | partial | partial | partial | not_applicable | partial | not_applicable | pending | not_applicable |
+| `rs/pravilnik-o-postupku-utvrdjivanja-privremene-sprijecenosti-za-rad` | partial | not_applicable | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | not_applicable |
 | `rs/pravilnik-o-postupku-utvrdjivanja-radnih-mjesta-na-kojima-se-staz-osiguranja-racuna-sa-uvecanim-trajanjem` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
 | `rs/pravilnik-o-postupku-utvrdjivanja-svojstva-osiguranog-lica-vodjenju-podataka-u-maticnoj-evidenciji-i-izgledu-sadrzaju-i-postupku-izdavanja-i-upotrebe-elektronske-zdravstvene-kartice` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/pravilnik-o-postupku-za-prijem-u-radni-odnos-u-srednjoj-skoli-i-nacinu-bodovanja-kriterijuma-za-prijem` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -477,7 +477,7 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 | `rs/pravilnik-o-vodjenju-knjige-ulozenih-ugovora-o-otkupu-stambenih-zgrada-i-stanova` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/pravilnik-o-vodjenju-upisnika-o-sacinjenim-pohranjenim-opozvanim-i-proglasenim-testamentima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-vrsti-i-visini-troskova-neophodnih-za-ostvarivanje-prihoda-po-osnovu-autorskih-prava-prava-srodnih-autorskim-pravima-i-prava-industrijske-svojine` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
-| `rs/pravilnik-o-zdravstvenoj-zastiti-sportista` | searched | pending | partial | partial | partial | not_applicable | partial | not_applicable | pending | not_applicable |
+| `rs/pravilnik-o-zdravstvenoj-zastiti-sportista` | searched | partial | not_applicable | partial | partial | not_applicable | partial | not_applicable | not_applicable | not_applicable |
 | `rs/uputstvo-o-sadrzaju-medicinske-i-finansijske-dokumentacije-za-povrat-isplacene-naknade-plate-i-novcane-naknade` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/uputstvo-za-procjenu-postojanja-javnog-interesa-kod-samoinicijativne-ponude` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/uredba-o-medicinskom-vjestacenju-u-penzijskom-i-invalidskom-osiguranju` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -487,7 +487,7 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 | `rs/zakon-o-bankama-republike-srpske` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-drzavljanstvu-republike-srpske` | partial | pending | pending | pending | pending | pending | partial | pending | pending | not_applicable |
 | `rs/zakon-o-koncesijama` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
-| `rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | partial | unsupported |
+| `rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | unsupported |
 | `rs/zakon-o-nasljedjivanju` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/zakon-o-obaveznom-zdravstvenom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-obrazovanju-odraslih` | pending | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
@@ -495,15 +495,15 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 | `rs/zakon-o-opstem-upravnom-postupku` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
 | `rs/zakon-o-penzijskom-i-invalidskom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
-| `rs/zakon-o-poljoprivrednom-zemljistu` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | partial | unsupported |
+| `rs/zakon-o-poljoprivrednom-zemljistu` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | unsupported | unsupported |
 | `rs/zakon-o-predskolskom-vaspitanju-i-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
-| `rs/zakon-o-premjeru-i-katastru-nepokretnosti` | partial | pending | partial | partial | partial | not_applicable | partial | not_applicable | pending | unsupported |
+| `rs/zakon-o-premjeru-i-katastru-nepokretnosti` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | unsupported |
 | `rs/zakon-o-premjeru-i-katastru-republike-srpske` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-radu` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-sportu-republike-srpske` | partial | pending | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `rs/zakon-o-srednjem-obrazovanju-i-vaspitanju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-stvarnim-pravima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
-| `rs/zakon-o-uredjenju-prostora-i-gradjenju` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | partial | unsupported |
+| `rs/zakon-o-uredjenju-prostora-i-gradjenju` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | unsupported | unsupported |
 | `rs/zakon-o-vanparnicnom-postupku` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/zakon-o-visokom-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-zdravstvenoj-zastiti` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -717,6 +717,7 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 - `documentation/screening/mh-1427.json (MH-1427)`
 - `documentation/screening/mh-1437.json (MH-1437)`
 - `documentation/screening/mh-1445.json (MH-1445)`
+- `documentation/screening/mh-1446.json (MH-1446)`
 - `documentation/screening/mh-1462.json (MH-1462)`
 - `documentation/screening/mh-1469.json (MH-1469)`
 - `documentation/screening/mh-1473.json (MH-1473)`
@@ -874,4 +875,4 @@ Acts: 678 (648 with extracted norms). Techniques: 10. Pairs: 6780.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1723.
+Findings named by `searched` entries (new or related): 1726.

@@ -18339,6 +18339,114 @@
       }
     },
     {
+      "schedule": "rs-oik-56",
+      "pair": [
+        "čl. 56 st. 2",
+        "čl. 56 st. 5"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "govRated": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.RsOik56",
+        "theorem": "BihLaw.Discovery.RsOik56.genuine_c56_2_c56_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "RS Odluka o izračunavanju kapitala banaka čl. 56 st. 2 and 5: čl. 56 st. 2 and čl. 56 st. 5 both apply at иницијални рок доспијећа = 0 mjesec (govRated = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Одлука о израчунавању капитала банака",
+            "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+            "article": "čl. 56 st. 2",
+            "url": "https://abrs.ba/wp-content/uploads/2024/01/OdlIzrKapBanN.pdf",
+            "quote": "Пондер ризика за изложености према субјектима јавног сектора који имају сједиште у државама чијим централним владама није додијељен рејтинг износи 100%."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Одлука о израчунавању капитала банака",
+            "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+            "article": "čl. 56 st. 5",
+            "url": "https://abrs.ba/wp-content/uploads/2024/01/OdlIzrKapBanN.pdf",
+            "quote": "За изложености према субјектима јавног сектора са иницијалним роком доспијећа од три мјесеца или мање пондер ризика је 20%."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-oik-56: at иницијални рок доспијећа = 0 mjesec (govRated = false) both čl. 56 st. 2 and čl. 56 st. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The grid compares two conditions, and neither includes the other. The articles settle it: st. 1 (unrated entity, rated government), st. 2 (unrated government) and st. 4 (rated entity) together divide every exposure of the article, so st. 5 covers nothing that is not also under one of them. Unless st. 5 prevails it never applies; it is the special rule for short terms (MH-1446). A reading, not proved in Lean. Not modelled: čl. 56 st. 1 (the weight is read from a table by the credit quality step of the central government; it meets st. 5 as st. 2 does and is settled in the same way); čl. 56 st. 3 (an express exception from st. 1 and 2 for the Guarantee Fund, for initial maturity over three months, which st. 5 does not reach); čl. 56 st. 4 (the weight of a rated entity is given by reference to another article; its second sentence excludes the short-term treatment of čl. 59 and 60, not that of st. 5).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-oik-61",
+      "pair": [
+        "čl. 61 st. 2",
+        "čl. 61 st. 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "govRated": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.RsOik61",
+        "theorem": "BihLaw.Discovery.RsOik61.genuine_c61_2_c61_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "RS Odluka o izračunavanju kapitala banaka čl. 61 st. 2 and 3: čl. 61 st. 2 and čl. 61 st. 3 both apply at изворни ефективни рок до доспијећа = 0 mjesec (govRated = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Одлука о израчунавању капитала банака",
+            "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+            "article": "čl. 61 st. 2",
+            "url": "https://abrs.ba/wp-content/uploads/2024/01/OdlIzrKapBanN.pdf",
+            "quote": "За изложености према институцијама којима није додијељен рејтинг, а које имају сједиште у државама чијој централној влади није додијељен рејтинг, пондер ризика је 100%."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "bylaw",
+            "act": "Одлука о израчунавању капитала банака",
+            "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+            "article": "čl. 61 st. 3",
+            "url": "https://abrs.ba/wp-content/uploads/2024/01/OdlIzrKapBanN.pdf",
+            "quote": "За изложености према институцијама којима није додијељен рејтинг, а чији је изворни ефективни рок до доспијећа три мјесеца или краћи, пондер ризика је 20%."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-oik-61: at изворни ефективни рок до доспијећа = 0 mjesec (govRated = false) both čl. 61 st. 2 and čl. 61 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The grid compares two conditions, and neither includes the other. The articles settle it: st. 1 (rated government) and st. 2 (unrated government) together divide every exposure of the article, so st. 3 covers nothing that is not also under one of them. Unless st. 3 prevails it never applies; it is the special rule for short terms (MH-1446). A reading, not proved in Lean. Not modelled: čl. 61 st. 1 (the weight is read from a table by the credit quality step of the central government; it meets st. 3 as st. 2 does and is settled in the same way).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "rs-okr-19",
       "pair": [
         "čl. 20 st. 2",

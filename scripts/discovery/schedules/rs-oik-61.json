@@ -1,0 +1,96 @@
+{
+  "act_dir": "rs/odluka-o-izracunavanju-kapitala-banaka",
+  "act": "Одлука о израчунавању капитала банака",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+  "version": "6/24 with 70/26 applied in corpus/",
+  "id": "rs-oik-61",
+  "module": "RsOik61",
+  "title": "RS Odluka o izračunavanju kapitala banaka čl. 61 st. 2 and 3: the risk weight of an exposure to an unrated institution, by original effective maturity and whether the central government of its state is rated",
+  "situation": {
+    "name": "UnratedInstitution",
+    "doc": "An exposure to an institution without a credit assessment, by its original effective maturity in months and whether the central government of the institution's state is rated."
+  },
+  "measures": [
+    {
+      "field": "maturity",
+      "name": "изворни ефективни рок до доспијећа",
+      "unit": "mjesec",
+      "evidence": {
+        "article": "čl. 61 st. 3",
+        "quote": "изворни ефективни рок до доспијећа три мјесеца или краћи"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "govRated",
+      "kind": "bool",
+      "name": "централној влади државе сједишта додијељен је рејтинг",
+      "evidence": {
+        "article": "čl. 61 st. 2",
+        "quote": "у државама чијој централној влади није додијељен рејтинг"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "RiskWeight",
+    "doc": "the risk weight of the exposure",
+    "values": [
+      {
+        "ctor": "p100",
+        "label": "100%"
+      },
+      {
+        "ctor": "p20",
+        "label": "20%"
+      }
+    ]
+  },
+  "no_domain_why": "an exposure of more than three months to a borrower in a state with a rated central government takes its weight from the table left outside, so a gap search over these two rules alone would report cases the article covers",
+  "rules": [
+    {
+      "cite": "čl. 61 st. 2",
+      "norm": "rs/odluka-o-izracunavanju-kapitala-banaka#cl-61-2",
+      "given": [
+        [
+          "govRated",
+          false,
+          "у државама чијој централној влади није додијељен рејтинг"
+        ]
+      ],
+      "when": [],
+      "out": "p100",
+      "evidence": "За изложености према институцијама којима није додијељен рејтинг, а које имају сједиште у државама чијој централној влади није додијељен рејтинг, пондер ризика је 100%."
+    },
+    {
+      "cite": "čl. 61 st. 3",
+      "norm": "rs/odluka-o-izracunavanju-kapitala-banaka#cl-61-3",
+      "given": [],
+      "when": [
+        [
+          "le",
+          "maturity",
+          3
+        ]
+      ],
+      "out": "p20",
+      "evidence": "За изложености према институцијама којима није додијељен рејтинг, а чији је изворни ефективни рок до доспијећа три мјесеца или краћи, пондер ризика је 20%."
+    }
+  ],
+  "readings": [
+    "The grid compares two conditions, and neither includes the other. The articles settle it: st. 1 (rated government) and st. 2 (unrated government) together divide every exposure of the article, so st. 3 covers nothing that is not also under one of them. Unless st. 3 prevails it never applies; it is the special rule for short terms (MH-1446). A reading, not proved in Lean."
+  ],
+  "outside": [
+    {
+      "article": "čl. 61 st. 1",
+      "quote": "у складу са Табелом 5",
+      "status": "unsupported",
+      "why": "the weight is read from a table by the credit quality step of the central government; it meets st. 3 as st. 2 does and is settled in the same way"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
