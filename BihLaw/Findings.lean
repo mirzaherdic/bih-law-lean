@@ -2011,8 +2011,11 @@ import BihLaw.Findings.Bih1685
 import BihLaw.Findings.Bih1686
 import BihLaw.Findings.Bih1687
 import BihLaw.Findings.Bih1688
+import BihLaw.Findings.Bih1688CrossCheck
 import BihLaw.Findings.Bih1689
+import BihLaw.Findings.Bih1689CrossCheck
 import BihLaw.Findings.Bih1690
+import BihLaw.Findings.Bih1690CrossCheck
 import BihLaw.Findings.Bih1694
 import BihLaw.Findings.Bih1695
 import BihLaw.Findings.Bih1696

@@ -3,7 +3,7 @@
   "title": "Company that lets a person without the right to drive use its vehicle: fine of 1.000–8.000 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 233 st. 1 tač. 15) vs fine of 500–5.000 KM (čl. 234 st. 1 tač. 16)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Novčanom kaznom u iznosu od 500,00 KM do 5.000,00 KM kaznit će se za prekršaj preduzeće ili drugo pravno lice ako: … upravlja vozilom, ili dozvoli, ili naredi da njegovim vozilom upravlja lice koje nema pravo upravljati motornim vozilom, ili nema pravo upravljati vozilom one kategorije u koju se ubraja vozilo (član 172. stav (3));"
     }
   ],
-  "explanation": "A company orders a worker without a driving licence to drive its van. čl. 233 st. 1 tač. 15 and čl. 234 st. 1 tač. 16 describe this offence in the same words, one with 1.000–8.000 KM, the other with 500–5.000 KM. 7.000 KM is allowed by the first and above the ceiling of the second. The ranges overlap at 1.000–5.000 KM: read only as duties, a fine in the overlap satisfies both; a range is read as leaving every amount in it to the court or officer, as in BIH-0096. Both points punish the breach of one paragraph (today čl. 172 st. 5), so there is one misdemeanour. If a court held them to be two misdemeanours, state Zakon o prekršajima čl. 21 would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). čl. 234 cites 'član 172. stav (3)', now the learner driver: in 6/06 the owner's duty was st. 3 and both points cited it; 48/10 moved it to st. 5 and struck the paragraph number in čl. 233 only. Doubts: (1) if that citation limited čl. 234 to learners, it would be the narrower rule (settled_if_learners_only). (2) čl. 234 also says 'upravlja vozilom'. A legal person does not drive, so for it the words have no case and the conditions of the points are the same, as they are if the alternatives are compared one by one; if a company 'drove' through its director and the points were compared whole, čl. 233 would be the narrower rule and prevail (settled_if_company_drives). The responsible person is fined alike (100–300 KM). Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1248.",
+  "explanation": "A company orders a worker without a driving licence to drive its van. čl. 233 st. 1 tač. 15 and čl. 234 st. 1 tač. 16 describe this offence in the same words, one with 1.000–8.000 KM, the other with 500–5.000 KM. 7.000 KM is allowed by the first and above the ceiling of the second. The ranges overlap at 1.000–5.000 KM: read only as duties, a fine in the overlap satisfies both; a range is read as leaving every amount in it to the court or officer, as in BIH-0096. Both points punish the breach of one paragraph (today čl. 172 st. 5), so there is one misdemeanour. If a court held them to be two misdemeanours, state Zakon o prekršajima čl. 21 would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). čl. 234 cites 'član 172. stav (3)', now the learner driver: in 6/06 the owner's duty was st. 3 and both points cited it; 48/10 moved it to st. 5 and struck the paragraph number in čl. 233 only. Doubts: (1) if that citation limited čl. 234 to learners, it would be the narrower rule (settled_if_learners_only). (2) čl. 234 also says 'upravlja vozilom'. A legal person does not drive, so for it the words have no case and the conditions of the points are the same, as they are if the alternatives are compared one by one; if a company 'drove' through its director and the points were compared whole, čl. 233 would be the narrower rule and prevail (settled_if_company_drives). The responsible person is fined alike (100–300 KM). Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1248. Cross-check (MH-1510): a second formalization written before this module was opened (BihLaw.Findings.Bih1688CrossCheck) proves the same conflict, from the other side: 700 KM is allowed by čl. 234 and below the floor of čl. 233; 7.000 KM, the first module's amount, is confirmed there too and does not depend on mitigation, so it is the better witness. Same conditions (a legal person, its own vehicle, orders or allows, a driver without any right or without the category), equal for both points; same rule breached (čl. 172 st. 5), hence one misdemeanour. Both found the same three readings on their own, with the same results: two misdemeanours, no collision; 'upravlja vozilom' compared as part of one condition, čl. 233 prevails (settled_if_whole); the citation of st. 3 read as a limit, čl. 234 prevails (settled_if_candidates_only). None is taken: the text of 6/06, read again, has the owner's ban as čl. 172 st. 3 and cites it in both points, and today's st. 3 forbids an owner nothing.",
   "found_in": "MH-951",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1688",
-    "theorem": "BihLaw.Findings.Bih1688.conflict"
+    "theorem": "BihLaw.Findings.Bih1688.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1688CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1688CrossCheck.conflict",
+      "issue": "MH-1510"
+    }
   }
 }
