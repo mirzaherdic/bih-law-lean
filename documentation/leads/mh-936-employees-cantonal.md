@@ -27,6 +27,11 @@ Court's ruling of 22. 2. 2011 that the judgment had not been carried out (MH-101
 1351, 1357, 1364. BIH-1345 stands on the reading of ŽZH čl. 22 against its čl. 57 tač. e proved in BIH-1300; BIH-1347 falls if čl. 21 st. 2 is
 read as leaving the head free to list others.
 
+**Unsko-sanski kanton, end of employment (MH-1323).** BIH-1360 is proved: a day fixed in ZN čl. 70 st. 1 (tač. 5) does not take the head's decision
+out of čl. 71 st. 4, since tač. 9 and 10 fix theirs too and are excepted by name. The reverse case is BIH-2269: on a disciplinary dismissal the
+cantonal appeal delays the head's decision and the federal one does not. Posavina čl. 49 st. 2, Kanton 10 čl. 67 st. 2 and ŽZH ZN čl. 54 st. 4 word
+the delay the same way or wider (prison too); those pairs are not recorded yet.
+
 ## Candidates (53)
 
 | Id | Title | Kind |

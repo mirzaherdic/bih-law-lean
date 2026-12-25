@@ -1,0 +1,67 @@
+{
+  "id": "BIH-2269",
+  "title": "Ending the employment of an employee (namještenik) in Unsko-sanski kanton by a disciplinary dismissal while an appeal against the head's decision is pending: the appeal delays the decision (USK Zakon o državnoj službi čl. 53 st. 2, 84 st. 1) vs it does not (FBiH Zakon o namještenicima čl. 71 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+      "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+      "article": "čl. 53 st. 2",
+      "quote": "U slučaju prestanka radnog odnosa žalba odlaže izvršenje rješenja, izuzev u slučajevima iz člana 52. tačka b), c), d), j) i lj)."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+      "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+      "article": "čl. 52 tač. k",
+      "quote": "na osnovu izrečene disciplinske mjere prestanka radnog odnosa u državnoj službi"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+      "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+      "article": "čl. 84 st. 1",
+      "quote": "prestanak radnog odnosa, disciplinsku odgovornost, krivični postupak, suspenziju, odgovornost za materijalnu štetu i medijaciju i druge odgovarajuće odredbe, primjenjuju se i na namještenike u organima državne službe, ako ovim Zakonom nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 71 st. 4",
+      "quote": "Izjavljena žalba odlaže izvršenje rješenja, osim u slučajevima iz člana 70. stav (1) tačke 4), 9) i 10)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 70 st. 1 tač. 10",
+      "quote": "na osnovu izrečene disciplinske kazne prestanka radnog odnosa u organu državne službe – na dan kada rješenje o disciplinskoj kazni postane konačno;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
+    }
+  ],
+  "explanation": "Found in MH-1323, the reverse of BIH-1360 in the same two provisions. Addressee: the head of the body. Witness: the disciplinary penalty of dismissal has become final; the head issues the decision ending the employment; the employee appeals against it in 15 days and the appeal is pending. The cantonal law holds the decision back: disciplinary dismissal (čl. 52 tač. k) is not among the exceptions of čl. 53 st. 2. The federal law lets the head carry it out: čl. 71 st. 4 names čl. 70 st. 1 tač. 10. There are two decisions and two appeals, which must not be confused. The first is the penalty itself, imposed by the Disciplinary Commission, with an appeal to the Board (USK čl. 60 st. 5; federal čl. 59, to the second-instance commission); while that appeal is pending the penalty is not final, the ground of the federal tač. 10 is not there yet, and nothing collides. The second is the head's decision ending the employment, which both laws require (USK čl. 53 st. 1; federal čl. 71 st. 1 and 2, 'iz bilo kog razloga'); the collision is on the appeal against it. Main doubt: whether the cantonal law means a separate appeal against the head's decision once the penalty is final, or treats čl. 60 st. 5 as the only remedy in disciplinary matters. Its text points to a separate one: čl. 53 makes no exception for tač. k, neither in st. 1 nor in st. 2. Second doubt: that the federal employees law binds the canton (settled in MH-937 and MH-1008 until the Constitutional Court of FBiH finds that law itself unconstitutional; the reasons of U-27/09 would fit it). Limit the claim to the canton's own bodies: for others the cantonal čl. 93 gives way to a special law. Priority: two legal orders, so specialis and posterior do not order the norms.",
+  "found_in": "MH-1323",
+  "found_at": "2026-12-25"
+}

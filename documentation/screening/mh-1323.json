@@ -1,0 +1,140 @@
+{
+ "issue": "MH-1323",
+ "kind": "sweep",
+ "title": "Certify BIH-1360 (Unsko-sanski kanton employees rules vs the FBiH employees law): the effect of an appeal on the end of employment read ground by ground; only the provisions named were compared",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu",
+   "fingerprint": "7ed8073b530f11391dd6e6007bfdcd2287c5a8fe20ee0b34b9a59c6c16c8fae8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "0a5b2cad6c0f58b58774137cd1494afffeecb4fb43552024bf4359f4e4c10450",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60 st. 5, 84 st. 1",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "By reading: every ground of čl. 70 st. 1 set beside its cantonal counterpart in čl. 52. The appeal delays under both laws for tač. 2, 6, 7, 8, 11 and 12 (a, e, h, i, m, l) and under neither for tač. 4 and 9 (b, j). Only the canton excepts tač. 5 and 3 (d, c): BIH-1360, which covers both. Only the federal law excepts tač. 10 (k): BIH-2269. Tač. 1 has no cantonal counterpart; the cantonal tač. f, g, lj, n, nj and o have no federal one. Only the provisions named were compared; the rest of the acts was not searched here.",
+    "evidence": [
+     "documentation/leads/mh-936-employees-cantonal.md"
+    ],
+    "findings": [
+     "BIH-2269"
+    ],
+    "related": [
+     "BIH-1360"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60 st. 5, 84 st. 1",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "One category (the ground) with one yes/no outcome in each law, compared ground by ground by reading (semantic). No schedule was written or run. Entered for the federal law only, which MH-936 recorded the same way as a whole; for the cantonal law the entries of MH-984 stand.",
+    "acts": [
+     "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60 st. 5, 84 st. 1",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "The one number both provisions share, 15 days for the appeal, is the same. Entered for the federal law only, which MH-936 recorded the same way as a whole; for the cantonal law the entries of MH-984 stand.",
+    "acts": [
+     "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60 st. 5, 84 st. 1",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "By reading: no joined conditions that can never hold together. The federal exceptions for tač. 9 and 10 would be idle only on the reading of tač. 5 that BIH-1360 rejects. Only the provisions named were compared; the rest of the acts was not searched here."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60 st. 5, 84 st. 1",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "By reading: the head can hold a decision back or carry it out on every ground; no step is asked for that cannot exist yet. Only the provisions named were compared; the rest of the acts was not searched here."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the acts' definitions, as the tool finds them (6 in the cantonal law, none in the federal one)"
+    ],
+    "note": "definitions.py: 6 definitions, no circle, no pair of one term in one scope. None concerns the end of employment.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu corpus/fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60 st. 5, 84 st. 1",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "By reading: each law gives every decision on the end of employment an effect of the appeal (it delays, but for the listed grounds). Only the provisions named were compared; the rest of the acts was not searched here."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60 st. 5, 84 st. 1",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "Both provisions are in force together: the cantonal law since 16. 8. 2017, the federal čl. 70 and 71 as 103/21 worded them. Neither is replaced or postponed."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK Zakon o državnoj službi čl. 52, 53, 60 st. 5, 84 st. 1",
+     "FBiH Zakon o namještenicima čl. 59, 60, 70, 71"
+    ],
+    "note": "No duties on parts of one whole. Entered for the federal law only, which MH-936 recorded the same way as a whole; for the cantonal law the entries of MH-984 stand.",
+    "acts": [
+     "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ]
+ }
+}
