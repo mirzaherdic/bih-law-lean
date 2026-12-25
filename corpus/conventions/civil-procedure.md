@@ -1,0 +1,30 @@
+# Norm conventions: civil procedure law
+
+Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"). Read it, after the README, to extract norms
+from acts of this kind; notes on single acts are in `corpus/notes/` (index: `corpus/conventions-and-notes.md`).
+
+- Civil procedure (MH-2019, the FBiH Zakon o parničnom postupku) names the **persons of the proceedings** so: `court (sud)`, `judge (sudija)`,
+  `single judge (sudija pojedinac)`, `judicial associate (stručni saradnik)` (not the advocates' associate), `panel (vijeće)`, `first-instance court (prvostepeni sud)` and
+  `second-instance court (drugostepeni sud)` only where the article says so, `cantonal court (kantonalni sud)`, `Supreme Court of the Federation (Vrhovni sud Federacije)`,
+  `court to which the case was passed (sud kome je predmet ustupljen)`; `plaintiff (tužilac)`, `defendant (tuženi)`, `party (stranka)` (one of them), `parties (stranke)` (both, or
+  whoever of them is concerned). `court (sud)` includes the first-instance court and the judge: compare their norms. A passive sentence only the court can carry out has `court (sud)`.
+  `this Law` stands for definitions, fictions and effects.
+- **Two vocabularies, one thing.** The text of 53/03 and the articles 98/15 wrote use different words. The norm has one English word for both and the quote keeps the printed one:
+  'osoba' / 'lice' `person`; 'nije dopuštena' / 'nije dozvoljena' as below; 'neblagovremen' / 'nepravovremen' `late`; 'sudjelovati' / 'učestvovati' `take part`; 'dejstvo' / 'učinak' `effect`;
+  'uvjeti' / 'uslovi' `conditions`. No difference in meaning, and no conflict, follows from the word alone.
+- **First paragraph without a number** beside a printed "(2)" (98/15 added the second): it is cited `čl. 25`, id `#cl-25`, since `check_norms.py` finds no `st. 1` there; the second is `čl. 25 st. 2`. The
+  law's own references call the first one 'stav 1.'. A `refs` entry to it is written `čl. 25`.
+- **Appeals.** 'Nije dopuštena (dozvoljena) posebna žalba' is a `prohibition` for `parties (stranke)`: "bring a separate appeal (posebna žalba) against …"; the decision can still be challenged in the
+  appeal against the final decision (čl. 233 st. 2). 'Nije dopuštena žalba' is "appeal (žalba) against …", with no such way left. Never write one for the other.
+- **Jurisdiction** is a `competence` with the kind in the addressee: `court of general territorial jurisdiction (sud opće mjesne nadležnosti)`, `court of elective territorial jurisdiction (sud nadležan pored suda
+  opće mjesne nadležnosti)`, `court of exclusive territorial jurisdiction (isključivo mjesno nadležan sud)`; the connecting fact is in `action`, the kind of dispute in `conditions`. An elective court beside
+  the general one is no conflict; an exclusive one beside another is.
+- **Modality.** 'Smatrat će se da' (a fiction) is a `definition` of `this Law`, the facts it follows from in `conditions`. 'Može … samo ako' for the court or a party is a `permission` with the conditions, 'ne može' a
+  `prohibition` with "unless …". 'Nije vezan' is a `definition`, 'nije dužan' a `permission` not to act. What a submission or a decision contains, and each ground on which the court must reject the claim, is one
+  `obligation` per list item (the lead-in has no norm of its own when its items carry its words); reasons listed for a permission are `definition`s on their items. A right with a last moment ('može … najkasnije') is a `permission`.
+- **'U pravilu'** is always the condition "as a rule (u pravilu)": such a time limit is not strict, and passing it breaks no duty by itself.
+- English words kept apart: `tužba` claim, `tužbeni zahtjev` / `zahtjev` request, `podnesak` submission, `odgovor na tužbu` reply to the claim, `protivtužba` counterclaim, `preinaka tužbe` amendment, `povlačenje` withdrawal, `odricanje`
+  waiver, `priznanje` admission; `rješenje` decision, `presuda` judgment; `odbaciti` reject (inadmissible), `odbiti` refuse; `obustaviti` discontinue, `zastati` stay, `ukinuti` annul; `pripremno ročište` preparatory hearing, `glavna rasprava` main
+  trial, `odgoda` postpone (before the hearing), `odlaganje` adjourn (once begun), `nastavak` continuation on the next working day; `stvarna` / `mjesna nadležnost` subject-matter / territorial jurisdiction; `sudska nagodba` court settlement.
+- Value keys besides deadlines: `count`, `count_max`, `order` (the order of the main trial), `adjournment_days_max`, `duration_years_min` with `period_from`. `deadline_from` ends in "(counted back)" where the period runs before the event
+  ('najkasnije osam dana prije ročišta'). A second, outer limit in one paragraph is `deadline_years` with `deadline_years_from` beside `deadline_months` with `deadline_from` (čl. 92 st. 3).

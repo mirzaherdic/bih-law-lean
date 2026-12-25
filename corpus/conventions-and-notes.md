@@ -13,6 +13,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Aliens (MH-966, the state Zakon o strancima) | `conventions/border-and-residence.md` |
 | Residence (MH-878, the state Zakon o prebivalištu i boravištu) | `conventions/border-and-residence.md` |
 | Residence of foreigners bylaw (MH-1722, the state Pravilnik o ulasku i boravku stranaca) | `conventions/border-and-residence.md` |
+| Civil procedure (MH-2019, the FBiH Zakon o parničnom postupku) | `conventions/civil-procedure.md` |
 | Fire protection laws (MH-1716, the FBiH Zakon o zaštiti od požara i vatrogastvu 64/09, 77/25) | `conventions/civil-protection.md` |
 | Inspectors (MH-1716) | `conventions/civil-protection.md` |
 | Lists (MH-1716) | `conventions/civil-protection.md` |

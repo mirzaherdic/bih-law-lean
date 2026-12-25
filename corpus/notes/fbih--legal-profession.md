@@ -1,6 +1,6 @@
 # Notes on single acts: Federation of BiH: legal profession, civil procedure, notaries
 
-Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-profession.md`; sources: `corpus/sources/fbih--environment.md` (MH-1624).
+Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-profession.md`, `corpus/conventions/civil-procedure.md`; sources: `corpus/sources/fbih--environment.md` (MH-1624).
 
 ## Zakon o advokaturi Federacije Bosne i Hercegovine (MH-1635)
 
@@ -23,14 +23,17 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-prof
 
 ## Zakon o parničnom postupku (MH-1981)
 
-`corpus/fbih/zakon-o-parnicnom-postupku` (53/03, 73/05, 19/06, 98/15): 496 articles; norms: MH-2019, 2021, 2022, 2023; search: MH-2024. Sources: `corpus/sources/fbih--environment.md`.
+`corpus/fbih/zakon-o-parnicnom-postupku` (53/03, 73/05, 19/06, 98/15): 496 articles; norms: 342 on čl. 1–121 (MH-2019; every paragraph and list item linked), then MH-2021, 2022, 2023; search: MH-2024. Conventions: `corpus/conventions/civil-procedure.md`. Sources: `corpus/sources/fbih--environment.md`.
 
 - **Old cases**: 98/15 čl. 106 keeps the text before 98/15 for cases with a first-instance decision given before 31. 12. 2015. It is in no article of the corpus.
-- **Paragraph 1 without a number**: in čl. 25, 73, 87, 114, 124, 164, 224, 225, 244, 298, 330 and 337 the first paragraph has no "(1)"; it is st. 1.
+- **Paragraph 1 without a number**: in čl. 25, 73, 87, 114, 124, 164, 224, 225, 244, 298, 330 and 337 the first paragraph has no "(1)"; it is st. 1, and its norms are cited on the article (`čl. 25`).
 - **References 98/15 left wrong** (read while ingesting; the linter does not see them; to be weighed in the candidate search):
   čl. 209 st. 2 tač. 4 cites 'član 3. stav 3. ZPP', and čl. 3 has two paragraphs; čl. 237 st. 5, 241 st. 2 and 247 st. 4, 5 speak of the revision 'iz stava 3.' of čl. 237
   where the party must name the legal question, which is the revision of st. 4 (st. 3 is the Supreme Court's own leave); čl. 460 (spent) cites čl. 217 st. 3, now st. 4.
 - 'Osoba'/'lice', 'dopuštena'/'dozvoljena', 'neblagovremen'/'nepravovremen' name one thing: 98/15 has its own vocabulary.
+- **Seen while extracting čl. 1–121** (unchecked, for MH-2024): čl. 74 st. 2 lets a counterclaim be filed after the preparatory hearing if 'tuženi' consents, though the defendant is the one who files it (the plaintiff seems meant);
+  čl. 52 st. 3 asks for a written, signed agreement only for 'sporazum iz stava 2.', not for the agreement of st. 1; čl. 112 st. 4 lets the court postpone ('odgoditi') a hearing of its own motion only in cases this law provides for,
+  in the article on adjournment ('odlaganje'), while the postponement is in čl. 111.
 
 ## Zakon o notarima (MH-1981)
 
