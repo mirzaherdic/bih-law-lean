@@ -2203,8 +2203,11 @@ import BihLaw.Findings.Bih1805CrossCheck
 import BihLaw.Findings.Bih1806
 import BihLaw.Findings.Bih1808
 import BihLaw.Findings.Bih1809
+import BihLaw.Findings.Bih1809CrossCheck
 import BihLaw.Findings.Bih1810
+import BihLaw.Findings.Bih1810CrossCheck
 import BihLaw.Findings.Bih1811
+import BihLaw.Findings.Bih1811CrossCheck
 import BihLaw.Findings.Bih1812
 import BihLaw.Findings.Bih1814
 import BihLaw.Findings.Bih1814CrossCheck

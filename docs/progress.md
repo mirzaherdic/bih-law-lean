@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1695 · Cross-check of BIH-1809, 1810, 1811 (Ustav HNK čl. 24, 49 vs Ustav FBiH čl. V.5, V.8, the election law and the Zakon o Vladi HNK): second formalizations made blind prove all three; certified
 - 2026-12-25 · MH-2082 · Norms of the Constitution of Srednjobosanski kanton completed: 284 (25 before), every paragraph and item covered, norms_partial removed; amendments named on the provisions they wrote; leads for the search noted for MH-2083
 - 2026-12-25 · MH-2029 · Norms of the FBiH Zakon o obligacionim odnosima, čl. 898 to 1109 (480 norms: insurance, pledge, surety, assignation, bank contracts, settlement); the act is now fully extracted (2361). Candidate search of the part filed as MH-2097.
 - 2026-12-25 · MH-1697 · Cross-check of BIH-1829, 1830, 1832 and 1834 (FBiH police officials and internal affairs laws): all four certified by a second, blind formalization

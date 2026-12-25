@@ -3,7 +3,7 @@
   "title": "Term of the deputies of the Assembly of Hercegovačko-neretvanski kanton: two years (Ustav HNK čl. 24) vs four years (Ustav Federacije BiH čl. V.5 st. 2; Izborni zakon BiH čl. 1.3a st. 2, 13.11)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "high",
   "norms": [
     {
@@ -43,11 +43,16 @@
       "quote": "Mandat općinskog vijeća, skupštine općine, gradskog vijeća, skupštine grada, odnosno kantonalne skupštine traje četiri (4) godine."
     }
   ],
-  "explanation": "Proved in MH-1334 (BihLaw.Findings.Bih1809.conflict against the federal Constitution, conflict_state against the election law; GenuineConflict). Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the deputies, and the authorities that call the elections. Witness: a deputy elected at regular elections, three years after the results were published: under čl. 24 the term ran out a year ago, under the federal Constitution and the state election law it runs for another year. The terms clash in every month of the third and fourth year; in the first two nothing collides. No amendment touched čl. 24, although the canton's Amendment IX gave municipal councillors four years (čl. 70 st. 3). Added in MH-1334: Izborni zakon čl. 13.11, which gives cantonal assemblies four years by name. Readings: (1) only the state law says from when the term runs (publication of the results); the proof counts all terms from that day, and as the Assembly meets within ten days of it another start would move the end by days only; (2) grounds of early end (Izborni zakon čl. 1.10) and dissolution (Ustav HNK čl. 38 st. 4, 5) are exceptions to all the texts. Priority: two legal orders and neither text yields; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. In practice elections follow the state law. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "explanation": "Proved in MH-1334 (BihLaw.Findings.Bih1809.conflict against the federal Constitution, conflict_state against the election law; GenuineConflict). Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the deputies, and the authorities that call the elections. Witness: a deputy elected at regular elections, three years after the results were published: under čl. 24 the term ran out a year ago, under the federal Constitution and the state election law it runs for another year. The terms clash in every month of the third and fourth year; in the first two nothing collides. No amendment touched čl. 24, although the canton's Amendment IX gave municipal councillors four years (čl. 70 st. 3). Added in MH-1334: Izborni zakon čl. 13.11, which gives cantonal assemblies four years by name. Readings: (1) only the state law says from when the term runs (publication of the results); the proof counts all terms from that day, and as the Assembly meets within ten days of it another start would move the end by days only; (2) grounds of early end (Izborni zakon čl. 1.10) and dissolution (Ustav HNK čl. 38 st. 4, 5) are exceptions to all the texts. Priority: two legal orders and neither text yields; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. In practice elections follow the state law. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed. Cross-check (MH-1695): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1809CrossCheck.conflict; conflict_election_law and conflict_election_law_assembly against čl. 1.3a st. 2 and čl. 13.11 separately). Differences, none of which removes it: (1) conduct: the first module asks whether the deputy sits in a given month (clash in the third and fourth year), the second what length the term has (24 or 48 months); the second needs no starting day; (2) the first reads čl. 13.11 together with čl. 1.3a st. 2 as one norm for regular elections, the second gives it its own norm; (3) early elections (Izborni zakon čl. 14.3 st. 4, the rest of the current term): the first keeps them out of the state norm only, the second makes them an exception to both Constitutions too. Neither Constitution says so, hence the claim is limited to deputies elected at regular elections, where both witnesses lie; (4) dissolution and the grounds of čl. 1.10 are exceptions to all norms in both; (5) the second encodes čl. V.4 as priority data and proves that the federal norm is the one to apply (federation_prevails), which does not settle the pair.",
   "found_in": "MH-1329",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1809",
-    "theorem": "BihLaw.Findings.Bih1809.conflict"
+    "theorem": "BihLaw.Findings.Bih1809.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1809CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1809CrossCheck.conflict",
+      "issue": "MH-1695"
+    }
   }
 }
