@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2799",
+  "title": "Person who stays in a park closed by an epidemic order: fined from 200 KM for breaking an order that bars access to a place (ZDK Zakon o javnom redu i miru čl. 3 st. 1 tač. 5, čl. 6 st. 1 tač. 1) vs from 100 KM for breaking an order against infectious diseases (čl. 3 st. 1 tač. 29, čl. 6 st. 1 tač. 5)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+      "article": "čl. 3 st. 1 tač. 5",
+      "quote": "ko ne postupi po naredbi ili rješenju organa vlasti kojim se zabranjuje pristup ili zadržavanje na određenom mjestu"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+      "article": "čl. 6 st. 1 tač. 1",
+      "quote": "za prekršaj iz člana 3. tačka 2., 3., 4., 5., 13., 17., 18. i 22., 27. i 28. ovog zakona novčanom kaznom od 200-500 KM ."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+      "article": "čl. 3 st. 1 tač. 29",
+      "quote": "ko ne postupi po naredbi nadležnog organa kojim se propisuju mjere za zaštitu stanovništva od zaraznih bolesti."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+      "article": "čl. 6 st. 1 tač. 5",
+      "quote": "za prekršaj iz člana 3. stav 1. tačka 29., novčanom kaznom od 100 do 500 KM."
+    }
+  ],
+  "explanation": "Who: a person who does not obey an order of the authorities. Witness: the crisis staff closes the city park because of an epidemic, and someone stays there; the police fine them 100 KM, the minimum of tač. 29. Tač. 5 does not allow a fine under 200 KM for the same act. The police may impose only the minimum by a misdemeanour order (FBiH Zakon o prekršajima čl. 54 st. 2), so they must choose between the two. Neither item is narrower: the first also covers orders made for other reasons, the second also orders that bar nobody from a place (masks, distance), so lex specialis does not decide; both stand in one act, so lex posterior is not used, though the second was added only by 10/21. The breach of one order is read as one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act'). The ranges are read as in BIH-0096: a permission to fine within one and a duty to stay within the other. Doubt: the later item was plainly written for epidemic orders and may be meant to take them out of the first; the text does not say so, and čl. 11a names the orders of both items side by side. Text: the consolidated text 12/16 with 6/17 and 10/21 applied in corpus/; no official consolidated text of the whole. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+  "found_in": "MH-1651",
+  "found_at": "2026-12-25"
+}

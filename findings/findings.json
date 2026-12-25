@@ -146106,6 +146106,559 @@
     "found_at": "2026-12-25"
   },
   {
+    "id": "BIH-2793",
+    "title": "Minimum fine for a company, a legal person, that does not keep order on its premises or stages fireworks against the rules: 100 KM (ZDK Zakon o javnom redu i miru čl. 8 st. 2, čl. 9) vs no fine for a legal person may be prescribed below 500 KM (FBiH Zakon o prekršajima čl. 22 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+        "article": "čl. 8 st. 2",
+        "quote": "Privredno društvo ili drugo pravno lice koje ne postupi po odredbama prethodnog stava kaznit će se za prekršaj novčanom kaznom od 100 do 4.000 KM."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+        "article": "čl. 9",
+        "quote": "Za prekršaj iz člana 3. tačka 23. ovog zakona pravno lice kaznit će se novčanom kaznom od 100 do 3.000 KM"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 22 st. 4",
+        "quote": "Novčana kazna za fizičko lice ne može se propisati u iznosu nižem od 30,00 KM, za odgovornu osobu u pravnom licu u iznosu nižem od 50,00 KM, za pravno lice u iznosu nižem od 500,00 KM"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 19",
+        "quote": "propisana kazna može se ublažiti tako što će se izreći kazna ispod najmanje mjere kazne propisane za taj prekršaj, ali ne ispod najmanje zakonske mjere te vrste kazne"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 12 st. 2",
+        "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 113 st. 2",
+        "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: the police or the court fining a legal person. Witness: a company that runs a café does not report a fight on its premises and is fined 100 KM. The cantonal law allows that; under the federal law a fine for a legal person cannot be below 500 KM. The two laws share the amounts from 500 KM up. The canton's other fines for legal persons (čl. 7, 7a) start at 500 KM. Čl. 22 st. 4 is worded for the legislator, but it meets the power to fine through čl. 113 st. 2 and čl. 19 (decided in MH-1285, BIH-1776). Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: the consolidated text 12/16 with 6/17 and 10/21 applied in corpus/; no official consolidated text of the whole. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+    "found_in": "MH-1651",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2794",
+    "title": "Minimum fine for a legal person that does not keep order on its premises or commits a listed public order offence: 200 KM (TK Zakon o javnom redu i miru čl. 9 st. 2, čl. 10) vs no fine for a legal person may be prescribed below 500 KM (FBiH Zakon o prekršajima čl. 22 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+        "article": "čl. 9 st. 2",
+        "quote": "Pravno lice koje ne postupi po odredbama prethodnog stava, kaznit će se za prekršaj novčanom kaznom od 200 do 2.000 KM."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+        "article": "čl. 10",
+        "quote": "pravno lice kaznit će se novčanom kaznom od 200 do 2.000 KM"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 22 st. 4",
+        "quote": "Novčana kazna za fizičko lice ne može se propisati u iznosu nižem od 30,00 KM, za odgovornu osobu u pravnom licu u iznosu nižem od 50,00 KM, za pravno lice u iznosu nižem od 500,00 KM"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 19",
+        "quote": "propisana kazna može se ublažiti tako što će se izreći kazna ispod najmanje mjere kazne propisane za taj prekršaj, ali ne ispod najmanje zakonske mjere te vrste kazne"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 12 st. 2",
+        "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 113 st. 2",
+        "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: the police or the court fining a legal person. Witness: a company makes needless noise with unloading in a public place (čl. 3 st. 1 tač. 20, with čl. 10) and is fined 200 KM. The cantonal law allows that; under the federal law a fine for a legal person cannot be below 500 KM. The two laws share the amounts from 500 KM up. The canton's other fines for legal persons (čl. 8, 8a) start at 500 KM. Čl. 22 st. 4 is worded for the legislator, but it meets the power to fine through čl. 113 st. 2 and čl. 19 (decided in MH-1285, BIH-1776). Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 9/01 with the correction 11/01 and 11/07, 14/11 and 5/21 applied in corpus/; no official consolidated text. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+    "found_in": "MH-1651",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2795",
+    "title": "Ban on the activity of a shop owner or company punished within two years for the same kind of public order offence: must be imposed (USK Zakon o javnom redu i miru čl. 14 st. 3) vs the court may impose it, on a natural person only if it finds a danger of new offences (FBiH Zakon o prekršajima čl. 32 st. 3–4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 15/10",
+        "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=153",
+        "article": "čl. 14 st. 3",
+        "quote": "tom licu će se obavezno izreći zaštitna mjera zabrane obavljanja djelatnosti u trajanju do šest mjeseci"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 32 st. 3",
+        "quote": "Sud može okrivljenom fizičkom licu zabraniti vršenje poziva, djelatnosti ili dužnosti ako je počinilo prekršaj vršeći takav poziv, djelatnost ili dužnost i ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 32 st. 4",
+        "quote": "Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 12 st. 2",
+        "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 113 st. 2",
+        "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: the misdemeanour court and a shop owner ('lice koje samostalno obavlja djelatnost') or a company. Witness: a café owner is fined for serving alcohol to a minor (čl. 7 st. 1 tač. 12), was finally punished for the same a year before, and has since changed the staff and the rules, so that the court finds no danger of new offences. The cantonal law orders the ban; the federal law does not allow it without that finding, and always leaves it to the court. Shape of BIH-1600 and BIH-1779. Left out: the responsible person, for whom čl. 32 st. 2 yields to the special law. The length 'do šest mjeseci' is no part of the conflict: the shortest ban of three months (čl. 32 st. 3) fills it in for natural persons. Doubt: čl. 28 st. 1 lets laws prescribe protective measures and čl. 30 speaks of measures 'za koje je propisano da će se izreći', which may show that the federal law reckons with mandatory ones. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 15/10, no amendment found. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+    "found_in": "MH-1651",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2796",
+    "title": "Person caught or later found after a quarrel or fight in a public place: the police may bring them before the duty judge (TK Zakon o javnom redu i miru čl. 3 st. 2) vs a suspect of a misdemeanour may be deprived of liberty and brought before the court only if identity, flight or repetition is at stake (FBiH Zakon o prekršajima čl. 17 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+        "article": "čl. 3 st. 2",
+        "quote": "Prekršioce javnog reda i mira iz člana 3. stav 1. tački 1., 2. i 3. koji su zatečeni na licu mjesta ili naknadno pronađene, ovlašteni službenici organa Ministarstva unutrašnjih poslova mogu privesti dežurnom sudiji nadležnog općinskog suda radi vođenja prekršajnog postupka protiv istih."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 17 st. 1",
+        "quote": "Policijski službenik može na zahtjev ovlaštene službene osobe lišiti slobode osobu koja je osumnjičena za prekršaj, ali je dužna takvu osobu odmah, a najkasnije u roku 12 sati, izvesti pred sud kako bi se osiguralo njeno prisustvo u sudu pod sljedećim uvjetima:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 17 st. 3",
+        "quote": "Svako lišenje slobode može biti određeno samo ako se ista svrha ne može ostvariti drugom mjerom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 113 st. 2",
+        "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: police officers in Tuzlanski kanton and a person who disturbed the peace. Witness: a resident with an identity card took part in a shouting match; the police find them at home two days later, there is no sign of flight or of a new offence. The cantonal law lets the police bring them before the duty judge; the federal law allows taking a suspect to court only where the person refuses or cannot show their identity, does not live in BiH (or lives abroad for now) and may flee, or may go on or repeat the offence, and only if nothing milder serves. Being brought ('privesti') is read as deprivation of liberty, since the person cannot leave. Doubt: the cantonal article names no such condition; it can be read as a bare power that čl. 17 limits, and then nothing collides. Against that, it gives its own conditions (three offences, caught or later found) and reaches exactly the person who is no longer at the scene. The cantonal police law (čl. 16) lets the police bring a person to police premises without an order in other cases and does not settle the point. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 9/01 with the correction 11/01 and 11/07, 14/11 and 5/21 applied in corpus/; no official consolidated text. Čl. 3 st. 2 stood in the law of 2001; 5/21 only took out 'za prekršaje'. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+    "found_in": "MH-1651",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2797",
+    "title": "Parent whose child under 14 quarrels loudly in public for want of supervision: fined 100–300 KM (ZDK Zakon o javnom redu i miru čl. 3 st. 1 tač. 25, čl. 6) vs punished as if they had committed the offence themselves, that is 50 KM (FBiH Zakon o prekršajima čl. 40 st. 7 with ZDK čl. 6 st. 1 tač. 4)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+        "article": "čl. 3 st. 1 tač. 25",
+        "quote": "roditelj, usvojilac, odnosno staralac maloljetnika koji je učinio prekršaj protiv javnog reda i mira propisan ovim zakonom, ako je izvršenje prekršaja posljedica njihovog propuštanja dužnog staranja o maloljetniku, a u mogućnosti su da takav nadzor vrše;"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+        "article": "čl. 6 st. 1 tač. 3",
+        "quote": "za prekršaj iz člana 3. tačka 8., 10., 11., 12., 19., 23., 24., 25 i 26. ovog zakona novčanom kaznom od 100- 300 KM."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+        "article": "čl. 6 st. 1 tač. 4",
+        "quote": "za prekršaj iz člana 3. tačka 1. ovog zakona novčanom kaznom od 50 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 40 st. 7",
+        "quote": "Kada je maloljetnik koji nije navršio 14 godina počinio prekršaj zbog propuštanja dužnog nadzora roditelja, usvojitelja, odnosno staratelja, a ove osobe su bile u mogućnosti da takav nadzor vrše, roditelj, usvojitelj ili staratelj maloljetnika bit će kažnjen za prekršaj kao da ga je sam učinio."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 113 st. 2",
+        "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: the parent of a child under 14. Witness: a boy of 13, left without supervision by a parent who could have watched him, shouts and quarrels in a park (čl. 3 st. 1 tač. 1). The cantonal law fines the parent 100 to 300 KM; the federal law has the parent punished for the child's offence as if it were their own, and for that offence the canton sets a fixed fine of 50 KM. No amount satisfies both. For a fight (tač. 2, 200–500 KM) the ranges meet from 200 to 300 KM only. For minors from 14 to 18 čl. 40 st. 8 lets a law fine the parent, and nothing collides. Main objection: two misdemeanours, each with its own fine (čl. 24): the neglect (tač. 25) and the child's act. The conflict rests on reading them as one: the same person, the same omission, the same consequence and the same condition ('u mogućnosti'), described by both articles. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: the consolidated text 12/16 with 6/17 and 10/21 applied in corpus/; no official consolidated text of the whole. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+    "found_in": "MH-1651",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2798",
+    "title": "Parent whose child under 14 takes part in a fight in public for want of supervision: fined from 300 KM (USK Zakon o javnom redu i miru čl. 7 st. 1 tač. 37, čl. 12 st. 3) vs punished as if they had committed the offence themselves, that is from 500 KM (FBiH Zakon o prekršajima čl. 40 st. 7 with USK čl. 12 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 15/10",
+        "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=153",
+        "article": "čl. 7 st. 1 tač. 37",
+        "quote": "Roditelj, usvojitelj ili staratelj maloljetnika koji je učinio prekršaj protiv javnog reda i mira propisan ovim zakonom, ako je izvršenje prekršaja posljedica njihovog propuštanja dužnog staranja o maloljetniku, a u mogućnosti su da takav nadzor vrše"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 15/10",
+        "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=153",
+        "article": "čl. 12 st. 3",
+        "quote": "Za prekršaj iz člana 7. stav (1) tačka 4, 7, 8, 9, 10, 11, 16, 17, 18, 24, 26, 31, 32, 37. i 38. novčanom kaznom od 300 do 700 KM."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 15/10",
+        "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=153",
+        "article": "čl. 12 st. 5",
+        "quote": "Za prekršaj iz člana 7. stav (1) tačke 2, 5, 6, 13, 15, 19, 23. i 30. novčanom kaznom od 500 do 1.200 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 40 st. 7",
+        "quote": "Kada je maloljetnik koji nije navršio 14 godina počinio prekršaj zbog propuštanja dužnog nadzora roditelja, usvojitelja, odnosno staratelja, a ove osobe su bile u mogućnosti da takav nadzor vrše, roditelj, usvojitelj ili staratelj maloljetnika bit će kažnjen za prekršaj kao da ga je sam učinio."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 113 st. 2",
+        "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: the parent of a child under 14. Witness: a girl of 13, left without supervision by a parent who could have watched her, joins a fight in the street (čl. 7 st. 1 tač. 2); the parent is fined 1.000 KM. The federal law has the parent punished for the child's offence as if it were their own, so within 500 to 1.200 KM; the cantonal law keeps the parent's fine at 300 to 700 KM. The ranges meet from 500 to 700 KM, so this is what one allows and the other forbids; for a quarrel (tač. 1, 100–300 KM) they meet at 300 KM only. For minors from 14 to 18 čl. 40 st. 8 lets a law fine the parent, and nothing collides. Main objection: two misdemeanours, each with its own fine (čl. 24): the neglect (tač. 37) and the child's act. The conflict rests on reading them as one: the same person, the same omission, the same consequence and the same condition ('u mogućnosti'), described by both articles. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 15/10, no amendment found. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+    "found_in": "MH-1651",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2799",
+    "title": "Person who stays in a park closed by an epidemic order: fined from 200 KM for breaking an order that bars access to a place (ZDK Zakon o javnom redu i miru čl. 3 st. 1 tač. 5, čl. 6 st. 1 tač. 1) vs from 100 KM for breaking an order against infectious diseases (čl. 3 st. 1 tač. 29, čl. 6 st. 1 tač. 5)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+        "article": "čl. 3 st. 1 tač. 5",
+        "quote": "ko ne postupi po naredbi ili rješenju organa vlasti kojim se zabranjuje pristup ili zadržavanje na određenom mjestu"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+        "article": "čl. 6 st. 1 tač. 1",
+        "quote": "za prekršaj iz člana 3. tačka 2., 3., 4., 5., 13., 17., 18. i 22., 27. i 28. ovog zakona novčanom kaznom od 200-500 KM ."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+        "article": "čl. 3 st. 1 tač. 29",
+        "quote": "ko ne postupi po naredbi nadležnog organa kojim se propisuju mjere za zaštitu stanovništva od zaraznih bolesti."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+        "article": "čl. 6 st. 1 tač. 5",
+        "quote": "za prekršaj iz člana 3. stav 1. tačka 29., novčanom kaznom od 100 do 500 KM."
+      }
+    ],
+    "explanation": "Who: a person who does not obey an order of the authorities. Witness: the crisis staff closes the city park because of an epidemic, and someone stays there; the police fine them 100 KM, the minimum of tač. 29. Tač. 5 does not allow a fine under 200 KM for the same act. The police may impose only the minimum by a misdemeanour order (FBiH Zakon o prekršajima čl. 54 st. 2), so they must choose between the two. Neither item is narrower: the first also covers orders made for other reasons, the second also orders that bar nobody from a place (masks, distance), so lex specialis does not decide; both stand in one act, so lex posterior is not used, though the second was added only by 10/21. The breach of one order is read as one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act'). The ranges are read as in BIH-0096: a permission to fine within one and a duty to stay within the other. Doubt: the later item was plainly written for epidemic orders and may be meant to take them out of the first; the text does not say so, and čl. 11a names the orders of both items side by side. Text: the consolidated text 12/16 with 6/17 and 10/21 applied in corpus/; no official consolidated text of the whole. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+    "found_in": "MH-1651",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2800",
+    "title": "Person who stays in a park closed by an epidemic order: fined up to 1.500 KM for breaking an order that bars access to a place (TK Zakon o javnom redu i miru čl. 3 st. 1 tač. 5, čl. 7 st. 1 tač. 3) vs at most 500 KM for breaking an order against infectious diseases (čl. 3 st. 1 tač. 34, čl. 7 st. 1 tač. 4)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+        "article": "čl. 3 st. 1 tač. 5",
+        "quote": "ko ne postupi po naredbi ili rješenju organa vlasti kojim se zabranjuje pristup ili zadržavanje na određenom mjestu"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+        "article": "čl. 7 st. 1 tač. 3",
+        "quote": "za prekršaj iz člana 3. stav 1. od tačke 2. do 19., od tačke 25. do 28. i tačke 32. ovog zakona, novčanom kaznom od 150,00 do 1.500,00 KM."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+        "article": "čl. 3 st. 1 tač. 34",
+        "quote": "ko ne postupi po naredbi nadležnog organa kojom se propisuju mjere za zaštitu stanovništva od zaraznih bolesti."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+        "article": "čl. 7 st. 1 tač. 4",
+        "quote": "za prekršaj iz članka 3. stavak 1. točka 34., novčanom kaznom od 100,00 do 500,00 KM."
+      }
+    ],
+    "explanation": "Who: a person who does not obey an order of the authorities. Witness: the crisis staff closes the city park because of an epidemic, and someone stays there; the court fines them 1.000 KM. Tač. 5 allows that; for the same act tač. 34 allows at most 500 KM. The minimum fines differ too (150 and 100 KM), and the police may impose only the minimum by a misdemeanour order (FBiH Zakon o prekršajima čl. 54 st. 2). Neither item is narrower: the first also covers orders made for other reasons, the second also orders that bar nobody from a place (masks, distance), so lex specialis does not decide; both stand in one act, so lex posterior is not used, though the second was added only by 5/21. The breach of one order is read as one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act'). The ranges are read as in BIH-0096: a permission to fine within one and a duty to stay within the other. Doubt: the later item was plainly written for epidemic orders and may be meant to take them out of the first; the text does not say so, and čl. 13a names the orders of both items side by side. Text: 9/01 with the correction 11/01 and 11/07, 14/11 and 5/21 applied in corpus/; no official consolidated text. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+    "found_in": "MH-1651",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2801",
+    "title": "Drunk person who shouts and quarrels in a public place: a fixed fine of 100 KM (TK Zakon o javnom redu i miru čl. 3 st. 1 tač. 1, čl. 7 st. 1 tač. 1) vs 150–1.500 KM for whoever gets drunk so that public order is disturbed (čl. 3 st. 1 tač. 15, čl. 7 st. 1 tač. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+        "article": "čl. 3 st. 1 tač. 1",
+        "quote": "ko na javnom mjestu narušava javni red i mir svađom, vikom ili drskim ponašanjem;"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+        "article": "čl. 7 st. 1 tač. 1",
+        "quote": "za prekršaj iz člana 3. stav 1. tačke 1. i 30. ovog zakona, novčanom kaznom od 100,00 KM"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+        "article": "čl. 3 st. 1 tač. 15",
+        "quote": "ko konzumirajući alkohol dovede sebe u pijano stanje, usljed koga dolazi do narušavanja javnog reda i mira;"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+        "article": "čl. 7 st. 1 tač. 3",
+        "quote": "za prekršaj iz člana 3. stav 1. od tačke 2. do 19., od tačke 25. do 28. i tačke 32. ovog zakona, novčanom kaznom od 150,00 do 1.500,00 KM."
+      }
+    ],
+    "explanation": "Who: a person who has drunk too much. Witness: they shout and quarrel in front of a café because they are drunk. Tač. 1 punishes the quarrel with exactly 100 KM; tač. 15 punishes the drunkenness that led to the disturbance with at least 150 KM. No amount satisfies both. Neither item is narrower: tač. 1 needs a public place and certain ways of disturbing and covers sober people; tač. 15 needs drunkenness and covers any disturbance anywhere. One act, so no lex posterior. Main objection: two misdemeanours, getting drunk and quarrelling, each with its own fine (FBiH Zakon o prekršajima čl. 24), and then nothing collides. The conflict rests on reading them as one: both items punish the same disturbance of the peace by the same person, and drunkenness alone is not punished. A second objection: tač. 15 may be meant as the graver form for drunk people; its words do not refer to tač. 1. Mitigation (čl. 19) could lower the 150 KM, so the witness has no mitigating circumstances. Text: 9/01 with the correction 11/01 and 11/07, 14/11 and 5/21 applied in corpus/; no official consolidated text. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+    "found_in": "MH-1651",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2802",
+    "title": "Expulsion of a foreigner from the territory of Zeničko-dobojski kanton for six months to three years for a public order offence: a protective measure of cantonal law (ZDK Zakon o javnom redu i miru čl. 10 st. 2) vs the regulation of immigration, a competence of the institutions of BiH (Ustav BiH čl. III st. 1 tač. f)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o javnom redu i miru",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+        "article": "čl. 10 st. 2",
+        "quote": "Za prekršaje iz člana 3. stav 1. ovog zakona strancu se može izreći i zaštitna mjera udaljenje stranca sa teritorije Kantona u trajanju od šest mjeseci do tri godine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. III st. 1 tač. f",
+        "quote": "Politika i regulisanje pitanja imigracije, izbjeglica i azila."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o strancima",
+        "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+        "article": "čl. 8 st. 2",
+        "quote": "Stranci koji zakonito borave u BiH pod uslovima propisanim ovim zakonom uživaju pravo na slobodu kretanja u BiH i slobodan izbor mjesta boravka, ako nije drugačije određeno ovim ili drugim zakonom u posebnim oblastima iz razloga javnog interesa u demokratskom društvu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. III.2 tač. f",
+        "quote": "provođenje zakona i drugih propisa o državljanstvu i putnim ispravama državljana Bosne i Hercegovine sa teritorije Federacije, i o boravku i kretanju stranaca"
+      }
+    ],
+    "explanation": "Who: a foreigner who lawfully lives in the canton and commits any offence of čl. 3, down to a loud quarrel fined 50 KM. The court may order them out of the canton for up to three years, also where they have a residence permit and a home there. The state law on foreigners regulates their stay, movement and removal: free movement and choice of residence (čl. 8 st. 2), removal by a decision of the state Service for Foreigners' Affairs on listed grounds (čl. 105, 106), among them that the foreigner is registered as a repeat misdemeanour offender (čl. 106 st. 1 tač. m), restriction of movement to a place as a form of supervision (čl. 118). The Constitution of BiH gives the regulation of immigration to the state, and the Constitution of the Federation leaves the Federation and the cantons to carry out the rules on the stay and movement of foreigners. Doubts: (1) čl. 8 st. 1 to 3 of the state law allow limits by 'another law' in the interest of public order, and the text does not say that it must be a state law, so no conflict with that article is claimed; (2) the measure may be seen as a misdemeanour sanction and not as a matter of immigration. The FBiH Zakon o prekršajima does not exclude it: čl. 28 st. 3 lets laws add kinds of measures that the authorities carry out themselves. A competence finding stays a candidate. Text: the consolidated text 12/16 with 6/17 and 10/21 applied in corpus/; no official consolidated text of the whole. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+    "found_in": "MH-1651",
+    "found_at": "2026-12-25"
+  },
+  {
     "id": "BIH-2803",
     "title": "Import of a veterinary medicine with a permit of the state Veterinary Office but without the federal Ministry's consent: allowed (FBiH law on veterinary medicines čl. 44) vs fined 5,000 to 15,000 KM (čl. 58 st. 1 item 8)",
     "kind": "permission_conflict",

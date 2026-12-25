@@ -1,0 +1,196 @@
+{
+ "issue": "MH-1651",
+ "kind": "sweep",
+ "title": "Find candidates: public order laws of Unsko-sanski, Zeničko-dobojski and Tuzlanski kanton, within themselves and against the FBiH misdemeanour law and Krivični zakon",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "2760355a25eaf2e42f6eed1d55bf5a50adbf23bfa4aaf8d56bfdc10081d49e26",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "dd91cdf140911a872d534f6ebc6a5f8e71962c57ec4534694627ef97525baf2f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "7dc833e59ac5c8db8e096fb04bd36925aa521dfdb5cbdb126598269f290ae210",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK čl. 1–20 (all)",
+     "ZDK čl. 1–13 (all)",
+     "TK čl. 1–16 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1651-public-order.md"
+    ],
+    "note": "The three acts read whole, each within itself, against the FBiH misdemeanour law, the KZ offences for the same conduct, the weapons law of the same canton (shooting in public) and the state rules on foreigners. Dropped pairs with reasons in the leads file.",
+    "findings": [
+     "BIH-2793",
+     "BIH-2794",
+     "BIH-2795",
+     "BIH-2796",
+     "BIH-2797",
+     "BIH-2798",
+     "BIH-2799",
+     "BIH-2800",
+     "BIH-2801",
+     "BIH-2802"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK čl. 1–20 (all)",
+     "ZDK čl. 1–13 (all)",
+     "TK čl. 1–16 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1651-public-order.md"
+    ],
+    "note": "Who is fined for which item is finite, but the item and its range stand in different articles and the pairs turn on facts of the act (public place, drunkenness, kind of order). No finite type was written. Not searched by the tool; read by hand under semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK čl. 7 st. 1 tač. 35, 36, čl. 12–14",
+     "ZDK čl. 3 st. 1 tač. 26, čl. 6–10",
+     "TK čl. 7–11"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1651-public-order.md"
+    ],
+    "note": "Ranges of fines and durations of bans bound the sanction itself; their limits stand in another act, where a schedule takes one act. The two age bands (USK) have their fines in another article. triage.py names one eligible group (ZDK čl. 10, periods), whose two periods belong to different measures. Not searched by the tool; read by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 1–20 (all)",
+     "ZDK čl. 1–13 (all)",
+     "TK čl. 1–16 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1651-public-order.md"
+    ],
+    "note": "Every condition and in-text reference read. TK čl. 10 with item 14 (a legal person taking drugs) is not dead: a legal person answers for acts done for its benefit.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 1–20 (all)",
+     "ZDK čl. 1–13 (all)",
+     "TK čl. 1–16 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1651-public-order.md"
+    ],
+    "note": "The duties with time limits: report of an event (5, 15, 8 days), service of a ban (ZDK 7 days, TK 48 hours), 48 hours to appeal (USK). A late report does not make the service of a ban impossible: the time limits the power to ban.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 2, 3, 6",
+     "ZDK čl. 2, 3a",
+     "TK čl. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1651-public-order.md"
+    ],
+    "note": "definitions.py: 8 definitions, no circle, no two definitions of one term. It finds none of TK; its three terms in čl. 2 and USK čl. 6 items a), b), f), h), i) were read by hand: one definition each.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-javnom-redu-i-miru corpus/canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru corpus/canton-tuzlanski/zakon-o-javnom-redu-i-miru"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 1–20 (all)",
+     "TK čl. 1–16 (all)",
+     "ZDK čl. 2–13"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1651-public-order.md"
+    ],
+    "note": "The subjects named in čl. 1 (offences, fireworks, voluntary contributions) read against the articles. Appeals and durations left out are supplied by the FBiH laws on administrative procedure and misdemeanours."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZDK čl. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1651-public-order.md"
+    ],
+    "note": "Čl. 1 names conditions and procedure for public gatherings and no article has them. Not decided: the law on public gatherings that applies in the canton is not in corpus/."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 17, 19, 20",
+     "ZDK čl. 13",
+     "TK čl. 15, 16"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1651-public-order.md"
+    ],
+    "note": "One version each, with one set of dates; the earlier laws ended. Against the FBiH misdemeanour law of 2014 all three are earlier or were amended later; both govern today. The weapons laws of USK (2021) and TK (2025) are later than the public order laws and prevail on shooting in public.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK čl. 1–20 (all)",
+     "ZDK čl. 1–13 (all)",
+     "TK čl. 1–16 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1651-public-order.md"
+    ],
+    "note": "No duties on parts of one whole (quotas, shares, composition)."
+   }
+  ]
+ }
+}

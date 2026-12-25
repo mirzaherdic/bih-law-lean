@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2800",
+  "title": "Person who stays in a park closed by an epidemic order: fined up to 1.500 KM for breaking an order that bars access to a place (TK Zakon o javnom redu i miru čl. 3 st. 1 tač. 5, čl. 7 st. 1 tač. 3) vs at most 500 KM for breaking an order against infectious diseases (čl. 3 st. 1 tač. 34, čl. 7 st. 1 tač. 4)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+      "article": "čl. 3 st. 1 tač. 5",
+      "quote": "ko ne postupi po naredbi ili rješenju organa vlasti kojim se zabranjuje pristup ili zadržavanje na određenom mjestu"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+      "article": "čl. 7 st. 1 tač. 3",
+      "quote": "za prekršaj iz člana 3. stav 1. od tačke 2. do 19., od tačke 25. do 28. i tačke 32. ovog zakona, novčanom kaznom od 150,00 do 1.500,00 KM."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+      "article": "čl. 3 st. 1 tač. 34",
+      "quote": "ko ne postupi po naredbi nadležnog organa kojom se propisuju mjere za zaštitu stanovništva od zaraznih bolesti."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+      "article": "čl. 7 st. 1 tač. 4",
+      "quote": "za prekršaj iz članka 3. stavak 1. točka 34., novčanom kaznom od 100,00 do 500,00 KM."
+    }
+  ],
+  "explanation": "Who: a person who does not obey an order of the authorities. Witness: the crisis staff closes the city park because of an epidemic, and someone stays there; the court fines them 1.000 KM. Tač. 5 allows that; for the same act tač. 34 allows at most 500 KM. The minimum fines differ too (150 and 100 KM), and the police may impose only the minimum by a misdemeanour order (FBiH Zakon o prekršajima čl. 54 st. 2). Neither item is narrower: the first also covers orders made for other reasons, the second also orders that bar nobody from a place (masks, distance), so lex specialis does not decide; both stand in one act, so lex posterior is not used, though the second was added only by 5/21. The breach of one order is read as one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act'). The ranges are read as in BIH-0096: a permission to fine within one and a duty to stay within the other. Doubt: the later item was plainly written for epidemic orders and may be meant to take them out of the first; the text does not say so, and čl. 13a names the orders of both items side by side. Text: 9/01 with the correction 11/01 and 11/07, 14/11 and 5/21 applied in corpus/; no official consolidated text. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+  "found_in": "MH-1651",
+  "found_at": "2026-12-25"
+}

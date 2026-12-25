@@ -1,0 +1,67 @@
+{
+  "id": "BIH-2793",
+  "title": "Minimum fine for a company, a legal person, that does not keep order on its premises or stages fireworks against the rules: 100 KM (ZDK Zakon o javnom redu i miru čl. 8 st. 2, čl. 9) vs no fine for a legal person may be prescribed below 500 KM (FBiH Zakon o prekršajima čl. 22 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+      "article": "čl. 8 st. 2",
+      "quote": "Privredno društvo ili drugo pravno lice koje ne postupi po odredbama prethodnog stava kaznit će se za prekršaj novčanom kaznom od 100 do 4.000 KM."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+      "article": "čl. 9",
+      "quote": "Za prekršaj iz člana 3. tačka 23. ovog zakona pravno lice kaznit će se novčanom kaznom od 100 do 3.000 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 22 st. 4",
+      "quote": "Novčana kazna za fizičko lice ne može se propisati u iznosu nižem od 30,00 KM, za odgovornu osobu u pravnom licu u iznosu nižem od 50,00 KM, za pravno lice u iznosu nižem od 500,00 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 19",
+      "quote": "propisana kazna može se ublažiti tako što će se izreći kazna ispod najmanje mjere kazne propisane za taj prekršaj, ali ne ispod najmanje zakonske mjere te vrste kazne"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 12 st. 2",
+      "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 113 st. 2",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the police or the court fining a legal person. Witness: a company that runs a café does not report a fight on its premises and is fined 100 KM. The cantonal law allows that; under the federal law a fine for a legal person cannot be below 500 KM. The two laws share the amounts from 500 KM up. The canton's other fines for legal persons (čl. 7, 7a) start at 500 KM. Čl. 22 st. 4 is worded for the legislator, but it meets the power to fine through čl. 113 st. 2 and čl. 19 (decided in MH-1285, BIH-1776). Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: the consolidated text 12/16 with 6/17 and 10/21 applied in corpus/; no official consolidated text of the whole. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+  "found_in": "MH-1651",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2796",
+  "title": "Person caught or later found after a quarrel or fight in a public place: the police may bring them before the duty judge (TK Zakon o javnom redu i miru čl. 3 st. 2) vs a suspect of a misdemeanour may be deprived of liberty and brought before the court only if identity, flight or repetition is at stake (FBiH Zakon o prekršajima čl. 17 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službene novine Tuzlanskog kantona 9/01, 11/01, 11/07, 14/11, 5/21",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-javni-red-mir-TK/Zakon%20o%20javnom%20redu%20i%20miru%20TK%209%2001.pdf",
+      "article": "čl. 3 st. 2",
+      "quote": "Prekršioce javnog reda i mira iz člana 3. stav 1. tački 1., 2. i 3. koji su zatečeni na licu mjesta ili naknadno pronađene, ovlašteni službenici organa Ministarstva unutrašnjih poslova mogu privesti dežurnom sudiji nadležnog općinskog suda radi vođenja prekršajnog postupka protiv istih."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 17 st. 1",
+      "quote": "Policijski službenik može na zahtjev ovlaštene službene osobe lišiti slobode osobu koja je osumnjičena za prekršaj, ali je dužna takvu osobu odmah, a najkasnije u roku 12 sati, izvesti pred sud kako bi se osiguralo njeno prisustvo u sudu pod sljedećim uvjetima:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 17 st. 3",
+      "quote": "Svako lišenje slobode može biti određeno samo ako se ista svrha ne može ostvariti drugom mjerom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 113 st. 2",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: police officers in Tuzlanski kanton and a person who disturbed the peace. Witness: a resident with an identity card took part in a shouting match; the police find them at home two days later, there is no sign of flight or of a new offence. The cantonal law lets the police bring them before the duty judge; the federal law allows taking a suspect to court only where the person refuses or cannot show their identity, does not live in BiH (or lives abroad for now) and may flee, or may go on or repeat the offence, and only if nothing milder serves. Being brought ('privesti') is read as deprivation of liberty, since the person cannot leave. Doubt: the cantonal article names no such condition; it can be read as a bare power that čl. 17 limits, and then nothing collides. Against that, it gives its own conditions (three offences, caught or later found) and reaches exactly the person who is no longer at the scene. The cantonal police law (čl. 16) lets the police bring a person to police premises without an order in other cases and does not settle the point. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 9/01 with the correction 11/01 and 11/07, 14/11 and 5/21 applied in corpus/; no official consolidated text. Čl. 3 st. 2 stood in the law of 2001; 5/21 only took out 'za prekršaje'. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+  "found_in": "MH-1651",
+  "found_at": "2026-12-25"
+}

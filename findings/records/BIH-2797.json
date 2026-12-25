@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2797",
+  "title": "Parent whose child under 14 quarrels loudly in public for want of supervision: fined 100–300 KM (ZDK Zakon o javnom redu i miru čl. 3 st. 1 tač. 25, čl. 6) vs punished as if they had committed the offence themselves, that is 50 KM (FBiH Zakon o prekršajima čl. 40 st. 7 with ZDK čl. 6 st. 1 tač. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+      "article": "čl. 3 st. 1 tač. 25",
+      "quote": "roditelj, usvojilac, odnosno staralac maloljetnika koji je učinio prekršaj protiv javnog reda i mira propisan ovim zakonom, ako je izvršenje prekršaja posljedica njihovog propuštanja dužnog staranja o maloljetniku, a u mogućnosti su da takav nadzor vrše;"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+      "article": "čl. 6 st. 1 tač. 3",
+      "quote": "za prekršaj iz člana 3. tačka 8., 10., 11., 12., 19., 23., 24., 25 i 26. ovog zakona novčanom kaznom od 100- 300 KM."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/16 – prečišćeni tekst, 6/17, 10/21",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7405",
+      "article": "čl. 6 st. 1 tač. 4",
+      "quote": "za prekršaj iz člana 3. tačka 1. ovog zakona novčanom kaznom od 50 KM."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 40 st. 7",
+      "quote": "Kada je maloljetnik koji nije navršio 14 godina počinio prekršaj zbog propuštanja dužnog nadzora roditelja, usvojitelja, odnosno staratelja, a ove osobe su bile u mogućnosti da takav nadzor vrše, roditelj, usvojitelj ili staratelj maloljetnika bit će kažnjen za prekršaj kao da ga je sam učinio."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 113 st. 2",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the parent of a child under 14. Witness: a boy of 13, left without supervision by a parent who could have watched him, shouts and quarrels in a park (čl. 3 st. 1 tač. 1). The cantonal law fines the parent 100 to 300 KM; the federal law has the parent punished for the child's offence as if it were their own, and for that offence the canton sets a fixed fine of 50 KM. No amount satisfies both. For a fight (tač. 2, 200–500 KM) the ranges meet from 200 to 300 KM only. For minors from 14 to 18 čl. 40 st. 8 lets a law fine the parent, and nothing collides. Main objection: two misdemeanours, each with its own fine (čl. 24): the neglect (tač. 25) and the child's act. The conflict rests on reading them as one: the same person, the same omission, the same consequence and the same condition ('u mogućnosti'), described by both articles. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: the consolidated text 12/16 with 6/17 and 10/21 applied in corpus/; no official consolidated text of the whole. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+  "found_in": "MH-1651",
+  "found_at": "2026-12-25"
+}

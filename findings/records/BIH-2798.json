@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2798",
+  "title": "Parent whose child under 14 takes part in a fight in public for want of supervision: fined from 300 KM (USK Zakon o javnom redu i miru čl. 7 st. 1 tač. 37, čl. 12 st. 3) vs punished as if they had committed the offence themselves, that is from 500 KM (FBiH Zakon o prekršajima čl. 40 st. 7 with USK čl. 12 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 15/10",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=153",
+      "article": "čl. 7 st. 1 tač. 37",
+      "quote": "Roditelj, usvojitelj ili staratelj maloljetnika koji je učinio prekršaj protiv javnog reda i mira propisan ovim zakonom, ako je izvršenje prekršaja posljedica njihovog propuštanja dužnog staranja o maloljetniku, a u mogućnosti su da takav nadzor vrše"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 15/10",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=153",
+      "article": "čl. 12 st. 3",
+      "quote": "Za prekršaj iz člana 7. stav (1) tačka 4, 7, 8, 9, 10, 11, 16, 17, 18, 24, 26, 31, 32, 37. i 38. novčanom kaznom od 300 do 700 KM."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 15/10",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=153",
+      "article": "čl. 12 st. 5",
+      "quote": "Za prekršaj iz člana 7. stav (1) tačke 2, 5, 6, 13, 15, 19, 23. i 30. novčanom kaznom od 500 do 1.200 KM."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 40 st. 7",
+      "quote": "Kada je maloljetnik koji nije navršio 14 godina počinio prekršaj zbog propuštanja dužnog nadzora roditelja, usvojitelja, odnosno staratelja, a ove osobe su bile u mogućnosti da takav nadzor vrše, roditelj, usvojitelj ili staratelj maloljetnika bit će kažnjen za prekršaj kao da ga je sam učinio."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 113 st. 2",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the parent of a child under 14. Witness: a girl of 13, left without supervision by a parent who could have watched her, joins a fight in the street (čl. 7 st. 1 tač. 2); the parent is fined 1.000 KM. The federal law has the parent punished for the child's offence as if it were their own, so within 500 to 1.200 KM; the cantonal law keeps the parent's fine at 300 to 700 KM. The ranges meet from 500 to 700 KM, so this is what one allows and the other forbids; for a quarrel (tač. 1, 100–300 KM) they meet at 300 KM only. For minors from 14 to 18 čl. 40 st. 8 lets a law fine the parent, and nothing collides. Main objection: two misdemeanours, each with its own fine (čl. 24): the neglect (tač. 37) and the child's act. The conflict rests on reading them as one: the same person, the same omission, the same consequence and the same condition ('u mogućnosti'), described by both articles. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 15/10, no amendment found. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+  "found_in": "MH-1651",
+  "found_at": "2026-12-25"
+}
