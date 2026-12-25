@@ -22,3 +22,17 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `prison_months_min_exclusive`, `arrears_months`, `arrears_months_min_exclusive`, `traineeship_years_max`, `extension_years_max`, `exam_years_max`,
   `limitation_years`, `limitation_years_max`, `limitation_multiplier`, `deletion_years`, `deletion_multiplier`, `ban_min_months`, `ban_max_years`,
   `term_years`, `notice_days_min`, `notice_months_min`.
+- Laws on notaries (MH-2020, the FBiH Zakon o notarima 45/02) use `notary (notar)`, `deputy notary (zamjenik notara)`, `acting notary (vršilac dužnosti notara)`,
+  `notarial assistant (notarski pomoćnik)`, `professional associate (stručni saradnik)`, `Notary Chamber (Notarska komora)`, `cantonal administrative authority
+  (kantonalni organ za upravu)` and, where the text names its head, `head of the cantonal administrative authority (rukovodilac …)`, `Federal Ministry of Justice`,
+  `Federal Minister of Justice`, `examination commission (ispitna komisija)` with its president and secretary, `exam candidate (kandidat)`, `candidate for notary`,
+  `candidate for notarial assistant`, `first-instance` / `second-instance disciplinary panel of the Notary Chamber (…)`, and `party`, `witness`, `interpreter`,
+  `enforcement creditor`, `enforcement debtor`. A passive provision names the body that acts, with the condition "the text names no actor".
+- **Kinds of notarial document are kept apart**: `notarial deed` (notarska obrada), `authentication` (ovjera) and `certificate` (potvrda); the `original` (izvornik), its
+  `engrossment` (otpravak) and a `copy` (prepis). Compare form requirements only within one kind.
+- **Ways of stopping of a notary**: the service `ends` (prestanak), the notary is `removed` (razrješenje), or is `suspended temporarily` (privremeno udaljenje).
+  Conditions for appointment are obligations of the candidate; breaches of official duty are prohibitions for the notary; "samo ako / samo" is a prohibition of the rest.
+- Further value keys: `transitional_period_years`, `count_tasks`, `task_hours`, `count_subjects`, `count_members`, `count_witnesses`, `grade_min`, `grade_max`, `grade_pass_min`,
+  `decimal_places_max`, `duration_hours_max`, `duration_years_min`, `break_hours`, `waiting_months`, `absence_weeks_min_exclusive`, `absence_weeks_max_exclusive`,
+  `absence_months_min_exclusive`, `term_months_max`, `extension_months_max`, `prison_months_max`, `interval_years`, `in_force` (an ISO date reckoned from the `published`
+  day), `delay_months` (application that many months after entry into force).

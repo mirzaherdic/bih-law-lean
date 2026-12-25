@@ -34,9 +34,15 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-prof
 
 ## Zakon o notarima (MH-1981)
 
-`corpus/fbih/zakon-o-notarima` (45/02, with U-15/10 of 30/16): 135 articles; norms: MH-2020; search: MH-2025.
+`corpus/fbih/zakon-o-notarima` (45/02, with U-15/10 of 30/16): 135 articles; 533 norms (MH-2020), every paragraph linked; search: MH-2025.
 
 - **Čl. 27 and 73 have no text and čl. 6 st. 2 reads '(ne primjenjuje se)'**: the Constitutional Court found them unconstitutional. The number and seats of notaries and the
   list of transactions that need a notarial deed therefore have no rule in this law; laws that ask for a deed on their own terms are not touched by it.
 - Paragraphs have no numbers (except čl. 48) and are counted by position.
-- **Possible wrong reference**: čl. 95 st. 2 and čl. 97 st. 1 send the check of identity to čl. 83 (calling witnesses); čl. 82 regulates it.
+- **Possible wrong reference**: čl. 95 st. 2, čl. 97 st. 1 and čl. 111 st. 5 send the check of identity to čl. 83 (calling witnesses); čl. 82 regulates it. The norms cite čl. 83 as printed
+  and carry the doubt in `conditions`.
+- **The oath in čl. 30** is an entry of its own (st. 4 by position), but the law does not count it: 'stava 4.' in čl. 30 st. 6 means the proof of the office, seal and insurance (st. 5 by
+  position), and 'stavu 5. člana 30.' in čl. 31 st. 1 tač. 5 the time for beginning work (st. 6 by position). The norms use the positions and say so.
+- Items printed "1." have no `tač.` form here: each is a further norm on its paragraph, with "(item N)" in `action`.
+- čl. 6 st. 1 is a transitional rule for eight years from entry into force (28. 9. 2002); its norm has the period in `values`.
+- Leads noticed while reading: `documentation/leads/mh-2020-notaries.md`.
