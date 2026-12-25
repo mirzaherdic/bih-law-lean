@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1643 · Norms of the USK Zakon o oružju i municiji (15/21, 16/22): 747 norms, all 93 articles, every paragraph and list item linked; leads for MH-1650 in documentation/leads/mh-1643-weapons-usk.md
 - 2026-12-25 · MH-1639 · Ingested the FBiH laws on veterinary medicines (15/98, 70/08; 66 articles) and on secondary raw materials (35/98, 109/12, 15/16; 18 articles), amendments applied, no linter entries. Norms: MH-1657; candidate search: MH-1658.
 - 2026-12-25 · MH-1630 · Norms of the FBiH laws on air (72/24: 399) and noise (110/12: 144, the limits of its tables included, compared with the source pictures); every paragraph and item read; no lint entry; leads in documentation/leads/mh-1630-air-and-noise.md for the candidate search MH-1640
 - 2026-12-25 · MH-1644 · Norms of the Zeničko-dobojski weapons law (9/13, 1/14, 13/18): 485 norms, all 76 articles, every paragraph and item linked; conventions for weapons laws; leads for MH-1650

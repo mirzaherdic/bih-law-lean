@@ -101,3 +101,17 @@ Acts: `canton-unsko-sanski/zakon-o-lokalnoj-samoupravi-unsko-sanskog-kantona`
   čl. 45 st. 3; čl. 41 st. 1 (legal person by entry in the Register) against 49/06 čl. 27; čl. 50 st. 3 and 27 st. 1 item đ) (the mayor alone adopts the rulebook) against
   35/05 as in MH-1354; čl. 27 st. 1 item e) and 76 against the cantonal civil service law (14/17); čl. 12 st. 3 item j) against the primary education law.
 - **Candidate search** done in MH-1380: `documentation/leads/mh-1380-local-self-government.md` says what became of each lead.
+
+## Zakon o oružju i municiji Unsko-sanskog kantona (MH-1643)
+
+Acts: `canton-unsko-sanski/zakon-o-oruzju-i-municiji-unsko-sanskog-kantona`
+
+- **Conventions**: `corpus/conventions/weapons.md`. All 93 articles are extracted; there is no review record.
+- **Amended provisions** (16/22, in force 31. 5. 2022) say so in `conditions`: čl. 24 st. 1 and 8, 32 st. 6, 52 st. 2, 74 to 76, 78 st. 2, 81 st. 3 and 10. The fines of čl. 74 to 76 name the earlier range there.
+- **Citing.** Čl. 77 st. 1 runs past 'z)': items aa), bb), cc) are norms `#cl-77-1`, `.2`, `.3`, the item named in `action`. The definition of 'ručno borbeno oružje', printed without a number, is `#cl-2-ta.22`,
+  so the norm numbers after `.17` do not follow the printed sub-item numbers (18) was deleted.
+- **Wrong references kept as printed**: čl. 30 st. 4 ('člana 8. stav (7) ovog člana'), 44 st. 5 ('iz člana (7) ovog zakona'), 78 st. 2 (deleted item e)), 81 st. 4 (request 'iz stava (1)', it is in st. 3),
+  82 tač. j (čl. 52 st. 4, deleted by 16/22). The norms say so where it matters to the reading.
+- **Readings.** Čl. 55 st. 4 joins its two grounds of refusal by 'i'. Čl. 73 st. 1 tač. g and h: 'bez odobrenja' is read with both conducts before it. Čl. 24 st. 3 'u roku od 15 dana prije datuma isteka' is read as
+  the 15 days before expiry; whether an earlier request is allowed is open.
+- **Leads**: `documentation/leads/mh-1643-weapons-usk.md` (for MH-1650).

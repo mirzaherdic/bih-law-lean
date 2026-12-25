@@ -167,6 +167,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Value keys besides deadlines and fines (MH-1634) | `conventions/veterinary.md` |
 | Lists (MH-1634) | `conventions/veterinary.md` |
 | Cantonal weapons laws (MH-1644, the ZDK Zakon o nabavljanju, držanju i nošenju oružja i municije 9/13, 1/14, 13/18) | `conventions/weapons.md` |
+| USK weapons law (MH-1643, the Zakon o oružju i municiji Unsko-sanskog kantona 15/21, 16/22) | `conventions/weapons.md` |
 | Izborni zakon BiH (MH-243) | `notes/state.md` |
 | Zakon o ministarstvima i drugim organima uprave BiH (MH-479) | `notes/state.md` |
 | Zakon o osnovama sigurnosti saobraćaja na putevima u BiH (MH-870) | `notes/state.md` |
@@ -346,6 +347,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Pedagoški standardi i normativi za srednje obrazovanje (MH-452) | `notes/canton-unsko-sanski.md` |
 | Zakon o državnoj službi u Unsko-sanskom kantonu (MH-933) | `notes/canton-unsko-sanski.md` |
 | Zakon o lokalnoj samoupravi Unsko-sanskog kantona (MH-1375) | `notes/canton-unsko-sanski.md` |
+| Zakon o oružju i municiji Unsko-sanskog kantona (MH-1643) | `notes/canton-unsko-sanski.md` |
 | Health care laws (MH-213) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o unutarnjim poslovima and Zakon o policijskim službenicima (MH-215) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-797) | `notes/canton-zapadnohercegovacki.md` |

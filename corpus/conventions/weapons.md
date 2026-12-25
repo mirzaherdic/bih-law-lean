@@ -20,3 +20,18 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   - Value keys: `prison_max_years`, `fine` ("alternative"), `fine_min_km`, `fine_max_km`, `ban_max_months`, `age_min`, `age_over`, `period_years`, `validity_years`, `validity_months`, `validity_from`, `deadline_date`,
     `persons_max`, `absence_years_over`, `period_days_max`, `period_years_max`, `period_months`, `rounds_max`, `barrel_length_cm_max` / `_over`, `total_length_cm_max` / `_over`, `calibre_mm` / `_max` / `_over`,
     `energy_j_min` / `_under`, `speed_m_s_min` / `_under`, `draw_force_n_over` / `_under`, `draw_weight_lb_over` / `_under`.
+
+- USK weapons law (MH-1643, the Zakon o oružju i municiji Unsko-sanskog kantona 15/21, 16/22) uses these addressees: `competent police department (nadležna policijska uprava)`, which decides on
+  approvals and seizure, and `competent police station (nadležna policijska stanica)`, which issues weapon documents and certificates (keep the two apart); `Police Administration (Uprava policije)`,
+  `minister (ministar unutrašnjih poslova USK)`, `police commissioner (policijski komesar)`, `commission for the assessment of conditions (…)`, `Commission for Supervision (Komisija za nadzor)`,
+  `weapon owner (vlasnik oružja)`, `applicant (podnosilac zahtjeva)`, `arms dealer (trgovac oružjem)`, `broker (posrednik)`, `collector (…)`, `heir (nasljednik)`, `legal person or natural person
+  registered for the activity`, `responsible person in the legal person`, `court`, `any person`, `this Law`.
+  - Terms: `approval to acquire and possess` (odobrenje za nabavljanje i posjedovanje, decision valid six months), `approval for holding` (odobrenje za držanje, legal persons), `weapon licence` (oružni list),
+    `permit to carry` (dozvola za nošenje), `certificate of reporting` (potvrda o prijavi, category C), `deactivation` (onesposobljavanje), `essential part` (bitan dio).
+  - Numbered sub-items under a letter (čl. 2, 6) have no form of their own: one norm each on `tač. a`, `.2`, `.3`, …; the action opens with the term defined or with `category A:`.
+  - A condition for an approval is an `obligation` of the applicant, one per item, with "for the approval …" in `conditions`; the authority's duty to issue it is a norm of its own on the paragraph.
+    'Zahtjev će se odbiti' and 'će se oduzeti' are an `obligation` of the authority, with "the text names no actor" where it is silent.
+  - An offence is a `prohibition` with the penalty in `values` and "criminal offence of the cantonal law" or "misdemeanour" in `conditions`; `refs` names the provision breached. A criminal offence has one norm
+    per conduct, a misdemeanour one per item. An obligatory measure is an `obligation` of the court, one that 'može se izreći' a `permission`.
+  - Value keys beside the general ones: `prison_max_years`, `ban_months`, `alcohol_over_g_kg`, `deadline_days_before` (counted back from the event), `deadline_date`, `waiting_months_min`, `residence_over_years`,
+    `absence_months_over`, `count_over`, `retention_years`, `access_years_max`, `total_length_cm_max` / `_min` / `_under`, `barrel_length_cm_max`, `calibre_mm_min`, `rounds_max` / `_over`, `magazine_over`.
