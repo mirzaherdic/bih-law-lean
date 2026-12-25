@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1523 · Cross-checked BIH-1711, BIH-1712 and BIH-1713: second formalizations written blind prove all three; certified, with the differences in their explanations
 - 2026-12-25 · MH-1526 · Cross-check: BIH-1265 certified (Tuzlanski kanton research register: only proof of full-time employment vs contracts or statements of intent in the state instruction 17/15)
 - 2026-12-25 · MH-1509 · Cross-check: BIH-1685 and BIH-1686 (two fines for one traffic offence) certified; BIH-1687 stays a candidate, since čl. 232 may prevail as the special rule for public roads
 - 2026-12-25 · MH-1517 · State law on the Indirect Taxation Authority (89/05) searched within itself and against the system, civil service, labour, procedure and border control laws: 2 candidates (BIH-2455, 2456), one discovery module; follow-ups MH-1847, MH-1848.

@@ -2047,8 +2047,11 @@ import BihLaw.Findings.Bih1709
 import BihLaw.Findings.Bih1709CrossCheck
 import BihLaw.Findings.Bih1710
 import BihLaw.Findings.Bih1711
+import BihLaw.Findings.Bih1711CrossCheck
 import BihLaw.Findings.Bih1712
+import BihLaw.Findings.Bih1712CrossCheck
 import BihLaw.Findings.Bih1713
+import BihLaw.Findings.Bih1713CrossCheck
 import BihLaw.Findings.Bih1714
 import BihLaw.Findings.Bih1715
 import BihLaw.Findings.Bih1716

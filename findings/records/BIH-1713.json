@@ -3,7 +3,7 @@
   "title": "Displaced person's earlier residence: deregistration completed within 15 days of the facilitated registration (state Zakon o prebivalištu i boravištu čl. 27 st. 4) although it starts only once the identity card is issued (st. 1), for which the person has 60 days to apply (state Zakon o ličnoj karti čl. 29 st. 2)",
   "kind": "impossible_duty",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -48,11 +48,16 @@
     "situation": "a displaced person applies for the facilitated registration on the first day in the new residence and, lawfully, for the identity card on the fiftieth",
     "why_impossible": "the notice that opens the procedure may be sent only after the card is issued, and the card cannot be issued before it is applied for, 34 days after the 15 days ended"
   },
-  "explanation": "The same defect as for returnees (čl. 22), for displaced persons who set up a new residence: the notice follows the issue of the identity card, the procedure has to end 15 days after the registration was applied for, and the identity card law leaves the person 60 days to apply for the card. Doubt: the residence law may assume that both applications are made together, which neither law requires. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md). Certify session (MH-1263): neither law asks that the two applications be made together, and the authority cannot ask for it, since for the facilitated registration no document may be required but proof of identity and of the earlier residence (residence law čl. 25 st. 1). Each application has its own 60 days (čl. 25 st. 1; identity card law čl. 29 st. 2), so the defect is proved for a person who registers on day 1 and applies for the card, issued the same day, on day 50. The proof reads 'ovaj postupak' as the steps of st. 1 to 3, the first of which follows the issue of the card. The duty is impossible exactly where the card is issued more than 15 days after the registration was applied for (impossible_iff); where both applications are made on one day it can be met (meetable_if_together). A person whose earlier residence was abroad is outside it (čl. 27 st. 5).",
+  "explanation": "The same defect as for returnees (čl. 22), for displaced persons who set up a new residence: the notice follows the issue of the identity card, the procedure has to end 15 days after the registration was applied for, and the identity card law leaves the person 60 days to apply for the card. Doubt: the residence law may assume that both applications are made together, which neither law requires. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md). Certify session (MH-1263): neither law asks that the two applications be made together, and the authority cannot ask for it, since for the facilitated registration no document may be required but proof of identity and of the earlier residence (residence law čl. 25 st. 1). Each application has its own 60 days (čl. 25 st. 1; identity card law čl. 29 st. 2), so the defect is proved for a person who registers on day 1 and applies for the card, issued the same day, on day 50. The proof reads 'ovaj postupak' as the steps of st. 1 to 3, the first of which follows the issue of the card. The duty is impossible exactly where the card is issued more than 15 days after the registration was applied for (impossible_iff); where both applications are made on one day it can be met (meetable_if_together). A person whose earlier residence was abroad is outside it (čl. 27 st. 5). Cross-check (MH-1523): a second formalization written before this module was opened (BihLaw.Findings.Bih1713CrossCheck) proves the same defect, with the same witness (registration on day 1, card applied for on day 50), the same order of steps and the same 15 days counted from the application for the registration. Each witness is a case of the other module. Differences, none of which changes the result: (1) the day the card is issued is part of the situation here and of the bodies' conduct there, bounded below by the application for the card (identity card law čl. 8 st. 1). So the cross-check proves the duty impossible exactly where the card is applied for more than 15 days after the registration (impossibleAt_iff), however fast the bodies act; here it is impossible where the card is issued later than that, which also covers a card applied for in time and issued late by the authority itself. (2) The cross-check puts the two 60-day terms into the scope, here they are in Lawful, proved of the witness. (3) The cross-check writes the displaced status (čl. 3 item 3) and the voluntary new residence (čl. 24) as separate conditions; here they are one, the right to the facilitated registration. (4) Both leave out a person whose earlier residence was abroad (st. 5). Both read 'ovaj postupak' as the steps of st. 1 to 3 and note that the duty can be met where the card is applied for in time.",
   "found_in": "MH-967",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1713",
-    "theorem": "BihLaw.Findings.Bih1713.defect"
+    "theorem": "BihLaw.Findings.Bih1713.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1713CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1713CrossCheck.defect",
+      "issue": "MH-1523"
+    }
   }
 }
