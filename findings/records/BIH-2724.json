@@ -1,0 +1,52 @@
+{
+  "id": "BIH-2724",
+  "title": "Proof that a candidate selected for the boards or as director of a federal institution of social protection has legal capacity: required, but no document is named (FBiH Uredba o postupku dokazivanja uslova za imenovanje u ustanovama socijalne zaštite čl. 28 st. 1, čl. 29)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+      "gazette": "Službene novine Federacije BiH 95/22",
+      "article": "čl. 1",
+      "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+      "quote": "kao i način dokazivanja ispunjenosti opštih i posebnih uslova i nepostojanja zakonskih zapreka za imenovanje na navedene pozicije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+      "gazette": "Službene novine Federacije BiH 95/22",
+      "article": "čl. 29 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+      "quote": "Kao dokument kojim dokazuje posjedovanje zdravstvene sposobnosti, u skladu s odredbama člana 48. stav (1) tačka a), člana 56. stav (1) tačka a) ili člana 63. stav (1) tačka a) Zakona, kandidat dostavlja uvjerenje ili potvrdu nadležne zdravstvene institucije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 64/22",
+      "article": "čl. 48 tač. a",
+      "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+      "quote": "koje ne posjeduje poslovnu i zdravstvenu sposobnost;"
+    }
+  ],
+  "explanation": "Who: selected candidates and the bodies that appoint them. The law bars a person without legal and health capacity (čl. 48, 56, 63 item a). The decree says that it governs how the absence of the bars is proved, asks for proof of each bar under those articles (čl. 28 st. 1) and names a document for every one of the items a to i (čl. 29), except the legal capacity in item a. A candidate who does not deliver the proof in 15 days cannot be appointed (čl. 28 st. 3). Doubts: (1) the birth certificate every candidate encloses (čl. 14 st. 1 item a) may show a note on the loss of legal capacity; the register rules were not read; (2) legal capacity is presumed for an adult, so the bodies may treat it as proven by age; (3) the application forms, which are part of the decree, were not available and may hold a statement on it. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "status": "candidate",
+  "found_in": "MH-1610",
+  "found_at": "2026-12-25",
+  "defect": {
+    "domain": "The way of proving that the conditions are met and that there are no legal bars to the appointment (čl. 1, 4)",
+    "domain_norm": 1,
+    "situation": "A selected candidate receives the notice of čl. 27 and has to prove within 15 days that they have legal capacity.",
+    "searched": [
+      "Decree 95/22 čl. 1-33 read whole (čl. 13, 14, 28, 29, 31 on proof",
+      "the forms 01 to 03 are not in the corpus)",
+      "law 64/22 čl. 47, 48, 55, 56, 62, 63, 86",
+      "appointments law 12/03 čl. 1-20."
+    ],
+    "not_discretion": "The decree does not leave the choice of the document to the appointing body: it lists the documents bar by bar, and has no residual clause for a bar without one."
+  }
+}

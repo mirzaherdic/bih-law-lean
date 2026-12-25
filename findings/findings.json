@@ -142844,5 +142844,793 @@
     "explanation": "The twin of BIH-2598 (civilian victims of war). Čl. 3 opens the status from 20 %, čl. 10 has ten groups, each for one exact percentage, and čl. 12 an amount per group. The single damages of the lists come in tens, but the total for several damages is the greatest one raised by 10 to 30 % for the others (military rulebook čl. 4) or by up to 20 (Lista invaliditeta 63/21 čl. 6), with no rule that it ends in a multiple of ten: 50 % raised by 15 is 65 %. Doubts: (1) in practice totals may always be set in tens; (2) the group may be read as reaching up to the next one, the natural reading, which the text does not state. Low: a drafting slip with a ready reading. The amendments 17/13 and 34/18 of the military rulebook were not found and may hold a rule on rounding. Candidate only: a gap has no proof predicate. Text: the law is consolidated by the project from 33/04 and every change to 6/26, not an official consolidated text. Record: documentation/leads/mh-1608-veterans-law.md.",
     "found_in": "MH-1608",
     "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2709",
+    "title": "Act on internal organisation and job systematisation of a federal institution of social protection: the ministry's prior consent is needed (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 59 st. 5) vs general acts other than the rules are adopted without prior consent (FBiH Zakon o ustanovama socijalne zaštite Federacije čl. 5 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 59 st. 5",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "Prije njihovog donošenja, na akte o unutrašnjoj organizaciji i sistematizaciji poslova i radnih zadataka iz stava (4) ovoga člana pribavlja se prethodna saglasnost Federalnog ministarstva."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 5 st. 5",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "Druge opšte akte iz stava (2) ovoga člana federalna ustanova socijalne zaštite dužna je, bez obaveze pribavljanja prethodne saglasnosti, dostaviti na upoznavanje nadležnim federalnim ministarstvima u skladu s odredbama ovoga zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 60 st. 2 tač. b",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "predlaže upravnom odboru unutrašnju organizaciju i sistematizaciju, osnove planova rada i razvoja i druge opšte akte;"
+      }
+    ],
+    "explanation": "Addressee: the governing board of a federal institution of social protection that adopts its act on internal organisation and job systematisation. The law asks for prior consent (of the Government) only for the basic act, the rules (čl. 5 st. 1, 3); every other general act is sent to the ministries for information 'bez obaveze pribavljanja prethodne saglasnosti'. Čl. 60 st. 2 item b counts the internal organisation and systematisation among the general acts ('i druge opšte akte'), and the board adopts them (čl. 44 st. 1 item b). The rulebook of the minister makes the ministry's prior consent a condition of adoption. Witness: the board adopts the systematisation without asking and sends it to the ministry: allowed by the law, forbidden by the rulebook. Doubts: (1) an institution that asks for the consent breaks neither text, so the clash is between the law's freedom from the consent and the rulebook's prohibition to adopt without it; (2) čl. 5 st. 5 ends with 'u skladu s odredbama ovoga zakona', but no other article of the law asks for the ministry's consent to this act; (3) the enabling clause, čl. 6 st. 5, covers standards of space, equipment and staff, not the adoption of general acts. The law has the higher rank, which does not settle the pair (subordinate illegality). Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2710",
+    "title": "Person in a crisis whom a centre for social work sends for occasional placement and whose aggression or illness may endanger other residents: must be placed with priority and without delay (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 41 st. 4) vs admission must be refused (FBiH Zakon o ustanovama socijalne zaštite Federacije čl. 37 st. 1 tač. c)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 41 st. 4",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "Federalna ustanova socijalne zaštite dužna je prioritetno i bez odlaganja pružiti uslugu povremenog smještaja licu koje, zbog razloga navedenih u stavu (2) ovoga člana, uputi nadležni centar za socijalni rad, odnosno općinska služba socijalne zaštite."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 37 st. 1 tač. c",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "ukoliko lice za koje se traži smještaj svojim agresivnim ponašanjem ili bolešću od koje boluje može ugroziti zdravstveno stanje i bezbjednost drugih korisnika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 37 st. 1",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "Federalne ustanove socijalne zaštite dužne su uskratiti prijem na smještaj, i to:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 41 st. 2",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "kada to nije moguće osigurati u njegovoj porodici zbog iznenadnih kriznih događaja"
+      }
+    ],
+    "explanation": "Addressee: a federal institution of social protection. The rulebook orders it to give occasional placement, with priority and without delay, to a person sent by a centre for social work because of a sudden crisis in the family, and names no exception. The law orders it to refuse admission to a person whose aggressive behaviour or illness may endanger the other residents; occasional placement is one of the forms of the service the law governs (čl. 6 st. 2 item c), so čl. 37 applies to it. Witness: an adult with a mental disorder, one of the institution's users under čl. 13, whose family can no longer keep them after an attack, is sent by the centre; the behaviour may endanger others. The same clash arises for a person outside the institution's categories and where the institution lacks the space or staff (items a and b); and čl. 37 st. 2 lets it refuse when the sending body has not paid for over three months, which the rulebook does not. Doubts: (1) the rulebook may be read as silently subject to the law's grounds of refusal; čl. 41 does not say so; (2) 'može ugroziti' is assessed by the institution. The higher rank of the law does not settle the pair. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2711",
+    "title": "Bedroom of 14 m2 or less for children with behavioural problems in organised housing in the community: at most two beds, organised housing included (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 48 st. 5 tač. a) vs up to three beds allowed in any bedroom of organised housing (čl. 48 st. 6 tač. d)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 48 st. 5 tač. a",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "s najviše dva ležaja za korisnike iz kategorije djece s problemima u ponašanju, uključujući i spavaonice u smještajnoj cjelini u kojoj se usluga socijalnog zbrinjavanja pruža u obliku organizovanog stanovanja u zajednici;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 48 st. 6 tač. d",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "spavaonice u smještajnoj cjelini u kojoj se usluga socijalnog zbrinjavanja pruža u obliku organizovanog stanovanja u zajednici mogu biti opremljene s najviše tri ležaja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 48 st. 6 tač. a",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "spavaonice u kojima borave djeca s problemima u ponašanju mogu biti opremljene s najviše tri ležaja ukoliko su iste veće od 15 m2;"
+      }
+    ],
+    "explanation": "Addressee: a federal institution that houses children with behavioural problems in a flat in the community. St. 5 item a allows at most two beds and expressly includes the bedrooms of organised housing. St. 6 item d allows up to three beds in the bedrooms of organised housing, whoever lives there and whatever the size; for children with behavioural problems item a of the same paragraph allows three only above 15 m2. Witness: a bedroom of 14 m2 in such a flat with three beds. St. 6 is an exception, but it names st. 2 (residents of different sexes) and not st. 5, probably a slip. Doubts: (1) read as an exception to st. 5, st. 6 item d would prevail over st. 5 item a as a whole; against that stands st. 5 item a, which regulates exactly this housing, and st. 6 item a, which regulates exactly these children, so each rule is the more special in one respect; (2) in 14 m2 three beds also miss the 5 m2 per child of st. 4 item a, so the permission may have little use there; the clash over the number of beds does not depend on it. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2712",
+    "title": "Bedroom of 21 m2 for five children with disabilities who need support of degree III or IV: five beds allowed above 20 m2 (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 48 st. 6 tač. b) vs at least 6 m2 for each child, that is 30 m2 (čl. 48 st. 4 tač. b)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 48 st. 6 tač. b",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "spavaonice u kojima borave djeca s invaliditetom kojima se pruža III i IV stepen podrške mogu biti opremljene s najviše pet ležajeva ukoliko su iste veće od 20 m2;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 48 st. 4 tač. b",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "najmanje šest m2 po korisniku iz kategorije djece s problemima u ponašanju, djece i odraslih lica s invaliditetom, te kategorije starih i nemoćnih lica kojima se pruža III i IV stepen podrške"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 57 st. 5",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "Federalne ustanove socijalne zaštite dužne su svakom pojedinom smještenom korisniku osigurati poseban ležaj i čistu posteljinu."
+      }
+    ],
+    "explanation": "Addressee: a federal institution that places children with disabilities. Čl. 48 st. 6 item b allows five beds in their bedroom if it is larger than 20 m2; with one bed for each child (čl. 57 st. 5) that is five children. St. 4 item b requires at least 6 m2 for each of them, 30 m2 for five. Every bedroom above 20 and below 30 m2 with five beds in use is allowed by the one and forbidden by the other. The other thresholds of st. 6 have the same defect: six beds above 25 m2 for degrees I and II (item c) against 5 m2 each, 30 m2 (st. 4 item a); three beds above 15 m2 for children with behavioural problems of degree III or IV (item a) against 18 m2. Doubts: (1) the two may be read as cumulative, the size in st. 6 being only a further condition for more beds; then the thresholds of 20 and 25 m2 never decide anything, since five or six residents always need 30 m2; (2) 'mogu biti opremljene' speaks of beds and st. 4 of residents, so an empty bed avoids the clash; (3) st. 6 calls itself an exception to st. 2, not to st. 4 or 5. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2713",
+    "title": "Community flat of old people who need support of degree III only: an assistant must be there in the night shift (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 96 st. 2) vs support of degree III does not include night support (čl. 43 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 96 st. 2",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "dok je u noćnoj smjeni potrebno osigurati najmanje jednog asistenta u organizovanom stanovanju po svakoj stambenoj jedinici."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 43 st. 4",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "Podrška III stepena iz tačke c) stav (1) ovoga člana osigurava se djelimično u trajanju do najviše 12 sati dnevno, te ne uključuje noćnu podršku."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 96 st. 1",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "Podrška korisnicima u samostalnom življenju (III stepen podrške) | Asistent u organizovanom stanovanju | 1 na dvije stambene jedinice"
+      }
+    ],
+    "explanation": "Addressee: a federal institution that runs organised housing in the community for old and infirm persons. The table of čl. 96 st. 1 covers all four degrees of support, for degree III one assistant for two flats, and st. 2 then requires at least one assistant in the night shift in every flat, with no distinction by degree. Čl. 43 st. 4 says that support of degree III is given for at most 12 hours a day and does not include night support. Witness: a flat whose residents all need degree III; the night shift runs from 19.00 to 07.00 (čl. 33). For degree IV (a few hours a day or a week, čl. 43 st. 5) it is the same. The corresponding tables for adults with disabilities (čl. 93, 94) place the night rule after degree I only, which suggests that st. 2 was meant so here too. Doubts: (1) čl. 43 st. 4 may only describe what the resident's degree entitles them to, and an assistant present at night for safety would then breach nothing; čl. 77 st. 4 allows more staff than the standard; (2) čl. 96 st. 2 may be the special rule for old people. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2714",
+    "title": "Candidate for the bodies of a federal institution of social protection dismissed from the civil service less than three years before the vacancy was published but more than three years before applying: meets the condition (FBiH Uredba o postupku dokazivanja uslova za imenovanje u ustanovama socijalne zaštite čl. 13 tač. c) vs does not meet it (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 7 st. 1 tač. b)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+        "gazette": "Službene novine Federacije BiH 95/22",
+        "article": "čl. 13 tač. c",
+        "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+        "quote": "da nije otpušten iz državne službe kao rezultat disciplinske mjere na bilo kojem nivou vlasti u Bosni i Hercegovini u periodu od tri godine prije dana prijavljivanja na neku od navedenih pozicija"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+        "gazette": "Službene novine Federacije BiH 95/22",
+        "article": "čl. 24 st. 1",
+        "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+        "quote": "utvrđeno da ispunjavaju opšte i posebne uslove za imenovanje u upravni ili nadzorni odbor, odnosno na poziciju direktora u federalnoj ustanovi socijalne zaštite uvrštavaju se na Listu uspješnih kandidata."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 7 st. 1 tač. b",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "da nisu otpušteni iz državne službe kao rezultat disciplinske mjere na bilo kojem nivou u Bosni i Hercegovini (bilo na nivou države ili entiteta) u periodu od tri godine prije dana objavljivanja upražnjene pozicije"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 10 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Ni jedan kandidat neće biti stavljen na listu s užim izborom ukoliko nije povoljno ocijenjen prema kriterijima za imenovanje."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 47 st. 1",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "Svaki kandidat za imenovanje u upravni odbor federalne ustanove socijalne zaštite mora ispunjavati opšte uslove utvrđene federalnim propisom o ministarskim, vladinim i drugim imenovanjima."
+      }
+    ],
+    "explanation": "Addressee: the commission that selects members of the boards and directors. 64/22 takes the general conditions from the appointments law (čl. 47 st. 1, čl. 55 st. 1, čl. 62 st. 1), which counts the three years back from the publication of the vacancy; the decree counts them back from the day of the application. Witness: dismissed on 10. 1. 2023, vacancy published on 5. 1. 2026, application on 12. 1. 2026. Under the decree the candidate meets the condition and, if the interview goes well, is entered on the list; under the law the candidate does not meet it and may not be listed. The other way round (dismissed after the publication and before the application) the decree excludes someone the law does not. Doubts: (1) čl. 7 st. 2 of the decree itself asks that the conditions be met on the day of publication; with the window of čl. 13 item c counted from the application that does not remove the difference; (2) the days between publication and application are few (15 days at least, čl. 9), so cases are rare; (3) the short list of čl. 10 of the appointments law comes before the interview, the list of čl. 24 of the decree after it, but neither may hold a candidate who does not meet the general conditions. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2715",
+    "title": "Foreign citizen, for example the parent of a resident, who meets every condition of the laws and applies for the governing board of a federal institution of social protection: excluded for not being a citizen of BiH (FBiH Uredba o postupku dokazivanja uslova za imenovanje u ustanovama socijalne zaštite čl. 13 tač. a, čl. 22 st. 2) vs considered among the candidates who meet the conditions (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 7 st. 1, čl. 10 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+        "gazette": "Službene novine Federacije BiH 95/22",
+        "article": "čl. 13 tač. a",
+        "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+        "quote": "da je državljanin Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+        "gazette": "Službene novine Federacije BiH 95/22",
+        "article": "čl. 22 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+        "quote": "Komisija će isključiti iz dalje konkursne procedure kandidata za koga se, na osnovu ocjene dostavljenih dokaza, utvrdi da ne ispunjava opšte i posebne uslove za imenovanje"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 7 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Svi kandidati za imenovanje u regulirane organe dužni su da ispunjavaju sljedeće uvjete:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 10 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Komisija će na osnovu principa iz člana 3. ovog zakona i kriterija za imenovanje sastaviti listu s užim izborom najboljih kandidata koji ispunjavaju kriterije za imenovanje"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 47 st. 3",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "Bliže uslove u pogledu postupka za dokazivanje ispunjenosti opštih i posebnih uslova za imenovanje u upravne odbore federalnih ustanova socijalne zaštite i potrebne dokumentacije utvrđuje Vlada Federacije"
+      }
+    ],
+    "explanation": "Addressee: the selection commission. The general conditions are those of the appointments law (64/22 čl. 47 st. 1): over 18, not dismissed from the civil service in the last three years, not barred by čl. IX.1 of the Constitution of BiH. Citizenship is not among them, nor among the special conditions or the bars of 64/22 (čl. 47 st. 2, čl. 48). The decree adds it as a general condition, and the commission must exclude who does not meet it, while 64/22 lets the Government regulate only the procedure of proof and the documents. Witness: a foreign citizen living in BiH, parent and legal representative of a resident (čl. 46 st. 2), with the required degree and experience. Doubts: (1) čl. 7 st. 2 of the appointments law lets the responsible official set further standards 'i drugog', and the condition may be read as one; but the official is the founder, the Parliament (čl. 2 item 1.6, 64/22 čl. 4 st. 3), and the paragraph speaks of standards of quality; (2) the commission may leave the candidate off the short list for other reasons ('najboljih'), so the clash needs a candidate who would otherwise be on it; (3) other laws on work or public functions of foreigners were not searched. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2716",
+    "title": "Choice of the director of a federal institution of social protection from the list of successful candidates: the governing board selects a candidate from the list, not bound to the first (FBiH Uredba o postupku dokazivanja uslova za imenovanje u ustanovama socijalne zaštite čl. 26 st. 1) vs the first-ranked candidate must be appointed unless there are proven reasons against (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 12 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+        "gazette": "Službene novine Federacije BiH 95/22",
+        "article": "čl. 26 st. 1",
+        "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+        "quote": "Na osnovu Liste uspješnih kandidata, upravni odbor federalne ustanove socijalne zaštite u koju se vrši imenovanje odabire kandidata koji će biti imenovan na poziciju direktora te ustanove."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 12 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "osigurati da se izvrši konačno imenovanje kandidata koji je prvi na rang-listi u skladu s postojećim zakonima, pravilima i propisima."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 86 st. 3",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "Na sva pitanja u pogledu procedure imenovanja i razrješenja upravnih i nadzornih odbora, te direktora federalnih ustanova socijalne zaštite, koja nisu regulisana odredbama ovoga zakona, primjenjuju se odredbe Zakona o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+        "gazette": "Službene novine Federacije BiH 95/22",
+        "article": "čl. 24 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+        "quote": "redoslijed na Listi uspješnih kandidata utvrđuje se prema ocjenama dodijeljenim u postupku intervjuisanja i to od viših prema nižima."
+      }
+    ],
+    "explanation": "Addressee: the body that appoints. 64/22 does not say who on the list must be appointed, so čl. 86 st. 3 brings in the appointments law: the candidate ranked first is appointed, unless there are justified and proven reasons to believe that the procedure was broken or that a conflict of interest would follow. The decree ranks the candidates by the interview marks and then lets the board 'select' one on the basis of the list. The only limits it names are the number of terms (čl. 26 st. 2) and the Government's consent (st. 3). Witness: the board selects the second-ranked candidate though nothing is held against the first. Čl. 25 st. 1 gives the Government the same choice for the boards, where the composition by professions and sex (64/22 čl. 46, 54, 86 st. 5) may justify leaving the order, so the finding is confined to the director. Doubts: (1) 'na osnovu Liste' may be read as bound to its order; then nothing collides, but the selection of čl. 26 would have no content; (2) the first sentence of čl. 12 st. 3 addresses the responsible public official, here the Parliament as founder, who must ensure the appointment, while the board appoints; (3) čl. 18 of the appointments law leaves the body competent to appoint unchanged, not the rule on whom to appoint. The higher rank of the law does not settle the pair. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2717",
+    "title": "Candidate selected for the boards or as director of a federal institution of social protection: asked for a police certificate of no convictions (FBiH Uredba o postupku dokazivanja uslova za imenovanje u ustanovama socijalne zaštite čl. 28 st. 1, čl. 29 st. 2) vs nobody may demand such proof from citizens (FBiH Zakon o krivičnom postupku čl. 227 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+        "gazette": "Službene novine Federacije BiH 95/22",
+        "article": "čl. 28 st. 1",
+        "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+        "quote": "Uz pisanu obavijest iz člana 27. ove uredbe od svakog se pojedinog odabranog kandidata traži i dostavljanje dokaza o nepostojanju zapreka za njegovo imenovanje"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+        "gazette": "Službene novine Federacije BiH 95/22",
+        "article": "čl. 29 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+        "quote": "Kao dokument kojim dokazuje neosuđivanost za kaznena djela utvrđena odredbama člana 48. stav (1) tač. b), c) i d), člana 56. stav (1) tač. b), c) i d) ili člana 63. stav (1) tač. b), c) i d) Zakona, kandidat dostavlja uvjerenje ili potvrdu nadležnog organa unutrašnjih poslova."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 227 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Niko nema pravo tražiti od građana da podnose dokaze o svojoj osuđivanosti, odnosno neosuđivanosti."
+      }
+    ],
+    "explanation": "Addressee: the Ministry and the governing board, which send the notice of selection and with it ask for the proof (čl. 27, 28). The decree says that the proof 'se traži' and which document it is: a certificate of the police of no conviction. A candidate who does not deliver it within 15 days cannot be appointed (čl. 28 st. 2, 3). The federal law on criminal procedure gives nobody the right to ask citizens for proof that they have or have not been convicted. Čl. 48, 56 and 63 of 64/22 bar a convicted person but do not say how the bar is checked, so the demand rests on the decree alone. Read as in MH-1591 for BIH-2150 to 2152: st. 4 forbids demanding the document, not the condition of no conviction. Here, unlike BIH-2149, the text orders the demand itself. Doubts: (1) st. 4 may be read as binding only those who act in or around criminal proceedings, though its word is 'niko'; (2) st. 3 lets citizens obtain the data for exercising their rights, which suggests that they will show them somewhere; (3) 64/22 is a later law with a bar on conviction and leaves 'potrebna dokumentacija' to the Government (čl. 47 st. 3); it does not itself name this document. The ZKP is read as amended up to 74/20. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2718",
+    "title": "Guardian of a resident whose placement another person pays for by contract, applying for the governing board as a legal representative: must prove the placement by a decision of a centre for social work or by a contract the guardian concluded, and neither exists (FBiH Uredba o postupku dokazivanja uslova za imenovanje u ustanovama socijalne zaštite čl. 18 st. 4, 5)",
+    "kind": "impossible_duty",
+    "scope": "law_vs_bylaw",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+        "gazette": "Službene novine Federacije BiH 95/22",
+        "article": "čl. 18 st. 5",
+        "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+        "quote": "Kao dokument kojim se dokazuje da se lice nalazi na smještaju prilaže se rješenje nadležnog centra za socijalni rad, odnosno opštinske službe socijalne zaštite kojim je to lice upućeno na smještaj u federalnu ustanovu socijalne zaštite u koju se vrši imenovanje ili ugovor o smještaju koji je zakonski zastupnik sklopio s federalnom ustanovom socijalne zaštite u koju se vrši imenovanje."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+        "gazette": "Službene novine Federacije BiH 95/22",
+        "article": "čl. 18 st. 4",
+        "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+        "quote": "dužan je, uz prijavni obrazac, priložiti i dokaz da se to lice nalazi na smještaju, te da je on njegov zakonski zastupnik."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 67 st. 1",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "snose fizička ili pravna lica koja su djelimično ili u potpunosti pristala snositi troškove smještaja što se reguliše pojedinačnim ugovorom između tog lica i federalne ustanove socijalne zaštite u koju se vrši smještaj."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 46 st. 2",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "jedan iz reda zakonskih zastupnika korisnika koji se nalaze na smještaju u federalnoj ustanovi socijalne zaštite u kojoj se vrši imenovanje"
+      }
+    ],
+    "explanation": "Addressee: a candidate for the governing board from the legal representatives of the residents, a seat the law provides (čl. 46 st. 2). The decree accepts two documents as proof that the person represented is a resident: the decision by which a centre for social work sent the person, or a placement contract that the legal representative concluded. Under the law the contract is concluded by whoever agreed to bear the costs (čl. 67 st. 1), and there are residents whom no centre has sent (čl. 38 st. 1, 'druge podnosioce zahtjeva'). Doubts: (1) the representative gives the written consent to the placement (čl. 27 st. 3) and may in practice sign the contract too; the finding needs a case where they did not; (2) čl. 42 st. 1 of the law on the basics of social protection (36/99) has the centre decide on placement in an institution; if a centre decides in every case, the first document always exists; (3) the duty binds only who applies, and the consequence is that the application is incomplete (čl. 21 st. 2). Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "An adult resident of the institution Drin with an intellectual disability was not sent by a centre; the resident's brother pays and concluded the contract with the institution. The guardian is another relative and applies for the governing board as the resident's legal representative.",
+      "why_impossible": "Čl. 18 st. 5 names two documents and no other. No centre sent the resident, so the first does not exist; the contract was concluded by the payer, as čl. 67 st. 1 of the law provides, and not by the legal representative, so the second does not exist either. The candidate cannot produce any proof the decree accepts, though the resident is there and the guardianship is proven."
+    }
+  },
+  {
+    "id": "BIH-2719",
+    "title": "Unpaid remuneration for sessions of the boards of federal institutions of social protection held before the decree 50/24: to be paid under the decree, on a request filed within 15 days of the session, a time already past (FBiH Uredba o načinu i uslovima za isplatu novčane naknade čl. 12, čl. 8, čl. 10 st. 1)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o načinu i uslovima za isplatu novčane naknade za rad predsjednicima i članovima Nadzornog i upravnih odbora ustanova socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 50/24",
+        "article": "čl. 12",
+        "url": "https://fbihvlada.gov.ba/bs/10-uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-predsjednicima-i-clanovima-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite-federacije-bosne-i-hercegovine",
+        "quote": "Sve neisplaćene novčane naknade za rad u Nadzornom i upravnim odborima federalnih ustanova socijalne zaštite, isplatit će se u skladu s odredbama ove uredbe."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o načinu i uslovima za isplatu novčane naknade za rad predsjednicima i članovima Nadzornog i upravnih odbora ustanova socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 50/24",
+        "article": "čl. 10 st. 1",
+        "url": "https://fbihvlada.gov.ba/bs/10-uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-predsjednicima-i-clanovima-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite-federacije-bosne-i-hercegovine",
+        "quote": "U roku ne dužem od 15 dana od dana održane sjednice predsjednici Nadzornog i upravnih odbora federalnih ustanova socijalne zaštite podnose zahtjev za isplatu novčane naknade za rad."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o načinu i uslovima za isplatu novčane naknade za rad predsjednicima i članovima Nadzornog i upravnih odbora ustanova socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 50/24",
+        "article": "čl. 8",
+        "url": "https://fbihvlada.gov.ba/bs/10-uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-predsjednicima-i-clanovima-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite-federacije-bosne-i-hercegovine",
+        "quote": "kao i pravovremeno podnesen i dokumentiran zahtjev za isplatu predmetne novčane naknade."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o načinu i uslovima za isplatu novčane naknade za rad predsjednicima i članovima Nadzornog i upravnih odbora ustanova socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 50/24",
+        "article": "čl. 14",
+        "url": "https://fbihvlada.gov.ba/bs/10-uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-predsjednicima-i-clanovima-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite-federacije-bosne-i-hercegovine",
+        "quote": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."
+      }
+    ],
+    "explanation": "Addressee: the ministry that pays the remuneration and the presidents of the boards. The decree entered into force on 11. 7. 2024 (published on 3. 7. 2024). Its transitional čl. 12 orders that all unpaid remuneration be paid under its own provisions, and these make a timely request the basis of payment (čl. 8), timely being within 15 days of the session (čl. 10 st. 1). For a session held before 26. 6. 2024 that time had run out before the decree applied. The boards of 64/22 existed before it, and čl. 50 and 58 of the law give the right to remuneration from the start. Doubts: (1) čl. 12 may be read as taking only the amounts and the way of payment from the decree, not the time limit for the request; (2) a request filed in time under the old decision 82/19 could count as timely; that decision was not read, so whether it had a time limit is not known; (3) čl. 12 names no body that pays. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "A governing board under 64/22 held a session in March 2024 and the remuneration for that month was not paid before 11. 7. 2024; no request in the sense of the decree had been filed.",
+      "why_impossible": "Čl. 12 orders the payment 'u skladu s odredbama ove uredbe'. Under čl. 8 the basis of the payment is a request filed in time, and under čl. 10 st. 1 it had to be filed within 15 days of the session, in April 2024 at the latest, three months before the decree entered into force. No request filed after that day is in time, so the payment čl. 12 orders cannot be made in accordance with the decree."
+    }
+  },
+  {
+    "id": "BIH-2720",
+    "title": "Worker with secondary education found on a post that needs a degree of 240 ECTS: must enrol in and complete the schooling within two years at most, while such studies last four (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 99 st. 2)",
+    "kind": "impossible_duty",
+    "scope": "law_vs_bylaw",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 99 st. 2",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "zatečeni radnici će nastaviti obavljati poslove koje su obavljali do početka primjene ovoga Pravilnika s obavezom da u roku ne dužem od dvije godine upišu i uspješno završe adekvatan program školovanja ili doškolavanja, odnosno prekvalifikacije ili dokvalifikacije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 69 tač. a",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "socijalni radnik koji mora posjedovati visoku stručnu spremu - VII stepen stručne spreme, odnosno visoko obrazovanje prvog ciklusa (koji se vrednuje s 240 ECTS bodova)"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 59/07, 59/09",
+        "article": "čl. 5 st. 2",
+        "url": "https://www.hea.gov.ba/Content/Open/105",
+        "quote": "Jedan semestar studija nosi 30 ECTS bodova u svakom ciklusu."
+      }
+    ],
+    "explanation": "Addressee: workers found on a post whose conditions they do not meet on the day the rulebook entered into force (14. 12. 2023) and for whom there is no other post. They keep the work with the duty to enrol in and complete an adequate programme within two years at most. Who has only secondary education and works on a post of čl. 69 needs a first cycle of 240 ECTS, eight semesters under the state framework law on higher education. Whoever refuses the programme is dismissed (st. 4). Doubts: (1) 'adekvatan program' may be read as one that can be completed in two years, but only a programme that leads to the prescribed qualification is adequate, which is the purpose of the article; (2) st. 5 leaves the time limits to a contract with the worker, though within the two years of st. 2; (3) a worker who already has 120 ECTS or more, or a requalification for a post with secondary education, can meet the time limit; (4) a study faster than 30 ECTS a semester is not ruled out expressly. Whether such workers were found in the institutions is a question of fact. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "On 14. 12. 2023 a worker with secondary education has for years done the work of a social worker in a federal institution, and there is no post there to which the worker can be moved.",
+      "why_impossible": "The adequate programme is the one that gives the qualification of čl. 69 item a, a first cycle of 240 ECTS. A semester carries 30 ECTS (Okvirni zakon o visokom obrazovanju čl. 5 st. 2), so it takes eight semesters, four years; within the two years at most of čl. 99 st. 2 it cannot be both begun and completed."
+    }
+  },
+  {
+    "id": "BIH-2721",
+    "title": "Uninterrupted stay in a federal institution of social protection for more than 60 days and at most six months: neither occasional nor long-term placement, so no form of service and no standards (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 39 st. 1, čl. 41 st. 1)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 1",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "Ovim Pravilnikom bliže se utvrđuju minimalni standardi, odnosno opći i posebni uslovi u pogledu prostora, opreme i kadra za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u federalnim ustanovama socijalne zaštite"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 39 st. 1",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "Kontinuirani dugotrajni smještaj predstavlja boravak u federalnoj ustanovi socijalne zaštite u periodu dužem od šest mjeseci"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 41 st. 1",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "Povremeni smještaj predstavlja boravak u federalnoj ustanovi socijalne zaštite u periodu do najviše 60 dana tokom jedne kalendarske godine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 6 st. 2",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "Usluga socijalnog zbrinjavanja iz stava (1) ovoga člana pruža se kao:"
+      }
+    ],
+    "explanation": "Who: persons who need placement for a few months, for example while a carer recovers, and the institutions. The law and the rulebook know four forms of the service (law čl. 6 st. 2, rulebook čl. 38); the rulebook defines them by duration. A stay in the institution of, say, four months is too long for occasional placement and too short for long-term placement; a day stay has no nights (čl. 40 st. 3), and organised housing is in flats in the community (čl. 42). The space (čl. 46) and staff standards (čl. 80 to 85) are tied to the forms. Doubts: (1) the law does not define the forms by time, so the institution could treat the stay as long-term under the law, against the words of čl. 39; (2) the length may be read as the one expected on admission; a stay planned for four months is still without a form; (3) the silence could mean that such stays are not to be offered, but nothing says so. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25",
+    "defect": {
+      "domain": "The minimum standards of space, equipment and staff for the service of social care in the federal institutions, in every form of the service (čl. 1, 38)",
+      "domain_norm": 1,
+      "situation": "A person of 70 is to stay in the institution in Ljubuški for four months without a break, while the daughter who cares for them recovers from an operation.",
+      "searched": [
+        "Read whole: rulebook 96/23 čl. 1-102, law 64/22 čl. 1-94 (čl. 6, 15, 37, 38 for forms, users and refusal)",
+        "36/99 čl. 41 to 44 (placement), which knows no forms by duration."
+      ],
+      "not_discretion": "No provision leaves the form of such a stay to the institution: čl. 44 st. 1 lets the expert team determine the form, but only among the forms as defined. The act regulates placement by duration expressly, so it is not silence on a foreign matter, and no residual form exists."
+    }
+  },
+  {
+    "id": "BIH-2722",
+    "title": "Child with a disability in organised housing in the community who needs support of degree II, III or IV: no staffing standard, čl. 92 covers degree I only (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 92 st. 1)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 76",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "Posebni minimalni standardi stručnih i drugih poslova predstavljaju zahtjeve koje federalne ustanove socijalne zaštite moraju ispuniti u pogledu svih vrsta poslova koji se obavljaju unutar njih"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 92 st. 1",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "u vidu organizovanog stanovanja u zajednici uz podršku I stepena kroz intenzivnu i neprekidnu podršku u trajanju od 24 sata dnevno"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 43 st. 1",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "bez obzira na oblik u kojemu one bile organizovane, usluge socijalnog zbrinjavanja i socijalne podrške pružaju se prema sljedećim stepenima potrebne podrške korisniku"
+      }
+    ],
+    "explanation": "Who: federal institutions that house children with disabilities in community flats, and those children. Support is given by four degrees in every form of the service (čl. 43 st. 1). For adults with disabilities, persons with mental disorders and old people čl. 93, 94 and 96 fix the staff for all four degrees; for children with disabilities čl. 92 fixes it for degree I only. The same holds for children with behavioural problems (čl. 95, degree I only). Doubts: (1) the author may have assumed that children in community housing always need degree I, but čl. 43 and 44 st. 2 make the degree depend on the child's abilities, and čl. 48 st. 6 item b speaks of children with disabilities of degrees III and IV; (2) an institution can take čl. 92 as a safe standard. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25",
+    "defect": {
+      "domain": "The special minimum standards of professional and other work, for all kinds of work done in the institutions, by the services and users (čl. 76, 77 st. 1)",
+      "domain_norm": 1,
+      "situation": "Four children of 15 to 17 with a permanent physical impairment live in a community flat of the institution in Pazarić; the expert team has determined support of degree III.",
+      "searched": [
+        "Read whole: rulebook 96/23 čl. 1-102, law 64/22 čl. 1-94 (čl. 76 to 97: every table)",
+        "law čl. 6 st. 4 and 5."
+      ],
+      "not_discretion": "Čl. 77 st. 2 lets the number of workers rise or fall with the assessed needs, but from a standard, and there is none here. No residual table exists, and čl. 80 to 83 are limited to long-term and occasional placement."
+    }
+  },
+  {
+    "id": "BIH-2723",
+    "title": "Bedroom for a child with a mental disorder in a federal institution of social protection: no rule on the area and the number of beds, as the category is missing among children with disabilities (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 37 st. 1 tač. a, čl. 48 st. 4, 5)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 37 st. 1",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "Posebni minimalni standardi prostora i opreme predstavljaju tehničke zahtjeve koje su federalne ustanove socijalne zaštite obavezne ispuniti u pogledu pružanja usluge socijalnog zbrinjavanja sljedećim kategorijama korisnika:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 37 st. 1 tač. a",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "djeci s invaliditetom u koje spadaju djeca s trajnim fizičkim oštećenjima ili trajnim smetnjama u fizičkom razvoju, djeca sa smetnjama u intelektualnom razvoju umjerenog, težeg i teškog stepena, te djeca s kombinovanim smetnjama;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 96/23",
+        "article": "čl. 48 st. 5 tač. b",
+        "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+        "quote": "s najviše četiri ležaja za korisnike iz kategorije djece i odraslih lica s invaliditetom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 16 st. 2 tač. c",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "lica s duševnim smetnjama;"
+      }
+    ],
+    "explanation": "Who: the institution in Pazarić, whose users are persons with disabilities up to 30 years of age, among them persons with mental disorders (law čl. 16 st. 2 item c), so also children. The rulebook sorts users into four categories. Persons with mental disorders are listed among adults with disabilities (čl. 37 st. 1 item c) but not among children with disabilities (item a), and the rules on the area and the beds of bedrooms are written for the categories (čl. 48 st. 4 to 6). The staffing tables do cover them (čl. 82, 'licima s duševnim smetnjama'). Doubts: (1) the law's definition of disability (čl. 3 item e) includes mental impairments, and 'u koje spadaju' may be read as examples; then the child falls under children with disabilities and there is no gap; (2) a child with a diagnosed disorder of behaviour and emotions falls under item b. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25",
+    "defect": {
+      "domain": "The special minimum standards of space and equipment for the users of the federal institutions (čl. 1, 37)",
+      "domain_norm": 1,
+      "situation": "A child of 14 with a mental disorder that is not a disorder of behaviour and emotions, and without other impairments, is placed in the institution in Pazarić.",
+      "searched": [
+        "Read whole: rulebook 96/23 čl. 1-102, law 64/22 čl. 1-94 (čl. 37, 45, 47, 48, 49, 50, 57 for space",
+        "čl. 82 for staff)",
+        "law čl. 3, 6 st. 5, 16."
+      ],
+      "not_discretion": "The categories are an enumeration, not a power of the institution to sort users; the capacity it fixes itself (čl. 45 st. 2) stays within the limits of the rulebook. No rule covers a user outside the four categories; the general standards (čl. 6 to 36) have no bedroom area or number of beds."
+    }
+  },
+  {
+    "id": "BIH-2724",
+    "title": "Proof that a candidate selected for the boards or as director of a federal institution of social protection has legal capacity: required, but no document is named (FBiH Uredba o postupku dokazivanja uslova za imenovanje u ustanovama socijalne zaštite čl. 28 st. 1, čl. 29)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+        "gazette": "Službene novine Federacije BiH 95/22",
+        "article": "čl. 1",
+        "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+        "quote": "kao i način dokazivanja ispunjenosti opštih i posebnih uslova i nepostojanja zakonskih zapreka za imenovanje na navedene pozicije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+        "gazette": "Službene novine Federacije BiH 95/22",
+        "article": "čl. 29 st. 1",
+        "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+        "quote": "Kao dokument kojim dokazuje posjedovanje zdravstvene sposobnosti, u skladu s odredbama člana 48. stav (1) tačka a), člana 56. stav (1) tačka a) ili člana 63. stav (1) tačka a) Zakona, kandidat dostavlja uvjerenje ili potvrdu nadležne zdravstvene institucije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 48 tač. a",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "koje ne posjeduje poslovnu i zdravstvenu sposobnost;"
+      }
+    ],
+    "explanation": "Who: selected candidates and the bodies that appoint them. The law bars a person without legal and health capacity (čl. 48, 56, 63 item a). The decree says that it governs how the absence of the bars is proved, asks for proof of each bar under those articles (čl. 28 st. 1) and names a document for every one of the items a to i (čl. 29), except the legal capacity in item a. A candidate who does not deliver the proof in 15 days cannot be appointed (čl. 28 st. 3). Doubts: (1) the birth certificate every candidate encloses (čl. 14 st. 1 item a) may show a note on the loss of legal capacity; the register rules were not read; (2) legal capacity is presumed for an adult, so the bodies may treat it as proven by age; (3) the application forms, which are part of the decree, were not available and may hold a statement on it. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "status": "candidate",
+    "found_in": "MH-1610",
+    "found_at": "2026-12-25",
+    "defect": {
+      "domain": "The way of proving that the conditions are met and that there are no legal bars to the appointment (čl. 1, 4)",
+      "domain_norm": 1,
+      "situation": "A selected candidate receives the notice of čl. 27 and has to prove within 15 days that they have legal capacity.",
+      "searched": [
+        "Decree 95/22 čl. 1-33 read whole (čl. 13, 14, 28, 29, 31 on proof",
+        "the forms 01 to 03 are not in the corpus)",
+        "law 64/22 čl. 47, 48, 55, 56, 62, 63, 86",
+        "appointments law 12/03 čl. 1-20."
+      ],
+      "not_discretion": "The decree does not leave the choice of the document to the appointing body: it lists the documents bar by bar, and has no residual clause for a bar without one."
+    }
   }
 ]

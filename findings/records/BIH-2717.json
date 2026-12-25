@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2717",
+  "title": "Candidate selected for the boards or as director of a federal institution of social protection: asked for a police certificate of no convictions (FBiH Uredba o postupku dokazivanja uslova za imenovanje u ustanovama socijalne zaštite čl. 28 st. 1, čl. 29 st. 2) vs nobody may demand such proof from citizens (FBiH Zakon o krivičnom postupku čl. 227 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+      "gazette": "Službene novine Federacije BiH 95/22",
+      "article": "čl. 28 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+      "quote": "Uz pisanu obavijest iz člana 27. ove uredbe od svakog se pojedinog odabranog kandidata traži i dostavljanje dokaza o nepostojanju zapreka za njegovo imenovanje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+      "gazette": "Službene novine Federacije BiH 95/22",
+      "article": "čl. 29 st. 2",
+      "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+      "quote": "Kao dokument kojim dokazuje neosuđivanost za kaznena djela utvrđena odredbama člana 48. stav (1) tač. b), c) i d), člana 56. stav (1) tač. b), c) i d) ili člana 63. stav (1) tač. b), c) i d) Zakona, kandidat dostavlja uvjerenje ili potvrdu nadležnog organa unutrašnjih poslova."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 227 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Niko nema pravo tražiti od građana da podnose dokaze o svojoj osuđivanosti, odnosno neosuđivanosti."
+    }
+  ],
+  "explanation": "Addressee: the Ministry and the governing board, which send the notice of selection and with it ask for the proof (čl. 27, 28). The decree says that the proof 'se traži' and which document it is: a certificate of the police of no conviction. A candidate who does not deliver it within 15 days cannot be appointed (čl. 28 st. 2, 3). The federal law on criminal procedure gives nobody the right to ask citizens for proof that they have or have not been convicted. Čl. 48, 56 and 63 of 64/22 bar a convicted person but do not say how the bar is checked, so the demand rests on the decree alone. Read as in MH-1591 for BIH-2150 to 2152: st. 4 forbids demanding the document, not the condition of no conviction. Here, unlike BIH-2149, the text orders the demand itself. Doubts: (1) st. 4 may be read as binding only those who act in or around criminal proceedings, though its word is 'niko'; (2) st. 3 lets citizens obtain the data for exercising their rights, which suggests that they will show them somewhere; (3) 64/22 is a later law with a bar on conviction and leaves 'potrebna dokumentacija' to the Government (čl. 47 st. 3); it does not itself name this document. The ZKP is read as amended up to 74/20. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "status": "candidate",
+  "found_in": "MH-1610",
+  "found_at": "2026-12-25"
+}

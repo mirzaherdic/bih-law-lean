@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2714",
+  "title": "Candidate for the bodies of a federal institution of social protection dismissed from the civil service less than three years before the vacancy was published but more than three years before applying: meets the condition (FBiH Uredba o postupku dokazivanja uslova za imenovanje u ustanovama socijalne zaštite čl. 13 tač. c) vs does not meet it (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 7 st. 1 tač. b)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+      "gazette": "Službene novine Federacije BiH 95/22",
+      "article": "čl. 13 tač. c",
+      "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+      "quote": "da nije otpušten iz državne službe kao rezultat disciplinske mjere na bilo kojem nivou vlasti u Bosni i Hercegovini u periodu od tri godine prije dana prijavljivanja na neku od navedenih pozicija"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+      "gazette": "Službene novine Federacije BiH 95/22",
+      "article": "čl. 24 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+      "quote": "utvrđeno da ispunjavaju opšte i posebne uslove za imenovanje u upravni ili nadzorni odbor, odnosno na poziciju direktora u federalnoj ustanovi socijalne zaštite uvrštavaju se na Listu uspješnih kandidata."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 7 st. 1 tač. b",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+      "quote": "da nisu otpušteni iz državne službe kao rezultat disciplinske mjere na bilo kojem nivou u Bosni i Hercegovini (bilo na nivou države ili entiteta) u periodu od tri godine prije dana objavljivanja upražnjene pozicije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 10 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+      "quote": "Ni jedan kandidat neće biti stavljen na listu s užim izborom ukoliko nije povoljno ocijenjen prema kriterijima za imenovanje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 64/22",
+      "article": "čl. 47 st. 1",
+      "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+      "quote": "Svaki kandidat za imenovanje u upravni odbor federalne ustanove socijalne zaštite mora ispunjavati opšte uslove utvrđene federalnim propisom o ministarskim, vladinim i drugim imenovanjima."
+    }
+  ],
+  "explanation": "Addressee: the commission that selects members of the boards and directors. 64/22 takes the general conditions from the appointments law (čl. 47 st. 1, čl. 55 st. 1, čl. 62 st. 1), which counts the three years back from the publication of the vacancy; the decree counts them back from the day of the application. Witness: dismissed on 10. 1. 2023, vacancy published on 5. 1. 2026, application on 12. 1. 2026. Under the decree the candidate meets the condition and, if the interview goes well, is entered on the list; under the law the candidate does not meet it and may not be listed. The other way round (dismissed after the publication and before the application) the decree excludes someone the law does not. Doubts: (1) čl. 7 st. 2 of the decree itself asks that the conditions be met on the day of publication; with the window of čl. 13 item c counted from the application that does not remove the difference; (2) the days between publication and application are few (15 days at least, čl. 9), so cases are rare; (3) the short list of čl. 10 of the appointments law comes before the interview, the list of čl. 24 of the decree after it, but neither may hold a candidate who does not meet the general conditions. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "status": "candidate",
+  "found_in": "MH-1610",
+  "found_at": "2026-12-25"
+}

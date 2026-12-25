@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2719",
+  "title": "Unpaid remuneration for sessions of the boards of federal institutions of social protection held before the decree 50/24: to be paid under the decree, on a request filed within 15 days of the session, a time already past (FBiH Uredba o načinu i uslovima za isplatu novčane naknade čl. 12, čl. 8, čl. 10 st. 1)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o načinu i uslovima za isplatu novčane naknade za rad predsjednicima i članovima Nadzornog i upravnih odbora ustanova socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 50/24",
+      "article": "čl. 12",
+      "url": "https://fbihvlada.gov.ba/bs/10-uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-predsjednicima-i-clanovima-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite-federacije-bosne-i-hercegovine",
+      "quote": "Sve neisplaćene novčane naknade za rad u Nadzornom i upravnim odborima federalnih ustanova socijalne zaštite, isplatit će se u skladu s odredbama ove uredbe."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o načinu i uslovima za isplatu novčane naknade za rad predsjednicima i članovima Nadzornog i upravnih odbora ustanova socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 50/24",
+      "article": "čl. 10 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/10-uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-predsjednicima-i-clanovima-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite-federacije-bosne-i-hercegovine",
+      "quote": "U roku ne dužem od 15 dana od dana održane sjednice predsjednici Nadzornog i upravnih odbora federalnih ustanova socijalne zaštite podnose zahtjev za isplatu novčane naknade za rad."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o načinu i uslovima za isplatu novčane naknade za rad predsjednicima i članovima Nadzornog i upravnih odbora ustanova socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 50/24",
+      "article": "čl. 8",
+      "url": "https://fbihvlada.gov.ba/bs/10-uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-predsjednicima-i-clanovima-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite-federacije-bosne-i-hercegovine",
+      "quote": "kao i pravovremeno podnesen i dokumentiran zahtjev za isplatu predmetne novčane naknade."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o načinu i uslovima za isplatu novčane naknade za rad predsjednicima i članovima Nadzornog i upravnih odbora ustanova socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 50/24",
+      "article": "čl. 14",
+      "url": "https://fbihvlada.gov.ba/bs/10-uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-predsjednicima-i-clanovima-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite-federacije-bosne-i-hercegovine",
+      "quote": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."
+    }
+  ],
+  "explanation": "Addressee: the ministry that pays the remuneration and the presidents of the boards. The decree entered into force on 11. 7. 2024 (published on 3. 7. 2024). Its transitional čl. 12 orders that all unpaid remuneration be paid under its own provisions, and these make a timely request the basis of payment (čl. 8), timely being within 15 days of the session (čl. 10 st. 1). For a session held before 26. 6. 2024 that time had run out before the decree applied. The boards of 64/22 existed before it, and čl. 50 and 58 of the law give the right to remuneration from the start. Doubts: (1) čl. 12 may be read as taking only the amounts and the way of payment from the decree, not the time limit for the request; (2) a request filed in time under the old decision 82/19 could count as timely; that decision was not read, so whether it had a time limit is not known; (3) čl. 12 names no body that pays. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "status": "candidate",
+  "found_in": "MH-1610",
+  "found_at": "2026-12-25",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A governing board under 64/22 held a session in March 2024 and the remuneration for that month was not paid before 11. 7. 2024; no request in the sense of the decree had been filed.",
+    "why_impossible": "Čl. 12 orders the payment 'u skladu s odredbama ove uredbe'. Under čl. 8 the basis of the payment is a request filed in time, and under čl. 10 st. 1 it had to be filed within 15 days of the session, in April 2024 at the latest, three months before the decree entered into force. No request filed after that day is in time, so the payment čl. 12 orders cannot be made in accordance with the decree."
+  }
+}

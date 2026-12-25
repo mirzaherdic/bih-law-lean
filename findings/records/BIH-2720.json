@@ -1,0 +1,45 @@
+{
+  "id": "BIH-2720",
+  "title": "Worker with secondary education found on a post that needs a degree of 240 ECTS: must enrol in and complete the schooling within two years at most, while such studies last four (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 99 st. 2)",
+  "kind": "impossible_duty",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/23",
+      "article": "čl. 99 st. 2",
+      "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+      "quote": "zatečeni radnici će nastaviti obavljati poslove koje su obavljali do početka primjene ovoga Pravilnika s obavezom da u roku ne dužem od dvije godine upišu i uspješno završe adekvatan program školovanja ili doškolavanja, odnosno prekvalifikacije ili dokvalifikacije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/23",
+      "article": "čl. 69 tač. a",
+      "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+      "quote": "socijalni radnik koji mora posjedovati visoku stručnu spremu - VII stepen stručne spreme, odnosno visoko obrazovanje prvog ciklusa (koji se vrednuje s 240 ECTS bodova)"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 5 st. 2",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Jedan semestar studija nosi 30 ECTS bodova u svakom ciklusu."
+    }
+  ],
+  "explanation": "Addressee: workers found on a post whose conditions they do not meet on the day the rulebook entered into force (14. 12. 2023) and for whom there is no other post. They keep the work with the duty to enrol in and complete an adequate programme within two years at most. Who has only secondary education and works on a post of čl. 69 needs a first cycle of 240 ECTS, eight semesters under the state framework law on higher education. Whoever refuses the programme is dismissed (st. 4). Doubts: (1) 'adekvatan program' may be read as one that can be completed in two years, but only a programme that leads to the prescribed qualification is adequate, which is the purpose of the article; (2) st. 5 leaves the time limits to a contract with the worker, though within the two years of st. 2; (3) a worker who already has 120 ECTS or more, or a requalification for a post with secondary education, can meet the time limit; (4) a study faster than 30 ECTS a semester is not ruled out expressly. Whether such workers were found in the institutions is a question of fact. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "status": "candidate",
+  "found_in": "MH-1610",
+  "found_at": "2026-12-25",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "On 14. 12. 2023 a worker with secondary education has for years done the work of a social worker in a federal institution, and there is no post there to which the worker can be moved.",
+    "why_impossible": "The adequate programme is the one that gives the qualification of čl. 69 item a, a first cycle of 240 ECTS. A semester carries 30 ECTS (Okvirni zakon o visokom obrazovanju čl. 5 st. 2), so it takes eight semesters, four years; within the two years at most of čl. 99 st. 2 it cannot be both begun and completed."
+  }
+}

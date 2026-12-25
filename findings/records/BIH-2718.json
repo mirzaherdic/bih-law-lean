@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2718",
+  "title": "Guardian of a resident whose placement another person pays for by contract, applying for the governing board as a legal representative: must prove the placement by a decision of a centre for social work or by a contract the guardian concluded, and neither exists (FBiH Uredba o postupku dokazivanja uslova za imenovanje u ustanovama socijalne zaštite čl. 18 st. 4, 5)",
+  "kind": "impossible_duty",
+  "scope": "law_vs_bylaw",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+      "gazette": "Službene novine Federacije BiH 95/22",
+      "article": "čl. 18 st. 5",
+      "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+      "quote": "Kao dokument kojim se dokazuje da se lice nalazi na smještaju prilaže se rješenje nadležnog centra za socijalni rad, odnosno opštinske službe socijalne zaštite kojim je to lice upućeno na smještaj u federalnu ustanovu socijalne zaštite u koju se vrši imenovanje ili ugovor o smještaju koji je zakonski zastupnik sklopio s federalnom ustanovom socijalne zaštite u koju se vrši imenovanje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+      "gazette": "Službene novine Federacije BiH 95/22",
+      "article": "čl. 18 st. 4",
+      "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+      "quote": "dužan je, uz prijavni obrazac, priložiti i dokaz da se to lice nalazi na smještaju, te da je on njegov zakonski zastupnik."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 64/22",
+      "article": "čl. 67 st. 1",
+      "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+      "quote": "snose fizička ili pravna lica koja su djelimično ili u potpunosti pristala snositi troškove smještaja što se reguliše pojedinačnim ugovorom između tog lica i federalne ustanove socijalne zaštite u koju se vrši smještaj."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 64/22",
+      "article": "čl. 46 st. 2",
+      "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+      "quote": "jedan iz reda zakonskih zastupnika korisnika koji se nalaze na smještaju u federalnoj ustanovi socijalne zaštite u kojoj se vrši imenovanje"
+    }
+  ],
+  "explanation": "Addressee: a candidate for the governing board from the legal representatives of the residents, a seat the law provides (čl. 46 st. 2). The decree accepts two documents as proof that the person represented is a resident: the decision by which a centre for social work sent the person, or a placement contract that the legal representative concluded. Under the law the contract is concluded by whoever agreed to bear the costs (čl. 67 st. 1), and there are residents whom no centre has sent (čl. 38 st. 1, 'druge podnosioce zahtjeva'). Doubts: (1) the representative gives the written consent to the placement (čl. 27 st. 3) and may in practice sign the contract too; the finding needs a case where they did not; (2) čl. 42 st. 1 of the law on the basics of social protection (36/99) has the centre decide on placement in an institution; if a centre decides in every case, the first document always exists; (3) the duty binds only who applies, and the consequence is that the application is incomplete (čl. 21 st. 2). Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "status": "candidate",
+  "found_in": "MH-1610",
+  "found_at": "2026-12-25",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "An adult resident of the institution Drin with an intellectual disability was not sent by a centre; the resident's brother pays and concluded the contract with the institution. The guardian is another relative and applies for the governing board as the resident's legal representative.",
+    "why_impossible": "Čl. 18 st. 5 names two documents and no other. No centre sent the resident, so the first does not exist; the contract was concluded by the payer, as čl. 67 st. 1 of the law provides, and not by the legal representative, so the second does not exist either. The candidate cannot produce any proof the decree accepts, though the resident is there and the guardianship is proven."
+  }
+}

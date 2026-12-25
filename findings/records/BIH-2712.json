@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2712",
+  "title": "Bedroom of 21 m2 for five children with disabilities who need support of degree III or IV: five beds allowed above 20 m2 (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 48 st. 6 tač. b) vs at least 6 m2 for each child, that is 30 m2 (čl. 48 st. 4 tač. b)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/23",
+      "article": "čl. 48 st. 6 tač. b",
+      "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+      "quote": "spavaonice u kojima borave djeca s invaliditetom kojima se pruža III i IV stepen podrške mogu biti opremljene s najviše pet ležajeva ukoliko su iste veće od 20 m2;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/23",
+      "article": "čl. 48 st. 4 tač. b",
+      "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+      "quote": "najmanje šest m2 po korisniku iz kategorije djece s problemima u ponašanju, djece i odraslih lica s invaliditetom, te kategorije starih i nemoćnih lica kojima se pruža III i IV stepen podrške"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/23",
+      "article": "čl. 57 st. 5",
+      "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+      "quote": "Federalne ustanove socijalne zaštite dužne su svakom pojedinom smještenom korisniku osigurati poseban ležaj i čistu posteljinu."
+    }
+  ],
+  "explanation": "Addressee: a federal institution that places children with disabilities. Čl. 48 st. 6 item b allows five beds in their bedroom if it is larger than 20 m2; with one bed for each child (čl. 57 st. 5) that is five children. St. 4 item b requires at least 6 m2 for each of them, 30 m2 for five. Every bedroom above 20 and below 30 m2 with five beds in use is allowed by the one and forbidden by the other. The other thresholds of st. 6 have the same defect: six beds above 25 m2 for degrees I and II (item c) against 5 m2 each, 30 m2 (st. 4 item a); three beds above 15 m2 for children with behavioural problems of degree III or IV (item a) against 18 m2. Doubts: (1) the two may be read as cumulative, the size in st. 6 being only a further condition for more beds; then the thresholds of 20 and 25 m2 never decide anything, since five or six residents always need 30 m2; (2) 'mogu biti opremljene' speaks of beds and st. 4 of residents, so an empty bed avoids the clash; (3) st. 6 calls itself an exception to st. 2, not to st. 4 or 5. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "status": "candidate",
+  "found_in": "MH-1610",
+  "found_at": "2026-12-25"
+}

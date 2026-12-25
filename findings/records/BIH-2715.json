@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2715",
+  "title": "Foreign citizen, for example the parent of a resident, who meets every condition of the laws and applies for the governing board of a federal institution of social protection: excluded for not being a citizen of BiH (FBiH Uredba o postupku dokazivanja uslova za imenovanje u ustanovama socijalne zaštite čl. 13 tač. a, čl. 22 st. 2) vs considered among the candidates who meet the conditions (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 7 st. 1, čl. 10 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+      "gazette": "Službene novine Federacije BiH 95/22",
+      "article": "čl. 13 tač. a",
+      "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+      "quote": "da je državljanin Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o postupku dokazivanja ispunjenosti opštih i posebnih uslova za imenovanje u tijela uprave, nadzora i rukovodstva u federalnim ustanovama socijalne zaštite",
+      "gazette": "Službene novine Federacije BiH 95/22",
+      "article": "čl. 22 st. 2",
+      "url": "https://fbihvlada.gov.ba/bs/26-uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-tijela-uprave-nadzora-i-rukovodstva-u-federalnim-ustanovama-socijalne-zastite",
+      "quote": "Komisija će isključiti iz dalje konkursne procedure kandidata za koga se, na osnovu ocjene dostavljenih dokaza, utvrdi da ne ispunjava opšte i posebne uslove za imenovanje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 7 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+      "quote": "Svi kandidati za imenovanje u regulirane organe dužni su da ispunjavaju sljedeće uvjete:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 10 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+      "quote": "Komisija će na osnovu principa iz člana 3. ovog zakona i kriterija za imenovanje sastaviti listu s užim izborom najboljih kandidata koji ispunjavaju kriterije za imenovanje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 64/22",
+      "article": "čl. 47 st. 3",
+      "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+      "quote": "Bliže uslove u pogledu postupka za dokazivanje ispunjenosti opštih i posebnih uslova za imenovanje u upravne odbore federalnih ustanova socijalne zaštite i potrebne dokumentacije utvrđuje Vlada Federacije"
+    }
+  ],
+  "explanation": "Addressee: the selection commission. The general conditions are those of the appointments law (64/22 čl. 47 st. 1): over 18, not dismissed from the civil service in the last three years, not barred by čl. IX.1 of the Constitution of BiH. Citizenship is not among them, nor among the special conditions or the bars of 64/22 (čl. 47 st. 2, čl. 48). The decree adds it as a general condition, and the commission must exclude who does not meet it, while 64/22 lets the Government regulate only the procedure of proof and the documents. Witness: a foreign citizen living in BiH, parent and legal representative of a resident (čl. 46 st. 2), with the required degree and experience. Doubts: (1) čl. 7 st. 2 of the appointments law lets the responsible official set further standards 'i drugog', and the condition may be read as one; but the official is the founder, the Parliament (čl. 2 item 1.6, 64/22 čl. 4 st. 3), and the paragraph speaks of standards of quality; (2) the commission may leave the candidate off the short list for other reasons ('najboljih'), so the clash needs a candidate who would otherwise be on it; (3) other laws on work or public functions of foreigners were not searched. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "status": "candidate",
+  "found_in": "MH-1610",
+  "found_at": "2026-12-25"
+}

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1610 · FBiH bylaws on federal institutions of social protection (95/22, 96/23, 50/24) searched within themselves, against 64/22 and the appointments law: 16 candidates (BIH-2709 to 2724), 4 of them gaps; certify batches MH-1959, MH-1960
 - 2026-12-25 · MH-1608 · FBiH law on the rights of veterans (33/04 to 6/26), its 41/04 rulebooks and the medical assessment rules searched; 18 candidates (BIH-2691 to 2708: 15 conflicts, 3 gaps), 5 of them blocked by missing texts; schedule fbih-zpb-22; certify issues MH-1952, MH-1953, ingest MH-1954
 - 2026-12-25 · MH-1617 · BIH-2228, 2229, 2230 (trafficking in children against čl. 210g and 219) and BIH-2236 (kidnapping against čl. 179) of the FBiH Krivični zakon proved once; cross-check filed.
 - 2026-12-25 · MH-1616 · BIH-2220, 2221, 2222, 2223 proved once (FBiH Krivični zakon: overlapping punishments for sexual offences against children)

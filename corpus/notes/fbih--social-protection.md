@@ -145,6 +145,7 @@ Acts: `fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-
 - **Wrong references as printed** are listed in each `meta.json` (50/24 čl. 6; 96/23 čl. 12, 19, 90, 100, 101; 95/22 čl. 14): check there first. The linter reports only 96/23 čl. 19.
 - **Tables** of 96/23 (čl. 78–97) are lines with ' | ' between cells; a cell for several rows stands in the first row only.
 - **Leads, not findings**: `documentation/leads/mh-1565-fbih-social-institution-bylaws.md`.
+- **Searched** in MH-1610 (within themselves, against 64/22 and the appointments law): `documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md`.
 - **Norms** (MH-1578): 107 (95/22), 33 (50/24) and 759 (96/23, 296 of them table rows); conventions in `corpus/conventions/social-protection.md`. `#cl-80-1.7` is a row of the table in čl. 80 st. 1: find a row by its mark ('V.1.1.5') in `action`.
 - **More references wrong as printed**, seen in the extraction (each norm says so in `conditions`): 96/23 čl. 5 st. 3 (Law čl. 6 st. 2, for st. 3), čl. 34 st. 4 (act of st. 1, for st. 3), čl. 48 st. 6 (st. 2, for st. 5), čl. 50 st. 6 (st. 3, for st. 5),
   čl. 57 st. 9 (st. 7, for st. 8), čl. 75 st. 3 (čl. 74, for čl. 73); 95/22 čl. 29 ('stav (1)' of the Law's čl. 48, 56 and 63, which number no paragraph).

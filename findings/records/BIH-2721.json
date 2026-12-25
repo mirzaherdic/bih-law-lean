@@ -1,0 +1,59 @@
+{
+  "id": "BIH-2721",
+  "title": "Uninterrupted stay in a federal institution of social protection for more than 60 days and at most six months: neither occasional nor long-term placement, so no form of service and no standards (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 39 st. 1, čl. 41 st. 1)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/23",
+      "article": "čl. 1",
+      "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+      "quote": "Ovim Pravilnikom bliže se utvrđuju minimalni standardi, odnosno opći i posebni uslovi u pogledu prostora, opreme i kadra za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u federalnim ustanovama socijalne zaštite"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/23",
+      "article": "čl. 39 st. 1",
+      "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+      "quote": "Kontinuirani dugotrajni smještaj predstavlja boravak u federalnoj ustanovi socijalne zaštite u periodu dužem od šest mjeseci"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/23",
+      "article": "čl. 41 st. 1",
+      "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+      "quote": "Povremeni smještaj predstavlja boravak u federalnoj ustanovi socijalne zaštite u periodu do najviše 60 dana tokom jedne kalendarske godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 64/22",
+      "article": "čl. 6 st. 2",
+      "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+      "quote": "Usluga socijalnog zbrinjavanja iz stava (1) ovoga člana pruža se kao:"
+    }
+  ],
+  "explanation": "Who: persons who need placement for a few months, for example while a carer recovers, and the institutions. The law and the rulebook know four forms of the service (law čl. 6 st. 2, rulebook čl. 38); the rulebook defines them by duration. A stay in the institution of, say, four months is too long for occasional placement and too short for long-term placement; a day stay has no nights (čl. 40 st. 3), and organised housing is in flats in the community (čl. 42). The space (čl. 46) and staff standards (čl. 80 to 85) are tied to the forms. Doubts: (1) the law does not define the forms by time, so the institution could treat the stay as long-term under the law, against the words of čl. 39; (2) the length may be read as the one expected on admission; a stay planned for four months is still without a form; (3) the silence could mean that such stays are not to be offered, but nothing says so. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "status": "candidate",
+  "found_in": "MH-1610",
+  "found_at": "2026-12-25",
+  "defect": {
+    "domain": "The minimum standards of space, equipment and staff for the service of social care in the federal institutions, in every form of the service (čl. 1, 38)",
+    "domain_norm": 1,
+    "situation": "A person of 70 is to stay in the institution in Ljubuški for four months without a break, while the daughter who cares for them recovers from an operation.",
+    "searched": [
+      "Read whole: rulebook 96/23 čl. 1-102, law 64/22 čl. 1-94 (čl. 6, 15, 37, 38 for forms, users and refusal)",
+      "36/99 čl. 41 to 44 (placement), which knows no forms by duration."
+    ],
+    "not_discretion": "No provision leaves the form of such a stay to the institution: čl. 44 st. 1 lets the expert team determine the form, but only among the forms as defined. The act regulates placement by duration expressly, so it is not silence on a foreign matter, and no residual form exists."
+  }
+}

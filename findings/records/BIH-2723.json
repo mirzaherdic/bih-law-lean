@@ -1,0 +1,60 @@
+{
+  "id": "BIH-2723",
+  "title": "Bedroom for a child with a mental disorder in a federal institution of social protection: no rule on the area and the number of beds, as the category is missing among children with disabilities (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 37 st. 1 tač. a, čl. 48 st. 4, 5)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/23",
+      "article": "čl. 37 st. 1",
+      "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+      "quote": "Posebni minimalni standardi prostora i opreme predstavljaju tehničke zahtjeve koje su federalne ustanove socijalne zaštite obavezne ispuniti u pogledu pružanja usluge socijalnog zbrinjavanja sljedećim kategorijama korisnika:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/23",
+      "article": "čl. 37 st. 1 tač. a",
+      "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+      "quote": "djeci s invaliditetom u koje spadaju djeca s trajnim fizičkim oštećenjima ili trajnim smetnjama u fizičkom razvoju, djeca sa smetnjama u intelektualnom razvoju umjerenog, težeg i teškog stepena, te djeca s kombinovanim smetnjama;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/23",
+      "article": "čl. 48 st. 5 tač. b",
+      "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+      "quote": "s najviše četiri ležaja za korisnike iz kategorije djece i odraslih lica s invaliditetom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 64/22",
+      "article": "čl. 16 st. 2 tač. c",
+      "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+      "quote": "lica s duševnim smetnjama;"
+    }
+  ],
+  "explanation": "Who: the institution in Pazarić, whose users are persons with disabilities up to 30 years of age, among them persons with mental disorders (law čl. 16 st. 2 item c), so also children. The rulebook sorts users into four categories. Persons with mental disorders are listed among adults with disabilities (čl. 37 st. 1 item c) but not among children with disabilities (item a), and the rules on the area and the beds of bedrooms are written for the categories (čl. 48 st. 4 to 6). The staffing tables do cover them (čl. 82, 'licima s duševnim smetnjama'). Doubts: (1) the law's definition of disability (čl. 3 item e) includes mental impairments, and 'u koje spadaju' may be read as examples; then the child falls under children with disabilities and there is no gap; (2) a child with a diagnosed disorder of behaviour and emotions falls under item b. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "status": "candidate",
+  "found_in": "MH-1610",
+  "found_at": "2026-12-25",
+  "defect": {
+    "domain": "The special minimum standards of space and equipment for the users of the federal institutions (čl. 1, 37)",
+    "domain_norm": 1,
+    "situation": "A child of 14 with a mental disorder that is not a disorder of behaviour and emotions, and without other impairments, is placed in the institution in Pazarić.",
+    "searched": [
+      "Read whole: rulebook 96/23 čl. 1-102, law 64/22 čl. 1-94 (čl. 37, 45, 47, 48, 49, 50, 57 for space",
+      "čl. 82 for staff)",
+      "law čl. 3, 6 st. 5, 16."
+    ],
+    "not_discretion": "The categories are an enumeration, not a power of the institution to sort users; the capacity it fixes itself (čl. 45 st. 2) stays within the limits of the rulebook. No rule covers a user outside the four categories; the general standards (čl. 6 to 36) have no bedroom area or number of beds."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2710",
+  "title": "Person in a crisis whom a centre for social work sends for occasional placement and whose aggression or illness may endanger other residents: must be placed with priority and without delay (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 41 st. 4) vs admission must be refused (FBiH Zakon o ustanovama socijalne zaštite Federacije čl. 37 st. 1 tač. c)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/23",
+      "article": "čl. 41 st. 4",
+      "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+      "quote": "Federalna ustanova socijalne zaštite dužna je prioritetno i bez odlaganja pružiti uslugu povremenog smještaja licu koje, zbog razloga navedenih u stavu (2) ovoga člana, uputi nadležni centar za socijalni rad, odnosno općinska služba socijalne zaštite."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 64/22",
+      "article": "čl. 37 st. 1 tač. c",
+      "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+      "quote": "ukoliko lice za koje se traži smještaj svojim agresivnim ponašanjem ili bolešću od koje boluje može ugroziti zdravstveno stanje i bezbjednost drugih korisnika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 64/22",
+      "article": "čl. 37 st. 1",
+      "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+      "quote": "Federalne ustanove socijalne zaštite dužne su uskratiti prijem na smještaj, i to:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o minimalnim standardima za pružanje usluga socijalnog zbrinjavanja i socijalne podrške u ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 96/23",
+      "article": "čl. 41 st. 2",
+      "url": "https://api.fmrsp.gov.ba/files/2304b50d-13b5-465a-85be-aeab30b03d1f",
+      "quote": "kada to nije moguće osigurati u njegovoj porodici zbog iznenadnih kriznih događaja"
+    }
+  ],
+  "explanation": "Addressee: a federal institution of social protection. The rulebook orders it to give occasional placement, with priority and without delay, to a person sent by a centre for social work because of a sudden crisis in the family, and names no exception. The law orders it to refuse admission to a person whose aggressive behaviour or illness may endanger the other residents; occasional placement is one of the forms of the service the law governs (čl. 6 st. 2 item c), so čl. 37 applies to it. Witness: an adult with a mental disorder, one of the institution's users under čl. 13, whose family can no longer keep them after an attack, is sent by the centre; the behaviour may endanger others. The same clash arises for a person outside the institution's categories and where the institution lacks the space or staff (items a and b); and čl. 37 st. 2 lets it refuse when the sending body has not paid for over three months, which the rulebook does not. Doubts: (1) the rulebook may be read as silently subject to the law's grounds of refusal; čl. 41 does not say so; (2) 'može ugroziti' is assessed by the institution. The higher rank of the law does not settle the pair. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "status": "candidate",
+  "found_in": "MH-1610",
+  "found_at": "2026-12-25"
+}

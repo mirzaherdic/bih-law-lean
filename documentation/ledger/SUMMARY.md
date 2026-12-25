@@ -12,15 +12,15 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 14 | 25 | 157 | 250 | 0 | 0 | 0 | 317 | 446 |
-| finite_case | 9 | 25 | 198 | 161 | 10 | 45 | 294 | 21 | 393 |
-| threshold_grid | 20 | 25 | 216 | 155 | 45 | 113 | 183 | 6 | 416 |
-| dead_rule | 15 | 25 | 89 | 280 | 0 | 0 | 11 | 343 | 409 |
-| impossible_duty | 15 | 25 | 89 | 287 | 0 | 0 | 11 | 336 | 416 |
-| definition_defect | 13 | 0 | 106 | 84 | 0 | 0 | 70 | 490 | 203 |
-| gap | 15 | 25 | 89 | 358 | 0 | 0 | 11 | 265 | 487 |
-| temporal_scope | 14 | 25 | 86 | 395 | 0 | 0 | 35 | 208 | 520 |
-| joint_compliance | 8 | 25 | 215 | 120 | 0 | 34 | 360 | 1 | 368 |
+| semantic | 14 | 25 | 154 | 250 | 0 | 0 | 0 | 320 | 443 |
+| finite_case | 9 | 25 | 196 | 163 | 10 | 45 | 294 | 21 | 393 |
+| threshold_grid | 20 | 25 | 213 | 155 | 45 | 114 | 185 | 6 | 413 |
+| dead_rule | 15 | 25 | 86 | 280 | 0 | 0 | 11 | 346 | 406 |
+| impossible_duty | 15 | 25 | 86 | 287 | 0 | 0 | 11 | 339 | 413 |
+| definition_defect | 13 | 0 | 103 | 84 | 0 | 0 | 70 | 493 | 200 |
+| gap | 15 | 25 | 86 | 358 | 0 | 0 | 11 | 268 | 484 |
+| temporal_scope | 14 | 25 | 83 | 398 | 0 | 0 | 35 | 208 | 520 |
+| joint_compliance | 8 | 25 | 214 | 121 | 0 | 34 | 360 | 1 | 368 |
 | amendment_regression | 3 | 0 | 266 | 2 | 0 | 115 | 345 | 32 | 271 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 | health | 17 | 8 | 66 | 167 | 4 | 23 | 88 | 167 | 258 |
 | internal-affairs | 14 | 0 | 30 | 217 | 16 | 13 | 99 | 41 | 261 |
 | labour | 9 | 24 | 61 | 76 | 0 | 7 | 16 | 37 | 170 |
-| other | 49 | 40 | 828 | 659 | 14 | 134 | 723 | 1103 | 1576 |
+| other | 49 | 40 | 804 | 665 | 14 | 135 | 725 | 1118 | 1558 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 96 | 140 | 0 | 7 | 29 | 48 | 236 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -58,7 +58,7 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 | canton-unsko-sanski | 0 | 0 | 29 | 155 | 1 | 9 | 48 | 28 | 184 |
 | canton-zapadnohercegovacki | 20 | 0 | 48 | 91 | 2 | 26 | 98 | 135 | 159 |
 | canton-zenicko-dobojski | 3 | 0 | 34 | 37 | 5 | 11 | 35 | 85 | 74 |
-| fbih | 49 | 88 | 431 | 500 | 11 | 78 | 341 | 522 | 1068 |
+| fbih | 49 | 88 | 407 | 506 | 11 | 79 | 343 | 537 | 1050 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
 | state | 27 | 0 | 391 | 440 | 1 | 63 | 350 | 538 | 858 |
 
@@ -342,6 +342,7 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 | `fbih/pravilnik-o-izvjestavanju-i-objavljivanju-informacija-o-dugu-i-garancijama` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | partial | not_applicable |
 | `fbih/pravilnik-o-jedinstvenim-kriterijima-i-pravilima-postupka-medicinskog-vjestacenja-zdravstvenog-stanja` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovine` | searched | partial | not_applicable | searched | searched | searched | partial | searched | not_applicable | pending |
+| `fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite` | searched | partial | unsupported | searched | searched | searched | searched | partial | partial | not_applicable |
 | `fbih/pravilnik-o-misljenjima-porezne-uprave` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-nacinu-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja` | pending | partial | pending | partial | partial | searched | partial | partial | pending | searched |
 | `fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine` | partial | searched | not_applicable | partial | partial | not_applicable | stale | partial | not_applicable | unsupported |
@@ -388,6 +389,8 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 | `fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | pending |
 | `fbih/uputstvo-o-postupku-za-priznavanje-statusa-civilne-zrtve-rata` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata` | searched | unsupported | unsupported | searched | searched | partial | searched | partial | not_applicable | pending |
+| `fbih/uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite` | searched | pending | not_applicable | searched | searched | searched | searched | partial | pending | not_applicable |
+| `fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-federalnim-ustanovama-socijalne-zastite` | searched | partial | not_applicable | searched | searched | searched | searched | partial | pending | not_applicable |
 | `fbih/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-federaciji-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka` | searched | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | unsupported |
 | `fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije` | searched | unsupported | unsupported | searched | searched | partial | searched | partial | not_applicable | pending |
@@ -847,6 +850,7 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 - `documentation/screening/mh-1594.json (MH-1594)`
 - `documentation/screening/mh-160.json (MH-160)`
 - `documentation/screening/mh-1608.json (MH-1608)`
+- `documentation/screening/mh-1610.json (MH-1610)`
 - `documentation/screening/mh-162.json (MH-162)`
 - `documentation/screening/mh-164.json (MH-164)`
 - `documentation/screening/mh-167.json (MH-167)`
@@ -1015,4 +1019,4 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2047.
+Findings named by `searched` entries (new or related): 2063.

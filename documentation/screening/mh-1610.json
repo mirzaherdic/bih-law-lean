@@ -1,0 +1,333 @@
+{
+ "issue": "MH-1610",
+ "kind": "sweep",
+ "title": "Find candidates: FBiH bylaws on federal institutions of social protection (95/22, 96/23, 50/24), within themselves and against the law 64/22",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite",
+   "fingerprint": "4051537b518e6285e1ed5e77bbe12b3896ce05a88cc90f5384647c9a3073577b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-federalnim-ustanovama-socijalne-zastite",
+   "fingerprint": "9cd58bcc084bd93af0f8f0d397134860d8529eefbc577c5195855f27bfccf5c3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite",
+   "fingerprint": "debaa586ed862f434c007df21f060631f8273fa9106d3ac7c6b2cbb82f6cf0aa",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine",
+   "fingerprint": "ebb57cdde234fd90726e3a2bc4b53421e03fdc16e23b8286e1b6921ce57b05a0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine",
+   "fingerprint": "8eec523fc56d0531467a6784ded704ca8c4b092f1ad8b45f51d024c2438e6d43",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine",
+   "fingerprint": "f31bbd10884237551d04df4e8a00254879f31a26569d60914406ddeb5893253a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+   "fingerprint": "b68d0415ca6ec6261f21df757b8a1da2f33533d613260d90e411b336199904b7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "96/23 čl. 1–102",
+     "95/22 čl. 1–33",
+     "50/24 čl. 1–14"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-federalnim-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite"
+    ],
+    "note": "Each bylaw read whole, within itself and with the other two. Three pairs in 96/23 (beds, room area, night assistant); none in the decrees or between the bylaws. Dropped leads with reasons in the leads file.",
+    "findings": [
+     "BIH-2711",
+     "BIH-2712",
+     "BIH-2713"
+    ],
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "96/23 čl. 1–102",
+     "95/22 čl. 1–33",
+     "50/24 čl. 1–14",
+     "64/22 čl. 1–94",
+     "12/03 čl. 1–20",
+     "ZKP FBiH čl. 227"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-federalnim-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite",
+     "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Bylaws against 64/22, and 95/22 against the appointments law; one pair with the ban on demanding proof of convictions.",
+    "findings": [
+     "BIH-2709",
+     "BIH-2710",
+     "BIH-2714",
+     "BIH-2715",
+     "BIH-2716",
+     "BIH-2717"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "96/23 čl. 43, 78–97",
+     "95/22 čl. 13, 22, 28"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-federalnim-ustanovama-socijalne-zastite"
+    ],
+    "note": "Degrees of support, categories and forms are finite, but the outcomes are staffing numbers for assessed needs and floors that more staff may exceed: no fixed outcome per case for the tool. Read by hand; pairs under semantic, missing cells under gap.",
+    "evidence": [
+     "documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "96/23 čl. 40, 45, 48"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite"
+    ],
+    "note": "triage.py names čl. 40 and 45. A schedule for čl. 40 did not validate: the tool does not read the first amount of 'najmanje puna četiri do najviše 12 sati'. Čl. 45 and 48 bound a number of beds by an area: the tool takes bounds in KM only. All read by hand; čl. 48 is under semantic.",
+    "evidence": [
+     "documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "95/22 čl. 1–33",
+     "50/24 čl. 1–14",
+     "96/23 čl. 91"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-federalnim-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite"
+    ],
+    "note": "triage.py finds no group in the two decrees; the age in 96/23 čl. 91 is the same condition in both paragraphs."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "96/23 čl. 1–102",
+     "95/22 čl. 1–33",
+     "50/24 čl. 1–14"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-federalnim-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite"
+    ],
+    "note": "Every article read for conditions that cannot hold together; none. The thresholds of 96/23 čl. 48 st. 6, which decide nothing if read with st. 4, are recorded as a pair under semantic.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "96/23 čl. 1–102",
+     "95/22 čl. 1–33",
+     "50/24 čl. 1–14"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-federalnim-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite"
+    ],
+    "note": "Every duty read for a case it cannot meet: the arrears of 50/24 čl. 12.",
+    "findings": [
+     "BIH-2719"
+    ],
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "95/22 čl. 18 st. 4, 5",
+     "96/23 čl. 99 st. 2",
+     "64/22 čl. 46, 67",
+     "Okvirni zakon o visokom obrazovanju čl. 5"
+    ],
+    "acts": [
+     "fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-federalnim-ustanovama-socijalne-zastite",
+     "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite",
+     "fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine",
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini"
+    ],
+    "note": "Two duties that another act makes impossible: the proof of a placement paid by another person, and a 240 ECTS degree in two years.",
+    "findings": [
+     "BIH-2718",
+     "BIH-2720"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "96/23 čl. 1–102",
+     "95/22 čl. 1–33",
+     "50/24 čl. 1–14"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-federalnim-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite"
+    ],
+    "note": "2 definitions, no circle, no term defined twice in one scope; the forms of service of 96/23 čl. 39 to 42 read by hand, see gap.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite",
+     "python3 scripts/corpus/definitions.py corpus/fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-federalnim-ustanovama-socijalne-zastite",
+     "python3 scripts/corpus/definitions.py corpus/fbih/uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite"
+    ],
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "96/23 čl. 1–102",
+     "95/22 čl. 1–33",
+     "50/24 čl. 1–14"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-federalnim-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite"
+    ],
+    "note": "Read against the domains of čl. 1 of each act, the four forms, four degrees and the categories of users in 96/23, and the list of documents of 95/22 čl. 29. 50/24: none.",
+    "findings": [
+     "BIH-2721",
+     "BIH-2722",
+     "BIH-2723",
+     "BIH-2724"
+    ],
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "96/23 čl. 98–102",
+     "95/22 čl. 33",
+     "50/24 čl. 11–14"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-postupku-dokazivanja-ispunjenosti-opstih-i-posebnih-uslova-za-imenovanje-u-federalnim-ustanovama-socijalne-zastite",
+     "fbih/uredba-o-nacinu-i-uslovima-za-isplatu-novcane-naknade-za-rad-nadzornog-i-upravnih-odbora-ustanova-socijalne-zastite"
+    ],
+    "note": "One version of each, no amendment found. The transitional rules leave no day with two rules; the arrears of 50/24 čl. 12 are under impossible_duty. The decision 82/19 was not read.",
+    "evidence": [
+     "documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "96/23 čl. 77 st. 3, 78–97"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-minimalnim-standardima-za-pruzanje-usluga-socijalnog-zbrinjavanja-i-socijalne-podrske-u-ustanovama-socijalne-zastite"
+    ],
+    "note": "A share of professional staff (40 %) with minimum numbers by post: floors in heads and a ratio, met together by more professional staff. Read by hand, no tool search.",
+    "evidence": [
+     "documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md"
+    ]
+   }
+  ]
+ }
+}
