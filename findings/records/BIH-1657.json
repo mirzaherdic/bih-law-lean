@@ -3,7 +3,7 @@
   "title": "Width of a public transport stop or platform in Kanton Sarajevo: down to 140 cm by exception (KS Uredba 5/00 Prilog tač. 2.1) vs at least 200 cm (FBiH Uredba o prostornim standardima čl. 37 st. 1 tač. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,12 +25,17 @@
       "quote": "a širinu najmanje 200 cm"
     }
   ],
-  "explanation": "Found in MH-1211, proved in MH-1218. Who is affected: whoever builds bus, tram or trolleybus stops in Kanton Sarajevo, and the wheelchair users who wait and turn there. Both decrees ask for a width of at least 200 cm. The cantonal one adds that a stop 'može biti uža', down to 140 cm; the federal one has no exception for the width. A stop 150 cm wide is allowed by one and forbidden by the other. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, and the two acts belong to two legal orders with no clause that gives way, so neither age nor speciality settles the pair. What it rests on: (1) the clash is between a permission and a prohibition; a stop of 200 cm honours both; (2) the exception applies 'if there is room' ('ukoliko postoje prostorne mogućnosti'), an open term. As printed it makes little sense for a narrower stop and is probably a slip for 'if there is no room'. The conflict is proved on both readings (conflict, conflict_if_slip); (3) čl. 1 st. 2 of the federal decree protects conditions of a greater degree of accessibility, and leave to build a narrower stop is not one. The federal decree rests on a law on planning at the level of the Federation; its reach to buildings under cantonal permits follows from its own čl. 5 and čl. 59 (supervision also by the cantonal inspection).",
+  "explanation": "Found in MH-1211, proved in MH-1218. Who is affected: whoever builds bus, tram or trolleybus stops in Kanton Sarajevo, and the wheelchair users who wait and turn there. Both decrees ask for a width of at least 200 cm. The cantonal one adds that a stop 'može biti uža', down to 140 cm; the federal one has no exception for the width. A stop 150 cm wide is allowed by one and forbidden by the other. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, and the two acts belong to two legal orders with no clause that gives way, so neither age nor speciality settles the pair. What it rests on: (1) the clash is between a permission and a prohibition; a stop of 200 cm honours both; (2) the exception applies 'if there is room' ('ukoliko postoje prostorne mogućnosti'), an open term. As printed it makes little sense for a narrower stop and is probably a slip for 'if there is no room'. The conflict is proved on both readings (conflict, conflict_if_slip); (3) čl. 1 st. 2 of the federal decree protects conditions of a greater degree of accessibility, and leave to build a narrower stop is not one. The federal decree rests on a law on planning at the level of the Federation; its reach to buildings under cantonal permits follows from its own čl. 5 and čl. 59 (supervision also by the cantonal inspection). Cross-checked in MH-1496 (BihLaw.Findings.Bih1657CrossCheck.conflict): both modules prove the conflict between leave to go down to 140 cm and a duty of at least 200 cm, with the same open term and the same hypothesis; both leave čl. 1 st. 2 out for the same reason. Differences: the second module writes the territory and the works (KS čl. 1, FBiH čl. 2 st. 1, čl. 5 st. 2) as conditions and čl. 64 as an exception, which the first has in its situation type; the first also proves the reading of the condition as a slip (conflict_if_slip), which the second only notes. Slika 32 of the federal annex shows '≥ 200' too.",
   "found_in": "MH-1211",
   "found_at": "2026-12-23",
   "lean": {
     "module": "BihLaw.Findings.Bih1657",
-    "theorem": "BihLaw.Findings.Bih1657.conflict"
+    "theorem": "BihLaw.Findings.Bih1657.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1657CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1657CrossCheck.conflict",
+      "issue": "MH-1496"
+    }
   },
   "open_terms": [
     {

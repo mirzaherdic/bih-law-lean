@@ -3,7 +3,7 @@
   "title": "Width of an access ramp in Kanton Sarajevo: at least 130 cm (KS Uredba 5/00 Prilog tač. 1.3.1) vs a clear width of exactly 90 cm (FBiH Uredba o prostornim standardima čl. 10 st. 2 tač. 2)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,12 +34,17 @@
       "quote": "Odredbe ove Uredbe ne mogu predstavljati ograničenje za primjenu uvjeta većeg stepena pristupačnosti"
     }
   ],
-  "explanation": "Found in MH-1211, proved in MH-1218. Who is affected: an investor who builds a ramp to a public or larger residential building in Kanton Sarajevo. The cantonal decree sets the smallest allowed width at 130 cm, the federal one a clear width of exactly 90 cm ('tačno'). No width meets both. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, and the two acts belong to two legal orders with no clause that gives way, so neither age nor speciality settles the pair. What it rests on: (1) čl. 1 st. 2 of the federal decree does not let its provisions limit conditions of a greater degree of accessibility. Whether a wider ramp is one is an open term. For it: more room to pass and turn. Against it: the decree writes 'tačno' here and 'najmanje' for its other widths, and handrails can be held on both sides at once only on a narrow ramp. If the authority finds that it is one, the federal width gives way and nothing collides (no_collision_if_greater). (2) The cantonal 'širina' is read as the width between the fences: it is the width of the levelled surface, whose unprotected sides are fenced. Read as the outer width of the structure, 130 cm around a lane of 90 cm would honour both (compatible_if_outer_width). The federal decree rests on a law on planning at the level of the Federation; its reach to buildings under cantonal permits follows from its own čl. 5 and čl. 59 (supervision also by the cantonal inspection).",
+  "explanation": "Found in MH-1211, proved in MH-1218. Who is affected: an investor who builds a ramp to a public or larger residential building in Kanton Sarajevo. The cantonal decree sets the smallest allowed width at 130 cm, the federal one a clear width of exactly 90 cm ('tačno'). No width meets both. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, and the two acts belong to two legal orders with no clause that gives way, so neither age nor speciality settles the pair. What it rests on: (1) čl. 1 st. 2 of the federal decree does not let its provisions limit conditions of a greater degree of accessibility. Whether a wider ramp is one is an open term. For it: more room to pass and turn. Against it: the decree writes 'tačno' here and 'najmanje' for its other widths, and handrails can be held on both sides at once only on a narrow ramp. If the authority finds that it is one, the federal width gives way and nothing collides (no_collision_if_greater). (2) The cantonal 'širina' is read as the width between the fences: it is the width of the levelled surface, whose unprotected sides are fenced. Read as the outer width of the structure, 130 cm around a lane of 90 cm would honour both (compatible_if_outer_width). The federal decree rests on a law on planning at the level of the Federation; its reach to buildings under cantonal permits follows from its own čl. 5 and čl. 59 (supervision also by the cantonal inspection). Cross-checked in MH-1496 (BihLaw.Findings.Bih1652CrossCheck.conflict): both modules prove the conflict with the same conditions and thresholds, the same open term of čl. 1 st. 2 and the same hypothesis. Scope: the second module takes the works of KS čl. 1 and the federal list of čl. 5 st. 2 where the first takes the buildings of tač. 4.1 or 5 and also buildings of ten or more flats (čl. 5 st. 3), and writes the transitional rule for projects filed before the federal decree (čl. 64) as an exception where the first keeps such projects out of its situations; each witness falls under both. Difference on (2), the outer width: the first module notes that 130 cm around a lane of 90 cm would honour both. The second reads the federal annex, part of the decree by čl. 3 st. 1: Slika 6 draws the 90 cm as the surface between the two kerbs of čl. 10 st. 2 tač. 6, each 5 to 10 cm wide, so the federal ramp is at most 110 cm over the kerbs and the pair collides on that measure too (conflict_outer_edges). Only a structure continuing beyond the kerbs would leave the first module's way out, and that is no part of the ramp's surface. Slika 7, on handrails, shows 120 cm between them; it serves stairs too (čl. 11 st. 1 tač. 8), whose outdoor flight is 120 cm wide (tač. 4), so it is not read as a second width of the ramp; 'tačno 90 cm' in the text is the rule.",
   "found_in": "MH-1211",
   "found_at": "2026-12-23",
   "lean": {
     "module": "BihLaw.Findings.Bih1652",
-    "theorem": "BihLaw.Findings.Bih1652.conflict"
+    "theorem": "BihLaw.Findings.Bih1652.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1652CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1652CrossCheck.conflict",
+      "issue": "MH-1496"
+    }
   },
   "open_terms": [
     {

@@ -3,7 +3,7 @@
   "title": "Sockets in the public rooms of a public building in Kanton Sarajevo: at 40 cm (KS Uredba 5/00 Prilog tač. 1.9, 5.1.4) vs between 90 and 120 cm (FBiH Uredba o prostornim standardima čl. 29 st. 1 tač. 4)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -43,12 +43,17 @@
       "quote": "Odredbe ove Uredbe ne mogu predstavljati ograničenje za primjenu uvjeta većeg stepena pristupačnosti"
     }
   ],
-  "explanation": "Found in MH-1211, proved in MH-1218. Who is affected: an investor who equips the public rooms of a public building in Kanton Sarajevo, such as the entrance hall of a school. The cantonal decree requires the 'universal electrical installation' there (point 5.1.4), with the socket for a lamp, television or telephone at 40 cm (1.9). The federal decree puts every socket other than the one above the kitchen worktop between 90 and 120 cm; čl. 29 reaches entrances, corridors, toilets, classrooms and workrooms through čl. 16, 17, 18 and 21. Two sets of sockets do not help: 'ostale utičnice' covers all, so one socket at 40 cm breaks the federal rule. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, and the two acts belong to two legal orders with no clause that gives way, so neither age nor speciality settles the pair. What it rests on: (1) whether a lower socket is a condition of a greater degree of accessibility (čl. 1 st. 2 of the federal decree) is an open term; if the authority finds so, nothing collides; (2) 40 cm is read as a fixed height, since the same point writes a range ('90 - 120 cm') where it means one; (3) 'treba' in point 5.1.4 is read as a duty, as elsewhere in that decree. The candidate also named the socket above a bed (80 cm); it is not part of the proof, since public rooms have no beds. The federal decree rests on a law on planning at the level of the Federation; its reach to buildings under cantonal permits follows from its own čl. 5 and čl. 59 (supervision also by the cantonal inspection).",
+  "explanation": "Found in MH-1211, proved in MH-1218. Who is affected: an investor who equips the public rooms of a public building in Kanton Sarajevo, such as the entrance hall of a school. The cantonal decree requires the 'universal electrical installation' there (point 5.1.4), with the socket for a lamp, television or telephone at 40 cm (1.9). The federal decree puts every socket other than the one above the kitchen worktop between 90 and 120 cm; čl. 29 reaches entrances, corridors, toilets, classrooms and workrooms through čl. 16, 17, 18 and 21. Two sets of sockets do not help: 'ostale utičnice' covers all, so one socket at 40 cm breaks the federal rule. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, and the two acts belong to two legal orders with no clause that gives way, so neither age nor speciality settles the pair. What it rests on: (1) whether a lower socket is a condition of a greater degree of accessibility (čl. 1 st. 2 of the federal decree) is an open term; if the authority finds so, nothing collides; (2) 40 cm is read as a fixed height, since the same point writes a range ('90 - 120 cm') where it means one; (3) 'treba' in point 5.1.4 is read as a duty, as elsewhere in that decree. The candidate also named the socket above a bed (80 cm); it is not part of the proof, since public rooms have no beds. The federal decree rests on a law on planning at the level of the Federation; its reach to buildings under cantonal permits follows from its own čl. 5 and čl. 59 (supervision also by the cantonal inspection). Cross-checked in MH-1496 (BihLaw.Findings.Bih1654CrossCheck.conflict): both modules prove the conflict with the same conditions, the weakest cantonal duty (one socket at 40 cm is enough), the federal range for every other socket, and the same open term of čl. 1 st. 2 with the same hypothesis. Scope: the second module takes the works of KS čl. 1 and the federal list of čl. 5 st. 2 where the first takes the buildings of tač. 4.1 or 5 and also buildings of ten or more flats (čl. 5 st. 3), and writes the transitional rule for projects filed before the federal decree (čl. 64) as an exception where the first keeps such projects out of its situations; each witness falls under both. Čl. 29 also reaches whole buildings often used by persons with disabilities (čl. 44 st. 1 tač. 6). No drawing in either annex that the second session looked at gives a height for sockets.",
   "found_in": "MH-1211",
   "found_at": "2026-12-23",
   "lean": {
     "module": "BihLaw.Findings.Bih1654",
-    "theorem": "BihLaw.Findings.Bih1654.conflict"
+    "theorem": "BihLaw.Findings.Bih1654.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1654CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1654CrossCheck.conflict",
+      "issue": "MH-1496"
+    }
   },
   "open_terms": [
     {

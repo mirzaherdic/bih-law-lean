@@ -3,7 +3,7 @@
   "title": "Steepest ramp in Kanton Sarajevo: 1:12, 8,3 % allowed (KS Uredba 5/00 Prilog tač. 1.3.1) vs at most 6 % (FBiH Uredba o prostornim standardima čl. 10 st. 2 tač. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "dopušteni nagib do max. 6%"
     }
   ],
-  "explanation": "Found in MH-1211, proved in MH-1218. Who is affected: an investor who builds an access ramp in Kanton Sarajevo, and the wheelchair user who climbs it. The cantonal decree calls a slope of 5 % desirable and allows up to 8,3 %, whatever the height; the federal decree allows at most 6 %. A ramp of 8 % is allowed by one and forbidden by the other. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, and the two acts belong to two legal orders with no clause that gives way, so neither age nor speciality settles the pair. The federal clause on a greater degree of accessibility (čl. 1 st. 2) does not help: it protects stricter conditions, and leave to build a steeper ramp is not one. What it rests on: the cantonal clause is read as a permission, because it sets a desirable slope and beside it a steeper 'dopušteni' one, so it says in words that the steeper may be chosen. Read only as a ceiling, a ramp of at most 6 % honours both and there is no conflict (not_genuine_if_only_ceiling); two ceilings between duties never collide. The drawings in the federal annex show '5–8,3 %' (seen as images in MH-911); they are examples and the text is the rule. The federal decree rests on a law on planning at the level of the Federation; its reach to buildings under cantonal permits follows from its own čl. 5 and čl. 59 (supervision also by the cantonal inspection).",
+  "explanation": "Found in MH-1211, proved in MH-1218. Who is affected: an investor who builds an access ramp in Kanton Sarajevo, and the wheelchair user who climbs it. The cantonal decree calls a slope of 5 % desirable and allows up to 8,3 %, whatever the height; the federal decree allows at most 6 %. A ramp of 8 % is allowed by one and forbidden by the other. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, and the two acts belong to two legal orders with no clause that gives way, so neither age nor speciality settles the pair. The federal clause on a greater degree of accessibility (čl. 1 st. 2) does not help: it protects stricter conditions, and leave to build a steeper ramp is not one. What it rests on: the cantonal clause is read as a permission, because it sets a desirable slope and beside it a steeper 'dopušteni' one, so it says in words that the steeper may be chosen. Read only as a ceiling, a ramp of at most 6 % honours both and there is no conflict (not_genuine_if_only_ceiling); two ceilings between duties never collide. The drawings in the federal annex show '5–8,3 %' (seen as images in MH-911); they are examples and the text is the rule. The federal decree rests on a law on planning at the level of the Federation; its reach to buildings under cantonal permits follows from its own čl. 5 and čl. 59 (supervision also by the cantonal inspection). Cross-checked in MH-1496 (BihLaw.Findings.Bih1653CrossCheck.conflict): both modules prove the conflict between a permission up to 1:12 and a duty of at most 6 %, and both note that as two ceilings the rules do not clash (both_kept_at_five_percent). Scope: the second module takes the works of KS čl. 1 and the federal list of čl. 5 st. 2 where the first takes the buildings of tač. 4.1 or 5 and also buildings of ten or more flats (čl. 5 st. 3), and writes the transitional rule for projects filed before the federal decree (čl. 64) as an exception where the first keeps such projects out of its situations; each witness falls under both. Difference: the second module's main theorem keeps the federal norm to outdoor ramps. The drawing with '5-8,3 %' is Slika 15, an example of indoor communications (čl. 17 st. 2), so any doubt from it stays indoors; Slika 6, on the ramp of čl. 10, shows no slope. Čl. 17 st. 1 tač. 3 sends indoor ramps back to the rules of the decree, so čl. 10 is read as holding for them too, as in the first module (conflict_everywhere).",
   "found_in": "MH-1211",
   "found_at": "2026-12-23",
   "lean": {
     "module": "BihLaw.Findings.Bih1653",
-    "theorem": "BihLaw.Findings.Bih1653.conflict"
+    "theorem": "BihLaw.Findings.Bih1653.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1653CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1653CrossCheck.conflict",
+      "issue": "MH-1496"
+    }
   }
 }
