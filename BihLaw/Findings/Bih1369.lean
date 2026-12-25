@@ -76,6 +76,8 @@ structure Absence where
   daysInRow : Nat
   /-- The most days missed within one calendar month. -/
   daysInMonth : Nat
+  /-- The disciplinary proceedings began before the amending law 14/13 entered into force (ŽZH čl. 63). -/
+  begunBefore14_13 : Bool
   deriving DecidableEq, Repr
 
 /-- The class of a breach (ZDS čl. 61 st. 2, ZN čl. 53 st. 1). -/
@@ -96,14 +98,20 @@ def znUnexcused : OpenTerm Absence :=
     decidedBy := "the first-instance disciplinary commission (ZN čl. 56 st. 1)"
     why := "the law gives no list of reasons that excuse an absence" }
 
+/-- ŽZH čl. 63: disciplinary proceedings begun and not finished before the amending law 14/13 entered into force 'okončat će se po
+dosadašnjim propisima' (added in the cross-check, MH-1337). -/
+def begunEarlier : Exception Absence :=
+  { source := zzhSource "čl. 63", holds := fun x => x.begunBefore14_13 = true }
+
 /-- ZDS čl. 61 st. 4 tač. g through ŽZH čl. 51 st. 1 (quoted above).
 
 Conditions encoded: a body in the canton; an employee; fault; an unexcused absence of two or more days. Compliant: the absence is
 classed as a severe breach. -/
 def cantonal : Norm Absence Class :=
   { source := zdsSource "čl. 61 st. 4 tač. g"
-    enacted := 20081118
+    enacted := 20130801 -- 14/13, which wrote ŽZH čl. 51 (MH-1337)
     scope := fun a => a.inCanton = true ∧ a.employee = true ∧ a.atFault = true ∧ zzhUnexcused.Holds a ∧ 2 ≤ a.days
+    exceptions := [begunEarlier]
     deontic := .duty fun _ c => c = .severe }
 
 /-- ZN čl. 53 st. 2 tač. 4 with čl. 1 and 54 st. 1 tač. 1 (quoted above).
@@ -116,20 +124,28 @@ def federal : Norm Absence Class :=
     scope := fun a => a.inCanton = true ∧ a.employee = true ∧ znUnexcused.Holds a ∧ (2 ≤ a.daysInRow ∨ 3 ≤ a.daysInMonth)
     deontic := .duty fun _ c => c = .light }
 
+theorem cantonal_applies (a : Absence) (hc : cantonal.scope a) (hn : a.begunBefore14_13 = false) : cantonal.applies a := by
+  refine ⟨hc, fun e he hs => ?_⟩
+  cases he with
+  | head => exact Bool.noConfusion (hn.symm.trans hs)
+  | tail _ h => cases h
+
 /-- Every absence both articles reach is a collision: one absence has one class. -/
-theorem collide (a : Absence) (hc : cantonal.scope a) (hf : federal.scope a) : Collide cantonal federal a :=
-  ⟨Norm.applies_of_no_exceptions rfl hc, Norm.applies_of_no_exceptions rfl hf,
+theorem collide (a : Absence) (hc : cantonal.scope a) (hf : federal.scope a) (hn : a.begunBefore14_13 = false) :
+    Collide cantonal federal a :=
+  ⟨cantonal_applies a hc hn, Norm.applies_of_no_exceptions rfl hf,
     fun _ ⟨h, h'⟩ => Class.noConfusion (h.symm.trans h')⟩
 
 /-- Witness: an administrative employee of a cantonal ministry stays away on a Monday and Tuesday. -/
 def witness : Absence :=
-  { inCanton := true, employee := true, atFault := true, days := 2, daysInRow := 2, daysInMonth := 2 }
+  { inCanton := true, employee := true, atFault := true, days := 2, daysInRow := 2, daysInMonth := 2,
+    begunBefore14_13 := false }
 
 /-- If the absence is found unexcused, the cantonal law makes the two days a severe breach, for which employment can be ended; ZN makes
 the same two days in a row a light one, for which only a warning or a public warning can be given. -/
 theorem conflict (h : Determined [zzhUnexcused, znUnexcused] witness) : GenuineConflict cantonal federal :=
   ⟨witness, collide witness ⟨rfl, rfl, rfl, h _ (List.Mem.head _), by decide⟩
-      ⟨rfl, rfl, h _ (List.Mem.tail _ (List.Mem.head _)), Or.inl (by decide)⟩,
+      ⟨rfl, rfl, h _ (List.Mem.tail _ (List.Mem.head _)), Or.inl (by decide)⟩ rfl,
     unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- The reading not followed: ZN čl. 53 st. 3 with čl. 55 st. 2 tač. h of the Zakon o državnoj službi makes every unexcused absence a

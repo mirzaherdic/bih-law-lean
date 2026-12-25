@@ -75,6 +75,8 @@ structure Leaving where
   approved : Bool
   /-- ZN: 'iz neopravdanih razloga' -/
   unjustifiedReasons : Bool
+  /-- The disciplinary proceedings began before the amending law 14/13 entered into force (ŽZH čl. 63). -/
+  begunBefore14_13 : Bool
   deriving DecidableEq, Repr
 
 /-- What the disciplinary body imposes. -/
@@ -88,14 +90,20 @@ inductive Measure where
   | fine (percent months : Nat)
   deriving DecidableEq, Repr
 
+/-- ŽZH čl. 63: disciplinary proceedings begun and not finished before the amending law 14/13 entered into force 'okončat će se po
+dosadašnjim propisima' (added in the cross-check, MH-1337). -/
+def begunEarlier : Exception Leaving :=
+  { source := zzhSource "čl. 63", holds := fun x => x.begunBefore14_13 = true }
+
 /-- ZDS čl. 63 st. 1 tač. a with čl. 61 st. 3 tač. b, through ŽZH čl. 51 st. 1 (quoted above).
 
 Conditions encoded: a body in the canton; an employee; fault; leaving during working hours without approval. Allows: a written warning,
 or a fine of up to 15 % of the pay for one to three months. -/
 def cantonal : Norm Leaving Measure :=
   { source := zdsSource "čl. 63 st. 1 tač. a"
-    enacted := 20081118
+    enacted := 20130801 -- 14/13, which wrote ŽZH čl. 51 (MH-1337)
     scope := fun l => l.inCanton = true ∧ l.employee = true ∧ l.atFault = true ∧ l.duringWorkingHours = true ∧ l.approved = false
+    exceptions := [begunEarlier]
     deontic := .permission fun _ m =>
       match m with
       | .none => False
@@ -114,9 +122,16 @@ def federal : Norm Leaving Measure :=
       (l.approved = false ∨ l.unjustifiedReasons = true)
     deontic := .duty fun _ m => m = .none ∨ m = .warning ∨ m = .publicWarning }
 
+theorem cantonal_applies (l : Leaving) (h : cantonal.scope l) (hn : l.begunBefore14_13 = false) : cantonal.applies l := by
+  refine ⟨h, fun e he hs => ?_⟩
+  cases he with
+  | head => exact Bool.noConfusion (hn.symm.trans hs)
+  | tail _ h => cases h
+
 /-- Every light breach of this kind under the cantonal law is a collision. -/
-theorem collide (l : Leaving) (h : cantonal.scope l) : Collide cantonal federal l := by
-  refine ⟨Norm.applies_of_no_exceptions rfl h,
+theorem collide (l : Leaving) (h : cantonal.scope l) (hn : l.begunBefore14_13 = false) :
+    Collide cantonal federal l := by
+  refine ⟨cantonal_applies l h hn,
     Norm.applies_of_no_exceptions rfl ⟨h.1, h.2.1, h.2.2.2.1, Or.inl h.2.2.2.2⟩, .fine 15 1,
     ⟨by decide, by decide, by decide⟩, ?_⟩
   intro hf
@@ -125,12 +140,12 @@ theorem collide (l : Leaving) (h : cantonal.scope l) : Collide cantonal federal 
 /-- Witness: an administrative employee of a cantonal ministry leaves for two hours of working time without approval. -/
 def witness : Leaving :=
   { inCanton := true, employee := true, atFault := true, duringWorkingHours := true, approved := false,
-    unjustifiedReasons := false }
+    unjustifiedReasons := false, begunBefore14_13 := false }
 
 /-- In the witness the cantonal law lets the head fine the employee 15 % of a month's pay; ZN allows a warning or a public warning
 only. -/
 theorem conflict : GenuineConflict cantonal federal :=
-  ⟨witness, collide witness ⟨rfl, rfl, rfl, rfl, rfl⟩,
+  ⟨witness, collide witness ⟨rfl, rfl, rfl, rfl, rfl⟩ rfl,
     unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- Control: the defect is the fine alone. A cantonal rule that allowed only the written warning would collide with nothing. -/
