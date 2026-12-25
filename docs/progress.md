@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1358 · Merge queue: a branch pushed again after queueing no longer costs one of the five attempts; tests for progress lines main added between existing ones and for reordered ones (the combining itself came with #1004)
 - 2026-12-25 · MH-1349 · Cross-check certifies BIH-1442 (start of the appeal period against a promotion decision in Bosansko-podrinjski kanton) and BIH-1449 (last census against 1991 in the staffing of Županija Posavska); both rest on their open terms
 - 2026-12-25 · MH-1356 · BIH-1850, 1853 proved (time limits for a claim in administrative disputes, FBiH); BIH-1851, 1852, 1859 rejected with theorems; BIH-1860 (gap) stays a candidate
 - 2026-12-25 · MH-1352 · Cross-checked BIH-1470 (Kanton 10 public-sector hiring without a public notice) and BIH-1471 (re-employment offer against the order of the list): both proved a second time, certified

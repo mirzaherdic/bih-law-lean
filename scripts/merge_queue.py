@@ -57,11 +57,12 @@ RULES = ("required_status_checks", "deletion", "non_fast_forward", "required_lin
 
 class Rejected(Exception):
     """The attempt ends: `state` is failed, conflict or cancelled. Not `final`: it depends on what the PR was built on, so
-    behind other PRs it counts only once those are merged. `outside`: the PR did not cause it, so the same commit may pass."""
+    behind other PRs it counts only once those are merged. `outside`: the PR did not cause it, so the same commit may pass.
+    `counts`: it is one of the MAX_ATTEMPTS; not when the PR was only taken out or pushed again."""
 
-    def __init__(self, state: str, message: str, final: bool = False, outside: bool = False):
+    def __init__(self, state: str, message: str, final: bool = False, outside: bool = False, counts: bool = True):
         super().__init__(message)
-        self.state, self.final, self.outside = state, final, outside
+        self.state, self.final, self.outside, self.counts = state, final, outside, counts and state != "cancelled"
 
 
 class Moved(Exception):
@@ -307,7 +308,7 @@ class Worker:
         pr["head"] = self.head(pr["branch"])
         if pr["head"] not in (e["head"], e["candidate"]):
             raise Rejected("failed", f"the branch changed after the PR was queued (now {str(pr['head'])[:10]}); land it again",
-                           final=True)
+                           final=True, counts=False)
         return pr
 
     def build(self, e: dict, pr: dict, base: str) -> str:
@@ -533,7 +534,7 @@ class Worker:
                 return True
             except Rejected as r:
                 if r.final or base == tip:
-                    self.leave(e, r.state, str(r), e["attempts"] + (r.state != "cancelled"), r.outside)
+                    self.leave(e, r.state, str(r), e["attempts"] + r.counts, r.outside)
                 else:
                     log(f"#{n}: out of the train until #{ahead[-1]} is merged: {r.state}: {r}")
                     self.drop(n)

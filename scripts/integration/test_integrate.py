@@ -6,6 +6,7 @@ record, a finding and its module), each rebuilds its derived files, and `integra
 must equal a rebuild from nothing of the merged canonical files."""
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -201,6 +202,29 @@ class Integration(Repository):
         self.commit("settled")
         self.assertIn("Title of b", self.derived()["FINDINGS.md"])
         self.integrate("--check")
+
+    def progress_branches(self, base, branch, main):
+        """Commits these lines of the progress log on main, on the branch `a` and again on main; `a` is checked out."""
+        log = self.root / integrate.PROGRESS
+        log.parent.mkdir(exist_ok=True)
+        for ref, lines in (("main", base), ("a", branch), ("main", main)):
+            self.git("checkout", "-q", *(["-b"] if ref == "a" else []), ref)
+            log.write_text("# Progress\n\n" + "".join(f"- 2026-12-01 · MH-{n} · Text.\n" for n in lines), encoding="utf8")
+            self.commit(f"log on {ref}")
+        self.git("update-ref", "refs/remotes/origin/main", "main")
+        self.git("checkout", "-q", "a")
+        return log
+
+    def test_progress_lines_main_added_between_existing_ones_are_combined(self):
+        log = self.progress_branches((3, 2, 1), (9, 3, 2, 1), (6, 3, 2, 5, 1, 4))
+        self.integrate("--merge", "origin/main")
+        self.assertEqual(re.findall(r"MH-(\d+)", log.read_text(encoding="utf8")), list("9632514"))
+        self.assertEqual(self.git("status", "--porcelain"), "")
+
+    def test_reordered_progress_lines_are_left_for_the_session(self):
+        self.progress_branches((3, 2, 1), (9, 3, 2, 1), (6, 2, 3, 1))
+        self.assertIn("left for you", self.integrate("--merge", "origin/main", code=1))
+        self.assertIn(integrate.PROGRESS, self.git("diff", "--name-only", "--diff-filter=U"))
 
     def test_id_taken_on_both_sides_is_refused_not_repaired(self):
         self.git("checkout", "-q", "-b", "a")

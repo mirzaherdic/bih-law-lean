@@ -18,7 +18,8 @@ run. The queue therefore runs on the host where all delivery sessions run.
    MH-958 has its changes of `findings/findings.json` moved into the records (`documentation/findings-storage.md`). A conflict
    in a canonical file, a finding id both took or invalid JSON ends the attempt as `conflict`, with the files listed and
    nothing pushed. The only canonical file it combines is `docs/progress.md`, and only when both sides did nothing but add
-   session lines.
+   session lines, wherever these stand: `main`'s order stays, the PR's new lines go on top. A changed, removed or reordered line
+   is a conflict.
 3. The result becomes one commit on the base, the **candidate**. The worker runs no check
    on it: the preflight is CI's first step ("Where the preflight runs").
 4. The candidate is pushed to the queue's own branch `merge-queue/<PR>`, where `ci.yml` runs on that commit. A newer
@@ -86,7 +87,8 @@ script. When the runner moves to a new machine, its state folder for this projec
 | `failed` | CI failed (its first step is the preflight); the branch changed after queueing; `main` moved 5 times; CI not done in 45 minutes; 5 tool errors; a PR it waits for was closed; a rule on `main` it would bypass | as printed |
 | `cancelled` | `cancel`, or the PR was closed | |
 
-Bounds: a PR is refused after 5 unsuccessful attempts, so no session loops on it. The session then finds the cause, fixes it
+Bounds: a PR is refused after 5 unsuccessful attempts, so no session loops on it. An attempt that ended only because
+the branch changed after queueing, or was cancelled, is not counted. The session then finds the cause, fixes it
 and starts a new round with `land <PR> --retry "<cause; what changed>"`, written to `worker.log`. It is refused while the branch
 is still the commit that failed, unless the PR did not cause the failure (`main` kept moving, tool errors, CI not done in time).
 After 3 rounds (15 attempts) the session hands back; only the owner's `--reset` goes on from there. A CI run that

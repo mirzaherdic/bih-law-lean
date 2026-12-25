@@ -296,6 +296,18 @@ class Queue(Simulated):
         self.worker.drain()
         self.assertEqual(self.state(1), "failed")
         self.assertIn("changed after", self.store.get(1)["message"])
+        self.assertEqual(self.origin_git("rev-parse", "main").strip(), self.start)
+
+    def test_a_branch_changed_after_queueing_costs_no_attempt(self):
+        self.push(1, self.note(9201))
+        self.enqueue(1)
+        self.store.set(1, attempts=mq.MAX_ATTEMPTS - 1)
+        self.push(1, self.note(9202))
+        self.worker.drain()
+        self.assertEqual((self.state(1), self.store.get(1)["attempts"]), ("failed", mq.MAX_ATTEMPTS - 1))
+        self.enqueue(1)                                        # needs no --retry
+        self.worker.drain()
+        self.assertEqual(self.state(1), "merged")
 
     def test_publish_refuses_a_commit_that_is_not_on_its_base(self):
         head = self.push(1, self.note(9201))
@@ -571,6 +583,17 @@ class ProgressLog(unittest.TestCase):
         """The first trains put lines below the top of the list; branches from before them still merge."""
         self.assertEqual(integrate.combined_log(LOG, LOG.replace("- 2026", self.B + "- 2026", 1), LOG + self.A),
                          LOG.replace("- 2026", self.B + "- 2026", 1) + self.A)
+
+    def test_lines_main_added_between_existing_ones(self):
+        """As seen in MH-1329: main keeps its order, the branch's line goes on top."""
+        head, first, second, third = "# Progress\n\n", *(f"- 2026-12-01 · MH-{n} · x.\n" for n in (13, 12, 11))
+        base = head + first + second + third
+        main = head + self.A + first + second + "- 2026-12-02 · MH-4 · C.\n" + third + "- 2026-12-02 · MH-5 · D.\n"
+        self.assertEqual(integrate.combined_log(base, head + self.B + first + second + third, main),
+                         main.replace(head, head + self.B))
+        for bad in (head + second + first + third, head + self.B + first + third, head + first + second + "- 2026-12-01 · MH-11 · y.\n"):
+            self.assertIsNone(integrate.combined_log(base, bad, main), bad)
+            self.assertIsNone(integrate.combined_log(base, head + self.B + first + second + third, bad), bad)
 
 
 class Workflow(unittest.TestCase):
