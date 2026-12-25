@@ -41,3 +41,21 @@ hands them in voluntarily 'može se blaže kazniti'.
   TK weapons law and public order čl. 3 items 25 and 32 with čl. 7 (150 to 1.500 KM). ZDK the same with item 22.
 - **TK čl. 3 item 5 and item 34**: an order of an authority (150 to 1.500 KM) and an order against infectious diseases (100 to 500 KM); ZDK items 5 and 29 likewise (200 to 500 KM, 100 to 500 KM).
 - **Begging**: a misdemeanour of the beggar in all three; USK items 14 and 15, ZDK 14 and 15, TK 16 and 17: compare the KZ and the family and social protection laws for children.
+
+## Noticed while extracting the ZDK norms (MH-1644)
+
+ZDK weapons law, read in full. **Not checked as conflicts**; the norms (`norms.jsonl`) carry the same remarks.
+
+- **Holding or carrying without a document: offence or misdemeanour.** Čl. 52 st. (1) b) and c) (prison up to three years, 'bez odobrenja drži / nosi') and čl. 55 st. (1) b) (200 to 1.000 KM, 'drži ili nosi oružje bez oružnog
+  lista'). For a natural person the licence is the document for holding (čl. 12 st. (1)). Counter-reading: čl. 55 b) covers the owner who has a licence but not at hand (it cites čl. 12 st. (2)).
+- **Ammunition without an approval.** Čl. 52 st. (1) still punishes ammunition 'kad je za nabavljanje … potrebno odobrenje'; after 13/18 čl. 11a asks only a weapon document. Is the offence empty for ammunition? The same words in čl. 42 st. (1).
+- **Administrative dispute.** Excluded also in čl. 9b st. (7) (extraordinary medical examination), allowed also in čl. 23 st. (3) (withdrawal of the approval); čl. 39b st. (3) is silent.
+- **Who appoints the commission.** Čl. 9 st. (13): the police commissioner, for each police administration; čl. 9c st. (1) a): the minister on the commissioner's proposal. Both commissions issue the certificate for čl. 8 st. (3) b).
+- **Loss of a sniper.** Čl. 17 st. (2): 8 days; čl. 33 st. (1): 24 hours for a weapon. A sniper is an optical sight (čl. 6 st. (1) j)), so perhaps no weapon.
+- **Lending a hunting weapon.** Čl. 28 st. (2) allows it to a person with a licence or a certificate of reporting; čl. 53 st. (1) b) makes it a criminal offence when the borrower has no licence. Hunting weapons are category B
+  (čl. 6a), for which no certificate of reporting is issued, but čl. 12 st. (4) speaks of both.
+- **Heir's weapon.** Čl. 19 st. (4) keeps a minor's weapon until the heir is 21, čl. 39 st. (9) at most five years 'u svim slučajevima': an heir under 16 at the handover.
+- **Cold weapons.** Čl. 6b st. (5) and (1) d) allow them from 18 without reporting; čl. 54 st. (1) a) fines acquiring and holding those 'kojem je osnovna namjena napad'. Čl. 5 st. (6) makes any object suitable for injury one in the places of čl. 27.
+- **Offences without a conduct.** Čl. 56 st. (1) f) (čl. 27 st. (5) does not exist) and c) (čl. 21 st. (2) binds natural persons only): 3.000 to 15.000 KM. Compare the FBiH misdemeanour law on the certainty of misdemeanours.
+- **Proceeds of a lawful weapon.** Čl. 39 st. (5) and (6): a registered weapon the owner cannot sell in three months is auctioned for the budget, with no share for the owner: compare the protection of property.
+- **Ranges for čl. 56 st. (3)**: st. (4) names only st. (1), so a responsible person is not punished for a civilian shooting range.

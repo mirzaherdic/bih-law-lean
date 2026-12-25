@@ -162,6 +162,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Veterinary laws (MH-1634, the FBiH Zakon o veterinarstvu 46/00) | `conventions/veterinary.md` |
 | Value keys besides deadlines and fines (MH-1634) | `conventions/veterinary.md` |
 | Lists (MH-1634) | `conventions/veterinary.md` |
+| Cantonal weapons laws (MH-1644, the ZDK Zakon o nabavljanju, držanju i nošenju oružja i municije 9/13, 1/14, 13/18) | `conventions/weapons.md` |
 | Izborni zakon BiH (MH-243) | `notes/state.md` |
 | Zakon o ministarstvima i drugim organima uprave BiH (MH-479) | `notes/state.md` |
 | Zakon o osnovama sigurnosti saobraćaja na putevima u BiH (MH-870) | `notes/state.md` |
@@ -365,3 +366,4 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o plaćama i naknadama policijskih službenika (MH-750) | `notes/canton-zenicko-dobojski.md` |
 | Civil service: the law taking over the FBiH law (MH-935) | `notes/canton-zenicko-dobojski.md` |
 | Zakon o lokalnoj samoupravi (MH-1388) | `notes/canton-zenicko-dobojski.md` |
+| Zakon o nabavljanju, držanju i nošenju oružja i municije (MH-1644) | `notes/canton-zenicko-dobojski.md` |

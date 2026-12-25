@@ -380,4 +380,4 @@ Recipe: `scripts/corpus/cantonal_weapons_order.py`. Files: `https://zdk.ba/compo
 
 This section replaces what the 'Not ingested' row of the internal affairs record above says of weapons and public order.
 
-Amendment check (2026-12-24): the issues to 29/26. A new weapons law stands in the programmes of 2021 to 2024: not found published. The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1625-weapons-public-order.md`. **No norms yet.**
+Amendment check (2026-12-24): the issues to 29/26. A new weapons law stands in the programmes of 2021 to 2024: not found published. The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1625-weapons-public-order.md`. Norms: the weapons law (MH-1644); none yet for the public order law.

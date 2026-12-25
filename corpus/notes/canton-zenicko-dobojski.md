@@ -248,3 +248,16 @@ Acts: `canton-zenicko-dobojski/zakon-o-lokalnoj-samoupravi`
   čl. 23 st. 1 (the mayor answers to the council) beside direct election (čl. 26; FBiH Constitution čl. VI.3 st. 3); čl. 23 st. 2 item 2 against the civil service law taken over by 3/12;
   item 5 (judges of a municipal misdemeanour court): whether such courts still exist was not checked; čl. 26 names the law 20/04, whose present status was not checked.
 - **Candidate search** done in MH-1389: `documentation/leads/mh-1389-zdk-local-self-government.md` says what became of each lead.
+
+## Zakon o nabavljanju, držanju i nošenju oružja i municije (MH-1644)
+
+485 norms for all 76 articles (9/13 – prečišćeni tekst with 1/14 and 13/18), every paragraph and list item linked. Conventions: `corpus/conventions/weapons.md`.
+
+- **Form.** Items 'aa)' to 'oo)' of čl. 6 st. (1) have no `tač.` form: norms on the paragraph, the item named in `action`. Čl. 6a is one paragraph: one norm per item of each category (33). Čl. 12 st. (6) has a
+  second, unnumbered sentence line: its own norm (`#cl-12-6.2`). Subitems '1)' to '5)' of čl. 9c st. (1) b) are norms on item b).
+- **References that miss, said in the norms.** Čl. 54 st. (1) d) and 56 st. (1) f) cite čl. 27 st. (5), which does not exist, so 56 st. (1) f) has no conduct to punish. Čl. 55 st. (1) a) cites čl. 16 st. (7), since 13/18 st. (6). Čl. 54
+  st. (1) c) cites čl. 15 st. (2) (legal persons) for natural persons, čl. 56 st. (1) c) cites čl. 21 st. (2) (natural persons) for legal persons. Čl. 55 st. (1) c) cites čl. 14 st. (1) and (2) for the ban of st. (7).
+  Čl. 58 b) cites čl. 9c st. (3), which does not exist (st. (2)).
+- **Passive measures.** Čl. 52 to 56 do not name who imposes the confiscation or the ban: `court (sud)`, said in the condition.
+- **Dates.** 13/18 was published on 27. 9. 2018; its day of entry into force was not read for this law, so the norms give the day of publication. Čl. 59 st. (1) (30. 6. 2014) is spent.
+- **Leads** for MH-1650: `documentation/leads/mh-1625-weapons-public-order.md`, "Noticed while extracting the ZDK norms".
