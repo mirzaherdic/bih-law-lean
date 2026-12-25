@@ -3,7 +3,7 @@
   "title": "Refugee's application for a travel document through an authorised person: allowed (state Zakon o azilu čl. 75) vs filed in person (rulebook 65/16 čl. 5 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "Zahtjev za izdavanje putne isprave podnosi se lično"
     }
   ],
-  "explanation": "Formalized and proved in MH-1391 (BihLaw.Findings.Bih1894.conflict : GenuineConflict); awaits the cross-check. A healthy adult refugee sends an authorised person to file the application. The asylum law admits the application of the refugee, a guardian, an authorised person ('opunomoćenik') or a legal representative. The rulebook has the refugee file in person; its exceptions are the mobile station for the seriously ill and immobile (st. 2) and parents or representatives for minors and persons without legal capacity (st. 3). Decisions on the doubts: (1) 'lično' excludes an authorised person: the law sets the two side by side (also čl. 73 st. 2), and so does the rulebook on collection (čl. 10 st. 1 'lično ili putem punomoćnika'). (2) The applicant must give a photograph, fingerprints and a signature (rulebook čl. 6 st. 2) and may have to come for them; that is another duty than who files the application. (3) The travel documents law čl. 18 st. 1 also has applications filed in person. It is the earlier rule for every travel document, the asylum law the later one for refugees only, so the asylum law prevails (asylum_law_settled_over_travel_law) and the rulebook cannot rest on the older rule. (4) 'Može izdati' concerns whether the document is issued, not who may apply. The law prevails over the rulebook, which names the norm to apply but does not cure the rulebook. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); formalized in MH-1391.",
+  "explanation": "Formalized and proved in MH-1391 (BihLaw.Findings.Bih1894.conflict : GenuineConflict). A healthy adult refugee sends an authorised person to file the application. The asylum law admits the application of the refugee, a guardian, an authorised person ('opunomoćenik') or a legal representative. The rulebook has the refugee file in person; its exceptions are the mobile station for the seriously ill and immobile (st. 2) and parents or representatives for minors and persons without legal capacity (st. 3). Decisions on the doubts: (1) 'lično' excludes an authorised person: the law sets the two side by side (also čl. 73 st. 2), and so does the rulebook on collection (čl. 10 st. 1 'lično ili putem punomoćnika'). (2) The applicant must give a photograph, fingerprints and a signature (rulebook čl. 6 st. 2) and may have to come for them; that is another duty than who files the application. (3) The travel documents law čl. 18 st. 1 also has applications filed in person. It is the earlier rule for every travel document, the asylum law the later one for refugees only, so the asylum law prevails (asylum_law_settled_over_travel_law) and the rulebook cannot rest on the older rule. (4) 'Može izdati' concerns whether the document is issued, not who may apply. The law prevails over the rulebook, which names the norm to apply but does not cure the rulebook. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); formalized in MH-1391. Cross-checked in MH-1728 (BihLaw.Findings.Bih1894CrossCheck.conflict, written before the first module was opened). Both prove the conflict on the same conditions (a person recognised as a refugee by a final decision; the rulebook's exceptions for the seriously ill and immobile and for minors and persons without legal capacity), the same permission (also an authorised person) and duty (in person), and the same healthy adult witness; each witness falls under the other's norms. Differences, none of which removes the conflict: (1) the second module leaves out diplomatic and official passports and the travel certificate, which čl. 18 st. 1 of the travel documents law excepts; none is a refugee's document. (2) The first permits any filer it models, the second the four the article names; its type also has a parent, whom čl. 75 does not name. (3) Both prove that asylum law čl. 75 prevails over čl. 18 st. 1 of the travel documents law, the first by its later date, the second by its narrower conditions; both grounds hold.",
   "found_in": "MH-1054",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1894",
-    "theorem": "BihLaw.Findings.Bih1894.conflict"
+    "theorem": "BihLaw.Findings.Bih1894.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1894CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1894CrossCheck.conflict",
+      "issue": "MH-1728"
+    }
   }
 }
