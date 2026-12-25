@@ -8,6 +8,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/fbih--finance.md`: taxes, contributions, revenue, budget, debt, accounting, banking.
 `corpus/notes/fbih--criminal-procedure.md`: criminal procedure, children and juveniles in it.
 `corpus/notes/fbih--criminal-law.md`: criminal code, execution of sanctions, misdemeanours.
+`corpus/notes/fbih--environment.md`: environmental protection, waste, water, air, noise.
 `corpus/notes/fbih--property-and-planning.md`: land, spatial planning, building, forests, veterinary charges, crafts.
 `corpus/notes/fbih--labour-and-civil-service.md`: labour, safety at work, civil service and pay.
 `corpus/notes/fbih--health.md`: health institutions, pharmacies, specialisations of health workers..

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1629 · Norms of the FBiH Zakon o zaštiti okoliša (15/21): 625 norms on all 149 articles, every paragraph and list item linked or reviewed; linter run again, nothing new; conventions `corpus/conventions/environment.md`, notes `corpus/notes/fbih--environment.md`; 24 leads for MH-1640 in `documentation/leads/mh-1629-environmental-protection.md`
 - 2026-12-24 · MH-1312 · FBiH Krivični zakon čl. 225–302 searched within the act and against the fines of 15 FBiH laws: 14 candidates (BIH-2237 to BIH-2250), three schedules; other leads of MH-1303 dropped with reasons
 - 2026-12-25 · MH-1624 · Ingested ten FBiH laws behind the Krivični zakon's blanket provisions: environment (15/21), air (72/24), water (70/06), waste (33/03 to 72/24), noise (110/12), hunting (4/06 to 81/14), freshwater fishing (64/04, 10/25), veterinary matters (46/00), advocates (1/25), national monuments (2/02 to 51/07); 4 linter entries (LINT-00210, 00211, 00228, 00229); new legal domain Environment. Nature, state animal and plant laws, communications, dangerous goods and veterinary medicines filed (MH-1636 to 1639), norms MH-1629 to 1635, searches MH-1640 to 1642.
 - 2026-12-24 · MH-1313 · FBiH Krivični zakon čl. 303–398 searched within the act and against the misdemeanour fines in corpus/: 15 candidates (BIH-2251 to 2265), the other leads of MH-1304 dropped with reasons; 3 certify batches (MH-1621 to 1623); the environment, animal, weapons and public-order laws are not in corpus/ (MH-1624, 1625)

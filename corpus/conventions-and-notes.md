@@ -55,6 +55,10 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | General conditions for supplying electricity (MH-1458, FERK's Opšti uslovi 59/24, 43/25) | `conventions/energy-and-communal-services.md` |
 | The Annex (Prilog) of such an act, which numbers its own articles 1 to 6 (MH-1458) | `conventions/energy-and-communal-services.md` |
 | Communal services laws (MH-1455, Srednjobosanski kanton 13/13) | `conventions/energy-and-communal-services.md` |
+| Environmental protection laws (MH-1629, the FBiH Zakon o zaštiti okoliša 15/21) | `conventions/environment.md` |
+| Value keys besides deadlines and fines (MH-1629) | `conventions/environment.md` |
+| Lists (MH-1629) | `conventions/environment.md` |
+| Penal provisions (MH-1629) | `conventions/environment.md` |
 | Family law (MH-1251, the FBiH Porodični zakon) | `conventions/family.md` |
 | Foster care law (MH-1548, the FBiH Zakon o hraniteljstvu) | `conventions/family.md` |
 | Foster care bylaws (MH-1568, 31/18 and 35/18) | `conventions/family.md` |
@@ -198,6 +202,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Krivični zakon FBiH (MH-1292) | `notes/fbih--criminal-law.md` |
 | Zakon o krivičnom postupku Federacije BiH (MH-1289) | `notes/fbih--criminal-procedure.md` |
 | Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku FBiH (MH-1297) | `notes/fbih--criminal-procedure.md` |
+| Zakon o zaštiti okoliša (MH-1629) | `notes/fbih--environment.md` |
 | Zakon o računovodstvu i reviziji u FBiH (MH-615) | `notes/fbih--finance.md` |
 | Zakon o porezu na dohodak: čl. 27 st. 7 after 7/13 (MH-664) | `notes/fbih--finance.md` |
 | Zakon o doprinosima (MH-665) | `notes/fbih--finance.md` |
