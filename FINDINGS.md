@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **883** (cross-checked: **883**) · Candidates: **1031** · Rejected: **604**
+Certified: **883** (cross-checked: **883**) · Candidates: **1039** · Rejected: **604**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -26350,6 +26350,30 @@ Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monumen
 - **Federation of BiH**, Zakon o veterinarstvu, čl. 75 st. 3 (Službene novine Federacije BiH 46/00) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf)
   > Klanje kopitara i papkara oboljelih od bolesti zbog kojih klanje nije zabranjeno, dopušteno je samo u klaonici, bez obzira da li je njihovo meso namijenjeno javnoj potrošnji ili potrošnji u vlastitom domaćinstvu.
 
+### BIH-2803 · Import of a veterinary medicine with a permit of the state Veterinary Office but without the federal Ministry's consent: allowed (FBiH law on veterinary medicines čl. 44) vs fined 5,000 to 15,000 KM (čl. 58 st. 1 item 8)
+
+Severity: medium · Kind: permission conflict · Scope: amendment
+
+A company imports a veterinary medicine with the permit of the state Veterinary Office and without asking the Federal Ministry of Agriculture. Čl. 44, as replaced by 70/08 čl. 16, lets legal persons import on the basis of that permit and names no other consent. Čl. 58 st. 1 item 8 still fines a legal person that imports a medicine without the consent of the 'Ministarstvo', which čl. 2 st. 2 item 9 defines as the Federal Ministry of Agriculture, Water Management and Forestry. 70/08 čl. 19 rewrote the opening words and other items of čl. 58 and left item 8. Doubts for the certifying session: (1) 'samo na osnovu dozvole' may state only a necessary condition; the reading that the permit is enough rests on 70/08 having replaced the old st. 1 and deleted st. 2, and on čl. 45 leaving the Ministry only the right to propose permits; (2) the fine cites čl. 44 st. 1, which no longer asks for the consent, so there may be no breach to punish (FBiH Zakon o prekršajima čl. 2), and the later čl. 44 may prevail over the older item 8; (3) 'Ministarstva' could be meant for the state ministry, against the definition. Text: 15/98 with 70/08 applied in corpus/; no official consolidated text.
+
+- **Federation of BiH**, Zakon o lijekovima koji se upotrebljavaju u veterinarstvu, čl. 44 (Službene novine Federacije BiH 15/98, 70/08) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf)
+  > Pravna lica mogu uvoziti lijekove i veterinarsko-medicinska sredstva samo na osnovu dozvole Ministarstva za vanjsku trgovinu i ekonomske odnose Bosne i Hercegovine - Ureda za veterinarstvo.
+- **Federation of BiH**, Zakon o lijekovima koji se upotrebljavaju u veterinarstvu, čl. 58 st. 1 (Službene novine Federacije BiH 15/98, 70/08) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf)
+  > Novčanom kaznom u iznosu od 5.000 KM do 15.000 KM kaznit će se za prekršaj pravno lice ako: … uvozi lijek bez saglasnosti Ministarstva (član 44. stav 1.)
+
+### BIH-2804 · Stamp for a domestic veterinary medicine that is not subject to special control: the Ministry issues it before the medicine is placed on the market (FBiH law on veterinary medicines čl. 39 st. 1) vs it may be issued only on an import permit or a special-control report (čl. 40a st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+A manufacturer in the Federation has an approval for a medicine without antibiotics, hormones, narcoanalgesics, sera or vaccines, and makes its second batch. Čl. 39 st. 1 has the Ministry issue a stamp before a medicine is placed on the market and requires it on every package. Čl. 40a st. 1 allows the stamp, or the other marking of čl. 39 st. 3, only on the basis of an import permit and a report on a special control. There is no import permit, because the medicine is domestic, and no special control, because čl. 32 st. 2 and 3 require one only for the first batch of a new medicine, for the listed groups and for imports. So the Ministry must issue the stamp and may not. This holds whether the two documents of čl. 40a are read as alternatives or as both needed (the text has no 'i' or 'ili'); if both are needed, no domestic medicine can get a stamp. Both articles come from 70/08 (čl. 13, 14), so neither is later. Doubts: čl. 40a may be read as a condition limiting the duty of čl. 39, or čl. 39 as meant only for medicines under special control (čl. 38 st. 2 item 4 speaks of stamps 'izdatih nakon ispitivanja lijekova koji podliježu posebnoj kontroli'), but čl. 39 says 'na svakom pakovanju' without that limit; and the witness must be a medicine that the Ministry has not itself put under special control (čl. 32 st. 2, 'druge proizvode koje odredi Ministarstvo'). Text: 15/98 with 70/08 applied in corpus/; no official consolidated text.
+
+- **Federation of BiH**, Zakon o lijekovima koji se upotrebljavaju u veterinarstvu, čl. 39 st. 1 (Službene novine Federacije BiH 15/98, 70/08) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf)
+  > Ministarstvo prije stavljanja lijeka u promet izdaje markicu, koja mora biti na svakom pakovanju.
+- **Federation of BiH**, Zakon o lijekovima koji se upotrebljavaju u veterinarstvu, čl. 40a st. 1 (Službene novine Federacije BiH 15/98, 70/08) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf)
+  > Izdavanje markica ili nekog drugog vida jedinstvenog označavanja, navedenih u članu 39. ovog Zakona, može se vršiti samo na osnovu:
+- dozvole za uvoz lijekova Ministarstva za vanjsku trgovinu i ekonomske odnose Bosne i Hercegovine - Ureda za veterinarstvo,
+- izvještaja ovlaštenog pravnog lica za ispitivanje i kontrolu lijekova o obavljenoj posebnoj kontroli lijeka.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -31775,6 +31799,82 @@ Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monumen
   > Ugroženo područje, u smislu ovog zakona, jeste područje na koje se može prenijeti zarazna bolest iz zaraženog područja i na kojem postoje uvjeti za širenje zarazne bolesti.
 - **Federation of BiH**, Zakon o veterinarstvu, čl. 41 st. 1 (Službene novine Federacije BiH 46/00) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf)
   > Zaraženu ili od zarazne bolesti ugroženu teritoriju kantona (u daljem tekstu: ugroženo područje) određuje kantonalni ministar.
+
+### BIH-2805 · Manufacturer that sells a batch of a veterinary medicine without the regular control: fine of 5,000 to 15,000 KM (FBiH law on veterinary medicines čl. 58 st. 1 item 4) vs 500 to 5,000 KM for placing on the market without checking every batch (čl. 59 st. 1 item 6)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+A manufacturer places a batch of its medicine on the market without any control. That is a failure to do the regular control of čl. 32 st. 1 (čl. 58 st. 1 item 4: 5,000 to 15,000 KM) and placing a medicine on the market without having each batch checked, for which the law again cites čl. 32 (čl. 59 st. 1 item 6: 500 to 5,000 KM). A fine of 10,000 KM is allowed by the first range and above the ceiling of the second. The ranges for the responsible person differ too: 500 to 3,000 KM (čl. 58 st. 2) and 100 to 1,500 KM (čl. 59 st. 2). Both items punish the breach of the same rule by the same act of the same person, so čl. 24 of the FBiH Zakon o prekršajima has nothing to join ('Two fine ranges for one act' in the method). The conditions cross: item 4 also reaches a manufacturer that has not sold, item 6 also reaches a seller that is not the manufacturer; one act, both amended by 70/08. Doubts: item 6 may be aimed at traders only (but čl. 41 counts trade from the manufacturer on); if selling without the check is a second misdemeanour, each range bounds its own fine; read as two duties the ranges meet at exactly 5,000 KM. The same question arises for an importer that skips the special control (čl. 58 st. 1 item 5 against čl. 59 st. 1 item 6). Text: 15/98 with 70/08 applied in corpus/; no official consolidated text.
+
+- **Federation of BiH**, Zakon o lijekovima koji se upotrebljavaju u veterinarstvu, čl. 58 st. 1 (Službene novine Federacije BiH 15/98, 70/08) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf)
+  > Novčanom kaznom u iznosu od 5.000 KM do 15.000 KM kaznit će se za prekršaj pravno lice ako: … ne obavi redovnu kontrolu lijeka iz člana 32. stav 1. ovog zakona
+- **Federation of BiH**, Zakon o lijekovima koji se upotrebljavaju u veterinarstvu, čl. 59 st. 1 (Službene novine Federacije BiH 15/98, 70/08) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf)
+  > Novačnom kaznom u iznosu od 500 do 5.000 KM kaznit će se za prekršaj pravno lice ako: … pravno lice koje obavlja (stavlja) u promet lijekove ne provjeri kvalitet svake serije lijeka u za to ovlaštenoj ustanovi (član 32.)
+- **Federation of BiH**, Zakon o lijekovima koji se upotrebljavaju u veterinarstvu, čl. 32 st. 1 (Službene novine Federacije BiH 15/98, 70/08) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf)
+  > vrše u vlastitim laboratorijama, odnosno laboratorijama pravnog lica koje ovlasti Ministarstvo, redovnu kontrolu svake serije proizvedenog lijeka i veterinarsko-medicinskog sredstva radi provjeravanja propisanog kvaliteta prije njegovog stavljanja u promet
+
+### BIH-2806 · Batch of a veterinary medicine checked in the manufacturer's own laboratory: enough before sale (FBiH law on veterinary medicines čl. 32 st. 1) vs fine for a legal person that places medicines on the market without checking every batch in an authorised institution (čl. 59 st. 1 item 6)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+A manufacturer controls a batch in its own laboratory, finds it in order and places it on the market. The medicine is not one of those under special control (čl. 32 st. 2). Čl. 32 st. 1 lets a manufacturer do the regular control 'u vlastitim laboratorijama' or in the laboratory of a legal person the Ministry authorises. Čl. 59 st. 1 item 6 fines a legal person that places medicines on the market and does not check every batch 'u za to ovlaštenoj ustanovi'. The own laboratory is what the first allows and not what the second asks for. Doubts: item 6 cites čl. 32 and can be read as punishing only what čl. 32 forbids, so that a control in the own laboratory is no offence; 'ovlaštena ustanova' may include a manufacturer whom the law itself allows to control; and item 6 may be aimed only at traders who are not manufacturers. Text: 15/98 with 70/08 applied in corpus/; no official consolidated text.
+
+- **Federation of BiH**, Zakon o lijekovima koji se upotrebljavaju u veterinarstvu, čl. 32 st. 1 (Službene novine Federacije BiH 15/98, 70/08) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf)
+  > vrše u vlastitim laboratorijama, odnosno laboratorijama pravnog lica koje ovlasti Ministarstvo, redovnu kontrolu svake serije proizvedenog lijeka i veterinarsko-medicinskog sredstva radi provjeravanja propisanog kvaliteta prije njegovog stavljanja u promet
+- **Federation of BiH**, Zakon o lijekovima koji se upotrebljavaju u veterinarstvu, čl. 59 st. 1 (Službene novine Federacije BiH 15/98, 70/08) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf)
+  > kaznit će se za prekršaj pravno lice ako: … pravno lice koje obavlja (stavlja) u promet lijekove ne provjeri kvalitet svake serije lijeka u za to ovlaštenoj ustanovi (član 32.)
+
+### BIH-2807 · Cost of testing a sample taken in trade that proves defective: borne by the person where the sample was taken (FBiH law on veterinary medicines čl. 34 st. 2) vs by the manufacturer or importer of the defective medicine (čl. 56 st. 1)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+The federal veterinary inspection takes a sample in a veterinary pharmacy for the quality control of čl. 34 st. 1. The test shows a defective medicine and it is withdrawn. Čl. 34 st. 2 puts the cost of the control on the pharmacy where the sample was taken, whatever the result. Čl. 56 st. 1 puts the cost of testing a defective medicine on the legal or natural person who made or imported it. The same test cannot be charged in full to both. The conditions cross: čl. 34 covers controls that find nothing wrong, čl. 56 covers defects found in another way (čl. 33, 54), and both stand in one act. Doubts: čl. 56 may be the special rule for the case that the medicine is defective; 'ispitivanje' (čl. 56) may mean another test than 'kontrola kvaliteta' (čl. 34); čl. 56 st. 1 also names whoever is at fault for the withdrawal, which can be the pharmacy, so the witness must be a pharmacy without fault. Text: 15/98 with 70/08 applied in corpus/; no official consolidated text.
+
+- **Federation of BiH**, Zakon o lijekovima koji se upotrebljavaju u veterinarstvu, čl. 34 st. 2 (Službene novine Federacije BiH 15/98, 70/08) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf)
+  > Troškove kontrole kvaliteta iz stava 1. ovog člana snosi pravno ili fizičko lice u kojem se obavlja uzorkovanje lijeka i veterinarsko-medicinskog sredstva.
+- **Federation of BiH**, Zakon o lijekovima koji se upotrebljavaju u veterinarstvu, čl. 56 st. 1 (Službene novine Federacije BiH 15/98, 70/08) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf)
+  > Troškove ispitivanja i povlačenja neispravnog lijeka iz prometa i njegovog uništavanja i troškove nadležnog organa u vezi sa sprovođenjem rješenja iz čl. 54. i 55. ovog zakona snosi pravno i fizičko lice koje je proizvelo ili uvezlo neispravan lijek
+
+### BIH-2808 · Cost of analysing an official sample of a veterinary medicine that proves defective: borne by the inspected party (FBiH Zakon o veterinarstvu čl. 131 st. 5) vs by the manufacturer or importer (FBiH law on veterinary medicines čl. 56 st. 1)
+
+Severity: low · Kind: duty conflict · Scope: law vs law
+
+A federal veterinary inspector supervising a veterinary pharmacy (Zakon o veterinarstvu čl. 134 item 9) takes an official sample of a medicine (čl. 135 item 9) and the analysis shows that it is defective; it is withdrawn. Čl. 131 st. 5 charges the cost of the analysis to the party, that is the one from whom the sample was taken (čl. 131 st. 3), without regard to the result. The law on veterinary medicines čl. 56 st. 1 charges the cost of testing a defective medicine to its manufacturer or importer. The Zakon o veterinarstvu (46/00) is later than 15/98 and governs all official samples; the law on veterinary medicines is earlier and special for medicines, so the later general rule stands against the earlier special one. Doubts: 70/08 amended čl. 56, but only st. 2 and 3 took effect in its words, and whether that makes st. 1 the later rule is open; the Zakon o veterinarstvu sends trade in medicines to the special law (čl. 91 item 15), which may let čl. 56 prevail; the FBiH Zakon o inspekcijama (73/14) may have ended čl. 131 as a rule on inspection procedure (čl. 178 st. 3); its own čl. 101 st. 2 charges the inspected party when the sample is defective, unless a special regulation says otherwise. Texts: 46/00 as published; 15/98 with 70/08 applied in corpus/, no official consolidated text.
+
+- **Federation of BiH**, Zakon o veterinarstvu, čl. 131 st. 5 (Službene novine Federacije BiH 46/00) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf)
+  > Troškove analize i superanalize, nastale u postupku obavljanja veterinarsko - zdravstvenog nadzora, snosi stranka.
+- **Federation of BiH**, Zakon o veterinarstvu, čl. 135 tač. 9 (Službene novine Federacije BiH 46/00) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf)
+  > uzimati uzorke proizvoda životinjskog porijekla, sjemena za vještačko osjemenjivanje, lijekove i druge predmete radi ispitivanja njihove higijenske ispravnosti i kvaliteta;
+- **Federation of BiH**, Zakon o lijekovima koji se upotrebljavaju u veterinarstvu, čl. 56 st. 1 (Službene novine Federacije BiH 15/98, 70/08) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf)
+  > Troškove ispitivanja i povlačenja neispravnog lijeka iz prometa i njegovog uništavanja i troškove nadležnog organa u vezi sa sprovođenjem rješenja iz čl. 54. i 55. ovog zakona snosi pravno i fizičko lice koje je proizvelo ili uvezlo neispravan lijek
+
+### BIH-2809 · Fine for a legal person that does not issue the control stamp of a veterinary medicine (FBiH law on veterinary medicines čl. 59 st. 1 item 8): since 70/08 only the Ministry issues the stamp (čl. 39 st. 1)
+
+Severity: low · Kind: dead rule · Scope: amendment
+
+Čl. 59 st. 1 item 8 fines a legal person that does not issue the stamp of čl. 39. Before 70/08 čl. 39 was addressed to the legal person that did the control. 70/08 čl. 13 replaced it: the Ministry issues the stamp. The offence needs a legal person that owes the stamp under čl. 39, and the only one who owes it is now the Ministry, an administrative body and not a legal person; the Federation cannot be liable for a misdemeanour either (FBiH Zakon o prekršajima čl. 10). So nobody can commit it. 70/08 čl. 20 amended čl. 59 and left item 8. The result rests on reading '(član 39.)' as a condition (only whoever has the duty of čl. 39 can fail in it). Read by its bare words the item would punish every legal person that issues no stamp, which is absurd but not dead. Whether a federal ministry can be a legal person for the law on misdemeanours was checked only in the FBiH law on the organisation of administration (čl. 34 st. 4 gives that quality to administrative organisations by their founding act and says nothing of ministries). Text: 15/98 with 70/08 applied in corpus/; no official consolidated text.
+
+- Condition no situation meets: ne izda markicu koju kontrolisani lijek mora nostiti (član 39.)
+- in: Zakon o lijekovima koji se upotrebljavaju u veterinarstvu, čl. 59 st. 1
+- Why: The offender must be a legal person that owes the stamp under čl. 39; since 70/08 čl. 13 the only one who owes it is the Federal Ministry, which is not a legal person that can be fined.
+
+- **Federation of BiH**, Zakon o lijekovima koji se upotrebljavaju u veterinarstvu, čl. 59 st. 1 (Službene novine Federacije BiH 15/98, 70/08) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf)
+  > kaznit će se za prekršaj pravno lice ako: … ne izda markicu koju kontrolisani lijek mora nostiti (član 39.)
+- **Federation of BiH**, Zakon o lijekovima koji se upotrebljavaju u veterinarstvu, čl. 39 st. 1 (Službene novine Federacije BiH 15/98, 70/08) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf)
+  > Ministarstvo prije stavljanja lijeka u promet izdaje markicu, koja mora biti na svakom pakovanju.
+
+### BIH-2810 · Harm to the environment discovered more than 12 hours after it arose: the waste producer or operator must report it within 12 hours of its occurrence (FBiH Zakon o upravljanju otpadom čl. 48 st. 3)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+A landfill operator finds on Monday that waste water has been leaking since Friday. Čl. 48 st. 3 obliges waste producers and operators to report the negative impacts they have discovered at once and at the latest 12 hours after the impact arose. The duty covers this impact, since it has been discovered, but its latest time passed before the discovery, so no conduct meets it. The parallel duty in the FBiH law on secondary raw materials (čl. 1 st. 3, inserted by 109/12) for the same persons counts the 12 hours 'nakon što se otkrije', from the discovery, and shows the workable wording. Doubts: 'pojava' may be read as the moment the impact shows itself to the operator, which is the discovery; the operator can still report at once, and čl. 53 sets no fine for a breach of čl. 48. Found by comparing the two laws; the search of the waste law within itself is MH-1640.
+
+- Duty: Zakon o upravljanju otpadom, čl. 48 st. 3
+- Situation in its scope: A negative impact that arose three days ago and was discovered today by the operator of a waste facility.
+- Why it cannot be met: The duty covers discovered impacts, but its last moment is counted from the occurrence and lies before the discovery; a report made after the discovery is always late.
+
+- **Federation of BiH**, Zakon o upravljanju otpadom, čl. 48 st. 3 (Službene novine Federacije BiH 33/03, 72/09, 92/17, 72/24) [source](https://web.archive.org/web/20251124185920id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/38bos.htm)
+  > dužni su obavijestiti nadležni organ o otkrivenim negativnim uticajima na okoliš odmah a najkasnije 12 sati nakon pojave negativnog uticaja.
 
 ## Rejected candidates
 

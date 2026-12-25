@@ -1,0 +1,36 @@
+{
+  "id": "BIH-2809",
+  "title": "Fine for a legal person that does not issue the control stamp of a veterinary medicine (FBiH law on veterinary medicines čl. 59 st. 1 item 8): since 70/08 only the Ministry issues the stamp (čl. 39 st. 1)",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lijekovima koji se upotrebljavaju u veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 15/98, 70/08",
+      "article": "čl. 59 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf",
+      "quote": "kaznit će se za prekršaj pravno lice ako: … ne izda markicu koju kontrolisani lijek mora nostiti (član 39.)"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lijekovima koji se upotrebljavaju u veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 15/98, 70/08",
+      "article": "čl. 39 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf",
+      "quote": "Ministarstvo prije stavljanja lijeka u promet izdaje markicu, koja mora biti na svakom pakovanju."
+    }
+  ],
+  "explanation": "Čl. 59 st. 1 item 8 fines a legal person that does not issue the stamp of čl. 39. Before 70/08 čl. 39 was addressed to the legal person that did the control. 70/08 čl. 13 replaced it: the Ministry issues the stamp. The offence needs a legal person that owes the stamp under čl. 39, and the only one who owes it is now the Ministry, an administrative body and not a legal person; the Federation cannot be liable for a misdemeanour either (FBiH Zakon o prekršajima čl. 10). So nobody can commit it. 70/08 čl. 20 amended čl. 59 and left item 8. The result rests on reading '(član 39.)' as a condition (only whoever has the duty of čl. 39 can fail in it). Read by its bare words the item would punish every legal person that issues no stamp, which is absurd but not dead. Whether a federal ministry can be a legal person for the law on misdemeanours was checked only in the FBiH law on the organisation of administration (čl. 34 st. 4 gives that quality to administrative organisations by their founding act and says nothing of ministries). Text: 15/98 with 70/08 applied in corpus/; no official consolidated text.",
+  "found_in": "MH-1658",
+  "found_at": "2026-12-25",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "ne izda markicu koju kontrolisani lijek mora nostiti (član 39.)",
+    "why_unsatisfiable": "The offender must be a legal person that owes the stamp under čl. 39; since 70/08 čl. 13 the only one who owes it is the Federal Ministry, which is not a legal person that can be fined."
+  }
+}

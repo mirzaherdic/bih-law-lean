@@ -1,0 +1,185 @@
+{
+ "issue": "MH-1658",
+ "kind": "sweep",
+ "title": "Find candidates: FBiH laws on veterinary medicines and on secondary raw materials, also against the waste and veterinary laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-lijekovima-koji-se-upotrebljavaju-u-veterinarstvu",
+   "fingerprint": "ed5554ae937cba085e313a75e68635e96463c25779d22841cfa642d07d0d79c3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-prikupljanju-proizvodnji-i-prometu-sekundarnih-sirovina-i-otpadnih-materijala",
+   "fingerprint": "61af02f1de56dc0673fa30cc0299e124fa3df42883d588511609a32ce57e011a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZLV čl. 1–65, 40a (all)",
+     "ZSS čl. 1–18 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1658-veterinary-medicines-and-raw-materials.md"
+    ],
+    "note": "Both acts read whole and within themselves; against them the waste law whole and the articles of the veterinary, environmental, inspection, misdemeanour and state veterinary laws that meet them. Every lead of MH-1639 and MH-1657 settled in the leads file. The rulebooks and cantonal regulations are not in the corpus.",
+    "findings": [
+     "BIH-2803",
+     "BIH-2804",
+     "BIH-2805",
+     "BIH-2806",
+     "BIH-2807",
+     "BIH-2808"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZLV čl. 32, 39, 40a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1658-veterinary-medicines-and-raw-materials.md"
+    ],
+    "note": "One small set of features: the kind of medicine and of control that decides whether a stamp may be issued. Compared by hand (BIH-2804), not searched by the tool; a schedule needs outcomes quoted as one set, which these articles do not give."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZLV čl. 1–65, 40a (all)",
+     "ZSS čl. 1–18 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1658-veterinary-medicines-and-raw-materials.md"
+    ],
+    "note": "No other provisions of either act sort one case twice by yes/no features or categories (triage.py: no group)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZLV čl. 1–65, 40a (all)",
+     "ZSS čl. 1–18 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1658-veterinary-medicines-and-raw-materials.md"
+    ],
+    "note": "triage.py finds no group that can be compared: the amounts are fines, and the periods are single deadlines (12 hours, 30 days, three and six months, five years). The two fine ranges were compared by hand (semantic).",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/fbih/zakon-o-lijekovima-koji-se-upotrebljavaju-u-veterinarstvu corpus/fbih/zakon-o-prikupljanju-proizvodnji-i-prometu-sekundarnih-sirovina-i-otpadnih-materijala"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZLV čl. 1–65, 40a (all)",
+     "ZSS čl. 1–18 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1658-veterinary-medicines-and-raw-materials.md"
+    ],
+    "note": "Every condition and penal reference read. Imprecise references that still leave a case are in the leads file.",
+    "findings": [
+     "BIH-2809"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZLV čl. 1–65, 40a (all)",
+     "ZSS čl. 1–18 (all)",
+     "ZUO čl. 48 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1658-veterinary-medicines-and-raw-materials.md"
+    ],
+    "note": "Every duty read with its time and addressee. The finding is on the waste law čl. 48 st. 3, seen by comparison with ZSS čl. 1 st. 3; the two acts themselves have none besides the clash of BIH-2804.",
+    "findings": [
+     "BIH-2810"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZLV čl. 1–65, 40a (all)",
+     "ZSS čl. 1–18 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1658-veterinary-medicines-and-raw-materials.md"
+    ],
+    "note": "definitions.py: 3 definitions, one circle ('proizvodnja' extended to devices, harmless). It finds none in ZSS: čl. 2 read by hand. Magistral medicines are described twice in ZLV čl. 2 st. 2 (items 2, 5) without contradiction.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-lijekovima-koji-se-upotrebljavaju-u-veterinarstvu corpus/fbih/zakon-o-prikupljanju-proizvodnji-i-prometu-sekundarnih-sirovina-i-otpadnih-materijala"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZLV čl. 1–65, 40a (all)",
+     "ZSS čl. 1–18 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1658-veterinary-medicines-and-raw-materials.md"
+    ],
+    "note": "Read against čl. 1 of each act. Duties without a fine (ZSS čl. 6, 7 st. 1, 8 st. 2) and matters left to rulebooks are no gaps.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZLV čl. 1–65, 40a (all)",
+     "ZSS čl. 1–18 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1658-veterinary-medicines-and-raw-materials.md"
+    ],
+    "note": "What 70/08 left unaligned in ZLV, and which provisions of ZSS outlived ZUO čl. 59 (leads file: those amended by 109/12 or punished by čl. 14 read as in force). The leftover of čl. 59 st. 1 item 8 is BIH-2809, listed under dead_rule.",
+    "findings": [
+     "BIH-2803"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZLV čl. 1–65, 40a (all)",
+     "ZSS čl. 1–18 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1658-veterinary-medicines-and-raw-materials.md"
+    ],
+    "note": "No quotas, shares or composition rules."
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2803",
+  "title": "Import of a veterinary medicine with a permit of the state Veterinary Office but without the federal Ministry's consent: allowed (FBiH law on veterinary medicines čl. 44) vs fined 5,000 to 15,000 KM (čl. 58 st. 1 item 8)",
+  "kind": "permission_conflict",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lijekovima koji se upotrebljavaju u veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 15/98, 70/08",
+      "article": "čl. 44",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf",
+      "quote": "Pravna lica mogu uvoziti lijekove i veterinarsko-medicinska sredstva samo na osnovu dozvole Ministarstva za vanjsku trgovinu i ekonomske odnose Bosne i Hercegovine - Ureda za veterinarstvo."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lijekovima koji se upotrebljavaju u veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 15/98, 70/08",
+      "article": "čl. 58 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf",
+      "quote": "Novčanom kaznom u iznosu od 5.000 KM do 15.000 KM kaznit će se za prekršaj pravno lice ako: … uvozi lijek bez saglasnosti Ministarstva (član 44. stav 1.)"
+    }
+  ],
+  "explanation": "A company imports a veterinary medicine with the permit of the state Veterinary Office and without asking the Federal Ministry of Agriculture. Čl. 44, as replaced by 70/08 čl. 16, lets legal persons import on the basis of that permit and names no other consent. Čl. 58 st. 1 item 8 still fines a legal person that imports a medicine without the consent of the 'Ministarstvo', which čl. 2 st. 2 item 9 defines as the Federal Ministry of Agriculture, Water Management and Forestry. 70/08 čl. 19 rewrote the opening words and other items of čl. 58 and left item 8. Doubts for the certifying session: (1) 'samo na osnovu dozvole' may state only a necessary condition; the reading that the permit is enough rests on 70/08 having replaced the old st. 1 and deleted st. 2, and on čl. 45 leaving the Ministry only the right to propose permits; (2) the fine cites čl. 44 st. 1, which no longer asks for the consent, so there may be no breach to punish (FBiH Zakon o prekršajima čl. 2), and the later čl. 44 may prevail over the older item 8; (3) 'Ministarstva' could be meant for the state ministry, against the definition. Text: 15/98 with 70/08 applied in corpus/; no official consolidated text.",
+  "found_in": "MH-1658",
+  "found_at": "2026-12-25"
+}

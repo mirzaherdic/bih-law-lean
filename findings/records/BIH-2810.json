@@ -1,0 +1,27 @@
+{
+  "id": "BIH-2810",
+  "title": "Harm to the environment discovered more than 12 hours after it arose: the waste producer or operator must report it within 12 hours of its occurrence (FBiH Zakon o upravljanju otpadom čl. 48 st. 3)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravljanju otpadom",
+      "gazette": "Službene novine Federacije BiH 33/03, 72/09, 92/17, 72/24",
+      "article": "čl. 48 st. 3",
+      "url": "https://web.archive.org/web/20251124185920id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/38bos.htm",
+      "quote": "dužni su obavijestiti nadležni organ o otkrivenim negativnim uticajima na okoliš odmah a najkasnije 12 sati nakon pojave negativnog uticaja."
+    }
+  ],
+  "explanation": "A landfill operator finds on Monday that waste water has been leaking since Friday. Čl. 48 st. 3 obliges waste producers and operators to report the negative impacts they have discovered at once and at the latest 12 hours after the impact arose. The duty covers this impact, since it has been discovered, but its latest time passed before the discovery, so no conduct meets it. The parallel duty in the FBiH law on secondary raw materials (čl. 1 st. 3, inserted by 109/12) for the same persons counts the 12 hours 'nakon što se otkrije', from the discovery, and shows the workable wording. Doubts: 'pojava' may be read as the moment the impact shows itself to the operator, which is the discovery; the operator can still report at once, and čl. 53 sets no fine for a breach of čl. 48. Found by comparing the two laws; the search of the waste law within itself is MH-1640.",
+  "found_in": "MH-1658",
+  "found_at": "2026-12-25",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A negative impact that arose three days ago and was discovered today by the operator of a waste facility.",
+    "why_impossible": "The duty covers discovered impacts, but its last moment is counted from the occurrence and lies before the discovery; a report made after the discovery is always late."
+  }
+}
